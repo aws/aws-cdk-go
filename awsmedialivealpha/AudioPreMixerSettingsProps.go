@@ -23,9 +23,9 @@ package awsmedialivealpha
 //   	Channels: jsii.Number(123),
 //   	GainDb: jsii.Number(123),
 //   	RemixSettings: &RemixSettings{
-//   		ChannelMappings: []AudioChannelMapping{
+//   		ChannelMappings: &[]AudioChannelMapping{
 //   			&AudioChannelMapping{
-//   				InputChannelLevels: []InputChannelLevel{
+//   				InputChannelLevels: &[]InputChannelLevel{
 //   					&InputChannelLevel{
 //   						InputChannel: jsii.Number(123),
 //

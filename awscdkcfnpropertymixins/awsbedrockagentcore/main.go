@@ -140,6 +140,10 @@ func init() {
 		reflect.TypeOf((*CfnCapacityProviderPropsMixin_ComputeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnCapacityProviderPropsMixin.CpuOptionsProperty",
+		reflect.TypeOf((*CfnCapacityProviderPropsMixin_CpuOptionsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnCapacityProviderPropsMixin.EbsVolumeConfigurationProperty",
 		reflect.TypeOf((*CfnCapacityProviderPropsMixin_EbsVolumeConfigurationProperty)(nil)).Elem(),
 	)
@@ -428,6 +432,10 @@ func init() {
 		reflect.TypeOf((*CfnGatewayPropsMixin_AuthorizingClaimMatchValueTypeProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayPropsMixin.CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnGatewayPropsMixin_CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayPropsMixin.ClaimMatchValueTypeProperty",
 		reflect.TypeOf((*CfnGatewayPropsMixin_ClaimMatchValueTypeProperty)(nil)).Elem(),
 	)
@@ -486,6 +494,18 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayPropsMixin.PrivateEndpointProperty",
 		reflect.TypeOf((*CfnGatewayPropsMixin_PrivateEndpointProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayPropsMixin.ResponseStreamingConfigurationProperty",
+		reflect.TypeOf((*CfnGatewayPropsMixin_ResponseStreamingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayPropsMixin.S3CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnGatewayPropsMixin_S3CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayPropsMixin.SecretsManagerCertificateConfigurationProperty",
+		reflect.TypeOf((*CfnGatewayPropsMixin_SecretsManagerCertificateConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayPropsMixin.SelfManagedLatticeResourceProperty",
@@ -1564,12 +1584,28 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.AmazonPayConfigurationInputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_AmazonPayConfigurationInputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.AmazonPayConfigurationOutputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_AmazonPayConfigurationOutputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.CoinbaseCdpConfigurationInputProperty",
 		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_CoinbaseCdpConfigurationInputProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.CoinbaseCdpConfigurationOutputProperty",
 		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_CoinbaseCdpConfigurationOutputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.PayPalConfigurationInputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_PayPalConfigurationInputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.PayPalConfigurationOutputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_PayPalConfigurationOutputProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.PaymentProviderConfigurationInputProperty",
@@ -1586,6 +1622,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.SecretReferenceProperty",
 		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_SecretReferenceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.StripeConfigurationInputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_StripeConfigurationInputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.StripeConfigurationOutputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProviderPropsMixin_StripeConfigurationOutputProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPaymentCredentialProviderPropsMixin.StripePrivyConfigurationInputProperty",
@@ -1858,6 +1902,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.RuntimeHooksConfigurationProperty",
 		reflect.TypeOf((*CfnRuntimePropsMixin_RuntimeHooksConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.S3BucketMountConfigurationProperty",
+		reflect.TypeOf((*CfnRuntimePropsMixin_S3BucketMountConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.S3FilesAccessPointConfigurationProperty",

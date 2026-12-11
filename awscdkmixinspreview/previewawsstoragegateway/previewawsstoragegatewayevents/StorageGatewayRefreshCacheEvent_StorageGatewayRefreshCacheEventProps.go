@@ -12,30 +12,30 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   storageGatewayRefreshCacheEventProps := &StorageGatewayRefreshCacheEventProps{
-//   	Completed: []*string{
+//   	Completed: &[]*string{
 //   		jsii.String("completed"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	FolderList: []*string{
+//   	FolderList: &[]*string{
 //   		jsii.String("folderList"),
 //   	},
-//   	NotificationId: []*string{
+//   	NotificationId: &[]*string{
 //   		jsii.String("notificationId"),
 //   	},
-//   	Started: []*string{
+//   	Started: &[]*string{
 //   		jsii.String("started"),
 //   	},
 //   }

@@ -17,7 +17,7 @@ import (
 //
 //   fn.AddEventSource(eventsources.NewDynamoEventSource(table, &DynamoEventSourceProps{
 //   	StartingPosition: lambda.StartingPosition_LATEST,
-//   	Filters: []map[string]interface{}{
+//   	Filters: &[]map[string]interface{}{
 //   		lambda.FilterCriteria_Filter(map[string]interface{}{
 //   			"eventName": lambda.FilterRule_or(jsii.String("INSERT"), jsii.String("MODIFY")),
 //   			"dynamodb": map[string]map[string]map[string][]map[string]*string{

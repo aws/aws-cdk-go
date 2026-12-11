@@ -308,6 +308,30 @@ func (j *jsiiProxy_CfnUserPool) validateSetAdminCreateUserConfigParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_CfnUserPool) validateSetDcrConfigurationParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnUserPool_DcrConfigurationProperty:
+		val := val.(*CfnUserPool_DcrConfigurationProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnUserPool_DcrConfigurationProperty:
+		val_ := val.(CfnUserPool_DcrConfigurationProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnUserPool_DcrConfigurationProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnUserPool) validateSetDeviceConfigurationParameters(val interface{}) error {
 	switch val.(type) {
 	case awscdk.IResolvable:

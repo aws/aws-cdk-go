@@ -25,7 +25,7 @@ import (
 //   cfnUserPoolResourceServerPropsMixin := awscdkcfnpropertymixins.Aws_cognito.NewCfnUserPoolResourceServerPropsMixin(&CfnUserPoolResourceServerMixinProps{
 //   	Identifier: jsii.String("identifier"),
 //   	Name: jsii.String("name"),
-//   	Scopes: []interface{}{
+//   	Scopes: &[]interface{}{
 //   		&ResourceServerScopeTypeProperty{
 //   			ScopeDescription: jsii.String("scopeDescription"),
 //   			ScopeName: jsii.String("scopeName"),

@@ -26,10 +26,10 @@ loadBalancedEcsService := ecsPatterns.NewApplicationLoadBalancedEc2Service(this,
 			"TEST_ENVIRONMENT_VARIABLE1": jsii.String("test environment variable 1 value"),
 			"TEST_ENVIRONMENT_VARIABLE2": jsii.String("test environment variable 2 value"),
 		},
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("command"),
 		},
-		EntryPoint: []*string{
+		EntryPoint: &[]*string{
 			jsii.String("entry"),
 			jsii.String("point"),
 		},
@@ -50,10 +50,10 @@ loadBalancedFargateService := ecsPatterns.NewApplicationLoadBalancedFargateServi
 	Cpu: jsii.Number(512),
 	TaskImageOptions: &ApplicationLoadBalancedTaskImageOptions{
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("command"),
 		},
-		EntryPoint: []*string{
+		EntryPoint: &[]*string{
 			jsii.String("entry"),
 			jsii.String("point"),
 		},
@@ -107,7 +107,7 @@ loadBalancedEc2Service := ecsPatterns.NewApplicationMultipleTargetGroupsEc2Servi
 	TaskImageOptions: &ApplicationLoadBalancedTaskImageProps{
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
-	TargetGroups: []ApplicationTargetProps{
+	TargetGroups: &[]ApplicationTargetProps{
 		&ApplicationTargetProps{
 			ContainerPort: jsii.Number(80),
 		},
@@ -133,7 +133,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 	TaskImageOptions: &ApplicationLoadBalancedTaskImageProps{
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
-	TargetGroups: []ApplicationTargetProps{
+	TargetGroups: &[]ApplicationTargetProps{
 		&ApplicationTargetProps{
 			ContainerPort: jsii.Number(80),
 		},
@@ -206,10 +206,10 @@ loadBalancedEc2Service := ecsPatterns.NewNetworkMultipleTargetGroupsEc2Service(t
 	TaskImageOptions: &NetworkLoadBalancedTaskImageProps{
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
-	LoadBalancers: []NetworkLoadBalancerProps{
+	LoadBalancers: &[]NetworkLoadBalancerProps{
 		&NetworkLoadBalancerProps{
 			Name: jsii.String("lb1"),
-			Listeners: []NetworkListenerProps{
+			Listeners: &[]NetworkListenerProps{
 				&NetworkListenerProps{
 					Name: jsii.String("listener1"),
 				},
@@ -217,14 +217,14 @@ loadBalancedEc2Service := ecsPatterns.NewNetworkMultipleTargetGroupsEc2Service(t
 		},
 		&NetworkLoadBalancerProps{
 			Name: jsii.String("lb2"),
-			Listeners: []NetworkListenerProps{
+			Listeners: &[]NetworkListenerProps{
 				&NetworkListenerProps{
 					Name: jsii.String("listener2"),
 				},
 			},
 		},
 	},
-	TargetGroups: []NetworkTargetProps{
+	TargetGroups: &[]NetworkTargetProps{
 		&NetworkTargetProps{
 			ContainerPort: jsii.Number(80),
 			Listener: jsii.String("listener1"),
@@ -249,10 +249,10 @@ loadBalancedFargateService := ecsPatterns.NewNetworkMultipleTargetGroupsFargateS
 	TaskImageOptions: &NetworkLoadBalancedTaskImageProps{
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
-	LoadBalancers: []NetworkLoadBalancerProps{
+	LoadBalancers: &[]NetworkLoadBalancerProps{
 		&NetworkLoadBalancerProps{
 			Name: jsii.String("lb1"),
-			Listeners: []NetworkListenerProps{
+			Listeners: &[]NetworkListenerProps{
 				&NetworkListenerProps{
 					Name: jsii.String("listener1"),
 				},
@@ -260,14 +260,14 @@ loadBalancedFargateService := ecsPatterns.NewNetworkMultipleTargetGroupsFargateS
 		},
 		&NetworkLoadBalancerProps{
 			Name: jsii.String("lb2"),
-			Listeners: []NetworkListenerProps{
+			Listeners: &[]NetworkListenerProps{
 				&NetworkListenerProps{
 					Name: jsii.String("listener2"),
 				},
 			},
 		},
 	},
-	TargetGroups: []NetworkTargetProps{
+	TargetGroups: &[]NetworkTargetProps{
 		&NetworkTargetProps{
 			ContainerPort: jsii.Number(80),
 			Listener: jsii.String("listener1"),
@@ -295,7 +295,7 @@ queueProcessingEc2Service := ecsPatterns.NewQueueProcessingEc2Service(this, jsii
 	Cluster: Cluster,
 	MemoryLimitMiB: jsii.Number(1024),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
-	Command: []*string{
+	Command: &[]*string{
 		jsii.String("-c"),
 		jsii.String("4"),
 		jsii.String("amazon.com"),
@@ -321,7 +321,7 @@ queueProcessingFargateService := ecsPatterns.NewQueueProcessingFargateService(th
 	Cluster: Cluster,
 	MemoryLimitMiB: jsii.Number(512),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
-	Command: []*string{
+	Command: &[]*string{
 		jsii.String("-c"),
 		jsii.String("4"),
 		jsii.String("amazon.com"),
@@ -349,7 +349,7 @@ queueProcessingFargateService := ecsPatterns.NewQueueProcessingFargateService(th
 	Cluster: Cluster,
 	MemoryLimitMiB: jsii.Number(512),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
-	Command: []*string{
+	Command: &[]*string{
 		jsii.String("-c"),
 		jsii.String("4"),
 		jsii.String("amazon.com"),
@@ -376,7 +376,7 @@ queueProcessingFargateService := ecsPatterns.NewQueueProcessingFargateService(th
 	Cluster: Cluster,
 	MemoryLimitMiB: jsii.Number(512),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
-	Command: []*string{
+	Command: &[]*string{
 		jsii.String("-c"),
 		jsii.String("4"),
 		jsii.String("amazon.com"),
@@ -481,7 +481,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationLoadBalancedFargateServi
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
 	MinHealthyPercent: jsii.Number(100),
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: jsii.String("FARGATE_SPOT"),
 			Weight: jsii.Number(2),
@@ -618,7 +618,7 @@ queueProcessingFargateService := ecsPatterns.NewQueueProcessingFargateService(th
 	Cluster: Cluster,
 	MemoryLimitMiB: jsii.Number(512),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
-	Command: []*string{
+	Command: &[]*string{
 		jsii.String("-c"),
 		jsii.String("4"),
 		jsii.String("amazon.com"),
@@ -644,7 +644,7 @@ queueProcessingFargateService := ecsPatterns.NewQueueProcessingFargateService(th
 	MemoryLimitMiB: jsii.Number(512),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
 	MinHealthyPercent: jsii.Number(100),
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	TaskSubnets: &SubnetSelection{
@@ -713,7 +713,7 @@ queueProcessingFargateService := ecsPatterns.NewQueueProcessingFargateService(th
 	MemoryLimitMiB: jsii.Number(512),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
 	MinHealthyPercent: jsii.Number(100),
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: jsii.String("FARGATE_SPOT"),
 			Weight: jsii.Number(2),
@@ -738,7 +738,7 @@ queueProcessingFargateService := ecsPatterns.NewQueueProcessingFargateService(th
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
 	MinHealthyPercent: jsii.Number(100),
 	HealthCheck: &HealthCheck{
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("CMD-SHELL"),
 			jsii.String("curl -f http://localhost/ || exit 1"),
 		},
@@ -778,7 +778,7 @@ queueProcessingEc2Service := ecsPatterns.NewQueueProcessingEc2Service(this, jsii
 	MemoryLimitMiB: jsii.Number(512),
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
 	MinHealthyPercent: jsii.Number(100),
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: capacityProvider.CapacityProviderName,
 		},
@@ -801,7 +801,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationLoadBalancedFargateServi
 	},
 	MinHealthyPercent: jsii.Number(100),
 	TaskSubnets: &SubnetSelection{
-		Subnets: []ISubnet{
+		Subnets: &[]ISubnet{
 			ec2.Subnet_FromSubnetId(this, jsii.String("subnet"), jsii.String("VpcISOLATEDSubnet1Subnet80F07FA0")),
 		},
 	},
@@ -847,7 +847,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
 	EnableExecuteCommand: jsii.Boolean(true),
-	LoadBalancers: []ApplicationLoadBalancerProps{
+	LoadBalancers: &[]ApplicationLoadBalancerProps{
 		&ApplicationLoadBalancerProps{
 			Name: jsii.String("lb"),
 			IdleTimeout: awscdk.Duration_Seconds(jsii.Number(400)),
@@ -855,7 +855,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 			DomainZone: awscdk.NewPublicHostedZone(this, jsii.String("HostedZone"), &PublicHostedZoneProps{
 				ZoneName: jsii.String("example.com"),
 			}),
-			Listeners: []ApplicationListenerProps{
+			Listeners: &[]ApplicationListenerProps{
 				&ApplicationListenerProps{
 					Name: jsii.String("listener"),
 					Protocol: awscdk.ApplicationProtocol_HTTPS,
@@ -871,7 +871,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 			DomainZone: awscdk.NewPublicHostedZone(this, jsii.String("HostedZone"), &PublicHostedZoneProps{
 				ZoneName: jsii.String("frontend.com"),
 			}),
-			Listeners: []ApplicationListenerProps{
+			Listeners: &[]ApplicationListenerProps{
 				&ApplicationListenerProps{
 					Name: jsii.String("listener2"),
 					Protocol: awscdk.ApplicationProtocol_HTTPS,
@@ -881,7 +881,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 			},
 		},
 	},
-	TargetGroups: []ApplicationTargetProps{
+	TargetGroups: &[]ApplicationTargetProps{
 		&ApplicationTargetProps{
 			ContainerPort: jsii.Number(80),
 			Listener: jsii.String("listener"),
@@ -928,7 +928,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
 	EnableExecuteCommand: jsii.Boolean(true),
-	LoadBalancers: []ApplicationLoadBalancerProps{
+	LoadBalancers: &[]ApplicationLoadBalancerProps{
 		&ApplicationLoadBalancerProps{
 			Name: jsii.String("lb"),
 			IdleTimeout: awscdk.Duration_Seconds(jsii.Number(400)),
@@ -936,7 +936,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 			DomainZone: awscdk.NewPublicHostedZone(this, jsii.String("HostedZone"), &PublicHostedZoneProps{
 				ZoneName: jsii.String("example.com"),
 			}),
-			Listeners: []ApplicationListenerProps{
+			Listeners: &[]ApplicationListenerProps{
 				&ApplicationListenerProps{
 					Name: jsii.String("listener"),
 					Protocol: awscdk.ApplicationProtocol_HTTPS,
@@ -952,7 +952,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 			DomainZone: awscdk.NewPublicHostedZone(this, jsii.String("HostedZone"), &PublicHostedZoneProps{
 				ZoneName: jsii.String("frontend.com"),
 			}),
-			Listeners: []ApplicationListenerProps{
+			Listeners: &[]ApplicationListenerProps{
 				&ApplicationListenerProps{
 					Name: jsii.String("listener2"),
 					Protocol: awscdk.ApplicationProtocol_HTTPS,
@@ -962,7 +962,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationMultipleTargetGroupsFarg
 			},
 		},
 	},
-	TargetGroups: []ApplicationTargetProps{
+	TargetGroups: &[]ApplicationTargetProps{
 		&ApplicationTargetProps{
 			ContainerPort: jsii.Number(80),
 			Listener: jsii.String("listener"),
@@ -1043,6 +1043,29 @@ scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("S
 })
 ```
 
+### Set a custom IAM role for ScheduledFargateTask
+
+The role is the IAM role that EventBridge assumes to run the task. It is not the task role or the task execution role. The construct adds the `ecs:RunTask`, `ecs:TagResource` and `iam:PassRole` permissions it needs to this role. If the role is imported as immutable (for example with `Role.fromRoleArn(..., { mutable: false })`), these permissions are not added and the role must already grant them.
+
+```go
+var cluster Cluster
+
+role := iam.NewRole(this, jsii.String("EventsRole"), &RoleProps{
+	AssumedBy: iam.NewServicePrincipal(jsii.String("events.amazonaws.com")),
+})
+scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("ScheduledFargateTask"), &ScheduledFargateTaskProps{
+	Cluster: Cluster,
+	ScheduledFargateTaskImageOptions: &ScheduledFargateTaskImageOptions{
+		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
+		MemoryLimitMiB: jsii.Number(512),
+	},
+	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
+	Role: Role,
+})
+```
+
+The same `role` property is also available on `ScheduledEc2Task`.
+
 ### Customize Container Name for ScheduledEc2Task
 
 ```go
@@ -1101,7 +1124,7 @@ scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("S
 		MemoryLimitMiB: jsii.Number(512),
 	},
 	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 })
@@ -1149,7 +1172,7 @@ loadBalancedFargateService := ecsPatterns.NewApplicationLoadBalancedFargateServi
 	},
 	MinHealthyPercent: jsii.Number(100),
 	TaskSubnets: &SubnetSelection{
-		Subnets: []ISubnet{
+		Subnets: &[]ISubnet{
 			ec2.Subnet_FromSubnetId(this, jsii.String("subnet"), jsii.String("VpcISOLATEDSubnet1Subnet80F07FA0")),
 		},
 	},
@@ -1239,7 +1262,7 @@ scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("S
 		MemoryLimitMiB: jsii.Number(512),
 	},
 	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
-	Tags: []Tag{
+	Tags: &[]Tag{
 		&Tag{
 			Key: jsii.String("my-tag"),
 			Value: jsii.String("my-tag-value"),
@@ -1311,7 +1334,7 @@ queueProcessingFargateService := ecsPatterns.NewNetworkLoadBalancedFargateServic
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	},
 	MinHealthyPercent: jsii.Number(100),
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 })

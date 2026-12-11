@@ -12,7 +12,7 @@ package awsefs
 //   	FileSystemId: jsii.String("fileSystemId"),
 //
 //   	// the properties below are optional
-//   	AccessPointTags: []AccessPointTagProperty{
+//   	AccessPointTags: &[]AccessPointTagProperty{
 //   		&AccessPointTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -24,7 +24,7 @@ package awsefs
 //   		Uid: jsii.String("uid"),
 //
 //   		// the properties below are optional
-//   		SecondaryGids: []*string{
+//   		SecondaryGids: &[]*string{
 //   			jsii.String("secondaryGids"),
 //   		},
 //   	},

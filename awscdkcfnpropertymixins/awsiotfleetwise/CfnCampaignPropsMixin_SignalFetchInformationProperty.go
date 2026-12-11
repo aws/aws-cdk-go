@@ -11,7 +11,7 @@ package awsiotfleetwise
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   signalFetchInformationProperty := &SignalFetchInformationProperty{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ConditionLanguageVersion: jsii.Number(123),

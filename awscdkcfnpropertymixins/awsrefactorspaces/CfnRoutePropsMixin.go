@@ -59,7 +59,7 @@ import (
 //   	EnvironmentIdentifier: jsii.String("environmentIdentifier"),
 //   	RouteType: jsii.String("routeType"),
 //   	ServiceIdentifier: jsii.String("serviceIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -69,7 +69,7 @@ import (
 //   		ActivationState: jsii.String("activationState"),
 //   		AppendSourcePath: jsii.Boolean(false),
 //   		IncludeChildPaths: jsii.Boolean(false),
-//   		Methods: []*string{
+//   		Methods: &[]*string{
 //   			jsii.String("methods"),
 //   		},
 //   		SourcePath: jsii.String("sourcePath"),

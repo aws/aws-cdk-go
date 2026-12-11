@@ -11,7 +11,7 @@ package awscodedeploy
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   alarmConfigurationProperty := &AlarmConfigurationProperty{
-//   	Alarms: []interface{}{
+//   	Alarms: &[]interface{}{
 //   		&AlarmProperty{
 //   			Name: jsii.String("name"),
 //   		},

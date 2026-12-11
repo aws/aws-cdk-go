@@ -17,12 +17,12 @@ package awsbedrock
 //   		CrawlerConfiguration: &ConfluenceCrawlerConfigurationProperty{
 //   			FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   				PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   					Filters: []interface{}{
+//   					Filters: &[]interface{}{
 //   						&PatternObjectFilterProperty{
-//   							ExclusionFilters: []*string{
+//   							ExclusionFilters: &[]*string{
 //   								jsii.String("exclusionFilters"),
 //   							},
-//   							InclusionFilters: []*string{
+//   							InclusionFilters: &[]*string{
 //   								jsii.String("inclusionFilters"),
 //   							},
 //   							ObjectType: jsii.String("objectType"),
@@ -72,7 +72,7 @@ package awsbedrock
 //   	S3Configuration: &S3DataSourceConfigurationProperty{
 //   		BucketArn: jsii.String("bucketArn"),
 //   		BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
-//   		InclusionPrefixes: []*string{
+//   		InclusionPrefixes: &[]*string{
 //   			jsii.String("inclusionPrefixes"),
 //   		},
 //   	},
@@ -80,12 +80,12 @@ package awsbedrock
 //   		CrawlerConfiguration: &SalesforceCrawlerConfigurationProperty{
 //   			FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   				PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   					Filters: []interface{}{
+//   					Filters: &[]interface{}{
 //   						&PatternObjectFilterProperty{
-//   							ExclusionFilters: []*string{
+//   							ExclusionFilters: &[]*string{
 //   								jsii.String("exclusionFilters"),
 //   							},
-//   							InclusionFilters: []*string{
+//   							InclusionFilters: &[]*string{
 //   								jsii.String("inclusionFilters"),
 //   							},
 //   							ObjectType: jsii.String("objectType"),
@@ -105,12 +105,12 @@ package awsbedrock
 //   		CrawlerConfiguration: &SharePointCrawlerConfigurationProperty{
 //   			FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   				PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   					Filters: []interface{}{
+//   					Filters: &[]interface{}{
 //   						&PatternObjectFilterProperty{
-//   							ExclusionFilters: []*string{
+//   							ExclusionFilters: &[]*string{
 //   								jsii.String("exclusionFilters"),
 //   							},
-//   							InclusionFilters: []*string{
+//   							InclusionFilters: &[]*string{
 //   								jsii.String("inclusionFilters"),
 //   							},
 //   							ObjectType: jsii.String("objectType"),
@@ -125,7 +125,7 @@ package awsbedrock
 //   			CredentialsSecretArn: jsii.String("credentialsSecretArn"),
 //   			Domain: jsii.String("domain"),
 //   			HostType: jsii.String("hostType"),
-//   			SiteUrls: []*string{
+//   			SiteUrls: &[]*string{
 //   				jsii.String("siteUrls"),
 //   			},
 //   			TenantId: jsii.String("tenantId"),
@@ -138,10 +138,10 @@ package awsbedrock
 //   				MaxPages: jsii.Number(123),
 //   				RateLimit: jsii.Number(123),
 //   			},
-//   			ExclusionFilters: []*string{
+//   			ExclusionFilters: &[]*string{
 //   				jsii.String("exclusionFilters"),
 //   			},
-//   			InclusionFilters: []*string{
+//   			InclusionFilters: &[]*string{
 //   				jsii.String("inclusionFilters"),
 //   			},
 //   			Scope: jsii.String("scope"),
@@ -150,7 +150,7 @@ package awsbedrock
 //   		},
 //   		SourceConfiguration: &WebSourceConfigurationProperty{
 //   			UrlConfiguration: &UrlConfigurationProperty{
-//   				SeedUrls: []interface{}{
+//   				SeedUrls: &[]interface{}{
 //   					&SeedUrlProperty{
 //   						Url: jsii.String("url"),
 //   					},

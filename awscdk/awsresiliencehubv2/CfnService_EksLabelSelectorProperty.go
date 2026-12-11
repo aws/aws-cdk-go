@@ -11,13 +11,13 @@ package awsresiliencehubv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eksLabelSelectorProperty := &EksLabelSelectorProperty{
-//   	MatchExpressions: []interface{}{
+//   	MatchExpressions: &[]interface{}{
 //   		&EksLabelSelectorRequirementProperty{
 //   			Key: jsii.String("key"),
 //   			Operator: jsii.String("operator"),
 //
 //   			// the properties below are optional
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

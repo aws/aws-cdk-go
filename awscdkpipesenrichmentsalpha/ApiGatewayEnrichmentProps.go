@@ -21,7 +21,7 @@ import (
 //   	InputTransformation: inputTransformation,
 //   	Method: jsii.String("method"),
 //   	Path: jsii.String("path"),
-//   	PathParameterValues: []*string{
+//   	PathParameterValues: &[]*string{
 //   		jsii.String("pathParameterValues"),
 //   	},
 //   	QueryStringParameters: map[string]*string{

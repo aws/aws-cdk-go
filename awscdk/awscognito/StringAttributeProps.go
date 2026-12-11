@@ -18,17 +18,17 @@ package awscognito
 //   	},
 //   	CustomAttributes: map[string]ICustomAttribute{
 //   		"myappid": cognito.NewStringAttribute(&StringAttributeProps{
-//   			"minLen": jsii.Number(5),
-//   			"maxLen": jsii.Number(15),
-//   			"mutable": jsii.Boolean(false),
+//   			MinLen: jsii.Number(5),
+//   			MaxLen: jsii.Number(15),
+//   			Mutable: jsii.Boolean(false),
 //   		}),
 //   		"callingcode": cognito.NewNumberAttribute(&NumberAttributeProps{
-//   			"min": jsii.Number(1),
-//   			"max": jsii.Number(3),
-//   			"mutable": jsii.Boolean(true),
+//   			Min: jsii.Number(1),
+//   			Max: jsii.Number(3),
+//   			Mutable: jsii.Boolean(true),
 //   		}),
 //   		"isEmployee": cognito.NewBooleanAttribute(&CustomAttributeProps{
-//   			"mutable": jsii.Boolean(true),
+//   			Mutable: jsii.Boolean(true),
 //   		}),
 //   		"joinedOn": cognito.NewDateTimeAttribute(),
 //   	},

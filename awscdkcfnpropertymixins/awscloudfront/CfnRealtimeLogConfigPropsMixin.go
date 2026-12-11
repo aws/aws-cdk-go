@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRealtimeLogConfigPropsMixin := awscdkcfnpropertymixins.Aws_cloudfront.NewCfnRealtimeLogConfigPropsMixin(&CfnRealtimeLogConfigMixinProps{
-//   	EndPoints: []interface{}{
+//   	EndPoints: &[]interface{}{
 //   		&EndPointProperty{
 //   			KinesisStreamConfig: &KinesisStreamConfigProperty{
 //   				RoleArn: jsii.String("roleArn"),
@@ -30,7 +30,7 @@ import (
 //   			StreamType: jsii.String("streamType"),
 //   		},
 //   	},
-//   	Fields: []*string{
+//   	Fields: &[]*string{
 //   		jsii.String("fields"),
 //   	},
 //   	Name: jsii.String("name"),

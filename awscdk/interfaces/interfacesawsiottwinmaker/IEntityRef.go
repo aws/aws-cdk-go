@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Entity.
-// Experimental.
 type IEntityRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Entity resource.
-	// Experimental.
 	EntityRef() *EntityReference
 }
 

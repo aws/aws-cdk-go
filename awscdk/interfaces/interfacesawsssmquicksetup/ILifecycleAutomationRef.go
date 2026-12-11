@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LifecycleAutomation.
-// Experimental.
 type ILifecycleAutomationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LifecycleAutomation resource.
-	// Experimental.
 	LifecycleAutomationRef() *LifecycleAutomationReference
 }
 

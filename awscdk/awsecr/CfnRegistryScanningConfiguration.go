@@ -19,9 +19,9 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRegistryScanningConfiguration := awscdk.Aws_ecr.NewCfnRegistryScanningConfiguration(this, jsii.String("MyCfnRegistryScanningConfiguration"), &CfnRegistryScanningConfigurationProps{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ScanningRuleProperty{
-//   			RepositoryFilters: []interface{}{
+//   			RepositoryFilters: &[]interface{}{
 //   				&RepositoryFilterProperty{
 //   					Filter: jsii.String("filter"),
 //   					FilterType: jsii.String("filterType"),

@@ -36,7 +36,7 @@ import (
 //   	ExpirationDuration: cdk.Duration_Minutes(jsii.Number(30)),
 //   	KmsKey: key,
 //   	MemoryName: jsii.String("memoryName"),
-//   	MemoryStrategies: []IMemoryStrategy{
+//   	MemoryStrategies: &[]IMemoryStrategy{
 //   		memoryStrategy,
 //   	},
 //   	Tags: map[string]*string{

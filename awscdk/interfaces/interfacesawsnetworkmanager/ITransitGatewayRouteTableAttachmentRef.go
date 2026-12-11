@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayRouteTableAttachment.
-// Experimental.
 type ITransitGatewayRouteTableAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayRouteTableAttachment resource.
-	// Experimental.
 	TransitGatewayRouteTableAttachmentRef() *TransitGatewayRouteTableAttachmentReference
 }
 

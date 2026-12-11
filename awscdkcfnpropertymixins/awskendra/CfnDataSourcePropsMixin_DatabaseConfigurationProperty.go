@@ -13,13 +13,13 @@ package awskendra
 //   		AllowedGroupsColumnName: jsii.String("allowedGroupsColumnName"),
 //   	},
 //   	ColumnConfiguration: &ColumnConfigurationProperty{
-//   		ChangeDetectingColumns: []*string{
+//   		ChangeDetectingColumns: &[]*string{
 //   			jsii.String("changeDetectingColumns"),
 //   		},
 //   		DocumentDataColumnName: jsii.String("documentDataColumnName"),
 //   		DocumentIdColumnName: jsii.String("documentIdColumnName"),
 //   		DocumentTitleColumnName: jsii.String("documentTitleColumnName"),
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -39,10 +39,10 @@ package awskendra
 //   		QueryIdentifiersEnclosingOption: jsii.String("queryIdentifiersEnclosingOption"),
 //   	},
 //   	VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

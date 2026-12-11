@@ -5,7 +5,7 @@ package awsglobalaccelerator
 //
 // Example:
 //   accelerator := globalaccelerator.NewAccelerator(this, jsii.String("Accelerator"), &AcceleratorProps{
-//   	IpAddresses: []*string{
+//   	IpAddresses: &[]*string{
 //   		jsii.String("1.1.1.1"),
 //   		jsii.String("2.2.2.2"),
 //   	},

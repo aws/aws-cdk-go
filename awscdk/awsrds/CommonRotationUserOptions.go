@@ -26,15 +26,15 @@ import (
 //   	RotateImmediatelyOnUpdate: jsii.Boolean(false),
 //   	SecurityGroup: securityGroup,
 //   	VpcSubnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

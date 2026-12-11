@@ -9,10 +9,10 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   s3DataSource := &S3DataSource{
-//   	S3DataType: []*string{
+//   	S3DataType: &[]*string{
 //   		jsii.String("s3DataType"),
 //   	},
-//   	S3Uri: []*string{
+//   	S3Uri: &[]*string{
 //   		jsii.String("s3Uri"),
 //   	},
 //   }

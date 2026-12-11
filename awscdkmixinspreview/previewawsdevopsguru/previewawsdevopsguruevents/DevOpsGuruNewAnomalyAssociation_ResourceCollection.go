@@ -10,16 +10,16 @@ package previewawsdevopsguruevents
 //
 //   resourceCollection := &ResourceCollection{
 //   	CloudFormation: &CloudFormation{
-//   		StackNames: []*string{
+//   		StackNames: &[]*string{
 //   			jsii.String("stackNames"),
 //   		},
 //   	},
-//   	Tags: []TagType{
+//   	Tags: &[]TagType{
 //   		&TagType{
-//   			AppBoundaryKey: []*string{
+//   			AppBoundaryKey: &[]*string{
 //   				jsii.String("appBoundaryKey"),
 //   			},
-//   			TagValues: []*string{
+//   			TagValues: &[]*string{
 //   				jsii.String("tagValues"),
 //   			},
 //   		},

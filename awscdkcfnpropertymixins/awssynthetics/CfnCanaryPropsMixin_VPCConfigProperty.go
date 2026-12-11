@@ -12,10 +12,10 @@ package awssynthetics
 //
 //   vPCConfigProperty := &VPCConfigProperty{
 //   	Ipv6AllowedForDualStack: jsii.Boolean(false),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),

@@ -23,10 +23,10 @@ import (
 //   cfnMailManagerTrafficPolicyPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnMailManagerTrafficPolicyPropsMixin(&CfnMailManagerTrafficPolicyMixinProps{
 //   	DefaultAction: jsii.String("defaultAction"),
 //   	MaxMessageSizeBytes: jsii.Number(123),
-//   	PolicyStatements: []interface{}{
+//   	PolicyStatements: &[]interface{}{
 //   		&PolicyStatementProperty{
 //   			Action: jsii.String("action"),
-//   			Conditions: []interface{}{
+//   			Conditions: &[]interface{}{
 //   				&PolicyConditionProperty{
 //   					BooleanExpression: &IngressBooleanExpressionProperty{
 //   						Evaluate: &IngressBooleanToEvaluateProperty{
@@ -35,7 +35,7 @@ import (
 //   								ResultField: jsii.String("resultField"),
 //   							},
 //   							IsInAddressList: &IngressIsInAddressListProperty{
-//   								AddressLists: []*string{
+//   								AddressLists: &[]*string{
 //   									jsii.String("addressLists"),
 //   								},
 //   								Attribute: jsii.String("attribute"),
@@ -48,7 +48,7 @@ import (
 //   							Attribute: jsii.String("attribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -57,7 +57,7 @@ import (
 //   							Attribute: jsii.String("attribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -70,7 +70,7 @@ import (
 //   							Attribute: jsii.String("attribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -85,7 +85,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

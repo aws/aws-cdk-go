@@ -12,13 +12,13 @@ import (
 //   // No policy statement will be added to the resource
 //   result := bucket.AddToResourcePolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("s3:GetObject"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		bucket.ArnForObjects(jsii.String("file.txt")),
 //   	},
-//   	Principals: []IPrincipal{
+//   	Principals: &[]IPrincipal{
 //   		iam.NewAccountRootPrincipal(),
 //   	},
 //   }))

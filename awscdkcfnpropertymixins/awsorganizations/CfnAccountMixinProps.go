@@ -14,11 +14,11 @@ import (
 //   cfnAccountMixinProps := &CfnAccountMixinProps{
 //   	AccountName: jsii.String("accountName"),
 //   	Email: jsii.String("email"),
-//   	ParentIds: []*string{
+//   	ParentIds: &[]*string{
 //   		jsii.String("parentIds"),
 //   	},
 //   	RoleName: jsii.String("roleName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

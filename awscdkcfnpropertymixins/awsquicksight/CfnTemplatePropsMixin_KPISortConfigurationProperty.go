@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   kPISortConfigurationProperty := &KPISortConfigurationProperty{
-//   	TrendGroupSort: []interface{}{
+//   	TrendGroupSort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				AggregationFunction: &AggregationFunctionProperty{

@@ -14,18 +14,18 @@ import (
 //   cfnContainerMixinProps := &CfnContainerMixinProps{
 //   	AccessLoggingEnabled: jsii.Boolean(false),
 //   	ContainerName: jsii.String("containerName"),
-//   	CorsPolicy: []interface{}{
+//   	CorsPolicy: &[]interface{}{
 //   		&CorsRuleProperty{
-//   			AllowedHeaders: []*string{
+//   			AllowedHeaders: &[]*string{
 //   				jsii.String("allowedHeaders"),
 //   			},
-//   			AllowedMethods: []*string{
+//   			AllowedMethods: &[]*string{
 //   				jsii.String("allowedMethods"),
 //   			},
-//   			AllowedOrigins: []*string{
+//   			AllowedOrigins: &[]*string{
 //   				jsii.String("allowedOrigins"),
 //   			},
-//   			ExposeHeaders: []*string{
+//   			ExposeHeaders: &[]*string{
 //   				jsii.String("exposeHeaders"),
 //   			},
 //   			MaxAgeSeconds: jsii.Number(123),
@@ -34,7 +34,7 @@ import (
 //   	LifecyclePolicy: jsii.String("lifecyclePolicy"),
 //   	MetricPolicy: &MetricPolicyProperty{
 //   		ContainerLevelMetrics: jsii.String("containerLevelMetrics"),
-//   		MetricPolicyRules: []interface{}{
+//   		MetricPolicyRules: &[]interface{}{
 //   			&MetricPolicyRuleProperty{
 //   				ObjectGroup: jsii.String("objectGroup"),
 //   				ObjectGroupName: jsii.String("objectGroupName"),
@@ -42,7 +42,7 @@ import (
 //   		},
 //   	},
 //   	Policy: jsii.String("policy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

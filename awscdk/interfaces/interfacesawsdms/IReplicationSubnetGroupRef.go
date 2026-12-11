@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReplicationSubnetGroup.
-// Experimental.
 type IReplicationSubnetGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReplicationSubnetGroup resource.
-	// Experimental.
 	ReplicationSubnetGroupRef() *ReplicationSubnetGroupReference
 }
 

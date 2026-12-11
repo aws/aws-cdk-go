@@ -13,7 +13,7 @@ package awslambda
 //
 //   schemaRegistryProps := &SchemaRegistryProps{
 //   	EventRecordFormat: eventRecordFormat,
-//   	SchemaValidationConfigs: []KafkaSchemaValidationConfig{
+//   	SchemaValidationConfigs: &[]KafkaSchemaValidationConfig{
 //   		&KafkaSchemaValidationConfig{
 //   			Attribute: kafkaSchemaValidationAttribute,
 //   		},

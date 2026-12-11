@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConnectorDefinition.
-// Experimental.
 type IConnectorDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConnectorDefinition resource.
-	// Experimental.
 	ConnectorDefinitionRef() *ConnectorDefinitionReference
 }
 

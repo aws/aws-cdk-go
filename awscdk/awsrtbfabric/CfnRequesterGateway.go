@@ -19,17 +19,17 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRequesterGateway := awscdk.Aws_rtbfabric.NewCfnRequesterGateway(this, jsii.String("MyCfnRequesterGateway"), &CfnRequesterGatewayProps{
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

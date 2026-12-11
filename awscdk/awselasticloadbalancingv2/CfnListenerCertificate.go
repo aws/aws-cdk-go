@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnListenerCertificate := awscdk.Aws_elasticloadbalancingv2.NewCfnListenerCertificate(this, jsii.String("MyCfnListenerCertificate"), &CfnListenerCertificateProps{
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   		},

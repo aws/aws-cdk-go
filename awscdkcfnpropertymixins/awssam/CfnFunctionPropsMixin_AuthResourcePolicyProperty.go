@@ -9,37 +9,37 @@ package awssam
 //   var customStatements interface{}
 //
 //   authResourcePolicyProperty := &AuthResourcePolicyProperty{
-//   	AwsAccountBlacklist: []*string{
+//   	AwsAccountBlacklist: &[]*string{
 //   		jsii.String("awsAccountBlacklist"),
 //   	},
-//   	AwsAccountWhitelist: []*string{
+//   	AwsAccountWhitelist: &[]*string{
 //   		jsii.String("awsAccountWhitelist"),
 //   	},
-//   	CustomStatements: []interface{}{
+//   	CustomStatements: &[]interface{}{
 //   		customStatements,
 //   	},
-//   	IntrinsicVpcBlacklist: []*string{
+//   	IntrinsicVpcBlacklist: &[]*string{
 //   		jsii.String("intrinsicVpcBlacklist"),
 //   	},
-//   	IntrinsicVpceBlacklist: []*string{
+//   	IntrinsicVpceBlacklist: &[]*string{
 //   		jsii.String("intrinsicVpceBlacklist"),
 //   	},
-//   	IntrinsicVpceWhitelist: []*string{
+//   	IntrinsicVpceWhitelist: &[]*string{
 //   		jsii.String("intrinsicVpceWhitelist"),
 //   	},
-//   	IntrinsicVpcWhitelist: []*string{
+//   	IntrinsicVpcWhitelist: &[]*string{
 //   		jsii.String("intrinsicVpcWhitelist"),
 //   	},
-//   	IpRangeBlacklist: []*string{
+//   	IpRangeBlacklist: &[]*string{
 //   		jsii.String("ipRangeBlacklist"),
 //   	},
-//   	IpRangeWhitelist: []*string{
+//   	IpRangeWhitelist: &[]*string{
 //   		jsii.String("ipRangeWhitelist"),
 //   	},
-//   	SourceVpcBlacklist: []*string{
+//   	SourceVpcBlacklist: &[]*string{
 //   		jsii.String("sourceVpcBlacklist"),
 //   	},
-//   	SourceVpcWhitelist: []*string{
+//   	SourceVpcWhitelist: &[]*string{
 //   		jsii.String("sourceVpcWhitelist"),
 //   	},
 //   }

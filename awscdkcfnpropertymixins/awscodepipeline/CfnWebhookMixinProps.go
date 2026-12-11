@@ -17,7 +17,7 @@ import (
 //   		AllowedIpRange: jsii.String("allowedIpRange"),
 //   		SecretToken: jsii.String("secretToken"),
 //   	},
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&WebhookFilterRuleProperty{
 //   			JsonPath: jsii.String("jsonPath"),
 //   			MatchEquals: jsii.String("matchEquals"),
@@ -25,7 +25,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	RegisterWithThirdParty: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

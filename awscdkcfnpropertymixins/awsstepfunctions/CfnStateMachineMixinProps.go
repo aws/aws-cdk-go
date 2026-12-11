@@ -27,7 +27,7 @@ package awsstepfunctions
 //   		Type: jsii.String("type"),
 //   	},
 //   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		Destinations: []interface{}{
+//   		Destinations: &[]interface{}{
 //   			&LogDestinationProperty{
 //   				CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
 //   					LogGroupArn: jsii.String("logGroupArn"),
@@ -40,7 +40,7 @@ package awsstepfunctions
 //   	RoleArn: jsii.String("roleArn"),
 //   	StateMachineName: jsii.String("stateMachineName"),
 //   	StateMachineType: jsii.String("stateMachineType"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

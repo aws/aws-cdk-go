@@ -11,10 +11,10 @@ package awscloudformation
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   stackNamesProperty := &StackNamesProperty{
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
-//   	Include: []*string{
+//   	Include: &[]*string{
 //   		jsii.String("include"),
 //   	},
 //   }

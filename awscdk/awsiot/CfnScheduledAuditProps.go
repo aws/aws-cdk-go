@@ -13,7 +13,7 @@ import (
 //
 //   cfnScheduledAuditProps := &CfnScheduledAuditProps{
 //   	Frequency: jsii.String("frequency"),
-//   	TargetCheckNames: []*string{
+//   	TargetCheckNames: &[]*string{
 //   		jsii.String("targetCheckNames"),
 //   	},
 //
@@ -21,7 +21,7 @@ import (
 //   	DayOfMonth: jsii.String("dayOfMonth"),
 //   	DayOfWeek: jsii.String("dayOfWeek"),
 //   	ScheduledAuditName: jsii.String("scheduledAuditName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

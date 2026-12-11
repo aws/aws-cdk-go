@@ -392,6 +392,50 @@ func init() {
 		reflect.TypeOf((*CfnSiteToSiteVpnAttachmentPropsMixin_ProposedSegmentChangeProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_networkmanager.CfnSseConnectMixinProps",
+		reflect.TypeOf((*CfnSseConnectMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_networkmanager.CfnSseConnectPropsMixin",
+		reflect.TypeOf((*CfnSseConnectPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnSseConnectPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_networkmanager.CfnSseConnectPropsMixin.SseRegionProperty",
+		reflect.TypeOf((*CfnSseConnectPropsMixin_SseRegionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_networkmanager.CfnSseConnectTransitGatewayAttachmentMixinProps",
+		reflect.TypeOf((*CfnSseConnectTransitGatewayAttachmentMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_networkmanager.CfnSseConnectTransitGatewayAttachmentPropsMixin",
+		reflect.TypeOf((*CfnSseConnectTransitGatewayAttachmentPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnSseConnectTransitGatewayAttachmentPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_networkmanager.CfnTransitGatewayPeeringMixinProps",
 		reflect.TypeOf((*CfnTransitGatewayPeeringMixinProps)(nil)).Elem(),
 	)

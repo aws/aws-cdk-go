@@ -14,7 +14,7 @@ package awsbedrockagentcore
 //   		PayloadDeliveryBucketName: jsii.String("payloadDeliveryBucketName"),
 //   		TopicArn: jsii.String("topicArn"),
 //   	},
-//   	TriggerConditions: []interface{}{
+//   	TriggerConditions: &[]interface{}{
 //   		&TriggerConditionInputProperty{
 //   			MessageBasedTrigger: &MessageBasedTriggerInputProperty{
 //   				MessageCount: jsii.Number(123),

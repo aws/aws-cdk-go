@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RouteCalculator.
-// Experimental.
 type IRouteCalculatorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RouteCalculator resource.
-	// Experimental.
 	RouteCalculatorRef() *RouteCalculatorReference
 }
 

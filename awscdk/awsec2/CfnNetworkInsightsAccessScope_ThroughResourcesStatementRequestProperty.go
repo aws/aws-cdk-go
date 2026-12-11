@@ -10,10 +10,10 @@ package awsec2
 //
 //   throughResourcesStatementRequestProperty := &ThroughResourcesStatementRequestProperty{
 //   	ResourceStatement: &ResourceStatementRequestProperty{
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		ResourceTypes: []*string{
+//   		ResourceTypes: &[]*string{
 //   			jsii.String("resourceTypes"),
 //   		},
 //   	},

@@ -17,7 +17,7 @@ package awswafv2
 //   	EnableRegexInPath: jsii.Boolean(false),
 //   	RegistrationPagePath: jsii.String("registrationPagePath"),
 //   	RequestInspection: &RequestInspectionACFPProperty{
-//   		AddressFields: []interface{}{
+//   		AddressFields: &[]interface{}{
 //   			&FieldIdentifierProperty{
 //   				Identifier: jsii.String("identifier"),
 //   			},
@@ -29,7 +29,7 @@ package awswafv2
 //   			Identifier: jsii.String("identifier"),
 //   		},
 //   		PayloadType: jsii.String("payloadType"),
-//   		PhoneNumberFields: []interface{}{
+//   		PhoneNumberFields: &[]interface{}{
 //   			&FieldIdentifierProperty{
 //   				Identifier: jsii.String("identifier"),
 //   			},
@@ -40,36 +40,36 @@ package awswafv2
 //   	},
 //   	ResponseInspection: &ResponseInspectionProperty{
 //   		BodyContains: &ResponseInspectionBodyContainsProperty{
-//   			FailureStrings: []*string{
+//   			FailureStrings: &[]*string{
 //   				jsii.String("failureStrings"),
 //   			},
-//   			SuccessStrings: []*string{
+//   			SuccessStrings: &[]*string{
 //   				jsii.String("successStrings"),
 //   			},
 //   		},
 //   		Header: &ResponseInspectionHeaderProperty{
-//   			FailureValues: []*string{
+//   			FailureValues: &[]*string{
 //   				jsii.String("failureValues"),
 //   			},
 //   			Name: jsii.String("name"),
-//   			SuccessValues: []*string{
+//   			SuccessValues: &[]*string{
 //   				jsii.String("successValues"),
 //   			},
 //   		},
 //   		Json: &ResponseInspectionJsonProperty{
-//   			FailureValues: []*string{
+//   			FailureValues: &[]*string{
 //   				jsii.String("failureValues"),
 //   			},
 //   			Identifier: jsii.String("identifier"),
-//   			SuccessValues: []*string{
+//   			SuccessValues: &[]*string{
 //   				jsii.String("successValues"),
 //   			},
 //   		},
 //   		StatusCode: &ResponseInspectionStatusCodeProperty{
-//   			FailureCodes: []interface{}{
+//   			FailureCodes: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
-//   			SuccessCodes: []interface{}{
+//   			SuccessCodes: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   		},

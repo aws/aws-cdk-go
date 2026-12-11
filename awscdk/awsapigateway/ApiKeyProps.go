@@ -5,7 +5,7 @@ package awsapigateway
 //
 // Example:
 //   stack := awscdk.NewStack(app, jsii.String("my-stack"), &StackProps{
-//   	PropertyInjectors: []IPropertyInjector{
+//   	PropertyInjectors: &[]IPropertyInjector{
 //   		newApiKeyPropsInjector(),
 //   	},
 //   })

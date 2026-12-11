@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Robot.
-// Experimental.
 type IRobotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Robot resource.
-	// Experimental.
 	RobotRef() *RobotReference
 }
 

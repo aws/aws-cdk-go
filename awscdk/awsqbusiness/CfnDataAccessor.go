@@ -23,14 +23,14 @@ import (
 //   var attributeFilterProperty_ AttributeFilterProperty
 //
 //   cfnDataAccessor := awscdk.Aws_qbusiness.NewCfnDataAccessor(this, jsii.String("MyCfnDataAccessor"), &CfnDataAccessorProps{
-//   	ActionConfigurations: []interface{}{
+//   	ActionConfigurations: &[]interface{}{
 //   		&ActionConfigurationProperty{
 //   			Action: jsii.String("action"),
 //
 //   			// the properties below are optional
 //   			FilterConfiguration: &ActionFilterConfigurationProperty{
 //   				DocumentAttributeFilter: &AttributeFilterProperty{
-//   					AndAllFilters: []interface{}{
+//   					AndAllFilters: &[]interface{}{
 //   						attributeFilterProperty_,
 //   					},
 //   					ContainsAll: &DocumentAttributeProperty{
@@ -38,7 +38,7 @@ import (
 //   						Value: &DocumentAttributeValueProperty{
 //   							DateValue: jsii.String("dateValue"),
 //   							LongValue: jsii.Number(123),
-//   							StringListValue: []*string{
+//   							StringListValue: &[]*string{
 //   								jsii.String("stringListValue"),
 //   							},
 //   							StringValue: jsii.String("stringValue"),
@@ -49,7 +49,7 @@ import (
 //   						Value: &DocumentAttributeValueProperty{
 //   							DateValue: jsii.String("dateValue"),
 //   							LongValue: jsii.Number(123),
-//   							StringListValue: []*string{
+//   							StringListValue: &[]*string{
 //   								jsii.String("stringListValue"),
 //   							},
 //   							StringValue: jsii.String("stringValue"),
@@ -60,7 +60,7 @@ import (
 //   						Value: &DocumentAttributeValueProperty{
 //   							DateValue: jsii.String("dateValue"),
 //   							LongValue: jsii.Number(123),
-//   							StringListValue: []*string{
+//   							StringListValue: &[]*string{
 //   								jsii.String("stringListValue"),
 //   							},
 //   							StringValue: jsii.String("stringValue"),
@@ -71,7 +71,7 @@ import (
 //   						Value: &DocumentAttributeValueProperty{
 //   							DateValue: jsii.String("dateValue"),
 //   							LongValue: jsii.Number(123),
-//   							StringListValue: []*string{
+//   							StringListValue: &[]*string{
 //   								jsii.String("stringListValue"),
 //   							},
 //   							StringValue: jsii.String("stringValue"),
@@ -82,7 +82,7 @@ import (
 //   						Value: &DocumentAttributeValueProperty{
 //   							DateValue: jsii.String("dateValue"),
 //   							LongValue: jsii.Number(123),
-//   							StringListValue: []*string{
+//   							StringListValue: &[]*string{
 //   								jsii.String("stringListValue"),
 //   							},
 //   							StringValue: jsii.String("stringValue"),
@@ -93,7 +93,7 @@ import (
 //   						Value: &DocumentAttributeValueProperty{
 //   							DateValue: jsii.String("dateValue"),
 //   							LongValue: jsii.Number(123),
-//   							StringListValue: []*string{
+//   							StringListValue: &[]*string{
 //   								jsii.String("stringListValue"),
 //   							},
 //   							StringValue: jsii.String("stringValue"),
@@ -104,14 +104,14 @@ import (
 //   						Value: &DocumentAttributeValueProperty{
 //   							DateValue: jsii.String("dateValue"),
 //   							LongValue: jsii.Number(123),
-//   							StringListValue: []*string{
+//   							StringListValue: &[]*string{
 //   								jsii.String("stringListValue"),
 //   							},
 //   							StringValue: jsii.String("stringValue"),
 //   						},
 //   					},
 //   					NotFilter: attributeFilterProperty_,
-//   					OrAllFilters: []interface{}{
+//   					OrAllFilters: &[]interface{}{
 //   						attributeFilterProperty_,
 //   					},
 //   				},
@@ -132,11 +132,11 @@ import (
 //   				IdcTrustedTokenIssuerArn: jsii.String("idcTrustedTokenIssuerArn"),
 //   			},
 //   		},
-//   		ExternalIds: []*string{
+//   		ExternalIds: &[]*string{
 //   			jsii.String("externalIds"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

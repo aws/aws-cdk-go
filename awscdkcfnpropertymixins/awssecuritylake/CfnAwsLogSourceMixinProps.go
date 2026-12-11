@@ -9,7 +9,7 @@ package awssecuritylake
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnAwsLogSourceMixinProps := &CfnAwsLogSourceMixinProps{
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("accounts"),
 //   	},
 //   	DataLakeArn: jsii.String("dataLakeArn"),

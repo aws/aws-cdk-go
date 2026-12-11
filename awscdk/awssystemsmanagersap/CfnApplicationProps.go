@@ -16,14 +16,14 @@ import (
 //   	ApplicationType: jsii.String("applicationType"),
 //
 //   	// the properties below are optional
-//   	ComponentsInfo: []interface{}{
+//   	ComponentsInfo: &[]interface{}{
 //   		&ComponentInfoProperty{
 //   			ComponentType: jsii.String("componentType"),
 //   			Ec2InstanceId: jsii.String("ec2InstanceId"),
 //   			Sid: jsii.String("sid"),
 //   		},
 //   	},
-//   	Credentials: []interface{}{
+//   	Credentials: &[]interface{}{
 //   		&CredentialProperty{
 //   			CredentialType: jsii.String("credentialType"),
 //   			DatabaseName: jsii.String("databaseName"),
@@ -31,12 +31,12 @@ import (
 //   		},
 //   	},
 //   	DatabaseArn: jsii.String("databaseArn"),
-//   	Instances: []*string{
+//   	Instances: &[]*string{
 //   		jsii.String("instances"),
 //   	},
 //   	SapInstanceNumber: jsii.String("sapInstanceNumber"),
 //   	Sid: jsii.String("sid"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,7 +12,7 @@ package awscloudfront
 //   	CookieBehavior: jsii.String("cookieBehavior"),
 //
 //   	// the properties below are optional
-//   	Cookies: []*string{
+//   	Cookies: &[]*string{
 //   		jsii.String("cookies"),
 //   	},
 //   }

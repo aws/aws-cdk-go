@@ -26,7 +26,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	RecommenderSchemaName: jsii.String("recommenderSchemaName"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

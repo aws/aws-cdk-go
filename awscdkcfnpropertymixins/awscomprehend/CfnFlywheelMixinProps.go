@@ -20,17 +20,17 @@ import (
 //   		ModelKmsKeyId: jsii.String("modelKmsKeyId"),
 //   		VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
 //   	},
 //   	FlywheelName: jsii.String("flywheelName"),
 //   	ModelType: jsii.String("modelType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -38,13 +38,13 @@ import (
 //   	},
 //   	TaskConfig: &TaskConfigProperty{
 //   		DocumentClassificationConfig: &DocumentClassificationConfigProperty{
-//   			Labels: []*string{
+//   			Labels: &[]*string{
 //   				jsii.String("labels"),
 //   			},
 //   			Mode: jsii.String("mode"),
 //   		},
 //   		EntityRecognitionConfig: &EntityRecognitionConfigProperty{
-//   			EntityTypes: []interface{}{
+//   			EntityTypes: &[]interface{}{
 //   				&EntityTypesListItemProperty{
 //   					Type: jsii.String("type"),
 //   				},

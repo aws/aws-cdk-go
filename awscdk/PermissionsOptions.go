@@ -9,7 +9,7 @@ package awscdk
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
 //   permissionsOptions := &PermissionsOptions{
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClusterSecurityGroupIngress.
-// Experimental.
 type IClusterSecurityGroupIngressRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClusterSecurityGroupIngress resource.
-	// Experimental.
 	ClusterSecurityGroupIngressRef() *ClusterSecurityGroupIngressReference
 }
 

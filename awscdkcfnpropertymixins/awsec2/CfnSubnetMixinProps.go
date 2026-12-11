@@ -29,7 +29,7 @@ import (
 //   	MapPublicIpOnLaunch: jsii.Boolean(false),
 //   	OutpostArn: jsii.String("outpostArn"),
 //   	PrivateDnsNameOptionsOnLaunch: privateDnsNameOptionsOnLaunch,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

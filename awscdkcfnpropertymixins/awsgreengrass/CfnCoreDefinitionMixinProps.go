@@ -12,7 +12,7 @@ package awsgreengrass
 //
 //   cfnCoreDefinitionMixinProps := &CfnCoreDefinitionMixinProps{
 //   	InitialVersion: &CoreDefinitionVersionProperty{
-//   		Cores: []interface{}{
+//   		Cores: &[]interface{}{
 //   			&CoreProperty{
 //   				CertificateArn: jsii.String("certificateArn"),
 //   				Id: jsii.String("id"),

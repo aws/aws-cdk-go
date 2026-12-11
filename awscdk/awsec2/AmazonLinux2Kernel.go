@@ -13,14 +13,12 @@ import (
 //
 //
 //   // Amazon Linux 2
-//   // Amazon Linux 2
 //   ec2.NewInstance(this, jsii.String("Instance2"), &InstanceProps{
 //   	Vpc: Vpc,
 //   	InstanceType: InstanceType,
 //   	MachineImage: ec2.MachineImage_LatestAmazonLinux2(),
 //   })
 //
-//   // Amazon Linux 2 with kernel 5.x
 //   // Amazon Linux 2 with kernel 5.x
 //   ec2.NewInstance(this, jsii.String("Instance3"), &InstanceProps{
 //   	Vpc: Vpc,
@@ -31,14 +29,12 @@ import (
 //   })
 //
 //   // Amazon Linux 2023
-//   // Amazon Linux 2023
 //   ec2.NewInstance(this, jsii.String("Instance4"), &InstanceProps{
 //   	Vpc: Vpc,
 //   	InstanceType: InstanceType,
 //   	MachineImage: ec2.MachineImage_LatestAmazonLinux2023(),
 //   })
 //
-//   // Graviton 3 Processor
 //   // Graviton 3 Processor
 //   ec2.NewInstance(this, jsii.String("Instance5"), &InstanceProps{
 //   	Vpc: Vpc,

@@ -13,7 +13,7 @@ package awsquicksight
 //   		ItemsLimitConfiguration: &PluginVisualItemsLimitConfigurationProperty{
 //   			ItemsLimit: jsii.Number(123),
 //   		},
-//   		RowSort: []interface{}{
+//   		RowSort: &[]interface{}{
 //   			&FieldSortOptionsProperty{
 //   				ColumnSort: &ColumnSortProperty{
 //   					AggregationFunction: &AggregationFunctionProperty{

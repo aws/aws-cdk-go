@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventStream.
-// Experimental.
 type IEventStreamRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventStream resource.
-	// Experimental.
 	EventStreamRef() *EventStreamReference
 }
 

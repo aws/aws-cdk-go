@@ -7,7 +7,7 @@ package previewawsnetworkfirewallmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnFirewallDenyLogsDestProps := &CfnFirewallDenyLogsDestProps{
-//   	RecordFields: []CfnFirewallDenyLogsRecordFields{
+//   	RecordFields: &[]CfnFirewallDenyLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnFirewallDenyLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -8,11 +8,11 @@ package awscleanrooms
 //
 //   aggregationThresholdProperty := &AggregationThresholdProperty{
 //   	AllowedAggregateExpressionType: jsii.String("allowedAggregateExpressionType"),
-//   	IdentityColumns: []*string{
+//   	IdentityColumns: &[]*string{
 //   		jsii.String("identityColumns"),
 //   	},
 //   	MinimumIdentityCount: jsii.Number(123),
-//   	OutputColumnThresholds: []interface{}{
+//   	OutputColumnThresholds: &[]interface{}{
 //   		&OutputColumnThresholdProperty{
 //   			MinimumIdentityCount: jsii.Number(123),
 //   			OutputColumnName: jsii.String("outputColumnName"),

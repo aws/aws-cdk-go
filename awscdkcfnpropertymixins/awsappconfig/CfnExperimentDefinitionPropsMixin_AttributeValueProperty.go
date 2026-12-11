@@ -10,11 +10,11 @@ package awsappconfig
 //
 //   attributeValueProperty := &AttributeValueProperty{
 //   	BooleanValue: jsii.Boolean(false),
-//   	NumberArray: []interface{}{
+//   	NumberArray: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	NumberValue: jsii.Number(123),
-//   	StringArray: []*string{
+//   	StringArray: &[]*string{
 //   		jsii.String("stringArray"),
 //   	},
 //   	StringValue: jsii.String("stringValue"),

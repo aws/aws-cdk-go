@@ -13,7 +13,7 @@ import (
 //
 //   cfnVerifiedDestinationNumberMixinProps := &CfnVerifiedDestinationNumberMixinProps{
 //   	DestinationPhoneNumber: jsii.String("destinationPhoneNumber"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

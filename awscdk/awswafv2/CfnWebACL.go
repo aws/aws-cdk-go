@@ -43,6 +43,9 @@ type CfnWebACL interface {
 	awscdk.IInspectable
 	interfacesawswafv2.IWebACLRef
 	awscdk.ITaggable
+	// Configures whether AWS WAF may store request logs for this web ACL outside its origin Region for analytics.
+	AnalyticsConfig() interface{}
+	SetAnalyticsConfig(val interface{})
 	// Returns a list of `ApplicationAttribute` s.
 	ApplicationConfig() interface{}
 	SetApplicationConfig(val interface{})
@@ -325,6 +328,16 @@ type jsiiProxy_CfnWebACL struct {
 	internal.Type__awscdkIInspectable
 	internal.Type__interfacesawswafv2IWebACLRef
 	internal.Type__awscdkITaggable
+}
+
+func (j *jsiiProxy_CfnWebACL) AnalyticsConfig() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"analyticsConfig",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_CfnWebACL) ApplicationConfig() interface{} {
@@ -694,6 +707,17 @@ func NewCfnWebACL_Override(c CfnWebACL, scope constructs.Construct, id *string, 
 		"aws-cdk-lib.aws_wafv2.CfnWebACL",
 		[]interface{}{scope, id, props},
 		c,
+	)
+}
+
+func (j *jsiiProxy_CfnWebACL)SetAnalyticsConfig(val interface{}) {
+	if err := j.validateSetAnalyticsConfigParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"analyticsConfig",
+		val,
 	)
 }
 

@@ -12,7 +12,7 @@ package awsiotfleetwise
 //
 //   nodeProperty := &NodeProperty{
 //   	Actuator: &ActuatorProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		AssignedValue: jsii.String("assignedValue"),
@@ -24,7 +24,7 @@ package awsiotfleetwise
 //   		Unit: jsii.String("unit"),
 //   	},
 //   	Attribute: &AttributeProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		AssignedValue: jsii.String("assignedValue"),
@@ -41,7 +41,7 @@ package awsiotfleetwise
 //   		FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //   	},
 //   	Sensor: &SensorProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DataType: jsii.String("dataType"),

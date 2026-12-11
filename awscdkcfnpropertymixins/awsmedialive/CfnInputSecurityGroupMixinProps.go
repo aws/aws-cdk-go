@@ -12,7 +12,7 @@ package awsmedialive
 //
 //   cfnInputSecurityGroupMixinProps := &CfnInputSecurityGroupMixinProps{
 //   	Tags: tags,
-//   	WhitelistRules: []interface{}{
+//   	WhitelistRules: &[]interface{}{
 //   		&InputWhitelistRuleCidrProperty{
 //   			Cidr: jsii.String("cidr"),
 //   		},

@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   documentExtractionGranularityProperty := &DocumentExtractionGranularityProperty{
-//   	Types: []*string{
+//   	Types: &[]*string{
 //   		jsii.String("types"),
 //   	},
 //   }

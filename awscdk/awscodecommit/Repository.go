@@ -34,7 +34,7 @@ import (
 //   	ActionName: jsii.String("CodeBuild"),
 //   	Project: Project,
 //   	Input: sourceOutput,
-//   	Outputs: []Artifact{
+//   	Outputs: &[]Artifact{
 //   		codepipeline.NewArtifact(),
 //   	},
 //   	 // optional
@@ -44,16 +44,16 @@ import (
 //   })
 //
 //   codepipeline.NewPipeline(this, jsii.String("MyPipeline"), &PipelineProps{
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		&StageProps{
 //   			StageName: jsii.String("Source"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				sourceAction,
 //   			},
 //   		},
 //   		&StageProps{
 //   			StageName: jsii.String("Build"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				buildAction,
 //   			},
 //   		},
@@ -153,6 +153,7 @@ type Repository interface {
 	// [disable-awslint:no-grants].
 	GrantRead(grantee awsiam.IGrantable) awsiam.Grant
 	// Defines a CodeStar Notification rule which triggers when a pull request is merged.
+	// Deprecated: this method has a typo in its name, use notifyOnPullRequestMerged instead.
 	NotifiyOnPullRequestMerged(id *string, target awscodestarnotifications.INotificationRuleTarget, options *awscodestarnotifications.NotificationRuleOptions) awscodestarnotifications.INotificationRule
 	// Create a trigger to notify another service to run actions on repository events.
 	Notify(arn *string, options *RepositoryTriggerOptions) Repository

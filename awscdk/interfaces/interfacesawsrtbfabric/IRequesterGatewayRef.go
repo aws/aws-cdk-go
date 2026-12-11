@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RequesterGateway.
-// Experimental.
 type IRequesterGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RequesterGateway resource.
-	// Experimental.
 	RequesterGatewayRef() *RequesterGatewayReference
 }
 

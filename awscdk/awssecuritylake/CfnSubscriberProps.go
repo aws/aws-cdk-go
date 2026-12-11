@@ -12,11 +12,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSubscriberProps := &CfnSubscriberProps{
-//   	AccessTypes: []*string{
+//   	AccessTypes: &[]*string{
 //   		jsii.String("accessTypes"),
 //   	},
 //   	DataLakeArn: jsii.String("dataLakeArn"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&SourceProperty{
 //   			AwsLogSource: &AwsLogSourceProperty{
 //   				SourceName: jsii.String("sourceName"),
@@ -36,7 +36,7 @@ import (
 //
 //   	// the properties below are optional
 //   	SubscriberDescription: jsii.String("subscriberDescription"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,20 +11,20 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   analysisPacketHeaderProperty := &AnalysisPacketHeaderProperty{
-//   	DestinationAddresses: []*string{
+//   	DestinationAddresses: &[]*string{
 //   		jsii.String("destinationAddresses"),
 //   	},
-//   	DestinationPortRanges: []interface{}{
+//   	DestinationPortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			From: jsii.Number(123),
 //   			To: jsii.Number(123),
 //   		},
 //   	},
 //   	Protocol: jsii.String("protocol"),
-//   	SourceAddresses: []*string{
+//   	SourceAddresses: &[]*string{
 //   		jsii.String("sourceAddresses"),
 //   	},
-//   	SourcePortRanges: []interface{}{
+//   	SourcePortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			From: jsii.Number(123),
 //   			To: jsii.Number(123),

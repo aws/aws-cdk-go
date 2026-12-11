@@ -10,7 +10,7 @@ package awscdkroute53resolveralpha
 //
 //   domainsConfig := &DomainsConfig{
 //   	DomainFileUrl: jsii.String("domainFileUrl"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   }

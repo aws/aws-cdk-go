@@ -9,10 +9,10 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   capacityProviderVpcConfigProperty := &CapacityProviderVpcConfigProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

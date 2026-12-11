@@ -8,7 +8,7 @@ package awsautoscalingcommon
 //
 //   arbitraryIntervals := &ArbitraryIntervals{
 //   	Absolute: jsii.Boolean(false),
-//   	Intervals: []ScalingInterval{
+//   	Intervals: &[]ScalingInterval{
 //   		&ScalingInterval{
 //   			Change: jsii.Number(123),
 //

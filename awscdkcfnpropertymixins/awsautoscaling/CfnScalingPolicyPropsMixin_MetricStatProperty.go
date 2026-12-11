@@ -14,7 +14,7 @@ package awsautoscaling
 //
 //   metricStatProperty := &MetricStatProperty{
 //   	Metric: &MetricProperty{
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&MetricDimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

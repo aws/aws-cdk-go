@@ -20,7 +20,7 @@ import (
 //   	GlobalNetworkId: jsii.String("globalNetworkId"),
 //   	Provider: jsii.String("provider"),
 //   	SiteId: jsii.String("siteId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

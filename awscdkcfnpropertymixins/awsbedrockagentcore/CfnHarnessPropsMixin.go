@@ -26,7 +26,7 @@ import (
 //   var none interface{}
 //
 //   cfnHarnessPropsMixin := awscdkcfnpropertymixins.Aws_bedrockagentcore.NewCfnHarnessPropsMixin(&CfnHarnessMixinProps{
-//   	AllowedTools: []*string{
+//   	AllowedTools: &[]*string{
 //   		jsii.String("allowedTools"),
 //   	},
 //   	AuthorizerConfiguration: &AuthorizerConfigurationProperty{
@@ -34,22 +34,22 @@ import (
 //   			AdvertisedScopeMapping: map[string]*string{
 //   				"advertisedScopeMappingKey": jsii.String("advertisedScopeMapping"),
 //   			},
-//   			AllowedAudience: []*string{
+//   			AllowedAudience: &[]*string{
 //   				jsii.String("allowedAudience"),
 //   			},
-//   			AllowedClients: []*string{
+//   			AllowedClients: &[]*string{
 //   				jsii.String("allowedClients"),
 //   			},
-//   			AllowedScopes: []*string{
+//   			AllowedScopes: &[]*string{
 //   				jsii.String("allowedScopes"),
 //   			},
-//   			CustomClaims: []interface{}{
+//   			CustomClaims: &[]interface{}{
 //   				&CustomClaimValidationTypeProperty{
 //   					AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
 //   						ClaimMatchOperator: jsii.String("claimMatchOperator"),
 //   						ClaimMatchValue: &ClaimMatchValueTypeProperty{
 //   							MatchValueString: jsii.String("matchValueString"),
-//   							MatchValueStringList: []*string{
+//   							MatchValueStringList: &[]*string{
 //   								jsii.String("matchValueStringList"),
 //   							},
 //   						},
@@ -63,10 +63,10 @@ import (
 //   				ManagedVpcResource: &ManagedVpcResourceProperty{
 //   					EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   					RoutingDomain: jsii.String("routingDomain"),
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
-//   					SubnetIds: []*string{
+//   					SubnetIds: &[]*string{
 //   						jsii.String("subnetIds"),
 //   					},
 //   					Tags: map[string]*string{
@@ -78,17 +78,17 @@ import (
 //   					ResourceConfigurationIdentifier: jsii.String("resourceConfigurationIdentifier"),
 //   				},
 //   			},
-//   			PrivateEndpointOverrides: []interface{}{
+//   			PrivateEndpointOverrides: &[]interface{}{
 //   				&PrivateEndpointOverrideProperty{
 //   					Domain: jsii.String("domain"),
 //   					PrivateEndpoint: &PrivateEndpointProperty{
 //   						ManagedVpcResource: &ManagedVpcResourceProperty{
 //   							EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   							RoutingDomain: jsii.String("routingDomain"),
-//   							SecurityGroupIds: []*string{
+//   							SecurityGroupIds: &[]*string{
 //   								jsii.String("securityGroupIds"),
 //   							},
-//   							SubnetIds: []*string{
+//   							SubnetIds: &[]*string{
 //   								jsii.String("subnetIds"),
 //   							},
 //   							Tags: map[string]*string{
@@ -109,7 +109,7 @@ import (
 //   			AgentRuntimeArn: jsii.String("agentRuntimeArn"),
 //   			AgentRuntimeId: jsii.String("agentRuntimeId"),
 //   			AgentRuntimeName: jsii.String("agentRuntimeName"),
-//   			FilesystemConfigurations: []interface{}{
+//   			FilesystemConfigurations: &[]interface{}{
 //   				&FilesystemConfigurationProperty{
 //   					EfsAccessPoint: &EfsAccessPointConfigurationProperty{
 //   						AccessPointArn: jsii.String("accessPointArn"),
@@ -131,10 +131,10 @@ import (
 //   			NetworkConfiguration: &NetworkConfigurationProperty{
 //   				NetworkMode: jsii.String("networkMode"),
 //   				NetworkModeConfig: &VpcConfigProperty{
-//   					SecurityGroups: []*string{
+//   					SecurityGroups: &[]*string{
 //   						jsii.String("securityGroups"),
 //   					},
-//   					Subnets: []*string{
+//   					Subnets: &[]*string{
 //   						jsii.String("subnets"),
 //   					},
 //   				},
@@ -151,7 +151,7 @@ import (
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	HarnessName: jsii.String("harnessName"),
-//   	Hooks: []interface{}{
+//   	Hooks: &[]interface{}{
 //   		&HarnessHookProperty{
 //   			AfterInvocation: &HarnessAfterInvocationHookProperty{
 //   				Name: jsii.String("name"),
@@ -228,9 +228,9 @@ import (
 //   			MessagesCount: jsii.Number(123),
 //   			RetrievalConfig: map[string]interface{}{
 //   				"retrievalConfigKey": &HarnessAgentCoreMemoryRetrievalConfigProperty{
-//   					"relevanceScore": jsii.Number(123),
-//   					"strategyId": jsii.String("strategyId"),
-//   					"topK": jsii.Number(123),
+//   					RelevanceScore: jsii.Number(123),
+//   					StrategyId: jsii.String("strategyId"),
+//   					TopK: jsii.Number(123),
 //   				},
 //   			},
 //   		},
@@ -239,7 +239,7 @@ import (
 //   			Arn: jsii.String("arn"),
 //   			EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   			EventExpiryDuration: jsii.Number(123),
-//   			Strategies: []*string{
+//   			Strategies: &[]*string{
 //   				jsii.String("strategies"),
 //   			},
 //   		},
@@ -282,10 +282,10 @@ import (
 //   			TopP: jsii.Number(123),
 //   		},
 //   	},
-//   	Skills: []interface{}{
+//   	Skills: &[]interface{}{
 //   		&HarnessSkillProperty{
 //   			AwsSkills: &HarnessSkillAwsSkillsSourceProperty{
-//   				Paths: []*string{
+//   				Paths: &[]*string{
 //   					jsii.String("paths"),
 //   				},
 //   			},
@@ -303,19 +303,19 @@ import (
 //   			},
 //   		},
 //   	},
-//   	SystemPrompt: []interface{}{
+//   	SystemPrompt: &[]interface{}{
 //   		&HarnessSystemContentBlockProperty{
 //   			Text: jsii.String("text"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TimeoutSeconds: jsii.Number(123),
-//   	Tools: []interface{}{
+//   	Tools: &[]interface{}{
 //   		&HarnessToolProperty{
 //   			Config: &HarnessToolConfigurationProperty{
 //   				AgentCoreBrowser: &HarnessAgentCoreBrowserConfigProperty{
@@ -336,7 +336,7 @@ import (
 //   							DefaultReturnUrl: jsii.String("defaultReturnUrl"),
 //   							GrantType: jsii.String("grantType"),
 //   							ProviderArn: jsii.String("providerArn"),
-//   							Scopes: []*string{
+//   							Scopes: &[]*string{
 //   								jsii.String("scopes"),
 //   							},
 //   						},

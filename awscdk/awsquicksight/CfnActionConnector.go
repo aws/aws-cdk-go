@@ -77,15 +77,15 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

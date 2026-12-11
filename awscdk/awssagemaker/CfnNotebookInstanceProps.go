@@ -16,10 +16,10 @@ import (
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	AcceleratorTypes: []*string{
+//   	AcceleratorTypes: &[]*string{
 //   		jsii.String("acceleratorTypes"),
 //   	},
-//   	AdditionalCodeRepositories: []*string{
+//   	AdditionalCodeRepositories: &[]*string{
 //   		jsii.String("additionalCodeRepositories"),
 //   	},
 //   	DefaultCodeRepository: jsii.String("defaultCodeRepository"),
@@ -32,11 +32,11 @@ import (
 //   	NotebookInstanceName: jsii.String("notebookInstanceName"),
 //   	PlatformIdentifier: jsii.String("platformIdentifier"),
 //   	RootAccess: jsii.String("rootAccess"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

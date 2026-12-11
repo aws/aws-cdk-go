@@ -10,20 +10,20 @@ package previewawscodebuildevents
 //
 //   source := &Source{
 //   	Auth: &Auth{
-//   		Resource: []*string{
+//   		Resource: &[]*string{
 //   			jsii.String("resource"),
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
-//   	Buildspec: []*string{
+//   	Buildspec: &[]*string{
 //   		jsii.String("buildspec"),
 //   	},
-//   	Location: []*string{
+//   	Location: &[]*string{
 //   		jsii.String("location"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

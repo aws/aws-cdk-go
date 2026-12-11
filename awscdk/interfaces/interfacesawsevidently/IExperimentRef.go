@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Experiment.
-// Experimental.
 type IExperimentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Experiment resource.
-	// Experimental.
 	ExperimentRef() *ExperimentReference
 }
 

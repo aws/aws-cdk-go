@@ -26,7 +26,7 @@ package awsdeadline
 //
 //   	// the properties below are optional
 //   	AcceleratorCapabilities: &AcceleratorCapabilitiesProperty{
-//   		Selections: []interface{}{
+//   		Selections: &[]interface{}{
 //   			&AcceleratorSelectionProperty{
 //   				Name: jsii.String("name"),
 //
@@ -43,10 +43,10 @@ package awsdeadline
 //   			Max: jsii.Number(123),
 //   		},
 //   	},
-//   	AllowedInstanceTypes: []*string{
+//   	AllowedInstanceTypes: &[]*string{
 //   		jsii.String("allowedInstanceTypes"),
 //   	},
-//   	CustomAmounts: []interface{}{
+//   	CustomAmounts: &[]interface{}{
 //   		&FleetAmountCapabilityProperty{
 //   			Min: jsii.Number(123),
 //   			Name: jsii.String("name"),
@@ -55,15 +55,15 @@ package awsdeadline
 //   			Max: jsii.Number(123),
 //   		},
 //   	},
-//   	CustomAttributes: []interface{}{
+//   	CustomAttributes: &[]interface{}{
 //   		&FleetAttributeCapabilityProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
-//   	ExcludedInstanceTypes: []*string{
+//   	ExcludedInstanceTypes: &[]*string{
 //   		jsii.String("excludedInstanceTypes"),
 //   	},
 //   	RootEbsVolume: &Ec2EbsVolumeProperty{
@@ -71,7 +71,7 @@ package awsdeadline
 //   		SizeGiB: jsii.Number(123),
 //   		ThroughputMiB: jsii.Number(123),
 //   	},
-//   	SoftwareAddOns: []interface{}{
+//   	SoftwareAddOns: &[]interface{}{
 //   		&FleetSoftwareAddOnProperty{
 //   			Name: jsii.String("name"),
 //   		},

@@ -82,7 +82,7 @@ var mediaLiveInput IInput
 networkInterface := awsmediaconnectalpha.NewRouterNetworkInterface(stack, jsii.String("NetworkInterface"), &RouterNetworkInterfaceProps{
 	RouterNetworkInterfaceName: jsii.String("camera-network"),
 	Configuration: awsmediaconnectalpha.RouterNetworkConfiguration_PublicNetwork(&PublicNetworkConfigurationProps{
-		Cidr: []*string{
+		Cidr: &[]*string{
 			jsii.String("203.0.113.0/24"),
 		},
 	}),
@@ -131,7 +131,7 @@ var stack Stack
 publicInterface := awsmediaconnectalpha.NewRouterNetworkInterface(stack, jsii.String("PublicInterface"), &RouterNetworkInterfaceProps{
 	RouterNetworkInterfaceName: jsii.String("public-interface"),
 	Configuration: awsmediaconnectalpha.RouterNetworkConfiguration_PublicNetwork(&PublicNetworkConfigurationProps{
-		Cidr: []*string{
+		Cidr: &[]*string{
 			jsii.String("203.0.113.0/24"),
 		},
 	}),
@@ -149,7 +149,7 @@ var subnet ISubnet
 privateInterface := awsmediaconnectalpha.NewRouterNetworkInterface(stack, jsii.String("PrivateInterface"), &RouterNetworkInterfaceProps{
 	RouterNetworkInterfaceName: jsii.String("private-interface"),
 	Configuration: awsmediaconnectalpha.RouterNetworkConfiguration_Vpc(&VpcNetworkConfigurationProps{
-		SecurityGroups: []ISecurityGroup{
+		SecurityGroups: &[]ISecurityGroup{
 			securityGroup,
 		},
 		Subnet: subnet,
@@ -196,7 +196,7 @@ input := awsmediaconnectalpha.NewRouterInput(stack, jsii.String("FailoverInput")
 	Tier: awsmediaconnectalpha.RouterInputTier_INPUT_20(),
 	Configuration: awsmediaconnectalpha.RouterInputConfiguration_Failover(&FailoverConfigurationProps{
 		NetworkInterface: networkInterface,
-		Protocols: []RouterInputProtocol{
+		Protocols: &[]RouterInputProtocol{
 			awsmediaconnectalpha.RouterInputProtocol_Rist(&RistProtocolProps{
 				Port: jsii.Number(5000),
 				RecoveryLatency: awscdk.Duration_Millis(jsii.Number(1000)),
@@ -608,7 +608,7 @@ var role IRole
 vpcInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 	VpcInterfaceName: jsii.String("my-vpc-interface"),
 	Role: role,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	Subnet: subnet,
@@ -622,7 +622,7 @@ flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyFlow"), &FlowProps{
 		MaxLatency: awscdk.Duration_Millis(jsii.Number(2000)),
 		Network: awsmediaconnectalpha.NetworkConfiguration_Vpc(vpcInterface),
 	}),
-	VpcInterfaces: []VpcInterfaceConfig{
+	VpcInterfaces: &[]VpcInterfaceConfig{
 		vpcInterface,
 	},
 })
@@ -661,7 +661,7 @@ var subnet ISubnet
 vpcInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 	VpcInterfaceName: jsii.String("bridge-interface"),
 	Role: role,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	Subnet: subnet,
@@ -672,7 +672,7 @@ flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyFlow"), &FlowProps{
 		Bridge: bridge,
 		VpcInterface: vpcInterface,
 	}),
-	VpcInterfaces: []VpcInterfaceConfig{
+	VpcInterfaces: &[]VpcInterfaceConfig{
 		vpcInterface,
 	},
 })
@@ -693,7 +693,7 @@ var subnet ISubnet
 vpcInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 	VpcInterfaceName: jsii.String("my-vpc-interface"),
 	Role: role,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	Subnet: subnet,
@@ -702,7 +702,7 @@ vpcInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProp
 
 // Add to flow and reference in source
 flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyFlow"), &FlowProps{
-	VpcInterfaces: []VpcInterfaceConfig{
+	VpcInterfaces: &[]VpcInterfaceConfig{
 		vpcInterface,
 	},
 	 // Declare at flow level
@@ -729,7 +729,7 @@ var subnet ISubnet
 efaInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 	VpcInterfaceName: jsii.String("efa-interface"),
 	Role: role,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	Subnet: subnet,
@@ -749,10 +749,10 @@ videoStream := awsmediaconnectalpha.MediaStream_Video(&MediaStreamVideo{
 flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyCdiFlow"), &FlowProps{
 	FlowSize: awsmediaconnectalpha.FlowSize_LARGE_4X(),
 	 // Required for CDI and JPEG XS
-	VpcInterfaces: []VpcInterfaceConfig{
+	VpcInterfaces: &[]VpcInterfaceConfig{
 		efaInterface,
 	},
-	MediaStreams: []MediaStream{
+	MediaStreams: &[]MediaStream{
 		videoStream,
 	},
 	Source: awsmediaconnectalpha.SourceConfiguration_Cdi(&SourceCdi{
@@ -760,7 +760,7 @@ flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyCdiFlow"), &FlowProps
 		VpcInterface: efaInterface,
 		Port: jsii.Number(5000),
 		MaxSyncBuffer: jsii.Number(100),
-		MediaStreamSourceConfigurations: []MediaStreamSourceConfigurationCdi{
+		MediaStreamSourceConfigurations: &[]MediaStreamSourceConfigurationCdi{
 			&MediaStreamSourceConfigurationCdi{
 				Encoding: awsmediaconnectalpha.Encoding_RAW(),
 				MediaStream: videoStream,
@@ -785,7 +785,7 @@ var subnet ISubnet
 efaInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 	VpcInterfaceName: jsii.String("efa-interface"),
 	Role: role,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		sg1,
 	},
 	Subnet: subnet,
@@ -795,7 +795,7 @@ efaInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProp
 enaInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 	VpcInterfaceName: jsii.String("ena-interface"),
 	Role: role,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		sg2,
 	},
 	Subnet: subnet,
@@ -819,21 +819,21 @@ videoStream := awsmediaconnectalpha.MediaStream_Video(&MediaStreamVideo{
 flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyJpegXsFlow"), &FlowProps{
 	FlowSize: awsmediaconnectalpha.FlowSize_LARGE_4X(),
 	 // Required for JPEG XS
-	VpcInterfaces: []VpcInterfaceConfig{
+	VpcInterfaces: &[]VpcInterfaceConfig{
 		efaInterface,
 		enaInterface,
 	},
-	MediaStreams: []MediaStream{
+	MediaStreams: &[]MediaStream{
 		videoStream,
 	},
 	Source: awsmediaconnectalpha.SourceConfiguration_JpegXs(&SourceJpegXs{
 		FlowSourceName: jsii.String("jpegxs-source"),
 		MaxSyncBuffer: jsii.Number(100),
-		MediaStreamSourceConfigurations: []MediaStreamSourceConfigurationJpegXs{
+		MediaStreamSourceConfigurations: &[]MediaStreamSourceConfigurationJpegXs{
 			&MediaStreamSourceConfigurationJpegXs{
 				Encoding: awsmediaconnectalpha.Encoding_JXSV(),
 				Port: jsii.Number(5000),
-				InputInterface: []VpcInterfaceConfig{
+				InputInterface: &[]VpcInterfaceConfig{
 					efaInterface,
 					enaInterface,
 				},
@@ -877,7 +877,7 @@ audioStream := awsmediaconnectalpha.MediaStream_Audio(&MediaStreamAudio{
 // Add to flow
 flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyFlow"), &FlowProps{
 	Source: awsmediaconnectalpha.SourceConfiguration_Router(),
-	MediaStreams: []MediaStream{
+	MediaStreams: &[]MediaStream{
 		videoStream,
 		audioStream,
 	},
@@ -937,12 +937,11 @@ var videoStream MediaStream
 
 
 // NDI requires LARGE, an encoding profile, and at least one discovery server
-// NDI requires LARGE, an encoding profile, and at least one discovery server
 awsmediaconnectalpha.NewFlow(stack, jsii.String("NdiFlow"), &FlowProps{
 	FlowSize: awsmediaconnectalpha.FlowSize_LARGE(),
 	NdiConfig: &NdiConfig{
 		NdiState: awsmediaconnectalpha.State_ENABLED,
-		NdiDiscoveryServers: []NdiDiscoveryServerConfig{
+		NdiDiscoveryServers: &[]NdiDiscoveryServerConfig{
 			&NdiDiscoveryServerConfig{
 				DiscoveryServerAddress: jsii.String("10.0.0.10"),
 				VpcInterface: ndiVpcInterface,
@@ -958,13 +957,12 @@ awsmediaconnectalpha.NewFlow(stack, jsii.String("NdiFlow"), &FlowProps{
 })
 
 // CDI and JPEG XS require LARGE_4X
-// CDI and JPEG XS require LARGE_4X
 awsmediaconnectalpha.NewFlow(stack, jsii.String("CdiFlow"), &FlowProps{
 	FlowSize: awsmediaconnectalpha.FlowSize_LARGE_4X(),
-	VpcInterfaces: []VpcInterfaceConfig{
+	VpcInterfaces: &[]VpcInterfaceConfig{
 		efaInterface,
 	},
-	MediaStreams: []MediaStream{
+	MediaStreams: &[]MediaStream{
 		videoStream,
 	},
 	Source: awsmediaconnectalpha.SourceConfiguration_Cdi(&SourceCdi{
@@ -972,7 +970,7 @@ awsmediaconnectalpha.NewFlow(stack, jsii.String("CdiFlow"), &FlowProps{
 		VpcInterface: efaInterface,
 		Port: jsii.Number(5000),
 		MaxSyncBuffer: jsii.Number(100),
-		MediaStreamSourceConfigurations: []MediaStreamSourceConfigurationCdi{
+		MediaStreamSourceConfigurations: &[]MediaStreamSourceConfigurationCdi{
 			&MediaStreamSourceConfigurationCdi{
 				Encoding: awsmediaconnectalpha.Encoding_RAW(),
 				MediaStream: videoStream,
@@ -1001,10 +999,10 @@ productionNetwork := awsmediaconnectalpha.GatewayNetwork_Define(&GatewayNetworkD
 
 gateway := awsmediaconnectalpha.NewGateway(stack, jsii.String("MyGateway"), &GatewayProps{
 	GatewayName: jsii.String("my-gateway"),
-	EgressCidrBlocks: []*string{
+	EgressCidrBlocks: &[]*string{
 		jsii.String("10.0.0.0/16"),
 	},
-	Networks: []GatewayNetwork{
+	Networks: &[]GatewayNetwork{
 		productionNetwork,
 	},
 })
@@ -1040,10 +1038,10 @@ productionNetwork := awsmediaconnectalpha.GatewayNetwork_Define(&GatewayNetworkD
 
 gateway := awsmediaconnectalpha.NewGateway(stack, jsii.String("MyGateway"), &GatewayProps{
 	GatewayName: jsii.String("my-gateway"),
-	EgressCidrBlocks: []*string{
+	EgressCidrBlocks: &[]*string{
 		jsii.String("10.0.0.0/16"),
 	},
-	Networks: []GatewayNetwork{
+	Networks: &[]GatewayNetwork{
 		productionNetwork,
 	},
 })
@@ -1053,7 +1051,7 @@ ingressBridge := awsmediaconnectalpha.NewBridge(stack, jsii.String("MyIngressBri
 	Config: awsmediaconnectalpha.BridgeConfiguration_Ingress(&IngressBridgeConfiguration{
 		MaxBitrate: awscdk.Bitrate_Mbps(jsii.Number(10)),
 		MaxOutputs: jsii.Number(2),
-		NetworkSources: []BridgeNetworkInput{
+		NetworkSources: &[]BridgeNetworkInput{
 			&BridgeNetworkInput{
 				Name: jsii.String("on-prem-source"),
 				Source: &BridgeNetworkSource{
@@ -1085,7 +1083,7 @@ egressBridge := awsmediaconnectalpha.NewBridge(stack, jsii.String("MyEgressBridg
 	BridgeName: jsii.String("my-egress-bridge"),
 	Config: awsmediaconnectalpha.BridgeConfiguration_Egress(&EgressBridgeConfiguration{
 		MaxBitrate: awscdk.Bitrate_Mbps(jsii.Number(10)),
-		FlowSources: []BridgeFlowInput{
+		FlowSources: &[]BridgeFlowInput{
 			&BridgeFlowInput{
 				Name: jsii.String("cloud-source"),
 				Source: &BridgeFlowSource{
@@ -1094,7 +1092,7 @@ egressBridge := awsmediaconnectalpha.NewBridge(stack, jsii.String("MyEgressBridg
 				},
 			},
 		},
-		NetworkOutputs: []BridgeNetworkOutput{
+		NetworkOutputs: &[]BridgeNetworkOutput{
 			&BridgeNetworkOutput{
 				Name: jsii.String("on-prem-output"),
 				Output: awsmediaconnectalpha.BridgeOutputConfiguration_Network(&BridgeNetworkOutputProps{
@@ -1188,7 +1186,7 @@ var secret ISecret
 
 awsmediaconnectalpha.NewFlowEntitlement(stack, jsii.String("MyEntitlement"), &FlowEntitlementProps{
 	Flow: Flow,
-	Subscribers: []*string{
+	Subscribers: &[]*string{
 		jsii.String("111122223333"),
 	},
 	Description: jsii.String("Grant partner access to live feed"),
@@ -1302,7 +1300,7 @@ var secret ISecret
 entitlement := awsmediaconnectalpha.NewFlowEntitlement(stack, jsii.String("MyEntitlement"), &FlowEntitlementProps{
 	Flow: flow,
 	Description: jsii.String("Grant partner access to live feed"),
-	Subscribers: []*string{
+	Subscribers: &[]*string{
 		jsii.String("111122223333"),
 	},
 	Encryption: &StaticKeyEncryption{

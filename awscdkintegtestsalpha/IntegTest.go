@@ -20,7 +20,7 @@ import (
 //
 //
 //   testCase := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("IntegTest"), &IntegTestProps{
-//   	TestCases: []Stack{
+//   	TestCases: &[]Stack{
 //   		stack,
 //   	},
 //   })

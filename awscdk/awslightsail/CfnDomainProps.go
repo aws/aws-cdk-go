@@ -15,7 +15,7 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //
 //   	// the properties below are optional
-//   	DomainEntries: []interface{}{
+//   	DomainEntries: &[]interface{}{
 //   		&DomainEntryProperty{
 //   			Name: jsii.String("name"),
 //   			Target: jsii.String("target"),
@@ -26,7 +26,7 @@ import (
 //   			IsAlias: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

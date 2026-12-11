@@ -9,10 +9,10 @@ package previewawstranscribeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   settings := &Settings{
-//   	ChannelIdentification: []*string{
+//   	ChannelIdentification: &[]*string{
 //   		jsii.String("channelIdentification"),
 //   	},
-//   	VocabularyName: []*string{
+//   	VocabularyName: &[]*string{
 //   		jsii.String("vocabularyName"),
 //   	},
 //   }

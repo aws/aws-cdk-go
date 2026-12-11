@@ -28,10 +28,16 @@ import (
 //
 //   		// the properties below are optional
 //   		AggregateConfiguration: &AggregateConfigurationProperty{
-//   			Aggregates: []*string{
+//   			Aggregates: &[]*string{
 //   				jsii.String("aggregates"),
 //   			},
 //   			ConstituentsPerAggregate: jsii.Number(123),
+//   		},
+//   		CloneConfiguration: &CloneConfigurationProperty{
+//   			ParentVolumeId: jsii.String("parentVolumeId"),
+//
+//   			// the properties below are optional
+//   			SnapshotId: jsii.String("snapshotId"),
 //   		},
 //   		CopyTagsToBackups: jsii.String("copyTagsToBackups"),
 //   		JunctionPath: jsii.String("junctionPath"),
@@ -87,19 +93,19 @@ import (
 //   		// the properties below are optional
 //   		CopyTagsToSnapshots: jsii.Boolean(false),
 //   		DataCompressionType: jsii.String("dataCompressionType"),
-//   		NfsExports: []interface{}{
+//   		NfsExports: &[]interface{}{
 //   			&NfsExportsProperty{
-//   				ClientConfigurations: []interface{}{
+//   				ClientConfigurations: &[]interface{}{
 //   					&ClientConfigurationsProperty{
 //   						Clients: jsii.String("clients"),
-//   						Options: []*string{
+//   						Options: &[]*string{
 //   							jsii.String("options"),
 //   						},
 //   					},
 //   				},
 //   			},
 //   		},
-//   		Options: []*string{
+//   		Options: &[]*string{
 //   			jsii.String("options"),
 //   		},
 //   		OriginSnapshot: &OriginSnapshotProperty{
@@ -110,7 +116,7 @@ import (
 //   		RecordSizeKiB: jsii.Number(123),
 //   		StorageCapacityQuotaGiB: jsii.Number(123),
 //   		StorageCapacityReservationGiB: jsii.Number(123),
-//   		UserAndGroupQuotas: []interface{}{
+//   		UserAndGroupQuotas: &[]interface{}{
 //   			&UserAndGroupQuotasProperty{
 //   				Id: jsii.Number(123),
 //   				StorageCapacityQuotaGiB: jsii.Number(123),
@@ -118,7 +124,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

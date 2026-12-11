@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnScopeProps := &CfnScopeProps{
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetResourceProperty{
 //   			Region: jsii.String("region"),
 //   			TargetIdentifier: &TargetIdentifierProperty{
@@ -25,7 +25,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

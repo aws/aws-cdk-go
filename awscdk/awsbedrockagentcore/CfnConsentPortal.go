@@ -22,7 +22,7 @@ import (
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	IdpConfig: &IdpConfigProperty{
 //   		CredentialProviderArn: jsii.String("credentialProviderArn"),
-//   		Scopes: []*string{
+//   		Scopes: &[]*string{
 //   			jsii.String("scopes"),
 //   		},
 //
@@ -30,7 +30,7 @@ import (
 //   		Audience: jsii.String("audience"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&ConsentPortalSourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
@@ -39,7 +39,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

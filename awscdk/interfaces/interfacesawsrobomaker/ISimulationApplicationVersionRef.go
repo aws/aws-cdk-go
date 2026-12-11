@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SimulationApplicationVersion.
-// Experimental.
 type ISimulationApplicationVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SimulationApplicationVersion resource.
-	// Experimental.
 	SimulationApplicationVersionRef() *SimulationApplicationVersionReference
 }
 

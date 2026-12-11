@@ -14,11 +14,11 @@ package awspinpoint
 //   var tags interface{}
 //
 //   cfnCampaignMixinProps := &CfnCampaignMixinProps{
-//   	AdditionalTreatments: []interface{}{
+//   	AdditionalTreatments: &[]interface{}{
 //   		&WriteTreatmentResourceProperty{
 //   			CustomDeliveryConfiguration: &CustomDeliveryConfigurationProperty{
 //   				DeliveryUri: jsii.String("deliveryUri"),
-//   				EndpointTypes: []*string{
+//   				EndpointTypes: &[]*string{
 //   					jsii.String("endpointTypes"),
 //   				},
 //   			},
@@ -103,7 +103,7 @@ package awspinpoint
 //   					Url: jsii.String("url"),
 //   				},
 //   				InAppMessage: &CampaignInAppMessageProperty{
-//   					Content: []interface{}{
+//   					Content: &[]interface{}{
 //   						&InAppMessageContentProperty{
 //   							BackgroundColor: jsii.String("backgroundColor"),
 //   							BodyConfig: &InAppMessageBodyConfigProperty{
@@ -182,7 +182,7 @@ package awspinpoint
 //   						Attributes: attributes,
 //   						EventType: &SetDimensionProperty{
 //   							DimensionType: jsii.String("dimensionType"),
-//   							Values: []*string{
+//   							Values: &[]*string{
 //   								jsii.String("values"),
 //   							},
 //   						},
@@ -230,7 +230,7 @@ package awspinpoint
 //   	},
 //   	CustomDeliveryConfiguration: &CustomDeliveryConfigurationProperty{
 //   		DeliveryUri: jsii.String("deliveryUri"),
-//   		EndpointTypes: []*string{
+//   		EndpointTypes: &[]*string{
 //   			jsii.String("endpointTypes"),
 //   		},
 //   	},
@@ -325,7 +325,7 @@ package awspinpoint
 //   			Url: jsii.String("url"),
 //   		},
 //   		InAppMessage: &CampaignInAppMessageProperty{
-//   			Content: []interface{}{
+//   			Content: &[]interface{}{
 //   				&InAppMessageContentProperty{
 //   					BackgroundColor: jsii.String("backgroundColor"),
 //   					BodyConfig: &InAppMessageBodyConfigProperty{
@@ -406,7 +406,7 @@ package awspinpoint
 //   				Attributes: attributes,
 //   				EventType: &SetDimensionProperty{
 //   					DimensionType: jsii.String("dimensionType"),
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},

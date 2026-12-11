@@ -13,10 +13,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   instanceResizePolicyProperty := &InstanceResizePolicyProperty{
-//   	InstancesToProtect: []*string{
+//   	InstancesToProtect: &[]*string{
 //   		jsii.String("instancesToProtect"),
 //   	},
-//   	InstancesToTerminate: []*string{
+//   	InstancesToTerminate: &[]*string{
 //   		jsii.String("instancesToTerminate"),
 //   	},
 //   	InstanceTerminationTimeout: cdk.Duration_Minutes(jsii.Number(30)),

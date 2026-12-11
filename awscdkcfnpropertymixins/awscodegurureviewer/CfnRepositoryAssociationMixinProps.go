@@ -16,7 +16,7 @@ import (
 //   	ConnectionArn: jsii.String("connectionArn"),
 //   	Name: jsii.String("name"),
 //   	Owner: jsii.String("owner"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

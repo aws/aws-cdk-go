@@ -9,17 +9,17 @@ package awsdeadline
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   fleetCapabilitiesProperty := &FleetCapabilitiesProperty{
-//   	Amounts: []interface{}{
+//   	Amounts: &[]interface{}{
 //   		&FleetAmountCapabilityProperty{
 //   			Max: jsii.Number(123),
 //   			Min: jsii.Number(123),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&FleetAttributeCapabilityProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

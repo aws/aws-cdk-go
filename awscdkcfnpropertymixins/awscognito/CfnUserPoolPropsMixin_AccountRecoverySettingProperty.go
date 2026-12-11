@@ -11,7 +11,7 @@ package awscognito
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   accountRecoverySettingProperty := &AccountRecoverySettingProperty{
-//   	RecoveryMechanisms: []interface{}{
+//   	RecoveryMechanisms: &[]interface{}{
 //   		&RecoveryOptionProperty{
 //   			Name: jsii.String("name"),
 //   			Priority: jsii.Number(123),

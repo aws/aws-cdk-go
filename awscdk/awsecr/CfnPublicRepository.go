@@ -27,7 +27,7 @@ import (
 //   	RepositoryCatalogData: repositoryCatalogData,
 //   	RepositoryName: jsii.String("repositoryName"),
 //   	RepositoryPolicyText: repositoryPolicyText,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

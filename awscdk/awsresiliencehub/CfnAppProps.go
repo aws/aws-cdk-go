@@ -11,7 +11,7 @@ package awsresiliencehub
 //   cfnAppProps := &CfnAppProps{
 //   	AppTemplateBody: jsii.String("appTemplateBody"),
 //   	Name: jsii.String("name"),
-//   	ResourceMappings: []interface{}{
+//   	ResourceMappings: &[]interface{}{
 //   		&ResourceMappingProperty{
 //   			MappingType: jsii.String("mappingType"),
 //   			PhysicalResourceId: &PhysicalResourceIdProperty{
@@ -34,7 +34,7 @@ package awsresiliencehub
 //   	// the properties below are optional
 //   	AppAssessmentSchedule: jsii.String("appAssessmentSchedule"),
 //   	Description: jsii.String("description"),
-//   	EventSubscriptions: []interface{}{
+//   	EventSubscriptions: &[]interface{}{
 //   		&EventSubscriptionProperty{
 //   			EventType: jsii.String("eventType"),
 //   			Name: jsii.String("name"),
@@ -47,7 +47,7 @@ package awsresiliencehub
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		CrossAccountRoleArns: []*string{
+//   		CrossAccountRoleArns: &[]*string{
 //   			jsii.String("crossAccountRoleArns"),
 //   		},
 //   		InvokerRoleName: jsii.String("invokerRoleName"),

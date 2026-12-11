@@ -9,9 +9,9 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   dataSetConfigurationProperty := &DataSetConfigurationProperty{
-//   	ColumnGroupSchemaList: []interface{}{
+//   	ColumnGroupSchemaList: &[]interface{}{
 //   		&ColumnGroupSchemaProperty{
-//   			ColumnGroupColumnSchemaList: []interface{}{
+//   			ColumnGroupColumnSchemaList: &[]interface{}{
 //   				&ColumnGroupColumnSchemaProperty{
 //   					Name: jsii.String("name"),
 //   				},
@@ -20,7 +20,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	DataSetSchema: &DataSetSchemaProperty{
-//   		ColumnSchemaList: []interface{}{
+//   		ColumnSchemaList: &[]interface{}{
 //   			&ColumnSchemaProperty{
 //   				DataType: jsii.String("dataType"),
 //   				GeographicRole: jsii.String("geographicRole"),

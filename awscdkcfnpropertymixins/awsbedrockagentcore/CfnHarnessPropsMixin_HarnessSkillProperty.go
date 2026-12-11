@@ -8,7 +8,7 @@ package awsbedrockagentcore
 //
 //   harnessSkillProperty := &HarnessSkillProperty{
 //   	AwsSkills: &HarnessSkillAwsSkillsSourceProperty{
-//   		Paths: []*string{
+//   		Paths: &[]*string{
 //   			jsii.String("paths"),
 //   		},
 //   	},

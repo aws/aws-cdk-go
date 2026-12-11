@@ -23,7 +23,7 @@ import (
 //   cfnVocabularyFilterPropsMixin := awscdkcfnpropertymixins.Aws_transcribe.NewCfnVocabularyFilterPropsMixin(&CfnVocabularyFilterMixinProps{
 //   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
 //   	LanguageCode: jsii.String("languageCode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -31,7 +31,7 @@ import (
 //   	},
 //   	VocabularyFilterFileUri: jsii.String("vocabularyFilterFileUri"),
 //   	VocabularyFilterName: jsii.String("vocabularyFilterName"),
-//   	Words: []*string{
+//   	Words: &[]*string{
 //   		jsii.String("words"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

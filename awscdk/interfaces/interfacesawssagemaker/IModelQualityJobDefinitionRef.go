@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ModelQualityJobDefinition.
-// Experimental.
 type IModelQualityJobDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ModelQualityJobDefinition resource.
-	// Experimental.
 	ModelQualityJobDefinitionRef() *ModelQualityJobDefinitionReference
 }
 

@@ -12,7 +12,7 @@ package awsautoscaling
 //
 //   metricsCollectionProperty := &MetricsCollectionProperty{
 //   	Granularity: jsii.String("granularity"),
-//   	Metrics: []*string{
+//   	Metrics: &[]*string{
 //   		jsii.String("metrics"),
 //   	},
 //   }

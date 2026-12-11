@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DeviceFleet.
-// Experimental.
 type IDeviceFleetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DeviceFleet resource.
-	// Experimental.
 	DeviceFleetRef() *DeviceFleetReference
 }
 

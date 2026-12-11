@@ -9,7 +9,7 @@ package awsrtbfabric
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   moduleConfigurationProperty := &ModuleConfigurationProperty{
-//   	DependsOn: []*string{
+//   	DependsOn: &[]*string{
 //   		jsii.String("dependsOn"),
 //   	},
 //   	ModuleParameters: &ModuleParametersProperty{
@@ -28,12 +28,12 @@ package awsrtbfabric
 //   					NoBidReasonCode: jsii.Number(123),
 //   				},
 //   			},
-//   			FilterConfiguration: []interface{}{
+//   			FilterConfiguration: &[]interface{}{
 //   				&FilterProperty{
-//   					Criteria: []interface{}{
+//   					Criteria: &[]interface{}{
 //   						&FilterCriterionProperty{
 //   							Path: jsii.String("path"),
-//   							Values: []*string{
+//   							Values: &[]*string{
 //   								jsii.String("values"),
 //   							},
 //   						},

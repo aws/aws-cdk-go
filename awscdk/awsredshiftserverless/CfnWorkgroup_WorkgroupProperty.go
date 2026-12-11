@@ -10,7 +10,7 @@ package awsredshiftserverless
 //
 //   workgroupProperty := &WorkgroupProperty{
 //   	BaseCapacity: jsii.Number(123),
-//   	ConfigParameters: []interface{}{
+//   	ConfigParameters: &[]interface{}{
 //   		&ConfigParameterProperty{
 //   			ParameterKey: jsii.String("parameterKey"),
 //   			ParameterValue: jsii.String("parameterValue"),
@@ -20,9 +20,9 @@ package awsredshiftserverless
 //   	Endpoint: &EndpointProperty{
 //   		Address: jsii.String("address"),
 //   		Port: jsii.Number(123),
-//   		VpcEndpoints: []interface{}{
+//   		VpcEndpoints: &[]interface{}{
 //   			&VpcEndpointProperty{
-//   				NetworkInterfaces: []interface{}{
+//   				NetworkInterfaces: &[]interface{}{
 //   					&NetworkInterfaceProperty{
 //   						AvailabilityZone: jsii.String("availabilityZone"),
 //   						NetworkInterfaceId: jsii.String("networkInterfaceId"),
@@ -43,11 +43,11 @@ package awsredshiftserverless
 //   		Status: jsii.String("status"),
 //   	},
 //   	PubliclyAccessible: jsii.Boolean(false),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	TrackName: jsii.String("trackName"),

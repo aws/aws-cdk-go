@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocationSMB.
-// Experimental.
 type ILocationSMBRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocationSMB resource.
-	// Experimental.
 	LocationSmbRef() *LocationSMBReference
 }
 

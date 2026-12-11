@@ -52,5 +52,17 @@ const (
 	// ra3.16xlarge.
 	// Experimental.
 	NodeType_RA3_16XLARGE NodeType = "RA3_16XLARGE"
+	// rg.large.
+	// Experimental.
+	NodeType_RG_LARGE NodeType = "RG_LARGE"
+	// rg.xlarge.
+	// Experimental.
+	NodeType_RG_XLARGE NodeType = "RG_XLARGE"
+	// rg.4xlarge.
+	// Experimental.
+	NodeType_RG_4XLARGE NodeType = "RG_4XLARGE"
+	// rg.12xlarge.
+	// Experimental.
+	NodeType_RG_12XLARGE NodeType = "RG_12XLARGE"
 )
 

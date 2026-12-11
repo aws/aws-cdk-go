@@ -19,32 +19,32 @@ import (
 //
 //   	// the properties below are optional
 //   	ApplicationType: jsii.String("applicationType"),
-//   	AuthorizedTokenIssuerList: []interface{}{
+//   	AuthorizedTokenIssuerList: &[]interface{}{
 //   		&AuthorizedTokenIssuerProperty{
-//   			AuthorizedAudiencesList: []*string{
+//   			AuthorizedAudiencesList: &[]*string{
 //   				jsii.String("authorizedAudiencesList"),
 //   			},
 //   			TrustedTokenIssuerArn: jsii.String("trustedTokenIssuerArn"),
 //   		},
 //   	},
 //   	IdentityNamespace: jsii.String("identityNamespace"),
-//   	ServiceIntegrations: []interface{}{
+//   	ServiceIntegrations: &[]interface{}{
 //   		&ServiceIntegrationsUnionProperty{
-//   			LakeFormation: []interface{}{
+//   			LakeFormation: &[]interface{}{
 //   				&LakeFormationScopeUnionProperty{
 //   					LakeFormationQuery: &LakeFormationQueryProperty{
 //   						Authorization: jsii.String("authorization"),
 //   					},
 //   				},
 //   			},
-//   			Redshift: []interface{}{
+//   			Redshift: &[]interface{}{
 //   				&RedshiftScopeUnionProperty{
 //   					Connect: &ConnectProperty{
 //   						Authorization: jsii.String("authorization"),
 //   					},
 //   				},
 //   			},
-//   			S3AccessGrants: []interface{}{
+//   			S3AccessGrants: &[]interface{}{
 //   				&S3AccessGrantsScopeUnionProperty{
 //   					ReadWriteAccess: &ReadWriteAccessProperty{
 //   						Authorization: jsii.String("authorization"),
@@ -53,10 +53,10 @@ import (
 //   			},
 //   		},
 //   	},
-//   	SsoTagKeys: []*string{
+//   	SsoTagKeys: &[]*string{
 //   		jsii.String("ssoTagKeys"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

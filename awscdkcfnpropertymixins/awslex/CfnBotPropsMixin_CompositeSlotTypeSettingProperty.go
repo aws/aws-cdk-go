@@ -9,7 +9,7 @@ package awslex
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   compositeSlotTypeSettingProperty := &CompositeSlotTypeSettingProperty{
-//   	SubSlots: []interface{}{
+//   	SubSlots: &[]interface{}{
 //   		&SubSlotTypeCompositionProperty{
 //   			Name: jsii.String("name"),
 //   			SlotTypeId: jsii.String("slotTypeId"),

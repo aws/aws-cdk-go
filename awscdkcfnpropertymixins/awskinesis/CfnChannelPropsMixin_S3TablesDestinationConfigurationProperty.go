@@ -17,12 +17,12 @@ package awskinesis
 //   		ErrorOutputPrefix: jsii.String("errorOutputPrefix"),
 //   		ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
 //   	},
-//   	S3TablesConfigurationList: []interface{}{
+//   	S3TablesConfigurationList: &[]interface{}{
 //   		&S3TableConfigurationProperty{
 //   			CompressionType: jsii.String("compressionType"),
 //   			Namespace: jsii.String("namespace"),
 //   			PartitionSpec: &PartitionSpecProperty{
-//   				PartitionFields: []interface{}{
+//   				PartitionFields: &[]interface{}{
 //   					&PartitionFieldProperty{
 //   						SourceName: jsii.String("sourceName"),
 //   						Transform: jsii.String("transform"),

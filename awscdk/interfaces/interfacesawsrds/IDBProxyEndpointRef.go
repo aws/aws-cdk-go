@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBProxyEndpoint.
-// Experimental.
 type IDBProxyEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBProxyEndpoint resource.
-	// Experimental.
 	DbProxyEndpointRef() *DBProxyEndpointReference
 }
 

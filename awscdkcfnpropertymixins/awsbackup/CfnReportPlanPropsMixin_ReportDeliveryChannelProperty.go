@@ -9,7 +9,7 @@ package awsbackup
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   reportDeliveryChannelProperty := &ReportDeliveryChannelProperty{
-//   	Formats: []*string{
+//   	Formats: &[]*string{
 //   		jsii.String("formats"),
 //   	},
 //   	S3BucketName: jsii.String("s3BucketName"),

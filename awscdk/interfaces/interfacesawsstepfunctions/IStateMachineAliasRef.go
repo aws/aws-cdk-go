@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StateMachineAlias.
-// Experimental.
 type IStateMachineAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StateMachineAlias resource.
-	// Experimental.
 	StateMachineAliasRef() *StateMachineAliasReference
 }
 

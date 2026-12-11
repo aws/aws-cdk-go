@@ -18,7 +18,7 @@ package awswafv2
 //   			UsageOfAction: jsii.String("usageOfAction"),
 //
 //   			// the properties below are optional
-//   			ExemptUriRegularExpressions: []interface{}{
+//   			ExemptUriRegularExpressions: &[]interface{}{
 //   				&RegexProperty{
 //   					RegexString: jsii.String("regexString"),
 //   				},

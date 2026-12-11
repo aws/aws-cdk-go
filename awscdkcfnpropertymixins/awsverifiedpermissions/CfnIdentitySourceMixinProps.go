@@ -11,7 +11,7 @@ package awsverifiedpermissions
 //   cfnIdentitySourceMixinProps := &CfnIdentitySourceMixinProps{
 //   	Configuration: &IdentitySourceConfigurationProperty{
 //   		CognitoUserPoolConfiguration: &CognitoUserPoolConfigurationProperty{
-//   			ClientIds: []*string{
+//   			ClientIds: &[]*string{
 //   				jsii.String("clientIds"),
 //   			},
 //   			GroupConfiguration: &CognitoGroupConfigurationProperty{
@@ -28,13 +28,13 @@ package awsverifiedpermissions
 //   			Issuer: jsii.String("issuer"),
 //   			TokenSelection: &OpenIdConnectTokenSelectionProperty{
 //   				AccessTokenOnly: &OpenIdConnectAccessTokenConfigurationProperty{
-//   					Audiences: []*string{
+//   					Audiences: &[]*string{
 //   						jsii.String("audiences"),
 //   					},
 //   					PrincipalIdClaim: jsii.String("principalIdClaim"),
 //   				},
 //   				IdentityTokenOnly: &OpenIdConnectIdentityTokenConfigurationProperty{
-//   					ClientIds: []*string{
+//   					ClientIds: &[]*string{
 //   						jsii.String("clientIds"),
 //   					},
 //   					PrincipalIdClaim: jsii.String("principalIdClaim"),

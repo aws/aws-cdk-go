@@ -11,7 +11,7 @@ package awsdevopsagent
 //   		ClientId: jsii.String("clientId"),
 //   		TenantId: jsii.String("tenantId"),
 //   		WebIdentityRoleArn: jsii.String("webIdentityRoleArn"),
-//   		WebIdentityTokenAudiences: []*string{
+//   		WebIdentityTokenAudiences: &[]*string{
 //   			jsii.String("webIdentityTokenAudiences"),
 //   		},
 //   	},
@@ -69,7 +69,7 @@ package awsdevopsagent
 //   		Name: jsii.String("name"),
 //   	},
 //   	PagerDuty: &RegisteredPagerDutyDetailsProperty{
-//   		Scopes: []*string{
+//   		Scopes: &[]*string{
 //   			jsii.String("scopes"),
 //   		},
 //   	},

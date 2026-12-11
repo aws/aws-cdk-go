@@ -17,7 +17,7 @@ import (
 //   input := iotevents.NewInput(this, jsii.String("MyInput"), &InputProps{
 //   	InputName: jsii.String("my_input"),
 //   	 // optional
-//   	AttributeJsonPaths: []*string{
+//   	AttributeJsonPaths: &[]*string{
 //   		jsii.String("payload.deviceId"),
 //   		jsii.String("payload.temperature"),
 //   	},
@@ -25,29 +25,29 @@ import (
 //
 //   warmState := iotevents.NewState(&StateProps{
 //   	StateName: jsii.String("warm"),
-//   	OnEnter: []Event{
+//   	OnEnter: &[]Event{
 //   		&Event{
 //   			EventName: jsii.String("test-enter-event"),
 //   			Condition: iotevents.Expression_CurrentInput(input),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				actions.NewLambdaInvokeAction(func),
 //   			},
 //   		},
 //   	},
-//   	OnInput: []Event{
+//   	OnInput: &[]Event{
 //   		&Event{
 //   			 // optional
 //   			EventName: jsii.String("test-input-event"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				actions.NewLambdaInvokeAction(func),
 //   			},
 //   		},
 //   	},
-//   	OnExit: []Event{
+//   	OnExit: &[]Event{
 //   		&Event{
 //   			 // optional
 //   			EventName: jsii.String("test-exit-event"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				actions.NewLambdaInvokeAction(func),
 //   			},
 //   		},
@@ -62,7 +62,7 @@ import (
 //   	EventName: jsii.String("to_coldState"),
 //   	 // optional property, default by combining the names of the States
 //   	When: iotevents.Expression_Lt(iotevents.Expression_InputAttribute(input, jsii.String("payload.temperature")), iotevents.Expression_FromString(jsii.String("15"))),
-//   	Executing: []IAction{
+//   	Executing: &[]IAction{
 //   		actions.NewLambdaInvokeAction(func),
 //   	},
 //   })

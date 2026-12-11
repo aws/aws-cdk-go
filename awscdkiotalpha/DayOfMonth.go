@@ -15,7 +15,7 @@ import (
 //   dailyAudit := iot.NewScheduledAudit(this, jsii.String("DailyAudit"), &ScheduledAuditProps{
 //   	AccountAuditConfiguration: config,
 //   	Frequency: iot.Frequency_DAILY,
-//   	AuditChecks: []AuditCheck{
+//   	AuditChecks: &[]AuditCheck{
 //   		iot.AuditCheck_AUTHENTICATED_COGNITO_ROLE_OVERLY_PERMISSIVE_CHECK,
 //   	},
 //   })
@@ -25,7 +25,7 @@ import (
 //   	AccountAuditConfiguration: config,
 //   	Frequency: iot.Frequency_WEEKLY,
 //   	DayOfWeek: iot.DayOfWeek_SUNDAY,
-//   	AuditChecks: []AuditCheck{
+//   	AuditChecks: &[]AuditCheck{
 //   		iot.AuditCheck_CA_CERTIFICATE_EXPIRING_CHECK,
 //   	},
 //   })
@@ -35,7 +35,7 @@ import (
 //   	AccountAuditConfiguration: config,
 //   	Frequency: iot.Frequency_MONTHLY,
 //   	DayOfMonth: iot.DayOfMonth_Of(jsii.Number(1)),
-//   	AuditChecks: []AuditCheck{
+//   	AuditChecks: &[]AuditCheck{
 //   		iot.AuditCheck_CA_CERTIFICATE_KEY_QUALITY_CHECK,
 //   	},
 //   })

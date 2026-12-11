@@ -10,7 +10,7 @@ package awswisdom
 //
 //   guardrailTopicConfigProperty := &GuardrailTopicConfigProperty{
 //   	Definition: jsii.String("definition"),
-//   	Examples: []*string{
+//   	Examples: &[]*string{
 //   		jsii.String("examples"),
 //   	},
 //   	Name: jsii.String("name"),

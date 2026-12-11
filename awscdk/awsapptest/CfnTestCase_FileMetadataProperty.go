@@ -19,7 +19,7 @@ package awsapptest
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	DataSets: []interface{}{
+//   	DataSets: &[]interface{}{
 //   		&DataSetProperty{
 //   			Ccsid: jsii.String("ccsid"),
 //   			Format: jsii.String("format"),

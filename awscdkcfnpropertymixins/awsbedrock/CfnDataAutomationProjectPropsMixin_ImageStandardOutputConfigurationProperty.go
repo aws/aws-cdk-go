@@ -15,14 +15,14 @@ package awsbedrock
 //   		},
 //   		Category: &ImageExtractionCategoryProperty{
 //   			State: jsii.String("state"),
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},
 //   	},
 //   	GenerativeField: &ImageStandardGenerativeFieldProperty{
 //   		State: jsii.String("state"),
-//   		Types: []*string{
+//   		Types: &[]*string{
 //   			jsii.String("types"),
 //   		},
 //   	},

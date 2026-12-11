@@ -10,11 +10,11 @@ package awsquicksight
 //
 //   templateVersionProperty := &TemplateVersionProperty{
 //   	CreatedTime: jsii.String("createdTime"),
-//   	DataSetConfigurations: []interface{}{
+//   	DataSetConfigurations: &[]interface{}{
 //   		&DataSetConfigurationProperty{
-//   			ColumnGroupSchemaList: []interface{}{
+//   			ColumnGroupSchemaList: &[]interface{}{
 //   				&ColumnGroupSchemaProperty{
-//   					ColumnGroupColumnSchemaList: []interface{}{
+//   					ColumnGroupColumnSchemaList: &[]interface{}{
 //   						&ColumnGroupColumnSchemaProperty{
 //   							Name: jsii.String("name"),
 //   						},
@@ -23,7 +23,7 @@ package awsquicksight
 //   				},
 //   			},
 //   			DataSetSchema: &DataSetSchemaProperty{
-//   				ColumnSchemaList: []interface{}{
+//   				ColumnSchemaList: &[]interface{}{
 //   					&ColumnSchemaProperty{
 //   						DataType: jsii.String("dataType"),
 //   						GeographicRole: jsii.String("geographicRole"),
@@ -35,18 +35,18 @@ package awsquicksight
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	Errors: []interface{}{
+//   	Errors: &[]interface{}{
 //   		&TemplateErrorProperty{
 //   			Message: jsii.String("message"),
 //   			Type: jsii.String("type"),
-//   			ViolatedEntities: []interface{}{
+//   			ViolatedEntities: &[]interface{}{
 //   				&EntityProperty{
 //   					Path: jsii.String("path"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Sheets: []interface{}{
+//   	Sheets: &[]interface{}{
 //   		&SheetProperty{
 //   			Name: jsii.String("name"),
 //   			SheetId: jsii.String("sheetId"),

@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnUserPropsMixin := awscdkcfnpropertymixins.Aws_identitystore.NewCfnUserPropsMixin(&CfnUserMixinProps{
-//   	Addresses: []interface{}{
+//   	Addresses: &[]interface{}{
 //   		&AddressesItemsProperty{
 //   			Country: jsii.String("country"),
 //   			Formatted: jsii.String("formatted"),
@@ -35,7 +35,7 @@ import (
 //   	},
 //   	Birthdate: jsii.String("birthdate"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Emails: []interface{}{
+//   	Emails: &[]interface{}{
 //   		&EmailsItemsProperty{
 //   			Primary: jsii.Boolean(false),
 //   			Type: jsii.String("type"),
@@ -53,14 +53,14 @@ import (
 //   		MiddleName: jsii.String("middleName"),
 //   	},
 //   	NickName: jsii.String("nickName"),
-//   	PhoneNumbers: []interface{}{
+//   	PhoneNumbers: &[]interface{}{
 //   		&PhoneNumbersItemsProperty{
 //   			Primary: jsii.Boolean(false),
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Photos: []interface{}{
+//   	Photos: &[]interface{}{
 //   		&PhotosItemsProperty{
 //   			Display: jsii.String("display"),
 //   			Primary: jsii.Boolean(false),
@@ -70,7 +70,7 @@ import (
 //   	},
 //   	PreferredLanguage: jsii.String("preferredLanguage"),
 //   	ProfileUrl: jsii.String("profileUrl"),
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		&RolesItemsProperty{
 //   			Primary: jsii.Boolean(false),
 //   			Type: jsii.String("type"),

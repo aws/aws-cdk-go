@@ -15,7 +15,7 @@ import (
 //
 //
 //   sg := medialive.NewInputSecurityGroup(stack, jsii.String("SrtSg"), &InputSecurityGroupProps{
-//   	AllowlistRules: []*string{
+//   	AllowlistRules: &[]*string{
 //   		jsii.String("203.0.113.0/24"),
 //   	},
 //   })
@@ -23,7 +23,7 @@ import (
 //   medialive.NewInput(stack, jsii.String("SrtListenerInput"), &InputProps{
 //   	InputName: jsii.String("srt-listener"),
 //   	Input: medialive.InputConfiguration_SrtListener(&SrtListenerInputProps{
-//   		InputSecurityGroups: []IInputSecurityGroupRef{
+//   		InputSecurityGroups: &[]IInputSecurityGroupRef{
 //   			sg,
 //   		},
 //   		MinimumLatency: awscdk.Duration_Millis(jsii.Number(500)),
@@ -95,7 +95,7 @@ func InputConfiguration_InputDevice(props *InputDeviceInputProps) InputConfigura
 //
 //
 //   awsmedialivealpha.InputConfiguration_MediaConnect(&MediaConnectInputProps{
-//   	Flows: []IFlowRef{
+//   	Flows: &[]IFlowRef{
 //   		flow,
 //   	},
 //   	Role: Role,
@@ -125,7 +125,7 @@ func InputConfiguration_MediaConnect(props *MediaConnectInputProps) InputConfigu
 // Example:
 //   // Redundant pipelines with explicit AZs
 //   awsmedialivealpha.InputConfiguration_MediaConnectRouter(&MediaConnectRouterInputProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   		jsii.String("us-east-1b"),
 //   	},
@@ -219,7 +219,7 @@ func InputConfiguration_RtmpPull(sources *[]InputSource) InputConfiguration {
 //
 //
 //   awsmedialivealpha.InputConfiguration_RtmpPush(&PushInputProps{
-//   	InputSecurityGroups: []IInputSecurityGroupRef{
+//   	InputSecurityGroups: &[]IInputSecurityGroupRef{
 //   		securityGroup,
 //   	},
 //   })

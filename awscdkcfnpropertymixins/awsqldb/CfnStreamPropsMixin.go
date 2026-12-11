@@ -34,7 +34,7 @@ import (
 //   	LedgerName: jsii.String("ledgerName"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	StreamName: jsii.String("streamName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -19,9 +19,9 @@ func (a *jsiiProxy_AttributeAccessor) validateEqualToParameters(value interface{
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
 	switch value.(type) {
-	case *string:
+	case *bool:
 		// ok
-	case string:
+	case bool:
 		// ok
 	case *float64:
 		// ok
@@ -67,12 +67,12 @@ func (a *jsiiProxy_AttributeAccessor) validateEqualToParameters(value interface{
 		// ok
 	case uint64:
 		// ok
-	case *bool:
+	case *string:
 		// ok
-	case bool:
+	case string:
 		// ok
 	default:
-		return fmt.Errorf("parameter value must be one of the allowed types: *string, *float64, *bool; received %#v (a %T)", value, value)
+		return fmt.Errorf("parameter value must be one of the allowed types: *bool, *float64, *string; received %#v (a %T)", value, value)
 	}
 
 	return nil
@@ -100,10 +100,6 @@ func (a *jsiiProxy_AttributeAccessor) validateIsInParameters(values *[]interface
 	}
 	for idx_89445e, v := range *values {
 		switch v.(type) {
-		case *string:
-			// ok
-		case string:
-			// ok
 		case *float64:
 			// ok
 		case float64:
@@ -148,8 +144,12 @@ func (a *jsiiProxy_AttributeAccessor) validateIsInParameters(values *[]interface
 			// ok
 		case uint64:
 			// ok
+		case *string:
+			// ok
+		case string:
+			// ok
 		default:
-			return fmt.Errorf("parameter values[%#v] must be one of the allowed types: *string, *float64; received %#v (a %T)", idx_89445e, v, v)
+			return fmt.Errorf("parameter values[%#v] must be one of the allowed types: *float64, *string; received %#v (a %T)", idx_89445e, v, v)
 		}
 	}
 
@@ -185,9 +185,9 @@ func (a *jsiiProxy_AttributeAccessor) validateNotEqualToParameters(value interfa
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
 	switch value.(type) {
-	case *string:
+	case *bool:
 		// ok
-	case string:
+	case bool:
 		// ok
 	case *float64:
 		// ok
@@ -233,12 +233,12 @@ func (a *jsiiProxy_AttributeAccessor) validateNotEqualToParameters(value interfa
 		// ok
 	case uint64:
 		// ok
-	case *bool:
+	case *string:
 		// ok
-	case bool:
+	case string:
 		// ok
 	default:
-		return fmt.Errorf("parameter value must be one of the allowed types: *string, *float64, *bool; received %#v (a %T)", value, value)
+		return fmt.Errorf("parameter value must be one of the allowed types: *bool, *float64, *string; received %#v (a %T)", value, value)
 	}
 
 	return nil

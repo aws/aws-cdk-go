@@ -10,7 +10,7 @@ package awswafv2
 //
 //   captchaProperty := &CaptchaProperty{
 //   	CustomRequestHandling: &CustomRequestHandlingProperty{
-//   		InsertHeaders: []interface{}{
+//   		InsertHeaders: &[]interface{}{
 //   			&CustomHTTPHeaderProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

@@ -9,13 +9,13 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   logs := &Logs{
-//   	DeepLink: []*string{
+//   	DeepLink: &[]*string{
 //   		jsii.String("deepLink"),
 //   	},
-//   	GroupName: []*string{
+//   	GroupName: &[]*string{
 //   		jsii.String("groupName"),
 //   	},
-//   	StreamName: []*string{
+//   	StreamName: &[]*string{
 //   		jsii.String("streamName"),
 //   	},
 //   }

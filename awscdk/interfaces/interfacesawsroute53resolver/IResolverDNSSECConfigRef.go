@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResolverDNSSECConfig.
-// Experimental.
 type IResolverDNSSECConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResolverDNSSECConfig resource.
-	// Experimental.
 	ResolverDnssecConfigRef() *ResolverDNSSECConfigReference
 }
 

@@ -16,7 +16,7 @@ package awsemrserverless
 //   	Classification: jsii.String("classification"),
 //
 //   	// the properties below are optional
-//   	Configurations: []interface{}{
+//   	Configurations: &[]interface{}{
 //   		configurationObjectProperty_,
 //   	},
 //   	Properties: map[string]*string{

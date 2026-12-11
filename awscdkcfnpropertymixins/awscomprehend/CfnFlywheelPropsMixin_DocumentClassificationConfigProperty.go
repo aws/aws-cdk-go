@@ -9,7 +9,7 @@ package awscomprehend
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   documentClassificationConfigProperty := &DocumentClassificationConfigProperty{
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	Mode: jsii.String("mode"),

@@ -9,7 +9,7 @@ package awslocation
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   mapConfigurationProperty := &MapConfigurationProperty{
-//   	CustomLayers: []*string{
+//   	CustomLayers: &[]*string{
 //   		jsii.String("customLayers"),
 //   	},
 //   	PoliticalView: jsii.String("politicalView"),

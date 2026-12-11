@@ -11,7 +11,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   stringDatasetParameterDefaultValuesProperty := &StringDatasetParameterDefaultValuesProperty{
-//   	StaticValues: []*string{
+//   	StaticValues: &[]*string{
 //   		jsii.String("staticValues"),
 //   	},
 //   }

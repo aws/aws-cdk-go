@@ -13,7 +13,7 @@ import (
 //
 //   cfnMapMixinProps := &CfnMapMixinProps{
 //   	Configuration: &MapConfigurationProperty{
-//   		CustomLayers: []*string{
+//   		CustomLayers: &[]*string{
 //   			jsii.String("customLayers"),
 //   		},
 //   		PoliticalView: jsii.String("politicalView"),
@@ -22,7 +22,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	MapName: jsii.String("mapName"),
 //   	PricingPlan: jsii.String("pricingPlan"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

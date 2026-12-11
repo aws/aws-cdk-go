@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CloudExadataInfrastructure.
-// Experimental.
 type ICloudExadataInfrastructureRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CloudExadataInfrastructure resource.
-	// Experimental.
 	CloudExadataInfrastructureRef() *CloudExadataInfrastructureReference
 }
 

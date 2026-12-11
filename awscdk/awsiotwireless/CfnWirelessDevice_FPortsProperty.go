@@ -9,7 +9,7 @@ package awsiotwireless
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fPortsProperty := &FPortsProperty{
-//   	Applications: []interface{}{
+//   	Applications: &[]interface{}{
 //   		&ApplicationProperty{
 //   			DestinationName: jsii.String("destinationName"),
 //   			FPort: jsii.Number(123),

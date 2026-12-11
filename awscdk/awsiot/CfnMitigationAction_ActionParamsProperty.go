@@ -10,7 +10,7 @@ package awsiot
 //
 //   actionParamsProperty := &ActionParamsProperty{
 //   	AddThingsToThingGroupParams: &AddThingsToThingGroupParamsProperty{
-//   		ThingGroupNames: []*string{
+//   		ThingGroupNames: &[]*string{
 //   			jsii.String("thingGroupNames"),
 //   		},
 //

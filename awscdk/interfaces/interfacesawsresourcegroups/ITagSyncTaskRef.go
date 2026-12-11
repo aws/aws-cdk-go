@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TagSyncTask.
-// Experimental.
 type ITagSyncTaskRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TagSyncTask resource.
-	// Experimental.
 	TagSyncTaskRef() *TagSyncTaskReference
 }
 

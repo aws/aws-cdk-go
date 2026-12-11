@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VpcOrigin.
-// Experimental.
 type IVpcOriginRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VpcOrigin resource.
-	// Experimental.
 	VpcOriginRef() *VpcOriginReference
 }
 

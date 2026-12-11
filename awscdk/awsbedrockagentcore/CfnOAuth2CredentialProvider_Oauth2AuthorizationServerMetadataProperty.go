@@ -14,7 +14,7 @@ package awsbedrockagentcore
 //   	TokenEndpoint: jsii.String("tokenEndpoint"),
 //
 //   	// the properties below are optional
-//   	ResponseTypes: []*string{
+//   	ResponseTypes: &[]*string{
 //   		jsii.String("responseTypes"),
 //   	},
 //   }

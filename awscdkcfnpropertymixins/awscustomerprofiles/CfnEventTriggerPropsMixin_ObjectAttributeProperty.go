@@ -12,7 +12,7 @@ package awscustomerprofiles
 //   	ComparisonOperator: jsii.String("comparisonOperator"),
 //   	FieldName: jsii.String("fieldName"),
 //   	Source: jsii.String("source"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

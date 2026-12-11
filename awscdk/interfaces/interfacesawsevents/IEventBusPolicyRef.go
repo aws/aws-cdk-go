@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventBusPolicy.
-// Experimental.
 type IEventBusPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventBusPolicy resource.
-	// Experimental.
 	EventBusPolicyRef() *EventBusPolicyReference
 }
 

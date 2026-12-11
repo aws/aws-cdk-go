@@ -13,14 +13,14 @@ import (
 //
 //   cfnUserGroupMixinProps := &CfnUserGroupMixinProps{
 //   	Engine: jsii.String("engine"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	UserGroupId: jsii.String("userGroupId"),
-//   	UserIds: []*string{
+//   	UserIds: &[]*string{
 //   		jsii.String("userIds"),
 //   	},
 //   }

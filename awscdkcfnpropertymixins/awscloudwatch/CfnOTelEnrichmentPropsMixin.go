@@ -21,17 +21,17 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnOTelEnrichmentPropsMixin := awscdkcfnpropertymixins.Aws_cloudwatch.NewCfnOTelEnrichmentPropsMixin(&CfnOTelEnrichmentMixinProps{
-//   	ExcludeFilters: []interface{}{
+//   	ExcludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   			Namespace: jsii.String("namespace"),
 //   		},
 //   	},
-//   	IncludeFilters: []interface{}{
+//   	IncludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   			Namespace: jsii.String("namespace"),

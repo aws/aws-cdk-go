@@ -26,13 +26,13 @@ import (
 //   	DestinationName: jsii.String("destinationName"),
 //   	Sidewalk: &SidewalkProperty{
 //   		DeviceCreationFile: jsii.String("deviceCreationFile"),
-//   		DeviceCreationFileList: []*string{
+//   		DeviceCreationFileList: &[]*string{
 //   			jsii.String("deviceCreationFileList"),
 //   		},
 //   		Role: jsii.String("role"),
 //   		SidewalkManufacturingSn: jsii.String("sidewalkManufacturingSn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,7 +13,7 @@ import (
 //
 //   cfnJobMixinProps := &CfnJobMixinProps{
 //   	AbortConfig: &AbortConfigProperty{
-//   		CriteriaList: []interface{}{
+//   		CriteriaList: &[]interface{}{
 //   			&AbortCriteriaProperty{
 //   				Action: jsii.String("action"),
 //   				FailureType: jsii.String("failureType"),
@@ -23,7 +23,7 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	DestinationPackageVersions: []*string{
+//   	DestinationPackageVersions: &[]*string{
 //   		jsii.String("destinationPackageVersions"),
 //   	},
 //   	Document: jsii.String("document"),
@@ -32,7 +32,7 @@ import (
 //   	},
 //   	DocumentSource: jsii.String("documentSource"),
 //   	JobExecutionsRetryConfig: &JobExecutionsRetryConfigProperty{
-//   		CriteriaList: []interface{}{
+//   		CriteriaList: &[]interface{}{
 //   			&RetryCriteriaProperty{
 //   				FailureType: jsii.String("failureType"),
 //   				NumberOfRetries: jsii.Number(123),
@@ -59,7 +59,7 @@ import (
 //   	SchedulingConfig: &SchedulingConfigProperty{
 //   		EndBehavior: jsii.String("endBehavior"),
 //   		EndTime: jsii.String("endTime"),
-//   		MaintenanceWindows: []interface{}{
+//   		MaintenanceWindows: &[]interface{}{
 //   			&MaintenanceWindowProperty{
 //   				DurationInMinutes: jsii.Number(123),
 //   				StartTime: jsii.String("startTime"),
@@ -67,13 +67,13 @@ import (
 //   		},
 //   		StartTime: jsii.String("startTime"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Targets: []*string{
+//   	Targets: &[]*string{
 //   		jsii.String("targets"),
 //   	},
 //   	TargetSelection: jsii.String("targetSelection"),

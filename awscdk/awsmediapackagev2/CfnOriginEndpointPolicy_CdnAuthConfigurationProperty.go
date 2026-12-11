@@ -9,7 +9,7 @@ package awsmediapackagev2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cdnAuthConfigurationProperty := &CdnAuthConfigurationProperty{
-//   	CdnIdentifierSecretArns: []*string{
+//   	CdnIdentifierSecretArns: &[]*string{
 //   		jsii.String("cdnIdentifierSecretArns"),
 //   	},
 //   	SecretsRoleArn: jsii.String("secretsRoleArn"),

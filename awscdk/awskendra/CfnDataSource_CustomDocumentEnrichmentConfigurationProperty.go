@@ -11,7 +11,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   customDocumentEnrichmentConfigurationProperty := &CustomDocumentEnrichmentConfigurationProperty{
-//   	InlineConfigurations: []interface{}{
+//   	InlineConfigurations: &[]interface{}{
 //   		&InlineCustomDocumentEnrichmentConfigurationProperty{
 //   			Condition: &DocumentAttributeConditionProperty{
 //   				ConditionDocumentAttributeKey: jsii.String("conditionDocumentAttributeKey"),
@@ -21,7 +21,7 @@ package awskendra
 //   				ConditionOnValue: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -35,7 +35,7 @@ package awskendra
 //   				TargetDocumentAttributeValue: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -57,7 +57,7 @@ package awskendra
 //   			ConditionOnValue: &DocumentAttributeValueProperty{
 //   				DateValue: jsii.String("dateValue"),
 //   				LongValue: jsii.Number(123),
-//   				StringListValue: []*string{
+//   				StringListValue: &[]*string{
 //   					jsii.String("stringListValue"),
 //   				},
 //   				StringValue: jsii.String("stringValue"),
@@ -77,7 +77,7 @@ package awskendra
 //   			ConditionOnValue: &DocumentAttributeValueProperty{
 //   				DateValue: jsii.String("dateValue"),
 //   				LongValue: jsii.Number(123),
-//   				StringListValue: []*string{
+//   				StringListValue: &[]*string{
 //   					jsii.String("stringListValue"),
 //   				},
 //   				StringValue: jsii.String("stringValue"),

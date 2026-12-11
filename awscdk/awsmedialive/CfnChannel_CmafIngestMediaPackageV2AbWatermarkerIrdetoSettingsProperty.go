@@ -7,7 +7,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty := &CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty{
-//   	AdditionalDestinationsAlternateDestinations: []interface{}{
+//   	AdditionalDestinationsAlternateDestinations: &[]interface{}{
 //   		&OutputLocationRefProperty{
 //   			DestinationRefId: jsii.String("destinationRefId"),
 //   		},

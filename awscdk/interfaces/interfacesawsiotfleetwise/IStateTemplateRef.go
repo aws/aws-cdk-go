@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StateTemplate.
-// Experimental.
 type IStateTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StateTemplate resource.
-	// Experimental.
 	StateTemplateRef() *StateTemplateReference
 }
 

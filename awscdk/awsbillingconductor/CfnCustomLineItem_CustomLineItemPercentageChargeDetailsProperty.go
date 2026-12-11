@@ -12,7 +12,7 @@ package awsbillingconductor
 //   	PercentageValue: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	ChildAssociatedResources: []*string{
+//   	ChildAssociatedResources: &[]*string{
 //   		jsii.String("childAssociatedResources"),
 //   	},
 //   }

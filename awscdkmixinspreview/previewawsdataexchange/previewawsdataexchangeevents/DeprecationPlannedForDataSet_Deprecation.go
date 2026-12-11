@@ -9,7 +9,7 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   deprecation := &Deprecation{
-//   	DeprecationAt: []*string{
+//   	DeprecationAt: &[]*string{
 //   		jsii.String("deprecationAt"),
 //   	},
 //   }

@@ -47,7 +47,7 @@ import (
 //
 //   	// the properties below are optional
 //   	CdnAuth: &CdnAuthConfiguration{
-//   		Secrets: []ISecret{
+//   		Secrets: &[]ISecret{
 //   			secret,
 //   		},
 //

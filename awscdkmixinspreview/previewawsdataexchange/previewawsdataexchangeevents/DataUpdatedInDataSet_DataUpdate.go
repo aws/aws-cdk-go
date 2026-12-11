@@ -9,7 +9,7 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   dataUpdate := &DataUpdate{
-//   	DataUpdatedAt: []*string{
+//   	DataUpdatedAt: &[]*string{
 //   		jsii.String("dataUpdatedAt"),
 //   	},
 //   }

@@ -26,7 +26,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ActionOnFailure: awscdk.Aws_stepfunctions_tasks.ActionOnFailure_TERMINATE_CLUSTER,
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
 //   	Assign: map[string]interface{}{

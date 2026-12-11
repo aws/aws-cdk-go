@@ -21,7 +21,7 @@ import (
 //   var webSocketApi WebSocketApi
 //
 //   webSocketAuthorizer := awscdk.Aws_apigatewayv2.NewWebSocketAuthorizer(this, jsii.String("MyWebSocketAuthorizer"), &WebSocketAuthorizerProps{
-//   	IdentitySource: []*string{
+//   	IdentitySource: &[]*string{
 //   		jsii.String("identitySource"),
 //   	},
 //   	Type: awscdk.*Aws_apigatewayv2.WebSocketAuthorizerType_LAMBDA,

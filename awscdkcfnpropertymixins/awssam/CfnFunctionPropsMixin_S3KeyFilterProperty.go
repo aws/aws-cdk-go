@@ -7,7 +7,7 @@ package awssam
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   s3KeyFilterProperty := &S3KeyFilterProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&S3KeyFilterRuleProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

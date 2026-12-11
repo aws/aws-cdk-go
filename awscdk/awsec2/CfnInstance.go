@@ -24,7 +24,7 @@ import (
 //   	AdditionalInfo: jsii.String("additionalInfo"),
 //   	Affinity: jsii.String("affinity"),
 //   	AvailabilityZone: jsii.String("availabilityZone"),
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //
@@ -52,12 +52,12 @@ import (
 //   	},
 //   	DisableApiTermination: jsii.Boolean(false),
 //   	EbsOptimized: jsii.Boolean(false),
-//   	ElasticGpuSpecifications: []interface{}{
+//   	ElasticGpuSpecifications: &[]interface{}{
 //   		&ElasticGpuSpecificationProperty{
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	ElasticInferenceAccelerators: []interface{}{
+//   	ElasticInferenceAccelerators: &[]interface{}{
 //   		&ElasticInferenceAcceleratorProperty{
 //   			Type: jsii.String("type"),
 //
@@ -78,7 +78,7 @@ import (
 //   	InstanceInitiatedShutdownBehavior: jsii.String("instanceInitiatedShutdownBehavior"),
 //   	InstanceType: jsii.String("instanceType"),
 //   	Ipv6AddressCount: jsii.Number(123),
-//   	Ipv6Addresses: []interface{}{
+//   	Ipv6Addresses: &[]interface{}{
 //   		&InstanceIpv6AddressProperty{
 //   			Ipv6Address: jsii.String("ipv6Address"),
 //   		},
@@ -92,7 +92,7 @@ import (
 //   		LaunchTemplateId: jsii.String("launchTemplateId"),
 //   		LaunchTemplateName: jsii.String("launchTemplateName"),
 //   	},
-//   	LicenseSpecifications: []interface{}{
+//   	LicenseSpecifications: &[]interface{}{
 //   		&LicenseSpecificationProperty{
 //   			LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   		},
@@ -105,7 +105,7 @@ import (
 //   		InstanceMetadataTags: jsii.String("instanceMetadataTags"),
 //   	},
 //   	Monitoring: jsii.Boolean(false),
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		&NetworkInterfaceProperty{
 //   			DeviceIndex: jsii.String("deviceIndex"),
 //
@@ -120,18 +120,18 @@ import (
 //   					EnaSrdUdpEnabled: jsii.Boolean(false),
 //   				},
 //   			},
-//   			GroupSet: []*string{
+//   			GroupSet: &[]*string{
 //   				jsii.String("groupSet"),
 //   			},
 //   			Ipv6AddressCount: jsii.Number(123),
-//   			Ipv6Addresses: []interface{}{
+//   			Ipv6Addresses: &[]interface{}{
 //   				&InstanceIpv6AddressProperty{
 //   					Ipv6Address: jsii.String("ipv6Address"),
 //   				},
 //   			},
 //   			NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   			PrivateIpAddress: jsii.String("privateIpAddress"),
-//   			PrivateIpAddresses: []interface{}{
+//   			PrivateIpAddresses: &[]interface{}{
 //   				&PrivateIpAddressSpecificationProperty{
 //   					Primary: jsii.Boolean(false),
 //   					PrivateIpAddress: jsii.String("privateIpAddress"),
@@ -150,22 +150,22 @@ import (
 //   	PrivateIpAddress: jsii.String("privateIpAddress"),
 //   	PropagateTagsToVolumeOnCreation: jsii.Boolean(false),
 //   	RamdiskId: jsii.String("ramdiskId"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	SourceDestCheck: jsii.Boolean(false),
-//   	SsmAssociations: []interface{}{
+//   	SsmAssociations: &[]interface{}{
 //   		&SsmAssociationProperty{
 //   			DocumentName: jsii.String("documentName"),
 //
 //   			// the properties below are optional
-//   			AssociationParameters: []interface{}{
+//   			AssociationParameters: &[]interface{}{
 //   				&AssociationParameterProperty{
 //   					Key: jsii.String("key"),
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},
@@ -173,7 +173,7 @@ import (
 //   		},
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -181,7 +181,7 @@ import (
 //   	},
 //   	Tenancy: jsii.String("tenancy"),
 //   	UserData: jsii.String("userData"),
-//   	Volumes: []interface{}{
+//   	Volumes: &[]interface{}{
 //   		&VolumeProperty{
 //   			Device: jsii.String("device"),
 //   			VolumeId: jsii.String("volumeId"),

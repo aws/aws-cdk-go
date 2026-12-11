@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserPoolClientSessionConfigurationAttachment.
-// Experimental.
 type IUserPoolClientSessionConfigurationAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserPoolClientSessionConfigurationAttachment resource.
-	// Experimental.
 	UserPoolClientSessionConfigurationAttachmentRef() *UserPoolClientSessionConfigurationAttachmentReference
 }
 

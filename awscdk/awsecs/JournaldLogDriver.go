@@ -15,11 +15,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   journaldLogDriver := awscdk.Aws_ecs.NewJournaldLogDriver(&JournaldLogDriverProps{
-//   	Env: []*string{
+//   	Env: &[]*string{
 //   		jsii.String("env"),
 //   	},
 //   	EnvRegex: jsii.String("envRegex"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	Tag: jsii.String("tag"),

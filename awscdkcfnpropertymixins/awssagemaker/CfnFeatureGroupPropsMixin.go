@@ -31,7 +31,7 @@ import (
 //   cfnFeatureGroupPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnFeatureGroupPropsMixin(&CfnFeatureGroupMixinProps{
 //   	Description: jsii.String("description"),
 //   	EventTimeFeatureName: jsii.String("eventTimeFeatureName"),
-//   	FeatureDefinitions: []interface{}{
+//   	FeatureDefinitions: &[]interface{}{
 //   		&FeatureDefinitionProperty{
 //   			FeatureName: jsii.String("featureName"),
 //   			FeatureType: jsii.String("featureType"),
@@ -42,7 +42,7 @@ import (
 //   	OnlineStoreConfig: onlineStoreConfig,
 //   	RecordIdentifierFeatureName: jsii.String("recordIdentifierFeatureName"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

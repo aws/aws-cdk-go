@@ -20,7 +20,7 @@ import (
 //
 //   cfnBackup := awscdk.Aws_fsx.NewCfnBackup(this, jsii.String("MyCfnBackup"), &CfnBackupProps{
 //   	FileSystemId: jsii.String("fileSystemId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

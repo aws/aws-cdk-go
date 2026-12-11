@@ -14,7 +14,7 @@ package awssagemaker
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Datasets: []*string{
+//   	Datasets: &[]*string{
 //   		jsii.String("datasets"),
 //   	},
 //   	EvaluationJobArn: jsii.String("evaluationJobArn"),
@@ -22,9 +22,9 @@ package awssagemaker
 //   	Metadata: map[string]*string{
 //   		"metadataKey": jsii.String("metadata"),
 //   	},
-//   	MetricGroups: []interface{}{
+//   	MetricGroups: &[]interface{}{
 //   		&MetricGroupProperty{
-//   			MetricData: []interface{}{
+//   			MetricData: &[]interface{}{
 //   				&MetricDataItemsProperty{
 //   					Name: jsii.String("name"),
 //   					Type: jsii.String("type"),
@@ -32,10 +32,10 @@ package awssagemaker
 //
 //   					// the properties below are optional
 //   					Notes: jsii.String("notes"),
-//   					XAxisName: []*string{
+//   					XAxisName: &[]*string{
 //   						jsii.String("xAxisName"),
 //   					},
-//   					YAxisName: []*string{
+//   					YAxisName: &[]*string{
 //   						jsii.String("yAxisName"),
 //   					},
 //   				},

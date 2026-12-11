@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   saaSTableProperty := &SaaSTableProperty{
 //   	DataSourceArn: jsii.String("dataSourceArn"),
-//   	InputColumns: []interface{}{
+//   	InputColumns: &[]interface{}{
 //   		&InputColumnProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
@@ -20,7 +20,7 @@ package awsquicksight
 //   			SubType: jsii.String("subType"),
 //   		},
 //   	},
-//   	TablePath: []interface{}{
+//   	TablePath: &[]interface{}{
 //   		&TablePathElementProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),

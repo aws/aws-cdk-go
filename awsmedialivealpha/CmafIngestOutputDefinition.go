@@ -19,7 +19,7 @@ package awsmedialivealpha
 //   	OutputName: jsii.String("outputName"),
 //
 //   	// the properties below are optional
-//   	Captions: []EncodeConfiguration{
+//   	Captions: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	NameModifier: jsii.String("nameModifier"),

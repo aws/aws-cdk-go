@@ -35,13 +35,13 @@ import (
 //   		VpcIdentifier: jsii.String("vpcIdentifier"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			Id: jsii.String("id"),
 //   			Port: jsii.Number(123),

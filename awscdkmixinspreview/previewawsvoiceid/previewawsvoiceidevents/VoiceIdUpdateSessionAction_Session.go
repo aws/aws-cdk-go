@@ -10,25 +10,25 @@ package previewawsvoiceidevents
 //
 //   session := &Session{
 //   	AuthenticationConfiguration: &AuthenticationConfiguration{
-//   		AcceptanceThreshold: []*string{
+//   		AcceptanceThreshold: &[]*string{
 //   			jsii.String("acceptanceThreshold"),
 //   		},
 //   	},
 //   	FraudDetectionConfiguration: &FraudDetectionConfiguration{
-//   		RiskThreshold: []*string{
+//   		RiskThreshold: &[]*string{
 //   			jsii.String("riskThreshold"),
 //   		},
-//   		WatchlistId: []*string{
+//   		WatchlistId: &[]*string{
 //   			jsii.String("watchlistId"),
 //   		},
 //   	},
-//   	GeneratedSpeakerId: []*string{
+//   	GeneratedSpeakerId: &[]*string{
 //   		jsii.String("generatedSpeakerId"),
 //   	},
-//   	SessionId: []*string{
+//   	SessionId: &[]*string{
 //   		jsii.String("sessionId"),
 //   	},
-//   	SessionName: []*string{
+//   	SessionName: &[]*string{
 //   		jsii.String("sessionName"),
 //   	},
 //   }

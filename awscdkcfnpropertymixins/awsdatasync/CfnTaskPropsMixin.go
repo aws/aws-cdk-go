@@ -25,13 +25,13 @@ import (
 //   cfnTaskPropsMixin := awscdkcfnpropertymixins.Aws_datasync.NewCfnTaskPropsMixin(&CfnTaskMixinProps{
 //   	CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   	DestinationLocationArn: jsii.String("destinationLocationArn"),
-//   	Excludes: []interface{}{
+//   	Excludes: &[]interface{}{
 //   		&FilterRuleProperty{
 //   			FilterType: jsii.String("filterType"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Includes: []interface{}{
+//   	Includes: &[]interface{}{
 //   		&FilterRuleProperty{
 //   			FilterType: jsii.String("filterType"),
 //   			Value: jsii.String("value"),
@@ -73,7 +73,7 @@ import (
 //   		Status: jsii.String("status"),
 //   	},
 //   	SourceLocationArn: jsii.String("sourceLocationArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ChangeSet.
-// Experimental.
 type IChangeSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ChangeSet resource.
-	// Experimental.
 	ChangeSetRef() *ChangeSetReference
 }
 

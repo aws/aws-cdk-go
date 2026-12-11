@@ -22,7 +22,7 @@ import (
 //   		BerkshelfVersion: jsii.String("berkshelfVersion"),
 //   		ManageBerkshelf: jsii.Boolean(false),
 //   	},
-//   	CloneAppIds: []*string{
+//   	CloneAppIds: &[]*string{
 //   		jsii.String("cloneAppIds"),
 //   	},
 //   	ClonePermissions: jsii.Boolean(false),
@@ -46,7 +46,7 @@ import (
 //   	DefaultSshKeyName: jsii.String("defaultSshKeyName"),
 //   	DefaultSubnetId: jsii.String("defaultSubnetId"),
 //   	EcsClusterArn: jsii.String("ecsClusterArn"),
-//   	ElasticIps: []interface{}{
+//   	ElasticIps: &[]interface{}{
 //   		&ElasticIpProperty{
 //   			Ip: jsii.String("ip"),
 //   			Name: jsii.String("name"),
@@ -54,7 +54,7 @@ import (
 //   	},
 //   	HostnameTheme: jsii.String("hostnameTheme"),
 //   	Name: jsii.String("name"),
-//   	RdsDbInstances: []interface{}{
+//   	RdsDbInstances: &[]interface{}{
 //   		&RdsDbInstanceProperty{
 //   			DbPassword: jsii.String("dbPassword"),
 //   			DbUser: jsii.String("dbUser"),
@@ -63,7 +63,7 @@ import (
 //   	},
 //   	ServiceRoleArn: jsii.String("serviceRoleArn"),
 //   	SourceStackId: jsii.String("sourceStackId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

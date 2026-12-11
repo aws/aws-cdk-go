@@ -10,7 +10,7 @@ package awsarcregionswitch
 //
 //   ecsCapacityIncreaseConfigurationProperty := &EcsCapacityIncreaseConfigurationProperty{
 //   	CapacityMonitoringApproach: jsii.String("capacityMonitoringApproach"),
-//   	Services: []interface{}{
+//   	Services: &[]interface{}{
 //   		&ServiceProperty{
 //   			ClusterArn: jsii.String("clusterArn"),
 //   			CrossAccountRole: jsii.String("crossAccountRole"),

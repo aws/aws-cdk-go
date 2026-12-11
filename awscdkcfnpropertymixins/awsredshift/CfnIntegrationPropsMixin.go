@@ -27,7 +27,7 @@ import (
 //   	IntegrationName: jsii.String("integrationName"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	SourceArn: jsii.String("sourceArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

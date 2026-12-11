@@ -73,8 +73,8 @@ import (
 //   	},
 //   	LogPublishingOptions: map[string]interface{}{
 //   		"logPublishingOptionsKey": &LogPublishingOptionProperty{
-//   			"cloudWatchLogsLogGroupArn": jsii.String("cloudWatchLogsLogGroupArn"),
-//   			"enabled": jsii.Boolean(false),
+//   			CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
+//   			Enabled: jsii.Boolean(false),
 //   		},
 //   	},
 //   	NodeToNodeEncryptionOptions: &NodeToNodeEncryptionOptionsProperty{
@@ -83,17 +83,17 @@ import (
 //   	SnapshotOptions: &SnapshotOptionsProperty{
 //   		AutomatedSnapshotStartHour: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcOptions: &VPCOptionsProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

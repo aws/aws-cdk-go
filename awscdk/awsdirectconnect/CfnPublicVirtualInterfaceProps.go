@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnPublicVirtualInterfaceProps := &CfnPublicVirtualInterfaceProps{
-//   	BgpPeers: []interface{}{
+//   	BgpPeers: &[]interface{}{
 //   		&BgpPeerProperty{
 //   			AddressFamily: jsii.String("addressFamily"),
 //   			Asn: jsii.String("asn"),
@@ -31,10 +31,10 @@ import (
 //   	// the properties below are optional
 //   	AllocatePublicVirtualInterfaceRoleArn: jsii.String("allocatePublicVirtualInterfaceRoleArn"),
 //   	RateLimit: jsii.String("rateLimit"),
-//   	RouteFilterPrefixes: []*string{
+//   	RouteFilterPrefixes: &[]*string{
 //   		jsii.String("routeFilterPrefixes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

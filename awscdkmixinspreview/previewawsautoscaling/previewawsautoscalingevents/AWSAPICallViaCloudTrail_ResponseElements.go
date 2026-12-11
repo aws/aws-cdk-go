@@ -13,16 +13,16 @@ package previewawsautoscalingevents
 //   var failedScheduledUpdateGroupActions interface{}
 //
 //   responseElements := &ResponseElements{
-//   	Alarms: []interface{}{
+//   	Alarms: &[]interface{}{
 //   		alarms,
 //   	},
-//   	FailedScheduledActions: []interface{}{
+//   	FailedScheduledActions: &[]interface{}{
 //   		failedScheduledActions,
 //   	},
-//   	FailedScheduledUpdateGroupActions: []interface{}{
+//   	FailedScheduledUpdateGroupActions: &[]interface{}{
 //   		failedScheduledUpdateGroupActions,
 //   	},
-//   	PolicyArn: []*string{
+//   	PolicyArn: &[]*string{
 //   		jsii.String("policyArn"),
 //   	},
 //   }

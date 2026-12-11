@@ -32,9 +32,9 @@ import (
 //
 //   			// the properties below are optional
 //   			RuleDefinitionType: jsii.String("ruleDefinitionType"),
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&RuleProperty{
-//   					MatchingKeys: []*string{
+//   					MatchingKeys: &[]*string{
 //   						jsii.String("matchingKeys"),
 //   					},
 //   					RuleName: jsii.String("ruleName"),
@@ -42,7 +42,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	InputSourceConfig: []interface{}{
+//   	InputSourceConfig: &[]interface{}{
 //   		&IdMappingWorkflowInputSourceProperty{
 //   			InputSourceArn: jsii.String("inputSourceArn"),
 //
@@ -59,7 +59,7 @@ import (
 //   	IdMappingIncrementalRunConfig: &IdMappingIncrementalRunConfigProperty{
 //   		IncrementalRunType: jsii.String("incrementalRunType"),
 //   	},
-//   	OutputSourceConfig: []interface{}{
+//   	OutputSourceConfig: &[]interface{}{
 //   		&IdMappingWorkflowOutputSourceProperty{
 //   			OutputS3Path: jsii.String("outputS3Path"),
 //
@@ -67,7 +67,7 @@ import (
 //   			KmsArn: jsii.String("kmsArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

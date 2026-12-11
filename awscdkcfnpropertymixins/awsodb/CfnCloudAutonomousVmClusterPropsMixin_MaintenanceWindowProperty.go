@@ -11,18 +11,18 @@ package awsodb
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   maintenanceWindowProperty := &MaintenanceWindowProperty{
-//   	DaysOfWeek: []*string{
+//   	DaysOfWeek: &[]*string{
 //   		jsii.String("daysOfWeek"),
 //   	},
-//   	HoursOfDay: []interface{}{
+//   	HoursOfDay: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	LeadTimeInWeeks: jsii.Number(123),
-//   	Months: []*string{
+//   	Months: &[]*string{
 //   		jsii.String("months"),
 //   	},
 //   	Preference: jsii.String("preference"),
-//   	WeeksOfMonth: []interface{}{
+//   	WeeksOfMonth: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

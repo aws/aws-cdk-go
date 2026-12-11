@@ -16,7 +16,7 @@ package awsrds
 //
 //   proxy := rds.NewDatabaseProxy(this, jsii.String("Proxy"), &DatabaseProxyProps{
 //   	ProxyTarget: rds.ProxyTarget_FromCluster(cluster),
-//   	Secrets: []ISecret{
+//   	Secrets: &[]ISecret{
 //   		cluster.Secret,
 //   	},
 //   	Vpc: Vpc,

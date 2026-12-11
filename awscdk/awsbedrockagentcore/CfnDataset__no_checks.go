@@ -108,10 +108,6 @@ func (j *jsiiProxy_CfnDataset) validateSetDatasetNameParameters(val *string) err
 	return nil
 }
 
-func (j *jsiiProxy_CfnDataset) validateSetSchemaTypeParameters(val *string) error {
-	return nil
-}
-
 func (j *jsiiProxy_CfnDataset) validateSetSourceParameters(val interface{}) error {
 	return nil
 }

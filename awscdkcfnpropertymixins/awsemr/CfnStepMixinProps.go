@@ -12,12 +12,12 @@ package awsemr
 //   	ActionOnFailure: jsii.String("actionOnFailure"),
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   	HadoopJarStep: &HadoopJarStepConfigProperty{
-//   		Args: []*string{
+//   		Args: &[]*string{
 //   			jsii.String("args"),
 //   		},
 //   		Jar: jsii.String("jar"),
 //   		MainClass: jsii.String("mainClass"),
-//   		StepProperties: []interface{}{
+//   		StepProperties: &[]interface{}{
 //   			&KeyValueProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

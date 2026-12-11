@@ -14,7 +14,7 @@ package awscodepipeline
 //
 //   condition := &Condition{
 //   	Result: awscdk.Aws_codepipeline.Result_ROLLBACK,
-//   	Rules: []Rule{
+//   	Rules: &[]Rule{
 //   		rule,
 //   	},
 //   }

@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   launchTemplate := &LaunchTemplate{
-//   	LaunchTemplateId: []*string{
+//   	LaunchTemplateId: &[]*string{
 //   		jsii.String("launchTemplateId"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

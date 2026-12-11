@@ -14,7 +14,7 @@ import (
 //   	FormatVersion: firehose.OrcFormatVersion_V0_11,
 //   	BlockSize: awscdk.Size_Mebibytes(jsii.Number(256)),
 //   	Compression: firehose.OrcCompression_NONE(),
-//   	BloomFilterColumns: []*string{
+//   	BloomFilterColumns: &[]*string{
 //   		jsii.String("columnA"),
 //   	},
 //   	BloomFilterFalsePositiveProbability: jsii.Number(0.1),

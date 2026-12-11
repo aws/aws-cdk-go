@@ -38,29 +38,29 @@ import (
 //   	"stageName": jsii.String("Deploy"),
 //   	"actions": []interface{}{
 //   		cpactions.NewCloudFormationCreateReplaceChangeSetAction(&CloudFormationCreateReplaceChangeSetActionProps{
-//   			"actionName": jsii.String("PrepareChanges"),
-//   			"stackName": jsii.String(stackName),
-//   			"changeSetName": jsii.String(changeSetName),
-//   			"adminPermissions": jsii.Boolean(true),
-//   			"templatePath": sourceOutput.atPath(jsii.String("template.yaml")),
-//   			"runOrder": jsii.Number(1),
+//   			ActionName: jsii.String("PrepareChanges"),
+//   			StackName: jsii.String(StackName),
+//   			ChangeSetName: jsii.String(ChangeSetName),
+//   			AdminPermissions: jsii.Boolean(true),
+//   			TemplatePath: sourceOutput.AtPath(jsii.String("template.yaml")),
+//   			RunOrder: jsii.Number(1),
 //   		}),
 //   		cpactions.NewManualApprovalAction(&ManualApprovalActionProps{
-//   			"actionName": jsii.String("ApproveChanges"),
-//   			"runOrder": jsii.Number(2),
+//   			ActionName: jsii.String("ApproveChanges"),
+//   			RunOrder: jsii.Number(2),
 //   		}),
 //   		cpactions.NewCloudFormationExecuteChangeSetAction(&CloudFormationExecuteChangeSetActionProps{
-//   			"actionName": jsii.String("ExecuteChanges"),
-//   			"stackName": jsii.String(stackName),
-//   			"changeSetName": jsii.String(changeSetName),
-//   			"runOrder": jsii.Number(3),
+//   			ActionName: jsii.String("ExecuteChanges"),
+//   			StackName: jsii.String(StackName),
+//   			ChangeSetName: jsii.String(ChangeSetName),
+//   			RunOrder: jsii.Number(3),
 //   		}),
 //   	},
 //   }
 //
 //   codepipeline.NewPipeline(stack, jsii.String("Pipeline"), &PipelineProps{
 //   	CrossAccountKeys: jsii.Boolean(true),
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		sourceStage,
 //   		prodStage,
 //   	},

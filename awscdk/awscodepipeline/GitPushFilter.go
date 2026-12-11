@@ -9,22 +9,22 @@ package awscodepipeline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   gitPushFilter := &GitPushFilter{
-//   	BranchesExcludes: []*string{
+//   	BranchesExcludes: &[]*string{
 //   		jsii.String("branchesExcludes"),
 //   	},
-//   	BranchesIncludes: []*string{
+//   	BranchesIncludes: &[]*string{
 //   		jsii.String("branchesIncludes"),
 //   	},
-//   	FilePathsExcludes: []*string{
+//   	FilePathsExcludes: &[]*string{
 //   		jsii.String("filePathsExcludes"),
 //   	},
-//   	FilePathsIncludes: []*string{
+//   	FilePathsIncludes: &[]*string{
 //   		jsii.String("filePathsIncludes"),
 //   	},
-//   	TagsExcludes: []*string{
+//   	TagsExcludes: &[]*string{
 //   		jsii.String("tagsExcludes"),
 //   	},
-//   	TagsIncludes: []*string{
+//   	TagsIncludes: &[]*string{
 //   		jsii.String("tagsIncludes"),
 //   	},
 //   }

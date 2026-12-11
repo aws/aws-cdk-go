@@ -9,16 +9,16 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   onDemandOptions := &OnDemandOptions{
-//   	AllocationStrategy: []*string{
+//   	AllocationStrategy: &[]*string{
 //   		jsii.String("allocationStrategy"),
 //   	},
-//   	InstancePoolConstraintFilterDisabled: []*string{
+//   	InstancePoolConstraintFilterDisabled: &[]*string{
 //   		jsii.String("instancePoolConstraintFilterDisabled"),
 //   	},
-//   	MaxInstanceCount: []*string{
+//   	MaxInstanceCount: &[]*string{
 //   		jsii.String("maxInstanceCount"),
 //   	},
-//   	MaxTargetCapacity: []*string{
+//   	MaxTargetCapacity: &[]*string{
 //   		jsii.String("maxTargetCapacity"),
 //   	},
 //   }

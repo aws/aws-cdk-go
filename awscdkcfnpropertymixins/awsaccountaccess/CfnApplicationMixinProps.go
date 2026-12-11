@@ -18,7 +18,7 @@ import (
 //   			InstanceArn: jsii.String("instanceArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

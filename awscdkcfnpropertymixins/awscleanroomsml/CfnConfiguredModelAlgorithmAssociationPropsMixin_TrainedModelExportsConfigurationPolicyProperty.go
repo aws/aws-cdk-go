@@ -7,7 +7,7 @@ package awscleanroomsml
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   trainedModelExportsConfigurationPolicyProperty := &TrainedModelExportsConfigurationPolicyProperty{
-//   	FilesToExport: []*string{
+//   	FilesToExport: &[]*string{
 //   		jsii.String("filesToExport"),
 //   	},
 //   	MaxSize: &TrainedModelExportsMaxSizeProperty{

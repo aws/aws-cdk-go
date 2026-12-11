@@ -28,7 +28,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Email: jsii.String("email"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

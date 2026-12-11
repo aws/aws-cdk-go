@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Solution.
-// Experimental.
 type ISolutionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Solution resource.
-	// Experimental.
 	SolutionRef() *SolutionReference
 }
 

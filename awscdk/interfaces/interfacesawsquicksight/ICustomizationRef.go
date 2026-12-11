@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Customization.
-// Experimental.
 type ICustomizationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Customization resource.
-	// Experimental.
 	CustomizationRef() *CustomizationReference
 }
 

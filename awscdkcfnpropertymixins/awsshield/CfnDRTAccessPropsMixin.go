@@ -33,7 +33,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDRTAccessPropsMixin := awscdkcfnpropertymixins.Aws_shield.NewCfnDRTAccessPropsMixin(&CfnDRTAccessMixinProps{
-//   	LogBucketList: []*string{
+//   	LogBucketList: &[]*string{
 //   		jsii.String("logBucketList"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),

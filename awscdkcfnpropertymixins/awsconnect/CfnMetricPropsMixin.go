@@ -25,10 +25,10 @@ import (
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	MetricCalculation: &MetricCalculationProperty{
 //   		Calculation: jsii.String("calculation"),
-//   		CalculationComponents: []interface{}{
+//   		CalculationComponents: &[]interface{}{
 //   			&CalculationComponentProperty{
 //   				Alias: jsii.String("alias"),
-//   				MetricFilters: []interface{}{
+//   				MetricFilters: &[]interface{}{
 //   					&MetricFilterProperty{
 //   						BooleanCondition: &MetricFilterBooleanConditionProperty{
 //   							Comparison: jsii.String("comparison"),
@@ -37,13 +37,13 @@ import (
 //   						Negate: jsii.Boolean(false),
 //   						NumberCondition: &MetricFilterNumberConditionProperty{
 //   							Comparison: jsii.String("comparison"),
-//   							Values: []interface{}{
+//   							Values: &[]interface{}{
 //   								jsii.Number(123),
 //   							},
 //   						},
 //   						StringCondition: &MetricFilterStringConditionProperty{
 //   							Comparison: jsii.String("comparison"),
-//   							Values: []*string{
+//   							Values: &[]*string{
 //   								jsii.String("values"),
 //   							},
 //   						},
@@ -57,7 +57,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	PositiveTrendIndicator: jsii.String("positiveTrendIndicator"),
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

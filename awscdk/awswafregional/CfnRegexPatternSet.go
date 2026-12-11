@@ -24,7 +24,7 @@ import (
 //
 //   cfnRegexPatternSet := awscdk.Aws_wafregional.NewCfnRegexPatternSet(this, jsii.String("MyCfnRegexPatternSet"), &CfnRegexPatternSetProps{
 //   	Name: jsii.String("name"),
-//   	RegexPatternStrings: []*string{
+//   	RegexPatternStrings: &[]*string{
 //   		jsii.String("regexPatternStrings"),
 //   	},
 //   })

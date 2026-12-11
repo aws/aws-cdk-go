@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   customOutputConfigurationProperty := &CustomOutputConfigurationProperty{
-//   	Blueprints: []interface{}{
+//   	Blueprints: &[]interface{}{
 //   		&BlueprintItemProperty{
 //   			BlueprintArn: jsii.String("blueprintArn"),
 //

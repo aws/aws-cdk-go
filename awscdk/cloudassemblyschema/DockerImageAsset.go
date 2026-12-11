@@ -13,21 +13,21 @@ package cloudassemblyschema
 //   dockerImageAsset := &DockerImageAsset{
 //   	Destinations: map[string]DockerImageDestination{
 //   		"destinationsKey": &DockerImageDestination{
-//   			"imageTag": jsii.String("imageTag"),
-//   			"repositoryName": jsii.String("repositoryName"),
+//   			ImageTag: jsii.String("imageTag"),
+//   			RepositoryName: jsii.String("repositoryName"),
 //
 //   			// the properties below are optional
-//   			"assumeRoleAdditionalOptions": map[string]interface{}{
+//   			AssumeRoleAdditionalOptions: map[string]interface{}{
 //   				"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
 //   			},
-//   			"assumeRoleArn": jsii.String("assumeRoleArn"),
-//   			"assumeRoleExternalId": jsii.String("assumeRoleExternalId"),
-//   			"region": jsii.String("region"),
+//   			AssumeRoleArn: jsii.String("assumeRoleArn"),
+//   			AssumeRoleExternalId: jsii.String("assumeRoleExternalId"),
+//   			Region: jsii.String("region"),
 //   		},
 //   	},
 //   	Source: &DockerImageSource{
 //   		CacheDisabled: jsii.Boolean(false),
-//   		CacheFrom: []DockerCacheOption{
+//   		CacheFrom: &[]DockerCacheOption{
 //   			&DockerCacheOption{
 //   				Type: jsii.String("type"),
 //
@@ -58,10 +58,10 @@ package cloudassemblyschema
 //   		DockerBuildSsh: jsii.String("dockerBuildSsh"),
 //   		DockerBuildTarget: jsii.String("dockerBuildTarget"),
 //   		DockerFile: jsii.String("dockerFile"),
-//   		DockerOutputs: []*string{
+//   		DockerOutputs: &[]*string{
 //   			jsii.String("dockerOutputs"),
 //   		},
-//   		Executable: []*string{
+//   		Executable: &[]*string{
 //   			jsii.String("executable"),
 //   		},
 //   		NetworkMode: jsii.String("networkMode"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowVpcInterface.
-// Experimental.
 type IFlowVpcInterfaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowVpcInterface resource.
-	// Experimental.
 	FlowVpcInterfaceRef() *FlowVpcInterfaceReference
 }
 

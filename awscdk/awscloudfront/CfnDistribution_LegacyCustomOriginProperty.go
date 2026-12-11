@@ -15,7 +15,7 @@ package awscloudfront
 //   legacyCustomOriginProperty := &LegacyCustomOriginProperty{
 //   	DnsName: jsii.String("dnsName"),
 //   	OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
-//   	OriginSslProtocols: []*string{
+//   	OriginSslProtocols: &[]*string{
 //   		jsii.String("originSslProtocols"),
 //   	},
 //

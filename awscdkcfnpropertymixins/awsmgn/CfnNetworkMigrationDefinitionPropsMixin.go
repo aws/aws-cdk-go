@@ -21,12 +21,18 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnNetworkMigrationDefinitionPropsMixin := awscdkcfnpropertymixins.Aws_mgn.NewCfnNetworkMigrationDefinitionPropsMixin(&CfnNetworkMigrationDefinitionMixinProps{
+//   	CidrMappings: &[]interface{}{
+//   		&CidrMappingProperty{
+//   			OriginalCidr: jsii.String("originalCidr"),
+//   			UpdatedCidr: jsii.String("updatedCidr"),
+//   		},
+//   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
 //   	ScopeTags: map[string]*string{
 //   		"scopeTagsKey": jsii.String("scopeTags"),
 //   	},
-//   	SourceConfigurations: []interface{}{
+//   	SourceConfigurations: &[]interface{}{
 //   		&SourceConfigurationProperty{
 //   			SourceEnvironment: jsii.String("sourceEnvironment"),
 //   			SourceS3Configuration: &SourceS3ConfigurationProperty{
@@ -36,7 +42,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -53,6 +59,7 @@ import (
 //   		S3Bucket: jsii.String("s3Bucket"),
 //   		S3BucketOwner: jsii.String("s3BucketOwner"),
 //   	},
+//   	VpcProvisioningStrategy: jsii.String("vpcProvisioningStrategy"),
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,
 //   })

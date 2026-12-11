@@ -9,23 +9,23 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   vpcConfig := &VpcConfig{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	Subnets: []VpcConfigItem{
+//   	Subnets: &[]VpcConfigItem{
 //   		&VpcConfigItem{
-//   			BuildFleetAz: []*string{
+//   			BuildFleetAz: &[]*string{
 //   				jsii.String("buildFleetAz"),
 //   			},
-//   			CustomerAz: []*string{
+//   			CustomerAz: &[]*string{
 //   				jsii.String("customerAz"),
 //   			},
-//   			SubnetId: []*string{
+//   			SubnetId: &[]*string{
 //   				jsii.String("subnetId"),
 //   			},
 //   		},
 //   	},
-//   	VpcId: []*string{
+//   	VpcId: &[]*string{
 //   		jsii.String("vpcId"),
 //   	},
 //   }

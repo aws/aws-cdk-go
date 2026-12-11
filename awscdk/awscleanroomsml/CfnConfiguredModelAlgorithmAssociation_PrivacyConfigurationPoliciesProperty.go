@@ -8,7 +8,7 @@ package awscleanroomsml
 //
 //   privacyConfigurationPoliciesProperty := &PrivacyConfigurationPoliciesProperty{
 //   	TrainedModelExports: &TrainedModelExportsConfigurationPolicyProperty{
-//   		FilesToExport: []*string{
+//   		FilesToExport: &[]*string{
 //   			jsii.String("filesToExport"),
 //   		},
 //   		MaxSize: &TrainedModelExportsMaxSizeProperty{
@@ -17,22 +17,22 @@ package awscleanroomsml
 //   		},
 //   	},
 //   	TrainedModelInferenceJobs: &TrainedModelInferenceJobsConfigurationPolicyProperty{
-//   		ContainerLogs: []interface{}{
+//   		ContainerLogs: &[]interface{}{
 //   			&LogsConfigurationPolicyProperty{
-//   				AllowedAccountIds: []*string{
+//   				AllowedAccountIds: &[]*string{
 //   					jsii.String("allowedAccountIds"),
 //   				},
 //
 //   				// the properties below are optional
 //   				FilterPattern: jsii.String("filterPattern"),
 //   				LogRedactionConfiguration: &LogRedactionConfigurationProperty{
-//   					EntitiesToRedact: []*string{
+//   					EntitiesToRedact: &[]*string{
 //   						jsii.String("entitiesToRedact"),
 //   					},
 //
 //   					// the properties below are optional
 //   					CustomEntityConfig: &CustomEntityConfigProperty{
-//   						CustomDataIdentifiers: []*string{
+//   						CustomDataIdentifiers: &[]*string{
 //   							jsii.String("customDataIdentifiers"),
 //   						},
 //   					},
@@ -46,22 +46,22 @@ package awscleanroomsml
 //   		},
 //   	},
 //   	TrainedModels: &TrainedModelsConfigurationPolicyProperty{
-//   		ContainerLogs: []interface{}{
+//   		ContainerLogs: &[]interface{}{
 //   			&LogsConfigurationPolicyProperty{
-//   				AllowedAccountIds: []*string{
+//   				AllowedAccountIds: &[]*string{
 //   					jsii.String("allowedAccountIds"),
 //   				},
 //
 //   				// the properties below are optional
 //   				FilterPattern: jsii.String("filterPattern"),
 //   				LogRedactionConfiguration: &LogRedactionConfigurationProperty{
-//   					EntitiesToRedact: []*string{
+//   					EntitiesToRedact: &[]*string{
 //   						jsii.String("entitiesToRedact"),
 //   					},
 //
 //   					// the properties below are optional
 //   					CustomEntityConfig: &CustomEntityConfigProperty{
-//   						CustomDataIdentifiers: []*string{
+//   						CustomDataIdentifiers: &[]*string{
 //   							jsii.String("customDataIdentifiers"),
 //   						},
 //   					},

@@ -6,13 +6,13 @@ package awsec2
 // Example:
 //   vpc := ec2.Vpc_FromVpcAttributes(this, jsii.String("VPC"), &VpcAttributes{
 //   	VpcId: jsii.String("vpc-1234"),
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   		jsii.String("us-east-1b"),
 //   	},
 //
 //   	// Either pass literals for all IDs
-//   	PublicSubnetIds: []*string{
+//   	PublicSubnetIds: &[]*string{
 //   		jsii.String("s-12345"),
 //   		jsii.String("s-67890"),
 //   	},

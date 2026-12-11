@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrustedTokenIssuer.
-// Experimental.
 type ITrustedTokenIssuerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrustedTokenIssuer resource.
-	// Experimental.
 	TrustedTokenIssuerRef() *TrustedTokenIssuerReference
 }
 

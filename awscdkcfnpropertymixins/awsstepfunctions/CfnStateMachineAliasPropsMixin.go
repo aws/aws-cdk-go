@@ -24,7 +24,7 @@ import (
 //
 //   cfnStateMachineAliasPropsMixin := awscdkcfnpropertymixins.Aws_stepfunctions.NewCfnStateMachineAliasPropsMixin(&CfnStateMachineAliasMixinProps{
 //   	DeploymentPreference: &DeploymentPreferenceProperty{
-//   		Alarms: []*string{
+//   		Alarms: &[]*string{
 //   			jsii.String("alarms"),
 //   		},
 //   		Interval: jsii.Number(123),
@@ -34,7 +34,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	RoutingConfiguration: []interface{}{
+//   	RoutingConfiguration: &[]interface{}{
 //   		&RoutingConfigurationVersionProperty{
 //   			StateMachineVersionArn: jsii.String("stateMachineVersionArn"),
 //   			Weight: jsii.Number(123),

@@ -29,15 +29,15 @@ func validateNewLambdaActionParameters(lambdaFunction interface{}, props *Lambda
 		return fmt.Errorf("parameter lambdaFunction is required, but nil was provided")
 	}
 	switch lambdaFunction.(type) {
+	case awslambda.IAlias:
+		// ok
 	case awslambda.IFunction:
 		// ok
 	case awslambda.IVersion:
 		// ok
-	case awslambda.IAlias:
-		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(lambdaFunction) {
-			return fmt.Errorf("parameter lambdaFunction must be one of the allowed types: awslambda.IFunction, awslambda.IVersion, awslambda.IAlias; received %#v (a %T)", lambdaFunction, lambdaFunction)
+			return fmt.Errorf("parameter lambdaFunction must be one of the allowed types: awslambda.IAlias, awslambda.IFunction, awslambda.IVersion; received %#v (a %T)", lambdaFunction, lambdaFunction)
 		}
 	}
 

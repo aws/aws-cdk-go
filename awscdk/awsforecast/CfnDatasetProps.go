@@ -20,7 +20,7 @@ package awsforecast
 //   	// the properties below are optional
 //   	DataFrequency: jsii.String("dataFrequency"),
 //   	EncryptionConfig: encryptionConfig,
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

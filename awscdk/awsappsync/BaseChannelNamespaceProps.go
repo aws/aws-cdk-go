@@ -13,10 +13,10 @@ package awsappsync
 //
 //   baseChannelNamespaceProps := &BaseChannelNamespaceProps{
 //   	AuthorizationConfig: &NamespaceAuthConfig{
-//   		PublishAuthModeTypes: []AppSyncAuthorizationType{
+//   		PublishAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			awscdk.Aws_appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
-//   		SubscribeAuthModeTypes: []AppSyncAuthorizationType{
+//   		SubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			awscdk.*Aws_appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
 //   	},

@@ -13,26 +13,26 @@ import (
 //
 //   opsWorksAlertProps := &OpsWorksAlertProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InstanceId: []*string{
+//   	InstanceId: &[]*string{
 //   		jsii.String("instanceId"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	StackId: []*string{
+//   	StackId: &[]*string{
 //   		jsii.String("stackId"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

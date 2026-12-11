@@ -14,13 +14,13 @@ import (
 //   cfnContactMixinProps := &CfnContactMixinProps{
 //   	Alias: jsii.String("alias"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Plan: []interface{}{
+//   	Plan: &[]interface{}{
 //   		&StageProperty{
 //   			DurationInMinutes: jsii.Number(123),
-//   			RotationIds: []*string{
+//   			RotationIds: &[]*string{
 //   				jsii.String("rotationIds"),
 //   			},
-//   			Targets: []interface{}{
+//   			Targets: &[]interface{}{
 //   				&TargetsProperty{
 //   					ChannelTargetInfo: &ChannelTargetInfoProperty{
 //   						ChannelId: jsii.String("channelId"),
@@ -34,7 +34,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

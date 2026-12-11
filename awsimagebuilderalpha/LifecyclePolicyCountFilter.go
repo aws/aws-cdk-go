@@ -6,7 +6,7 @@ package awsimagebuilderalpha
 // Example:
 //   excludeImagesPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("ExcludeImagesPolicy"), &LifecyclePolicyProps{
 //   	ResourceType: imagebuilder.LifecyclePolicyResourceType_CONTAINER_IMAGE,
-//   	Details: []LifecyclePolicyDetail{
+//   	Details: &[]LifecyclePolicyDetail{
 //   		&LifecyclePolicyDetail{
 //   			Action: &LifecyclePolicyAction{
 //   				Type: imagebuilder.LifecyclePolicyActionType_DELETE,

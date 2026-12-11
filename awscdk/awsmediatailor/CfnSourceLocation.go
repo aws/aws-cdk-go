@@ -38,13 +38,13 @@ import (
 //   	DefaultSegmentDeliveryConfiguration: &DefaultSegmentDeliveryConfigurationProperty{
 //   		BaseUrl: jsii.String("baseUrl"),
 //   	},
-//   	SegmentDeliveryConfigurations: []interface{}{
+//   	SegmentDeliveryConfigurations: &[]interface{}{
 //   		&SegmentDeliveryConfigurationProperty{
 //   			BaseUrl: jsii.String("baseUrl"),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -617,6 +617,44 @@ func CfnSourceLocation_ArnForSourceLocation(resource interfacesawsmediatailor.IS
 		"aws-cdk-lib.aws_mediatailor.CfnSourceLocation",
 		"arnForSourceLocation",
 		[]interface{}{resource},
+		&returns,
+	)
+
+	return returns
+}
+
+// Creates a new ISourceLocationRef from an ARN.
+func CfnSourceLocation_FromSourceLocationArn(scope constructs.Construct, id *string, arn *string) interfacesawsmediatailor.ISourceLocationRef {
+	_init_.Initialize()
+
+	if err := validateCfnSourceLocation_FromSourceLocationArnParameters(scope, id, arn); err != nil {
+		panic(err)
+	}
+	var returns interfacesawsmediatailor.ISourceLocationRef
+
+	_jsii_.StaticInvoke(
+		"aws-cdk-lib.aws_mediatailor.CfnSourceLocation",
+		"fromSourceLocationArn",
+		[]interface{}{scope, id, arn},
+		&returns,
+	)
+
+	return returns
+}
+
+// Creates a new ISourceLocationRef from a sourceLocationName.
+func CfnSourceLocation_FromSourceLocationName(scope constructs.Construct, id *string, sourceLocationName *string) interfacesawsmediatailor.ISourceLocationRef {
+	_init_.Initialize()
+
+	if err := validateCfnSourceLocation_FromSourceLocationNameParameters(scope, id, sourceLocationName); err != nil {
+		panic(err)
+	}
+	var returns interfacesawsmediatailor.ISourceLocationRef
+
+	_jsii_.StaticInvoke(
+		"aws-cdk-lib.aws_mediatailor.CfnSourceLocation",
+		"fromSourceLocationName",
+		[]interface{}{scope, id, sourceLocationName},
 		&returns,
 	)
 

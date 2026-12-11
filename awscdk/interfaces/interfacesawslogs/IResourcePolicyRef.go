@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourcePolicy.
-// Experimental.
 type IResourcePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourcePolicy resource.
-	// Experimental.
 	ResourcePolicyRef() *ResourcePolicyReference
 }
 

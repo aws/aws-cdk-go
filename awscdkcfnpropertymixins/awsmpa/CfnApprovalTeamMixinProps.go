@@ -17,7 +17,7 @@ import (
 //   			MinApprovalsRequired: jsii.Number(123),
 //   		},
 //   	},
-//   	Approvers: []interface{}{
+//   	Approvers: &[]interface{}{
 //   		&ApproverProperty{
 //   			ApproverId: jsii.String("approverId"),
 //   			PrimaryIdentityId: jsii.String("primaryIdentityId"),
@@ -28,12 +28,12 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&PolicyProperty{
 //   			PolicyArn: jsii.String("policyArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

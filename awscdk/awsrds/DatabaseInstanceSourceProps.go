@@ -53,7 +53,7 @@ import (
 //   	AvailabilityZone: jsii.String("availabilityZone"),
 //   	BackupRetention: cdk.Duration_Minutes(jsii.Number(30)),
 //   	CaCertificate: caCertificate,
-//   	CloudwatchLogsExports: []*string{
+//   	CloudwatchLogsExports: &[]*string{
 //   		jsii.String("cloudwatchLogsExports"),
 //   	},
 //   	CloudwatchLogsRetention: awscdk.Aws_logs.RetentionDays_ONE_DAY,
@@ -93,15 +93,15 @@ import (
 //   	},
 //   	PubliclyAccessible: jsii.Boolean(false),
 //   	RemovalPolicy: cdk.RemovalPolicy_DESTROY,
-//   	S3ExportBuckets: []IBucket{
+//   	S3ExportBuckets: &[]IBucket{
 //   		bucket,
 //   	},
 //   	S3ExportRole: role,
-//   	S3ImportBuckets: []IBucket{
+//   	S3ImportBuckets: &[]IBucket{
 //   		bucket,
 //   	},
 //   	S3ImportRole: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	StorageThroughput: jsii.Number(123),
@@ -109,15 +109,15 @@ import (
 //   	SubnetGroup: dBSubnetGroupRef,
 //   	Timezone: jsii.String("timezone"),
 //   	VpcSubnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

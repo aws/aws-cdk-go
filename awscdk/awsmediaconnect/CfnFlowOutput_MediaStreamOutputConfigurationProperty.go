@@ -13,7 +13,7 @@ package awsmediaconnect
 //   	MediaStreamName: jsii.String("mediaStreamName"),
 //
 //   	// the properties below are optional
-//   	DestinationConfigurations: []interface{}{
+//   	DestinationConfigurations: &[]interface{}{
 //   		&DestinationConfigurationProperty{
 //   			DestinationIp: jsii.String("destinationIp"),
 //   			DestinationPort: jsii.Number(123),

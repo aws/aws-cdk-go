@@ -15,11 +15,11 @@ package awsredshiftserverless
 //   	CreationDate: jsii.String("creationDate"),
 //   	DbName: jsii.String("dbName"),
 //   	DefaultIamRoleArn: jsii.String("defaultIamRoleArn"),
-//   	IamRoles: []*string{
+//   	IamRoles: &[]*string{
 //   		jsii.String("iamRoles"),
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LogExports: []*string{
+//   	LogExports: &[]*string{
 //   		jsii.String("logExports"),
 //   	},
 //   	NamespaceArn: jsii.String("namespaceArn"),

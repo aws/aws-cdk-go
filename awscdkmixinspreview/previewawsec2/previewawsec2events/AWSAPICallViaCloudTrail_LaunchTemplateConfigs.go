@@ -12,17 +12,17 @@ package previewawsec2events
 //
 //   launchTemplateConfigs := &LaunchTemplateConfigs{
 //   	LaunchTemplateSpecification: &LaunchTemplateSpecification{
-//   		LaunchTemplateId: []*string{
+//   		LaunchTemplateId: &[]*string{
 //   			jsii.String("launchTemplateId"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Overrides: []interface{}{
+//   	Overrides: &[]interface{}{
 //   		overrides,
 //   	},
-//   	Tag: []*string{
+//   	Tag: &[]*string{
 //   		jsii.String("tag"),
 //   	},
 //   }

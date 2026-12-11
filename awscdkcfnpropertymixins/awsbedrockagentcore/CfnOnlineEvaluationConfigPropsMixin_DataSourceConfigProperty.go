@@ -10,13 +10,13 @@ package awsbedrockagentcore
 //
 //   dataSourceConfigProperty := &DataSourceConfigProperty{
 //   	CloudWatchLogs: &CloudWatchLogsInputConfigProperty{
-//   		LogGroupNamePrefixes: []*string{
+//   		LogGroupNamePrefixes: &[]*string{
 //   			jsii.String("logGroupNamePrefixes"),
 //   		},
-//   		LogGroupNames: []*string{
+//   		LogGroupNames: &[]*string{
 //   			jsii.String("logGroupNames"),
 //   		},
-//   		ServiceNames: []*string{
+//   		ServiceNames: &[]*string{
 //   			jsii.String("serviceNames"),
 //   		},
 //   	},

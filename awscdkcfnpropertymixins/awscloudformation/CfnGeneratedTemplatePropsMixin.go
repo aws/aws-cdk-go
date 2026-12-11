@@ -22,6 +22,7 @@ import (
 //
 //   cfnGeneratedTemplatePropsMixin := awscdkcfnpropertymixins.Aws_cloudformation.NewCfnGeneratedTemplatePropsMixin(&CfnGeneratedTemplateMixinProps{
 //   	GeneratedTemplateName: jsii.String("generatedTemplateName"),
+//   	StackId: jsii.String("stackId"),
 //   	TemplateConfiguration: &TemplateConfigurationProperty{
 //   		DeletionPolicy: jsii.String("deletionPolicy"),
 //   		UpdateReplacePolicy: jsii.String("updateReplacePolicy"),

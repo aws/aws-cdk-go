@@ -16,93 +16,93 @@ package cloudassemblyschema
 //   	// the properties below are optional
 //   	DockerImages: map[string]DockerImageAsset{
 //   		"dockerImagesKey": &DockerImageAsset{
-//   			"destinations": map[string]DockerImageDestination{
+//   			Destinations: map[string]DockerImageDestination{
 //   				"destinationsKey": &DockerImageDestination{
-//   					"imageTag": jsii.String("imageTag"),
-//   					"repositoryName": jsii.String("repositoryName"),
+//   					ImageTag: jsii.String("imageTag"),
+//   					RepositoryName: jsii.String("repositoryName"),
 //
 //   					// the properties below are optional
-//   					"assumeRoleAdditionalOptions": map[string]interface{}{
+//   					AssumeRoleAdditionalOptions: map[string]interface{}{
 //   						"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
 //   					},
-//   					"assumeRoleArn": jsii.String("assumeRoleArn"),
-//   					"assumeRoleExternalId": jsii.String("assumeRoleExternalId"),
-//   					"region": jsii.String("region"),
+//   					AssumeRoleArn: jsii.String("assumeRoleArn"),
+//   					AssumeRoleExternalId: jsii.String("assumeRoleExternalId"),
+//   					Region: jsii.String("region"),
 //   				},
 //   			},
-//   			"source": &DockerImageSource{
-//   				"cacheDisabled": jsii.Boolean(false),
-//   				"cacheFrom": []DockerCacheOption{
+//   			Source: &DockerImageSource{
+//   				CacheDisabled: jsii.Boolean(false),
+//   				CacheFrom: &[]DockerCacheOption{
 //   					&DockerCacheOption{
-//   						"type": jsii.String("type"),
+//   						Type: jsii.String("type"),
 //
 //   						// the properties below are optional
-//   						"params": map[string]*string{
+//   						Params: map[string]*string{
 //   							"paramsKey": jsii.String("params"),
 //   						},
 //   					},
 //   				},
-//   				"cacheTo": &DockerCacheOption{
-//   					"type": jsii.String("type"),
+//   				CacheTo: &DockerCacheOption{
+//   					Type: jsii.String("type"),
 //
 //   					// the properties below are optional
-//   					"params": map[string]*string{
+//   					Params: map[string]*string{
 //   						"paramsKey": jsii.String("params"),
 //   					},
 //   				},
-//   				"directory": jsii.String("directory"),
-//   				"dockerBuildArgs": map[string]*string{
+//   				Directory: jsii.String("directory"),
+//   				DockerBuildArgs: map[string]*string{
 //   					"dockerBuildArgsKey": jsii.String("dockerBuildArgs"),
 //   				},
-//   				"dockerBuildContexts": map[string]*string{
+//   				DockerBuildContexts: map[string]*string{
 //   					"dockerBuildContextsKey": jsii.String("dockerBuildContexts"),
 //   				},
-//   				"dockerBuildSecrets": map[string]*string{
+//   				DockerBuildSecrets: map[string]*string{
 //   					"dockerBuildSecretsKey": jsii.String("dockerBuildSecrets"),
 //   				},
-//   				"dockerBuildSsh": jsii.String("dockerBuildSsh"),
-//   				"dockerBuildTarget": jsii.String("dockerBuildTarget"),
-//   				"dockerFile": jsii.String("dockerFile"),
-//   				"dockerOutputs": []*string{
+//   				DockerBuildSsh: jsii.String("dockerBuildSsh"),
+//   				DockerBuildTarget: jsii.String("dockerBuildTarget"),
+//   				DockerFile: jsii.String("dockerFile"),
+//   				DockerOutputs: &[]*string{
 //   					jsii.String("dockerOutputs"),
 //   				},
-//   				"executable": []*string{
+//   				Executable: &[]*string{
 //   					jsii.String("executable"),
 //   				},
-//   				"networkMode": jsii.String("networkMode"),
-//   				"platform": jsii.String("platform"),
+//   				NetworkMode: jsii.String("networkMode"),
+//   				Platform: jsii.String("platform"),
 //   			},
 //
 //   			// the properties below are optional
-//   			"displayName": jsii.String("displayName"),
+//   			DisplayName: jsii.String("displayName"),
 //   		},
 //   	},
 //   	Files: map[string]FileAsset{
 //   		"filesKey": &FileAsset{
-//   			"destinations": map[string]FileDestination{
+//   			Destinations: map[string]FileDestination{
 //   				"destinationsKey": &FileDestination{
-//   					"bucketName": jsii.String("bucketName"),
-//   					"objectKey": jsii.String("objectKey"),
+//   					BucketName: jsii.String("bucketName"),
+//   					ObjectKey: jsii.String("objectKey"),
 //
 //   					// the properties below are optional
-//   					"assumeRoleAdditionalOptions": map[string]interface{}{
+//   					AssumeRoleAdditionalOptions: map[string]interface{}{
 //   						"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
 //   					},
-//   					"assumeRoleArn": jsii.String("assumeRoleArn"),
-//   					"assumeRoleExternalId": jsii.String("assumeRoleExternalId"),
-//   					"region": jsii.String("region"),
+//   					AssumeRoleArn: jsii.String("assumeRoleArn"),
+//   					AssumeRoleExternalId: jsii.String("assumeRoleExternalId"),
+//   					Region: jsii.String("region"),
 //   				},
 //   			},
-//   			"source": &FileSource{
-//   				"executable": []*string{
+//   			Source: &FileSource{
+//   				Executable: &[]*string{
 //   					jsii.String("executable"),
 //   				},
-//   				"packaging": awscdk.cloud_assembly_schema.FileAssetPackaging_FILE,
-//   				"path": jsii.String("path"),
+//   				Packaging: awscdk.Cloud_assembly_schema.FileAssetPackaging_FILE,
+//   				Path: jsii.String("path"),
 //   			},
 //
 //   			// the properties below are optional
-//   			"displayName": jsii.String("displayName"),
+//   			DisplayName: jsii.String("displayName"),
 //   		},
 //   	},
 //   }

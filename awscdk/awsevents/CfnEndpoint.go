@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnEndpoint := awscdk.Aws_events.NewCfnEndpoint(this, jsii.String("MyCfnEndpoint"), &CfnEndpointProps{
-//   	EventBuses: []interface{}{
+//   	EventBuses: &[]interface{}{
 //   		&EndpointEventBusProperty{
 //   			EventBusArn: jsii.String("eventBusArn"),
 //   		},

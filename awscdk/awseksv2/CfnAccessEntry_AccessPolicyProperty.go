@@ -15,7 +15,7 @@ package awseksv2
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		Namespaces: []*string{
+//   		Namespaces: &[]*string{
 //   			jsii.String("namespaces"),
 //   		},
 //   	},

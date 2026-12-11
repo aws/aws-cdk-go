@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContactMethod.
-// Experimental.
 type IContactMethodRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContactMethod resource.
-	// Experimental.
 	ContactMethodRef() *ContactMethodReference
 }
 

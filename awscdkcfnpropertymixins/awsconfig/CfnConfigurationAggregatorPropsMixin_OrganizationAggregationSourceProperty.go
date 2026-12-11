@@ -10,7 +10,7 @@ package awsconfig
 //
 //   organizationAggregationSourceProperty := &OrganizationAggregationSourceProperty{
 //   	AllAwsRegions: jsii.Boolean(false),
-//   	AwsRegions: []*string{
+//   	AwsRegions: &[]*string{
 //   		jsii.String("awsRegions"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),

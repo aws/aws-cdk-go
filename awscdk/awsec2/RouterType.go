@@ -5,7 +5,7 @@ package awsec2
 //
 // Example:
 //   vpc := ec2.NewVpc(this, jsii.String("VPC"), &VpcProps{
-//   	SubnetConfiguration: []SubnetConfiguration{
+//   	SubnetConfiguration: &[]SubnetConfiguration{
 //   		&SubnetConfiguration{
 //   			SubnetType: ec2.SubnetType_PUBLIC,
 //   			Name: jsii.String("Public"),

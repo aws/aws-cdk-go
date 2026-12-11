@@ -16,13 +16,13 @@ import (
 //   	DayOfWeek: jsii.String("dayOfWeek"),
 //   	Frequency: jsii.String("frequency"),
 //   	ScheduledAuditName: jsii.String("scheduledAuditName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetCheckNames: []*string{
+//   	TargetCheckNames: &[]*string{
 //   		jsii.String("targetCheckNames"),
 //   	},
 //   }

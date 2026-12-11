@@ -9,7 +9,7 @@ package awsagentregistry
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   approvalConfigurationProperty := &ApprovalConfigurationProperty{
-//   	AutoApprovalRules: []*string{
+//   	AutoApprovalRules: &[]*string{
 //   		jsii.String("autoApprovalRules"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FirewallRuleGroupAssociation.
-// Experimental.
 type IFirewallRuleGroupAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FirewallRuleGroupAssociation resource.
-	// Experimental.
 	FirewallRuleGroupAssociationRef() *FirewallRuleGroupAssociationReference
 }
 

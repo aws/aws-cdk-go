@@ -29,7 +29,7 @@ import (
 //
 //   cfnSizeConstraintSetPropsMixin := awscdkcfnpropertymixins.Aws_waf.NewCfnSizeConstraintSetPropsMixin(&CfnSizeConstraintSetMixinProps{
 //   	Name: jsii.String("name"),
-//   	SizeConstraints: []interface{}{
+//   	SizeConstraints: &[]interface{}{
 //   		&SizeConstraintProperty{
 //   			ComparisonOperator: jsii.String("comparisonOperator"),
 //   			FieldToMatch: &FieldToMatchProperty{

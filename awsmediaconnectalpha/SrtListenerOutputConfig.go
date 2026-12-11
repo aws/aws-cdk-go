@@ -21,7 +21,7 @@ import (
 //   	Port: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	CidrAllowList: []*string{
+//   	CidrAllowList: &[]*string{
 //   		jsii.String("cidrAllowList"),
 //   	},
 //   	Encryption: &SrtPasswordEncryption{

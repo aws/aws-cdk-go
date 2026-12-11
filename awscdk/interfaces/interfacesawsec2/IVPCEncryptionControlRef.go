@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCEncryptionControl.
-// Experimental.
 type IVPCEncryptionControlRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCEncryptionControl resource.
-	// Experimental.
 	VpcEncryptionControlRef() *VPCEncryptionControlReference
 }
 

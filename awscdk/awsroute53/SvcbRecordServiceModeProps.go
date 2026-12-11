@@ -11,16 +11,16 @@ package awsroute53
 //   var alpn Alpn
 //
 //   svcbRecordServiceModeProps := &SvcbRecordServiceModeProps{
-//   	Alpn: []Alpn{
+//   	Alpn: &[]Alpn{
 //   		alpn,
 //   	},
-//   	Ipv4hint: []*string{
+//   	Ipv4hint: &[]*string{
 //   		jsii.String("ipv4hint"),
 //   	},
-//   	Ipv6hint: []*string{
+//   	Ipv6hint: &[]*string{
 //   		jsii.String("ipv6hint"),
 //   	},
-//   	Mandatory: []*string{
+//   	Mandatory: &[]*string{
 //   		jsii.String("mandatory"),
 //   	},
 //   	NoDefaultAlpn: jsii.Boolean(false),

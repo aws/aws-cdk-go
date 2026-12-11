@@ -50,16 +50,16 @@ import (
 //
 //   medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 //   	ChannelClass: medialive.ChannelClass_STANDARD(),
-//   	Inputs: []InputAttachment{
+//   	Inputs: &[]InputAttachment{
 //   		&InputAttachment{
 //   			Input: *Input,
 //   		},
 //   	},
-//   	OutputGroups: []OutputGroupConfiguration{
+//   	OutputGroups: &[]OutputGroupConfiguration{
 //   		medialive.OutputGroupConfiguration_MediaPackageV2(&MediaPackageV2OutputGroupProps{
 //   			Name: jsii.String("emp"),
 //   			Channel: mpChannel,
-//   			Outputs: []MediaPackageV2OutputDefinition{
+//   			Outputs: &[]MediaPackageV2OutputDefinition{
 //   				&MediaPackageV2OutputDefinition{
 //   					Encode: hdVideo,
 //   					OutputName: jsii.String("hd"),

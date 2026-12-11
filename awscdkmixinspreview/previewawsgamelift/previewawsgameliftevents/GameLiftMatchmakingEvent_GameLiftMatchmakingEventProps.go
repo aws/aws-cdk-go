@@ -12,93 +12,93 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   gameLiftMatchmakingEventProps := &GameLiftMatchmakingEventProps{
-//   	AcceptanceRequired: []*string{
+//   	AcceptanceRequired: &[]*string{
 //   		jsii.String("acceptanceRequired"),
 //   	},
-//   	AcceptanceTimeout: []*string{
+//   	AcceptanceTimeout: &[]*string{
 //   		jsii.String("acceptanceTimeout"),
 //   	},
-//   	CustomEventData: []*string{
+//   	CustomEventData: &[]*string{
 //   		jsii.String("customEventData"),
 //   	},
-//   	EstimatedWaitMillis: []*string{
+//   	EstimatedWaitMillis: &[]*string{
 //   		jsii.String("estimatedWaitMillis"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	GameSessionInfo: &GameSessionInfo{
-//   		GameSessionArn: []*string{
+//   		GameSessionArn: &[]*string{
 //   			jsii.String("gameSessionArn"),
 //   		},
-//   		IpAddress: []*string{
+//   		IpAddress: &[]*string{
 //   			jsii.String("ipAddress"),
 //   		},
-//   		Players: []GameSessionInfoItem{
+//   		Players: &[]GameSessionInfoItem{
 //   			&GameSessionInfoItem{
-//   				PlayerId: []*string{
+//   				PlayerId: &[]*string{
 //   					jsii.String("playerId"),
 //   				},
-//   				Team: []*string{
+//   				Team: &[]*string{
 //   					jsii.String("team"),
 //   				},
 //   			},
 //   		},
-//   		Port: []*string{
+//   		Port: &[]*string{
 //   			jsii.String("port"),
 //   		},
 //   	},
-//   	MatchId: []*string{
+//   	MatchId: &[]*string{
 //   		jsii.String("matchId"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	Reason: []*string{
+//   	Reason: &[]*string{
 //   		jsii.String("reason"),
 //   	},
-//   	RuleEvaluationMetrics: []RuleEvaluationMetrics{
+//   	RuleEvaluationMetrics: &[]RuleEvaluationMetrics{
 //   		&RuleEvaluationMetrics{
-//   			FailedCount: []*string{
+//   			FailedCount: &[]*string{
 //   				jsii.String("failedCount"),
 //   			},
-//   			PassedCount: []*string{
+//   			PassedCount: &[]*string{
 //   				jsii.String("passedCount"),
 //   			},
-//   			RuleName: []*string{
+//   			RuleName: &[]*string{
 //   				jsii.String("ruleName"),
 //   			},
 //   		},
 //   	},
-//   	Tickets: []Ticket{
+//   	Tickets: &[]Ticket{
 //   		&Ticket{
-//   			Players: []GameSessionInfoItem{
+//   			Players: &[]GameSessionInfoItem{
 //   				&GameSessionInfoItem{
-//   					PlayerId: []*string{
+//   					PlayerId: &[]*string{
 //   						jsii.String("playerId"),
 //   					},
-//   					Team: []*string{
+//   					Team: &[]*string{
 //   						jsii.String("team"),
 //   					},
 //   				},
 //   			},
-//   			StartTime: []*string{
+//   			StartTime: &[]*string{
 //   				jsii.String("startTime"),
 //   			},
-//   			TicketId: []*string{
+//   			TicketId: &[]*string{
 //   				jsii.String("ticketId"),
 //   			},
 //   		},
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

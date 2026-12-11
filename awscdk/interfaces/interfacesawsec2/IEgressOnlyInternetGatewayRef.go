@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EgressOnlyInternetGateway.
-// Experimental.
 type IEgressOnlyInternetGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EgressOnlyInternetGateway resource.
-	// Experimental.
 	EgressOnlyInternetGatewayRef() *EgressOnlyInternetGatewayReference
 }
 

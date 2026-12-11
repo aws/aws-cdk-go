@@ -26,14 +26,14 @@ package awscloudfront
 //   		Forward: jsii.String("forward"),
 //
 //   		// the properties below are optional
-//   		WhitelistedNames: []*string{
+//   		WhitelistedNames: &[]*string{
 //   			jsii.String("whitelistedNames"),
 //   		},
 //   	},
-//   	Headers: []*string{
+//   	Headers: &[]*string{
 //   		jsii.String("headers"),
 //   	},
-//   	QueryStringCacheKeys: []*string{
+//   	QueryStringCacheKeys: &[]*string{
 //   		jsii.String("queryStringCacheKeys"),
 //   	},
 //   }

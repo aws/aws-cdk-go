@@ -16,69 +16,39 @@ package cloudassemblyschema
 //   	// the properties below are optional
 //   	Artifacts: map[string]ArtifactManifest{
 //   		"artifactsKey": &ArtifactManifest{
-//   			"type": awscdk.cloud_assembly_schema.ArtifactType_NONE,
+//   			Type: awscdk.Cloud_assembly_schema.ArtifactType_NONE,
 //
 //   			// the properties below are optional
-//   			"additionalMetadataFile": jsii.String("additionalMetadataFile"),
-//   			"dependencies": []*string{
+//   			AdditionalMetadataFile: jsii.String("additionalMetadataFile"),
+//   			Dependencies: &[]*string{
 //   				jsii.String("dependencies"),
 //   			},
-//   			"displayName": jsii.String("displayName"),
-//   			"environment": jsii.String("environment"),
-//   			"metadata": map[string][]MetadataEntry{
+//   			DisplayName: jsii.String("displayName"),
+//   			Environment: jsii.String("environment"),
+//   			Metadata: map[string][]MetadataEntry{
 //   				"metadataKey": []MetadataEntry{
 //   					&MetadataEntry{
-//   						"type": jsii.String("type"),
+//   						Type: jsii.String("type"),
 //
 //   						// the properties below are optional
-//   						"data": jsii.String("data"),
-//   						"trace": []*string{
+//   						Data: jsii.Boolean(false),
+//   						Trace: &[]*string{
 //   							jsii.String("trace"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"properties": &AwsCloudFormationStackProperties{
-//   				"templateFile": jsii.String("templateFile"),
+//   			Properties: &AwsCloudFormationStackProperties{
+//   				File: jsii.String("file"),
 //
 //   				// the properties below are optional
-//   				"assumeRoleAdditionalOptions": map[string]interface{}{
-//   					"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
-//   				},
-//   				"assumeRoleArn": jsii.String("assumeRoleArn"),
-//   				"assumeRoleExternalId": jsii.String("assumeRoleExternalId"),
-//   				"bootstrapStackVersionSsmParameter": jsii.String("bootstrapStackVersionSsmParameter"),
-//   				"cloudFormationExecutionRoleArn": jsii.String("cloudFormationExecutionRoleArn"),
-//   				"lookupRole": &BootstrapRole{
-//   					"arn": jsii.String("arn"),
-//
-//   					// the properties below are optional
-//   					"assumeRoleAdditionalOptions": map[string]interface{}{
-//   						"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
-//   					},
-//   					"assumeRoleExternalId": jsii.String("assumeRoleExternalId"),
-//   					"bootstrapStackVersionSsmParameter": jsii.String("bootstrapStackVersionSsmParameter"),
-//   					"requiresBootstrapStackVersion": jsii.Number(123),
-//   				},
-//   				"notificationArns": []*string{
-//   					jsii.String("notificationArns"),
-//   				},
-//   				"parameters": map[string]*string{
-//   					"parametersKey": jsii.String("parameters"),
-//   				},
-//   				"requiresBootstrapStackVersion": jsii.Number(123),
-//   				"stackName": jsii.String("stackName"),
-//   				"stackTemplateAssetObjectUrl": jsii.String("stackTemplateAssetObjectUrl"),
-//   				"tags": map[string]*string{
-//   					"tagsKey": jsii.String("tags"),
-//   				},
-//   				"terminationProtection": jsii.Boolean(false),
-//   				"validateOnSynth": jsii.Boolean(false),
+//   				BootstrapStackVersionSsmParameter: jsii.String("bootstrapStackVersionSsmParameter"),
+//   				RequiresBootstrapStackVersion: jsii.Number(123),
 //   			},
 //   		},
 //   	},
 //   	MinimumCliVersion: jsii.String("minimumCliVersion"),
-//   	Missing: []MissingContext{
+//   	Missing: &[]MissingContext{
 //   		&MissingContext{
 //   			Key: jsii.String("key"),
 //   			Props: &AmiContextQuery{
@@ -96,11 +66,11 @@ package cloudassemblyschema
 //   				},
 //   				LookupRoleArn: jsii.String("lookupRoleArn"),
 //   				LookupRoleExternalId: jsii.String("lookupRoleExternalId"),
-//   				Owners: []interface{}{
+//   				Owners: &[]interface{}{
 //   					jsii.String("owners"),
 //   				},
 //   			},
-//   			Provider: awscdk.Cloud_assembly_schema.ContextProvider_AMI_PROVIDER,
+//   			Provider: awscdk.*Cloud_assembly_schema.ContextProvider_AMI_PROVIDER,
 //   		},
 //   	},
 //   	Runtime: &RuntimeInfo{

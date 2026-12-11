@@ -12,9 +12,9 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAssessmentFrameworkProps := &CfnAssessmentFrameworkProps{
-//   	ControlSets: []interface{}{
+//   	ControlSets: &[]interface{}{
 //   		&ControlSetProperty{
-//   			Controls: []interface{}{
+//   			Controls: &[]interface{}{
 //   				&ControlSetControlProperty{
 //   					Id: jsii.String("id"),
 //   				},
@@ -27,7 +27,7 @@ import (
 //   	// the properties below are optional
 //   	ComplianceType: jsii.String("complianceType"),
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

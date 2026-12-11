@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CloudConnector.
-// Experimental.
 type ICloudConnectorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CloudConnector resource.
-	// Experimental.
 	CloudConnectorRef() *CloudConnectorReference
 }
 

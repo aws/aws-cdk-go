@@ -14,7 +14,7 @@ import (
 //   cfnEndpointMixinProps := &CfnEndpointMixinProps{
 //   	DeploymentConfig: &DeploymentConfigProperty{
 //   		AutoRollbackConfiguration: &AutoRollbackConfigProperty{
-//   			Alarms: []interface{}{
+//   			Alarms: &[]interface{}{
 //   				&AlarmProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   				},
@@ -51,14 +51,14 @@ import (
 //   	},
 //   	EndpointConfigName: jsii.String("endpointConfigName"),
 //   	EndpointName: jsii.String("endpointName"),
-//   	ExcludeRetainedVariantProperties: []interface{}{
+//   	ExcludeRetainedVariantProperties: &[]interface{}{
 //   		&VariantPropertyProperty{
 //   			VariantPropertyType: jsii.String("variantPropertyType"),
 //   		},
 //   	},
 //   	RetainAllVariantProperties: jsii.Boolean(false),
 //   	RetainDeploymentConfig: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

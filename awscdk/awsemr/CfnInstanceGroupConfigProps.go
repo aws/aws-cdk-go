@@ -22,7 +22,7 @@ package awsemr
 //   			MaxCapacity: jsii.Number(123),
 //   			MinCapacity: jsii.Number(123),
 //   		},
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&ScalingRuleProperty{
 //   				Action: &ScalingActionProperty{
 //   					SimpleScalingPolicyConfiguration: &SimpleScalingPolicyConfigurationProperty{
@@ -45,7 +45,7 @@ package awsemr
 //   						Threshold: jsii.Number(123),
 //
 //   						// the properties below are optional
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Key: jsii.String("key"),
 //   								Value: jsii.String("value"),
@@ -64,20 +64,20 @@ package awsemr
 //   		},
 //   	},
 //   	BidPrice: jsii.String("bidPrice"),
-//   	Configurations: []interface{}{
+//   	Configurations: &[]interface{}{
 //   		&ConfigurationProperty{
 //   			Classification: jsii.String("classification"),
 //   			ConfigurationProperties: map[string]*string{
 //   				"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   			},
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				configurationProperty_,
 //   			},
 //   		},
 //   	},
 //   	CustomAmiId: jsii.String("customAmiId"),
 //   	EbsConfiguration: &EbsConfigurationProperty{
-//   		EbsBlockDeviceConfigs: []interface{}{
+//   		EbsBlockDeviceConfigs: &[]interface{}{
 //   			&EbsBlockDeviceConfigProperty{
 //   				VolumeSpecification: &VolumeSpecificationProperty{
 //   					SizeInGb: jsii.Number(123),

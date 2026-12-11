@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   bodySectionRepeatConfigurationProperty := &BodySectionRepeatConfigurationProperty{
-//   	DimensionConfigurations: []interface{}{
+//   	DimensionConfigurations: &[]interface{}{
 //   		&BodySectionRepeatDimensionConfigurationProperty{
 //   			DynamicCategoryDimensionConfiguration: &BodySectionDynamicCategoryDimensionConfigurationProperty{
 //   				Column: &ColumnIdentifierProperty{
@@ -22,7 +22,7 @@ package awsquicksight
 //
 //   				// the properties below are optional
 //   				Limit: jsii.Number(123),
-//   				SortByMetrics: []interface{}{
+//   				SortByMetrics: &[]interface{}{
 //   					&ColumnSortProperty{
 //   						Direction: jsii.String("direction"),
 //   						SortBy: &ColumnIdentifierProperty{
@@ -62,7 +62,7 @@ package awsquicksight
 //
 //   				// the properties below are optional
 //   				Limit: jsii.Number(123),
-//   				SortByMetrics: []interface{}{
+//   				SortByMetrics: &[]interface{}{
 //   					&ColumnSortProperty{
 //   						Direction: jsii.String("direction"),
 //   						SortBy: &ColumnIdentifierProperty{
@@ -93,7 +93,7 @@ package awsquicksight
 //   			},
 //   		},
 //   	},
-//   	NonRepeatingVisuals: []*string{
+//   	NonRepeatingVisuals: &[]*string{
 //   		jsii.String("nonRepeatingVisuals"),
 //   	},
 //   	PageBreakConfiguration: &BodySectionRepeatPageBreakConfigurationProperty{

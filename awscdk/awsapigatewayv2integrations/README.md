@@ -47,7 +47,7 @@ httpApi := apigwv2.NewHttpApi(this, jsii.String("HttpApi"))
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_GET,
 	},
 	Integration: booksIntegration,
@@ -77,7 +77,7 @@ createBookIntegration := awscdk.NewHttpLambdaIntegration(jsii.String("CreateBook
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_GET,
 	},
 	Integration: getBooksIntegration,
@@ -85,7 +85,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: createBookIntegration,
@@ -114,7 +114,7 @@ httpApi := apigwv2.NewHttpApi(this, jsii.String("HttpApi"))
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_GET,
 	},
 	Integration: booksIntegration,
@@ -140,7 +140,7 @@ var httpApi HttpApi
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/start"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpStepFunctionsIntegration(jsii.String("StartExecutionIntegration"), &HttpStepFunctionsIntegrationProps{
@@ -151,7 +151,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/start-sync"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpStepFunctionsIntegration(jsii.String("StartSyncExecutionIntegration"), &HttpStepFunctionsIntegrationProps{
@@ -162,7 +162,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/stop"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpStepFunctionsIntegration(jsii.String("StopExecutionIntegration"), &HttpStepFunctionsIntegrationProps{
@@ -197,7 +197,7 @@ var httpApi HttpApi
 // default integration (send message)
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/default"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpSqsIntegration(jsii.String("defaultIntegration"), &HttpSqsIntegrationProps{
@@ -207,7 +207,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 // send message integration
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/send-message"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpSqsIntegration(jsii.String("sendMessageIntegration"), &HttpSqsIntegrationProps{
@@ -218,7 +218,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 // receive message integration
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/receive-message"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpSqsIntegration(jsii.String("receiveMessageIntegration"), &HttpSqsIntegrationProps{
@@ -229,7 +229,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 // delete message integration
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/delete-message"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpSqsIntegration(jsii.String("deleteMessageIntegration"), &HttpSqsIntegrationProps{
@@ -240,7 +240,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 // purge queue integration
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/purge-queue"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpSqsIntegration(jsii.String("purgeQueueIntegration"), &HttpSqsIntegrationProps{
@@ -262,18 +262,14 @@ var queue IQueue
 
 
 // SQS_SEND_MESSAGE
-// SQS_SEND_MESSAGE
 apigwv2.NewParameterMapping().Custom(jsii.String("QueueUrl"), queue.QueueUrl).Custom(jsii.String("MessageBody"), jsii.String("$request.body.MessageBody"))
 
-// SQS_RECEIVE_MESSAGE
 // SQS_RECEIVE_MESSAGE
 apigwv2.NewParameterMapping().Custom(jsii.String("QueueUrl"), queue.QueueUrl)
 
 // SQS_DELETE_MESSAGE
-// SQS_DELETE_MESSAGE
 apigwv2.NewParameterMapping().Custom(jsii.String("QueueUrl"), queue.QueueUrl).Custom(jsii.String("ReceiptHandle"), jsii.String("$request.body.ReceiptHandle"))
 
-// SQS_PURGE_QUEUE
 // SQS_PURGE_QUEUE
 apigwv2.NewParameterMapping().Custom(jsii.String("QueueUrl"), queue.QueueUrl)
 ```
@@ -296,7 +292,7 @@ var httpApi HttpApi
 // default integration (PutEvents)
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/default"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpEventBridgeIntegration(jsii.String("DefaultEventBridgeIntegration"), &HttpEventBridgeIntegrationProps{
@@ -307,7 +303,7 @@ httpApi.AddRoutes(&AddRoutesOptions{
 // explicit subtype
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/put-events"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Integration: awscdk.NewHttpEventBridgeIntegration(jsii.String("ExplicitSubtypeIntegration"), &HttpEventBridgeIntegrationProps{

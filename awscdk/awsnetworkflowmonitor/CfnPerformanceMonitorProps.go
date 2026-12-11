@@ -13,7 +13,7 @@ import (
 //
 //   cfnPerformanceMonitorProps := &CfnPerformanceMonitorProps{
 //   	MonitorName: jsii.String("monitorName"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&PerformanceMonitorTargetProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
@@ -22,7 +22,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ScopeArn: jsii.String("scopeArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

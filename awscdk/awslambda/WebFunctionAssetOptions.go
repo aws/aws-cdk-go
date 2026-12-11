@@ -41,10 +41,10 @@ import (
 //
 //   		// the properties below are optional
 //   		BundlingFileAccess: cdk.BundlingFileAccess_VOLUME_COPY,
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
-//   		Entrypoint: []*string{
+//   		Entrypoint: &[]*string{
 //   			jsii.String("entrypoint"),
 //   		},
 //   		Environment: map[string]*string{
@@ -56,7 +56,7 @@ import (
 //   		Platform: jsii.String("platform"),
 //   		SecurityOpt: jsii.String("securityOpt"),
 //   		User: jsii.String("user"),
-//   		Volumes: []DockerVolume{
+//   		Volumes: &[]DockerVolume{
 //   			&DockerVolume{
 //   				ContainerPath: jsii.String("containerPath"),
 //   				HostPath: jsii.String("hostPath"),
@@ -65,7 +65,7 @@ import (
 //   				Consistency: cdk.DockerVolumeConsistency_CONSISTENT,
 //   			},
 //   		},
-//   		VolumesFrom: []*string{
+//   		VolumesFrom: &[]*string{
 //   			jsii.String("volumesFrom"),
 //   		},
 //   		WorkingDirectory: jsii.String("workingDirectory"),
@@ -73,20 +73,20 @@ import (
 //   	CopyOptions: &WebFunctionCodeCopyOptions{
 //   		LogGroup: logGroupRef,
 //   		Role: role,
-//   		SecurityGroups: []ISecurityGroup{
+//   		SecurityGroups: &[]ISecurityGroup{
 //   			securityGroup,
 //   		},
 //   		Vpc: vpc,
 //   		VpcSubnets: &SubnetSelection{
-//   			AvailabilityZones: []*string{
+//   			AvailabilityZones: &[]*string{
 //   				jsii.String("availabilityZones"),
 //   			},
 //   			OnePerAz: jsii.Boolean(false),
-//   			SubnetFilters: []SubnetFilter{
+//   			SubnetFilters: &[]SubnetFilter{
 //   				subnetFilter,
 //   			},
 //   			SubnetGroupName: jsii.String("subnetGroupName"),
-//   			Subnets: []ISubnet{
+//   			Subnets: &[]ISubnet{
 //   				subnet,
 //   			},
 //   			SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,
@@ -94,12 +94,12 @@ import (
 //   	},
 //   	DeployTime: jsii.Boolean(false),
 //   	DisplayName: jsii.String("displayName"),
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
 //   	FollowSymlinks: cdk.SymlinkFollowMode_NEVER,
 //   	IgnoreMode: cdk.IgnoreMode_GLOB,
-//   	Readers: []IGrantable{
+//   	Readers: &[]IGrantable{
 //   		grantable,
 //   	},
 //   	SourceKMSKey: keyRef,

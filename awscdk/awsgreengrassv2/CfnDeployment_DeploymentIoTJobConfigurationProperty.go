@@ -12,7 +12,7 @@ package awsgreengrassv2
 //
 //   deploymentIoTJobConfigurationProperty := &DeploymentIoTJobConfigurationProperty{
 //   	AbortConfig: &IoTJobAbortConfigProperty{
-//   		CriteriaList: []interface{}{
+//   		CriteriaList: &[]interface{}{
 //   			&IoTJobAbortCriteriaProperty{
 //   				Action: jsii.String("action"),
 //   				FailureType: jsii.String("failureType"),

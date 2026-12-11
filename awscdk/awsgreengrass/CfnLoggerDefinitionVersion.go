@@ -26,7 +26,7 @@ import (
 //
 //   cfnLoggerDefinitionVersion := awscdk.Aws_greengrass.NewCfnLoggerDefinitionVersion(this, jsii.String("MyCfnLoggerDefinitionVersion"), &CfnLoggerDefinitionVersionProps{
 //   	LoggerDefinitionId: jsii.String("loggerDefinitionId"),
-//   	Loggers: []interface{}{
+//   	Loggers: &[]interface{}{
 //   		&LoggerProperty{
 //   			Component: jsii.String("component"),
 //   			Id: jsii.String("id"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VoiceChannel.
-// Experimental.
 type IVoiceChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VoiceChannel resource.
-	// Experimental.
 	VoiceChannelRef() *VoiceChannelReference
 }
 

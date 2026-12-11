@@ -17,10 +17,10 @@ package awslookoutmetrics
 //   	SecretManagerArn: jsii.String("secretManagerArn"),
 //   	TableName: jsii.String("tableName"),
 //   	VpcConfiguration: &VpcConfigurationProperty{
-//   		SecurityGroupIdList: []*string{
+//   		SecurityGroupIdList: &[]*string{
 //   			jsii.String("securityGroupIdList"),
 //   		},
-//   		SubnetIdList: []*string{
+//   		SubnetIdList: &[]*string{
 //   			jsii.String("subnetIdList"),
 //   		},
 //   	},

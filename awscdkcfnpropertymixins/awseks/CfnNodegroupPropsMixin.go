@@ -34,7 +34,7 @@ import (
 //   	ClusterName: jsii.String("clusterName"),
 //   	DiskSize: jsii.Number(123),
 //   	ForceUpdateEnabled: jsii.Boolean(false),
-//   	InstanceTypes: []*string{
+//   	InstanceTypes: &[]*string{
 //   		jsii.String("instanceTypes"),
 //   	},
 //   	Labels: map[string]*string{
@@ -52,7 +52,7 @@ import (
 //   		MaxParallelNodesRepairedPercentage: jsii.Number(123),
 //   		MaxUnhealthyNodeThresholdCount: jsii.Number(123),
 //   		MaxUnhealthyNodeThresholdPercentage: jsii.Number(123),
-//   		NodeRepairConfigOverrides: []interface{}{
+//   		NodeRepairConfigOverrides: &[]interface{}{
 //   			&NodeRepairConfigOverridesProperty{
 //   				MinRepairWaitTimeMins: jsii.Number(123),
 //   				NodeMonitoringCondition: jsii.String("nodeMonitoringCondition"),
@@ -65,7 +65,7 @@ import (
 //   	ReleaseVersion: jsii.String("releaseVersion"),
 //   	RemoteAccess: &RemoteAccessProperty{
 //   		Ec2SshKey: jsii.String("ec2SshKey"),
-//   		SourceSecurityGroups: []*string{
+//   		SourceSecurityGroups: &[]*string{
 //   			jsii.String("sourceSecurityGroups"),
 //   		},
 //   	},
@@ -74,13 +74,13 @@ import (
 //   		MaxSize: jsii.Number(123),
 //   		MinSize: jsii.Number(123),
 //   	},
-//   	Subnets: []interface{}{
+//   	Subnets: &[]interface{}{
 //   		jsii.String("subnets"),
 //   	},
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	Taints: []interface{}{
+//   	Taints: &[]interface{}{
 //   		&TaintProperty{
 //   			Effect: jsii.String("effect"),
 //   			Key: jsii.String("key"),

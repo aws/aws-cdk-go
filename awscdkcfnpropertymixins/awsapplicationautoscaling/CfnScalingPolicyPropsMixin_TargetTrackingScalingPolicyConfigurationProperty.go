@@ -12,21 +12,21 @@ package awsapplicationautoscaling
 //
 //   targetTrackingScalingPolicyConfigurationProperty := &TargetTrackingScalingPolicyConfigurationProperty{
 //   	CustomizedMetricSpecification: &CustomizedMetricSpecificationProperty{
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&MetricDimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
 //   		MetricName: jsii.String("metricName"),
-//   		Metrics: []interface{}{
+//   		Metrics: &[]interface{}{
 //   			&TargetTrackingMetricDataQueryProperty{
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				Label: jsii.String("label"),
 //   				MetricStat: &TargetTrackingMetricStatProperty{
 //   					Metric: &TargetTrackingMetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&TargetTrackingMetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),

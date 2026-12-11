@@ -13,7 +13,7 @@ package awss3
 //
 //   serverSideEncryptionRuleProperty := &ServerSideEncryptionRuleProperty{
 //   	BlockedEncryptionTypes: &BlockedEncryptionTypesProperty{
-//   		EncryptionType: []*string{
+//   		EncryptionType: &[]*string{
 //   			jsii.String("encryptionType"),
 //   		},
 //   	},

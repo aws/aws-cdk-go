@@ -23,7 +23,7 @@ import (
 //   cfnSubscription := awscdk.Aws_pricingplanmanager.NewCfnSubscription(this, jsii.String("MyCfnSubscription"), &CfnSubscriptionProps{
 //   	PlanFamily: jsii.String("planFamily"),
 //   	PlanTier: jsii.String("planTier"),
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SiteToSiteVpnAttachment.
-// Experimental.
 type ISiteToSiteVpnAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SiteToSiteVpnAttachment resource.
-	// Experimental.
 	SiteToSiteVpnAttachmentRef() *SiteToSiteVpnAttachmentReference
 }
 

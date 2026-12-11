@@ -10,13 +10,13 @@ package awsmedialive
 //
 //   smpte2110ReceiverGroupProperty := &Smpte2110ReceiverGroupProperty{
 //   	SdpSettings: &Smpte2110ReceiverGroupSdpSettingsProperty{
-//   		AncillarySdps: []interface{}{
+//   		AncillarySdps: &[]interface{}{
 //   			&InputSdpLocationProperty{
 //   				MediaIndex: jsii.Number(123),
 //   				SdpUrl: jsii.String("sdpUrl"),
 //   			},
 //   		},
-//   		AudioSdps: []interface{}{
+//   		AudioSdps: &[]interface{}{
 //   			&InputSdpLocationProperty{
 //   				MediaIndex: jsii.Number(123),
 //   				SdpUrl: jsii.String("sdpUrl"),

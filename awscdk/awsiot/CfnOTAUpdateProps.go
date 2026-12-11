@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnOTAUpdateProps := &CfnOTAUpdateProps{
-//   	Files: []interface{}{
+//   	Files: &[]interface{}{
 //   		&OTAUpdateFileProperty{
 //   			Attributes: map[string]*string{
 //   				"attributesKey": jsii.String("attributes"),
@@ -62,7 +62,7 @@ import (
 //   		},
 //   	},
 //   	OtaUpdateId: jsii.String("otaUpdateId"),
-//   	Targets: []*string{
+//   	Targets: &[]*string{
 //   		jsii.String("targets"),
 //   	},
 //
@@ -71,7 +71,7 @@ import (
 //   		"additionalParametersKey": jsii.String("additionalParameters"),
 //   	},
 //   	AwsJobAbortConfig: &AwsJobAbortConfigProperty{
-//   		AbortCriteriaList: []interface{}{
+//   		AbortCriteriaList: &[]interface{}{
 //   			&AwsJobAbortCriteriaProperty{
 //   				Action: jsii.String("action"),
 //   				FailureType: jsii.String("failureType"),
@@ -98,11 +98,11 @@ import (
 //   		InProgressTimeoutInMinutes: jsii.Number(123),
 //   	},
 //   	Description: jsii.String("description"),
-//   	Protocols: []*string{
+//   	Protocols: &[]*string{
 //   		jsii.String("protocols"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

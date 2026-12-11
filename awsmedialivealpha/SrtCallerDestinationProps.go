@@ -15,14 +15,14 @@ import (
 //   // SRT caller to a remote listener
 //   medialive.OutputGroupConfiguration_Srt(&SrtOutputGroupProps{
 //   	Name: jsii.String("srt_out"),
-//   	Outputs: []SrtOutputDefinition{
+//   	Outputs: &[]SrtOutputDefinition{
 //   		&SrtOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},
 //   			OutputName: jsii.String("srt_caller"),
-//   			Destinations: []SrtDestination{
+//   			Destinations: &[]SrtDestination{
 //   				medialive.SrtDestination_Caller(&SrtCallerDestinationProps{
 //   					Address: jsii.String("203.0.113.20"),
 //   					Port: jsii.Number(5000),
@@ -36,14 +36,14 @@ import (
 //   // SRT listener — MediaLive waits for the downstream system to connect
 //   medialive.OutputGroupConfiguration_Srt(&SrtOutputGroupProps{
 //   	Name: jsii.String("srt_listen"),
-//   	Outputs: []SrtOutputDefinition{
+//   	Outputs: &[]SrtOutputDefinition{
 //   		&SrtOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},
 //   			OutputName: jsii.String("srt_listener"),
-//   			Destinations: []SrtDestination{
+//   			Destinations: &[]SrtDestination{
 //   				medialive.SrtDestination_Listener(&SrtListenerDestinationProps{
 //   					ListenerPort: jsii.Number(5000),
 //   					EncryptionPassphraseSecret: passphrase,

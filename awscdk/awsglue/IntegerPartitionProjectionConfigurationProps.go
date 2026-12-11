@@ -8,13 +8,13 @@ package awsglue
 //
 //   glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 //   	Database: myDatabase,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("data"),
 //   			Type: glue.Schema_STRING(),
 //   		},
 //   	},
-//   	PartitionKeys: []Column{
+//   	PartitionKeys: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("year"),
 //   			Type: glue.Schema_INTEGER(),
@@ -23,11 +23,11 @@ package awsglue
 //   	DataFormat: glue.DataFormat_JSON(),
 //   	PartitionProjection: map[string]PartitionProjectionConfiguration{
 //   		"year": glue.PartitionProjectionConfiguration_integer(&IntegerPartitionProjectionConfigurationProps{
-//   			"min": jsii.Number(2020),
-//   			"max": jsii.Number(2023),
-//   			"interval": jsii.Number(1),
+//   			Min: jsii.Number(2020),
+//   			Max: jsii.Number(2023),
+//   			Interval: jsii.Number(1),
 //   			 // optional, defaults to 1
-//   			"digits": jsii.Number(4),
+//   			Digits: jsii.Number(4),
 //   		}),
 //   	},
 //   })

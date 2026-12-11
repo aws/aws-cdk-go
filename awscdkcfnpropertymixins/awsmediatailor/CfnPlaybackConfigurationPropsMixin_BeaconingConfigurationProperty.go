@@ -12,7 +12,7 @@ package awsmediatailor
 //
 //   beaconingConfigurationProperty := &BeaconingConfigurationProperty{
 //   	ClientSide: &ClientSideBeaconingConfigurationProperty{
-//   		AdditionalEventTypes: []*string{
+//   		AdditionalEventTypes: &[]*string{
 //   			jsii.String("additionalEventTypes"),
 //   		},
 //   		ReportingMode: jsii.String("reportingMode"),

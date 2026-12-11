@@ -22,7 +22,7 @@ import (
 //
 //   cfnMLTransform := awscdk.Aws_glue.NewCfnMLTransform(this, jsii.String("MyCfnMLTransform"), &CfnMLTransformProps{
 //   	InputRecordTables: &InputRecordTablesProperty{
-//   		GlueTables: []interface{}{
+//   		GlueTables: &[]interface{}{
 //   			&GlueTablesProperty{
 //   				DatabaseName: jsii.String("databaseName"),
 //   				TableName: jsii.String("tableName"),

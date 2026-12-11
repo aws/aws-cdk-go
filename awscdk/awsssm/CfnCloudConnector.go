@@ -30,7 +30,7 @@ import (
 //   			// the properties below are optional
 //   			ApplicationDisplayName: jsii.String("applicationDisplayName"),
 //   			Targets: &ConfigurationTargetsProperty{
-//   				Subscriptions: []interface{}{
+//   				Subscriptions: &[]interface{}{
 //   					&AzureSubscriptionProperty{
 //   						Id: jsii.String("id"),
 //
@@ -48,7 +48,7 @@ import (
 //   			// the properties below are optional
 //   			OrganizationId: jsii.String("organizationId"),
 //   			Targets: &GcpConfigurationTargetsProperty{
-//   				Projects: []interface{}{
+//   				Projects: &[]interface{}{
 //   					&GcpProjectProperty{
 //   						ProjectId: jsii.String("projectId"),
 //
@@ -64,7 +64,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

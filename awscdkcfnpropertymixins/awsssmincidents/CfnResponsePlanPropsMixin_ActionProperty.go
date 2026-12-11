@@ -12,7 +12,7 @@ package awsssmincidents
 //   	SsmAutomation: &SsmAutomationProperty{
 //   		DocumentName: jsii.String("documentName"),
 //   		DocumentVersion: jsii.String("documentVersion"),
-//   		DynamicParameters: []interface{}{
+//   		DynamicParameters: &[]interface{}{
 //   			&DynamicSsmParameterProperty{
 //   				Key: jsii.String("key"),
 //   				Value: &DynamicSsmParameterValueProperty{
@@ -20,10 +20,10 @@ package awsssmincidents
 //   				},
 //   			},
 //   		},
-//   		Parameters: []interface{}{
+//   		Parameters: &[]interface{}{
 //   			&SsmParameterProperty{
 //   				Key: jsii.String("key"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

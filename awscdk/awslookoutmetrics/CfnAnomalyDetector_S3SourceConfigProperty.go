@@ -15,7 +15,7 @@ package awslookoutmetrics
 //   			ContainsHeader: jsii.Boolean(false),
 //   			Delimiter: jsii.String("delimiter"),
 //   			FileCompression: jsii.String("fileCompression"),
-//   			HeaderList: []*string{
+//   			HeaderList: &[]*string{
 //   				jsii.String("headerList"),
 //   			},
 //   			QuoteSymbol: jsii.String("quoteSymbol"),
@@ -28,10 +28,10 @@ package awslookoutmetrics
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	HistoricalDataPathList: []*string{
+//   	HistoricalDataPathList: &[]*string{
 //   		jsii.String("historicalDataPathList"),
 //   	},
-//   	TemplatedPathList: []*string{
+//   	TemplatedPathList: &[]*string{
 //   		jsii.String("templatedPathList"),
 //   	},
 //   }

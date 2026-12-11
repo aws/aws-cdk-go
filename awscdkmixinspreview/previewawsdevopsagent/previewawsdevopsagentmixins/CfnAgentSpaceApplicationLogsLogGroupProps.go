@@ -8,7 +8,7 @@ package previewawsdevopsagentmixins
 //
 //   cfnAgentSpaceApplicationLogsLogGroupProps := &CfnAgentSpaceApplicationLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnAgentSpaceApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnAgentSpaceApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnAgentSpaceApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnAgentSpaceApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

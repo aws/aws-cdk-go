@@ -12,17 +12,17 @@ package awscodedeploy
 //
 //   targetGroupPairInfoProperty := &TargetGroupPairInfoProperty{
 //   	ProdTrafficRoute: &TrafficRouteProperty{
-//   		ListenerArns: []*string{
+//   		ListenerArns: &[]*string{
 //   			jsii.String("listenerArns"),
 //   		},
 //   	},
-//   	TargetGroups: []interface{}{
+//   	TargetGroups: &[]interface{}{
 //   		&TargetGroupInfoProperty{
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
 //   	TestTrafficRoute: &TrafficRouteProperty{
-//   		ListenerArns: []*string{
+//   		ListenerArns: &[]*string{
 //   			jsii.String("listenerArns"),
 //   		},
 //   	},

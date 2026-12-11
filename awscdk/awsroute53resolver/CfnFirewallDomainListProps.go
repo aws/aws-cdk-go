@@ -13,11 +13,11 @@ import (
 //
 //   cfnFirewallDomainListProps := &CfnFirewallDomainListProps{
 //   	DomainFileUrl: jsii.String("domainFileUrl"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

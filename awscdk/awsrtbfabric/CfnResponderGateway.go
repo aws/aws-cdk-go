@@ -23,10 +23,10 @@ import (
 //   cfnResponderGateway := awscdk.Aws_rtbfabric.NewCfnResponderGateway(this, jsii.String("MyCfnResponderGateway"), &CfnResponderGatewayProps{
 //   	Port: jsii.Number(123),
 //   	Protocol: jsii.String("protocol"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),
@@ -37,13 +37,13 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //   	GatewayType: jsii.String("gatewayType"),
 //   	ListenerConfig: &ListenerConfigProperty{
-//   		Protocols: []*string{
+//   		Protocols: &[]*string{
 //   			jsii.String("protocols"),
 //   		},
 //   	},
 //   	ManagedEndpointConfiguration: &ManagedEndpointConfigurationProperty{
 //   		AutoScalingGroupsConfiguration: &AutoScalingGroupsConfigurationProperty{
-//   			AutoScalingGroupNameList: []*string{
+//   			AutoScalingGroupNameList: &[]*string{
 //   				jsii.String("autoScalingGroupNameList"),
 //   			},
 //   			RoleArn: jsii.String("roleArn"),
@@ -71,14 +71,14 @@ import (
 //   			RoleArn: jsii.String("roleArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TrustStoreConfiguration: &TrustStoreConfigurationProperty{
-//   		CertificateAuthorityCertificates: []*string{
+//   		CertificateAuthorityCertificates: &[]*string{
 //   			jsii.String("certificateAuthorityCertificates"),
 //   		},
 //   	},

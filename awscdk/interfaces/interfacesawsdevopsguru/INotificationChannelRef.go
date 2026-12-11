@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NotificationChannel.
-// Experimental.
 type INotificationChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NotificationChannel resource.
-	// Experimental.
 	NotificationChannelRef() *NotificationChannelReference
 }
 

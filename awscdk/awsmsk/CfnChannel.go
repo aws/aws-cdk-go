@@ -20,7 +20,7 @@ import (
 //
 //   cfnChannel := awscdk.Aws_msk.NewCfnChannel(this, jsii.String("MyCfnChannel"), &CfnChannelProps{
 //   	ChannelName: jsii.String("channelName"),
-//   	TopicConfigurationList: []interface{}{
+//   	TopicConfigurationList: &[]interface{}{
 //   		&TopicConfigurationProperty{
 //   			RecordConverter: &RecordConverterProperty{
 //   				ValueConverter: jsii.String("valueConverter"),
@@ -48,7 +48,7 @@ import (
 //   			// the properties below are optional
 //   			ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
 //   		},
-//   		DestinationTableList: []interface{}{
+//   		DestinationTableList: &[]interface{}{
 //   			&DestinationTableProperty{
 //   				DestinationDatabaseName: jsii.String("destinationDatabaseName"),
 //   				DestinationTableName: jsii.String("destinationTableName"),
@@ -58,7 +58,7 @@ import (
 //   					PartitionStrategy: jsii.String("partitionStrategy"),
 //
 //   					// the properties below are optional
-//   					SourceList: []interface{}{
+//   					SourceList: &[]interface{}{
 //   						&PartitionSourceProperty{
 //   							SourceName: jsii.String("sourceName"),
 //   						},

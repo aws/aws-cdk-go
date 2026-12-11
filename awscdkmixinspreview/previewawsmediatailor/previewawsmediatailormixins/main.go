@@ -111,6 +111,7 @@ func init() {
 			"OUTPUT": CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_OUTPUT,
 			"HTTP": CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_HTTP,
 			"STREAMID": CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_STREAMID,
+			"OBSERVEDAVAIL": CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_OBSERVEDAVAIL,
 			"EVENTTIMESTAMP": CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_EVENTTIMESTAMP,
 			"AWSACCOUNTID": CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_AWSACCOUNTID,
 		},

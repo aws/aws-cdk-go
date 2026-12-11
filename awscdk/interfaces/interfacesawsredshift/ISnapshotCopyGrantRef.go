@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SnapshotCopyGrant.
-// Experimental.
 type ISnapshotCopyGrantRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SnapshotCopyGrant resource.
-	// Experimental.
 	SnapshotCopyGrantRef() *SnapshotCopyGrantReference
 }
 

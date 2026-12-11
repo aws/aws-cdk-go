@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecurityKey.
-// Experimental.
 type ISecurityKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecurityKey resource.
-	// Experimental.
 	SecurityKeyRef() *SecurityKeyReference
 }
 

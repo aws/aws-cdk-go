@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   containerMetricsConfigProperty := &ContainerMetricsConfigProperty{
-//   	MetricsEndpoints: []interface{}{
+//   	MetricsEndpoints: &[]interface{}{
 //   		&MetricsEndpointProperty{
 //   			MetricsEndpointPath: jsii.String("metricsEndpointPath"),
 //

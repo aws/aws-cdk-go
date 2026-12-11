@@ -31,7 +31,7 @@ import (
 //   	InstanceEndpointAddress: jsii.String("instanceEndpointAddress"),
 //   	InstanceIdentifier: jsii.String("instanceIdentifier"),
 //   	Port: jsii.Number(123),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //

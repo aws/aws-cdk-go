@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   subjectAlternativeNameMatchersProperty := &SubjectAlternativeNameMatchersProperty{
-//   	Exact: []*string{
+//   	Exact: &[]*string{
 //   		jsii.String("exact"),
 //   	},
 //   }

@@ -13,7 +13,7 @@ package awscognito
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   userAttributeUpdateSettingsProperty := &UserAttributeUpdateSettingsProperty{
-//   	AttributesRequireVerificationBeforeUpdate: []*string{
+//   	AttributesRequireVerificationBeforeUpdate: &[]*string{
 //   		jsii.String("attributesRequireVerificationBeforeUpdate"),
 //   	},
 //   }

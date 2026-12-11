@@ -23,7 +23,7 @@ import (
 //   			WorkloadIdentityPoolProvider: jsii.String("workloadIdentityPoolProvider"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

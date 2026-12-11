@@ -36,7 +36,7 @@ import (
 //   sageMakerCreateTrainingJobJsonPathProps := &SageMakerCreateTrainingJobJsonPathProps{
 //   	AlgorithmSpecification: &AlgorithmSpecification{
 //   		AlgorithmName: jsii.String("algorithmName"),
-//   		MetricDefinitions: []MetricDefinition{
+//   		MetricDefinitions: &[]MetricDefinition{
 //   			&MetricDefinition{
 //   				Name: jsii.String("name"),
 //   				Regex: jsii.String("regex"),
@@ -70,7 +70,7 @@ import (
 //   	Hyperparameters: map[string]interface{}{
 //   		"hyperparametersKey": hyperparameters,
 //   	},
-//   	InputDataConfig: []Channel{
+//   	InputDataConfig: &[]Channel{
 //   		&Channel{
 //   			ChannelName: jsii.String("channelName"),
 //   			DataSource: &DataSource{
@@ -78,7 +78,7 @@ import (
 //   					S3Location: s3Location,
 //
 //   					// the properties below are optional
-//   					AttributeNames: []*string{
+//   					AttributeNames: &[]*string{
 //   						jsii.String("attributeNames"),
 //   					},
 //   					S3DataDistributionType: awscdk.*Aws_stepfunctions_tasks.S3DataDistributionType_FULLY_REPLICATED,
@@ -127,15 +127,15 @@ import (
 //
 //   		// the properties below are optional
 //   		Subnets: &SubnetSelection{
-//   			AvailabilityZones: []*string{
+//   			AvailabilityZones: &[]*string{
 //   				jsii.String("availabilityZones"),
 //   			},
 //   			OnePerAz: jsii.Boolean(false),
-//   			SubnetFilters: []SubnetFilter{
+//   			SubnetFilters: &[]SubnetFilter{
 //   				subnetFilter,
 //   			},
 //   			SubnetGroupName: jsii.String("subnetGroupName"),
-//   			Subnets: []ISubnet{
+//   			Subnets: &[]ISubnet{
 //   				subnet,
 //   			},
 //   			SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

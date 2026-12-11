@@ -9,140 +9,140 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   project := &Project{
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
 //   	Artifacts: &Artifacts1{
-//   		EncryptionDisabled: []*string{
+//   		EncryptionDisabled: &[]*string{
 //   			jsii.String("encryptionDisabled"),
 //   		},
-//   		Location: []*string{
+//   		Location: &[]*string{
 //   			jsii.String("location"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		NamespaceType: []*string{
+//   		NamespaceType: &[]*string{
 //   			jsii.String("namespaceType"),
 //   		},
-//   		Packaging: []*string{
+//   		Packaging: &[]*string{
 //   			jsii.String("packaging"),
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
 //   	Badge: &Badge{
-//   		BadgeEnabled: []*string{
+//   		BadgeEnabled: &[]*string{
 //   			jsii.String("badgeEnabled"),
 //   		},
-//   		BadgeRequestUrl: []*string{
+//   		BadgeRequestUrl: &[]*string{
 //   			jsii.String("badgeRequestUrl"),
 //   		},
 //   	},
 //   	Cache: &Cache{
-//   		Location: []*string{
+//   		Location: &[]*string{
 //   			jsii.String("location"),
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
-//   	Created: []*string{
+//   	Created: &[]*string{
 //   		jsii.String("created"),
 //   	},
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
-//   	EncryptionKey: []*string{
+//   	EncryptionKey: &[]*string{
 //   		jsii.String("encryptionKey"),
 //   	},
 //   	Environment: &Environment1{
-//   		ComputeType: []*string{
+//   		ComputeType: &[]*string{
 //   			jsii.String("computeType"),
 //   		},
-//   		EnvironmentVariables: []EnvironmentItem{
+//   		EnvironmentVariables: &[]EnvironmentItem{
 //   			&EnvironmentItem{
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Type: []*string{
+//   				Type: &[]*string{
 //   					jsii.String("type"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
 //   		},
-//   		Image: []*string{
+//   		Image: &[]*string{
 //   			jsii.String("image"),
 //   		},
-//   		ImagePullCredentialsType: []*string{
+//   		ImagePullCredentialsType: &[]*string{
 //   			jsii.String("imagePullCredentialsType"),
 //   		},
-//   		PrivilegedMode: []*string{
+//   		PrivilegedMode: &[]*string{
 //   			jsii.String("privilegedMode"),
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
-//   	LastModified: []*string{
+//   	LastModified: &[]*string{
 //   		jsii.String("lastModified"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	QueuedTimeoutInMinutes: []*string{
+//   	QueuedTimeoutInMinutes: &[]*string{
 //   		jsii.String("queuedTimeoutInMinutes"),
 //   	},
-//   	ServiceRole: []*string{
+//   	ServiceRole: &[]*string{
 //   		jsii.String("serviceRole"),
 //   	},
 //   	Source: &Source1{
 //   		Auth: &Auth{
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
-//   		Buildspec: []*string{
+//   		Buildspec: &[]*string{
 //   			jsii.String("buildspec"),
 //   		},
-//   		GitCloneDepth: []*string{
+//   		GitCloneDepth: &[]*string{
 //   			jsii.String("gitCloneDepth"),
 //   		},
 //   		GitSubmodulesConfig: &GitSubmodulesConfig{
-//   			FetchSubmodules: []*string{
+//   			FetchSubmodules: &[]*string{
 //   				jsii.String("fetchSubmodules"),
 //   			},
 //   		},
-//   		InsecureSsl: []*string{
+//   		InsecureSsl: &[]*string{
 //   			jsii.String("insecureSsl"),
 //   		},
-//   		Location: []*string{
+//   		Location: &[]*string{
 //   			jsii.String("location"),
 //   		},
-//   		ReportBuildStatus: []*string{
+//   		ReportBuildStatus: &[]*string{
 //   			jsii.String("reportBuildStatus"),
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
-//   	SourceVersion: []*string{
+//   	SourceVersion: &[]*string{
 //   		jsii.String("sourceVersion"),
 //   	},
-//   	Tags: []ProjectItem{
+//   	Tags: &[]ProjectItem{
 //   		&ProjectItem{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	TimeoutInMinutes: []*string{
+//   	TimeoutInMinutes: &[]*string{
 //   		jsii.String("timeoutInMinutes"),
 //   	},
 //   }

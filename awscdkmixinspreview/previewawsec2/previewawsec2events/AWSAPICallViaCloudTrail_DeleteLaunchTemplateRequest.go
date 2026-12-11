@@ -9,7 +9,7 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   deleteLaunchTemplateRequest := &DeleteLaunchTemplateRequest{
-//   	LaunchTemplateName: []*string{
+//   	LaunchTemplateName: &[]*string{
 //   		jsii.String("launchTemplateName"),
 //   	},
 //   }

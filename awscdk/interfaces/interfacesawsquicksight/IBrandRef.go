@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Brand.
-// Experimental.
 type IBrandRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Brand resource.
-	// Experimental.
 	BrandRef() *BrandReference
 }
 

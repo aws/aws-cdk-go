@@ -12,10 +12,10 @@ package awsb2bi
 //   	ElementId: jsii.String("elementId"),
 //
 //   	// the properties below are optional
-//   	CodesToAdd: []*string{
+//   	CodesToAdd: &[]*string{
 //   		jsii.String("codesToAdd"),
 //   	},
-//   	CodesToRemove: []*string{
+//   	CodesToRemove: &[]*string{
 //   		jsii.String("codesToRemove"),
 //   	},
 //   }

@@ -20,7 +20,7 @@ package awsbedrock
 //   	InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   		Text: &PromptModelInferenceConfigurationProperty{
 //   			MaxTokens: jsii.Number(123),
-//   			StopSequences: []*string{
+//   			StopSequences: &[]*string{
 //   				jsii.String("stopSequences"),
 //   			},
 //   			Temperature: jsii.Number(123),
@@ -35,7 +35,7 @@ package awsbedrock
 //   		InferenceConfig: &PromptInferenceConfigurationProperty{
 //   			Text: &PromptModelInferenceConfigurationProperty{
 //   				MaxTokens: jsii.Number(123),
-//   				StopSequences: []*string{
+//   				StopSequences: &[]*string{
 //   					jsii.String("stopSequences"),
 //   				},
 //   				Temperature: jsii.Number(123),
@@ -57,12 +57,12 @@ package awsbedrock
 //   			MetadataConfiguration: &MetadataConfigurationForRerankingProperty{
 //   				SelectionMode: jsii.String("selectionMode"),
 //   				SelectiveModeConfiguration: &RerankingMetadataSelectiveModeConfigurationProperty{
-//   					FieldsToExclude: []interface{}{
+//   					FieldsToExclude: &[]interface{}{
 //   						&FieldForRerankingProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   						},
 //   					},
-//   					FieldsToInclude: []interface{}{
+//   					FieldsToInclude: &[]interface{}{
 //   						&FieldForRerankingProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   						},

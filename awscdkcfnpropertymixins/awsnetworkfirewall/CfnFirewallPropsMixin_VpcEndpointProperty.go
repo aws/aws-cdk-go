@@ -11,7 +11,7 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   vpcEndpointProperty := &VpcEndpointProperty{
-//   	SubnetMappings: []interface{}{
+//   	SubnetMappings: &[]interface{}{
 //   		&SubnetMappingProperty{
 //   			IpAddressType: jsii.String("ipAddressType"),
 //   			SubnetId: jsii.String("subnetId"),

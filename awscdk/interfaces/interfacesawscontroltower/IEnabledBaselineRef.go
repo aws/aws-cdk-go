@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnabledBaseline.
-// Experimental.
 type IEnabledBaselineRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnabledBaseline resource.
-	// Experimental.
 	EnabledBaselineRef() *EnabledBaselineReference
 }
 

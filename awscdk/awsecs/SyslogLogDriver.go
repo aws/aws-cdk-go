@@ -16,13 +16,13 @@ import (
 //
 //   syslogLogDriver := awscdk.Aws_ecs.NewSyslogLogDriver(&SyslogLogDriverProps{
 //   	Address: jsii.String("address"),
-//   	Env: []*string{
+//   	Env: &[]*string{
 //   		jsii.String("env"),
 //   	},
 //   	EnvRegex: jsii.String("envRegex"),
 //   	Facility: jsii.String("facility"),
 //   	Format: jsii.String("format"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	Tag: jsii.String("tag"),

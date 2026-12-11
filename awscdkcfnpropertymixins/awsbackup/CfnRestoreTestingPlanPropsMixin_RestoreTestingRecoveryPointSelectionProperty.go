@@ -22,13 +22,13 @@ package awsbackup
 //
 //   restoreTestingRecoveryPointSelectionProperty := &RestoreTestingRecoveryPointSelectionProperty{
 //   	Algorithm: jsii.String("algorithm"),
-//   	ExcludeVaults: []*string{
+//   	ExcludeVaults: &[]*string{
 //   		jsii.String("excludeVaults"),
 //   	},
-//   	IncludeVaults: []*string{
+//   	IncludeVaults: &[]*string{
 //   		jsii.String("includeVaults"),
 //   	},
-//   	RecoveryPointTypes: []*string{
+//   	RecoveryPointTypes: &[]*string{
 //   		jsii.String("recoveryPointTypes"),
 //   	},
 //   	SelectionWindowDays: jsii.Number(123),

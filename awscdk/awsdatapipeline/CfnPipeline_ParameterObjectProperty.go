@@ -9,7 +9,7 @@ package awsdatapipeline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   parameterObjectProperty := &ParameterObjectProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&ParameterAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			StringValue: jsii.String("stringValue"),

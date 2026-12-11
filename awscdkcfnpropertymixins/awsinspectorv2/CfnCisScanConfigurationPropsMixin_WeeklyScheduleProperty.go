@@ -9,7 +9,7 @@ package awsinspectorv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   weeklyScheduleProperty := &WeeklyScheduleProperty{
-//   	Days: []*string{
+//   	Days: &[]*string{
 //   		jsii.String("days"),
 //   	},
 //   	StartTime: &TimeProperty{

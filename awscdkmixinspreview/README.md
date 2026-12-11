@@ -54,7 +54,7 @@ logGroup := logs.NewLogGroup(scope, jsii.String("DeliveryLogGroup"))
 // Configure log delivery using the mixin
 distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().ToLogGroup(logGroup, &CfnDistributionConnectionLogsLogGroupProps{
 	OutputFormat: cloudfrontMixins.CfnDistributionConnectionLogsOutputFormat.LogGroup_JSON,
-	RecordFields: []CfnDistributionConnectionLogsRecordFields{
+	RecordFields: &[]CfnDistributionConnectionLogsRecordFields{
 		cloudfrontMixins.CfnDistributionConnectionLogsRecordFields_CONNECTIONSTATUS,
 		cloudfrontMixins.CfnDistributionConnectionLogsRecordFields_CLIENTIP,
 		cloudfrontMixins.CfnDistributionConnectionLogsRecordFields_SERVERIP,
@@ -171,7 +171,7 @@ events.NewRule(scope, jsii.String("Rule"), &RuleProps{
 			Key: events.Match_Wildcard(jsii.String("uploads/*")),
 		},
 	}),
-	Targets: []IRuleTarget{
+	Targets: &[]IRuleTarget{
 		targets.NewLambdaFunction(fn),
 	},
 })
@@ -187,7 +187,7 @@ events.NewCfnRule(scope, jsii.String("CfnRule"), &CfnRuleProps{
 			Key: events.Match_*Wildcard(jsii.String("uploads/*")),
 		},
 	}),
-	Targets: []interface{}{
+	Targets: &[]interface{}{
 		&TargetProperty{
 			Arn: fn.functionArn,
 			Id: jsii.String("L1"),
@@ -220,7 +220,7 @@ bucketEvents := awscdkmixinspreview.BucketEvents_FromBucket(bucket)
 pattern := bucketEvents.ObjectCreatedPattern(&ObjectCreatedProps{
 	EventMetadata: &AWSEventMetadataProps{
 		Region: events.Match_Prefix(jsii.String("us-")),
-		Version: []*string{
+		Version: &[]*string{
 			jsii.String("0"),
 		},
 	},
@@ -242,42 +242,40 @@ var fn Function
 
 
 // Works with L2 Rule
-// Works with L2 Rule
 events.NewRule(scope, jsii.String("Rule"), &RuleProps{
 	EventPattern: awscdkmixinspreview.AWSAPICallViaCloudTrail_EventPattern(&AWSAPICallViaCloudTrailProps{
 		TlsDetails: &TlsDetails{
-			TlsVersion: []*string{
+			TlsVersion: &[]*string{
 				jsii.String("TLSv1.3"),
 			},
 		},
 		EventMetadata: &AWSEventMetadataProps{
-			Region: []*string{
+			Region: &[]*string{
 				jsii.String("us-east-1"),
 			},
 		},
 	}),
-	Targets: []IRuleTarget{
+	Targets: &[]IRuleTarget{
 		targets.NewLambdaFunction(fn),
 	},
 })
 
 // Also works with L1 CfnRule
-// Also works with L1 CfnRule
 events.NewCfnRule(scope, jsii.String("CfnRule"), &CfnRuleProps{
 	State: jsii.String("ENABLED"),
 	EventPattern: awscdkmixinspreview.AWSAPICallViaCloudTrail_*EventPattern(&AWSAPICallViaCloudTrailProps{
 		TlsDetails: &TlsDetails{
-			TlsVersion: []*string{
+			TlsVersion: &[]*string{
 				jsii.String("TLSv1.3"),
 			},
 		},
 		EventMetadata: &AWSEventMetadataProps{
-			Region: []*string{
+			Region: &[]*string{
 				jsii.String("us-east-1"),
 			},
 		},
 	}),
-	Targets: []interface{}{
+	Targets: &[]interface{}{
 		&TargetProperty{
 			Arn: fn.functionArn,
 			Id: jsii.String("L1"),
@@ -306,7 +304,7 @@ import events "github.com/aws/aws-cdk-go/awscdk"
 pattern := awscdkmixinspreview.AWSAPICallViaCloudTrail_EventPattern(&AWSAPICallViaCloudTrailProps{
 	EventMetadata: &AWSEventMetadataProps{
 		Region: events.Match_Prefix(jsii.String("us-")),
-		Version: []*string{
+		Version: &[]*string{
 			jsii.String("0"),
 		},
 	},

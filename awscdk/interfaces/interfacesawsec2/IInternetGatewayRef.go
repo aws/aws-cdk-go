@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InternetGateway.
-// Experimental.
 type IInternetGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InternetGateway resource.
-	// Experimental.
 	InternetGatewayRef() *InternetGatewayReference
 }
 

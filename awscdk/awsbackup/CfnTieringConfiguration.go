@@ -20,9 +20,9 @@ import (
 //
 //   cfnTieringConfiguration := awscdk.Aws_backup.NewCfnTieringConfiguration(this, jsii.String("MyCfnTieringConfiguration"), &CfnTieringConfigurationProps{
 //   	BackupVaultName: jsii.String("backupVaultName"),
-//   	ResourceSelection: []interface{}{
+//   	ResourceSelection: &[]interface{}{
 //   		&ResourceSelectionProperty{
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				jsii.String("resources"),
 //   			},
 //   			ResourceType: jsii.String("resourceType"),

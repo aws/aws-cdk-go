@@ -7,7 +7,7 @@ package previewawsbedrockmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnKnowledgeBaseTracesXRayProps := &CfnKnowledgeBaseTracesXRayProps{
-//   	RecordFields: []CfnKnowledgeBaseTracesRecordFields{
+//   	RecordFields: &[]CfnKnowledgeBaseTracesRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnKnowledgeBaseTracesRecordFields_TIMESTAMP,
 //   	},
 //   }

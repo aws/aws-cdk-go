@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DefaultViewAssociation.
-// Experimental.
 type IDefaultViewAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DefaultViewAssociation resource.
-	// Experimental.
 	DefaultViewAssociationRef() *DefaultViewAssociationReference
 }
 

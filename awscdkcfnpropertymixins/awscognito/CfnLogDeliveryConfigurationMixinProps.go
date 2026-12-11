@@ -9,7 +9,7 @@ package awscognito
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnLogDeliveryConfigurationMixinProps := &CfnLogDeliveryConfigurationMixinProps{
-//   	LogConfigurations: []interface{}{
+//   	LogConfigurations: &[]interface{}{
 //   		&LogConfigurationProperty{
 //   			CloudWatchLogsConfiguration: &CloudWatchLogsConfigurationProperty{
 //   				LogGroupArn: jsii.String("logGroupArn"),

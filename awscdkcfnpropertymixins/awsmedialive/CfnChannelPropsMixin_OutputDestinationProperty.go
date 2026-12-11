@@ -12,16 +12,16 @@ package awsmedialive
 //
 //   outputDestinationProperty := &OutputDestinationProperty{
 //   	Id: jsii.String("id"),
-//   	LogicalInterfaceNames: []*string{
+//   	LogicalInterfaceNames: &[]*string{
 //   		jsii.String("logicalInterfaceNames"),
 //   	},
-//   	MediaConnectRouterSettings: []interface{}{
+//   	MediaConnectRouterSettings: &[]interface{}{
 //   		&MediaConnectRouterOutputDestinationSettingsProperty{
 //   			EncryptionType: jsii.String("encryptionType"),
 //   			SecretArn: jsii.String("secretArn"),
 //   		},
 //   	},
-//   	MediaPackageSettings: []interface{}{
+//   	MediaPackageSettings: &[]interface{}{
 //   		&MediaPackageOutputDestinationSettingsProperty{
 //   			ChannelEndpointId: jsii.String("channelEndpointId"),
 //   			ChannelGroup: jsii.String("channelGroup"),
@@ -34,7 +34,7 @@ package awsmedialive
 //   		MultiplexId: jsii.String("multiplexId"),
 //   		ProgramName: jsii.String("programName"),
 //   	},
-//   	Settings: []interface{}{
+//   	Settings: &[]interface{}{
 //   		&OutputDestinationSettingsProperty{
 //   			PasswordParam: jsii.String("passwordParam"),
 //   			StreamName: jsii.String("streamName"),
@@ -43,7 +43,7 @@ package awsmedialive
 //   			VirtualSourceAddress: jsii.String("virtualSourceAddress"),
 //   		},
 //   	},
-//   	SrtSettings: []interface{}{
+//   	SrtSettings: &[]interface{}{
 //   		&SrtOutputDestinationSettingsProperty{
 //   			ConnectionMode: jsii.String("connectionMode"),
 //   			EncryptionPassphraseSecretArn: jsii.String("encryptionPassphraseSecretArn"),

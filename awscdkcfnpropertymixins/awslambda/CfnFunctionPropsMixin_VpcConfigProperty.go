@@ -16,10 +16,10 @@ package awslambda
 //
 //   vpcConfigProperty := &VpcConfigProperty{
 //   	Ipv6AllowedForDualStack: jsii.Boolean(false),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

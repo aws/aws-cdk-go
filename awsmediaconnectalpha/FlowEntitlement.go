@@ -22,7 +22,7 @@ import (
 //
 //   awsmediaconnectalpha.NewFlowEntitlement(stack, jsii.String("MyEntitlement"), &FlowEntitlementProps{
 //   	Flow: Flow,
-//   	Subscribers: []*string{
+//   	Subscribers: &[]*string{
 //   		jsii.String("111122223333"),
 //   	},
 //   	Description: jsii.String("Grant partner access to live feed"),

@@ -20,7 +20,7 @@ package awsapplicationsignals
 //   	Id: jsii.String("id"),
 //   	MetricStat: &MetricStatProperty{
 //   		Metric: &MetricProperty{
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&DimensionProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

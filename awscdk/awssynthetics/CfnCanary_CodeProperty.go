@@ -11,10 +11,10 @@ package awssynthetics
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   codeProperty := &CodeProperty{
-//   	BlueprintTypes: []*string{
+//   	BlueprintTypes: &[]*string{
 //   		jsii.String("blueprintTypes"),
 //   	},
-//   	Dependencies: []interface{}{
+//   	Dependencies: &[]interface{}{
 //   		&DependencyProperty{
 //   			Reference: jsii.String("reference"),
 //

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessGrant.
-// Experimental.
 type IAccessGrantRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessGrant resource.
-	// Experimental.
 	AccessGrantRef() *AccessGrantReference
 }
 

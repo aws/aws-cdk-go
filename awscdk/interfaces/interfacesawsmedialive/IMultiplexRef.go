@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Multiplex.
-// Experimental.
 type IMultiplexRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Multiplex resource.
-	// Experimental.
 	MultiplexRef() *MultiplexReference
 }
 

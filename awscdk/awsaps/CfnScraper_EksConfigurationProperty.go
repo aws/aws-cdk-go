@@ -10,12 +10,12 @@ package awsaps
 //
 //   eksConfigurationProperty := &EksConfigurationProperty{
 //   	ClusterArn: jsii.String("clusterArn"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //
 //   	// the properties below are optional
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   }

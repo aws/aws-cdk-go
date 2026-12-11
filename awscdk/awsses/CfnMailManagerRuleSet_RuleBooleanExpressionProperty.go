@@ -16,7 +16,7 @@ package awsses
 //   		},
 //   		Attribute: jsii.String("attribute"),
 //   		IsInAddressList: &RuleIsInAddressListProperty{
-//   			AddressLists: []*string{
+//   			AddressLists: &[]*string{
 //   				jsii.String("addressLists"),
 //   			},
 //   			Attribute: jsii.String("attribute"),

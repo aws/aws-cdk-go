@@ -18,7 +18,7 @@ package awsbedrockagentcore
 //   	StreamingConfiguration: &StreamingConfigurationProperty{
 //   		EnableResponseStreaming: jsii.Boolean(false),
 //   	},
-//   	SupportedVersions: []*string{
+//   	SupportedVersions: &[]*string{
 //   		jsii.String("supportedVersions"),
 //   	},
 //   }

@@ -23,9 +23,18 @@ import (
 //   cfnPaymentConnectorPropsMixin := awscdkcfnpropertymixins.Aws_bedrockagentcore.NewCfnPaymentConnectorPropsMixin(&CfnPaymentConnectorMixinProps{
 //   	ConnectorName: jsii.String("connectorName"),
 //   	ConnectorType: jsii.String("connectorType"),
-//   	CredentialProviderConfigurations: []interface{}{
+//   	CredentialProviderConfigurations: &[]interface{}{
 //   		&CredentialsProviderConfigurationProperty{
+//   			AmazonPay: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
 //   			CoinbaseCdp: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
+//   			PayPal: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
+//   			Stripe: &PaymentCredentialProviderConfigurationProperty{
 //   				CredentialProviderArn: jsii.String("credentialProviderArn"),
 //   			},
 //   			StripePrivy: &PaymentCredentialProviderConfigurationProperty{

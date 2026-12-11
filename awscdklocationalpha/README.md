@@ -97,7 +97,7 @@ var tracker Tracker
 
 tracker := location.NewTracker(this, jsii.String("Tracker"), &TrackerProps{
 	TrackerName: jsii.String("MyTracker"),
-	GeofenceCollections: []IGeofenceCollection{
+	GeofenceCollections: &[]IGeofenceCollection{
 		geofenceCollection,
 	},
 })
@@ -117,13 +117,13 @@ To create an API key, define an `ApiKey`:
 ```go
 location.NewApiKey(this, jsii.String("APIKeyAny"), &ApiKeyProps{
 	// specify allowed actions
-	AllowMapsActions: []AllowMapsAction{
+	AllowMapsActions: &[]AllowMapsAction{
 		location.AllowMapsAction_GET_STATIC_MAP,
 	},
-	AllowPlacesActions: []AllowPlacesAction{
+	AllowPlacesActions: &[]AllowPlacesAction{
 		location.AllowPlacesAction_GET_PLACE,
 	},
-	AllowRoutesActions: []AllowRoutesAction{
+	AllowRoutesActions: &[]AllowRoutesAction{
 		location.AllowRoutesAction_CALCULATE_ISOLINES,
 	},
 })
@@ -153,7 +153,7 @@ To create a map, define a `Map`:
 location.NewMap(this, jsii.String("Map"), &MapProps{
 	MapName: jsii.String("my-map"),
 	Style: location.Style_VECTOR_ESRI_NAVIGATION,
-	CustomLayers: []pOI{
+	CustomLayers: &[]pOI{
 		location.CustomLayer_*pOI,
 	},
 })

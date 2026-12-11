@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MailManagerAddonInstance.
-// Experimental.
 type IMailManagerAddonInstanceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MailManagerAddonInstance resource.
-	// Experimental.
 	MailManagerAddonInstanceRef() *MailManagerAddonInstanceReference
 }
 

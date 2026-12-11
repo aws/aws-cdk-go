@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Lexicon.
-// Experimental.
 type ILexiconRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Lexicon resource.
-	// Experimental.
 	LexiconRef() *LexiconReference
 }
 

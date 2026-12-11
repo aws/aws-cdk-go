@@ -14,7 +14,7 @@ package awsstepfunctionstasks
 //
 //   configurationProperty := &ConfigurationProperty{
 //   	Classification: jsii.String("classification"),
-//   	Configurations: []ConfigurationProperty{
+//   	Configurations: &[]ConfigurationProperty{
 //   		configurationProperty_,
 //   	},
 //   	Properties: map[string]*string{

@@ -27,7 +27,7 @@ import (
 //   	// the properties below are optional
 //   	MonitorDimension: jsii.String("monitorDimension"),
 //   	MonitorSpecification: jsii.String("monitorSpecification"),
-//   	ResourceTags: []ResourceTagProperty{
+//   	ResourceTags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

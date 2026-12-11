@@ -14,7 +14,7 @@ import (
 //   cfnDevicePoolProps := &CfnDevicePoolProps{
 //   	Name: jsii.String("name"),
 //   	ProjectArn: jsii.String("projectArn"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			Attribute: jsii.String("attribute"),
 //   			Operator: jsii.String("operator"),
@@ -25,7 +25,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	MaxDevices: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

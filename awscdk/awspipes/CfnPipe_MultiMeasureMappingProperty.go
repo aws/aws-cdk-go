@@ -11,7 +11,7 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   multiMeasureMappingProperty := &MultiMeasureMappingProperty{
-//   	MultiMeasureAttributeMappings: []interface{}{
+//   	MultiMeasureAttributeMappings: &[]interface{}{
 //   		&MultiMeasureAttributeMappingProperty{
 //   			MeasureValue: jsii.String("measureValue"),
 //   			MeasureValueType: jsii.String("measureValueType"),

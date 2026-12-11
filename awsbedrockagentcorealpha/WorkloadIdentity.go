@@ -24,7 +24,7 @@ import (
 //   import bedrock_agentcore_alpha "github.com/aws/aws-cdk-go/awsbedrockagentcorealpha"
 //
 //   workloadIdentity := bedrock_agentcore_alpha.NewWorkloadIdentity(this, jsii.String("MyWorkloadIdentity"), &WorkloadIdentityProps{
-//   	AllowedResourceOauth2ReturnUrls: []*string{
+//   	AllowedResourceOauth2ReturnUrls: &[]*string{
 //   		jsii.String("allowedResourceOauth2ReturnUrls"),
 //   	},
 //   	Tags: map[string]*string{

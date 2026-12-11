@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DirectConnectGatewayAssociation.
-// Experimental.
 type IDirectConnectGatewayAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DirectConnectGatewayAssociation resource.
-	// Experimental.
 	DirectConnectGatewayAssociationRef() *DirectConnectGatewayAssociationReference
 }
 

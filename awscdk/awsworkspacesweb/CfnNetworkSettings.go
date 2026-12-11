@@ -25,16 +25,16 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnNetworkSettings := awscdk.Aws_workspacesweb.NewCfnNetworkSettings(this, jsii.String("MyCfnNetworkSettings"), &CfnNetworkSettingsProps{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

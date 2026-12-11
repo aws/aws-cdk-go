@@ -14,7 +14,7 @@ package awsmediapackage
 //   	// the properties below are optional
 //   	AdMarkers: jsii.String("adMarkers"),
 //   	AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   	AdTriggers: []*string{
+//   	AdTriggers: &[]*string{
 //   		jsii.String("adTriggers"),
 //   	},
 //   	IncludeIframeOnlyStream: jsii.Boolean(false),

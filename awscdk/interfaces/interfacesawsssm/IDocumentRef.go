@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Document.
-// Experimental.
 type IDocumentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Document resource.
-	// Experimental.
 	DocumentRef() *DocumentReference
 }
 

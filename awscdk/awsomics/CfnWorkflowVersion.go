@@ -33,13 +33,13 @@ import (
 //   	// the properties below are optional
 //   	Accelerators: jsii.String("accelerators"),
 //   	ContainerRegistryMap: &ContainerRegistryMapProperty{
-//   		ImageMappings: []interface{}{
+//   		ImageMappings: &[]interface{}{
 //   			&ImageMappingProperty{
 //   				DestinationImage: jsii.String("destinationImage"),
 //   				SourceImage: jsii.String("sourceImage"),
 //   			},
 //   		},
-//   		RegistryMappings: []interface{}{
+//   		RegistryMappings: &[]interface{}{
 //   			&RegistryMappingProperty{
 //   				EcrAccountId: jsii.String("ecrAccountId"),
 //   				EcrRepositoryPrefix: jsii.String("ecrRepositoryPrefix"),
@@ -51,7 +51,7 @@ import (
 //   	ContainerRegistryMapUri: jsii.String("containerRegistryMapUri"),
 //   	DefinitionRepository: &DefinitionRepositoryProperty{
 //   		ConnectionArn: jsii.String("connectionArn"),
-//   		ExcludeFilePatterns: []*string{
+//   		ExcludeFilePatterns: &[]*string{
 //   			jsii.String("excludeFilePatterns"),
 //   		},
 //   		FullRepositoryId: jsii.String("fullRepositoryId"),
@@ -66,8 +66,8 @@ import (
 //   	Main: jsii.String("main"),
 //   	ParameterTemplate: map[string]interface{}{
 //   		"parameterTemplateKey": &WorkflowParameterProperty{
-//   			"description": jsii.String("description"),
-//   			"optional": jsii.Boolean(false),
+//   			Description: jsii.String("description"),
+//   			Optional: jsii.Boolean(false),
 //   		},
 //   	},
 //   	ParameterTemplatePath: jsii.String("parameterTemplatePath"),

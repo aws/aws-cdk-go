@@ -9,11 +9,11 @@ package awsrds
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   optionConfigurationProperty := &OptionConfigurationProperty{
-//   	DbSecurityGroupMemberships: []*string{
+//   	DbSecurityGroupMemberships: &[]*string{
 //   		jsii.String("dbSecurityGroupMemberships"),
 //   	},
 //   	OptionName: jsii.String("optionName"),
-//   	OptionSettings: []interface{}{
+//   	OptionSettings: &[]interface{}{
 //   		&OptionSettingProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -21,7 +21,7 @@ package awsrds
 //   	},
 //   	OptionVersion: jsii.String("optionVersion"),
 //   	Port: jsii.Number(123),
-//   	VpcSecurityGroupMemberships: []*string{
+//   	VpcSecurityGroupMemberships: &[]*string{
 //   		jsii.String("vpcSecurityGroupMemberships"),
 //   	},
 //   }

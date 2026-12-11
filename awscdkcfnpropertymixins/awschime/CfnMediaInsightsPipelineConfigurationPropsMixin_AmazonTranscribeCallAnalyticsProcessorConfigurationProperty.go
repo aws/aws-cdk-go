@@ -7,7 +7,7 @@ package awschime
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   amazonTranscribeCallAnalyticsProcessorConfigurationProperty := &AmazonTranscribeCallAnalyticsProcessorConfigurationProperty{
-//   	CallAnalyticsStreamCategories: []*string{
+//   	CallAnalyticsStreamCategories: &[]*string{
 //   		jsii.String("callAnalyticsStreamCategories"),
 //   	},
 //   	ContentIdentificationType: jsii.String("contentIdentificationType"),

@@ -7,7 +7,7 @@ package previewawspcsmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnClusterPcsSchedulerLogsDestProps := &CfnClusterPcsSchedulerLogsDestProps{
-//   	RecordFields: []CfnClusterPcsSchedulerLogsRecordFields{
+//   	RecordFields: &[]CfnClusterPcsSchedulerLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnClusterPcsSchedulerLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

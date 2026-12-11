@@ -28,7 +28,7 @@ package awsmedialivealpha
 //   	Input: input,
 //
 //   	// the properties below are optional
-//   	AudioSelectors: []AudioSelector{
+//   	AudioSelectors: &[]AudioSelector{
 //   		audioSelector,
 //   	},
 //   	AutomaticInputFailover: &AutomaticInputFailover{
@@ -36,12 +36,12 @@ package awsmedialivealpha
 //
 //   		// the properties below are optional
 //   		ErrorClearTime: cdk.Duration_Minutes(jsii.Number(30)),
-//   		FailoverConditions: []FailoverCondition{
+//   		FailoverConditions: &[]FailoverCondition{
 //   			failoverCondition,
 //   		},
 //   		InputPreference: inputPreference,
 //   	},
-//   	CaptionSelectors: []CaptionSelector{
+//   	CaptionSelectors: &[]CaptionSelector{
 //   		captionSelector,
 //   	},
 //   	DeblockFilter: jsii.Boolean(false),
@@ -49,7 +49,7 @@ package awsmedialivealpha
 //   	FilterStrength: jsii.Number(123),
 //   	InputAttachmentName: jsii.String("inputAttachmentName"),
 //   	InputFilter: inputFilter,
-//   	LogicalInterfaceNames: []*string{
+//   	LogicalInterfaceNames: &[]*string{
 //   		jsii.String("logicalInterfaceNames"),
 //   	},
 //   	NetworkInputSettings: &NetworkInputSettings{

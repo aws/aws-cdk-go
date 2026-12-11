@@ -9,7 +9,7 @@ package previewawss3events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   bucket := &Bucket{
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

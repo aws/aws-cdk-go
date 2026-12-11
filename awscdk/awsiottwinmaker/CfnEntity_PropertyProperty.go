@@ -19,7 +19,7 @@ package awsiottwinmaker
 //   		DoubleValue: jsii.Number(123),
 //   		Expression: jsii.String("expression"),
 //   		IntegerValue: jsii.Number(123),
-//   		ListValue: []interface{}{
+//   		ListValue: &[]interface{}{
 //   			dataValueProperty_,
 //   		},
 //   		LongValue: jsii.Number(123),

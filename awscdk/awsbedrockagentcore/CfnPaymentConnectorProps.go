@@ -14,9 +14,18 @@ package awsbedrockagentcore
 //   	PaymentManagerId: jsii.String("paymentManagerId"),
 //
 //   	// the properties below are optional
-//   	CredentialProviderConfigurations: []interface{}{
+//   	CredentialProviderConfigurations: &[]interface{}{
 //   		&CredentialsProviderConfigurationProperty{
+//   			AmazonPay: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
 //   			CoinbaseCdp: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
+//   			PayPal: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
+//   			Stripe: &PaymentCredentialProviderConfigurationProperty{
 //   				CredentialProviderArn: jsii.String("credentialProviderArn"),
 //   			},
 //   			StripePrivy: &PaymentCredentialProviderConfigurationProperty{

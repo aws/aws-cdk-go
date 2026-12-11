@@ -9,7 +9,7 @@ package awscdk
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   copyOptions := &CopyOptions{
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
 //   	Follow: cdk.SymlinkFollowMode_NEVER,

@@ -13,7 +13,7 @@ import (
 //
 //
 //   dashboard.AddWidgets(cloudwatch.NewGaugeWidget(&GaugeWidgetProps{
-//   	Metrics: []IMetric{
+//   	Metrics: &[]IMetric{
 //   		gaugeMetric,
 //   	},
 //   	LeftYAxis: &YAxisProps{

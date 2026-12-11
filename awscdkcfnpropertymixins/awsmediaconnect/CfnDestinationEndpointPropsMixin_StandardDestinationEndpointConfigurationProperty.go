@@ -11,14 +11,14 @@ package awsmediaconnect
 //   standardDestinationEndpointConfigurationProperty := &StandardDestinationEndpointConfigurationProperty{
 //   	DestinationNetworkingConfiguration: &StandardDestinationEndpointNetworkingConfigurationProperty{
 //   		Public: &PublicDestinationEndpointNetworkingConfigurationProperty{
-//   			DestinationAllowRules: []interface{}{
+//   			DestinationAllowRules: &[]interface{}{
 //   				&PublicDestinationEndpointNetworkingConfigurationAllowRuleProperty{
 //   					Cidr: jsii.String("cidr"),
 //   				},
 //   			},
 //   		},
 //   		Vpc: &VpcDestinationEndpointNetworkingConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
 //   			SubnetId: jsii.String("subnetId"),

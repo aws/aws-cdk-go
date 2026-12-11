@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserPoolUICustomizationAttachment.
-// Experimental.
 type IUserPoolUICustomizationAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserPoolUICustomizationAttachment resource.
-	// Experimental.
 	UserPoolUiCustomizationAttachmentRef() *UserPoolUICustomizationAttachmentReference
 }
 

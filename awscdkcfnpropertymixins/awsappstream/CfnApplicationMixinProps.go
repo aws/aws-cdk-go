@@ -13,7 +13,7 @@ import (
 //
 //   cfnApplicationMixinProps := &CfnApplicationMixinProps{
 //   	AppBlockArn: jsii.String("appBlockArn"),
-//   	AttributesToDelete: []*string{
+//   	AttributesToDelete: &[]*string{
 //   		jsii.String("attributesToDelete"),
 //   	},
 //   	Description: jsii.String("description"),
@@ -22,16 +22,16 @@ import (
 //   		S3Bucket: jsii.String("s3Bucket"),
 //   		S3Key: jsii.String("s3Key"),
 //   	},
-//   	InstanceFamilies: []*string{
+//   	InstanceFamilies: &[]*string{
 //   		jsii.String("instanceFamilies"),
 //   	},
 //   	LaunchParameters: jsii.String("launchParameters"),
 //   	LaunchPath: jsii.String("launchPath"),
 //   	Name: jsii.String("name"),
-//   	Platforms: []*string{
+//   	Platforms: &[]*string{
 //   		jsii.String("platforms"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,10 +9,10 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   firewallPolicyProperty := &FirewallPolicyProperty{
-//   	StatelessDefaultActions: []*string{
+//   	StatelessDefaultActions: &[]*string{
 //   		jsii.String("statelessDefaultActions"),
 //   	},
-//   	StatelessFragmentDefaultActions: []*string{
+//   	StatelessFragmentDefaultActions: &[]*string{
 //   		jsii.String("statelessFragmentDefaultActions"),
 //   	},
 //
@@ -33,18 +33,18 @@ package awsnetworkfirewall
 //   		DnsFirewallRuleGroupId: jsii.String("dnsFirewallRuleGroupId"),
 //
 //   		// the properties below are optional
-//   		BypassDestinationValidationIpRanges: []interface{}{
+//   		BypassDestinationValidationIpRanges: &[]interface{}{
 //   			&AddressProperty{
 //   				AddressDefinition: jsii.String("addressDefinition"),
 //   			},
 //   		},
-//   		SourceIpRanges: []interface{}{
+//   		SourceIpRanges: &[]interface{}{
 //   			&AddressProperty{
 //   				AddressDefinition: jsii.String("addressDefinition"),
 //   			},
 //   		},
 //   	},
-//   	StatefulDefaultActions: []*string{
+//   	StatefulDefaultActions: &[]*string{
 //   		jsii.String("statefulDefaultActions"),
 //   	},
 //   	StatefulEngineOptions: &StatefulEngineOptionsProperty{
@@ -54,7 +54,7 @@ package awsnetworkfirewall
 //   		RuleOrder: jsii.String("ruleOrder"),
 //   		StreamExceptionPolicy: jsii.String("streamExceptionPolicy"),
 //   	},
-//   	StatefulRuleGroupReferences: []interface{}{
+//   	StatefulRuleGroupReferences: &[]interface{}{
 //   		&StatefulRuleGroupReferenceProperty{
 //   			ResourceArn: jsii.String("resourceArn"),
 //
@@ -66,11 +66,11 @@ package awsnetworkfirewall
 //   			Priority: jsii.Number(123),
 //   		},
 //   	},
-//   	StatelessCustomActions: []interface{}{
+//   	StatelessCustomActions: &[]interface{}{
 //   		&CustomActionProperty{
 //   			ActionDefinition: &ActionDefinitionProperty{
 //   				PublishMetricAction: &PublishMetricActionProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Value: jsii.String("value"),
 //   						},
@@ -80,7 +80,7 @@ package awsnetworkfirewall
 //   			ActionName: jsii.String("actionName"),
 //   		},
 //   	},
-//   	StatelessRuleGroupReferences: []interface{}{
+//   	StatelessRuleGroupReferences: &[]interface{}{
 //   		&StatelessRuleGroupReferenceProperty{
 //   			Priority: jsii.Number(123),
 //   			ResourceArn: jsii.String("resourceArn"),

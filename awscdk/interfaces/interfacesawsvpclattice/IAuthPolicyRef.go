@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AuthPolicy.
-// Experimental.
 type IAuthPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AuthPolicy resource.
-	// Experimental.
 	AuthPolicyRef() *AuthPolicyReference
 }
 

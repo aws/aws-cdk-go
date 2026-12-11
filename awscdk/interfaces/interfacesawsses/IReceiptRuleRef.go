@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReceiptRule.
-// Experimental.
 type IReceiptRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReceiptRule resource.
-	// Experimental.
 	ReceiptRuleRef() *ReceiptRuleReference
 }
 

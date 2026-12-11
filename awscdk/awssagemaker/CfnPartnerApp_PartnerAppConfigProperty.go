@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   partnerAppConfigProperty := &PartnerAppConfigProperty{
-//   	AdminUsers: []*string{
+//   	AdminUsers: &[]*string{
 //   		jsii.String("adminUsers"),
 //   	},
 //   	Arguments: map[string]*string{

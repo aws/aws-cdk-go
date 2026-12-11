@@ -34,7 +34,7 @@ import (
 //   		Name: jsii.String("name"),
 //   	},
 //   	SchemaDefinition: jsii.String("schemaDefinition"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

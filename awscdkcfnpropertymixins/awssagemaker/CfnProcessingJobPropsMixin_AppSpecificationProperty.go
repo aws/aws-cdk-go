@@ -9,10 +9,10 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   appSpecificationProperty := &AppSpecificationProperty{
-//   	ContainerArguments: []*string{
+//   	ContainerArguments: &[]*string{
 //   		jsii.String("containerArguments"),
 //   	},
-//   	ContainerEntrypoint: []*string{
+//   	ContainerEntrypoint: &[]*string{
 //   		jsii.String("containerEntrypoint"),
 //   	},
 //   	ImageUri: jsii.String("imageUri"),

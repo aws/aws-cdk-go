@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AutomationRuleV2.
-// Experimental.
 type IAutomationRuleV2Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AutomationRuleV2 resource.
-	// Experimental.
 	AutomationRuleV2Ref() *AutomationRuleV2Reference
 }
 

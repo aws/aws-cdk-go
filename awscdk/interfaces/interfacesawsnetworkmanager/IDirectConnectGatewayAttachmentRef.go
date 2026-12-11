@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DirectConnectGatewayAttachment.
-// Experimental.
 type IDirectConnectGatewayAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DirectConnectGatewayAttachment resource.
-	// Experimental.
 	DirectConnectGatewayAttachmentRef() *DirectConnectGatewayAttachmentReference
 }
 

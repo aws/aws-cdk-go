@@ -13,7 +13,7 @@ package cxapi
 //   	LoadBalancerArn: jsii.String("loadBalancerArn"),
 //   	LoadBalancerCanonicalHostedZoneId: jsii.String("loadBalancerCanonicalHostedZoneId"),
 //   	LoadBalancerDnsName: jsii.String("loadBalancerDnsName"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),

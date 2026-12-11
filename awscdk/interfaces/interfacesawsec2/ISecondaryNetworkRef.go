@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecondaryNetwork.
-// Experimental.
 type ISecondaryNetworkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecondaryNetwork resource.
-	// Experimental.
 	SecondaryNetworkRef() *SecondaryNetworkReference
 }
 

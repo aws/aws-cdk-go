@@ -20,20 +20,20 @@ import (
 //
 //   cfnRuleset := awscdk.Aws_databrew.NewCfnRuleset(this, jsii.String("MyCfnRuleset"), &CfnRulesetProps{
 //   	Name: jsii.String("name"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			CheckExpression: jsii.String("checkExpression"),
 //   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			ColumnSelectors: []interface{}{
+//   			ColumnSelectors: &[]interface{}{
 //   				&ColumnSelectorProperty{
 //   					Name: jsii.String("name"),
 //   					Regex: jsii.String("regex"),
 //   				},
 //   			},
 //   			Disabled: jsii.Boolean(false),
-//   			SubstitutionMap: []interface{}{
+//   			SubstitutionMap: &[]interface{}{
 //   				&SubstitutionValueProperty{
 //   					Value: jsii.String("value"),
 //   					ValueReference: jsii.String("valueReference"),
@@ -52,7 +52,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

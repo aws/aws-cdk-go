@@ -18,7 +18,7 @@ import (
 //   // default integration (send message)
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/default"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpSqsIntegration(jsii.String("defaultIntegration"), &HttpSqsIntegrationProps{
@@ -28,7 +28,7 @@ import (
 //   // send message integration
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/send-message"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpSqsIntegration(jsii.String("sendMessageIntegration"), &HttpSqsIntegrationProps{
@@ -39,7 +39,7 @@ import (
 //   // receive message integration
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/receive-message"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpSqsIntegration(jsii.String("receiveMessageIntegration"), &HttpSqsIntegrationProps{
@@ -50,7 +50,7 @@ import (
 //   // delete message integration
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/delete-message"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpSqsIntegration(jsii.String("deleteMessageIntegration"), &HttpSqsIntegrationProps{
@@ -61,7 +61,7 @@ import (
 //   // purge queue integration
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/purge-queue"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpSqsIntegration(jsii.String("purgeQueueIntegration"), &HttpSqsIntegrationProps{

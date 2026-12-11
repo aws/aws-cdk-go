@@ -14,7 +14,7 @@ import (
 //   cfnLifecyclePolicyMixinProps := &CfnLifecyclePolicyMixinProps{
 //   	CopyTags: jsii.Boolean(false),
 //   	CreateInterval: jsii.Number(123),
-//   	CrossRegionCopyTargets: []interface{}{
+//   	CrossRegionCopyTargets: &[]interface{}{
 //   		&CrossRegionCopyTargetProperty{
 //   			TargetRegion: jsii.String("targetRegion"),
 //   		},
@@ -23,22 +23,22 @@ import (
 //   	Description: jsii.String("description"),
 //   	Exclusions: &ExclusionsProperty{
 //   		ExcludeBootVolumes: jsii.Boolean(false),
-//   		ExcludeTags: []interface{}{
+//   		ExcludeTags: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ExcludeVolumeTypes: []*string{
+//   		ExcludeVolumeTypes: &[]*string{
 //   			jsii.String("excludeVolumeTypes"),
 //   		},
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	ExtendDeletion: jsii.Boolean(false),
 //   	PolicyDetails: &PolicyDetailsProperty{
-//   		Actions: []interface{}{
+//   		Actions: &[]interface{}{
 //   			&ActionProperty{
-//   				CrossRegionCopy: []interface{}{
+//   				CrossRegionCopy: &[]interface{}{
 //   					&CrossRegionCopyActionProperty{
 //   						EncryptionConfiguration: &EncryptionConfigurationProperty{
 //   							CmkArn: jsii.String("cmkArn"),
@@ -56,7 +56,7 @@ import (
 //   		},
 //   		CopyTags: jsii.Boolean(false),
 //   		CreateInterval: jsii.Number(123),
-//   		CrossRegionCopyTargets: []interface{}{
+//   		CrossRegionCopyTargets: &[]interface{}{
 //   			&CrossRegionCopyTargetProperty{
 //   				TargetRegion: jsii.String("targetRegion"),
 //   			},
@@ -65,7 +65,7 @@ import (
 //   			Parameters: &EventParametersProperty{
 //   				DescriptionRegex: jsii.String("descriptionRegex"),
 //   				EventType: jsii.String("eventType"),
-//   				SnapshotOwner: []*string{
+//   				SnapshotOwner: &[]*string{
 //   					jsii.String("snapshotOwner"),
 //   				},
 //   			},
@@ -73,20 +73,20 @@ import (
 //   		},
 //   		Exclusions: &ExclusionsProperty{
 //   			ExcludeBootVolumes: jsii.Boolean(false),
-//   			ExcludeTags: []interface{}{
+//   			ExcludeTags: &[]interface{}{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			ExcludeVolumeTypes: []*string{
+//   			ExcludeVolumeTypes: &[]*string{
 //   				jsii.String("excludeVolumeTypes"),
 //   			},
 //   		},
 //   		ExtendDeletion: jsii.Boolean(false),
 //   		Parameters: &ParametersProperty{
 //   			ExcludeBootVolume: jsii.Boolean(false),
-//   			ExcludeDataVolumeTags: []interface{}{
+//   			ExcludeDataVolumeTags: &[]interface{}{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -96,15 +96,15 @@ import (
 //   		},
 //   		PolicyLanguage: jsii.String("policyLanguage"),
 //   		PolicyType: jsii.String("policyType"),
-//   		ResourceLocations: []*string{
+//   		ResourceLocations: &[]*string{
 //   			jsii.String("resourceLocations"),
 //   		},
 //   		ResourceType: jsii.String("resourceType"),
-//   		ResourceTypes: []*string{
+//   		ResourceTypes: &[]*string{
 //   			jsii.String("resourceTypes"),
 //   		},
 //   		RetainInterval: jsii.Number(123),
-//   		Schedules: []interface{}{
+//   		Schedules: &[]interface{}{
 //   			&ScheduleProperty{
 //   				ArchiveRule: &ArchiveRuleProperty{
 //   					RetainRule: &ArchiveRetainRuleProperty{
@@ -121,23 +121,23 @@ import (
 //   					Interval: jsii.Number(123),
 //   					IntervalUnit: jsii.String("intervalUnit"),
 //   					Location: jsii.String("location"),
-//   					Scripts: []interface{}{
+//   					Scripts: &[]interface{}{
 //   						&ScriptProperty{
 //   							ExecuteOperationOnScriptFailure: jsii.Boolean(false),
 //   							ExecutionHandler: jsii.String("executionHandler"),
 //   							ExecutionHandlerService: jsii.String("executionHandlerService"),
 //   							ExecutionTimeout: jsii.Number(123),
 //   							MaximumRetryCount: jsii.Number(123),
-//   							Stages: []*string{
+//   							Stages: &[]*string{
 //   								jsii.String("stages"),
 //   							},
 //   						},
 //   					},
-//   					Times: []*string{
+//   					Times: &[]*string{
 //   						jsii.String("times"),
 //   					},
 //   				},
-//   				CrossRegionCopyRules: []interface{}{
+//   				CrossRegionCopyRules: &[]interface{}{
 //   					&CrossRegionCopyRuleProperty{
 //   						CmkArn: jsii.String("cmkArn"),
 //   						CopyTags: jsii.Boolean(false),
@@ -160,10 +160,10 @@ import (
 //   					IntervalUnit: jsii.String("intervalUnit"),
 //   				},
 //   				FastRestoreRule: &FastRestoreRuleProperty{
-//   					AvailabilityZoneIds: []*string{
+//   					AvailabilityZoneIds: &[]*string{
 //   						jsii.String("availabilityZoneIds"),
 //   					},
-//   					AvailabilityZones: []*string{
+//   					AvailabilityZones: &[]*string{
 //   						jsii.String("availabilityZones"),
 //   					},
 //   					Count: jsii.Number(123),
@@ -176,22 +176,22 @@ import (
 //   					Interval: jsii.Number(123),
 //   					IntervalUnit: jsii.String("intervalUnit"),
 //   				},
-//   				ShareRules: []interface{}{
+//   				ShareRules: &[]interface{}{
 //   					&ShareRuleProperty{
-//   						TargetAccounts: []*string{
+//   						TargetAccounts: &[]*string{
 //   							jsii.String("targetAccounts"),
 //   						},
 //   						UnshareInterval: jsii.Number(123),
 //   						UnshareIntervalUnit: jsii.String("unshareIntervalUnit"),
 //   					},
 //   				},
-//   				TagsToAdd: []interface{}{
+//   				TagsToAdd: &[]interface{}{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				VariableTags: []interface{}{
+//   				VariableTags: &[]interface{}{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -199,7 +199,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		TargetTags: []interface{}{
+//   		TargetTags: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -208,7 +208,7 @@ import (
 //   	},
 //   	RetainInterval: jsii.Number(123),
 //   	State: jsii.String("state"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

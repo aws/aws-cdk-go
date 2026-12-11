@@ -14,9 +14,9 @@ package awssynthetics
 //
 //   visualReferenceProperty := &VisualReferenceProperty{
 //   	BaseCanaryRunId: jsii.String("baseCanaryRunId"),
-//   	BaseScreenshots: []interface{}{
+//   	BaseScreenshots: &[]interface{}{
 //   		&BaseScreenshotProperty{
-//   			IgnoreCoordinates: []*string{
+//   			IgnoreCoordinates: &[]*string{
 //   				jsii.String("ignoreCoordinates"),
 //   			},
 //   			ScreenshotName: jsii.String("screenshotName"),

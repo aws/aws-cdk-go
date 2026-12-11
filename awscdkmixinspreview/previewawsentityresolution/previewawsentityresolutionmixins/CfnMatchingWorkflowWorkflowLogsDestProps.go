@@ -7,7 +7,7 @@ package previewawsentityresolutionmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnMatchingWorkflowWorkflowLogsDestProps := &CfnMatchingWorkflowWorkflowLogsDestProps{
-//   	RecordFields: []CfnMatchingWorkflowWorkflowLogsRecordFields{
+//   	RecordFields: &[]CfnMatchingWorkflowWorkflowLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnMatchingWorkflowWorkflowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

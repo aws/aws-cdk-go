@@ -29,16 +29,16 @@ import (
 //   cfnServiceNetworkVpcAssociation := awscdk.Aws_vpclattice.NewCfnServiceNetworkVpcAssociation(this, jsii.String("MyCfnServiceNetworkVpcAssociation"), &CfnServiceNetworkVpcAssociationProps{
 //   	DnsOptions: &DnsOptionsProperty{
 //   		PrivateDnsPreference: jsii.String("privateDnsPreference"),
-//   		PrivateDnsSpecifiedDomains: []*string{
+//   		PrivateDnsSpecifiedDomains: &[]*string{
 //   			jsii.String("privateDnsSpecifiedDomains"),
 //   		},
 //   	},
 //   	PrivateDnsEnabled: jsii.Boolean(false),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	ServiceNetworkIdentifier: jsii.String("serviceNetworkIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

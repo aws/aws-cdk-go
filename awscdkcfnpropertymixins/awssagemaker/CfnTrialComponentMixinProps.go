@@ -12,8 +12,8 @@ package awssagemaker
 //   	DisplayName: jsii.String("displayName"),
 //   	InputArtifacts: map[string]interface{}{
 //   		"inputArtifactsKey": &TrialComponentArtifactProperty{
-//   			"mediaType": jsii.String("mediaType"),
-//   			"value": jsii.String("value"),
+//   			MediaType: jsii.String("mediaType"),
+//   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	MetadataProperties: &MetadataPropertiesProperty{
@@ -24,21 +24,21 @@ package awssagemaker
 //   	},
 //   	OutputArtifacts: map[string]interface{}{
 //   		"outputArtifactsKey": &TrialComponentArtifactProperty{
-//   			"mediaType": jsii.String("mediaType"),
-//   			"value": jsii.String("value"),
+//   			MediaType: jsii.String("mediaType"),
+//   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Parameters: map[string]interface{}{
 //   		"parametersKey": &TrialComponentParameterValueProperty{
-//   			"numberValue": jsii.Number(123),
-//   			"stringValue": jsii.String("stringValue"),
+//   			NumberValue: jsii.Number(123),
+//   			StringValue: jsii.String("stringValue"),
 //   		},
 //   	},
 //   	Status: &TrialComponentStatusProperty{
 //   		Message: jsii.String("message"),
 //   		PrimaryStatus: jsii.String("primaryStatus"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -22,7 +22,7 @@ import (
 //   		Location: jsii.String("location"),
 //   		Type: jsii.String("type"),
 //   	},
-//   	ArtifactStores: []interface{}{
+//   	ArtifactStores: &[]interface{}{
 //   		&ArtifactStoreMapProperty{
 //   			ArtifactStore: &ArtifactStoreProperty{
 //   				EncryptionKey: &EncryptionKeyProperty{
@@ -35,7 +35,7 @@ import (
 //   			Region: jsii.String("region"),
 //   		},
 //   	},
-//   	DisableInboundStageTransitions: []interface{}{
+//   	DisableInboundStageTransitions: &[]interface{}{
 //   		&StageTransitionProperty{
 //   			Reason: jsii.String("reason"),
 //   			StageName: jsii.String("stageName"),
@@ -46,9 +46,9 @@ import (
 //   	PipelineType: jsii.String("pipelineType"),
 //   	RestartExecutionOnUpdate: jsii.Boolean(false),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Stages: []interface{}{
+//   	Stages: &[]interface{}{
 //   		&StageDeclarationProperty{
-//   			Actions: []interface{}{
+//   			Actions: &[]interface{}{
 //   				&ActionDeclarationProperty{
 //   					ActionTypeId: &ActionTypeIdProperty{
 //   						Category: jsii.String("category"),
@@ -56,33 +56,33 @@ import (
 //   						Provider: jsii.String("provider"),
 //   						Version: jsii.String("version"),
 //   					},
-//   					Commands: []*string{
+//   					Commands: &[]*string{
 //   						jsii.String("commands"),
 //   					},
 //   					Configuration: configuration,
-//   					EnvironmentVariables: []interface{}{
+//   					EnvironmentVariables: &[]interface{}{
 //   						&EnvironmentVariableProperty{
 //   							Name: jsii.String("name"),
 //   							Type: jsii.String("type"),
 //   							Value: jsii.String("value"),
 //   						},
 //   					},
-//   					InputArtifacts: []interface{}{
+//   					InputArtifacts: &[]interface{}{
 //   						&InputArtifactProperty{
 //   							Name: jsii.String("name"),
 //   						},
 //   					},
 //   					Name: jsii.String("name"),
 //   					Namespace: jsii.String("namespace"),
-//   					OutputArtifacts: []interface{}{
+//   					OutputArtifacts: &[]interface{}{
 //   						&OutputArtifactProperty{
-//   							Files: []*string{
+//   							Files: &[]*string{
 //   								jsii.String("files"),
 //   							},
 //   							Name: jsii.String("name"),
 //   						},
 //   					},
-//   					OutputVariables: []*string{
+//   					OutputVariables: &[]*string{
 //   						jsii.String("outputVariables"),
 //   					},
 //   					Region: jsii.String("region"),
@@ -92,16 +92,16 @@ import (
 //   				},
 //   			},
 //   			BeforeEntry: &BeforeEntryConditionsProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&ConditionProperty{
 //   						Result: jsii.String("result"),
-//   						Rules: []interface{}{
+//   						Rules: &[]interface{}{
 //   							&RuleDeclarationProperty{
-//   								Commands: []*string{
+//   								Commands: &[]*string{
 //   									jsii.String("commands"),
 //   								},
 //   								Configuration: configuration,
-//   								InputArtifacts: []interface{}{
+//   								InputArtifacts: &[]interface{}{
 //   									&InputArtifactProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -120,7 +120,7 @@ import (
 //   					},
 //   				},
 //   			},
-//   			Blockers: []interface{}{
+//   			Blockers: &[]interface{}{
 //   				&BlockerDeclarationProperty{
 //   					Name: jsii.String("name"),
 //   					Type: jsii.String("type"),
@@ -128,16 +128,16 @@ import (
 //   			},
 //   			Name: jsii.String("name"),
 //   			OnFailure: &FailureConditionsProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&ConditionProperty{
 //   						Result: jsii.String("result"),
-//   						Rules: []interface{}{
+//   						Rules: &[]interface{}{
 //   							&RuleDeclarationProperty{
-//   								Commands: []*string{
+//   								Commands: &[]*string{
 //   									jsii.String("commands"),
 //   								},
 //   								Configuration: configuration,
-//   								InputArtifacts: []interface{}{
+//   								InputArtifacts: &[]interface{}{
 //   									&InputArtifactProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -161,16 +161,16 @@ import (
 //   				},
 //   			},
 //   			OnSuccess: &SuccessConditionsProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&ConditionProperty{
 //   						Result: jsii.String("result"),
-//   						Rules: []interface{}{
+//   						Rules: &[]interface{}{
 //   							&RuleDeclarationProperty{
-//   								Commands: []*string{
+//   								Commands: &[]*string{
 //   									jsii.String("commands"),
 //   								},
 //   								Configuration: configuration,
-//   								InputArtifacts: []interface{}{
+//   								InputArtifacts: &[]interface{}{
 //   									&InputArtifactProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -191,61 +191,61 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Triggers: []interface{}{
+//   	Triggers: &[]interface{}{
 //   		&PipelineTriggerDeclarationProperty{
 //   			GitConfiguration: &GitConfigurationProperty{
-//   				PullRequest: []interface{}{
+//   				PullRequest: &[]interface{}{
 //   					&GitPullRequestFilterProperty{
 //   						Branches: &GitBranchFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
-//   						Events: []*string{
+//   						Events: &[]*string{
 //   							jsii.String("events"),
 //   						},
 //   						FilePaths: &GitFilePathFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
 //   					},
 //   				},
-//   				Push: []interface{}{
+//   				Push: &[]interface{}{
 //   					&GitPushFilterProperty{
 //   						Branches: &GitBranchFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
 //   						FilePaths: &GitFilePathFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
 //   						Tags: &GitTagFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
@@ -256,7 +256,7 @@ import (
 //   			ProviderType: jsii.String("providerType"),
 //   		},
 //   	},
-//   	Variables: []interface{}{
+//   	Variables: &[]interface{}{
 //   		&VariableDeclarationProperty{
 //   			DefaultValue: jsii.String("defaultValue"),
 //   			Description: jsii.String("description"),

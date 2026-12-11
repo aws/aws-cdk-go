@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DeploymentConfig.
-// Experimental.
 type IDeploymentConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DeploymentConfig resource.
-	// Experimental.
 	DeploymentConfigRef() *DeploymentConfigReference
 }
 

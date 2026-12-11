@@ -13,16 +13,16 @@ import (
 //
 //   cfnProfileProps := &CfnProfileProps{
 //   	Name: jsii.String("name"),
-//   	RoleArns: []interface{}{
+//   	RoleArns: &[]interface{}{
 //   		jsii.String("roleArns"),
 //   	},
 //
 //   	// the properties below are optional
 //   	AcceptRoleSessionName: jsii.Boolean(false),
-//   	AttributeMappings: []interface{}{
+//   	AttributeMappings: &[]interface{}{
 //   		&AttributeMappingProperty{
 //   			CertificateField: jsii.String("certificateField"),
-//   			MappingRules: []interface{}{
+//   			MappingRules: &[]interface{}{
 //   				&MappingRuleProperty{
 //   					Specifier: jsii.String("specifier"),
 //   				},
@@ -31,12 +31,12 @@ import (
 //   	},
 //   	DurationSeconds: jsii.Number(123),
 //   	Enabled: jsii.Boolean(false),
-//   	ManagedPolicyArns: []*string{
+//   	ManagedPolicyArns: &[]*string{
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	RequireInstanceProperties: jsii.Boolean(false),
 //   	SessionPolicy: jsii.String("sessionPolicy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

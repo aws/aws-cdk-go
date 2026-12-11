@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AppInstanceBot.
-// Experimental.
 type IAppInstanceBotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AppInstanceBot resource.
-	// Experimental.
 	AppInstanceBotRef() *AppInstanceBotReference
 }
 

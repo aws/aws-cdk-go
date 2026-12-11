@@ -12,7 +12,7 @@ package awsssmcontacts
 //   	DurationInMinutes: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetsProperty{
 //   			ChannelTargetInfo: &ChannelTargetInfoProperty{
 //   				ChannelId: jsii.String("channelId"),

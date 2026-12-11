@@ -28,7 +28,7 @@ import (
 //   	// whereas ENDPOINTS means that the DNS resolver is returning all the endpoints.
 //   	// By default, the response type is assumed to be LOAD_BALANCER
 //   	ServiceDiscovery: appmesh.ServiceDiscovery_Dns(jsii.String("node"), appmesh.DnsResponseType_ENDPOINTS),
-//   	Listeners: []VirtualNodeListener{
+//   	Listeners: &[]VirtualNodeListener{
 //   		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 //   			Port: jsii.Number(80),
 //   			ConnectionPool: &HttpConnectionPool{
@@ -42,7 +42,7 @@ import (
 //   // A Virtual Gateway with a gRPC listener with a connection pool set
 //   gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatewayProps{
 //   	Mesh: Mesh,
-//   	Listeners: []VirtualGatewayListener{
+//   	Listeners: &[]VirtualGatewayListener{
 //   		appmesh.VirtualGatewayListener_Grpc(&GrpcGatewayListenerOptions{
 //   			Port: jsii.Number(8080),
 //   			ConnectionPool: &GrpcConnectionPool{

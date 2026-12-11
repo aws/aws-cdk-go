@@ -11,7 +11,7 @@ package awsdynamodb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   projectionProperty := &ProjectionProperty{
-//   	NonKeyAttributes: []*string{
+//   	NonKeyAttributes: &[]*string{
 //   		jsii.String("nonKeyAttributes"),
 //   	},
 //   	ProjectionType: jsii.String("projectionType"),

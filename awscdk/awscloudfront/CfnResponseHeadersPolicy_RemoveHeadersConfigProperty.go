@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   removeHeadersConfigProperty := &RemoveHeadersConfigProperty{
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		&RemoveHeaderProperty{
 //   			Header: jsii.String("header"),
 //   		},

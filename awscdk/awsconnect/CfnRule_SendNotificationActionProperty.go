@@ -13,7 +13,7 @@ package awsconnect
 //   	ContentType: jsii.String("contentType"),
 //   	DeliveryMethod: jsii.String("deliveryMethod"),
 //   	Recipient: &NotificationRecipientTypeProperty{
-//   		UserArns: []*string{
+//   		UserArns: &[]*string{
 //   			jsii.String("userArns"),
 //   		},
 //   		UserTags: map[string]*string{
@@ -23,7 +23,7 @@ package awsconnect
 //
 //   	// the properties below are optional
 //   	Exclusion: &NotificationRecipientTypeProperty{
-//   		UserArns: []*string{
+//   		UserArns: &[]*string{
 //   			jsii.String("userArns"),
 //   		},
 //   		UserTags: map[string]*string{

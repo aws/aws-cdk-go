@@ -25,14 +25,14 @@ import (
 //   cfnClassifierPropsMixin := awscdkcfnpropertymixins.Aws_glue.NewCfnClassifierPropsMixin(&CfnClassifierMixinProps{
 //   	CsvClassifier: &CsvClassifierProperty{
 //   		AllowSingleColumn: jsii.Boolean(false),
-//   		ContainsCustomDatatype: []*string{
+//   		ContainsCustomDatatype: &[]*string{
 //   			jsii.String("containsCustomDatatype"),
 //   		},
 //   		ContainsHeader: jsii.String("containsHeader"),
 //   		CustomDatatypeConfigured: jsii.Boolean(false),
 //   		Delimiter: jsii.String("delimiter"),
 //   		DisableValueTrimming: jsii.Boolean(false),
-//   		Header: []*string{
+//   		Header: &[]*string{
 //   			jsii.String("header"),
 //   		},
 //   		Name: jsii.String("name"),

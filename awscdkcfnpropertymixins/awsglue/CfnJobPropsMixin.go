@@ -34,7 +34,7 @@ import (
 //   		ScriptLocation: jsii.String("scriptLocation"),
 //   	},
 //   	Connections: &ConnectionsListProperty{
-//   		Connections: []*string{
+//   		Connections: &[]*string{
 //   			jsii.String("connections"),
 //   		},
 //   	},

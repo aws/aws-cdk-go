@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdNamespace.
-// Experimental.
 type IIdNamespaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdNamespace resource.
-	// Experimental.
 	IdNamespaceRef() *IdNamespaceReference
 }
 

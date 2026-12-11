@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PackagingGroup.
-// Experimental.
 type IPackagingGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PackagingGroup resource.
-	// Experimental.
 	PackagingGroupRef() *PackagingGroupReference
 }
 

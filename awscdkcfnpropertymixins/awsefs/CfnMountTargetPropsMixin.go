@@ -27,7 +27,7 @@ import (
 //   	IpAddress: jsii.String("ipAddress"),
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	Ipv6Address: jsii.String("ipv6Address"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),

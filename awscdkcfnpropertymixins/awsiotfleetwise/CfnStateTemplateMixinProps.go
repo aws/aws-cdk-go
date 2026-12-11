@@ -12,19 +12,19 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnStateTemplateMixinProps := &CfnStateTemplateMixinProps{
-//   	DataExtraDimensions: []*string{
+//   	DataExtraDimensions: &[]*string{
 //   		jsii.String("dataExtraDimensions"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	MetadataExtraDimensions: []*string{
+//   	MetadataExtraDimensions: &[]*string{
 //   		jsii.String("metadataExtraDimensions"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	SignalCatalogArn: jsii.String("signalCatalogArn"),
-//   	StateTemplateProperties: []*string{
+//   	StateTemplateProperties: &[]*string{
 //   		jsii.String("stateTemplateProperties"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

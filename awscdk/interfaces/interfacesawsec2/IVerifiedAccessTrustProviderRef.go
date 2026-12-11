@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VerifiedAccessTrustProvider.
-// Experimental.
 type IVerifiedAccessTrustProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VerifiedAccessTrustProvider resource.
-	// Experimental.
 	VerifiedAccessTrustProviderRef() *VerifiedAccessTrustProviderReference
 }
 

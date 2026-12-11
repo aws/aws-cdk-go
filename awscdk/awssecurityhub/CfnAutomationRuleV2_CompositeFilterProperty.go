@@ -9,7 +9,7 @@ package awssecurityhub
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   compositeFilterProperty := &CompositeFilterProperty{
-//   	BooleanFilters: []interface{}{
+//   	BooleanFilters: &[]interface{}{
 //   		&OcsfBooleanFilterProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Filter: &BooleanFilterProperty{
@@ -17,7 +17,7 @@ package awssecurityhub
 //   			},
 //   		},
 //   	},
-//   	DateFilters: []interface{}{
+//   	DateFilters: &[]interface{}{
 //   		&OcsfDateFilterProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Filter: &DateFilterProperty{
@@ -30,7 +30,7 @@ package awssecurityhub
 //   			},
 //   		},
 //   	},
-//   	MapFilters: []interface{}{
+//   	MapFilters: &[]interface{}{
 //   		&OcsfMapFilterProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Filter: &MapFilterProperty{
@@ -40,7 +40,7 @@ package awssecurityhub
 //   			},
 //   		},
 //   	},
-//   	NumberFilters: []interface{}{
+//   	NumberFilters: &[]interface{}{
 //   		&OcsfNumberFilterProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Filter: &NumberFilterProperty{
@@ -51,7 +51,7 @@ package awssecurityhub
 //   		},
 //   	},
 //   	Operator: jsii.String("operator"),
-//   	StringFilters: []interface{}{
+//   	StringFilters: &[]interface{}{
 //   		&OcsfStringFilterProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Filter: &StringFilterProperty{

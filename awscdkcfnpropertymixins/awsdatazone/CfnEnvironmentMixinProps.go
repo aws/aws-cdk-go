@@ -18,12 +18,12 @@ package awsdatazone
 //   	EnvironmentConfigurationId: jsii.String("environmentConfigurationId"),
 //   	EnvironmentProfileIdentifier: jsii.String("environmentProfileIdentifier"),
 //   	EnvironmentRoleArn: jsii.String("environmentRoleArn"),
-//   	GlossaryTerms: []*string{
+//   	GlossaryTerms: &[]*string{
 //   		jsii.String("glossaryTerms"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	ProjectIdentifier: jsii.String("projectIdentifier"),
-//   	UserParameters: []interface{}{
+//   	UserParameters: &[]interface{}{
 //   		&EnvironmentParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationCloudWatchLoggingOption.
-// Experimental.
 type IApplicationCloudWatchLoggingOptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationCloudWatchLoggingOption resource.
-	// Experimental.
 	ApplicationCloudWatchLoggingOptionRef() *ApplicationCloudWatchLoggingOptionReference
 }
 

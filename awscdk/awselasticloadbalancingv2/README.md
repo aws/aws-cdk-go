@@ -41,7 +41,7 @@ listener := lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProp
 // target to the listener.
 listener.AddTargets(jsii.String("ApplicationFleet"), &AddApplicationTargetsProps{
 	Port: jsii.Number(8080),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		asg,
 	},
 })
@@ -96,7 +96,7 @@ var asg AutoScalingGroup
 
 listener.AddTargets(jsii.String("Example.Com Fleet"), &AddApplicationTargetsProps{
 	Priority: jsii.Number(10),
-	Conditions: []ListenerCondition{
+	Conditions: &[]ListenerCondition{
 		elbv2.ListenerCondition_HostHeaders([]*string{
 			jsii.String("example.com"),
 		}),
@@ -106,7 +106,7 @@ listener.AddTargets(jsii.String("Example.Com Fleet"), &AddApplicationTargetsProp
 		}),
 	},
 	Port: jsii.Number(8080),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		asg,
 	},
 })
@@ -155,7 +155,7 @@ var asg AutoScalingGroup
 
 listener.AddTargets(jsii.String("API any version"), &AddApplicationTargetsProps{
 	Priority: jsii.Number(10),
-	Conditions: []ListenerCondition{
+	Conditions: &[]ListenerCondition{
 		elbv2.ListenerCondition_PathPatternsRegex([]*string{
 			jsii.String("/api/v[0-9]+/.*"),
 		}),
@@ -169,14 +169,14 @@ listener.AddTargets(jsii.String("API any version"), &AddApplicationTargetsProps{
 		}),
 	},
 	Port: jsii.Number(8080),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		asg,
 	},
 })
 
 listener.AddTargets(jsii.String("API v2 with custom header"), &AddApplicationTargetsProps{
 	Priority: jsii.Number(20),
-	Conditions: []ListenerCondition{
+	Conditions: &[]ListenerCondition{
 		elbv2.ListenerCondition_PathPatterns([]*string{
 			jsii.String("/api/v2/*"),
 		}),
@@ -195,7 +195,7 @@ listener.AddTargets(jsii.String("API v2 with custom header"), &AddApplicationTar
 		}),
 	},
 	Port: jsii.Number(8080),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		asg,
 	},
 })
@@ -251,7 +251,7 @@ var listener ApplicationListener
 
 listener.AddAction(jsii.String("Fixed"), &AddApplicationActionProps{
 	Priority: jsii.Number(10),
-	Conditions: []ListenerCondition{
+	Conditions: &[]ListenerCondition{
 		elbv2.ListenerCondition_PathPatterns([]*string{
 			jsii.String("/ok"),
 		}),
@@ -302,7 +302,7 @@ var myTargetGroup ApplicationTargetGroup
 listener := lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProps{
 	Protocol: elbv2.ApplicationProtocol_HTTPS,
 	Port: jsii.Number(443),
-	Certificates: []IListenerCertificate{
+	Certificates: &[]IListenerCertificate{
 		certificate,
 	},
 	DefaultAction: elbv2.ListenerAction_AuthenticateJwt(&AuthenticateJwtOptions{
@@ -499,7 +499,7 @@ listener := lb.AddListener(jsii.String("Listener"), &BaseNetworkListenerProps{
 // Add targets on a particular port.
 listener.AddTargets(jsii.String("AppFleet"), &AddNetworkTargetsProps{
 	Port: jsii.Number(443),
-	Targets: []INetworkLoadBalancerTarget{
+	Targets: &[]INetworkLoadBalancerTarget{
 		asg,
 	},
 })
@@ -535,7 +535,7 @@ var sg2 ISecurityGroup
 nlb := elbv2.NewNetworkLoadBalancer(this, jsii.String("LB"), &NetworkLoadBalancerProps{
 	Vpc: Vpc,
 	// Provide your own security groups
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		sg1,
 	},
 })
@@ -629,11 +629,10 @@ var cfnEip CfnEIP
 
 
 // Internet facing Network Load Balancer with an Elastic IPv4 address
-// Internet facing Network Load Balancer with an Elastic IPv4 address
 elbv2.NewNetworkLoadBalancer(this, jsii.String("InternetFacingLb"), &NetworkLoadBalancerProps{
 	Vpc: Vpc,
 	InternetFacing: jsii.Boolean(true),
-	SubnetMappings: []SubnetMapping{
+	SubnetMappings: &[]SubnetMapping{
 		&SubnetMapping{
 			Subnet: *Subnet,
 			// The allocation ID of the Elastic IP address
@@ -643,11 +642,10 @@ elbv2.NewNetworkLoadBalancer(this, jsii.String("InternetFacingLb"), &NetworkLoad
 })
 
 // Internal Network Load Balancer with a private IPv4 address
-// Internal Network Load Balancer with a private IPv4 address
 elbv2.NewNetworkLoadBalancer(this, jsii.String("InternalLb"), &NetworkLoadBalancerProps{
 	Vpc: Vpc,
 	InternetFacing: jsii.Boolean(false),
-	SubnetMappings: []SubnetMapping{
+	SubnetMappings: &[]SubnetMapping{
 		&SubnetMapping{
 			Subnet: *Subnet,
 			// The private IPv4 address from the subnet
@@ -659,13 +657,12 @@ elbv2.NewNetworkLoadBalancer(this, jsii.String("InternalLb"), &NetworkLoadBalanc
 })
 
 // Dualstack Network Load Balancer with an IPv6 address and prefix for source NAT
-// Dualstack Network Load Balancer with an IPv6 address and prefix for source NAT
 elbv2.NewNetworkLoadBalancer(this, jsii.String("DualstackLb"), &NetworkLoadBalancerProps{
 	Vpc: dualstackVpc,
 	// Configure the dualstack Network Load Balancer
 	IpAddressType: elbv2.IpAddressType_DUAL_STACK,
 	EnablePrefixForIpv6SourceNat: jsii.Boolean(true),
-	SubnetMappings: []SubnetMapping{
+	SubnetMappings: &[]SubnetMapping{
 		&SubnetMapping{
 			Subnet: dualstackSubnet,
 			// The IPv6 address from the subnet
@@ -739,7 +736,7 @@ var sg2 ISecurityGroup
 lb := elbv2.NewNetworkLoadBalancer(this, jsii.String("LB"), &NetworkLoadBalancerProps{
 	Vpc: Vpc,
 	InternetFacing: jsii.Boolean(true),
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		sg1,
 	},
 })
@@ -788,7 +785,7 @@ var asg2 AutoScalingGroup
 
 group := listener.AddTargets(jsii.String("AppFleet"), &AddNetworkTargetsProps{
 	Port: jsii.Number(443),
-	Targets: []INetworkLoadBalancerTarget{
+	Targets: &[]INetworkLoadBalancerTarget{
 		asg1,
 	},
 })
@@ -991,7 +988,7 @@ listener := lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProp
 	Port: jsii.Number(80),
 })
 listener.AddTargets(jsii.String("Targets"), &AddApplicationTargetsProps{
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		targets.NewLambdaTarget(lambdaFunction),
 	},
 
@@ -1020,7 +1017,7 @@ var lambdaFunction Function
 // Create a target group with multi-value headers enabled
 targetGroup := elbv2.NewApplicationTargetGroup(this, jsii.String("LambdaTargetGroup"), &ApplicationTargetGroupProps{
 	Vpc: Vpc,
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		targets.NewLambdaTarget(lambdaFunction),
 	},
 
@@ -1051,7 +1048,7 @@ task := ecs.NewFargateTaskDefinition(this, jsii.String("Task"), &FargateTaskDefi
 })
 task.AddContainer(jsii.String("nginx"), &ContainerDefinitionOptions{
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("public.ecr.aws/nginx/nginx:latest")),
-	PortMappings: []PortMapping{
+	PortMappings: &[]PortMapping{
 		&PortMapping{
 			ContainerPort: jsii.Number(80),
 		},
@@ -1075,7 +1072,7 @@ listener := nlb.AddListener(jsii.String("listener"), &BaseNetworkListenerProps{
 })
 
 listener.AddTargets(jsii.String("Targets"), &AddNetworkTargetsProps{
-	Targets: []INetworkLoadBalancerTarget{
+	Targets: &[]INetworkLoadBalancerTarget{
 		targets.NewAlbListenerTarget(svc.Listener),
 	},
 	Port: jsii.Number(80),
@@ -1099,7 +1096,7 @@ var asg AutoScalingGroup
 
 listener.AddTargets(jsii.String("AppFleet"), &AddApplicationTargetsProps{
 	Port: jsii.Number(8080),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		asg,
 	},
 	HealthCheck: &HealthCheck{
@@ -1125,7 +1122,7 @@ var asg AutoScalingGroup
 
 listener.AddTargets(jsii.String("AppFleet"), &AddApplicationTargetsProps{
 	Port: jsii.Number(8080),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		asg,
 	},
 	HealthCheck: &HealthCheck{
@@ -1380,7 +1377,7 @@ trustStore := elbv2.NewTrustStore(this, jsii.String("Store"), &TrustStoreProps{
 lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProps{
 	Port: jsii.Number(443),
 	Protocol: elbv2.ApplicationProtocol_HTTPS,
-	Certificates: []IListenerCertificate{
+	Certificates: &[]IListenerCertificate{
 		certificate,
 	},
 	// mTLS settings
@@ -1406,7 +1403,7 @@ var bucket Bucket
 
 elbv2.NewTrustStoreRevocation(this, jsii.String("Revocation"), &TrustStoreRevocationProps{
 	TrustStore: TrustStore,
-	RevocationContents: []RevocationContent{
+	RevocationContents: &[]RevocationContent{
 		&RevocationContent{
 			RevocationType: elbv2.RevocationType_CRL,
 			Bucket: *Bucket,

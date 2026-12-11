@@ -271,7 +271,6 @@ Learn more about [passkey sign-in of user pools](https://docs.aws.amazon.com/cog
 
 ```go
 // Use the hosted Amazon Cognito domain as the relying party ID
-// Use the hosted Amazon Cognito domain as the relying party ID
 cognito.NewUserPool(this, jsii.String("myuserpool"), &UserPoolProps{
 	SignInPolicy: &SignInPolicy{
 		AllowedFirstAuthFactors: &AllowedFirstAuthFactors{
@@ -282,7 +281,6 @@ cognito.NewUserPool(this, jsii.String("myuserpool"), &UserPoolProps{
 	PasskeyRelyingPartyId: jsii.String("myclientname.auth.region-name.amazoncognito.com"),
 })
 
-// Use the custom domain as the relying party ID
 // Use the custom domain as the relying party ID
 cognito.NewUserPool(this, jsii.String("myuserpool"), &UserPoolProps{
 	SignInPolicy: &SignInPolicy{
@@ -351,17 +349,17 @@ cognito.NewUserPool(this, jsii.String("myuserpool"), &UserPoolProps{
 	},
 	CustomAttributes: map[string]ICustomAttribute{
 		"myappid": cognito.NewStringAttribute(&StringAttributeProps{
-			"minLen": jsii.Number(5),
-			"maxLen": jsii.Number(15),
-			"mutable": jsii.Boolean(false),
+			MinLen: jsii.Number(5),
+			MaxLen: jsii.Number(15),
+			Mutable: jsii.Boolean(false),
 		}),
 		"callingcode": cognito.NewNumberAttribute(&NumberAttributeProps{
-			"min": jsii.Number(1),
-			"max": jsii.Number(3),
-			"mutable": jsii.Boolean(true),
+			Min: jsii.Number(1),
+			Max: jsii.Number(3),
+			Mutable: jsii.Boolean(true),
 		}),
 		"isEmployee": cognito.NewBooleanAttribute(&CustomAttributeProps{
-			"mutable": jsii.Boolean(true),
+			Mutable: jsii.Boolean(true),
 		}),
 		"joinedOn": cognito.NewDateTimeAttribute(),
 	},
@@ -692,12 +690,12 @@ userpool := cognito.NewUserPool(this, jsii.String("myuserpool"), &UserPoolProps{
 
 // provide permissions to describe the user pool scoped to the ARN the user pool
 postAuthFn.Role.AttachInlinePolicy(iam.NewPolicy(this, jsii.String("userpool-policy"), &PolicyProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("cognito-idp:DescribeUserPool"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				userpool.UserPoolArn,
 			},
 		}),
@@ -773,7 +771,6 @@ Using SAML identity provider is possible to use SAML metadata file content or SA
 userpool := cognito.NewUserPool(this, jsii.String("Pool"))
 
 // specify the metadata as a file content
-// specify the metadata as a file content
 cognito.NewUserPoolIdentityProviderSaml(this, jsii.String("userpoolIdpFile"), &UserPoolIdentityProviderSamlProps{
 	UserPool: userpool,
 	Metadata: cognito.UserPoolIdentityProviderSamlMetadata_File(jsii.String("my-file-contents")),
@@ -785,7 +782,6 @@ cognito.NewUserPoolIdentityProviderSaml(this, jsii.String("userpoolIdpFile"), &U
 	IdpInitiated: jsii.Boolean(true),
 })
 
-// specify the metadata as a URL
 // specify the metadata as a URL
 cognito.NewUserPoolIdentityProviderSaml(this, jsii.String("userpoolidpUrl"), &UserPoolIdentityProviderSamlProps{
 	UserPool: userpool,
@@ -885,13 +881,13 @@ pool.addClient(jsii.String("app-client"), &UserPoolClientOptions{
 		Flows: &OAuthFlows{
 			AuthorizationCodeGrant: jsii.Boolean(true),
 		},
-		Scopes: []OAuthScope{
+		Scopes: &[]OAuthScope{
 			cognito.OAuthScope_OPENID(),
 		},
-		CallbackUrls: []*string{
+		CallbackUrls: &[]*string{
 			jsii.String("https://my-app-domain.com/welcome"),
 		},
-		LogoutUrls: []*string{
+		LogoutUrls: &[]*string{
 			jsii.String("https://my-app-domain.com/signin"),
 		},
 	},
@@ -908,15 +904,15 @@ pool.addClient(jsii.String("app-client"), &UserPoolClientOptions{
 		Flows: &OAuthFlows{
 			AuthorizationCodeGrant: jsii.Boolean(true),
 		},
-		Scopes: []OAuthScope{
+		Scopes: &[]OAuthScope{
 			cognito.OAuthScope_OPENID(),
 		},
 		DefaultRedirectUri: jsii.String("https://my-app-domain.com/welcome"),
-		CallbackUrls: []*string{
+		CallbackUrls: &[]*string{
 			jsii.String("https://my-app-domain.com/welcome"),
 			jsii.String("https://my-app-domain.com/hello"),
 		},
-		LogoutUrls: []*string{
+		LogoutUrls: &[]*string{
 			jsii.String("https://my-app-domain.com/signin"),
 		},
 	},
@@ -946,7 +942,7 @@ Alternatively, the list of supported identity providers for a client can be expl
 pool := cognito.NewUserPool(this, jsii.String("Pool"))
 pool.addClient(jsii.String("app-client"), &UserPoolClientOptions{
 	// ...
-	SupportedIdentityProviders: []UserPoolClientIdentityProvider{
+	SupportedIdentityProviders: &[]UserPoolClientIdentityProvider{
 		cognito.UserPoolClientIdentityProvider_AMAZON(),
 		cognito.UserPoolClientIdentityProvider_COGNITO(),
 	},
@@ -967,7 +963,7 @@ provider := cognito.NewUserPoolIdentityProviderAmazon(this, jsii.String("Amazon"
 
 client := pool.addClient(jsii.String("app-client"), &UserPoolClientOptions{
 	// ...
-	SupportedIdentityProviders: []UserPoolClientIdentityProvider{
+	SupportedIdentityProviders: &[]UserPoolClientIdentityProvider{
 		cognito.UserPoolClientIdentityProvider_AMAZON(),
 	},
 })
@@ -1108,7 +1104,7 @@ fullAccessScope := cognito.NewResourceServerScope(&ResourceServerScopeProps{
 
 userServer := pool.addResourceServer(jsii.String("ResourceServer"), &UserPoolResourceServerOptions{
 	Identifier: jsii.String("users"),
-	Scopes: []ResourceServerScope{
+	Scopes: &[]ResourceServerScope{
 		readOnlyScope,
 		fullAccessScope,
 	},
@@ -1118,7 +1114,7 @@ readOnlyClient := pool.addClient(jsii.String("read-only-client"), &UserPoolClien
 	// ...
 	OAuth: &OAuthSettings{
 		// ...
-		Scopes: []OAuthScope{
+		Scopes: &[]OAuthScope{
 			cognito.OAuthScope_ResourceServer(userServer, readOnlyScope),
 		},
 	},
@@ -1128,7 +1124,7 @@ fullAccessClient := pool.addClient(jsii.String("full-access-client"), &UserPoolC
 	// ...
 	OAuth: &OAuthSettings{
 		// ...
-		Scopes: []OAuthScope{
+		Scopes: &[]OAuthScope{
 			cognito.OAuthScope_*ResourceServer(userServer, fullAccessScope),
 		},
 	},
@@ -1204,7 +1200,7 @@ client := userpool.addClient(jsii.String("Client"), &UserPoolClientOptions{
 		Flows: &OAuthFlows{
 			ImplicitCodeGrant: jsii.Boolean(true),
 		},
-		CallbackUrls: []*string{
+		CallbackUrls: &[]*string{
 			jsii.String("https://myapp.com/home"),
 			jsii.String("https://myapp.com/users"),
 		},

@@ -38,7 +38,7 @@ import (
 //   			Filter: jsii.String("filter"),
 //   		},
 //   	},
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   	SinkIdentifier: jsii.String("sinkIdentifier"),

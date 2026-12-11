@@ -12,7 +12,7 @@ package awslocation
 //   	Style: jsii.String("style"),
 //
 //   	// the properties below are optional
-//   	CustomLayers: []*string{
+//   	CustomLayers: &[]*string{
 //   		jsii.String("customLayers"),
 //   	},
 //   	PoliticalView: jsii.String("politicalView"),

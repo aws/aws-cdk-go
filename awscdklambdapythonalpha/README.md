@@ -56,7 +56,7 @@ A layer can also be used as a part of a `PythonFunction`:
 python.NewPythonFunction(this, jsii.String("MyFunction"), &PythonFunctionProps{
 	Entry: jsii.String("/path/to/my/function"),
 	Runtime: awscdk.Runtime_PYTHON_3_8(),
-	Layers: []ILayerVersion{
+	Layers: &[]ILayerVersion{
 		python.NewPythonLayerVersion(this, jsii.String("MyLayer"), &PythonLayerVersionProps{
 			Entry: jsii.String("/path/to/my/layer"),
 		}),
@@ -133,7 +133,7 @@ python.NewPythonFunction(this, jsii.String("function"), &PythonFunctionProps{
 	Runtime: awscdk.Runtime_PYTHON_3_8(),
 	Bundling: &BundlingOptions{
 		// translates to `rsync --exclude='.venv'`
-		AssetExcludes: []*string{
+		AssetExcludes: &[]*string{
 			jsii.String(".venv"),
 		},
 	},
@@ -221,10 +221,10 @@ python.NewPythonFunction(this, jsii.String("function"), &PythonFunctionProps{
 		Network: jsii.String("host"),
 		SecurityOpt: jsii.String("no-new-privileges"),
 		User: jsii.String("user:group"),
-		VolumesFrom: []*string{
+		VolumesFrom: &[]*string{
 			jsii.String("777f7dc92da7"),
 		},
-		Volumes: []DockerVolume{
+		Volumes: &[]DockerVolume{
 			&DockerVolume{
 				HostPath: jsii.String("/host-path"),
 				ContainerPath: jsii.String("/container-path"),

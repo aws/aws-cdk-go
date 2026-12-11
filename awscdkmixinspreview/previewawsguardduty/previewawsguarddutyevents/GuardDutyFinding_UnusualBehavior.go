@@ -9,52 +9,52 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   unusualBehavior := &UnusualBehavior{
-//   	IsUnusualUserIdentity: []*string{
+//   	IsUnusualUserIdentity: &[]*string{
 //   		jsii.String("isUnusualUserIdentity"),
 //   	},
-//   	NumberOfPast24HoursApIsBucketProfiling: []*string{
+//   	NumberOfPast24HoursApIsBucketProfiling: &[]*string{
 //   		jsii.String("numberOfPast24HoursApIsBucketProfiling"),
 //   	},
-//   	NumberOfPast24HoursApIsBucketUserIdentityProfiling: []*string{
+//   	NumberOfPast24HoursApIsBucketUserIdentityProfiling: &[]*string{
 //   		jsii.String("numberOfPast24HoursApIsBucketUserIdentityProfiling"),
 //   	},
-//   	NumberOfPast24HoursApIsUserIdentityProfiling: []*string{
+//   	NumberOfPast24HoursApIsUserIdentityProfiling: &[]*string{
 //   		jsii.String("numberOfPast24HoursApIsUserIdentityProfiling"),
 //   	},
-//   	UnusualApIsAccountProfiling: []*string{
+//   	UnusualApIsAccountProfiling: &[]*string{
 //   		jsii.String("unusualApIsAccountProfiling"),
 //   	},
-//   	UnusualApIsUserIdentityProfiling: []*string{
+//   	UnusualApIsUserIdentityProfiling: &[]*string{
 //   		jsii.String("unusualApIsUserIdentityProfiling"),
 //   	},
-//   	UnusualAsNsAccountProfiling: []*string{
+//   	UnusualAsNsAccountProfiling: &[]*string{
 //   		jsii.String("unusualAsNsAccountProfiling"),
 //   	},
-//   	UnusualAsNsBucketProfiling: []*string{
+//   	UnusualAsNsBucketProfiling: &[]*string{
 //   		jsii.String("unusualAsNsBucketProfiling"),
 //   	},
-//   	UnusualAsNsUserIdentityProfiling: []*string{
+//   	UnusualAsNsUserIdentityProfiling: &[]*string{
 //   		jsii.String("unusualAsNsUserIdentityProfiling"),
 //   	},
-//   	UnusualBucketsAccountProfiling: []*string{
+//   	UnusualBucketsAccountProfiling: &[]*string{
 //   		jsii.String("unusualBucketsAccountProfiling"),
 //   	},
-//   	UnusualBucketsUserIdentityProfiling: []*string{
+//   	UnusualBucketsUserIdentityProfiling: &[]*string{
 //   		jsii.String("unusualBucketsUserIdentityProfiling"),
 //   	},
-//   	UnusualUserAgentsAccountProfiling: []*string{
+//   	UnusualUserAgentsAccountProfiling: &[]*string{
 //   		jsii.String("unusualUserAgentsAccountProfiling"),
 //   	},
-//   	UnusualUserAgentsUserIdentityProfiling: []*string{
+//   	UnusualUserAgentsUserIdentityProfiling: &[]*string{
 //   		jsii.String("unusualUserAgentsUserIdentityProfiling"),
 //   	},
-//   	UnusualUserNamesAccountProfiling: []*string{
+//   	UnusualUserNamesAccountProfiling: &[]*string{
 //   		jsii.String("unusualUserNamesAccountProfiling"),
 //   	},
-//   	UnusualUserNamesBucketProfiling: []*string{
+//   	UnusualUserNamesBucketProfiling: &[]*string{
 //   		jsii.String("unusualUserNamesBucketProfiling"),
 //   	},
-//   	UnusualUserTypesAccountProfiling: []*string{
+//   	UnusualUserTypesAccountProfiling: &[]*string{
 //   		jsii.String("unusualUserTypesAccountProfiling"),
 //   	},
 //   }

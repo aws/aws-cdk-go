@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessEntry.
-// Experimental.
 type IAccessEntryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessEntry resource.
-	// Experimental.
 	AccessEntryRef() *AccessEntryReference
 }
 

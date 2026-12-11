@@ -10,7 +10,7 @@ package awspersonalize
 //
 //   categoricalHyperParameterRangeProperty := &CategoricalHyperParameterRangeProperty{
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

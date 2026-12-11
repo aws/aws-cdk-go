@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnEndpointConfig := awscdk.Aws_sagemaker.NewCfnEndpointConfig(this, jsii.String("MyCfnEndpointConfig"), &CfnEndpointConfigProps{
-//   	ProductionVariants: []interface{}{
+//   	ProductionVariants: &[]interface{}{
 //   		&ProductionVariantProperty{
 //   			VariantName: jsii.String("variantName"),
 //
@@ -42,7 +42,7 @@ import (
 //   			InferenceAmiVersion: jsii.String("inferenceAmiVersion"),
 //   			InitialInstanceCount: jsii.Number(123),
 //   			InitialVariantWeight: jsii.Number(123),
-//   			InstancePools: []interface{}{
+//   			InstancePools: &[]interface{}{
 //   				&InstancePoolProperty{
 //   					InstanceType: jsii.String("instanceType"),
 //   					Priority: jsii.Number(123),
@@ -91,7 +91,7 @@ import (
 //   			KmsKeyId: jsii.String("kmsKeyId"),
 //   			NotificationConfig: &AsyncInferenceNotificationConfigProperty{
 //   				ErrorTopic: jsii.String("errorTopic"),
-//   				IncludeInferenceResponseIn: []*string{
+//   				IncludeInferenceResponseIn: &[]*string{
 //   					jsii.String("includeInferenceResponseIn"),
 //   				},
 //   				SuccessTopic: jsii.String("successTopic"),
@@ -105,8 +105,12 @@ import (
 //   			MaxConcurrentInvocationsPerInstance: jsii.Number(123),
 //   		},
 //   	},
+//   	CrossRegionTrafficConfig: &CrossRegionTrafficConfigProperty{
+//   		MaxCrossRegionPercentPerEndpoint: jsii.Number(123),
+//   		MaxInvocationsPerSecondPerInstance: jsii.Number(123),
+//   	},
 //   	DataCaptureConfig: &DataCaptureConfigProperty{
-//   		CaptureOptions: []interface{}{
+//   		CaptureOptions: &[]interface{}{
 //   			&CaptureOptionProperty{
 //   				CaptureMode: jsii.String("captureMode"),
 //   			},
@@ -116,10 +120,10 @@ import (
 //
 //   		// the properties below are optional
 //   		CaptureContentTypeHeader: &CaptureContentTypeHeaderProperty{
-//   			CsvContentTypes: []*string{
+//   			CsvContentTypes: &[]*string{
 //   				jsii.String("csvContentTypes"),
 //   			},
-//   			JsonContentTypes: []*string{
+//   			JsonContentTypes: &[]*string{
 //   				jsii.String("jsonContentTypes"),
 //   			},
 //   		},
@@ -152,15 +156,15 @@ import (
 //   			EnableExplanations: jsii.String("enableExplanations"),
 //   			InferenceConfig: &ClarifyInferenceConfigProperty{
 //   				ContentTemplate: jsii.String("contentTemplate"),
-//   				FeatureHeaders: []*string{
+//   				FeatureHeaders: &[]*string{
 //   					jsii.String("featureHeaders"),
 //   				},
 //   				FeaturesAttribute: jsii.String("featuresAttribute"),
-//   				FeatureTypes: []*string{
+//   				FeatureTypes: &[]*string{
 //   					jsii.String("featureTypes"),
 //   				},
 //   				LabelAttribute: jsii.String("labelAttribute"),
-//   				LabelHeaders: []*string{
+//   				LabelHeaders: &[]*string{
 //   					jsii.String("labelHeaders"),
 //   				},
 //   				LabelIndex: jsii.Number(123),
@@ -177,7 +181,7 @@ import (
 //   		EnableEnhancedMetrics: jsii.Boolean(false),
 //   		MetricPublishFrequencyInSeconds: jsii.Number(123),
 //   	},
-//   	ShadowProductionVariants: []interface{}{
+//   	ShadowProductionVariants: &[]interface{}{
 //   		&ProductionVariantProperty{
 //   			VariantName: jsii.String("variantName"),
 //
@@ -198,7 +202,7 @@ import (
 //   			InferenceAmiVersion: jsii.String("inferenceAmiVersion"),
 //   			InitialInstanceCount: jsii.Number(123),
 //   			InitialVariantWeight: jsii.Number(123),
-//   			InstancePools: []interface{}{
+//   			InstancePools: &[]interface{}{
 //   				&InstancePoolProperty{
 //   					InstanceType: jsii.String("instanceType"),
 //   					Priority: jsii.Number(123),
@@ -240,17 +244,17 @@ import (
 //   			VolumeSizeInGb: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
@@ -280,6 +284,9 @@ type CfnEndpointConfig interface {
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	// Limits the requests per second that the endpoint accepts from other AWS Regions.
+	CrossRegionTrafficConfig() interface{}
+	SetCrossRegionTrafficConfig(val interface{})
 	// Specifies how to capture endpoint data for model monitor.
 	DataCaptureConfig() interface{}
 	SetDataCaptureConfig(val interface{})
@@ -603,6 +610,16 @@ func (j *jsiiProxy_CfnEndpointConfig) CreationStack() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnEndpointConfig) CrossRegionTrafficConfig() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"crossRegionTrafficConfig",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnEndpointConfig) DataCaptureConfig() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -840,6 +857,17 @@ func (j *jsiiProxy_CfnEndpointConfig)SetAsyncInferenceConfig(val interface{}) {
 	_jsii_.Set(
 		j,
 		"asyncInferenceConfig",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnEndpointConfig)SetCrossRegionTrafficConfig(val interface{}) {
+	if err := j.validateSetCrossRegionTrafficConfigParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"crossRegionTrafficConfig",
 		val,
 	)
 }

@@ -14,7 +14,7 @@ package awsmediastore
 //
 //   metricPolicyProperty := &MetricPolicyProperty{
 //   	ContainerLevelMetrics: jsii.String("containerLevelMetrics"),
-//   	MetricPolicyRules: []interface{}{
+//   	MetricPolicyRules: &[]interface{}{
 //   		&MetricPolicyRuleProperty{
 //   			ObjectGroup: jsii.String("objectGroup"),
 //   			ObjectGroupName: jsii.String("objectGroupName"),

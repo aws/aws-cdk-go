@@ -11,7 +11,7 @@ package awsdevopsguru
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cloudFormationCollectionFilterProperty := &CloudFormationCollectionFilterProperty{
-//   	StackNames: []*string{
+//   	StackNames: &[]*string{
 //   		jsii.String("stackNames"),
 //   	},
 //   }

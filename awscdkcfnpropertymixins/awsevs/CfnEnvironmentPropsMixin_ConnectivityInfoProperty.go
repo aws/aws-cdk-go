@@ -11,7 +11,7 @@ package awsevs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   connectivityInfoProperty := &ConnectivityInfoProperty{
-//   	PrivateRouteServerPeerings: []*string{
+//   	PrivateRouteServerPeerings: &[]*string{
 //   		jsii.String("privateRouteServerPeerings"),
 //   	},
 //   }

@@ -39,7 +39,7 @@ import (
 //   				// `docker` when building / publishing docker images.
 //   				// e.g., `drop-in-replacement build . -f path/to/Dockerfile`
 //   				"CDK_DOCKER": &BuildEnvironmentVariable{
-//   					"value": jsii.String("drop-in-replacement"),
+//   					Value: jsii.String("drop-in-replacement"),
 //   				},
 //   			},
 //   		},

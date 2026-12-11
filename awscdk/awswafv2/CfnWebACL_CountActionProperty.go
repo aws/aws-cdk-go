@@ -12,7 +12,7 @@ package awswafv2
 //
 //   countActionProperty := &CountActionProperty{
 //   	CustomRequestHandling: &CustomRequestHandlingProperty{
-//   		InsertHeaders: []interface{}{
+//   		InsertHeaders: &[]interface{}{
 //   			&CustomHTTPHeaderProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

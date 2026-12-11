@@ -11,7 +11,7 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   applicationProperty := &ApplicationProperty{
-//   	ApplicationPermissions: []*string{
+//   	ApplicationPermissions: &[]*string{
 //   		jsii.String("applicationPermissions"),
 //   	},
 //   	Namespace: jsii.String("namespace"),

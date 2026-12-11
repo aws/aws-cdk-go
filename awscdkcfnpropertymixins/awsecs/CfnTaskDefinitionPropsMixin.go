@@ -27,51 +27,51 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTaskDefinitionPropsMixin := awscdkcfnpropertymixins.Aws_ecs.NewCfnTaskDefinitionPropsMixin(&CfnTaskDefinitionMixinProps{
-//   	ContainerDefinitions: []interface{}{
+//   	ContainerDefinitions: &[]interface{}{
 //   		&ContainerDefinitionProperty{
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
 //   			Cpu: jsii.Number(123),
-//   			CredentialSpecs: []*string{
+//   			CredentialSpecs: &[]*string{
 //   				jsii.String("credentialSpecs"),
 //   			},
-//   			DependsOn: []interface{}{
+//   			DependsOn: &[]interface{}{
 //   				&ContainerDependencyProperty{
 //   					Condition: jsii.String("condition"),
 //   					ContainerName: jsii.String("containerName"),
 //   				},
 //   			},
 //   			DisableNetworking: jsii.Boolean(false),
-//   			DnsSearchDomains: []*string{
+//   			DnsSearchDomains: &[]*string{
 //   				jsii.String("dnsSearchDomains"),
 //   			},
-//   			DnsServers: []*string{
+//   			DnsServers: &[]*string{
 //   				jsii.String("dnsServers"),
 //   			},
 //   			DockerLabels: map[string]*string{
 //   				"dockerLabelsKey": jsii.String("dockerLabels"),
 //   			},
-//   			DockerSecurityOptions: []*string{
+//   			DockerSecurityOptions: &[]*string{
 //   				jsii.String("dockerSecurityOptions"),
 //   			},
-//   			EntryPoint: []*string{
+//   			EntryPoint: &[]*string{
 //   				jsii.String("entryPoint"),
 //   			},
-//   			Environment: []interface{}{
+//   			Environment: &[]interface{}{
 //   				&KeyValuePairProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			EnvironmentFiles: []interface{}{
+//   			EnvironmentFiles: &[]interface{}{
 //   				&EnvironmentFileProperty{
 //   					Type: jsii.String("type"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
 //   			Essential: jsii.Boolean(false),
-//   			ExtraHosts: []interface{}{
+//   			ExtraHosts: &[]interface{}{
 //   				&HostEntryProperty{
 //   					Hostname: jsii.String("hostname"),
 //   					IpAddress: jsii.String("ipAddress"),
@@ -84,7 +84,7 @@ import (
 //   				Type: jsii.String("type"),
 //   			},
 //   			HealthCheck: &HealthCheckProperty{
-//   				Command: []*string{
+//   				Command: &[]*string{
 //   					jsii.String("command"),
 //   				},
 //   				Interval: jsii.Number(123),
@@ -95,23 +95,23 @@ import (
 //   			Hostname: jsii.String("hostname"),
 //   			Image: jsii.String("image"),
 //   			Interactive: jsii.Boolean(false),
-//   			Links: []*string{
+//   			Links: &[]*string{
 //   				jsii.String("links"),
 //   			},
 //   			LinuxParameters: &LinuxParametersProperty{
 //   				Capabilities: &KernelCapabilitiesProperty{
-//   					Add: []*string{
+//   					Add: &[]*string{
 //   						jsii.String("add"),
 //   					},
-//   					Drop: []*string{
+//   					Drop: &[]*string{
 //   						jsii.String("drop"),
 //   					},
 //   				},
-//   				Devices: []interface{}{
+//   				Devices: &[]interface{}{
 //   					&DeviceProperty{
 //   						ContainerPath: jsii.String("containerPath"),
 //   						HostPath: jsii.String("hostPath"),
-//   						Permissions: []*string{
+//   						Permissions: &[]*string{
 //   							jsii.String("permissions"),
 //   						},
 //   					},
@@ -120,10 +120,10 @@ import (
 //   				MaxSwap: jsii.Number(123),
 //   				SharedMemorySize: jsii.Number(123),
 //   				Swappiness: jsii.Number(123),
-//   				Tmpfs: []interface{}{
+//   				Tmpfs: &[]interface{}{
 //   					&TmpfsProperty{
 //   						ContainerPath: jsii.String("containerPath"),
-//   						MountOptions: []*string{
+//   						MountOptions: &[]*string{
 //   							jsii.String("mountOptions"),
 //   						},
 //   						Size: jsii.Number(123),
@@ -135,7 +135,7 @@ import (
 //   				Options: map[string]*string{
 //   					"optionsKey": jsii.String("options"),
 //   				},
-//   				SecretOptions: []interface{}{
+//   				SecretOptions: &[]interface{}{
 //   					&SecretProperty{
 //   						Name: jsii.String("name"),
 //   						ValueFrom: jsii.String("valueFrom"),
@@ -144,7 +144,7 @@ import (
 //   			},
 //   			Memory: jsii.Number(123),
 //   			MemoryReservation: jsii.Number(123),
-//   			MountPoints: []interface{}{
+//   			MountPoints: &[]interface{}{
 //   				&MountPointProperty{
 //   					ContainerPath: jsii.String("containerPath"),
 //   					ReadOnly: jsii.Boolean(false),
@@ -152,7 +152,7 @@ import (
 //   				},
 //   			},
 //   			Name: jsii.String("name"),
-//   			PortMappings: []interface{}{
+//   			PortMappings: &[]interface{}{
 //   				&PortMappingProperty{
 //   					AppProtocol: jsii.String("appProtocol"),
 //   					ContainerPort: jsii.Number(123),
@@ -168,7 +168,7 @@ import (
 //   			RepositoryCredentials: &RepositoryCredentialsProperty{
 //   				CredentialsParameter: jsii.String("credentialsParameter"),
 //   			},
-//   			ResourceRequirements: []interface{}{
+//   			ResourceRequirements: &[]interface{}{
 //   				&ResourceRequirementProperty{
 //   					SharingStrategy: &SharingStrategyProperty{
 //   						NvidiaMps: &NvidiaMpsAllocationProperty{
@@ -182,12 +182,12 @@ import (
 //   			},
 //   			RestartPolicy: &RestartPolicyProperty{
 //   				Enabled: jsii.Boolean(false),
-//   				IgnoredExitCodes: []interface{}{
+//   				IgnoredExitCodes: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   				RestartAttemptPeriod: jsii.Number(123),
 //   			},
-//   			Secrets: []interface{}{
+//   			Secrets: &[]interface{}{
 //   				&SecretProperty{
 //   					Name: jsii.String("name"),
 //   					ValueFrom: jsii.String("valueFrom"),
@@ -195,13 +195,13 @@ import (
 //   			},
 //   			StartTimeout: jsii.Number(123),
 //   			StopTimeout: jsii.Number(123),
-//   			SystemControls: []interface{}{
+//   			SystemControls: &[]interface{}{
 //   				&SystemControlProperty{
 //   					Namespace: jsii.String("namespace"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			Ulimits: []interface{}{
+//   			Ulimits: &[]interface{}{
 //   				&UlimitProperty{
 //   					HardLimit: jsii.Number(123),
 //   					Name: jsii.String("name"),
@@ -210,7 +210,7 @@ import (
 //   			},
 //   			User: jsii.String("user"),
 //   			VersionConsistency: jsii.String("versionConsistency"),
-//   			VolumesFrom: []interface{}{
+//   			VolumesFrom: &[]interface{}{
 //   				&VolumeFromProperty{
 //   					ReadOnly: jsii.Boolean(false),
 //   					SourceContainer: jsii.String("sourceContainer"),
@@ -226,7 +226,7 @@ import (
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	Family: jsii.String("family"),
-//   	InferenceAccelerators: []interface{}{
+//   	InferenceAccelerators: &[]interface{}{
 //   		&InferenceAcceleratorProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			DeviceType: jsii.String("deviceType"),
@@ -236,7 +236,7 @@ import (
 //   	Memory: jsii.String("memory"),
 //   	NetworkMode: jsii.String("networkMode"),
 //   	PidMode: jsii.String("pidMode"),
-//   	PlacementConstraints: []interface{}{
+//   	PlacementConstraints: &[]interface{}{
 //   		&TaskDefinitionPlacementConstraintProperty{
 //   			Expression: jsii.String("expression"),
 //   			Type: jsii.String("type"),
@@ -244,7 +244,7 @@ import (
 //   	},
 //   	ProxyConfiguration: &ProxyConfigurationProperty{
 //   		ContainerName: jsii.String("containerName"),
-//   		ProxyConfigurationProperties: []interface{}{
+//   		ProxyConfigurationProperties: &[]interface{}{
 //   			&KeyValuePairProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -252,14 +252,14 @@ import (
 //   		},
 //   		Type: jsii.String("type"),
 //   	},
-//   	RequiresCompatibilities: []*string{
+//   	RequiresCompatibilities: &[]*string{
 //   		jsii.String("requiresCompatibilities"),
 //   	},
 //   	RuntimePlatform: &RuntimePlatformProperty{
 //   		CpuArchitecture: jsii.String("cpuArchitecture"),
 //   		OperatingSystemFamily: jsii.String("operatingSystemFamily"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -270,7 +270,7 @@ import (
 //   		AttestationPolicy: jsii.String("attestationPolicy"),
 //   		IsolationMode: jsii.String("isolationMode"),
 //   	},
-//   	Volumes: []interface{}{
+//   	Volumes: &[]interface{}{
 //   		&VolumeProperty{
 //   			ConfiguredAtLaunch: jsii.Boolean(false),
 //   			DockerVolumeConfiguration: &DockerVolumeConfigurationProperty{

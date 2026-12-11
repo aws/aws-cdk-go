@@ -26,7 +26,7 @@ import (
 //   		LogGroupArn: jsii.String("logGroupArn"),
 //   	},
 //   	QueryLoggingConfiguration: &QueryLoggingConfigurationProperty{
-//   		Destinations: []interface{}{
+//   		Destinations: &[]interface{}{
 //   			&LoggingDestinationProperty{
 //   				CloudWatchLogs: &CloudWatchLogDestinationProperty{
 //   					LogGroupArn: jsii.String("logGroupArn"),
@@ -37,16 +37,16 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	WorkspaceConfiguration: &WorkspaceConfigurationProperty{
-//   		LimitsPerLabelSets: []interface{}{
+//   		LimitsPerLabelSets: &[]interface{}{
 //   			&LimitsPerLabelSetProperty{
-//   				LabelSet: []interface{}{
+//   				LabelSet: &[]interface{}{
 //   					&LabelProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),

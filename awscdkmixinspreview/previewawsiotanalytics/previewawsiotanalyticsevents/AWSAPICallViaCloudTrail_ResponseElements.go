@@ -9,48 +9,48 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElements := &ResponseElements{
-//   	ChannelArn: []*string{
+//   	ChannelArn: &[]*string{
 //   		jsii.String("channelArn"),
 //   	},
-//   	ChannelName: []*string{
+//   	ChannelName: &[]*string{
 //   		jsii.String("channelName"),
 //   	},
-//   	DatasetArn: []*string{
+//   	DatasetArn: &[]*string{
 //   		jsii.String("datasetArn"),
 //   	},
-//   	DatasetName: []*string{
+//   	DatasetName: &[]*string{
 //   		jsii.String("datasetName"),
 //   	},
-//   	DatastoreArn: []*string{
+//   	DatastoreArn: &[]*string{
 //   		jsii.String("datastoreArn"),
 //   	},
-//   	DatastoreIndexArn: []*string{
+//   	DatastoreIndexArn: &[]*string{
 //   		jsii.String("datastoreIndexArn"),
 //   	},
-//   	DatastoreIndexName: []*string{
+//   	DatastoreIndexName: &[]*string{
 //   		jsii.String("datastoreIndexName"),
 //   	},
-//   	DatastoreName: []*string{
+//   	DatastoreName: &[]*string{
 //   		jsii.String("datastoreName"),
 //   	},
-//   	PipelineArn: []*string{
+//   	PipelineArn: &[]*string{
 //   		jsii.String("pipelineArn"),
 //   	},
-//   	PipelineName: []*string{
+//   	PipelineName: &[]*string{
 //   		jsii.String("pipelineName"),
 //   	},
-//   	ReprocessingId: []*string{
+//   	ReprocessingId: &[]*string{
 //   		jsii.String("reprocessingId"),
 //   	},
 //   	RetentionPeriod: &RetentionPeriod1{
-//   		NumberOfDays: []*string{
+//   		NumberOfDays: &[]*string{
 //   			jsii.String("numberOfDays"),
 //   		},
-//   		Unlimited: []*string{
+//   		Unlimited: &[]*string{
 //   			jsii.String("unlimited"),
 //   		},
 //   	},
-//   	VersionId: []*string{
+//   	VersionId: &[]*string{
 //   		jsii.String("versionId"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awscodedeploy
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   triggerConfigProperty := &TriggerConfigProperty{
-//   	TriggerEvents: []*string{
+//   	TriggerEvents: &[]*string{
 //   		jsii.String("triggerEvents"),
 //   	},
 //   	TriggerName: jsii.String("triggerName"),

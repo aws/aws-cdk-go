@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkPerformanceMetricSubscription.
-// Experimental.
 type INetworkPerformanceMetricSubscriptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkPerformanceMetricSubscription resource.
-	// Experimental.
 	NetworkPerformanceMetricSubscriptionRef() *NetworkPerformanceMetricSubscriptionReference
 }
 

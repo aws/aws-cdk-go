@@ -13,7 +13,7 @@ import (
 //
 //   cfnRegistryMixinProps := &CfnRegistryMixinProps{
 //   	ApprovalConfiguration: &ApprovalConfigurationProperty{
-//   		AutoApprovalRules: []*string{
+//   		AutoApprovalRules: &[]*string{
 //   			jsii.String("autoApprovalRules"),
 //   		},
 //   	},
@@ -22,7 +22,7 @@ import (
 //   	AutoDetectionScope: jsii.String("autoDetectionScope"),
 //   	CustomMetadataSchemaConfiguration: &CustomMetadataSchemaConfigurationProperty{
 //   		DefaultSchema: jsii.String("defaultSchema"),
-//   		RecordTypeSchemaOverrides: []interface{}{
+//   		RecordTypeSchemaOverrides: &[]interface{}{
 //   			&RecordTypeSchemaOverrideProperty{
 //   				RecordType: jsii.String("recordType"),
 //   				Schema: jsii.String("schema"),
@@ -33,22 +33,22 @@ import (
 //   	DiscoveryConfiguration: &DiscoveryConfigurationProperty{
 //   		AuthorizerConfiguration: &AuthorizerConfigurationProperty{
 //   			CustomJwtAuthorizer: &CustomJWTAuthorizerConfigurationProperty{
-//   				AllowedAudience: []*string{
+//   				AllowedAudience: &[]*string{
 //   					jsii.String("allowedAudience"),
 //   				},
-//   				AllowedClients: []*string{
+//   				AllowedClients: &[]*string{
 //   					jsii.String("allowedClients"),
 //   				},
-//   				AllowedScopes: []*string{
+//   				AllowedScopes: &[]*string{
 //   					jsii.String("allowedScopes"),
 //   				},
-//   				CustomClaims: []interface{}{
+//   				CustomClaims: &[]interface{}{
 //   					&CustomClaimValidationTypeProperty{
 //   						AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
 //   							ClaimMatchOperator: jsii.String("claimMatchOperator"),
 //   							ClaimMatchValue: &ClaimMatchValueTypeProperty{
 //   								MatchValueString: jsii.String("matchValueString"),
-//   								MatchValueStringList: []*string{
+//   								MatchValueStringList: &[]*string{
 //   									jsii.String("matchValueStringList"),
 //   								},
 //   							},
@@ -65,7 +65,7 @@ import (
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

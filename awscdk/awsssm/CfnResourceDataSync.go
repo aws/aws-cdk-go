@@ -51,7 +51,7 @@ import (
 //   	},
 //   	SyncFormat: jsii.String("syncFormat"),
 //   	SyncSource: &SyncSourceProperty{
-//   		SourceRegions: []*string{
+//   		SourceRegions: &[]*string{
 //   			jsii.String("sourceRegions"),
 //   		},
 //   		SourceType: jsii.String("sourceType"),
@@ -61,7 +61,7 @@ import (
 //   			OrganizationSourceType: jsii.String("organizationSourceType"),
 //
 //   			// the properties below are optional
-//   			OrganizationalUnits: []*string{
+//   			OrganizationalUnits: &[]*string{
 //   				jsii.String("organizationalUnits"),
 //   			},
 //   		},

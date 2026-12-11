@@ -21,7 +21,7 @@ package awsappflow
 //   			BucketPrefix: jsii.String("bucketPrefix"),
 //   			FailOnFirstError: jsii.Boolean(false),
 //   		},
-//   		IdFieldNames: []*string{
+//   		IdFieldNames: &[]*string{
 //   			jsii.String("idFieldNames"),
 //   		},
 //   		WriteOperationType: jsii.String("writeOperationType"),
@@ -73,7 +73,7 @@ package awsappflow
 //   			},
 //   			FileType: jsii.String("fileType"),
 //   			PrefixConfig: &PrefixConfigProperty{
-//   				PathPrefixHierarchy: []*string{
+//   				PathPrefixHierarchy: &[]*string{
 //   					jsii.String("pathPrefixHierarchy"),
 //   				},
 //   				PrefixFormat: jsii.String("prefixFormat"),
@@ -92,7 +92,7 @@ package awsappflow
 //   			BucketPrefix: jsii.String("bucketPrefix"),
 //   			FailOnFirstError: jsii.Boolean(false),
 //   		},
-//   		IdFieldNames: []*string{
+//   		IdFieldNames: &[]*string{
 //   			jsii.String("idFieldNames"),
 //   		},
 //   		WriteOperationType: jsii.String("writeOperationType"),
@@ -106,7 +106,7 @@ package awsappflow
 //   			BucketPrefix: jsii.String("bucketPrefix"),
 //   			FailOnFirstError: jsii.Boolean(false),
 //   		},
-//   		IdFieldNames: []*string{
+//   		IdFieldNames: &[]*string{
 //   			jsii.String("idFieldNames"),
 //   		},
 //   		SuccessResponseHandlingConfig: &SuccessResponseHandlingConfigProperty{
@@ -131,7 +131,7 @@ package awsappflow
 //   		BucketName: jsii.String("bucketName"),
 //   		S3OutputFormatConfig: &UpsolverS3OutputFormatConfigProperty{
 //   			PrefixConfig: &PrefixConfigProperty{
-//   				PathPrefixHierarchy: []*string{
+//   				PathPrefixHierarchy: &[]*string{
 //   					jsii.String("pathPrefixHierarchy"),
 //   				},
 //   				PrefixFormat: jsii.String("prefixFormat"),
@@ -158,7 +158,7 @@ package awsappflow
 //   			BucketPrefix: jsii.String("bucketPrefix"),
 //   			FailOnFirstError: jsii.Boolean(false),
 //   		},
-//   		IdFieldNames: []*string{
+//   		IdFieldNames: &[]*string{
 //   			jsii.String("idFieldNames"),
 //   		},
 //   		WriteOperationType: jsii.String("writeOperationType"),

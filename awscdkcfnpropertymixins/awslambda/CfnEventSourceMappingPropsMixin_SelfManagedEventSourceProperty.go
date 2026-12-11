@@ -10,7 +10,7 @@ package awslambda
 //
 //   selfManagedEventSourceProperty := &SelfManagedEventSourceProperty{
 //   	Endpoints: &EndpointsProperty{
-//   		KafkaBootstrapServers: []*string{
+//   		KafkaBootstrapServers: &[]*string{
 //   			jsii.String("kafkaBootstrapServers"),
 //   		},
 //   	},

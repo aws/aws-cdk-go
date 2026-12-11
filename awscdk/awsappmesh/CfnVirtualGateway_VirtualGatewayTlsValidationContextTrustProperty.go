@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   virtualGatewayTlsValidationContextTrustProperty := &VirtualGatewayTlsValidationContextTrustProperty{
 //   	Acm: &VirtualGatewayTlsValidationContextAcmTrustProperty{
-//   		CertificateAuthorityArns: []*string{
+//   		CertificateAuthorityArns: &[]*string{
 //   			jsii.String("certificateAuthorityArns"),
 //   		},
 //   	},

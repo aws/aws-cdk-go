@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBSubnetGroup.
-// Experimental.
 type IDBSubnetGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBSubnetGroup resource.
-	// Experimental.
 	DbSubnetGroupRef() *DBSubnetGroupReference
 }
 

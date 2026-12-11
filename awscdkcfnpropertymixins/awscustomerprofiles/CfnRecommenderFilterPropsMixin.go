@@ -26,7 +26,7 @@ import (
 //   	RecommenderFilterExpression: jsii.String("recommenderFilterExpression"),
 //   	RecommenderFilterName: jsii.String("recommenderFilterName"),
 //   	RecommenderSchemaName: jsii.String("recommenderSchemaName"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

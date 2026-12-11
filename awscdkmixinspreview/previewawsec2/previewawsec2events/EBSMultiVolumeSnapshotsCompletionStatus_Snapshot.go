@@ -9,13 +9,13 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   snapshot := &Snapshot{
-//   	SnapshotId: []*string{
+//   	SnapshotId: &[]*string{
 //   		jsii.String("snapshotId"),
 //   	},
-//   	Source: []*string{
+//   	Source: &[]*string{
 //   		jsii.String("source"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

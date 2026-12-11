@@ -14,11 +14,11 @@ package awsiot
 //   			Max: jsii.String("max"),
 //   			Min: jsii.String("min"),
 //   		},
-//   		Numbers: []*string{
+//   		Numbers: &[]*string{
 //   			jsii.String("numbers"),
 //   		},
 //   		String: jsii.String("string"),
-//   		Strings: []*string{
+//   		Strings: &[]*string{
 //   			jsii.String("strings"),
 //   		},
 //   	},

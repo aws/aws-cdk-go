@@ -15,12 +15,12 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //   	Fields: map[string]interface{}{
 //   		"fieldsKey": &DomainObjectTypeFieldProperty{
-//   			"source": jsii.String("source"),
-//   			"target": jsii.String("target"),
+//   			Source: jsii.String("source"),
+//   			Target: jsii.String("target"),
 //
 //   			// the properties below are optional
-//   			"contentType": jsii.String("contentType"),
-//   			"featureType": jsii.String("featureType"),
+//   			ContentType: jsii.String("contentType"),
+//   			FeatureType: jsii.String("featureType"),
 //   		},
 //   	},
 //   	ObjectTypeName: jsii.String("objectTypeName"),
@@ -28,7 +28,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	EncryptionKey: jsii.String("encryptionKey"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

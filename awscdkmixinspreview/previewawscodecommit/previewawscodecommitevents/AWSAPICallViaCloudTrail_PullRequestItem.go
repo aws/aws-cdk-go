@@ -9,36 +9,36 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   pullRequestItem := &PullRequestItem{
-//   	DestinationCommit: []*string{
+//   	DestinationCommit: &[]*string{
 //   		jsii.String("destinationCommit"),
 //   	},
-//   	DestinationReference: []*string{
+//   	DestinationReference: &[]*string{
 //   		jsii.String("destinationReference"),
 //   	},
-//   	MergeBase: []*string{
+//   	MergeBase: &[]*string{
 //   		jsii.String("mergeBase"),
 //   	},
 //   	MergeMetadata: &MergeMetadata{
-//   		IsMerged: []*string{
+//   		IsMerged: &[]*string{
 //   			jsii.String("isMerged"),
 //   		},
-//   		MergeCommitId: []*string{
+//   		MergeCommitId: &[]*string{
 //   			jsii.String("mergeCommitId"),
 //   		},
-//   		MergedBy: []*string{
+//   		MergedBy: &[]*string{
 //   			jsii.String("mergedBy"),
 //   		},
-//   		MergeOption: []*string{
+//   		MergeOption: &[]*string{
 //   			jsii.String("mergeOption"),
 //   		},
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	SourceCommit: []*string{
+//   	SourceCommit: &[]*string{
 //   		jsii.String("sourceCommit"),
 //   	},
-//   	SourceReference: []*string{
+//   	SourceReference: &[]*string{
 //   		jsii.String("sourceReference"),
 //   	},
 //   }

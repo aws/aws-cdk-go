@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnChannelMixinProps := &CfnChannelMixinProps{
-//   	Audiences: []*string{
+//   	Audiences: &[]*string{
 //   		jsii.String("audiences"),
 //   	},
 //   	ChannelName: jsii.String("channelName"),
@@ -21,11 +21,11 @@ import (
 //   		VodSourceName: jsii.String("vodSourceName"),
 //   	},
 //   	LogConfiguration: &LogConfigurationForChannelProperty{
-//   		LogTypes: []*string{
+//   		LogTypes: &[]*string{
 //   			jsii.String("logTypes"),
 //   		},
 //   	},
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&RequestOutputItemProperty{
 //   			DashPlaylistSettings: &DashPlaylistSettingsProperty{
 //   				ManifestWindowSeconds: jsii.Number(123),
@@ -34,7 +34,7 @@ import (
 //   				SuggestedPresentationDelaySeconds: jsii.Number(123),
 //   			},
 //   			HlsPlaylistSettings: &HlsPlaylistSettingsProperty{
-//   				AdMarkupType: []*string{
+//   				AdMarkupType: &[]*string{
 //   					jsii.String("adMarkupType"),
 //   				},
 //   				ManifestWindowSeconds: jsii.Number(123),
@@ -44,7 +44,7 @@ import (
 //   		},
 //   	},
 //   	PlaybackMode: jsii.String("playbackMode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

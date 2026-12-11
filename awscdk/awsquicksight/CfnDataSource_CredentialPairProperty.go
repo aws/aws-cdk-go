@@ -13,7 +13,7 @@ package awsquicksight
 //   	Username: jsii.String("username"),
 //
 //   	// the properties below are optional
-//   	AlternateDataSourceParameters: []interface{}{
+//   	AlternateDataSourceParameters: &[]interface{}{
 //   		&DataSourceParametersProperty{
 //   			AmazonElasticsearchParameters: &AmazonElasticsearchParametersProperty{
 //   				Domain: jsii.String("domain"),
@@ -100,7 +100,7 @@ package awsquicksight
 //
 //   					// the properties below are optional
 //   					AutoCreateDatabaseUser: jsii.Boolean(false),
-//   					DatabaseGroups: []*string{
+//   					DatabaseGroups: &[]*string{
 //   						jsii.String("databaseGroups"),
 //   					},
 //   					DatabaseUser: jsii.String("databaseUser"),

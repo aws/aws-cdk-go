@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RecordSetProtection.
-// Experimental.
 type IRecordSetProtectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RecordSetProtection resource.
-	// Experimental.
 	RecordSetProtectionRef() *RecordSetProtectionReference
 }
 

@@ -9,7 +9,7 @@ package awsqbusiness
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   browserExtensionConfigurationProperty := &BrowserExtensionConfigurationProperty{
-//   	EnabledBrowserExtensions: []*string{
+//   	EnabledBrowserExtensions: &[]*string{
 //   		jsii.String("enabledBrowserExtensions"),
 //   	},
 //   }

@@ -16,7 +16,7 @@ import (
 //   	DynamicPartitioning: &DynamicPartitioningProps{
 //   		Enabled: jsii.Boolean(true),
 //   	},
-//   	Processors: []IDataProcessor{
+//   	Processors: &[]IDataProcessor{
 //   		firehose.MetadataExtractionProcessor_Jq16(map[string]*string{
 //   			"customer_id": jsii.String(".customer_id"),
 //   			"device": jsii.String(".type.device"),

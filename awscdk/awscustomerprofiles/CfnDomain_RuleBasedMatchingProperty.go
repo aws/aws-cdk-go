@@ -18,13 +18,13 @@ package awscustomerprofiles
 //   		AttributeMatchingModel: jsii.String("attributeMatchingModel"),
 //
 //   		// the properties below are optional
-//   		Address: []*string{
+//   		Address: &[]*string{
 //   			jsii.String("address"),
 //   		},
-//   		EmailAddress: []*string{
+//   		EmailAddress: &[]*string{
 //   			jsii.String("emailAddress"),
 //   		},
-//   		PhoneNumber: []*string{
+//   		PhoneNumber: &[]*string{
 //   			jsii.String("phoneNumber"),
 //   		},
 //   	},
@@ -42,9 +42,9 @@ package awscustomerprofiles
 //   			S3KeyName: jsii.String("s3KeyName"),
 //   		},
 //   	},
-//   	MatchingRules: []interface{}{
+//   	MatchingRules: &[]interface{}{
 //   		&MatchingRuleProperty{
-//   			Rule: []*string{
+//   			Rule: &[]*string{
 //   				jsii.String("rule"),
 //   			},
 //   		},

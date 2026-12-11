@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserHierarchyGroup.
-// Experimental.
 type IUserHierarchyGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserHierarchyGroup resource.
-	// Experimental.
 	UserHierarchyGroupRef() *UserHierarchyGroupReference
 }
 

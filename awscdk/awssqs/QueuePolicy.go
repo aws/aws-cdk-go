@@ -32,7 +32,7 @@ import (
 //   var queue Queue
 //
 //   queuePolicy := awscdk.Aws_sqs.NewQueuePolicy(this, jsii.String("MyQueuePolicy"), &QueuePolicyProps{
-//   	Queues: []IQueue{
+//   	Queues: &[]IQueue{
 //   		queue,
 //   	},
 //   })

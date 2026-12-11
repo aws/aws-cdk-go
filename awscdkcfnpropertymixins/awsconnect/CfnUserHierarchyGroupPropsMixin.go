@@ -24,7 +24,7 @@ import (
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Name: jsii.String("name"),
 //   	ParentGroupArn: jsii.String("parentGroupArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

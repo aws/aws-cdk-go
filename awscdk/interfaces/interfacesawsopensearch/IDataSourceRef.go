@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataSource.
-// Experimental.
 type IDataSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataSource resource.
-	// Experimental.
 	DataSourceRef() *DataSourceReference
 }
 

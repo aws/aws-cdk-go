@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventAction.
-// Experimental.
 type IEventActionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventAction resource.
-	// Experimental.
 	EventActionRef() *EventActionReference
 }
 

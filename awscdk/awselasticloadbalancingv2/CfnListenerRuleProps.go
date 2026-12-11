@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnListenerRuleProps := &CfnListenerRuleProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			Type: jsii.String("type"),
 //
@@ -57,7 +57,7 @@ import (
 //   				MessageBody: jsii.String("messageBody"),
 //   			},
 //   			ForwardConfig: &ForwardConfigProperty{
-//   				TargetGroups: []interface{}{
+//   				TargetGroups: &[]interface{}{
 //   					&TargetGroupTupleProperty{
 //   						TargetGroupArn: jsii.String("targetGroupArn"),
 //   						Weight: jsii.Number(123),
@@ -73,11 +73,11 @@ import (
 //   				JwksEndpoint: jsii.String("jwksEndpoint"),
 //
 //   				// the properties below are optional
-//   				AdditionalClaims: []interface{}{
+//   				AdditionalClaims: &[]interface{}{
 //   					&JwtValidationActionAdditionalClaimProperty{
 //   						Format: jsii.String("format"),
 //   						Name: jsii.String("name"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -97,57 +97,57 @@ import (
 //   			TargetGroupArn: jsii.String("targetGroupArn"),
 //   		},
 //   	},
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&RuleConditionProperty{
 //   			Field: jsii.String("field"),
 //   			HostHeaderConfig: &HostHeaderConfigProperty{
-//   				RegexValues: []*string{
+//   				RegexValues: &[]*string{
 //   					jsii.String("regexValues"),
 //   				},
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			HttpHeaderConfig: &HttpHeaderConfigProperty{
 //   				HttpHeaderName: jsii.String("httpHeaderName"),
-//   				RegexValues: []*string{
+//   				RegexValues: &[]*string{
 //   					jsii.String("regexValues"),
 //   				},
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			HttpRequestMethodConfig: &HttpRequestMethodConfigProperty{
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			PathPatternConfig: &PathPatternConfigProperty{
-//   				RegexValues: []*string{
+//   				RegexValues: &[]*string{
 //   					jsii.String("regexValues"),
 //   				},
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			QueryStringConfig: &QueryStringConfigProperty{
-//   				Values: []interface{}{
+//   				Values: &[]interface{}{
 //   					&QueryStringKeyValueProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
 //   			},
-//   			RegexValues: []*string{
+//   			RegexValues: &[]*string{
 //   				jsii.String("regexValues"),
 //   			},
 //   			SourceIpConfig: &SourceIpConfigProperty{
 //   				IpAddressType: jsii.String("ipAddressType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -156,19 +156,19 @@ import (
 //
 //   	// the properties below are optional
 //   	ListenerArn: jsii.String("listenerArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Transforms: []interface{}{
+//   	Transforms: &[]interface{}{
 //   		&TransformProperty{
 //   			Type: jsii.String("type"),
 //
 //   			// the properties below are optional
 //   			HostHeaderRewriteConfig: &RewriteConfigObjectProperty{
-//   				Rewrites: []interface{}{
+//   				Rewrites: &[]interface{}{
 //   					&RewriteConfigProperty{
 //   						Regex: jsii.String("regex"),
 //   						Replace: jsii.String("replace"),
@@ -176,7 +176,7 @@ import (
 //   				},
 //   			},
 //   			UrlRewriteConfig: &RewriteConfigObjectProperty{
-//   				Rewrites: []interface{}{
+//   				Rewrites: &[]interface{}{
 //   					&RewriteConfigProperty{
 //   						Regex: jsii.String("regex"),
 //   						Replace: jsii.String("replace"),

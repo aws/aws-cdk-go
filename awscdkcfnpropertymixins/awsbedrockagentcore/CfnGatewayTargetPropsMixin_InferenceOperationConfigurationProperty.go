@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   inferenceOperationConfigurationProperty := &InferenceOperationConfigurationProperty{
-//   	Models: []interface{}{
+//   	Models: &[]interface{}{
 //   		&ModelEntryProperty{
 //   			Model: jsii.String("model"),
 //   		},

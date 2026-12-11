@@ -11,7 +11,7 @@ package awsbedrockagentcorealpha
 //   var credentialProviderConfig ICredentialProviderConfig
 //
 //   addMcpServerTargetOptions := &AddMcpServerTargetOptions{
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		credentialProviderConfig,
 //   	},
 //   	Endpoint: jsii.String("endpoint"),

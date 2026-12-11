@@ -12,7 +12,7 @@ package awsappflow
 //   	BucketName: jsii.String("bucketName"),
 //   	S3OutputFormatConfig: &UpsolverS3OutputFormatConfigProperty{
 //   		PrefixConfig: &PrefixConfigProperty{
-//   			PathPrefixHierarchy: []*string{
+//   			PathPrefixHierarchy: &[]*string{
 //   				jsii.String("pathPrefixHierarchy"),
 //   			},
 //   			PrefixFormat: jsii.String("prefixFormat"),

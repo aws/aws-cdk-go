@@ -10,7 +10,7 @@ package awskinesisanalyticsv2
 //
 //   referenceDataSourceProperty := &ReferenceDataSourceProperty{
 //   	ReferenceSchema: &ReferenceSchemaProperty{
-//   		RecordColumns: []interface{}{
+//   		RecordColumns: &[]interface{}{
 //   			&RecordColumnProperty{
 //   				Mapping: jsii.String("mapping"),
 //   				Name: jsii.String("name"),

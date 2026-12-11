@@ -36,7 +36,7 @@ package awsiotcoredeviceadvisor
 //
 //   suiteDefinitionConfigurationProperty := &SuiteDefinitionConfigurationProperty{
 //   	DevicePermissionRoleArn: jsii.String("devicePermissionRoleArn"),
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&DeviceUnderTestProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			ThingArn: jsii.String("thingArn"),

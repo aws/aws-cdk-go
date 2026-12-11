@@ -29,10 +29,10 @@ import (
 //   cfnCanary := awscdk.Aws_synthetics.NewCfnCanary(this, jsii.String("MyCfnCanary"), &CfnCanaryProps{
 //   	ArtifactS3Location: jsii.String("artifactS3Location"),
 //   	Code: &CodeProperty{
-//   		BlueprintTypes: []*string{
+//   		BlueprintTypes: &[]*string{
 //   			jsii.String("blueprintTypes"),
 //   		},
-//   		Dependencies: []interface{}{
+//   		Dependencies: &[]interface{}{
 //   			&DependencyProperty{
 //   				Reference: jsii.String("reference"),
 //
@@ -67,7 +67,7 @@ import (
 //   			KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		},
 //   	},
-//   	BrowserConfigs: []interface{}{
+//   	BrowserConfigs: &[]interface{}{
 //   		&BrowserConfigProperty{
 //   			BrowserType: jsii.String("browserType"),
 //   		},
@@ -77,7 +77,7 @@ import (
 //   	FailureRetentionPeriod: jsii.Number(123),
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	ProvisionedResourceCleanup: jsii.String("provisionedResourceCleanup"),
-//   	Replicas: []interface{}{
+//   	Replicas: &[]interface{}{
 //   		&ReplicaProperty{
 //   			Location: jsii.String("location"),
 //
@@ -88,20 +88,20 @@ import (
 //   			ReplicationStatus: &ReplicaReplicationStatusProperty{
 //   				State: jsii.String("state"),
 //   			},
-//   			ResourcesToReplicateTags: []*string{
+//   			ResourcesToReplicateTags: &[]*string{
 //   				jsii.String("resourcesToReplicateTags"),
 //   			},
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
 //   			VpcConfig: &VPCConfigProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //
@@ -111,7 +111,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ResourcesToReplicateTags: []*string{
+//   	ResourcesToReplicateTags: &[]*string{
 //   		jsii.String("resourcesToReplicateTags"),
 //   	},
 //   	RunConfig: &RunConfigProperty{
@@ -125,7 +125,7 @@ import (
 //   	},
 //   	StartCanaryAfterCreation: jsii.Boolean(false),
 //   	SuccessRetentionPeriod: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -135,29 +135,29 @@ import (
 //   		BaseCanaryRunId: jsii.String("baseCanaryRunId"),
 //
 //   		// the properties below are optional
-//   		BaseScreenshots: []interface{}{
+//   		BaseScreenshots: &[]interface{}{
 //   			&BaseScreenshotProperty{
 //   				ScreenshotName: jsii.String("screenshotName"),
 //
 //   				// the properties below are optional
-//   				IgnoreCoordinates: []*string{
+//   				IgnoreCoordinates: &[]*string{
 //   					jsii.String("ignoreCoordinates"),
 //   				},
 //   			},
 //   		},
 //   		BrowserType: jsii.String("browserType"),
 //   	},
-//   	VisualReferences: []interface{}{
+//   	VisualReferences: &[]interface{}{
 //   		&VisualReferenceProperty{
 //   			BaseCanaryRunId: jsii.String("baseCanaryRunId"),
 //
 //   			// the properties below are optional
-//   			BaseScreenshots: []interface{}{
+//   			BaseScreenshots: &[]interface{}{
 //   				&BaseScreenshotProperty{
 //   					ScreenshotName: jsii.String("screenshotName"),
 //
 //   					// the properties below are optional
-//   					IgnoreCoordinates: []*string{
+//   					IgnoreCoordinates: &[]*string{
 //   						jsii.String("ignoreCoordinates"),
 //   					},
 //   				},
@@ -166,10 +166,10 @@ import (
 //   		},
 //   	},
 //   	VpcConfig: &VPCConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //

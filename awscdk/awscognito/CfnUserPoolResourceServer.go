@@ -26,7 +26,7 @@ import (
 //   	UserPoolId: jsii.String("userPoolId"),
 //
 //   	// the properties below are optional
-//   	Scopes: []interface{}{
+//   	Scopes: &[]interface{}{
 //   		&ResourceServerScopeTypeProperty{
 //   			ScopeDescription: jsii.String("scopeDescription"),
 //   			ScopeName: jsii.String("scopeName"),

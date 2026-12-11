@@ -14,7 +14,7 @@ package awsmediatailor
 //   	ReportingMode: jsii.String("reportingMode"),
 //
 //   	// the properties below are optional
-//   	AdditionalEventTypes: []*string{
+//   	AdditionalEventTypes: &[]*string{
 //   		jsii.String("additionalEventTypes"),
 //   	},
 //   }

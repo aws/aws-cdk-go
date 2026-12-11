@@ -31,13 +31,13 @@ import (
 //   cfnAgentPropsMixin := awscdkcfnpropertymixins.Aws_datasync.NewCfnAgentPropsMixin(&CfnAgentMixinProps{
 //   	ActivationKey: jsii.String("activationKey"),
 //   	AgentName: jsii.String("agentName"),
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
-//   	SubnetArns: []*string{
+//   	SubnetArns: &[]*string{
 //   		jsii.String("subnetArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -23,10 +23,10 @@ import (
 //   	},
 //   	InputType: jsii.String("inputType"),
 //   	MultiviewConfiguration: &MultiviewConfigurationProperty{
-//   		AvailableLayouts: []*string{
+//   		AvailableLayouts: &[]*string{
 //   			jsii.String("availableLayouts"),
 //   		},
-//   		AvailableSources: []*string{
+//   		AvailableSources: &[]*string{
 //   			jsii.String("availableSources"),
 //   		},
 //   	},
@@ -34,7 +34,7 @@ import (
 //   		PublishMqcs: jsii.Boolean(false),
 //   	},
 //   	OutputLockingMode: jsii.String("outputLockingMode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

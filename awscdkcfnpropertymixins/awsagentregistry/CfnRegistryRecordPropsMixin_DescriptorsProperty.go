@@ -16,7 +16,7 @@ package awsagentregistry
 //   		DataSchemaVersion: jsii.String("dataSchemaVersion"),
 //   		Source: &DescriptorSourceProperty{
 //   			FromUrl: &DescriptorSourceFromUrlProperty{
-//   				CredentialProviderConfigurations: []interface{}{
+//   				CredentialProviderConfigurations: &[]interface{}{
 //   					&RegistryRecordCredentialProviderConfigurationProperty{
 //   						CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   							IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -30,7 +30,7 @@ package awsagentregistry
 //   								},
 //   								GrantType: jsii.String("grantType"),
 //   								ProviderArn: jsii.String("providerArn"),
-//   								Scopes: []*string{
+//   								Scopes: &[]*string{
 //   									jsii.String("scopes"),
 //   								},
 //   							},
@@ -49,8 +49,44 @@ package awsagentregistry
 //   				DataSchemaVersion: jsii.String("dataSchemaVersion"),
 //   				Source: &SkillMdSourceProperty{
 //   					FromUrl: &SkillMdSourceFromUrlProperty{
+//   						CredentialProviderConfigurations: &[]interface{}{
+//   							&SkillSourceCredentialProviderConfigurationProperty{
+//   								CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   									IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   										Region: jsii.String("region"),
+//   										RoleArn: jsii.String("roleArn"),
+//   										Service: jsii.String("service"),
+//   									},
+//   								},
+//   								CredentialProviderType: jsii.String("credentialProviderType"),
+//   							},
+//   						},
 //   						Url: jsii.String("url"),
 //   					},
+//   				},
+//   			},
+//   			SkillPackage: &AgentSkillsPackageDescriptorProperty{
+//   				Source: &SkillMdSourceProperty{
+//   					FromUrl: &SkillMdSourceFromUrlProperty{
+//   						CredentialProviderConfigurations: &[]interface{}{
+//   							&SkillSourceCredentialProviderConfigurationProperty{
+//   								CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   									IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   										Region: jsii.String("region"),
+//   										RoleArn: jsii.String("roleArn"),
+//   										Service: jsii.String("service"),
+//   									},
+//   								},
+//   								CredentialProviderType: jsii.String("credentialProviderType"),
+//   							},
+//   						},
+//   						Url: jsii.String("url"),
+//   					},
+//   				},
+//   			},
+//   			SourceConfiguration: &AgentSkillsSourceConfigurationProperty{
+//   				S3: &S3SourceConfigurationProperty{
+//   					BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
 //   				},
 //   			},
 //   		},
@@ -85,7 +121,7 @@ package awsagentregistry
 //   		DataSchemaVersion: jsii.String("dataSchemaVersion"),
 //   		Source: &DescriptorSourceProperty{
 //   			FromUrl: &DescriptorSourceFromUrlProperty{
-//   				CredentialProviderConfigurations: []interface{}{
+//   				CredentialProviderConfigurations: &[]interface{}{
 //   					&RegistryRecordCredentialProviderConfigurationProperty{
 //   						CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   							IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -99,7 +135,7 @@ package awsagentregistry
 //   								},
 //   								GrantType: jsii.String("grantType"),
 //   								ProviderArn: jsii.String("providerArn"),
-//   								Scopes: []*string{
+//   								Scopes: &[]*string{
 //   									jsii.String("scopes"),
 //   								},
 //   							},

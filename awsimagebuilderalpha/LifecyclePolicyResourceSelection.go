@@ -9,7 +9,7 @@ package awsimagebuilderalpha
 //   	Description: jsii.String("A lifecycle policy that is temporarily disabled"),
 //   	Status: imagebuilder.LifecyclePolicyStatus_DISABLED,
 //   	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-//   	Details: []LifecyclePolicyDetail{
+//   	Details: &[]LifecyclePolicyDetail{
 //   		&LifecyclePolicyDetail{
 //   			Action: &LifecyclePolicyAction{
 //   				Type: imagebuilder.LifecyclePolicyActionType_DELETE,

@@ -14,7 +14,7 @@ import (
 //   cfnDeploymentMixinProps := &CfnDeploymentMixinProps{
 //   	BlueGreenDeploymentName: jsii.String("blueGreenDeploymentName"),
 //   	Source: jsii.String("source"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

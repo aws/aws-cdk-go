@@ -12,35 +12,35 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerNotebookLifecycleConfigStateChangeProps := &SageMakerNotebookLifecycleConfigStateChangeProps{
-//   	CreationTime: []*string{
+//   	CreationTime: &[]*string{
 //   		jsii.String("creationTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	LastModifiedTime: []*string{
+//   	LastModifiedTime: &[]*string{
 //   		jsii.String("lastModifiedTime"),
 //   	},
-//   	NotebookInstanceLifecycleConfigArn: []*string{
+//   	NotebookInstanceLifecycleConfigArn: &[]*string{
 //   		jsii.String("notebookInstanceLifecycleConfigArn"),
 //   	},
-//   	NotebookInstanceLifecycleConfigName: []*string{
+//   	NotebookInstanceLifecycleConfigName: &[]*string{
 //   		jsii.String("notebookInstanceLifecycleConfigName"),
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

@@ -9,7 +9,7 @@ package awsglobalaccelerator
 //
 //   // Create a Listener
 //   listener := accelerator.AddListener(jsii.String("Listener"), &ListenerOptions{
-//   	PortRanges: []PortRange{
+//   	PortRanges: &[]PortRange{
 //   		&PortRange{
 //   			FromPort: jsii.Number(80),
 //   		},
@@ -29,7 +29,7 @@ package awsglobalaccelerator
 //
 //   // Add one EndpointGroup for each Region we are targeting
 //   listener.AddEndpointGroup(jsii.String("Group1"), &EndpointGroupOptions{
-//   	Endpoints: []IEndpoint{
+//   	Endpoints: &[]IEndpoint{
 //   		ga_endpoints.NewNetworkLoadBalancerEndpoint(nlb1),
 //   	},
 //   })
@@ -37,7 +37,7 @@ package awsglobalaccelerator
 //   	// Imported load balancers automatically calculate their Region from the ARN.
 //   	// If you are load balancing to other resources, you must also pass a `region`
 //   	// parameter here.
-//   	Endpoints: []IEndpoint{
+//   	Endpoints: &[]IEndpoint{
 //   		ga_endpoints.NewNetworkLoadBalancerEndpoint(nlb2),
 //   	},
 //   })

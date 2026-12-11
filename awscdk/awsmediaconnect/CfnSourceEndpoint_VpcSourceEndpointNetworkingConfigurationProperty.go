@@ -9,7 +9,7 @@ package awsmediaconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcSourceEndpointNetworkingConfigurationProperty := &VpcSourceEndpointNetworkingConfigurationProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),

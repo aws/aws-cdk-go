@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   upperCaseStringProperty := &UpperCaseStringProperty{
-//   	WithKeys: []*string{
+//   	WithKeys: &[]*string{
 //   		jsii.String("withKeys"),
 //   	},
 //   }

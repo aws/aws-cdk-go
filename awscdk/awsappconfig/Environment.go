@@ -24,7 +24,7 @@ import (
 //
 //   appconfig.NewHostedConfiguration(this, jsii.String("MyFirstHostedConfig"), &HostedConfigurationProps{
 //   	Application: app,
-//   	DeployTo: []IEnvironment{
+//   	DeployTo: &[]IEnvironment{
 //   		env,
 //   	},
 //   	Content: appconfig.ConfigurationContent_FromInlineText(jsii.String("This is my first configuration content.")),
@@ -32,7 +32,7 @@ import (
 //
 //   appconfig.NewHostedConfiguration(this, jsii.String("MySecondHostedConfig"), &HostedConfigurationProps{
 //   	Application: app,
-//   	DeployTo: []IEnvironment{
+//   	DeployTo: &[]IEnvironment{
 //   		env,
 //   	},
 //   	Content: appconfig.ConfigurationContent_*FromInlineText(jsii.String("This is my second configuration content.")),

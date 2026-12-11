@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RouteServerAssociation.
-// Experimental.
 type IRouteServerAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RouteServerAssociation resource.
-	// Experimental.
 	RouteServerAssociationRef() *RouteServerAssociationReference
 }
 

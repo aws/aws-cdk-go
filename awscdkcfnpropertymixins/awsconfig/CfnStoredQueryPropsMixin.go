@@ -24,7 +24,7 @@ import (
 //   	QueryDescription: jsii.String("queryDescription"),
 //   	QueryExpression: jsii.String("queryExpression"),
 //   	QueryName: jsii.String("queryName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

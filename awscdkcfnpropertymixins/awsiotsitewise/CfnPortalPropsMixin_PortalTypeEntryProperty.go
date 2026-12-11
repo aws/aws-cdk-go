@@ -9,7 +9,7 @@ package awsiotsitewise
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   portalTypeEntryProperty := &PortalTypeEntryProperty{
-//   	PortalTools: []*string{
+//   	PortalTools: &[]*string{
 //   		jsii.String("portalTools"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awss3tables
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   icebergSchemaProperty := &IcebergSchemaProperty{
-//   	SchemaFieldList: []interface{}{
+//   	SchemaFieldList: &[]interface{}{
 //   		&SchemaFieldProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Challenge.
-// Experimental.
 type IChallengeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Challenge resource.
-	// Experimental.
 	ChallengeRef() *ChallengeReference
 }
 

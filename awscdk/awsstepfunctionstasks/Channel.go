@@ -17,7 +17,7 @@ package awsstepfunctionstasks
 //   			S3Location: s3Location,
 //
 //   			// the properties below are optional
-//   			AttributeNames: []*string{
+//   			AttributeNames: &[]*string{
 //   				jsii.String("attributeNames"),
 //   			},
 //   			S3DataDistributionType: awscdk.Aws_stepfunctions_tasks.S3DataDistributionType_FULLY_REPLICATED,

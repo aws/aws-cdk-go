@@ -11,13 +11,13 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   anycastIpListProperty := &AnycastIpListProperty{
-//   	AnycastIps: []*string{
+//   	AnycastIps: &[]*string{
 //   		jsii.String("anycastIps"),
 //   	},
 //   	Arn: jsii.String("arn"),
 //   	Id: jsii.String("id"),
 //   	IpAddressType: jsii.String("ipAddressType"),
-//   	IpamCidrConfigResults: []interface{}{
+//   	IpamCidrConfigResults: &[]interface{}{
 //   		&IpamCidrConfigResultProperty{
 //   			AnycastIp: jsii.String("anycastIp"),
 //   			Cidr: jsii.String("cidr"),

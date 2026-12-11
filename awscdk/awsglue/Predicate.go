@@ -11,7 +11,7 @@ package awsglue
 //   var condition Condition
 //
 //   predicate := &Predicate{
-//   	Conditions: []Condition{
+//   	Conditions: &[]Condition{
 //   		condition,
 //   	},
 //   	Logical: awscdk.Aws_glue.PredicateLogical_AND,

@@ -14,14 +14,14 @@ import (
 //
 //   issuer := "https://test.us.auth0.com"
 //   authorizer := awscdk.NewHttpJwtAuthorizer(jsii.String("DefaultAuthorizer"), issuer, &HttpJwtAuthorizerProps{
-//   	JwtAudience: []*string{
+//   	JwtAudience: &[]*string{
 //   		jsii.String("3131231"),
 //   	},
 //   })
 //
 //   api := apigwv2.NewHttpApi(this, jsii.String("HttpApi"), &HttpApiProps{
 //   	DefaultAuthorizer: authorizer,
-//   	DefaultAuthorizationScopes: []*string{
+//   	DefaultAuthorizationScopes: &[]*string{
 //   		jsii.String("read:books"),
 //   	},
 //   })
@@ -29,7 +29,7 @@ import (
 //   api.AddRoutes(&AddRoutesOptions{
 //   	Integration: awscdk.NewHttpUrlIntegration(jsii.String("BooksIntegration"), jsii.String("https://get-books-proxy.example.com")),
 //   	Path: jsii.String("/books"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_GET,
 //   	},
 //   })
@@ -37,7 +37,7 @@ import (
 //   api.AddRoutes(&AddRoutesOptions{
 //   	Integration: awscdk.NewHttpUrlIntegration(jsii.String("BooksIdIntegration"), jsii.String("https://get-books-proxy.example.com")),
 //   	Path: jsii.String("/books/{id}"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_GET,
 //   	},
 //   })
@@ -45,10 +45,10 @@ import (
 //   api.AddRoutes(&AddRoutesOptions{
 //   	Integration: awscdk.NewHttpUrlIntegration(jsii.String("BooksIntegration"), jsii.String("https://get-books-proxy.example.com")),
 //   	Path: jsii.String("/books"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("write:books"),
 //   	},
 //   })
@@ -56,7 +56,7 @@ import (
 //   api.AddRoutes(&AddRoutesOptions{
 //   	Integration: awscdk.NewHttpUrlIntegration(jsii.String("LoginIntegration"), jsii.String("https://get-books-proxy.example.com")),
 //   	Path: jsii.String("/login"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Authorizer: apigwv2.NewHttpNoneAuthorizer(),

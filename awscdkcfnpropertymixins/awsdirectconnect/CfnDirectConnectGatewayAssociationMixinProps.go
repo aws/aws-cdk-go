@@ -10,7 +10,7 @@ package awsdirectconnect
 //
 //   cfnDirectConnectGatewayAssociationMixinProps := &CfnDirectConnectGatewayAssociationMixinProps{
 //   	AcceptDirectConnectGatewayAssociationProposalRoleArn: jsii.String("acceptDirectConnectGatewayAssociationProposalRoleArn"),
-//   	AllowedPrefixesToDirectConnectGateway: []*string{
+//   	AllowedPrefixesToDirectConnectGateway: &[]*string{
 //   		jsii.String("allowedPrefixesToDirectConnectGateway"),
 //   	},
 //   	AssociatedGatewayId: jsii.String("associatedGatewayId"),

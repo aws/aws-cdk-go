@@ -49,7 +49,7 @@ myServerlessCluster := rds.NewServerlessCluster(this, jsii.String("ServerlessClu
 myCoolConstruct := constructs.NewConstruct(this, jsii.String("MyCoolConstruct"))
 
 plan.AddSelection(jsii.String("Selection"), &BackupSelectionOptions{
-	Resources: []BackupResource{
+	Resources: &[]BackupResource{
 		backup.BackupResource_FromDynamoDbTable(myTable),
 		backup.BackupResource_FromRdsDatabaseInstance(myDatabaseInstance),
 		backup.BackupResource_FromRdsDatabaseCluster(myDatabaseCluster),
@@ -78,7 +78,7 @@ role := iam.NewRole(this, jsii.String("BackupRole"), &RoleProps{
 role.AddManagedPolicy(iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("AWSBackupServiceRolePolicyForS3Backup")))
 
 plan.AddSelection(jsii.String("Selection"), &BackupSelectionOptions{
-	Resources: []BackupResource{
+	Resources: &[]BackupResource{
 		backup.BackupResource_FromTag(jsii.String("stage"), jsii.String("prod")),
 	},
 	Role: Role,
@@ -129,7 +129,7 @@ var plan BackupPlan
 var secondaryVault BackupVault
 
 plan.AddRule(backup.NewBackupPlanRule(&BackupPlanRuleProps{
-	CopyActions: []BackupPlanCopyActionProps{
+	CopyActions: &[]BackupPlanCopyActionProps{
 		&BackupPlanCopyActionProps{
 			DestinationBackupVault: secondaryVault,
 			MoveToColdStorageAfter: awscdk.Duration_Days(jsii.Number(30)),
@@ -159,9 +159,9 @@ resource type to index.
 var plan BackupPlan
 
 plan.AddRule(backup.NewBackupPlanRule(&BackupPlanRuleProps{
-	IndexActions: []BackupPlanIndexActionProps{
+	IndexActions: &[]BackupPlanIndexActionProps{
 		&BackupPlanIndexActionProps{
-			ResourceTypes: []IndexActionResourceType{
+			ResourceTypes: &[]IndexActionResourceType{
 				backup.IndexActionResourceType_S3(),
 			},
 		},
@@ -232,16 +232,16 @@ Use the `accessPolicy` property to create a backup vault policy:
 ```go
 vault := backup.NewBackupVault(this, jsii.String("Vault"), &BackupVaultProps{
 	AccessPolicy: iam.NewPolicyDocument(&PolicyDocumentProps{
-		Statements: []PolicyStatement{
+		Statements: &[]PolicyStatement{
 			iam.NewPolicyStatement(&PolicyStatementProps{
 				Effect: iam.Effect_DENY,
-				Principals: []IPrincipal{
+				Principals: &[]IPrincipal{
 					iam.NewAnyPrincipal(),
 				},
-				Actions: []*string{
+				Actions: &[]*string{
 					jsii.String("backup:DeleteRecoveryPoint"),
 				},
-				Resources: []*string{
+				Resources: &[]*string{
 					jsii.String("*"),
 				},
 				Conditions: map[string]interface{}{

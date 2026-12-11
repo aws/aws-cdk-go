@@ -9,9 +9,9 @@ package awsroute53
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnCidrCollectionMixinProps := &CfnCidrCollectionMixinProps{
-//   	Locations: []interface{}{
+//   	Locations: &[]interface{}{
 //   		&LocationProperty{
-//   			CidrList: []*string{
+//   			CidrList: &[]*string{
 //   				jsii.String("cidrList"),
 //   			},
 //   			LocationName: jsii.String("locationName"),

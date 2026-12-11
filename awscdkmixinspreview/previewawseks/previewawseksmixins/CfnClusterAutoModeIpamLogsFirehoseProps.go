@@ -8,7 +8,7 @@ package previewawseksmixins
 //
 //   cfnClusterAutoModeIpamLogsFirehoseProps := &CfnClusterAutoModeIpamLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeIpamLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnClusterAutoModeIpamLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAutoModeIpamLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeIpamLogsRecordFields_LEVEL,
 //   	},
 //   }

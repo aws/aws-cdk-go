@@ -18,7 +18,7 @@ import (
 //   	SshKeyName: jsii.String("sshKeyName"),
 //
 //   	// the properties below are optional
-//   	SourceSecurityGroups: []ISecurityGroup{
+//   	SourceSecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

@@ -11,10 +11,10 @@ package awsbedrockagentcore
 //   browserNetworkConfigurationProperty := &BrowserNetworkConfigurationProperty{
 //   	NetworkMode: jsii.String("networkMode"),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

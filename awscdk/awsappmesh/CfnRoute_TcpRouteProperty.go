@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   tcpRouteProperty := &TcpRouteProperty{
 //   	Action: &TcpRouteActionProperty{
-//   		WeightedTargets: []interface{}{
+//   		WeightedTargets: &[]interface{}{
 //   			&WeightedTargetProperty{
 //   				VirtualNode: jsii.String("virtualNode"),
 //   				Weight: jsii.Number(123),

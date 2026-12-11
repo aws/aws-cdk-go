@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessToken.
-// Experimental.
 type IAccessTokenRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessToken resource.
-	// Experimental.
 	AccessTokenRef() *AccessTokenReference
 }
 

@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnPolicyPropsMixin := awscdkcfnpropertymixins.Aws_networksecuritymanager.NewCfnPolicyPropsMixin(&CfnPolicyMixinProps{
-//   	AssociatedTemplateAndRuleList: []interface{}{
+//   	AssociatedTemplateAndRuleList: &[]interface{}{
 //   		&AssociatedTemplateAndRuleProperty{
 //   			RuleArn: jsii.String("ruleArn"),
 //   			TemplateArn: jsii.String("templateArn"),
@@ -31,6 +31,17 @@ import (
 //   	},
 //   	FirewallType: jsii.String("firewallType"),
 //   	PolicyConfiguration: &PolicyConfigurationProperty{
+//   		IgwFirewallConfig: &IgwFirewallConfigProperty{
+//   			DefaultSubnetConnectivity: jsii.String("defaultSubnetConnectivity"),
+//   			SubnetConnectivityOverrides: &[]interface{}{
+//   				&SubnetConnectivityOverrideProperty{
+//   					ConnectivityType: jsii.String("connectivityType"),
+//   					Scopes: &[]*string{
+//   						jsii.String("scopes"),
+//   					},
+//   				},
+//   			},
+//   		},
 //   		RemediationEnabled: jsii.Boolean(false),
 //   		ResourcesCleanUp: jsii.Boolean(false),
 //   		WafConfig: &WafConfigProperty{
@@ -41,7 +52,7 @@ import (
 //   	PolicyDescription: jsii.String("policyDescription"),
 //   	PolicyName: jsii.String("policyName"),
 //   	Priority: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

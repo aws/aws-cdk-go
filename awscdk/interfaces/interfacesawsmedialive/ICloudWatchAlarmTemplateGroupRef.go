@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CloudWatchAlarmTemplateGroup.
-// Experimental.
 type ICloudWatchAlarmTemplateGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CloudWatchAlarmTemplateGroup resource.
-	// Experimental.
 	CloudWatchAlarmTemplateGroupRef() *CloudWatchAlarmTemplateGroupReference
 }
 

@@ -25,13 +25,13 @@ import (
 //
 //   cfnEnabledControlPropsMixin := awscdkcfnpropertymixins.Aws_controltower.NewCfnEnabledControlPropsMixin(&CfnEnabledControlMixinProps{
 //   	ControlIdentifier: jsii.String("controlIdentifier"),
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&EnabledControlParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: value,
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

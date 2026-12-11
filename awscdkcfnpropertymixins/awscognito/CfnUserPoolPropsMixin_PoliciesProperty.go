@@ -21,7 +21,7 @@ package awscognito
 //   		TemporaryPasswordValidityDays: jsii.Number(123),
 //   	},
 //   	SignInPolicy: &SignInPolicyProperty{
-//   		AllowedFirstAuthFactors: []*string{
+//   		AllowedFirstAuthFactors: &[]*string{
 //   			jsii.String("allowedFirstAuthFactors"),
 //   		},
 //   	},

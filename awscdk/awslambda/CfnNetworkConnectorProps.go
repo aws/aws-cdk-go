@@ -14,14 +14,14 @@ import (
 //   cfnNetworkConnectorProps := &CfnNetworkConnectorProps{
 //   	Configuration: &ConfigProperty{
 //   		VpcEgressConfiguration: &VpcEgressConfigurationProperty{
-//   			AssociatedComputeResourceTypes: []*string{
+//   			AssociatedComputeResourceTypes: &[]*string{
 //   				jsii.String("associatedComputeResourceTypes"),
 //   			},
 //   			NetworkProtocol: jsii.String("networkProtocol"),
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //
@@ -35,7 +35,7 @@ import (
 //   	// the properties below are optional
 //   	Name: jsii.String("name"),
 //   	OperatorRole: jsii.String("operatorRole"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

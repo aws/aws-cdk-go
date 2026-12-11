@@ -13,17 +13,17 @@ import (
 //
 //   securityHubFindingsImportedProps := &SecurityHubFindingsImportedProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Findings: []*string{
+//   	Findings: &[]*string{
 //   		jsii.String("findings"),
 //   	},
 //   }

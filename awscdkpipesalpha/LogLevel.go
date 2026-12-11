@@ -15,10 +15,10 @@ package awscdkpipesalpha
 //   	Source: awscdkpipessourcesalpha.NewSqsSource(sourceQueue),
 //   	Target: awscdkpipestargetsalpha.NewSqsTarget(targetQueue),
 //   	LogLevel: pipes.LogLevel_TRACE,
-//   	LogIncludeExecutionData: []aLL{
+//   	LogIncludeExecutionData: &[]aLL{
 //   		pipes.IncludeExecutionData_*aLL,
 //   	},
-//   	LogDestinations: []ILogDestination{
+//   	LogDestinations: &[]ILogDestination{
 //   		cwlLogDestination,
 //   	},
 //   })

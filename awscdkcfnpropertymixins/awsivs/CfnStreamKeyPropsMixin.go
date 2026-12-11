@@ -24,7 +24,7 @@ import (
 //
 //   cfnStreamKeyPropsMixin := awscdkcfnpropertymixins.Aws_ivs.NewCfnStreamKeyPropsMixin(&CfnStreamKeyMixinProps{
 //   	ChannelArn: jsii.String("channelArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,7 +11,7 @@ package awsquicksight
 //   pivotOperationProperty := &PivotOperationProperty{
 //   	Alias: jsii.String("alias"),
 //   	PivotConfiguration: &PivotConfigurationProperty{
-//   		PivotedLabels: []interface{}{
+//   		PivotedLabels: &[]interface{}{
 //   			&PivotedLabelProperty{
 //   				LabelName: jsii.String("labelName"),
 //   				NewColumnId: jsii.String("newColumnId"),
@@ -26,7 +26,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),
@@ -58,7 +58,7 @@ package awsquicksight
 //   	},
 //
 //   	// the properties below are optional
-//   	GroupByColumnNames: []*string{
+//   	GroupByColumnNames: &[]*string{
 //   		jsii.String("groupByColumnNames"),
 //   	},
 //   }

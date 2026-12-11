@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnGatewayRuleMixinProps := &CfnGatewayRuleMixinProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			ConfigurationBundle: &ConfigurationBundleActionProperty{
 //   				StaticOverride: &StaticOverrideProperty{
@@ -17,7 +17,7 @@ package awsbedrockagentcore
 //   					BundleVersion: jsii.String("bundleVersion"),
 //   				},
 //   				WeightedOverride: &WeightedOverrideProperty{
-//   					TrafficSplit: []interface{}{
+//   					TrafficSplit: &[]interface{}{
 //   						&TrafficSplitEntryProperty{
 //   							ConfigurationBundle: &ConfigurationBundleReferenceProperty{
 //   								BundleArn: jsii.String("bundleArn"),
@@ -40,26 +40,26 @@ package awsbedrockagentcore
 //   							Mode: jsii.String("mode"),
 //   						},
 //   						FirstByteTimeoutMilliseconds: jsii.Number(123),
-//   						TargetFallback: []interface{}{
+//   						TargetFallback: &[]interface{}{
 //   							&FallbackTargetProperty{
 //   								FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   								Model: jsii.String("model"),
 //   								TargetName: jsii.String("targetName"),
 //   								TriggerOn: &FallbackTriggersProperty{
-//   									Errors: []*string{
+//   									Errors: &[]*string{
 //   										jsii.String("errors"),
 //   									},
-//   									StatusCodes: []*string{
+//   									StatusCodes: &[]*string{
 //   										jsii.String("statusCodes"),
 //   									},
 //   								},
 //   							},
 //   						},
 //   						TriggerOn: &FallbackTriggersProperty{
-//   							Errors: []*string{
+//   							Errors: &[]*string{
 //   								jsii.String("errors"),
 //   							},
-//   							StatusCodes: []*string{
+//   							StatusCodes: &[]*string{
 //   								jsii.String("statusCodes"),
 //   							},
 //   						},
@@ -68,7 +68,7 @@ package awsbedrockagentcore
 //   					TargetName: jsii.String("targetName"),
 //   				},
 //   				WeightedRoute: &WeightedRouteProperty{
-//   					TrafficSplit: []interface{}{
+//   					TrafficSplit: &[]interface{}{
 //   						&TargetTrafficSplitEntryProperty{
 //   							Description: jsii.String("description"),
 //   							Fallback: &FallbackProperty{
@@ -76,26 +76,26 @@ package awsbedrockagentcore
 //   									Mode: jsii.String("mode"),
 //   								},
 //   								FirstByteTimeoutMilliseconds: jsii.Number(123),
-//   								TargetFallback: []interface{}{
+//   								TargetFallback: &[]interface{}{
 //   									&FallbackTargetProperty{
 //   										FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   										Model: jsii.String("model"),
 //   										TargetName: jsii.String("targetName"),
 //   										TriggerOn: &FallbackTriggersProperty{
-//   											Errors: []*string{
+//   											Errors: &[]*string{
 //   												jsii.String("errors"),
 //   											},
-//   											StatusCodes: []*string{
+//   											StatusCodes: &[]*string{
 //   												jsii.String("statusCodes"),
 //   											},
 //   										},
 //   									},
 //   								},
 //   								TriggerOn: &FallbackTriggersProperty{
-//   									Errors: []*string{
+//   									Errors: &[]*string{
 //   										jsii.String("errors"),
 //   									},
-//   									StatusCodes: []*string{
+//   									StatusCodes: &[]*string{
 //   										jsii.String("statusCodes"),
 //   									},
 //   								},
@@ -113,10 +113,10 @@ package awsbedrockagentcore
 //   			},
 //   		},
 //   	},
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			MatchModels: &MatchModelsProperty{
-//   				AnyOf: []interface{}{
+//   				AnyOf: &[]interface{}{
 //   					&MatchModelEntryProperty{
 //   						Operator: jsii.String("operator"),
 //   						Value: jsii.String("value"),
@@ -124,12 +124,12 @@ package awsbedrockagentcore
 //   				},
 //   			},
 //   			MatchPaths: &MatchPathsProperty{
-//   				AnyOf: []*string{
+//   				AnyOf: &[]*string{
 //   					jsii.String("anyOf"),
 //   				},
 //   			},
 //   			MatchPrincipals: &MatchPrincipalsProperty{
-//   				AnyOf: []interface{}{
+//   				AnyOf: &[]interface{}{
 //   					&MatchPrincipalEntryProperty{
 //   						IamPrincipal: &IamPrincipalProperty{
 //   							Arn: jsii.String("arn"),

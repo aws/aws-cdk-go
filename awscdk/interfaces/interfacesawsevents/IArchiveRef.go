@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Archive.
-// Experimental.
 type IArchiveRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Archive resource.
-	// Experimental.
 	ArchiveRef() *ArchiveReference
 }
 

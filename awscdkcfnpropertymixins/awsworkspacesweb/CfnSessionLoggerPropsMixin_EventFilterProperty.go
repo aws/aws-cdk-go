@@ -12,7 +12,7 @@ package awsworkspacesweb
 //
 //   eventFilterProperty := &EventFilterProperty{
 //   	All: all,
-//   	Include: []*string{
+//   	Include: &[]*string{
 //   		jsii.String("include"),
 //   	},
 //   }

@@ -10,7 +10,7 @@ package awscases
 //
 //   sectionProperty := &SectionProperty{
 //   	FieldGroup: &FieldGroupProperty{
-//   		Fields: []interface{}{
+//   		Fields: &[]interface{}{
 //   			&FieldItemProperty{
 //   				Id: jsii.String("id"),
 //   			},

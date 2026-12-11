@@ -18,10 +18,10 @@ package awsstepfunctionstasks
 //   	// the properties below are optional
 //   	BidPrice: jsii.String("bidPrice"),
 //   	BidPriceAsPercentageOfOnDemandPrice: jsii.Number(123),
-//   	Configurations: []ConfigurationProperty{
+//   	Configurations: &[]ConfigurationProperty{
 //   		&ConfigurationProperty{
 //   			Classification: jsii.String("classification"),
-//   			Configurations: []ConfigurationProperty{
+//   			Configurations: &[]ConfigurationProperty{
 //   				configurationProperty_,
 //   			},
 //   			Properties: map[string]*string{
@@ -30,7 +30,7 @@ package awsstepfunctionstasks
 //   		},
 //   	},
 //   	EbsConfiguration: &EbsConfigurationProperty{
-//   		EbsBlockDeviceConfigs: []EbsBlockDeviceConfigProperty{
+//   		EbsBlockDeviceConfigs: &[]EbsBlockDeviceConfigProperty{
 //   			&EbsBlockDeviceConfigProperty{
 //   				VolumeSpecification: &VolumeSpecificationProperty{
 //   					VolumeSize: size,

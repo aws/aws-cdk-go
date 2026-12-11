@@ -11,7 +11,7 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ownershipControlsProperty := &OwnershipControlsProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&OwnershipControlsRuleProperty{
 //   			ObjectOwnership: jsii.String("objectOwnership"),
 //   		},

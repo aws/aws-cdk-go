@@ -12,11 +12,23 @@ package awsroute53
 //   	DelegationSetId: jsii.String("delegationSetId"),
 //   	HostedZoneConfig: &HostedZoneConfigProperty{
 //   		Comment: jsii.String("comment"),
+//   		HostedZoneTier: jsii.String("hostedZoneTier"),
 //   	},
 //   	HostedZoneFeatures: &HostedZoneFeaturesProperty{
+//   		ChangeGuardrails: &[]interface{}{
+//   			&ChangeGuardrailProperty{
+//   				Name: jsii.String("name"),
+//   				Status: jsii.String("status"),
+//   			},
+//   		},
+//   		ChangeHistory: &ChangeHistoryProperty{
+//   			RetentionStartsAt: jsii.String("retentionStartsAt"),
+//   			Status: jsii.String("status"),
+//   		},
 //   		EnableAcceleratedRecovery: jsii.Boolean(false),
+//   		EnablePublicDnsFallback: jsii.Boolean(false),
 //   	},
-//   	HostedZoneTags: []HostedZoneTagProperty{
+//   	HostedZoneTags: &[]HostedZoneTagProperty{
 //   		&HostedZoneTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -26,7 +38,7 @@ package awsroute53
 //   	QueryLoggingConfig: &QueryLoggingConfigProperty{
 //   		CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
 //   	},
-//   	Vpcs: []interface{}{
+//   	Vpcs: &[]interface{}{
 //   		&VPCProperty{
 //   			VpcId: jsii.String("vpcId"),
 //   			VpcRegion: jsii.String("vpcRegion"),

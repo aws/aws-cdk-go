@@ -12,7 +12,7 @@ package awsmedialive
 //
 //   captionDescriptionProperty := &CaptionDescriptionProperty{
 //   	Accessibility: jsii.String("accessibility"),
-//   	CaptionDashRoles: []*string{
+//   	CaptionDashRoles: &[]*string{
 //   		jsii.String("captionDashRoles"),
 //   	},
 //   	CaptionSelectorName: jsii.String("captionSelectorName"),

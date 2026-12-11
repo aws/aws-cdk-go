@@ -25,7 +25,7 @@ import (
 //   cfnMetricFilter := awscdk.Aws_logs.NewCfnMetricFilter(this, jsii.String("MyCfnMetricFilter"), &CfnMetricFilterProps{
 //   	FilterPattern: jsii.String("filterPattern"),
 //   	LogGroupName: jsii.String("logGroupName"),
-//   	MetricTransformations: []interface{}{
+//   	MetricTransformations: &[]interface{}{
 //   		&MetricTransformationProperty{
 //   			MetricName: jsii.String("metricName"),
 //   			MetricNamespace: jsii.String("metricNamespace"),
@@ -33,7 +33,7 @@ import (
 //
 //   			// the properties below are optional
 //   			DefaultValue: jsii.Number(123),
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&DimensionProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -45,7 +45,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ApplyOnTransformedLogs: jsii.Boolean(false),
-//   	EmitSystemFieldDimensions: []*string{
+//   	EmitSystemFieldDimensions: &[]*string{
 //   		jsii.String("emitSystemFieldDimensions"),
 //   	},
 //   	FieldSelectionCriteria: jsii.String("fieldSelectionCriteria"),

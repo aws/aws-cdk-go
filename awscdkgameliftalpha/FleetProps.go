@@ -23,7 +23,7 @@ import (
 //   	FleetName: jsii.String("fleetName"),
 //   	InstanceType: instanceType,
 //   	RuntimeConfiguration: &RuntimeConfiguration{
-//   		ServerProcesses: []ServerProcess{
+//   		ServerProcesses: &[]ServerProcess{
 //   			&ServerProcess{
 //   				LaunchPath: jsii.String("launchPath"),
 //
@@ -41,7 +41,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	DesiredCapacity: jsii.Number(123),
-//   	Locations: []Location{
+//   	Locations: &[]Location{
 //   		&Location{
 //   			Region: jsii.String("region"),
 //

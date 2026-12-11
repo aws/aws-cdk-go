@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Organization.
-// Experimental.
 type IOrganizationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Organization resource.
-	// Experimental.
 	OrganizationRef() *OrganizationReference
 }
 

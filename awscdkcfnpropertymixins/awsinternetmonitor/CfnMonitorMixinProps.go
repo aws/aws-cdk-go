@@ -37,17 +37,17 @@ import (
 //   	LinkedAccountId: jsii.String("linkedAccountId"),
 //   	MaxCityNetworksToMonitor: jsii.Number(123),
 //   	MonitorName: jsii.String("monitorName"),
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
-//   	ResourcesToAdd: []*string{
+//   	ResourcesToAdd: &[]*string{
 //   		jsii.String("resourcesToAdd"),
 //   	},
-//   	ResourcesToRemove: []*string{
+//   	ResourcesToRemove: &[]*string{
 //   		jsii.String("resourcesToRemove"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

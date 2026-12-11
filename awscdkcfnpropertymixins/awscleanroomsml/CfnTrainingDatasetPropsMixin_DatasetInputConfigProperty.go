@@ -16,10 +16,10 @@ package awscleanroomsml
 //   			TableName: jsii.String("tableName"),
 //   		},
 //   	},
-//   	Schema: []interface{}{
+//   	Schema: &[]interface{}{
 //   		&ColumnSchemaProperty{
 //   			ColumnName: jsii.String("columnName"),
-//   			ColumnTypes: []*string{
+//   			ColumnTypes: &[]*string{
 //   				jsii.String("columnTypes"),
 //   			},
 //   		},

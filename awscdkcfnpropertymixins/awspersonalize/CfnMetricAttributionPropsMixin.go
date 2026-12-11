@@ -22,7 +22,7 @@ import (
 //
 //   cfnMetricAttributionPropsMixin := awscdkcfnpropertymixins.Aws_personalize.NewCfnMetricAttributionPropsMixin(&CfnMetricAttributionMixinProps{
 //   	DatasetGroupArn: jsii.String("datasetGroupArn"),
-//   	Metrics: []interface{}{
+//   	Metrics: &[]interface{}{
 //   		&MetricAttributeProperty{
 //   			EventType: jsii.String("eventType"),
 //   			Expression: jsii.String("expression"),

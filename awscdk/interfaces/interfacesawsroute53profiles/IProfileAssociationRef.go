@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProfileAssociation.
-// Experimental.
 type IProfileAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProfileAssociation resource.
-	// Experimental.
 	ProfileAssociationRef() *ProfileAssociationReference
 }
 

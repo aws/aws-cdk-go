@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LandingZone.
-// Experimental.
 type ILandingZoneRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LandingZone resource.
-	// Experimental.
 	LandingZoneRef() *LandingZoneReference
 }
 

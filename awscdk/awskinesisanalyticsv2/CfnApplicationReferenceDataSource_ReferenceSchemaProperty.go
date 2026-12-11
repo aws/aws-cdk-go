@@ -9,7 +9,7 @@ package awskinesisanalyticsv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   referenceSchemaProperty := &ReferenceSchemaProperty{
-//   	RecordColumns: []interface{}{
+//   	RecordColumns: &[]interface{}{
 //   		&RecordColumnProperty{
 //   			Name: jsii.String("name"),
 //   			SqlType: jsii.String("sqlType"),

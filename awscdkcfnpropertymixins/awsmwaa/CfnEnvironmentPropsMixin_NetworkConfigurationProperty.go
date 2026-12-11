@@ -11,10 +11,10 @@ package awsmwaa
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   networkConfigurationProperty := &NetworkConfigurationProperty{
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

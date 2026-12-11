@@ -29,22 +29,22 @@ import (
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	RepositoryDescription: jsii.String("repositoryDescription"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Triggers: []interface{}{
+//   	Triggers: &[]interface{}{
 //   		&RepositoryTriggerProperty{
 //   			DestinationArn: jsii.String("destinationArn"),
-//   			Events: []*string{
+//   			Events: &[]*string{
 //   				jsii.String("events"),
 //   			},
 //   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			Branches: []*string{
+//   			Branches: &[]*string{
 //   				jsii.String("branches"),
 //   			},
 //   			CustomData: jsii.String("customData"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a KeyGroup.
-// Experimental.
 type IKeyGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a KeyGroup resource.
-	// Experimental.
 	KeyGroupRef() *KeyGroupReference
 }
 

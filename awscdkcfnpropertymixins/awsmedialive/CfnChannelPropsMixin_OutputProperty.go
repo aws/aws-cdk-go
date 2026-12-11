@@ -11,10 +11,10 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   outputProperty := &OutputProperty{
-//   	AudioDescriptionNames: []*string{
+//   	AudioDescriptionNames: &[]*string{
 //   		jsii.String("audioDescriptionNames"),
 //   	},
-//   	CaptionDescriptionNames: []*string{
+//   	CaptionDescriptionNames: &[]*string{
 //   		jsii.String("captionDescriptionNames"),
 //   	},
 //   	OutputName: jsii.String("outputName"),
@@ -88,7 +88,7 @@ package awsmedialive
 //   			Extension: jsii.String("extension"),
 //   			NameModifier: jsii.String("nameModifier"),
 //   		},
-//   		CmafIngestOutputSettings: &CmafIngestFrameCaptureOutputSettingsProperty{
+//   		CmafIngestOutputSettings: &CmafIngestOutputSettingsProperty{
 //   			NameModifier: jsii.String("nameModifier"),
 //   		},
 //   		FrameCaptureOutputSettings: &FrameCaptureOutputSettingsProperty{
@@ -220,7 +220,7 @@ package awsmedialive
 //   				AudioRenditionSets: jsii.String("audioRenditionSets"),
 //   				HlsAutoSelect: jsii.String("hlsAutoSelect"),
 //   				HlsDefault: jsii.String("hlsDefault"),
-//   				OutputUsage: []*string{
+//   				OutputUsage: &[]*string{
 //   					jsii.String("outputUsage"),
 //   				},
 //   			},

@@ -10,7 +10,7 @@ package awsgreengrass
 //
 //   cfnResourceDefinitionVersionProps := &CfnResourceDefinitionVersionProps{
 //   	ResourceDefinitionId: jsii.String("resourceDefinitionId"),
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceInstanceProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),
@@ -62,7 +62,7 @@ package awsgreengrass
 //   					Arn: jsii.String("arn"),
 //
 //   					// the properties below are optional
-//   					AdditionalStagingLabelsToDownload: []*string{
+//   					AdditionalStagingLabelsToDownload: &[]*string{
 //   						jsii.String("additionalStagingLabelsToDownload"),
 //   					},
 //   				},

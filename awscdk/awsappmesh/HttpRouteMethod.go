@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   router.addRoute(jsii.String("route-http2"), &RouteBaseProps{
 //   	RouteSpec: appmesh.RouteSpec_Http2(&HttpRouteSpecOptions{
-//   		WeightedTargets: []WeightedTarget{
+//   		WeightedTargets: &[]WeightedTarget{
 //   			&WeightedTarget{
 //   				VirtualNode: node,
 //   			},
@@ -19,11 +19,11 @@ package awsappmesh
 //   			Path: appmesh.HttpRoutePathMatch_Exactly(jsii.String("/exact")),
 //   			Method: appmesh.HttpRouteMethod_POST,
 //   			Protocol: appmesh.HttpRouteProtocol_HTTPS,
-//   			Headers: []HeaderMatch{
+//   			Headers: &[]HeaderMatch{
 //   				appmesh.HeaderMatch_ValueIs(jsii.String("Content-Type"), jsii.String("application/json")),
 //   				appmesh.HeaderMatch_ValueIsNot(jsii.String("Content-Type"), jsii.String("application/json")),
 //   			},
-//   			QueryParameters: []QueryParameterMatch{
+//   			QueryParameters: &[]QueryParameterMatch{
 //   				appmesh.QueryParameterMatch_ValueIs(jsii.String("query-field"), jsii.String("value")),
 //   			},
 //   		},

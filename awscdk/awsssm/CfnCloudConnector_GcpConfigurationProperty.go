@@ -15,7 +15,7 @@ package awsssm
 //   	// the properties below are optional
 //   	OrganizationId: jsii.String("organizationId"),
 //   	Targets: &GcpConfigurationTargetsProperty{
-//   		Projects: []interface{}{
+//   		Projects: &[]interface{}{
 //   			&GcpProjectProperty{
 //   				ProjectId: jsii.String("projectId"),
 //

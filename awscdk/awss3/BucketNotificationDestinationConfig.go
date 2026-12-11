@@ -19,7 +19,7 @@ import (
 //   	Type: awscdk.Aws_s3.BucketNotificationDestinationType_LAMBDA,
 //
 //   	// the properties below are optional
-//   	Dependencies: []IDependable{
+//   	Dependencies: &[]IDependable{
 //   		dependable,
 //   	},
 //   }

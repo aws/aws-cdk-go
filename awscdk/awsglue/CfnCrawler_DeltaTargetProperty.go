@@ -11,7 +11,7 @@ package awsglue
 //   deltaTargetProperty := &DeltaTargetProperty{
 //   	ConnectionName: jsii.String("connectionName"),
 //   	CreateNativeDeltaTable: jsii.Boolean(false),
-//   	DeltaTables: []*string{
+//   	DeltaTables: &[]*string{
 //   		jsii.String("deltaTables"),
 //   	},
 //   	WriteManifest: jsii.Boolean(false),

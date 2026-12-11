@@ -12,65 +12,65 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sFTPConnectorFileSendFailedProps := &SFTPConnectorFileSendFailedProps{
-//   	Bytes: []*string{
+//   	Bytes: &[]*string{
 //   		jsii.String("bytes"),
 //   	},
-//   	ConnectorId: []*string{
+//   	ConnectorId: &[]*string{
 //   		jsii.String("connectorId"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FailureCode: []*string{
+//   	FailureCode: &[]*string{
 //   		jsii.String("failureCode"),
 //   	},
-//   	FailureMessage: []*string{
+//   	FailureMessage: &[]*string{
 //   		jsii.String("failureMessage"),
 //   	},
-//   	FilePath: []*string{
+//   	FilePath: &[]*string{
 //   		jsii.String("filePath"),
 //   	},
-//   	FileTransferId: []*string{
+//   	FileTransferId: &[]*string{
 //   		jsii.String("fileTransferId"),
 //   	},
 //   	LocalFileLocation: &LocalFileLocation{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		Domain: []*string{
+//   		Domain: &[]*string{
 //   			jsii.String("domain"),
 //   		},
-//   		Key: []*string{
+//   		Key: &[]*string{
 //   			jsii.String("key"),
 //   		},
 //   	},
-//   	Operation: []*string{
+//   	Operation: &[]*string{
 //   		jsii.String("operation"),
 //   	},
-//   	RemoteDirectoryPath: []*string{
+//   	RemoteDirectoryPath: &[]*string{
 //   		jsii.String("remoteDirectoryPath"),
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	TransferId: []*string{
+//   	TransferId: &[]*string{
 //   		jsii.String("transferId"),
 //   	},
-//   	Url: []*string{
+//   	Url: &[]*string{
 //   		jsii.String("url"),
 //   	},
 //   }

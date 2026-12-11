@@ -34,7 +34,7 @@ import (
 //   	EnvironmentIdentifier: jsii.String("environmentIdentifier"),
 //   	Name: jsii.String("name"),
 //   	ProxyType: jsii.String("proxyType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

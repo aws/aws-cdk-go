@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SchemaVersionMetadata.
-// Experimental.
 type ISchemaVersionMetadataRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SchemaVersionMetadata resource.
-	// Experimental.
 	SchemaVersionMetadataRef() *SchemaVersionMetadataReference
 }
 

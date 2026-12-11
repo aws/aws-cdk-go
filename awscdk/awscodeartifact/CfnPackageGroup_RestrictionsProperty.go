@@ -11,7 +11,7 @@ package awscodeartifact
 //   		RestrictionMode: jsii.String("restrictionMode"),
 //
 //   		// the properties below are optional
-//   		Repositories: []*string{
+//   		Repositories: &[]*string{
 //   			jsii.String("repositories"),
 //   		},
 //   	},
@@ -19,7 +19,7 @@ package awscodeartifact
 //   		RestrictionMode: jsii.String("restrictionMode"),
 //
 //   		// the properties below are optional
-//   		Repositories: []*string{
+//   		Repositories: &[]*string{
 //   			jsii.String("repositories"),
 //   		},
 //   	},
@@ -27,7 +27,7 @@ package awscodeartifact
 //   		RestrictionMode: jsii.String("restrictionMode"),
 //
 //   		// the properties below are optional
-//   		Repositories: []*string{
+//   		Repositories: &[]*string{
 //   			jsii.String("repositories"),
 //   		},
 //   	},

@@ -5,7 +5,7 @@ package awscdkredshiftalpha
 //
 // Example:
 //   awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-//   	TableColumns: []Column{
+//   	TableColumns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			DataType: jsii.String("varchar(4)"),

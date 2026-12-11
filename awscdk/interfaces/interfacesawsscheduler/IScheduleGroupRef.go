@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScheduleGroup.
-// Experimental.
 type IScheduleGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScheduleGroup resource.
-	// Experimental.
 	ScheduleGroupRef() *ScheduleGroupReference
 }
 

@@ -15,7 +15,7 @@ package awscleanrooms
 //   		},
 //
 //   		// the properties below are optional
-//   		AdditionalArtifactHashes: []interface{}{
+//   		AdditionalArtifactHashes: &[]interface{}{
 //   			&HashProperty{
 //   				Sha256: jsii.String("sha256"),
 //   			},

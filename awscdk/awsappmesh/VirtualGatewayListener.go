@@ -16,7 +16,7 @@ import (
 //
 //   gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatewayProps{
 //   	Mesh: mesh,
-//   	Listeners: []VirtualGatewayListener{
+//   	Listeners: &[]VirtualGatewayListener{
 //   		appmesh.VirtualGatewayListener_Http(&HttpGatewayListenerOptions{
 //   			Port: jsii.Number(443),
 //   			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{
@@ -26,7 +26,7 @@ import (
 //   	},
 //   	BackendDefaults: &BackendDefaults{
 //   		TlsClientPolicy: &TlsClientPolicy{
-//   			Ports: []*f64{
+//   			Ports: &[]*f64{
 //   				jsii.Number(8080),
 //   				jsii.Number(8081),
 //   			},

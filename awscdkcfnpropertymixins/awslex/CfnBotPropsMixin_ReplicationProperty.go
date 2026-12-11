@@ -7,7 +7,7 @@ package awslex
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   replicationProperty := &ReplicationProperty{
-//   	ReplicaRegions: []*string{
+//   	ReplicaRegions: &[]*string{
 //   		jsii.String("replicaRegions"),
 //   	},
 //   }

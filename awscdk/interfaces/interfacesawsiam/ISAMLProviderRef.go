@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SAMLProvider.
-// Experimental.
 type ISAMLProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SAMLProvider resource.
-	// Experimental.
 	SamlProviderRef() *SAMLProviderReference
 }
 

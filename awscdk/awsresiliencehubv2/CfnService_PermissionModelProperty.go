@@ -10,7 +10,7 @@ package awsresiliencehubv2
 //   	InvokerRoleName: jsii.String("invokerRoleName"),
 //
 //   	// the properties below are optional
-//   	CrossAccountRoleArns: []interface{}{
+//   	CrossAccountRoleArns: &[]interface{}{
 //   		&CrossAccountRoleConfigurationProperty{
 //   			CrossAccountRoleArn: jsii.String("crossAccountRoleArn"),
 //

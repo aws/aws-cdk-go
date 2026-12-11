@@ -22,12 +22,12 @@ import (
 //
 //   cfnGatewayRateLimitPropsMixin := awscdkcfnpropertymixins.Aws_bedrockagentcore.NewCfnGatewayRateLimitPropsMixin(&CfnGatewayRateLimitMixinProps{
 //   	Description: jsii.String("description"),
-//   	DimensionKeys: []*string{
+//   	DimensionKeys: &[]*string{
 //   		jsii.String("dimensionKeys"),
 //   	},
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&LimitEntryProperty{
-//   			Connections: []interface{}{
+//   			Connections: &[]interface{}{
 //   				&RateConfigProperty{
 //   					Period: jsii.String("period"),
 //   					Rate: jsii.Number(123),
@@ -36,13 +36,13 @@ import (
 //   			Dimensions: map[string]*string{
 //   				"dimensionsKey": jsii.String("dimensions"),
 //   			},
-//   			Requests: []interface{}{
+//   			Requests: &[]interface{}{
 //   				&RateConfigProperty{
 //   					Period: jsii.String("period"),
 //   					Rate: jsii.Number(123),
 //   				},
 //   			},
-//   			Tokens: []interface{}{
+//   			Tokens: &[]interface{}{
 //   				&RateConfigProperty{
 //   					Period: jsii.String("period"),
 //   					Rate: jsii.Number(123),

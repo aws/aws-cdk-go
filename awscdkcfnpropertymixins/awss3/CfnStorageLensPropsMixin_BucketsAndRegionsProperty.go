@@ -9,10 +9,10 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   bucketsAndRegionsProperty := &BucketsAndRegionsProperty{
-//   	Buckets: []*string{
+//   	Buckets: &[]*string{
 //   		jsii.String("buckets"),
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   }

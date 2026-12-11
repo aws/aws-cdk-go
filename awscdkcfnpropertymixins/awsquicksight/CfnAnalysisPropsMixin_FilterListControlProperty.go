@@ -12,7 +12,7 @@ package awsquicksight
 //
 //   filterListControlProperty := &FilterListControlProperty{
 //   	CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   		SourceControls: []interface{}{
+//   		SourceControls: &[]interface{}{
 //   			&CascadingControlSourceProperty{
 //   				ColumnToMatch: &ColumnIdentifierProperty{
 //   					ColumnName: jsii.String("columnName"),
@@ -54,7 +54,7 @@ package awsquicksight
 //   	},
 //   	FilterControlId: jsii.String("filterControlId"),
 //   	SelectableValues: &FilterSelectableValuesProperty{
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

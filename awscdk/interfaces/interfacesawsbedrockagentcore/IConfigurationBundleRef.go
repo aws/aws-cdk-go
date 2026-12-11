@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfigurationBundle.
-// Experimental.
 type IConfigurationBundleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfigurationBundle resource.
-	// Experimental.
 	ConfigurationBundleRef() *ConfigurationBundleReference
 }
 

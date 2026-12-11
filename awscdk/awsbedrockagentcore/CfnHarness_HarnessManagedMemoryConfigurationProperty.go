@@ -14,7 +14,7 @@ package awsbedrockagentcore
 //   	Arn: jsii.String("arn"),
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   	EventExpiryDuration: jsii.Number(123),
-//   	Strategies: []*string{
+//   	Strategies: &[]*string{
 //   		jsii.String("strategies"),
 //   	},
 //   }

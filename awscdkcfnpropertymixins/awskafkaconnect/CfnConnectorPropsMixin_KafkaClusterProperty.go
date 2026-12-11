@@ -12,10 +12,10 @@ package awskafkaconnect
 //   	ApacheKafkaCluster: &ApacheKafkaClusterProperty{
 //   		BootstrapServers: jsii.String("bootstrapServers"),
 //   		Vpc: &VpcProperty{
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},

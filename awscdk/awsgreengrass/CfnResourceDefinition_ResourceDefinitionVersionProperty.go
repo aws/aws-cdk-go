@@ -13,7 +13,7 @@ package awsgreengrass
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   resourceDefinitionVersionProperty := &ResourceDefinitionVersionProperty{
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceInstanceProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),
@@ -65,7 +65,7 @@ package awsgreengrass
 //   					Arn: jsii.String("arn"),
 //
 //   					// the properties below are optional
-//   					AdditionalStagingLabelsToDownload: []*string{
+//   					AdditionalStagingLabelsToDownload: &[]*string{
 //   						jsii.String("additionalStagingLabelsToDownload"),
 //   					},
 //   				},

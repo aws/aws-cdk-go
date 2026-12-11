@@ -32,7 +32,7 @@ import (
 //   		},
 //   	},
 //   	AlarmEventActions: &AlarmEventActionsProperty{
-//   		AlarmActions: []interface{}{
+//   		AlarmActions: &[]interface{}{
 //   			&AlarmActionProperty{
 //   				DynamoDb: &DynamoDBProperty{
 //   					HashKeyField: jsii.String("hashKeyField"),
@@ -134,7 +134,7 @@ import (
 //   	Key: jsii.String("key"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	Severity: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

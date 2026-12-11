@@ -25,7 +25,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnIPAMPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnIPAMPropsMixin(&CfnIPAMMixinProps{
-//   	DefaultResourceDiscoveryOrganizationalUnitExclusions: []interface{}{
+//   	DefaultResourceDiscoveryOrganizationalUnitExclusions: &[]interface{}{
 //   		&IpamOrganizationalUnitExclusionProperty{
 //   			OrganizationsEntityPath: jsii.String("organizationsEntityPath"),
 //   		},
@@ -33,12 +33,12 @@ import (
 //   	Description: jsii.String("description"),
 //   	EnablePrivateGua: jsii.Boolean(false),
 //   	MeteredAccount: jsii.String("meteredAccount"),
-//   	OperatingRegions: []interface{}{
+//   	OperatingRegions: &[]interface{}{
 //   		&IpamOperatingRegionProperty{
 //   			RegionName: jsii.String("regionName"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

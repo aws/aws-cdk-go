@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DeviceDefinitionVersion.
-// Experimental.
 type IDeviceDefinitionVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DeviceDefinitionVersion resource.
-	// Experimental.
 	DeviceDefinitionVersionRef() *DeviceDefinitionVersionReference
 }
 

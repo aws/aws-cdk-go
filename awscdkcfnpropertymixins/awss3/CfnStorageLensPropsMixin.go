@@ -68,10 +68,10 @@ import (
 //   			},
 //   			StorageLensGroupLevel: &StorageLensGroupLevelProperty{
 //   				StorageLensGroupSelectionCriteria: &StorageLensGroupSelectionCriteriaProperty{
-//   					Exclude: []*string{
+//   					Exclude: &[]*string{
 //   						jsii.String("exclude"),
 //   					},
-//   					Include: []*string{
+//   					Include: &[]*string{
 //   						jsii.String("include"),
 //   					},
 //   				},
@@ -79,6 +79,15 @@ import (
 //   		},
 //   		AwsOrg: &AwsOrgProperty{
 //   			Arn: jsii.String("arn"),
+//   		},
+//   		CostAndUsageReportsPublish: &CostAndUsageReportsPublishProperty{
+//   			PrefixLevel: &CostAndUsageReportsPrefixLevelProperty{
+//   				IsEnabled: jsii.Boolean(false),
+//   				SelectionCriteria: &CostAndUsageReportsSelectionCriteriaProperty{
+//   					MaxDepth: jsii.Number(123),
+//   					MinDepth: jsii.Number(123),
+//   				},
+//   			},
 //   		},
 //   		DataExport: &DataExportProperty{
 //   			CloudWatchMetrics: &CloudWatchMetricsProperty{
@@ -108,10 +117,10 @@ import (
 //   			},
 //   		},
 //   		Exclude: &BucketsAndRegionsProperty{
-//   			Buckets: []*string{
+//   			Buckets: &[]*string{
 //   				jsii.String("buckets"),
 //   			},
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
 //   		},
@@ -141,18 +150,21 @@ import (
 //   		},
 //   		Id: jsii.String("id"),
 //   		Include: &BucketsAndRegionsProperty{
-//   			Buckets: []*string{
+//   			Buckets: &[]*string{
 //   				jsii.String("buckets"),
 //   			},
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
+//   		},
+//   		IntAccessTiers: &IntAccessTiersProperty{
+//   			IsEnabled: jsii.Boolean(false),
 //   		},
 //   		IsEnabled: jsii.Boolean(false),
 //   		PrefixDelimiter: jsii.String("prefixDelimiter"),
 //   		StorageLensArn: jsii.String("storageLensArn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

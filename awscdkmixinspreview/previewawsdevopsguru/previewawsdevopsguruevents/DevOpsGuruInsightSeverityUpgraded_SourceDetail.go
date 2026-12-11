@@ -11,76 +11,76 @@ package previewawsdevopsguruevents
 //   sourceDetail := &SourceDetail{
 //   	DataIdentifiers: &DataIdentifiers{
 //   		AlarmCondition: &AlarmCondition{
-//   			DetectionBand: []*string{
+//   			DetectionBand: &[]*string{
 //   				jsii.String("detectionBand"),
 //   			},
 //   			ReferenceValue: &ReferenceValue{
-//   				ComparisonOperator: []*string{
+//   				ComparisonOperator: &[]*string{
 //   					jsii.String("comparisonOperator"),
 //   				},
-//   				DatapointsToAlarm: []*string{
+//   				DatapointsToAlarm: &[]*string{
 //   					jsii.String("datapointsToAlarm"),
 //   				},
-//   				EvaluationPeriod: []*string{
+//   				EvaluationPeriod: &[]*string{
 //   					jsii.String("evaluationPeriod"),
 //   				},
-//   				Threshold: []*string{
+//   				Threshold: &[]*string{
 //   					jsii.String("threshold"),
 //   				},
 //   			},
 //   		},
-//   		Dimensions: []CloudWatchDimension{
+//   		Dimensions: &[]CloudWatchDimension{
 //   			&CloudWatchDimension{
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
 //   		},
-//   		MetricDisplayName: []*string{
+//   		MetricDisplayName: &[]*string{
 //   			jsii.String("metricDisplayName"),
 //   		},
 //   		MetricQuery: &MetricQuery{
 //   			GroupBy: &GroupBy{
-//   				Dimensions: []*string{
+//   				Dimensions: &[]*string{
 //   					jsii.String("dimensions"),
 //   				},
-//   				Group: []*string{
+//   				Group: &[]*string{
 //   					jsii.String("group"),
 //   				},
 //   			},
-//   			Metric: []*string{
+//   			Metric: &[]*string{
 //   				jsii.String("metric"),
 //   			},
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		Namespace: []*string{
+//   		Namespace: &[]*string{
 //   			jsii.String("namespace"),
 //   		},
-//   		Period: []*string{
+//   		Period: &[]*string{
 //   			jsii.String("period"),
 //   		},
-//   		ResourceId: []*string{
+//   		ResourceId: &[]*string{
 //   			jsii.String("resourceId"),
 //   		},
-//   		ResourceType: []*string{
+//   		ResourceType: &[]*string{
 //   			jsii.String("resourceType"),
 //   		},
-//   		Stat: []*string{
+//   		Stat: &[]*string{
 //   			jsii.String("stat"),
 //   		},
-//   		Unit: []*string{
+//   		Unit: &[]*string{
 //   			jsii.String("unit"),
 //   		},
 //   	},
-//   	DataSource: []*string{
+//   	DataSource: &[]*string{
 //   		jsii.String("dataSource"),
 //   	},
-//   	DataSourceDetail: []*string{
+//   	DataSourceDetail: &[]*string{
 //   		jsii.String("dataSourceDetail"),
 //   	},
 //   }

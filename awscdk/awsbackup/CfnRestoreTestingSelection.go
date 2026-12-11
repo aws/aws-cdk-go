@@ -38,17 +38,17 @@ import (
 //   	RestoreTestingSelectionName: jsii.String("restoreTestingSelectionName"),
 //
 //   	// the properties below are optional
-//   	ProtectedResourceArns: []*string{
+//   	ProtectedResourceArns: &[]*string{
 //   		jsii.String("protectedResourceArns"),
 //   	},
 //   	ProtectedResourceConditions: &ProtectedResourceConditionsProperty{
-//   		StringEquals: []interface{}{
+//   		StringEquals: &[]interface{}{
 //   			&KeyValueProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		StringNotEquals: []interface{}{
+//   		StringNotEquals: &[]interface{}{
 //   			&KeyValueProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

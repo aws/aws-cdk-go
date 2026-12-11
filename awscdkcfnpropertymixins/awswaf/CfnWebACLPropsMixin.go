@@ -32,7 +32,7 @@ import (
 //   	},
 //   	MetricName: jsii.String("metricName"),
 //   	Name: jsii.String("name"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ActivatedRuleProperty{
 //   			Action: &WafActionProperty{
 //   				Type: jsii.String("type"),

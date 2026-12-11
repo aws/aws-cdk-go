@@ -12,7 +12,7 @@ package awsmedialive
 //
 //   automaticInputFailoverSettingsProperty := &AutomaticInputFailoverSettingsProperty{
 //   	ErrorClearTimeMsec: jsii.Number(123),
-//   	FailoverConditions: []interface{}{
+//   	FailoverConditions: &[]interface{}{
 //   		&FailoverConditionProperty{
 //   			FailoverConditionSettings: &FailoverConditionSettingsProperty{
 //   				AudioSilenceSettings: &AudioSilenceFailoverSettingsProperty{

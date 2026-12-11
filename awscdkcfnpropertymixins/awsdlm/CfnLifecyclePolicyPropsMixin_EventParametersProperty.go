@@ -11,7 +11,7 @@ package awsdlm
 //   eventParametersProperty := &EventParametersProperty{
 //   	DescriptionRegex: jsii.String("descriptionRegex"),
 //   	EventType: jsii.String("eventType"),
-//   	SnapshotOwner: []*string{
+//   	SnapshotOwner: &[]*string{
 //   		jsii.String("snapshotOwner"),
 //   	},
 //   }

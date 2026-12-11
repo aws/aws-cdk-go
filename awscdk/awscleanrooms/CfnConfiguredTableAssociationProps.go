@@ -18,31 +18,31 @@ import (
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	ConfiguredTableAssociationAnalysisRules: []interface{}{
+//   	ConfiguredTableAssociationAnalysisRules: &[]interface{}{
 //   		&ConfiguredTableAssociationAnalysisRuleProperty{
 //   			Policy: &ConfiguredTableAssociationAnalysisRulePolicyProperty{
 //   				V1: &ConfiguredTableAssociationAnalysisRulePolicyV1Property{
 //   					Aggregation: &ConfiguredTableAssociationAnalysisRuleAggregationProperty{
-//   						AllowedAdditionalAnalyses: []*string{
+//   						AllowedAdditionalAnalyses: &[]*string{
 //   							jsii.String("allowedAdditionalAnalyses"),
 //   						},
-//   						AllowedResultReceivers: []*string{
+//   						AllowedResultReceivers: &[]*string{
 //   							jsii.String("allowedResultReceivers"),
 //   						},
 //   					},
 //   					Custom: &ConfiguredTableAssociationAnalysisRuleCustomProperty{
-//   						AllowedAdditionalAnalyses: []*string{
+//   						AllowedAdditionalAnalyses: &[]*string{
 //   							jsii.String("allowedAdditionalAnalyses"),
 //   						},
-//   						AllowedResultReceivers: []*string{
+//   						AllowedResultReceivers: &[]*string{
 //   							jsii.String("allowedResultReceivers"),
 //   						},
 //   					},
 //   					List: &ConfiguredTableAssociationAnalysisRuleListProperty{
-//   						AllowedAdditionalAnalyses: []*string{
+//   						AllowedAdditionalAnalyses: &[]*string{
 //   							jsii.String("allowedAdditionalAnalyses"),
 //   						},
-//   						AllowedResultReceivers: []*string{
+//   						AllowedResultReceivers: &[]*string{
 //   							jsii.String("allowedResultReceivers"),
 //   						},
 //   					},
@@ -52,7 +52,7 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

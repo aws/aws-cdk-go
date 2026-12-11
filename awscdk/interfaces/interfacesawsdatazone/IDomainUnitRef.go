@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainUnit.
-// Experimental.
 type IDomainUnitRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainUnit resource.
-	// Experimental.
 	DomainUnitRef() *DomainUnitReference
 }
 

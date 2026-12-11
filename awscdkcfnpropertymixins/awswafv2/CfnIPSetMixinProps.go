@@ -12,14 +12,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnIPSetMixinProps := &CfnIPSetMixinProps{
-//   	Addresses: []*string{
+//   	Addresses: &[]*string{
 //   		jsii.String("addresses"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	IpAddressVersion: jsii.String("ipAddressVersion"),
 //   	Name: jsii.String("name"),
 //   	Scope: jsii.String("scope"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

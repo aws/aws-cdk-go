@@ -9,10 +9,10 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pathPatternConfigProperty := &PathPatternConfigProperty{
-//   	RegexValues: []*string{
+//   	RegexValues: &[]*string{
 //   		jsii.String("regexValues"),
 //   	},
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

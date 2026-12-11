@@ -30,14 +30,14 @@ import (
 //   	DeletionProtectionCheck: awscdk.Aws_appconfig.DeletionProtectionCheck_ACCOUNT_DEFAULT,
 //   	DeploymentKey: key,
 //   	DeploymentStrategy: deploymentStrategyRef,
-//   	DeployTo: []IEnvironment{
+//   	DeployTo: &[]IEnvironment{
 //   		environment,
 //   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
 //   	RetrievalRole: roleRef,
 //   	Type: awscdk.*Aws_appconfig.ConfigurationType_FREEFORM,
-//   	Validators: []IValidator{
+//   	Validators: &[]IValidator{
 //   		validator,
 //   	},
 //   	VersionNumber: jsii.String("versionNumber"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApiDestination.
-// Experimental.
 type IApiDestinationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApiDestination resource.
-	// Experimental.
 	ApiDestinationRef() *ApiDestinationReference
 }
 

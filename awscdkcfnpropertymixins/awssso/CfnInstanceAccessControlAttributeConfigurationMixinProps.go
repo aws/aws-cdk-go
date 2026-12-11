@@ -9,22 +9,22 @@ package awssso
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnInstanceAccessControlAttributeConfigurationMixinProps := &CfnInstanceAccessControlAttributeConfigurationMixinProps{
-//   	AccessControlAttributes: []interface{}{
+//   	AccessControlAttributes: &[]interface{}{
 //   		&AccessControlAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: &AccessControlAttributeValueProperty{
-//   				Source: []*string{
+//   				Source: &[]*string{
 //   					jsii.String("source"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	InstanceAccessControlAttributeConfiguration: &InstanceAccessControlAttributeConfigurationProperty{
-//   		AccessControlAttributes: []interface{}{
+//   		AccessControlAttributes: &[]interface{}{
 //   			&AccessControlAttributeProperty{
 //   				Key: jsii.String("key"),
 //   				Value: &AccessControlAttributeValueProperty{
-//   					Source: []*string{
+//   					Source: &[]*string{
 //   						jsii.String("source"),
 //   					},
 //   				},

@@ -11,20 +11,20 @@ package awsaps
 //   sourceProperty := &SourceProperty{
 //   	EksConfiguration: &EksConfigurationProperty{
 //   		ClusterArn: jsii.String("clusterArn"),
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //
 //   		// the properties below are optional
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   	},
 //   	VpcConfiguration: &VpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

@@ -9,13 +9,13 @@ package awsmsk
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   consumerGroupReplicationProperty := &ConsumerGroupReplicationProperty{
-//   	ConsumerGroupsToReplicate: []*string{
+//   	ConsumerGroupsToReplicate: &[]*string{
 //   		jsii.String("consumerGroupsToReplicate"),
 //   	},
 //
 //   	// the properties below are optional
 //   	ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
-//   	ConsumerGroupsToExclude: []*string{
+//   	ConsumerGroupsToExclude: &[]*string{
 //   		jsii.String("consumerGroupsToExclude"),
 //   	},
 //   	DetectAndCopyNewConsumerGroups: jsii.Boolean(false),

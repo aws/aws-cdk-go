@@ -23,11 +23,11 @@ package awsglue
 //   	NumberOfNodes: jsii.Number(123),
 //   	NumberOfWorkers: jsii.Number(123),
 //   	PublicKey: jsii.String("publicKey"),
-//   	PublicKeys: []*string{
+//   	PublicKeys: &[]*string{
 //   		jsii.String("publicKeys"),
 //   	},
 //   	SecurityConfiguration: jsii.String("securityConfiguration"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),

@@ -26,7 +26,6 @@ import (
 //   })
 //
 //   // Define a second state machine with the Task state above
-//   // Define a second state machine with the Task state above
 //   sfn.NewStateMachine(this, jsii.String("ParentStateMachine"), &StateMachineProps{
 //   	Definition: task,
 //   })

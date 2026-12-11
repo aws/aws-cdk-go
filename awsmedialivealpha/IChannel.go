@@ -22,7 +22,7 @@ type IChannel interface {
 	// redundant pipelines (`PIPELINE_0` and `PIPELINE_1`); to cover both, build
 	// a metric for each. `SINGLE_PIPELINE` channels only publish on `PIPELINE_0`.
 	// See the
-	// {@link https://docs.aws.amazon.com/medialive/latest/ug/monitoring-eml-metrics.html MediaLive metrics docs}
+	// {@link https://docs.aws.amazon.com/medialive/latest/ug/monitoring-eml-metrics.html | MediaLive metrics docs}
 	// for the full set of metric names and recommended statistics.
 	// Experimental.
 	Metric(metricName *string, pipeline Pipeline, props *awscloudwatch.MetricOptions) awscloudwatch.Metric

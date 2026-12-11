@@ -21,7 +21,7 @@ import (
 //   cfnRegistrationAttachment := awscdk.Aws_smsvoice.NewCfnRegistrationAttachment(this, jsii.String("MyCfnRegistrationAttachment"), &CfnRegistrationAttachmentProps{
 //   	AttachmentBody: jsii.String("attachmentBody"),
 //   	AttachmentUrl: jsii.String("attachmentUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

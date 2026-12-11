@@ -27,13 +27,13 @@ import (
 //   	CreateWithHostKey: jsii.Boolean(false),
 //   	Domain: jsii.String("domain"),
 //   	EndpointDetails: &EndpointDetailsProperty{
-//   		AddressAllocationIds: []*string{
+//   		AddressAllocationIds: &[]*string{
 //   			jsii.String("addressAllocationIds"),
 //   		},
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcEndpointId: jsii.String("vpcEndpointId"),
@@ -53,7 +53,7 @@ import (
 //   	PostAuthenticationLoginBanner: jsii.String("postAuthenticationLoginBanner"),
 //   	PreAuthenticationLoginBanner: jsii.String("preAuthenticationLoginBanner"),
 //   	ProtocolDetails: &ProtocolDetailsProperty{
-//   		As2Transports: []*string{
+//   		As2Transports: &[]*string{
 //   			jsii.String("as2Transports"),
 //   		},
 //   		PassiveIp: jsii.String("passiveIp"),
@@ -61,7 +61,7 @@ import (
 //   			SftpMode: jsii.String("sftpMode"),
 //   		},
 //   		SetStatOption: jsii.String("setStatOption"),
-//   		SftpPorts: []interface{}{
+//   		SftpPorts: &[]interface{}{
 //   			&SftpPortWithOptionsProperty{
 //   				CommunicationMode: jsii.String("communicationMode"),
 //   				SftpPort: jsii.Number(123),
@@ -69,30 +69,30 @@ import (
 //   		},
 //   		TlsSessionResumptionMode: jsii.String("tlsSessionResumptionMode"),
 //   	},
-//   	Protocols: []*string{
+//   	Protocols: &[]*string{
 //   		jsii.String("protocols"),
 //   	},
 //   	S3StorageOptions: &S3StorageOptionsProperty{
 //   		DirectoryListingOptimization: jsii.String("directoryListingOptimization"),
 //   	},
 //   	SecurityPolicyName: jsii.String("securityPolicyName"),
-//   	StructuredLogDestinations: []*string{
+//   	StructuredLogDestinations: &[]*string{
 //   		jsii.String("structuredLogDestinations"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	WorkflowDetails: &WorkflowDetailsProperty{
-//   		OnPartialUpload: []interface{}{
+//   		OnPartialUpload: &[]interface{}{
 //   			&WorkflowDetailProperty{
 //   				ExecutionRole: jsii.String("executionRole"),
 //   				WorkflowId: jsii.String("workflowId"),
 //   			},
 //   		},
-//   		OnUpload: []interface{}{
+//   		OnUpload: &[]interface{}{
 //   			&WorkflowDetailProperty{
 //   				ExecutionRole: jsii.String("executionRole"),
 //   				WorkflowId: jsii.String("workflowId"),

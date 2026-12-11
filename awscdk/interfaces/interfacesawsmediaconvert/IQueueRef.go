@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Queue.
-// Experimental.
 type IQueueRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Queue resource.
-	// Experimental.
 	QueueRef() *QueueReference
 }
 

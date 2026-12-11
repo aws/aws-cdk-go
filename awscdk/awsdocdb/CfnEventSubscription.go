@@ -29,10 +29,10 @@ import (
 //
 //   	// the properties below are optional
 //   	Enabled: jsii.Boolean(false),
-//   	EventCategories: []*string{
+//   	EventCategories: &[]*string{
 //   		jsii.String("eventCategories"),
 //   	},
-//   	SourceIds: []*string{
+//   	SourceIds: &[]*string{
 //   		jsii.String("sourceIds"),
 //   	},
 //   	SourceType: jsii.String("sourceType"),

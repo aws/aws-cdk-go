@@ -15,17 +15,17 @@ package awsbackup
 //   	BackupSelection: &BackupSelectionResourceTypeProperty{
 //   		Conditions: conditions,
 //   		IamRoleArn: jsii.String("iamRoleArn"),
-//   		ListOfTags: []interface{}{
+//   		ListOfTags: &[]interface{}{
 //   			&ConditionResourceTypeProperty{
 //   				ConditionKey: jsii.String("conditionKey"),
 //   				ConditionType: jsii.String("conditionType"),
 //   				ConditionValue: jsii.String("conditionValue"),
 //   			},
 //   		},
-//   		NotResources: []*string{
+//   		NotResources: &[]*string{
 //   			jsii.String("notResources"),
 //   		},
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			jsii.String("resources"),
 //   		},
 //   		SelectionName: jsii.String("selectionName"),

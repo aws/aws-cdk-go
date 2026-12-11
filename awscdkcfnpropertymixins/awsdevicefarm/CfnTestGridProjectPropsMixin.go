@@ -25,17 +25,17 @@ import (
 //   cfnTestGridProjectPropsMixin := awscdkcfnpropertymixins.Aws_devicefarm.NewCfnTestGridProjectPropsMixin(&CfnTestGridProjectMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

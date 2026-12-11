@@ -14,7 +14,7 @@ import (
 //   cfnResolverEndpointMixinProps := &CfnResolverEndpointMixinProps{
 //   	Direction: jsii.String("direction"),
 //   	Dns64Enabled: jsii.Boolean(false),
-//   	IpAddresses: []interface{}{
+//   	IpAddresses: &[]interface{}{
 //   		&IpAddressRequestProperty{
 //   			Ip: jsii.String("ip"),
 //   			Ipv6: jsii.String("ipv6"),
@@ -25,15 +25,15 @@ import (
 //   	Name: jsii.String("name"),
 //   	OutpostArn: jsii.String("outpostArn"),
 //   	PreferredInstanceType: jsii.String("preferredInstanceType"),
-//   	Protocols: []*string{
+//   	Protocols: &[]*string{
 //   		jsii.String("protocols"),
 //   	},
 //   	ResolverEndpointType: jsii.String("resolverEndpointType"),
 //   	RniEnhancedMetricsEnabled: jsii.Boolean(false),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

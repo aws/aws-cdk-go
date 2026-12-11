@@ -12,7 +12,7 @@ package awsiotanalytics
 //   	SqlQuery: jsii.String("sqlQuery"),
 //
 //   	// the properties below are optional
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&FilterProperty{
 //   			DeltaTime: &DeltaTimeProperty{
 //   				OffsetSeconds: jsii.Number(123),

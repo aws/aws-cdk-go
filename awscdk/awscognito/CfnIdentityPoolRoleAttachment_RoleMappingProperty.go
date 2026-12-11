@@ -15,7 +15,7 @@ package awscognito
 //   	AmbiguousRoleResolution: jsii.String("ambiguousRoleResolution"),
 //   	IdentityProvider: jsii.String("identityProvider"),
 //   	RulesConfiguration: &RulesConfigurationTypeProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&MappingRuleProperty{
 //   				Claim: jsii.String("claim"),
 //   				MatchType: jsii.String("matchType"),

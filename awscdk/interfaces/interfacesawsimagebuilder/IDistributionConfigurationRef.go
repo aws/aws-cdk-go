@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DistributionConfiguration.
-// Experimental.
 type IDistributionConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DistributionConfiguration resource.
-	// Experimental.
 	DistributionConfigurationRef() *DistributionConfigurationReference
 }
 

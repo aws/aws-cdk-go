@@ -31,14 +31,14 @@ import (
 //   	CustomEventData: jsii.String("customEventData"),
 //   	Description: jsii.String("description"),
 //   	FlexMatchMode: jsii.String("flexMatchMode"),
-//   	GameProperties: []interface{}{
+//   	GameProperties: &[]interface{}{
 //   		&GamePropertyProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	GameSessionData: jsii.String("gameSessionData"),
-//   	GameSessionQueueArns: []*string{
+//   	GameSessionQueueArns: &[]*string{
 //   		jsii.String("gameSessionQueueArns"),
 //   	},
 //   	Name: jsii.String("name"),
@@ -46,7 +46,7 @@ import (
 //   	RequestTimeoutSeconds: jsii.Number(123),
 //   	RuleSetArn: jsii.String("ruleSetArn"),
 //   	RuleSetName: jsii.String("ruleSetName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

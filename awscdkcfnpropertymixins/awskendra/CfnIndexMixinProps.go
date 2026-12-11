@@ -17,7 +17,7 @@ import (
 //   		StorageCapacityUnits: jsii.Number(123),
 //   	},
 //   	Description: jsii.String("description"),
-//   	DocumentMetadataConfigurations: []interface{}{
+//   	DocumentMetadataConfigurations: &[]interface{}{
 //   		&DocumentMetadataConfigurationProperty{
 //   			Name: jsii.String("name"),
 //   			Relevance: &RelevanceProperty{
@@ -25,7 +25,7 @@ import (
 //   				Freshness: jsii.Boolean(false),
 //   				Importance: jsii.Number(123),
 //   				RankOrder: jsii.String("rankOrder"),
-//   				ValueImportanceItems: []interface{}{
+//   				ValueImportanceItems: &[]interface{}{
 //   					&ValueImportanceItemProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.Number(123),
@@ -47,14 +47,14 @@ import (
 //   	ServerSideEncryptionConfiguration: &ServerSideEncryptionConfigurationProperty{
 //   		KmsKeyId: jsii.String("kmsKeyId"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	UserContextPolicy: jsii.String("userContextPolicy"),
-//   	UserTokenConfigurations: []interface{}{
+//   	UserTokenConfigurations: &[]interface{}{
 //   		&UserTokenConfigurationProperty{
 //   			JsonTokenTypeConfiguration: &JsonTokenTypeConfigurationProperty{
 //   				GroupAttributeField: jsii.String("groupAttributeField"),

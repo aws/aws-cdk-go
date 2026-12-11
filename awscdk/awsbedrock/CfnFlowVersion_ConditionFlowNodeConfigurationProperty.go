@@ -11,7 +11,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   conditionFlowNodeConfigurationProperty := &ConditionFlowNodeConfigurationProperty{
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&FlowConditionProperty{
 //   			Name: jsii.String("name"),
 //

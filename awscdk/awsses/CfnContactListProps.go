@@ -14,13 +14,13 @@ import (
 //   cfnContactListProps := &CfnContactListProps{
 //   	ContactListName: jsii.String("contactListName"),
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Topics: []interface{}{
+//   	Topics: &[]interface{}{
 //   		&TopicProperty{
 //   			DefaultSubscriptionStatus: jsii.String("defaultSubscriptionStatus"),
 //   			DisplayName: jsii.String("displayName"),

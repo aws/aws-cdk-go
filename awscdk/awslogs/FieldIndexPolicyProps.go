@@ -5,7 +5,7 @@ package awslogs
 //
 // Example:
 //   fieldIndexPolicy := logs.NewFieldIndexPolicy(&FieldIndexPolicyProps{
-//   	Fields: []*string{
+//   	Fields: &[]*string{
 //   		jsii.String("Operation"),
 //   		jsii.String("RequestId"),
 //   	},
@@ -13,7 +13,7 @@ package awslogs
 //
 //   logs.NewLogGroup(this, jsii.String("LogGroup"), &LogGroupProps{
 //   	LogGroupName: jsii.String("cdkIntegLogGroup"),
-//   	FieldIndexPolicies: []FieldIndexPolicy{
+//   	FieldIndexPolicies: &[]FieldIndexPolicy{
 //   		fieldIndexPolicy,
 //   	},
 //   })

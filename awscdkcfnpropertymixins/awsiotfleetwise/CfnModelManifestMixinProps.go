@@ -14,12 +14,12 @@ import (
 //   cfnModelManifestMixinProps := &CfnModelManifestMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Nodes: []*string{
+//   	Nodes: &[]*string{
 //   		jsii.String("nodes"),
 //   	},
 //   	SignalCatalogArn: jsii.String("signalCatalogArn"),
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

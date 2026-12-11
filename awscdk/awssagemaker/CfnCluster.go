@@ -32,7 +32,7 @@ import (
 //   	},
 //   	ClusterName: jsii.String("clusterName"),
 //   	ClusterRole: jsii.String("clusterRole"),
-//   	InstanceGroups: []interface{}{
+//   	InstanceGroups: &[]interface{}{
 //   		&ClusterInstanceGroupProperty{
 //   			ExecutionRole: jsii.String("executionRole"),
 //   			InstanceCount: jsii.Number(123),
@@ -44,7 +44,7 @@ import (
 //
 //   				// the properties below are optional
 //   				DeploymentConfig: &DeploymentConfigProperty{
-//   					AutoRollbackConfiguration: []interface{}{
+//   					AutoRollbackConfiguration: &[]interface{}{
 //   						&AlarmDetailsProperty{
 //   							AlarmName: jsii.String("alarmName"),
 //   						},
@@ -75,11 +75,11 @@ import (
 //   			ImageId: jsii.String("imageId"),
 //   			ImageReleaseVersion: jsii.String("imageReleaseVersion"),
 //   			InstanceRequirements: &InstanceRequirementsProperty{
-//   				InstanceTypes: []*string{
+//   				InstanceTypes: &[]*string{
 //   					jsii.String("instanceTypes"),
 //   				},
 //   			},
-//   			InstanceStorageConfigs: []interface{}{
+//   			InstanceStorageConfigs: &[]interface{}{
 //   				&ClusterInstanceStorageConfigProperty{
 //   					EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
 //   						RootVolume: jsii.Boolean(false),
@@ -106,7 +106,7 @@ import (
 //   				Labels: map[string]*string{
 //   					"labelsKey": jsii.String("labels"),
 //   				},
-//   				Taints: []interface{}{
+//   				Taints: &[]interface{}{
 //   					&ClusterKubernetesTaintProperty{
 //   						Effect: jsii.String("effect"),
 //   						Key: jsii.String("key"),
@@ -125,14 +125,14 @@ import (
 //   			NetworkInterface: &ClusterNetworkInterfaceProperty{
 //   				InterfaceType: jsii.String("interfaceType"),
 //   			},
-//   			OnStartDeepHealthChecks: []*string{
+//   			OnStartDeepHealthChecks: &[]*string{
 //   				jsii.String("onStartDeepHealthChecks"),
 //   			},
 //   			OverrideVpcConfig: &VpcConfigProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
@@ -141,7 +141,7 @@ import (
 //
 //   				// the properties below are optional
 //   				DeploymentConfig: &DeploymentConfigProperty{
-//   					AutoRollbackConfiguration: []interface{}{
+//   					AutoRollbackConfiguration: &[]interface{}{
 //   						&AlarmDetailsProperty{
 //   							AlarmName: jsii.String("alarmName"),
 //   						},
@@ -165,7 +165,7 @@ import (
 //   				NodeType: jsii.String("nodeType"),
 //
 //   				// the properties below are optional
-//   				PartitionNames: []*string{
+//   				PartitionNames: &[]*string{
 //   					jsii.String("partitionNames"),
 //   				},
 //   			},
@@ -191,7 +191,7 @@ import (
 //   			SlurmConfigStrategy: jsii.String("slurmConfigStrategy"),
 //   		},
 //   	},
-//   	RestrictedInstanceGroups: []interface{}{
+//   	RestrictedInstanceGroups: &[]interface{}{
 //   		&ClusterRestrictedInstanceGroupProperty{
 //   			ExecutionRole: jsii.String("executionRole"),
 //   			InstanceCount: jsii.Number(123),
@@ -206,7 +206,7 @@ import (
 //   					SizeInGiB: jsii.Number(123),
 //   				},
 //   			},
-//   			InstanceStorageConfigs: []interface{}{
+//   			InstanceStorageConfigs: &[]interface{}{
 //   				&ClusterInstanceStorageConfigProperty{
 //   					EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
 //   						RootVolume: jsii.Boolean(false),
@@ -228,14 +228,14 @@ import (
 //   					},
 //   				},
 //   			},
-//   			OnStartDeepHealthChecks: []*string{
+//   			OnStartDeepHealthChecks: &[]*string{
 //   				jsii.String("onStartDeepHealthChecks"),
 //   			},
 //   			OverrideVpcConfig: &VpcConfigProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
@@ -254,7 +254,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -267,10 +267,10 @@ import (
 //   		InstanceMemoryAllocationPercentage: jsii.Number(123),
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

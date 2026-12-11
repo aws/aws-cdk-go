@@ -17,7 +17,7 @@ package awscertificatemanager
 //   		Type: jsii.String("type"),
 //   		Value: jsii.Number(123),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

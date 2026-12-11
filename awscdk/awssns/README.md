@@ -93,29 +93,29 @@ myTopic := sns.NewTopic(this, jsii.String("MyTopic"))
 myTopic.AddSubscription(subscriptions.NewLambdaSubscription(fn, &LambdaSubscriptionProps{
 	FilterPolicy: map[string]SubscriptionFilter{
 		"color": sns.SubscriptionFilter_stringFilter(&StringConditions{
-			"allowlist": []*string{
+			Allowlist: &[]*string{
 				jsii.String("red"),
 				jsii.String("orange"),
 			},
-			"matchPrefixes": []*string{
+			MatchPrefixes: &[]*string{
 				jsii.String("bl"),
 			},
-			"matchSuffixes": []*string{
+			MatchSuffixes: &[]*string{
 				jsii.String("ue"),
 			},
 		}),
 		"size": sns.SubscriptionFilter_stringFilter(&StringConditions{
-			"denylist": []*string{
+			Denylist: &[]*string{
 				jsii.String("small"),
 				jsii.String("medium"),
 			},
 		}),
 		"price": sns.SubscriptionFilter_numericFilter(&NumericConditions{
-			"between": &BetweenCondition{
-				"start": jsii.Number(100),
-				"stop": jsii.Number(200),
+			Between: &BetweenCondition{
+				Start: jsii.Number(100),
+				Stop: jsii.Number(200),
 			},
-			"greaterThan": jsii.Number(300),
+			GreaterThan: jsii.Number(300),
 		}),
 		"store": sns.SubscriptionFilter_existsFilter(),
 	},
@@ -142,7 +142,7 @@ myTopic.AddSubscription(subscriptions.NewLambdaSubscription(fn, &LambdaSubscript
 	FilterPolicyWithMessageBody: map[string]FilterOrPolicy{
 		"background": sns.FilterOrPolicy_policy(map[string]FilterOrPolicy{
 			"color": sns.FilterOrPolicy_filter(sns.SubscriptionFilter_stringFilter(&StringConditions{
-				"allowlist": []*string{
+				Allowlist: &[]*string{
 					jsii.String("red"),
 					jsii.String("orange"),
 				},
@@ -223,19 +223,19 @@ add policies, but a `TopicPolicy` can also be created manually.
 ```go
 topic := sns.NewTopic(this, jsii.String("Topic"))
 topicPolicy := sns.NewTopicPolicy(this, jsii.String("TopicPolicy"), &TopicPolicyProps{
-	Topics: []ITopic{
+	Topics: &[]ITopic{
 		topic,
 	},
 })
 
 topicPolicy.Document.AddStatements(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("sns:Subscribe"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAnyPrincipal(),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		topic.topicArn,
 	},
 }))
@@ -247,15 +247,15 @@ A policy document can also be passed on `TopicPolicy` construction
 topic := sns.NewTopic(this, jsii.String("Topic"))
 policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 	AssignSids: jsii.Boolean(true),
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("sns:Subscribe"),
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAnyPrincipal(),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				topic.topicArn,
 			},
 		}),
@@ -263,7 +263,7 @@ policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 })
 
 topicPolicy := sns.NewTopicPolicy(this, jsii.String("Policy"), &TopicPolicyProps{
-	Topics: []ITopic{
+	Topics: &[]ITopic{
 		topic,
 	},
 	PolicyDocument: PolicyDocument,
@@ -295,15 +295,15 @@ You can enforce SSL when creating a topic policy by setting the `enforceSSL` fla
 topic := sns.NewTopic(this, jsii.String("Topic"))
 policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 	AssignSids: jsii.Boolean(true),
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("sns:Publish"),
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewServicePrincipal(jsii.String("s3.amazonaws.com")),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				topic.topicArn,
 			},
 		}),
@@ -311,7 +311,7 @@ policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 })
 
 topicPolicy := sns.NewTopicPolicy(this, jsii.String("Policy"), &TopicPolicyProps{
-	Topics: []ITopic{
+	Topics: &[]ITopic{
 		topic,
 	},
 	PolicyDocument: PolicyDocument,
@@ -327,13 +327,13 @@ topic := sns.NewTopic(this, jsii.String("TopicAddPolicy"), &TopicProps{
 })
 
 topic.AddToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewServicePrincipal(jsii.String("s3.amazonaws.com")),
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("sns:Publish"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		topic.topicArn,
 	},
 }))
@@ -355,7 +355,7 @@ Example with a delivery status logging configuration for SQS:
 var role Role
 
 topic := sns.NewTopic(this, jsii.String("MyTopic"), &TopicProps{
-	LoggingConfigs: []LoggingConfig{
+	LoggingConfigs: &[]LoggingConfig{
 		&LoggingConfig{
 			Protocol: sns.LoggingProtocol_SQS,
 			FailureFeedbackRole: role,
@@ -431,7 +431,7 @@ You can configure high-throughput mode for your FIFO topics by setting the `fifo
 ```go
 topic := sns.NewTopic(this, jsii.String("MyTopic"), &TopicProps{
 	Fifo: jsii.Boolean(true),
-	FifoThroughputScope: sns.FifoThroughputScope_TOPIC,
+	FifoThroughputScope: sns.FifoThroughputScope_MESSAGE_GROUP,
 })
 ```
 

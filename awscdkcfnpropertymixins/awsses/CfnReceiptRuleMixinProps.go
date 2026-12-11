@@ -11,7 +11,7 @@ package awsses
 //   cfnReceiptRuleMixinProps := &CfnReceiptRuleMixinProps{
 //   	After: jsii.String("after"),
 //   	Rule: &RuleProperty{
-//   		Actions: []interface{}{
+//   		Actions: &[]interface{}{
 //   			&ActionProperty{
 //   				AddHeaderAction: &AddHeaderActionProperty{
 //   					HeaderName: jsii.String("headerName"),
@@ -56,7 +56,7 @@ package awsses
 //   		},
 //   		Enabled: jsii.Boolean(false),
 //   		Name: jsii.String("name"),
-//   		Recipients: []*string{
+//   		Recipients: &[]*string{
 //   			jsii.String("recipients"),
 //   		},
 //   		ScanEnabled: jsii.Boolean(false),

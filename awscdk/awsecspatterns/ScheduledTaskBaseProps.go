@@ -5,6 +5,7 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/awsec2"
 	"github.com/aws/aws-cdk-go/awscdk/v2/awsecs"
 	"github.com/aws/aws-cdk-go/awscdk/v2/awseventstargets"
+	"github.com/aws/aws-cdk-go/awscdk/v2/awsiam"
 )
 
 // The properties for the base ScheduledEc2Task or ScheduledFargateTask task.
@@ -16,8 +17,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //   import "github.com/aws/aws-cdk-go/awscdk"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   var cluster Cluster
+//   var role Role
 //   var schedule Schedule
 //   var securityGroup SecurityGroup
 //   var subnet Subnet
@@ -32,25 +35,26 @@ import (
 //   	DesiredTaskCount: jsii.Number(123),
 //   	Enabled: jsii.Boolean(false),
 //   	PropagateTags: awscdk.Aws_ecs.PropagatedTagSource_SERVICE,
+//   	Role: role,
 //   	RuleName: jsii.String("ruleName"),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	SubnetSelection: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,
 //   	},
-//   	Tags: []Tag{
+//   	Tags: &[]Tag{
 //   		&Tag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -86,6 +90,18 @@ type ScheduledTaskBaseProps struct {
 	// Default: - Tags will not be propagated.
 	//
 	PropagateTags awsecs.PropagatedTagSource `field:"optional" json:"propagateTags" yaml:"propagateTags"`
+	// The IAM role that EventBridge assumes to run the ECS task.
+	//
+	// This is not the task role or the task execution role. The construct adds the
+	// `ecs:RunTask`, `ecs:TagResource` and `iam:PassRole` permissions it needs to this role.
+	// If the role is imported as immutable (for example with `Role.fromRoleArn(..., { mutable: false })`), these permissions are not added and the role must already grant them.
+	//
+	// [disable-awslint:prefer-ref-interface] EcsTask in aws-events-targets accepts IRole, so this prop uses the same type.
+	// See: https://docs.aws.amazon.com/AmazonECS/latest/developerguide/CWE_IAM_role.html
+	//
+	// Default: - A new IAM role is created.
+	//
+	Role awsiam.IRole `field:"optional" json:"role" yaml:"role"`
 	// A name for the rule.
 	// Default: - AWS CloudFormation generates a unique physical ID and uses that ID
 	// for the rule name. For more information, see [Name Type](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-name.html).

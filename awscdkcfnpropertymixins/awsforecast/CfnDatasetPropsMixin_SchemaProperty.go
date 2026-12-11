@@ -9,7 +9,7 @@ package awsforecast
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   schemaProperty := &SchemaProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&AttributesItemsProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			AttributeType: jsii.String("attributeType"),

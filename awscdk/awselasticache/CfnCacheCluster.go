@@ -27,14 +27,14 @@ import (
 //   	AutoMinorVersionUpgrade: jsii.Boolean(false),
 //   	AzMode: jsii.String("azMode"),
 //   	CacheParameterGroupName: jsii.String("cacheParameterGroupName"),
-//   	CacheSecurityGroupNames: []*string{
+//   	CacheSecurityGroupNames: &[]*string{
 //   		jsii.String("cacheSecurityGroupNames"),
 //   	},
 //   	CacheSubnetGroupName: jsii.String("cacheSubnetGroupName"),
 //   	ClusterName: jsii.String("clusterName"),
 //   	EngineVersion: jsii.String("engineVersion"),
 //   	IpDiscovery: jsii.String("ipDiscovery"),
-//   	LogDeliveryConfigurations: []interface{}{
+//   	LogDeliveryConfigurations: &[]interface{}{
 //   		&LogDeliveryConfigurationRequestProperty{
 //   			DestinationDetails: &DestinationDetailsProperty{
 //   				CloudWatchLogsDetails: &CloudWatchLogsDestinationDetailsProperty{
@@ -53,24 +53,24 @@ import (
 //   	NotificationTopicArn: jsii.String("notificationTopicArn"),
 //   	Port: jsii.Number(123),
 //   	PreferredAvailabilityZone: jsii.String("preferredAvailabilityZone"),
-//   	PreferredAvailabilityZones: []*string{
+//   	PreferredAvailabilityZones: &[]*string{
 //   		jsii.String("preferredAvailabilityZones"),
 //   	},
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
-//   	SnapshotArns: []*string{
+//   	SnapshotArns: &[]*string{
 //   		jsii.String("snapshotArns"),
 //   	},
 //   	SnapshotName: jsii.String("snapshotName"),
 //   	SnapshotRetentionLimit: jsii.Number(123),
 //   	SnapshotWindow: jsii.String("snapshotWindow"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TransitEncryptionEnabled: jsii.Boolean(false),
-//   	VpcSecurityGroupIds: []*string{
+//   	VpcSecurityGroupIds: &[]*string{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   })

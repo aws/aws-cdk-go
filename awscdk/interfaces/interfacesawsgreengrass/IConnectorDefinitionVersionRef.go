@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConnectorDefinitionVersion.
-// Experimental.
 type IConnectorDefinitionVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConnectorDefinitionVersion resource.
-	// Experimental.
 	ConnectorDefinitionVersionRef() *ConnectorDefinitionVersionReference
 }
 

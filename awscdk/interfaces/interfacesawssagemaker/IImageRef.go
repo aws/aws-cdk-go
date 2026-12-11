@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Image.
-// Experimental.
 type IImageRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Image resource.
-	// Experimental.
 	ImageRef() *ImageReference
 }
 

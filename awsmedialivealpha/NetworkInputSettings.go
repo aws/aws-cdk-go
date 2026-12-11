@@ -11,7 +11,7 @@ package awsmedialivealpha
 //
 //
 //   medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-//   	Inputs: []InputAttachment{
+//   	Inputs: &[]InputAttachment{
 //   		&InputAttachment{
 //   			Input: *Input,
 //   			NetworkInputSettings: &NetworkInputSettings{
@@ -21,21 +21,21 @@ package awsmedialivealpha
 //   					Scte35Source: medialive.HlsScte35Source_MANIFEST(),
 //   				},
 //   			},
-//   			LogicalInterfaceNames: []*string{
+//   			LogicalInterfaceNames: &[]*string{
 //   				jsii.String("eth0"),
 //   				jsii.String("eth1"),
 //   			},
 //   		},
 //   	},
-//   	OutputGroups: []OutputGroupConfiguration{
+//   	OutputGroups: &[]OutputGroupConfiguration{
 //   		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   			Name: jsii.String("hls"),
-//   			Destinations: []OutputDestination{
+//   			Destinations: &[]OutputDestination{
 //   				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 //   			},
-//   			Outputs: []HlsOutputDefinition{
+//   			Outputs: &[]HlsOutputDefinition{
 //   				&HlsOutputDefinition{
-//   					Encodes: []EncodeConfiguration{
+//   					Encodes: &[]EncodeConfiguration{
 //   						video,
 //   					},
 //   					OutputName: jsii.String("hls_out"),

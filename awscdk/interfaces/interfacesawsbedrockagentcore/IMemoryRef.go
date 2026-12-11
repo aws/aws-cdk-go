@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Memory.
-// Experimental.
 type IMemoryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Memory resource.
-	// Experimental.
 	MemoryRef() *MemoryReference
 }
 

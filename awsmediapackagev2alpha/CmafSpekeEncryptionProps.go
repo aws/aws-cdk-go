@@ -19,7 +19,7 @@ import (
 //   	Segment: awsmediapackagev2alpha.Segment_Cmaf(&CmafSegmentProps{
 //   		Encryption: awsmediapackagev2alpha.CmafEncryption_Speke(&CmafSpekeEncryptionProps{
 //   			Method: awsmediapackagev2alpha.CmafEncryptionMethod_CBCS,
-//   			DrmSystems: []CmafDrmSystem{
+//   			DrmSystems: &[]CmafDrmSystem{
 //   				awsmediapackagev2alpha.CmafDrmSystem_FAIRPLAY,
 //   			},
 //   			ResourceId: jsii.String("my-content-id"),
@@ -28,7 +28,7 @@ import (
 //   			Certificate: *Certificate,
 //   		}),
 //   	}),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),

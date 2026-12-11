@@ -20,7 +20,7 @@ import (
 //
 //   cfnClusterCapacityProviderAssociations := awscdk.Aws_ecs.NewCfnClusterCapacityProviderAssociations(this, jsii.String("MyCfnClusterCapacityProviderAssociations"), &CfnClusterCapacityProviderAssociationsProps{
 //   	Cluster: jsii.String("cluster"),
-//   	DefaultCapacityProviderStrategy: []interface{}{
+//   	DefaultCapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyProperty{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -31,7 +31,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	CapacityProviders: []interface{}{
+//   	CapacityProviders: &[]interface{}{
 //   		jsii.String("capacityProviders"),
 //   	},
 //   })

@@ -34,7 +34,7 @@ import (
 //   	Input: sourceOutput,
 //   	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   		"VERSION_ID": &BuildEnvironmentVariable{
-//   			"value": sourceAction.variables.versionId,
+//   			Value: sourceAction.variables.VersionId,
 //   		},
 //   	},
 //   })

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EvaluationForm.
-// Experimental.
 type IEvaluationFormRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EvaluationForm resource.
-	// Experimental.
 	EvaluationFormRef() *EvaluationFormReference
 }
 

@@ -36,7 +36,7 @@ import (
 //   	// the properties below are optional
 //   	AllocatedCapacity: jsii.Number(123),
 //   	Connections: &ConnectionsListProperty{
-//   		Connections: []*string{
+//   		Connections: &[]*string{
 //   			jsii.String("connections"),
 //   		},
 //   	},

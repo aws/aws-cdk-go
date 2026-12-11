@@ -21,11 +21,11 @@ import (
 //   	// the properties below are optional
 //   	CompressionLevel: jsii.Number(123),
 //   	CompressionType: awscdk.*Aws_ecs.GelfCompressionType_GZIP,
-//   	Env: []*string{
+//   	Env: &[]*string{
 //   		jsii.String("env"),
 //   	},
 //   	EnvRegex: jsii.String("envRegex"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	Tag: jsii.String("tag"),

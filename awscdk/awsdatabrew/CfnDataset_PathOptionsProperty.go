@@ -18,14 +18,14 @@ package awsdatabrew
 //   	},
 //   	LastModifiedDateCondition: &FilterExpressionProperty{
 //   		Expression: jsii.String("expression"),
-//   		ValuesMap: []interface{}{
+//   		ValuesMap: &[]interface{}{
 //   			&FilterValueProperty{
 //   				Value: jsii.String("value"),
 //   				ValueReference: jsii.String("valueReference"),
 //   			},
 //   		},
 //   	},
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&PathParameterProperty{
 //   			DatasetParameter: &DatasetParameterProperty{
 //   				Name: jsii.String("name"),
@@ -42,7 +42,7 @@ package awsdatabrew
 //   				},
 //   				Filter: &FilterExpressionProperty{
 //   					Expression: jsii.String("expression"),
-//   					ValuesMap: []interface{}{
+//   					ValuesMap: &[]interface{}{
 //   						&FilterValueProperty{
 //   							Value: jsii.String("value"),
 //   							ValueReference: jsii.String("valueReference"),

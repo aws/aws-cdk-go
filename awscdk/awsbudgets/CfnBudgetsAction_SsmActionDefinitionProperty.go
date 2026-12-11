@@ -9,7 +9,7 @@ package awsbudgets
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ssmActionDefinitionProperty := &SsmActionDefinitionProperty{
-//   	InstanceIds: []*string{
+//   	InstanceIds: &[]*string{
 //   		jsii.String("instanceIds"),
 //   	},
 //   	Region: jsii.String("region"),

@@ -474,7 +474,7 @@ secondApi := appsync.NewGraphqlApi(this, jsii.String("SecondSourceAPI"), &Graphq
 mergedApi := appsync.NewGraphqlApi(this, jsii.String("MergedAPI"), &GraphqlApiProps{
 	Name: jsii.String("MergedAPI"),
 	Definition: appsync.Definition_FromSourceApis(&SourceApiOptions{
-		SourceApis: []SourceApi{
+		SourceApis: &[]SourceApi{
 			&SourceApi{
 				SourceApi: firstApi,
 				MergeType: appsync.MergeType_MANUAL_MERGE,
@@ -553,7 +553,6 @@ zone := route53.HostedZone_FromHostedZoneAttributes(this, jsii.String("HostedZon
 	ZoneName: jsii.String(ZoneName),
 })
 
-// create a cname to the appsync domain. will map to something like xxxx.cloudfront.net
 // create a cname to the appsync domain. will map to something like xxxx.cloudfront.net
 route53.NewCnameRecord(this, jsii.String("CnameApiRecord"), &CnameRecordProps{
 	RecordName: jsii.String("api"),
@@ -815,7 +814,7 @@ pipelineResolver := appsync.NewResolver(this, jsii.String("pipeline"), &Resolver
 	TypeName: jsii.String("typeName"),
 	FieldName: jsii.String("fieldName"),
 	RequestMappingTemplate: appsync.MappingTemplate_FromFile(jsii.String("beforeRequest.vtl")),
-	PipelineConfig: []IFunctionConfigurationRef{
+	PipelineConfig: &[]IFunctionConfigurationRef{
 		appsyncFunction,
 	},
 	ResponseMappingTemplate: appsync.MappingTemplate_*FromFile(jsii.String("afterResponse.vtl")),
@@ -855,7 +854,7 @@ appsync.NewResolver(this, jsii.String("PipelineResolver"), &ResolverProps{
 	    }
 	  `)),
 	Runtime: appsync.FunctionRuntime_JS_1_0_0(),
-	PipelineConfig: []IFunctionConfigurationRef{
+	PipelineConfig: &[]IFunctionConfigurationRef{
 		myJsFunction,
 	},
 })
@@ -1021,16 +1020,16 @@ api := appsync.NewEventApi(this, jsii.String("api"), &EventApiProps{
 	ApiName: jsii.String("Api"),
 	OwnerContact: jsii.String("OwnerContact"),
 	AuthorizationConfig: &EventApiAuthConfig{
-		AuthProviders: []AppSyncAuthProvider{
+		AuthProviders: &[]AppSyncAuthProvider{
 			apiKeyProvider,
 		},
-		ConnectionAuthModeTypes: []AppSyncAuthorizationType{
+		ConnectionAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
-		DefaultPublishAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultPublishAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
-		DefaultSubscribeAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultSubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
 	},
@@ -1082,18 +1081,18 @@ api := appsync.NewEventApi(this, jsii.String("api"), &EventApiProps{
 	ApiName: jsii.String("api"),
 	AuthorizationConfig: &EventApiAuthConfig{
 		// set auth providers
-		AuthProviders: []AppSyncAuthProvider{
+		AuthProviders: &[]AppSyncAuthProvider{
 			iamProvider,
 			apiKeyProvider,
 			lambdaProvider,
 		},
-		ConnectionAuthModeTypes: []AppSyncAuthorizationType{
+		ConnectionAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_IAM,
 		},
-		DefaultPublishAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultPublishAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
-		DefaultSubscribeAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultSubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_LAMBDA,
 		},
 	},
@@ -1125,7 +1124,7 @@ api := appsync.NewEventApi(this, jsii.String("api"), &EventApiProps{
 	ApiName: jsii.String("api"),
 	AuthorizationConfig: &EventApiAuthConfig{
 		// set auth providers
-		AuthProviders: []AppSyncAuthProvider{
+		AuthProviders: &[]AppSyncAuthProvider{
 			iamProvider,
 			apiKeyProvider,
 		},
@@ -1260,7 +1259,7 @@ api := appsync.NewEventApi(this, jsii.String("EventApiHttp"), &EventApiProps{
 randomApi := apigw.NewRestApi(this, jsii.String("RandomApi"))
 randomRoute := randomApi.Root.AddResource(jsii.String("random"))
 randomRoute.AddMethod(jsii.String("GET"), apigw.NewMockIntegration(&IntegrationOptions{
-	IntegrationResponses: []IntegrationResponse{
+	IntegrationResponses: &[]IntegrationResponse{
 		&IntegrationResponse{
 			StatusCode: jsii.String("200"),
 			ResponseTemplates: map[string]*string{
@@ -1273,7 +1272,7 @@ randomRoute.AddMethod(jsii.String("GET"), apigw.NewMockIntegration(&IntegrationO
 		"application/json": jsii.String("{ \"statusCode\": 200 }"),
 	},
 }), &MethodOptions{
-	MethodResponses: []MethodResponse{
+	MethodResponses: &[]MethodResponse{
 		&MethodResponse{
 			StatusCode: jsii.String("200"),
 		},
@@ -1308,16 +1307,16 @@ api := appsync.NewEventApi(this, jsii.String("api"), &EventApiProps{
 	ApiName: jsii.String("Api"),
 	OwnerContact: jsii.String("OwnerContact"),
 	AuthorizationConfig: &EventApiAuthConfig{
-		AuthProviders: []AppSyncAuthProvider{
+		AuthProviders: &[]AppSyncAuthProvider{
 			apiKeyProvider,
 		},
-		ConnectionAuthModeTypes: []AppSyncAuthorizationType{
+		ConnectionAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
-		DefaultPublishAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultPublishAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
-		DefaultSubscribeAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultSubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
 	},
@@ -1330,7 +1329,6 @@ api := appsync.NewEventApi(this, jsii.String("api"), &EventApiProps{
 
 api.AddChannelNamespace(jsii.String("default"))
 
-// You can get custom HTTP/Realtime endpoint
 // You can get custom HTTP/Realtime endpoint
 awscdk.NewCfnOutput(this, jsii.String("AWS AppSync Events HTTP endpoint"), &CfnOutputProps{
 	Value: api.customHttpEndpoint,
@@ -1364,16 +1362,16 @@ api := appsync.NewEventApi(this, jsii.String("api"), &EventApiProps{
 	ApiName: jsii.String("Api"),
 	OwnerContact: jsii.String("OwnerContact"),
 	AuthorizationConfig: &EventApiAuthConfig{
-		AuthProviders: []AppSyncAuthProvider{
+		AuthProviders: &[]AppSyncAuthProvider{
 			apiKeyProvider,
 		},
-		ConnectionAuthModeTypes: []AppSyncAuthorizationType{
+		ConnectionAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
-		DefaultPublishAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultPublishAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
-		DefaultSubscribeAuthModeTypes: []AppSyncAuthorizationType{
+		DefaultSubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
 	},
@@ -1399,7 +1397,6 @@ var webAcl CfnWebACL
 
 
 // Associate waf with Event API
-// Associate waf with Event API
 wafv2.NewCfnWebACLAssociation(this, jsii.String("WafAssociation"), &CfnWebACLAssociationProps{
 	ResourceArn: api.ApiArn,
 	WebAclArn: webAcl.attrArn,
@@ -1422,7 +1419,6 @@ var api EventApi
 
 
 // create a channel namespace
-// create a channel namespace
 appsync.NewChannelNamespace(this, jsii.String("Namespace"), &ChannelNamespaceProps{
 	Api: Api,
 })
@@ -1443,11 +1439,11 @@ appsync.NewChannelNamespace(this, jsii.String("Namespace"), &ChannelNamespacePro
 	Api: Api,
 	AuthorizationConfig: &NamespaceAuthConfig{
 		// Override publishing authorization to API Key
-		PublishAuthModeTypes: []AppSyncAuthorizationType{
+		PublishAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_API_KEY,
 		},
 		// Override subscribing authorization to Lambda
-		SubscribeAuthModeTypes: []AppSyncAuthorizationType{
+		SubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 			appsync.AppSyncAuthorizationType_LAMBDA,
 		},
 	},

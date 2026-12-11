@@ -20,7 +20,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   applicationLoadBalancerProps := &ApplicationLoadBalancerProps{
-//   	Listeners: []ApplicationListenerProps{
+//   	Listeners: &[]ApplicationListenerProps{
 //   		&ApplicationListenerProps{
 //   			Name: jsii.String("name"),
 //

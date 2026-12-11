@@ -28,7 +28,7 @@ import (
 //
 //   cfnFindingAggregatorPropsMixin := awscdkcfnpropertymixins.Aws_securityhub.NewCfnFindingAggregatorPropsMixin(&CfnFindingAggregatorMixinProps{
 //   	RegionLinkingMode: jsii.String("regionLinkingMode"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

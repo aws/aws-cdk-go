@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnReplicationSetProps := &CfnReplicationSetProps{
-//   	Regions: []interface{}{
+//   	Regions: &[]interface{}{
 //   		&ReplicationRegionProperty{
 //   			RegionConfiguration: &RegionConfigurationProperty{
 //   				SseKmsKeyId: jsii.String("sseKmsKeyId"),
@@ -23,7 +23,7 @@ import (
 //
 //   	// the properties below are optional
 //   	DeletionProtected: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

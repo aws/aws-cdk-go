@@ -13,7 +13,7 @@ import (
 //
 //   cfnSipMediaApplicationProps := &CfnSipMediaApplicationProps{
 //   	AwsRegion: jsii.String("awsRegion"),
-//   	Endpoints: []interface{}{
+//   	Endpoints: &[]interface{}{
 //   		&SipMediaApplicationEndpointProperty{
 //   			LambdaArn: jsii.String("lambdaArn"),
 //   		},
@@ -21,7 +21,7 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

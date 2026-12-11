@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrustedEntitySet.
-// Experimental.
 type ITrustedEntitySetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrustedEntitySet resource.
-	// Experimental.
 	TrustedEntitySetRef() *TrustedEntitySetReference
 }
 

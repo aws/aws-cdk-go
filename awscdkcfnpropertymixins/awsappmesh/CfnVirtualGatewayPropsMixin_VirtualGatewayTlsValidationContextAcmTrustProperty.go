@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   virtualGatewayTlsValidationContextAcmTrustProperty := &VirtualGatewayTlsValidationContextAcmTrustProperty{
-//   	CertificateAuthorityArns: []*string{
+//   	CertificateAuthorityArns: &[]*string{
 //   		jsii.String("certificateAuthorityArns"),
 //   	},
 //   }

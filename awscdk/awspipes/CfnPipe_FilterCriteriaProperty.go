@@ -13,7 +13,7 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   filterCriteriaProperty := &FilterCriteriaProperty{
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&FilterProperty{
 //   			Pattern: jsii.String("pattern"),
 //   		},

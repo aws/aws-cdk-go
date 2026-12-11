@@ -34,7 +34,7 @@ package awsquicksight
 //   	},
 //
 //   	// the properties below are optional
-//   	DataTransforms: []interface{}{
+//   	DataTransforms: &[]interface{}{
 //   		&TransformOperationProperty{
 //   			CastColumnTypeOperation: &CastColumnTypeOperationProperty{
 //   				ColumnName: jsii.String("columnName"),
@@ -45,7 +45,7 @@ package awsquicksight
 //   				SubType: jsii.String("subType"),
 //   			},
 //   			CreateColumnsOperation: &CreateColumnsOperationProperty{
-//   				Columns: []interface{}{
+//   				Columns: &[]interface{}{
 //   					&CalculatedColumnProperty{
 //   						ColumnId: jsii.String("columnId"),
 //   						ColumnName: jsii.String("columnName"),
@@ -59,7 +59,7 @@ package awsquicksight
 //   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					ColumnIdMappings: []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
 //   							SourceColumnId: jsii.String("sourceColumnId"),
 //   							TargetColumnId: jsii.String("targetColumnId"),
@@ -126,7 +126,7 @@ package awsquicksight
 //
 //   						// the properties below are optional
 //   						Values: &DataSetStringListFilterValueProperty{
-//   							StaticValues: []*string{
+//   							StaticValues: &[]*string{
 //   								jsii.String("staticValues"),
 //   							},
 //   						},
@@ -138,16 +138,16 @@ package awsquicksight
 //
 //   				// the properties below are optional
 //   				NewDefaultValues: &NewDefaultValuesProperty{
-//   					DateTimeStaticValues: []*string{
+//   					DateTimeStaticValues: &[]*string{
 //   						jsii.String("dateTimeStaticValues"),
 //   					},
-//   					DecimalStaticValues: []interface{}{
+//   					DecimalStaticValues: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					IntegerStaticValues: []interface{}{
+//   					IntegerStaticValues: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					StringStaticValues: []*string{
+//   					StringStaticValues: &[]*string{
 //   						jsii.String("stringStaticValues"),
 //   					},
 //   				},
@@ -155,14 +155,14 @@ package awsquicksight
 //   			},
 //   			ProjectOperation: &ProjectOperationProperty{
 //   				Alias: jsii.String("alias"),
-//   				ProjectedColumns: []*string{
+//   				ProjectedColumns: &[]*string{
 //   					jsii.String("projectedColumns"),
 //   				},
 //   				Source: &TransformOperationSourceProperty{
 //   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					ColumnIdMappings: []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
 //   							SourceColumnId: jsii.String("sourceColumnId"),
 //   							TargetColumnId: jsii.String("targetColumnId"),
@@ -176,7 +176,7 @@ package awsquicksight
 //   			},
 //   			TagColumnOperation: &TagColumnOperationProperty{
 //   				ColumnName: jsii.String("columnName"),
-//   				Tags: []ColumnTagProperty{
+//   				Tags: &[]ColumnTagProperty{
 //   					&ColumnTagProperty{
 //   						ColumnDescription: &ColumnDescriptionProperty{
 //   							Text: jsii.String("text"),
@@ -187,7 +187,7 @@ package awsquicksight
 //   			},
 //   			UntagColumnOperation: &UntagColumnOperationProperty{
 //   				ColumnName: jsii.String("columnName"),
-//   				TagNames: []*string{
+//   				TagNames: &[]*string{
 //   					jsii.String("tagNames"),
 //   				},
 //   			},

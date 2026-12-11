@@ -28,14 +28,14 @@ import (
 //   		Standard: &StandardDestinationEndpointConfigurationProperty{
 //   			DestinationNetworkingConfiguration: &StandardDestinationEndpointNetworkingConfigurationProperty{
 //   				Public: &PublicDestinationEndpointNetworkingConfigurationProperty{
-//   					DestinationAllowRules: []interface{}{
+//   					DestinationAllowRules: &[]interface{}{
 //   						&PublicDestinationEndpointNetworkingConfigurationAllowRuleProperty{
 //   							Cidr: jsii.String("cidr"),
 //   						},
 //   					},
 //   				},
 //   				Vpc: &VpcDestinationEndpointNetworkingConfigurationProperty{
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
 //   					SubnetId: jsii.String("subnetId"),
@@ -75,7 +75,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	RegionName: jsii.String("regionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

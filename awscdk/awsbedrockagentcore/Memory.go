@@ -28,9 +28,9 @@ import (
 //   	MemoryName: jsii.String("memory_with_stream"),
 //   	Description: jsii.String("Memory with Kinesis stream delivery"),
 //   	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-//   	StreamDeliveryResources: []StreamDeliveryResource{
+//   	StreamDeliveryResources: &[]StreamDeliveryResource{
 //   		agentcore.StreamDeliveryResource_Kinesis(stream, &KinesisStreamDeliveryOptions{
-//   			ContentConfigurations: []StreamDeliveryContentConfiguration{
+//   			ContentConfigurations: &[]StreamDeliveryContentConfiguration{
 //   				&StreamDeliveryContentConfiguration{
 //   					Type: agentcore.StreamDeliveryContentType_MEMORY_RECORDS,
 //   					Level: agentcore.StreamDeliveryContentLevel_METADATA_ONLY,

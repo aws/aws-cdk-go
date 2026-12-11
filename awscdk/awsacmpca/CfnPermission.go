@@ -25,7 +25,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnPermission := awscdk.Aws_acmpca.NewCfnPermission(this, jsii.String("MyCfnPermission"), &CfnPermissionProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClusterSchedulerConfig.
-// Experimental.
 type IClusterSchedulerConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClusterSchedulerConfig resource.
-	// Experimental.
 	ClusterSchedulerConfigRef() *ClusterSchedulerConfigReference
 }
 

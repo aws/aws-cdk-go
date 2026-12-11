@@ -10,7 +10,7 @@ package awsrtbfabric
 //
 //   managedEndpointConfigurationProperty := &ManagedEndpointConfigurationProperty{
 //   	AutoScalingGroupsConfiguration: &AutoScalingGroupsConfigurationProperty{
-//   		AutoScalingGroupNameList: []*string{
+//   		AutoScalingGroupNameList: &[]*string{
 //   			jsii.String("autoScalingGroupNameList"),
 //   		},
 //   		HealthCheckConfig: &HealthCheckConfigProperty{

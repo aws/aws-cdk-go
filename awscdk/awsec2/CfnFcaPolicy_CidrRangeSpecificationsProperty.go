@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cidrRangeSpecificationsProperty := &CidrRangeSpecificationsProperty{
-//   	Prefixes: []interface{}{
+//   	Prefixes: &[]interface{}{
 //   		&CidrMappingProperty{
 //   			CidrLabel: jsii.String("cidrLabel"),
 //   			CidrRange: jsii.String("cidrRange"),

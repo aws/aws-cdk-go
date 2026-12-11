@@ -11,7 +11,7 @@ package awslambda
 //   capacityProviderScalingConfigProperty := &CapacityProviderScalingConfigProperty{
 //   	MaxVCpuCount: jsii.Number(123),
 //   	ScalingMode: jsii.String("scalingMode"),
-//   	ScalingPolicies: []interface{}{
+//   	ScalingPolicies: &[]interface{}{
 //   		&TargetTrackingScalingPolicyProperty{
 //   			PredefinedMetricType: jsii.String("predefinedMetricType"),
 //   			TargetValue: jsii.Number(123),

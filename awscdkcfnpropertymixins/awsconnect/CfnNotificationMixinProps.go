@@ -28,10 +28,10 @@ import (
 //   	ExpiresAt: jsii.String("expiresAt"),
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Priority: jsii.String("priority"),
-//   	Recipients: []*string{
+//   	Recipients: &[]*string{
 //   		jsii.String("recipients"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

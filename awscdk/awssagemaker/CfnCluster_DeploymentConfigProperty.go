@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   deploymentConfigProperty := &DeploymentConfigProperty{
-//   	AutoRollbackConfiguration: []interface{}{
+//   	AutoRollbackConfiguration: &[]interface{}{
 //   		&AlarmDetailsProperty{
 //   			AlarmName: jsii.String("alarmName"),
 //   		},

@@ -19,7 +19,7 @@ package awsiotsitewise
 //   		AssetId: jsii.String("assetId"),
 //   		PropertyId: jsii.String("propertyId"),
 //   	},
-//   	List: []interface{}{
+//   	List: &[]interface{}{
 //   		computationModelDataBindingValueProperty_,
 //   	},
 //   }

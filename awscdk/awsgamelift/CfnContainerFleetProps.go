@@ -32,7 +32,7 @@ import (
 //   		FromPort: jsii.Number(123),
 //   		ToPort: jsii.Number(123),
 //   	},
-//   	InstanceInboundPermissions: []interface{}{
+//   	InstanceInboundPermissions: &[]interface{}{
 //   		&IpPermissionProperty{
 //   			FromPort: jsii.Number(123),
 //   			IpRange: jsii.String("ipRange"),
@@ -41,7 +41,7 @@ import (
 //   		},
 //   	},
 //   	InstanceType: jsii.String("instanceType"),
-//   	Locations: []interface{}{
+//   	Locations: &[]interface{}{
 //   		&LocationConfigurationProperty{
 //   			Location: jsii.String("location"),
 //
@@ -60,7 +60,7 @@ import (
 //   				MinSize: jsii.Number(123),
 //   			},
 //   			PlayerGatewayStatus: jsii.String("playerGatewayStatus"),
-//   			StoppedActions: []*string{
+//   			StoppedActions: &[]*string{
 //   				jsii.String("stoppedActions"),
 //   			},
 //   		},
@@ -70,13 +70,13 @@ import (
 //   		LogGroupArn: jsii.String("logGroupArn"),
 //   		S3BucketName: jsii.String("s3BucketName"),
 //   	},
-//   	MetricGroups: []*string{
+//   	MetricGroups: &[]*string{
 //   		jsii.String("metricGroups"),
 //   	},
 //   	NewGameSessionProtectionPolicy: jsii.String("newGameSessionProtectionPolicy"),
 //   	PerInstanceContainerGroupDefinitionName: jsii.String("perInstanceContainerGroupDefinitionName"),
 //   	PlayerGatewayMode: jsii.String("playerGatewayMode"),
-//   	ScalingPolicies: []interface{}{
+//   	ScalingPolicies: &[]interface{}{
 //   		&ScalingPolicyProperty{
 //   			Name: jsii.String("name"),
 //
@@ -93,7 +93,7 @@ import (
 //   			Threshold: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

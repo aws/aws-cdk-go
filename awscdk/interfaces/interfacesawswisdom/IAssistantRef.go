@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Assistant.
-// Experimental.
 type IAssistantRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Assistant resource.
-	// Experimental.
 	AssistantRef() *AssistantReference
 }
 

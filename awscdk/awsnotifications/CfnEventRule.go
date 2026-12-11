@@ -21,7 +21,7 @@ import (
 //   cfnEventRule := awscdk.Aws_notifications.NewCfnEventRule(this, jsii.String("MyCfnEventRule"), &CfnEventRuleProps{
 //   	EventType: jsii.String("eventType"),
 //   	NotificationConfigurationArn: jsii.String("notificationConfigurationArn"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	Source: jsii.String("source"),

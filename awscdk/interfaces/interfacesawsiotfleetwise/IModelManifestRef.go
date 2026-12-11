@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ModelManifest.
-// Experimental.
 type IModelManifestRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ModelManifest resource.
-	// Experimental.
 	ModelManifestRef() *ModelManifestReference
 }
 

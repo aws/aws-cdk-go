@@ -9,10 +9,10 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   timeseriesItem := &TimeseriesItem{
-//   	Attribute: []*string{
+//   	Attribute: &[]*string{
 //   		jsii.String("attribute"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

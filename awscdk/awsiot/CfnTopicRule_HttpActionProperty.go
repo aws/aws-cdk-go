@@ -27,7 +27,7 @@ package awsiot
 //   	},
 //   	ConfirmationUrl: jsii.String("confirmationUrl"),
 //   	EnableBatching: jsii.Boolean(false),
-//   	Headers: []interface{}{
+//   	Headers: &[]interface{}{
 //   		&HttpActionHeaderProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

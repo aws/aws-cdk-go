@@ -12,7 +12,7 @@ package awsidentitystore
 //   	IdentityStoreId: jsii.String("identityStoreId"),
 //
 //   	// the properties below are optional
-//   	Addresses: []interface{}{
+//   	Addresses: &[]interface{}{
 //   		&AddressesItemsProperty{
 //   			Country: jsii.String("country"),
 //   			Formatted: jsii.String("formatted"),
@@ -26,7 +26,7 @@ package awsidentitystore
 //   	},
 //   	Birthdate: jsii.String("birthdate"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Emails: []interface{}{
+//   	Emails: &[]interface{}{
 //   		&EmailsItemsProperty{
 //   			Primary: jsii.Boolean(false),
 //   			Type: jsii.String("type"),
@@ -43,14 +43,14 @@ package awsidentitystore
 //   		MiddleName: jsii.String("middleName"),
 //   	},
 //   	NickName: jsii.String("nickName"),
-//   	PhoneNumbers: []interface{}{
+//   	PhoneNumbers: &[]interface{}{
 //   		&PhoneNumbersItemsProperty{
 //   			Primary: jsii.Boolean(false),
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Photos: []interface{}{
+//   	Photos: &[]interface{}{
 //   		&PhotosItemsProperty{
 //   			Value: jsii.String("value"),
 //
@@ -62,7 +62,7 @@ package awsidentitystore
 //   	},
 //   	PreferredLanguage: jsii.String("preferredLanguage"),
 //   	ProfileUrl: jsii.String("profileUrl"),
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		&RolesItemsProperty{
 //   			Primary: jsii.Boolean(false),
 //   			Type: jsii.String("type"),

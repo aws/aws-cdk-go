@@ -49,7 +49,7 @@ import (
 //   	},
 //   	CdcSpecification: &CdcSpecificationProperty{
 //   		Status: jsii.String("status"),
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -58,7 +58,7 @@ import (
 //   		ViewType: jsii.String("viewType"),
 //   	},
 //   	ClientSideTimestampsEnabled: jsii.Boolean(false),
-//   	ClusteringKeyColumns: []interface{}{
+//   	ClusteringKeyColumns: &[]interface{}{
 //   		&ClusteringKeyColumnProperty{
 //   			Column: &ColumnProperty{
 //   				ColumnName: jsii.String("columnName"),
@@ -73,20 +73,20 @@ import (
 //   		KmsKeyIdentifier: jsii.String("kmsKeyIdentifier"),
 //   	},
 //   	KeyspaceName: jsii.String("keyspaceName"),
-//   	PartitionKeyColumns: []interface{}{
+//   	PartitionKeyColumns: &[]interface{}{
 //   		&ColumnProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			ColumnType: jsii.String("columnType"),
 //   		},
 //   	},
 //   	PointInTimeRecoveryEnabled: jsii.Boolean(false),
-//   	RegularColumns: []interface{}{
+//   	RegularColumns: &[]interface{}{
 //   		&ColumnProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			ColumnType: jsii.String("columnType"),
 //   		},
 //   	},
-//   	ReplicaSpecifications: []interface{}{
+//   	ReplicaSpecifications: &[]interface{}{
 //   		&ReplicaSpecificationProperty{
 //   			ReadCapacityAutoScaling: &AutoScalingSettingProperty{
 //   				AutoScalingDisabled: jsii.Boolean(false),
@@ -106,7 +106,7 @@ import (
 //   		},
 //   	},
 //   	TableName: jsii.String("tableName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnvironmentAccountConnection.
-// Experimental.
 type IEnvironmentAccountConnectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnvironmentAccountConnection resource.
-	// Experimental.
 	EnvironmentAccountConnectionRef() *EnvironmentAccountConnectionReference
 }
 

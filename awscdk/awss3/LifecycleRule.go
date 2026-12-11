@@ -26,7 +26,7 @@ import (
 //   	Id: jsii.String("id"),
 //   	NoncurrentVersionExpiration: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	NoncurrentVersionsToRetain: jsii.Number(123),
-//   	NoncurrentVersionTransitions: []NoncurrentVersionTransition{
+//   	NoncurrentVersionTransitions: &[]NoncurrentVersionTransition{
 //   		&NoncurrentVersionTransition{
 //   			StorageClass: storageClass,
 //   			TransitionAfter: cdk.Duration_*Minutes(jsii.Number(30)),
@@ -41,7 +41,7 @@ import (
 //   	TagFilters: map[string]interface{}{
 //   		"tagFiltersKey": tagFilters,
 //   	},
-//   	Transitions: []Transition{
+//   	Transitions: &[]Transition{
 //   		&Transition{
 //   			StorageClass: storageClass,
 //

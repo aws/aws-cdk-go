@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AIGuardrail.
-// Experimental.
 type IAIGuardrailRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AIGuardrail resource.
-	// Experimental.
 	AiGuardrailRef() *AIGuardrailReference
 }
 

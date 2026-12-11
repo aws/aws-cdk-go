@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HealthCheckSource.
-// Experimental.
 type IHealthCheckSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HealthCheckSource resource.
-	// Experimental.
 	HealthCheckSourceRef() *HealthCheckSourceReference
 }
 

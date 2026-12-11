@@ -18,7 +18,7 @@ import (
 //   vpc := ec2.NewVpc(this, jsii.String("MyVpc"), &VpcProps{
 //   	GatewayEndpoints: map[string]GatewayVpcEndpointOptions{
 //   		"S3": &GatewayVpcEndpointOptions{
-//   			"service": ec2.GatewayVpcEndpointAwsService_S3(),
+//   			Service: ec2.GatewayVpcEndpointAwsService_S3(),
 //   		},
 //   	},
 //   })
@@ -32,14 +32,14 @@ import (
 //   dynamoDbEndpoint.AddToPolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
 //   	 // Restrict to listing and describing tables
-//   	Principals: []IPrincipal{
+//   	Principals: &[]IPrincipal{
 //   		iam.NewAnyPrincipal(),
 //   	},
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("dynamodb:DescribeTable"),
 //   		jsii.String("dynamodb:ListTables"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("*"),
 //   	},
 //   }))

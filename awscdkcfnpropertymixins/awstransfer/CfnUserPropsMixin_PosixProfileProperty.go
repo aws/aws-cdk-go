@@ -12,7 +12,7 @@ package awstransfer
 //
 //   posixProfileProperty := &PosixProfileProperty{
 //   	Gid: jsii.Number(123),
-//   	SecondaryGids: []interface{}{
+//   	SecondaryGids: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	Uid: jsii.Number(123),

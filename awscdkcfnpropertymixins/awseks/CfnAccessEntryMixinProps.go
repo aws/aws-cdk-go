@@ -12,10 +12,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnAccessEntryMixinProps := &CfnAccessEntryMixinProps{
-//   	AccessPolicies: []interface{}{
+//   	AccessPolicies: &[]interface{}{
 //   		&AccessPolicyProperty{
 //   			AccessScope: &AccessScopeProperty{
-//   				Namespaces: []*string{
+//   				Namespaces: &[]*string{
 //   					jsii.String("namespaces"),
 //   				},
 //   				Type: jsii.String("type"),
@@ -24,11 +24,11 @@ import (
 //   		},
 //   	},
 //   	ClusterName: jsii.String("clusterName"),
-//   	KubernetesGroups: []*string{
+//   	KubernetesGroups: &[]*string{
 //   		jsii.String("kubernetesGroups"),
 //   	},
 //   	PrincipalArn: jsii.String("principalArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

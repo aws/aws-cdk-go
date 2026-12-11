@@ -36,7 +36,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRotationSchedulePropsMixin := awscdkcfnpropertymixins.Aws_secretsmanager.NewCfnRotationSchedulePropsMixin(&CfnRotationScheduleMixinProps{
-//   	ExternalSecretRotationMetadata: []interface{}{
+//   	ExternalSecretRotationMetadata: &[]interface{}{
 //   		&ExternalSecretRotationMetadataItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

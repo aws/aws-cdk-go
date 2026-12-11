@@ -13,7 +13,7 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   s3KeyFilterProperty := &S3KeyFilterProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&FilterRuleProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

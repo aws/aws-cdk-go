@@ -14,10 +14,10 @@ import (
 //   cfnSubnetGroupMixinProps := &CfnSubnetGroupMixinProps{
 //   	CacheSubnetGroupName: jsii.String("cacheSubnetGroupName"),
 //   	Description: jsii.String("description"),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

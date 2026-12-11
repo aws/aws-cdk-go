@@ -13,17 +13,17 @@ package awsec2
 //   	DeleteOnTermination: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	DeviceIndex: jsii.Number(123),
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	Ipv6AddressCount: jsii.Number(123),
-//   	Ipv6Addresses: []interface{}{
+//   	Ipv6Addresses: &[]interface{}{
 //   		&InstanceIpv6AddressProperty{
 //   			Ipv6Address: jsii.String("ipv6Address"),
 //   		},
 //   	},
 //   	NetworkInterfaceId: jsii.String("networkInterfaceId"),
-//   	PrivateIpAddresses: []interface{}{
+//   	PrivateIpAddresses: &[]interface{}{
 //   		&PrivateIpAddressSpecificationProperty{
 //   			PrivateIpAddress: jsii.String("privateIpAddress"),
 //

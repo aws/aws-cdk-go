@@ -26,25 +26,39 @@ import (
 //
 //   	// the properties below are optional
 //   	AvailabilityZoneChangeProtection: jsii.Boolean(false),
-//   	AvailabilityZoneMappings: []interface{}{
+//   	AvailabilityZoneMappings: &[]interface{}{
 //   		&AvailabilityZoneMappingProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   		},
 //   	},
+//   	DeleteAssociatedNatGateways: jsii.Boolean(false),
 //   	DeleteProtection: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
-//   	EnabledAnalysisTypes: []*string{
+//   	EnabledAnalysisTypes: &[]*string{
 //   		jsii.String("enabledAnalysisTypes"),
 //   	},
 //   	FirewallPolicyChangeProtection: jsii.Boolean(false),
-//   	NatGatewayMappings: []interface{}{
+//   	NatGatewayCreateMappings: &[]interface{}{
+//   		&NatGatewayCreateMappingProperty{
+//   			AllocationIds: &[]*string{
+//   				jsii.String("allocationIds"),
+//   			},
+//   			SubnetId: jsii.String("subnetId"),
+//
+//   			// the properties below are optional
+//   			PrivateIps: &[]*string{
+//   				jsii.String("privateIps"),
+//   			},
+//   		},
+//   	},
+//   	NatGatewayMappings: &[]interface{}{
 //   		&NatGatewayMappingProperty{
 //   			NatGatewayId: jsii.String("natGatewayId"),
 //   		},
 //   	},
 //   	NoSourcePreservation: jsii.Boolean(false),
 //   	ProxySettings: &ProxySettingsProperty{
-//   		ListenerProperties: []interface{}{
+//   		ListenerProperties: &[]interface{}{
 //   			&ListenerPropertyProperty{
 //   				Port: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -52,7 +66,7 @@ import (
 //   		},
 //   	},
 //   	SubnetChangeProtection: jsii.Boolean(false),
-//   	SubnetMappings: []interface{}{
+//   	SubnetMappings: &[]interface{}{
 //   		&SubnetMappingProperty{
 //   			SubnetId: jsii.String("subnetId"),
 //
@@ -60,15 +74,16 @@ import (
 //   			IpAddressType: jsii.String("ipAddressType"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TransitGatewayId: jsii.String("transitGatewayId"),
+//   	TransparentFilteringNatScope: jsii.String("transparentFilteringNatScope"),
 //   	VpcEndpoint: &VpcEndpointProperty{
-//   		SubnetMappings: []interface{}{
+//   		SubnetMappings: &[]interface{}{
 //   			&SubnetMappingProperty{
 //   				SubnetId: jsii.String("subnetId"),
 //
@@ -118,6 +133,9 @@ type CfnFirewall interface {
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	// Whether deleting a proxy-mode firewall also deletes the NAT gateways that Network Firewall created for it from NatGatewayCreateMappings.
+	DeleteAssociatedNatGateways() interface{}
+	SetDeleteAssociatedNatGateways(val interface{})
 	// A flag indicating whether it is possible to delete the firewall.
 	DeleteProtection() interface{}
 	SetDeleteProtection(val interface{})
@@ -149,13 +167,20 @@ type CfnFirewall interface {
 	// Returns: the logical ID as a stringified token. This value will only get
 	// resolved during synthesis.
 	LogicalId() *string
+	// NAT gateways for Network Firewall to create and manage for a proxy-mode firewall, one per Availability Zone the firewall serves.
+	NatGatewayCreateMappings() interface{}
+	SetNatGatewayCreateMappings(val interface{})
 	// The NAT gateways that the firewall proxies egress traffic through when NoSourcePreservation is true.
+	// Deprecated: this property has been deprecated.
 	NatGatewayMappings() interface{}
+	// Deprecated: this property has been deprecated.
 	SetNatGatewayMappings(val interface{})
 	// The tree node.
 	Node() constructs.Node
 	// Indicates whether the firewall operates in proxy mode, where the source IP address of traffic is not preserved.
+	// Deprecated: this property has been deprecated.
 	NoSourcePreservation() interface{}
+	// Deprecated: this property has been deprecated.
 	SetNoSourcePreservation(val interface{})
 	// The proxy listener configuration for a proxy-mode (no source preservation) firewall.
 	ProxySettings() interface{}
@@ -183,6 +208,9 @@ type CfnFirewall interface {
 	// The unique identifier of the transit gateway associated with this firewall.
 	TransitGatewayId() *string
 	SetTransitGatewayId(val *string)
+	// For a proxy-mode firewall, how Network Firewall handles traffic that isn't sent to the proxy (transparent traffic) after inspecting it.
+	TransparentFilteringNatScope() *string
+	SetTransparentFilteringNatScope(val *string)
 	// Deprecated.
 	// Deprecated: use `updatedProperties`
 	//
@@ -493,6 +521,16 @@ func (j *jsiiProxy_CfnFirewall) CreationStack() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnFirewall) DeleteAssociatedNatGateways() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"deleteAssociatedNatGateways",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnFirewall) DeleteProtection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -578,6 +616,16 @@ func (j *jsiiProxy_CfnFirewall) LogicalId() *string {
 	_jsii_.Get(
 		j,
 		"logicalId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnFirewall) NatGatewayCreateMappings() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"natGatewayCreateMappings",
 		&returns,
 	)
 	return returns
@@ -693,6 +741,16 @@ func (j *jsiiProxy_CfnFirewall) TransitGatewayId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnFirewall) TransparentFilteringNatScope() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"transparentFilteringNatScope",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnFirewall) UpdatedProperites() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -785,6 +843,17 @@ func (j *jsiiProxy_CfnFirewall)SetAvailabilityZoneMappings(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_CfnFirewall)SetDeleteAssociatedNatGateways(val interface{}) {
+	if err := j.validateSetDeleteAssociatedNatGatewaysParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deleteAssociatedNatGateways",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnFirewall)SetDeleteProtection(val interface{}) {
 	if err := j.validateSetDeleteProtectionParameters(val); err != nil {
 		panic(err)
@@ -841,6 +910,17 @@ func (j *jsiiProxy_CfnFirewall)SetFirewallPolicyChangeProtection(val interface{}
 	_jsii_.Set(
 		j,
 		"firewallPolicyChangeProtection",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnFirewall)SetNatGatewayCreateMappings(val interface{}) {
+	if err := j.validateSetNatGatewayCreateMappingsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"natGatewayCreateMappings",
 		val,
 	)
 }
@@ -915,6 +995,14 @@ func (j *jsiiProxy_CfnFirewall)SetTransitGatewayId(val *string) {
 	_jsii_.Set(
 		j,
 		"transitGatewayId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnFirewall)SetTransparentFilteringNatScope(val *string) {
+	_jsii_.Set(
+		j,
+		"transparentFilteringNatScope",
 		val,
 	)
 }

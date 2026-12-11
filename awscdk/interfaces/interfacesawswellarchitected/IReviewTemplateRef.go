@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReviewTemplate.
-// Experimental.
 type IReviewTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReviewTemplate resource.
-	// Experimental.
 	ReviewTemplateRef() *ReviewTemplateReference
 }
 

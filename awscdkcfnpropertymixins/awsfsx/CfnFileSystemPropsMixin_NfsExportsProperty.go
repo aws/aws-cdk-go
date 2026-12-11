@@ -9,10 +9,10 @@ package awsfsx
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   nfsExportsProperty := &NfsExportsProperty{
-//   	ClientConfigurations: []interface{}{
+//   	ClientConfigurations: &[]interface{}{
 //   		&ClientConfigurationsProperty{
 //   			Clients: jsii.String("clients"),
-//   			Options: []*string{
+//   			Options: &[]*string{
 //   				jsii.String("options"),
 //   			},
 //   		},

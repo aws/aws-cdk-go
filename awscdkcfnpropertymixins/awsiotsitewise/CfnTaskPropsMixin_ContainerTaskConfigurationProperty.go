@@ -9,7 +9,7 @@ package awsiotsitewise
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   containerTaskConfigurationProperty := &ContainerTaskConfigurationProperty{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	EcrUri: jsii.String("ecrUri"),
@@ -20,7 +20,7 @@ package awsiotsitewise
 //   		StorageClass: jsii.String("storageClass"),
 //   		StorageSizeInGiB: jsii.Number(123),
 //   	},
-//   	Mounts: []interface{}{
+//   	Mounts: &[]interface{}{
 //   		&MountProperty{
 //   			Name: jsii.String("name"),
 //   			RelativePath: jsii.String("relativePath"),

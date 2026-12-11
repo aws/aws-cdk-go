@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnConfigurationManagerPropsMixin := awscdkcfnpropertymixins.Aws_ssmquicksetup.NewCfnConfigurationManagerPropsMixin(&CfnConfigurationManagerMixinProps{
-//   	ConfigurationDefinitions: []interface{}{
+//   	ConfigurationDefinitions: &[]interface{}{
 //   		&ConfigurationDefinitionProperty{
 //   			Id: jsii.String("id"),
 //   			LocalDeploymentAdministrationRoleArn: jsii.String("localDeploymentAdministrationRoleArn"),

@@ -23,7 +23,7 @@ import (
 //   cfnCustomizationPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnCustomizationPropsMixin(&CfnCustomizationMixinProps{
 //   	DefaultTheme: jsii.String("defaultTheme"),
 //   	Namespace: jsii.String("namespace"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,7 +13,7 @@ package awsconfig
 //   	RecordingGroup: &RecordingGroupProperty{
 //   		AllSupported: jsii.Boolean(false),
 //   		ExclusionByResourceTypes: &ExclusionByResourceTypesProperty{
-//   			ResourceTypes: []*string{
+//   			ResourceTypes: &[]*string{
 //   				jsii.String("resourceTypes"),
 //   			},
 //   		},
@@ -21,17 +21,17 @@ package awsconfig
 //   		RecordingStrategy: &RecordingStrategyProperty{
 //   			UseOnly: jsii.String("useOnly"),
 //   		},
-//   		ResourceTypes: []*string{
+//   		ResourceTypes: &[]*string{
 //   			jsii.String("resourceTypes"),
 //   		},
 //   	},
 //   	RecordingMode: &RecordingModeProperty{
 //   		RecordingFrequency: jsii.String("recordingFrequency"),
-//   		RecordingModeOverrides: []interface{}{
+//   		RecordingModeOverrides: &[]interface{}{
 //   			&RecordingModeOverrideProperty{
 //   				Description: jsii.String("description"),
 //   				RecordingFrequency: jsii.String("recordingFrequency"),
-//   				ResourceTypes: []*string{
+//   				ResourceTypes: &[]*string{
 //   					jsii.String("resourceTypes"),
 //   				},
 //   			},

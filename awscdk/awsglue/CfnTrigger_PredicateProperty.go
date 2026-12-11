@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   predicateProperty := &PredicateProperty{
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			CrawlerName: jsii.String("crawlerName"),
 //   			CrawlState: jsii.String("crawlState"),

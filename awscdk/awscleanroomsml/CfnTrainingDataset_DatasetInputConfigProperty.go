@@ -18,10 +18,10 @@ package awscleanroomsml
 //   			CatalogId: jsii.String("catalogId"),
 //   		},
 //   	},
-//   	Schema: []interface{}{
+//   	Schema: &[]interface{}{
 //   		&ColumnSchemaProperty{
 //   			ColumnName: jsii.String("columnName"),
-//   			ColumnTypes: []*string{
+//   			ColumnTypes: &[]*string{
 //   				jsii.String("columnTypes"),
 //   			},
 //   		},

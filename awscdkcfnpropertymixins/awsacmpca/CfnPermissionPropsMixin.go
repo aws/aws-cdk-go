@@ -27,7 +27,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnPermissionPropsMixin := awscdkcfnpropertymixins.Aws_acmpca.NewCfnPermissionPropsMixin(&CfnPermissionMixinProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),

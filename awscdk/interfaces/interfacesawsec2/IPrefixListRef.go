@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrefixList.
-// Experimental.
 type IPrefixListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrefixList resource.
-	// Experimental.
 	PrefixListRef() *PrefixListReference
 }
 

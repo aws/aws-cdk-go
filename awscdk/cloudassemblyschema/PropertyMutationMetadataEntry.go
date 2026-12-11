@@ -10,7 +10,7 @@ package cloudassemblyschema
 //
 //   propertyMutationMetadataEntry := &PropertyMutationMetadataEntry{
 //   	PropertyName: jsii.String("propertyName"),
-//   	StackTrace: []*string{
+//   	StackTrace: &[]*string{
 //   		jsii.String("stackTrace"),
 //   	},
 //   }

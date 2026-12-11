@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVPNGatewayRoutePropagationProps := &CfnVPNGatewayRoutePropagationProps{
-//   	RouteTableIds: []*string{
+//   	RouteTableIds: &[]*string{
 //   		jsii.String("routeTableIds"),
 //   	},
 //   	VpnGatewayId: jsii.String("vpnGatewayId"),

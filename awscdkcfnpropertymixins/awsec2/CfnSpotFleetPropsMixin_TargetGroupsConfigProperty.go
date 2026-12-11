@@ -11,7 +11,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   targetGroupsConfigProperty := &TargetGroupsConfigProperty{
-//   	TargetGroups: []interface{}{
+//   	TargetGroups: &[]interface{}{
 //   		&TargetGroupProperty{
 //   			Arn: jsii.String("arn"),
 //   		},

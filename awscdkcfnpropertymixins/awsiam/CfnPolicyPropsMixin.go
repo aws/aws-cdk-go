@@ -36,15 +36,15 @@ import (
 //   var policyDocument interface{}
 //
 //   cfnPolicyPropsMixin := awscdkcfnpropertymixins.Aws_iam.NewCfnPolicyPropsMixin(&CfnPolicyMixinProps{
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	PolicyDocument: policyDocument,
 //   	PolicyName: jsii.String("policyName"),
-//   	Roles: []*string{
+//   	Roles: &[]*string{
 //   		jsii.String("roles"),
 //   	},
-//   	Users: []*string{
+//   	Users: &[]*string{
 //   		jsii.String("users"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

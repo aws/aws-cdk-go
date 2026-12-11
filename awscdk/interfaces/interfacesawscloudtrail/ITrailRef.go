@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Trail.
-// Experimental.
 type ITrailRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Trail resource.
-	// Experimental.
 	TrailRef() *TrailReference
 }
 

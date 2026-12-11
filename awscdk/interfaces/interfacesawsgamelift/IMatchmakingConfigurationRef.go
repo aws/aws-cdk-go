@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MatchmakingConfiguration.
-// Experimental.
 type IMatchmakingConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MatchmakingConfiguration resource.
-	// Experimental.
 	MatchmakingConfigurationRef() *MatchmakingConfigurationReference
 }
 

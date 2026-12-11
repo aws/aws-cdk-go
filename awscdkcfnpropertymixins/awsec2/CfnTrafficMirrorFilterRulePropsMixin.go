@@ -39,7 +39,7 @@ import (
 //   		FromPort: jsii.Number(123),
 //   		ToPort: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,29 +13,29 @@ import (
 //
 //   s3AccessPolicyStatusChangeProps := &S3AccessPolicyStatusChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	OmicsVersion: []*string{
+//   	OmicsVersion: &[]*string{
 //   		jsii.String("omicsVersion"),
 //   	},
-//   	S3AccessPointArn: []*string{
+//   	S3AccessPointArn: &[]*string{
 //   		jsii.String("s3AccessPointArn"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	StoreId: []*string{
+//   	StoreId: &[]*string{
 //   		jsii.String("storeId"),
 //   	},
-//   	StoreType: []*string{
+//   	StoreType: &[]*string{
 //   		jsii.String("storeType"),
 //   	},
 //   }

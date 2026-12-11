@@ -21,7 +21,7 @@ import (
 //   connectionOptions := &ConnectionOptions{
 //   	ConnectionName: jsii.String("connectionName"),
 //   	Description: jsii.String("description"),
-//   	MatchCriteria: []*string{
+//   	MatchCriteria: &[]*string{
 //   		jsii.String("matchCriteria"),
 //   	},
 //   	Network: connectionNetwork,
@@ -29,7 +29,7 @@ import (
 //   		"propertiesKey": jsii.String("properties"),
 //   	},
 //   	Secret: secretRef,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

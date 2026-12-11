@@ -21,12 +21,12 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnSnapshotSchedulePropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnSnapshotSchedulePropsMixin(&CfnSnapshotScheduleMixinProps{
-//   	ScheduleDefinitions: []*string{
+//   	ScheduleDefinitions: &[]*string{
 //   		jsii.String("scheduleDefinitions"),
 //   	},
 //   	ScheduleDescription: jsii.String("scheduleDescription"),
 //   	ScheduleIdentifier: jsii.String("scheduleIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -17,11 +17,11 @@ import (
 //   	ProtectionGroupId: jsii.String("protectionGroupId"),
 //
 //   	// the properties below are optional
-//   	Members: []*string{
+//   	Members: &[]*string{
 //   		jsii.String("members"),
 //   	},
 //   	ResourceType: jsii.String("resourceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

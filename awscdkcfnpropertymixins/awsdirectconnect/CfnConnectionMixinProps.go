@@ -18,7 +18,7 @@ import (
 //   	Location: jsii.String("location"),
 //   	ProviderName: jsii.String("providerName"),
 //   	RequestMacSec: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

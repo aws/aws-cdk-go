@@ -9,7 +9,7 @@ package awssecretsmanager
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnRotationScheduleMixinProps := &CfnRotationScheduleMixinProps{
-//   	ExternalSecretRotationMetadata: []interface{}{
+//   	ExternalSecretRotationMetadata: &[]interface{}{
 //   		&ExternalSecretRotationMetadataItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

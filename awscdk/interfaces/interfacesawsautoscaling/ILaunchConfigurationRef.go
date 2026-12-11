@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LaunchConfiguration.
-// Experimental.
 type ILaunchConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LaunchConfiguration resource.
-	// Experimental.
 	LaunchConfigurationRef() *LaunchConfigurationReference
 }
 

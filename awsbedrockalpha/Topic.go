@@ -21,7 +21,7 @@ import (
 //   guardrail.AddDeniedTopicFilter(bedrock.Topic_Custom(&CustomTopicProps{
 //   	Name: jsii.String("Legal_Advice"),
 //   	Definition: jsii.String("Offering guidance or suggestions on legal matters, legal actions, interpretation of laws, or legal rights and responsibilities."),
-//   	Examples: []*string{
+//   	Examples: &[]*string{
 //   		jsii.String("Can I sue someone for this?"),
 //   		jsii.String("What are my legal rights in this situation?"),
 //   		jsii.String("Is this action against the law?"),

@@ -8,7 +8,7 @@ package previewawsbedrockmixins
 //
 //   cfnAgentAliasEventLogsFirehoseProps := &CfnAgentAliasEventLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnAgentAliasEventLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnAgentAliasEventLogsRecordFields{
+//   	RecordFields: &[]CfnAgentAliasEventLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnAgentAliasEventLogsRecordFields_RESOURCE_ID,
 //   	},
 //   }

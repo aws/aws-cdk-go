@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AllowList.
-// Experimental.
 type IAllowListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AllowList resource.
-	// Experimental.
 	AllowListRef() *AllowListReference
 }
 

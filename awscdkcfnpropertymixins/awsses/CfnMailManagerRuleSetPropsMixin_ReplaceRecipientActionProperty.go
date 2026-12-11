@@ -11,7 +11,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   replaceRecipientActionProperty := &ReplaceRecipientActionProperty{
-//   	ReplaceWith: []*string{
+//   	ReplaceWith: &[]*string{
 //   		jsii.String("replaceWith"),
 //   	},
 //   }

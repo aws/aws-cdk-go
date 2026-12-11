@@ -15,21 +15,21 @@ package awsimagebuilder
 //   	Description: jsii.String("description"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	LaunchPermissionConfiguration: &LaunchPermissionConfigurationProperty{
-//   		OrganizationalUnitArns: []*string{
+//   		OrganizationalUnitArns: &[]*string{
 //   			jsii.String("organizationalUnitArns"),
 //   		},
-//   		OrganizationArns: []*string{
+//   		OrganizationArns: &[]*string{
 //   			jsii.String("organizationArns"),
 //   		},
-//   		UserGroups: []*string{
+//   		UserGroups: &[]*string{
 //   			jsii.String("userGroups"),
 //   		},
-//   		UserIds: []*string{
+//   		UserIds: &[]*string{
 //   			jsii.String("userIds"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	TargetAccountIds: []*string{
+//   	TargetAccountIds: &[]*string{
 //   		jsii.String("targetAccountIds"),
 //   	},
 //   }

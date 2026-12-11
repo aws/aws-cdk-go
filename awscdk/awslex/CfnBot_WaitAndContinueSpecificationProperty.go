@@ -10,7 +10,7 @@ package awslex
 //
 //   waitAndContinueSpecificationProperty := &WaitAndContinueSpecificationProperty{
 //   	ContinueResponse: &ResponseSpecificationProperty{
-//   		MessageGroupsList: []interface{}{
+//   		MessageGroupsList: &[]interface{}{
 //   			&MessageGroupProperty{
 //   				Message: &MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
@@ -20,7 +20,7 @@ package awslex
 //   						Title: jsii.String("title"),
 //
 //   						// the properties below are optional
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),
@@ -38,7 +38,7 @@ package awslex
 //   				},
 //
 //   				// the properties below are optional
-//   				Variations: []interface{}{
+//   				Variations: &[]interface{}{
 //   					&MessageProperty{
 //   						CustomPayload: &CustomPayloadProperty{
 //   							Value: jsii.String("value"),
@@ -47,7 +47,7 @@ package awslex
 //   							Title: jsii.String("title"),
 //
 //   							// the properties below are optional
-//   							Buttons: []interface{}{
+//   							Buttons: &[]interface{}{
 //   								&ButtonProperty{
 //   									Text: jsii.String("text"),
 //   									Value: jsii.String("value"),
@@ -73,7 +73,7 @@ package awslex
 //   	IsActive: jsii.Boolean(false),
 //   	StillWaitingResponse: &StillWaitingResponseSpecificationProperty{
 //   		FrequencyInSeconds: jsii.Number(123),
-//   		MessageGroupsList: []interface{}{
+//   		MessageGroupsList: &[]interface{}{
 //   			&MessageGroupProperty{
 //   				Message: &MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
@@ -83,7 +83,7 @@ package awslex
 //   						Title: jsii.String("title"),
 //
 //   						// the properties below are optional
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),
@@ -101,7 +101,7 @@ package awslex
 //   				},
 //
 //   				// the properties below are optional
-//   				Variations: []interface{}{
+//   				Variations: &[]interface{}{
 //   					&MessageProperty{
 //   						CustomPayload: &CustomPayloadProperty{
 //   							Value: jsii.String("value"),
@@ -110,7 +110,7 @@ package awslex
 //   							Title: jsii.String("title"),
 //
 //   							// the properties below are optional
-//   							Buttons: []interface{}{
+//   							Buttons: &[]interface{}{
 //   								&ButtonProperty{
 //   									Text: jsii.String("text"),
 //   									Value: jsii.String("value"),
@@ -135,7 +135,7 @@ package awslex
 //   		AllowInterrupt: jsii.Boolean(false),
 //   	},
 //   	WaitingResponse: &ResponseSpecificationProperty{
-//   		MessageGroupsList: []interface{}{
+//   		MessageGroupsList: &[]interface{}{
 //   			&MessageGroupProperty{
 //   				Message: &MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
@@ -145,7 +145,7 @@ package awslex
 //   						Title: jsii.String("title"),
 //
 //   						// the properties below are optional
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),
@@ -163,7 +163,7 @@ package awslex
 //   				},
 //
 //   				// the properties below are optional
-//   				Variations: []interface{}{
+//   				Variations: &[]interface{}{
 //   					&MessageProperty{
 //   						CustomPayload: &CustomPayloadProperty{
 //   							Value: jsii.String("value"),
@@ -172,7 +172,7 @@ package awslex
 //   							Title: jsii.String("title"),
 //
 //   							// the properties below are optional
-//   							Buttons: []interface{}{
+//   							Buttons: &[]interface{}{
 //   								&ButtonProperty{
 //   									Text: jsii.String("text"),
 //   									Value: jsii.String("value"),

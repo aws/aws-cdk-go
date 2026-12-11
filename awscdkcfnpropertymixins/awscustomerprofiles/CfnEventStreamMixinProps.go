@@ -14,7 +14,7 @@ import (
 //   cfnEventStreamMixinProps := &CfnEventStreamMixinProps{
 //   	DomainName: jsii.String("domainName"),
 //   	EventStreamName: jsii.String("eventStreamName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

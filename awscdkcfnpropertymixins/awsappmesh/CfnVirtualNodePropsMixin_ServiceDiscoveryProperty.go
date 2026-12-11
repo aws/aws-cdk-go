@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   serviceDiscoveryProperty := &ServiceDiscoveryProperty{
 //   	AwsCloudMap: &AwsCloudMapServiceDiscoveryProperty{
-//   		Attributes: []interface{}{
+//   		Attributes: &[]interface{}{
 //   			&AwsCloudMapInstanceAttributeProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

@@ -17,7 +17,7 @@ import (
 //   	// if it ends with a "." followed by the zone name, a trailing "." will be added automatically;
 //   	// otherwise, a ".", the zone name, and a trailing "." will be added automatically.
 //   	// Defaults to zone root if not specified.
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("Bar!"),
 //   		jsii.String("Baz?"),
 //   	},

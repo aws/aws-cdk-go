@@ -22,7 +22,7 @@ import (
 //
 //   cfnCodeSigningConfigPropsMixin := awscdkcfnpropertymixins.Aws_lambda.NewCfnCodeSigningConfigPropsMixin(&CfnCodeSigningConfigMixinProps{
 //   	AllowedPublishers: &AllowedPublishersProperty{
-//   		SigningProfileVersionArns: []interface{}{
+//   		SigningProfileVersionArns: &[]interface{}{
 //   			jsii.String("signingProfileVersionArns"),
 //   		},
 //   	},
@@ -30,7 +30,7 @@ import (
 //   		UntrustedArtifactOnDeployment: jsii.String("untrustedArtifactOnDeployment"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

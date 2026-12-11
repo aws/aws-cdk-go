@@ -14,7 +14,7 @@ package awsglue
 //   	Required: jsii.Boolean(false),
 //
 //   	// the properties below are optional
-//   	AllowedValues: []*string{
+//   	AllowedValues: &[]*string{
 //   		jsii.String("allowedValues"),
 //   	},
 //   	DefaultValue: jsii.String("defaultValue"),

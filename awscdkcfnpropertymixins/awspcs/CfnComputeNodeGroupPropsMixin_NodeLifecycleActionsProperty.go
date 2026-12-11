@@ -11,9 +11,9 @@ package awspcs
 //   nodeLifecycleActionsProperty := &NodeLifecycleActionsProperty{
 //   	ScriptCachingPolicy: jsii.String("scriptCachingPolicy"),
 //   	Stages: &NodeLifecycleStagesProperty{
-//   		NodeBootstrapped: []interface{}{
+//   		NodeBootstrapped: &[]interface{}{
 //   			&NodeLifecycleScriptProperty{
-//   				Arguments: []*string{
+//   				Arguments: &[]*string{
 //   					jsii.String("arguments"),
 //   				},
 //   				ExecutionPolicy: jsii.String("executionPolicy"),
@@ -26,9 +26,9 @@ package awspcs
 //   				},
 //   			},
 //   		},
-//   		NodeReady: []interface{}{
+//   		NodeReady: &[]interface{}{
 //   			&NodeLifecycleScriptProperty{
-//   				Arguments: []*string{
+//   				Arguments: &[]*string{
 //   					jsii.String("arguments"),
 //   				},
 //   				ExecutionPolicy: jsii.String("executionPolicy"),

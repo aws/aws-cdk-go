@@ -22,8 +22,8 @@ package awsamplifyuibuilder
 //   		},
 //   		Bindings: map[string]interface{}{
 //   			"bindingsKey": &FormBindingElementProperty{
-//   				"element": jsii.String("element"),
-//   				"property": jsii.String("property"),
+//   				Element: jsii.String("element"),
+//   				Property: jsii.String("property"),
 //   			},
 //   		},
 //   		CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -33,7 +33,7 @@ package awsamplifyuibuilder
 //   			Field: jsii.String("field"),
 //   		},
 //   		ComponentName: jsii.String("componentName"),
-//   		Concat: []interface{}{
+//   		Concat: &[]interface{}{
 //   			componentPropertyProperty_,
 //   		},
 //   		Condition: &ComponentConditionPropertyProperty{

@@ -12,7 +12,7 @@ package awsquicksight
 //   	TransformOperationId: jsii.String("transformOperationId"),
 //
 //   	// the properties below are optional
-//   	ColumnIdMappings: []interface{}{
+//   	ColumnIdMappings: &[]interface{}{
 //   		&DataSetColumnIdMappingProperty{
 //   			SourceColumnId: jsii.String("sourceColumnId"),
 //   			TargetColumnId: jsii.String("targetColumnId"),

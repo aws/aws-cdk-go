@@ -28,7 +28,7 @@ package awsiotwireless
 //   	DevEui: jsii.String("devEui"),
 //   	DeviceProfileId: jsii.String("deviceProfileId"),
 //   	FPorts: &FPortsProperty{
-//   		Applications: []interface{}{
+//   		Applications: &[]interface{}{
 //   			&ApplicationProperty{
 //   				DestinationName: jsii.String("destinationName"),
 //   				FPort: jsii.Number(123),

@@ -15,9 +15,9 @@ package awsbedrockagentcore
 //   		MessagesCount: jsii.Number(123),
 //   		RetrievalConfig: map[string]interface{}{
 //   			"retrievalConfigKey": &HarnessAgentCoreMemoryRetrievalConfigProperty{
-//   				"relevanceScore": jsii.Number(123),
-//   				"strategyId": jsii.String("strategyId"),
-//   				"topK": jsii.Number(123),
+//   				RelevanceScore: jsii.Number(123),
+//   				StrategyId: jsii.String("strategyId"),
+//   				TopK: jsii.Number(123),
 //   			},
 //   		},
 //   	},
@@ -26,7 +26,7 @@ package awsbedrockagentcore
 //   		Arn: jsii.String("arn"),
 //   		EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   		EventExpiryDuration: jsii.Number(123),
-//   		Strategies: []*string{
+//   		Strategies: &[]*string{
 //   			jsii.String("strategies"),
 //   		},
 //   	},

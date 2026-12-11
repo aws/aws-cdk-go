@@ -16,7 +16,7 @@ import (
 //
 //
 //   myFunction.AddEventSource(awscdk.NewSelfManagedKafkaEventSource(&SelfManagedKafkaEventSourceProps{
-//   	BootstrapServers: []*string{
+//   	BootstrapServers: &[]*string{
 //   		jsii.String("kafka-broker-1:9092"),
 //   		jsii.String("kafka-broker-2:9092"),
 //   	},

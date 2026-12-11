@@ -12,15 +12,15 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVpcConnectorProps := &CfnVpcConnectorProps{
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
 //
 //   	// the properties below are optional
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -24,15 +24,15 @@ import (
 //   	OptionGroupDescription: jsii.String("optionGroupDescription"),
 //
 //   	// the properties below are optional
-//   	OptionConfigurations: []interface{}{
+//   	OptionConfigurations: &[]interface{}{
 //   		&OptionConfigurationProperty{
 //   			OptionName: jsii.String("optionName"),
 //
 //   			// the properties below are optional
-//   			DbSecurityGroupMemberships: []*string{
+//   			DbSecurityGroupMemberships: &[]*string{
 //   				jsii.String("dbSecurityGroupMemberships"),
 //   			},
-//   			OptionSettings: []interface{}{
+//   			OptionSettings: &[]interface{}{
 //   				&OptionSettingProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -40,13 +40,13 @@ import (
 //   			},
 //   			OptionVersion: jsii.String("optionVersion"),
 //   			Port: jsii.Number(123),
-//   			VpcSecurityGroupMemberships: []*string{
+//   			VpcSecurityGroupMemberships: &[]*string{
 //   				jsii.String("vpcSecurityGroupMemberships"),
 //   			},
 //   		},
 //   	},
 //   	OptionGroupName: jsii.String("optionGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

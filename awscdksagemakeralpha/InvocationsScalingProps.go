@@ -14,7 +14,7 @@ import (
 //
 //   variantName := "my-variant"
 //   endpointConfig := sagemaker.NewEndpointConfig(this, jsii.String("EndpointConfig"), &EndpointConfigProps{
-//   	InstanceProductionVariants: []InstanceProductionVariantProps{
+//   	InstanceProductionVariants: &[]InstanceProductionVariantProps{
 //   		&InstanceProductionVariantProps{
 //   			Model: model,
 //   			VariantName: variantName,

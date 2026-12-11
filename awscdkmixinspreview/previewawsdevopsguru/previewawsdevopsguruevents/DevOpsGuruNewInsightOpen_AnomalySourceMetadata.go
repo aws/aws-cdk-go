@@ -9,13 +9,13 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   anomalySourceMetadata := &AnomalySourceMetadata{
-//   	Source: []*string{
+//   	Source: &[]*string{
 //   		jsii.String("source"),
 //   	},
-//   	SourceResourceArn: []*string{
+//   	SourceResourceArn: &[]*string{
 //   		jsii.String("sourceResourceArn"),
 //   	},
-//   	SourceResourceType: []*string{
+//   	SourceResourceType: &[]*string{
 //   		jsii.String("sourceResourceType"),
 //   	},
 //   }

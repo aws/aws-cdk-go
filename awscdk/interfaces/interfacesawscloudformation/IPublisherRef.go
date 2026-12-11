@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Publisher.
-// Experimental.
 type IPublisherRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Publisher resource.
-	// Experimental.
 	PublisherRef() *PublisherReference
 }
 

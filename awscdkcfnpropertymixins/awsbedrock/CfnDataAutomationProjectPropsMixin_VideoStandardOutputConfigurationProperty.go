@@ -15,14 +15,14 @@ package awsbedrock
 //   		},
 //   		Category: &VideoExtractionCategoryProperty{
 //   			State: jsii.String("state"),
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},
 //   	},
 //   	GenerativeField: &VideoStandardGenerativeFieldProperty{
 //   		State: jsii.String("state"),
-//   		Types: []*string{
+//   		Types: &[]*string{
 //   			jsii.String("types"),
 //   		},
 //   	},

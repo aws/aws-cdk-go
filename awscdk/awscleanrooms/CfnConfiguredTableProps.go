@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnConfiguredTableProps := &CfnConfiguredTableProps{
-//   	AllowedColumns: []*string{
+//   	AllowedColumns: &[]*string{
 //   		jsii.String("allowedColumns"),
 //   	},
 //   	AnalysisMethod: jsii.String("analysisMethod"),
@@ -53,7 +53,7 @@ import (
 //   			SecretArn: jsii.String("secretArn"),
 //   			TableName: jsii.String("tableName"),
 //   			TableSchema: &SnowflakeTableSchemaProperty{
-//   				V1: []interface{}{
+//   				V1: &[]interface{}{
 //   					&SnowflakeTableSchemaV1Property{
 //   						ColumnName: jsii.String("columnName"),
 //   						ColumnType: jsii.String("columnType"),
@@ -64,61 +64,61 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AnalysisRules: []interface{}{
+//   	AnalysisRules: &[]interface{}{
 //   		&AnalysisRuleProperty{
 //   			Policy: &ConfiguredTableAnalysisRulePolicyProperty{
 //   				V1: &ConfiguredTableAnalysisRulePolicyV1Property{
 //   					Aggregation: &AnalysisRuleAggregationProperty{
-//   						AggregateColumns: []interface{}{
+//   						AggregateColumns: &[]interface{}{
 //   							&AggregateColumnProperty{
-//   								ColumnNames: []*string{
+//   								ColumnNames: &[]*string{
 //   									jsii.String("columnNames"),
 //   								},
 //   								Function: jsii.String("function"),
 //   							},
 //   						},
-//   						DimensionColumns: []*string{
+//   						DimensionColumns: &[]*string{
 //   							jsii.String("dimensionColumns"),
 //   						},
-//   						JoinColumns: []*string{
+//   						JoinColumns: &[]*string{
 //   							jsii.String("joinColumns"),
 //   						},
-//   						OutputConstraints: []interface{}{
+//   						OutputConstraints: &[]interface{}{
 //   							&AggregationConstraintProperty{
 //   								ColumnName: jsii.String("columnName"),
 //   								Minimum: jsii.Number(123),
 //   								Type: jsii.String("type"),
 //   							},
 //   						},
-//   						ScalarFunctions: []*string{
+//   						ScalarFunctions: &[]*string{
 //   							jsii.String("scalarFunctions"),
 //   						},
 //
 //   						// the properties below are optional
 //   						AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   						AllowedJoinOperators: []*string{
+//   						AllowedJoinOperators: &[]*string{
 //   							jsii.String("allowedJoinOperators"),
 //   						},
 //   						JoinRequired: jsii.String("joinRequired"),
 //   					},
 //   					Custom: &AnalysisRuleCustomProperty{
-//   						AllowedAnalyses: []*string{
+//   						AllowedAnalyses: &[]*string{
 //   							jsii.String("allowedAnalyses"),
 //   						},
 //
 //   						// the properties below are optional
 //   						AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   						AggregationThresholds: []interface{}{
+//   						AggregationThresholds: &[]interface{}{
 //   							&AggregationThresholdProperty{
 //   								AllowedAggregateExpressionType: jsii.String("allowedAggregateExpressionType"),
-//   								IdentityColumns: []*string{
+//   								IdentityColumns: &[]*string{
 //   									jsii.String("identityColumns"),
 //   								},
 //   								MinimumIdentityCount: jsii.Number(123),
 //   								Type: jsii.String("type"),
 //
 //   								// the properties below are optional
-//   								OutputColumnThresholds: []interface{}{
+//   								OutputColumnThresholds: &[]interface{}{
 //   									&OutputColumnThresholdProperty{
 //   										MinimumIdentityCount: jsii.Number(123),
 //   										OutputColumnName: jsii.String("outputColumnName"),
@@ -126,39 +126,39 @@ import (
 //   								},
 //   							},
 //   						},
-//   						AllowedAnalysisProviders: []*string{
+//   						AllowedAnalysisProviders: &[]*string{
 //   							jsii.String("allowedAnalysisProviders"),
 //   						},
 //   						ComparisonControls: &ComparisonControlsProperty{
-//   							AllowedColumnComparisonColumns: []*string{
+//   							AllowedColumnComparisonColumns: &[]*string{
 //   								jsii.String("allowedColumnComparisonColumns"),
 //   							},
-//   							AllowedLiteralComparisonColumns: []*string{
+//   							AllowedLiteralComparisonColumns: &[]*string{
 //   								jsii.String("allowedLiteralComparisonColumns"),
 //   							},
 //   						},
 //   						DifferentialPrivacy: &DifferentialPrivacyProperty{
-//   							Columns: []interface{}{
+//   							Columns: &[]interface{}{
 //   								&DifferentialPrivacyColumnProperty{
 //   									Name: jsii.String("name"),
 //   								},
 //   							},
 //   						},
-//   						DisallowedOutputColumns: []*string{
+//   						DisallowedOutputColumns: &[]*string{
 //   							jsii.String("disallowedOutputColumns"),
 //   						},
 //   					},
 //   					List: &AnalysisRuleListProperty{
-//   						JoinColumns: []*string{
+//   						JoinColumns: &[]*string{
 //   							jsii.String("joinColumns"),
 //   						},
-//   						ListColumns: []*string{
+//   						ListColumns: &[]*string{
 //   							jsii.String("listColumns"),
 //   						},
 //
 //   						// the properties below are optional
 //   						AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   						AllowedJoinOperators: []*string{
+//   						AllowedJoinOperators: &[]*string{
 //   							jsii.String("allowedJoinOperators"),
 //   						},
 //   					},
@@ -168,10 +168,10 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	SelectedAnalysisMethods: []*string{
+//   	SelectedAnalysisMethods: &[]*string{
 //   		jsii.String("selectedAnalysisMethods"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

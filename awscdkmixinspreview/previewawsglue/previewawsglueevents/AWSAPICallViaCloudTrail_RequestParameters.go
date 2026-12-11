@@ -9,10 +9,10 @@ package previewawsglueevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	AllocatedCapacity: []*string{
+//   	AllocatedCapacity: &[]*string{
 //   		jsii.String("allocatedCapacity"),
 //   	},
-//   	JobName: []*string{
+//   	JobName: &[]*string{
 //   		jsii.String("jobName"),
 //   	},
 //   }

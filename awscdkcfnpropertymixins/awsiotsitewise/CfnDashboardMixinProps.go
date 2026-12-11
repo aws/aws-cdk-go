@@ -16,7 +16,7 @@ import (
 //   	DashboardDescription: jsii.String("dashboardDescription"),
 //   	DashboardName: jsii.String("dashboardName"),
 //   	ProjectId: jsii.String("projectId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

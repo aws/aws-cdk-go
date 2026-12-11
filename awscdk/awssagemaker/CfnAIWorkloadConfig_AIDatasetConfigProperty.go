@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   aIDatasetConfigProperty := &AIDatasetConfigProperty{
-//   	InputDataConfig: []interface{}{
+//   	InputDataConfig: &[]interface{}{
 //   		&AIWorkloadInputDataConfigProperty{
 //   			ChannelName: jsii.String("channelName"),
 //   			DataSource: &AIWorkloadDataSourceProperty{

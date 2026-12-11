@@ -13,10 +13,10 @@ package awsbedrockagentcore
 //   	FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   	Model: jsii.String("model"),
 //   	TriggerOn: &FallbackTriggersProperty{
-//   		Errors: []*string{
+//   		Errors: &[]*string{
 //   			jsii.String("errors"),
 //   		},
-//   		StatusCodes: []*string{
+//   		StatusCodes: &[]*string{
 //   			jsii.String("statusCodes"),
 //   		},
 //   	},

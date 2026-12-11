@@ -13,9 +13,9 @@ import (
 //
 //   cfnContainerAssociationMixinProps := &CfnContainerAssociationMixinProps{
 //   	ContainerAssociationName: jsii.String("containerAssociationName"),
-//   	ContainerMonitoringConfigurations: []interface{}{
+//   	ContainerMonitoringConfigurations: &[]interface{}{
 //   		&ContainerMonitoringConfigurationProperty{
-//   			AttributeFilters: []interface{}{
+//   			AttributeFilters: &[]interface{}{
 //   				&ContainerAttributeProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -25,7 +25,7 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

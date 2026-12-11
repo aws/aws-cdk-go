@@ -33,7 +33,7 @@ import (
 //   	Credentials: rds.SnapshotCredentials_FromGeneratedSecret(jsii.String("username"), &SnapshotCredentialsFromGeneratedPasswordOptions{
 //   		EncryptionKey: myKey,
 //   		ExcludeCharacters: jsii.String("!&*^#@()"),
-//   		ReplicaRegions: []ReplicaRegion{
+//   		ReplicaRegions: &[]ReplicaRegion{
 //   			&ReplicaRegion{
 //   				Region: jsii.String("eu-west-1"),
 //   			},

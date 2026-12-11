@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventTrigger.
-// Experimental.
 type IEventTriggerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventTrigger resource.
-	// Experimental.
 	EventTriggerRef() *EventTriggerReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProactiveEngagement.
-// Experimental.
 type IProactiveEngagementRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProactiveEngagement resource.
-	// Experimental.
 	ProactiveEngagementRef() *ProactiveEngagementReference
 }
 

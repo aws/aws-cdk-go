@@ -37,14 +37,14 @@ import (
 //   	HttpConfiguration: &HttpConfigurationProperty{
 //   		BaseUrl: jsii.String("baseUrl"),
 //   	},
-//   	SegmentDeliveryConfigurations: []interface{}{
+//   	SegmentDeliveryConfigurations: &[]interface{}{
 //   		&SegmentDeliveryConfigurationProperty{
 //   			BaseUrl: jsii.String("baseUrl"),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
 //   	SourceLocationName: jsii.String("sourceLocationName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

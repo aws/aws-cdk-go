@@ -7,10 +7,10 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   sharedColumnSemanticMetadataProperty := &SharedColumnSemanticMetadataProperty{
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
-//   	ColumnProperties: []interface{}{
+//   	ColumnProperties: &[]interface{}{
 //   		&ColumnSemanticPropertyProperty{
 //   			AdditionalNotes: &AdditionalNotesProperty{
 //   				Text: jsii.String("text"),

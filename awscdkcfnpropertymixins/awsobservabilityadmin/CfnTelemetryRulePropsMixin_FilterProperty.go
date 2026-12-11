@@ -10,7 +10,7 @@ package awsobservabilityadmin
 //
 //   filterProperty := &FilterProperty{
 //   	Behavior: jsii.String("behavior"),
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			ActionCondition: &ActionConditionProperty{
 //   				Action: jsii.String("action"),

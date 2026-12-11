@@ -18,9 +18,9 @@ import (
 //   	MemoryName: jsii.String("memory_with_stream"),
 //   	Description: jsii.String("Memory with Kinesis stream delivery"),
 //   	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-//   	StreamDeliveryResources: []StreamDeliveryResource{
+//   	StreamDeliveryResources: &[]StreamDeliveryResource{
 //   		agentcore.StreamDeliveryResource_Kinesis(stream, &KinesisStreamDeliveryOptions{
-//   			ContentConfigurations: []StreamDeliveryContentConfiguration{
+//   			ContentConfigurations: &[]StreamDeliveryContentConfiguration{
 //   				&StreamDeliveryContentConfiguration{
 //   					Type: agentcore.StreamDeliveryContentType_MEMORY_RECORDS,
 //   					Level: agentcore.StreamDeliveryContentLevel_METADATA_ONLY,
@@ -39,7 +39,7 @@ type MemoryProps struct {
 	// Default: - A new role will be created.
 	//
 	ExecutionRole awsiam.IRole `field:"optional" json:"executionRole" yaml:"executionRole"`
-	// Short-term memory expiration in days (between 7 and 365).
+	// Short-term memory expiration in days (between 3 and 365).
 	//
 	// Sets the short-term (raw event) memory retention.
 	// Events older than the specified duration will expire and no longer be stored.

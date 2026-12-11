@@ -20,11 +20,11 @@ import (
 //   		PeerAsn: jsii.Number(123),
 //   	},
 //   	CoreNetworkAddress: jsii.String("coreNetworkAddress"),
-//   	InsideCidrBlocks: []*string{
+//   	InsideCidrBlocks: &[]*string{
 //   		jsii.String("insideCidrBlocks"),
 //   	},
 //   	SubnetArn: jsii.String("subnetArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

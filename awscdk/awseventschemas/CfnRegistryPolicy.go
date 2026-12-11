@@ -36,6 +36,7 @@ type CfnRegistryPolicy interface {
 	interfacesawseventschemas.IRegistryPolicyRef
 	// The ID of the policy.
 	AttrId() *string
+	AttrRevisionId() *string
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -267,6 +268,16 @@ func (j *jsiiProxy_CfnRegistryPolicy) AttrId() *string {
 	_jsii_.Get(
 		j,
 		"attrId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnRegistryPolicy) AttrRevisionId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrRevisionId",
 		&returns,
 	)
 	return returns

@@ -10,10 +10,10 @@ package awskinesisfirehose
 //
 //   vpcConfigurationProperty := &VpcConfigurationProperty{
 //   	RoleArn: jsii.String("roleArn"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

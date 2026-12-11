@@ -12,12 +12,12 @@ package awsbedrock
 //   	CrawlerConfiguration: &ConfluenceCrawlerConfigurationProperty{
 //   		FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   			PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   				Filters: []interface{}{
+//   				Filters: &[]interface{}{
 //   					&PatternObjectFilterProperty{
-//   						ExclusionFilters: []*string{
+//   						ExclusionFilters: &[]*string{
 //   							jsii.String("exclusionFilters"),
 //   						},
-//   						InclusionFilters: []*string{
+//   						InclusionFilters: &[]*string{
 //   							jsii.String("inclusionFilters"),
 //   						},
 //   						ObjectType: jsii.String("objectType"),

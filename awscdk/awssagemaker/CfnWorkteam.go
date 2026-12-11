@@ -24,7 +24,7 @@ import (
 //
 //   cfnWorkteam := awscdk.Aws_sagemaker.NewCfnWorkteam(this, jsii.String("MyCfnWorkteam"), &CfnWorkteamProps{
 //   	Description: jsii.String("description"),
-//   	MemberDefinitions: []interface{}{
+//   	MemberDefinitions: &[]interface{}{
 //   		&MemberDefinitionProperty{
 //   			CognitoMemberDefinition: &CognitoMemberDefinitionProperty{
 //   				CognitoClientId: jsii.String("cognitoClientId"),
@@ -32,7 +32,7 @@ import (
 //   				CognitoUserPool: jsii.String("cognitoUserPool"),
 //   			},
 //   			OidcMemberDefinition: &OidcMemberDefinitionProperty{
-//   				OidcGroups: []*string{
+//   				OidcGroups: &[]*string{
 //   					jsii.String("oidcGroups"),
 //   				},
 //   			},
@@ -43,7 +43,7 @@ import (
 //   	NotificationConfiguration: &NotificationConfigurationProperty{
 //   		NotificationTopicArn: jsii.String("notificationTopicArn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

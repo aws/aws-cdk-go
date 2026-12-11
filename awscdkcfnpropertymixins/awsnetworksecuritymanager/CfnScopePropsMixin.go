@@ -26,7 +26,8 @@ import (
 //   	ScopeConfiguration: jsii.String("scopeConfiguration"),
 //   	ScopeDescription: jsii.String("scopeDescription"),
 //   	ScopeName: jsii.String("scopeName"),
-//   	Tags: []CfnTag{
+//   	SpecializedScopeType: jsii.String("specializedScopeType"),
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,7 +13,7 @@ import (
 //
 //   cfnCustomActionTypeMixinProps := &CfnCustomActionTypeMixinProps{
 //   	Category: jsii.String("category"),
-//   	ConfigurationProperties: []interface{}{
+//   	ConfigurationProperties: &[]interface{}{
 //   		&ConfigurationPropertiesProperty{
 //   			Description: jsii.String("description"),
 //   			Key: jsii.Boolean(false),
@@ -39,7 +39,7 @@ import (
 //   		RevisionUrlTemplate: jsii.String("revisionUrlTemplate"),
 //   		ThirdPartyConfigurationUrl: jsii.String("thirdPartyConfigurationUrl"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

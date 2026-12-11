@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Branch.
-// Experimental.
 type IBranchRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Branch resource.
-	// Experimental.
 	BranchRef() *BranchReference
 }
 

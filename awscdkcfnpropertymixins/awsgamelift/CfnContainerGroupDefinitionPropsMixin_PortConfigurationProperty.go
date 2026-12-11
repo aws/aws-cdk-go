@@ -9,7 +9,7 @@ package awsgamelift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   portConfigurationProperty := &PortConfigurationProperty{
-//   	ContainerPortRanges: []interface{}{
+//   	ContainerPortRanges: &[]interface{}{
 //   		&ContainerPortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			Protocol: jsii.String("protocol"),

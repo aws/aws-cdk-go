@@ -24,7 +24,7 @@ package awspcaconnectorad
 //
 //   	// the properties below are optional
 //   	ApplicationPolicies: &ApplicationPoliciesProperty{
-//   		Policies: []interface{}{
+//   		Policies: &[]interface{}{
 //   			&ApplicationPolicyProperty{
 //   				PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   				PolicyType: jsii.String("policyType"),

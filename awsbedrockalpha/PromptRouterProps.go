@@ -12,7 +12,7 @@ package awsbedrockalpha
 //
 //   promptRouterProps := &PromptRouterProps{
 //   	PromptRouterId: jsii.String("promptRouterId"),
-//   	RoutingModels: []BedrockFoundationModel{
+//   	RoutingModels: &[]BedrockFoundationModel{
 //   		bedrockFoundationModel,
 //   	},
 //   }

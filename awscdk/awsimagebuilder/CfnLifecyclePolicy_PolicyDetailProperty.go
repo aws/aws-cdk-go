@@ -36,10 +36,10 @@ package awsimagebuilder
 //   				Unit: jsii.String("unit"),
 //   				Value: jsii.Number(123),
 //   			},
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
-//   			SharedAccounts: []*string{
+//   			SharedAccounts: &[]*string{
 //   				jsii.String("sharedAccounts"),
 //   			},
 //   			TagMap: map[string]*string{

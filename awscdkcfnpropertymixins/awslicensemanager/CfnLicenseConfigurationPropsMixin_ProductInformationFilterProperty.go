@@ -11,7 +11,7 @@ package awslicensemanager
 //   productInformationFilterProperty := &ProductInformationFilterProperty{
 //   	ProductInformationFilterComparator: jsii.String("productInformationFilterComparator"),
 //   	ProductInformationFilterName: jsii.String("productInformationFilterName"),
-//   	ProductInformationFilterValue: []*string{
+//   	ProductInformationFilterValue: &[]*string{
 //   		jsii.String("productInformationFilterValue"),
 //   	},
 //   }

@@ -25,7 +25,7 @@ package awsdynamodb
 //   	PointInTimeRecoverySpecification: &PointInTimeRecoverySpecification{
 //   		PointInTimeRecoveryEnabled: jsii.Boolean(true),
 //   	},
-//   	Replicas: []ReplicaTableProps{
+//   	Replicas: &[]ReplicaTableProps{
 //   		&ReplicaTableProps{
 //   			Region: jsii.String("us-east-1"),
 //   			TableClass: dynamodb.TableClass_STANDARD_INFREQUENT_ACCESS,

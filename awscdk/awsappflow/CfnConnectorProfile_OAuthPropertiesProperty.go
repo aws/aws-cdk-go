@@ -10,7 +10,7 @@ package awsappflow
 //
 //   oAuthPropertiesProperty := &OAuthPropertiesProperty{
 //   	AuthCodeUrl: jsii.String("authCodeUrl"),
-//   	OAuthScopes: []*string{
+//   	OAuthScopes: &[]*string{
 //   		jsii.String("oAuthScopes"),
 //   	},
 //   	TokenUrl: jsii.String("tokenUrl"),

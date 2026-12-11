@@ -12,13 +12,13 @@ package awsdlm
 //
 //   exclusionsProperty := &ExclusionsProperty{
 //   	ExcludeBootVolumes: jsii.Boolean(false),
-//   	ExcludeTags: []interface{}{
+//   	ExcludeTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	ExcludeVolumeTypes: []*string{
+//   	ExcludeVolumeTypes: &[]*string{
 //   		jsii.String("excludeVolumeTypes"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Tape.
-// Experimental.
 type ITapeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Tape resource.
-	// Experimental.
 	TapeRef() *TapeReference
 }
 

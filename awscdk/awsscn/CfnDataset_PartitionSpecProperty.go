@@ -9,7 +9,7 @@ package awsscn
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   partitionSpecProperty := &PartitionSpecProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&DataLakeDatasetPartitionFieldProperty{
 //   			Name: jsii.String("name"),
 //   			Transform: &TransformProperty{

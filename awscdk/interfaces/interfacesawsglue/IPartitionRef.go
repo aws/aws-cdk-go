@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Partition.
-// Experimental.
 type IPartitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Partition resource.
-	// Experimental.
 	PartitionRef() *PartitionReference
 }
 

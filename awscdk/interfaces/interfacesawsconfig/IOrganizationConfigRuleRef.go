@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OrganizationConfigRule.
-// Experimental.
 type IOrganizationConfigRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OrganizationConfigRule resource.
-	// Experimental.
 	OrganizationConfigRuleRef() *OrganizationConfigRuleReference
 }
 

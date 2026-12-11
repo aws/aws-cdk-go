@@ -9,7 +9,7 @@ package awsappsync
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eventConfigProperty := &EventConfigProperty{
-//   	AuthProviders: []interface{}{
+//   	AuthProviders: &[]interface{}{
 //   		&AuthProviderProperty{
 //   			AuthType: jsii.String("authType"),
 //
@@ -38,17 +38,17 @@ package awsappsync
 //   			},
 //   		},
 //   	},
-//   	ConnectionAuthModes: []interface{}{
+//   	ConnectionAuthModes: &[]interface{}{
 //   		&AuthModeProperty{
 //   			AuthType: jsii.String("authType"),
 //   		},
 //   	},
-//   	DefaultPublishAuthModes: []interface{}{
+//   	DefaultPublishAuthModes: &[]interface{}{
 //   		&AuthModeProperty{
 //   			AuthType: jsii.String("authType"),
 //   		},
 //   	},
-//   	DefaultSubscribeAuthModes: []interface{}{
+//   	DefaultSubscribeAuthModes: &[]interface{}{
 //   		&AuthModeProperty{
 //   			AuthType: jsii.String("authType"),
 //   		},

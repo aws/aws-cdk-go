@@ -14,7 +14,7 @@ package awsce
 //   	Rules: jsii.String("rules"),
 //   	RuleVersion: jsii.String("ruleVersion"),
 //   	SplitChargeRules: jsii.String("splitChargeRules"),
-//   	Tags: []ResourceTagProperty{
+//   	Tags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,22 +9,22 @@ package previewawsnetworkfirewallevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   dataItem := &DataItem{
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
-//   	ConfigurationResourceArn: []*string{
+//   	ConfigurationResourceArn: &[]*string{
 //   		jsii.String("configurationResourceArn"),
 //   	},
-//   	CurrentConfigurationSyncStatus: []*string{
+//   	CurrentConfigurationSyncStatus: &[]*string{
 //   		jsii.String("currentConfigurationSyncStatus"),
 //   	},
-//   	CurrentConfigurationUpdateToken: []*string{
+//   	CurrentConfigurationUpdateToken: &[]*string{
 //   		jsii.String("currentConfigurationUpdateToken"),
 //   	},
-//   	PreviousConfigurationSyncStatus: []*string{
+//   	PreviousConfigurationSyncStatus: &[]*string{
 //   		jsii.String("previousConfigurationSyncStatus"),
 //   	},
-//   	PreviousConfigurationUpdateToken: []*string{
+//   	PreviousConfigurationUpdateToken: &[]*string{
 //   		jsii.String("previousConfigurationUpdateToken"),
 //   	},
 //   }

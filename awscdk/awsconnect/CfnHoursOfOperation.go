@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnHoursOfOperation := awscdk.Aws_connect.NewCfnHoursOfOperation(this, jsii.String("MyCfnHoursOfOperation"), &CfnHoursOfOperationProps{
-//   	Config: []interface{}{
+//   	Config: &[]interface{}{
 //   		&HoursOfOperationConfigProperty{
 //   			Day: jsii.String("day"),
 //   			EndTime: &HoursOfOperationTimeSliceProperty{
@@ -37,7 +37,7 @@ import (
 //   	TimeZone: jsii.String("timeZone"),
 //
 //   	// the properties below are optional
-//   	ChildHoursOfOperations: []interface{}{
+//   	ChildHoursOfOperations: &[]interface{}{
 //   		&HoursOfOperationsIdentifierProperty{
 //   			Id: jsii.String("id"),
 //
@@ -46,11 +46,11 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	HoursOfOperationOverrides: []interface{}{
+//   	HoursOfOperationOverrides: &[]interface{}{
 //   		&HoursOfOperationOverrideProperty{
 //   			EffectiveFrom: jsii.String("effectiveFrom"),
 //   			EffectiveTill: jsii.String("effectiveTill"),
-//   			OverrideConfig: []interface{}{
+//   			OverrideConfig: &[]interface{}{
 //   				&HoursOfOperationOverrideConfigProperty{
 //   					Day: jsii.String("day"),
 //   					EndTime: &OverrideTimeSliceProperty{
@@ -71,13 +71,13 @@ import (
 //   			OverrideType: jsii.String("overrideType"),
 //   			RecurrenceConfig: &RecurrenceConfigProperty{
 //   				RecurrencePattern: &RecurrencePatternProperty{
-//   					ByMonth: []interface{}{
+//   					ByMonth: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					ByMonthDay: []interface{}{
+//   					ByMonthDay: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					ByWeekdayOccurrence: []interface{}{
+//   					ByWeekdayOccurrence: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   					Frequency: jsii.String("frequency"),
@@ -86,7 +86,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ParentHoursOfOperations: []interface{}{
+//   	ParentHoursOfOperations: &[]interface{}{
 //   		&HoursOfOperationsIdentifierProperty{
 //   			Id: jsii.String("id"),
 //
@@ -94,7 +94,7 @@ import (
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

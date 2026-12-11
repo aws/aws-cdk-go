@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WebExperience.
-// Experimental.
 type IWebExperienceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WebExperience resource.
-	// Experimental.
 	WebExperienceRef() *WebExperienceReference
 }
 

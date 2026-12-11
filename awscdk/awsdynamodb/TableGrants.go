@@ -28,7 +28,7 @@ import (
 //   	EncryptedResource: encryptedResource,
 //   	HasIndex: jsii.Boolean(false),
 //   	PolicyResource: resourceWithPolicyV2,
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   })

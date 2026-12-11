@@ -9,10 +9,10 @@ package previewawsfisevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   oldState := &OldState{
-//   	Reason: []*string{
+//   	Reason: &[]*string{
 //   		jsii.String("reason"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

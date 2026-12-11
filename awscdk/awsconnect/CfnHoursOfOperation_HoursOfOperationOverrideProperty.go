@@ -11,7 +11,7 @@ package awsconnect
 //   hoursOfOperationOverrideProperty := &HoursOfOperationOverrideProperty{
 //   	EffectiveFrom: jsii.String("effectiveFrom"),
 //   	EffectiveTill: jsii.String("effectiveTill"),
-//   	OverrideConfig: []interface{}{
+//   	OverrideConfig: &[]interface{}{
 //   		&HoursOfOperationOverrideConfigProperty{
 //   			Day: jsii.String("day"),
 //   			EndTime: &OverrideTimeSliceProperty{
@@ -32,13 +32,13 @@ package awsconnect
 //   	OverrideType: jsii.String("overrideType"),
 //   	RecurrenceConfig: &RecurrenceConfigProperty{
 //   		RecurrencePattern: &RecurrencePatternProperty{
-//   			ByMonth: []interface{}{
+//   			ByMonth: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
-//   			ByMonthDay: []interface{}{
+//   			ByMonthDay: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
-//   			ByWeekdayOccurrence: []interface{}{
+//   			ByWeekdayOccurrence: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   			Frequency: jsii.String("frequency"),

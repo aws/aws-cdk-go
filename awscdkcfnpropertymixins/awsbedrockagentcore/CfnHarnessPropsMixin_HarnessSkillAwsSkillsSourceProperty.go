@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   harnessSkillAwsSkillsSourceProperty := &HarnessSkillAwsSkillsSourceProperty{
-//   	Paths: []*string{
+//   	Paths: &[]*string{
 //   		jsii.String("paths"),
 //   	},
 //   }

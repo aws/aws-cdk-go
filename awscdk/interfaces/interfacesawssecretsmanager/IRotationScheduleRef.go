@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RotationSchedule.
-// Experimental.
 type IRotationScheduleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RotationSchedule resource.
-	// Experimental.
 	RotationScheduleRef() *RotationScheduleReference
 }
 

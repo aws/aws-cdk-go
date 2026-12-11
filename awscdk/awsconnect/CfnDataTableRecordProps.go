@@ -11,7 +11,7 @@ package awsconnect
 //   cfnDataTableRecordProps := &CfnDataTableRecordProps{
 //   	DataTableArn: jsii.String("dataTableArn"),
 //   	DataTableRecord: &DataTableRecordProperty{
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			&ValueProperty{
 //   				AttributeId: jsii.String("attributeId"),
 //   				AttributeValue: jsii.String("attributeValue"),
@@ -19,7 +19,7 @@ package awsconnect
 //   		},
 //
 //   		// the properties below are optional
-//   		PrimaryValues: []interface{}{
+//   		PrimaryValues: &[]interface{}{
 //   			&ValueProperty{
 //   				AttributeId: jsii.String("attributeId"),
 //   				AttributeValue: jsii.String("attributeValue"),

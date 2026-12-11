@@ -13,11 +13,11 @@ package awscleanrooms
 //   	DisplayName: jsii.String("displayName"),
 //
 //   	// the properties below are optional
-//   	MemberAbilities: []*string{
+//   	MemberAbilities: &[]*string{
 //   		jsii.String("memberAbilities"),
 //   	},
 //   	MlMemberAbilities: &MLMemberAbilitiesProperty{
-//   		CustomMlMemberAbilities: []*string{
+//   		CustomMlMemberAbilities: &[]*string{
 //   			jsii.String("customMlMemberAbilities"),
 //   		},
 //   	},

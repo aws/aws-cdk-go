@@ -11,7 +11,7 @@ package awsevs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   serviceAccessSecurityGroupsProperty := &ServiceAccessSecurityGroupsProperty{
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   }

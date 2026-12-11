@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   encryptionEntityProperty := &EncryptionEntityProperty{
-//   	FieldPatterns: []*string{
+//   	FieldPatterns: &[]*string{
 //   		jsii.String("fieldPatterns"),
 //   	},
 //   	ProviderId: jsii.String("providerId"),

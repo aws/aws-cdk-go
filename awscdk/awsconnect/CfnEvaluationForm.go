@@ -18,11 +18,12 @@ import (
 //   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
+//   var evaluationFormItemEnablementConditionProperty_ EvaluationFormItemEnablementConditionProperty
 //   var evaluationFormSectionProperty_ EvaluationFormSectionProperty
 //
 //   cfnEvaluationForm := awscdk.Aws_connect.NewCfnEvaluationForm(this, jsii.String("MyCfnEvaluationForm"), &CfnEvaluationFormProps{
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		&EvaluationFormBaseItemProperty{
 //   			Section: &EvaluationFormSectionProperty{
 //   				RefId: jsii.String("refId"),
@@ -31,7 +32,7 @@ import (
 //   				// the properties below are optional
 //   				Instructions: jsii.String("instructions"),
 //   				IsExcludedFromScoring: jsii.Boolean(false),
-//   				Items: []interface{}{
+//   				Items: &[]interface{}{
 //   					&EvaluationFormItemProperty{
 //   						Question: &EvaluationFormQuestionProperty{
 //   							QuestionType: jsii.String("questionType"),
@@ -42,19 +43,28 @@ import (
 //   							Enablement: &EvaluationFormItemEnablementConfigurationProperty{
 //   								Action: jsii.String("action"),
 //   								Condition: &EvaluationFormItemEnablementConditionProperty{
-//   									Operands: []interface{}{
+//   									Operands: &[]interface{}{
 //   										&EvaluationFormItemEnablementConditionOperandProperty{
+//   											Condition: evaluationFormItemEnablementConditionProperty_,
 //   											Expression: &EvaluationFormItemEnablementExpressionProperty{
 //   												Comparator: jsii.String("comparator"),
 //   												Source: &EvaluationFormItemEnablementSourceProperty{
 //   													Type: jsii.String("type"),
 //
 //   													// the properties below are optional
+//   													AiMetricsField: jsii.String("aiMetricsField"),
+//   													ContactAttributeKey: jsii.String("contactAttributeKey"),
+//   													ContactField: jsii.String("contactField"),
+//   													EvaluationMetadataField: jsii.String("evaluationMetadataField"),
 //   													RefId: jsii.String("refId"),
+//   													SegmentAttributeKey: jsii.String("segmentAttributeKey"),
 //   												},
-//   												Values: []interface{}{
+//   												Values: &[]interface{}{
 //   													&EvaluationFormItemEnablementSourceValueProperty{
+//   														BooleanValue: jsii.Boolean(false),
+//   														NumericValue: jsii.Number(123),
 //   														RefId: jsii.String("refId"),
+//   														StringValue: jsii.String("stringValue"),
 //   														Type: jsii.String("type"),
 //   													},
 //   												},
@@ -77,7 +87,7 @@ import (
 //   							NotApplicableEnabled: jsii.Boolean(false),
 //   							QuestionTypeProperties: &EvaluationFormQuestionTypePropertiesProperty{
 //   								MultiSelect: &EvaluationFormMultiSelectQuestionPropertiesProperty{
-//   									Options: []interface{}{
+//   									Options: &[]interface{}{
 //   										&EvaluationFormMultiSelectQuestionOptionProperty{
 //   											RefId: jsii.String("refId"),
 //   											Text: jsii.String("text"),
@@ -102,15 +112,15 @@ import (
 //   										AnswerSource: &EvaluationFormQuestionAutomationAnswerSourceProperty{
 //   											SourceType: jsii.String("sourceType"),
 //   										},
-//   										DefaultOptionRefIds: []*string{
+//   										DefaultOptionRefIds: &[]*string{
 //   											jsii.String("defaultOptionRefIds"),
 //   										},
-//   										Options: []interface{}{
+//   										Options: &[]interface{}{
 //   											&EvaluationFormMultiSelectQuestionAutomationOptionProperty{
 //   												RuleCategory: &MultiSelectQuestionRuleCategoryAutomationProperty{
 //   													Category: jsii.String("category"),
 //   													Condition: jsii.String("condition"),
-//   													OptionRefIds: []*string{
+//   													OptionRefIds: &[]*string{
 //   														jsii.String("optionRefIds"),
 //   													},
 //   												},
@@ -132,7 +142,7 @@ import (
 //   											Label: jsii.String("label"),
 //   										},
 //   									},
-//   									Options: []interface{}{
+//   									Options: &[]interface{}{
 //   										&EvaluationFormNumericQuestionOptionProperty{
 //   											MaxValue: jsii.Number(123),
 //   											MinValue: jsii.Number(123),
@@ -153,7 +163,7 @@ import (
 //   									},
 //   								},
 //   								SingleSelect: &EvaluationFormSingleSelectQuestionPropertiesProperty{
-//   									Options: []interface{}{
+//   									Options: &[]interface{}{
 //   										&EvaluationFormSingleSelectQuestionOptionProperty{
 //   											RefId: jsii.String("refId"),
 //   											Text: jsii.String("text"),
@@ -179,7 +189,7 @@ import (
 //   											SourceType: jsii.String("sourceType"),
 //   										},
 //   										DefaultOptionRefId: jsii.String("defaultOptionRefId"),
-//   										Options: []interface{}{
+//   										Options: &[]interface{}{
 //   											&EvaluationFormSingleSelectQuestionAutomationOptionProperty{
 //   												RuleCategory: &SingleSelectQuestionRuleCategoryAutomationProperty{
 //   													Category: jsii.String("category"),
@@ -206,7 +216,7 @@ import (
 //   									MaxPointValue: jsii.Number(123),
 //   									MinPointValue: jsii.Number(123),
 //   								},
-//   								ScoreThresholds: []interface{}{
+//   								ScoreThresholds: &[]interface{}{
 //   									&EvaluationFormScoreThresholdProperty{
 //   										PerformanceCategory: jsii.String("performanceCategory"),
 //
@@ -221,7 +231,7 @@ import (
 //   						Section: evaluationFormSectionProperty_,
 //   					},
 //   				},
-//   				ScoreThresholds: []interface{}{
+//   				ScoreThresholds: &[]interface{}{
 //   					&EvaluationFormScoreThresholdProperty{
 //   						PerformanceCategory: jsii.String("performanceCategory"),
 //
@@ -247,7 +257,7 @@ import (
 //   		FormLanguage: jsii.String("formLanguage"),
 //   	},
 //   	ReviewConfiguration: &EvaluationReviewConfigurationProperty{
-//   		ReviewNotificationRecipients: []interface{}{
+//   		ReviewNotificationRecipients: &[]interface{}{
 //   			&EvaluationReviewNotificationRecipientProperty{
 //   				Type: jsii.String("type"),
 //   				Value: &EvaluationReviewNotificationRecipientValueProperty{
@@ -264,7 +274,7 @@ import (
 //   		Status: jsii.String("status"),
 //
 //   		// the properties below are optional
-//   		ScoreThresholds: []interface{}{
+//   		ScoreThresholds: &[]interface{}{
 //   			&EvaluationFormScoreThresholdProperty{
 //   				PerformanceCategory: jsii.String("performanceCategory"),
 //
@@ -274,7 +284,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

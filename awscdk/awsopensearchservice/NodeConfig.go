@@ -10,7 +10,7 @@ package awsopensearchservice
 //   domain := awscdk.NewDomain(this, jsii.String("Domain"), &DomainProps{
 //   	Version: awscdk.EngineVersion_OPENSEARCH_1_3(),
 //   	Capacity: &CapacityConfig{
-//   		NodeOptions: []NodeOptions{
+//   		NodeOptions: &[]NodeOptions{
 //   			&NodeOptions{
 //   				NodeType: opensearch.NodeType_COORDINATOR,
 //   				NodeConfig: &NodeConfig{

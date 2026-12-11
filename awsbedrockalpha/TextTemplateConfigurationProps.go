@@ -12,7 +12,7 @@ package awsbedrockalpha
 //   	Text: jsii.String("text"),
 //
 //   	// the properties below are optional
-//   	InputVariables: []*string{
+//   	InputVariables: &[]*string{
 //   		jsii.String("inputVariables"),
 //   	},
 //   }

@@ -10,7 +10,7 @@ package awssagemaker
 //
 //   dockerSettingsProperty := &DockerSettingsProperty{
 //   	EnableDockerAccess: jsii.String("enableDockerAccess"),
-//   	VpcOnlyTrustedAccounts: []*string{
+//   	VpcOnlyTrustedAccounts: &[]*string{
 //   		jsii.String("vpcOnlyTrustedAccounts"),
 //   	},
 //   }

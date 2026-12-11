@@ -21,19 +21,19 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnApprovalPolicyPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnApprovalPolicyPropsMixin(&CfnApprovalPolicyMixinProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ApplicableTo: &ApplicableToProperty{
-//   		GroupArns: []*string{
+//   		GroupArns: &[]*string{
 //   			jsii.String("groupArns"),
 //   		},
 //   		Type: jsii.String("type"),
 //   	},
-//   	ApprovalGroups: []*string{
+//   	ApprovalGroups: &[]*string{
 //   		jsii.String("approvalGroups"),
 //   	},
-//   	AssetTypes: []*string{
+//   	AssetTypes: &[]*string{
 //   		jsii.String("assetTypes"),
 //   	},
 //   	Description: jsii.String("description"),

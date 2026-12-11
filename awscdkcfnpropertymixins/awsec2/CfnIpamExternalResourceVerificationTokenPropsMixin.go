@@ -24,7 +24,7 @@ import (
 //
 //   cfnIpamExternalResourceVerificationTokenPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnIpamExternalResourceVerificationTokenPropsMixin(&CfnIpamExternalResourceVerificationTokenMixinProps{
 //   	IpamId: jsii.String("ipamId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -64,12 +64,48 @@ func init() {
 		reflect.TypeOf((*CfnEventSourcePropsMixin_EventSourceConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.EventSourceDetailsProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_EventSourceDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.LogConfigurationProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_LogConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.OnFailureConfigurationProperty",
 		reflect.TypeOf((*CfnEventSourcePropsMixin_OnFailureConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.PartnerEventsConfigurationProperty",
 		reflect.TypeOf((*CfnEventSourcePropsMixin_PartnerEventsConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.WebhookAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_WebhookAuthConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.WebhookBasicHttpAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_WebhookBasicHttpAuthConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.WebhookDeduplicationConfigurationProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_WebhookDeduplicationConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.WebhookDetailsProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_WebhookDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.WebhookEventsConfigurationProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_WebhookEventsConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.WebhookHmacAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_WebhookHmacAuthConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnEventSourcePropsMixin.WebhookStaticTokenAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSourcePropsMixin_WebhookStaticTokenAuthConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnResourcePolicyMixinProps",
@@ -162,6 +198,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnSubscriberPropsMixin.MessageAttributeValueProperty",
 		reflect.TypeOf((*CfnSubscriberPropsMixin_MessageAttributeValueProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnSubscriberPropsMixin.MskHeaderProperty",
+		reflect.TypeOf((*CfnSubscriberPropsMixin_MskHeaderProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnSubscriberPropsMixin.MskParametersProperty",
+		reflect.TypeOf((*CfnSubscriberPropsMixin_MskParametersProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_eventsv2.CfnSubscriberPropsMixin.OnFailureConfigurationProperty",

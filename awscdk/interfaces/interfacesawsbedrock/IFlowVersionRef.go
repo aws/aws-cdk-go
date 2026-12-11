@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowVersion.
-// Experimental.
 type IFlowVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowVersion resource.
-	// Experimental.
 	FlowVersionRef() *FlowVersionReference
 }
 

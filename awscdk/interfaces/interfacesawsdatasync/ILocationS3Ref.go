@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocationS3.
-// Experimental.
 type ILocationS3Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocationS3 resource.
-	// Experimental.
 	LocationS3Ref() *LocationS3Reference
 }
 

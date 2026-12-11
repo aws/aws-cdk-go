@@ -14,7 +14,7 @@ package awsec2
 //
 //   baselinePerformanceFactorsProperty := &BaselinePerformanceFactorsProperty{
 //   	Cpu: &CpuProperty{
-//   		References: []interface{}{
+//   		References: &[]interface{}{
 //   			&ReferenceProperty{
 //   				InstanceFamily: jsii.String("instanceFamily"),
 //   			},

@@ -9,7 +9,7 @@ package awsshield
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnDRTAccessMixinProps := &CfnDRTAccessMixinProps{
-//   	LogBucketList: []*string{
+//   	LogBucketList: &[]*string{
 //   		jsii.String("logBucketList"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),

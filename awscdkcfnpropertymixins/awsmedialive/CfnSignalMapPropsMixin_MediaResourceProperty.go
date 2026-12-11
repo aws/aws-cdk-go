@@ -9,14 +9,14 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   mediaResourceProperty := &MediaResourceProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&MediaResourceNeighborProperty{
 //   			Arn: jsii.String("arn"),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&MediaResourceNeighborProperty{
 //   			Arn: jsii.String("arn"),
 //   			Name: jsii.String("name"),

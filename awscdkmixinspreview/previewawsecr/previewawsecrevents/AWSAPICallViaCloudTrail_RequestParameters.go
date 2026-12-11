@@ -9,20 +9,20 @@ package previewawsecrevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	AcceptedMediaTypes: []*string{
+//   	AcceptedMediaTypes: &[]*string{
 //   		jsii.String("acceptedMediaTypes"),
 //   	},
-//   	ImageIds: []RequestParametersItem{
+//   	ImageIds: &[]RequestParametersItem{
 //   		&RequestParametersItem{
-//   			ImageTag: []*string{
+//   			ImageTag: &[]*string{
 //   				jsii.String("imageTag"),
 //   			},
 //   		},
 //   	},
-//   	RegistryId: []*string{
+//   	RegistryId: &[]*string{
 //   		jsii.String("registryId"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
 //   }

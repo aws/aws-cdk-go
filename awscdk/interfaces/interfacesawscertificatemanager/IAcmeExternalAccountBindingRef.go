@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AcmeExternalAccountBinding.
-// Experimental.
 type IAcmeExternalAccountBindingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AcmeExternalAccountBinding resource.
-	// Experimental.
 	AcmeExternalAccountBindingRef() *AcmeExternalAccountBindingReference
 }
 

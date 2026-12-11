@@ -16,15 +16,15 @@ package awsconnect
 //   			AnswerSource: &EvaluationFormQuestionAutomationAnswerSourceProperty{
 //   				SourceType: jsii.String("sourceType"),
 //   			},
-//   			DefaultOptionRefIds: []*string{
+//   			DefaultOptionRefIds: &[]*string{
 //   				jsii.String("defaultOptionRefIds"),
 //   			},
-//   			Options: []interface{}{
+//   			Options: &[]interface{}{
 //   				&EvaluationFormMultiSelectQuestionAutomationOptionProperty{
 //   					RuleCategory: &MultiSelectQuestionRuleCategoryAutomationProperty{
 //   						Category: jsii.String("category"),
 //   						Condition: jsii.String("condition"),
-//   						OptionRefIds: []*string{
+//   						OptionRefIds: &[]*string{
 //   							jsii.String("optionRefIds"),
 //   						},
 //   					},
@@ -32,7 +32,7 @@ package awsconnect
 //   			},
 //   		},
 //   		DisplayAs: jsii.String("displayAs"),
-//   		Options: []interface{}{
+//   		Options: &[]interface{}{
 //   			&EvaluationFormMultiSelectQuestionOptionProperty{
 //   				AutomaticFail: jsii.Boolean(false),
 //   				AutomaticFailConfiguration: &AutomaticFailConfigurationProperty{
@@ -59,7 +59,7 @@ package awsconnect
 //   		},
 //   		MaxValue: jsii.Number(123),
 //   		MinValue: jsii.Number(123),
-//   		Options: []interface{}{
+//   		Options: &[]interface{}{
 //   			&EvaluationFormNumericQuestionOptionProperty{
 //   				AutomaticFail: jsii.Boolean(false),
 //   				AutomaticFailConfiguration: &AutomaticFailConfigurationProperty{
@@ -81,7 +81,7 @@ package awsconnect
 //   				SourceType: jsii.String("sourceType"),
 //   			},
 //   			DefaultOptionRefId: jsii.String("defaultOptionRefId"),
-//   			Options: []interface{}{
+//   			Options: &[]interface{}{
 //   				&EvaluationFormSingleSelectQuestionAutomationOptionProperty{
 //   					RuleCategory: &SingleSelectQuestionRuleCategoryAutomationProperty{
 //   						Category: jsii.String("category"),
@@ -92,7 +92,7 @@ package awsconnect
 //   			},
 //   		},
 //   		DisplayAs: jsii.String("displayAs"),
-//   		Options: []interface{}{
+//   		Options: &[]interface{}{
 //   			&EvaluationFormSingleSelectQuestionOptionProperty{
 //   				AutomaticFail: jsii.Boolean(false),
 //   				AutomaticFailConfiguration: &AutomaticFailConfigurationProperty{

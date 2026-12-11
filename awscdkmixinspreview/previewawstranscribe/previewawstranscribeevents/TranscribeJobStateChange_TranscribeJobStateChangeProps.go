@@ -13,20 +13,20 @@ import (
 //
 //   transcribeJobStateChangeProps := &TranscribeJobStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	TranscriptionJobName: []*string{
+//   	TranscriptionJobName: &[]*string{
 //   		jsii.String("transcriptionJobName"),
 //   	},
-//   	TranscriptionJobStatus: []*string{
+//   	TranscriptionJobStatus: &[]*string{
 //   		jsii.String("transcriptionJobStatus"),
 //   	},
 //   }

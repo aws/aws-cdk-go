@@ -22,7 +22,7 @@ import (
 //
 //   cfnVPCEConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_devicefarm.NewCfnVPCEConfigurationPropsMixin(&CfnVPCEConfigurationMixinProps{
 //   	ServiceDnsName: jsii.String("serviceDnsName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

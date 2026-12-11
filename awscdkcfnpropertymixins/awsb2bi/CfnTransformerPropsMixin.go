@@ -44,13 +44,13 @@ import (
 //   					SplitBy: jsii.String("splitBy"),
 //   				},
 //   				ValidationOptions: &X12ValidationOptionsProperty{
-//   					ValidationRules: []interface{}{
+//   					ValidationRules: &[]interface{}{
 //   						&X12ValidationRuleProperty{
 //   							CodeListValidationRule: &X12CodeListValidationRuleProperty{
-//   								CodesToAdd: []*string{
+//   								CodesToAdd: &[]*string{
 //   									jsii.String("codesToAdd"),
 //   								},
-//   								CodesToRemove: []*string{
+//   								CodesToRemove: &[]*string{
 //   									jsii.String("codesToRemove"),
 //   								},
 //   								ElementId: jsii.String("elementId"),
@@ -90,13 +90,13 @@ import (
 //   					SplitBy: jsii.String("splitBy"),
 //   				},
 //   				ValidationOptions: &X12ValidationOptionsProperty{
-//   					ValidationRules: []interface{}{
+//   					ValidationRules: &[]interface{}{
 //   						&X12ValidationRuleProperty{
 //   							CodeListValidationRule: &X12CodeListValidationRuleProperty{
-//   								CodesToAdd: []*string{
+//   								CodesToAdd: &[]*string{
 //   									jsii.String("codesToAdd"),
 //   								},
-//   								CodesToRemove: []*string{
+//   								CodesToRemove: &[]*string{
 //   									jsii.String("codesToRemove"),
 //   								},
 //   								ElementId: jsii.String("elementId"),
@@ -126,7 +126,7 @@ import (
 //   	SampleDocument: jsii.String("sampleDocument"),
 //   	SampleDocuments: &SampleDocumentsProperty{
 //   		BucketName: jsii.String("bucketName"),
-//   		Keys: []interface{}{
+//   		Keys: &[]interface{}{
 //   			&SampleDocumentKeysProperty{
 //   				Input: jsii.String("input"),
 //   				Output: jsii.String("output"),
@@ -134,7 +134,7 @@ import (
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -19,7 +19,7 @@ import (
 //   		RfRegion: jsii.String("rfRegion"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

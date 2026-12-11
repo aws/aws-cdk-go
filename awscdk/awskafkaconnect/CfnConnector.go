@@ -47,10 +47,10 @@ import (
 //   		ApacheKafkaCluster: &ApacheKafkaClusterProperty{
 //   			BootstrapServers: jsii.String("bootstrapServers"),
 //   			Vpc: &VpcProperty{
-//   				SecurityGroups: []*string{
+//   				SecurityGroups: &[]*string{
 //   					jsii.String("securityGroups"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
@@ -63,7 +63,7 @@ import (
 //   		EncryptionType: jsii.String("encryptionType"),
 //   	},
 //   	KafkaConnectVersion: jsii.String("kafkaConnectVersion"),
-//   	Plugins: []interface{}{
+//   	Plugins: &[]interface{}{
 //   		&PluginProperty{
 //   			CustomPlugin: &CustomPluginProperty{
 //   				CustomPluginArn: jsii.String("customPluginArn"),
@@ -99,7 +99,7 @@ import (
 //   		},
 //   	},
 //   	NetworkType: jsii.String("networkType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

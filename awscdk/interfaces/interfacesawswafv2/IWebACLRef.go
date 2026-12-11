@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WebACL.
-// Experimental.
 type IWebACLRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WebACL resource.
-	// Experimental.
 	WebAclRef() *WebACLReference
 }
 

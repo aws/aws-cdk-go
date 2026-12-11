@@ -15,7 +15,7 @@ import (
 //   cfnFirewallAllowLogsS3Props := &CfnFirewallAllowLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnFirewallAllowLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnFirewallAllowLogsRecordFields{
+//   	RecordFields: &[]CfnFirewallAllowLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnFirewallAllowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

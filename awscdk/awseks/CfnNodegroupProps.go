@@ -11,7 +11,7 @@ package awseks
 //   cfnNodegroupProps := &CfnNodegroupProps{
 //   	ClusterName: jsii.String("clusterName"),
 //   	NodeRole: jsii.String("nodeRole"),
-//   	Subnets: []interface{}{
+//   	Subnets: &[]interface{}{
 //   		jsii.String("subnets"),
 //   	},
 //
@@ -20,7 +20,7 @@ package awseks
 //   	CapacityType: jsii.String("capacityType"),
 //   	DiskSize: jsii.Number(123),
 //   	ForceUpdateEnabled: jsii.Boolean(false),
-//   	InstanceTypes: []*string{
+//   	InstanceTypes: &[]*string{
 //   		jsii.String("instanceTypes"),
 //   	},
 //   	Labels: map[string]*string{
@@ -38,7 +38,7 @@ package awseks
 //   		MaxParallelNodesRepairedPercentage: jsii.Number(123),
 //   		MaxUnhealthyNodeThresholdCount: jsii.Number(123),
 //   		MaxUnhealthyNodeThresholdPercentage: jsii.Number(123),
-//   		NodeRepairConfigOverrides: []interface{}{
+//   		NodeRepairConfigOverrides: &[]interface{}{
 //   			&NodeRepairConfigOverridesProperty{
 //   				MinRepairWaitTimeMins: jsii.Number(123),
 //   				NodeMonitoringCondition: jsii.String("nodeMonitoringCondition"),
@@ -52,7 +52,7 @@ package awseks
 //   		Ec2SshKey: jsii.String("ec2SshKey"),
 //
 //   		// the properties below are optional
-//   		SourceSecurityGroups: []*string{
+//   		SourceSecurityGroups: &[]*string{
 //   			jsii.String("sourceSecurityGroups"),
 //   		},
 //   	},
@@ -64,7 +64,7 @@ package awseks
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	Taints: []interface{}{
+//   	Taints: &[]interface{}{
 //   		&TaintProperty{
 //   			Effect: jsii.String("effect"),
 //   			Key: jsii.String("key"),

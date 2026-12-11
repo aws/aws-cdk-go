@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StorageProfile.
-// Experimental.
 type IStorageProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StorageProfile resource.
-	// Experimental.
 	StorageProfileRef() *StorageProfileReference
 }
 

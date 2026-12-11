@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   taskDetailsItem := &TaskDetailsItem{
-//   	Image: []*string{
+//   	Image: &[]*string{
 //   		jsii.String("image"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

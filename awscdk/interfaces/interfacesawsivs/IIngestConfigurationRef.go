@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IngestConfiguration.
-// Experimental.
 type IIngestConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IngestConfiguration resource.
-	// Experimental.
 	IngestConfigurationRef() *IngestConfigurationReference
 }
 

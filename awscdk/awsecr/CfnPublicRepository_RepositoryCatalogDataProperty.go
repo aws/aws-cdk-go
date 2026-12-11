@@ -12,10 +12,10 @@ package awsecr
 //
 //   repositoryCatalogDataProperty := &RepositoryCatalogDataProperty{
 //   	AboutText: jsii.String("aboutText"),
-//   	Architectures: []*string{
+//   	Architectures: &[]*string{
 //   		jsii.String("architectures"),
 //   	},
-//   	OperatingSystems: []*string{
+//   	OperatingSystems: &[]*string{
 //   		jsii.String("operatingSystems"),
 //   	},
 //   	RepositoryDescription: jsii.String("repositoryDescription"),

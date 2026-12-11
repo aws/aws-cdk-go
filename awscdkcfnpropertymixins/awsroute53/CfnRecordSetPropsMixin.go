@@ -30,6 +30,10 @@ import (
 //   		EvaluateTargetHealth: jsii.Boolean(false),
 //   		HostedZoneId: jsii.String("hostedZoneId"),
 //   	},
+//   	AzAffinity: &AZAffinityProperty{
+//   		LocationId: jsii.String("locationId"),
+//   		LocationType: jsii.String("locationType"),
+//   	},
 //   	CidrRoutingConfig: &CidrRoutingConfigProperty{
 //   		CollectionId: jsii.String("collectionId"),
 //   		LocationName: jsii.String("locationName"),
@@ -47,7 +51,7 @@ import (
 //   	MultiValueAnswer: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
 //   	Region: jsii.String("region"),
-//   	ResourceRecords: []*string{
+//   	ResourceRecords: &[]*string{
 //   		jsii.String("resourceRecords"),
 //   	},
 //   	SetIdentifier: jsii.String("setIdentifier"),

@@ -22,10 +22,10 @@ import (
 //   	Gateway: gateway,
 //   	RestApi: api,
 //   	ApiGatewayToolConfiguration: &ApiGatewayToolConfiguration{
-//   		ToolFilters: []ApiGatewayToolFilter{
+//   		ToolFilters: &[]ApiGatewayToolFilter{
 //   			&ApiGatewayToolFilter{
 //   				FilterPath: jsii.String("/pets/*"),
-//   				Methods: []ApiGatewayHttpMethod{
+//   				Methods: &[]ApiGatewayHttpMethod{
 //   					agentcore.ApiGatewayHttpMethod_GET(),
 //   					agentcore.ApiGatewayHttpMethod_POST(),
 //   				},
@@ -33,10 +33,10 @@ import (
 //   		},
 //   	},
 //   	MetadataConfiguration: &MetadataConfiguration{
-//   		AllowedRequestHeaders: []*string{
+//   		AllowedRequestHeaders: &[]*string{
 //   			jsii.String("X-User-Id"),
 //   		},
-//   		AllowedQueryParameters: []*string{
+//   		AllowedQueryParameters: &[]*string{
 //   			jsii.String("limit"),
 //   		},
 //   	},

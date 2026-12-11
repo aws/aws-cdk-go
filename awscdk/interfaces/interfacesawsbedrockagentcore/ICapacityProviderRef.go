@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CapacityProvider.
-// Experimental.
 type ICapacityProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CapacityProvider resource.
-	// Experimental.
 	CapacityProviderRef() *CapacityProviderReference
 }
 

@@ -38,7 +38,7 @@ package awsdatazone
 //   	},
 //   	CreateProjectFromProjectProfile: &CreateProjectFromProjectProfilePolicyGrantDetailProperty{
 //   		IncludeChildDomainUnits: jsii.Boolean(false),
-//   		ProjectProfiles: []*string{
+//   		ProjectProfiles: &[]*string{
 //   			jsii.String("projectProfiles"),
 //   		},
 //   	},

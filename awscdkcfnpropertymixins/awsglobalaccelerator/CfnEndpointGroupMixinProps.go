@@ -9,7 +9,7 @@ package awsglobalaccelerator
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnEndpointGroupMixinProps := &CfnEndpointGroupMixinProps{
-//   	EndpointConfigurations: []interface{}{
+//   	EndpointConfigurations: &[]interface{}{
 //   		&EndpointConfigurationProperty{
 //   			AttachmentArn: jsii.String("attachmentArn"),
 //   			ClientIpPreservationEnabled: jsii.Boolean(false),
@@ -23,7 +23,7 @@ package awsglobalaccelerator
 //   	HealthCheckPort: jsii.Number(123),
 //   	HealthCheckProtocol: jsii.String("healthCheckProtocol"),
 //   	ListenerArn: jsii.String("listenerArn"),
-//   	PortOverrides: []interface{}{
+//   	PortOverrides: &[]interface{}{
 //   		&PortOverrideProperty{
 //   			EndpointPort: jsii.Number(123),
 //   			ListenerPort: jsii.Number(123),

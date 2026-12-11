@@ -10,7 +10,7 @@ package awssecurityhub
 //
 //   azureScopeConfigurationProperty := &AzureScopeConfigurationProperty{
 //   	ScopeType: jsii.String("scopeType"),
-//   	ScopeValues: []*string{
+//   	ScopeValues: &[]*string{
 //   		jsii.String("scopeValues"),
 //   	},
 //   }

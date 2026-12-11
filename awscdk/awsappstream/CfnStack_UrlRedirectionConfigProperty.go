@@ -12,10 +12,10 @@ package awsappstream
 //   	Enabled: jsii.Boolean(false),
 //
 //   	// the properties below are optional
-//   	AllowedUrls: []*string{
+//   	AllowedUrls: &[]*string{
 //   		jsii.String("allowedUrls"),
 //   	},
-//   	DeniedUrls: []*string{
+//   	DeniedUrls: &[]*string{
 //   		jsii.String("deniedUrls"),
 //   	},
 //   }

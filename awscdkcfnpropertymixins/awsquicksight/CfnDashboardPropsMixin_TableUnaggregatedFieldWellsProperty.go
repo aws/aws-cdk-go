@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   tableUnaggregatedFieldWellsProperty := &TableUnaggregatedFieldWellsProperty{
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&UnaggregatedFieldProperty{
 //   			Column: &ColumnIdentifierProperty{
 //   				ColumnName: jsii.String("columnName"),

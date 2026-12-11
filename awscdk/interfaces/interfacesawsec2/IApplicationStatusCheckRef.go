@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationStatusCheck.
-// Experimental.
 type IApplicationStatusCheckRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationStatusCheck resource.
-	// Experimental.
 	ApplicationStatusCheckRef() *ApplicationStatusCheckReference
 }
 

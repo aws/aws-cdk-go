@@ -21,7 +21,7 @@ import (
 //   cfnService := awscdk.Aws_servicediscovery.NewCfnService(this, jsii.String("MyCfnService"), &CfnServiceProps{
 //   	Description: jsii.String("description"),
 //   	DnsConfig: &DnsConfigProperty{
-//   		DnsRecords: []interface{}{
+//   		DnsRecords: &[]interface{}{
 //   			&DnsRecordProperty{
 //   				Ttl: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -47,7 +47,7 @@ import (
 //   	ServiceAttributes: map[string]*string{
 //   		"serviceAttributesKey": jsii.String("serviceAttributes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

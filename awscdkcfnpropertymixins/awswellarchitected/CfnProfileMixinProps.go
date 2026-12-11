@@ -14,15 +14,15 @@ import (
 //   cfnProfileMixinProps := &CfnProfileMixinProps{
 //   	ProfileDescription: jsii.String("profileDescription"),
 //   	ProfileName: jsii.String("profileName"),
-//   	ProfileQuestions: []interface{}{
+//   	ProfileQuestions: &[]interface{}{
 //   		&ProfileQuestionUpdateProperty{
 //   			QuestionId: jsii.String("questionId"),
-//   			SelectedChoiceIds: []*string{
+//   			SelectedChoiceIds: &[]*string{
 //   				jsii.String("selectedChoiceIds"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

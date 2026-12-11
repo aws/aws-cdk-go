@@ -9,13 +9,13 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   additionalInfoItem1 := &AdditionalInfoItem1{
-//   	AccessKeyId: []*string{
+//   	AccessKeyId: &[]*string{
 //   		jsii.String("accessKeyId"),
 //   	},
-//   	IpAddressV4: []*string{
+//   	IpAddressV4: &[]*string{
 //   		jsii.String("ipAddressV4"),
 //   	},
-//   	PrincipalId: []*string{
+//   	PrincipalId: &[]*string{
 //   		jsii.String("principalId"),
 //   	},
 //   }

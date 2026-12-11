@@ -25,7 +25,7 @@ import (
 //   var cluster Cluster
 //
 //   accessEntry := awscdk.Aws_eks_v2.NewAccessEntry(this, jsii.String("MyAccessEntry"), &AccessEntryProps{
-//   	AccessPolicies: []IAccessPolicy{
+//   	AccessPolicies: &[]IAccessPolicy{
 //   		accessPolicy,
 //   	},
 //   	Cluster: cluster,

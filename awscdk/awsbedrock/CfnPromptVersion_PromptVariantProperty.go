@@ -17,9 +17,9 @@ package awsbedrock
 //   	Name: jsii.String("name"),
 //   	TemplateConfiguration: &PromptTemplateConfigurationProperty{
 //   		Chat: &ChatPromptTemplateConfigurationProperty{
-//   			Messages: []interface{}{
+//   			Messages: &[]interface{}{
 //   				&MessageProperty{
-//   					Content: []interface{}{
+//   					Content: &[]interface{}{
 //   						&ContentBlockProperty{
 //   							CachePoint: &CachePointBlockProperty{
 //   								Type: jsii.String("type"),
@@ -32,12 +32,12 @@ package awsbedrock
 //   			},
 //
 //   			// the properties below are optional
-//   			InputVariables: []interface{}{
+//   			InputVariables: &[]interface{}{
 //   				&PromptInputVariableProperty{
 //   					Name: jsii.String("name"),
 //   				},
 //   			},
-//   			System: []interface{}{
+//   			System: &[]interface{}{
 //   				&SystemContentBlockProperty{
 //   					CachePoint: &CachePointBlockProperty{
 //   						Type: jsii.String("type"),
@@ -46,7 +46,7 @@ package awsbedrock
 //   				},
 //   			},
 //   			ToolConfiguration: &ToolConfigurationProperty{
-//   				Tools: []interface{}{
+//   				Tools: &[]interface{}{
 //   					&ToolProperty{
 //   						CachePoint: &CachePointBlockProperty{
 //   							Type: jsii.String("type"),
@@ -80,7 +80,7 @@ package awsbedrock
 //   			CachePoint: &CachePointBlockProperty{
 //   				Type: jsii.String("type"),
 //   			},
-//   			InputVariables: []interface{}{
+//   			InputVariables: &[]interface{}{
 //   				&PromptInputVariableProperty{
 //   					Name: jsii.String("name"),
 //   				},
@@ -99,14 +99,14 @@ package awsbedrock
 //   	InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   		Text: &PromptModelInferenceConfigurationProperty{
 //   			MaxTokens: jsii.Number(123),
-//   			StopSequences: []*string{
+//   			StopSequences: &[]*string{
 //   				jsii.String("stopSequences"),
 //   			},
 //   			Temperature: jsii.Number(123),
 //   			TopP: jsii.Number(123),
 //   		},
 //   	},
-//   	Metadata: []interface{}{
+//   	Metadata: &[]interface{}{
 //   		&PromptMetadataEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

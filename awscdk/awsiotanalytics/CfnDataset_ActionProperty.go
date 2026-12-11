@@ -21,7 +21,7 @@ package awsiotanalytics
 //   		},
 //
 //   		// the properties below are optional
-//   		Variables: []interface{}{
+//   		Variables: &[]interface{}{
 //   			&VariableProperty{
 //   				VariableName: jsii.String("variableName"),
 //
@@ -41,7 +41,7 @@ package awsiotanalytics
 //   		SqlQuery: jsii.String("sqlQuery"),
 //
 //   		// the properties below are optional
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				DeltaTime: &DeltaTimeProperty{
 //   					OffsetSeconds: jsii.Number(123),

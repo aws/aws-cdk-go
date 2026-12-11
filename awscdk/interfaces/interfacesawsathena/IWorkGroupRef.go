@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkGroup.
-// Experimental.
 type IWorkGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkGroup resource.
-	// Experimental.
 	WorkGroupRef() *WorkGroupReference
 }
 

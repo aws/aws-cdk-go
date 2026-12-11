@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   geoLocation1 := &GeoLocation1{
-//   	Lat: []*string{
+//   	Lat: &[]*string{
 //   		jsii.String("lat"),
 //   	},
-//   	Lon: []*string{
+//   	Lon: &[]*string{
 //   		jsii.String("lon"),
 //   	},
 //   }

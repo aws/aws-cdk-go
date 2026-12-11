@@ -15,7 +15,7 @@ package awscloudfront
 //   		Arn: jsii.String("arn"),
 //   	},
 //   	GeoRestrictions: &GeoRestrictionCustomizationProperty{
-//   		Locations: []*string{
+//   		Locations: &[]*string{
 //   			jsii.String("locations"),
 //   		},
 //   		RestrictionType: jsii.String("restrictionType"),

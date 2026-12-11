@@ -7,10 +7,10 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   transitGatewayConfigurationProperty := &TransitGatewayConfigurationProperty{
-//   	AvailabilityZoneIds: []*string{
+//   	AvailabilityZoneIds: &[]*string{
 //   		jsii.String("availabilityZoneIds"),
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	TransitGatewayId: jsii.String("transitGatewayId"),

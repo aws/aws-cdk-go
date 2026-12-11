@@ -14,7 +14,7 @@ import (
 //
 //
 //   medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-//   	Inputs: []InputAttachment{
+//   	Inputs: &[]InputAttachment{
 //   		&InputAttachment{
 //   			Input: *Input,
 //   		},
@@ -27,15 +27,15 @@ import (
 //   		State: medialive.BlackoutSlateState_ENABLED(),
 //   		Image: medialive.FileLocation_*FromBucket(bucket, jsii.String("slates/blackout.png")),
 //   	},
-//   	OutputGroups: []OutputGroupConfiguration{
+//   	OutputGroups: &[]OutputGroupConfiguration{
 //   		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   			Name: jsii.String("hls"),
-//   			Destinations: []OutputDestination{
+//   			Destinations: &[]OutputDestination{
 //   				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 //   			},
-//   			Outputs: []HlsOutputDefinition{
+//   			Outputs: &[]HlsOutputDefinition{
 //   				&HlsOutputDefinition{
-//   					Encodes: []EncodeConfiguration{
+//   					Encodes: &[]EncodeConfiguration{
 //   						video,
 //   					},
 //   					OutputName: jsii.String("hls_out"),

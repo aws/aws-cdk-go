@@ -39,7 +39,6 @@ type StageProps struct {
 	//
 	// Example:
 	//   // Use a concrete account and region to deploy this Stage to
-	//   // Use a concrete account and region to deploy this Stage to
 	//   awscdk.NewStage(app, jsii.String("Stage1"), &StageProps{
 	//   	Env: &Environment{
 	//   		Account: jsii.String("123456789012"),
@@ -47,7 +46,6 @@ type StageProps struct {
 	//   	},
 	//   })
 	//
-	//   // Use the CLI's current credentials to determine the target environment
 	//   // Use the CLI's current credentials to determine the target environment
 	//   awscdk.NewStage(app, jsii.String("Stage2"), &StageProps{
 	//   	Env: &Environment{

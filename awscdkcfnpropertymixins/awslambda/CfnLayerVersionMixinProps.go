@@ -9,10 +9,10 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnLayerVersionMixinProps := &CfnLayerVersionMixinProps{
-//   	CompatibleArchitectures: []*string{
+//   	CompatibleArchitectures: &[]*string{
 //   		jsii.String("compatibleArchitectures"),
 //   	},
-//   	CompatibleRuntimes: []*string{
+//   	CompatibleRuntimes: &[]*string{
 //   		jsii.String("compatibleRuntimes"),
 //   	},
 //   	Content: &ContentProperty{

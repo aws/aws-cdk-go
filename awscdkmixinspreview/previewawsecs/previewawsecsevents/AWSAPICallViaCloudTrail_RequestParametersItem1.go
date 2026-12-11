@@ -11,16 +11,16 @@ package previewawsecsevents
 //   var networkBindings interface{}
 //
 //   requestParametersItem1 := &RequestParametersItem1{
-//   	ContainerName: []*string{
+//   	ContainerName: &[]*string{
 //   		jsii.String("containerName"),
 //   	},
-//   	ExitCode: []*string{
+//   	ExitCode: &[]*string{
 //   		jsii.String("exitCode"),
 //   	},
-//   	NetworkBindings: []interface{}{
+//   	NetworkBindings: &[]interface{}{
 //   		networkBindings,
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

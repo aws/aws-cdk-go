@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WebApp.
-// Experimental.
 type IWebAppRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WebApp resource.
-	// Experimental.
 	WebAppRef() *WebAppReference
 }
 

@@ -14,8 +14,8 @@ package awsarcregionswitch
 //   	RegionAndRoutingControls: map[string]interface{}{
 //   		"regionAndRoutingControlsKey": []interface{}{
 //   			&ArcRoutingControlStateProperty{
-//   				"routingControlArn": jsii.String("routingControlArn"),
-//   				"state": jsii.String("state"),
+//   				RoutingControlArn: jsii.String("routingControlArn"),
+//   				State: jsii.String("state"),
 //   			},
 //   		},
 //   	},

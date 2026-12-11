@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceProfile.
-// Experimental.
 type IServiceProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceProfile resource.
-	// Experimental.
 	ServiceProfileRef() *ServiceProfileReference
 }
 

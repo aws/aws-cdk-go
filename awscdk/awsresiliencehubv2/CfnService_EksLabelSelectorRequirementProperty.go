@@ -15,7 +15,7 @@ package awsresiliencehubv2
 //   	Operator: jsii.String("operator"),
 //
 //   	// the properties below are optional
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

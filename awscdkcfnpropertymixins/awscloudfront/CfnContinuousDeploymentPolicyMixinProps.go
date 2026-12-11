@@ -22,7 +22,7 @@ package awscloudfront
 //   			},
 //   			Weight: jsii.Number(123),
 //   		},
-//   		StagingDistributionDnsNames: []*string{
+//   		StagingDistributionDnsNames: &[]*string{
 //   			jsii.String("stagingDistributionDnsNames"),
 //   		},
 //   		TrafficConfig: &TrafficConfigProperty{

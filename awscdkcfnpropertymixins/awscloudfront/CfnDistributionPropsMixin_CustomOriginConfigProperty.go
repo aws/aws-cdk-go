@@ -14,13 +14,14 @@ package awscloudfront
 //   	HttpPort: jsii.Number(123),
 //   	HttpsPort: jsii.Number(123),
 //   	IpAddressType: jsii.String("ipAddressType"),
+//   	OriginHttpVersion: jsii.String("originHttpVersion"),
 //   	OriginKeepaliveTimeout: jsii.Number(123),
 //   	OriginMtlsConfig: &OriginMtlsConfigProperty{
 //   		ClientCertificateArn: jsii.String("clientCertificateArn"),
 //   	},
 //   	OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
 //   	OriginReadTimeout: jsii.Number(123),
-//   	OriginSslProtocols: []*string{
+//   	OriginSslProtocols: &[]*string{
 //   		jsii.String("originSslProtocols"),
 //   	},
 //   }
@@ -50,6 +51,9 @@ type CfnDistributionPropsMixin_CustomOriginConfigProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cloudfront-distribution-customoriginconfig.html#cfn-cloudfront-distribution-customoriginconfig-ipaddresstype
 	//
 	IpAddressType *string `field:"optional" json:"ipAddressType" yaml:"ipAddressType"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cloudfront-distribution-customoriginconfig.html#cfn-cloudfront-distribution-customoriginconfig-originhttpversion
+	//
+	OriginHttpVersion *string `field:"optional" json:"originHttpVersion" yaml:"originHttpVersion"`
 	// Specifies how long, in seconds, CloudFront persists its connection to the origin.
 	//
 	// The minimum timeout is 1 second, the maximum is 120 seconds, and the default (if you don't specify otherwise) is 5 seconds.

@@ -25,20 +25,20 @@ import (
 //   cfnDBProxyEndpoint := awscdk.Aws_rds.NewCfnDBProxyEndpoint(this, jsii.String("MyCfnDBProxyEndpoint"), &CfnDBProxyEndpointProps{
 //   	DbProxyEndpointName: jsii.String("dbProxyEndpointName"),
 //   	DbProxyName: jsii.String("dbProxyName"),
-//   	VpcSubnetIds: []interface{}{
+//   	VpcSubnetIds: &[]interface{}{
 //   		jsii.String("vpcSubnetIds"),
 //   	},
 //
 //   	// the properties below are optional
 //   	EndpointNetworkType: jsii.String("endpointNetworkType"),
-//   	Tags: []TagFormatProperty{
+//   	Tags: &[]TagFormatProperty{
 //   		&TagFormatProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TargetRole: jsii.String("targetRole"),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   })

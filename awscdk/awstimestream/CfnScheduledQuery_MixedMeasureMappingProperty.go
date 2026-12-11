@@ -13,7 +13,7 @@ package awstimestream
 //
 //   	// the properties below are optional
 //   	MeasureName: jsii.String("measureName"),
-//   	MultiMeasureAttributeMappings: []interface{}{
+//   	MultiMeasureAttributeMappings: &[]interface{}{
 //   		&MultiMeasureAttributeMappingProperty{
 //   			MeasureValueType: jsii.String("measureValueType"),
 //   			SourceColumn: jsii.String("sourceColumn"),

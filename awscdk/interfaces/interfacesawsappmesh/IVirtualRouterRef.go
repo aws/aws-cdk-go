@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VirtualRouter.
-// Experimental.
 type IVirtualRouterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VirtualRouter resource.
-	// Experimental.
 	VirtualRouterRef() *VirtualRouterReference
 }
 

@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   tagColumnOperationProperty := &TagColumnOperationProperty{
 //   	ColumnName: jsii.String("columnName"),
-//   	Tags: []ColumnTagProperty{
+//   	Tags: &[]ColumnTagProperty{
 //   		&ColumnTagProperty{
 //   			ColumnDescription: &ColumnDescriptionProperty{
 //   				Text: jsii.String("text"),

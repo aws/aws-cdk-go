@@ -10,9 +10,9 @@ package awss3tables
 //
 //   replicationConfigurationProperty := &ReplicationConfigurationProperty{
 //   	Role: jsii.String("role"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ReplicationRuleProperty{
-//   			Destinations: []interface{}{
+//   			Destinations: &[]interface{}{
 //   				&ReplicationDestinationProperty{
 //   					DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
 //   				},

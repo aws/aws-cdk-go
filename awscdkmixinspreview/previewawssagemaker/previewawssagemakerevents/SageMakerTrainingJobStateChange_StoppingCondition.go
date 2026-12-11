@@ -9,7 +9,7 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   stoppingCondition := &StoppingCondition{
-//   	MaxRuntimeInSeconds: []*string{
+//   	MaxRuntimeInSeconds: &[]*string{
 //   		jsii.String("maxRuntimeInSeconds"),
 //   	},
 //   }

@@ -15,7 +15,7 @@ package awswafv2
 //   aWSManagedRulesAntiDDoSRuleSetProperty := &AWSManagedRulesAntiDDoSRuleSetProperty{
 //   	ClientSideActionConfig: &ClientSideActionConfigProperty{
 //   		Challenge: &ClientSideActionProperty{
-//   			ExemptUriRegularExpressions: []interface{}{
+//   			ExemptUriRegularExpressions: &[]interface{}{
 //   				&RegexProperty{
 //   					RegexString: jsii.String("regexString"),
 //   				},

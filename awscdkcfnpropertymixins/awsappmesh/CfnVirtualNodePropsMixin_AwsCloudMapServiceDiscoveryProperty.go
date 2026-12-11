@@ -11,7 +11,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   awsCloudMapServiceDiscoveryProperty := &AwsCloudMapServiceDiscoveryProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&AwsCloudMapInstanceAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

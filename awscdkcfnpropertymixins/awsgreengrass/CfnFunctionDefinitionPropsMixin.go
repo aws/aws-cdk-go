@@ -41,7 +41,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		Functions: []interface{}{
+//   		Functions: &[]interface{}{
 //   			&FunctionProperty{
 //   				FunctionArn: jsii.String("functionArn"),
 //   				FunctionConfiguration: &FunctionConfigurationProperty{
@@ -55,7 +55,7 @@ import (
 //   								Uid: jsii.Number(123),
 //   							},
 //   						},
-//   						ResourceAccessPolicies: []interface{}{
+//   						ResourceAccessPolicies: &[]interface{}{
 //   							&ResourceAccessPolicyProperty{
 //   								Permission: jsii.String("permission"),
 //   								ResourceId: jsii.String("resourceId"),

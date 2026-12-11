@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InfluxDBCluster.
-// Experimental.
 type IInfluxDBClusterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InfluxDBCluster resource.
-	// Experimental.
 	InfluxDbClusterRef() *InfluxDBClusterReference
 }
 

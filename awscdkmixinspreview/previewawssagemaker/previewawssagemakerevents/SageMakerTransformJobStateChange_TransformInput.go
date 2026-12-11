@@ -9,23 +9,23 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   transformInput := &TransformInput{
-//   	CompressionType: []*string{
+//   	CompressionType: &[]*string{
 //   		jsii.String("compressionType"),
 //   	},
-//   	ContentType: []*string{
+//   	ContentType: &[]*string{
 //   		jsii.String("contentType"),
 //   	},
 //   	DataSource: &DataSource{
 //   		S3DataSource: &S3DataSource{
-//   			S3DataType: []*string{
+//   			S3DataType: &[]*string{
 //   				jsii.String("s3DataType"),
 //   			},
-//   			S3Uri: []*string{
+//   			S3Uri: &[]*string{
 //   				jsii.String("s3Uri"),
 //   			},
 //   		},
 //   	},
-//   	SplitType: []*string{
+//   	SplitType: &[]*string{
 //   		jsii.String("splitType"),
 //   	},
 //   }

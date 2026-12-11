@@ -10,13 +10,13 @@ package awscleanrooms
 //
 //   analysisRuleListProperty := &AnalysisRuleListProperty{
 //   	AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   	AllowedJoinOperators: []*string{
+//   	AllowedJoinOperators: &[]*string{
 //   		jsii.String("allowedJoinOperators"),
 //   	},
-//   	JoinColumns: []*string{
+//   	JoinColumns: &[]*string{
 //   		jsii.String("joinColumns"),
 //   	},
-//   	ListColumns: []*string{
+//   	ListColumns: &[]*string{
 //   		jsii.String("listColumns"),
 //   	},
 //   }

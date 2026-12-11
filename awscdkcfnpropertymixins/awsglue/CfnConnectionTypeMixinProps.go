@@ -13,9 +13,9 @@ import (
 //
 //   cfnConnectionTypeMixinProps := &CfnConnectionTypeMixinProps{
 //   	ConnectionProperties: &ConnectionPropertiesConfigurationProperty{
-//   		AdditionalRequestParameters: []interface{}{
+//   		AdditionalRequestParameters: &[]interface{}{
 //   			&ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -27,7 +27,7 @@ import (
 //   			},
 //   		},
 //   		Url: &ConnectorPropertyProperty{
-//   			AllowedValues: []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
 //   			DefaultValue: jsii.String("defaultValue"),
@@ -40,7 +40,7 @@ import (
 //   	},
 //   	ConnectionType: jsii.String("connectionType"),
 //   	ConnectorAuthenticationConfiguration: &ConnectorAuthenticationConfigurationProperty{
-//   		AuthenticationTypes: []*string{
+//   		AuthenticationTypes: &[]*string{
 //   			jsii.String("authenticationTypes"),
 //   		},
 //   		BasicAuthenticationProperties: &BasicAuthenticationPropertiesProperty{
@@ -60,7 +60,7 @@ import (
 //   			},
 //   		},
 //   		CustomAuthenticationProperties: &CustomAuthenticationPropertiesProperty{
-//   			AuthenticationParameters: []interface{}{
+//   			AuthenticationParameters: &[]interface{}{
 //   				&SecretConnectorPropertyProperty{
 //   					KeyOverride: jsii.String("keyOverride"),
 //   					Name: jsii.String("name"),
@@ -73,7 +73,7 @@ import (
 //   		OAuth2Properties: &ConnectorOAuth2PropertiesProperty{
 //   			AuthorizationCodeProperties: &ConnectorAuthorizationCodePropertiesProperty{
 //   				AuthorizationCode: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -84,7 +84,7 @@ import (
 //   					Required: jsii.Boolean(false),
 //   				},
 //   				AuthorizationCodeUrl: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -110,7 +110,7 @@ import (
 //   				},
 //   				ContentType: jsii.String("contentType"),
 //   				Prompt: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -121,7 +121,7 @@ import (
 //   					Required: jsii.Boolean(false),
 //   				},
 //   				RedirectUri: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -133,7 +133,7 @@ import (
 //   				},
 //   				RequestMethod: jsii.String("requestMethod"),
 //   				Scope: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -144,7 +144,7 @@ import (
 //   					Required: jsii.Boolean(false),
 //   				},
 //   				TokenUrl: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -154,9 +154,9 @@ import (
 //   					PropertyType: jsii.String("propertyType"),
 //   					Required: jsii.Boolean(false),
 //   				},
-//   				TokenUrlParameters: []interface{}{
+//   				TokenUrlParameters: &[]interface{}{
 //   					&ConnectorPropertyProperty{
-//   						AllowedValues: []*string{
+//   						AllowedValues: &[]*string{
 //   							jsii.String("allowedValues"),
 //   						},
 //   						DefaultValue: jsii.String("defaultValue"),
@@ -186,7 +186,7 @@ import (
 //   				ContentType: jsii.String("contentType"),
 //   				RequestMethod: jsii.String("requestMethod"),
 //   				Scope: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -197,7 +197,7 @@ import (
 //   					Required: jsii.Boolean(false),
 //   				},
 //   				TokenUrl: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -207,9 +207,9 @@ import (
 //   					PropertyType: jsii.String("propertyType"),
 //   					Required: jsii.Boolean(false),
 //   				},
-//   				TokenUrlParameters: []interface{}{
+//   				TokenUrlParameters: &[]interface{}{
 //   					&ConnectorPropertyProperty{
-//   						AllowedValues: []*string{
+//   						AllowedValues: &[]*string{
 //   							jsii.String("allowedValues"),
 //   						},
 //   						DefaultValue: jsii.String("defaultValue"),
@@ -232,7 +232,7 @@ import (
 //   				},
 //   				RequestMethod: jsii.String("requestMethod"),
 //   				TokenUrl: &ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -242,9 +242,9 @@ import (
 //   					PropertyType: jsii.String("propertyType"),
 //   					Required: jsii.Boolean(false),
 //   				},
-//   				TokenUrlParameters: []interface{}{
+//   				TokenUrlParameters: &[]interface{}{
 //   					&ConnectorPropertyProperty{
-//   						AllowedValues: []*string{
+//   						AllowedValues: &[]*string{
 //   							jsii.String("allowedValues"),
 //   						},
 //   						DefaultValue: jsii.String("defaultValue"),
@@ -264,108 +264,108 @@ import (
 //   	RestConfiguration: &RestConfigurationProperty{
 //   		EntityConfigurations: map[string]interface{}{
 //   			"entityConfigurationsKey": &EntityConfigurationProperty{
-//   				"schema": map[string]interface{}{
+//   				Schema: map[string]interface{}{
 //   					"schemaKey": &FieldDefinitionProperty{
-//   						"fieldDataType": jsii.String("fieldDataType"),
-//   						"filterOverrides": &FilterOverridesProperty{
-//   							"betweenConfiguration": &BetweenConfigurationProperty{
-//   								"highBoundKey": jsii.String("highBoundKey"),
-//   								"lowBoundKey": jsii.String("lowBoundKey"),
-//   								"template": jsii.String("template"),
+//   						FieldDataType: jsii.String("fieldDataType"),
+//   						FilterOverrides: &FilterOverridesProperty{
+//   							BetweenConfiguration: &BetweenConfigurationProperty{
+//   								HighBoundKey: jsii.String("highBoundKey"),
+//   								LowBoundKey: jsii.String("lowBoundKey"),
+//   								Template: jsii.String("template"),
 //   							},
-//   							"dateTimeFormat": jsii.String("dateTimeFormat"),
-//   							"fieldName": jsii.String("fieldName"),
-//   							"operatorMappings": map[string]*string{
+//   							DateTimeFormat: jsii.String("dateTimeFormat"),
+//   							FieldName: jsii.String("fieldName"),
+//   							OperatorMappings: map[string]*string{
 //   								"operatorMappingsKey": jsii.String("operatorMappings"),
 //   							},
 //   						},
-//   						"isNullable": jsii.Boolean(false),
-//   						"isOrderable": jsii.Boolean(false),
-//   						"isPartitionable": jsii.Boolean(false),
-//   						"isQueryable": jsii.Boolean(false),
-//   						"name": jsii.String("name"),
-//   						"responseDateFormat": jsii.String("responseDateFormat"),
+//   						IsNullable: jsii.Boolean(false),
+//   						IsOrderable: jsii.Boolean(false),
+//   						IsPartitionable: jsii.Boolean(false),
+//   						IsQueryable: jsii.Boolean(false),
+//   						Name: jsii.String("name"),
+//   						ResponseDateFormat: jsii.String("responseDateFormat"),
 //   					},
 //   				},
-//   				"sourceConfiguration": &SourceConfigurationProperty{
-//   					"filterConfiguration": &FilterConfigurationProperty{
-//   						"betweenConfiguration": &BetweenConfigurationProperty{
-//   							"highBoundKey": jsii.String("highBoundKey"),
-//   							"lowBoundKey": jsii.String("lowBoundKey"),
-//   							"template": jsii.String("template"),
+//   				SourceConfiguration: &SourceConfigurationProperty{
+//   					FilterConfiguration: &FilterConfigurationProperty{
+//   						BetweenConfiguration: &BetweenConfigurationProperty{
+//   							HighBoundKey: jsii.String("highBoundKey"),
+//   							LowBoundKey: jsii.String("lowBoundKey"),
+//   							Template: jsii.String("template"),
 //   						},
-//   						"dateTimeFormat": jsii.String("dateTimeFormat"),
-//   						"filterMode": jsii.String("filterMode"),
-//   						"filterStringConfiguration": &FilterStringConfigurationProperty{
-//   							"queryParameterName": jsii.String("queryParameterName"),
-//   							"quoteCharacter": jsii.String("quoteCharacter"),
-//   							"quoteStringValues": jsii.Boolean(false),
+//   						DateTimeFormat: jsii.String("dateTimeFormat"),
+//   						FilterMode: jsii.String("filterMode"),
+//   						FilterStringConfiguration: &FilterStringConfigurationProperty{
+//   							QueryParameterName: jsii.String("queryParameterName"),
+//   							QuoteCharacter: jsii.String("quoteCharacter"),
+//   							QuoteStringValues: jsii.Boolean(false),
 //   						},
-//   						"operatorMappings": map[string]*string{
+//   						OperatorMappings: map[string]*string{
 //   							"operatorMappingsKey": jsii.String("operatorMappings"),
 //   						},
-//   						"stripQuotes": jsii.Boolean(false),
+//   						StripQuotes: jsii.Boolean(false),
 //   					},
-//   					"paginationConfiguration": &PaginationConfigurationProperty{
-//   						"cursorConfiguration": &CursorConfigurationProperty{
-//   							"limitParameter": &ExtractedParameterProperty{
-//   								"defaultValue": jsii.String("defaultValue"),
-//   								"key": jsii.String("key"),
-//   								"propertyLocation": jsii.String("propertyLocation"),
-//   								"value": &ResponseExtractionMappingProperty{
-//   									"contentPath": jsii.String("contentPath"),
-//   									"headerKey": jsii.String("headerKey"),
+//   					PaginationConfiguration: &PaginationConfigurationProperty{
+//   						CursorConfiguration: &CursorConfigurationProperty{
+//   							LimitParameter: &ExtractedParameterProperty{
+//   								DefaultValue: jsii.String("defaultValue"),
+//   								Key: jsii.String("key"),
+//   								PropertyLocation: jsii.String("propertyLocation"),
+//   								Value: &ResponseExtractionMappingProperty{
+//   									ContentPath: jsii.String("contentPath"),
+//   									HeaderKey: jsii.String("headerKey"),
 //   								},
 //   							},
-//   							"nextPage": &ExtractedParameterProperty{
-//   								"defaultValue": jsii.String("defaultValue"),
-//   								"key": jsii.String("key"),
-//   								"propertyLocation": jsii.String("propertyLocation"),
-//   								"value": &ResponseExtractionMappingProperty{
-//   									"contentPath": jsii.String("contentPath"),
-//   									"headerKey": jsii.String("headerKey"),
+//   							NextPage: &ExtractedParameterProperty{
+//   								DefaultValue: jsii.String("defaultValue"),
+//   								Key: jsii.String("key"),
+//   								PropertyLocation: jsii.String("propertyLocation"),
+//   								Value: &ResponseExtractionMappingProperty{
+//   									ContentPath: jsii.String("contentPath"),
+//   									HeaderKey: jsii.String("headerKey"),
 //   								},
 //   							},
 //   						},
-//   						"offsetConfiguration": &OffsetConfigurationProperty{
-//   							"limitParameter": &ExtractedParameterProperty{
-//   								"defaultValue": jsii.String("defaultValue"),
-//   								"key": jsii.String("key"),
-//   								"propertyLocation": jsii.String("propertyLocation"),
-//   								"value": &ResponseExtractionMappingProperty{
-//   									"contentPath": jsii.String("contentPath"),
-//   									"headerKey": jsii.String("headerKey"),
+//   						OffsetConfiguration: &OffsetConfigurationProperty{
+//   							LimitParameter: &ExtractedParameterProperty{
+//   								DefaultValue: jsii.String("defaultValue"),
+//   								Key: jsii.String("key"),
+//   								PropertyLocation: jsii.String("propertyLocation"),
+//   								Value: &ResponseExtractionMappingProperty{
+//   									ContentPath: jsii.String("contentPath"),
+//   									HeaderKey: jsii.String("headerKey"),
 //   								},
 //   							},
-//   							"offsetParameter": &ExtractedParameterProperty{
-//   								"defaultValue": jsii.String("defaultValue"),
-//   								"key": jsii.String("key"),
-//   								"propertyLocation": jsii.String("propertyLocation"),
-//   								"value": &ResponseExtractionMappingProperty{
-//   									"contentPath": jsii.String("contentPath"),
-//   									"headerKey": jsii.String("headerKey"),
+//   							OffsetParameter: &ExtractedParameterProperty{
+//   								DefaultValue: jsii.String("defaultValue"),
+//   								Key: jsii.String("key"),
+//   								PropertyLocation: jsii.String("propertyLocation"),
+//   								Value: &ResponseExtractionMappingProperty{
+//   									ContentPath: jsii.String("contentPath"),
+//   									HeaderKey: jsii.String("headerKey"),
 //   								},
 //   							},
 //   						},
 //   					},
-//   					"requestMethod": jsii.String("requestMethod"),
-//   					"requestParameters": []interface{}{
+//   					RequestMethod: jsii.String("requestMethod"),
+//   					RequestParameters: &[]interface{}{
 //   						&ConnectorPropertyProperty{
-//   							"allowedValues": []*string{
+//   							AllowedValues: &[]*string{
 //   								jsii.String("allowedValues"),
 //   							},
-//   							"defaultValue": jsii.String("defaultValue"),
-//   							"keyOverride": jsii.String("keyOverride"),
-//   							"name": jsii.String("name"),
-//   							"propertyLocation": jsii.String("propertyLocation"),
-//   							"propertyType": jsii.String("propertyType"),
-//   							"required": jsii.Boolean(false),
+//   							DefaultValue: jsii.String("defaultValue"),
+//   							KeyOverride: jsii.String("keyOverride"),
+//   							Name: jsii.String("name"),
+//   							PropertyLocation: jsii.String("propertyLocation"),
+//   							PropertyType: jsii.String("propertyType"),
+//   							Required: jsii.Boolean(false),
 //   						},
 //   					},
-//   					"requestPath": jsii.String("requestPath"),
-//   					"responseConfiguration": &ResponseConfigurationProperty{
-//   						"errorPath": jsii.String("errorPath"),
-//   						"resultPath": jsii.String("resultPath"),
+//   					RequestPath: jsii.String("requestPath"),
+//   					ResponseConfiguration: &ResponseConfigurationProperty{
+//   						ErrorPath: jsii.String("errorPath"),
+//   						ResultPath: jsii.String("resultPath"),
 //   					},
 //   				},
 //   			},
@@ -432,9 +432,9 @@ import (
 //   				},
 //   			},
 //   			RequestMethod: jsii.String("requestMethod"),
-//   			RequestParameters: []interface{}{
+//   			RequestParameters: &[]interface{}{
 //   				&ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -456,7 +456,7 @@ import (
 //   			RequestPath: jsii.String("requestPath"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

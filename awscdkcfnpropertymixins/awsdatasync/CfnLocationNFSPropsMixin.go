@@ -25,13 +25,13 @@ import (
 //   		Version: jsii.String("version"),
 //   	},
 //   	OnPremConfig: &OnPremConfigProperty{
-//   		AgentArns: []interface{}{
+//   		AgentArns: &[]interface{}{
 //   			jsii.String("agentArns"),
 //   		},
 //   	},
 //   	ServerHostname: jsii.String("serverHostname"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

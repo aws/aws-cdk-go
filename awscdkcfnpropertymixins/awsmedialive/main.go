@@ -248,16 +248,16 @@ func init() {
 		reflect.TypeOf((*CfnChannelPropsMixin_CmafIngestCaptionLanguageMappingProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
-		"@aws-cdk/cfn-property-mixins.aws_medialive.CfnChannelPropsMixin.CmafIngestFrameCaptureOutputSettingsProperty",
-		reflect.TypeOf((*CfnChannelPropsMixin_CmafIngestFrameCaptureOutputSettingsProperty)(nil)).Elem(),
-	)
-	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_medialive.CfnChannelPropsMixin.CmafIngestGroupSettingsProperty",
 		reflect.TypeOf((*CfnChannelPropsMixin_CmafIngestGroupSettingsProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_medialive.CfnChannelPropsMixin.CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty",
 		reflect.TypeOf((*CfnChannelPropsMixin_CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_medialive.CfnChannelPropsMixin.CmafIngestOutputSettingsProperty",
+		reflect.TypeOf((*CfnChannelPropsMixin_CmafIngestOutputSettingsProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_medialive.CfnChannelPropsMixin.CmafIngestWatermarkingSettingsProperty",

@@ -23,27 +23,27 @@ import (
 //
 //   	// the properties below are optional
 //   	AwsResources: &AWSResourcesProperty{
-//   		IamRoles: []*string{
+//   		IamRoles: &[]*string{
 //   			jsii.String("iamRoles"),
 //   		},
-//   		LambdaFunctionArns: []*string{
+//   		LambdaFunctionArns: &[]*string{
 //   			jsii.String("lambdaFunctionArns"),
 //   		},
-//   		LogGroups: []*string{
+//   		LogGroups: &[]*string{
 //   			jsii.String("logGroups"),
 //   		},
-//   		S3Buckets: []*string{
+//   		S3Buckets: &[]*string{
 //   			jsii.String("s3Buckets"),
 //   		},
-//   		SecretArns: []*string{
+//   		SecretArns: &[]*string{
 //   			jsii.String("secretArns"),
 //   		},
-//   		Vpcs: []interface{}{
+//   		Vpcs: &[]interface{}{
 //   			&VpcConfigProperty{
-//   				SecurityGroupArns: []*string{
+//   				SecurityGroupArns: &[]*string{
 //   					jsii.String("securityGroupArns"),
 //   				},
-//   				SubnetArns: []*string{
+//   				SubnetArns: &[]*string{
 //   					jsii.String("subnetArns"),
 //   				},
 //   				VpcArn: jsii.String("vpcArn"),
@@ -55,19 +55,19 @@ import (
 //   		GeneralPurposeScanning: jsii.Boolean(false),
 //   	},
 //   	Description: jsii.String("description"),
-//   	IntegratedResources: []interface{}{
+//   	IntegratedResources: &[]interface{}{
 //   		&IntegratedResourceProperty{
 //   			Integration: jsii.String("integration"),
 //   		},
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetDomainIds: []*string{
+//   	TargetDomainIds: &[]*string{
 //   		jsii.String("targetDomainIds"),
 //   	},
 //   })

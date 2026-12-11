@@ -9,10 +9,10 @@ package awscognito
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   riskExceptionConfigurationTypeProperty := &RiskExceptionConfigurationTypeProperty{
-//   	BlockedIpRangeList: []*string{
+//   	BlockedIpRangeList: &[]*string{
 //   		jsii.String("blockedIpRangeList"),
 //   	},
-//   	SkippedIpRangeList: []*string{
+//   	SkippedIpRangeList: &[]*string{
 //   		jsii.String("skippedIpRangeList"),
 //   	},
 //   }

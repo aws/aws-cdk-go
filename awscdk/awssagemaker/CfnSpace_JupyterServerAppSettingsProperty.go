@@ -16,7 +16,7 @@ package awssagemaker
 //   		SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   		TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   	},
-//   	LifecycleConfigArns: []*string{
+//   	LifecycleConfigArns: &[]*string{
 //   		jsii.String("lifecycleConfigArns"),
 //   	},
 //   }

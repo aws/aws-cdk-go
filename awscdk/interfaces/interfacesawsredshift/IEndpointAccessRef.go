@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EndpointAccess.
-// Experimental.
 type IEndpointAccessRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EndpointAccess resource.
-	// Experimental.
 	EndpointAccessRef() *EndpointAccessReference
 }
 

@@ -13,7 +13,7 @@ import (
 //
 //   cfnDirectoryBucketMixinProps := &CfnDirectoryBucketMixinProps{
 //   	BucketEncryption: &BucketEncryptionProperty{
-//   		ServerSideEncryptionConfiguration: []interface{}{
+//   		ServerSideEncryptionConfiguration: &[]interface{}{
 //   			&ServerSideEncryptionRuleProperty{
 //   				BucketKeyEnabled: jsii.Boolean(false),
 //   				ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{
@@ -25,7 +25,7 @@ import (
 //   	},
 //   	BucketName: jsii.String("bucketName"),
 //   	DataRedundancy: jsii.String("dataRedundancy"),
-//   	InventoryConfigurations: []interface{}{
+//   	InventoryConfigurations: &[]interface{}{
 //   		&InventoryConfigurationProperty{
 //   			Destination: &DestinationProperty{
 //   				BucketAccountId: jsii.String("bucketAccountId"),
@@ -36,7 +36,7 @@ import (
 //   			Enabled: jsii.Boolean(false),
 //   			Id: jsii.String("id"),
 //   			IncludedObjectVersions: jsii.String("includedObjectVersions"),
-//   			OptionalFields: []*string{
+//   			OptionalFields: &[]*string{
 //   				jsii.String("optionalFields"),
 //   			},
 //   			Prefix: jsii.String("prefix"),
@@ -44,7 +44,7 @@ import (
 //   		},
 //   	},
 //   	LifecycleConfiguration: &LifecycleConfigurationProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RuleProperty{
 //   				AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
 //   					DaysAfterInitiation: jsii.Number(123),
@@ -59,14 +59,14 @@ import (
 //   		},
 //   	},
 //   	LocationName: jsii.String("locationName"),
-//   	MetricsConfigurations: []interface{}{
+//   	MetricsConfigurations: &[]interface{}{
 //   		&MetricsConfigurationProperty{
 //   			AccessPointArn: jsii.String("accessPointArn"),
 //   			Id: jsii.String("id"),
 //   			Prefix: jsii.String("prefix"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataProvider.
-// Experimental.
 type IDataProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataProvider resource.
-	// Experimental.
 	DataProviderRef() *DataProviderReference
 }
 

@@ -9,10 +9,10 @@ package awsdeadline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ipAddressesProperty := &IpAddressesProperty{
-//   	IpV4Addresses: []*string{
+//   	IpV4Addresses: &[]*string{
 //   		jsii.String("ipV4Addresses"),
 //   	},
-//   	IpV6Addresses: []*string{
+//   	IpV6Addresses: &[]*string{
 //   		jsii.String("ipV6Addresses"),
 //   	},
 //   }

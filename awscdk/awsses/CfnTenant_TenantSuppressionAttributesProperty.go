@@ -9,7 +9,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   tenantSuppressionAttributesProperty := &TenantSuppressionAttributesProperty{
-//   	SuppressedReasons: []*string{
+//   	SuppressedReasons: &[]*string{
 //   		jsii.String("suppressedReasons"),
 //   	},
 //   	SuppressionScope: jsii.String("suppressionScope"),

@@ -12,7 +12,7 @@ package cxapi
 //
 //   vpcSubnetGroup := &VpcSubnetGroup{
 //   	Name: jsii.String("name"),
-//   	Subnets: []VpcSubnet{
+//   	Subnets: &[]VpcSubnet{
 //   		&VpcSubnet{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			RouteTableId: jsii.String("routeTableId"),

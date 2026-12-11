@@ -25,11 +25,11 @@ import (
 //   		Account: jsii.String("account"),
 //   		Region: jsii.String("region"),
 //   	},
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	PermissionsBoundary: permissionsBoundary,
-//   	PropertyInjectors: []IPropertyInjector{
+//   	PropertyInjectors: &[]IPropertyInjector{
 //   		propertyInjector,
 //   	},
 //   	StackId: jsii.String("stackId"),

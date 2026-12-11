@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OpsItem.
-// Experimental.
 type IOpsItemRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OpsItem resource.
-	// Experimental.
 	OpsItemRef() *OpsItemReference
 }
 

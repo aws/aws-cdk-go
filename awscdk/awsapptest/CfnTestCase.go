@@ -22,7 +22,7 @@ import (
 //
 //   cfnTestCase := awscdk.Aws_apptest.NewCfnTestCase(this, jsii.String("MyCfnTestCase"), &CfnTestCaseProps{
 //   	Name: jsii.String("name"),
-//   	Steps: []interface{}{
+//   	Steps: &[]interface{}{
 //   		&StepProperty{
 //   			Action: &StepActionProperty{
 //   				CompareAction: &CompareActionProperty{
@@ -39,7 +39,7 @@ import (
 //   										Type: jsii.String("type"),
 //   									},
 //   								},
-//   								DataSets: []interface{}{
+//   								DataSets: &[]interface{}{
 //   									&DataSetProperty{
 //   										Ccsid: jsii.String("ccsid"),
 //   										Format: jsii.String("format"),
@@ -70,7 +70,7 @@ import (
 //   							BatchJobParameters: map[string]*string{
 //   								"batchJobParametersKey": jsii.String("batchJobParameters"),
 //   							},
-//   							ExportDataSetNames: []*string{
+//   							ExportDataSetNames: &[]*string{
 //   								jsii.String("exportDataSetNames"),
 //   							},
 //   						},
@@ -81,7 +81,7 @@ import (
 //   							},
 //
 //   							// the properties below are optional
-//   							ExportDataSetNames: []*string{
+//   							ExportDataSetNames: &[]*string{
 //   								jsii.String("exportDataSetNames"),
 //   							},
 //   						},

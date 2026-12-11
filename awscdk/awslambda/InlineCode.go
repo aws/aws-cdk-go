@@ -16,7 +16,7 @@ import (
 // Example:
 //   layer := lambda.NewLayerVersion(stack, jsii.String("MyLayer"), &LayerVersionProps{
 //   	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("layer-code"))),
-//   	CompatibleRuntimes: []Runtime{
+//   	CompatibleRuntimes: &[]Runtime{
 //   		lambda.Runtime_NODEJS_LATEST(),
 //   	},
 //   	License: jsii.String("Apache-2.0"),
@@ -31,13 +31,11 @@ import (
 //   // To grant usage to all accounts in some AWS Ogranization
 //   // layer.grantUsage({ accountId: '*', organizationId });
 //
-//   // To grant usage to all accounts in some AWS Ogranization
-//   // layer.grantUsage({ accountId: '*', organizationId });
 //   lambda.NewFunction(stack, jsii.String("MyLayeredLambda"), &FunctionProps{
 //   	Code: lambda.NewInlineCode(jsii.String("foo")),
 //   	Handler: jsii.String("index.handler"),
 //   	Runtime: lambda.Runtime_NODEJS_LATEST(),
-//   	Layers: []ILayerVersion{
+//   	Layers: &[]ILayerVersion{
 //   		layer,
 //   	},
 //   })

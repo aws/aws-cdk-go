@@ -8,7 +8,7 @@ package previewawseksmixins
 //
 //   cfnClusterAutoModeComputeLogsLogGroupProps := &CfnClusterAutoModeComputeLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeComputeLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnClusterAutoModeComputeLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAutoModeComputeLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeComputeLogsRecordFields_LEVEL,
 //   	},
 //   }

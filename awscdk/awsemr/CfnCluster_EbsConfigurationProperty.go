@@ -11,7 +11,7 @@ package awsemr
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ebsConfigurationProperty := &EbsConfigurationProperty{
-//   	EbsBlockDeviceConfigs: []interface{}{
+//   	EbsBlockDeviceConfigs: &[]interface{}{
 //   		&EbsBlockDeviceConfigProperty{
 //   			VolumeSpecification: &VolumeSpecificationProperty{
 //   				SizeInGb: jsii.Number(123),

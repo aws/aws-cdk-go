@@ -18,7 +18,7 @@ package awsbedrock
 //   	FoundationModel: jsii.String("foundationModel"),
 //   	InferenceConfiguration: &InferenceConfigurationProperty{
 //   		MaximumLength: jsii.Number(123),
-//   		StopSequences: []*string{
+//   		StopSequences: &[]*string{
 //   			jsii.String("stopSequences"),
 //   		},
 //   		Temperature: jsii.Number(123),

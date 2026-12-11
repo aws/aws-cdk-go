@@ -9,13 +9,13 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   product := &Product{
-//   	Id: []*string{
+//   	Id: &[]*string{
 //   		jsii.String("id"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	ProviderContact: []*string{
+//   	ProviderContact: &[]*string{
 //   		jsii.String("providerContact"),
 //   	},
 //   }

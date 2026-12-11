@@ -10,7 +10,7 @@ package awsiotsitewise
 //
 //   enforcedAssetModelInterfaceRelationshipProperty := &EnforcedAssetModelInterfaceRelationshipProperty{
 //   	InterfaceAssetModelId: jsii.String("interfaceAssetModelId"),
-//   	PropertyMappings: []interface{}{
+//   	PropertyMappings: &[]interface{}{
 //   		&EnforcedAssetModelInterfacePropertyMappingProperty{
 //   			InterfaceAssetModelPropertyExternalId: jsii.String("interfaceAssetModelPropertyExternalId"),
 //

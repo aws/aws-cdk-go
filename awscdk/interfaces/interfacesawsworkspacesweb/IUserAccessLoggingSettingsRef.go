@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserAccessLoggingSettings.
-// Experimental.
 type IUserAccessLoggingSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserAccessLoggingSettings resource.
-	// Experimental.
 	UserAccessLoggingSettingsRef() *UserAccessLoggingSettingsReference
 }
 

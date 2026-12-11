@@ -10,10 +10,10 @@ package awsssm
 //
 //   cfnMaintenanceWindowTargetProps := &CfnMaintenanceWindowTargetProps{
 //   	ResourceType: jsii.String("resourceType"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetsProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

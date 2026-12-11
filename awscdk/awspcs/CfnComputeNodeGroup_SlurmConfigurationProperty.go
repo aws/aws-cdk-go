@@ -9,13 +9,13 @@ package awspcs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   slurmConfigurationProperty := &SlurmConfigurationProperty{
-//   	GresCustomSettings: []interface{}{
+//   	GresCustomSettings: &[]interface{}{
 //   		map[string]*string{
 //   			"gresCustomSettingsKey": jsii.String("gresCustomSettings"),
 //   		},
 //   	},
 //   	ScaleDownIdleTimeInSeconds: jsii.Number(123),
-//   	SlurmCustomSettings: []interface{}{
+//   	SlurmCustomSettings: &[]interface{}{
 //   		&SlurmCustomSettingProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),

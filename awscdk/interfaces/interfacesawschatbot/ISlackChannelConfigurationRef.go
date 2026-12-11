@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SlackChannelConfiguration.
-// Experimental.
 type ISlackChannelConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SlackChannelConfiguration resource.
-	// Experimental.
 	SlackChannelConfigurationRef() *SlackChannelConfigurationReference
 }
 

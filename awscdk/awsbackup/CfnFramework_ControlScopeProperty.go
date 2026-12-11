@@ -16,13 +16,13 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   controlScopeProperty := &ControlScopeProperty{
-//   	ComplianceResourceIds: []*string{
+//   	ComplianceResourceIds: &[]*string{
 //   		jsii.String("complianceResourceIds"),
 //   	},
-//   	ComplianceResourceTypes: []*string{
+//   	ComplianceResourceTypes: &[]*string{
 //   		jsii.String("complianceResourceTypes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

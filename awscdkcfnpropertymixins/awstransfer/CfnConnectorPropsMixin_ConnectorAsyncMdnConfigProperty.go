@@ -7,7 +7,7 @@ package awstransfer
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   connectorAsyncMdnConfigProperty := &ConnectorAsyncMdnConfigProperty{
-//   	ServerIds: []*string{
+//   	ServerIds: &[]*string{
 //   		jsii.String("serverIds"),
 //   	},
 //   	Url: jsii.String("url"),

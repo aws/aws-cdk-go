@@ -25,7 +25,7 @@ import (
 //   cfnTagPropsMixin := awscdkcfnpropertymixins.Aws_lakeformation.NewCfnTagPropsMixin(&CfnTagMixinProps{
 //   	CatalogId: jsii.String("catalogId"),
 //   	TagKey: jsii.String("tagKey"),
-//   	TagValues: []*string{
+//   	TagValues: &[]*string{
 //   		jsii.String("tagValues"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

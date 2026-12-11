@@ -12,7 +12,7 @@ package awseks
 //
 //   outpostConfigProperty := &OutpostConfigProperty{
 //   	ControlPlaneInstanceType: jsii.String("controlPlaneInstanceType"),
-//   	OutpostArns: []*string{
+//   	OutpostArns: &[]*string{
 //   		jsii.String("outpostArns"),
 //   	},
 //

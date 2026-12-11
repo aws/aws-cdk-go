@@ -27,10 +27,10 @@ import (
 //   cfnCustomActionPropsMixin := awscdkcfnpropertymixins.Aws_chatbot.NewCfnCustomActionPropsMixin(&CfnCustomActionMixinProps{
 //   	ActionName: jsii.String("actionName"),
 //   	AliasName: jsii.String("aliasName"),
-//   	Attachments: []interface{}{
+//   	Attachments: &[]interface{}{
 //   		&CustomActionAttachmentProperty{
 //   			ButtonText: jsii.String("buttonText"),
-//   			Criteria: []interface{}{
+//   			Criteria: &[]interface{}{
 //   				&CustomActionAttachmentCriteriaProperty{
 //   					Operator: jsii.String("operator"),
 //   					Value: jsii.String("value"),
@@ -46,7 +46,7 @@ import (
 //   	Definition: &CustomActionDefinitionProperty{
 //   		CommandText: jsii.String("commandText"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

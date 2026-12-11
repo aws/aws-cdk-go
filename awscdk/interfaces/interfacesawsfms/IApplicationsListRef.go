@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationsList.
-// Experimental.
 type IApplicationsListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationsList resource.
-	// Experimental.
 	ApplicationsListRef() *ApplicationsListReference
 }
 

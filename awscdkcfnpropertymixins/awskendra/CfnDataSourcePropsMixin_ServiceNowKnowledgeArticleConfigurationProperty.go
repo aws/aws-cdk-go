@@ -12,10 +12,10 @@ package awskendra
 //   	CrawlAttachments: jsii.Boolean(false),
 //   	DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	ExcludeAttachmentFilePatterns: []*string{
+//   	ExcludeAttachmentFilePatterns: &[]*string{
 //   		jsii.String("excludeAttachmentFilePatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -23,7 +23,7 @@ package awskendra
 //   		},
 //   	},
 //   	FilterQuery: jsii.String("filterQuery"),
-//   	IncludeAttachmentFilePatterns: []*string{
+//   	IncludeAttachmentFilePatterns: &[]*string{
 //   		jsii.String("includeAttachmentFilePatterns"),
 //   	},
 //   }

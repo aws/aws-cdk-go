@@ -15,7 +15,7 @@ package awsgamelift
 //   runtimeConfigurationProperty := &RuntimeConfigurationProperty{
 //   	GameSessionActivationTimeoutSeconds: jsii.Number(123),
 //   	MaxConcurrentGameSessionActivations: jsii.Number(123),
-//   	ServerProcesses: []interface{}{
+//   	ServerProcesses: &[]interface{}{
 //   		&ServerProcessProperty{
 //   			ConcurrentExecutions: jsii.Number(123),
 //   			LaunchPath: jsii.String("launchPath"),

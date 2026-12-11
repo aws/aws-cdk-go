@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   columnClassificationDetailsProperty := &ColumnClassificationDetailsProperty{
-//   	ColumnMapping: []interface{}{
+//   	ColumnMapping: &[]interface{}{
 //   		&SyntheticDataColumnPropertiesProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			ColumnType: jsii.String("columnType"),

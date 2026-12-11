@@ -14,7 +14,7 @@ package awssagemaker
 //   		DefaultUid: jsii.Number(123),
 //   		MountPath: jsii.String("mountPath"),
 //   	},
-//   	KernelSpecs: []interface{}{
+//   	KernelSpecs: &[]interface{}{
 //   		&KernelSpecProperty{
 //   			DisplayName: jsii.String("displayName"),
 //   			Name: jsii.String("name"),

@@ -24,7 +24,6 @@ import (
 //   delegationRole := iam.Role_FromRoleArn(this, jsii.String("DelegationRole"), delegationRoleArn)
 //
 //   // create the record
-//   // create the record
 //   route53.NewCrossAccountZoneDelegationRecord(this, jsii.String("delegate"), &CrossAccountZoneDelegationRecordProps{
 //   	DelegatedZone: subZone,
 //   	ParentHostedZoneName: jsii.String("someexample.com"),

@@ -22,14 +22,14 @@ import (
 //   	ModifierPercentage: jsii.Number(123),
 //   	Operation: jsii.String("operation"),
 //   	Service: jsii.String("service"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Tiering: &TieringProperty{
-//   		CustomTiers: []interface{}{
+//   		CustomTiers: &[]interface{}{
 //   			&CustomTierProperty{
 //   				BeginRangeInclusive: jsii.Number(123),
 //   				RateValue: jsii.Number(123),

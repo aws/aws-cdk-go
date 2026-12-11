@@ -26,7 +26,7 @@ package awss3
 //   	IncludeObjectVersions: awscdk.*Aws_s3.InventoryObjectVersion_ALL,
 //   	InventoryId: jsii.String("inventoryId"),
 //   	ObjectsPrefix: jsii.String("objectsPrefix"),
-//   	OptionalFields: []*string{
+//   	OptionalFields: &[]*string{
 //   		jsii.String("optionalFields"),
 //   	},
 //   }

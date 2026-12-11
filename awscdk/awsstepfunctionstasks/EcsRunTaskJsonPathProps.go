@@ -41,16 +41,16 @@ import (
 //   	},
 //   	AssignPublicIp: jsii.Boolean(false),
 //   	Comment: jsii.String("comment"),
-//   	ContainerOverrides: []ContainerOverride{
+//   	ContainerOverrides: &[]ContainerOverride{
 //   		&ContainerOverride{
 //   			ContainerDefinition: containerDefinition,
 //
 //   			// the properties below are optional
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
 //   			Cpu: jsii.Number(123),
-//   			Environment: []TaskEnvironmentVariable{
+//   			Environment: &[]TaskEnvironmentVariable{
 //   				&TaskEnvironmentVariable{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -78,20 +78,20 @@ import (
 //   		"resultSelectorKey": resultSelector,
 //   	},
 //   	RevisionNumber: jsii.Number(123),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	StateName: jsii.String("stateName"),
 //   	Subnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

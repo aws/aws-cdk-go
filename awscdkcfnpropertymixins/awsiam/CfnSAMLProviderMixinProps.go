@@ -15,7 +15,7 @@ import (
 //   	AddPrivateKey: jsii.String("addPrivateKey"),
 //   	AssertionEncryptionMode: jsii.String("assertionEncryptionMode"),
 //   	Name: jsii.String("name"),
-//   	PrivateKeyList: []interface{}{
+//   	PrivateKeyList: &[]interface{}{
 //   		&SAMLPrivateKeyProperty{
 //   			KeyId: jsii.String("keyId"),
 //   			Timestamp: jsii.String("timestamp"),
@@ -23,7 +23,7 @@ import (
 //   	},
 //   	RemovePrivateKey: jsii.String("removePrivateKey"),
 //   	SamlMetadataDocument: jsii.String("samlMetadataDocument"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

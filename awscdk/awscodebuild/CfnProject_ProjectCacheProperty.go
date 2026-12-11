@@ -14,7 +14,7 @@ package awscodebuild
 //   	// the properties below are optional
 //   	CacheNamespace: jsii.String("cacheNamespace"),
 //   	Location: jsii.String("location"),
-//   	Modes: []*string{
+//   	Modes: &[]*string{
 //   		jsii.String("modes"),
 //   	},
 //   }

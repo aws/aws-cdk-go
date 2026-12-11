@@ -28,10 +28,10 @@ import (
 //   medialive.OutputGroupConfiguration_MediaPackageV2(&MediaPackageV2OutputGroupProps{
 //   	Name: jsii.String("emp"),
 //   	Channel: primaryChannel,
-//   	AdditionalDestinations: []MediaPackageV2Destination{
+//   	AdditionalDestinations: &[]MediaPackageV2Destination{
 //   		medialive.MediaPackageV2Destination_Channel(backupChannel, medialive.MediaPackageV2EndpointId_ENDPOINT_1()),
 //   	},
-//   	Outputs: []MediaPackageV2OutputDefinition{
+//   	Outputs: &[]MediaPackageV2OutputDefinition{
 //   		&MediaPackageV2OutputDefinition{
 //   			Encode: video,
 //   			OutputName: jsii.String("video"),

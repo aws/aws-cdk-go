@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReportPlan.
-// Experimental.
 type IReportPlanRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReportPlan resource.
-	// Experimental.
 	ReportPlanRef() *ReportPlanReference
 }
 

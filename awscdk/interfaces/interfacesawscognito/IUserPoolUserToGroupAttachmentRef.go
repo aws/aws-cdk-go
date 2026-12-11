@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserPoolUserToGroupAttachment.
-// Experimental.
 type IUserPoolUserToGroupAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserPoolUserToGroupAttachment resource.
-	// Experimental.
 	UserPoolUserToGroupAttachmentRef() *UserPoolUserToGroupAttachmentReference
 }
 

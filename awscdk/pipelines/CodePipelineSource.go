@@ -23,7 +23,7 @@ import (
 //   pipeline := pipelines.NewCodePipeline(*scope, jsii.String("MyPipeline"), &CodePipelineProps{
 //   	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 //   		Input: source,
-//   		Commands: []*string{
+//   		Commands: &[]*string{
 //   		},
 //   		Env: map[string]*string{
 //   			"COMMIT_ID": source.sourceAttribute(jsii.String("CommitId")),
@@ -84,7 +84,7 @@ type CodePipelineSource interface {
 	//   pipeline := pipelines.NewCodePipeline(*scope, jsii.String("MyPipeline"), &CodePipelineProps{
 	//   	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 	//   		Input: source,
-	//   		Commands: []*string{
+	//   		Commands: &[]*string{
 	//   		},
 	//   		Env: map[string]*string{
 	//   			"COMMIT_ID": source.sourceAttribute(jsii.String("CommitId")),

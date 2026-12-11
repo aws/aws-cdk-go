@@ -16,7 +16,7 @@ package awsathena
 //   	AdditionalConfigs: map[string]*string{
 //   		"additionalConfigsKey": jsii.String("additionalConfigs"),
 //   	},
-//   	Classifications: []interface{}{
+//   	Classifications: &[]interface{}{
 //   		&ClassificationProperty{
 //   			Name: jsii.String("name"),
 //   			Properties: map[string]*string{

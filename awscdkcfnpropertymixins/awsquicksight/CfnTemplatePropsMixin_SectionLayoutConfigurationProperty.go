@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   sectionLayoutConfigurationProperty := &SectionLayoutConfigurationProperty{
 //   	FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   		Elements: []interface{}{
+//   		Elements: &[]interface{}{
 //   			&FreeFormLayoutElementProperty{
 //   				BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
 //   					Color: jsii.String("color"),
@@ -26,7 +26,7 @@ package awsquicksight
 //   				LoadingAnimation: &LoadingAnimationProperty{
 //   					Visibility: jsii.String("visibility"),
 //   				},
-//   				RenderingRules: []interface{}{
+//   				RenderingRules: &[]interface{}{
 //   					&SheetElementRenderingRuleProperty{
 //   						ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
 //   							Visibility: jsii.String("visibility"),

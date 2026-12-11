@@ -7,7 +7,7 @@ package awschime
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   keywordMatchConfigurationProperty := &KeywordMatchConfigurationProperty{
-//   	Keywords: []*string{
+//   	Keywords: &[]*string{
 //   		jsii.String("keywords"),
 //   	},
 //   	RuleName: jsii.String("ruleName"),

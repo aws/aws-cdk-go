@@ -10,13 +10,13 @@ package awssagemaker
 //   	Description: jsii.String("description"),
 //   	IsRequired: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	SupportedCompressionTypes: []*string{
+//   	SupportedCompressionTypes: &[]*string{
 //   		jsii.String("supportedCompressionTypes"),
 //   	},
-//   	SupportedContentTypes: []*string{
+//   	SupportedContentTypes: &[]*string{
 //   		jsii.String("supportedContentTypes"),
 //   	},
-//   	SupportedInputModes: []*string{
+//   	SupportedInputModes: &[]*string{
 //   		jsii.String("supportedInputModes"),
 //   	},
 //   }

@@ -13,11 +13,11 @@ package awsquicksight
 //   	BaseThemeId: jsii.String("baseThemeId"),
 //   	Configuration: &ThemeConfigurationProperty{
 //   		DataColorPalette: &DataColorPaletteProperty{
-//   			Colors: []*string{
+//   			Colors: &[]*string{
 //   				jsii.String("colors"),
 //   			},
 //   			EmptyFillColor: jsii.String("emptyFillColor"),
-//   			MinMaxGradient: []*string{
+//   			MinMaxGradient: &[]*string{
 //   				jsii.String("minMaxGradient"),
 //   			},
 //   		},
@@ -82,7 +82,7 @@ package awsquicksight
 //   					Name: jsii.String("name"),
 //   				},
 //   			},
-//   			FontFamilies: []interface{}{
+//   			FontFamilies: &[]interface{}{
 //   				&FontProperty{
 //   					FontFamily: jsii.String("fontFamily"),
 //   				},
@@ -165,7 +165,7 @@ package awsquicksight
 //   	},
 //   	CreatedTime: jsii.String("createdTime"),
 //   	Description: jsii.String("description"),
-//   	Errors: []interface{}{
+//   	Errors: &[]interface{}{
 //   		&ThemeErrorProperty{
 //   			Message: jsii.String("message"),
 //   			Type: jsii.String("type"),

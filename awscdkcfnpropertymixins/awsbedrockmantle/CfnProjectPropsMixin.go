@@ -22,7 +22,7 @@ import (
 //
 //   cfnProjectPropsMixin := awscdkcfnpropertymixins.Aws_bedrockmantle.NewCfnProjectPropsMixin(&CfnProjectMixinProps{
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

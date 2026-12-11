@@ -12,14 +12,14 @@ package awspcs
 //   	ClusterId: jsii.String("clusterId"),
 //
 //   	// the properties below are optional
-//   	ComputeNodeGroupConfigurations: []interface{}{
+//   	ComputeNodeGroupConfigurations: &[]interface{}{
 //   		&ComputeNodeGroupConfigurationProperty{
 //   			ComputeNodeGroupId: jsii.String("computeNodeGroupId"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
 //   	SlurmConfiguration: &SlurmConfigurationProperty{
-//   		SlurmCustomSettings: []interface{}{
+//   		SlurmCustomSettings: &[]interface{}{
 //   			&SlurmCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),

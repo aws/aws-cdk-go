@@ -9,11 +9,11 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnClusterCapacityProviderAssociationsMixinProps := &CfnClusterCapacityProviderAssociationsMixinProps{
-//   	CapacityProviders: []interface{}{
+//   	CapacityProviders: &[]interface{}{
 //   		jsii.String("capacityProviders"),
 //   	},
 //   	Cluster: jsii.String("cluster"),
-//   	DefaultCapacityProviderStrategy: []interface{}{
+//   	DefaultCapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyProperty{
 //   			Base: jsii.Number(123),
 //   			CapacityProvider: jsii.String("capacityProvider"),

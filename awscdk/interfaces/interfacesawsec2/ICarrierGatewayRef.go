@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CarrierGateway.
-// Experimental.
 type ICarrierGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CarrierGateway resource.
-	// Experimental.
 	CarrierGatewayRef() *CarrierGatewayReference
 }
 

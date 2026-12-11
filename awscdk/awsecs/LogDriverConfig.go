@@ -15,7 +15,7 @@ package awsecs
 //   	Options: map[string]*string{
 //   		"optionsKey": jsii.String("options"),
 //   	},
-//   	SecretOptions: []SecretProperty{
+//   	SecretOptions: &[]SecretProperty{
 //   		&SecretProperty{
 //   			Name: jsii.String("name"),
 //   			ValueFrom: jsii.String("valueFrom"),

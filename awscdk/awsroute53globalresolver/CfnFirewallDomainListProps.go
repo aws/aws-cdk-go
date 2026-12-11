@@ -19,10 +19,10 @@ import (
 //   	ClientToken: jsii.String("clientToken"),
 //   	Description: jsii.String("description"),
 //   	DomainFileUrl: jsii.String("domainFileUrl"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

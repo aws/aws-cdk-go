@@ -44,7 +44,7 @@ package awscleanrooms
 //   		SecretArn: jsii.String("secretArn"),
 //   		TableName: jsii.String("tableName"),
 //   		TableSchema: &SnowflakeTableSchemaProperty{
-//   			V1: []interface{}{
+//   			V1: &[]interface{}{
 //   				&SnowflakeTableSchemaV1Property{
 //   					ColumnName: jsii.String("columnName"),
 //   					ColumnType: jsii.String("columnType"),

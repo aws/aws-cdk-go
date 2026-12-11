@@ -46,7 +46,7 @@ import (
 //   	// the properties below are optional
 //   	DirectoryId: jsii.String("directoryId"),
 //   	InstanceAlias: jsii.String("instanceAlias"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

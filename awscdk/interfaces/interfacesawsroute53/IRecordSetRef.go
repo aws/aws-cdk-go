@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RecordSet.
-// Experimental.
 type IRecordSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RecordSet resource.
-	// Experimental.
 	RecordSetRef() *RecordSetReference
 }
 

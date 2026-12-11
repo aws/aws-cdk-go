@@ -23,23 +23,23 @@ import (
 //   	CustomInstructions: &CustomInstructionsProperty{
 //   		CustomInstructionsString: jsii.String("customInstructionsString"),
 //   	},
-//   	DataSetRelations: []interface{}{
+//   	DataSetRelations: &[]interface{}{
 //   		&DataSetRelationProperty{
 //   			Left: &DataSetRelationEndpointProperty{
-//   				ColumnNames: []*string{
+//   				ColumnNames: &[]*string{
 //   					jsii.String("columnNames"),
 //   				},
 //   				DataSetArn: jsii.String("dataSetArn"),
 //   			},
 //   			Right: &DataSetRelationEndpointProperty{
-//   				ColumnNames: []*string{
+//   				ColumnNames: &[]*string{
 //   					jsii.String("columnNames"),
 //   				},
 //   				DataSetArn: jsii.String("dataSetArn"),
 //   			},
 //   		},
 //   	},
-//   	DataSets: []interface{}{
+//   	DataSets: &[]interface{}{
 //   		&DataSetReferenceProperty{
 //   			DataSetArn: jsii.String("dataSetArn"),
 //
@@ -48,19 +48,19 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	FolderArns: []*string{
+//   	FolderArns: &[]*string{
 //   		jsii.String("folderArns"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

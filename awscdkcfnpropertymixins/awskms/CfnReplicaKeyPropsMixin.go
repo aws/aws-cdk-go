@@ -41,7 +41,7 @@ import (
 //   	KeyPolicy: keyPolicy,
 //   	PendingWindowInDays: jsii.Number(123),
 //   	PrimaryKeyArn: jsii.String("primaryKeyArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

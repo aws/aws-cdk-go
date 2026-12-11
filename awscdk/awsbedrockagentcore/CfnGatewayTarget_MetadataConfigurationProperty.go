@@ -7,13 +7,13 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   metadataConfigurationProperty := &MetadataConfigurationProperty{
-//   	AllowedQueryParameters: []*string{
+//   	AllowedQueryParameters: &[]*string{
 //   		jsii.String("allowedQueryParameters"),
 //   	},
-//   	AllowedRequestHeaders: []*string{
+//   	AllowedRequestHeaders: &[]*string{
 //   		jsii.String("allowedRequestHeaders"),
 //   	},
-//   	AllowedResponseHeaders: []*string{
+//   	AllowedResponseHeaders: &[]*string{
 //   		jsii.String("allowedResponseHeaders"),
 //   	},
 //   }

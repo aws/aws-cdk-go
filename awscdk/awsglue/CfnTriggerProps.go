@@ -12,7 +12,7 @@ package awsglue
 //   var tags interface{}
 //
 //   cfnTriggerProps := &CfnTriggerProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			Arguments: arguments_,
 //   			CrawlerName: jsii.String("crawlerName"),
@@ -36,7 +36,7 @@ package awsglue
 //   	},
 //   	Name: jsii.String("name"),
 //   	Predicate: &PredicateProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&ConditionProperty{
 //   				CrawlerName: jsii.String("crawlerName"),
 //   				CrawlState: jsii.String("crawlState"),

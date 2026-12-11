@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Package.
-// Experimental.
 type IPackageRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Package resource.
-	// Experimental.
 	PackageRef() *PackageReference
 }
 

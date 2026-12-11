@@ -12,7 +12,7 @@ package awsecs
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	ServiceConnectConfiguration: &ServiceConnectProps{
-//   		Services: []ServiceConnectService{
+//   		Services: &[]ServiceConnectService{
 //   			&ServiceConnectService{
 //   				PortMappingName: jsii.String("api"),
 //   			},

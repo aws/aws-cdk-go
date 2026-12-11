@@ -32,7 +32,7 @@ import (
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	MinHealthyPercent: jsii.Number(100),
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: jsii.String("FARGATE_SPOT"),
 //   			Weight: jsii.Number(2),

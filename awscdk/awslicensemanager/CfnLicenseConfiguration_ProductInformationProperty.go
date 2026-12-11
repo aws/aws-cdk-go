@@ -9,13 +9,13 @@ package awslicensemanager
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   productInformationProperty := &ProductInformationProperty{
-//   	ProductInformationFilterList: []interface{}{
+//   	ProductInformationFilterList: &[]interface{}{
 //   		&ProductInformationFilterProperty{
 //   			ProductInformationFilterComparator: jsii.String("productInformationFilterComparator"),
 //   			ProductInformationFilterName: jsii.String("productInformationFilterName"),
 //
 //   			// the properties below are optional
-//   			ProductInformationFilterValue: []*string{
+//   			ProductInformationFilterValue: &[]*string{
 //   				jsii.String("productInformationFilterValue"),
 //   			},
 //   		},

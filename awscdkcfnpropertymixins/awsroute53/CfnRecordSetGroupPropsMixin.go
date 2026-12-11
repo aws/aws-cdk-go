@@ -24,7 +24,7 @@ import (
 //   	Comment: jsii.String("comment"),
 //   	HostedZoneId: jsii.String("hostedZoneId"),
 //   	HostedZoneName: jsii.String("hostedZoneName"),
-//   	RecordSets: []interface{}{
+//   	RecordSets: &[]interface{}{
 //   		&RecordSetProperty{
 //   			AliasTarget: &AliasTargetProperty{
 //   				DnsName: jsii.String("dnsName"),
@@ -56,7 +56,7 @@ import (
 //   			MultiValueAnswer: jsii.Boolean(false),
 //   			Name: jsii.String("name"),
 //   			Region: jsii.String("region"),
-//   			ResourceRecords: []*string{
+//   			ResourceRecords: &[]*string{
 //   				jsii.String("resourceRecords"),
 //   			},
 //   			SetIdentifier: jsii.String("setIdentifier"),

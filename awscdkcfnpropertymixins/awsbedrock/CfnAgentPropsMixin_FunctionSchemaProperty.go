@@ -9,15 +9,15 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   functionSchemaProperty := &FunctionSchemaProperty{
-//   	Functions: []interface{}{
+//   	Functions: &[]interface{}{
 //   		&FunctionProperty{
 //   			Description: jsii.String("description"),
 //   			Name: jsii.String("name"),
 //   			Parameters: map[string]interface{}{
 //   				"parametersKey": &ParameterDetailProperty{
-//   					"description": jsii.String("description"),
-//   					"required": jsii.Boolean(false),
-//   					"type": jsii.String("type"),
+//   					Description: jsii.String("description"),
+//   					Required: jsii.Boolean(false),
+//   					Type: jsii.String("type"),
 //   				},
 //   			},
 //   			RequireConfirmation: jsii.String("requireConfirmation"),

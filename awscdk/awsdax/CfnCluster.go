@@ -28,7 +28,7 @@ import (
 //   	ReplicationFactor: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	ClusterEndpointEncryptionType: jsii.String("clusterEndpointEncryptionType"),
@@ -38,7 +38,7 @@ import (
 //   	NotificationTopicArn: jsii.String("notificationTopicArn"),
 //   	ParameterGroupName: jsii.String("parameterGroupName"),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SseSpecification: &SSESpecificationProperty{

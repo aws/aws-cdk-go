@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAutomationRuleV2 := awscdk.Aws_securityhub.NewCfnAutomationRuleV2(this, jsii.String("MyCfnAutomationRuleV2"), &CfnAutomationRuleV2Props{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&AutomationRulesActionV2Property{
 //   			Type: jsii.String("type"),
 //
@@ -36,9 +36,9 @@ import (
 //   	},
 //   	Criteria: &CriteriaProperty{
 //   		OcsfFindingCriteria: &OcsfFindingFiltersProperty{
-//   			CompositeFilters: []interface{}{
+//   			CompositeFilters: &[]interface{}{
 //   				&CompositeFilterProperty{
-//   					BooleanFilters: []interface{}{
+//   					BooleanFilters: &[]interface{}{
 //   						&OcsfBooleanFilterProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   							Filter: &BooleanFilterProperty{
@@ -46,7 +46,7 @@ import (
 //   							},
 //   						},
 //   					},
-//   					DateFilters: []interface{}{
+//   					DateFilters: &[]interface{}{
 //   						&OcsfDateFilterProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   							Filter: &DateFilterProperty{
@@ -59,7 +59,7 @@ import (
 //   							},
 //   						},
 //   					},
-//   					MapFilters: []interface{}{
+//   					MapFilters: &[]interface{}{
 //   						&OcsfMapFilterProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   							Filter: &MapFilterProperty{
@@ -69,7 +69,7 @@ import (
 //   							},
 //   						},
 //   					},
-//   					NumberFilters: []interface{}{
+//   					NumberFilters: &[]interface{}{
 //   						&OcsfNumberFilterProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   							Filter: &NumberFilterProperty{
@@ -80,7 +80,7 @@ import (
 //   						},
 //   					},
 //   					Operator: jsii.String("operator"),
-//   					StringFilters: []interface{}{
+//   					StringFilters: &[]interface{}{
 //   						&OcsfStringFilterProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   							Filter: &StringFilterProperty{

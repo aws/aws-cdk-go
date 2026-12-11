@@ -13,23 +13,23 @@ import (
 //
 //   sageMakerGroundTruthLabelingJobTaskStatusChangeProps := &SageMakerGroundTruthLabelingJobTaskStatusChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	LabelingJobArn: []*string{
+//   	LabelingJobArn: &[]*string{
 //   		jsii.String("labelingJobArn"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
-//   	WorkteamTeamArn: []*string{
+//   	WorkteamTeamArn: &[]*string{
 //   		jsii.String("workteamTeamArn"),
 //   	},
 //   }

@@ -15,10 +15,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   xRayLogsDelivery := awscdkmixinspreview.Aws_logs.NewXRayLogsDelivery(&RecordFieldDeliveryProps{
-//   	MandatoryFields: []*string{
+//   	MandatoryFields: &[]*string{
 //   		jsii.String("mandatoryFields"),
 //   	},
-//   	ProvidedFields: []*string{
+//   	ProvidedFields: &[]*string{
 //   		jsii.String("providedFields"),
 //   	},
 //   })

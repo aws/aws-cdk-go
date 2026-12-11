@@ -9,7 +9,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   hlsPlaylistSettingsProperty := &HlsPlaylistSettingsProperty{
-//   	AdMarkupType: []*string{
+//   	AdMarkupType: &[]*string{
 //   		jsii.String("adMarkupType"),
 //   	},
 //   	ManifestWindowSeconds: jsii.Number(123),

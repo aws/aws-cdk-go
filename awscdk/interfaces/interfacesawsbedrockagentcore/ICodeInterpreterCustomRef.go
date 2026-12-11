@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CodeInterpreterCustom.
-// Experimental.
 type ICodeInterpreterCustomRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CodeInterpreterCustom resource.
-	// Experimental.
 	CodeInterpreterCustomRef() *CodeInterpreterCustomReference
 }
 

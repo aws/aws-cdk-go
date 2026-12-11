@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnInstanceMixinProps := &CfnInstanceMixinProps{
-//   	AddOns: []interface{}{
+//   	AddOns: &[]interface{}{
 //   		&AddOnProperty{
 //   			AddOnType: jsii.String("addOnType"),
 //   			AutoSnapshotAddOnRequest: &AutoSnapshotAddOnProperty{
@@ -26,7 +26,7 @@ import (
 //   	BundleId: jsii.String("bundleId"),
 //   	Hardware: &HardwareProperty{
 //   		CpuCount: jsii.Number(123),
-//   		Disks: []interface{}{
+//   		Disks: &[]interface{}{
 //   			&DiskProperty{
 //   				AttachedTo: jsii.String("attachedTo"),
 //   				AttachmentState: jsii.String("attachmentState"),
@@ -49,20 +49,20 @@ import (
 //   		MonthlyTransfer: &MonthlyTransferProperty{
 //   			GbPerMonthAllocated: jsii.String("gbPerMonthAllocated"),
 //   		},
-//   		Ports: []interface{}{
+//   		Ports: &[]interface{}{
 //   			&PortProperty{
 //   				AccessDirection: jsii.String("accessDirection"),
 //   				AccessFrom: jsii.String("accessFrom"),
 //   				AccessType: jsii.String("accessType"),
-//   				CidrListAliases: []*string{
+//   				CidrListAliases: &[]*string{
 //   					jsii.String("cidrListAliases"),
 //   				},
-//   				Cidrs: []*string{
+//   				Cidrs: &[]*string{
 //   					jsii.String("cidrs"),
 //   				},
 //   				CommonName: jsii.String("commonName"),
 //   				FromPort: jsii.Number(123),
-//   				Ipv6Cidrs: []*string{
+//   				Ipv6Cidrs: &[]*string{
 //   					jsii.String("ipv6Cidrs"),
 //   				},
 //   				Protocol: jsii.String("protocol"),
@@ -74,7 +74,7 @@ import (
 //   		Code: jsii.Number(123),
 //   		Name: jsii.String("name"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

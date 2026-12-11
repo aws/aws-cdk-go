@@ -12,7 +12,7 @@ package awsentityresolution
 //   	MatchingConfig: &MatchingConfigProperty{
 //   		EnableTransitiveMatching: jsii.Boolean(false),
 //   	},
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleConditionProperty{
 //   			Condition: jsii.String("condition"),
 //   			RuleName: jsii.String("ruleName"),

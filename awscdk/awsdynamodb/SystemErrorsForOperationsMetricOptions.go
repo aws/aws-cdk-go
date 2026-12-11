@@ -22,7 +22,7 @@ import (
 //   	},
 //   	Id: jsii.String("id"),
 //   	Label: jsii.String("label"),
-//   	Operations: []Operation{
+//   	Operations: &[]Operation{
 //   		awscdk.Aws_dynamodb.Operation_GET_ITEM,
 //   	},
 //   	Period: cdk.Duration_Minutes(jsii.Number(30)),

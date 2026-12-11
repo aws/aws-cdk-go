@@ -9,7 +9,7 @@ package awsevidently
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   stepConfigProperty := &StepConfigProperty{
-//   	GroupWeights: []interface{}{
+//   	GroupWeights: &[]interface{}{
 //   		&GroupToWeightProperty{
 //   			GroupName: jsii.String("groupName"),
 //   			SplitWeight: jsii.Number(123),
@@ -18,11 +18,11 @@ package awsevidently
 //   	StartTime: jsii.String("startTime"),
 //
 //   	// the properties below are optional
-//   	SegmentOverrides: []interface{}{
+//   	SegmentOverrides: &[]interface{}{
 //   		&SegmentOverrideProperty{
 //   			EvaluationOrder: jsii.Number(123),
 //   			Segment: jsii.String("segment"),
-//   			Weights: []interface{}{
+//   			Weights: &[]interface{}{
 //   				&GroupToWeightProperty{
 //   					GroupName: jsii.String("groupName"),
 //   					SplitWeight: jsii.Number(123),

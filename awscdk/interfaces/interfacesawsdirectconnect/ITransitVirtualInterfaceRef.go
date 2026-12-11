@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitVirtualInterface.
-// Experimental.
 type ITransitVirtualInterfaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitVirtualInterface resource.
-	// Experimental.
 	TransitVirtualInterfaceRef() *TransitVirtualInterfaceReference
 }
 

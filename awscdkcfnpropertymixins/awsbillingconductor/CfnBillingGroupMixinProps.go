@@ -14,7 +14,7 @@ import (
 //   cfnBillingGroupMixinProps := &CfnBillingGroupMixinProps{
 //   	AccountGrouping: &AccountGroupingProperty{
 //   		AutoAssociate: jsii.Boolean(false),
-//   		LinkedAccountIds: []*string{
+//   		LinkedAccountIds: &[]*string{
 //   			jsii.String("linkedAccountIds"),
 //   		},
 //   		ResponsibilityTransferArn: jsii.String("responsibilityTransferArn"),
@@ -25,7 +25,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
 //   	PrimaryAccountId: jsii.String("primaryAccountId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

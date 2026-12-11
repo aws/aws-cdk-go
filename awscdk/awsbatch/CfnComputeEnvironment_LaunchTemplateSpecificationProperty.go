@@ -17,11 +17,11 @@ package awsbatch
 //   launchTemplateSpecificationProperty := &LaunchTemplateSpecificationProperty{
 //   	LaunchTemplateId: jsii.String("launchTemplateId"),
 //   	LaunchTemplateName: jsii.String("launchTemplateName"),
-//   	Overrides: []interface{}{
+//   	Overrides: &[]interface{}{
 //   		&LaunchTemplateSpecificationOverrideProperty{
 //   			LaunchTemplateId: jsii.String("launchTemplateId"),
 //   			LaunchTemplateName: jsii.String("launchTemplateName"),
-//   			TargetInstanceTypes: []*string{
+//   			TargetInstanceTypes: &[]*string{
 //   				jsii.String("targetInstanceTypes"),
 //   			},
 //   			UserdataType: jsii.String("userdataType"),

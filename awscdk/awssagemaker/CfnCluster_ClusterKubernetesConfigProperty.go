@@ -12,7 +12,7 @@ package awssagemaker
 //   	Labels: map[string]*string{
 //   		"labelsKey": jsii.String("labels"),
 //   	},
-//   	Taints: []interface{}{
+//   	Taints: &[]interface{}{
 //   		&ClusterKubernetesTaintProperty{
 //   			Effect: jsii.String("effect"),
 //   			Key: jsii.String("key"),

@@ -13,9 +13,9 @@ import (
 //   bus := events.EventBus_FromEventBusName(this, jsii.String("MyEventBus"), jsii.String("default"))
 //
 //   appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		appconfig.NewAction(&ActionProps{
-//   			ActionPoints: []ActionPoint{
+//   			ActionPoints: &[]ActionPoint{
 //   				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 //   			},
 //   			EventDestination: appconfig.NewEventBridgeDestination(bus),

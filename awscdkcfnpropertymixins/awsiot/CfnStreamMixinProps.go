@@ -13,7 +13,7 @@ import (
 //
 //   cfnStreamMixinProps := &CfnStreamMixinProps{
 //   	Description: jsii.String("description"),
-//   	Files: []interface{}{
+//   	Files: &[]interface{}{
 //   		&StreamFileProperty{
 //   			FileId: jsii.Number(123),
 //   			S3Location: &S3LocationProperty{
@@ -25,7 +25,7 @@ import (
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
 //   	StreamId: jsii.String("streamId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

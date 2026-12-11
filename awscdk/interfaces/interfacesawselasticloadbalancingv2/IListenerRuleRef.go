@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ListenerRule.
-// Experimental.
 type IListenerRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ListenerRule resource.
-	// Experimental.
 	ListenerRuleRef() *ListenerRuleReference
 }
 

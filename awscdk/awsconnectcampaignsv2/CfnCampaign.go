@@ -83,7 +83,7 @@ import (
 //   					},
 //
 //   					// the properties below are optional
-//   					AgentActions: []*string{
+//   					AgentActions: &[]*string{
 //   						jsii.String("agentActions"),
 //   					},
 //   				},
@@ -111,7 +111,7 @@ import (
 //   	},
 //   	CommunicationLimitsOverride: &CommunicationLimitsConfigProperty{
 //   		AllChannelsSubtypes: &CommunicationLimitsProperty{
-//   			CommunicationLimitList: []interface{}{
+//   			CommunicationLimitList: &[]interface{}{
 //   				&CommunicationLimitProperty{
 //   					Frequency: jsii.Number(123),
 //   					MaxCountPerRecipient: jsii.Number(123),
@@ -124,7 +124,7 @@ import (
 //   	CommunicationTimeConfig: &CommunicationTimeConfigProperty{
 //   		LocalTimeZoneConfig: &LocalTimeZoneConfigProperty{
 //   			DefaultTimeZone: jsii.String("defaultTimeZone"),
-//   			LocalTimeZoneDetection: []*string{
+//   			LocalTimeZoneDetection: &[]*string{
 //   				jsii.String("localTimeZoneDetection"),
 //   			},
 //   			LocalTimeZoneDetectionScope: jsii.String("localTimeZoneDetectionScope"),
@@ -133,10 +133,10 @@ import (
 //   		// the properties below are optional
 //   		Email: &TimeWindowProperty{
 //   			OpenHours: &OpenHoursProperty{
-//   				DailyHours: []interface{}{
+//   				DailyHours: &[]interface{}{
 //   					&DailyHourProperty{
 //   						Key: jsii.String("key"),
-//   						Value: []interface{}{
+//   						Value: &[]interface{}{
 //   							&TimeRangeProperty{
 //   								EndTime: jsii.String("endTime"),
 //   								StartTime: jsii.String("startTime"),
@@ -148,7 +148,7 @@ import (
 //
 //   			// the properties below are optional
 //   			RestrictedPeriods: &RestrictedPeriodsProperty{
-//   				RestrictedPeriodList: []interface{}{
+//   				RestrictedPeriodList: &[]interface{}{
 //   					&RestrictedPeriodProperty{
 //   						EndDate: jsii.String("endDate"),
 //   						StartDate: jsii.String("startDate"),
@@ -161,10 +161,10 @@ import (
 //   		},
 //   		Sms: &TimeWindowProperty{
 //   			OpenHours: &OpenHoursProperty{
-//   				DailyHours: []interface{}{
+//   				DailyHours: &[]interface{}{
 //   					&DailyHourProperty{
 //   						Key: jsii.String("key"),
-//   						Value: []interface{}{
+//   						Value: &[]interface{}{
 //   							&TimeRangeProperty{
 //   								EndTime: jsii.String("endTime"),
 //   								StartTime: jsii.String("startTime"),
@@ -176,7 +176,7 @@ import (
 //
 //   			// the properties below are optional
 //   			RestrictedPeriods: &RestrictedPeriodsProperty{
-//   				RestrictedPeriodList: []interface{}{
+//   				RestrictedPeriodList: &[]interface{}{
 //   					&RestrictedPeriodProperty{
 //   						EndDate: jsii.String("endDate"),
 //   						StartDate: jsii.String("startDate"),
@@ -189,10 +189,10 @@ import (
 //   		},
 //   		Telephony: &TimeWindowProperty{
 //   			OpenHours: &OpenHoursProperty{
-//   				DailyHours: []interface{}{
+//   				DailyHours: &[]interface{}{
 //   					&DailyHourProperty{
 //   						Key: jsii.String("key"),
-//   						Value: []interface{}{
+//   						Value: &[]interface{}{
 //   							&TimeRangeProperty{
 //   								EndTime: jsii.String("endTime"),
 //   								StartTime: jsii.String("startTime"),
@@ -204,7 +204,7 @@ import (
 //
 //   			// the properties below are optional
 //   			RestrictedPeriods: &RestrictedPeriodsProperty{
-//   				RestrictedPeriodList: []interface{}{
+//   				RestrictedPeriodList: &[]interface{}{
 //   					&RestrictedPeriodProperty{
 //   						EndDate: jsii.String("endDate"),
 //   						StartDate: jsii.String("startDate"),
@@ -217,10 +217,10 @@ import (
 //   		},
 //   		WhatsApp: &TimeWindowProperty{
 //   			OpenHours: &OpenHoursProperty{
-//   				DailyHours: []interface{}{
+//   				DailyHours: &[]interface{}{
 //   					&DailyHourProperty{
 //   						Key: jsii.String("key"),
-//   						Value: []interface{}{
+//   						Value: &[]interface{}{
 //   							&TimeRangeProperty{
 //   								EndTime: jsii.String("endTime"),
 //   								StartTime: jsii.String("startTime"),
@@ -232,7 +232,7 @@ import (
 //
 //   			// the properties below are optional
 //   			RestrictedPeriods: &RestrictedPeriodsProperty{
-//   				RestrictedPeriodList: []interface{}{
+//   				RestrictedPeriodList: &[]interface{}{
 //   					&RestrictedPeriodProperty{
 //   						EndDate: jsii.String("endDate"),
 //   						StartDate: jsii.String("startDate"),
@@ -262,7 +262,7 @@ import (
 //   			CustomerProfilesDomainArn: jsii.String("customerProfilesDomainArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

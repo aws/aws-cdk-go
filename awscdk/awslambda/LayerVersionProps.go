@@ -8,7 +8,7 @@ import (
 //   lambda.NewLayerVersion(this, jsii.String("MyLayer"), &LayerVersionProps{
 //   	RemovalPolicy: awscdk.RemovalPolicy_RETAIN,
 //   	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("lambda-handler"))),
-//   	CompatibleArchitectures: []Architecture{
+//   	CompatibleArchitectures: &[]Architecture{
 //   		lambda.Architecture_X86_64(),
 //   		lambda.Architecture_ARM_64(),
 //   	},

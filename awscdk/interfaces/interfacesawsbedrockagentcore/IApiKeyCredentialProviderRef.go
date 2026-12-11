@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApiKeyCredentialProvider.
-// Experimental.
 type IApiKeyCredentialProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApiKeyCredentialProvider resource.
-	// Experimental.
 	ApiKeyCredentialProviderRef() *ApiKeyCredentialProviderReference
 }
 

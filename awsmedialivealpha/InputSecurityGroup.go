@@ -19,7 +19,7 @@ import (
 //   var stack Stack
 //
 //   sg := medialive.NewInputSecurityGroup(stack, jsii.String("SG"), &InputSecurityGroupProps{
-//   	AllowlistRules: []*string{
+//   	AllowlistRules: &[]*string{
 //   		jsii.String("203.0.113.0/24"),
 //   	},
 //   })

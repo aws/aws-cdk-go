@@ -20,12 +20,12 @@ package awsmsk
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	VpcConfigs: []interface{}{
+//   	VpcConfigs: &[]interface{}{
 //   		&VpcConfigProperty{
-//   			SecurityGroups: []interface{}{
+//   			SecurityGroups: &[]interface{}{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			SubnetIds: []interface{}{
+//   			SubnetIds: &[]interface{}{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},

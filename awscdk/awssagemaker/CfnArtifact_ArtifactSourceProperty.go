@@ -10,7 +10,7 @@ package awssagemaker
 //   	SourceUri: jsii.String("sourceUri"),
 //
 //   	// the properties below are optional
-//   	SourceTypes: []interface{}{
+//   	SourceTypes: &[]interface{}{
 //   		&ArtifactSourceTypeProperty{
 //   			SourceIdType: jsii.String("sourceIdType"),
 //   			Value: jsii.String("value"),

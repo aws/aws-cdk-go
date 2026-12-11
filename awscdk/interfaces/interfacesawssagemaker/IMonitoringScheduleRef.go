@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MonitoringSchedule.
-// Experimental.
 type IMonitoringScheduleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MonitoringSchedule resource.
-	// Experimental.
 	MonitoringScheduleRef() *MonitoringScheduleReference
 }
 

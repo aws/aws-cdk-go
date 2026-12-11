@@ -9,13 +9,13 @@ package previewawsdlmevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   createRule := &CreateRule{
-//   	Interval: []*string{
+//   	Interval: &[]*string{
 //   		jsii.String("interval"),
 //   	},
-//   	IntervalUnit: []*string{
+//   	IntervalUnit: &[]*string{
 //   		jsii.String("intervalUnit"),
 //   	},
-//   	Times: []*string{
+//   	Times: &[]*string{
 //   		jsii.String("times"),
 //   	},
 //   }

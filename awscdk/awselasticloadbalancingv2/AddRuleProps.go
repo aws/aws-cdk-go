@@ -11,7 +11,7 @@ package awselasticloadbalancingv2
 //   var listenerCondition ListenerCondition
 //
 //   addRuleProps := &AddRuleProps{
-//   	Conditions: []ListenerCondition{
+//   	Conditions: &[]ListenerCondition{
 //   		listenerCondition,
 //   	},
 //   	Priority: jsii.Number(123),

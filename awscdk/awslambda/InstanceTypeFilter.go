@@ -23,7 +23,7 @@ import (
 //   // Allow only specific instance families
 //   allowCapacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProviderAllowed"), &CapacityProviderProps{
 //   	Subnets: vpc.PrivateSubnets,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	InstanceTypeFilter: lambda.InstanceTypeFilter_Allow([]InstanceType{
@@ -35,7 +35,7 @@ import (
 //   // Or exclude specific instance types
 //   excludeCapacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProviderExcluded"), &CapacityProviderProps{
 //   	Subnets: vpc.*PrivateSubnets,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	InstanceTypeFilter: lambda.InstanceTypeFilter_Exclude([]InstanceType{

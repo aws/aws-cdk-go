@@ -9,7 +9,7 @@ package awsdynamodb
 //   		Name: jsii.String("pk"),
 //   		Type: dynamodb.AttributeType_STRING,
 //   	},
-//   	GlobalSecondaryIndexes: []GlobalSecondaryIndexPropsV2{
+//   	GlobalSecondaryIndexes: &[]GlobalSecondaryIndexPropsV2{
 //   		&GlobalSecondaryIndexPropsV2{
 //   			IndexName: jsii.String("gsi1"),
 //   			PartitionKey: &Attribute{
@@ -31,7 +31,7 @@ package awsdynamodb
 //   // Add a GSI with multi-attribute keys
 //   table.AddGlobalSecondaryIndex(&GlobalSecondaryIndexPropsV2{
 //   	IndexName: jsii.String("multi-attribute-gsi2"),
-//   	PartitionKeys: []Attribute{
+//   	PartitionKeys: &[]Attribute{
 //   		&Attribute{
 //   			Name: jsii.String("multi-attribute_pk1"),
 //   			Type: dynamodb.AttributeType_STRING,

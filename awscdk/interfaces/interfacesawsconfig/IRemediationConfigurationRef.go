@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RemediationConfiguration.
-// Experimental.
 type IRemediationConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RemediationConfiguration resource.
-	// Experimental.
 	RemediationConfigurationRef() *RemediationConfigurationReference
 }
 

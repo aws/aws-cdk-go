@@ -15,7 +15,7 @@ package awsquicksight
 //
 //   	// the properties below are optional
 //   	CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   		SourceControls: []interface{}{
+//   		SourceControls: &[]interface{}{
 //   			&CascadingControlSourceProperty{
 //   				ColumnToMatch: &ColumnIdentifierProperty{
 //   					ColumnName: jsii.String("columnName"),
@@ -56,7 +56,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	SelectableValues: &FilterSelectableValuesProperty{
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

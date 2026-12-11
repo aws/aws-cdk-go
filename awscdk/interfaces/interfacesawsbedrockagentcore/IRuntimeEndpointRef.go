@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RuntimeEndpoint.
-// Experimental.
 type IRuntimeEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RuntimeEndpoint resource.
-	// Experimental.
 	RuntimeEndpointRef() *RuntimeEndpointReference
 }
 

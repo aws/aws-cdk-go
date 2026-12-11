@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Vehicle.
-// Experimental.
 type IVehicleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Vehicle resource.
-	// Experimental.
 	VehicleRef() *VehicleReference
 }
 

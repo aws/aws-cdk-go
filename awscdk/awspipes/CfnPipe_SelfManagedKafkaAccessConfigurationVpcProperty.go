@@ -9,10 +9,10 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   selfManagedKafkaAccessConfigurationVpcProperty := &SelfManagedKafkaAccessConfigurationVpcProperty{
-//   	SecurityGroup: []*string{
+//   	SecurityGroup: &[]*string{
 //   		jsii.String("securityGroup"),
 //   	},
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
 //   }

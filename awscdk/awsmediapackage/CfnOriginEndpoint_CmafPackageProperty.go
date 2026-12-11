@@ -13,7 +13,7 @@ package awsmediapackage
 //   		SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   			ResourceId: jsii.String("resourceId"),
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),
@@ -31,14 +31,14 @@ package awsmediapackage
 //   		EncryptionMethod: jsii.String("encryptionMethod"),
 //   		KeyRotationIntervalSeconds: jsii.Number(123),
 //   	},
-//   	HlsManifests: []interface{}{
+//   	HlsManifests: &[]interface{}{
 //   		&HlsManifestProperty{
 //   			Id: jsii.String("id"),
 //
 //   			// the properties below are optional
 //   			AdMarkers: jsii.String("adMarkers"),
 //   			AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   			AdTriggers: []*string{
+//   			AdTriggers: &[]*string{
 //   				jsii.String("adTriggers"),
 //   			},
 //   			IncludeIframeOnlyStream: jsii.Boolean(false),

@@ -22,7 +22,7 @@ import (
 //
 //   cfnMedicalVocabularyPropsMixin := awscdkcfnpropertymixins.Aws_transcribe.NewCfnMedicalVocabularyPropsMixin(&CfnMedicalVocabularyMixinProps{
 //   	LanguageCode: jsii.String("languageCode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,18 +9,18 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   metricValueProperty := &MetricValueProperty{
-//   	Cidrs: []*string{
+//   	Cidrs: &[]*string{
 //   		jsii.String("cidrs"),
 //   	},
 //   	Count: jsii.String("count"),
 //   	Number: jsii.Number(123),
-//   	Numbers: []interface{}{
+//   	Numbers: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	Ports: []interface{}{
+//   	Ports: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	Strings: []*string{
+//   	Strings: &[]*string{
 //   		jsii.String("strings"),
 //   	},
 //   }

@@ -11,10 +11,10 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   storageLensGroupSelectionCriteriaProperty := &StorageLensGroupSelectionCriteriaProperty{
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
-//   	Include: []*string{
+//   	Include: &[]*string{
 //   		jsii.String("include"),
 //   	},
 //   }

@@ -13,7 +13,7 @@ import (
 //
 //   cfnDedicatedIpPoolProps := &CfnDedicatedIpPoolProps{
 //   	PoolName: jsii.String("poolName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

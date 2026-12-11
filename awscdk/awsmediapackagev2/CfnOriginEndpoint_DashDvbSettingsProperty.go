@@ -11,7 +11,7 @@ package awsmediapackagev2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dashDvbSettingsProperty := &DashDvbSettingsProperty{
-//   	ErrorMetrics: []interface{}{
+//   	ErrorMetrics: &[]interface{}{
 //   		&DashDvbMetricsReportingProperty{
 //   			ReportingUrl: jsii.String("reportingUrl"),
 //

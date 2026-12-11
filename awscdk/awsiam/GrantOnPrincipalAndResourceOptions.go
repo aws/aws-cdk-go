@@ -14,12 +14,12 @@ package awsiam
 //   var resourceWithPolicyV2 IResourceWithPolicyV2
 //
 //   grantOnPrincipalAndResourceOptions := &GrantOnPrincipalAndResourceOptions{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	Grantee: grantable,
 //   	Resource: resourceWithPolicyV2,
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //
@@ -30,7 +30,7 @@ package awsiam
 //   		},
 //   	},
 //   	ResourcePolicyPrincipal: principal,
-//   	ResourceSelfArns: []*string{
+//   	ResourceSelfArns: &[]*string{
 //   		jsii.String("resourceSelfArns"),
 //   	},
 //   }

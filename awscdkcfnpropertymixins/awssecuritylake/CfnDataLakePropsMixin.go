@@ -34,7 +34,7 @@ import (
 //   		Expiration: &ExpirationProperty{
 //   			Days: jsii.Number(123),
 //   		},
-//   		Transitions: []interface{}{
+//   		Transitions: &[]interface{}{
 //   			&TransitionsProperty{
 //   				Days: jsii.Number(123),
 //   				StorageClass: jsii.String("storageClass"),
@@ -43,12 +43,12 @@ import (
 //   	},
 //   	MetaStoreManagerRoleArn: jsii.String("metaStoreManagerRoleArn"),
 //   	ReplicationConfiguration: &ReplicationConfigurationProperty{
-//   		Regions: []*string{
+//   		Regions: &[]*string{
 //   			jsii.String("regions"),
 //   		},
 //   		RoleArn: jsii.String("roleArn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

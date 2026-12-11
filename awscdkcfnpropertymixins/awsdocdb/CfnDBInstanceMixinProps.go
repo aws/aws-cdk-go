@@ -21,7 +21,7 @@ import (
 //   	DbInstanceIdentifier: jsii.String("dbInstanceIdentifier"),
 //   	EnablePerformanceInsights: jsii.Boolean(false),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

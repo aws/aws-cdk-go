@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Database.
-// Experimental.
 type IDatabaseRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Database resource.
-	// Experimental.
 	DatabaseRef() *DatabaseReference
 }
 

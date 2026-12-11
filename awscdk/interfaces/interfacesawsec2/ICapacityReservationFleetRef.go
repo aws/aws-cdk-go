@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CapacityReservationFleet.
-// Experimental.
 type ICapacityReservationFleetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CapacityReservationFleet resource.
-	// Experimental.
 	CapacityReservationFleetRef() *CapacityReservationFleetReference
 }
 

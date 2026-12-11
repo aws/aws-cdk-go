@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BatchScramSecret.
-// Experimental.
 type IBatchScramSecretRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BatchScramSecret resource.
-	// Experimental.
 	BatchScramSecretRef() *BatchScramSecretReference
 }
 

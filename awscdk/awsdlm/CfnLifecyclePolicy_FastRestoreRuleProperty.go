@@ -11,10 +11,10 @@ package awsdlm
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fastRestoreRuleProperty := &FastRestoreRuleProperty{
-//   	AvailabilityZoneIds: []*string{
+//   	AvailabilityZoneIds: &[]*string{
 //   		jsii.String("availabilityZoneIds"),
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	Count: jsii.Number(123),

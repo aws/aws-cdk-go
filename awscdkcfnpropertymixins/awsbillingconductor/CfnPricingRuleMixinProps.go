@@ -19,14 +19,14 @@ import (
 //   	Operation: jsii.String("operation"),
 //   	Scope: jsii.String("scope"),
 //   	Service: jsii.String("service"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Tiering: &TieringProperty{
-//   		CustomTiers: []interface{}{
+//   		CustomTiers: &[]interface{}{
 //   			&CustomTierProperty{
 //   				BeginRangeInclusive: jsii.Number(123),
 //   				EndRangeExclusive: jsii.Number(123),

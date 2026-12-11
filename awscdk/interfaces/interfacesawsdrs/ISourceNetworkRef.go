@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SourceNetwork.
-// Experimental.
 type ISourceNetworkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SourceNetwork resource.
-	// Experimental.
 	SourceNetworkRef() *SourceNetworkReference
 }
 

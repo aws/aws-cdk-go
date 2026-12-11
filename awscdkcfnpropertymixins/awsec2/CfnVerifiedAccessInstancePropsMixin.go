@@ -42,16 +42,16 @@ import (
 //   			Prefix: jsii.String("prefix"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VerifiedAccessTrustProviderIds: []*string{
+//   	VerifiedAccessTrustProviderIds: &[]*string{
 //   		jsii.String("verifiedAccessTrustProviderIds"),
 //   	},
-//   	VerifiedAccessTrustProviders: []interface{}{
+//   	VerifiedAccessTrustProviders: &[]interface{}{
 //   		&VerifiedAccessTrustProviderProperty{
 //   			Description: jsii.String("description"),
 //   			DeviceTrustProviderType: jsii.String("deviceTrustProviderType"),

@@ -4,17 +4,99 @@ package awsiam
 // Options for a service principal.
 //
 // Example:
-//   var fn WebFunction
-//   var distributionArn string
+//   var pipeline Pipeline
+//   var project PipelineProject // shared with other pipelines
+//   var sourceOutput Artifact
 //
+//   connectionArn := "arn:aws:codeconnections:us-east-1:123456789012:connection/12345678-abcd-12ab-34cdef5678gh"
 //
-//   fn.Endpoint.Grants.Invoke(iam.NewServicePrincipal(jsii.String("cloudfront.amazonaws.com"), &ServicePrincipalOpts{
+//   // Only builds of this project, in its account, can assume the role
+//   buildRole := iam.NewRole(this, jsii.String("BuildRole"), &RoleProps{
+//   	AssumedBy: iam.NewServicePrincipal(jsii.String("codebuild.amazonaws.com"), &ServicePrincipalOpts{
+//   		Conditions: map[string]interface{}{
+//   			"StringEquals": map[string]*string{
+//   				"aws:SourceAccount": project.env.account,
+//   				"aws:SourceArn": project.projectArn,
+//   			},
+//   		},
+//   	}),
+//   })
+//   // CDK grants the artifact bucket. If the project has its own encryptionKey,
+//   // also call key.grantEncryptDecrypt(buildRole).
+//
+//   account := project.env.Account
+//   region := project.env.Region
+//
+//   // Write the build logs
+//   logGroupArn := awscdk.stack_Of(project).FormatArn(&ArnComponents{
+//   	Service: jsii.String("logs"),
+//   	Account: jsii.String(Account),
+//   	Region: jsii.String(Region),
+//   	Resource: jsii.String("log-group"),
+//   	ArnFormat: awscdk.ArnFormat_COLON_RESOURCE_NAME,
+//   	ResourceName: fmt.Sprintf("/aws/codebuild/%v", project.projectName),
+//   })
+//   buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   	Actions: &[]*string{
+//   		jsii.String("logs:CreateLogGroup"),
+//   		jsii.String("logs:CreateLogStream"),
+//   		jsii.String("logs:PutLogEvents"),
+//   	},
+//   	Resources: &[]*string{
+//   		logGroupArn,
+//   		fmt.Sprintf("%v:*", logGroupArn),
+//   	},
+//   }))
+//
+//   // Publish test and coverage reports
+//   buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   	Actions: &[]*string{
+//   		jsii.String("codebuild:CreateReportGroup"),
+//   		jsii.String("codebuild:CreateReport"),
+//   		jsii.String("codebuild:UpdateReport"),
+//   		jsii.String("codebuild:BatchPutTestCases"),
+//   		jsii.String("codebuild:BatchPutCodeCoverages"),
+//   	},
+//   	Resources: &[]*string{
+//   		awscdk.*stack_*Of(project).*FormatArn(&ArnComponents{
+//   			Service: jsii.String("codebuild"),
+//   			Account: jsii.String(*Account),
+//   			Region: jsii.String(*Region),
+//   			Resource: jsii.String("report-group"),
+//   			ResourceName: fmt.Sprintf("%v-*", project.projectName),
+//   		}),
+//   	},
+//   }))
+//
+//   // Clone only the repository this pipeline builds (needed when the source action sets
+//   // codeBuildCloneOutput: true). Use your connection ARN's service prefix for both the
+//   // action and the condition key: `codeconnections` here, `codestar-connections` for older
+//   // connections.
+//   buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   	Actions: &[]*string{
+//   		jsii.String("codeconnections:UseConnection"),
+//   	},
+//   	Resources: &[]*string{
+//   		connectionArn,
+//   	},
 //   	Conditions: map[string]interface{}{
-//   		"ArnLike": map[string]*string{
-//   			"aws:SourceArn": distributionArn,
+//   		"StringEquals": map[string]*string{
+//   			"codeconnections:FullRepositoryId": jsii.String("my-org/my-repo"),
 //   		},
 //   	},
 //   }))
+//
+//   pipeline.AddStage(&StageOptions{
+//   	StageName: jsii.String("Build"),
+//   	Actions: &[]IAction{
+//   		codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
+//   			ActionName: jsii.String("CodeBuild"),
+//   			Project: *Project,
+//   			Input: sourceOutput,
+//   			ServiceRoleOverride: buildRole,
+//   		}),
+//   	},
+//   })
 //
 type ServicePrincipalOpts struct {
 	// Additional conditions to add to the Service Principal.

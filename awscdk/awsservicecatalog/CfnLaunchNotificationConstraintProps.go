@@ -9,7 +9,7 @@ package awsservicecatalog
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLaunchNotificationConstraintProps := &CfnLaunchNotificationConstraintProps{
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	PortfolioId: jsii.String("portfolioId"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PromptVersion.
-// Experimental.
 type IPromptVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PromptVersion resource.
-	// Experimental.
 	PromptVersionRef() *PromptVersionReference
 }
 

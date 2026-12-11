@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FieldLevelEncryptionProfile.
-// Experimental.
 type IFieldLevelEncryptionProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FieldLevelEncryptionProfile resource.
-	// Experimental.
 	FieldLevelEncryptionProfileRef() *FieldLevelEncryptionProfileReference
 }
 

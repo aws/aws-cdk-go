@@ -20,7 +20,7 @@ package awsfis
 //
 //   	// the properties below are optional
 //   	DataSources: &DataSourcesProperty{
-//   		CloudWatchDashboards: []interface{}{
+//   		CloudWatchDashboards: &[]interface{}{
 //   			&CloudWatchDashboardProperty{
 //   				DashboardIdentifier: jsii.String("dashboardIdentifier"),
 //   			},

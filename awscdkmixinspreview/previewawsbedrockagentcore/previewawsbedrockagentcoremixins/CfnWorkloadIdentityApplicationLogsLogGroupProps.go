@@ -8,7 +8,7 @@ package previewawsbedrockagentcoremixins
 //
 //   cfnWorkloadIdentityApplicationLogsLogGroupProps := &CfnWorkloadIdentityApplicationLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnWorkloadIdentityApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnWorkloadIdentityApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnWorkloadIdentityApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnWorkloadIdentityApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

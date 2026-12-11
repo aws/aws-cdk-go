@@ -25,7 +25,7 @@ package awssam
 //   		Authorizers: authorizers,
 //   		DefaultAuthorizer: jsii.String("defaultAuthorizer"),
 //   	},
-//   	BinaryMediaTypes: []*string{
+//   	BinaryMediaTypes: &[]*string{
 //   		jsii.String("binaryMediaTypes"),
 //   	},
 //   	CacheClusterEnabled: jsii.Boolean(false),
@@ -44,7 +44,7 @@ package awssam
 //   	Description: jsii.String("description"),
 //   	DisableExecuteApiEndpoint: jsii.Boolean(false),
 //   	Domain: &DomainConfigurationProperty{
-//   		BasePath: []*string{
+//   		BasePath: &[]*string{
 //   			jsii.String("basePath"),
 //   		},
 //   		CertificateArn: jsii.String("certificateArn"),
@@ -66,7 +66,7 @@ package awssam
 //   	},
 //   	EndpointConfiguration: jsii.String("endpointConfiguration"),
 //   	GatewayResponses: gatewayResponses,
-//   	MethodSettings: []interface{}{
+//   	MethodSettings: &[]interface{}{
 //   		methodSettings,
 //   	},
 //   	MinimumCompressionSize: jsii.Number(123),

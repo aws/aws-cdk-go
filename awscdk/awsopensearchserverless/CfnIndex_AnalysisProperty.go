@@ -11,14 +11,14 @@ package awsopensearchserverless
 //   analysisProperty := &AnalysisProperty{
 //   	Analyzer: map[string]interface{}{
 //   		"analyzerKey": &AnalyzerItemsProperty{
-//   			"charFilter": []*string{
+//   			CharFilter: &[]*string{
 //   				jsii.String("charFilter"),
 //   			},
-//   			"filter": []*string{
+//   			Filter: &[]*string{
 //   				jsii.String("filter"),
 //   			},
-//   			"tokenizer": jsii.String("tokenizer"),
-//   			"type": jsii.String("type"),
+//   			Tokenizer: jsii.String("tokenizer"),
+//   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   }

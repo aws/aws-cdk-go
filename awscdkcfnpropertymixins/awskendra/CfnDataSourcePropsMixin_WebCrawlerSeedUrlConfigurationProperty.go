@@ -11,7 +11,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   webCrawlerSeedUrlConfigurationProperty := &WebCrawlerSeedUrlConfigurationProperty{
-//   	SeedUrls: []*string{
+//   	SeedUrls: &[]*string{
 //   		jsii.String("seedUrls"),
 //   	},
 //   	WebCrawlerMode: jsii.String("webCrawlerMode"),

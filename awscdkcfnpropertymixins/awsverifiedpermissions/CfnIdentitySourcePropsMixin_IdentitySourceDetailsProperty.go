@@ -7,7 +7,7 @@ package awsverifiedpermissions
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   identitySourceDetailsProperty := &IdentitySourceDetailsProperty{
-//   	ClientIds: []*string{
+//   	ClientIds: &[]*string{
 //   		jsii.String("clientIds"),
 //   	},
 //   	DiscoveryUrl: jsii.String("discoveryUrl"),

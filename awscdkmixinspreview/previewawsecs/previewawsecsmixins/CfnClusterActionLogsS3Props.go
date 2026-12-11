@@ -15,7 +15,7 @@ import (
 //   cfnClusterActionLogsS3Props := &CfnClusterActionLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterActionLogsOutputFormat.S3_JSON,
-//   	RecordFields: []CfnClusterActionLogsRecordFields{
+//   	RecordFields: &[]CfnClusterActionLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterActionLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

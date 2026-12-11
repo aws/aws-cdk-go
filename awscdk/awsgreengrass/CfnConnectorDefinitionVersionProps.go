@@ -12,7 +12,7 @@ package awsgreengrass
 //
 //   cfnConnectorDefinitionVersionProps := &CfnConnectorDefinitionVersionProps{
 //   	ConnectorDefinitionId: jsii.String("connectorDefinitionId"),
-//   	Connectors: []interface{}{
+//   	Connectors: &[]interface{}{
 //   		&ConnectorProperty{
 //   			ConnectorArn: jsii.String("connectorArn"),
 //   			Id: jsii.String("id"),

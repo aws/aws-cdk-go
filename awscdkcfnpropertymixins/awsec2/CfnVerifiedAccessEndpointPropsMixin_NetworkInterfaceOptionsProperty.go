@@ -11,7 +11,7 @@ package awsec2
 //   networkInterfaceOptionsProperty := &NetworkInterfaceOptionsProperty{
 //   	NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   	Port: jsii.Number(123),
-//   	PortRanges: []interface{}{
+//   	PortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),

@@ -58,7 +58,7 @@ import (
 //   			TargetUrl: jsii.String("targetUrl"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

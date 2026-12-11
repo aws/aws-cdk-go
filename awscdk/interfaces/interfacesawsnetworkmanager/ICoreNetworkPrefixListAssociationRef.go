@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CoreNetworkPrefixListAssociation.
-// Experimental.
 type ICoreNetworkPrefixListAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CoreNetworkPrefixListAssociation resource.
-	// Experimental.
 	CoreNetworkPrefixListAssociationRef() *CoreNetworkPrefixListAssociationReference
 }
 

@@ -86,6 +86,8 @@ const (
 	// Experimental.
 	CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_STREAMID CfnPlaybackConfigurationAdDecisionServerLogsRecordFields = "STREAMID"
 	// Experimental.
+	CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_OBSERVEDAVAIL CfnPlaybackConfigurationAdDecisionServerLogsRecordFields = "OBSERVEDAVAIL"
+	// Experimental.
 	CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_EVENTTIMESTAMP CfnPlaybackConfigurationAdDecisionServerLogsRecordFields = "EVENTTIMESTAMP"
 	// Experimental.
 	CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_AWSACCOUNTID CfnPlaybackConfigurationAdDecisionServerLogsRecordFields = "AWSACCOUNTID"

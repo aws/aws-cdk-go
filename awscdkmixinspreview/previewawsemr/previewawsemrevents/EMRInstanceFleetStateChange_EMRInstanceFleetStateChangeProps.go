@@ -12,45 +12,45 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eMRInstanceFleetStateChangeProps := &EMRInstanceFleetStateChangeProps{
-//   	ClusterId: []*string{
+//   	ClusterId: &[]*string{
 //   		jsii.String("clusterId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InstanceFleetId: []*string{
+//   	InstanceFleetId: &[]*string{
 //   		jsii.String("instanceFleetId"),
 //   	},
-//   	InstanceFleetType: []*string{
+//   	InstanceFleetType: &[]*string{
 //   		jsii.String("instanceFleetType"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	ProvisionedOnDemandCapacity: []*string{
+//   	ProvisionedOnDemandCapacity: &[]*string{
 //   		jsii.String("provisionedOnDemandCapacity"),
 //   	},
-//   	ProvisionedSpotCapacity: []*string{
+//   	ProvisionedSpotCapacity: &[]*string{
 //   		jsii.String("provisionedSpotCapacity"),
 //   	},
-//   	Severity: []*string{
+//   	Severity: &[]*string{
 //   		jsii.String("severity"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
-//   	TargetOnDemandCapacity: []*string{
+//   	TargetOnDemandCapacity: &[]*string{
 //   		jsii.String("targetOnDemandCapacity"),
 //   	},
-//   	TargetSpotCapacity: []*string{
+//   	TargetSpotCapacity: &[]*string{
 //   		jsii.String("targetSpotCapacity"),
 //   	},
 //   }

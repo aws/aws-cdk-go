@@ -13,18 +13,18 @@ import (
 //
 //   cfnGameSessionQueueMixinProps := &CfnGameSessionQueueMixinProps{
 //   	CustomEventData: jsii.String("customEventData"),
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&DestinationProperty{
 //   			DestinationArn: jsii.String("destinationArn"),
 //   		},
 //   	},
 //   	FilterConfiguration: &FilterConfigurationProperty{
-//   		AllowedLocations: []*string{
+//   		AllowedLocations: &[]*string{
 //   			jsii.String("allowedLocations"),
 //   		},
 //   	},
 //   	LogConfiguration: &LogConfigurationProperty{
-//   		DeliveryDestinations: []interface{}{
+//   		DeliveryDestinations: &[]interface{}{
 //   			&DeliveryDestinationProperty{
 //   				DestinationArn: jsii.String("destinationArn"),
 //   				LogDestination: jsii.String("logDestination"),
@@ -33,21 +33,21 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	NotificationTarget: jsii.String("notificationTarget"),
-//   	PlayerLatencyPolicies: []interface{}{
+//   	PlayerLatencyPolicies: &[]interface{}{
 //   		&PlayerLatencyPolicyProperty{
 //   			MaximumIndividualPlayerLatencyMilliseconds: jsii.Number(123),
 //   			PolicyDurationSeconds: jsii.Number(123),
 //   		},
 //   	},
 //   	PriorityConfiguration: &PriorityConfigurationProperty{
-//   		LocationOrder: []*string{
+//   		LocationOrder: &[]*string{
 //   			jsii.String("locationOrder"),
 //   		},
-//   		PriorityOrder: []*string{
+//   		PriorityOrder: &[]*string{
 //   			jsii.String("priorityOrder"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

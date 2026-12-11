@@ -57,14 +57,14 @@ package awsiotanalytics
 //   		Next: jsii.String("next"),
 //   	},
 //   	RemoveAttributes: &RemoveAttributesProperty{
-//   		Attributes: []*string{
+//   		Attributes: &[]*string{
 //   			jsii.String("attributes"),
 //   		},
 //   		Name: jsii.String("name"),
 //   		Next: jsii.String("next"),
 //   	},
 //   	SelectAttributes: &SelectAttributesProperty{
-//   		Attributes: []*string{
+//   		Attributes: &[]*string{
 //   			jsii.String("attributes"),
 //   		},
 //   		Name: jsii.String("name"),

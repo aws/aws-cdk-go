@@ -10,7 +10,7 @@ package awscodebuild
 //   	ComputeType: jsii.String("computeType"),
 //
 //   	// the properties below are optional
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   supplementalDataStorageConfigurationProperty := &SupplementalDataStorageConfigurationProperty{
-//   	SupplementalDataStorageLocations: []interface{}{
+//   	SupplementalDataStorageLocations: &[]interface{}{
 //   		&SupplementalDataStorageLocationProperty{
 //   			SupplementalDataStorageLocationType: jsii.String("supplementalDataStorageLocationType"),
 //

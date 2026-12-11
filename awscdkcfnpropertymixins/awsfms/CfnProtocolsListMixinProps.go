@@ -13,10 +13,10 @@ import (
 //
 //   cfnProtocolsListMixinProps := &CfnProtocolsListMixinProps{
 //   	ListName: jsii.String("listName"),
-//   	ProtocolsList: []*string{
+//   	ProtocolsList: &[]*string{
 //   		jsii.String("protocolsList"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

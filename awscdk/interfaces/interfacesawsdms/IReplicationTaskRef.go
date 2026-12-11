@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReplicationTask.
-// Experimental.
 type IReplicationTaskRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReplicationTask resource.
-	// Experimental.
 	ReplicationTaskRef() *ReplicationTaskReference
 }
 

@@ -7,7 +7,7 @@ package awsbackup
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   notificationObjectTypeProperty := &NotificationObjectTypeProperty{
-//   	BackupVaultEvents: []*string{
+//   	BackupVaultEvents: &[]*string{
 //   		jsii.String("backupVaultEvents"),
 //   	},
 //   	SnsTopicArn: jsii.String("snsTopicArn"),

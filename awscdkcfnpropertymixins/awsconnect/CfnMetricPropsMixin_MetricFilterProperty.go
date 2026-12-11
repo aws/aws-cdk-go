@@ -14,13 +14,13 @@ package awsconnect
 //   	Negate: jsii.Boolean(false),
 //   	NumberCondition: &MetricFilterNumberConditionProperty{
 //   		Comparison: jsii.String("comparison"),
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   	},
 //   	StringCondition: &MetricFilterStringConditionProperty{
 //   		Comparison: jsii.String("comparison"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

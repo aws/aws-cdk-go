@@ -9,7 +9,7 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   voiceSpoofingRisk := &VoiceSpoofingRisk{
-//   	RiskScore: []*string{
+//   	RiskScore: &[]*string{
 //   		jsii.String("riskScore"),
 //   	},
 //   }

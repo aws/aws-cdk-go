@@ -58,10 +58,10 @@ package awss3
 //   		},
 //   		StorageLensGroupLevel: &StorageLensGroupLevelProperty{
 //   			StorageLensGroupSelectionCriteria: &StorageLensGroupSelectionCriteriaProperty{
-//   				Exclude: []*string{
+//   				Exclude: &[]*string{
 //   					jsii.String("exclude"),
 //   				},
-//   				Include: []*string{
+//   				Include: &[]*string{
 //   					jsii.String("include"),
 //   				},
 //   			},
@@ -73,6 +73,17 @@ package awss3
 //   	// the properties below are optional
 //   	AwsOrg: &AwsOrgProperty{
 //   		Arn: jsii.String("arn"),
+//   	},
+//   	CostAndUsageReportsPublish: &CostAndUsageReportsPublishProperty{
+//   		PrefixLevel: &CostAndUsageReportsPrefixLevelProperty{
+//   			IsEnabled: jsii.Boolean(false),
+//
+//   			// the properties below are optional
+//   			SelectionCriteria: &CostAndUsageReportsSelectionCriteriaProperty{
+//   				MaxDepth: jsii.Number(123),
+//   				MinDepth: jsii.Number(123),
+//   			},
+//   		},
 //   	},
 //   	DataExport: &DataExportProperty{
 //   		CloudWatchMetrics: &CloudWatchMetricsProperty{
@@ -106,10 +117,10 @@ package awss3
 //   		},
 //   	},
 //   	Exclude: &BucketsAndRegionsProperty{
-//   		Buckets: []*string{
+//   		Buckets: &[]*string{
 //   			jsii.String("buckets"),
 //   		},
-//   		Regions: []*string{
+//   		Regions: &[]*string{
 //   			jsii.String("regions"),
 //   		},
 //   	},
@@ -142,12 +153,15 @@ package awss3
 //   		},
 //   	},
 //   	Include: &BucketsAndRegionsProperty{
-//   		Buckets: []*string{
+//   		Buckets: &[]*string{
 //   			jsii.String("buckets"),
 //   		},
-//   		Regions: []*string{
+//   		Regions: &[]*string{
 //   			jsii.String("regions"),
 //   		},
+//   	},
+//   	IntAccessTiers: &IntAccessTiersProperty{
+//   		IsEnabled: jsii.Boolean(false),
 //   	},
 //   	PrefixDelimiter: jsii.String("prefixDelimiter"),
 //   	StorageLensArn: jsii.String("storageLensArn"),
@@ -172,6 +186,10 @@ type CfnStorageLens_StorageLensConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-storagelensconfiguration.html#cfn-s3-storagelens-storagelensconfiguration-awsorg
 	//
 	AwsOrg interface{} `field:"optional" json:"awsOrg" yaml:"awsOrg"`
+	// Settings for publishing Amazon S3 Storage Lens metrics to AWS Cost and Usage Reports.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-storagelensconfiguration.html#cfn-s3-storagelens-storagelensconfiguration-costandusagereportspublish
+	//
+	CostAndUsageReportsPublish interface{} `field:"optional" json:"costAndUsageReportsPublish" yaml:"costAndUsageReportsPublish"`
 	// This property contains the details of this S3 Storage Lens configuration's metrics export.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-storagelensconfiguration.html#cfn-s3-storagelens-storagelensconfiguration-dataexport
 	//
@@ -188,6 +206,10 @@ type CfnStorageLens_StorageLensConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-storagelensconfiguration.html#cfn-s3-storagelens-storagelensconfiguration-include
 	//
 	Include interface{} `field:"optional" json:"include" yaml:"include"`
+	// Metric breakdown per Intelligent-Tiering access tiers.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-storagelensconfiguration.html#cfn-s3-storagelens-storagelensconfiguration-intaccesstiers
+	//
+	IntAccessTiers interface{} `field:"optional" json:"intAccessTiers" yaml:"intAccessTiers"`
 	// The delimiter to divide S3 key into hierarchy of prefixes.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-storagelensconfiguration.html#cfn-s3-storagelens-storagelensconfiguration-prefixdelimiter
 	//

@@ -14,7 +14,7 @@ import (
 //   eBSTagSpecificationProperty := &EBSTagSpecificationProperty{
 //   	PropagateTags: jsii.String("propagateTags"),
 //   	ResourceType: jsii.String("resourceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -7,10 +7,10 @@ package awsmsk
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   vpcConfigProperty := &VpcConfigProperty{
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

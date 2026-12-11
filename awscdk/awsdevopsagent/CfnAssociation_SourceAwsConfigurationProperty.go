@@ -19,7 +19,7 @@ package awsdevopsagent
 //
 //   	// the properties below are optional
 //   	AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&AWSResourceProperty{
 //   			ResourceArn: jsii.String("resourceArn"),
 //
@@ -28,7 +28,7 @@ package awsdevopsagent
 //   			ResourceType: jsii.String("resourceType"),
 //   		},
 //   	},
-//   	Tags: []KeyValuePairProperty{
+//   	Tags: &[]KeyValuePairProperty{
 //   		&KeyValuePairProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

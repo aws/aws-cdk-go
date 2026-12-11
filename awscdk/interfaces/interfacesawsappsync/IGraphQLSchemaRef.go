@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GraphQLSchema.
-// Experimental.
 type IGraphQLSchemaRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GraphQLSchema resource.
-	// Experimental.
 	GraphQlSchemaRef() *GraphQLSchemaReference
 }
 

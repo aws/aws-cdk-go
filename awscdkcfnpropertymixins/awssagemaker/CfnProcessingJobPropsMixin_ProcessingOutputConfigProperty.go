@@ -10,7 +10,7 @@ package awssagemaker
 //
 //   processingOutputConfigProperty := &ProcessingOutputConfigProperty{
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&ProcessingOutputsObjectProperty{
 //   			AppManaged: jsii.Boolean(false),
 //   			FeatureStoreOutput: &FeatureStoreOutputProperty{

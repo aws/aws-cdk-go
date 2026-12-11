@@ -25,6 +25,8 @@ import (
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
 //   var mergeStrategy IMergeStrategy
+//   var phase1AdditionalKeyExchanges interface{}
+//   var phase2AdditionalKeyExchanges interface{}
 //
 //   cfnVPNConnectionPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnVPNConnectionPropsMixin(&CfnVPNConnectionMixinProps{
 //   	CustomerGatewayId: jsii.String("customerGatewayId"),
@@ -36,7 +38,7 @@ import (
 //   	RemoteIpv4NetworkCidr: jsii.String("remoteIpv4NetworkCidr"),
 //   	RemoteIpv6NetworkCidr: jsii.String("remoteIpv6NetworkCidr"),
 //   	StaticRoutesOnly: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -49,12 +51,12 @@ import (
 //   	Type: jsii.String("type"),
 //   	VpnConcentratorId: jsii.String("vpnConcentratorId"),
 //   	VpnGatewayId: jsii.String("vpnGatewayId"),
-//   	VpnTunnelOptionsSpecifications: []interface{}{
+//   	VpnTunnelOptionsSpecifications: &[]interface{}{
 //   		&VpnTunnelOptionsSpecificationProperty{
 //   			DpdTimeoutAction: jsii.String("dpdTimeoutAction"),
 //   			DpdTimeoutSeconds: jsii.Number(123),
 //   			EnableTunnelLifecycleControl: jsii.Boolean(false),
-//   			IkeVersions: []interface{}{
+//   			IkeVersions: &[]interface{}{
 //   				map[string]*string{
 //   					"value": jsii.String("value"),
 //   				},
@@ -69,33 +71,39 @@ import (
 //   					LogOutputFormat: jsii.String("logOutputFormat"),
 //   				},
 //   			},
-//   			Phase1DhGroupNumbers: []interface{}{
+//   			Phase1AdditionalKeyExchanges: &[]interface{}{
+//   				phase1AdditionalKeyExchanges,
+//   			},
+//   			Phase1DhGroupNumbers: &[]interface{}{
 //   				&Phase1DHGroupNumbersRequestListValueProperty{
 //   					Value: jsii.Number(123),
 //   				},
 //   			},
-//   			Phase1EncryptionAlgorithms: []interface{}{
+//   			Phase1EncryptionAlgorithms: &[]interface{}{
 //   				&Phase1EncryptionAlgorithmsRequestListValueProperty{
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			Phase1IntegrityAlgorithms: []interface{}{
+//   			Phase1IntegrityAlgorithms: &[]interface{}{
 //   				&Phase1IntegrityAlgorithmsRequestListValueProperty{
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
 //   			Phase1LifetimeSeconds: jsii.Number(123),
-//   			Phase2DhGroupNumbers: []interface{}{
+//   			Phase2AdditionalKeyExchanges: &[]interface{}{
+//   				phase2AdditionalKeyExchanges,
+//   			},
+//   			Phase2DhGroupNumbers: &[]interface{}{
 //   				&Phase2DHGroupNumbersRequestListValueProperty{
 //   					Value: jsii.Number(123),
 //   				},
 //   			},
-//   			Phase2EncryptionAlgorithms: []interface{}{
+//   			Phase2EncryptionAlgorithms: &[]interface{}{
 //   				&Phase2EncryptionAlgorithmsRequestListValueProperty{
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			Phase2IntegrityAlgorithms: []interface{}{
+//   			Phase2IntegrityAlgorithms: &[]interface{}{
 //   				&Phase2IntegrityAlgorithmsRequestListValueProperty{
 //   					Value: jsii.String("value"),
 //   				},

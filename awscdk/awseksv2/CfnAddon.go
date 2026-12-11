@@ -30,7 +30,7 @@ import (
 //   	NamespaceConfig: &NamespaceConfigProperty{
 //   		Namespace: jsii.String("namespace"),
 //   	},
-//   	PodIdentityAssociations: []interface{}{
+//   	PodIdentityAssociations: &[]interface{}{
 //   		&PodIdentityAssociationProperty{
 //   			RoleArn: jsii.String("roleArn"),
 //   			ServiceAccount: jsii.String("serviceAccount"),
@@ -39,7 +39,7 @@ import (
 //   	PreserveOnDelete: jsii.Boolean(false),
 //   	ResolveConflicts: jsii.String("resolveConflicts"),
 //   	ServiceAccountRoleArn: jsii.String("serviceAccountRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

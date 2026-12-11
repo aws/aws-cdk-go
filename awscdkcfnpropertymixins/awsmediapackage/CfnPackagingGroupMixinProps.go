@@ -20,7 +20,7 @@ import (
 //   		LogGroupName: jsii.String("logGroupName"),
 //   	},
 //   	Id: jsii.String("id"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

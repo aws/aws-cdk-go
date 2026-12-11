@@ -81,6 +81,17 @@ func WebFunctionRuntime_NODEJS_24_X() WebFunctionRuntime {
 	return returns
 }
 
+func WebFunctionRuntime_NODEJS_26_X() WebFunctionRuntime {
+	_init_.Initialize()
+	var returns WebFunctionRuntime
+	_jsii_.StaticGet(
+		"aws-cdk-lib.aws_lambda.WebFunctionRuntime",
+		"NODEJS_26_X",
+		&returns,
+	)
+	return returns
+}
+
 func WebFunctionRuntime_NODEJS_LATEST() WebFunctionRuntime {
 	_init_.Initialize()
 	var returns WebFunctionRuntime

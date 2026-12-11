@@ -15,7 +15,7 @@ package awstransfer
 //   	Uid: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	SecondaryGids: []interface{}{
+//   	SecondaryGids: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

@@ -12,7 +12,7 @@ package awsdatazone
 //   	DatabaseName: jsii.String("databaseName"),
 //
 //   	// the properties below are optional
-//   	FilterExpressions: []interface{}{
+//   	FilterExpressions: &[]interface{}{
 //   		&FilterExpressionProperty{
 //   			Expression: jsii.String("expression"),
 //   			Type: jsii.String("type"),

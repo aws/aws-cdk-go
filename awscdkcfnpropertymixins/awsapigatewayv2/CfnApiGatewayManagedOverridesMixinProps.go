@@ -20,7 +20,7 @@ package awsapigatewayv2
 //   		TimeoutInMillis: jsii.Number(123),
 //   	},
 //   	Route: &RouteOverridesProperty{
-//   		AuthorizationScopes: []*string{
+//   		AuthorizationScopes: &[]*string{
 //   			jsii.String("authorizationScopes"),
 //   		},
 //   		AuthorizationType: jsii.String("authorizationType"),

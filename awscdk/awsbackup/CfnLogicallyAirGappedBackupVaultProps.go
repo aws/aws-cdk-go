@@ -23,7 +23,7 @@ package awsbackup
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   	MpaApprovalTeamArn: jsii.String("mpaApprovalTeamArn"),
 //   	Notifications: &NotificationObjectTypeProperty{
-//   		BackupVaultEvents: []*string{
+//   		BackupVaultEvents: &[]*string{
 //   			jsii.String("backupVaultEvents"),
 //   		},
 //   		SnsTopicArn: jsii.String("snsTopicArn"),

@@ -11,7 +11,7 @@ package awsarcregionswitch
 //   globalAuroraConfigurationProperty := &GlobalAuroraConfigurationProperty{
 //   	Behavior: jsii.String("behavior"),
 //   	CrossAccountRole: jsii.String("crossAccountRole"),
-//   	DatabaseClusterArns: []*string{
+//   	DatabaseClusterArns: &[]*string{
 //   		jsii.String("databaseClusterArns"),
 //   	},
 //   	ExternalId: jsii.String("externalId"),

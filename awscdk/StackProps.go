@@ -21,7 +21,7 @@ package awscdk
 //   	DefaultBehavior: &BehaviorOptions{
 //   		Origin: origins.NewHttpOrigin(jsii.String("example.com")),
 //   	},
-//   	DomainNames: []*string{
+//   	DomainNames: &[]*string{
 //   		jsii.String("dev.example.com"),
 //   	},
 //   	Certificate: cert,
@@ -70,8 +70,6 @@ type StackProps struct {
 	// Example:
 	//   // Use a concrete account and region to deploy this stack to:
 	//   // `.account` and `.region` will simply return these values.
-	//   // Use a concrete account and region to deploy this stack to:
-	//   // `.account` and `.region` will simply return these values.
 	//   awscdk.Newstack(app, jsii.String("Stack1"), &StackProps{
 	//   	Env: &Environment{
 	//   		Account: jsii.String("123456789012"),
@@ -79,9 +77,6 @@ type StackProps struct {
 	//   	},
 	//   })
 	//
-	//   // Use the CLI's current credentials to determine the target environment:
-	//   // `.account` and `.region` will reflect the account+region the CLI
-	//   // is configured to use (based on the user CLI credentials)
 	//   // Use the CLI's current credentials to determine the target environment:
 	//   // `.account` and `.region` will reflect the account+region the CLI
 	//   // is configured to use (based on the user CLI credentials)
@@ -102,14 +97,9 @@ type StackProps struct {
 	//
 	//   // both of these stacks will use the stage's account/region:
 	//   // `.account` and `.region` will resolve to the concrete values as above
-	//   // both of these stacks will use the stage's account/region:
-	//   // `.account` and `.region` will resolve to the concrete values as above
 	//   newMyStack(myStage, jsii.String("Stack1"))
 	//   newYourStack(myStage, jsii.String("Stack2"))
 	//
-	//   // Define an environment-agnostic stack:
-	//   // `.account` and `.region` will resolve to `{ "Ref": "AWS::AccountId" }` and `{ "Ref": "AWS::Region" }` respectively.
-	//   // which will only resolve to actual values by CloudFormation during deployment.
 	//   // Define an environment-agnostic stack:
 	//   // `.account` and `.region` will resolve to `{ "Ref": "AWS::AccountId" }` and `{ "Ref": "AWS::Region" }` respectively.
 	//   // which will only resolve to actual values by CloudFormation during deployment.

@@ -9,7 +9,7 @@ package awsresiliencehubv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   serviceReportConfigurationProperty := &ServiceReportConfigurationProperty{
-//   	ReportOutput: []interface{}{
+//   	ReportOutput: &[]interface{}{
 //   		&ReportOutputConfigurationProperty{
 //   			S3: &S3ReportOutputConfigurationProperty{
 //   				BucketOwner: jsii.String("bucketOwner"),

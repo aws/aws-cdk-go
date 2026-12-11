@@ -10,7 +10,7 @@ package previewawssagemakerevents
 //
 //   metadata := &Metadata{
 //   	ProcessingJob: &ProcessingJob{
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
 //   	},

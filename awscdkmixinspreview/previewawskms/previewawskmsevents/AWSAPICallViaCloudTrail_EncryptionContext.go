@@ -9,7 +9,7 @@ package previewawskmsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   encryptionContext := &EncryptionContext{
-//   	AwsS3Arn: []*string{
+//   	AwsS3Arn: &[]*string{
 //   		jsii.String("awsS3Arn"),
 //   	},
 //   }

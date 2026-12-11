@@ -14,7 +14,7 @@ import (
 //   proposedNetworkFunctionGroupChangeProperty := &ProposedNetworkFunctionGroupChangeProperty{
 //   	AttachmentPolicyRuleNumber: jsii.Number(123),
 //   	NetworkFunctionGroupName: jsii.String("networkFunctionGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

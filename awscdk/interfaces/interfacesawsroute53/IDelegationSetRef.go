@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DelegationSet.
-// Experimental.
 type IDelegationSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DelegationSet resource.
-	// Experimental.
 	DelegationSetRef() *DelegationSetReference
 }
 

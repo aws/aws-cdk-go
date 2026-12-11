@@ -35,7 +35,7 @@ import (
 //
 //   cfnGameServerGroup := awscdk.Aws_gamelift.NewCfnGameServerGroup(this, jsii.String("MyCfnGameServerGroup"), &CfnGameServerGroupProps{
 //   	GameServerGroupName: jsii.String("gameServerGroupName"),
-//   	InstanceDefinitions: []interface{}{
+//   	InstanceDefinitions: &[]interface{}{
 //   		&InstanceDefinitionProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //
@@ -64,13 +64,13 @@ import (
 //   	},
 //   	MaxSize: jsii.Number(123),
 //   	MinSize: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VpcSubnets: []*string{
+//   	VpcSubnets: &[]*string{
 //   		jsii.String("vpcSubnets"),
 //   	},
 //   })

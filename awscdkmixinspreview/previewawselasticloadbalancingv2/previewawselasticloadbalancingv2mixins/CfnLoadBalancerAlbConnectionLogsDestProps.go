@@ -7,7 +7,7 @@ package previewawselasticloadbalancingv2mixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnLoadBalancerAlbConnectionLogsDestProps := &CfnLoadBalancerAlbConnectionLogsDestProps{
-//   	RecordFields: []CfnLoadBalancerAlbConnectionLogsRecordFields{
+//   	RecordFields: &[]CfnLoadBalancerAlbConnectionLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnLoadBalancerAlbConnectionLogsRecordFields_TIME,
 //   	},
 //   }

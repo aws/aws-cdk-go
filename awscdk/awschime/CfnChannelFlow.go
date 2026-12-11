@@ -23,7 +23,7 @@ import (
 //   cfnChannelFlow := awscdk.Aws_chime.NewCfnChannelFlow(this, jsii.String("MyCfnChannelFlow"), &CfnChannelFlowProps{
 //   	AppInstanceArn: jsii.String("appInstanceArn"),
 //   	Name: jsii.String("name"),
-//   	Processors: []interface{}{
+//   	Processors: &[]interface{}{
 //   		&ProcessorProperty{
 //   			Configuration: &ProcessorConfigurationProperty{
 //   				Lambda: &LambdaConfigurationProperty{
@@ -38,7 +38,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

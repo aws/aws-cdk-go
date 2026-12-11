@@ -36,7 +36,7 @@ import (
 //   		State: jsii.String("state"),
 //   	},
 //   	ScheduledReportExecutionRoleArn: jsii.String("scheduledReportExecutionRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -52,7 +52,7 @@ import (
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	WidgetIds: []*string{
+//   	WidgetIds: &[]*string{
 //   		jsii.String("widgetIds"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

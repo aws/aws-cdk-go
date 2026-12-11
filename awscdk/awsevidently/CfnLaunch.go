@@ -23,7 +23,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLaunch := awscdk.Aws_evidently.NewCfnLaunch(this, jsii.String("MyCfnLaunch"), &CfnLaunchProps{
-//   	Groups: []interface{}{
+//   	Groups: &[]interface{}{
 //   		&LaunchGroupObjectProperty{
 //   			Feature: jsii.String("feature"),
 //   			GroupName: jsii.String("groupName"),
@@ -35,9 +35,9 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	Project: jsii.String("project"),
-//   	ScheduledSplitsConfig: []interface{}{
+//   	ScheduledSplitsConfig: &[]interface{}{
 //   		&StepConfigProperty{
-//   			GroupWeights: []interface{}{
+//   			GroupWeights: &[]interface{}{
 //   				&GroupToWeightProperty{
 //   					GroupName: jsii.String("groupName"),
 //   					SplitWeight: jsii.Number(123),
@@ -46,11 +46,11 @@ import (
 //   			StartTime: jsii.String("startTime"),
 //
 //   			// the properties below are optional
-//   			SegmentOverrides: []interface{}{
+//   			SegmentOverrides: &[]interface{}{
 //   				&SegmentOverrideProperty{
 //   					EvaluationOrder: jsii.Number(123),
 //   					Segment: jsii.String("segment"),
-//   					Weights: []interface{}{
+//   					Weights: &[]interface{}{
 //   						&GroupToWeightProperty{
 //   							GroupName: jsii.String("groupName"),
 //   							SplitWeight: jsii.Number(123),
@@ -70,7 +70,7 @@ import (
 //   		DesiredState: jsii.String("desiredState"),
 //   		Reason: jsii.String("reason"),
 //   	},
-//   	MetricMonitors: []interface{}{
+//   	MetricMonitors: &[]interface{}{
 //   		&MetricDefinitionObjectProperty{
 //   			EntityIdKey: jsii.String("entityIdKey"),
 //   			MetricName: jsii.String("metricName"),
@@ -82,7 +82,7 @@ import (
 //   		},
 //   	},
 //   	RandomizationSalt: jsii.String("randomizationSalt"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DedicatedIpPool.
-// Experimental.
 type IDedicatedIpPoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DedicatedIpPool resource.
-	// Experimental.
 	DedicatedIpPoolRef() *DedicatedIpPoolReference
 }
 

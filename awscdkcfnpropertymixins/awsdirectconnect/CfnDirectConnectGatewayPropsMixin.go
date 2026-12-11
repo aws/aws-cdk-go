@@ -23,7 +23,7 @@ import (
 //   cfnDirectConnectGatewayPropsMixin := awscdkcfnpropertymixins.Aws_directconnect.NewCfnDirectConnectGatewayPropsMixin(&CfnDirectConnectGatewayMixinProps{
 //   	AmazonSideAsn: jsii.String("amazonSideAsn"),
 //   	DirectConnectGatewayName: jsii.String("directConnectGatewayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

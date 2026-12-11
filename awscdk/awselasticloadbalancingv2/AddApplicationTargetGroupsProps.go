@@ -12,12 +12,12 @@ package awselasticloadbalancingv2
 //   var listenerCondition ListenerCondition
 //
 //   addApplicationTargetGroupsProps := &AddApplicationTargetGroupsProps{
-//   	TargetGroups: []IApplicationTargetGroup{
+//   	TargetGroups: &[]IApplicationTargetGroup{
 //   		applicationTargetGroup,
 //   	},
 //
 //   	// the properties below are optional
-//   	Conditions: []ListenerCondition{
+//   	Conditions: &[]ListenerCondition{
 //   		listenerCondition,
 //   	},
 //   	Priority: jsii.Number(123),

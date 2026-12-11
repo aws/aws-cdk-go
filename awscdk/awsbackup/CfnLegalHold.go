@@ -27,17 +27,17 @@ import (
 //   			FromDate: jsii.String("fromDate"),
 //   			ToDate: jsii.String("toDate"),
 //   		},
-//   		ResourceIdentifiers: []*string{
+//   		ResourceIdentifiers: &[]*string{
 //   			jsii.String("resourceIdentifiers"),
 //   		},
-//   		VaultNames: []*string{
+//   		VaultNames: &[]*string{
 //   			jsii.String("vaultNames"),
 //   		},
 //   	},
 //   	Title: jsii.String("title"),
 //
 //   	// the properties below are optional
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

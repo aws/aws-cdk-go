@@ -17,12 +17,11 @@ import (
 //   var myDatabase Database
 //
 //   // KMS key is created automatically
-//   // KMS key is created automatically
 //   glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 //   	ClientSideEncryption: glue.TableClientSideEncryption_Kms(),
 //   	// ...
 //   	Database: myDatabase,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			Type: glue.Schema_STRING(),
@@ -32,12 +31,11 @@ import (
 //   })
 //
 //   // with an explicit KMS key
-//   // with an explicit KMS key
 //   glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 //   	ClientSideEncryption: glue.TableClientSideEncryption_*Kms(kms.NewKey(this, jsii.String("MyKey"))),
 //   	// ...
 //   	Database: myDatabase,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			Type: glue.Schema_STRING(),

@@ -12,7 +12,7 @@ package awseks
 //
 //   accessPolicyProperty := &AccessPolicyProperty{
 //   	AccessScope: &AccessScopeProperty{
-//   		Namespaces: []*string{
+//   		Namespaces: &[]*string{
 //   			jsii.String("namespaces"),
 //   		},
 //   		Type: jsii.String("type"),

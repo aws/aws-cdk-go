@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VpcAttachment.
-// Experimental.
 type IVpcAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VpcAttachment resource.
-	// Experimental.
 	VpcAttachmentRef() *VpcAttachmentReference
 }
 

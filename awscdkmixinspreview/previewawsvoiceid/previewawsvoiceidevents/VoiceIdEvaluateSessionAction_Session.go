@@ -10,77 +10,77 @@ package previewawsvoiceidevents
 //
 //   session := &Session{
 //   	AuthenticationResult: &AuthenticationResult{
-//   		AudioAggregationEndedAt: []*string{
+//   		AudioAggregationEndedAt: &[]*string{
 //   			jsii.String("audioAggregationEndedAt"),
 //   		},
-//   		AudioAggregationStartedAt: []*string{
+//   		AudioAggregationStartedAt: &[]*string{
 //   			jsii.String("audioAggregationStartedAt"),
 //   		},
-//   		AuthenticationResultId: []*string{
+//   		AuthenticationResultId: &[]*string{
 //   			jsii.String("authenticationResultId"),
 //   		},
 //   		Configuration: &ConfigurationAuthentication{
-//   			AcceptanceThreshold: []*string{
+//   			AcceptanceThreshold: &[]*string{
 //   				jsii.String("acceptanceThreshold"),
 //   			},
 //   		},
-//   		Decision: []*string{
+//   		Decision: &[]*string{
 //   			jsii.String("decision"),
 //   		},
-//   		Score: []*string{
+//   		Score: &[]*string{
 //   			jsii.String("score"),
 //   		},
 //   	},
 //   	FraudDetectionResult: &FraudDetectionResult{
-//   		AudioAggregationEndedAt: []*string{
+//   		AudioAggregationEndedAt: &[]*string{
 //   			jsii.String("audioAggregationEndedAt"),
 //   		},
-//   		AudioAggregationStartedAt: []*string{
+//   		AudioAggregationStartedAt: &[]*string{
 //   			jsii.String("audioAggregationStartedAt"),
 //   		},
 //   		Configuration: &ConfigurationFraud{
-//   			RiskThreshold: []*string{
+//   			RiskThreshold: &[]*string{
 //   				jsii.String("riskThreshold"),
 //   			},
-//   			WatchlistId: []*string{
+//   			WatchlistId: &[]*string{
 //   				jsii.String("watchlistId"),
 //   			},
 //   		},
-//   		Decision: []*string{
+//   		Decision: &[]*string{
 //   			jsii.String("decision"),
 //   		},
-//   		FraudDetectionResultId: []*string{
+//   		FraudDetectionResultId: &[]*string{
 //   			jsii.String("fraudDetectionResultId"),
 //   		},
-//   		Reasons: []*string{
+//   		Reasons: &[]*string{
 //   			jsii.String("reasons"),
 //   		},
 //   		RiskDetails: &RiskDetails{
 //   			KnownFraudsterRisk: &KnownFraudsterRisk{
-//   				GeneratedFraudsterId: []*string{
+//   				GeneratedFraudsterId: &[]*string{
 //   					jsii.String("generatedFraudsterId"),
 //   				},
-//   				RiskScore: []*string{
+//   				RiskScore: &[]*string{
 //   					jsii.String("riskScore"),
 //   				},
 //   			},
 //   			VoiceSpoofingRisk: &VoiceSpoofingRisk{
-//   				RiskScore: []*string{
+//   				RiskScore: &[]*string{
 //   					jsii.String("riskScore"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	GeneratedSpeakerId: []*string{
+//   	GeneratedSpeakerId: &[]*string{
 //   		jsii.String("generatedSpeakerId"),
 //   	},
-//   	SessionId: []*string{
+//   	SessionId: &[]*string{
 //   		jsii.String("sessionId"),
 //   	},
-//   	SessionName: []*string{
+//   	SessionName: &[]*string{
 //   		jsii.String("sessionName"),
 //   	},
-//   	StreamingStatus: []*string{
+//   	StreamingStatus: &[]*string{
 //   		jsii.String("streamingStatus"),
 //   	},
 //   }

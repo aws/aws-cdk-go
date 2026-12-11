@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVodSourcePropsMixin := awscdkcfnpropertymixins.Aws_mediatailor.NewCfnVodSourcePropsMixin(&CfnVodSourceMixinProps{
-//   	HttpPackageConfigurations: []interface{}{
+//   	HttpPackageConfigurations: &[]interface{}{
 //   		&HttpPackageConfigurationProperty{
 //   			Path: jsii.String("path"),
 //   			SourceGroup: jsii.String("sourceGroup"),
@@ -29,7 +29,7 @@ import (
 //   		},
 //   	},
 //   	SourceLocationName: jsii.String("sourceLocationName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -16,7 +16,7 @@ package awsmedialive
 //   		AudioRenditionSets: jsii.String("audioRenditionSets"),
 //   		HlsAutoSelect: jsii.String("hlsAutoSelect"),
 //   		HlsDefault: jsii.String("hlsDefault"),
-//   		OutputUsage: []*string{
+//   		OutputUsage: &[]*string{
 //   			jsii.String("outputUsage"),
 //   		},
 //   	},

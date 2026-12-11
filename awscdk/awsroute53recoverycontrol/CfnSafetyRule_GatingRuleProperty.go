@@ -11,10 +11,10 @@ package awsroute53recoverycontrol
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   gatingRuleProperty := &GatingRuleProperty{
-//   	GatingControls: []*string{
+//   	GatingControls: &[]*string{
 //   		jsii.String("gatingControls"),
 //   	},
-//   	TargetControls: []*string{
+//   	TargetControls: &[]*string{
 //   		jsii.String("targetControls"),
 //   	},
 //   	WaitPeriodMs: jsii.Number(123),

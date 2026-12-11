@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProcessingJob.
-// Experimental.
 type IProcessingJobRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProcessingJob resource.
-	// Experimental.
 	ProcessingJobRef() *ProcessingJobReference
 }
 

@@ -27,7 +27,7 @@ import (
 //   connections := awscdk.Aws_ec2.NewConnections(&ConnectionsProps{
 //   	DefaultPort: port,
 //   	Peer: peer,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   })

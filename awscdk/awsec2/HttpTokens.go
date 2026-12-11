@@ -10,7 +10,6 @@ package awsec2
 //
 //
 //   // Example 1: Enforce IMDSv2 with comprehensive options
-//   // Example 1: Enforce IMDSv2 with comprehensive options
 //   ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 //   	Vpc: Vpc,
 //   	InstanceType: InstanceType,
@@ -22,7 +21,6 @@ package awsec2
 //   	InstanceMetadataTags: jsii.Boolean(true),
 //   })
 //
-//   // Example 2: Enforce IMDSv2 with minimal configuration
 //   // Example 2: Enforce IMDSv2 with minimal configuration
 //   ec2.NewInstance(this, jsii.String("SecureInstance"), &InstanceProps{
 //   	Vpc: Vpc,

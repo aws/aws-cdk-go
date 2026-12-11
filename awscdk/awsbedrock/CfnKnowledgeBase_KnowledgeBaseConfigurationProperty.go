@@ -23,7 +23,7 @@ package awsbedrock
 //   		EmbeddingModelArn: jsii.String("embeddingModelArn"),
 //   		EmbeddingModelConfiguration: &EmbeddingModelConfigurationProperty{
 //   			BedrockEmbeddingModelConfiguration: &BedrockEmbeddingModelConfigurationProperty{
-//   				Audio: []interface{}{
+//   				Audio: &[]interface{}{
 //   					&AudioConfigurationProperty{
 //   						SegmentationConfiguration: &AudioSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -33,7 +33,7 @@ package awsbedrock
 //   				Dimensions: jsii.Number(123),
 //   				EmbeddingDataType: jsii.String("embeddingDataType"),
 //   				ModelConfiguration: modelConfiguration,
-//   				Video: []interface{}{
+//   				Video: &[]interface{}{
 //   					&VideoConfigurationProperty{
 //   						SegmentationConfiguration: &VideoSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -47,7 +47,7 @@ package awsbedrock
 //   			KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		},
 //   		SupplementalDataStorageConfiguration: &SupplementalDataStorageConfigurationProperty{
-//   			SupplementalDataStorageLocations: []interface{}{
+//   			SupplementalDataStorageLocations: &[]interface{}{
 //   				&SupplementalDataStorageLocationProperty{
 //   					SupplementalDataStorageLocationType: jsii.String("supplementalDataStorageLocationType"),
 //
@@ -88,13 +88,13 @@ package awsbedrock
 //   					WorkgroupArn: jsii.String("workgroupArn"),
 //   				},
 //   			},
-//   			StorageConfigurations: []interface{}{
+//   			StorageConfigurations: &[]interface{}{
 //   				&RedshiftQueryEngineStorageConfigurationProperty{
 //   					Type: jsii.String("type"),
 //
 //   					// the properties below are optional
 //   					AwsDataCatalogConfiguration: &RedshiftQueryEngineAwsDataCatalogStorageConfigurationProperty{
-//   						TableNames: []*string{
+//   						TableNames: &[]*string{
 //   							jsii.String("tableNames"),
 //   						},
 //   					},
@@ -108,18 +108,18 @@ package awsbedrock
 //   			QueryGenerationConfiguration: &QueryGenerationConfigurationProperty{
 //   				ExecutionTimeoutSeconds: jsii.Number(123),
 //   				GenerationContext: &QueryGenerationContextProperty{
-//   					CuratedQueries: []interface{}{
+//   					CuratedQueries: &[]interface{}{
 //   						&CuratedQueryProperty{
 //   							NaturalLanguage: jsii.String("naturalLanguage"),
 //   							Sql: jsii.String("sql"),
 //   						},
 //   					},
-//   					Tables: []interface{}{
+//   					Tables: &[]interface{}{
 //   						&QueryGenerationTableProperty{
 //   							Name: jsii.String("name"),
 //
 //   							// the properties below are optional
-//   							Columns: []interface{}{
+//   							Columns: &[]interface{}{
 //   								&QueryGenerationColumnProperty{
 //   									Description: jsii.String("description"),
 //   									Inclusion: jsii.String("inclusion"),
@@ -140,7 +140,7 @@ package awsbedrock
 //   		// the properties below are optional
 //   		EmbeddingModelConfiguration: &EmbeddingModelConfigurationProperty{
 //   			BedrockEmbeddingModelConfiguration: &BedrockEmbeddingModelConfigurationProperty{
-//   				Audio: []interface{}{
+//   				Audio: &[]interface{}{
 //   					&AudioConfigurationProperty{
 //   						SegmentationConfiguration: &AudioSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -150,7 +150,7 @@ package awsbedrock
 //   				Dimensions: jsii.Number(123),
 //   				EmbeddingDataType: jsii.String("embeddingDataType"),
 //   				ModelConfiguration: modelConfiguration,
-//   				Video: []interface{}{
+//   				Video: &[]interface{}{
 //   					&VideoConfigurationProperty{
 //   						SegmentationConfiguration: &VideoSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -160,7 +160,7 @@ package awsbedrock
 //   			},
 //   		},
 //   		SupplementalDataStorageConfiguration: &SupplementalDataStorageConfigurationProperty{
-//   			SupplementalDataStorageLocations: []interface{}{
+//   			SupplementalDataStorageLocations: &[]interface{}{
 //   				&SupplementalDataStorageLocationProperty{
 //   					SupplementalDataStorageLocationType: jsii.String("supplementalDataStorageLocationType"),
 //

@@ -15,14 +15,14 @@ package awsworkspaces
 //   		// the properties below are optional
 //   		PreferredProtocol: jsii.String("preferredProtocol"),
 //   	},
-//   	StorageConnectors: []interface{}{
+//   	StorageConnectors: &[]interface{}{
 //   		&StorageConnectorProperty{
 //   			ConnectorType: jsii.String("connectorType"),
 //   			Status: jsii.String("status"),
 //   		},
 //   	},
 //   	StreamingExperiencePreferredProtocol: jsii.String("streamingExperiencePreferredProtocol"),
-//   	UserSettings: []interface{}{
+//   	UserSettings: &[]interface{}{
 //   		&UserSettingProperty{
 //   			Action: jsii.String("action"),
 //   			Permission: jsii.String("permission"),

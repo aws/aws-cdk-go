@@ -11,7 +11,7 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   queryStringConfigProperty := &QueryStringConfigProperty{
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&QueryStringKeyValueProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

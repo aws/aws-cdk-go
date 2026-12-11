@@ -9,14 +9,14 @@ package awsbudgets
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   iamActionDefinitionProperty := &IamActionDefinitionProperty{
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	PolicyArn: jsii.String("policyArn"),
-//   	Roles: []*string{
+//   	Roles: &[]*string{
 //   		jsii.String("roles"),
 //   	},
-//   	Users: []*string{
+//   	Users: &[]*string{
 //   		jsii.String("users"),
 //   	},
 //   }

@@ -19,12 +19,12 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSigningConfiguration := awscdk.Aws_ecr.NewCfnSigningConfiguration(this, jsii.String("MyCfnSigningConfiguration"), &CfnSigningConfigurationProps{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			SigningProfileArn: jsii.String("signingProfileArn"),
 //
 //   			// the properties below are optional
-//   			RepositoryFilters: []interface{}{
+//   			RepositoryFilters: &[]interface{}{
 //   				&RepositoryFilterProperty{
 //   					Filter: jsii.String("filter"),
 //   					FilterType: jsii.String("filterType"),

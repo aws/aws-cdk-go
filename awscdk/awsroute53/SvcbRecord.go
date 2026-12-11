@@ -25,7 +25,7 @@ import (
 //   var svcbRecordValue SvcbRecordValue
 //
 //   svcbRecord := awscdk.Aws_route53.NewSvcbRecord(this, jsii.String("MySvcbRecord"), &SvcbRecordProps{
-//   	Values: []SvcbRecordValue{
+//   	Values: &[]SvcbRecordValue{
 //   		svcbRecordValue,
 //   	},
 //   	Zone: hostedZone,

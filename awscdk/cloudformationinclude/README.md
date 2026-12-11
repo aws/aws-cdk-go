@@ -101,10 +101,10 @@ role := iam.NewRole(this, jsii.String("Role"), &RoleProps{
 	AssumedBy: iam.NewAnyPrincipal(),
 })
 role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		cfnBucket.attrArn,
 	},
 }))
@@ -246,7 +246,7 @@ cfnVpc := cfnTemplate.GetResource(jsii.String("Vpc")).(CfnVPC)
 vpc := ec2.Vpc_FromVpcAttributes(this, jsii.String("L2Vpc"), &VpcAttributes{
 	VpcId: cfnVpc.ref,
 	AvailabilityZones: core.Fn_GetAzs(),
-	PrivateSubnetIds: []*string{
+	PrivateSubnetIds: &[]*string{
 		privateCfnSubnet1.ref,
 		privateCfnSubnet2.ref,
 	},
@@ -389,7 +389,7 @@ parentTemplate := cfn_inc.NewCfnInclude(this, jsii.String("ParentStack"), &CfnIn
 	TemplateFile: jsii.String("path/to/my-parent-template.json"),
 	LoadNestedStacks: map[string]CfnIncludeProps{
 		"ChildStack": &CfnIncludeProps{
-			"templateFile": jsii.String("path/to/my-nested-template.json"),
+			TemplateFile: jsii.String("path/to/my-nested-template.json"),
 		},
 	},
 })
@@ -429,12 +429,12 @@ role := iam.NewRole(this, jsii.String("MyRole"), &RoleProps{
 })
 
 role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject*"),
 		jsii.String("s3:GetBucket*"),
 		jsii.String("s3:List*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		cfnBucket.attrArn,
 	},
 }))
@@ -471,7 +471,6 @@ func NewMyConstruct(scope Construct, id *string) *MyConstruct {
 	this := &MyConstruct{}
 	newConstruct_Override(this, scope, id)
 
-	// include a template inside the Construct
 	// include a template inside the Construct
 	cfn_inc.NewCfnInclude(this, jsii.String("MyConstruct"), &CfnIncludeProps{
 		TemplateFile: path.join(__dirname, jsii.String("my-template.json")),

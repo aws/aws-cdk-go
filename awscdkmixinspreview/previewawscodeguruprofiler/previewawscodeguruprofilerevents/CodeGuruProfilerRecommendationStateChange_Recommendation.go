@@ -10,22 +10,22 @@ package previewawscodeguruprofilerevents
 //
 //   recommendation := &Recommendation{
 //   	Description: &Description{
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},
 //   	Name: &Name{
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},
 //   	Reason: &Reason{
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},
 //   	ResolutionSteps: &ResolutionSteps{
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},

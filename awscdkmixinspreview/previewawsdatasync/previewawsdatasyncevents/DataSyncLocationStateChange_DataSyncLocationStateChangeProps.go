@@ -13,17 +13,17 @@ import (
 //
 //   dataSyncLocationStateChangeProps := &DataSyncLocationStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
 //   }

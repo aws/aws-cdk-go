@@ -8,7 +8,7 @@ package awsbackup
 //
 //   scanSettingResourceTypeProperty := &ScanSettingResourceTypeProperty{
 //   	MalwareScanner: jsii.String("malwareScanner"),
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   	ScannerRoleArn: jsii.String("scannerRoleArn"),

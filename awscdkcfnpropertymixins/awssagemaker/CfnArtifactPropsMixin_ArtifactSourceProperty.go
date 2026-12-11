@@ -7,7 +7,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   artifactSourceProperty := &ArtifactSourceProperty{
-//   	SourceTypes: []interface{}{
+//   	SourceTypes: &[]interface{}{
 //   		&ArtifactSourceTypeProperty{
 //   			SourceIdType: jsii.String("sourceIdType"),
 //   			Value: jsii.String("value"),

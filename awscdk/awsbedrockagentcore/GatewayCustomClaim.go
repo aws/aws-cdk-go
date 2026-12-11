@@ -27,13 +27,13 @@ import (
 //   	GatewayName: jsii.String("my-gateway"),
 //   	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCustomJwt(&CustomJwtConfiguration{
 //   		DiscoveryUrl: jsii.String("https://auth.example.com/.well-known/openid-configuration"),
-//   		AllowedAudience: []*string{
+//   		AllowedAudience: &[]*string{
 //   			jsii.String("my-app"),
 //   		},
-//   		AllowedClients: []*string{
+//   		AllowedClients: &[]*string{
 //   			jsii.String("my-client-id"),
 //   		},
-//   		AllowedScopes: []*string{
+//   		AllowedScopes: &[]*string{
 //   			jsii.String("read"),
 //   			jsii.String("write"),
 //   		},

@@ -16,7 +16,7 @@ package awsdlm
 //   	ExecutionHandlerService: jsii.String("executionHandlerService"),
 //   	ExecutionTimeout: jsii.Number(123),
 //   	MaximumRetryCount: jsii.Number(123),
-//   	Stages: []*string{
+//   	Stages: &[]*string{
 //   		jsii.String("stages"),
 //   	},
 //   }

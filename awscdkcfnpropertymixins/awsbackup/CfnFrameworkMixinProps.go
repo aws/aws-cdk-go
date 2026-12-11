@@ -14,9 +14,9 @@ import (
 //   var controlScope interface{}
 //
 //   cfnFrameworkMixinProps := &CfnFrameworkMixinProps{
-//   	FrameworkControls: []interface{}{
+//   	FrameworkControls: &[]interface{}{
 //   		&FrameworkControlProperty{
-//   			ControlInputParameters: []interface{}{
+//   			ControlInputParameters: &[]interface{}{
 //   				&ControlInputParameterProperty{
 //   					ParameterName: jsii.String("parameterName"),
 //   					ParameterValue: jsii.String("parameterValue"),
@@ -28,7 +28,7 @@ import (
 //   	},
 //   	FrameworkDescription: jsii.String("frameworkDescription"),
 //   	FrameworkName: jsii.String("frameworkName"),
-//   	FrameworkTags: []CfnTag{
+//   	FrameworkTags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

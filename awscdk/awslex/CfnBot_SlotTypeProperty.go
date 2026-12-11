@@ -13,7 +13,7 @@ package awslex
 //
 //   	// the properties below are optional
 //   	CompositeSlotTypeSetting: &CompositeSlotTypeSettingProperty{
-//   		SubSlots: []interface{}{
+//   		SubSlots: &[]interface{}{
 //   			&SubSlotTypeCompositionProperty{
 //   				Name: jsii.String("name"),
 //
@@ -36,14 +36,14 @@ package awslex
 //   		},
 //   	},
 //   	ParentSlotTypeSignature: jsii.String("parentSlotTypeSignature"),
-//   	SlotTypeValues: []interface{}{
+//   	SlotTypeValues: &[]interface{}{
 //   		&SlotTypeValueProperty{
 //   			SampleValue: &SampleValueProperty{
 //   				Value: jsii.String("value"),
 //   			},
 //
 //   			// the properties below are optional
-//   			Synonyms: []interface{}{
+//   			Synonyms: &[]interface{}{
 //   				&SampleValueProperty{
 //   					Value: jsii.String("value"),
 //   				},

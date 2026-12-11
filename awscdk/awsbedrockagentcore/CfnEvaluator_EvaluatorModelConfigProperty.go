@@ -18,7 +18,7 @@ package awsbedrockagentcore
 //   		AdditionalModelRequestFields: additionalModelRequestFields,
 //   		InferenceConfig: &InferenceConfigurationProperty{
 //   			MaxTokens: jsii.Number(123),
-//   			StopSequences: []*string{
+//   			StopSequences: &[]*string{
 //   				jsii.String("stopSequences"),
 //   			},
 //   			Temperature: jsii.Number(123),

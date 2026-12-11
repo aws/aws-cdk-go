@@ -9,7 +9,7 @@ package awsdlm
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   actionProperty := &ActionProperty{
-//   	CrossRegionCopy: []interface{}{
+//   	CrossRegionCopy: &[]interface{}{
 //   		&CrossRegionCopyActionProperty{
 //   			EncryptionConfiguration: &EncryptionConfigurationProperty{
 //   				CmkArn: jsii.String("cmkArn"),

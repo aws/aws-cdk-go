@@ -12,7 +12,7 @@ package awsapplicationsignals
 //
 //   groupingAttributeDefinitionProperty := &GroupingAttributeDefinitionProperty{
 //   	GroupingName: jsii.String("groupingName"),
-//   	GroupingSourceKeys: []*string{
+//   	GroupingSourceKeys: &[]*string{
 //   		jsii.String("groupingSourceKeys"),
 //   	},
 //

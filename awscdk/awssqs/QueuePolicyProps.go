@@ -11,7 +11,7 @@ package awssqs
 //   var queue Queue
 //
 //   queuePolicyProps := &QueuePolicyProps{
-//   	Queues: []IQueue{
+//   	Queues: &[]IQueue{
 //   		queue,
 //   	},
 //   }

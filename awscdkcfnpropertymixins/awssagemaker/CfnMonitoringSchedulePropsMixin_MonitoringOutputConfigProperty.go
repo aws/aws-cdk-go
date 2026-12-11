@@ -10,7 +10,7 @@ package awssagemaker
 //
 //   monitoringOutputConfigProperty := &MonitoringOutputConfigProperty{
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	MonitoringOutputs: []interface{}{
+//   	MonitoringOutputs: &[]interface{}{
 //   		&MonitoringOutputProperty{
 //   			S3Output: &S3OutputProperty{
 //   				LocalPath: jsii.String("localPath"),

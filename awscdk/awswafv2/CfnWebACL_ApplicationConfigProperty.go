@@ -9,10 +9,10 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   applicationConfigProperty := &ApplicationConfigProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&ApplicationAttributeProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

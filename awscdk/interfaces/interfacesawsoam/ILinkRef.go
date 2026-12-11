@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Link.
-// Experimental.
 type ILinkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Link resource.
-	// Experimental.
 	LinkRef() *LinkReference
 }
 

@@ -37,7 +37,7 @@ import (
 //   					Exact: jsii.String("exact"),
 //   					Suffix: jsii.String("suffix"),
 //   				},
-//   				Metadata: []interface{}{
+//   				Metadata: &[]interface{}{
 //   					&GrpcGatewayRouteMetadataProperty{
 //   						Name: jsii.String("name"),
 //
@@ -85,7 +85,7 @@ import (
 //   				},
 //   			},
 //   			Match: &HttpGatewayRouteMatchProperty{
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&HttpGatewayRouteHeaderProperty{
 //   						Name: jsii.String("name"),
 //
@@ -114,7 +114,7 @@ import (
 //   				},
 //   				Port: jsii.Number(123),
 //   				Prefix: jsii.String("prefix"),
-//   				QueryParameters: []interface{}{
+//   				QueryParameters: &[]interface{}{
 //   					&QueryParameterProperty{
 //   						Name: jsii.String("name"),
 //
@@ -152,7 +152,7 @@ import (
 //   				},
 //   			},
 //   			Match: &HttpGatewayRouteMatchProperty{
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&HttpGatewayRouteHeaderProperty{
 //   						Name: jsii.String("name"),
 //
@@ -181,7 +181,7 @@ import (
 //   				},
 //   				Port: jsii.Number(123),
 //   				Prefix: jsii.String("prefix"),
-//   				QueryParameters: []interface{}{
+//   				QueryParameters: &[]interface{}{
 //   					&QueryParameterProperty{
 //   						Name: jsii.String("name"),
 //
@@ -200,7 +200,7 @@ import (
 //   	// the properties below are optional
 //   	GatewayRouteName: jsii.String("gatewayRouteName"),
 //   	MeshOwner: jsii.String("meshOwner"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

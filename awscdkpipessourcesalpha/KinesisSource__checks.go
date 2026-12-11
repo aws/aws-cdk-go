@@ -24,13 +24,13 @@ func (k *jsiiProxy_KinesisSource) validateBindParameters(pipe awscdkpipesalpha.I
 
 func (k *jsiiProxy_KinesisSource) validateGetDeadLetterTargetArnParameters(deadLetterTarget interface{}) error {
 	switch deadLetterTarget.(type) {
-	case awssqs.IQueue:
-		// ok
 	case awssns.ITopic:
+		// ok
+	case awssqs.IQueue:
 		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(deadLetterTarget) {
-			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssqs.IQueue, awssns.ITopic; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
+			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssns.ITopic, awssqs.IQueue; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
 		}
 	}
 
@@ -43,13 +43,13 @@ func (k *jsiiProxy_KinesisSource) validateGrantPushParameters(grantee awsiam.IRo
 	}
 
 	switch deadLetterTarget.(type) {
-	case awssqs.IQueue:
-		// ok
 	case awssns.ITopic:
+		// ok
+	case awssqs.IQueue:
 		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(deadLetterTarget) {
-			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssqs.IQueue, awssns.ITopic; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
+			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssns.ITopic, awssqs.IQueue; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
 		}
 	}
 

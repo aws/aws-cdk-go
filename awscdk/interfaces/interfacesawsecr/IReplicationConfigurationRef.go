@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReplicationConfiguration.
-// Experimental.
 type IReplicationConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReplicationConfiguration resource.
-	// Experimental.
 	ReplicationConfigurationRef() *ReplicationConfigurationReference
 }
 

@@ -11,16 +11,16 @@ package awssagemaker
 //   var value interface{}
 //
 //   metricGroupProperty := &MetricGroupProperty{
-//   	MetricData: []interface{}{
+//   	MetricData: &[]interface{}{
 //   		&MetricDataItemsProperty{
 //   			Name: jsii.String("name"),
 //   			Notes: jsii.String("notes"),
 //   			Type: jsii.String("type"),
 //   			Value: value,
-//   			XAxisName: []*string{
+//   			XAxisName: &[]*string{
 //   				jsii.String("xAxisName"),
 //   			},
-//   			YAxisName: []*string{
+//   			YAxisName: &[]*string{
 //   				jsii.String("yAxisName"),
 //   			},
 //   		},

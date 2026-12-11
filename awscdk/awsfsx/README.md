@@ -160,11 +160,11 @@ fs := fsx.LustreFileSystem_FromLustreFileSystemAttributes(this, jsii.String("Fsx
 })
 
 vpc := ec2.Vpc_FromVpcAttributes(this, jsii.String("Vpc"), &VpcAttributes{
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-west-2a"),
 		jsii.String("us-west-2b"),
 	},
-	PublicSubnetIds: []*string{
+	PublicSubnetIds: &[]*string{
 		jsii.String("{US-WEST-2A-SUBNET-ID}"),
 		jsii.String("{US-WEST-2B-SUBNET-ID}"),
 	},
@@ -245,8 +245,8 @@ lustreConfiguration := map[string]interface{}{
 	"copyTagsToBackups": jsii.Boolean(true),
 	 // if true, tags are copied to backups
 	"dailyAutomaticBackupStartTime": fsx.NewDailyAutomaticBackupStartTime(&DailyAutomaticBackupStartTimeProps{
-		"hour": jsii.Number(11),
-		"minute": jsii.Number(30),
+		Hour: jsii.Number(11),
+		Minute: jsii.Number(30),
 	}),
 }
 ```

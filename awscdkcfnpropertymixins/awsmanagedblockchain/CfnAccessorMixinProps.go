@@ -14,7 +14,7 @@ import (
 //   cfnAccessorMixinProps := &CfnAccessorMixinProps{
 //   	AccessorType: jsii.String("accessorType"),
 //   	NetworkType: jsii.String("networkType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

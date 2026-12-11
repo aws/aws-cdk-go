@@ -20,7 +20,7 @@ package awseks
 //   	EtcdPlacement: &EtcdPlacementProperty{
 //   		SpreadLevel: jsii.String("spreadLevel"),
 //   	},
-//   	OutpostArns: []*string{
+//   	OutpostArns: &[]*string{
 //   		jsii.String("outpostArns"),
 //   	},
 //   }

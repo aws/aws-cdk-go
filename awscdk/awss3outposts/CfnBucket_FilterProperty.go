@@ -10,7 +10,7 @@ package awss3outposts
 //
 //   filterProperty := &FilterProperty{
 //   	AndOperator: &FilterAndOperatorProperty{
-//   		Tags: []FilterTagProperty{
+//   		Tags: &[]FilterTagProperty{
 //   			&FilterTagProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

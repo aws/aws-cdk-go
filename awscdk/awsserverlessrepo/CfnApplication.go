@@ -25,7 +25,7 @@ import (
 //
 //   	// the properties below are optional
 //   	HomePageUrl: jsii.String("homePageUrl"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	LicenseBody: jsii.String("licenseBody"),

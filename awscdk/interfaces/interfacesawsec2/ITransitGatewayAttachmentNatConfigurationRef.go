@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayAttachmentNatConfiguration.
-// Experimental.
 type ITransitGatewayAttachmentNatConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayAttachmentNatConfiguration resource.
-	// Experimental.
 	TransitGatewayAttachmentNatConfigurationRef() *TransitGatewayAttachmentNatConfigurationReference
 }
 

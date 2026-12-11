@@ -19,7 +19,7 @@ import (
 //   	Service: jsii.String("service"),
 //
 //   	// the properties below are optional
-//   	OutputPaths: []*string{
+//   	OutputPaths: &[]*string{
 //   		jsii.String("outputPaths"),
 //   	},
 //   	Parameters: parameters,

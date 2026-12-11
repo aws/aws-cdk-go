@@ -11,7 +11,7 @@ package awsstepfunctions
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   deploymentPreferenceProperty := &DeploymentPreferenceProperty{
-//   	Alarms: []*string{
+//   	Alarms: &[]*string{
 //   		jsii.String("alarms"),
 //   	},
 //   	Interval: jsii.Number(123),

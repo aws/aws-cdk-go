@@ -584,6 +584,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "notes", GoGetter: "Notes"},
 			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
 			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
+			_jsii_.MemberProperty{JsiiProperty: "pillarPriorities", GoGetter: "PillarPriorities"},
+			_jsii_.MemberProperty{JsiiProperty: "profileArns", GoGetter: "ProfileArns"},
 			_jsii_.MemberProperty{JsiiProperty: "ref", GoGetter: "Ref"},
 			_jsii_.MemberMethod{JsiiMethod: "removeDependency", GoMethod: "RemoveDependency"},
 			_jsii_.MemberMethod{JsiiMethod: "removeResourceDependency", GoMethod: "RemoveResourceDependency"},

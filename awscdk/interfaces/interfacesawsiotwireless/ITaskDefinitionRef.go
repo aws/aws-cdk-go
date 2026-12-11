@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TaskDefinition.
-// Experimental.
 type ITaskDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TaskDefinition resource.
-	// Experimental.
 	TaskDefinitionRef() *TaskDefinitionReference
 }
 

@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   instanceDetailsItemItem := &InstanceDetailsItemItem{
-//   	PrivateDnsName: []*string{
+//   	PrivateDnsName: &[]*string{
 //   		jsii.String("privateDnsName"),
 //   	},
-//   	PrivateIpAddress: []*string{
+//   	PrivateIpAddress: &[]*string{
 //   		jsii.String("privateIpAddress"),
 //   	},
 //   }

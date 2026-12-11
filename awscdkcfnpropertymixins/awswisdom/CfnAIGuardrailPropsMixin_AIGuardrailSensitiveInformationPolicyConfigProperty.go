@@ -9,13 +9,13 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   aIGuardrailSensitiveInformationPolicyConfigProperty := &AIGuardrailSensitiveInformationPolicyConfigProperty{
-//   	PiiEntitiesConfig: []interface{}{
+//   	PiiEntitiesConfig: &[]interface{}{
 //   		&GuardrailPiiEntityConfigProperty{
 //   			Action: jsii.String("action"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	RegexesConfig: []interface{}{
+//   	RegexesConfig: &[]interface{}{
 //   		&GuardrailRegexConfigProperty{
 //   			Action: jsii.String("action"),
 //   			Description: jsii.String("description"),

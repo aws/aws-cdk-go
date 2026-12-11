@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   documentOutputTextFormatProperty := &DocumentOutputTextFormatProperty{
-//   	Types: []*string{
+//   	Types: &[]*string{
 //   		jsii.String("types"),
 //   	},
 //   }

@@ -13,13 +13,13 @@ import (
 //
 //   cfnTransitGatewayConnectPeerProps := &CfnTransitGatewayConnectPeerProps{
 //   	ConnectPeerConfiguration: &TransitGatewayConnectPeerConfigurationProperty{
-//   		InsideCidrBlocks: []*string{
+//   		InsideCidrBlocks: &[]*string{
 //   			jsii.String("insideCidrBlocks"),
 //   		},
 //   		PeerAddress: jsii.String("peerAddress"),
 //
 //   		// the properties below are optional
-//   		BgpConfigurations: []interface{}{
+//   		BgpConfigurations: &[]interface{}{
 //   			&TransitGatewayAttachmentBgpConfigurationProperty{
 //   				BgpStatus: jsii.String("bgpStatus"),
 //   				PeerAddress: jsii.String("peerAddress"),
@@ -34,7 +34,7 @@ import (
 //   	TransitGatewayAttachmentId: jsii.String("transitGatewayAttachmentId"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

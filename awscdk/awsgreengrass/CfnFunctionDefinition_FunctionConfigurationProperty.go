@@ -25,7 +25,7 @@ package awsgreengrass
 //   				Uid: jsii.Number(123),
 //   			},
 //   		},
-//   		ResourceAccessPolicies: []interface{}{
+//   		ResourceAccessPolicies: &[]interface{}{
 //   			&ResourceAccessPolicyProperty{
 //   				ResourceId: jsii.String("resourceId"),
 //

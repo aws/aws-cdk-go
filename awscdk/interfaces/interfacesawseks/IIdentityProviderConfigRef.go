@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdentityProviderConfig.
-// Experimental.
 type IIdentityProviderConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdentityProviderConfig resource.
-	// Experimental.
 	IdentityProviderConfigRef() *IdentityProviderConfigReference
 }
 

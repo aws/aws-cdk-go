@@ -51,9 +51,9 @@ import (
 //   			VideoExtractionType: jsii.String("videoExtractionType"),
 //   		},
 //   	},
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
@@ -63,7 +63,7 @@ import (
 //   		},
 //   	},
 //   	PrimaryOwnerArn: jsii.String("primaryOwnerArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

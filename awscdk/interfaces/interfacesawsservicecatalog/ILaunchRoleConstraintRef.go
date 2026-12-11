@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LaunchRoleConstraint.
-// Experimental.
 type ILaunchRoleConstraintRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LaunchRoleConstraint resource.
-	// Experimental.
 	LaunchRoleConstraintRef() *LaunchRoleConstraintReference
 }
 

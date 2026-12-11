@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RouterNetworkInterface.
-// Experimental.
 type IRouterNetworkInterfaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RouterNetworkInterface resource.
-	// Experimental.
 	RouterNetworkInterfaceRef() *RouterNetworkInterfaceReference
 }
 

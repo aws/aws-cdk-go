@@ -21,23 +21,23 @@ import (
 //   cfnAlgorithm := awscdk.Aws_sagemaker.NewCfnAlgorithm(this, jsii.String("MyCfnAlgorithm"), &CfnAlgorithmProps{
 //   	AlgorithmName: jsii.String("algorithmName"),
 //   	TrainingSpecification: &TrainingSpecificationProperty{
-//   		SupportedTrainingInstanceTypes: []*string{
+//   		SupportedTrainingInstanceTypes: &[]*string{
 //   			jsii.String("supportedTrainingInstanceTypes"),
 //   		},
-//   		TrainingChannels: []interface{}{
+//   		TrainingChannels: &[]interface{}{
 //   			&ChannelSpecificationProperty{
 //   				Name: jsii.String("name"),
-//   				SupportedContentTypes: []*string{
+//   				SupportedContentTypes: &[]*string{
 //   					jsii.String("supportedContentTypes"),
 //   				},
-//   				SupportedInputModes: []*string{
+//   				SupportedInputModes: &[]*string{
 //   					jsii.String("supportedInputModes"),
 //   				},
 //
 //   				// the properties below are optional
 //   				Description: jsii.String("description"),
 //   				IsRequired: jsii.Boolean(false),
-//   				SupportedCompressionTypes: []*string{
+//   				SupportedCompressionTypes: &[]*string{
 //   					jsii.String("supportedCompressionTypes"),
 //   				},
 //   			},
@@ -45,13 +45,13 @@ import (
 //   		TrainingImage: jsii.String("trainingImage"),
 //
 //   		// the properties below are optional
-//   		MetricDefinitions: []interface{}{
+//   		MetricDefinitions: &[]interface{}{
 //   			&MetricDefinitionProperty{
 //   				Name: jsii.String("name"),
 //   				Regex: jsii.String("regex"),
 //   			},
 //   		},
-//   		SupportedHyperParameters: []interface{}{
+//   		SupportedHyperParameters: &[]interface{}{
 //   			&HyperParameterSpecificationProperty{
 //   				Name: jsii.String("name"),
 //   				Type: jsii.String("type"),
@@ -63,7 +63,7 @@ import (
 //   				IsTunable: jsii.Boolean(false),
 //   				Range: &ParameterRangeProperty{
 //   					CategoricalParameterRangeSpecification: &CategoricalParameterRangeSpecificationProperty{
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -78,7 +78,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		SupportedTuningJobObjectiveMetrics: []interface{}{
+//   		SupportedTuningJobObjectiveMetrics: &[]interface{}{
 //   			&HyperParameterTuningJobObjectiveProperty{
 //   				MetricName: jsii.String("metricName"),
 //   				Type: jsii.String("type"),
@@ -92,7 +92,7 @@ import (
 //   	AlgorithmDescription: jsii.String("algorithmDescription"),
 //   	CertifyForMarketplace: jsii.Boolean(false),
 //   	InferenceSpecification: &InferenceSpecificationProperty{
-//   		Containers: []interface{}{
+//   		Containers: &[]interface{}{
 //   			&ModelPackageContainerDefinitionProperty{
 //   				Image: jsii.String("image"),
 //
@@ -113,20 +113,20 @@ import (
 //   		},
 //
 //   		// the properties below are optional
-//   		SupportedContentTypes: []*string{
+//   		SupportedContentTypes: &[]*string{
 //   			jsii.String("supportedContentTypes"),
 //   		},
-//   		SupportedRealtimeInferenceInstanceTypes: []*string{
+//   		SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   			jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   		},
-//   		SupportedResponseMimeTypes: []*string{
+//   		SupportedResponseMimeTypes: &[]*string{
 //   			jsii.String("supportedResponseMimeTypes"),
 //   		},
-//   		SupportedTransformInstanceTypes: []*string{
+//   		SupportedTransformInstanceTypes: &[]*string{
 //   			jsii.String("supportedTransformInstanceTypes"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

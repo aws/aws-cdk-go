@@ -24,13 +24,13 @@ import (
 //
 //   cfnReplicationSubnetGroup := awscdk.Aws_dms.NewCfnReplicationSubnetGroup(this, jsii.String("MyCfnReplicationSubnetGroup"), &CfnReplicationSubnetGroupProps{
 //   	ReplicationSubnetGroupDescription: jsii.String("replicationSubnetGroupDescription"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //
 //   	// the properties below are optional
 //   	ReplicationSubnetGroupIdentifier: jsii.String("replicationSubnetGroupIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

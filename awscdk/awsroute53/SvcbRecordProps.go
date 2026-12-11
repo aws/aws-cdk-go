@@ -19,7 +19,7 @@ import (
 //   var svcbRecordValue SvcbRecordValue
 //
 //   svcbRecordProps := &SvcbRecordProps{
-//   	Values: []SvcbRecordValue{
+//   	Values: &[]SvcbRecordValue{
 //   		svcbRecordValue,
 //   	},
 //   	Zone: hostedZone,

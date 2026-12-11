@@ -8,7 +8,7 @@ package previewawspcsmixins
 //
 //   cfnClusterPcsSchedulerAuditLogsFirehoseProps := &CfnClusterPcsSchedulerAuditLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterPcsSchedulerAuditLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnClusterPcsSchedulerAuditLogsRecordFields{
+//   	RecordFields: &[]CfnClusterPcsSchedulerAuditLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterPcsSchedulerAuditLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

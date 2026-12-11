@@ -76,7 +76,7 @@ package awsses
 //   		MailFrom: jsii.String("mailFrom"),
 //   	},
 //   	ReplaceRecipient: &ReplaceRecipientActionProperty{
-//   		ReplaceWith: []*string{
+//   		ReplaceWith: &[]*string{
 //   			jsii.String("replaceWith"),
 //   		},
 //   	},

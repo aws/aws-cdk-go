@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourceSpecificLogging.
-// Experimental.
 type IResourceSpecificLoggingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourceSpecificLogging resource.
-	// Experimental.
 	ResourceSpecificLoggingRef() *ResourceSpecificLoggingReference
 }
 

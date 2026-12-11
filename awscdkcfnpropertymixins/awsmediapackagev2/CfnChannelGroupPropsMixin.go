@@ -23,7 +23,7 @@ import (
 //   cfnChannelGroupPropsMixin := awscdkcfnpropertymixins.Aws_mediapackagev2.NewCfnChannelGroupPropsMixin(&CfnChannelGroupMixinProps{
 //   	ChannelGroupName: jsii.String("channelGroupName"),
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

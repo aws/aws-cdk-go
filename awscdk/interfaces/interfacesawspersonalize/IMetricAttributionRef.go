@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MetricAttribution.
-// Experimental.
 type IMetricAttributionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MetricAttribution resource.
-	// Experimental.
 	MetricAttributionRef() *MetricAttributionReference
 }
 

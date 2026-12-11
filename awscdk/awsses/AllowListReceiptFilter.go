@@ -12,7 +12,7 @@ import (
 //
 // Example:
 //   ses.NewAllowListReceiptFilter(this, jsii.String("AllowList"), &AllowListReceiptFilterProps{
-//   	Ips: []*string{
+//   	Ips: &[]*string{
 //   		jsii.String("10.0.0.0/16"),
 //   		jsii.String("1.2.3.4/16"),
 //   	},

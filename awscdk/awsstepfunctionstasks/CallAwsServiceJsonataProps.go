@@ -25,13 +25,13 @@ import (
 //
 //   callAwsServiceJsonataProps := &CallAwsServiceJsonataProps{
 //   	Action: jsii.String("action"),
-//   	IamResources: []*string{
+//   	IamResources: &[]*string{
 //   		jsii.String("iamResources"),
 //   	},
 //   	Service: jsii.String("service"),
 //
 //   	// the properties below are optional
-//   	AdditionalIamStatements: []PolicyStatement{
+//   	AdditionalIamStatements: &[]PolicyStatement{
 //   		policyStatement,
 //   	},
 //   	Assign: map[string]interface{}{

@@ -15,7 +15,7 @@ package awsbedrockalpha
 //   	VariantName: jsii.String("variantName"),
 //
 //   	// the properties below are optional
-//   	PromptVariables: []*string{
+//   	PromptVariables: &[]*string{
 //   		jsii.String("promptVariables"),
 //   	},
 //   }

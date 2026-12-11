@@ -7,19 +7,19 @@ package awsopsworks
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   recipesProperty := &RecipesProperty{
-//   	Configure: []*string{
+//   	Configure: &[]*string{
 //   		jsii.String("configure"),
 //   	},
-//   	Deploy: []*string{
+//   	Deploy: &[]*string{
 //   		jsii.String("deploy"),
 //   	},
-//   	Setup: []*string{
+//   	Setup: &[]*string{
 //   		jsii.String("setup"),
 //   	},
-//   	Shutdown: []*string{
+//   	Shutdown: &[]*string{
 //   		jsii.String("shutdown"),
 //   	},
-//   	Undeploy: []*string{
+//   	Undeploy: &[]*string{
 //   		jsii.String("undeploy"),
 //   	},
 //   }

@@ -24,7 +24,7 @@ import (
 //   	ApplicationDescription: jsii.String("applicationDescription"),
 //   	ApplicationName: jsii.String("applicationName"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

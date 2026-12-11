@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Artifact.
-// Experimental.
 type IArtifactRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Artifact resource.
-	// Experimental.
 	ArtifactRef() *ArtifactReference
 }
 

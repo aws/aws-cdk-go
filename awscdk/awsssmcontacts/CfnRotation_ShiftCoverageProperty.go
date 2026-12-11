@@ -9,7 +9,7 @@ package awsssmcontacts
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   shiftCoverageProperty := &ShiftCoverageProperty{
-//   	CoverageTimes: []interface{}{
+//   	CoverageTimes: &[]interface{}{
 //   		&CoverageTimeProperty{
 //   			EndTime: jsii.String("endTime"),
 //   			StartTime: jsii.String("startTime"),

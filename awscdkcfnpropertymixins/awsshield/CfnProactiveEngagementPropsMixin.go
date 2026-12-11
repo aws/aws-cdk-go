@@ -35,7 +35,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnProactiveEngagementPropsMixin := awscdkcfnpropertymixins.Aws_shield.NewCfnProactiveEngagementPropsMixin(&CfnProactiveEngagementMixinProps{
-//   	EmergencyContactList: []interface{}{
+//   	EmergencyContactList: &[]interface{}{
 //   		&EmergencyContactProperty{
 //   			ContactNotes: jsii.String("contactNotes"),
 //   			EmailAddress: jsii.String("emailAddress"),

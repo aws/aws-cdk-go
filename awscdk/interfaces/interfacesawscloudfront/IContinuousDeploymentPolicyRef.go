@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContinuousDeploymentPolicy.
-// Experimental.
 type IContinuousDeploymentPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContinuousDeploymentPolicy resource.
-	// Experimental.
 	ContinuousDeploymentPolicyRef() *ContinuousDeploymentPolicyReference
 }
 

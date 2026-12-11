@@ -12,42 +12,40 @@ package previewawss3events
 //
 //
 //   // Works with L2 Rule
-//   // Works with L2 Rule
 //   events.NewRule(scope, jsii.String("Rule"), &RuleProps{
 //   	EventPattern: awscdkmixinspreview.AWSAPICallViaCloudTrail_EventPattern(&AWSAPICallViaCloudTrailProps{
 //   		TlsDetails: &TlsDetails{
-//   			TlsVersion: []*string{
+//   			TlsVersion: &[]*string{
 //   				jsii.String("TLSv1.3"),
 //   			},
 //   		},
 //   		EventMetadata: &AWSEventMetadataProps{
-//   			Region: []*string{
+//   			Region: &[]*string{
 //   				jsii.String("us-east-1"),
 //   			},
 //   		},
 //   	}),
-//   	Targets: []IRuleTarget{
+//   	Targets: &[]IRuleTarget{
 //   		targets.NewLambdaFunction(fn),
 //   	},
 //   })
 //
 //   // Also works with L1 CfnRule
-//   // Also works with L1 CfnRule
 //   events.NewCfnRule(scope, jsii.String("CfnRule"), &CfnRuleProps{
 //   	State: jsii.String("ENABLED"),
 //   	EventPattern: awscdkmixinspreview.AWSAPICallViaCloudTrail_*EventPattern(&AWSAPICallViaCloudTrailProps{
 //   		TlsDetails: &TlsDetails{
-//   			TlsVersion: []*string{
+//   			TlsVersion: &[]*string{
 //   				jsii.String("TLSv1.3"),
 //   			},
 //   		},
 //   		EventMetadata: &AWSEventMetadataProps{
-//   			Region: []*string{
+//   			Region: &[]*string{
 //   				jsii.String("us-east-1"),
 //   			},
 //   		},
 //   	}),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			Arn: fn.functionArn,
 //   			Id: jsii.String("L1"),

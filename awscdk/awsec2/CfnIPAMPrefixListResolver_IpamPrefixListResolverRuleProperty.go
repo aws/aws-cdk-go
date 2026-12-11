@@ -14,7 +14,7 @@ package awsec2
 //   	RuleType: jsii.String("ruleType"),
 //
 //   	// the properties below are optional
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&IpamPrefixListResolverRuleConditionProperty{
 //   			Operation: jsii.String("operation"),
 //

@@ -25,7 +25,7 @@ import (
 //   var vpc Vpc
 //
 //   transitGatewayVpcAttachment := ec2_alpha.NewTransitGatewayVpcAttachment(this, jsii.String("MyTransitGatewayVpcAttachment"), &TransitGatewayVpcAttachmentProps{
-//   	Subnets: []ISubnet{
+//   	Subnets: &[]ISubnet{
 //   		subnet,
 //   	},
 //   	TransitGateway: transitGateway,

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Nodegroup.
-// Experimental.
 type INodegroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Nodegroup resource.
-	// Experimental.
 	NodegroupRef() *NodegroupReference
 }
 

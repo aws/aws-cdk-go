@@ -27,11 +27,11 @@ import (
 //   cfnInstanceConnectEndpointPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnInstanceConnectEndpointPropsMixin(&CfnInstanceConnectEndpointMixinProps{
 //   	ClientToken: jsii.String("clientToken"),
 //   	PreserveClientIp: jsii.Boolean(false),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

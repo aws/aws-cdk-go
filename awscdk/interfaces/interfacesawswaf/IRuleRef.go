@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Rule.
-// Experimental.
 type IRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Rule resource.
-	// Experimental.
 	RuleRef() *RuleReference
 }
 

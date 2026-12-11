@@ -899,6 +899,28 @@ func BedrockFoundationModel_OPENAI_GPT_6_1_SOL() BedrockFoundationModel {
 	return returns
 }
 
+func BedrockFoundationModel_OPENAI_GPT_6_2_ASTRA() BedrockFoundationModel {
+	_init_.Initialize()
+	var returns BedrockFoundationModel
+	_jsii_.StaticGet(
+		"@aws-cdk/aws-bedrock-alpha.BedrockFoundationModel",
+		"OPENAI_GPT_6_2_ASTRA",
+		&returns,
+	)
+	return returns
+}
+
+func BedrockFoundationModel_OPENAI_GPT_6_2_SOL() BedrockFoundationModel {
+	_init_.Initialize()
+	var returns BedrockFoundationModel
+	_jsii_.StaticGet(
+		"@aws-cdk/aws-bedrock-alpha.BedrockFoundationModel",
+		"OPENAI_GPT_6_2_SOL",
+		&returns,
+	)
+	return returns
+}
+
 func BedrockFoundationModel_OPENAI_GPT_6_ASTRA() BedrockFoundationModel {
 	_init_.Initialize()
 	var returns BedrockFoundationModel

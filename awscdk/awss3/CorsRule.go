@@ -9,18 +9,18 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   corsRule := &CorsRule{
-//   	AllowedMethods: []HttpMethods{
+//   	AllowedMethods: &[]HttpMethods{
 //   		awscdk.Aws_s3.HttpMethods_GET,
 //   	},
-//   	AllowedOrigins: []*string{
+//   	AllowedOrigins: &[]*string{
 //   		jsii.String("allowedOrigins"),
 //   	},
 //
 //   	// the properties below are optional
-//   	AllowedHeaders: []*string{
+//   	AllowedHeaders: &[]*string{
 //   		jsii.String("allowedHeaders"),
 //   	},
-//   	ExposedHeaders: []*string{
+//   	ExposedHeaders: &[]*string{
 //   		jsii.String("exposedHeaders"),
 //   	},
 //   	Id: jsii.String("id"),

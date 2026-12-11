@@ -132,7 +132,7 @@ cluster := awscdkredshiftalpha.NewCluster(this, jsii.String("Redshift"), &Cluste
 	},
 	Vpc: Vpc,
 	Logging: awscdkredshiftalpha.ClusterLogging_CloudWatch(&CloudWatchLoggingOptions{
-		LogExports: []LogExport{
+		LogExports: &[]LogExport{
 			awscdkredshiftalpha.LogExport_CONNECTION_LOG,
 			awscdkredshiftalpha.LogExport_USER_LOG,
 		},
@@ -164,7 +164,7 @@ cluster := awscdkredshiftalpha.NewCluster(this, jsii.String("Redshift"), &Cluste
 })
 ```
 
-**Note**: The `availabilityZoneRelocation` property is only available for RA3 node types.
+**Note**: The `availabilityZoneRelocation` property is only available for RA3 and RG node types.
 
 ## Connecting
 
@@ -275,7 +275,7 @@ with the supplied schema.
 
 ```go
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -292,6 +292,39 @@ awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
 
 `tableName` may be schema-qualified, such as `analytics.orders`.
 
+Each `dataType` is a Redshift type with optional keyword attributes, such as `varchar(20) NOT NULL`, written with
+ASCII letters, digits, `_`, spaces, dots, parentheses and commas; a name may be double-quoted, as in
+`int REFERENCES "order-details"(id)`. A default goes in `defaultValue`: `ColumnDefault.literal(...)` for a constant,
+such as a string or a negative number, written to SQL as a quoted literal of the column's type, and
+`ColumnDefault.unquoted(...)` for a keyword, function or plain number written as it is:
+
+```go
+import "github.com/aws/aws-cdk-go/awscdkredshiftalpha"
+
+
+awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
+	TableColumns: &[]Column{
+		&Column{
+			Name: jsii.String("status"),
+			DataType: jsii.String("varchar(20)"),
+			DefaultValue: awscdkredshiftalpha.ColumnDefault_Literal(jsii.String("it's new")),
+		},
+		&Column{
+			Name: jsii.String("created"),
+			DataType: jsii.String("timestamp"),
+			DefaultValue: awscdkredshiftalpha.ColumnDefault_Unquoted(jsii.String("getdate()")),
+		},
+	},
+	Cluster: cluster,
+	DatabaseName: jsii.String("databaseName"),
+})
+```
+
+A default expression that needs operators or quotes is not supported.
+
+Changing `dataType` or `defaultValue` of an existing column runs no SQL, so a column that an earlier release
+deployed with a `dataType` that is no longer accepted is corrected by declaring an accepted one.
+
 Tables greater than v2.114.1 can have their table name changed, for versions <= v2.114.1, this would not be possible.
 Therefore, changing of table names for <= v2.114.1 have been disabled.
 
@@ -299,7 +332,7 @@ Therefore, changing of table names for <= v2.114.1 have been disabled.
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
 	TableName: jsii.String("oldTableName"),
 	 // This value can be change for versions greater than v2.114.1
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -318,7 +351,7 @@ The table can be configured to have distStyle attribute and a distKey column:
 
 ```go
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -339,7 +372,7 @@ The table can also be configured to have sortStyle attribute and sortKey columns
 
 ```go
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -361,7 +394,7 @@ Tables and their respective columns can be configured to contain comments:
 
 ```go
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -386,7 +419,7 @@ import "github.com/aws/aws-cdk-go/awscdkredshiftalpha"
 
 
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -409,7 +442,7 @@ Table columns can also contain an `id` attribute, which can allow table columns 
 
 ```go
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Id: jsii.String("col1"),
 			Name: jsii.String("col1"),
@@ -435,7 +468,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 
 awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Id: jsii.String("col1"),
 			Name: jsii.String("col1"),
@@ -464,7 +497,7 @@ user := awscdkredshiftalpha.NewUser(this, jsii.String("User"), &UserProps{
 	DatabaseName: jsii.String("databaseName"),
 })
 table := awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -498,7 +531,7 @@ user := awscdkredshiftalpha.NewUser(this, jsii.String("User"), &UserProps{
 	DatabaseName: databaseName,
 })
 table := awscdkredshiftalpha.NewTable(this, jsii.String("Table"), &TableProps{
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -530,7 +563,7 @@ user := awscdkredshiftalpha.User_FromUserAttributes(this, jsii.String("User"), &
 })
 table := awscdkredshiftalpha.Table_FromTableAttributes(this, jsii.String("Table"), &TableAttributes{
 	TableName: tableName,
-	TableColumns: []Column{
+	TableColumns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			DataType: jsii.String("varchar(4)"),
@@ -652,7 +685,6 @@ var vpc IVpc
 
 
 // Pause the cluster
-// Pause the cluster
 awscdkredshiftalpha.NewCluster(this, jsii.String("PausedCluster"), &ClusterProps{
 	MasterUser: &Login{
 		MasterUsername: jsii.String("admin"),
@@ -662,7 +694,6 @@ awscdkredshiftalpha.NewCluster(this, jsii.String("PausedCluster"), &ClusterProps
 })
 
 // Resume the cluster
-// Resume the cluster
 awscdkredshiftalpha.NewCluster(this, jsii.String("ResumedCluster"), &ClusterProps{
 	MasterUser: &Login{
 		MasterUsername: jsii.String("admin"),
@@ -671,7 +702,6 @@ awscdkredshiftalpha.NewCluster(this, jsii.String("ResumedCluster"), &ClusterProp
 	ResourceAction: awscdkredshiftalpha.ResourceAction_RESUME,
 })
 
-// Failover the cluster
 // Failover the cluster
 awscdkredshiftalpha.NewCluster(this, jsii.String("FailOverCluster"), &ClusterProps{
 	MasterUser: &Login{
@@ -770,7 +800,7 @@ awscdkredshiftalpha.NewCluster(this, jsii.String("Redshift"), &ClusterProps{
 		MasterUsername: jsii.String("admin"),
 	},
 	Vpc: Vpc,
-	Roles: []IRole{
+	Roles: &[]IRole{
 		defaultRole,
 	},
 	DefaultRole: defaultRole,
@@ -794,7 +824,7 @@ redshiftCluster := awscdkredshiftalpha.NewCluster(this, jsii.String("Redshift"),
 		MasterUsername: jsii.String("admin"),
 	},
 	Vpc: Vpc,
-	Roles: []IRole{
+	Roles: &[]IRole{
 		defaultRole,
 	},
 })
@@ -820,7 +850,7 @@ cluster := awscdkredshiftalpha.NewCluster(this, jsii.String("Redshift"), &Cluste
 		MasterUsername: jsii.String("admin"),
 	},
 	Vpc: Vpc,
-	Roles: []IRole{
+	Roles: &[]IRole{
 		role,
 	},
 })
@@ -848,7 +878,7 @@ cluster.AddIamRole(role)
 
 ## Multi-AZ
 
-Amazon Redshift supports [multiple Availability Zones (Multi-AZ) deployments]((https://docs.aws.amazon.com/redshift/latest/mgmt/managing-cluster-multi-az.html)) for provisioned RA3 clusters.
+Amazon Redshift supports [multiple Availability Zones (Multi-AZ) deployments]((https://docs.aws.amazon.com/redshift/latest/mgmt/managing-cluster-multi-az.html)) for provisioned RA3 and RG clusters.
 By using Multi-AZ deployments, your Amazon Redshift data warehouse can continue operating in failure scenarios when an unexpected event happens in an Availability Zone.
 
 To create a Multi-AZ cluster, set the `multiAz` property to `true` when creating the cluster.
@@ -865,7 +895,7 @@ redshift.NewCluster(stack, jsii.String("Cluster"), map[string]interface{}{
 	"vpc": vpc,
 	 // 3 AZs are required for Multi-AZ
 	"nodeType": redshift.NodeType_RA3_XLPLUS,
-	 // must be RA3 node type
+	 // must be RA3 or RG node type
 	"clusterType": redshift.ClusterType_MULTI_NODE,
 	 // must be MULTI_NODE
 	"numberOfNodes": jsii.Number(2),

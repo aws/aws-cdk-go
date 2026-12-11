@@ -9,7 +9,7 @@ package awssam
 //   kinesisEventProperty := &KinesisEventProperty{
 //   	BatchSize: jsii.Number(123),
 //   	Enabled: jsii.Boolean(false),
-//   	FunctionResponseTypes: []*string{
+//   	FunctionResponseTypes: &[]*string{
 //   		jsii.String("functionResponseTypes"),
 //   	},
 //   	StartingPosition: jsii.String("startingPosition"),

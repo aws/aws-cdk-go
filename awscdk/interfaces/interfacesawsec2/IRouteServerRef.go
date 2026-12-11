@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RouteServer.
-// Experimental.
 type IRouteServerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RouteServer resource.
-	// Experimental.
 	RouteServerRef() *RouteServerReference
 }
 

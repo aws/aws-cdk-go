@@ -7,7 +7,7 @@ package previewawselasticloadbalancingv2mixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnLoadBalancerAlbHealthCheckLogsDestProps := &CfnLoadBalancerAlbHealthCheckLogsDestProps{
-//   	RecordFields: []CfnLoadBalancerAlbHealthCheckLogsRecordFields{
+//   	RecordFields: &[]CfnLoadBalancerAlbHealthCheckLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnLoadBalancerAlbHealthCheckLogsRecordFields_TYPE,
 //   	},
 //   }

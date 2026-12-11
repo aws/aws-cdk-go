@@ -11,10 +11,10 @@ package awsmediapackagev2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   multiviewConfigurationProperty := &MultiviewConfigurationProperty{
-//   	AvailableLayouts: []*string{
+//   	AvailableLayouts: &[]*string{
 //   		jsii.String("availableLayouts"),
 //   	},
-//   	AvailableSources: []*string{
+//   	AvailableSources: &[]*string{
 //   		jsii.String("availableSources"),
 //   	},
 //   }

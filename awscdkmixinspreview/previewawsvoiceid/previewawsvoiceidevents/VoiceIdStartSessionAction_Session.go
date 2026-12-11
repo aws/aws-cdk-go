@@ -10,56 +10,56 @@ package previewawsvoiceidevents
 //
 //   session := &Session{
 //   	AuthenticationAudioProgress: &AuthenticationAudioProgress{
-//   		AudioAggregationEndedAt: []*string{
+//   		AudioAggregationEndedAt: &[]*string{
 //   			jsii.String("audioAggregationEndedAt"),
 //   		},
-//   		AudioAggregationStartedAt: []*string{
+//   		AudioAggregationStartedAt: &[]*string{
 //   			jsii.String("audioAggregationStartedAt"),
 //   		},
 //   	},
 //   	AuthenticationConfiguration: &AuthenticationConfiguration{
-//   		AcceptanceThreshold: []*string{
+//   		AcceptanceThreshold: &[]*string{
 //   			jsii.String("acceptanceThreshold"),
 //   		},
 //   	},
 //   	EnrollmentAudioProgress: &EnrollmentAudioProgress{
-//   		AudioAggregationEndedAt: []*string{
+//   		AudioAggregationEndedAt: &[]*string{
 //   			jsii.String("audioAggregationEndedAt"),
 //   		},
-//   		AudioAggregationStartedAt: []*string{
+//   		AudioAggregationStartedAt: &[]*string{
 //   			jsii.String("audioAggregationStartedAt"),
 //   		},
-//   		AudioAggregationStatus: []*string{
+//   		AudioAggregationStatus: &[]*string{
 //   			jsii.String("audioAggregationStatus"),
 //   		},
 //   	},
 //   	FraudDetectionAudioProgress: &AuthenticationAudioProgress{
-//   		AudioAggregationEndedAt: []*string{
+//   		AudioAggregationEndedAt: &[]*string{
 //   			jsii.String("audioAggregationEndedAt"),
 //   		},
-//   		AudioAggregationStartedAt: []*string{
+//   		AudioAggregationStartedAt: &[]*string{
 //   			jsii.String("audioAggregationStartedAt"),
 //   		},
 //   	},
 //   	FraudDetectionConfiguration: &FraudDetectionConfiguration{
-//   		RiskThreshold: []*string{
+//   		RiskThreshold: &[]*string{
 //   			jsii.String("riskThreshold"),
 //   		},
-//   		WatchlistId: []*string{
+//   		WatchlistId: &[]*string{
 //   			jsii.String("watchlistId"),
 //   		},
 //   	},
-//   	GeneratedSpeakerId: []*string{
+//   	GeneratedSpeakerId: &[]*string{
 //   		jsii.String("generatedSpeakerId"),
 //   	},
-//   	SessionId: []*string{
+//   	SessionId: &[]*string{
 //   		jsii.String("sessionId"),
 //   	},
-//   	SessionName: []*string{
+//   	SessionName: &[]*string{
 //   		jsii.String("sessionName"),
 //   	},
 //   	StreamingConfiguration: &StreamingConfiguration{
-//   		AuthenticationMinimumSpeechInSeconds: []*string{
+//   		AuthenticationMinimumSpeechInSeconds: &[]*string{
 //   			jsii.String("authenticationMinimumSpeechInSeconds"),
 //   		},
 //   	},

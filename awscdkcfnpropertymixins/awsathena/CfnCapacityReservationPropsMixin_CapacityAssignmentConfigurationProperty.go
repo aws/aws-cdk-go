@@ -11,9 +11,9 @@ package awsathena
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   capacityAssignmentConfigurationProperty := &CapacityAssignmentConfigurationProperty{
-//   	CapacityAssignments: []interface{}{
+//   	CapacityAssignments: &[]interface{}{
 //   		&CapacityAssignmentProperty{
-//   			WorkgroupNames: []*string{
+//   			WorkgroupNames: &[]*string{
 //   				jsii.String("workgroupNames"),
 //   			},
 //   		},

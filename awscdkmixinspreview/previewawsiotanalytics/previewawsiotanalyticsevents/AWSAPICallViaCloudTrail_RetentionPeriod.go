@@ -9,10 +9,10 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   retentionPeriod := &RetentionPeriod{
-//   	NumberOfDays: []*string{
+//   	NumberOfDays: &[]*string{
 //   		jsii.String("numberOfDays"),
 //   	},
-//   	Unlimited: []*string{
+//   	Unlimited: &[]*string{
 //   		jsii.String("unlimited"),
 //   	},
 //   }

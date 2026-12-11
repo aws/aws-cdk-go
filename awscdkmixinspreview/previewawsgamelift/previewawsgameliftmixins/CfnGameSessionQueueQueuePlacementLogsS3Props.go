@@ -15,7 +15,7 @@ import (
 //   cfnGameSessionQueueQueuePlacementLogsS3Props := &CfnGameSessionQueueQueuePlacementLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnGameSessionQueueQueuePlacementLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnGameSessionQueueQueuePlacementLogsRecordFields{
+//   	RecordFields: &[]CfnGameSessionQueueQueuePlacementLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnGameSessionQueueQueuePlacementLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

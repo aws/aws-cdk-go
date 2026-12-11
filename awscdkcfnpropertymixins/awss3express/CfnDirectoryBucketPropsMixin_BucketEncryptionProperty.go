@@ -11,7 +11,7 @@ package awss3express
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   bucketEncryptionProperty := &BucketEncryptionProperty{
-//   	ServerSideEncryptionConfiguration: []interface{}{
+//   	ServerSideEncryptionConfiguration: &[]interface{}{
 //   		&ServerSideEncryptionRuleProperty{
 //   			BucketKeyEnabled: jsii.Boolean(false),
 //   			ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{

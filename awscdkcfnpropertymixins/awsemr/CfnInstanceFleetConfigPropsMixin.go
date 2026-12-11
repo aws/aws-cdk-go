@@ -28,24 +28,24 @@ import (
 //   cfnInstanceFleetConfigPropsMixin := awscdkcfnpropertymixins.Aws_emr.NewCfnInstanceFleetConfigPropsMixin(&CfnInstanceFleetConfigMixinProps{
 //   	ClusterId: jsii.String("clusterId"),
 //   	InstanceFleetType: jsii.String("instanceFleetType"),
-//   	InstanceTypeConfigs: []interface{}{
+//   	InstanceTypeConfigs: &[]interface{}{
 //   		&InstanceTypeConfigProperty{
 //   			BidPrice: jsii.String("bidPrice"),
 //   			BidPriceAsPercentageOfOnDemandPrice: jsii.Number(123),
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				&ConfigurationProperty{
 //   					Classification: jsii.String("classification"),
 //   					ConfigurationProperties: map[string]*string{
 //   						"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   					},
-//   					Configurations: []interface{}{
+//   					Configurations: &[]interface{}{
 //   						configurationProperty_,
 //   					},
 //   				},
 //   			},
 //   			CustomAmiId: jsii.String("customAmiId"),
 //   			EbsConfiguration: &EbsConfigurationProperty{
-//   				EbsBlockDeviceConfigs: []interface{}{
+//   				EbsBlockDeviceConfigs: &[]interface{}{
 //   					&EbsBlockDeviceConfigProperty{
 //   						VolumeSpecification: &VolumeSpecificationProperty{
 //   							Iops: jsii.Number(123),

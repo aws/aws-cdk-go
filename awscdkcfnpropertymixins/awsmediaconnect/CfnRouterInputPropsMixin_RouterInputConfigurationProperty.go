@@ -25,7 +25,7 @@ package awsmediaconnect
 //   	Failover: &FailoverRouterInputConfigurationProperty{
 //   		NetworkInterfaceArn: jsii.String("networkInterfaceArn"),
 //   		PrimarySourceIndex: jsii.Number(123),
-//   		ProtocolConfigurations: []interface{}{
+//   		ProtocolConfigurations: &[]interface{}{
 //   			&FailoverRouterInputProtocolConfigurationProperty{
 //   				Rist: &RistRouterInputConfigurationProperty{
 //   					Port: jsii.Number(123),
@@ -104,7 +104,7 @@ package awsmediaconnect
 //   	Merge: &MergeRouterInputConfigurationProperty{
 //   		MergeRecoveryWindowMilliseconds: jsii.Number(123),
 //   		NetworkInterfaceArn: jsii.String("networkInterfaceArn"),
-//   		ProtocolConfigurations: []interface{}{
+//   		ProtocolConfigurations: &[]interface{}{
 //   			&MergeRouterInputProtocolConfigurationProperty{
 //   				Rist: &RistRouterInputConfigurationProperty{
 //   					Port: jsii.Number(123),

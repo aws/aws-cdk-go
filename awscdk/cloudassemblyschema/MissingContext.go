@@ -27,7 +27,7 @@ package cloudassemblyschema
 //   		},
 //   		LookupRoleArn: jsii.String("lookupRoleArn"),
 //   		LookupRoleExternalId: jsii.String("lookupRoleExternalId"),
-//   		Owners: []interface{}{
+//   		Owners: &[]interface{}{
 //   			jsii.String("owners"),
 //   		},
 //   	},

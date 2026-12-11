@@ -37,7 +37,7 @@ import (
 //   	},
 //   	BuildSsh: jsii.String("buildSsh"),
 //   	CacheDisabled: jsii.Boolean(false),
-//   	CacheFrom: []DockerCacheOption{
+//   	CacheFrom: &[]DockerCacheOption{
 //   		&DockerCacheOption{
 //   			Type: jsii.String("type"),
 //
@@ -56,7 +56,7 @@ import (
 //   		},
 //   	},
 //   	DisplayName: jsii.String("displayName"),
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
 //   	ExtraHash: jsii.String("extraHash"),
@@ -77,7 +77,7 @@ import (
 //   		Target: jsii.Boolean(false),
 //   	},
 //   	NetworkMode: networkMode,
-//   	Outputs: []*string{
+//   	Outputs: &[]*string{
 //   		jsii.String("outputs"),
 //   	},
 //   	Platform: platform,

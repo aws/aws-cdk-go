@@ -19,7 +19,7 @@ import (
 //
 //   stepFunctionsExecutionIntegrationOptions := &StepFunctionsExecutionIntegrationOptions{
 //   	Authorizer: jsii.Boolean(false),
-//   	CacheKeyParameters: []*string{
+//   	CacheKeyParameters: &[]*string{
 //   		jsii.String("cacheKeyParameters"),
 //   	},
 //   	CacheNamespace: jsii.String("cacheNamespace"),
@@ -28,7 +28,7 @@ import (
 //   	CredentialsPassthrough: jsii.Boolean(false),
 //   	CredentialsRole: role,
 //   	Headers: jsii.Boolean(false),
-//   	IntegrationResponses: []IntegrationResponse{
+//   	IntegrationResponses: &[]IntegrationResponse{
 //   		&IntegrationResponse{
 //   			StatusCode: jsii.String("statusCode"),
 //
@@ -158,7 +158,7 @@ type StepFunctionsExecutionIntegrationOptions struct {
 	// via a quota increase request for your account.
 	// This increase might require a reduction in your account-level throttle quota limit.
 	//
-	// See {@link https://docs.aws.amazon.com/apigateway/latest/developerguide/limits.html Amazon API Gateway quotas} for more details.
+	// See {@link https://docs.aws.amazon.com/apigateway/latest/developerguide/limits.html | Amazon API Gateway quotas} for more details.
 	// Default: Duration.seconds(29)
 	//
 	Timeout awscdk.Duration `field:"optional" json:"timeout" yaml:"timeout"`

@@ -10,7 +10,7 @@ package awsdatazone
 //
 //   provisioningConfigurationProperty := &ProvisioningConfigurationProperty{
 //   	LakeFormationConfiguration: &LakeFormationConfigurationProperty{
-//   		LocationRegistrationExcludeS3Locations: []*string{
+//   		LocationRegistrationExcludeS3Locations: &[]*string{
 //   			jsii.String("locationRegistrationExcludeS3Locations"),
 //   		},
 //   		LocationRegistrationRole: jsii.String("locationRegistrationRole"),

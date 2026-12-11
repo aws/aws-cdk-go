@@ -13,7 +13,7 @@ package awsbatch
 //
 //   	// the properties below are optional
 //   	ContainerPath: jsii.String("containerPath"),
-//   	Permissions: []DevicePermission{
+//   	Permissions: &[]DevicePermission{
 //   		awscdk.Aws_batch.DevicePermission_READ,
 //   	},
 //   }

@@ -10,7 +10,7 @@ package cloudassemblyschema
 //
 //   dockerImageSource := &DockerImageSource{
 //   	CacheDisabled: jsii.Boolean(false),
-//   	CacheFrom: []DockerCacheOption{
+//   	CacheFrom: &[]DockerCacheOption{
 //   		&DockerCacheOption{
 //   			Type: jsii.String("type"),
 //
@@ -41,10 +41,10 @@ package cloudassemblyschema
 //   	DockerBuildSsh: jsii.String("dockerBuildSsh"),
 //   	DockerBuildTarget: jsii.String("dockerBuildTarget"),
 //   	DockerFile: jsii.String("dockerFile"),
-//   	DockerOutputs: []*string{
+//   	DockerOutputs: &[]*string{
 //   		jsii.String("dockerOutputs"),
 //   	},
-//   	Executable: []*string{
+//   	Executable: &[]*string{
 //   		jsii.String("executable"),
 //   	},
 //   	NetworkMode: jsii.String("networkMode"),

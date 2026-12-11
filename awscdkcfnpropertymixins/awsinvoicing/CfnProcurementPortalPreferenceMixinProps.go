@@ -14,7 +14,7 @@ import (
 //   cfnProcurementPortalPreferenceMixinProps := &CfnProcurementPortalPreferenceMixinProps{
 //   	BuyerDomain: jsii.String("buyerDomain"),
 //   	BuyerIdentifier: jsii.String("buyerIdentifier"),
-//   	Contacts: []interface{}{
+//   	Contacts: &[]interface{}{
 //   		&ContactProperty{
 //   			Email: jsii.String("email"),
 //   			Name: jsii.String("name"),
@@ -24,14 +24,14 @@ import (
 //   	EinvoiceDeliveryPreference: &EinvoiceDeliveryPreferenceProperty{
 //   		ConnectionTestingMethod: jsii.String("connectionTestingMethod"),
 //   		EinvoiceDeliveryActivationDate: jsii.String("einvoiceDeliveryActivationDate"),
-//   		EinvoiceDeliveryAttachmentTypes: []*string{
+//   		EinvoiceDeliveryAttachmentTypes: &[]*string{
 //   			jsii.String("einvoiceDeliveryAttachmentTypes"),
 //   		},
-//   		EinvoiceDeliveryDocumentTypes: []*string{
+//   		EinvoiceDeliveryDocumentTypes: &[]*string{
 //   			jsii.String("einvoiceDeliveryDocumentTypes"),
 //   		},
 //   		Protocol: jsii.String("protocol"),
-//   		PurchaseOrderDataSources: []interface{}{
+//   		PurchaseOrderDataSources: &[]interface{}{
 //   			&PurchaseOrderDataSourceProperty{
 //   				EinvoiceDeliveryDocumentType: jsii.String("einvoiceDeliveryDocumentType"),
 //   				PurchaseOrderDataSourceType: jsii.String("purchaseOrderDataSourceType"),
@@ -43,13 +43,13 @@ import (
 //   	ProcurementPortalSharedSecret: jsii.String("procurementPortalSharedSecret"),
 //   	PurchaseOrderRetrievalEnabled: jsii.Boolean(false),
 //   	Selector: &ProcurementPortalPreferenceSelectorProperty{
-//   		InvoiceUnitArns: []*string{
+//   		InvoiceUnitArns: &[]*string{
 //   			jsii.String("invoiceUnitArns"),
 //   		},
 //   	},
 //   	SupplierDomain: jsii.String("supplierDomain"),
 //   	SupplierIdentifier: jsii.String("supplierIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

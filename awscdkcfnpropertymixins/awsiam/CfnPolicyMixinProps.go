@@ -11,15 +11,15 @@ package awsiam
 //   var policyDocument interface{}
 //
 //   cfnPolicyMixinProps := &CfnPolicyMixinProps{
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	PolicyDocument: policyDocument,
 //   	PolicyName: jsii.String("policyName"),
-//   	Roles: []*string{
+//   	Roles: &[]*string{
 //   		jsii.String("roles"),
 //   	},
-//   	Users: []*string{
+//   	Users: &[]*string{
 //   		jsii.String("users"),
 //   	},
 //   }

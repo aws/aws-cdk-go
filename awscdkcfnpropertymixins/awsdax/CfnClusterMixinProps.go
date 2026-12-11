@@ -11,7 +11,7 @@ package awsdax
 //   var tags interface{}
 //
 //   cfnClusterMixinProps := &CfnClusterMixinProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	ClusterEndpointEncryptionType: jsii.String("clusterEndpointEncryptionType"),
@@ -24,7 +24,7 @@ package awsdax
 //   	ParameterGroupName: jsii.String("parameterGroupName"),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
 //   	ReplicationFactor: jsii.Number(123),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SseSpecification: &SSESpecificationProperty{

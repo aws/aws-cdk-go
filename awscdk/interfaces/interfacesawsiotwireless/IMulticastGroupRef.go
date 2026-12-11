@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MulticastGroup.
-// Experimental.
 type IMulticastGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MulticastGroup resource.
-	// Experimental.
 	MulticastGroupRef() *MulticastGroupReference
 }
 

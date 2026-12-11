@@ -9,11 +9,11 @@ package awsmediaconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnGatewayProps := &CfnGatewayProps{
-//   	EgressCidrBlocks: []*string{
+//   	EgressCidrBlocks: &[]*string{
 //   		jsii.String("egressCidrBlocks"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Networks: []interface{}{
+//   	Networks: &[]interface{}{
 //   		&GatewayNetworkProperty{
 //   			CidrBlock: jsii.String("cidrBlock"),
 //   			Name: jsii.String("name"),

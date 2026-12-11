@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserPoolIdentityProvider.
-// Experimental.
 type IUserPoolIdentityProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserPoolIdentityProvider resource.
-	// Experimental.
 	UserPoolIdentityProviderRef() *UserPoolIdentityProviderReference
 }
 

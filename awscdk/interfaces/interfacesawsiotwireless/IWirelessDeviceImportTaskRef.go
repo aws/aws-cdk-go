@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WirelessDeviceImportTask.
-// Experimental.
 type IWirelessDeviceImportTaskRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WirelessDeviceImportTask resource.
-	// Experimental.
 	WirelessDeviceImportTaskRef() *WirelessDeviceImportTaskReference
 }
 

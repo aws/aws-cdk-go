@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TapePool.
-// Experimental.
 type ITapePoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TapePool resource.
-	// Experimental.
 	TapePoolRef() *TapePoolReference
 }
 

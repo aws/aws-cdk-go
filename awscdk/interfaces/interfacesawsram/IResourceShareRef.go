@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourceShare.
-// Experimental.
 type IResourceShareRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourceShare resource.
-	// Experimental.
 	ResourceShareRef() *ResourceShareReference
 }
 

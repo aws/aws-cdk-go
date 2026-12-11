@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAgentPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnAgentPropsMixin(&CfnAgentMixinProps{
-//   	ActionConnectors: []*string{
+//   	ActionConnectors: &[]*string{
 //   		jsii.String("actionConnectors"),
 //   	},
 //   	AgentId: jsii.String("agentId"),
@@ -44,13 +44,13 @@ import (
 //   	Description: jsii.String("description"),
 //   	IconId: jsii.String("iconId"),
 //   	Name: jsii.String("name"),
-//   	Spaces: []*string{
+//   	Spaces: &[]*string{
 //   		jsii.String("spaces"),
 //   	},
-//   	StarterPrompts: []*string{
+//   	StarterPrompts: &[]*string{
 //   		jsii.String("starterPrompts"),
 //   	},
-//   	Tags: []AgentTagProperty{
+//   	Tags: &[]AgentTagProperty{
 //   		&AgentTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

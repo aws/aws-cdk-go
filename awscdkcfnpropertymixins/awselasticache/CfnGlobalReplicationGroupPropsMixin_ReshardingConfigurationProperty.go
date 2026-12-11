@@ -10,7 +10,7 @@ package awselasticache
 //
 //   reshardingConfigurationProperty := &ReshardingConfigurationProperty{
 //   	NodeGroupId: jsii.String("nodeGroupId"),
-//   	PreferredAvailabilityZones: []*string{
+//   	PreferredAvailabilityZones: &[]*string{
 //   		jsii.String("preferredAvailabilityZones"),
 //   	},
 //   }

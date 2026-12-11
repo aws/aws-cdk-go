@@ -30,7 +30,7 @@ import (
 //   	RegistryType: codepipeline_actions.RegistryType_PRIVATE,
 //   	DockerfileDirectoryPath: jsii.String("./my-dir"),
 //   	 // The path indicates ./my-dir/Dockerfile in the source repository
-//   	ImageTags: []*string{
+//   	ImageTags: &[]*string{
 //   		jsii.String("my-tag-1"),
 //   		jsii.String("my-tag-2"),
 //   	},
@@ -39,13 +39,13 @@ import (
 //
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Source"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		sourceAction,
 //   	},
 //   })
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Build"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		buildAction,
 //   	},
 //   })

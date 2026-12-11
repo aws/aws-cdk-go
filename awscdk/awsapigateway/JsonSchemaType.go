@@ -15,10 +15,10 @@ package awsapigateway
 //   		Type: apigateway.JsonSchemaType_OBJECT,
 //   		Properties: map[string]JsonSchema{
 //   			"state": &JsonSchema{
-//   				"type": apigateway.JsonSchemaType_STRING,
+//   				Type: apigateway.JsonSchemaType_STRING,
 //   			},
 //   			"greeting": &JsonSchema{
-//   				"type": apigateway.JsonSchemaType_STRING,
+//   				Type: apigateway.JsonSchemaType_STRING,
 //   			},
 //   		},
 //   	},
@@ -34,10 +34,10 @@ package awsapigateway
 //   		Type: apigateway.JsonSchemaType_OBJECT,
 //   		Properties: map[string]JsonSchema{
 //   			"state": &JsonSchema{
-//   				"type": apigateway.JsonSchemaType_STRING,
+//   				Type: apigateway.JsonSchemaType_STRING,
 //   			},
 //   			"message": &JsonSchema{
-//   				"type": apigateway.JsonSchemaType_STRING,
+//   				Type: apigateway.JsonSchemaType_STRING,
 //   			},
 //   		},
 //   	},

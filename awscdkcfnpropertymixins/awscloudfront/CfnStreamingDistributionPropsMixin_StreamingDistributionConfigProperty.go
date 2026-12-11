@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   streamingDistributionConfigProperty := &StreamingDistributionConfigProperty{
-//   	Aliases: []*string{
+//   	Aliases: &[]*string{
 //   		jsii.String("aliases"),
 //   	},
 //   	Comment: jsii.String("comment"),
@@ -25,7 +25,7 @@ package awscloudfront
 //   		OriginAccessIdentity: jsii.String("originAccessIdentity"),
 //   	},
 //   	TrustedSigners: &TrustedSignersProperty{
-//   		AwsAccountNumbers: []*string{
+//   		AwsAccountNumbers: &[]*string{
 //   			jsii.String("awsAccountNumbers"),
 //   		},
 //   		Enabled: jsii.Boolean(false),

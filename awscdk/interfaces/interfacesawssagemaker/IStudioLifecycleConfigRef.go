@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StudioLifecycleConfig.
-// Experimental.
 type IStudioLifecycleConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StudioLifecycleConfig resource.
-	// Experimental.
 	StudioLifecycleConfigRef() *StudioLifecycleConfigReference
 }
 

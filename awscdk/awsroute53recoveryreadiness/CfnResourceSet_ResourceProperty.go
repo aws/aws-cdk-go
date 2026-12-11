@@ -25,7 +25,7 @@ package awsroute53recoveryreadiness
 //   			},
 //   		},
 //   	},
-//   	ReadinessScopes: []*string{
+//   	ReadinessScopes: &[]*string{
 //   		jsii.String("readinessScopes"),
 //   	},
 //   	ResourceArn: jsii.String("resourceArn"),

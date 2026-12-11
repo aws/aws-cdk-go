@@ -20,7 +20,7 @@ import (
 //
 //   	// ...
 //
-//   	BlockDevices: []BlockDevice{
+//   	BlockDevices: &[]BlockDevice{
 //   		&BlockDevice{
 //   			DeviceName: jsii.String("/dev/sda1"),
 //   			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(50)),

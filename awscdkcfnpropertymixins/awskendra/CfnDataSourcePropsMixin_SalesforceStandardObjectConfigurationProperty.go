@@ -11,7 +11,7 @@ package awskendra
 //   salesforceStandardObjectConfigurationProperty := &SalesforceStandardObjectConfigurationProperty{
 //   	DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),

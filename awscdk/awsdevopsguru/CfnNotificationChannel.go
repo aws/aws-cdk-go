@@ -27,10 +27,10 @@ import (
 //   cfnNotificationChannel := awscdk.Aws_devopsguru.NewCfnNotificationChannel(this, jsii.String("MyCfnNotificationChannel"), &CfnNotificationChannelProps{
 //   	Config: &NotificationChannelConfigProperty{
 //   		Filters: &NotificationFilterConfigProperty{
-//   			MessageTypes: []*string{
+//   			MessageTypes: &[]*string{
 //   				jsii.String("messageTypes"),
 //   			},
-//   			Severities: []*string{
+//   			Severities: &[]*string{
 //   				jsii.String("severities"),
 //   			},
 //   		},

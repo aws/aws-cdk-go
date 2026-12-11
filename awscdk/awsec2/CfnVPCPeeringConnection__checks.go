@@ -252,6 +252,30 @@ func (j *jsiiProxy_CfnVPCPeeringConnection) validateSetPeerVpcIdParameters(val *
 	return nil
 }
 
+func (j *jsiiProxy_CfnVPCPeeringConnection) validateSetPeerVpcPeeringConnectionOptionsParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty:
+		val := val.(*CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty:
+		val_ := val.(CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnVPCPeeringConnection) validateSetTagsRawParameters(val *[]*awscdk.CfnTag) error {
 	for idx_97dfc6, v := range *val {
 		if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter val[%#v]", idx_97dfc6) }); err != nil {
@@ -265,6 +289,30 @@ func (j *jsiiProxy_CfnVPCPeeringConnection) validateSetTagsRawParameters(val *[]
 func (j *jsiiProxy_CfnVPCPeeringConnection) validateSetVpcIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_CfnVPCPeeringConnection) validateSetVpcPeeringConnectionOptionsParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty:
+		val := val.(*CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty:
+		val_ := val.(CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnVPCPeeringConnection_VpcPeeringConnectionOptionsProperty; received %#v (a %T)", val, val)
+		}
 	}
 
 	return nil

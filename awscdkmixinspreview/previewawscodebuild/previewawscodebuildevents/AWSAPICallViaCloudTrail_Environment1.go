@@ -9,32 +9,32 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   environment1 := &Environment1{
-//   	ComputeType: []*string{
+//   	ComputeType: &[]*string{
 //   		jsii.String("computeType"),
 //   	},
-//   	EnvironmentVariables: []EnvironmentItem{
+//   	EnvironmentVariables: &[]EnvironmentItem{
 //   		&EnvironmentItem{
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	Image: []*string{
+//   	Image: &[]*string{
 //   		jsii.String("image"),
 //   	},
-//   	ImagePullCredentialsType: []*string{
+//   	ImagePullCredentialsType: &[]*string{
 //   		jsii.String("imagePullCredentialsType"),
 //   	},
-//   	PrivilegedMode: []*string{
+//   	PrivilegedMode: &[]*string{
 //   		jsii.String("privilegedMode"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

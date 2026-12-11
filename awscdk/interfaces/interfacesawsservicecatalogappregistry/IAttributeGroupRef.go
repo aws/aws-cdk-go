@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AttributeGroup.
-// Experimental.
 type IAttributeGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AttributeGroup resource.
-	// Experimental.
 	AttributeGroupRef() *AttributeGroupReference
 }
 

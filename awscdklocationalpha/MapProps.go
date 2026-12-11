@@ -7,7 +7,7 @@ package awscdklocationalpha
 //   location.NewMap(this, jsii.String("Map"), &MapProps{
 //   	MapName: jsii.String("my-map"),
 //   	Style: location.Style_VECTOR_ESRI_NAVIGATION,
-//   	CustomLayers: []pOI{
+//   	CustomLayers: &[]pOI{
 //   		location.CustomLayer_*pOI,
 //   	},
 //   })

@@ -16,7 +16,7 @@ package awswafv2
 //   	ActionToUse: &RuleActionProperty{
 //   		Allow: &AllowActionProperty{
 //   			CustomRequestHandling: &CustomRequestHandlingProperty{
-//   				InsertHeaders: []interface{}{
+//   				InsertHeaders: &[]interface{}{
 //   					&CustomHTTPHeaderProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
@@ -30,7 +30,7 @@ package awswafv2
 //
 //   				// the properties below are optional
 //   				CustomResponseBodyKey: jsii.String("customResponseBodyKey"),
-//   				ResponseHeaders: []interface{}{
+//   				ResponseHeaders: &[]interface{}{
 //   					&CustomHTTPHeaderProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
@@ -40,7 +40,7 @@ package awswafv2
 //   		},
 //   		Captcha: &CaptchaActionProperty{
 //   			CustomRequestHandling: &CustomRequestHandlingProperty{
-//   				InsertHeaders: []interface{}{
+//   				InsertHeaders: &[]interface{}{
 //   					&CustomHTTPHeaderProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
@@ -50,7 +50,7 @@ package awswafv2
 //   		},
 //   		Challenge: &ChallengeActionProperty{
 //   			CustomRequestHandling: &CustomRequestHandlingProperty{
-//   				InsertHeaders: []interface{}{
+//   				InsertHeaders: &[]interface{}{
 //   					&CustomHTTPHeaderProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
@@ -60,7 +60,7 @@ package awswafv2
 //   		},
 //   		Count: &CountActionProperty{
 //   			CustomRequestHandling: &CustomRequestHandlingProperty{
-//   				InsertHeaders: []interface{}{
+//   				InsertHeaders: &[]interface{}{
 //   					&CustomHTTPHeaderProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),

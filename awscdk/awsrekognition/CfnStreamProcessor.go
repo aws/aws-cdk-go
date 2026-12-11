@@ -37,7 +37,7 @@ import (
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	BoundingBoxRegionsOfInterest: []interface{}{
+//   	BoundingBoxRegionsOfInterest: &[]interface{}{
 //   		&BoundingBoxProperty{
 //   			Height: jsii.Number(123),
 //   			Left: jsii.Number(123),
@@ -46,7 +46,7 @@ import (
 //   		},
 //   	},
 //   	ConnectedHomeSettings: &ConnectedHomeSettingsProperty{
-//   		Labels: []*string{
+//   		Labels: &[]*string{
 //   			jsii.String("labels"),
 //   		},
 //
@@ -77,7 +77,7 @@ import (
 //   		// the properties below are optional
 //   		ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

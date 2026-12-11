@@ -9,7 +9,7 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   notificationRecipientTypeProperty := &NotificationRecipientTypeProperty{
-//   	UserArns: []*string{
+//   	UserArns: &[]*string{
 //   		jsii.String("userArns"),
 //   	},
 //   	UserTags: map[string]*string{

@@ -9,25 +9,25 @@ package previewawscloudformationevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   hookDetail := &HookDetail{
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
-//   	DocumentationUrl: []*string{
+//   	DocumentationUrl: &[]*string{
 //   		jsii.String("documentationUrl"),
 //   	},
-//   	FailureMode: []*string{
+//   	FailureMode: &[]*string{
 //   		jsii.String("failureMode"),
 //   	},
-//   	HookTypeArn: []*string{
+//   	HookTypeArn: &[]*string{
 //   		jsii.String("hookTypeArn"),
 //   	},
-//   	HookTypeName: []*string{
+//   	HookTypeName: &[]*string{
 //   		jsii.String("hookTypeName"),
 //   	},
-//   	HookVersion: []*string{
+//   	HookVersion: &[]*string{
 //   		jsii.String("hookVersion"),
 //   	},
-//   	SourceUrl: []*string{
+//   	SourceUrl: &[]*string{
 //   		jsii.String("sourceUrl"),
 //   	},
 //   }

@@ -22,7 +22,7 @@ package awsdynamodb
 //   		CompressionType: dynamodb.InputCompressionType_GZIP,
 //   		InputFormat: dynamodb.InputFormat_Csv(&CsvOptions{
 //   			Delimiter: jsii.String(","),
-//   			HeaderList: []*string{
+//   			HeaderList: &[]*string{
 //   				jsii.String("id"),
 //   				jsii.String("name"),
 //   			},

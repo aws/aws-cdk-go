@@ -12,9 +12,9 @@ package awss3objectlambda
 //
 //   objectLambdaConfigurationProperty := &ObjectLambdaConfigurationProperty{
 //   	SupportingAccessPoint: jsii.String("supportingAccessPoint"),
-//   	TransformationConfigurations: []interface{}{
+//   	TransformationConfigurations: &[]interface{}{
 //   		&TransformationConfigurationProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			ContentTransformation: contentTransformation,
@@ -22,7 +22,7 @@ package awss3objectlambda
 //   	},
 //
 //   	// the properties below are optional
-//   	AllowedFeatures: []*string{
+//   	AllowedFeatures: &[]*string{
 //   		jsii.String("allowedFeatures"),
 //   	},
 //   	CloudWatchMetricsEnabled: jsii.Boolean(false),

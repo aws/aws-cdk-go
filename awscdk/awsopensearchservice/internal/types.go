@@ -10,6 +10,7 @@ type Type__interfacesawsopensearchserviceIApplicationRef = interfacesawsopensear
 type Type__awscdkITaggableV2 = awscdk.ITaggableV2
 type Type__interfacesawsopensearchserviceIDomainRef = interfacesawsopensearchservice.IDomainRef
 type Type__awscdkITaggable = awscdk.ITaggable
+type Type__interfacesawsopensearchserviceIReplicationPeerRef = interfacesawsopensearchservice.IReplicationPeerRef
 type Type__awscdkResource = awscdk.Resource
 type Type__awsec2IConnectable = awsec2.IConnectable
 type Type__awscdkIResource = awscdk.IResource

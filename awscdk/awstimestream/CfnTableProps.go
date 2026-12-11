@@ -21,7 +21,7 @@ import (
 //   	MagneticStoreWriteProperties: magneticStoreWriteProperties,
 //   	RetentionProperties: retentionProperties,
 //   	Schema: &SchemaProperty{
-//   		CompositePartitionKey: []interface{}{
+//   		CompositePartitionKey: &[]interface{}{
 //   			&PartitionKeyProperty{
 //   				Type: jsii.String("type"),
 //
@@ -32,7 +32,7 @@ import (
 //   		},
 //   	},
 //   	TableName: jsii.String("tableName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

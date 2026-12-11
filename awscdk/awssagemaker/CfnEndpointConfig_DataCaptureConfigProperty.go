@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataCaptureConfigProperty := &DataCaptureConfigProperty{
-//   	CaptureOptions: []interface{}{
+//   	CaptureOptions: &[]interface{}{
 //   		&CaptureOptionProperty{
 //   			CaptureMode: jsii.String("captureMode"),
 //   		},
@@ -19,10 +19,10 @@ package awssagemaker
 //
 //   	// the properties below are optional
 //   	CaptureContentTypeHeader: &CaptureContentTypeHeaderProperty{
-//   		CsvContentTypes: []*string{
+//   		CsvContentTypes: &[]*string{
 //   			jsii.String("csvContentTypes"),
 //   		},
-//   		JsonContentTypes: []*string{
+//   		JsonContentTypes: &[]*string{
 //   			jsii.String("jsonContentTypes"),
 //   		},
 //   	},

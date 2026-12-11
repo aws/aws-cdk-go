@@ -12,11 +12,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnRecoveryGroupMixinProps := &CfnRecoveryGroupMixinProps{
-//   	Cells: []*string{
+//   	Cells: &[]*string{
 //   		jsii.String("cells"),
 //   	},
 //   	RecoveryGroupName: jsii.String("recoveryGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

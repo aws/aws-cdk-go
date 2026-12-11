@@ -24,8 +24,8 @@ package awscodebuild
 //   	IntegrationPattern: sfn.IntegrationPattern_RUN_JOB,
 //   	EnvironmentVariablesOverride: map[string]BuildEnvironmentVariable{
 //   		"ZONE": &BuildEnvironmentVariable{
-//   			"type": codebuild.BuildEnvironmentVariableType_PLAINTEXT,
-//   			"value": sfn.JsonPath_stringAt(jsii.String("$.envVariables.zone")),
+//   			Type: codebuild.BuildEnvironmentVariableType_PLAINTEXT,
+//   			Value: sfn.JsonPath_StringAt(jsii.String("$.envVariables.zone")),
 //   		},
 //   	},
 //   })

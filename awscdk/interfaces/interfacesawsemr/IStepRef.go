@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Step.
-// Experimental.
 type IStepRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Step resource.
-	// Experimental.
 	StepRef() *StepReference
 }
 

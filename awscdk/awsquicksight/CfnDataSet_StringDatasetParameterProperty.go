@@ -15,7 +15,7 @@ package awsquicksight
 //
 //   	// the properties below are optional
 //   	DefaultValues: &StringDatasetParameterDefaultValuesProperty{
-//   		StaticValues: []*string{
+//   		StaticValues: &[]*string{
 //   			jsii.String("staticValues"),
 //   		},
 //   	},

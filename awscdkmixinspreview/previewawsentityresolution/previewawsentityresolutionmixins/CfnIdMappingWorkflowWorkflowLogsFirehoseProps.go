@@ -8,7 +8,7 @@ package previewawsentityresolutionmixins
 //
 //   cfnIdMappingWorkflowWorkflowLogsFirehoseProps := &CfnIdMappingWorkflowWorkflowLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnIdMappingWorkflowWorkflowLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnIdMappingWorkflowWorkflowLogsRecordFields{
+//   	RecordFields: &[]CfnIdMappingWorkflowWorkflowLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnIdMappingWorkflowWorkflowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

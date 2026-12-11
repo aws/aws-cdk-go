@@ -9,7 +9,7 @@ package awsgreengrassv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ioTJobAbortConfigProperty := &IoTJobAbortConfigProperty{
-//   	CriteriaList: []interface{}{
+//   	CriteriaList: &[]interface{}{
 //   		&IoTJobAbortCriteriaProperty{
 //   			Action: jsii.String("action"),
 //   			FailureType: jsii.String("failureType"),

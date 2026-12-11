@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EncoderConfiguration.
-// Experimental.
 type IEncoderConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EncoderConfiguration resource.
-	// Experimental.
 	EncoderConfigurationRef() *EncoderConfigurationReference
 }
 

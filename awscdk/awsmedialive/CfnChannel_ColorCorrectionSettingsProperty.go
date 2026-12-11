@@ -7,7 +7,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   colorCorrectionSettingsProperty := &ColorCorrectionSettingsProperty{
-//   	GlobalColorCorrections: []interface{}{
+//   	GlobalColorCorrections: &[]interface{}{
 //   		&ColorCorrectionProperty{
 //   			InputColorSpace: jsii.String("inputColorSpace"),
 //   			OutputColorSpace: jsii.String("outputColorSpace"),

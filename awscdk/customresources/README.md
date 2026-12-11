@@ -133,7 +133,9 @@ def is_complete(event, context):
 
 The user-defined `onEvent` AWS Lambda function is invoked whenever a resource
 lifecycle event occurs. The function is expected to handle the event and return
-a response to the framework that, at least, includes the physical resource ID.
+a response to the framework. Every field of that response is optional: the
+framework substitutes a default when the physical resource ID is omitted,
+although returning it explicitly is still recommended.
 
 If `onEvent` returns successfully, the framework will submit a "SUCCESS" response
 to AWS CloudFormation for this resource operation.  If the provider is
@@ -162,7 +164,7 @@ The return value from `onEvent` must be a JSON object with the following fields:
 
 | Field                | Type    | Required | Description                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | -------------------- | ------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `PhysicalResourceId` | String  | No       | The allocated/assigned physical ID of the resource. If omitted for `Create` events, the event's `RequestId` will be used. For `Update`, the current physical ID will be used. If a different value is returned, CloudFormation will follow with a subsequent `Delete` for the previous ID (resource replacement). For `Delete`, it will always return the current physical resource ID, and if the user returns a different one, an error will occur. |
+| `PhysicalResourceId` | String  | No       | The allocated/assigned physical ID of the resource. When omitted, the framework substitutes the event's `RequestId` for `Create`, and the current physical ID for `Update` and `Delete`. Returning a *different* ID from an `Update` means the resource was replaced, so CloudFormation follows with a `Delete` for the previous ID. Returning a different ID from a `Delete` is not allowed: the framework fails the operation with an error. |
 | `Data`               | JSON    | No       | Resource attributes, which can later be retrieved through `Fn::GetAtt` on the custom resource object.                                                                                                                                                                                                                                                                                                                                                 |
 | `NoEcho`             | Boolean | No       | Whether to mask the output of the custom resource when retrieved by using the `Fn::GetAtt` function and to mask the `Data` values.                                                                                                                                                                                                                                                                                                                                                 |
 | *any*                | *any*   | No       | Any other field included in the response will be passed through to `isComplete`. This can sometimes be useful to pass state between the handlers.                                                                                                                                                                                                                                                                                                     |
@@ -359,12 +361,12 @@ lambda.NewFunction(this, jsii.String("OnEventHandler"), &FunctionProps{
 	Runtime: lambda.Runtime_NODEJS_LATEST(),
 	Handler: jsii.String("index.handler"),
 	Code: lambda.Code_FromInline(jsii.String("my code")),
-	InitialPolicy: []PolicyStatement{
+	InitialPolicy: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("s3:GetObject*"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				jsii.String("*"),
 			},
 		}),
@@ -686,7 +688,7 @@ cr.NewAwsCustomResource(this, jsii.String("ListObjects"), &AwsCustomResourceProp
 			"Bucket": jsii.String("amzn-s3-demo-bucket"),
 		},
 		PhysicalResourceId: cr.PhysicalResourceId_Of(jsii.String("id")),
-		OutputPaths: []*string{
+		OutputPaths: &[]*string{
 			jsii.String("Contents.0.Key"),
 			jsii.String("Contents.1.Key"),
 		},
@@ -864,7 +866,6 @@ crossAccountRoleArn := "arn:aws:iam::OTHERACCOUNT:role/CrossAccountRoleName" // 
 
 callRegion := "us-west-1" // sdk call to be made in specified region (optional)
 
- // sdk call to be made in specified region (optional)
 cr.NewAwsCustomResource(this, jsii.String("CrossAccount"), &AwsCustomResourceProps{
 	OnCreate: &AwsSdkCall{
 		AssumedRoleArn: crossAccountRoleArn,
@@ -893,7 +894,6 @@ crossAccountRoleArn := "arn:aws:iam::OTHERACCOUNT:role/CrossAccountRoleName"
 serviceExternalId := "unique-secret-value-12345" // External ID provided by the third party service. This value should be unique among the third-party service's customers.
 
 
- // External ID provided by the third party service. This value should be unique among the third-party service's customers.
 cr.NewAwsCustomResource(this, jsii.String("SecureCrossAccount"), &AwsCustomResourceProps{
 	OnCreate: &AwsSdkCall{
 		AssumedRoleArn: crossAccountRoleArn,
@@ -936,10 +936,10 @@ cr.NewAwsCustomResource(this, jsii.String("MultiRoleSecure"), &AwsCustomResource
 	},
 	Policy: cr.AwsCustomResourcePolicy_FromStatements([]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("sts:AssumeRole"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				createRoleArn,
 				updateRoleArn,
 			},
@@ -977,7 +977,7 @@ stack := cdk.NewStack(app, jsii.String("Stack"))
 websiteBucket := s3.NewBucket(stack, jsii.String("WebsiteBucket"), &BucketProps{
 })
 s3deploy.NewBucketDeployment(stack, jsii.String("s3deploy"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_JsonData(jsii.String("file.json"), map[string]*string{
 			"a": jsii.String("b"),
 		}),
@@ -1001,7 +1001,7 @@ stackA := cdk.NewStack(app, jsii.String("stackA"))
 websiteBucketA := s3.NewBucket(stackA, jsii.String("WebsiteBucketA"), &BucketProps{
 })
 s3deploy.NewBucketDeployment(stackA, jsii.String("s3deployA"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_JsonData(jsii.String("file.json"), map[string]*string{
 			"a": jsii.String("b"),
 		}),
@@ -1014,7 +1014,7 @@ stackB := cdk.NewStack(app, jsii.String("stackB"))
 websiteBucketB := s3.NewBucket(stackB, jsii.String("WebsiteBucketB"), &BucketProps{
 })
 s3deploy.NewBucketDeployment(stackB, jsii.String("s3deployB"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_*JsonData(jsii.String("file.json"), map[string]*string{
 			"a": jsii.String("b"),
 		}),
@@ -1040,7 +1040,7 @@ nestedStackA := cdk.NewNestedStack(stack, jsii.String("NestedStackA"))
 websiteBucketA := s3.NewBucket(nestedStackA, jsii.String("WebsiteBucketA"), &BucketProps{
 })
 s3deploy.NewBucketDeployment(nestedStackA, jsii.String("s3deployA"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_JsonData(jsii.String("file.json"), map[string]*string{
 			"a": jsii.String("b"),
 		}),
@@ -1053,7 +1053,7 @@ nestedStackB := cdk.NewNestedStack(stack, jsii.String("NestedStackB"))
 websiteBucketB := s3.NewBucket(nestedStackB, jsii.String("WebsiteBucketB"), &BucketProps{
 })
 s3deploy.NewBucketDeployment(nestedStackB, jsii.String("s3deployB"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_*JsonData(jsii.String("file.json"), map[string]*string{
 			"a": jsii.String("b"),
 		}),
@@ -1101,7 +1101,7 @@ awscdk.CustomResourceConfig_Of(app).AddLambdaRuntime(lambda.Runtime_PYTHON_3_12(
 websiteBucket := s3.NewBucket(stack, jsii.String("WebsiteBucket"), &BucketProps{
 })
 s3deploy.NewBucketDeployment(stack, jsii.String("s3deploy"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_JsonData(jsii.String("file.json"), map[string]*string{
 			"a": jsii.String("b"),
 		}),

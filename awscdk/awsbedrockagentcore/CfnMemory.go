@@ -29,14 +29,14 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
-//   	IndexedKeys: []interface{}{
+//   	IndexedKeys: &[]interface{}{
 //   		&IndexedKeyProperty{
 //   			Key: jsii.String("key"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	MemoryExecutionRoleArn: jsii.String("memoryExecutionRoleArn"),
-//   	MemoryStrategies: []interface{}{
+//   	MemoryStrategies: &[]interface{}{
 //   		&MemoryStrategyProperty{
 //   			CustomMemoryStrategy: &CustomMemoryStrategyProperty{
 //   				Name: jsii.String("name"),
@@ -58,7 +58,7 @@ import (
 //
 //   							// the properties below are optional
 //   							MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   								MetadataSchema: []interface{}{
+//   								MetadataSchema: &[]interface{}{
 //   									&MetadataSchemaEntryProperty{
 //   										Key: jsii.String("key"),
 //
@@ -75,13 +75,13 @@ import (
 //   														MinValue: jsii.Number(123),
 //   													},
 //   													StringListValidation: &StringListValidationProperty{
-//   														AllowedValues: []*string{
+//   														AllowedValues: &[]*string{
 //   															jsii.String("allowedValues"),
 //   														},
 //   														MaxItems: jsii.Number(123),
 //   													},
 //   													StringValidation: &StringValidationProperty{
-//   														AllowedValues: []*string{
+//   														AllowedValues: &[]*string{
 //   															jsii.String("allowedValues"),
 //   														},
 //   													},
@@ -93,10 +93,10 @@ import (
 //   									},
 //   								},
 //   							},
-//   							Namespaces: []*string{
+//   							Namespaces: &[]*string{
 //   								jsii.String("namespaces"),
 //   							},
-//   							NamespaceTemplates: []*string{
+//   							NamespaceTemplates: &[]*string{
 //   								jsii.String("namespaceTemplates"),
 //   							},
 //   						},
@@ -107,7 +107,7 @@ import (
 //   							PayloadDeliveryBucketName: jsii.String("payloadDeliveryBucketName"),
 //   							TopicArn: jsii.String("topicArn"),
 //   						},
-//   						TriggerConditions: []interface{}{
+//   						TriggerConditions: &[]interface{}{
 //   							&TriggerConditionInputProperty{
 //   								MessageBasedTrigger: &MessageBasedTriggerInputProperty{
 //   									MessageCount: jsii.Number(123),
@@ -151,7 +151,7 @@ import (
 //   				CreatedAt: jsii.String("createdAt"),
 //   				Description: jsii.String("description"),
 //   				MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   					MetadataSchema: []interface{}{
+//   					MetadataSchema: &[]interface{}{
 //   						&MetadataSchemaEntryProperty{
 //   							Key: jsii.String("key"),
 //
@@ -168,13 +168,13 @@ import (
 //   											MinValue: jsii.Number(123),
 //   										},
 //   										StringListValidation: &StringListValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   											MaxItems: jsii.Number(123),
 //   										},
 //   										StringValidation: &StringValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   										},
@@ -186,10 +186,10 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Namespaces: []*string{
+//   				Namespaces: &[]*string{
 //   					jsii.String("namespaces"),
 //   				},
-//   				NamespaceTemplates: []*string{
+//   				NamespaceTemplates: &[]*string{
 //   					jsii.String("namespaceTemplates"),
 //   				},
 //   				RecordExpiryDurationDays: jsii.Number(123),
@@ -208,7 +208,7 @@ import (
 //   				CreatedAt: jsii.String("createdAt"),
 //   				Description: jsii.String("description"),
 //   				MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   					MetadataSchema: []interface{}{
+//   					MetadataSchema: &[]interface{}{
 //   						&MetadataSchemaEntryProperty{
 //   							Key: jsii.String("key"),
 //
@@ -225,13 +225,13 @@ import (
 //   											MinValue: jsii.Number(123),
 //   										},
 //   										StringListValidation: &StringListValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   											MaxItems: jsii.Number(123),
 //   										},
 //   										StringValidation: &StringValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   										},
@@ -243,10 +243,10 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Namespaces: []*string{
+//   				Namespaces: &[]*string{
 //   					jsii.String("namespaces"),
 //   				},
-//   				NamespaceTemplates: []*string{
+//   				NamespaceTemplates: &[]*string{
 //   					jsii.String("namespaceTemplates"),
 //   				},
 //   				RecordExpiryDurationDays: jsii.Number(123),
@@ -255,7 +255,7 @@ import (
 //   				},
 //   				ReflectionConfiguration: &EpisodicReflectionConfigurationInputProperty{
 //   					MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   						MetadataSchema: []interface{}{
+//   						MetadataSchema: &[]interface{}{
 //   							&MetadataSchemaEntryProperty{
 //   								Key: jsii.String("key"),
 //
@@ -272,13 +272,13 @@ import (
 //   												MinValue: jsii.Number(123),
 //   											},
 //   											StringListValidation: &StringListValidationProperty{
-//   												AllowedValues: []*string{
+//   												AllowedValues: &[]*string{
 //   													jsii.String("allowedValues"),
 //   												},
 //   												MaxItems: jsii.Number(123),
 //   											},
 //   											StringValidation: &StringValidationProperty{
-//   												AllowedValues: []*string{
+//   												AllowedValues: &[]*string{
 //   													jsii.String("allowedValues"),
 //   												},
 //   											},
@@ -290,10 +290,10 @@ import (
 //   							},
 //   						},
 //   					},
-//   					Namespaces: []*string{
+//   					Namespaces: &[]*string{
 //   						jsii.String("namespaces"),
 //   					},
-//   					NamespaceTemplates: []*string{
+//   					NamespaceTemplates: &[]*string{
 //   						jsii.String("namespaceTemplates"),
 //   					},
 //   				},
@@ -309,7 +309,7 @@ import (
 //   				CreatedAt: jsii.String("createdAt"),
 //   				Description: jsii.String("description"),
 //   				MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   					MetadataSchema: []interface{}{
+//   					MetadataSchema: &[]interface{}{
 //   						&MetadataSchemaEntryProperty{
 //   							Key: jsii.String("key"),
 //
@@ -326,13 +326,13 @@ import (
 //   											MinValue: jsii.Number(123),
 //   										},
 //   										StringListValidation: &StringListValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   											MaxItems: jsii.Number(123),
 //   										},
 //   										StringValidation: &StringValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   										},
@@ -344,10 +344,10 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Namespaces: []*string{
+//   				Namespaces: &[]*string{
 //   					jsii.String("namespaces"),
 //   				},
-//   				NamespaceTemplates: []*string{
+//   				NamespaceTemplates: &[]*string{
 //   					jsii.String("namespaceTemplates"),
 //   				},
 //   				RecordExpiryDurationDays: jsii.Number(123),
@@ -366,7 +366,7 @@ import (
 //   				CreatedAt: jsii.String("createdAt"),
 //   				Description: jsii.String("description"),
 //   				MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   					MetadataSchema: []interface{}{
+//   					MetadataSchema: &[]interface{}{
 //   						&MetadataSchemaEntryProperty{
 //   							Key: jsii.String("key"),
 //
@@ -383,13 +383,13 @@ import (
 //   											MinValue: jsii.Number(123),
 //   										},
 //   										StringListValidation: &StringListValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   											MaxItems: jsii.Number(123),
 //   										},
 //   										StringValidation: &StringValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   										},
@@ -401,10 +401,10 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Namespaces: []*string{
+//   				Namespaces: &[]*string{
 //   					jsii.String("namespaces"),
 //   				},
-//   				NamespaceTemplates: []*string{
+//   				NamespaceTemplates: &[]*string{
 //   					jsii.String("namespaceTemplates"),
 //   				},
 //   				RecordExpiryDurationDays: jsii.Number(123),
@@ -423,7 +423,7 @@ import (
 //   				CreatedAt: jsii.String("createdAt"),
 //   				Description: jsii.String("description"),
 //   				MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   					MetadataSchema: []interface{}{
+//   					MetadataSchema: &[]interface{}{
 //   						&MetadataSchemaEntryProperty{
 //   							Key: jsii.String("key"),
 //
@@ -440,13 +440,13 @@ import (
 //   											MinValue: jsii.Number(123),
 //   										},
 //   										StringListValidation: &StringListValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   											MaxItems: jsii.Number(123),
 //   										},
 //   										StringValidation: &StringValidationProperty{
-//   											AllowedValues: []*string{
+//   											AllowedValues: &[]*string{
 //   												jsii.String("allowedValues"),
 //   											},
 //   										},
@@ -458,10 +458,10 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Namespaces: []*string{
+//   				Namespaces: &[]*string{
 //   					jsii.String("namespaces"),
 //   				},
-//   				NamespaceTemplates: []*string{
+//   				NamespaceTemplates: &[]*string{
 //   					jsii.String("namespaceTemplates"),
 //   				},
 //   				RecordExpiryDurationDays: jsii.Number(123),
@@ -475,13 +475,13 @@ import (
 //   			},
 //   		},
 //   	},
-//   	NamespaceKeys: []interface{}{
+//   	NamespaceKeys: &[]interface{}{
 //   		&NamespaceKeyEntryProperty{
 //   			Key: jsii.String("key"),
 //
 //   			// the properties below are optional
 //   			Validation: &NamespaceKeyValidationProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				RegexPattern: jsii.String("regexPattern"),
@@ -489,10 +489,10 @@ import (
 //   		},
 //   	},
 //   	StreamDeliveryResources: &StreamDeliveryResourcesProperty{
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&StreamDeliveryResourceProperty{
 //   				Kinesis: &KinesisResourceProperty{
-//   					ContentConfigurations: []interface{}{
+//   					ContentConfigurations: &[]interface{}{
 //   						&ContentConfigurationProperty{
 //   							Type: jsii.String("type"),
 //

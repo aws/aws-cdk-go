@@ -47,20 +47,20 @@ import (
 //   					Max: jsii.Number(123),
 //   					Min: jsii.Number(123),
 //   				},
-//   				AcceleratorManufacturers: []*string{
+//   				AcceleratorManufacturers: &[]*string{
 //   					jsii.String("acceleratorManufacturers"),
 //   				},
-//   				AcceleratorNames: []*string{
+//   				AcceleratorNames: &[]*string{
 //   					jsii.String("acceleratorNames"),
 //   				},
 //   				AcceleratorTotalMemoryMiB: &AcceleratorTotalMemoryMiBRequestProperty{
 //   					Max: jsii.Number(123),
 //   					Min: jsii.Number(123),
 //   				},
-//   				AcceleratorTypes: []*string{
+//   				AcceleratorTypes: &[]*string{
 //   					jsii.String("acceleratorTypes"),
 //   				},
-//   				AllowedInstanceTypes: []*string{
+//   				AllowedInstanceTypes: &[]*string{
 //   					jsii.String("allowedInstanceTypes"),
 //   				},
 //   				BareMetal: jsii.String("bareMetal"),
@@ -69,17 +69,17 @@ import (
 //   					Min: jsii.Number(123),
 //   				},
 //   				BurstablePerformance: jsii.String("burstablePerformance"),
-//   				CpuManufacturers: []*string{
+//   				CpuManufacturers: &[]*string{
 //   					jsii.String("cpuManufacturers"),
 //   				},
-//   				ExcludedInstanceTypes: []*string{
+//   				ExcludedInstanceTypes: &[]*string{
 //   					jsii.String("excludedInstanceTypes"),
 //   				},
-//   				InstanceGenerations: []*string{
+//   				InstanceGenerations: &[]*string{
 //   					jsii.String("instanceGenerations"),
 //   				},
 //   				LocalStorage: jsii.String("localStorage"),
-//   				LocalStorageTypes: []*string{
+//   				LocalStorageTypes: &[]*string{
 //   					jsii.String("localStorageTypes"),
 //   				},
 //   				MaxSpotPriceAsPercentageOfOptimalOnDemandPrice: jsii.Number(123),
@@ -116,10 +116,10 @@ import (
 //   			},
 //   			Monitoring: jsii.String("monitoring"),
 //   			NetworkConfiguration: &ManagedInstancesNetworkConfigurationProperty{
-//   				SecurityGroups: []*string{
+//   				SecurityGroups: &[]*string{
 //   					jsii.String("securityGroups"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
@@ -131,7 +131,7 @@ import (
 //   		PropagateTags: jsii.String("propagateTags"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

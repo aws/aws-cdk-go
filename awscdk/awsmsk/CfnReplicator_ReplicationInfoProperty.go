@@ -10,13 +10,13 @@ package awsmsk
 //
 //   replicationInfoProperty := &ReplicationInfoProperty{
 //   	ConsumerGroupReplication: &ConsumerGroupReplicationProperty{
-//   		ConsumerGroupsToReplicate: []*string{
+//   		ConsumerGroupsToReplicate: &[]*string{
 //   			jsii.String("consumerGroupsToReplicate"),
 //   		},
 //
 //   		// the properties below are optional
 //   		ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
-//   		ConsumerGroupsToExclude: []*string{
+//   		ConsumerGroupsToExclude: &[]*string{
 //   			jsii.String("consumerGroupsToExclude"),
 //   		},
 //   		DetectAndCopyNewConsumerGroups: jsii.Boolean(false),
@@ -24,7 +24,7 @@ package awsmsk
 //   	},
 //   	TargetCompressionType: jsii.String("targetCompressionType"),
 //   	TopicReplication: &TopicReplicationProperty{
-//   		TopicsToReplicate: []*string{
+//   		TopicsToReplicate: &[]*string{
 //   			jsii.String("topicsToReplicate"),
 //   		},
 //
@@ -38,7 +38,7 @@ package awsmsk
 //   		TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
 //   			Type: jsii.String("type"),
 //   		},
-//   		TopicsToExclude: []*string{
+//   		TopicsToExclude: &[]*string{
 //   			jsii.String("topicsToExclude"),
 //   		},
 //   	},

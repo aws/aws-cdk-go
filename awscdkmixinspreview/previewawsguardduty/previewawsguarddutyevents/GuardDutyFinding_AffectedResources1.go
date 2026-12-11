@@ -9,13 +9,13 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   affectedResources1 := &AffectedResources1{
-//   	AwsCloudTrailTrail: []*string{
+//   	AwsCloudTrailTrail: &[]*string{
 //   		jsii.String("awsCloudTrailTrail"),
 //   	},
-//   	AwsEc2Instance: []*string{
+//   	AwsEc2Instance: &[]*string{
 //   		jsii.String("awsEc2Instance"),
 //   	},
-//   	AwsS3Bucket: []*string{
+//   	AwsS3Bucket: &[]*string{
 //   		jsii.String("awsS3Bucket"),
 //   	},
 //   }

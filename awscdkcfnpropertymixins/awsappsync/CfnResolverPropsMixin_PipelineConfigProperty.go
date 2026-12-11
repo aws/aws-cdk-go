@@ -11,7 +11,7 @@ package awsappsync
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pipelineConfigProperty := &PipelineConfigProperty{
-//   	Functions: []*string{
+//   	Functions: &[]*string{
 //   		jsii.String("functions"),
 //   	},
 //   }

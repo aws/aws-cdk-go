@@ -11,7 +11,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   accessControlExposeHeadersProperty := &AccessControlExposeHeadersProperty{
-//   	Items: []*string{
+//   	Items: &[]*string{
 //   		jsii.String("items"),
 //   	},
 //   }

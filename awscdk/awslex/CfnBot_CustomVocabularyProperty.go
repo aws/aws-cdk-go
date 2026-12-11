@@ -11,7 +11,7 @@ package awslex
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   customVocabularyProperty := &CustomVocabularyProperty{
-//   	CustomVocabularyItems: []interface{}{
+//   	CustomVocabularyItems: &[]interface{}{
 //   		&CustomVocabularyItemProperty{
 //   			Phrase: jsii.String("phrase"),
 //

@@ -9,7 +9,7 @@ import (
 //
 // Example:
 //   cloudtrail.NewTrail(this, jsii.String("Insights"), &TrailProps{
-//   	InsightTypes: []InsightType{
+//   	InsightTypes: &[]InsightType{
 //   		cloudtrail.InsightType_API_CALL_RATE(),
 //   		cloudtrail.InsightType_API_ERROR_RATE(),
 //   	},

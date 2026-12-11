@@ -25,7 +25,7 @@ import (
 //
 //   cfnTopicPolicyPropsMixin := awscdkcfnpropertymixins.Aws_sns.NewCfnTopicPolicyPropsMixin(&CfnTopicPolicyMixinProps{
 //   	PolicyDocument: policyDocument,
-//   	Topics: []*string{
+//   	Topics: &[]*string{
 //   		jsii.String("topics"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

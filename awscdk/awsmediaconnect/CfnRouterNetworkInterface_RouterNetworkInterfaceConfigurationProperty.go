@@ -8,14 +8,14 @@ package awsmediaconnect
 //
 //   routerNetworkInterfaceConfigurationProperty := &RouterNetworkInterfaceConfigurationProperty{
 //   	Public: &PublicRouterNetworkInterfaceConfigurationProperty{
-//   		AllowRules: []interface{}{
+//   		AllowRules: &[]interface{}{
 //   			&PublicRouterNetworkInterfaceRuleProperty{
 //   				Cidr: jsii.String("cidr"),
 //   			},
 //   		},
 //   	},
 //   	Vpc: &VpcRouterNetworkInterfaceConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   		SubnetId: jsii.String("subnetId"),

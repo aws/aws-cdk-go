@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Model.
-// Experimental.
 type IModelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Model resource.
-	// Experimental.
 	ModelRef() *ModelReference
 }
 

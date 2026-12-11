@@ -13,7 +13,7 @@ package awstransfer
 //   tagStepDetailsProperty := &TagStepDetailsProperty{
 //   	Name: jsii.String("name"),
 //   	SourceFileLocation: jsii.String("sourceFileLocation"),
-//   	Tags: []S3TagProperty{
+//   	Tags: &[]S3TagProperty{
 //   		&S3TagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -14,7 +14,7 @@ package awsmediaconnectalpha
 //   vpcInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 //   	VpcInterfaceName: jsii.String("bridge-interface"),
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	Subnet: subnet,
@@ -25,7 +25,7 @@ package awsmediaconnectalpha
 //   		Bridge: bridge,
 //   		VpcInterface: vpcInterface,
 //   	}),
-//   	VpcInterfaces: []VpcInterfaceConfig{
+//   	VpcInterfaces: &[]VpcInterfaceConfig{
 //   		vpcInterface,
 //   	},
 //   })

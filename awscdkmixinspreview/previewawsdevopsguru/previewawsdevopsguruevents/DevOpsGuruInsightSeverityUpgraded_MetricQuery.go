@@ -10,14 +10,14 @@ package previewawsdevopsguruevents
 //
 //   metricQuery := &MetricQuery{
 //   	GroupBy: &GroupBy{
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		Group: []*string{
+//   		Group: &[]*string{
 //   			jsii.String("group"),
 //   		},
 //   	},
-//   	Metric: []*string{
+//   	Metric: &[]*string{
 //   		jsii.String("metric"),
 //   	},
 //   }

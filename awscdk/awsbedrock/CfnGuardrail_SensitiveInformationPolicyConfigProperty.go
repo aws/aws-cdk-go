@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   sensitiveInformationPolicyConfigProperty := &SensitiveInformationPolicyConfigProperty{
-//   	PiiEntitiesConfig: []interface{}{
+//   	PiiEntitiesConfig: &[]interface{}{
 //   		&PiiEntityConfigProperty{
 //   			Action: jsii.String("action"),
 //   			Type: jsii.String("type"),
@@ -21,7 +21,7 @@ package awsbedrock
 //   			OutputEnabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	RegexesConfig: []interface{}{
+//   	RegexesConfig: &[]interface{}{
 //   		&RegexConfigProperty{
 //   			Action: jsii.String("action"),
 //   			Name: jsii.String("name"),

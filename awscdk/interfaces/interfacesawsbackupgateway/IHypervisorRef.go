@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Hypervisor.
-// Experimental.
 type IHypervisorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Hypervisor resource.
-	// Experimental.
 	HypervisorRef() *HypervisorReference
 }
 

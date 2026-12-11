@@ -9,7 +9,7 @@ package awspcaconnectorad
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   applicationPoliciesProperty := &ApplicationPoliciesProperty{
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&ApplicationPolicyProperty{
 //   			PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   			PolicyType: jsii.String("policyType"),

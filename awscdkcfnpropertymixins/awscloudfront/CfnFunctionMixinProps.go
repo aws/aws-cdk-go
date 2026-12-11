@@ -16,7 +16,7 @@ import (
 //   	FunctionCode: jsii.String("functionCode"),
 //   	FunctionConfig: &FunctionConfigProperty{
 //   		Comment: jsii.String("comment"),
-//   		KeyValueStoreAssociations: []interface{}{
+//   		KeyValueStoreAssociations: &[]interface{}{
 //   			&KeyValueStoreAssociationProperty{
 //   				KeyValueStoreArn: jsii.String("keyValueStoreArn"),
 //   			},
@@ -27,7 +27,7 @@ import (
 //   		FunctionArn: jsii.String("functionArn"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -15,7 +15,7 @@ package awsmediapackagev2alpha
 //   	Segment: awsmediapackagev2alpha.Segment_Cmaf(&CmafSegmentProps{
 //   		Encryption: awsmediapackagev2alpha.CmafEncryption_Speke(&CmafSpekeEncryptionProps{
 //   			Method: awsmediapackagev2alpha.CmafEncryptionMethod_CBCS,
-//   			DrmSystems: []CmafDrmSystem{
+//   			DrmSystems: &[]CmafDrmSystem{
 //   				awsmediapackagev2alpha.CmafDrmSystem_FAIRPLAY,
 //   				awsmediapackagev2alpha.CmafDrmSystem_WIDEVINE,
 //   			},
@@ -27,7 +27,7 @@ package awsmediapackagev2alpha
 //   			VideoPreset: awsmediapackagev2alpha.PresetSpeke20Video_PRESET_VIDEO_2,
 //   		}),
 //   	}),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),

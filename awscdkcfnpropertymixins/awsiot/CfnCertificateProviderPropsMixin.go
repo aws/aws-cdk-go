@@ -23,12 +23,12 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnCertificateProviderPropsMixin := awscdkcfnpropertymixins.Aws_iot.NewCfnCertificateProviderPropsMixin(&CfnCertificateProviderMixinProps{
-//   	AccountDefaultForOperations: []*string{
+//   	AccountDefaultForOperations: &[]*string{
 //   		jsii.String("accountDefaultForOperations"),
 //   	},
 //   	CertificateProviderName: jsii.String("certificateProviderName"),
 //   	LambdaFunctionArn: jsii.String("lambdaFunctionArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -17,12 +17,12 @@ package awsmedialivealpha
 //   // AUTOMATIC encryption on every pipeline (MPEG-TS container, like UDP)
 //   medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputGroupProps{
 //   	Name: jsii.String("router_out"),
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   	},
-//   	Outputs: []MediaConnectRouterOutputDefinition{
+//   	Outputs: &[]MediaConnectRouterOutputDefinition{
 //   		&MediaConnectRouterOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},
@@ -34,15 +34,15 @@ package awsmedialivealpha
 //   // One shared Secrets Manager passphrase across all pipelines (SECRETS_MANAGER encryption)
 //   medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputGroupProps{
 //   	Name: jsii.String("router_out"),
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   	},
 //   	RouterSettings: medialive.MediaConnectRouterSettings_Shared(&MediaConnectRouterPipelineConfig{
 //   		EncryptionSecret: passphrase,
 //   	}),
-//   	Outputs: []MediaConnectRouterOutputDefinition{
+//   	Outputs: &[]MediaConnectRouterOutputDefinition{
 //   		&MediaConnectRouterOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},
@@ -54,7 +54,7 @@ package awsmedialivealpha
 //   // Distinct encryption per pipeline — an omitted pipeline stays AUTOMATIC (STANDARD channels)
 //   medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputGroupProps{
 //   	Name: jsii.String("router_out"),
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   		jsii.String("us-east-1b"),
 //   	},
@@ -63,9 +63,9 @@ package awsmedialivealpha
 //   			EncryptionSecret: passphrase1,
 //   		},
 //   	}),
-//   	Outputs: []MediaConnectRouterOutputDefinition{
+//   	Outputs: &[]MediaConnectRouterOutputDefinition{
 //   		&MediaConnectRouterOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},

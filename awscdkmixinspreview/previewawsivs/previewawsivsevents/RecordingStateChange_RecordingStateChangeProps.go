@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   recordingStateChangeProps := &RecordingStateChangeProps{
-//   	ChannelName: []*string{
+//   	ChannelName: &[]*string{
 //   		jsii.String("channelName"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	RecordingS3BucketName: []*string{
+//   	RecordingS3BucketName: &[]*string{
 //   		jsii.String("recordingS3BucketName"),
 //   	},
-//   	RecordingS3KeyPrefix: []*string{
+//   	RecordingS3KeyPrefix: &[]*string{
 //   		jsii.String("recordingS3KeyPrefix"),
 //   	},
-//   	RecordingStatus: []*string{
+//   	RecordingStatus: &[]*string{
 //   		jsii.String("recordingStatus"),
 //   	},
-//   	RecordingStatusReason: []*string{
+//   	RecordingStatusReason: &[]*string{
 //   		jsii.String("recordingStatusReason"),
 //   	},
-//   	StreamId: []*string{
+//   	StreamId: &[]*string{
 //   		jsii.String("streamId"),
 //   	},
 //   }

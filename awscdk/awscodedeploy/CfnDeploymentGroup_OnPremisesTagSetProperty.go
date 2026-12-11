@@ -15,9 +15,9 @@ package awscodedeploy
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   onPremisesTagSetProperty := &OnPremisesTagSetProperty{
-//   	OnPremisesTagSetList: []interface{}{
+//   	OnPremisesTagSetList: &[]interface{}{
 //   		&OnPremisesTagSetListObjectProperty{
-//   			OnPremisesTagGroup: []interface{}{
+//   			OnPremisesTagGroup: &[]interface{}{
 //   				&TagFilterProperty{
 //   					Key: jsii.String("key"),
 //   					Type: jsii.String("type"),

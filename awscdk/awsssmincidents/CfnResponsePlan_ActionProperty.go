@@ -15,7 +15,7 @@ package awsssmincidents
 //
 //   		// the properties below are optional
 //   		DocumentVersion: jsii.String("documentVersion"),
-//   		DynamicParameters: []interface{}{
+//   		DynamicParameters: &[]interface{}{
 //   			&DynamicSsmParameterProperty{
 //   				Key: jsii.String("key"),
 //   				Value: &DynamicSsmParameterValueProperty{
@@ -23,10 +23,10 @@ package awsssmincidents
 //   				},
 //   			},
 //   		},
-//   		Parameters: []interface{}{
+//   		Parameters: &[]interface{}{
 //   			&SsmParameterProperty{
 //   				Key: jsii.String("key"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

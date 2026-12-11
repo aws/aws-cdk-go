@@ -13,7 +13,7 @@ package awspcaconnectorad
 //   	MinimalKeyLength: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	CryptoProviders: []*string{
+//   	CryptoProviders: &[]*string{
 //   		jsii.String("cryptoProviders"),
 //   	},
 //   }

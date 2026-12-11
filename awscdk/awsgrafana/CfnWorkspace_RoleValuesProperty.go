@@ -11,10 +11,10 @@ package awsgrafana
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   roleValuesProperty := &RoleValuesProperty{
-//   	Admin: []*string{
+//   	Admin: &[]*string{
 //   		jsii.String("admin"),
 //   	},
-//   	Editor: []*string{
+//   	Editor: &[]*string{
 //   		jsii.String("editor"),
 //   	},
 //   }

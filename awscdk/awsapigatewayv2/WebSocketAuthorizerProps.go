@@ -11,7 +11,7 @@ package awsapigatewayv2
 //   var webSocketApi WebSocketApi
 //
 //   webSocketAuthorizerProps := &WebSocketAuthorizerProps{
-//   	IdentitySource: []*string{
+//   	IdentitySource: &[]*string{
 //   		jsii.String("identitySource"),
 //   	},
 //   	Type: awscdk.Aws_apigatewayv2.WebSocketAuthorizerType_LAMBDA,

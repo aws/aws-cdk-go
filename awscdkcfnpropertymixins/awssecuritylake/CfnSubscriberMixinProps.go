@@ -12,11 +12,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnSubscriberMixinProps := &CfnSubscriberMixinProps{
-//   	AccessTypes: []*string{
+//   	AccessTypes: &[]*string{
 //   		jsii.String("accessTypes"),
 //   	},
 //   	DataLakeArn: jsii.String("dataLakeArn"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&SourceProperty{
 //   			AwsLogSource: &AwsLogSourceProperty{
 //   				SourceName: jsii.String("sourceName"),
@@ -34,7 +34,7 @@ import (
 //   		Principal: jsii.String("principal"),
 //   	},
 //   	SubscriberName: jsii.String("subscriberName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

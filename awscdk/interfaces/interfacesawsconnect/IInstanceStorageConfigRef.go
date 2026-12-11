@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceStorageConfig.
-// Experimental.
 type IInstanceStorageConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceStorageConfig resource.
-	// Experimental.
 	InstanceStorageConfigRef() *InstanceStorageConfigReference
 }
 

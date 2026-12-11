@@ -22,7 +22,7 @@ import (
 //
 //   cfnApiPropsMixin := awscdkcfnpropertymixins.Aws_appsync.NewCfnApiPropsMixin(&CfnApiMixinProps{
 //   	EventConfig: &EventConfigProperty{
-//   		AuthProviders: []interface{}{
+//   		AuthProviders: &[]interface{}{
 //   			&AuthProviderProperty{
 //   				AuthType: jsii.String("authType"),
 //   				CognitoConfig: &CognitoConfigProperty{
@@ -43,17 +43,17 @@ import (
 //   				},
 //   			},
 //   		},
-//   		ConnectionAuthModes: []interface{}{
+//   		ConnectionAuthModes: &[]interface{}{
 //   			&AuthModeProperty{
 //   				AuthType: jsii.String("authType"),
 //   			},
 //   		},
-//   		DefaultPublishAuthModes: []interface{}{
+//   		DefaultPublishAuthModes: &[]interface{}{
 //   			&AuthModeProperty{
 //   				AuthType: jsii.String("authType"),
 //   			},
 //   		},
-//   		DefaultSubscribeAuthModes: []interface{}{
+//   		DefaultSubscribeAuthModes: &[]interface{}{
 //   			&AuthModeProperty{
 //   				AuthType: jsii.String("authType"),
 //   			},
@@ -65,7 +65,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	OwnerContact: jsii.String("ownerContact"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

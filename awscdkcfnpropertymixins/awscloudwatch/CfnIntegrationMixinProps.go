@@ -20,7 +20,7 @@ package awscloudwatch
 //   	IntegrationType: jsii.String("integrationType"),
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

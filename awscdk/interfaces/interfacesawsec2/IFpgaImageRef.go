@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FpgaImage.
-// Experimental.
 type IFpgaImageRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FpgaImage resource.
-	// Experimental.
 	FpgaImageRef() *FpgaImageReference
 }
 

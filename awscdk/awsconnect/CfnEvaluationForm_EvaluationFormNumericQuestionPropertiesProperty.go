@@ -21,7 +21,7 @@ package awsconnect
 //   			Label: jsii.String("label"),
 //   		},
 //   	},
-//   	Options: []interface{}{
+//   	Options: &[]interface{}{
 //   		&EvaluationFormNumericQuestionOptionProperty{
 //   			MaxValue: jsii.Number(123),
 //   			MinValue: jsii.Number(123),

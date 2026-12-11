@@ -10,54 +10,54 @@ package previewawselasticloadbalancingevents
 //
 //   requestParameters := &RequestParameters{
 //   	HealthCheck: &HealthCheck1{
-//   		HealthyThreshold: []*string{
+//   		HealthyThreshold: &[]*string{
 //   			jsii.String("healthyThreshold"),
 //   		},
-//   		Interval: []*string{
+//   		Interval: &[]*string{
 //   			jsii.String("interval"),
 //   		},
-//   		Target: []*string{
+//   		Target: &[]*string{
 //   			jsii.String("target"),
 //   		},
-//   		Timeout: []*string{
+//   		Timeout: &[]*string{
 //   			jsii.String("timeout"),
 //   		},
-//   		UnhealthyThreshold: []*string{
+//   		UnhealthyThreshold: &[]*string{
 //   			jsii.String("unhealthyThreshold"),
 //   		},
 //   	},
-//   	Instances: []ResponseElementsItem{
+//   	Instances: &[]ResponseElementsItem{
 //   		&ResponseElementsItem{
-//   			InstanceId: []*string{
+//   			InstanceId: &[]*string{
 //   				jsii.String("instanceId"),
 //   			},
 //   		},
 //   	},
-//   	Listeners: []RequestParametersItem{
+//   	Listeners: &[]RequestParametersItem{
 //   		&RequestParametersItem{
-//   			InstancePort: []*string{
+//   			InstancePort: &[]*string{
 //   				jsii.String("instancePort"),
 //   			},
-//   			LoadBalancerPort: []*string{
+//   			LoadBalancerPort: &[]*string{
 //   				jsii.String("loadBalancerPort"),
 //   			},
-//   			Protocol: []*string{
+//   			Protocol: &[]*string{
 //   				jsii.String("protocol"),
 //   			},
 //   		},
 //   	},
-//   	LoadBalancerName: []*string{
+//   	LoadBalancerName: &[]*string{
 //   		jsii.String("loadBalancerName"),
 //   	},
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
-//   	TargetGroupArn: []*string{
+//   	TargetGroupArn: &[]*string{
 //   		jsii.String("targetGroupArn"),
 //   	},
-//   	Targets: []RequestParametersItem1{
+//   	Targets: &[]RequestParametersItem1{
 //   		&RequestParametersItem1{
-//   			Id: []*string{
+//   			Id: &[]*string{
 //   				jsii.String("id"),
 //   			},
 //   		},

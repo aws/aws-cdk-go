@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   addKeysProperty := &AddKeysProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&AddKeyEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

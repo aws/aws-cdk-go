@@ -10,35 +10,35 @@ package previewawsautoscalingevents
 //
 //   targetTrackingConfiguration := &TargetTrackingConfiguration{
 //   	CustomizedMetricSpecification: &CustomizedMetricSpecification{
-//   		Dimensions: []CustomizedMetricSpecificationItem{
+//   		Dimensions: &[]CustomizedMetricSpecificationItem{
 //   			&CustomizedMetricSpecificationItem{
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
 //   		},
-//   		MetricName: []*string{
+//   		MetricName: &[]*string{
 //   			jsii.String("metricName"),
 //   		},
-//   		Namespace: []*string{
+//   		Namespace: &[]*string{
 //   			jsii.String("namespace"),
 //   		},
-//   		Statistic: []*string{
+//   		Statistic: &[]*string{
 //   			jsii.String("statistic"),
 //   		},
-//   		Unit: []*string{
+//   		Unit: &[]*string{
 //   			jsii.String("unit"),
 //   		},
 //   	},
 //   	PredefinedMetricSpecification: &PredefinedMetricSpecification{
-//   		PredefinedMetricType: []*string{
+//   		PredefinedMetricType: &[]*string{
 //   			jsii.String("predefinedMetricType"),
 //   		},
 //   	},
-//   	TargetValue: []*string{
+//   	TargetValue: &[]*string{
 //   		jsii.String("targetValue"),
 //   	},
 //   }

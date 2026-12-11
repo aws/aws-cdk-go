@@ -22,7 +22,7 @@ import (
 //   	Location: jsii.String("location"),
 //
 //   	// the properties below are optional
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	Parameters: map[string]*string{

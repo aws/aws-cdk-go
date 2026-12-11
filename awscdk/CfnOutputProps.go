@@ -36,7 +36,6 @@ package awscdk
 //   mypod.Node.AddDependency(serviceAccount)
 //
 //   // print the IAM role arn for this service account
-//   // print the IAM role arn for this service account
 //   awscdk.NewCfnOutput(this, jsii.String("ServiceAccountIamRole"), &CfnOutputProps{
 //   	Value: serviceAccount.Role.RoleArn,
 //   })

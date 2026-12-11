@@ -13,7 +13,7 @@ package awsec2
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

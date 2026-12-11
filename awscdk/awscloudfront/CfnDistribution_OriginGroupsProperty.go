@@ -12,11 +12,11 @@ package awscloudfront
 //   	Quantity: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		&OriginGroupProperty{
 //   			FailoverCriteria: &OriginGroupFailoverCriteriaProperty{
 //   				StatusCodes: &StatusCodesProperty{
-//   					Items: []interface{}{
+//   					Items: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   					Quantity: jsii.Number(123),
@@ -24,7 +24,7 @@ package awscloudfront
 //   			},
 //   			Id: jsii.String("id"),
 //   			Members: &OriginGroupMembersProperty{
-//   				Items: []interface{}{
+//   				Items: &[]interface{}{
 //   					&OriginGroupMemberProperty{
 //   						OriginId: jsii.String("originId"),
 //   					},

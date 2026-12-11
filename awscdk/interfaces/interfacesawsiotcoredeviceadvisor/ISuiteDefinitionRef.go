@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SuiteDefinition.
-// Experimental.
 type ISuiteDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SuiteDefinition resource.
-	// Experimental.
 	SuiteDefinitionRef() *SuiteDefinitionReference
 }
 

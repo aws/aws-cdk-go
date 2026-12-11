@@ -11,10 +11,10 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   objectTypeKeyProperty := &ObjectTypeKeyProperty{
-//   	FieldNames: []*string{
+//   	FieldNames: &[]*string{
 //   		jsii.String("fieldNames"),
 //   	},
-//   	StandardIdentifiers: []*string{
+//   	StandardIdentifiers: &[]*string{
 //   		jsii.String("standardIdentifiers"),
 //   	},
 //   }

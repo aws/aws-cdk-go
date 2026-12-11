@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnCodeInterpreterCustomMixinProps := &CfnCodeInterpreterCustomMixinProps{
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateLocation: &CertificateLocationProperty{
 //   				SecretArn: jsii.String("secretArn"),
@@ -22,10 +22,10 @@ package awsbedrockagentcore
 //   	NetworkConfiguration: &CodeInterpreterNetworkConfigurationProperty{
 //   		NetworkMode: jsii.String("networkMode"),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},

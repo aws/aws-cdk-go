@@ -23,7 +23,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnType := awscdk.Aws_cassandra.NewCfnType(this, jsii.String("MyCfnType"), &CfnTypeProps{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			FieldType: jsii.String("fieldType"),

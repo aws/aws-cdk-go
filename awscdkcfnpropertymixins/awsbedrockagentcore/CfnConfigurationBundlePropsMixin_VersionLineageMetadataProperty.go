@@ -15,7 +15,7 @@ package awsbedrockagentcore
 //   		Arn: jsii.String("arn"),
 //   		Name: jsii.String("name"),
 //   	},
-//   	ParentVersionIds: []*string{
+//   	ParentVersionIds: &[]*string{
 //   		jsii.String("parentVersionIds"),
 //   	},
 //   }

@@ -78,7 +78,7 @@ package awsapigateway
 //   	})
 //
 //   	method := api.Root.AddResource(jsii.String("pets")).AddMethod(jsii.String("GET"), awscdk.NewMockIntegration(&IntegrationOptions{
-//   		IntegrationResponses: []IntegrationResponse{
+//   		IntegrationResponses: &[]IntegrationResponse{
 //   			&IntegrationResponse{
 //   				StatusCode: jsii.String("200"),
 //   			},
@@ -88,7 +88,7 @@ package awsapigateway
 //   			"application/json": jsii.String("{ \"statusCode\": 200 }"),
 //   		},
 //   	}), &MethodOptions{
-//   		MethodResponses: []MethodResponse{
+//   		MethodResponses: &[]MethodResponse{
 //   			&MethodResponse{
 //   				StatusCode: jsii.String("200"),
 //   			},
@@ -114,7 +114,7 @@ package awsapigateway
 //   	})
 //
 //   	method := api.Root.AddResource(jsii.String("books")).AddMethod(jsii.String("GET"), awscdk.NewMockIntegration(&IntegrationOptions{
-//   		IntegrationResponses: []IntegrationResponse{
+//   		IntegrationResponses: &[]IntegrationResponse{
 //   			&IntegrationResponse{
 //   				StatusCode: jsii.String("200"),
 //   			},
@@ -124,7 +124,7 @@ package awsapigateway
 //   			"application/json": jsii.String("{ \"statusCode\": 200 }"),
 //   		},
 //   	}), &MethodOptions{
-//   		MethodResponses: []MethodResponse{
+//   		MethodResponses: &[]MethodResponse{
 //   			&MethodResponse{
 //   				StatusCode: jsii.String("200"),
 //   			},
@@ -163,7 +163,10 @@ package awsapigateway
 //   	return this
 //   }
 //
-//   newRootStack(awscdk.NewApp())
+//   app := awscdk.NewApp()
+//   newRootStack(app)
+//
+//   app.Synth()
 //
 type RestApiAttributes struct {
 	// The ID of the API Gateway RestApi.

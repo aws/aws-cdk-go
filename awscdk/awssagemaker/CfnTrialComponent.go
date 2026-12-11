@@ -27,10 +27,10 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	InputArtifacts: map[string]interface{}{
 //   		"inputArtifactsKey": &TrialComponentArtifactProperty{
-//   			"value": jsii.String("value"),
+//   			Value: jsii.String("value"),
 //
 //   			// the properties below are optional
-//   			"mediaType": jsii.String("mediaType"),
+//   			MediaType: jsii.String("mediaType"),
 //   		},
 //   	},
 //   	MetadataProperties: &MetadataPropertiesProperty{
@@ -41,23 +41,23 @@ import (
 //   	},
 //   	OutputArtifacts: map[string]interface{}{
 //   		"outputArtifactsKey": &TrialComponentArtifactProperty{
-//   			"value": jsii.String("value"),
+//   			Value: jsii.String("value"),
 //
 //   			// the properties below are optional
-//   			"mediaType": jsii.String("mediaType"),
+//   			MediaType: jsii.String("mediaType"),
 //   		},
 //   	},
 //   	Parameters: map[string]interface{}{
 //   		"parametersKey": &TrialComponentParameterValueProperty{
-//   			"numberValue": jsii.Number(123),
-//   			"stringValue": jsii.String("stringValue"),
+//   			NumberValue: jsii.Number(123),
+//   			StringValue: jsii.String("stringValue"),
 //   		},
 //   	},
 //   	Status: &TrialComponentStatusProperty{
 //   		Message: jsii.String("message"),
 //   		PrimaryStatus: jsii.String("primaryStatus"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -14,7 +14,7 @@ package awsiotsitewise
 //   	},
 //   	Metric: &MetricProperty{
 //   		Expression: jsii.String("expression"),
-//   		Variables: []interface{}{
+//   		Variables: &[]interface{}{
 //   			&ExpressionVariableProperty{
 //   				Name: jsii.String("name"),
 //   				Value: &VariableValueProperty{
@@ -24,7 +24,7 @@ package awsiotsitewise
 //   					PropertyExternalId: jsii.String("propertyExternalId"),
 //   					PropertyId: jsii.String("propertyId"),
 //   					PropertyLogicalId: jsii.String("propertyLogicalId"),
-//   					PropertyPath: []interface{}{
+//   					PropertyPath: &[]interface{}{
 //   						&PropertyPathDefinitionProperty{
 //   							Name: jsii.String("name"),
 //   						},
@@ -41,7 +41,7 @@ package awsiotsitewise
 //   	},
 //   	Transform: &TransformProperty{
 //   		Expression: jsii.String("expression"),
-//   		Variables: []interface{}{
+//   		Variables: &[]interface{}{
 //   			&ExpressionVariableProperty{
 //   				Name: jsii.String("name"),
 //   				Value: &VariableValueProperty{
@@ -51,7 +51,7 @@ package awsiotsitewise
 //   					PropertyExternalId: jsii.String("propertyExternalId"),
 //   					PropertyId: jsii.String("propertyId"),
 //   					PropertyLogicalId: jsii.String("propertyLogicalId"),
-//   					PropertyPath: []interface{}{
+//   					PropertyPath: &[]interface{}{
 //   						&PropertyPathDefinitionProperty{
 //   							Name: jsii.String("name"),
 //   						},

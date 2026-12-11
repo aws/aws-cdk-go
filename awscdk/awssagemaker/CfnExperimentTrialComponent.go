@@ -35,7 +35,7 @@ import (
 //   		Message: jsii.String("message"),
 //   		PrimaryStatus: jsii.String("primaryStatus"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

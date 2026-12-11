@@ -49,97 +49,97 @@ package awsamplifyuibuilder
 //   	EnvironmentName: jsii.String("environmentName"),
 //   	Fields: map[string]interface{}{
 //   		"fieldsKey": &FieldConfigProperty{
-//   			"excluded": jsii.Boolean(false),
-//   			"inputType": &FieldInputConfigProperty{
-//   				"type": jsii.String("type"),
+//   			Excluded: jsii.Boolean(false),
+//   			InputType: &FieldInputConfigProperty{
+//   				Type: jsii.String("type"),
 //
 //   				// the properties below are optional
-//   				"defaultChecked": jsii.Boolean(false),
-//   				"defaultCountryCode": jsii.String("defaultCountryCode"),
-//   				"defaultValue": jsii.String("defaultValue"),
-//   				"descriptiveText": jsii.String("descriptiveText"),
-//   				"fileUploaderConfig": &FileUploaderFieldConfigProperty{
-//   					"acceptedFileTypes": []*string{
+//   				DefaultChecked: jsii.Boolean(false),
+//   				DefaultCountryCode: jsii.String("defaultCountryCode"),
+//   				DefaultValue: jsii.String("defaultValue"),
+//   				DescriptiveText: jsii.String("descriptiveText"),
+//   				FileUploaderConfig: &FileUploaderFieldConfigProperty{
+//   					AcceptedFileTypes: &[]*string{
 //   						jsii.String("acceptedFileTypes"),
 //   					},
-//   					"accessLevel": jsii.String("accessLevel"),
+//   					AccessLevel: jsii.String("accessLevel"),
 //
 //   					// the properties below are optional
-//   					"isResumable": jsii.Boolean(false),
-//   					"maxFileCount": jsii.Number(123),
-//   					"maxSize": jsii.Number(123),
-//   					"showThumbnails": jsii.Boolean(false),
+//   					IsResumable: jsii.Boolean(false),
+//   					MaxFileCount: jsii.Number(123),
+//   					MaxSize: jsii.Number(123),
+//   					ShowThumbnails: jsii.Boolean(false),
 //   				},
-//   				"isArray": jsii.Boolean(false),
-//   				"maxValue": jsii.Number(123),
-//   				"minValue": jsii.Number(123),
-//   				"name": jsii.String("name"),
-//   				"placeholder": jsii.String("placeholder"),
-//   				"readOnly": jsii.Boolean(false),
-//   				"required": jsii.Boolean(false),
-//   				"step": jsii.Number(123),
-//   				"value": jsii.String("value"),
-//   				"valueMappings": &ValueMappingsProperty{
-//   					"values": []interface{}{
+//   				IsArray: jsii.Boolean(false),
+//   				MaxValue: jsii.Number(123),
+//   				MinValue: jsii.Number(123),
+//   				Name: jsii.String("name"),
+//   				Placeholder: jsii.String("placeholder"),
+//   				ReadOnly: jsii.Boolean(false),
+//   				Required: jsii.Boolean(false),
+//   				Step: jsii.Number(123),
+//   				Value: jsii.String("value"),
+//   				ValueMappings: &ValueMappingsProperty{
+//   					Values: &[]interface{}{
 //   						&ValueMappingProperty{
-//   							"value": &FormInputValuePropertyProperty{
-//   								"bindingProperties": &FormInputValuePropertyBindingPropertiesProperty{
-//   									"property": jsii.String("property"),
+//   							Value: &FormInputValuePropertyProperty{
+//   								BindingProperties: &FormInputValuePropertyBindingPropertiesProperty{
+//   									Property: jsii.String("property"),
 //
 //   									// the properties below are optional
-//   									"field": jsii.String("field"),
+//   									Field: jsii.String("field"),
 //   								},
-//   								"concat": []interface{}{
+//   								Concat: &[]interface{}{
 //   									formInputValuePropertyProperty_,
 //   								},
-//   								"value": jsii.String("value"),
+//   								Value: jsii.String("value"),
 //   							},
 //
 //   							// the properties below are optional
-//   							"displayValue": &FormInputValuePropertyProperty{
-//   								"bindingProperties": &FormInputValuePropertyBindingPropertiesProperty{
-//   									"property": jsii.String("property"),
+//   							DisplayValue: &FormInputValuePropertyProperty{
+//   								BindingProperties: &FormInputValuePropertyBindingPropertiesProperty{
+//   									Property: jsii.String("property"),
 //
 //   									// the properties below are optional
-//   									"field": jsii.String("field"),
+//   									Field: jsii.String("field"),
 //   								},
-//   								"concat": []interface{}{
+//   								Concat: &[]interface{}{
 //   									formInputValuePropertyProperty_,
 //   								},
-//   								"value": jsii.String("value"),
+//   								Value: jsii.String("value"),
 //   							},
 //   						},
 //   					},
 //
 //   					// the properties below are optional
-//   					"bindingProperties": map[string]interface{}{
+//   					BindingProperties: map[string]interface{}{
 //   						"bindingPropertiesKey": &FormInputBindingPropertiesValueProperty{
-//   							"bindingProperties": &FormInputBindingPropertiesValuePropertiesProperty{
-//   								"model": jsii.String("model"),
+//   							BindingProperties: &FormInputBindingPropertiesValuePropertiesProperty{
+//   								Model: jsii.String("model"),
 //   							},
-//   							"type": jsii.String("type"),
+//   							Type: jsii.String("type"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"label": jsii.String("label"),
-//   			"position": &FieldPositionProperty{
-//   				"below": jsii.String("below"),
-//   				"fixed": jsii.String("fixed"),
-//   				"rightOf": jsii.String("rightOf"),
+//   			Label: jsii.String("label"),
+//   			Position: &FieldPositionProperty{
+//   				Below: jsii.String("below"),
+//   				Fixed: jsii.String("fixed"),
+//   				RightOf: jsii.String("rightOf"),
 //   			},
-//   			"validations": []interface{}{
+//   			Validations: &[]interface{}{
 //   				&FieldValidationConfigurationProperty{
-//   					"type": jsii.String("type"),
+//   					Type: jsii.String("type"),
 //
 //   					// the properties below are optional
-//   					"numValues": []interface{}{
+//   					NumValues: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					"strValues": []*string{
+//   					StrValues: &[]*string{
 //   						jsii.String("strValues"),
 //   					},
-//   					"validationMessage": jsii.String("validationMessage"),
+//   					ValidationMessage: jsii.String("validationMessage"),
 //   				},
 //   			},
 //   		},
@@ -150,18 +150,18 @@ package awsamplifyuibuilder
 //   	SchemaVersion: jsii.String("schemaVersion"),
 //   	SectionalElements: map[string]interface{}{
 //   		"sectionalElementsKey": &SectionalElementProperty{
-//   			"type": jsii.String("type"),
+//   			Type: jsii.String("type"),
 //
 //   			// the properties below are optional
-//   			"excluded": jsii.Boolean(false),
-//   			"level": jsii.Number(123),
-//   			"orientation": jsii.String("orientation"),
-//   			"position": &FieldPositionProperty{
-//   				"below": jsii.String("below"),
-//   				"fixed": jsii.String("fixed"),
-//   				"rightOf": jsii.String("rightOf"),
+//   			Excluded: jsii.Boolean(false),
+//   			Level: jsii.Number(123),
+//   			Orientation: jsii.String("orientation"),
+//   			Position: &FieldPositionProperty{
+//   				Below: jsii.String("below"),
+//   				Fixed: jsii.String("fixed"),
+//   				RightOf: jsii.String("rightOf"),
 //   			},
-//   			"text": jsii.String("text"),
+//   			Text: jsii.String("text"),
 //   		},
 //   	},
 //   	Style: &FormStyleProperty{

@@ -9,13 +9,13 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   artifact := &Artifact{
-//   	Location: []*string{
+//   	Location: &[]*string{
 //   		jsii.String("location"),
 //   	},
-//   	Md5Sum: []*string{
+//   	Md5Sum: &[]*string{
 //   		jsii.String("md5Sum"),
 //   	},
-//   	Sha256Sum: []*string{
+//   	Sha256Sum: &[]*string{
 //   		jsii.String("sha256Sum"),
 //   	},
 //   }

@@ -58,11 +58,11 @@ import (
 //   		Token: jsii.String("token"),
 //   		UserInfo: jsii.String("userInfo"),
 //   	},
-//   	Identifiers: []*string{
+//   	Identifiers: &[]*string{
 //   		jsii.String("identifiers"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   })

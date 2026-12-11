@@ -11,7 +11,7 @@ package awselementalinference
 //   cfnFeedMixinProps := &CfnFeedMixinProps{
 //   	AccessRoleArn: jsii.String("accessRoleArn"),
 //   	Name: jsii.String("name"),
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&GetOutputProperty{
 //   			Description: jsii.String("description"),
 //   			Name: jsii.String("name"),
@@ -23,10 +23,10 @@ package awselementalinference
 //   					},
 //   				},
 //   				Cropping: &CroppingConfigProperty{
-//   					TemplateGroups: []interface{}{
+//   					TemplateGroups: &[]interface{}{
 //   						&TemplateGroupProperty{
 //   							Name: jsii.String("name"),
-//   							TemplateUris: []*string{
+//   							TemplateUris: &[]*string{
 //   								jsii.String("templateUris"),
 //   							},
 //   						},

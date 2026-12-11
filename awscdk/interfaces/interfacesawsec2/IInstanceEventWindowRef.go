@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceEventWindow.
-// Experimental.
 type IInstanceEventWindowRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceEventWindow resource.
-	// Experimental.
 	InstanceEventWindowRef() *InstanceEventWindowReference
 }
 

@@ -20,7 +20,7 @@ package awsdevopsagent
 //
 //   		// the properties below are optional
 //   		AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&AWSResourceProperty{
 //   				ResourceArn: jsii.String("resourceArn"),
 //
@@ -29,7 +29,7 @@ package awsdevopsagent
 //   				ResourceType: jsii.String("resourceType"),
 //   			},
 //   		},
-//   		Tags: []KeyValuePairProperty{
+//   		Tags: &[]KeyValuePairProperty{
 //   			&KeyValuePairProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -44,7 +44,7 @@ package awsdevopsagent
 //
 //   		// the properties below are optional
 //   		EnableWebhookUpdates: jsii.Boolean(false),
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
 //   	},
@@ -70,7 +70,7 @@ package awsdevopsagent
 //   		ReleaseManagementAssociationId: jsii.String("releaseManagementAssociationId"),
 //   	},
 //   	McpServer: &MCPServerConfigurationProperty{
-//   		Tools: []*string{
+//   		Tools: &[]*string{
 //   			jsii.String("tools"),
 //   		},
 //
@@ -82,7 +82,7 @@ package awsdevopsagent
 //   	},
 //   	McpServerDatadog: &MCPServerDatadogConfigurationProperty{
 //   		Description: jsii.String("description"),
-//   		EnabledElevatedTools: []*string{
+//   		EnabledElevatedTools: &[]*string{
 //   			jsii.String("enabledElevatedTools"),
 //   		},
 //   		EnableWebhookUpdates: jsii.Boolean(false),
@@ -93,11 +93,11 @@ package awsdevopsagent
 //   		Endpoint: jsii.String("endpoint"),
 //
 //   		// the properties below are optional
-//   		EnabledElevatedTools: []*string{
+//   		EnabledElevatedTools: &[]*string{
 //   			jsii.String("enabledElevatedTools"),
 //   		},
 //   		EnableWebhookUpdates: jsii.Boolean(false),
-//   		Tools: []*string{
+//   		Tools: &[]*string{
 //   			jsii.String("tools"),
 //   		},
 //   	},
@@ -106,7 +106,7 @@ package awsdevopsagent
 //   		Endpoint: jsii.String("endpoint"),
 //   	},
 //   	McpServerSigV4: &MCPServerSigV4ConfigurationProperty{
-//   		Tools: []*string{
+//   		Tools: &[]*string{
 //   			jsii.String("tools"),
 //   		},
 //   	},
@@ -118,7 +118,7 @@ package awsdevopsagent
 //   	},
 //   	PagerDuty: &PagerDutyConfigurationProperty{
 //   		CustomerEmail: jsii.String("customerEmail"),
-//   		Services: []*string{
+//   		Services: &[]*string{
 //   			jsii.String("services"),
 //   		},
 //
@@ -165,7 +165,7 @@ package awsdevopsagent
 //
 //   		// the properties below are optional
 //   		AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&AWSResourceProperty{
 //   				ResourceArn: jsii.String("resourceArn"),
 //
@@ -174,7 +174,7 @@ package awsdevopsagent
 //   				ResourceType: jsii.String("resourceType"),
 //   			},
 //   		},
-//   		Tags: []KeyValuePairProperty{
+//   		Tags: &[]KeyValuePairProperty{
 //   			&KeyValuePairProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

@@ -9,13 +9,13 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   dataSet := &DataSet{
-//   	AssetType: []*string{
+//   	AssetType: &[]*string{
 //   		jsii.String("assetType"),
 //   	},
-//   	Id: []*string{
+//   	Id: &[]*string{
 //   		jsii.String("id"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

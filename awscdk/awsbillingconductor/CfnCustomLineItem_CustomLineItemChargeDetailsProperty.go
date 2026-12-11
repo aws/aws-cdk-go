@@ -17,16 +17,16 @@ package awsbillingconductor
 //   	Flat: &CustomLineItemFlatChargeDetailsProperty{
 //   		ChargeValue: jsii.Number(123),
 //   	},
-//   	LineItemFilters: []interface{}{
+//   	LineItemFilters: &[]interface{}{
 //   		&LineItemFilterProperty{
 //   			Attribute: jsii.String("attribute"),
 //   			MatchOption: jsii.String("matchOption"),
 //
 //   			// the properties below are optional
-//   			AttributeValues: []*string{
+//   			AttributeValues: &[]*string{
 //   				jsii.String("attributeValues"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -35,7 +35,7 @@ package awsbillingconductor
 //   		PercentageValue: jsii.Number(123),
 //
 //   		// the properties below are optional
-//   		ChildAssociatedResources: []*string{
+//   		ChildAssociatedResources: &[]*string{
 //   			jsii.String("childAssociatedResources"),
 //   		},
 //   	},

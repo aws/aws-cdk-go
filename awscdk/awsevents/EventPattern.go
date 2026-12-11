@@ -40,10 +40,10 @@ package awsevents
 //   })
 //
 //   eventRule.AddEventPattern(&EventPattern{
-//   	Account: []*string{
+//   	Account: &[]*string{
 //   		jsii.String("123456789012"),
 //   	},
-//   	Source: []*string{
+//   	Source: &[]*string{
 //   		jsii.String("aws.s3"),
 //   	},
 //   })

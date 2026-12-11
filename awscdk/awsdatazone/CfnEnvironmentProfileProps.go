@@ -18,7 +18,7 @@ package awsdatazone
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	UserParameters: []interface{}{
+//   	UserParameters: &[]interface{}{
 //   		&EnvironmentParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

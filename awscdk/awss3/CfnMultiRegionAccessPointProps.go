@@ -9,7 +9,7 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnMultiRegionAccessPointProps := &CfnMultiRegionAccessPointProps{
-//   	Regions: []interface{}{
+//   	Regions: &[]interface{}{
 //   		&RegionProperty{
 //   			Bucket: jsii.String("bucket"),
 //

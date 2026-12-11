@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Pipe.
-// Experimental.
 type IPipeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Pipe resource.
-	// Experimental.
 	PipeRef() *PipeReference
 }
 

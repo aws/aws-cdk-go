@@ -10,7 +10,7 @@ package awswaf
 //
 //   cfnXssMatchSetProps := &CfnXssMatchSetProps{
 //   	Name: jsii.String("name"),
-//   	XssMatchTuples: []interface{}{
+//   	XssMatchTuples: &[]interface{}{
 //   		&XssMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Type: jsii.String("type"),

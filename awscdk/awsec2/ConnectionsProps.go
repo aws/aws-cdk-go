@@ -15,7 +15,7 @@ package awsec2
 //   connectionsProps := &ConnectionsProps{
 //   	DefaultPort: port,
 //   	Peer: peer,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

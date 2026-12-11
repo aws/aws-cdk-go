@@ -9,13 +9,13 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   data := &Data{
-//   	EnrollmentSource: []*string{
+//   	EnrollmentSource: &[]*string{
 //   		jsii.String("enrollmentSource"),
 //   	},
-//   	EnrollmentSourceId: []*string{
+//   	EnrollmentSourceId: &[]*string{
 //   		jsii.String("enrollmentSourceId"),
 //   	},
-//   	EnrollmentStatus: []*string{
+//   	EnrollmentStatus: &[]*string{
 //   		jsii.String("enrollmentStatus"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrincipalAssociation.
-// Experimental.
 type IPrincipalAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrincipalAssociation resource.
-	// Experimental.
 	PrincipalAssociationRef() *PrincipalAssociationReference
 }
 

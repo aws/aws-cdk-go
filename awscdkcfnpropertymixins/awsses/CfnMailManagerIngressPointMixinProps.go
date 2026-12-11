@@ -34,7 +34,7 @@ import (
 //   	},
 //   	RuleSetId: jsii.String("ruleSetId"),
 //   	StatusToUpdate: jsii.String("statusToUpdate"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

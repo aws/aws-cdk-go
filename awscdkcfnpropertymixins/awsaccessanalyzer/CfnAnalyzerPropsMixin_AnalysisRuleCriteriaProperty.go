@@ -11,11 +11,11 @@ package awsaccessanalyzer
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   analysisRuleCriteriaProperty := &AnalysisRuleCriteriaProperty{
-//   	AccountIds: []*string{
+//   	AccountIds: &[]*string{
 //   		jsii.String("accountIds"),
 //   	},
-//   	ResourceTags: []interface{}{
-//   		[]interface{}{
+//   	ResourceTags: &[]interface{}{
+//   		&[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

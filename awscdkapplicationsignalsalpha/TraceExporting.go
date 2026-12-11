@@ -53,7 +53,7 @@ import (
 //   		EnableLogging: jsii.Boolean(false),
 //   		Cpu: jsii.Number(128),
 //   		MemoryLimitMiB: jsii.Number(64),
-//   		PortMappings: []PortMapping{
+//   		PortMappings: &[]PortMapping{
 //   			&PortMapping{
 //   				Name: jsii.String("cwagent-4316"),
 //   				ContainerPort: jsii.Number(4316),
@@ -68,16 +68,15 @@ import (
 //   	})
 //
 //   	// Create the CloudWatch Agent replica service with service connect
-//   	// Create the CloudWatch Agent replica service with service connect
 //   	ecs.NewFargateService(this, jsii.String("CloudWatchAgentService"), &FargateServiceProps{
 //   		Cluster: cluster,
 //   		TaskDefinition: cwAgentTaskDefinition,
-//   		SecurityGroups: []ISecurityGroup{
+//   		SecurityGroups: &[]ISecurityGroup{
 //   			securityGroup,
 //   		},
 //   		ServiceConnectConfiguration: &ServiceConnectProps{
 //   			Namespace: dnsNamespace.NamespaceArn,
-//   			Services: []ServiceConnectService{
+//   			Services: &[]ServiceConnectService{
 //   				&ServiceConnectService{
 //   					PortMappingName: jsii.String("cwagent-4316"),
 //   					DnsName: jsii.String("cwagent-4316-http"),
@@ -104,14 +103,13 @@ import (
 //   	})
 //
 //   	// Overwrite environment variables to connect to the CloudWatch Agent service just created
-//   	// Overwrite environment variables to connect to the CloudWatch Agent service just created
 //   	appsignals.NewApplicationSignalsIntegration(this, jsii.String("ApplicationSignalsIntegration"), &ApplicationSignalsIntegrationProps{
 //   		TaskDefinition: sampleAppTaskDefinition,
 //   		Instrumentation: &InstrumentationProps{
 //   			SdkVersion: appsignals.PythonInstrumentationVersion_V0_8_0(),
 //   		},
 //   		ServiceName: jsii.String("sample-app"),
-//   		OverrideEnvironments: []EnvironmentExtension{
+//   		OverrideEnvironments: &[]EnvironmentExtension{
 //   			&EnvironmentExtension{
 //   				Name: appsignals.CommonExporting_OTEL_AWS_APPLICATION_SIGNALS_EXPORTER_ENDPOINT(),
 //   				Value: jsii.String("http://cwagent-4316-http:4316/v1/metrics"),
@@ -127,7 +125,6 @@ import (
 //   		},
 //   	})
 //
-//   	// Create ECS Service with service connect configuration
 //   	// Create ECS Service with service connect configuration
 //   	ecs.NewFargateService(this, jsii.String("MySampleApp"), &FargateServiceProps{
 //   		Cluster: cluster,

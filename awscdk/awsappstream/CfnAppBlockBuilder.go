@@ -23,22 +23,22 @@ import (
 //   	Name: jsii.String("name"),
 //   	Platform: jsii.String("platform"),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	AccessEndpoints: []interface{}{
+//   	AccessEndpoints: &[]interface{}{
 //   		&AccessEndpointProperty{
 //   			EndpointType: jsii.String("endpointType"),
 //   			VpceId: jsii.String("vpceId"),
 //   		},
 //   	},
-//   	AppBlockArns: []*string{
+//   	AppBlockArns: &[]*string{
 //   		jsii.String("appBlockArns"),
 //   	},
 //   	Description: jsii.String("description"),
@@ -46,7 +46,7 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	EnableDefaultInternetAccess: jsii.Boolean(false),
 //   	IamRoleArn: jsii.String("iamRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

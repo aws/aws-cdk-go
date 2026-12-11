@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MeteredProduct.
-// Experimental.
 type IMeteredProductRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MeteredProduct resource.
-	// Experimental.
 	MeteredProductRef() *MeteredProductReference
 }
 

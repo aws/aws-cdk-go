@@ -10,10 +10,10 @@ package awsmsk
 //
 //   cfnVpcConnectionMixinProps := &CfnVpcConnectionMixinProps{
 //   	Authentication: jsii.String("authentication"),
-//   	ClientSubnets: []*string{
+//   	ClientSubnets: &[]*string{
 //   		jsii.String("clientSubnets"),
 //   	},
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	Tags: map[string]*string{

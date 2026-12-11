@@ -58,7 +58,7 @@ fn := lambda.NewFunction(this, jsii.String("MyFunc"), &FunctionProps{
 
 rule := events.NewRule(this, jsii.String("rule"), &RuleProps{
 	EventPattern: &EventPattern{
-		Source: []*string{
+		Source: &[]*string{
 			jsii.String("aws.ec2"),
 		},
 	},
@@ -92,7 +92,7 @@ logGroup := logs.NewLogGroup(this, jsii.String("MyLogGroup"), &LogGroupProps{
 
 rule := events.NewRule(this, jsii.String("rule"), &RuleProps{
 	EventPattern: &EventPattern{
-		Source: []*string{
+		Source: &[]*string{
 			jsii.String("aws.ec2"),
 		},
 	},
@@ -181,7 +181,7 @@ onCommitRule := repo.onCommit(jsii.String("OnCommit"), &OnCommitOptions{
 	Target: targets.NewCodeBuildProject(project, &CodeBuildProjectProps{
 		DeadLetterQueue: deadLetterQueue,
 	}),
-	Branches: []*string{
+	Branches: &[]*string{
 		jsii.String("master"),
 	},
 })
@@ -270,7 +270,7 @@ computeEnvironment := batch.NewFargateComputeEnvironment(this, jsii.String("Comp
 
 jobQueue := batch.NewJobQueue(this, jsii.String("JobQueue"), &JobQueueProps{
 	Priority: jsii.Number(1),
-	ComputeEnvironments: []OrderedComputeEnvironment{
+	ComputeEnvironments: &[]OrderedComputeEnvironment{
 		&OrderedComputeEnvironment{
 			ComputeEnvironment: *ComputeEnvironment,
 			Order: jsii.Number(1),
@@ -334,7 +334,7 @@ targets.NewApiGateway(restApi, &ApiGatewayProps{
 	Path: jsii.String("/*/test"),
 	Method: jsii.String("GET"),
 	Stage: jsii.String("prod"),
-	PathParameterValues: []*string{
+	PathParameterValues: &[]*string{
 		jsii.String("path-value"),
 	},
 	HeaderParameters: map[string]*string{
@@ -393,6 +393,8 @@ For example:
 * `ECS` service with `updateService` action → `ecs:UpdateService` permission
 * `RDS` service with `createDBSnapshot` action → `rds:CreateDBSnapshot` permission
 
+Each `AwsApi` target gets its own Lambda function and execution role. The role holds only that target's permission, and only the target's rule can invoke the function. After upgrading, the next deployment replaces the shared function with one function, role and policy per target. To keep one shared function for all `AwsApi` targets in a stack, set the `@aws-cdk/aws-events-targets:awsApiDedicatedFunction` feature flag to `false`.
+
 ### Custom IAM Policy
 
 In some cases, you may need to provide a custom IAM policy statement, especially when:
@@ -417,10 +419,10 @@ rule.AddTarget(targets.NewAwsApi(&AwsApiProps{
 	},
 	PolicyStatement: iam.NewPolicyStatement(&PolicyStatementProps{
 		Effect: iam.Effect_ALLOW,
-		Actions: []*string{
+		Actions: &[]*string{
 			jsii.String("s3:GetEncryptionConfiguration"),
 		},
-		Resources: []*string{
+		Resources: &[]*string{
 			bucket.bucketArn,
 		},
 	}),
@@ -448,7 +450,7 @@ destination := events.NewApiDestination(this, jsii.String("Destination"), &ApiDe
 
 rule := events.NewRule(this, jsii.String("Rule"), &RuleProps{
 	Schedule: events.Schedule_Rate(awscdk.Duration_Minutes(jsii.Number(1))),
-	Targets: []IRuleTarget{
+	Targets: &[]IRuleTarget{
 		targets.NewApiDestination(destination),
 	},
 })
@@ -470,7 +472,7 @@ destination := events.ApiDestination_FromApiDestinationAttributes(this, jsii.Str
 
 rule := events.NewRule(this, jsii.String("OtherRule"), &RuleProps{
 	Schedule: events.Schedule_Rate(awscdk.Duration_Minutes(jsii.Number(10))),
-	Targets: []IRuleTarget{
+	Targets: &[]IRuleTarget{
 		targets.NewApiDestination(destination),
 	},
 })
@@ -521,7 +523,7 @@ api := appsync.GraphqlApi_FromGraphqlApiAttributes(this, jsii.String("ImportedAP
 	GraphqlApiArn: jsii.String("<api-arn>"),
 	GraphQLEndpointArn: jsii.String("<api-endpoint-arn>"),
 	Visibility: appsync.Visibility_GLOBAL,
-	Modes: []AuthorizationType{
+	Modes: &[]AuthorizationType{
 		appsync.AuthorizationType_IAM,
 	},
 })
@@ -613,7 +615,7 @@ targets.NewEcsTask(&EcsTaskProps{
 	Cluster: cluster,
 	TaskDefinition: taskDefinition,
 	PropagateTags: ecs.PropagatedTagSource_TASK_DEFINITION,
-	Tags: []Tag{
+	Tags: &[]Tag{
 		&Tag{
 			Key: jsii.String("my-tag"),
 			Value: jsii.String("my-tag-value"),
@@ -694,10 +696,10 @@ rule.AddTarget(targets.NewEcsTask(&EcsTaskProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	TaskCount: jsii.Number(1),
-	ContainerOverrides: []ContainerOverride{
+	ContainerOverrides: &[]ContainerOverride{
 		&ContainerOverride{
 			ContainerName: jsii.String("TheContainer"),
-			Command: []*string{
+			Command: &[]*string{
 				jsii.String("echo"),
 				events.EventField_FromPath(jsii.String("$.detail.event")),
 			},
@@ -756,7 +758,7 @@ dlq := sqs.NewQueue(this, jsii.String("DeadLetterQueue"))
 rule.AddTarget(targets.NewRedshiftQuery(workgroup.attrWorkgroupWorkgroupArn, &RedshiftQueryProps{
 	Database: jsii.String("dev"),
 	DeadLetterQueue: dlq,
-	Sql: []*string{
+	Sql: &[]*string{
 		jsii.String("SELECT * FROM foo"),
 		jsii.String("SELECT * FROM baz"),
 	},

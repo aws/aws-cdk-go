@@ -34,19 +34,19 @@ import (
 //   	CustomEventData: jsii.String("customEventData"),
 //   	Description: jsii.String("description"),
 //   	FlexMatchMode: jsii.String("flexMatchMode"),
-//   	GameProperties: []interface{}{
+//   	GameProperties: &[]interface{}{
 //   		&GamePropertyProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	GameSessionData: jsii.String("gameSessionData"),
-//   	GameSessionQueueArns: []*string{
+//   	GameSessionQueueArns: &[]*string{
 //   		jsii.String("gameSessionQueueArns"),
 //   	},
 //   	NotificationTarget: jsii.String("notificationTarget"),
 //   	RuleSetArn: jsii.String("ruleSetArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,7 +12,7 @@ package awsconfig
 //
 //   scopeProperty := &ScopeProperty{
 //   	ComplianceResourceId: jsii.String("complianceResourceId"),
-//   	ComplianceResourceTypes: []*string{
+//   	ComplianceResourceTypes: &[]*string{
 //   		jsii.String("complianceResourceTypes"),
 //   	},
 //   	TagKey: jsii.String("tagKey"),

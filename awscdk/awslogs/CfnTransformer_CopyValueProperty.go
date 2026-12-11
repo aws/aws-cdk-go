@@ -13,7 +13,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   copyValueProperty := &CopyValueProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&CopyValueEntryProperty{
 //   			Source: jsii.String("source"),
 //   			Target: jsii.String("target"),

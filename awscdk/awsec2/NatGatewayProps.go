@@ -13,7 +13,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   natGatewayProps := &NatGatewayProps{
-//   	EipAllocationIds: []*string{
+//   	EipAllocationIds: &[]*string{
 //   		jsii.String("eipAllocationIds"),
 //   	},
 //   	MaxDrainDuration: cdk.Duration_Minutes(jsii.Number(30)),

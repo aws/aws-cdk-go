@@ -7,7 +7,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   geospatialGradientColorProperty := &GeospatialGradientColorProperty{
-//   	StepColors: []interface{}{
+//   	StepColors: &[]interface{}{
 //   		&GeospatialGradientStepColorProperty{
 //   			Color: jsii.String("color"),
 //   			DataValue: jsii.Number(123),

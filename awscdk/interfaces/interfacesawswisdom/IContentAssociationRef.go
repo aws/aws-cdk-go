@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContentAssociation.
-// Experimental.
 type IContentAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContentAssociation resource.
-	// Experimental.
 	ContentAssociationRef() *ContentAssociationReference
 }
 

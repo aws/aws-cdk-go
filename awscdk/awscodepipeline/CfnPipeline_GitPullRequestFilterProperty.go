@@ -16,21 +16,21 @@ package awscodepipeline
 //
 //   gitPullRequestFilterProperty := &GitPullRequestFilterProperty{
 //   	Branches: &GitBranchFilterCriteriaProperty{
-//   		Excludes: []*string{
+//   		Excludes: &[]*string{
 //   			jsii.String("excludes"),
 //   		},
-//   		Includes: []*string{
+//   		Includes: &[]*string{
 //   			jsii.String("includes"),
 //   		},
 //   	},
-//   	Events: []*string{
+//   	Events: &[]*string{
 //   		jsii.String("events"),
 //   	},
 //   	FilePaths: &GitFilePathFilterCriteriaProperty{
-//   		Excludes: []*string{
+//   		Excludes: &[]*string{
 //   			jsii.String("excludes"),
 //   		},
-//   		Includes: []*string{
+//   		Includes: &[]*string{
 //   			jsii.String("includes"),
 //   		},
 //   	},

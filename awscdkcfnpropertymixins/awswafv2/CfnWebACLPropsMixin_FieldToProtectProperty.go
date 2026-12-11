@@ -11,7 +11,7 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   fieldToProtectProperty := &FieldToProtectProperty{
-//   	FieldKeys: []*string{
+//   	FieldKeys: &[]*string{
 //   		jsii.String("fieldKeys"),
 //   	},
 //   	FieldType: jsii.String("fieldType"),

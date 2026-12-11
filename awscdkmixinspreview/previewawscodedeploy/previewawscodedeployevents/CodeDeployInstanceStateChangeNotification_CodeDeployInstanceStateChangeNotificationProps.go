@@ -12,36 +12,36 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   codeDeployInstanceStateChangeNotificationProps := &CodeDeployInstanceStateChangeNotificationProps{
-//   	Application: []*string{
+//   	Application: &[]*string{
 //   		jsii.String("application"),
 //   	},
-//   	DeploymentGroup: []*string{
+//   	DeploymentGroup: &[]*string{
 //   		jsii.String("deploymentGroup"),
 //   	},
-//   	DeploymentId: []*string{
+//   	DeploymentId: &[]*string{
 //   		jsii.String("deploymentId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InstanceGroupId: []*string{
+//   	InstanceGroupId: &[]*string{
 //   		jsii.String("instanceGroupId"),
 //   	},
-//   	InstanceId: []*string{
+//   	InstanceId: &[]*string{
 //   		jsii.String("instanceId"),
 //   	},
-//   	Region: []*string{
+//   	Region: &[]*string{
 //   		jsii.String("region"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
 //   }

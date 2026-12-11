@@ -541,6 +541,14 @@ func init() {
 		reflect.TypeOf((*CfnConnector_AzureScopeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_securityhub.CfnConnector.GcpProviderConfigurationProperty",
+		reflect.TypeOf((*CfnConnector_GcpProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_securityhub.CfnConnector.GcpScopeConfigurationProperty",
+		reflect.TypeOf((*CfnConnector_GcpScopeConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_securityhub.CfnConnector.HealthIssueProperty",
 		reflect.TypeOf((*CfnConnector_HealthIssueProperty)(nil)).Elem(),
 	)
@@ -626,6 +634,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_securityhub.CfnConnectorV2.AzureScopeConfigurationProperty",
 		reflect.TypeOf((*CfnConnectorV2_AzureScopeConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_securityhub.CfnConnectorV2.GcpProviderConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorV2_GcpProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_securityhub.CfnConnectorV2.GcpScopeConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorV2_GcpScopeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_securityhub.CfnConnectorV2.HealthIssueProperty",

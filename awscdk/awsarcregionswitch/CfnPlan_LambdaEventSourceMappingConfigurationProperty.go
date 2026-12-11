@@ -10,11 +10,11 @@ package awsarcregionswitch
 //   	Action: jsii.String("action"),
 //   	RegionEventSourceMappings: map[string]interface{}{
 //   		"regionEventSourceMappingsKey": &EventSourceMappingProperty{
-//   			"arn": jsii.String("arn"),
+//   			Arn: jsii.String("arn"),
 //
 //   			// the properties below are optional
-//   			"crossAccountRole": jsii.String("crossAccountRole"),
-//   			"externalId": jsii.String("externalId"),
+//   			CrossAccountRole: jsii.String("crossAccountRole"),
+//   			ExternalId: jsii.String("externalId"),
 //   		},
 //   	},
 //

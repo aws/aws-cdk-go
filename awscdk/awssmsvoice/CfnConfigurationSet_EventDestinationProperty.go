@@ -13,7 +13,7 @@ package awssmsvoice
 //   eventDestinationProperty := &EventDestinationProperty{
 //   	Enabled: jsii.Boolean(false),
 //   	EventDestinationName: jsii.String("eventDestinationName"),
-//   	MatchingEventTypes: []*string{
+//   	MatchingEventTypes: &[]*string{
 //   		jsii.String("matchingEventTypes"),
 //   	},
 //

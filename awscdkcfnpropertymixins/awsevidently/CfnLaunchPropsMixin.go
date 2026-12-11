@@ -31,7 +31,7 @@ import (
 //   		Reason: jsii.String("reason"),
 //   		Status: jsii.String("status"),
 //   	},
-//   	Groups: []interface{}{
+//   	Groups: &[]interface{}{
 //   		&LaunchGroupObjectProperty{
 //   			Description: jsii.String("description"),
 //   			Feature: jsii.String("feature"),
@@ -39,7 +39,7 @@ import (
 //   			Variation: jsii.String("variation"),
 //   		},
 //   	},
-//   	MetricMonitors: []interface{}{
+//   	MetricMonitors: &[]interface{}{
 //   		&MetricDefinitionObjectProperty{
 //   			EntityIdKey: jsii.String("entityIdKey"),
 //   			EventPattern: jsii.String("eventPattern"),
@@ -51,19 +51,19 @@ import (
 //   	Name: jsii.String("name"),
 //   	Project: jsii.String("project"),
 //   	RandomizationSalt: jsii.String("randomizationSalt"),
-//   	ScheduledSplitsConfig: []interface{}{
+//   	ScheduledSplitsConfig: &[]interface{}{
 //   		&StepConfigProperty{
-//   			GroupWeights: []interface{}{
+//   			GroupWeights: &[]interface{}{
 //   				&GroupToWeightProperty{
 //   					GroupName: jsii.String("groupName"),
 //   					SplitWeight: jsii.Number(123),
 //   				},
 //   			},
-//   			SegmentOverrides: []interface{}{
+//   			SegmentOverrides: &[]interface{}{
 //   				&SegmentOverrideProperty{
 //   					EvaluationOrder: jsii.Number(123),
 //   					Segment: jsii.String("segment"),
-//   					Weights: []interface{}{
+//   					Weights: &[]interface{}{
 //   						&GroupToWeightProperty{
 //   							GroupName: jsii.String("groupName"),
 //   							SplitWeight: jsii.Number(123),
@@ -74,7 +74,7 @@ import (
 //   			StartTime: jsii.String("startTime"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

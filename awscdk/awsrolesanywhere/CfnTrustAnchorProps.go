@@ -24,7 +24,7 @@ import (
 //   	// the properties below are optional
 //   	CrlDpRevocationEnabled: jsii.Boolean(false),
 //   	Enabled: jsii.Boolean(false),
-//   	NotificationSettings: []interface{}{
+//   	NotificationSettings: &[]interface{}{
 //   		&NotificationSettingProperty{
 //   			Enabled: jsii.Boolean(false),
 //   			Event: jsii.String("event"),
@@ -34,7 +34,7 @@ import (
 //   			Threshold: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

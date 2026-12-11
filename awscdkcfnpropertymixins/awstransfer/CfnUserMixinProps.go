@@ -13,7 +13,7 @@ import (
 //
 //   cfnUserMixinProps := &CfnUserMixinProps{
 //   	HomeDirectory: jsii.String("homeDirectory"),
-//   	HomeDirectoryMappings: []interface{}{
+//   	HomeDirectoryMappings: &[]interface{}{
 //   		&HomeDirectoryMapEntryProperty{
 //   			Entry: jsii.String("entry"),
 //   			Target: jsii.String("target"),
@@ -24,17 +24,17 @@ import (
 //   	Policy: jsii.String("policy"),
 //   	PosixProfile: &PosixProfileProperty{
 //   		Gid: jsii.Number(123),
-//   		SecondaryGids: []interface{}{
+//   		SecondaryGids: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		Uid: jsii.Number(123),
 //   	},
 //   	Role: jsii.String("role"),
 //   	ServerId: jsii.String("serverId"),
-//   	SshPublicKeys: []*string{
+//   	SshPublicKeys: &[]*string{
 //   		jsii.String("sshPublicKeys"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

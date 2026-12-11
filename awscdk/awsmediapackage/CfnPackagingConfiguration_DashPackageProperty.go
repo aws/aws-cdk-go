@@ -9,7 +9,7 @@ package awsmediapackage
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dashPackageProperty := &DashPackageProperty{
-//   	DashManifests: []interface{}{
+//   	DashManifests: &[]interface{}{
 //   		&DashManifestProperty{
 //   			ManifestLayout: jsii.String("manifestLayout"),
 //   			ManifestName: jsii.String("manifestName"),
@@ -28,7 +28,7 @@ package awsmediapackage
 //   	Encryption: &DashEncryptionProperty{
 //   		SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),
@@ -42,7 +42,7 @@ package awsmediapackage
 //   	},
 //   	IncludeEncoderConfigurationInSegments: jsii.Boolean(false),
 //   	IncludeIframeOnlyStream: jsii.Boolean(false),
-//   	PeriodTriggers: []*string{
+//   	PeriodTriggers: &[]*string{
 //   		jsii.String("periodTriggers"),
 //   	},
 //   	SegmentDurationSeconds: jsii.Number(123),

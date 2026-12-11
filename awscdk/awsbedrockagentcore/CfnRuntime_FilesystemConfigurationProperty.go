@@ -17,6 +17,15 @@ package awsbedrockagentcore
 //   		AccessPointArn: jsii.String("accessPointArn"),
 //   		MountPath: jsii.String("mountPath"),
 //   	},
+//   	S3BucketMount: &S3BucketMountConfigurationProperty{
+//   		Bucket: jsii.String("bucket"),
+//   		MountPath: jsii.String("mountPath"),
+//
+//   		// the properties below are optional
+//   		Prefix: jsii.String("prefix"),
+//   		S3BucketOwner: jsii.String("s3BucketOwner"),
+//   		S3BucketRegion: jsii.String("s3BucketRegion"),
+//   	},
 //   	S3FilesAccessPoint: &S3FilesAccessPointConfigurationProperty{
 //   		AccessPointArn: jsii.String("accessPointArn"),
 //   		MountPath: jsii.String("mountPath"),
@@ -37,6 +46,10 @@ type CfnRuntime_FilesystemConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-filesystemconfiguration.html#cfn-bedrockagentcore-runtime-filesystemconfiguration-efsaccesspoint
 	//
 	EfsAccessPoint interface{} `field:"optional" json:"efsAccessPoint" yaml:"efsAccessPoint"`
+	// Configuration for mounting an S3 bucket into the session with Mountpoint for Amazon S3.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-filesystemconfiguration.html#cfn-bedrockagentcore-runtime-filesystemconfiguration-s3bucketmount
+	//
+	S3BucketMount interface{} `field:"optional" json:"s3BucketMount" yaml:"s3BucketMount"`
 	// Configuration for S3 Files access point filesystem.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-filesystemconfiguration.html#cfn-bedrockagentcore-runtime-filesystemconfiguration-s3filesaccesspoint
 	//

@@ -9,7 +9,7 @@ package cloudassemblyschema
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fileSource := &FileSource{
-//   	Executable: []*string{
+//   	Executable: &[]*string{
 //   		jsii.String("executable"),
 //   	},
 //   	Packaging: awscdk.Cloud_assembly_schema.FileAssetPackaging_FILE,

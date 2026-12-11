@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnIPv4PoolPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnIPv4PoolPropsMixin(&CfnIPv4PoolMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

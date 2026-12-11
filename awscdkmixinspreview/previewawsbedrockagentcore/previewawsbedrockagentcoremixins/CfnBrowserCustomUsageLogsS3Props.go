@@ -15,7 +15,7 @@ import (
 //   cfnBrowserCustomUsageLogsS3Props := &CfnBrowserCustomUsageLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnBrowserCustomUsageLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnBrowserCustomUsageLogsRecordFields{
+//   	RecordFields: &[]CfnBrowserCustomUsageLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnBrowserCustomUsageLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

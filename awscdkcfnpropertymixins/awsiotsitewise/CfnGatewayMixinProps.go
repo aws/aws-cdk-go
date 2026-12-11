@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnGatewayMixinProps := &CfnGatewayMixinProps{
-//   	GatewayCapabilitySummaries: []interface{}{
+//   	GatewayCapabilitySummaries: &[]interface{}{
 //   		&GatewayCapabilitySummaryProperty{
 //   			CapabilityConfiguration: jsii.String("capabilityConfiguration"),
 //   			CapabilityNamespace: jsii.String("capabilityNamespace"),
@@ -32,7 +32,7 @@ import (
 //   		},
 //   	},
 //   	GatewayVersion: jsii.String("gatewayVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

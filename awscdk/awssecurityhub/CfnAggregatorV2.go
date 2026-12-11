@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAggregatorV2 := awscdk.Aws_securityhub.NewCfnAggregatorV2(this, jsii.String("MyCfnAggregatorV2"), &CfnAggregatorV2Props{
-//   	LinkedRegions: []*string{
+//   	LinkedRegions: &[]*string{
 //   		jsii.String("linkedRegions"),
 //   	},
 //   	RegionLinkingMode: jsii.String("regionLinkingMode"),

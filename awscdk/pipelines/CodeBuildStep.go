@@ -29,7 +29,7 @@ import (
 //   		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 //   			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 //   		}),
-//   		Commands: []*string{
+//   		Commands: &[]*string{
 //   			jsii.String("npm ci"),
 //   			jsii.String("npm run build"),
 //   			jsii.String("npx cdk synth"),
@@ -41,9 +41,9 @@ import (
 //   })
 //
 //   pipeline.AddWave(jsii.String("MyWave"), &WaveOptions{
-//   	Post: []Step{
+//   	Post: &[]Step{
 //   		pipelines.NewCodeBuildStep(jsii.String("RunApproval"), &CodeBuildStepProps{
-//   			Commands: []*string{
+//   			Commands: &[]*string{
 //   				jsii.String("command-from-image"),
 //   			},
 //   			BuildEnvironment: &BuildEnvironment{
@@ -206,7 +206,7 @@ type CodeBuildStep interface {
 	//
 	//
 	//   step1 := pipelines.NewCodeBuildStep(jsii.String("Step1"), &CodeBuildStepProps{
-	//   	Commands: []*string{
+	//   	Commands: &[]*string{
 	//   		jsii.String("export MY_VAR=hello"),
 	//   	},
 	//   })
@@ -215,7 +215,7 @@ type CodeBuildStep interface {
 	//   	Env: map[string]*string{
 	//   		"IMPORTED_VAR": step1.exportedVariable(jsii.String("MY_VAR")),
 	//   	},
-	//   	Commands: []*string{
+	//   	Commands: &[]*string{
 	//   		jsii.String("echo $IMPORTED_VAR"),
 	//   	},
 	//   })

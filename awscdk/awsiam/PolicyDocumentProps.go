@@ -4,30 +4,37 @@ package awsiam
 // Properties for a new PolicyDocument.
 //
 // Example:
-//   topic := sns.NewTopic(this, jsii.String("Topic"))
-//   policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
-//   	AssignSids: jsii.Boolean(true),
-//   	Statements: []PolicyStatement{
+//   streamPolicy := iam.NewPolicyDocument(&PolicyDocumentProps{
+//   	Statements: &[]PolicyStatement{
 //   		iam.NewPolicyStatement(&PolicyStatementProps{
-//   			Actions: []*string{
-//   				jsii.String("sns:Publish"),
+//   			Actions: &[]*string{
+//   				jsii.String("dynamodb:DescribeStream"),
+//   				jsii.String("dynamodb:GetRecords"),
+//   				jsii.String("dynamodb:GetShardIterator"),
 //   			},
-//   			Principals: []IPrincipal{
-//   				iam.NewServicePrincipal(jsii.String("s3.amazonaws.com")),
+//   			Principals: &[]IPrincipal{
+//   				iam.NewAccountRootPrincipal(),
 //   			},
-//   			Resources: []*string{
-//   				topic.topicArn,
+//   			Resources: &[]*string{
+//   				jsii.String("*"),
 //   			},
 //   		}),
 //   	},
 //   })
 //
-//   topicPolicy := sns.NewTopicPolicy(this, jsii.String("Policy"), &TopicPolicyProps{
-//   	Topics: []ITopic{
-//   		topic,
+//   dynamodb.NewTableV2(this, jsii.String("GlobalTable"), &TablePropsV2{
+//   	PartitionKey: &Attribute{
+//   		Name: jsii.String("pk"),
+//   		Type: dynamodb.AttributeType_STRING,
 //   	},
-//   	PolicyDocument: PolicyDocument,
-//   	EnforceSSL: jsii.Boolean(true),
+//   	DynamoStream: dynamodb.StreamViewType_NEW_AND_OLD_IMAGES,
+//   	StreamResourcePolicy: streamPolicy,
+//   	Replicas: &[]ReplicaTableProps{
+//   		&ReplicaTableProps{
+//   			Region: jsii.String("us-west-2"),
+//   			StreamResourcePolicy: streamPolicy,
+//   		},
+//   	},
 //   })
 //
 type PolicyDocumentProps struct {

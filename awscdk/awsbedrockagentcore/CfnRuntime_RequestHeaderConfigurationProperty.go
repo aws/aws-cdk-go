@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   requestHeaderConfigurationProperty := &RequestHeaderConfigurationProperty{
-//   	RequestHeaderAllowlist: []*string{
+//   	RequestHeaderAllowlist: &[]*string{
 //   		jsii.String("requestHeaderAllowlist"),
 //   	},
 //   }

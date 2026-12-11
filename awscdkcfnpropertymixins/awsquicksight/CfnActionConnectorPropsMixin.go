@@ -70,15 +70,15 @@ import (
 //   	AwsAccountId: jsii.String("awsAccountId"),
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

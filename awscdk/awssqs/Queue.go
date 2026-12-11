@@ -30,7 +30,7 @@ import (
 //   rule.AddTarget(targets.NewRedshiftQuery(workgroup.attrWorkgroupWorkgroupArn, &RedshiftQueryProps{
 //   	Database: jsii.String("dev"),
 //   	DeadLetterQueue: dlq,
-//   	Sql: []*string{
+//   	Sql: &[]*string{
 //   		jsii.String("SELECT * FROM foo"),
 //   		jsii.String("SELECT * FROM baz"),
 //   	},

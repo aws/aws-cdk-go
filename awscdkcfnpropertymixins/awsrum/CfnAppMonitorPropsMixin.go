@@ -28,23 +28,23 @@ import (
 //   	AppMonitorConfiguration: &AppMonitorConfigurationProperty{
 //   		AllowCookies: jsii.Boolean(false),
 //   		EnableXRay: jsii.Boolean(false),
-//   		ExcludedPages: []*string{
+//   		ExcludedPages: &[]*string{
 //   			jsii.String("excludedPages"),
 //   		},
-//   		FavoritePages: []*string{
+//   		FavoritePages: &[]*string{
 //   			jsii.String("favoritePages"),
 //   		},
 //   		GuestRoleArn: jsii.String("guestRoleArn"),
 //   		IdentityPoolId: jsii.String("identityPoolId"),
-//   		IncludedPages: []*string{
+//   		IncludedPages: &[]*string{
 //   			jsii.String("includedPages"),
 //   		},
-//   		MetricDestinations: []interface{}{
+//   		MetricDestinations: &[]interface{}{
 //   			&MetricDestinationProperty{
 //   				Destination: jsii.String("destination"),
 //   				DestinationArn: jsii.String("destinationArn"),
 //   				IamRoleArn: jsii.String("iamRoleArn"),
-//   				MetricDefinitions: []interface{}{
+//   				MetricDefinitions: &[]interface{}{
 //   					&MetricDefinitionProperty{
 //   						DimensionKeys: map[string]*string{
 //   							"dimensionKeysKey": jsii.String("dimensionKeys"),
@@ -59,7 +59,7 @@ import (
 //   			},
 //   		},
 //   		SessionSampleRate: jsii.Number(123),
-//   		Telemetries: []*string{
+//   		Telemetries: &[]*string{
 //   			jsii.String("telemetries"),
 //   		},
 //   	},
@@ -74,7 +74,7 @@ import (
 //   		},
 //   	},
 //   	Domain: jsii.String("domain"),
-//   	DomainList: []*string{
+//   	DomainList: &[]*string{
 //   		jsii.String("domainList"),
 //   	},
 //   	Name: jsii.String("name"),
@@ -83,7 +83,7 @@ import (
 //   		PolicyDocument: jsii.String("policyDocument"),
 //   		PolicyRevisionId: jsii.String("policyRevisionId"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

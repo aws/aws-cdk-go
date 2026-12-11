@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocationFSxWindows.
-// Experimental.
 type ILocationFSxWindowsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocationFSxWindows resource.
-	// Experimental.
 	LocationFSxWindowsRef() *LocationFSxWindowsReference
 }
 

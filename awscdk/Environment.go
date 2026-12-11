@@ -23,7 +23,7 @@ package awscdk
 //   	DefaultBehavior: &BehaviorOptions{
 //   		Origin: origins.NewHttpOrigin(jsii.String("example.com")),
 //   	},
-//   	DomainNames: []*string{
+//   	DomainNames: &[]*string{
 //   		jsii.String("dev.example.com"),
 //   	},
 //   	Certificate: cert,

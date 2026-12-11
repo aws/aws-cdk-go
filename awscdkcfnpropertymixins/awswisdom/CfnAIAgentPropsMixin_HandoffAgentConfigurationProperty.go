@@ -14,7 +14,7 @@ package awswisdom
 //   	AudioStreamingEnabled: jsii.Boolean(false),
 //   	ImmediateHandoff: jsii.Boolean(false),
 //   	Instruction: &MultiAgentInstructionProperty{
-//   		Examples: []*string{
+//   		Examples: &[]*string{
 //   			jsii.String("examples"),
 //   		},
 //   		Instruction: jsii.String("instruction"),

@@ -26,7 +26,7 @@ import (
 //
 //   cfnRegexPatternSetPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnRegexPatternSetPropsMixin(&CfnRegexPatternSetMixinProps{
 //   	Name: jsii.String("name"),
-//   	RegexPatternStrings: []*string{
+//   	RegexPatternStrings: &[]*string{
 //   		jsii.String("regexPatternStrings"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

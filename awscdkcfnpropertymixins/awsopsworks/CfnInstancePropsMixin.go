@@ -26,7 +26,7 @@ import (
 //   	Architecture: jsii.String("architecture"),
 //   	AutoScalingType: jsii.String("autoScalingType"),
 //   	AvailabilityZone: jsii.String("availabilityZone"),
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EbsBlockDeviceProperty{
@@ -41,13 +41,13 @@ import (
 //   		},
 //   	},
 //   	EbsOptimized: jsii.Boolean(false),
-//   	ElasticIps: []*string{
+//   	ElasticIps: &[]*string{
 //   		jsii.String("elasticIps"),
 //   	},
 //   	Hostname: jsii.String("hostname"),
 //   	InstallUpdatesOnBoot: jsii.Boolean(false),
 //   	InstanceType: jsii.String("instanceType"),
-//   	LayerIds: []*string{
+//   	LayerIds: &[]*string{
 //   		jsii.String("layerIds"),
 //   	},
 //   	Os: jsii.String("os"),
@@ -80,7 +80,7 @@ import (
 //   		},
 //   	},
 //   	VirtualizationType: jsii.String("virtualizationType"),
-//   	Volumes: []*string{
+//   	Volumes: &[]*string{
 //   		jsii.String("volumes"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

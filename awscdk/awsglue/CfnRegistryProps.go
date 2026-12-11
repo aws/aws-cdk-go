@@ -35,7 +35,7 @@ import (
 //   	SchemaRegistryConfig: awscdk.NewGlueSchemaRegistry(&GlueSchemaRegistryProps{
 //   		SchemaRegistry: glueRegistry,
 //   		EventRecordFormat: lambda.EventRecordFormat_JSON(),
-//   		SchemaValidationConfigs: []KafkaSchemaValidationConfig{
+//   		SchemaValidationConfigs: &[]KafkaSchemaValidationConfig{
 //   			&KafkaSchemaValidationConfig{
 //   				Attribute: lambda.KafkaSchemaValidationAttribute_KEY(),
 //   			},

@@ -18,7 +18,7 @@ package awskendra
 //   		Freshness: jsii.Boolean(false),
 //   		Importance: jsii.Number(123),
 //   		RankOrder: jsii.String("rankOrder"),
-//   		ValueImportanceItems: []interface{}{
+//   		ValueImportanceItems: &[]interface{}{
 //   			&ValueImportanceItemProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.Number(123),

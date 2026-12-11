@@ -9,7 +9,7 @@ package awsapigatewayv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   responseParameterMapProperty := &ResponseParameterMapProperty{
-//   	ResponseParameters: []interface{}{
+//   	ResponseParameters: &[]interface{}{
 //   		&ResponseParameterProperty{
 //   			Destination: jsii.String("destination"),
 //   			Source: jsii.String("source"),

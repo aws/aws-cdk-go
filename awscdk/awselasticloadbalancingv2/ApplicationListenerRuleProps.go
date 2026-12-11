@@ -19,10 +19,10 @@ package awselasticloadbalancingv2
 //
 //   	// the properties below are optional
 //   	Action: listenerAction,
-//   	Conditions: []ListenerCondition{
+//   	Conditions: &[]ListenerCondition{
 //   		listenerCondition,
 //   	},
-//   	TargetGroups: []IApplicationTargetGroup{
+//   	TargetGroups: &[]IApplicationTargetGroup{
 //   		applicationTargetGroup,
 //   	},
 //   }

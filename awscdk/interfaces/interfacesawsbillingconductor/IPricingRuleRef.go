@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PricingRule.
-// Experimental.
 type IPricingRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PricingRule resource.
-	// Experimental.
 	PricingRuleRef() *PricingRuleReference
 }
 

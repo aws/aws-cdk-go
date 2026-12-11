@@ -21,17 +21,17 @@ package awsmediapackage
 //   			},
 //   			ResourceId: jsii.String("resourceId"),
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),
 //   		},
 //   	},
-//   	HlsManifests: []interface{}{
+//   	HlsManifests: &[]interface{}{
 //   		&HlsManifestProperty{
 //   			AdMarkers: jsii.String("adMarkers"),
 //   			AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   			AdTriggers: []*string{
+//   			AdTriggers: &[]*string{
 //   				jsii.String("adTriggers"),
 //   			},
 //   			Id: jsii.String("id"),

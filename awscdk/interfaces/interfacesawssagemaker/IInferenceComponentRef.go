@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InferenceComponent.
-// Experimental.
 type IInferenceComponentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InferenceComponent resource.
-	// Experimental.
 	InferenceComponentRef() *InferenceComponentReference
 }
 

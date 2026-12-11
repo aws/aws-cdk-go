@@ -25,7 +25,7 @@ import (
 //   cfnVirtualGateway := awscdk.Aws_appmesh.NewCfnVirtualGateway(this, jsii.String("MyCfnVirtualGateway"), &CfnVirtualGatewayProps{
 //   	MeshName: jsii.String("meshName"),
 //   	Spec: &VirtualGatewaySpecProperty{
-//   		Listeners: []interface{}{
+//   		Listeners: &[]interface{}{
 //   			&VirtualGatewayListenerProperty{
 //   				PortMapping: &VirtualGatewayPortMappingProperty{
 //   					Port: jsii.Number(123),
@@ -87,7 +87,7 @@ import (
 //   						// the properties below are optional
 //   						SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   							Match: &SubjectAlternativeNameMatchersProperty{
-//   								Exact: []*string{
+//   								Exact: &[]*string{
 //   									jsii.String("exact"),
 //   								},
 //   							},
@@ -104,7 +104,7 @@ import (
 //   					Validation: &VirtualGatewayTlsValidationContextProperty{
 //   						Trust: &VirtualGatewayTlsValidationContextTrustProperty{
 //   							Acm: &VirtualGatewayTlsValidationContextAcmTrustProperty{
-//   								CertificateAuthorityArns: []*string{
+//   								CertificateAuthorityArns: &[]*string{
 //   									jsii.String("certificateAuthorityArns"),
 //   								},
 //   							},
@@ -119,7 +119,7 @@ import (
 //   						// the properties below are optional
 //   						SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   							Match: &SubjectAlternativeNameMatchersProperty{
-//   								Exact: []*string{
+//   								Exact: &[]*string{
 //   									jsii.String("exact"),
 //   								},
 //   							},
@@ -137,7 +137,7 @@ import (
 //   						},
 //   					},
 //   					Enforce: jsii.Boolean(false),
-//   					Ports: []interface{}{
+//   					Ports: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   				},
@@ -150,7 +150,7 @@ import (
 //
 //   					// the properties below are optional
 //   					Format: &LoggingFormatProperty{
-//   						Json: []interface{}{
+//   						Json: &[]interface{}{
 //   							&JsonFormatRefProperty{
 //   								Key: jsii.String("key"),
 //   								Value: jsii.String("value"),
@@ -165,7 +165,7 @@ import (
 //
 //   	// the properties below are optional
 //   	MeshOwner: jsii.String("meshOwner"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

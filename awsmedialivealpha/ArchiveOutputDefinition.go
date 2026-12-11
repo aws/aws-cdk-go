@@ -12,7 +12,7 @@ package awsmedialivealpha
 //   var encodeConfiguration EncodeConfiguration
 //
 //   archiveOutputDefinition := &ArchiveOutputDefinition{
-//   	Encodes: []EncodeConfiguration{
+//   	Encodes: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	OutputName: jsii.String("outputName"),

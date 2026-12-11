@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransactionSearchConfig.
-// Experimental.
 type ITransactionSearchConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransactionSearchConfig resource.
-	// Experimental.
 	TransactionSearchConfigRef() *TransactionSearchConfigReference
 }
 

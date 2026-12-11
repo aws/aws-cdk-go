@@ -19,7 +19,7 @@ import (
 //   	KmsEncrypted: jsii.Boolean(false),
 //   	KmsKey: jsii.String("kmsKey"),
 //   	PoolId: jsii.String("poolId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

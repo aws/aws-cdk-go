@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AlarmMuteRule.
-// Experimental.
 type IAlarmMuteRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AlarmMuteRule resource.
-	// Experimental.
 	AlarmMuteRuleRef() *AlarmMuteRuleReference
 }
 

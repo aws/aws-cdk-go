@@ -33,7 +33,7 @@ import (
 //   var policyStatement PolicyStatement
 //
 //   resourcePolicy := awscdk.Aws_logs.NewResourcePolicy(this, jsii.String("MyResourcePolicy"), &ResourcePolicyProps{
-//   	PolicyStatements: []PolicyStatement{
+//   	PolicyStatements: &[]PolicyStatement{
 //   		policyStatement,
 //   	},
 //   	ResourcePolicyName: jsii.String("resourcePolicyName"),

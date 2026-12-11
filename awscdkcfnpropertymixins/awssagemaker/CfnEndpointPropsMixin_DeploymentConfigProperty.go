@@ -10,7 +10,7 @@ package awssagemaker
 //
 //   deploymentConfigProperty := &DeploymentConfigProperty{
 //   	AutoRollbackConfiguration: &AutoRollbackConfigProperty{
-//   		Alarms: []interface{}{
+//   		Alarms: &[]interface{}{
 //   			&AlarmProperty{
 //   				AlarmName: jsii.String("alarmName"),
 //   			},

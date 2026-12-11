@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TLSInspectionConfiguration.
-// Experimental.
 type ITLSInspectionConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TLSInspectionConfiguration resource.
-	// Experimental.
 	TlsInspectionConfigurationRef() *TLSInspectionConfigurationReference
 }
 

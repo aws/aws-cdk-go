@@ -14,10 +14,10 @@ package awsbedrock
 //
 //   	// the properties below are optional
 //   	ModelEnforcement: &ModelEnforcementProperty{
-//   		ExcludedModels: []*string{
+//   		ExcludedModels: &[]*string{
 //   			jsii.String("excludedModels"),
 //   		},
-//   		IncludedModels: []*string{
+//   		IncludedModels: &[]*string{
 //   			jsii.String("includedModels"),
 //   		},
 //   	},

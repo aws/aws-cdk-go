@@ -26,13 +26,13 @@ import (
 //
 //   cfnProtectionGroupPropsMixin := awscdkcfnpropertymixins.Aws_shield.NewCfnProtectionGroupPropsMixin(&CfnProtectionGroupMixinProps{
 //   	Aggregation: jsii.String("aggregation"),
-//   	Members: []*string{
+//   	Members: &[]*string{
 //   		jsii.String("members"),
 //   	},
 //   	Pattern: jsii.String("pattern"),
 //   	ProtectionGroupId: jsii.String("protectionGroupId"),
 //   	ResourceType: jsii.String("resourceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

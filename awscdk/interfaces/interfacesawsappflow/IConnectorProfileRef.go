@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConnectorProfile.
-// Experimental.
 type IConnectorProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConnectorProfile resource.
-	// Experimental.
 	ConnectorProfileRef() *ConnectorProfileReference
 }
 

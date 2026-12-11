@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayMulticastGroupMember.
-// Experimental.
 type ITransitGatewayMulticastGroupMemberRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayMulticastGroupMember resource.
-	// Experimental.
 	TransitGatewayMulticastGroupMemberRef() *TransitGatewayMulticastGroupMemberReference
 }
 

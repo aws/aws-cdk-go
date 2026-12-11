@@ -45,12 +45,12 @@ import (
 //   	VirtualCluster: virtualClusterInput,
 //
 //   	// the properties below are optional
-//   	ApplicationConfig: []ApplicationConfiguration{
+//   	ApplicationConfig: &[]ApplicationConfiguration{
 //   		&ApplicationConfiguration{
 //   			Classification: classification,
 //
 //   			// the properties below are optional
-//   			NestedConfig: []ApplicationConfiguration{
+//   			NestedConfig: &[]ApplicationConfiguration{
 //   				applicationConfiguration_,
 //   			},
 //   			Properties: map[string]*string{

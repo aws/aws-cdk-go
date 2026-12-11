@@ -9,10 +9,10 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   outputDataConfig := &OutputDataConfig{
-//   	RemoveJobNameFromS3OutputPath: []*string{
+//   	RemoveJobNameFromS3OutputPath: &[]*string{
 //   		jsii.String("removeJobNameFromS3OutputPath"),
 //   	},
-//   	S3OutputPath: []*string{
+//   	S3OutputPath: &[]*string{
 //   		jsii.String("s3OutputPath"),
 //   	},
 //   }

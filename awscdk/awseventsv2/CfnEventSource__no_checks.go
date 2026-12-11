@@ -108,6 +108,10 @@ func (j *jsiiProxy_CfnEventSource) validateSetConfigurationParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_CfnEventSource) validateSetDetailsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnEventSource) validateSetEventBusArnParameters(val *string) error {
 	return nil
 }

@@ -18,13 +18,13 @@ package awscdk
 //   		// the properties below are optional
 //   		Preferences: &CfnAutoScalingInstanceRefreshPreferences{
 //   			AlarmSpecification: &CfnAutoScalingInstanceRefreshAlarmSpecification{
-//   				Alarms: []*string{
+//   				Alarms: &[]*string{
 //   					jsii.String("alarms"),
 //   				},
 //   			},
 //   			BakeTime: jsii.Number(123),
 //   			CheckpointDelay: jsii.Number(123),
-//   			CheckpointPercentages: []*f64{
+//   			CheckpointPercentages: &[]*f64{
 //   				jsii.Number(123),
 //   			},
 //   			InstanceWarmup: jsii.Number(123),
@@ -44,7 +44,7 @@ package awscdk
 //   		MinInstancesInService: jsii.Number(123),
 //   		MinSuccessfulInstancesPercent: jsii.Number(123),
 //   		PauseTime: jsii.String("pauseTime"),
-//   		SuspendProcesses: []*string{
+//   		SuspendProcesses: &[]*string{
 //   			jsii.String("suspendProcesses"),
 //   		},
 //   		WaitOnResourceSignals: jsii.Boolean(false),

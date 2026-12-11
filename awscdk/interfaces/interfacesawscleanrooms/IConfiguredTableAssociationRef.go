@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfiguredTableAssociation.
-// Experimental.
 type IConfiguredTableAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfiguredTableAssociation resource.
-	// Experimental.
 	ConfiguredTableAssociationRef() *ConfiguredTableAssociationReference
 }
 

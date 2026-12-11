@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BackupPlan.
-// Experimental.
 type IBackupPlanRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BackupPlan resource.
-	// Experimental.
 	BackupPlanRef() *BackupPlanReference
 }
 

@@ -100,10 +100,10 @@ import (
 //
 //   		// the properties below are optional
 //   		BundlingFileAccess: cdk.BundlingFileAccess_VOLUME_COPY,
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
-//   		Entrypoint: []*string{
+//   		Entrypoint: &[]*string{
 //   			jsii.String("entrypoint"),
 //   		},
 //   		Environment: map[string]*string{
@@ -115,7 +115,7 @@ import (
 //   		Platform: jsii.String("platform"),
 //   		SecurityOpt: jsii.String("securityOpt"),
 //   		User: jsii.String("user"),
-//   		Volumes: []DockerVolume{
+//   		Volumes: &[]DockerVolume{
 //   			&DockerVolume{
 //   				ContainerPath: jsii.String("containerPath"),
 //   				HostPath: jsii.String("hostPath"),
@@ -124,12 +124,12 @@ import (
 //   				Consistency: cdk.DockerVolumeConsistency_CONSISTENT,
 //   			},
 //   		},
-//   		VolumesFrom: []*string{
+//   		VolumesFrom: &[]*string{
 //   			jsii.String("volumesFrom"),
 //   		},
 //   		WorkingDirectory: jsii.String("workingDirectory"),
 //   	},
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
 //   	ExtraHash: jsii.String("extraHash"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BrowserProfile.
-// Experimental.
 type IBrowserProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BrowserProfile resource.
-	// Experimental.
 	BrowserProfileRef() *BrowserProfileReference
 }
 

@@ -10,7 +10,7 @@ package awsglue
 //
 //   cfnIdentityCenterConfigurationMixinProps := &CfnIdentityCenterConfigurationMixinProps{
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   	UserBackgroundSessionsEnabled: jsii.Boolean(false),

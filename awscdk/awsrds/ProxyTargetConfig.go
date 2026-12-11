@@ -15,10 +15,10 @@ package awsrds
 //   	EngineFamily: jsii.String("engineFamily"),
 //
 //   	// the properties below are optional
-//   	DbClusters: []IDatabaseCluster{
+//   	DbClusters: &[]IDatabaseCluster{
 //   		databaseCluster,
 //   	},
-//   	DbInstances: []IDatabaseInstance{
+//   	DbInstances: &[]IDatabaseInstance{
 //   		databaseInstance,
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VdmAttributes.
-// Experimental.
 type IVdmAttributesRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VdmAttributes resource.
-	// Experimental.
 	VdmAttributesRef() *VdmAttributesReference
 }
 

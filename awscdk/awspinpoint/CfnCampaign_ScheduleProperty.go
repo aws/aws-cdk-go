@@ -18,7 +18,7 @@ package awspinpoint
 //   			Attributes: attributes,
 //   			EventType: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

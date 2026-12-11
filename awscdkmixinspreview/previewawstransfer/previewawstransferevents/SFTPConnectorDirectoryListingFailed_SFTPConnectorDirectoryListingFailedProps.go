@@ -12,42 +12,42 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sFTPConnectorDirectoryListingFailedProps := &SFTPConnectorDirectoryListingFailedProps{
-//   	ConnectorId: []*string{
+//   	ConnectorId: &[]*string{
 //   		jsii.String("connectorId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FailureCode: []*string{
+//   	FailureCode: &[]*string{
 //   		jsii.String("failureCode"),
 //   	},
-//   	FailureMessage: []*string{
+//   	FailureMessage: &[]*string{
 //   		jsii.String("failureMessage"),
 //   	},
-//   	ListingId: []*string{
+//   	ListingId: &[]*string{
 //   		jsii.String("listingId"),
 //   	},
-//   	MaxItems: []*string{
+//   	MaxItems: &[]*string{
 //   		jsii.String("maxItems"),
 //   	},
-//   	OutputDirectoryPath: []*string{
+//   	OutputDirectoryPath: &[]*string{
 //   		jsii.String("outputDirectoryPath"),
 //   	},
-//   	RemoteDirectoryPath: []*string{
+//   	RemoteDirectoryPath: &[]*string{
 //   		jsii.String("remoteDirectoryPath"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	Url: []*string{
+//   	Url: &[]*string{
 //   		jsii.String("url"),
 //   	},
 //   }

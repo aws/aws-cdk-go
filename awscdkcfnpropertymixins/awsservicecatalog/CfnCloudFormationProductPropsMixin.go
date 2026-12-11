@@ -28,7 +28,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	Owner: jsii.String("owner"),
 //   	ProductType: jsii.String("productType"),
-//   	ProvisioningArtifactParameters: []interface{}{
+//   	ProvisioningArtifactParameters: &[]interface{}{
 //   		&ProvisioningArtifactPropertiesProperty{
 //   			Description: jsii.String("description"),
 //   			DisableTemplateValidation: jsii.Boolean(false),
@@ -52,7 +52,7 @@ import (
 //   	SupportDescription: jsii.String("supportDescription"),
 //   	SupportEmail: jsii.String("supportEmail"),
 //   	SupportUrl: jsii.String("supportUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

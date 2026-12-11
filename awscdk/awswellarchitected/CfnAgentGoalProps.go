@@ -9,7 +9,7 @@ package awswellarchitected
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAgentGoalProps := &CfnAgentGoalProps{
-//   	Pillars: []*string{
+//   	Pillars: &[]*string{
 //   		jsii.String("pillars"),
 //   	},
 //   	ProfileArn: jsii.String("profileArn"),

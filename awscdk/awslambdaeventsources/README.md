@@ -92,11 +92,11 @@ var fn Function
 bucket := s3.NewBucket(this, jsii.String("mybucket"))
 
 fn.AddEventSource(awscdk.NewS3EventSource(bucket, &S3EventSourceProps{
-	Events: []EventType{
+	Events: &[]EventType{
 		s3.EventType_OBJECT_CREATED,
 		s3.EventType_OBJECT_REMOVED,
 	},
-	Filters: []NotificationKeyFilter{
+	Filters: &[]NotificationKeyFilter{
 		&NotificationKeyFilter{
 			Prefix: jsii.String("subdir/"),
 		},
@@ -118,11 +118,11 @@ var fn Function
 bucket := s3.Bucket_FromBucketName(this, jsii.String("Bucket"), jsii.String("amzn-s3-demo-bucket"))
 
 fn.AddEventSource(awscdk.NewS3EventSourceV2(bucket, &S3EventSourceProps{
-	Events: []EventType{
+	Events: &[]EventType{
 		s3.EventType_OBJECT_CREATED,
 		s3.EventType_OBJECT_REMOVED,
 	},
-	Filters: []NotificationKeyFilter{
+	Filters: &[]NotificationKeyFilter{
 		&NotificationKeyFilter{
 			Prefix: jsii.String("subdir/"),
 		},
@@ -225,7 +225,7 @@ var fn Function
 
 fn.AddEventSource(awscdk.NewDynamoEventSource(table, &DynamoEventSourceProps{
 	StartingPosition: lambda.StartingPosition_LATEST,
-	Filters: []map[string]interface{}{
+	Filters: &[]map[string]interface{}{
 		lambda.FilterCriteria_Filter(map[string]interface{}{
 			"eventName": lambda.FilterRule_isEqual(jsii.String("INSERT")),
 			"dynamodb": map[string]map[string]map[string]interface{}{
@@ -416,7 +416,7 @@ myFunction.AddEventSource(awscdk.NewManagedKafkaEventSource(&ManagedKafkaEventSo
 	ClusterArn: jsii.String(ClusterArn),
 	Topic: jsii.String(Topic),
 	StartingPosition: lambda.StartingPosition_TRIM_HORIZON,
-	Filters: []map[string]interface{}{
+	Filters: &[]map[string]interface{}{
 		lambda.FilterCriteria_Filter(map[string]interface{}{
 			"stringEquals": lambda.FilterRule_isEqual(jsii.String("test")),
 		}),
@@ -445,7 +445,7 @@ myFunction.AddEventSource(awscdk.NewManagedKafkaEventSource(&ManagedKafkaEventSo
 	ClusterArn: jsii.String(ClusterArn),
 	Topic: jsii.String(Topic),
 	StartingPosition: lambda.StartingPosition_TRIM_HORIZON,
-	Filters: []map[string]interface{}{
+	Filters: &[]map[string]interface{}{
 		lambda.FilterCriteria_Filter(map[string]interface{}{
 			"stringEquals": lambda.FilterRule_isEqual(jsii.String("test")),
 		}),
@@ -470,7 +470,7 @@ var secret Secret
 
 
 myFunction.AddEventSource(awscdk.NewSelfManagedKafkaEventSource(&SelfManagedKafkaEventSourceProps{
-	BootstrapServers: []*string{
+	BootstrapServers: &[]*string{
 		jsii.String("kafka-broker-1:9092"),
 		jsii.String("kafka-broker-2:9092"),
 	},
@@ -646,7 +646,7 @@ myFunction.AddEventSource(awscdk.NewManagedKafkaEventSource(&ManagedKafkaEventSo
 		MaximumPollers: jsii.Number(10),
 	},
 	MetricsConfig: &MetricsConfig{
-		Metrics: []MetricType{
+		Metrics: &[]MetricType{
 			lambda.MetricType_EVENT_COUNT,
 			lambda.MetricType_ERROR_COUNT,
 		},
@@ -752,7 +752,7 @@ myFunction.AddEventSource(awscdk.NewManagedKafkaEventSource(&ManagedKafkaEventSo
 		EventRecordFormat: lambda.EventRecordFormat_JSON(),
 		AuthenticationType: lambda.KafkaSchemaRegistryAccessConfigType_BASIC_AUTH(),
 		Secret: secret,
-		SchemaValidationConfigs: []KafkaSchemaValidationConfig{
+		SchemaValidationConfigs: &[]KafkaSchemaValidationConfig{
 			&KafkaSchemaValidationConfig{
 				Attribute: lambda.KafkaSchemaValidationAttribute_KEY(),
 			},
@@ -792,7 +792,7 @@ myFunction.AddEventSource(awscdk.NewManagedKafkaEventSource(&ManagedKafkaEventSo
 	SchemaRegistryConfig: awscdk.NewGlueSchemaRegistry(&GlueSchemaRegistryProps{
 		SchemaRegistry: glueRegistry,
 		EventRecordFormat: lambda.EventRecordFormat_JSON(),
-		SchemaValidationConfigs: []KafkaSchemaValidationConfig{
+		SchemaValidationConfigs: &[]KafkaSchemaValidationConfig{
 			&KafkaSchemaValidationConfig{
 				Attribute: lambda.KafkaSchemaValidationAttribute_KEY(),
 			},
@@ -837,7 +837,7 @@ myFunction.AddEventSource(awscdk.NewSelfManagedKafkaEventSource(&SelfManagedKafk
 		EventRecordFormat: lambda.EventRecordFormat_SOURCE(),
 		AuthenticationType: lambda.KafkaSchemaRegistryAccessConfigType_CLIENT_CERTIFICATE_TLS_AUTH(),
 		Secret: registrySecret,
-		SchemaValidationConfigs: []KafkaSchemaValidationConfig{
+		SchemaValidationConfigs: &[]KafkaSchemaValidationConfig{
 			&KafkaSchemaValidationConfig{
 				Attribute: lambda.KafkaSchemaValidationAttribute_VALUE(),
 			},

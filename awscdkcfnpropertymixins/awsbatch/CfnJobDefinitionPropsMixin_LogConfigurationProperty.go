@@ -13,7 +13,7 @@ package awsbatch
 //   logConfigurationProperty := &LogConfigurationProperty{
 //   	LogDriver: jsii.String("logDriver"),
 //   	Options: options,
-//   	SecretOptions: []interface{}{
+//   	SecretOptions: &[]interface{}{
 //   		&SecretProperty{
 //   			Name: jsii.String("name"),
 //   			ValueFrom: jsii.String("valueFrom"),

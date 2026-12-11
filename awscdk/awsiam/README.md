@@ -23,10 +23,10 @@ role := awscdk.NewRole(this, jsii.String("MyRole"), &RoleProps{
 })
 
 role.AddToPolicy(awscdk.NewPolicyStatement(&PolicyStatementProps{
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("lambda:InvokeFunction"),
 	},
 }))
@@ -132,9 +132,9 @@ codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 
 // You now have to manage the Role policies yourself
 role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 	},
 }))
 ```
@@ -366,7 +366,7 @@ an `ExternalId` works like this:
 ```go
 role := iam.NewRole(this, jsii.String("MyRole"), &RoleProps{
 	AssumedBy: iam.NewAccountPrincipal(jsii.String("123456789012")),
-	ExternalIds: []*string{
+	ExternalIds: &[]*string{
 		jsii.String("SUPPLY-ME"),
 	},
 })
@@ -516,10 +516,10 @@ role := iam.NewRole(this, jsii.String("role"), &RoleProps{
 })
 
 role.AssumeRolePolicy.AddStatements(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("sts:AssumeRole"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountPrincipal(jsii.String("123456789")),
 		iam.NewServicePrincipal(jsii.String("beep-boop.amazonaws.com")),
 	},
@@ -539,7 +539,7 @@ This principle can use as normal in defining any role, for example:
 ```go
 emrServiceRole := iam.NewRole(this, jsii.String("EMRServiceRole"), &RoleProps{
 	AssumedBy: iam.ServicePrincipal_FromStaticServicePrincipleName(jsii.String("elasticmapreduce.amazonaws.com.cn")),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("service-role/AmazonElasticMapReduceRole")),
 	},
 })
@@ -611,27 +611,25 @@ The `Sid` (statement ID) element in IAM identity policies must be alphanumeric (
 
 ```go
 // This will throw an error when used in an identity policy
-// This will throw an error when used in an identity policy
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Sid: jsii.String("Allow access for S3."),
 	 // Invalid: contains spaces and period
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
 })
 
 // Valid SID - alphanumeric only
-// Valid SID - alphanumeric only
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Sid: jsii.String("AllowAccessForS3"),
 	 // Valid: alphanumeric only
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
 })
@@ -763,13 +761,13 @@ boundary := iam.ManagedPolicy_FromManagedPolicyArn(this, jsii.String("Boundary")
 
 // This creates a new boundary
 boundary2 := iam.NewManagedPolicy(this, jsii.String("Boundary2"), &ManagedPolicyProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
 			Effect: iam.Effect_DENY,
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("iam:*"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				jsii.String("*"),
 			},
 		}),
@@ -804,11 +802,11 @@ The older `OpenIdConnectProvider` is still supported, but for new stacks, it is 
 ```go
 nativeProvider := iam.NewOidcProviderNative(this, jsii.String("MyProvider"), &OidcProviderNativeProps{
 	Url: jsii.String("https://openid/connect"),
-	ClientIds: []*string{
+	ClientIds: &[]*string{
 		jsii.String("myclient1"),
 		jsii.String("myclient2"),
 	},
-	Thumbprints: []*string{
+	Thumbprints: &[]*string{
 		jsii.String("aa00aa1122aa00aa1122aa00aa1122aa00aa1122"),
 	},
 })
@@ -837,7 +835,7 @@ The older `OpenIdConnectProvider` is still supported but it is recommended to us
 ```go
 provider := iam.NewOpenIdConnectProvider(this, jsii.String("MyProvider"), &OpenIdConnectProviderProps{
 	Url: jsii.String("https://openid/connect"),
-	ClientIds: []*string{
+	ClientIds: &[]*string{
 		jsii.String("myclient1"),
 		jsii.String("myclient2"),
 	},
@@ -869,7 +867,7 @@ import cognito "github.com/aws/aws-cdk-go/awscdk"
 var myProvider OpenIdConnectProvider
 
 cognito.NewCfnIdentityPool(this, jsii.String("IdentityPool"), &CfnIdentityPoolProps{
-	OpenIdConnectProviderArns: []interface{}{
+	OpenIdConnectProviderArns: &[]interface{}{
 		myProvider.openIdConnectProviderArn,
 	},
 	// And the other properties for your identity pool
@@ -882,7 +880,7 @@ The `OpenIdConnectPrincipal` class can be used as a principal used with a `OpenI
 ```go
 provider := iam.NewOpenIdConnectProvider(this, jsii.String("MyProvider"), &OpenIdConnectProviderProps{
 	Url: jsii.String("https://openid/connect"),
-	ClientIds: []*string{
+	ClientIds: &[]*string{
 		jsii.String("myclient1"),
 		jsii.String("myclient2"),
 	},

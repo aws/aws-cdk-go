@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CodeSecurityIntegration.
-// Experimental.
 type ICodeSecurityIntegrationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CodeSecurityIntegration resource.
-	// Experimental.
 	CodeSecurityIntegrationRef() *CodeSecurityIntegrationReference
 }
 

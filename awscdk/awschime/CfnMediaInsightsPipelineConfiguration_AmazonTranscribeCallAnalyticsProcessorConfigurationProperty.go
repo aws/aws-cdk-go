@@ -10,7 +10,7 @@ package awschime
 //   	LanguageCode: jsii.String("languageCode"),
 //
 //   	// the properties below are optional
-//   	CallAnalyticsStreamCategories: []*string{
+//   	CallAnalyticsStreamCategories: &[]*string{
 //   		jsii.String("callAnalyticsStreamCategories"),
 //   	},
 //   	ContentIdentificationType: jsii.String("contentIdentificationType"),

@@ -24,7 +24,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	FileFormat: jsii.String("fileFormat"),
 //   	LanguageCode: jsii.String("languageCode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

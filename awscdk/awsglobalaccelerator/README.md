@@ -26,7 +26,7 @@ accelerator := globalaccelerator.NewAccelerator(this, jsii.String("Accelerator")
 
 // Create a Listener
 listener := accelerator.AddListener(jsii.String("Listener"), &ListenerOptions{
-	PortRanges: []PortRange{
+	PortRanges: &[]PortRange{
 		&PortRange{
 			FromPort: jsii.Number(80),
 		},
@@ -46,7 +46,7 @@ nlb2 := elbv2.NetworkLoadBalancer_FromNetworkLoadBalancerAttributes(this, jsii.S
 
 // Add one EndpointGroup for each Region we are targeting
 listener.AddEndpointGroup(jsii.String("Group1"), &EndpointGroupOptions{
-	Endpoints: []IEndpoint{
+	Endpoints: &[]IEndpoint{
 		ga_endpoints.NewNetworkLoadBalancerEndpoint(nlb1),
 	},
 })
@@ -54,7 +54,7 @@ listener.AddEndpointGroup(jsii.String("Group2"), &EndpointGroupOptions{
 	// Imported load balancers automatically calculate their Region from the ARN.
 	// If you are load balancing to other resources, you must also pass a `region`
 	// parameter here.
-	Endpoints: []IEndpoint{
+	Endpoints: &[]IEndpoint{
 		ga_endpoints.NewNetworkLoadBalancerEndpoint(nlb2),
 	},
 })
@@ -64,7 +64,7 @@ listener.AddEndpointGroup(jsii.String("Group2"), &EndpointGroupOptions{
 
 ```go
 accelerator := globalaccelerator.NewAccelerator(this, jsii.String("Accelerator"), &AcceleratorProps{
-	IpAddresses: []*string{
+	IpAddresses: &[]*string{
 		jsii.String("1.1.1.1"),
 		jsii.String("2.2.2.2"),
 	},
@@ -105,7 +105,7 @@ var listener Listener
 
 
 listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-	Endpoints: []IEndpoint{
+	Endpoints: &[]IEndpoint{
 		ga_endpoints.NewApplicationLoadBalancerEndpoint(alb, &ApplicationLoadBalancerEndpointOptions{
 			Weight: jsii.Number(128),
 			PreserveClientIp: jsii.Boolean(true),
@@ -122,7 +122,7 @@ var listener Listener
 
 
 listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-	Endpoints: []IEndpoint{
+	Endpoints: &[]IEndpoint{
 		ga_endpoints.NewNetworkLoadBalancerEndpoint(nlb, &NetworkLoadBalancerEndpointProps{
 			Weight: jsii.Number(128),
 			PreserveClientIp: jsii.Boolean(true),
@@ -139,7 +139,7 @@ var instance Instance
 
 
 listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-	Endpoints: []IEndpoint{
+	Endpoints: &[]IEndpoint{
 		ga_endpoints.NewInstanceEndpoint(instance, &InstanceEndpointProps{
 			Weight: jsii.Number(128),
 			PreserveClientIp: jsii.Boolean(true),
@@ -156,7 +156,7 @@ var eip CfnEIP
 
 
 listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-	Endpoints: []IEndpoint{
+	Endpoints: &[]IEndpoint{
 		ga_endpoints.NewCfnEipEndpoint(eip, &CfnEipEndpointProps{
 			Weight: jsii.Number(128),
 		}),
@@ -194,7 +194,7 @@ var vpc Vpc
 
 
 endpointGroup := listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-	Endpoints: []IEndpoint{
+	Endpoints: &[]IEndpoint{
 		ga_endpoints.NewApplicationLoadBalancerEndpoint(alb, &ApplicationLoadBalancerEndpointOptions{
 			PreserveClientIp: jsii.Boolean(true),
 		}),

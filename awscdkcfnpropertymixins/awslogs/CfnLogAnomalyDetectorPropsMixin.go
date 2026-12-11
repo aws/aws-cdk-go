@@ -35,7 +35,7 @@ import (
 //   	EvaluationFrequency: jsii.String("evaluationFrequency"),
 //   	FilterPattern: jsii.String("filterPattern"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LogGroupArnList: []*string{
+//   	LogGroupArnList: &[]*string{
 //   		jsii.String("logGroupArnList"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

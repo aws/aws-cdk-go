@@ -13,7 +13,7 @@ package awssupportauthz
 //   var allActions interface{}
 //
 //   actionSetProperty := &ActionSetProperty{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	AllActions: allActions,

@@ -20,7 +20,7 @@ import (
 //
 //   cfnNetworkMigrationDefinition := awscdk.Aws_mgn.NewCfnNetworkMigrationDefinition(this, jsii.String("MyCfnNetworkMigrationDefinition"), &CfnNetworkMigrationDefinitionProps{
 //   	Name: jsii.String("name"),
-//   	SourceConfigurations: []interface{}{
+//   	SourceConfigurations: &[]interface{}{
 //   		&SourceConfigurationProperty{
 //   			SourceEnvironment: jsii.String("sourceEnvironment"),
 //   			SourceS3Configuration: &SourceS3ConfigurationProperty{
@@ -44,17 +44,24 @@ import (
 //   	},
 //
 //   	// the properties below are optional
+//   	CidrMappings: &[]interface{}{
+//   		&CidrMappingProperty{
+//   			OriginalCidr: jsii.String("originalCidr"),
+//   			UpdatedCidr: jsii.String("updatedCidr"),
+//   		},
+//   	},
 //   	Description: jsii.String("description"),
 //   	ScopeTags: map[string]*string{
 //   		"scopeTagsKey": jsii.String("scopeTags"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TargetDeployment: jsii.String("targetDeployment"),
+//   	VpcProvisioningStrategy: jsii.String("vpcProvisioningStrategy"),
 //   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mgn-networkmigrationdefinition.html
@@ -80,6 +87,9 @@ type CfnNetworkMigrationDefinition interface {
 	CfnPropertyNames() *map[string]*string
 	// AWS resource type.
 	CfnResourceType() *string
+	// A list of CIDR mappings that map original source CIDR ranges to updated target CIDR ranges.
+	CidrMappings() interface{}
+	SetCidrMappings(val interface{})
 	// Returns: the stack trace of the point where this Resource was created from, sourced
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
@@ -145,6 +155,9 @@ type CfnNetworkMigrationDefinition interface {
 	// Resources that expose mutable properties should override this function to
 	// collect and return the properties object for this resource.
 	UpdatedProperties() *map[string]interface{}
+	// Specifies whether to create new target VPCs or use existing ones.
+	VpcProvisioningStrategy() *string
+	SetVpcProvisioningStrategy(val *string)
 	// Syntactic sugar for `addOverride(path, undefined)`.
 	AddDeletionOverride(path *string)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
@@ -406,6 +419,16 @@ func (j *jsiiProxy_CfnNetworkMigrationDefinition) CfnResourceType() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnNetworkMigrationDefinition) CidrMappings() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"cidrMappings",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnNetworkMigrationDefinition) CreationStack() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -576,6 +599,16 @@ func (j *jsiiProxy_CfnNetworkMigrationDefinition) UpdatedProperties() *map[strin
 	return returns
 }
 
+func (j *jsiiProxy_CfnNetworkMigrationDefinition) VpcProvisioningStrategy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"vpcProvisioningStrategy",
+		&returns,
+	)
+	return returns
+}
+
 
 // Create a new `AWS::MGN::NetworkMigrationDefinition`.
 func NewCfnNetworkMigrationDefinition(scope constructs.Construct, id *string, props *CfnNetworkMigrationDefinitionProps) CfnNetworkMigrationDefinition {
@@ -603,6 +636,17 @@ func NewCfnNetworkMigrationDefinition_Override(c CfnNetworkMigrationDefinition, 
 		"aws-cdk-lib.aws_mgn.CfnNetworkMigrationDefinition",
 		[]interface{}{scope, id, props},
 		c,
+	)
+}
+
+func (j *jsiiProxy_CfnNetworkMigrationDefinition)SetCidrMappings(val interface{}) {
+	if err := j.validateSetCidrMappingsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"cidrMappings",
+		val,
 	)
 }
 
@@ -684,6 +728,14 @@ func (j *jsiiProxy_CfnNetworkMigrationDefinition)SetTargetS3Configuration(val in
 	_jsii_.Set(
 		j,
 		"targetS3Configuration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnNetworkMigrationDefinition)SetVpcProvisioningStrategy(val *string) {
+	_jsii_.Set(
+		j,
+		"vpcProvisioningStrategy",
 		val,
 	)
 }

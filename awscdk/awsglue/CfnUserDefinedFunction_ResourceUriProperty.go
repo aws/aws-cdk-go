@@ -9,6 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   resourceUriProperty := &ResourceUriProperty{
+//   	LastModified: jsii.String("lastModified"),
 //   	ResourceType: jsii.String("resourceType"),
 //   	Uri: jsii.String("uri"),
 //   }
@@ -16,6 +17,10 @@ package awsglue
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-glue-userdefinedfunction-resourceuri.html
 //
 type CfnUserDefinedFunction_ResourceUriProperty struct {
+	// The time at which Glue recorded the resource as last modified in Amazon S3 for a Lake Formation governed function.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-glue-userdefinedfunction-resourceuri.html#cfn-glue-userdefinedfunction-resourceuri-lastmodified
+	//
+	LastModified *string `field:"optional" json:"lastModified" yaml:"lastModified"`
 	// The type of the resource.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-glue-userdefinedfunction-resourceuri.html#cfn-glue-userdefinedfunction-resourceuri-resourcetype
 	//

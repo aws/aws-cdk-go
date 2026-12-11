@@ -9,43 +9,43 @@ package previewawss3events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   additionalEventData := &AdditionalEventData{
-//   	AuthenticationMethod: []*string{
+//   	AuthenticationMethod: &[]*string{
 //   		jsii.String("authenticationMethod"),
 //   	},
-//   	BytesTransferredIn: []*string{
+//   	BytesTransferredIn: &[]*string{
 //   		jsii.String("bytesTransferredIn"),
 //   	},
-//   	BytesTransferredOut: []*string{
+//   	BytesTransferredOut: &[]*string{
 //   		jsii.String("bytesTransferredOut"),
 //   	},
-//   	CipherSuite: []*string{
+//   	CipherSuite: &[]*string{
 //   		jsii.String("cipherSuite"),
 //   	},
 //   	ObjectRetentionInfo: &ObjectRetentionInfo{
 //   		LegalHoldInfo: &LegalHoldInfo{
-//   			IsUnderLegalHold: []*string{
+//   			IsUnderLegalHold: &[]*string{
 //   				jsii.String("isUnderLegalHold"),
 //   			},
-//   			LastModifiedTime: []*string{
+//   			LastModifiedTime: &[]*string{
 //   				jsii.String("lastModifiedTime"),
 //   			},
 //   		},
 //   		RetentionInfo: &RetentionInfo{
-//   			LastModifiedTime: []*string{
+//   			LastModifiedTime: &[]*string{
 //   				jsii.String("lastModifiedTime"),
 //   			},
-//   			RetainUntilMode: []*string{
+//   			RetainUntilMode: &[]*string{
 //   				jsii.String("retainUntilMode"),
 //   			},
-//   			RetainUntilTime: []*string{
+//   			RetainUntilTime: &[]*string{
 //   				jsii.String("retainUntilTime"),
 //   			},
 //   		},
 //   	},
-//   	SignatureVersion: []*string{
+//   	SignatureVersion: &[]*string{
 //   		jsii.String("signatureVersion"),
 //   	},
-//   	XAmzId2: []*string{
+//   	XAmzId2: &[]*string{
 //   		jsii.String("xAmzId2"),
 //   	},
 //   }

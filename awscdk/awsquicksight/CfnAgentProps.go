@@ -14,7 +14,7 @@ package awsquicksight
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	ActionConnectors: []*string{
+//   	ActionConnectors: &[]*string{
 //   		jsii.String("actionConnectors"),
 //   	},
 //   	AgentLifecycle: jsii.String("agentLifecycle"),
@@ -34,13 +34,13 @@ package awsquicksight
 //   	},
 //   	Description: jsii.String("description"),
 //   	IconId: jsii.String("iconId"),
-//   	Spaces: []*string{
+//   	Spaces: &[]*string{
 //   		jsii.String("spaces"),
 //   	},
-//   	StarterPrompts: []*string{
+//   	StarterPrompts: &[]*string{
 //   		jsii.String("starterPrompts"),
 //   	},
-//   	Tags: []AgentTagProperty{
+//   	Tags: &[]AgentTagProperty{
 //   		&AgentTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

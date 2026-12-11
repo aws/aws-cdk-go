@@ -8,7 +8,7 @@ package previewawsrtbfabricmixins
 //
 //   cfnLinkApplicationLogsFirehoseProps := &CfnLinkApplicationLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnLinkApplicationLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnLinkApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnLinkApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnLinkApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

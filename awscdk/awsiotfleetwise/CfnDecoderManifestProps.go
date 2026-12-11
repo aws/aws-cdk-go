@@ -18,7 +18,7 @@ import (
 //   	// the properties below are optional
 //   	DefaultForUnmappedSignals: jsii.String("defaultForUnmappedSignals"),
 //   	Description: jsii.String("description"),
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		&NetworkInterfacesItemsProperty{
 //   			InterfaceId: jsii.String("interfaceId"),
 //   			Type: jsii.String("type"),
@@ -44,7 +44,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	SignalDecoders: []interface{}{
+//   	SignalDecoders: &[]interface{}{
 //   		&SignalDecodersItemsProperty{
 //   			FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //   			InterfaceId: jsii.String("interfaceId"),
@@ -76,13 +76,13 @@ import (
 //   				// the properties below are optional
 //   				BitMaskLength: jsii.String("bitMaskLength"),
 //   				BitRightShift: jsii.String("bitRightShift"),
-//   				IsSigned: jsii.String("isSigned"),
+//   				IsSigned: jsii.Boolean(false),
 //   				SignalValueType: jsii.String("signalValueType"),
 //   			},
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -25,14 +25,14 @@ import (
 //   	MaxDevices: jsii.Number(123),
 //   	Name: jsii.String("name"),
 //   	ProjectArn: jsii.String("projectArn"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			Attribute: jsii.String("attribute"),
 //   			Operator: jsii.String("operator"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

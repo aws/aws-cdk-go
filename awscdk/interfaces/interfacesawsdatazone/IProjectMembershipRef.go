@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProjectMembership.
-// Experimental.
 type IProjectMembershipRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProjectMembership resource.
-	// Experimental.
 	ProjectMembershipRef() *ProjectMembershipReference
 }
 

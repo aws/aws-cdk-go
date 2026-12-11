@@ -13,7 +13,7 @@ import (
 //   route53.NewNsRecord(this, jsii.String("NSRecord"), &NsRecordProps{
 //   	Zone: myZone,
 //   	RecordName: jsii.String("foo"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("ns-1.awsdns.co.uk."),
 //   		jsii.String("ns-2.awsdns.com."),
 //   	},

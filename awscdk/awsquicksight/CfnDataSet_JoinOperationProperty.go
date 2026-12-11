@@ -14,7 +14,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),
@@ -26,7 +26,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),
@@ -37,7 +37,7 @@ package awsquicksight
 //
 //   	// the properties below are optional
 //   	LeftOperandProperties: &JoinOperandPropertiesProperty{
-//   		OutputColumnNameOverrides: []interface{}{
+//   		OutputColumnNameOverrides: &[]interface{}{
 //   			&OutputColumnNameOverrideProperty{
 //   				OutputColumnName: jsii.String("outputColumnName"),
 //
@@ -47,7 +47,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	RightOperandProperties: &JoinOperandPropertiesProperty{
-//   		OutputColumnNameOverrides: []interface{}{
+//   		OutputColumnNameOverrides: &[]interface{}{
 //   			&OutputColumnNameOverrideProperty{
 //   				OutputColumnName: jsii.String("outputColumnName"),
 //

@@ -14,10 +14,10 @@ import (
 //   cfnCertificateMixinProps := &CfnCertificateMixinProps{
 //   	CertificateName: jsii.String("certificateName"),
 //   	DomainName: jsii.String("domainName"),
-//   	SubjectAlternativeNames: []*string{
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("subjectAlternativeNames"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

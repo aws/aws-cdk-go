@@ -13,7 +13,7 @@ package awsbedrock
 //   		LanguageConfiguration: &AudioLanguageConfigurationProperty{
 //   			GenerativeOutputLanguage: jsii.String("generativeOutputLanguage"),
 //   			IdentifyMultipleLanguages: jsii.Boolean(false),
-//   			InputLanguages: []*string{
+//   			InputLanguages: &[]*string{
 //   				jsii.String("inputLanguages"),
 //   			},
 //   		},
@@ -22,11 +22,11 @@ package awsbedrock
 //   		},
 //   		SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   			DetectionMode: jsii.String("detectionMode"),
-//   			DetectionScope: []*string{
+//   			DetectionScope: &[]*string{
 //   				jsii.String("detectionScope"),
 //   			},
 //   			PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   				PiiEntityTypes: []*string{
+//   				PiiEntityTypes: &[]*string{
 //   					jsii.String("piiEntityTypes"),
 //   				},
 //   				RedactionMaskMode: jsii.String("redactionMaskMode"),
@@ -39,11 +39,11 @@ package awsbedrock
 //   		},
 //   		SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   			DetectionMode: jsii.String("detectionMode"),
-//   			DetectionScope: []*string{
+//   			DetectionScope: &[]*string{
 //   				jsii.String("detectionScope"),
 //   			},
 //   			PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   				PiiEntityTypes: []*string{
+//   				PiiEntityTypes: &[]*string{
 //   					jsii.String("piiEntityTypes"),
 //   				},
 //   				RedactionMaskMode: jsii.String("redactionMaskMode"),
@@ -59,11 +59,11 @@ package awsbedrock
 //   		},
 //   		SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   			DetectionMode: jsii.String("detectionMode"),
-//   			DetectionScope: []*string{
+//   			DetectionScope: &[]*string{
 //   				jsii.String("detectionScope"),
 //   			},
 //   			PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   				PiiEntityTypes: []*string{
+//   				PiiEntityTypes: &[]*string{
 //   					jsii.String("piiEntityTypes"),
 //   				},
 //   				RedactionMaskMode: jsii.String("redactionMaskMode"),
@@ -82,11 +82,11 @@ package awsbedrock
 //   		},
 //   		SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   			DetectionMode: jsii.String("detectionMode"),
-//   			DetectionScope: []*string{
+//   			DetectionScope: &[]*string{
 //   				jsii.String("detectionScope"),
 //   			},
 //   			PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   				PiiEntityTypes: []*string{
+//   				PiiEntityTypes: &[]*string{
 //   					jsii.String("piiEntityTypes"),
 //   				},
 //   				RedactionMaskMode: jsii.String("redactionMaskMode"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DistributionTenant.
-// Experimental.
 type IDistributionTenantRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DistributionTenant resource.
-	// Experimental.
 	DistributionTenantRef() *DistributionTenantReference
 }
 

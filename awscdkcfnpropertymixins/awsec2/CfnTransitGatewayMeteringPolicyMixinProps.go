@@ -12,10 +12,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnTransitGatewayMeteringPolicyMixinProps := &CfnTransitGatewayMeteringPolicyMixinProps{
-//   	MiddleboxAttachmentIds: []*string{
+//   	MiddleboxAttachmentIds: &[]*string{
 //   		jsii.String("middleboxAttachmentIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

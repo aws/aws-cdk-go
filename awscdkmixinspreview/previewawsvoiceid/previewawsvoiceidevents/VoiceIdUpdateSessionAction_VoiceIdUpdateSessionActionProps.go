@@ -12,62 +12,62 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   voiceIdUpdateSessionActionProps := &VoiceIdUpdateSessionActionProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
-//   	DomainId: []*string{
+//   	DomainId: &[]*string{
 //   		jsii.String("domainId"),
 //   	},
 //   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: []*string{
+//   		ErrorCode: &[]*string{
 //   			jsii.String("errorCode"),
 //   		},
-//   		ErrorMessage: []*string{
+//   		ErrorMessage: &[]*string{
 //   			jsii.String("errorMessage"),
 //   		},
-//   		ErrorType: []*string{
+//   		ErrorType: &[]*string{
 //   			jsii.String("errorType"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	Session: &Session{
 //   		AuthenticationConfiguration: &AuthenticationConfiguration{
-//   			AcceptanceThreshold: []*string{
+//   			AcceptanceThreshold: &[]*string{
 //   				jsii.String("acceptanceThreshold"),
 //   			},
 //   		},
 //   		FraudDetectionConfiguration: &FraudDetectionConfiguration{
-//   			RiskThreshold: []*string{
+//   			RiskThreshold: &[]*string{
 //   				jsii.String("riskThreshold"),
 //   			},
-//   			WatchlistId: []*string{
+//   			WatchlistId: &[]*string{
 //   				jsii.String("watchlistId"),
 //   			},
 //   		},
-//   		GeneratedSpeakerId: []*string{
+//   		GeneratedSpeakerId: &[]*string{
 //   			jsii.String("generatedSpeakerId"),
 //   		},
-//   		SessionId: []*string{
+//   		SessionId: &[]*string{
 //   			jsii.String("sessionId"),
 //   		},
-//   		SessionName: []*string{
+//   		SessionName: &[]*string{
 //   			jsii.String("sessionName"),
 //   		},
 //   	},
-//   	SourceId: []*string{
+//   	SourceId: &[]*string{
 //   		jsii.String("sourceId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

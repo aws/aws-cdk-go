@@ -10,13 +10,13 @@ package awscomprehend
 //
 //   taskConfigProperty := &TaskConfigProperty{
 //   	DocumentClassificationConfig: &DocumentClassificationConfigProperty{
-//   		Labels: []*string{
+//   		Labels: &[]*string{
 //   			jsii.String("labels"),
 //   		},
 //   		Mode: jsii.String("mode"),
 //   	},
 //   	EntityRecognitionConfig: &EntityRecognitionConfigProperty{
-//   		EntityTypes: []interface{}{
+//   		EntityTypes: &[]interface{}{
 //   			&EntityTypesListItemProperty{
 //   				Type: jsii.String("type"),
 //   			},

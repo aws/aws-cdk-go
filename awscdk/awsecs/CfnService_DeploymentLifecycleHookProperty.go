@@ -15,7 +15,7 @@ package awsecs
 //   var hookDetails interface{}
 //
 //   deploymentLifecycleHookProperty := &DeploymentLifecycleHookProperty{
-//   	LifecycleStages: []*string{
+//   	LifecycleStages: &[]*string{
 //   		jsii.String("lifecycleStages"),
 //   	},
 //

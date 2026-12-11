@@ -13,7 +13,7 @@ import (
 //
 //   cfnTransitVirtualInterfaceMixinProps := &CfnTransitVirtualInterfaceMixinProps{
 //   	AllocateTransitVirtualInterfaceRoleArn: jsii.String("allocateTransitVirtualInterfaceRoleArn"),
-//   	BgpPeers: []interface{}{
+//   	BgpPeers: &[]interface{}{
 //   		&BgpPeerProperty{
 //   			AddressFamily: jsii.String("addressFamily"),
 //   			AmazonAddress: jsii.String("amazonAddress"),
@@ -28,7 +28,7 @@ import (
 //   	EnableSiteLink: jsii.Boolean(false),
 //   	Mtu: jsii.Number(123),
 //   	RateLimit: jsii.String("rateLimit"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

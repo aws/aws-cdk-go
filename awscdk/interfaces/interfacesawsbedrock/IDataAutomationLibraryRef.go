@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataAutomationLibrary.
-// Experimental.
 type IDataAutomationLibraryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataAutomationLibrary resource.
-	// Experimental.
 	DataAutomationLibraryRef() *DataAutomationLibraryReference
 }
 

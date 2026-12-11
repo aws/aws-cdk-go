@@ -13,46 +13,46 @@ import (
 //
 //   eCRImageScanProps := &ECRImageScanProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	FindingSeverityCounts: &FindingSeverityCounts{
-//   		Critical: []*string{
+//   		Critical: &[]*string{
 //   			jsii.String("critical"),
 //   		},
-//   		High: []*string{
+//   		High: &[]*string{
 //   			jsii.String("high"),
 //   		},
-//   		Informational: []*string{
+//   		Informational: &[]*string{
 //   			jsii.String("informational"),
 //   		},
-//   		Low: []*string{
+//   		Low: &[]*string{
 //   			jsii.String("low"),
 //   		},
-//   		Medium: []*string{
+//   		Medium: &[]*string{
 //   			jsii.String("medium"),
 //   		},
-//   		Undefined: []*string{
+//   		Undefined: &[]*string{
 //   			jsii.String("undefined"),
 //   		},
 //   	},
-//   	ImageDigest: []*string{
+//   	ImageDigest: &[]*string{
 //   		jsii.String("imageDigest"),
 //   	},
-//   	ImageTags: []*string{
+//   	ImageTags: &[]*string{
 //   		jsii.String("imageTags"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	ScanStatus: []*string{
+//   	ScanStatus: &[]*string{
 //   		jsii.String("scanStatus"),
 //   	},
 //   }

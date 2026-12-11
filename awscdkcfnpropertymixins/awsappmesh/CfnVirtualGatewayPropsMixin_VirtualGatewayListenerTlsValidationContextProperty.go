@@ -11,7 +11,7 @@ package awsappmesh
 //   virtualGatewayListenerTlsValidationContextProperty := &VirtualGatewayListenerTlsValidationContextProperty{
 //   	SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   		Match: &SubjectAlternativeNameMatchersProperty{
-//   			Exact: []*string{
+//   			Exact: &[]*string{
 //   				jsii.String("exact"),
 //   			},
 //   		},

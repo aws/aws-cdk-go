@@ -27,13 +27,13 @@ import (
 //   	Ipv4AddressesPerEni: jsii.Number(123),
 //   	Name: jsii.String("name"),
 //   	ResourceConfigDnsResolution: jsii.String("resourceConfigDnsResolution"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

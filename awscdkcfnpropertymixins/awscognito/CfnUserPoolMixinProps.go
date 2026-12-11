@@ -12,7 +12,7 @@ package awscognito
 //
 //   cfnUserPoolMixinProps := &CfnUserPoolMixinProps{
 //   	AccountRecoverySetting: &AccountRecoverySettingProperty{
-//   		RecoveryMechanisms: []interface{}{
+//   		RecoveryMechanisms: &[]interface{}{
 //   			&RecoveryOptionProperty{
 //   				Name: jsii.String("name"),
 //   				Priority: jsii.Number(123),
@@ -28,11 +28,24 @@ package awscognito
 //   		},
 //   		UnusedAccountValidityDays: jsii.Number(123),
 //   	},
-//   	AliasAttributes: []*string{
+//   	AliasAttributes: &[]*string{
 //   		jsii.String("aliasAttributes"),
 //   	},
-//   	AutoVerifiedAttributes: []*string{
+//   	AutoVerifiedAttributes: &[]*string{
 //   		jsii.String("autoVerifiedAttributes"),
+//   	},
+//   	DcrConfiguration: &DcrConfigurationProperty{
+//   		AllowedScopes: &[]*string{
+//   			jsii.String("allowedScopes"),
+//   		},
+//   		AuthenticatedGrantTypes: &[]*string{
+//   			jsii.String("authenticatedGrantTypes"),
+//   		},
+//   		EnableStatus: jsii.String("enableStatus"),
+//   		OpenDcrEnabled: jsii.Boolean(false),
+//   		OpenDcrGrantTypes: &[]*string{
+//   			jsii.String("openDcrGrantTypes"),
+//   		},
 //   	},
 //   	DeletionProtection: jsii.String("deletionProtection"),
 //   	DeviceConfiguration: &DeviceConfigurationProperty{
@@ -50,7 +63,7 @@ package awscognito
 //   	},
 //   	EmailVerificationMessage: jsii.String("emailVerificationMessage"),
 //   	EmailVerificationSubject: jsii.String("emailVerificationSubject"),
-//   	EnabledMfas: []*string{
+//   	EnabledMfas: &[]*string{
 //   		jsii.String("enabledMfas"),
 //   	},
 //   	IssuerConfiguration: &IssuerConfigurationProperty{
@@ -101,12 +114,12 @@ package awscognito
 //   			TemporaryPasswordValidityDays: jsii.Number(123),
 //   		},
 //   		SignInPolicy: &SignInPolicyProperty{
-//   			AllowedFirstAuthFactors: []*string{
+//   			AllowedFirstAuthFactors: &[]*string{
 //   				jsii.String("allowedFirstAuthFactors"),
 //   			},
 //   		},
 //   	},
-//   	Schema: []interface{}{
+//   	Schema: &[]interface{}{
 //   		&SchemaAttributeProperty{
 //   			AttributeDataType: jsii.String("attributeDataType"),
 //   			DeveloperOnlyAttribute: jsii.Boolean(false),
@@ -140,11 +153,11 @@ package awscognito
 //   	},
 //   	SmsVerificationMessage: jsii.String("smsVerificationMessage"),
 //   	UserAttributeUpdateSettings: &UserAttributeUpdateSettingsProperty{
-//   		AttributesRequireVerificationBeforeUpdate: []*string{
+//   		AttributesRequireVerificationBeforeUpdate: &[]*string{
 //   			jsii.String("attributesRequireVerificationBeforeUpdate"),
 //   		},
 //   	},
-//   	UsernameAttributes: []*string{
+//   	UsernameAttributes: &[]*string{
 //   		jsii.String("usernameAttributes"),
 //   	},
 //   	UsernameConfiguration: &UsernameConfigurationProperty{
@@ -199,6 +212,9 @@ type CfnUserPoolMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-autoverifiedattributes
 	//
 	AutoVerifiedAttributes *[]*string `field:"optional" json:"autoVerifiedAttributes" yaml:"autoVerifiedAttributes"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-dcrconfiguration
+	//
+	DcrConfiguration interface{} `field:"optional" json:"dcrConfiguration" yaml:"dcrConfiguration"`
 	// When active, `DeletionProtection` prevents accidental deletion of your user pool.
 	//
 	// Before you can delete a user pool that you have protected against deletion, you

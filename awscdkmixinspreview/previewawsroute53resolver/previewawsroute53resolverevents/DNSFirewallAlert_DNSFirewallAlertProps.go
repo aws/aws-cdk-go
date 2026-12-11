@@ -12,68 +12,68 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   dNSFirewallAlertProps := &DNSFirewallAlertProps{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FirewallDomainListId: []*string{
+//   	FirewallDomainListId: &[]*string{
 //   		jsii.String("firewallDomainListId"),
 //   	},
-//   	FirewallRuleAction: []*string{
+//   	FirewallRuleAction: &[]*string{
 //   		jsii.String("firewallRuleAction"),
 //   	},
-//   	FirewallRuleGroupId: []*string{
+//   	FirewallRuleGroupId: &[]*string{
 //   		jsii.String("firewallRuleGroupId"),
 //   	},
-//   	LastObservedAt: []*string{
+//   	LastObservedAt: &[]*string{
 //   		jsii.String("lastObservedAt"),
 //   	},
-//   	QueryClass: []*string{
+//   	QueryClass: &[]*string{
 //   		jsii.String("queryClass"),
 //   	},
-//   	QueryName: []*string{
+//   	QueryName: &[]*string{
 //   		jsii.String("queryName"),
 //   	},
-//   	QueryType: []*string{
+//   	QueryType: &[]*string{
 //   		jsii.String("queryType"),
 //   	},
-//   	Resources: []DnsFirewallAlertItem{
+//   	Resources: &[]DnsFirewallAlertItem{
 //   		&DnsFirewallAlertItem{
 //   			ResolverEndpointDetails: &ResolverEndpointDetails{
-//   				Id: []*string{
+//   				Id: &[]*string{
 //   					jsii.String("id"),
 //   				},
 //   			},
 //   			ResolverNetworkInterfaceDetails: &ResolverNetworkInterfaceDetails{
-//   				Id: []*string{
+//   				Id: &[]*string{
 //   					jsii.String("id"),
 //   				},
 //   			},
-//   			ResourceType: []*string{
+//   			ResourceType: &[]*string{
 //   				jsii.String("resourceType"),
 //   			},
 //   		},
 //   	},
-//   	SrcAddr: []*string{
+//   	SrcAddr: &[]*string{
 //   		jsii.String("srcAddr"),
 //   	},
-//   	SrcPort: []*string{
+//   	SrcPort: &[]*string{
 //   		jsii.String("srcPort"),
 //   	},
-//   	Transport: []*string{
+//   	Transport: &[]*string{
 //   		jsii.String("transport"),
 //   	},
-//   	VpcId: []*string{
+//   	VpcId: &[]*string{
 //   		jsii.String("vpcId"),
 //   	},
 //   }

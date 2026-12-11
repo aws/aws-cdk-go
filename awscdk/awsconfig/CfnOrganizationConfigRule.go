@@ -38,7 +38,7 @@ import (
 //   	OrganizationConfigRuleName: jsii.String("organizationConfigRuleName"),
 //
 //   	// the properties below are optional
-//   	ExcludedAccounts: []*string{
+//   	ExcludedAccounts: &[]*string{
 //   		jsii.String("excludedAccounts"),
 //   	},
 //   	OrganizationCustomPolicyRuleMetadata: &OrganizationCustomPolicyRuleMetadataProperty{
@@ -46,17 +46,17 @@ import (
 //   		Runtime: jsii.String("runtime"),
 //
 //   		// the properties below are optional
-//   		DebugLogDeliveryAccounts: []*string{
+//   		DebugLogDeliveryAccounts: &[]*string{
 //   			jsii.String("debugLogDeliveryAccounts"),
 //   		},
 //   		Description: jsii.String("description"),
 //   		InputParameters: jsii.String("inputParameters"),
 //   		MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
-//   		OrganizationConfigRuleTriggerTypes: []*string{
+//   		OrganizationConfigRuleTriggerTypes: &[]*string{
 //   			jsii.String("organizationConfigRuleTriggerTypes"),
 //   		},
 //   		ResourceIdScope: jsii.String("resourceIdScope"),
-//   		ResourceTypesScope: []*string{
+//   		ResourceTypesScope: &[]*string{
 //   			jsii.String("resourceTypesScope"),
 //   		},
 //   		TagKeyScope: jsii.String("tagKeyScope"),
@@ -64,7 +64,7 @@ import (
 //   	},
 //   	OrganizationCustomRuleMetadata: &OrganizationCustomRuleMetadataProperty{
 //   		LambdaFunctionArn: jsii.String("lambdaFunctionArn"),
-//   		OrganizationConfigRuleTriggerTypes: []*string{
+//   		OrganizationConfigRuleTriggerTypes: &[]*string{
 //   			jsii.String("organizationConfigRuleTriggerTypes"),
 //   		},
 //
@@ -73,7 +73,7 @@ import (
 //   		InputParameters: jsii.String("inputParameters"),
 //   		MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
 //   		ResourceIdScope: jsii.String("resourceIdScope"),
-//   		ResourceTypesScope: []*string{
+//   		ResourceTypesScope: &[]*string{
 //   			jsii.String("resourceTypesScope"),
 //   		},
 //   		TagKeyScope: jsii.String("tagKeyScope"),
@@ -87,7 +87,7 @@ import (
 //   		InputParameters: jsii.String("inputParameters"),
 //   		MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
 //   		ResourceIdScope: jsii.String("resourceIdScope"),
-//   		ResourceTypesScope: []*string{
+//   		ResourceTypesScope: &[]*string{
 //   			jsii.String("resourceTypesScope"),
 //   		},
 //   		TagKeyScope: jsii.String("tagKeyScope"),

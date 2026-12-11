@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TelemetryPipelines.
-// Experimental.
 type ITelemetryPipelinesRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TelemetryPipelines resource.
-	// Experimental.
 	TelemetryPipelinesRef() *TelemetryPipelinesReference
 }
 

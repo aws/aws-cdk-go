@@ -82,7 +82,7 @@ You can grant read, read versioned, list, write or delete access to the OAC usin
 ```go
 myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-	OriginAccessLevels: []AccessLevel{
+	OriginAccessLevels: &[]AccessLevel{
 		cloudfront.AccessLevel_READ,
 		cloudfront.AccessLevel_READ_VERSIONED,
 		cloudfront.AccessLevel_WRITE,
@@ -384,7 +384,7 @@ This is useful to distinguish between responses blocked by WAF (403) and respons
 ```go
 myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-	OriginAccessLevels: []AccessLevel{
+	OriginAccessLevels: &[]AccessLevel{
 		cloudfront.AccessLevel_READ,
 		cloudfront.AccessLevel_LIST,
 	},
@@ -524,13 +524,13 @@ cloudfrontSP := iam.NewServicePrincipal(jsii.String("cloudfront.amazonaws.com"))
 
 oacBucketPolicyStatement := iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		cloudfrontSP,
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		myBucket.ArnForObjects(jsii.String("*")),
 	},
 	Conditions: map[string]interface{}{
@@ -733,7 +733,7 @@ nlb := elbv2.NewNetworkLoadBalancer(this, jsii.String("NLB"), &NetworkLoadBalanc
 	VpcSubnets: &SubnetSelection{
 		SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
 	},
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		ec2.NewSecurityGroup(this, jsii.String("NLB-SG"), &SecurityGroupProps{
 			Vpc: *Vpc,
 		}),
@@ -829,7 +829,7 @@ getSg := cr.NewAwsCustomResource(this, jsii.String("GetSecurityGroup"), &AwsCust
 		PhysicalResourceId: cr.PhysicalResourceId_Of(jsii.String("CloudFront-VPCOrigins-Service-SG")),
 	},
 	Policy: cr.AwsCustomResourcePolicy_FromSdkCalls(&SdkCallsPolicyOptions{
-		Resources: []*string{
+		Resources: &[]*string{
 			jsii.String("*"),
 		},
 	}),
@@ -857,7 +857,7 @@ cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 			PrimaryOrigin: origins.S3BucketOrigin_WithOriginAccessControl(myBucket),
 			FallbackOrigin: origins.NewHttpOrigin(jsii.String("www.example.com")),
 			// optional, defaults to: 500, 502, 503 and 504
-			FallbackStatusCodes: []*f64{
+			FallbackStatusCodes: &[]*f64{
 				jsii.Number(404),
 			},
 		}),
@@ -876,7 +876,7 @@ cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 		Origin: origins.NewOriginGroup(&OriginGroupProps{
 			PrimaryOrigin: origins.NewHttpOrigin(jsii.String("<AWS Elemental MediaPackageV2 origin 1>")),
 			FallbackOrigin: origins.NewHttpOrigin(jsii.String("<AWS Elemental MediaPackageV2 origin 2>")),
-			FallbackStatusCodes: []*f64{
+			FallbackStatusCodes: &[]*f64{
 				jsii.Number(404),
 			},
 			SelectionCriteria: cloudfront.OriginSelectionCriteria_MEDIA_QUALITY_BASED,
@@ -971,14 +971,12 @@ fnUrl := fn.AddFunctionUrl(&FunctionUrlOptions{
 })
 
 // Uses default IPv4 only
-// Uses default IPv4 only
 cloudfront.NewDistribution(this, jsii.String("Distribution"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewFunctionUrlOrigin(fnUrl),
 	},
 })
 
-// Explicitly specify IP address type
 // Explicitly specify IP address type
 cloudfront.NewDistribution(this, jsii.String("Distribution"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
@@ -1032,7 +1030,6 @@ oac := cloudfront.NewFunctionUrlOriginAccessControl(this, jsii.String("MyOAC"), 
 	Signing: cloudfront.Signing_SIGV4_ALWAYS(),
 })
 
-// Set up Lambda Function URL with OAC in CloudFront Distribution
 // Set up Lambda Function URL with OAC in CloudFront Distribution
 cloudfront.NewDistribution(this, jsii.String("MyDistribution"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{

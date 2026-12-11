@@ -31,7 +31,7 @@ import (
 //   miCapacityProvider := ecs.NewManagedInstancesCapacityProvider(this, jsii.String("MICapacityProvider"), &ManagedInstancesCapacityProviderProps{
 //   	CapacityOptionType: ecs.CapacityOptionType_SPOT,
 //   	Subnets: vpc.PrivateSubnets,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	InstanceRequirements: &InstanceRequirementsConfig{
@@ -62,7 +62,7 @@ import (
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	MinHealthyPercent: jsii.Number(100),
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: miCapacityProvider.CapacityProviderName,
 //   			Weight: jsii.Number(1),

@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDomain := awscdk.Aws_cloudwatch.NewCfnDomain(this, jsii.String("MyCfnDomain"), &CfnDomainProps{
-//   	IdentityProviders: []*string{
+//   	IdentityProviders: &[]*string{
 //   		jsii.String("identityProviders"),
 //   	},
 //   	Name: jsii.String("name"),
@@ -32,7 +32,7 @@ import (
 //   			IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

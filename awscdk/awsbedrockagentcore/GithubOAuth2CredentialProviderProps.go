@@ -21,9 +21,9 @@ import (
 //   	GatewayTargetName: jsii.String("mcp-server"),
 //   	Description: jsii.String("MCP with GitHub OAuth"),
 //   	Endpoint: jsii.String("https://my-mcp-server.example.com"),
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		agentcore.GatewayCredentialProvider_FromOauthIdentity(oauth, &FromOauthIdentityOptions{
-//   			Scopes: []*string{
+//   			Scopes: &[]*string{
 //   				jsii.String("read:user"),
 //   			},
 //   		}),

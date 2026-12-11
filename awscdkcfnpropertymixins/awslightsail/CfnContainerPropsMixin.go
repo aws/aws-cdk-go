@@ -24,20 +24,20 @@ import (
 //
 //   cfnContainerPropsMixin := awscdkcfnpropertymixins.Aws_lightsail.NewCfnContainerPropsMixin(&CfnContainerMixinProps{
 //   	ContainerServiceDeployment: &ContainerServiceDeploymentProperty{
-//   		Containers: []interface{}{
+//   		Containers: &[]interface{}{
 //   			&ContainerProperty{
-//   				Command: []*string{
+//   				Command: &[]*string{
 //   					jsii.String("command"),
 //   				},
 //   				ContainerName: jsii.String("containerName"),
-//   				Environment: []interface{}{
+//   				Environment: &[]interface{}{
 //   					&EnvironmentVariableProperty{
 //   						Value: jsii.String("value"),
 //   						Variable: jsii.String("variable"),
 //   					},
 //   				},
 //   				Image: jsii.String("image"),
-//   				Ports: []interface{}{
+//   				Ports: &[]interface{}{
 //   					&PortInfoProperty{
 //   						Port: jsii.String("port"),
 //   						Protocol: jsii.String("protocol"),
@@ -66,17 +66,17 @@ import (
 //   			PrincipalArn: jsii.String("principalArn"),
 //   		},
 //   	},
-//   	PublicDomainNames: []interface{}{
+//   	PublicDomainNames: &[]interface{}{
 //   		&PublicDomainNameProperty{
 //   			CertificateName: jsii.String("certificateName"),
-//   			DomainNames: []*string{
+//   			DomainNames: &[]*string{
 //   				jsii.String("domainNames"),
 //   			},
 //   		},
 //   	},
 //   	Scale: jsii.Number(123),
 //   	ServiceName: jsii.String("serviceName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

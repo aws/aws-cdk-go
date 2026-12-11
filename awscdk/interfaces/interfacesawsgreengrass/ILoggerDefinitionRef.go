@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LoggerDefinition.
-// Experimental.
 type ILoggerDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LoggerDefinition resource.
-	// Experimental.
 	LoggerDefinitionRef() *LoggerDefinitionReference
 }
 

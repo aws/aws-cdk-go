@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Preset.
-// Experimental.
 type IPresetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Preset resource.
-	// Experimental.
 	PresetRef() *PresetReference
 }
 

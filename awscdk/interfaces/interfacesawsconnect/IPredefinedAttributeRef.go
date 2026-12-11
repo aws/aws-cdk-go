@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PredefinedAttribute.
-// Experimental.
 type IPredefinedAttributeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PredefinedAttribute resource.
-	// Experimental.
 	PredefinedAttributeRef() *PredefinedAttributeReference
 }
 

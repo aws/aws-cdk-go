@@ -10,14 +10,14 @@ package awsdynamodb
 //
 //   globalSecondaryIndexProperty := &GlobalSecondaryIndexProperty{
 //   	IndexName: jsii.String("indexName"),
-//   	KeySchema: []interface{}{
+//   	KeySchema: &[]interface{}{
 //   		&KeySchemaProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			KeyType: jsii.String("keyType"),
 //   		},
 //   	},
 //   	Projection: &ProjectionProperty{
-//   		NonKeyAttributes: []*string{
+//   		NonKeyAttributes: &[]*string{
 //   			jsii.String("nonKeyAttributes"),
 //   		},
 //   		ProjectionType: jsii.String("projectionType"),

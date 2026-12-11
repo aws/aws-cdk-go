@@ -16,7 +16,7 @@ import (
 //   	EngineVersion: jsii.String("engineVersion"),
 //
 //   	// the properties below are optional
-//   	DatabaseInstallationFiles: []*string{
+//   	DatabaseInstallationFiles: &[]*string{
 //   		jsii.String("databaseInstallationFiles"),
 //   	},
 //   	DatabaseInstallationFilesS3BucketName: jsii.String("databaseInstallationFilesS3BucketName"),
@@ -27,7 +27,7 @@ import (
 //   	Manifest: jsii.String("manifest"),
 //   	SourceCustomDbEngineVersionIdentifier: jsii.String("sourceCustomDbEngineVersionIdentifier"),
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

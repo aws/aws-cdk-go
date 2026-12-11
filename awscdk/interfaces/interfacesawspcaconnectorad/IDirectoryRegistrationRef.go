@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DirectoryRegistration.
-// Experimental.
 type IDirectoryRegistrationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DirectoryRegistration resource.
-	// Experimental.
 	DirectoryRegistrationRef() *DirectoryRegistrationReference
 }
 

@@ -11,7 +11,7 @@ package awsconnect
 //   multiSelectQuestionRuleCategoryAutomationProperty := &MultiSelectQuestionRuleCategoryAutomationProperty{
 //   	Category: jsii.String("category"),
 //   	Condition: jsii.String("condition"),
-//   	OptionRefIds: []*string{
+//   	OptionRefIds: &[]*string{
 //   		jsii.String("optionRefIds"),
 //   	},
 //   }

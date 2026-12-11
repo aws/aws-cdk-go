@@ -13,7 +13,7 @@ package awsconnect
 //   	Id: &FieldIdentifierProperty{
 //   		Name: jsii.String("name"),
 //   	},
-//   	SingleSelectOptions: []*string{
+//   	SingleSelectOptions: &[]*string{
 //   		jsii.String("singleSelectOptions"),
 //   	},
 //   	Type: jsii.String("type"),

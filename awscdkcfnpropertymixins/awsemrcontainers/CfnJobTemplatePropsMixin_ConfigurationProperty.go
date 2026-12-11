@@ -12,7 +12,7 @@ package awsemrcontainers
 //
 //   configurationProperty := &ConfigurationProperty{
 //   	Classification: jsii.String("classification"),
-//   	Configurations: []interface{}{
+//   	Configurations: &[]interface{}{
 //   		configurationProperty_,
 //   	},
 //   	Properties: map[string]*string{

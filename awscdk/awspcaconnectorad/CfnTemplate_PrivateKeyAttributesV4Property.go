@@ -14,7 +14,7 @@ package awspcaconnectorad
 //
 //   	// the properties below are optional
 //   	Algorithm: jsii.String("algorithm"),
-//   	CryptoProviders: []*string{
+//   	CryptoProviders: &[]*string{
 //   		jsii.String("cryptoProviders"),
 //   	},
 //   	KeyUsageProperty: &KeyUsagePropertyProperty{

@@ -39,10 +39,10 @@ import (
 //   	EntitlementStatus: jsii.String("entitlementStatus"),
 //   	FlowArn: jsii.String("flowArn"),
 //   	Name: jsii.String("name"),
-//   	Subscribers: []*string{
+//   	Subscribers: &[]*string{
 //   		jsii.String("subscribers"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

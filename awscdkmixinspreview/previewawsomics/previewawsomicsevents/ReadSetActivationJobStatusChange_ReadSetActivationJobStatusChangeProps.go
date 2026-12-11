@@ -13,29 +13,29 @@ import (
 //
 //   readSetActivationJobStatusChangeProps := &ReadSetActivationJobStatusChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Id: []*string{
+//   	Id: &[]*string{
 //   		jsii.String("id"),
 //   	},
-//   	OmicsVersion: []*string{
+//   	OmicsVersion: &[]*string{
 //   		jsii.String("omicsVersion"),
 //   	},
-//   	SequenceStoreId: []*string{
+//   	SequenceStoreId: &[]*string{
 //   		jsii.String("sequenceStoreId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	StatusMessage: []*string{
+//   	StatusMessage: &[]*string{
 //   		jsii.String("statusMessage"),
 //   	},
 //   }

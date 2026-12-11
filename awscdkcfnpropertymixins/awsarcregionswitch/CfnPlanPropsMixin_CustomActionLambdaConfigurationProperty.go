@@ -9,7 +9,7 @@ package awsarcregionswitch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   customActionLambdaConfigurationProperty := &CustomActionLambdaConfigurationProperty{
-//   	Lambdas: []interface{}{
+//   	Lambdas: &[]interface{}{
 //   		&LambdasProperty{
 //   			Arn: jsii.String("arn"),
 //   			CrossAccountRole: jsii.String("crossAccountRole"),

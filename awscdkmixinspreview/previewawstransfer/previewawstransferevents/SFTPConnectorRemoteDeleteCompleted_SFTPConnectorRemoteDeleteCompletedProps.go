@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sFTPConnectorRemoteDeleteCompletedProps := &SFTPConnectorRemoteDeleteCompletedProps{
-//   	ConnectorId: []*string{
+//   	ConnectorId: &[]*string{
 //   		jsii.String("connectorId"),
 //   	},
-//   	DeleteId: []*string{
+//   	DeleteId: &[]*string{
 //   		jsii.String("deleteId"),
 //   	},
-//   	DeletePath: []*string{
+//   	DeletePath: &[]*string{
 //   		jsii.String("deletePath"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Operation: []*string{
+//   	Operation: &[]*string{
 //   		jsii.String("operation"),
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	Url: []*string{
+//   	Url: &[]*string{
 //   		jsii.String("url"),
 //   	},
 //   }

@@ -12,7 +12,7 @@ package awswafv2
 //
 //   rateLimitQueryArgumentProperty := &RateLimitQueryArgumentProperty{
 //   	Name: jsii.String("name"),
-//   	TextTransformations: []interface{}{
+//   	TextTransformations: &[]interface{}{
 //   		&TextTransformationProperty{
 //   			Priority: jsii.Number(123),
 //   			Type: jsii.String("type"),

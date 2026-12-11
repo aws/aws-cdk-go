@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   substituteStringProperty := &SubstituteStringProperty{
-//   	Entries: []SubstituteStringEntryProperty{
+//   	Entries: &[]SubstituteStringEntryProperty{
 //   		&SubstituteStringEntryProperty{
 //   			From: jsii.String("from"),
 //   			Source: jsii.String("source"),

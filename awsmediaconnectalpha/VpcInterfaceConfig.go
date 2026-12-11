@@ -19,7 +19,7 @@ import (
 //   	BridgeName: jsii.String("my-egress-bridge"),
 //   	Config: awsmediaconnectalpha.BridgeConfiguration_Egress(&EgressBridgeConfiguration{
 //   		MaxBitrate: awscdk.Bitrate_Mbps(jsii.Number(10)),
-//   		FlowSources: []BridgeFlowInput{
+//   		FlowSources: &[]BridgeFlowInput{
 //   			&BridgeFlowInput{
 //   				Name: jsii.String("cloud-source"),
 //   				Source: &BridgeFlowSource{
@@ -28,7 +28,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		NetworkOutputs: []BridgeNetworkOutput{
+//   		NetworkOutputs: &[]BridgeNetworkOutput{
 //   			&BridgeNetworkOutput{
 //   				Name: jsii.String("on-prem-output"),
 //   				Output: awsmediaconnectalpha.BridgeOutputConfiguration_Network(&BridgeNetworkOutputProps{

@@ -15,7 +15,7 @@ import (
 //   cfnWorkloadIdentityApplicationLogsS3Props := &CfnWorkloadIdentityApplicationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnWorkloadIdentityApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnWorkloadIdentityApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnWorkloadIdentityApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnWorkloadIdentityApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awssam
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnLayerVersionMixinProps := &CfnLayerVersionMixinProps{
-//   	CompatibleRuntimes: []*string{
+//   	CompatibleRuntimes: &[]*string{
 //   		jsii.String("compatibleRuntimes"),
 //   	},
 //   	ContentUri: jsii.String("contentUri"),

@@ -14,7 +14,7 @@ package awsiot
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	EventConfigurations: []interface{}{
+//   	EventConfigurations: &[]interface{}{
 //   		&EventConfigurationProperty{
 //   			EventType: jsii.String("eventType"),
 //

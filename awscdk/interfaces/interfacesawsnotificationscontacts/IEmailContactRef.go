@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EmailContact.
-// Experimental.
 type IEmailContactRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EmailContact resource.
-	// Experimental.
 	EmailContactRef() *EmailContactReference
 }
 

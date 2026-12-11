@@ -14,13 +14,13 @@ import (
 //   cfnInstanceEventWindowProps := &CfnInstanceEventWindowProps{
 //   	CronExpression: jsii.String("cronExpression"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TimeRanges: []interface{}{
+//   	TimeRanges: &[]interface{}{
 //   		&TimeRangeProperty{
 //   			EndHour: jsii.Number(123),
 //   			EndWeekDay: jsii.String("endWeekDay"),

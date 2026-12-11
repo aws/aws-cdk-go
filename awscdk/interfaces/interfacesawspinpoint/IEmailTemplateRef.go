@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EmailTemplate.
-// Experimental.
 type IEmailTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EmailTemplate resource.
-	// Experimental.
 	EmailTemplateRef() *EmailTemplateReference
 }
 

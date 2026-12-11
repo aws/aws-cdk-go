@@ -11,7 +11,7 @@ package awsmsk
 //   cfnClusterMixinProps := &CfnClusterMixinProps{
 //   	BrokerNodeGroupInfo: &BrokerNodeGroupInfoProperty{
 //   		BrokerAzDistribution: jsii.String("brokerAzDistribution"),
-//   		ClientSubnets: []interface{}{
+//   		ClientSubnets: &[]interface{}{
 //   			jsii.String("clientSubnets"),
 //   		},
 //   		ConnectivityInfo: &ConnectivityInfoProperty{
@@ -36,7 +36,7 @@ package awsmsk
 //   			},
 //   		},
 //   		InstanceType: jsii.String("instanceType"),
-//   		SecurityGroups: []interface{}{
+//   		SecurityGroups: &[]interface{}{
 //   			jsii.String("securityGroups"),
 //   		},
 //   		StorageInfo: &StorageInfoProperty{
@@ -60,7 +60,7 @@ package awsmsk
 //   			},
 //   		},
 //   		Tls: &TlsProperty{
-//   			CertificateAuthorityArnList: []interface{}{
+//   			CertificateAuthorityArnList: &[]interface{}{
 //   				jsii.String("certificateAuthorityArnList"),
 //   			},
 //   			Enabled: jsii.Boolean(false),

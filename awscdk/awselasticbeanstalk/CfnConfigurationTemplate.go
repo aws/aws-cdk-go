@@ -28,7 +28,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	EnvironmentId: jsii.String("environmentId"),
-//   	OptionSettings: []interface{}{
+//   	OptionSettings: &[]interface{}{
 //   		&ConfigurationOptionSettingProperty{
 //   			Namespace: jsii.String("namespace"),
 //   			OptionName: jsii.String("optionName"),

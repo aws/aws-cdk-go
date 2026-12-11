@@ -11,7 +11,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   textPromptTemplateConfigurationProperty := &TextPromptTemplateConfigurationProperty{
-//   	InputVariables: []interface{}{
+//   	InputVariables: &[]interface{}{
 //   		&PromptInputVariableProperty{
 //   			Name: jsii.String("name"),
 //   		},

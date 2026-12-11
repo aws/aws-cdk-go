@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Template.
-// Experimental.
 type ITemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Template resource.
-	// Experimental.
 	TemplateRef() *TemplateReference
 }
 

@@ -11,7 +11,7 @@ package awsglue
 //   var action Action
 //
 //   triggerOptions := &TriggerOptions{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		action,
 //   	},
 //

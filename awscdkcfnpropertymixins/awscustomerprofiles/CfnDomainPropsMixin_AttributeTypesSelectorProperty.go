@@ -9,14 +9,14 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   attributeTypesSelectorProperty := &AttributeTypesSelectorProperty{
-//   	Address: []*string{
+//   	Address: &[]*string{
 //   		jsii.String("address"),
 //   	},
 //   	AttributeMatchingModel: jsii.String("attributeMatchingModel"),
-//   	EmailAddress: []*string{
+//   	EmailAddress: &[]*string{
 //   		jsii.String("emailAddress"),
 //   	},
-//   	PhoneNumber: []*string{
+//   	PhoneNumber: &[]*string{
 //   		jsii.String("phoneNumber"),
 //   	},
 //   }

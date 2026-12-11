@@ -42,7 +42,7 @@ image := sagemaker.ContainerImage_FromAsset(path.join(jsii.String("path"), jsii.
 modelData := sagemaker.ModelData_FromAsset(path.join(jsii.String("path"), jsii.String("to"), jsii.String("artifact"), jsii.String("file.tar.gz")))
 
 model := sagemaker.NewModel(this, jsii.String("PrimaryContainerModel"), &ModelProps{
-	Containers: []ContainerDefinition{
+	Containers: &[]ContainerDefinition{
 		&ContainerDefinition{
 			Image: image,
 			ModelData: modelData,
@@ -71,7 +71,7 @@ var modelData3 ModelData
 
 
 model := sagemaker.NewModel(this, jsii.String("InferencePipelineModel"), &ModelProps{
-	Containers: []ContainerDefinition{
+	Containers: &[]ContainerDefinition{
 		&ContainerDefinition{
 			Image: image1,
 			ModelData: modelData1,
@@ -104,7 +104,7 @@ var modelData ModelData
 
 
 model := sagemaker.NewModel(this, jsii.String("ContainerModel"), &ModelProps{
-	Containers: []ContainerDefinition{
+	Containers: &[]ContainerDefinition{
 		&ContainerDefinition{
 			Image: *Image,
 			ModelData: *ModelData,
@@ -216,7 +216,7 @@ var modelB Model
 
 
 endpointConfig := sagemaker.NewEndpointConfig(this, jsii.String("EndpointConfig"), &EndpointConfigProps{
-	InstanceProductionVariants: []InstanceProductionVariantProps{
+	InstanceProductionVariants: &[]InstanceProductionVariantProps{
 		&InstanceProductionVariantProps{
 			Model: modelA,
 			VariantName: jsii.String("modelA"),
@@ -244,7 +244,7 @@ var model Model
 
 
 endpointConfig := sagemaker.NewEndpointConfig(this, jsii.String("EndpointConfig"), &EndpointConfigProps{
-	InstanceProductionVariants: []InstanceProductionVariantProps{
+	InstanceProductionVariants: &[]InstanceProductionVariantProps{
 		&InstanceProductionVariantProps{
 			Model: model,
 			VariantName: jsii.String("my-variant"),
@@ -322,7 +322,7 @@ var model Model
 
 variantName := "my-variant"
 endpointConfig := sagemaker.NewEndpointConfig(this, jsii.String("EndpointConfig"), &EndpointConfigProps{
-	InstanceProductionVariants: []InstanceProductionVariantProps{
+	InstanceProductionVariants: &[]InstanceProductionVariantProps{
 		&InstanceProductionVariantProps{
 			Model: model,
 			VariantName: variantName,

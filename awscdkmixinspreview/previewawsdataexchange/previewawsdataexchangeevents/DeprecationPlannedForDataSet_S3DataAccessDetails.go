@@ -9,10 +9,10 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   s3DataAccessDetails := &S3DataAccessDetails{
-//   	KeyPrefixes: []*string{
+//   	KeyPrefixes: &[]*string{
 //   		jsii.String("keyPrefixes"),
 //   	},
-//   	Keys: []*string{
+//   	Keys: &[]*string{
 //   		jsii.String("keys"),
 //   	},
 //   }

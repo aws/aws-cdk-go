@@ -9,10 +9,10 @@ package previewawsgameliftevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   gameLiftQueuePlacementEventItem := &GameLiftQueuePlacementEventItem{
-//   	PlayerId: []*string{
+//   	PlayerId: &[]*string{
 //   		jsii.String("playerId"),
 //   	},
-//   	PlayerSessionId: []*string{
+//   	PlayerSessionId: &[]*string{
 //   		jsii.String("playerSessionId"),
 //   	},
 //   }

@@ -10,7 +10,7 @@ package awslex
 //
 //   cfnBotVersionProps := &CfnBotVersionProps{
 //   	BotId: jsii.String("botId"),
-//   	BotVersionLocaleSpecification: []interface{}{
+//   	BotVersionLocaleSpecification: &[]interface{}{
 //   		&BotVersionLocaleSpecificationProperty{
 //   			BotVersionLocaleDetails: &BotVersionLocaleDetailsProperty{
 //   				SourceBotVersion: jsii.String("sourceBotVersion"),

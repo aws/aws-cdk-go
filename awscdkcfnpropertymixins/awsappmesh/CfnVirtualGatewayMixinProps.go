@@ -28,20 +28,20 @@ import (
 //   						},
 //   					},
 //   					Enforce: jsii.Boolean(false),
-//   					Ports: []interface{}{
+//   					Ports: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   					Validation: &VirtualGatewayTlsValidationContextProperty{
 //   						SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   							Match: &SubjectAlternativeNameMatchersProperty{
-//   								Exact: []*string{
+//   								Exact: &[]*string{
 //   									jsii.String("exact"),
 //   								},
 //   							},
 //   						},
 //   						Trust: &VirtualGatewayTlsValidationContextTrustProperty{
 //   							Acm: &VirtualGatewayTlsValidationContextAcmTrustProperty{
-//   								CertificateAuthorityArns: []*string{
+//   								CertificateAuthorityArns: &[]*string{
 //   									jsii.String("certificateAuthorityArns"),
 //   								},
 //   							},
@@ -56,7 +56,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		Listeners: []interface{}{
+//   		Listeners: &[]interface{}{
 //   			&VirtualGatewayListenerProperty{
 //   				ConnectionPool: &VirtualGatewayConnectionPoolProperty{
 //   					Grpc: &VirtualGatewayGrpcConnectionPoolProperty{
@@ -100,7 +100,7 @@ import (
 //   					Validation: &VirtualGatewayListenerTlsValidationContextProperty{
 //   						SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   							Match: &SubjectAlternativeNameMatchersProperty{
-//   								Exact: []*string{
+//   								Exact: &[]*string{
 //   									jsii.String("exact"),
 //   								},
 //   							},
@@ -121,7 +121,7 @@ import (
 //   			AccessLog: &VirtualGatewayAccessLogProperty{
 //   				File: &VirtualGatewayFileAccessLogProperty{
 //   					Format: &LoggingFormatProperty{
-//   						Json: []interface{}{
+//   						Json: &[]interface{}{
 //   							&JsonFormatRefProperty{
 //   								Key: jsii.String("key"),
 //   								Value: jsii.String("value"),
@@ -134,7 +134,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

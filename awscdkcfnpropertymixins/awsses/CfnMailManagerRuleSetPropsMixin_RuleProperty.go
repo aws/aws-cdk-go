@@ -13,7 +13,7 @@ package awsses
 //   var drop interface{}
 //
 //   ruleProperty := &RuleProperty{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&RuleActionProperty{
 //   			AddHeader: &AddHeaderActionProperty{
 //   				HeaderName: jsii.String("headerName"),
@@ -64,7 +64,7 @@ package awsses
 //   				Relay: jsii.String("relay"),
 //   			},
 //   			ReplaceRecipient: &ReplaceRecipientActionProperty{
-//   				ReplaceWith: []*string{
+//   				ReplaceWith: &[]*string{
 //   					jsii.String("replaceWith"),
 //   				},
 //   			},
@@ -81,7 +81,7 @@ package awsses
 //   			},
 //   		},
 //   	},
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&RuleConditionProperty{
 //   			BooleanExpression: &RuleBooleanExpressionProperty{
 //   				Evaluate: &RuleBooleanToEvaluateProperty{
@@ -91,7 +91,7 @@ package awsses
 //   					},
 //   					Attribute: jsii.String("attribute"),
 //   					IsInAddressList: &RuleIsInAddressListProperty{
-//   						AddressLists: []*string{
+//   						AddressLists: &[]*string{
 //   							jsii.String("addressLists"),
 //   						},
 //   						Attribute: jsii.String("attribute"),
@@ -101,7 +101,7 @@ package awsses
 //   			},
 //   			DmarcExpression: &RuleDmarcExpressionProperty{
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -110,7 +110,7 @@ package awsses
 //   					Attribute: jsii.String("attribute"),
 //   				},
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -132,7 +132,7 @@ package awsses
 //   					MimeHeaderAttribute: jsii.String("mimeHeaderAttribute"),
 //   				},
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -145,14 +145,14 @@ package awsses
 //   					Attribute: jsii.String("attribute"),
 //   				},
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Unless: []interface{}{
+//   	Unless: &[]interface{}{
 //   		&RuleConditionProperty{
 //   			BooleanExpression: &RuleBooleanExpressionProperty{
 //   				Evaluate: &RuleBooleanToEvaluateProperty{
@@ -162,7 +162,7 @@ package awsses
 //   					},
 //   					Attribute: jsii.String("attribute"),
 //   					IsInAddressList: &RuleIsInAddressListProperty{
-//   						AddressLists: []*string{
+//   						AddressLists: &[]*string{
 //   							jsii.String("addressLists"),
 //   						},
 //   						Attribute: jsii.String("attribute"),
@@ -172,7 +172,7 @@ package awsses
 //   			},
 //   			DmarcExpression: &RuleDmarcExpressionProperty{
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -181,7 +181,7 @@ package awsses
 //   					Attribute: jsii.String("attribute"),
 //   				},
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -203,7 +203,7 @@ package awsses
 //   					MimeHeaderAttribute: jsii.String("mimeHeaderAttribute"),
 //   				},
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -216,7 +216,7 @@ package awsses
 //   					Attribute: jsii.String("attribute"),
 //   				},
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

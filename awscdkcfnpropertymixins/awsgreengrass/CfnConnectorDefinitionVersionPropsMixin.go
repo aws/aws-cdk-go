@@ -29,7 +29,7 @@ import (
 //
 //   cfnConnectorDefinitionVersionPropsMixin := awscdkcfnpropertymixins.Aws_greengrass.NewCfnConnectorDefinitionVersionPropsMixin(&CfnConnectorDefinitionVersionMixinProps{
 //   	ConnectorDefinitionId: jsii.String("connectorDefinitionId"),
-//   	Connectors: []interface{}{
+//   	Connectors: &[]interface{}{
 //   		&ConnectorProperty{
 //   			ConnectorArn: jsii.String("connectorArn"),
 //   			Id: jsii.String("id"),

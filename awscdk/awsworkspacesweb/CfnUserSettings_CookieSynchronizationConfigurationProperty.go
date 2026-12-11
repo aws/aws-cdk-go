@@ -9,7 +9,7 @@ package awsworkspacesweb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cookieSynchronizationConfigurationProperty := &CookieSynchronizationConfigurationProperty{
-//   	Allowlist: []interface{}{
+//   	Allowlist: &[]interface{}{
 //   		&CookieSpecificationProperty{
 //   			Domain: jsii.String("domain"),
 //
@@ -20,7 +20,7 @@ package awsworkspacesweb
 //   	},
 //
 //   	// the properties below are optional
-//   	Blocklist: []interface{}{
+//   	Blocklist: &[]interface{}{
 //   		&CookieSpecificationProperty{
 //   			Domain: jsii.String("domain"),
 //

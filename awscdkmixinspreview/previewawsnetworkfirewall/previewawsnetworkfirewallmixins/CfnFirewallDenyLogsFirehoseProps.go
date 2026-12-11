@@ -8,7 +8,7 @@ package previewawsnetworkfirewallmixins
 //
 //   cfnFirewallDenyLogsFirehoseProps := &CfnFirewallDenyLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnFirewallDenyLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnFirewallDenyLogsRecordFields{
+//   	RecordFields: &[]CfnFirewallDenyLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnFirewallDenyLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

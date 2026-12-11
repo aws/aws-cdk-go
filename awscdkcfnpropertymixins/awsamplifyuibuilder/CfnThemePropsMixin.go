@@ -27,11 +27,11 @@ import (
 //   	AppId: jsii.String("appId"),
 //   	EnvironmentName: jsii.String("environmentName"),
 //   	Name: jsii.String("name"),
-//   	Overrides: []interface{}{
+//   	Overrides: &[]interface{}{
 //   		&ThemeValuesProperty{
 //   			Key: jsii.String("key"),
 //   			Value: &ThemeValueProperty{
-//   				Children: []interface{}{
+//   				Children: &[]interface{}{
 //   					themeValuesProperty_,
 //   				},
 //   				Value: jsii.String("value"),
@@ -41,11 +41,11 @@ import (
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&ThemeValuesProperty{
 //   			Key: jsii.String("key"),
 //   			Value: &ThemeValueProperty{
-//   				Children: []interface{}{
+//   				Children: &[]interface{}{
 //   					themeValuesProperty_,
 //   				},
 //   				Value: jsii.String("value"),

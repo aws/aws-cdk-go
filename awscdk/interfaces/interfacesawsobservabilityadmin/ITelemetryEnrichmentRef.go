@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TelemetryEnrichment.
-// Experimental.
 type ITelemetryEnrichmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TelemetryEnrichment resource.
-	// Experimental.
 	TelemetryEnrichmentRef() *TelemetryEnrichmentReference
 }
 

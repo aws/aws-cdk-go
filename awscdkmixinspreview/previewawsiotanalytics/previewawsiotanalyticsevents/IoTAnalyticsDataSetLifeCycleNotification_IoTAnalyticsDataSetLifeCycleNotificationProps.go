@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   ioTAnalyticsDataSetLifeCycleNotificationProps := &IoTAnalyticsDataSetLifeCycleNotificationProps{
-//   	ContentDeliveryRuleIndex: []*string{
+//   	ContentDeliveryRuleIndex: &[]*string{
 //   		jsii.String("contentDeliveryRuleIndex"),
 //   	},
-//   	DatasetName: []*string{
+//   	DatasetName: &[]*string{
 //   		jsii.String("datasetName"),
 //   	},
-//   	EventDetailVersion: []*string{
+//   	EventDetailVersion: &[]*string{
 //   		jsii.String("eventDetailVersion"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
-//   	VersionId: []*string{
+//   	VersionId: &[]*string{
 //   		jsii.String("versionId"),
 //   	},
 //   }

@@ -19,7 +19,7 @@ package awskendra
 //   	TargetDocumentAttributeValue: &DocumentAttributeValueProperty{
 //   		DateValue: jsii.String("dateValue"),
 //   		LongValue: jsii.Number(123),
-//   		StringListValue: []*string{
+//   		StringListValue: &[]*string{
 //   			jsii.String("stringListValue"),
 //   		},
 //   		StringValue: jsii.String("stringValue"),

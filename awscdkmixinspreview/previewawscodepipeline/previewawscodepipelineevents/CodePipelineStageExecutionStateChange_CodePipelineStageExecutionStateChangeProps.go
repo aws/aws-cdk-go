@@ -13,29 +13,29 @@ import (
 //
 //   codePipelineStageExecutionStateChangeProps := &CodePipelineStageExecutionStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExecutionId: []*string{
+//   	ExecutionId: &[]*string{
 //   		jsii.String("executionId"),
 //   	},
-//   	Pipeline: []*string{
+//   	Pipeline: &[]*string{
 //   		jsii.String("pipeline"),
 //   	},
-//   	Stage: []*string{
+//   	Stage: &[]*string{
 //   		jsii.String("stage"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

@@ -24,7 +24,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	ExpireDate: jsii.String("expireDate"),
 //   	MuteTargets: &MuteTargetsProperty{
-//   		AlarmNames: []*string{
+//   		AlarmNames: &[]*string{
 //   			jsii.String("alarmNames"),
 //   		},
 //   	},
@@ -37,7 +37,7 @@ import (
 //   		},
 //   	},
 //   	StartDate: jsii.String("startDate"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,7 +11,7 @@ package awssynthetics
 //
 //   group := synthetics.NewGroup(this, jsii.String("MyCanaryGroup"), &GroupProps{
 //   	GroupName: jsii.String("production-canaries"),
-//   	Canaries: []ICanary{
+//   	Canaries: &[]ICanary{
 //   		canary1,
 //   		canary2,
 //   	},

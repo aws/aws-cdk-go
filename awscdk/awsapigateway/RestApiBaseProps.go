@@ -43,14 +43,14 @@ import (
 //   		LoggingLevel: awscdk.Aws_apigateway.MethodLoggingLevel_OFF,
 //   		MethodOptions: map[string]MethodDeploymentOptions{
 //   			"methodOptionsKey": &MethodDeploymentOptions{
-//   				"cacheDataEncrypted": jsii.Boolean(false),
-//   				"cacheTtl": cdk.Duration_*Minutes(jsii.Number(30)),
-//   				"cachingEnabled": jsii.Boolean(false),
-//   				"dataTraceEnabled": jsii.Boolean(false),
-//   				"loggingLevel": awscdk.*Aws_apigateway.MethodLoggingLevel_OFF,
-//   				"metricsEnabled": jsii.Boolean(false),
-//   				"throttlingBurstLimit": jsii.Number(123),
-//   				"throttlingRateLimit": jsii.Number(123),
+//   				CacheDataEncrypted: jsii.Boolean(false),
+//   				CacheTtl: cdk.Duration_*Minutes(jsii.Number(30)),
+//   				CachingEnabled: jsii.Boolean(false),
+//   				DataTraceEnabled: jsii.Boolean(false),
+//   				LoggingLevel: awscdk.*Aws_apigateway.MethodLoggingLevel_OFF,
+//   				MetricsEnabled: jsii.Boolean(false),
+//   				ThrottlingBurstLimit: jsii.Number(123),
+//   				ThrottlingRateLimit: jsii.Number(123),
 //   			},
 //   		},
 //   		MetricsEnabled: jsii.Boolean(false),
@@ -82,18 +82,18 @@ import (
 //   		SecurityPolicy: awscdk.*Aws_apigateway.SecurityPolicy_TLS_1_0,
 //   	},
 //   	EndpointConfiguration: &EndpointConfiguration{
-//   		Types: []EndpointType{
+//   		Types: &[]EndpointType{
 //   			awscdk.*Aws_apigateway.EndpointType_EDGE,
 //   		},
 //
 //   		// the properties below are optional
 //   		IpAddressType: awscdk.*Aws_apigateway.IpAddressType_IPV4,
-//   		VpcEndpoints: []IVpcEndpoint{
+//   		VpcEndpoints: &[]IVpcEndpoint{
 //   			vpcEndpoint,
 //   		},
 //   	},
 //   	EndpointExportName: jsii.String("endpointExportName"),
-//   	EndpointTypes: []EndpointType{
+//   	EndpointTypes: &[]EndpointType{
 //   		awscdk.*Aws_apigateway.EndpointType_EDGE,
 //   	},
 //   	FailOnWarnings: jsii.Boolean(false),

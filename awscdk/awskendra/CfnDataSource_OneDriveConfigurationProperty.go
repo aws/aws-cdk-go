@@ -10,7 +10,7 @@ package awskendra
 //
 //   oneDriveConfigurationProperty := &OneDriveConfigurationProperty{
 //   	OneDriveUsers: &OneDriveUsersProperty{
-//   		OneDriveUserList: []*string{
+//   		OneDriveUserList: &[]*string{
 //   			jsii.String("oneDriveUserList"),
 //   		},
 //   		OneDriveUserS3Path: &S3PathProperty{
@@ -23,10 +23,10 @@ package awskendra
 //
 //   	// the properties below are optional
 //   	DisableLocalGroups: jsii.Boolean(false),
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
@@ -35,7 +35,7 @@ package awskendra
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   		},
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   }

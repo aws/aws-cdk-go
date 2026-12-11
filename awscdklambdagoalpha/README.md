@@ -163,7 +163,7 @@ Use the `bundling.goBuildFlags` prop to pass additional build flags to `go build
 go.NewGoFunction(this, jsii.String("handler"), &GoFunctionProps{
 	Entry: jsii.String("app/cmd/api"),
 	Bundling: &BundlingOptions{
-		GoBuildFlags: []*string{
+		GoBuildFlags: &[]*string{
 			jsii.String("-ldflags \"-s -w\""),
 		},
 	},
@@ -180,7 +180,7 @@ recreate that behavior, do the following:
 go.NewGoFunction(this, jsii.String("GoFunction"), &GoFunctionProps{
 	Entry: jsii.String("app/cmd/api"),
 	Bundling: &BundlingOptions{
-		GoProxies: []*string{
+		GoProxies: &[]*string{
 			go.GoFunction_GOOGLE_GOPROXY(),
 			jsii.String("direct"),
 		},
@@ -197,10 +197,10 @@ go.NewGoFunction(this, jsii.String("GoFunction"), &GoFunctionProps{
 		Network: jsii.String("host"),
 		SecurityOpt: jsii.String("no-new-privileges"),
 		User: jsii.String("user:group"),
-		VolumesFrom: []*string{
+		VolumesFrom: &[]*string{
 			jsii.String("777f7dc92da7"),
 		},
-		Volumes: []DockerVolume{
+		Volumes: &[]DockerVolume{
 			&DockerVolume{
 				HostPath: jsii.String("/host-path"),
 				ContainerPath: jsii.String("/container-path"),
@@ -215,7 +215,6 @@ go.NewGoFunction(this, jsii.String("GoFunction"), &GoFunctionProps{
 It is possible to run additional commands by specifying the `commandHooks` prop:
 
 ```go
-// Run additional commands on a GoFunction via `commandHooks` property
 // Run additional commands on a GoFunction via `commandHooks` property
 go.NewGoFunction(this, jsii.String("handler"), &GoFunctionProps{
 	Entry: jsii.String("cmd/api"),
@@ -291,7 +290,6 @@ go.NewGoFunction(this, jsii.String("SafeFunction"), &GoFunctionProps{
 
 ```go
 // ❌ Windows-specific dangers
-// ❌ Windows-specific dangers
 go.NewGoFunction(this, jsii.String("UnsafeWindowsFunction"), &GoFunctionProps{
 	Entry: jsii.String("cmd/api"),
 	Bundling: &BundlingOptions{
@@ -310,7 +308,6 @@ go.NewGoFunction(this, jsii.String("UnsafeWindowsFunction"), &GoFunctionProps{
 *Unix/Linux/macOS dangers:*
 
 ```go
-// ❌ Unix/Linux/macOS dangers
 // ❌ Unix/Linux/macOS dangers
 go.NewGoFunction(this, jsii.String("UnsafeUnixFunction"), &GoFunctionProps{
 	Entry: jsii.String("cmd/api"),

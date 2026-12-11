@@ -14,7 +14,7 @@ import (
 //   cfnChannelFlowMixinProps := &CfnChannelFlowMixinProps{
 //   	AppInstanceArn: jsii.String("appInstanceArn"),
 //   	Name: jsii.String("name"),
-//   	Processors: []interface{}{
+//   	Processors: &[]interface{}{
 //   		&ProcessorProperty{
 //   			Configuration: &ProcessorConfigurationProperty{
 //   				Lambda: &LambdaConfigurationProperty{
@@ -27,7 +27,7 @@ import (
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

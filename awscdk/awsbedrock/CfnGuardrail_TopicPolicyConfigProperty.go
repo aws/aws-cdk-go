@@ -9,14 +9,14 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   topicPolicyConfigProperty := &TopicPolicyConfigProperty{
-//   	TopicsConfig: []interface{}{
+//   	TopicsConfig: &[]interface{}{
 //   		&TopicConfigProperty{
 //   			Definition: jsii.String("definition"),
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
 //
 //   			// the properties below are optional
-//   			Examples: []*string{
+//   			Examples: &[]*string{
 //   				jsii.String("examples"),
 //   			},
 //   			InputAction: jsii.String("inputAction"),

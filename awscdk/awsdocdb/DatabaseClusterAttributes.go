@@ -19,10 +19,10 @@ import (
 //
 //   	// the properties below are optional
 //   	ClusterEndpointAddress: jsii.String("clusterEndpointAddress"),
-//   	InstanceEndpointAddresses: []*string{
+//   	InstanceEndpointAddresses: &[]*string{
 //   		jsii.String("instanceEndpointAddresses"),
 //   	},
-//   	InstanceIdentifiers: []*string{
+//   	InstanceIdentifiers: &[]*string{
 //   		jsii.String("instanceIdentifiers"),
 //   	},
 //   	Port: jsii.Number(123),

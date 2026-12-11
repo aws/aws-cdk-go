@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrivateGraphEndpoint.
-// Experimental.
 type IPrivateGraphEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrivateGraphEndpoint resource.
-	// Experimental.
 	PrivateGraphEndpointRef() *PrivateGraphEndpointReference
 }
 

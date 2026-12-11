@@ -13,7 +13,7 @@ import (
 //
 //   router.addRoute(jsii.String("route-grpc-retry"), &RouteBaseProps{
 //   	RouteSpec: appmesh.RouteSpec_Grpc(&GrpcRouteSpecOptions{
-//   		WeightedTargets: []WeightedTarget{
+//   		WeightedTargets: &[]WeightedTarget{
 //   			&WeightedTarget{
 //   				VirtualNode: node,
 //   			},
@@ -22,15 +22,15 @@ import (
 //   			ServiceName: jsii.String("servicename"),
 //   		},
 //   		RetryPolicy: &GrpcRetryPolicy{
-//   			TcpRetryEvents: []cONNECTION_ERROR{
+//   			TcpRetryEvents: &[]cONNECTION_ERROR{
 //   				appmesh.TcpRetryEvent_*cONNECTION_ERROR,
 //   			},
-//   			HttpRetryEvents: []HttpRetryEvent{
+//   			HttpRetryEvents: &[]HttpRetryEvent{
 //   				appmesh.HttpRetryEvent_GATEWAY_ERROR,
 //   			},
 //   			// Retry if gRPC responds that the request was cancelled, a resource
 //   			// was exhausted, or if the service is unavailable
-//   			GrpcRetryEvents: []GrpcRetryEvent{
+//   			GrpcRetryEvents: &[]GrpcRetryEvent{
 //   				appmesh.GrpcRetryEvent_CANCELLED,
 //   				appmesh.GrpcRetryEvent_RESOURCE_EXHAUSTED,
 //   				appmesh.GrpcRetryEvent_UNAVAILABLE,

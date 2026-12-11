@@ -14,7 +14,7 @@ import (
 //   cfnComputeQuotaProps := &CfnComputeQuotaProps{
 //   	ClusterArn: jsii.String("clusterArn"),
 //   	ComputeQuotaConfig: &ComputeQuotaConfigProperty{
-//   		ComputeQuotaResources: []interface{}{
+//   		ComputeQuotaResources: &[]interface{}{
 //   			&ComputeQuotaResourceConfigProperty{
 //   				InstanceType: jsii.String("instanceType"),
 //
@@ -34,7 +34,7 @@ import (
 //   			Strategy: jsii.String("strategy"),
 //
 //   			// the properties below are optional
-//   			AbsoluteBorrowLimits: []interface{}{
+//   			AbsoluteBorrowLimits: &[]interface{}{
 //   				&ComputeQuotaResourceConfigProperty{
 //   					InstanceType: jsii.String("instanceType"),
 //
@@ -63,7 +63,7 @@ import (
 //   	// the properties below are optional
 //   	ActivationState: jsii.String("activationState"),
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

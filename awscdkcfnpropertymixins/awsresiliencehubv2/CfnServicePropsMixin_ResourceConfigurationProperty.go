@@ -16,11 +16,11 @@ package awsresiliencehubv2
 //   	Eks: &EksSourceProperty{
 //   		ClusterArn: jsii.String("clusterArn"),
 //   		LabelSelector: &EksLabelSelectorProperty{
-//   			MatchExpressions: []interface{}{
+//   			MatchExpressions: &[]interface{}{
 //   				&EksLabelSelectorRequirementProperty{
 //   					Key: jsii.String("key"),
 //   					Operator: jsii.String("operator"),
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
@@ -29,14 +29,14 @@ package awsresiliencehubv2
 //   				"matchLabelsKey": jsii.String("matchLabels"),
 //   			},
 //   		},
-//   		Namespaces: []*string{
+//   		Namespaces: &[]*string{
 //   			jsii.String("namespaces"),
 //   		},
 //   	},
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

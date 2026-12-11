@@ -15,10 +15,10 @@ import (
 // Example:
 //   // CloudWatch Logs data source (for external agents)
 //   dataSource := agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-//   	LogGroupNames: []*string{
+//   	LogGroupNames: &[]*string{
 //   		jsii.String("/aws/my-external-agent/logs"),
 //   	},
-//   	ServiceNames: []*string{
+//   	ServiceNames: &[]*string{
 //   		jsii.String("my-external-agent"),
 //   	},
 //   })
@@ -117,10 +117,10 @@ func DataSourceConfig_FromAgentRuntimeEndpointName(runtime IBedrockAgentRuntime,
 //
 // Example:
 //   dataSource := agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-//   	LogGroupNames: []*string{
+//   	LogGroupNames: &[]*string{
 //   		jsii.String("/aws/bedrock-agentcore/runtimes/myRuntime-abc123-DEFAULT"),
 //   	},
-//   	ServiceNames: []*string{
+//   	ServiceNames: &[]*string{
 //   		jsii.String("myRuntime.DEFAULT"),
 //   	},
 //   })

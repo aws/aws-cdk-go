@@ -10,7 +10,7 @@ package awsapigatewayv2
 //
 //   key := apigwv2.NewRateLimitedApiKey(this, jsii.String("rate-limited-api-key"), &RateLimitedApiKeyProps{
 //   	CustomerId: jsii.String("test-customer"),
-//   	ApiStages: []UsagePlanPerApiStage{
+//   	ApiStages: &[]UsagePlanPerApiStage{
 //   		&UsagePlanPerApiStage{
 //   			Api: api,
 //   			Stage: stage,

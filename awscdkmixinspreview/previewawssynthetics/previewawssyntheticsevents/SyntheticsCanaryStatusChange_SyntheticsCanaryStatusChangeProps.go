@@ -12,57 +12,57 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   syntheticsCanaryStatusChangeProps := &SyntheticsCanaryStatusChangeProps{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	CanaryId: []*string{
+//   	CanaryId: &[]*string{
 //   		jsii.String("canaryId"),
 //   	},
-//   	CanaryName: []*string{
+//   	CanaryName: &[]*string{
 //   		jsii.String("canaryName"),
 //   	},
 //   	ChangedConfig: &ChangedConfig{
 //   		ExecutionArn: &ExecutionArn{
-//   			CurrentValue: []*string{
+//   			CurrentValue: &[]*string{
 //   				jsii.String("currentValue"),
 //   			},
-//   			PreviousValue: []*string{
+//   			PreviousValue: &[]*string{
 //   				jsii.String("previousValue"),
 //   			},
 //   		},
 //   		TestCodeLayerVersionArn: &TestCodeLayerVersionArn{
-//   			CurrentValue: []*string{
+//   			CurrentValue: &[]*string{
 //   				jsii.String("currentValue"),
 //   			},
-//   			PreviousValue: []*string{
+//   			PreviousValue: &[]*string{
 //   				jsii.String("previousValue"),
 //   			},
 //   		},
 //   	},
-//   	CurrentState: []*string{
+//   	CurrentState: &[]*string{
 //   		jsii.String("currentState"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	PreviousState: []*string{
+//   	PreviousState: &[]*string{
 //   		jsii.String("previousState"),
 //   	},
-//   	SourceLocation: []*string{
+//   	SourceLocation: &[]*string{
 //   		jsii.String("sourceLocation"),
 //   	},
-//   	UpdatedOn: []*string{
+//   	UpdatedOn: &[]*string{
 //   		jsii.String("updatedOn"),
 //   	},
 //   }

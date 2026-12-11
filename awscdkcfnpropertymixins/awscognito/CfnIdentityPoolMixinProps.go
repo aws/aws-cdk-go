@@ -18,7 +18,7 @@ import (
 //   	AllowClassicFlow: jsii.Boolean(false),
 //   	AllowUnauthenticatedIdentities: jsii.Boolean(false),
 //   	CognitoEvents: cognitoEvents,
-//   	CognitoIdentityProviders: []interface{}{
+//   	CognitoIdentityProviders: &[]interface{}{
 //   		&CognitoIdentityProviderProperty{
 //   			ClientId: jsii.String("clientId"),
 //   			ProviderName: jsii.String("providerName"),
@@ -32,22 +32,22 @@ import (
 //   	},
 //   	DeveloperProviderName: jsii.String("developerProviderName"),
 //   	IdentityPoolName: jsii.String("identityPoolName"),
-//   	IdentityPoolTags: []CfnTag{
+//   	IdentityPoolTags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	OpenIdConnectProviderArns: []interface{}{
+//   	OpenIdConnectProviderArns: &[]interface{}{
 //   		jsii.String("openIdConnectProviderArns"),
 //   	},
 //   	PushSync: &PushSyncProperty{
-//   		ApplicationArns: []*string{
+//   		ApplicationArns: &[]*string{
 //   			jsii.String("applicationArns"),
 //   		},
 //   		RoleArn: jsii.String("roleArn"),
 //   	},
-//   	SamlProviderArns: []*string{
+//   	SamlProviderArns: &[]*string{
 //   		jsii.String("samlProviderArns"),
 //   	},
 //   	SupportedLoginProviders: supportedLoginProviders,

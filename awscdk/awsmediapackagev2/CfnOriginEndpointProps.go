@@ -18,7 +18,7 @@ import (
 //   	OriginEndpointName: jsii.String("originEndpointName"),
 //
 //   	// the properties below are optional
-//   	DashManifests: []interface{}{
+//   	DashManifests: &[]interface{}{
 //   		&DashManifestConfigurationProperty{
 //   			ManifestName: jsii.String("manifestName"),
 //
@@ -27,7 +27,8 @@ import (
 //   			AvailabilityStartTimeConfiguration: &DashAvailabilityStartTimeConfigurationProperty{
 //   				FixedAvailabilityStartTime: jsii.String("fixedAvailabilityStartTime"),
 //   			},
-//   			BaseUrls: []interface{}{
+//   			BandwidthReportingMode: jsii.String("bandwidthReportingMode"),
+//   			BaseUrls: &[]interface{}{
 //   				&DashBaseUrlProperty{
 //   					Url: jsii.String("url"),
 //
@@ -40,7 +41,7 @@ import (
 //   			Compactness: jsii.String("compactness"),
 //   			DrmSignaling: jsii.String("drmSignaling"),
 //   			DvbSettings: &DashDvbSettingsProperty{
-//   				ErrorMetrics: []interface{}{
+//   				ErrorMetrics: &[]interface{}{
 //   					&DashDvbMetricsReportingProperty{
 //   						ReportingUrl: jsii.String("reportingUrl"),
 //
@@ -61,7 +62,7 @@ import (
 //   				ManifestFilter: jsii.String("manifestFilter"),
 //   				Multiview: &MultiviewFilterConfigurationProperty{
 //   					Layout: jsii.String("layout"),
-//   					Sources: []*string{
+//   					Sources: &[]*string{
 //   						jsii.String("sources"),
 //   					},
 //   				},
@@ -71,10 +72,10 @@ import (
 //   			ManifestWindowSeconds: jsii.Number(123),
 //   			MinBufferTimeSeconds: jsii.Number(123),
 //   			MinUpdatePeriodSeconds: jsii.Number(123),
-//   			PeriodTriggers: []*string{
+//   			PeriodTriggers: &[]*string{
 //   				jsii.String("periodTriggers"),
 //   			},
-//   			Profiles: []*string{
+//   			Profiles: &[]*string{
 //   				jsii.String("profiles"),
 //   			},
 //   			ProgramInformation: &DashProgramInformationProperty{
@@ -104,11 +105,11 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	ForceEndpointErrorConfiguration: &ForceEndpointErrorConfigurationProperty{
-//   		EndpointErrorConditions: []*string{
+//   		EndpointErrorConditions: &[]*string{
 //   			jsii.String("endpointErrorConditions"),
 //   		},
 //   	},
-//   	HlsManifests: []interface{}{
+//   	HlsManifests: &[]interface{}{
 //   		&HlsManifestConfigurationProperty{
 //   			ManifestName: jsii.String("manifestName"),
 //
@@ -121,7 +122,7 @@ import (
 //   				ManifestFilter: jsii.String("manifestFilter"),
 //   				Multiview: &MultiviewFilterConfigurationProperty{
 //   					Layout: jsii.String("layout"),
-//   					Sources: []*string{
+//   					Sources: &[]*string{
 //   						jsii.String("sources"),
 //   					},
 //   				},
@@ -145,7 +146,7 @@ import (
 //   			UrlEncodeChildManifest: jsii.Boolean(false),
 //   		},
 //   	},
-//   	LowLatencyHlsManifests: []interface{}{
+//   	LowLatencyHlsManifests: &[]interface{}{
 //   		&LowLatencyHlsManifestConfigurationProperty{
 //   			ManifestName: jsii.String("manifestName"),
 //
@@ -176,7 +177,7 @@ import (
 //   			UrlEncodeChildManifest: jsii.Boolean(false),
 //   		},
 //   	},
-//   	MssManifests: []interface{}{
+//   	MssManifests: &[]interface{}{
 //   		&MssManifestConfigurationProperty{
 //   			ManifestName: jsii.String("manifestName"),
 //
@@ -201,7 +202,7 @@ import (
 //   				TsEncryptionMethod: jsii.String("tsEncryptionMethod"),
 //   			},
 //   			SpekeKeyProvider: &SpekeKeyProviderProperty{
-//   				DrmSystems: []*string{
+//   				DrmSystems: &[]*string{
 //   					jsii.String("drmSystems"),
 //   				},
 //   				EncryptionContractConfiguration: &EncryptionContractConfigurationProperty{
@@ -228,10 +229,10 @@ import (
 //   		IncludeIframeOnlyStreams: jsii.Boolean(false),
 //   		OutputTimestampMode: jsii.String("outputTimestampMode"),
 //   		Scte: &ScteProperty{
-//   			CustomAdTypes: []*string{
+//   			CustomAdTypes: &[]*string{
 //   				jsii.String("customAdTypes"),
 //   			},
-//   			ScteFilter: []*string{
+//   			ScteFilter: &[]*string{
 //   				jsii.String("scteFilter"),
 //   			},
 //   			ScteInSegments: jsii.String("scteInSegments"),
@@ -243,7 +244,7 @@ import (
 //   	},
 //   	StartoverWindowSeconds: jsii.Number(123),
 //   	StreamNameOutputMode: jsii.String("streamNameOutputMode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,55 +12,55 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   voiceIdFraudsterActionProps := &VoiceIdFraudsterActionProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
 //   	Data: &Data{
-//   		RegistrationSource: []*string{
+//   		RegistrationSource: &[]*string{
 //   			jsii.String("registrationSource"),
 //   		},
-//   		RegistrationSourceId: []*string{
+//   		RegistrationSourceId: &[]*string{
 //   			jsii.String("registrationSourceId"),
 //   		},
-//   		RegistrationStatus: []*string{
+//   		RegistrationStatus: &[]*string{
 //   			jsii.String("registrationStatus"),
 //   		},
 //   	},
-//   	DomainId: []*string{
+//   	DomainId: &[]*string{
 //   		jsii.String("domainId"),
 //   	},
 //   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: []*string{
+//   		ErrorCode: &[]*string{
 //   			jsii.String("errorCode"),
 //   		},
-//   		ErrorMessage: []*string{
+//   		ErrorMessage: &[]*string{
 //   			jsii.String("errorMessage"),
 //   		},
-//   		ErrorType: []*string{
+//   		ErrorType: &[]*string{
 //   			jsii.String("errorType"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	GeneratedFraudsterId: []*string{
+//   	GeneratedFraudsterId: &[]*string{
 //   		jsii.String("generatedFraudsterId"),
 //   	},
-//   	SourceId: []*string{
+//   	SourceId: &[]*string{
 //   		jsii.String("sourceId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	WatchlistIds: []*string{
+//   	WatchlistIds: &[]*string{
 //   		jsii.String("watchlistIds"),
 //   	},
 //   }

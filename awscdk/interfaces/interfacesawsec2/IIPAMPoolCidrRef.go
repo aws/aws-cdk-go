@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPAMPoolCidr.
-// Experimental.
 type IIPAMPoolCidrRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPAMPoolCidr resource.
-	// Experimental.
 	IpamPoolCidrRef() *IPAMPoolCidrReference
 }
 

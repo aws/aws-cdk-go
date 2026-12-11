@@ -9,7 +9,7 @@ package awsqbusiness
 //   conditionProperty := &ConditionProperty{
 //   	ConditionKey: jsii.String("conditionKey"),
 //   	ConditionOperator: jsii.String("conditionOperator"),
-//   	ConditionValues: []*string{
+//   	ConditionValues: &[]*string{
 //   		jsii.String("conditionValues"),
 //   	},
 //   }

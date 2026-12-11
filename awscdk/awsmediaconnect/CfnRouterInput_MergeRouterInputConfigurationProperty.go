@@ -11,7 +11,7 @@ package awsmediaconnect
 //   mergeRouterInputConfigurationProperty := &MergeRouterInputConfigurationProperty{
 //   	MergeRecoveryWindowMilliseconds: jsii.Number(123),
 //   	NetworkInterfaceArn: jsii.String("networkInterfaceArn"),
-//   	ProtocolConfigurations: []interface{}{
+//   	ProtocolConfigurations: &[]interface{}{
 //   		&MergeRouterInputProtocolConfigurationProperty{
 //   			Rist: &RistRouterInputConfigurationProperty{
 //   				Port: jsii.Number(123),

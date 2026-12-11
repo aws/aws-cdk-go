@@ -28,7 +28,7 @@ package awsautoscaling
 //   			Namespace: jsii.String("namespace"),
 //
 //   			// the properties below are optional
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&MetricDimensionProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

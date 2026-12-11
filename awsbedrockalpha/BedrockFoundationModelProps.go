@@ -13,7 +13,7 @@ package awsbedrockalpha
 //   bedrockFoundationModelProps := &BedrockFoundationModelProps{
 //   	Legacy: jsii.Boolean(false),
 //   	OptimizedForAgents: jsii.Boolean(false),
-//   	SupportedVectorType: []VectorType{
+//   	SupportedVectorType: &[]VectorType{
 //   		bedrock_alpha.VectorType_FLOATING_POINT,
 //   	},
 //   	SupportsAgents: jsii.Boolean(false),

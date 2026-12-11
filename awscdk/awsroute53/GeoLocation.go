@@ -12,14 +12,12 @@ import (
 //
 //
 //   // continent
-//   // continent
 //   route53.NewARecord(this, jsii.String("ARecordGeoLocationContinent"), &ARecordProps{
 //   	Zone: myZone,
 //   	Target: route53.RecordTarget_FromIpAddresses(jsii.String("1.2.3.0"), jsii.String("5.6.7.0")),
 //   	GeoLocation: route53.GeoLocation_Continent(route53.Continent_EUROPE),
 //   })
 //
-//   // country
 //   // country
 //   route53.NewARecord(this, jsii.String("ARecordGeoLocationCountry"), &ARecordProps{
 //   	Zone: myZone,
@@ -28,14 +26,12 @@ import (
 //   })
 //
 //   // subdivision
-//   // subdivision
 //   route53.NewARecord(this, jsii.String("ARecordGeoLocationSubDividion"), &ARecordProps{
 //   	Zone: myZone,
 //   	Target: route53.RecordTarget_*FromIpAddresses(jsii.String("1.2.3.2"), jsii.String("5.6.7.2")),
 //   	GeoLocation: route53.GeoLocation_Subdivision(jsii.String("WA")),
 //   })
 //
-//   // default (wildcard record if no specific record is found)
 //   // default (wildcard record if no specific record is found)
 //   route53.NewARecord(this, jsii.String("ARecordGeoLocationDefault"), &ARecordProps{
 //   	Zone: myZone,

@@ -30,7 +30,7 @@ import (
 //   	DeploymentId: jsii.String("deploymentId"),
 //   	Description: jsii.String("description"),
 //   	DocumentationVersion: jsii.String("documentationVersion"),
-//   	MethodSettings: []interface{}{
+//   	MethodSettings: &[]interface{}{
 //   		&MethodSettingProperty{
 //   			CacheDataEncrypted: jsii.Boolean(false),
 //   			CacheTtlInSeconds: jsii.Number(123),
@@ -46,7 +46,7 @@ import (
 //   	},
 //   	RestApiId: jsii.String("restApiId"),
 //   	StageName: jsii.String("stageName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

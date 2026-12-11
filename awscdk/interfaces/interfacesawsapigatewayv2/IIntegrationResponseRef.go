@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IntegrationResponse.
-// Experimental.
 type IIntegrationResponseRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IntegrationResponse resource.
-	// Experimental.
 	IntegrationResponseRef() *IntegrationResponseReference
 }
 

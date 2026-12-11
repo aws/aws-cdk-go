@@ -20,7 +20,7 @@ package awsapigateway
 //   	DeploymentToken: jsii.String("deploymentToken"),
 //   	IntegrationHttpMethod: jsii.String("integrationHttpMethod"),
 //   	Options: &IntegrationOptions{
-//   		CacheKeyParameters: []*string{
+//   		CacheKeyParameters: &[]*string{
 //   			jsii.String("cacheKeyParameters"),
 //   		},
 //   		CacheNamespace: jsii.String("cacheNamespace"),
@@ -28,7 +28,7 @@ package awsapigateway
 //   		ContentHandling: awscdk.*Aws_apigateway.ContentHandling_CONVERT_TO_BINARY,
 //   		CredentialsPassthrough: jsii.Boolean(false),
 //   		CredentialsRole: role,
-//   		IntegrationResponses: []IntegrationResponse{
+//   		IntegrationResponses: &[]IntegrationResponse{
 //   			&IntegrationResponse{
 //   				StatusCode: jsii.String("statusCode"),
 //

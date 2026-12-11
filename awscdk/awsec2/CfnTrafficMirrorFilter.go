@@ -24,10 +24,10 @@ import (
 //
 //   cfnTrafficMirrorFilter := awscdk.Aws_ec2.NewCfnTrafficMirrorFilter(this, jsii.String("MyCfnTrafficMirrorFilter"), &CfnTrafficMirrorFilterProps{
 //   	Description: jsii.String("description"),
-//   	NetworkServices: []*string{
+//   	NetworkServices: &[]*string{
 //   		jsii.String("networkServices"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

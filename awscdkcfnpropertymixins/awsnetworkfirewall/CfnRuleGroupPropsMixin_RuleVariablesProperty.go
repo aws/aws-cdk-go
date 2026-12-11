@@ -9,6 +9,13 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ruleVariablesProperty := &RuleVariablesProperty{
+//   	ContextSets: map[string]interface{}{
+//   		"contextSetsKey": &ContextSetProperty{
+//   			Definition: &[]*string{
+//   				jsii.String("definition"),
+//   			},
+//   		},
+//   	},
 //   	IpSets: map[string]interface{}{
 //   		"ipSetsKey": map[string][]*string{
 //   			"definition": []*string{
@@ -18,7 +25,7 @@ package awsnetworkfirewall
 //   	},
 //   	PortSets: map[string]interface{}{
 //   		"portSetsKey": &PortSetProperty{
-//   			"definition": []*string{
+//   			Definition: &[]*string{
 //   				jsii.String("definition"),
 //   			},
 //   		},
@@ -28,6 +35,9 @@ package awsnetworkfirewall
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networkfirewall-rulegroup-rulevariables.html
 //
 type CfnRuleGroupPropsMixin_RuleVariablesProperty struct {
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networkfirewall-rulegroup-rulevariables.html#cfn-networkfirewall-rulegroup-rulevariables-contextsets
+	//
+	ContextSets interface{} `field:"optional" json:"contextSets" yaml:"contextSets"`
 	// A list of IP addresses and address ranges, in CIDR notation.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networkfirewall-rulegroup-rulevariables.html#cfn-networkfirewall-rulegroup-rulevariables-ipsets
 	//

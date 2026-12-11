@@ -11,7 +11,7 @@ package awspcaconnectorad
 //   extensionsV4Property := &ExtensionsV4Property{
 //   	ApplicationPolicies: &ApplicationPoliciesProperty{
 //   		Critical: jsii.Boolean(false),
-//   		Policies: []interface{}{
+//   		Policies: &[]interface{}{
 //   			&ApplicationPolicyProperty{
 //   				PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   				PolicyType: jsii.String("policyType"),

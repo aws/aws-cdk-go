@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ArchiveRule.
-// Experimental.
 type IArchiveRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ArchiveRule resource.
-	// Experimental.
 	ArchiveRuleRef() *ArchiveRuleReference
 }
 

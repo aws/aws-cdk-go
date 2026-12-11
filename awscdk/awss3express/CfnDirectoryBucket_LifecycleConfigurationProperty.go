@@ -11,7 +11,7 @@ package awss3express
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   lifecycleConfigurationProperty := &LifecycleConfigurationProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			Status: jsii.String("status"),
 //

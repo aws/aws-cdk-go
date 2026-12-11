@@ -100,6 +100,9 @@ type ICluster interface {
 	//
 	IpFamily() IpFamily
 	// Custom environment variables when running `kubectl` against this cluster.
+	//
+	// `AWS_URL_SUFFIX` is reserved: the kubectl provider always sets it to the stack's URL suffix
+	// and ignores any value given here.
 	KubectlEnvironment() *map[string]*string
 	// An IAM role that can perform kubectl operations against this cluster.
 	//

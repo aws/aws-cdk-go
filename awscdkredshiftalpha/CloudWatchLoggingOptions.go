@@ -16,7 +16,7 @@ package awscdkredshiftalpha
 //   	},
 //   	Vpc: Vpc,
 //   	Logging: awscdkredshiftalpha.ClusterLogging_CloudWatch(&CloudWatchLoggingOptions{
-//   		LogExports: []LogExport{
+//   		LogExports: &[]LogExport{
 //   			awscdkredshiftalpha.LogExport_CONNECTION_LOG,
 //   			awscdkredshiftalpha.LogExport_USER_LOG,
 //   		},

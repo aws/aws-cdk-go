@@ -20,10 +20,10 @@ import (
 //   			Enabled: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			ExcludedTagKeys: []*string{
+//   			ExcludedTagKeys: &[]*string{
 //   				jsii.String("excludedTagKeys"),
 //   			},
-//   			IncludedTagKeys: []*string{
+//   			IncludedTagKeys: &[]*string{
 //   				jsii.String("includedTagKeys"),
 //   			},
 //   		},
@@ -32,18 +32,18 @@ import (
 //   	ActionsSuppressor: jsii.String("actionsSuppressor"),
 //   	ActionsSuppressorExtensionPeriod: jsii.Number(123),
 //   	ActionsSuppressorWaitPeriod: jsii.Number(123),
-//   	AlarmActions: []interface{}{
+//   	AlarmActions: &[]interface{}{
 //   		jsii.String("alarmActions"),
 //   	},
 //   	AlarmDescription: jsii.String("alarmDescription"),
 //   	AlarmName: jsii.String("alarmName"),
-//   	InsufficientDataActions: []*string{
+//   	InsufficientDataActions: &[]*string{
 //   		jsii.String("insufficientDataActions"),
 //   	},
-//   	OkActions: []interface{}{
+//   	OkActions: &[]interface{}{
 //   		jsii.String("okActions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

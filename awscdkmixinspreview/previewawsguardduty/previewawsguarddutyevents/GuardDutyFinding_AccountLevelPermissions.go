@@ -10,16 +10,16 @@ package previewawsguarddutyevents
 //
 //   accountLevelPermissions := &AccountLevelPermissions{
 //   	BlockPublicAccess: &BlockPublicAccess{
-//   		BlockPublicAcls: []*string{
+//   		BlockPublicAcls: &[]*string{
 //   			jsii.String("blockPublicAcls"),
 //   		},
-//   		BlockPublicPolicy: []*string{
+//   		BlockPublicPolicy: &[]*string{
 //   			jsii.String("blockPublicPolicy"),
 //   		},
-//   		IgnorePublicAcls: []*string{
+//   		IgnorePublicAcls: &[]*string{
 //   			jsii.String("ignorePublicAcls"),
 //   		},
-//   		RestrictPublicBuckets: []*string{
+//   		RestrictPublicBuckets: &[]*string{
 //   			jsii.String("restrictPublicBuckets"),
 //   		},
 //   	},

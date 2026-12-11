@@ -12,7 +12,7 @@ package awseks
 //   	Namespace: jsii.String("namespace"),
 //
 //   	// the properties below are optional
-//   	Labels: []interface{}{
+//   	Labels: &[]interface{}{
 //   		&LabelProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

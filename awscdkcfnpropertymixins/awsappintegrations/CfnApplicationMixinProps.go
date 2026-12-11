@@ -20,7 +20,7 @@ import (
 //   	ApplicationSourceConfig: &ApplicationSourceConfigProperty{
 //   		ExternalUrlConfig: &ExternalUrlConfigProperty{
 //   			AccessUrl: jsii.String("accessUrl"),
-//   			ApprovedOrigins: []*string{
+//   			ApprovedOrigins: &[]*string{
 //   				jsii.String("approvedOrigins"),
 //   			},
 //   		},
@@ -33,10 +33,10 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	IframeConfig: &IframeConfigProperty{
-//   		Allow: []*string{
+//   		Allow: &[]*string{
 //   			jsii.String("allow"),
 //   		},
-//   		Sandbox: []*string{
+//   		Sandbox: &[]*string{
 //   			jsii.String("sandbox"),
 //   		},
 //   	},
@@ -44,10 +44,10 @@ import (
 //   	IsService: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
 //   	Namespace: jsii.String("namespace"),
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

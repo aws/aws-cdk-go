@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   gradientColorProperty := &GradientColorProperty{
-//   	Stops: []interface{}{
+//   	Stops: &[]interface{}{
 //   		&GradientStopProperty{
 //   			Color: jsii.String("color"),
 //   			DataValue: jsii.Number(123),

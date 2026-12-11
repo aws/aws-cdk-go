@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FileCache.
-// Experimental.
 type IFileCacheRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FileCache resource.
-	// Experimental.
 	FileCacheRef() *FileCacheReference
 }
 

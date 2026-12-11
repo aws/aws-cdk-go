@@ -11,7 +11,7 @@ package awsarcregionswitch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   reportConfigurationProperty := &ReportConfigurationProperty{
-//   	ReportOutput: []interface{}{
+//   	ReportOutput: &[]interface{}{
 //   		&ReportOutputConfigurationProperty{
 //   			S3Configuration: &S3ReportOutputConfigurationProperty{
 //   				BucketOwner: jsii.String("bucketOwner"),

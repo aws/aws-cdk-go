@@ -9,7 +9,7 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   segmentSortProperty := &SegmentSortProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&SortAttributeProperty{
 //   			Name: jsii.String("name"),
 //   			Order: jsii.String("order"),

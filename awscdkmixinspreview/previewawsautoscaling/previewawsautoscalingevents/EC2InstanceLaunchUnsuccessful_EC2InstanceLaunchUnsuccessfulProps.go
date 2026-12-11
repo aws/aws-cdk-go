@@ -12,59 +12,59 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eC2InstanceLaunchUnsuccessfulProps := &EC2InstanceLaunchUnsuccessfulProps{
-//   	ActivityId: []*string{
+//   	ActivityId: &[]*string{
 //   		jsii.String("activityId"),
 //   	},
-//   	AutoScalingGroupName: []*string{
+//   	AutoScalingGroupName: &[]*string{
 //   		jsii.String("autoScalingGroupName"),
 //   	},
-//   	Cause: []*string{
+//   	Cause: &[]*string{
 //   		jsii.String("cause"),
 //   	},
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
-//   	Destination: []*string{
+//   	Destination: &[]*string{
 //   		jsii.String("destination"),
 //   	},
 //   	Details: &Details{
-//   		AvailabilityZone: []*string{
+//   		AvailabilityZone: &[]*string{
 //   			jsii.String("availabilityZone"),
 //   		},
-//   		SubnetId: []*string{
+//   		SubnetId: &[]*string{
 //   			jsii.String("subnetId"),
 //   		},
 //   	},
-//   	Ec2InstanceId: []*string{
+//   	Ec2InstanceId: &[]*string{
 //   		jsii.String("ec2InstanceId"),
 //   	},
-//   	EndTime: []*string{
+//   	EndTime: &[]*string{
 //   		jsii.String("endTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Origin: []*string{
+//   	Origin: &[]*string{
 //   		jsii.String("origin"),
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	StatusMessage: []*string{
+//   	StatusMessage: &[]*string{
 //   		jsii.String("statusMessage"),
 //   	},
 //   }

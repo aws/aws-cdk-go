@@ -24,10 +24,10 @@ import (
 //   	AdapterName: jsii.String("adapterName"),
 //   	AutoUpdate: jsii.String("autoUpdate"),
 //   	Description: jsii.String("description"),
-//   	FeatureTypes: []*string{
+//   	FeatureTypes: &[]*string{
 //   		jsii.String("featureTypes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

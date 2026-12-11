@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataQualityRuleset.
-// Experimental.
 type IDataQualityRulesetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataQualityRuleset resource.
-	// Experimental.
 	DataQualityRulesetRef() *DataQualityRulesetReference
 }
 

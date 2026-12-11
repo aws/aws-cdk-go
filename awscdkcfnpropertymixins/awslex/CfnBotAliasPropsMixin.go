@@ -26,7 +26,7 @@ import (
 //   var sentimentAnalysisSettings interface{}
 //
 //   cfnBotAliasPropsMixin := awscdkcfnpropertymixins.Aws_lex.NewCfnBotAliasPropsMixin(&CfnBotAliasMixinProps{
-//   	BotAliasLocaleSettings: []interface{}{
+//   	BotAliasLocaleSettings: &[]interface{}{
 //   		&BotAliasLocaleSettingsItemProperty{
 //   			BotAliasLocaleSetting: &BotAliasLocaleSettingsProperty{
 //   				CodeHookSpecification: &CodeHookSpecificationProperty{
@@ -41,7 +41,7 @@ import (
 //   		},
 //   	},
 //   	BotAliasName: jsii.String("botAliasName"),
-//   	BotAliasTags: []CfnTag{
+//   	BotAliasTags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -50,7 +50,7 @@ import (
 //   	BotId: jsii.String("botId"),
 //   	BotVersion: jsii.String("botVersion"),
 //   	ConversationLogSettings: &ConversationLogSettingsProperty{
-//   		AudioLogSettings: []interface{}{
+//   		AudioLogSettings: &[]interface{}{
 //   			&AudioLogSettingProperty{
 //   				Destination: &AudioLogDestinationProperty{
 //   					S3Bucket: &S3BucketLogDestinationProperty{
@@ -62,7 +62,7 @@ import (
 //   				Enabled: jsii.Boolean(false),
 //   			},
 //   		},
-//   		TextLogSettings: []interface{}{
+//   		TextLogSettings: &[]interface{}{
 //   			&TextLogSettingProperty{
 //   				Destination: &TextLogDestinationProperty{
 //   					CloudWatch: &CloudWatchLogGroupLogDestinationProperty{

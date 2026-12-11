@@ -9,7 +9,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   routerSettingsProperty := &RouterSettingsProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&RouterDestinationSettingsProperty{
 //   			AvailabilityZoneName: jsii.String("availabilityZoneName"),
 //

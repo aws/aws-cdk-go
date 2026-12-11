@@ -12,7 +12,7 @@ package awsec2
 //   	DnsRecordIpType: jsii.String("dnsRecordIpType"),
 //   	PrivateDnsOnlyForInboundResolverEndpoint: jsii.String("privateDnsOnlyForInboundResolverEndpoint"),
 //   	PrivateDnsPreference: jsii.String("privateDnsPreference"),
-//   	PrivateDnsSpecifiedDomains: []*string{
+//   	PrivateDnsSpecifiedDomains: &[]*string{
 //   		jsii.String("privateDnsSpecifiedDomains"),
 //   	},
 //   }

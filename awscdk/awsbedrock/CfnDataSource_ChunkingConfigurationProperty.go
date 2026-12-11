@@ -19,7 +19,7 @@ package awsbedrock
 //   		OverlapPercentage: jsii.Number(123),
 //   	},
 //   	HierarchicalChunkingConfiguration: &HierarchicalChunkingConfigurationProperty{
-//   		LevelConfigurations: []interface{}{
+//   		LevelConfigurations: &[]interface{}{
 //   			&HierarchicalChunkingLevelConfigurationProperty{
 //   				MaxTokens: jsii.Number(123),
 //   			},

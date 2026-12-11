@@ -21,7 +21,7 @@ import (
 //   entitlement := awsmediaconnectalpha.NewFlowEntitlement(stack, jsii.String("MyEntitlement"), &FlowEntitlementProps{
 //   	Flow: flow,
 //   	Description: jsii.String("Grant partner access to live feed"),
-//   	Subscribers: []*string{
+//   	Subscribers: &[]*string{
 //   		jsii.String("111122223333"),
 //   	},
 //   	Encryption: &StaticKeyEncryption{

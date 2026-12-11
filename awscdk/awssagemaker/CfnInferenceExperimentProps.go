@@ -13,7 +13,7 @@ import (
 //
 //   cfnInferenceExperimentProps := &CfnInferenceExperimentProps{
 //   	EndpointName: jsii.String("endpointName"),
-//   	ModelVariants: []interface{}{
+//   	ModelVariants: &[]interface{}{
 //   		&ModelVariantConfigProperty{
 //   			InfrastructureConfig: &ModelInfrastructureConfigProperty{
 //   				InfrastructureType: jsii.String("infrastructureType"),
@@ -36,10 +36,10 @@ import (
 //
 //   		// the properties below are optional
 //   		ContentType: &CaptureContentTypeHeaderProperty{
-//   			CsvContentTypes: []*string{
+//   			CsvContentTypes: &[]*string{
 //   				jsii.String("csvContentTypes"),
 //   			},
-//   			JsonContentTypes: []*string{
+//   			JsonContentTypes: &[]*string{
 //   				jsii.String("jsonContentTypes"),
 //   			},
 //   		},
@@ -53,7 +53,7 @@ import (
 //   		StartTime: jsii.String("startTime"),
 //   	},
 //   	ShadowModeConfig: &ShadowModeConfigProperty{
-//   		ShadowModelVariants: []interface{}{
+//   		ShadowModelVariants: &[]interface{}{
 //   			&ShadowModelVariantConfigProperty{
 //   				SamplingPercentage: jsii.Number(123),
 //   				ShadowModelVariantName: jsii.String("shadowModelVariantName"),
@@ -62,7 +62,7 @@ import (
 //   		SourceModelVariantName: jsii.String("sourceModelVariantName"),
 //   	},
 //   	StatusReason: jsii.String("statusReason"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

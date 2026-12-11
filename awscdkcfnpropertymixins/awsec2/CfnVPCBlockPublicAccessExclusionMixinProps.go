@@ -14,7 +14,7 @@ import (
 //   cfnVPCBlockPublicAccessExclusionMixinProps := &CfnVPCBlockPublicAccessExclusionMixinProps{
 //   	InternetGatewayExclusionMode: jsii.String("internetGatewayExclusionMode"),
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -18,7 +18,7 @@ import (
 //   	AssociationDispatchAssumeRole: jsii.String("associationDispatchAssumeRole"),
 //   	AssociationName: jsii.String("associationName"),
 //   	AutomationTargetParameterName: jsii.String("automationTargetParameterName"),
-//   	CalendarNames: []*string{
+//   	CalendarNames: &[]*string{
 //   		jsii.String("calendarNames"),
 //   	},
 //   	ComplianceSeverity: jsii.String("complianceSeverity"),
@@ -38,16 +38,16 @@ import (
 //   	ScheduleExpression: jsii.String("scheduleExpression"),
 //   	ScheduleOffset: jsii.Number(123),
 //   	SyncCompliance: jsii.String("syncCompliance"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []interface{}{
+//   			Values: &[]interface{}{
 //   				jsii.String("values"),
 //   			},
 //   		},

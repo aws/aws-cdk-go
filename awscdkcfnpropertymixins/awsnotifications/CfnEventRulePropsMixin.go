@@ -24,7 +24,7 @@ import (
 //   	EventPattern: jsii.String("eventPattern"),
 //   	EventType: jsii.String("eventType"),
 //   	NotificationConfigurationArn: jsii.String("notificationConfigurationArn"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	Source: jsii.String("source"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessPointPolicy.
-// Experimental.
 type IAccessPointPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessPointPolicy resource.
-	// Experimental.
 	AccessPointPolicyRef() *AccessPointPolicyReference
 }
 

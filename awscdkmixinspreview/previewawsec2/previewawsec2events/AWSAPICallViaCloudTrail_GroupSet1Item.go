@@ -9,7 +9,7 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   groupSet1Item := &GroupSet1Item{
-//   	GroupId: []*string{
+//   	GroupId: &[]*string{
 //   		jsii.String("groupId"),
 //   	},
 //   }

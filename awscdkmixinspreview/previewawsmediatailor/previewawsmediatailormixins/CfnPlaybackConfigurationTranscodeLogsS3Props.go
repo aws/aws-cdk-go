@@ -15,7 +15,7 @@ import (
 //   cfnPlaybackConfigurationTranscodeLogsS3Props := &CfnPlaybackConfigurationTranscodeLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnPlaybackConfigurationTranscodeLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnPlaybackConfigurationTranscodeLogsRecordFields{
+//   	RecordFields: &[]CfnPlaybackConfigurationTranscodeLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnPlaybackConfigurationTranscodeLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

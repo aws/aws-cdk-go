@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TemplateGroupAccessControlEntry.
-// Experimental.
 type ITemplateGroupAccessControlEntryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TemplateGroupAccessControlEntry resource.
-	// Experimental.
 	TemplateGroupAccessControlEntryRef() *TemplateGroupAccessControlEntryReference
 }
 

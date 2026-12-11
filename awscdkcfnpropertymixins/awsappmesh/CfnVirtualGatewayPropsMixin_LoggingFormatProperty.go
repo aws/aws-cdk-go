@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   loggingFormatProperty := &LoggingFormatProperty{
-//   	Json: []interface{}{
+//   	Json: &[]interface{}{
 //   		&JsonFormatRefProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

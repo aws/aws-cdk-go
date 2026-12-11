@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   defaultServerSideEncryption := &DefaultServerSideEncryption{
-//   	EncryptionType: []*string{
+//   	EncryptionType: &[]*string{
 //   		jsii.String("encryptionType"),
 //   	},
-//   	KmsMasterKeyArn: []*string{
+//   	KmsMasterKeyArn: &[]*string{
 //   		jsii.String("kmsMasterKeyArn"),
 //   	},
 //   }

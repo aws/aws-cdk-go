@@ -10,77 +10,77 @@ package previewawsec2events
 //
 //   networkInterfaceSet1Item := &NetworkInterfaceSet1Item{
 //   	Attachment: &Attachment{
-//   		AttachmentId: []*string{
+//   		AttachmentId: &[]*string{
 //   			jsii.String("attachmentId"),
 //   		},
-//   		AttachTime: []*string{
+//   		AttachTime: &[]*string{
 //   			jsii.String("attachTime"),
 //   		},
-//   		DeleteOnTermination: []*string{
+//   		DeleteOnTermination: &[]*string{
 //   			jsii.String("deleteOnTermination"),
 //   		},
-//   		DeviceIndex: []*string{
+//   		DeviceIndex: &[]*string{
 //   			jsii.String("deviceIndex"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
 //   	},
 //   	GroupSet: &GroupSet3{
-//   		Items: []GroupSet2Item{
+//   		Items: &[]GroupSet2Item{
 //   			&GroupSet2Item{
-//   				GroupId: []*string{
+//   				GroupId: &[]*string{
 //   					jsii.String("groupId"),
 //   				},
-//   				GroupName: []*string{
+//   				GroupName: &[]*string{
 //   					jsii.String("groupName"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	InterfaceType: []*string{
+//   	InterfaceType: &[]*string{
 //   		jsii.String("interfaceType"),
 //   	},
-//   	Ipv6AddressesSet: []*string{
+//   	Ipv6AddressesSet: &[]*string{
 //   		jsii.String("ipv6AddressesSet"),
 //   	},
-//   	MacAddress: []*string{
+//   	MacAddress: &[]*string{
 //   		jsii.String("macAddress"),
 //   	},
-//   	NetworkInterfaceId: []*string{
+//   	NetworkInterfaceId: &[]*string{
 //   		jsii.String("networkInterfaceId"),
 //   	},
-//   	OwnerId: []*string{
+//   	OwnerId: &[]*string{
 //   		jsii.String("ownerId"),
 //   	},
-//   	PrivateIpAddress: []*string{
+//   	PrivateIpAddress: &[]*string{
 //   		jsii.String("privateIpAddress"),
 //   	},
 //   	PrivateIpAddressesSet: &PrivateIpAddressesSet2{
-//   		Item: []PrivateIpAddressesSet1Item{
+//   		Item: &[]PrivateIpAddressesSet1Item{
 //   			&PrivateIpAddressesSet1Item{
-//   				Primary: []*string{
+//   				Primary: &[]*string{
 //   					jsii.String("primary"),
 //   				},
-//   				PrivateIpAddress: []*string{
+//   				PrivateIpAddress: &[]*string{
 //   					jsii.String("privateIpAddress"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	SourceDestCheck: []*string{
+//   	SourceDestCheck: &[]*string{
 //   		jsii.String("sourceDestCheck"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	SubnetId: []*string{
+//   	SubnetId: &[]*string{
 //   		jsii.String("subnetId"),
 //   	},
-//   	TagSet: []*string{
+//   	TagSet: &[]*string{
 //   		jsii.String("tagSet"),
 //   	},
-//   	VpcId: []*string{
+//   	VpcId: &[]*string{
 //   		jsii.String("vpcId"),
 //   	},
 //   }

@@ -22,7 +22,7 @@ package awsquicksight
 //
 //   		// the properties below are optional
 //   		Limit: jsii.Number(123),
-//   		SortByMetrics: []interface{}{
+//   		SortByMetrics: &[]interface{}{
 //   			&ColumnSortProperty{
 //   				Direction: jsii.String("direction"),
 //   				SortBy: &ColumnIdentifierProperty{
@@ -62,7 +62,7 @@ package awsquicksight
 //
 //   		// the properties below are optional
 //   		Limit: jsii.Number(123),
-//   		SortByMetrics: []interface{}{
+//   		SortByMetrics: &[]interface{}{
 //   			&ColumnSortProperty{
 //   				Direction: jsii.String("direction"),
 //   				SortBy: &ColumnIdentifierProperty{

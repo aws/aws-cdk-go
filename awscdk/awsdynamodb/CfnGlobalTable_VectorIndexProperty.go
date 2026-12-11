@@ -11,7 +11,7 @@ package awsdynamodb
 //   	DistanceFunction: jsii.String("distanceFunction"),
 //   	IndexName: jsii.String("indexName"),
 //   	Projection: &ProjectionProperty{
-//   		NonKeyAttributes: []*string{
+//   		NonKeyAttributes: &[]*string{
 //   			jsii.String("nonKeyAttributes"),
 //   		},
 //   		ProjectionType: jsii.String("projectionType"),
@@ -21,7 +21,7 @@ package awsdynamodb
 //   	},
 //
 //   	// the properties below are optional
-//   	SearchSchema: []interface{}{
+//   	SearchSchema: &[]interface{}{
 //   		&SearchSchemaElementProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			SearchSchemaElementType: jsii.String("searchSchemaElementType"),

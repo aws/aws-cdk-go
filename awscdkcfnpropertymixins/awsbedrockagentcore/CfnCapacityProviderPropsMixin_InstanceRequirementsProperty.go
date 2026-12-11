@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   instanceRequirementsProperty := &InstanceRequirementsProperty{
-//   	AllowedInstanceTypes: []*string{
+//   	AllowedInstanceTypes: &[]*string{
 //   		jsii.String("allowedInstanceTypes"),
 //   	},
 //   }

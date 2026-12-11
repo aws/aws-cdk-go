@@ -26,7 +26,7 @@ import (
 //   	CallerReference: jsii.String("callerReference"),
 //   	Comment: jsii.String("comment"),
 //   	ContentTypeProfileConfig: &ContentTypeProfileConfigProperty{
-//   		ContentTypeProfiles: []interface{}{
+//   		ContentTypeProfiles: &[]interface{}{
 //   			&ContentTypeProfileProperty{
 //   				ContentType: jsii.String("contentType"),
 //   				Format: jsii.String("format"),
@@ -37,7 +37,7 @@ import (
 //   	},
 //   	QueryArgProfileConfig: &QueryArgProfileConfigProperty{
 //   		ForwardWhenQueryArgProfileIsUnknown: jsii.Boolean(false),
-//   		QueryArgProfiles: []interface{}{
+//   		QueryArgProfiles: &[]interface{}{
 //   			&QueryArgProfileProperty{
 //   				ProfileId: jsii.String("profileId"),
 //   				QueryArg: jsii.String("queryArg"),

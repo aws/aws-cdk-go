@@ -12,11 +12,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnClusterMixinProps := &CfnClusterMixinProps{
-//   	CapacityProviders: []interface{}{
+//   	CapacityProviders: &[]interface{}{
 //   		jsii.String("capacityProviders"),
 //   	},
 //   	ClusterName: jsii.String("clusterName"),
-//   	ClusterSettings: []interface{}{
+//   	ClusterSettings: &[]interface{}{
 //   		&ClusterSettingsProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -39,7 +39,7 @@ import (
 //   			KmsKeyId: jsii.String("kmsKeyId"),
 //   		},
 //   	},
-//   	DefaultCapacityProviderStrategy: []interface{}{
+//   	DefaultCapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyItemProperty{
 //   			Base: jsii.Number(123),
 //   			CapacityProvider: jsii.String("capacityProvider"),
@@ -49,7 +49,7 @@ import (
 //   	ServiceConnectDefaults: &ServiceConnectDefaultsProperty{
 //   		Namespace: jsii.String("namespace"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

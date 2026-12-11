@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OrganizationAdmin.
-// Experimental.
 type IOrganizationAdminRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OrganizationAdmin resource.
-	// Experimental.
 	OrganizationAdminRef() *OrganizationAdminReference
 }
 

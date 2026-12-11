@@ -31,10 +31,10 @@ import (
 //   	EnvironmentType: jsii.String("environmentType"),
 //   	FleetProxyConfiguration: &ProxyConfigurationProperty{
 //   		DefaultBehavior: jsii.String("defaultBehavior"),
-//   		OrderedProxyRules: []interface{}{
+//   		OrderedProxyRules: &[]interface{}{
 //   			&FleetProxyRuleProperty{
 //   				Effect: jsii.String("effect"),
-//   				Entities: []*string{
+//   				Entities: &[]*string{
 //   					jsii.String("entities"),
 //   				},
 //   				Type: jsii.String("type"),
@@ -43,10 +43,10 @@ import (
 //   	},
 //   	FleetServiceRole: jsii.String("fleetServiceRole"),
 //   	FleetVpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),
@@ -57,14 +57,14 @@ import (
 //   	ScalingConfiguration: &ScalingConfigurationInputProperty{
 //   		MaxCapacity: jsii.Number(123),
 //   		ScalingType: jsii.String("scalingType"),
-//   		TargetTrackingScalingConfigs: []interface{}{
+//   		TargetTrackingScalingConfigs: &[]interface{}{
 //   			&TargetTrackingScalingConfigurationProperty{
 //   				MetricType: jsii.String("metricType"),
 //   				TargetValue: jsii.Number(123),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

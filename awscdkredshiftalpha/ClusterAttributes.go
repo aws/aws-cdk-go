@@ -20,7 +20,7 @@ import (
 //   	ClusterName: jsii.String("clusterName"),
 //
 //   	// the properties below are optional
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

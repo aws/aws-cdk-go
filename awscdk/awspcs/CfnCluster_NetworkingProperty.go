@@ -10,10 +10,10 @@ package awspcs
 //
 //   networkingProperty := &NetworkingProperty{
 //   	NetworkType: jsii.String("networkType"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

@@ -9,10 +9,10 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   algorithmSpecification := &AlgorithmSpecification{
-//   	TrainingImage: []*string{
+//   	TrainingImage: &[]*string{
 //   		jsii.String("trainingImage"),
 //   	},
-//   	TrainingInputMode: []*string{
+//   	TrainingInputMode: &[]*string{
 //   		jsii.String("trainingInputMode"),
 //   	},
 //   }

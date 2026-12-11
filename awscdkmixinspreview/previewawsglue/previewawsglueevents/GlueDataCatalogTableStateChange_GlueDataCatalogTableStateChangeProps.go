@@ -12,27 +12,27 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   glueDataCatalogTableStateChangeProps := &GlueDataCatalogTableStateChangeProps{
-//   	ChangedPartitions: []*string{
+//   	ChangedPartitions: &[]*string{
 //   		jsii.String("changedPartitions"),
 //   	},
-//   	DatabaseName: []*string{
+//   	DatabaseName: &[]*string{
 //   		jsii.String("databaseName"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	TableName: []*string{
+//   	TableName: &[]*string{
 //   		jsii.String("tableName"),
 //   	},
-//   	TypeOfChange: []*string{
+//   	TypeOfChange: &[]*string{
 //   		jsii.String("typeOfChange"),
 //   	},
 //   }

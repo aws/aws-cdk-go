@@ -20,7 +20,7 @@ import (
 //
 //   	// the properties below are optional
 //   	RoleArn: jsii.String("roleArn"),
-//   	ScheduledActions: []interface{}{
+//   	ScheduledActions: &[]interface{}{
 //   		&ScheduledActionProperty{
 //   			Schedule: jsii.String("schedule"),
 //   			ScheduledActionName: jsii.String("scheduledActionName"),
@@ -40,7 +40,7 @@ import (
 //   		DynamicScalingOutSuspended: jsii.Boolean(false),
 //   		ScheduledScalingSuspended: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

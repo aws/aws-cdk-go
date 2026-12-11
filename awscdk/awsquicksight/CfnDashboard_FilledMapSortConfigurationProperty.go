@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   filledMapSortConfigurationProperty := &FilledMapSortConfigurationProperty{
-//   	CategorySort: []interface{}{
+//   	CategorySort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				Direction: jsii.String("direction"),

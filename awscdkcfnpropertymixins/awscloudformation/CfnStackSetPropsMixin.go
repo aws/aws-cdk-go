@@ -28,14 +28,14 @@ import (
 //   cfnStackSetPropsMixin := awscdkcfnpropertymixins.Aws_cloudformation.NewCfnStackSetPropsMixin(&CfnStackSetMixinProps{
 //   	AdministrationRoleArn: jsii.String("administrationRoleArn"),
 //   	AutoDeployment: &AutoDeploymentProperty{
-//   		DependsOn: []*string{
+//   		DependsOn: &[]*string{
 //   			jsii.String("dependsOn"),
 //   		},
 //   		Enabled: jsii.Boolean(false),
 //   		RetainStacksOnAccountRemoval: jsii.Boolean(false),
 //   	},
 //   	CallAs: jsii.String("callAs"),
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	Description: jsii.String("description"),
@@ -48,42 +48,42 @@ import (
 //   		MaxConcurrentCount: jsii.Number(123),
 //   		MaxConcurrentPercentage: jsii.Number(123),
 //   		RegionConcurrencyType: jsii.String("regionConcurrencyType"),
-//   		RegionOrder: []*string{
+//   		RegionOrder: &[]*string{
 //   			jsii.String("regionOrder"),
 //   		},
 //   	},
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ParameterProperty{
 //   			ParameterKey: jsii.String("parameterKey"),
 //   			ParameterValue: jsii.String("parameterValue"),
 //   		},
 //   	},
 //   	PermissionModel: jsii.String("permissionModel"),
-//   	StackInstancesGroup: []interface{}{
+//   	StackInstancesGroup: &[]interface{}{
 //   		&StackInstancesProperty{
 //   			DeploymentTargets: &DeploymentTargetsProperty{
 //   				AccountFilterType: jsii.String("accountFilterType"),
-//   				Accounts: []*string{
+//   				Accounts: &[]*string{
 //   					jsii.String("accounts"),
 //   				},
 //   				AccountsUrl: jsii.String("accountsUrl"),
-//   				OrganizationalUnitIds: []*string{
+//   				OrganizationalUnitIds: &[]*string{
 //   					jsii.String("organizationalUnitIds"),
 //   				},
 //   			},
-//   			ParameterOverrides: []interface{}{
+//   			ParameterOverrides: &[]interface{}{
 //   				&ParameterProperty{
 //   					ParameterKey: jsii.String("parameterKey"),
 //   					ParameterValue: jsii.String("parameterValue"),
 //   				},
 //   			},
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
 //   		},
 //   	},
 //   	StackSetName: jsii.String("stackSetName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

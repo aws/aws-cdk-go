@@ -22,7 +22,7 @@ import (
 //   privateInterface := awsmediaconnectalpha.NewRouterNetworkInterface(stack, jsii.String("PrivateInterface"), &RouterNetworkInterfaceProps{
 //   	RouterNetworkInterfaceName: jsii.String("private-interface"),
 //   	Configuration: awsmediaconnectalpha.RouterNetworkConfiguration_Vpc(&VpcNetworkConfigurationProps{
-//   		SecurityGroups: []ISecurityGroup{
+//   		SecurityGroups: &[]ISecurityGroup{
 //   			securityGroup,
 //   		},
 //   		Subnet: subnet,

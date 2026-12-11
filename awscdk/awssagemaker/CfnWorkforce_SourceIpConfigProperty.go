@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   sourceIpConfigProperty := &SourceIpConfigProperty{
-//   	Cidrs: []*string{
+//   	Cidrs: &[]*string{
 //   		jsii.String("cidrs"),
 //   	},
 //   }

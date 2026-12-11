@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DocumentClassifierEndpoint.
-// Experimental.
 type IDocumentClassifierEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DocumentClassifierEndpoint resource.
-	// Experimental.
 	DocumentClassifierEndpointRef() *DocumentClassifierEndpointReference
 }
 

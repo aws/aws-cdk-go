@@ -7,7 +7,7 @@ package awscodebuild
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pullRequestBuildPolicyProperty := &PullRequestBuildPolicyProperty{
-//   	ApproverRoles: []*string{
+//   	ApproverRoles: &[]*string{
 //   		jsii.String("approverRoles"),
 //   	},
 //   	RequiresCommentApproval: jsii.String("requiresCommentApproval"),

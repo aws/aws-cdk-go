@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   interceptorPayloadFilterProperty := &InterceptorPayloadFilterProperty{
-//   	Exclude: []interface{}{
+//   	Exclude: &[]interface{}{
 //   		&InterceptorPayloadExclusionSelectorProperty{
 //   			Field: jsii.String("field"),
 //   		},

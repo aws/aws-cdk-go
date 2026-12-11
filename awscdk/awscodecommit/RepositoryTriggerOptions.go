@@ -9,11 +9,11 @@ package awscodecommit
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   repositoryTriggerOptions := &RepositoryTriggerOptions{
-//   	Branches: []*string{
+//   	Branches: &[]*string{
 //   		jsii.String("branches"),
 //   	},
 //   	CustomData: jsii.String("customData"),
-//   	Events: []RepositoryEventTrigger{
+//   	Events: &[]RepositoryEventTrigger{
 //   		awscdk.Aws_codecommit.RepositoryEventTrigger_ALL,
 //   	},
 //   	Name: jsii.String("name"),

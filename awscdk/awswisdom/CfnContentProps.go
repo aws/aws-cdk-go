@@ -20,7 +20,7 @@ import (
 //   		"metadataKey": jsii.String("metadata"),
 //   	},
 //   	OverrideLinkOutUri: jsii.String("overrideLinkOutUri"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,7 +9,7 @@ import (
 //
 // Example:
 //   bucket := s3.NewBucket(this, jsii.String("MySsecBlockedBucket"), &BucketProps{
-//   	BlockedEncryptionTypes: []BlockedEncryptionType{
+//   	BlockedEncryptionTypes: &[]BlockedEncryptionType{
 //   		s3.BlockedEncryptionType_SSE_C(),
 //   	},
 //   })

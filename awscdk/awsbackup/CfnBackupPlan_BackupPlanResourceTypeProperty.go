@@ -12,14 +12,14 @@ package awsbackup
 //
 //   backupPlanResourceTypeProperty := &BackupPlanResourceTypeProperty{
 //   	BackupPlanName: jsii.String("backupPlanName"),
-//   	BackupPlanRule: []interface{}{
+//   	BackupPlanRule: &[]interface{}{
 //   		&BackupRuleResourceTypeProperty{
 //   			RuleName: jsii.String("ruleName"),
 //   			TargetBackupVault: jsii.String("targetBackupVault"),
 //
 //   			// the properties below are optional
 //   			CompletionWindowMinutes: jsii.Number(123),
-//   			CopyActions: []interface{}{
+//   			CopyActions: &[]interface{}{
 //   				&CopyActionResourceTypeProperty{
 //   					DestinationBackupVaultArn: jsii.String("destinationBackupVaultArn"),
 //
@@ -32,9 +32,9 @@ package awsbackup
 //   				},
 //   			},
 //   			EnableContinuousBackup: jsii.Boolean(false),
-//   			IndexActions: []interface{}{
+//   			IndexActions: &[]interface{}{
 //   				&IndexActionsResourceTypeProperty{
-//   					ResourceTypes: []*string{
+//   					ResourceTypes: &[]*string{
 //   						jsii.String("resourceTypes"),
 //   					},
 //   				},
@@ -47,7 +47,7 @@ package awsbackup
 //   			RecoveryPointTags: map[string]*string{
 //   				"recoveryPointTagsKey": jsii.String("recoveryPointTags"),
 //   			},
-//   			ScanActions: []interface{}{
+//   			ScanActions: &[]interface{}{
 //   				&ScanActionResourceTypeProperty{
 //   					MalwareScanner: jsii.String("malwareScanner"),
 //   					ScanMode: jsii.String("scanMode"),
@@ -61,16 +61,16 @@ package awsbackup
 //   	},
 //
 //   	// the properties below are optional
-//   	AdvancedBackupSettings: []interface{}{
+//   	AdvancedBackupSettings: &[]interface{}{
 //   		&AdvancedBackupSettingResourceTypeProperty{
 //   			BackupOptions: backupOptions,
 //   			ResourceType: jsii.String("resourceType"),
 //   		},
 //   	},
-//   	ScanSettings: []interface{}{
+//   	ScanSettings: &[]interface{}{
 //   		&ScanSettingResourceTypeProperty{
 //   			MalwareScanner: jsii.String("malwareScanner"),
-//   			ResourceTypes: []*string{
+//   			ResourceTypes: &[]*string{
 //   				jsii.String("resourceTypes"),
 //   			},
 //   			ScannerRoleArn: jsii.String("scannerRoleArn"),

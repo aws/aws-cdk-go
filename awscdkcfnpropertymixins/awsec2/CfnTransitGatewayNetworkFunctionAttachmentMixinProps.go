@@ -12,14 +12,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnTransitGatewayNetworkFunctionAttachmentMixinProps := &CfnTransitGatewayNetworkFunctionAttachmentMixinProps{
-//   	AvailabilityZoneIds: []*string{
+//   	AvailabilityZoneIds: &[]*string{
 //   		jsii.String("availabilityZoneIds"),
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	ServiceName: jsii.String("serviceName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

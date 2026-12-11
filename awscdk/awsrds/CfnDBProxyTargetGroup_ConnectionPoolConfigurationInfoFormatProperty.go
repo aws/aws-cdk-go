@@ -13,7 +13,7 @@ package awsrds
 //   	InitQuery: jsii.String("initQuery"),
 //   	MaxConnectionsPercent: jsii.Number(123),
 //   	MaxIdleConnectionsPercent: jsii.Number(123),
-//   	SessionPinningFilters: []*string{
+//   	SessionPinningFilters: &[]*string{
 //   		jsii.String("sessionPinningFilters"),
 //   	},
 //   }

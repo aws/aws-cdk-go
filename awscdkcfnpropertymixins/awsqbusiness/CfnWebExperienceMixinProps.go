@@ -14,7 +14,7 @@ import (
 //   cfnWebExperienceMixinProps := &CfnWebExperienceMixinProps{
 //   	ApplicationId: jsii.String("applicationId"),
 //   	BrowserExtensionConfiguration: &BrowserExtensionConfigurationProperty{
-//   		EnabledBrowserExtensions: []*string{
+//   		EnabledBrowserExtensions: &[]*string{
 //   			jsii.String("enabledBrowserExtensions"),
 //   		},
 //   	},
@@ -33,13 +33,13 @@ import (
 //   			AuthenticationUrl: jsii.String("authenticationUrl"),
 //   		},
 //   	},
-//   	Origins: []*string{
+//   	Origins: &[]*string{
 //   		jsii.String("origins"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
 //   	SamplePromptsControlMode: jsii.String("samplePromptsControlMode"),
 //   	Subtitle: jsii.String("subtitle"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

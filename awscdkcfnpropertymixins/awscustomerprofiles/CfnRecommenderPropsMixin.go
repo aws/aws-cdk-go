@@ -25,7 +25,7 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //   	RecommenderConfig: &RecommenderConfigProperty{
 //   		EventsConfig: &EventsConfigProperty{
-//   			EventParametersList: []interface{}{
+//   			EventParametersList: &[]interface{}{
 //   				&EventParametersProperty{
 //   					EventType: jsii.String("eventType"),
 //   					EventValueThreshold: jsii.Number(123),
@@ -35,7 +35,7 @@ import (
 //   	},
 //   	RecommenderName: jsii.String("recommenderName"),
 //   	RecommenderRecipeName: jsii.String("recommenderRecipeName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

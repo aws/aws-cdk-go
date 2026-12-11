@@ -23,10 +23,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnPipelinePropsMixin := awscdkcfnpropertymixins.Aws_iotsitewise.NewCfnPipelinePropsMixin(&CfnPipelineMixinProps{
-//   	Computations: []interface{}{
+//   	Computations: &[]interface{}{
 //   		&ComputeNodeProperty{
 //   			ComputeNodeName: jsii.String("computeNodeName"),
-//   			DependsOn: []*string{
+//   			DependsOn: &[]*string{
 //   				jsii.String("dependsOn"),
 //   			},
 //   			EnvironmentVariables: map[string]*string{
@@ -40,7 +40,7 @@ import (
 //   		"environmentVariablesKey": jsii.String("environmentVariables"),
 //   	},
 //   	PipelineName: jsii.String("pipelineName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

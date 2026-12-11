@@ -9,10 +9,10 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   outputDataConfig := &OutputDataConfig{
-//   	KmsKeyId: []*string{
+//   	KmsKeyId: &[]*string{
 //   		jsii.String("kmsKeyId"),
 //   	},
-//   	S3OutputPath: []*string{
+//   	S3OutputPath: &[]*string{
 //   		jsii.String("s3OutputPath"),
 //   	},
 //   }

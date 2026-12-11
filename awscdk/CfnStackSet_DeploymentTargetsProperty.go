@@ -19,11 +19,11 @@ package awscdk
 //
 //   deploymentTargetsProperty := &DeploymentTargetsProperty{
 //   	AccountFilterType: jsii.String("accountFilterType"),
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("accounts"),
 //   	},
 //   	AccountsUrl: jsii.String("accountsUrl"),
-//   	OrganizationalUnitIds: []*string{
+//   	OrganizationalUnitIds: &[]*string{
 //   		jsii.String("organizationalUnitIds"),
 //   	},
 //   }

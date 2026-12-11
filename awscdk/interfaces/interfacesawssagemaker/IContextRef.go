@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Context.
-// Experimental.
 type IContextRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Context resource.
-	// Experimental.
 	ContextRef() *ContextReference
 }
 

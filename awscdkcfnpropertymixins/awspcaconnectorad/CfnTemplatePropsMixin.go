@@ -46,7 +46,7 @@ import (
 //   			Extensions: &ExtensionsV2Property{
 //   				ApplicationPolicies: &ApplicationPoliciesProperty{
 //   					Critical: jsii.Boolean(false),
-//   					Policies: []interface{}{
+//   					Policies: &[]interface{}{
 //   						&ApplicationPolicyProperty{
 //   							PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   							PolicyType: jsii.String("policyType"),
@@ -69,7 +69,7 @@ import (
 //   				MachineType: jsii.Boolean(false),
 //   			},
 //   			PrivateKeyAttributes: &PrivateKeyAttributesV2Property{
-//   				CryptoProviders: []*string{
+//   				CryptoProviders: &[]*string{
 //   					jsii.String("cryptoProviders"),
 //   				},
 //   				KeySpec: jsii.String("keySpec"),
@@ -92,7 +92,7 @@ import (
 //   				SanRequireSpn: jsii.Boolean(false),
 //   				SanRequireUpn: jsii.Boolean(false),
 //   			},
-//   			SupersededTemplates: []*string{
+//   			SupersededTemplates: &[]*string{
 //   				jsii.String("supersededTemplates"),
 //   			},
 //   		},
@@ -117,7 +117,7 @@ import (
 //   			Extensions: &ExtensionsV3Property{
 //   				ApplicationPolicies: &ApplicationPoliciesProperty{
 //   					Critical: jsii.Boolean(false),
-//   					Policies: []interface{}{
+//   					Policies: &[]interface{}{
 //   						&ApplicationPolicyProperty{
 //   							PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   							PolicyType: jsii.String("policyType"),
@@ -142,7 +142,7 @@ import (
 //   			HashAlgorithm: jsii.String("hashAlgorithm"),
 //   			PrivateKeyAttributes: &PrivateKeyAttributesV3Property{
 //   				Algorithm: jsii.String("algorithm"),
-//   				CryptoProviders: []*string{
+//   				CryptoProviders: &[]*string{
 //   					jsii.String("cryptoProviders"),
 //   				},
 //   				KeySpec: jsii.String("keySpec"),
@@ -174,7 +174,7 @@ import (
 //   				SanRequireSpn: jsii.Boolean(false),
 //   				SanRequireUpn: jsii.Boolean(false),
 //   			},
-//   			SupersededTemplates: []*string{
+//   			SupersededTemplates: &[]*string{
 //   				jsii.String("supersededTemplates"),
 //   			},
 //   		},
@@ -199,7 +199,7 @@ import (
 //   			Extensions: &ExtensionsV4Property{
 //   				ApplicationPolicies: &ApplicationPoliciesProperty{
 //   					Critical: jsii.Boolean(false),
-//   					Policies: []interface{}{
+//   					Policies: &[]interface{}{
 //   						&ApplicationPolicyProperty{
 //   							PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   							PolicyType: jsii.String("policyType"),
@@ -224,7 +224,7 @@ import (
 //   			HashAlgorithm: jsii.String("hashAlgorithm"),
 //   			PrivateKeyAttributes: &PrivateKeyAttributesV4Property{
 //   				Algorithm: jsii.String("algorithm"),
-//   				CryptoProviders: []*string{
+//   				CryptoProviders: &[]*string{
 //   					jsii.String("cryptoProviders"),
 //   				},
 //   				KeySpec: jsii.String("keySpec"),
@@ -258,7 +258,7 @@ import (
 //   				SanRequireSpn: jsii.Boolean(false),
 //   				SanRequireUpn: jsii.Boolean(false),
 //   			},
-//   			SupersededTemplates: []*string{
+//   			SupersededTemplates: &[]*string{
 //   				jsii.String("supersededTemplates"),
 //   			},
 //   		},

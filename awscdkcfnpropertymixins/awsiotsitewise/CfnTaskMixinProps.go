@@ -13,7 +13,7 @@ import (
 //
 //   cfnTaskMixinProps := &CfnTaskMixinProps{
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -21,7 +21,7 @@ import (
 //   	},
 //   	TaskConfiguration: &TaskConfigurationProperty{
 //   		ContainerTaskConfiguration: &ContainerTaskConfigurationProperty{
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
 //   			EcrUri: jsii.String("ecrUri"),
@@ -32,7 +32,7 @@ import (
 //   				StorageClass: jsii.String("storageClass"),
 //   				StorageSizeInGiB: jsii.Number(123),
 //   			},
-//   			Mounts: []interface{}{
+//   			Mounts: &[]interface{}{
 //   				&MountProperty{
 //   					Name: jsii.String("name"),
 //   					RelativePath: jsii.String("relativePath"),

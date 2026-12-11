@@ -12,13 +12,13 @@ package awscodepipeline
 //   	ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 //   	GitConfiguration: &GitConfiguration{
 //   		SourceAction: *SourceAction,
-//   		PushFilter: []GitPushFilter{
+//   		PushFilter: &[]GitPushFilter{
 //   			&GitPushFilter{
-//   				TagsExcludes: []*string{
+//   				TagsExcludes: &[]*string{
 //   					jsii.String("exclude1"),
 //   					jsii.String("exclude2"),
 //   				},
-//   				TagsIncludes: []*string{
+//   				TagsIncludes: &[]*string{
 //   					jsii.String("include*"),
 //   				},
 //   			},

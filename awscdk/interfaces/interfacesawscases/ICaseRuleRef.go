@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CaseRule.
-// Experimental.
 type ICaseRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CaseRule resource.
-	// Experimental.
 	CaseRuleRef() *CaseRuleReference
 }
 

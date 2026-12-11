@@ -13,7 +13,7 @@ import (
 //
 //   cfnCollectionMixinProps := &CfnCollectionMixinProps{
 //   	CollectionId: jsii.String("collectionId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

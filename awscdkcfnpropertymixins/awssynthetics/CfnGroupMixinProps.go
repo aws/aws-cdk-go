@@ -13,10 +13,10 @@ import (
 //
 //   cfnGroupMixinProps := &CfnGroupMixinProps{
 //   	Name: jsii.String("name"),
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

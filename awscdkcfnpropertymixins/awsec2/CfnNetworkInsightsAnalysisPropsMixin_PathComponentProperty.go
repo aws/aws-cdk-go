@@ -20,14 +20,14 @@ package awsec2
 //   		RuleAction: jsii.String("ruleAction"),
 //   		RuleNumber: jsii.Number(123),
 //   	},
-//   	AdditionalDetails: []interface{}{
+//   	AdditionalDetails: &[]interface{}{
 //   		&AdditionalDetailProperty{
 //   			AdditionalDetailType: jsii.String("additionalDetailType"),
 //   			Component: &AnalysisComponentProperty{
 //   				Arn: jsii.String("arn"),
 //   				Id: jsii.String("id"),
 //   			},
-//   			LoadBalancers: []interface{}{
+//   			LoadBalancers: &[]interface{}{
 //   				&AnalysisComponentProperty{
 //   					Arn: jsii.String("arn"),
 //   					Id: jsii.String("id"),
@@ -48,7 +48,7 @@ package awsec2
 //   		Arn: jsii.String("arn"),
 //   		Id: jsii.String("id"),
 //   	},
-//   	Explanations: []interface{}{
+//   	Explanations: &[]interface{}{
 //   		&ExplanationProperty{
 //   			Acl: &AnalysisComponentProperty{
 //   				Arn: jsii.String("arn"),
@@ -66,17 +66,17 @@ package awsec2
 //   				RuleNumber: jsii.Number(123),
 //   			},
 //   			Address: jsii.String("address"),
-//   			Addresses: []*string{
+//   			Addresses: &[]*string{
 //   				jsii.String("addresses"),
 //   			},
 //   			AttachedTo: &AnalysisComponentProperty{
 //   				Arn: jsii.String("arn"),
 //   				Id: jsii.String("id"),
 //   			},
-//   			AvailabilityZones: []*string{
+//   			AvailabilityZones: &[]*string{
 //   				jsii.String("availabilityZones"),
 //   			},
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   			ClassicLoadBalancerListener: &AnalysisLoadBalancerListenerProperty{
@@ -130,7 +130,7 @@ package awsec2
 //   				Arn: jsii.String("arn"),
 //   				Id: jsii.String("id"),
 //   			},
-//   			LoadBalancerTargetGroups: []interface{}{
+//   			LoadBalancerTargetGroups: &[]interface{}{
 //   				&AnalysisComponentProperty{
 //   					Arn: jsii.String("arn"),
 //   					Id: jsii.String("id"),
@@ -148,7 +148,7 @@ package awsec2
 //   			},
 //   			PacketField: jsii.String("packetField"),
 //   			Port: jsii.Number(123),
-//   			PortRanges: []interface{}{
+//   			PortRanges: &[]interface{}{
 //   				&PortRangeProperty{
 //   					From: jsii.Number(123),
 //   					To: jsii.Number(123),
@@ -158,7 +158,7 @@ package awsec2
 //   				Arn: jsii.String("arn"),
 //   				Id: jsii.String("id"),
 //   			},
-//   			Protocols: []*string{
+//   			Protocols: &[]*string{
 //   				jsii.String("protocols"),
 //   			},
 //   			RouteTable: &AnalysisComponentProperty{
@@ -193,7 +193,7 @@ package awsec2
 //   				Protocol: jsii.String("protocol"),
 //   				SecurityGroupId: jsii.String("securityGroupId"),
 //   			},
-//   			SecurityGroups: []interface{}{
+//   			SecurityGroups: &[]interface{}{
 //   				&AnalysisComponentProperty{
 //   					Arn: jsii.String("arn"),
 //   					Id: jsii.String("id"),
@@ -275,20 +275,20 @@ package awsec2
 //   		},
 //   	},
 //   	InboundHeader: &AnalysisPacketHeaderProperty{
-//   		DestinationAddresses: []*string{
+//   		DestinationAddresses: &[]*string{
 //   			jsii.String("destinationAddresses"),
 //   		},
-//   		DestinationPortRanges: []interface{}{
+//   		DestinationPortRanges: &[]interface{}{
 //   			&PortRangeProperty{
 //   				From: jsii.Number(123),
 //   				To: jsii.Number(123),
 //   			},
 //   		},
 //   		Protocol: jsii.String("protocol"),
-//   		SourceAddresses: []*string{
+//   		SourceAddresses: &[]*string{
 //   			jsii.String("sourceAddresses"),
 //   		},
-//   		SourcePortRanges: []interface{}{
+//   		SourcePortRanges: &[]interface{}{
 //   			&PortRangeProperty{
 //   				From: jsii.Number(123),
 //   				To: jsii.Number(123),
@@ -296,20 +296,20 @@ package awsec2
 //   		},
 //   	},
 //   	OutboundHeader: &AnalysisPacketHeaderProperty{
-//   		DestinationAddresses: []*string{
+//   		DestinationAddresses: &[]*string{
 //   			jsii.String("destinationAddresses"),
 //   		},
-//   		DestinationPortRanges: []interface{}{
+//   		DestinationPortRanges: &[]interface{}{
 //   			&PortRangeProperty{
 //   				From: jsii.Number(123),
 //   				To: jsii.Number(123),
 //   			},
 //   		},
 //   		Protocol: jsii.String("protocol"),
-//   		SourceAddresses: []*string{
+//   		SourceAddresses: &[]*string{
 //   			jsii.String("sourceAddresses"),
 //   		},
-//   		SourcePortRanges: []interface{}{
+//   		SourcePortRanges: &[]interface{}{
 //   			&PortRangeProperty{
 //   				From: jsii.Number(123),
 //   				To: jsii.Number(123),

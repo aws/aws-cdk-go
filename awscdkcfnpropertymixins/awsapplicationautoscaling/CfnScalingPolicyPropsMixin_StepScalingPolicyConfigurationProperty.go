@@ -15,7 +15,7 @@ package awsapplicationautoscaling
 //   	Cooldown: jsii.Number(123),
 //   	MetricAggregationType: jsii.String("metricAggregationType"),
 //   	MinAdjustmentMagnitude: jsii.Number(123),
-//   	StepAdjustments: []interface{}{
+//   	StepAdjustments: &[]interface{}{
 //   		&StepAdjustmentProperty{
 //   			MetricIntervalLowerBound: jsii.Number(123),
 //   			MetricIntervalUpperBound: jsii.Number(123),

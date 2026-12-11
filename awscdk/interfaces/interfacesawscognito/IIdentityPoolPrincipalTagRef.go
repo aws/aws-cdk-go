@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdentityPoolPrincipalTag.
-// Experimental.
 type IIdentityPoolPrincipalTagRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdentityPoolPrincipalTag resource.
-	// Experimental.
 	IdentityPoolPrincipalTagRef() *IdentityPoolPrincipalTagReference
 }
 

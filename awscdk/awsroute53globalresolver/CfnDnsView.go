@@ -28,7 +28,7 @@ import (
 //   	DnssecValidation: jsii.String("dnssecValidation"),
 //   	EdnsClientSubnet: jsii.String("ednsClientSubnet"),
 //   	FirewallRulesFailOpen: jsii.String("firewallRulesFailOpen"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

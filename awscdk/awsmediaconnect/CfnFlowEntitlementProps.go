@@ -15,7 +15,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	FlowArn: jsii.String("flowArn"),
 //   	Name: jsii.String("name"),
-//   	Subscribers: []*string{
+//   	Subscribers: &[]*string{
 //   		jsii.String("subscribers"),
 //   	},
 //
@@ -35,7 +35,7 @@ import (
 //   		Url: jsii.String("url"),
 //   	},
 //   	EntitlementStatus: jsii.String("entitlementStatus"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

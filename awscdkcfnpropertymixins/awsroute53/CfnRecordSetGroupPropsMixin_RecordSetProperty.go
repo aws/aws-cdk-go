@@ -39,7 +39,7 @@ package awsroute53
 //   	MultiValueAnswer: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
 //   	Region: jsii.String("region"),
-//   	ResourceRecords: []*string{
+//   	ResourceRecords: &[]*string{
 //   		jsii.String("resourceRecords"),
 //   	},
 //   	SetIdentifier: jsii.String("setIdentifier"),

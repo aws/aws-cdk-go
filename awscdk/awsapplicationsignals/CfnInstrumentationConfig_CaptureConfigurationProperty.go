@@ -22,10 +22,10 @@ package awsapplicationsignals
 //   		},
 //
 //   		// the properties below are optional
-//   		CaptureArguments: []*string{
+//   		CaptureArguments: &[]*string{
 //   			jsii.String("captureArguments"),
 //   		},
-//   		CaptureLocals: []*string{
+//   		CaptureLocals: &[]*string{
 //   			jsii.String("captureLocals"),
 //   		},
 //   		CaptureReturn: jsii.Boolean(false),

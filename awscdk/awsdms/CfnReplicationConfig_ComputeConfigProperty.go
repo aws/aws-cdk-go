@@ -19,7 +19,7 @@ package awsdms
 //   	MultiAz: jsii.Boolean(false),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
 //   	ReplicationSubnetGroupId: jsii.String("replicationSubnetGroupId"),
-//   	VpcSecurityGroupIds: []*string{
+//   	VpcSecurityGroupIds: &[]*string{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   }

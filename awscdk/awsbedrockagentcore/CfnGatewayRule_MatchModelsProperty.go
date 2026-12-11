@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   matchModelsProperty := &MatchModelsProperty{
-//   	AnyOf: []interface{}{
+//   	AnyOf: &[]interface{}{
 //   		&MatchModelEntryProperty{
 //   			Value: jsii.String("value"),
 //

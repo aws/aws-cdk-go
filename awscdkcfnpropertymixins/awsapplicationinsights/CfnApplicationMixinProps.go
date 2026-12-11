@@ -14,19 +14,19 @@ import (
 //   cfnApplicationMixinProps := &CfnApplicationMixinProps{
 //   	AttachMissingPermission: jsii.Boolean(false),
 //   	AutoConfigurationEnabled: jsii.Boolean(false),
-//   	ComponentMonitoringSettings: []interface{}{
+//   	ComponentMonitoringSettings: &[]interface{}{
 //   		&ComponentMonitoringSettingProperty{
 //   			ComponentArn: jsii.String("componentArn"),
 //   			ComponentConfigurationMode: jsii.String("componentConfigurationMode"),
 //   			ComponentName: jsii.String("componentName"),
 //   			CustomComponentConfiguration: &ComponentConfigurationProperty{
 //   				ConfigurationDetails: &ConfigurationDetailsProperty{
-//   					AlarmMetrics: []interface{}{
+//   					AlarmMetrics: &[]interface{}{
 //   						&AlarmMetricProperty{
 //   							AlarmMetricName: jsii.String("alarmMetricName"),
 //   						},
 //   					},
-//   					Alarms: []interface{}{
+//   					Alarms: &[]interface{}{
 //   						&AlarmProperty{
 //   							AlarmName: jsii.String("alarmName"),
 //   							Severity: jsii.String("severity"),
@@ -47,7 +47,7 @@ import (
 //   						Jmxurl: jsii.String("jmxurl"),
 //   						PrometheusPort: jsii.String("prometheusPort"),
 //   					},
-//   					Logs: []interface{}{
+//   					Logs: &[]interface{}{
 //   						&LogProperty{
 //   							Encoding: jsii.String("encoding"),
 //   							LogGroupName: jsii.String("logGroupName"),
@@ -57,15 +57,15 @@ import (
 //   						},
 //   					},
 //   					NetWeaverPrometheusExporter: &NetWeaverPrometheusExporterProperty{
-//   						InstanceNumbers: []*string{
+//   						InstanceNumbers: &[]*string{
 //   							jsii.String("instanceNumbers"),
 //   						},
 //   						PrometheusPort: jsii.String("prometheusPort"),
 //   						Sapsid: jsii.String("sapsid"),
 //   					},
-//   					Processes: []interface{}{
+//   					Processes: &[]interface{}{
 //   						&ProcessProperty{
-//   							AlarmMetrics: []interface{}{
+//   							AlarmMetrics: &[]interface{}{
 //   								&AlarmMetricProperty{
 //   									AlarmMetricName: jsii.String("alarmMetricName"),
 //   								},
@@ -77,9 +77,9 @@ import (
 //   						PrometheusPort: jsii.String("prometheusPort"),
 //   						SqlSecretName: jsii.String("sqlSecretName"),
 //   					},
-//   					WindowsEvents: []interface{}{
+//   					WindowsEvents: &[]interface{}{
 //   						&WindowsEventProperty{
-//   							EventLevels: []*string{
+//   							EventLevels: &[]*string{
 //   								jsii.String("eventLevels"),
 //   							},
 //   							EventName: jsii.String("eventName"),
@@ -88,15 +88,15 @@ import (
 //   						},
 //   					},
 //   				},
-//   				SubComponentTypeConfigurations: []interface{}{
+//   				SubComponentTypeConfigurations: &[]interface{}{
 //   					&SubComponentTypeConfigurationProperty{
 //   						SubComponentConfigurationDetails: &SubComponentConfigurationDetailsProperty{
-//   							AlarmMetrics: []interface{}{
+//   							AlarmMetrics: &[]interface{}{
 //   								&AlarmMetricProperty{
 //   									AlarmMetricName: jsii.String("alarmMetricName"),
 //   								},
 //   							},
-//   							Logs: []interface{}{
+//   							Logs: &[]interface{}{
 //   								&LogProperty{
 //   									Encoding: jsii.String("encoding"),
 //   									LogGroupName: jsii.String("logGroupName"),
@@ -105,9 +105,9 @@ import (
 //   									PatternSet: jsii.String("patternSet"),
 //   								},
 //   							},
-//   							Processes: []interface{}{
+//   							Processes: &[]interface{}{
 //   								&ProcessProperty{
-//   									AlarmMetrics: []interface{}{
+//   									AlarmMetrics: &[]interface{}{
 //   										&AlarmMetricProperty{
 //   											AlarmMetricName: jsii.String("alarmMetricName"),
 //   										},
@@ -115,9 +115,9 @@ import (
 //   									ProcessName: jsii.String("processName"),
 //   								},
 //   							},
-//   							WindowsEvents: []interface{}{
+//   							WindowsEvents: &[]interface{}{
 //   								&WindowsEventProperty{
-//   									EventLevels: []*string{
+//   									EventLevels: &[]*string{
 //   										jsii.String("eventLevels"),
 //   									},
 //   									EventName: jsii.String("eventName"),
@@ -132,12 +132,12 @@ import (
 //   			},
 //   			DefaultOverwriteComponentConfiguration: &ComponentConfigurationProperty{
 //   				ConfigurationDetails: &ConfigurationDetailsProperty{
-//   					AlarmMetrics: []interface{}{
+//   					AlarmMetrics: &[]interface{}{
 //   						&AlarmMetricProperty{
 //   							AlarmMetricName: jsii.String("alarmMetricName"),
 //   						},
 //   					},
-//   					Alarms: []interface{}{
+//   					Alarms: &[]interface{}{
 //   						&AlarmProperty{
 //   							AlarmName: jsii.String("alarmName"),
 //   							Severity: jsii.String("severity"),
@@ -158,7 +158,7 @@ import (
 //   						Jmxurl: jsii.String("jmxurl"),
 //   						PrometheusPort: jsii.String("prometheusPort"),
 //   					},
-//   					Logs: []interface{}{
+//   					Logs: &[]interface{}{
 //   						&LogProperty{
 //   							Encoding: jsii.String("encoding"),
 //   							LogGroupName: jsii.String("logGroupName"),
@@ -168,15 +168,15 @@ import (
 //   						},
 //   					},
 //   					NetWeaverPrometheusExporter: &NetWeaverPrometheusExporterProperty{
-//   						InstanceNumbers: []*string{
+//   						InstanceNumbers: &[]*string{
 //   							jsii.String("instanceNumbers"),
 //   						},
 //   						PrometheusPort: jsii.String("prometheusPort"),
 //   						Sapsid: jsii.String("sapsid"),
 //   					},
-//   					Processes: []interface{}{
+//   					Processes: &[]interface{}{
 //   						&ProcessProperty{
-//   							AlarmMetrics: []interface{}{
+//   							AlarmMetrics: &[]interface{}{
 //   								&AlarmMetricProperty{
 //   									AlarmMetricName: jsii.String("alarmMetricName"),
 //   								},
@@ -188,9 +188,9 @@ import (
 //   						PrometheusPort: jsii.String("prometheusPort"),
 //   						SqlSecretName: jsii.String("sqlSecretName"),
 //   					},
-//   					WindowsEvents: []interface{}{
+//   					WindowsEvents: &[]interface{}{
 //   						&WindowsEventProperty{
-//   							EventLevels: []*string{
+//   							EventLevels: &[]*string{
 //   								jsii.String("eventLevels"),
 //   							},
 //   							EventName: jsii.String("eventName"),
@@ -199,15 +199,15 @@ import (
 //   						},
 //   					},
 //   				},
-//   				SubComponentTypeConfigurations: []interface{}{
+//   				SubComponentTypeConfigurations: &[]interface{}{
 //   					&SubComponentTypeConfigurationProperty{
 //   						SubComponentConfigurationDetails: &SubComponentConfigurationDetailsProperty{
-//   							AlarmMetrics: []interface{}{
+//   							AlarmMetrics: &[]interface{}{
 //   								&AlarmMetricProperty{
 //   									AlarmMetricName: jsii.String("alarmMetricName"),
 //   								},
 //   							},
-//   							Logs: []interface{}{
+//   							Logs: &[]interface{}{
 //   								&LogProperty{
 //   									Encoding: jsii.String("encoding"),
 //   									LogGroupName: jsii.String("logGroupName"),
@@ -216,9 +216,9 @@ import (
 //   									PatternSet: jsii.String("patternSet"),
 //   								},
 //   							},
-//   							Processes: []interface{}{
+//   							Processes: &[]interface{}{
 //   								&ProcessProperty{
-//   									AlarmMetrics: []interface{}{
+//   									AlarmMetrics: &[]interface{}{
 //   										&AlarmMetricProperty{
 //   											AlarmMetricName: jsii.String("alarmMetricName"),
 //   										},
@@ -226,9 +226,9 @@ import (
 //   									ProcessName: jsii.String("processName"),
 //   								},
 //   							},
-//   							WindowsEvents: []interface{}{
+//   							WindowsEvents: &[]interface{}{
 //   								&WindowsEventProperty{
-//   									EventLevels: []*string{
+//   									EventLevels: &[]*string{
 //   										jsii.String("eventLevels"),
 //   									},
 //   									EventName: jsii.String("eventName"),
@@ -244,19 +244,19 @@ import (
 //   			Tier: jsii.String("tier"),
 //   		},
 //   	},
-//   	CustomComponents: []interface{}{
+//   	CustomComponents: &[]interface{}{
 //   		&CustomComponentProperty{
 //   			ComponentName: jsii.String("componentName"),
-//   			ResourceList: []*string{
+//   			ResourceList: &[]*string{
 //   				jsii.String("resourceList"),
 //   			},
 //   		},
 //   	},
 //   	CweMonitorEnabled: jsii.Boolean(false),
 //   	GroupingType: jsii.String("groupingType"),
-//   	LogPatternSets: []interface{}{
+//   	LogPatternSets: &[]interface{}{
 //   		&LogPatternSetProperty{
-//   			LogPatterns: []interface{}{
+//   			LogPatterns: &[]interface{}{
 //   				&LogPatternProperty{
 //   					Pattern: jsii.String("pattern"),
 //   					PatternName: jsii.String("patternName"),
@@ -270,7 +270,7 @@ import (
 //   	OpsItemSnsTopicArn: jsii.String("opsItemSnsTopicArn"),
 //   	ResourceGroupName: jsii.String("resourceGroupName"),
 //   	SnsNotificationArn: jsii.String("snsNotificationArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -20,12 +20,10 @@ import (
 //
 //
 //   // You can get the crawler name from `crawler.ref`
-//   // You can get the crawler name from `crawler.ref`
 //   tasks.NewGlueStartCrawlerRun(this, jsii.String("Task1"), &GlueStartCrawlerRunProps{
 //   	CrawlerName: myCrawler.ref,
 //   })
 //
-//   // Of course, you can also specify the crawler name directly.
 //   // Of course, you can also specify the crawler name directly.
 //   tasks.NewGlueStartCrawlerRun(this, jsii.String("Task2"), &GlueStartCrawlerRunProps{
 //   	CrawlerName: jsii.String("my-crawler-job"),

@@ -18,7 +18,7 @@ package awsscheduler
 //   		Arn: jsii.String("arn"),
 //   	},
 //   	EcsParameters: &EcsParametersProperty{
-//   		CapacityProviderStrategy: []interface{}{
+//   		CapacityProviderStrategy: &[]interface{}{
 //   			&CapacityProviderStrategyItemProperty{
 //   				Base: jsii.Number(123),
 //   				CapacityProvider: jsii.String("capacityProvider"),
@@ -32,21 +32,21 @@ package awsscheduler
 //   		NetworkConfiguration: &NetworkConfigurationProperty{
 //   			AwsvpcConfiguration: &AwsVpcConfigurationProperty{
 //   				AssignPublicIp: jsii.String("assignPublicIp"),
-//   				SecurityGroups: []*string{
+//   				SecurityGroups: &[]*string{
 //   					jsii.String("securityGroups"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
 //   		},
-//   		PlacementConstraints: []interface{}{
+//   		PlacementConstraints: &[]interface{}{
 //   			&PlacementConstraintProperty{
 //   				Expression: jsii.String("expression"),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		PlacementStrategy: []interface{}{
+//   		PlacementStrategy: &[]interface{}{
 //   			&PlacementStrategyProperty{
 //   				Field: jsii.String("field"),
 //   				Type: jsii.String("type"),
@@ -63,6 +63,15 @@ package awsscheduler
 //   		DetailType: jsii.String("detailType"),
 //   		Source: jsii.String("source"),
 //   	},
+//   	EventBridgePutEventsV2Parameters: &EventBridgePutEventsV2ParametersProperty{
+//   		DetailType: jsii.String("detailType"),
+//   		Source: jsii.String("source"),
+//   	},
+//   	EventBridgePutRawEventsParameters: &EventBridgePutRawEventsParametersProperty{
+//   		Metadata: map[string]*string{
+//   			"metadataKey": jsii.String("metadata"),
+//   		},
+//   	},
 //   	Input: jsii.String("input"),
 //   	KinesisParameters: &KinesisParametersProperty{
 //   		PartitionKey: jsii.String("partitionKey"),
@@ -73,7 +82,7 @@ package awsscheduler
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
 //   	SageMakerPipelineParameters: &SageMakerPipelineParametersProperty{
-//   		PipelineParameterList: []interface{}{
+//   		PipelineParameterList: &[]interface{}{
 //   			&SageMakerPipelineParameterProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -106,6 +115,14 @@ type CfnSchedulePropsMixin_TargetProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-target.html#cfn-scheduler-schedule-target-eventbridgeparameters
 	//
 	EventBridgeParameters interface{} `field:"optional" json:"eventBridgeParameters" yaml:"eventBridgeParameters"`
+	// EventBridge PutEvent V2 predefined target type.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-target.html#cfn-scheduler-schedule-target-eventbridgeputeventsv2parameters
+	//
+	EventBridgePutEventsV2Parameters interface{} `field:"optional" json:"eventBridgePutEventsV2Parameters" yaml:"eventBridgePutEventsV2Parameters"`
+	// EventBridge PutRawEvent predefined target type.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-target.html#cfn-scheduler-schedule-target-eventbridgeputraweventsparameters
+	//
+	EventBridgePutRawEventsParameters interface{} `field:"optional" json:"eventBridgePutRawEventsParameters" yaml:"eventBridgePutRawEventsParameters"`
 	// The text, or well-formed JSON, passed to the target.
 	//
 	// If you are configuring a templated Lambda , AWS Step Functions , or Amazon EventBridge target, the input must be a well-formed JSON. For all other target types, a JSON is not required. If you do not specify anything for this field, Amazon EventBridge Scheduler delivers a default notification to the target.

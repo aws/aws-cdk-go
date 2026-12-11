@@ -9,7 +9,7 @@ package awsmediapackagev2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   spekeKeyProviderProperty := &SpekeKeyProviderProperty{
-//   	DrmSystems: []*string{
+//   	DrmSystems: &[]*string{
 //   		jsii.String("drmSystems"),
 //   	},
 //   	EncryptionContractConfiguration: &EncryptionContractConfigurationProperty{

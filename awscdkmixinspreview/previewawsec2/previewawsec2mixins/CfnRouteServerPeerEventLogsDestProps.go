@@ -7,7 +7,7 @@ package previewawsec2mixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnRouteServerPeerEventLogsDestProps := &CfnRouteServerPeerEventLogsDestProps{
-//   	RecordFields: []CfnRouteServerPeerEventLogsRecordFields{
+//   	RecordFields: &[]CfnRouteServerPeerEventLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnRouteServerPeerEventLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

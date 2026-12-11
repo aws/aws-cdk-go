@@ -17,7 +17,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AlarmConfiguration: &AlarmConfigurationProperty{
-//   		Alarms: []interface{}{
+//   		Alarms: &[]interface{}{
 //   			&AlarmProperty{
 //   				Name: jsii.String("name"),
 //   			},
@@ -27,11 +27,11 @@ import (
 //   	},
 //   	AutoRollbackConfiguration: &AutoRollbackConfigurationProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		Events: []*string{
+//   		Events: &[]*string{
 //   			jsii.String("events"),
 //   		},
 //   	},
-//   	AutoScalingGroups: []*string{
+//   	AutoScalingGroups: &[]*string{
 //   		jsii.String("autoScalingGroups"),
 //   	},
 //   	BlueGreenDeploymentConfiguration: &BlueGreenDeploymentConfigurationProperty{
@@ -76,11 +76,11 @@ import (
 //   		DeploymentType: jsii.String("deploymentType"),
 //   	},
 //   	Ec2DeploymentOptions: &Ec2DeploymentOptionsProperty{
-//   		AutoScalingGroupProcessesToSuspend: []*string{
+//   		AutoScalingGroupProcessesToSuspend: &[]*string{
 //   			jsii.String("autoScalingGroupProcessesToSuspend"),
 //   		},
 //   	},
-//   	Ec2TagFilters: []interface{}{
+//   	Ec2TagFilters: &[]interface{}{
 //   		&EC2TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Type: jsii.String("type"),
@@ -88,9 +88,9 @@ import (
 //   		},
 //   	},
 //   	Ec2TagSet: &EC2TagSetProperty{
-//   		Ec2TagSetList: []interface{}{
+//   		Ec2TagSetList: &[]interface{}{
 //   			&EC2TagSetListObjectProperty{
-//   				Ec2TagGroup: []interface{}{
+//   				Ec2TagGroup: &[]interface{}{
 //   					&EC2TagFilterProperty{
 //   						Key: jsii.String("key"),
 //   						Type: jsii.String("type"),
@@ -100,44 +100,44 @@ import (
 //   			},
 //   		},
 //   	},
-//   	EcsServices: []interface{}{
+//   	EcsServices: &[]interface{}{
 //   		&ECSServiceProperty{
 //   			ClusterName: jsii.String("clusterName"),
 //   			ServiceName: jsii.String("serviceName"),
 //   		},
 //   	},
 //   	LoadBalancerInfo: &LoadBalancerInfoProperty{
-//   		ElbInfoList: []interface{}{
+//   		ElbInfoList: &[]interface{}{
 //   			&ELBInfoProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		TargetGroupInfoList: []interface{}{
+//   		TargetGroupInfoList: &[]interface{}{
 //   			&TargetGroupInfoProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		TargetGroupPairInfoList: []interface{}{
+//   		TargetGroupPairInfoList: &[]interface{}{
 //   			&TargetGroupPairInfoProperty{
 //   				ProdTrafficRoute: &TrafficRouteProperty{
-//   					ListenerArns: []*string{
+//   					ListenerArns: &[]*string{
 //   						jsii.String("listenerArns"),
 //   					},
 //   				},
-//   				TargetGroups: []interface{}{
+//   				TargetGroups: &[]interface{}{
 //   					&TargetGroupInfoProperty{
 //   						Name: jsii.String("name"),
 //   					},
 //   				},
 //   				TestTrafficRoute: &TrafficRouteProperty{
-//   					ListenerArns: []*string{
+//   					ListenerArns: &[]*string{
 //   						jsii.String("listenerArns"),
 //   					},
 //   				},
 //   			},
 //   		},
 //   	},
-//   	OnPremisesInstanceTagFilters: []interface{}{
+//   	OnPremisesInstanceTagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Type: jsii.String("type"),
@@ -145,9 +145,9 @@ import (
 //   		},
 //   	},
 //   	OnPremisesTagSet: &OnPremisesTagSetProperty{
-//   		OnPremisesTagSetList: []interface{}{
+//   		OnPremisesTagSetList: &[]interface{}{
 //   			&OnPremisesTagSetListObjectProperty{
-//   				OnPremisesTagGroup: []interface{}{
+//   				OnPremisesTagGroup: &[]interface{}{
 //   					&TagFilterProperty{
 //   						Key: jsii.String("key"),
 //   						Type: jsii.String("type"),
@@ -158,16 +158,16 @@ import (
 //   		},
 //   	},
 //   	OutdatedInstancesStrategy: jsii.String("outdatedInstancesStrategy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TerminationHookEnabled: jsii.Boolean(false),
-//   	TriggerConfigurations: []interface{}{
+//   	TriggerConfigurations: &[]interface{}{
 //   		&TriggerConfigProperty{
-//   			TriggerEvents: []*string{
+//   			TriggerEvents: &[]*string{
 //   				jsii.String("triggerEvents"),
 //   			},
 //   			TriggerName: jsii.String("triggerName"),

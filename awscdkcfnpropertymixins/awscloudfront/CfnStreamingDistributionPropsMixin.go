@@ -24,7 +24,7 @@ import (
 //
 //   cfnStreamingDistributionPropsMixin := awscdkcfnpropertymixins.Aws_cloudfront.NewCfnStreamingDistributionPropsMixin(&CfnStreamingDistributionMixinProps{
 //   	StreamingDistributionConfig: &StreamingDistributionConfigProperty{
-//   		Aliases: []*string{
+//   		Aliases: &[]*string{
 //   			jsii.String("aliases"),
 //   		},
 //   		Comment: jsii.String("comment"),
@@ -40,13 +40,13 @@ import (
 //   			OriginAccessIdentity: jsii.String("originAccessIdentity"),
 //   		},
 //   		TrustedSigners: &TrustedSignersProperty{
-//   			AwsAccountNumbers: []*string{
+//   			AwsAccountNumbers: &[]*string{
 //   				jsii.String("awsAccountNumbers"),
 //   			},
 //   			Enabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

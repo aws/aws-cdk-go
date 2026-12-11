@@ -12,12 +12,12 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnResiliencyGroupMixinProps := &CfnResiliencyGroupMixinProps{
-//   	ConnectionArns: []interface{}{
+//   	ConnectionArns: &[]interface{}{
 //   		jsii.String("connectionArns"),
 //   	},
 //   	IntendedResiliencyModel: jsii.String("intendedResiliencyModel"),
 //   	ResiliencyGroupName: jsii.String("resiliencyGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -19,7 +19,7 @@ package awsagentregistry
 //   				Url: jsii.String("url"),
 //
 //   				// the properties below are optional
-//   				CredentialProviderConfigurations: []interface{}{
+//   				CredentialProviderConfigurations: &[]interface{}{
 //   					&RegistryRecordCredentialProviderConfigurationProperty{
 //   						CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   							IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -35,7 +35,7 @@ package awsagentregistry
 //   									"customParametersKey": jsii.String("customParameters"),
 //   								},
 //   								GrantType: jsii.String("grantType"),
-//   								Scopes: []*string{
+//   								Scopes: &[]*string{
 //   									jsii.String("scopes"),
 //   								},
 //   							},
@@ -54,7 +54,47 @@ package awsagentregistry
 //   				Source: &SkillMdSourceProperty{
 //   					FromUrl: &SkillMdSourceFromUrlProperty{
 //   						Url: jsii.String("url"),
+//
+//   						// the properties below are optional
+//   						CredentialProviderConfigurations: &[]interface{}{
+//   							&SkillSourceCredentialProviderConfigurationProperty{
+//   								CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   									IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   										Region: jsii.String("region"),
+//   										RoleArn: jsii.String("roleArn"),
+//   										Service: jsii.String("service"),
+//   									},
+//   								},
+//   								CredentialProviderType: jsii.String("credentialProviderType"),
+//   							},
+//   						},
 //   					},
+//   				},
+//   			},
+//   			SkillPackage: &AgentSkillsPackageDescriptorProperty{
+//   				Source: &SkillMdSourceProperty{
+//   					FromUrl: &SkillMdSourceFromUrlProperty{
+//   						Url: jsii.String("url"),
+//
+//   						// the properties below are optional
+//   						CredentialProviderConfigurations: &[]interface{}{
+//   							&SkillSourceCredentialProviderConfigurationProperty{
+//   								CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   									IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   										Region: jsii.String("region"),
+//   										RoleArn: jsii.String("roleArn"),
+//   										Service: jsii.String("service"),
+//   									},
+//   								},
+//   								CredentialProviderType: jsii.String("credentialProviderType"),
+//   							},
+//   						},
+//   					},
+//   				},
+//   			},
+//   			SourceConfiguration: &AgentSkillsSourceConfigurationProperty{
+//   				S3: &S3SourceConfigurationProperty{
+//   					BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
 //   				},
 //   			},
 //   		},
@@ -92,7 +132,7 @@ package awsagentregistry
 //   				Url: jsii.String("url"),
 //
 //   				// the properties below are optional
-//   				CredentialProviderConfigurations: []interface{}{
+//   				CredentialProviderConfigurations: &[]interface{}{
 //   					&RegistryRecordCredentialProviderConfigurationProperty{
 //   						CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   							IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -108,7 +148,7 @@ package awsagentregistry
 //   									"customParametersKey": jsii.String("customParameters"),
 //   								},
 //   								GrantType: jsii.String("grantType"),
-//   								Scopes: []*string{
+//   								Scopes: &[]*string{
 //   									jsii.String("scopes"),
 //   								},
 //   							},

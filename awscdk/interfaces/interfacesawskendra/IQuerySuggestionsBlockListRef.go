@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QuerySuggestionsBlockList.
-// Experimental.
 type IQuerySuggestionsBlockListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QuerySuggestionsBlockList resource.
-	// Experimental.
 	QuerySuggestionsBlockListRef() *QuerySuggestionsBlockListReference
 }
 

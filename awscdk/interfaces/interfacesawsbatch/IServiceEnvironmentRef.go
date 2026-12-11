@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceEnvironment.
-// Experimental.
 type IServiceEnvironmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceEnvironment resource.
-	// Experimental.
 	ServiceEnvironmentRef() *ServiceEnvironmentReference
 }
 

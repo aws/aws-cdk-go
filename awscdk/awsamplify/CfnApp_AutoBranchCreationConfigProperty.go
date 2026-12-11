@@ -9,7 +9,7 @@ package awsamplify
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   autoBranchCreationConfigProperty := &AutoBranchCreationConfigProperty{
-//   	AutoBranchCreationPatterns: []*string{
+//   	AutoBranchCreationPatterns: &[]*string{
 //   		jsii.String("autoBranchCreationPatterns"),
 //   	},
 //   	BasicAuthConfig: &BasicAuthConfigProperty{
@@ -22,7 +22,7 @@ package awsamplify
 //   	EnableAutoBuild: jsii.Boolean(false),
 //   	EnablePerformanceMode: jsii.Boolean(false),
 //   	EnablePullRequestPreview: jsii.Boolean(false),
-//   	EnvironmentVariables: []interface{}{
+//   	EnvironmentVariables: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

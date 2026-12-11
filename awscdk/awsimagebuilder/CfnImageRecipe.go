@@ -35,10 +35,10 @@ import (
 //   	AmiTags: map[string]*string{
 //   		"amiTagsKey": jsii.String("amiTags"),
 //   	},
-//   	AmiWatermarks: []*string{
+//   	AmiWatermarks: &[]*string{
 //   		jsii.String("amiWatermarks"),
 //   	},
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&InstanceBlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EbsInstanceBlockDeviceSpecificationProperty{
@@ -55,13 +55,13 @@ import (
 //   			VirtualName: jsii.String("virtualName"),
 //   		},
 //   	},
-//   	Components: []interface{}{
+//   	Components: &[]interface{}{
 //   		&ComponentConfigurationProperty{
 //   			ComponentArn: jsii.String("componentArn"),
-//   			Parameters: []interface{}{
+//   			Parameters: &[]interface{}{
 //   				&ComponentParameterProperty{
 //   					Name: jsii.String("name"),
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TelemetryRule.
-// Experimental.
 type ITelemetryRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TelemetryRule resource.
-	// Experimental.
 	TelemetryRuleRef() *TelemetryRuleReference
 }
 

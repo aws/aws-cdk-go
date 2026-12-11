@@ -12,7 +12,7 @@ package awsglue
 //   var action Action
 //
 //   eventTriggerOptions := &EventTriggerOptions{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		action,
 //   	},
 //

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPAMPrefixListResolver.
-// Experimental.
 type IIPAMPrefixListResolverRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPAMPrefixListResolver resource.
-	// Experimental.
 	IpamPrefixListResolverRef() *IPAMPrefixListResolverReference
 }
 

@@ -8,7 +8,7 @@ package awsec2
 //
 //   tagFieldSpecificationProperty := &TagFieldSpecificationProperty{
 //   	ResourceType: jsii.String("resourceType"),
-//   	TagKeys: []*string{
+//   	TagKeys: &[]*string{
 //   		jsii.String("tagKeys"),
 //   	},
 //   }

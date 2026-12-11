@@ -27,7 +27,7 @@ import (
 //   			Arn: jsii.String("arn"),
 //   		},
 //   		GeoRestrictions: &GeoRestrictionCustomizationProperty{
-//   			Locations: []*string{
+//   			Locations: &[]*string{
 //   				jsii.String("locations"),
 //   			},
 //   			RestrictionType: jsii.String("restrictionType"),
@@ -38,7 +38,13 @@ import (
 //   		},
 //   	},
 //   	DistributionId: jsii.String("distributionId"),
-//   	Domains: []*string{
+//   	DomainMappings: &[]interface{}{
+//   		&DomainMappingProperty{
+//   			Domain: jsii.String("domain"),
+//   			ServeOn: jsii.String("serveOn"),
+//   		},
+//   	},
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   	Enabled: jsii.Boolean(false),
@@ -48,13 +54,14 @@ import (
 //   		ValidationTokenHost: jsii.String("validationTokenHost"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Parameters: []interface{}{
+//   	OnDomainTakeover: jsii.String("onDomainTakeover"),
+//   	Parameters: &[]interface{}{
 //   		&ParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

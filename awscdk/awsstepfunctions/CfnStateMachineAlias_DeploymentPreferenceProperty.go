@@ -15,7 +15,7 @@ package awsstepfunctions
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	Alarms: []*string{
+//   	Alarms: &[]*string{
 //   		jsii.String("alarms"),
 //   	},
 //   	Interval: jsii.Number(123),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RealtimeLogConfig.
-// Experimental.
 type IRealtimeLogConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RealtimeLogConfig resource.
-	// Experimental.
 	RealtimeLogConfigRef() *RealtimeLogConfigReference
 }
 

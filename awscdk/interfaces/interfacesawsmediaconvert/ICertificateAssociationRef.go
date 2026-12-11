@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CertificateAssociation.
-// Experimental.
 type ICertificateAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CertificateAssociation resource.
-	// Experimental.
 	CertificateAssociationRef() *CertificateAssociationReference
 }
 

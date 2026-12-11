@@ -22,7 +22,7 @@ import (
 //
 //   cfnDirectConnectGatewayAssociationPropsMixin := awscdkcfnpropertymixins.Aws_directconnect.NewCfnDirectConnectGatewayAssociationPropsMixin(&CfnDirectConnectGatewayAssociationMixinProps{
 //   	AcceptDirectConnectGatewayAssociationProposalRoleArn: jsii.String("acceptDirectConnectGatewayAssociationProposalRoleArn"),
-//   	AllowedPrefixesToDirectConnectGateway: []*string{
+//   	AllowedPrefixesToDirectConnectGateway: &[]*string{
 //   		jsii.String("allowedPrefixesToDirectConnectGateway"),
 //   	},
 //   	AssociatedGatewayId: jsii.String("associatedGatewayId"),

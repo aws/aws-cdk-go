@@ -17,18 +17,18 @@ import (
 //   	Description: jsii.String("description"),
 //   	DomainName: jsii.String("domainName"),
 //   	DomainOwner: jsii.String("domainOwner"),
-//   	ExternalConnections: []*string{
+//   	ExternalConnections: &[]*string{
 //   		jsii.String("externalConnections"),
 //   	},
 //   	PermissionsPolicyDocument: permissionsPolicyDocument,
 //   	RepositoryName: jsii.String("repositoryName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Upstreams: []*string{
+//   	Upstreams: &[]*string{
 //   		jsii.String("upstreams"),
 //   	},
 //   }

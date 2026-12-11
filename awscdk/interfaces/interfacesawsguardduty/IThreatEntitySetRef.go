@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ThreatEntitySet.
-// Experimental.
 type IThreatEntitySetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ThreatEntitySet resource.
-	// Experimental.
 	ThreatEntitySetRef() *ThreatEntitySetReference
 }
 

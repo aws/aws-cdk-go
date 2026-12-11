@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   aggregateOperationProperty := &AggregateOperationProperty{
-//   	Aggregations: []interface{}{
+//   	Aggregations: &[]interface{}{
 //   		&AggregationProperty{
 //   			AggregationFunction: &DataPrepAggregationFunctionProperty{
 //   				ListAggregation: &DataPrepListAggregationFunctionProperty{
@@ -41,7 +41,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),
@@ -50,7 +50,7 @@ package awsquicksight
 //   	},
 //
 //   	// the properties below are optional
-//   	GroupByColumnNames: []*string{
+//   	GroupByColumnNames: &[]*string{
 //   		jsii.String("groupByColumnNames"),
 //   	},
 //   }

@@ -37,7 +37,7 @@ var lb LoadBalancer
 
 lb.AddListener(&LoadBalancerListener{
 	ExternalPort: jsii.Number(80),
-	AllowConnectionsFrom: []IConnectable{
+	AllowConnectionsFrom: &[]IConnectable{
 		mySecurityGroup,
 	},
 })

@@ -15,7 +15,7 @@ package awsgreengrass
 //   var variables interface{}
 //
 //   functionDefinitionVersionProperty := &FunctionDefinitionVersionProperty{
-//   	Functions: []interface{}{
+//   	Functions: &[]interface{}{
 //   		&FunctionProperty{
 //   			FunctionArn: jsii.String("functionArn"),
 //   			FunctionConfiguration: &FunctionConfigurationProperty{
@@ -29,7 +29,7 @@ package awsgreengrass
 //   							Uid: jsii.Number(123),
 //   						},
 //   					},
-//   					ResourceAccessPolicies: []interface{}{
+//   					ResourceAccessPolicies: &[]interface{}{
 //   						&ResourceAccessPolicyProperty{
 //   							ResourceId: jsii.String("resourceId"),
 //

@@ -28,7 +28,7 @@ import (
 //   		PythonVersion: jsii.String("pythonVersion"),
 //   	},
 //   	Connections: &ConnectionsListProperty{
-//   		Connections: []*string{
+//   		Connections: &[]*string{
 //   			jsii.String("connections"),
 //   		},
 //   	},
@@ -44,7 +44,7 @@ import (
 //   	RequestOrigin: jsii.String("requestOrigin"),
 //   	Role: jsii.String("role"),
 //   	SecurityConfiguration: jsii.String("securityConfiguration"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

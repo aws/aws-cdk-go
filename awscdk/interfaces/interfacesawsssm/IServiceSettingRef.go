@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceSetting.
-// Experimental.
 type IServiceSettingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceSetting resource.
-	// Experimental.
 	ServiceSettingRef() *ServiceSettingReference
 }
 

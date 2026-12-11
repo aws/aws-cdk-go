@@ -12,36 +12,36 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eCRReplicationActionProps := &ECRReplicationActionProps{
-//   	ActionType: []*string{
+//   	ActionType: &[]*string{
 //   		jsii.String("actionType"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ImageDigest: []*string{
+//   	ImageDigest: &[]*string{
 //   		jsii.String("imageDigest"),
 //   	},
-//   	ImageTag: []*string{
+//   	ImageTag: &[]*string{
 //   		jsii.String("imageTag"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	Result: []*string{
+//   	Result: &[]*string{
 //   		jsii.String("result"),
 //   	},
-//   	SourceAccount: []*string{
+//   	SourceAccount: &[]*string{
 //   		jsii.String("sourceAccount"),
 //   	},
-//   	SourceRegion: []*string{
+//   	SourceRegion: &[]*string{
 //   		jsii.String("sourceRegion"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   inputRecordTablesProperty := &InputRecordTablesProperty{
-//   	GlueTables: []interface{}{
+//   	GlueTables: &[]interface{}{
 //   		&GlueTablesProperty{
 //   			DatabaseName: jsii.String("databaseName"),
 //   			TableName: jsii.String("tableName"),

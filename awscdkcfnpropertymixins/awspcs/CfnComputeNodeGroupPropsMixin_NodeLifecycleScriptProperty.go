@@ -9,7 +9,7 @@ package awspcs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   nodeLifecycleScriptProperty := &NodeLifecycleScriptProperty{
-//   	Arguments: []*string{
+//   	Arguments: &[]*string{
 //   		jsii.String("arguments"),
 //   	},
 //   	ExecutionPolicy: jsii.String("executionPolicy"),

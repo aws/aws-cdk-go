@@ -8,7 +8,7 @@ package awsecs
 //
 //   eCSManagedResourceArnsProperty := &ECSManagedResourceArnsProperty{
 //   	AutoScaling: &AutoScalingArnsProperty{
-//   		ApplicationAutoScalingPolicies: []*string{
+//   		ApplicationAutoScalingPolicies: &[]*string{
 //   			jsii.String("applicationAutoScalingPolicies"),
 //   		},
 //   		ScalableTarget: jsii.String("scalableTarget"),
@@ -18,20 +18,20 @@ package awsecs
 //   		ListenerArn: jsii.String("listenerArn"),
 //   		ListenerRuleArn: jsii.String("listenerRuleArn"),
 //   		LoadBalancerArn: jsii.String("loadBalancerArn"),
-//   		LoadBalancerSecurityGroups: []*string{
+//   		LoadBalancerSecurityGroups: &[]*string{
 //   			jsii.String("loadBalancerSecurityGroups"),
 //   		},
-//   		TargetGroupArns: []*string{
+//   		TargetGroupArns: &[]*string{
 //   			jsii.String("targetGroupArns"),
 //   		},
 //   	},
-//   	LogGroups: []*string{
+//   	LogGroups: &[]*string{
 //   		jsii.String("logGroups"),
 //   	},
-//   	MetricAlarms: []*string{
+//   	MetricAlarms: &[]*string{
 //   		jsii.String("metricAlarms"),
 //   	},
-//   	ServiceSecurityGroups: []*string{
+//   	ServiceSecurityGroups: &[]*string{
 //   		jsii.String("serviceSecurityGroups"),
 //   	},
 //   }

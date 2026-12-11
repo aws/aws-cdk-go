@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HttpApi.
-// Experimental.
 type IHttpApiRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HttpApi resource.
-	// Experimental.
 	HttpApiRef() *HttpApiReference
 }
 

@@ -26,7 +26,7 @@ import (
 //   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
 //   	FlywheelArn: jsii.String("flywheelArn"),
 //   	ModelArn: jsii.String("modelArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,11 +10,11 @@ package awslicensemanager
 //
 //   instanceRuleStatementProperty := &InstanceRuleStatementProperty{
 //   	AndRuleStatement: &AndRuleStatementProperty{
-//   		MatchingRuleStatements: []interface{}{
+//   		MatchingRuleStatements: &[]interface{}{
 //   			&MatchingRuleStatementProperty{
 //   				Constraint: jsii.String("constraint"),
 //   				KeyToMatch: jsii.String("keyToMatch"),
-//   				ValueToMatch: []*string{
+//   				ValueToMatch: &[]*string{
 //   					jsii.String("valueToMatch"),
 //   				},
 //   			},
@@ -23,16 +23,16 @@ package awslicensemanager
 //   	MatchingRuleStatement: &MatchingRuleStatementProperty{
 //   		Constraint: jsii.String("constraint"),
 //   		KeyToMatch: jsii.String("keyToMatch"),
-//   		ValueToMatch: []*string{
+//   		ValueToMatch: &[]*string{
 //   			jsii.String("valueToMatch"),
 //   		},
 //   	},
 //   	OrRuleStatement: &OrRuleStatementProperty{
-//   		MatchingRuleStatements: []interface{}{
+//   		MatchingRuleStatements: &[]interface{}{
 //   			&MatchingRuleStatementProperty{
 //   				Constraint: jsii.String("constraint"),
 //   				KeyToMatch: jsii.String("keyToMatch"),
-//   				ValueToMatch: []*string{
+//   				ValueToMatch: &[]*string{
 //   					jsii.String("valueToMatch"),
 //   				},
 //   			},

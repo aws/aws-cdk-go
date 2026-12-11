@@ -135,7 +135,7 @@ func (j *jsiiProxy_Grant) Success() *bool {
 //   statement := iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Effect: iam.Effect_ALLOW,
 //   	Actions: actions,
-//   	Principals: []IPrincipal{
+//   	Principals: &[]IPrincipal{
 //   		iam.NewServicePrincipal(jsii.String("lambda.amazonaws.com")),
 //   	},
 //   	Conditions: map[string]interface{}{

@@ -14,12 +14,24 @@ package awssecurityhub
 //   	Provider: &ProviderProperty{
 //   		Azure: &AzureProviderConfigurationProperty{
 //   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   			AzureRegions: []*string{
+//   			AzureRegions: &[]*string{
 //   				jsii.String("azureRegions"),
 //   			},
 //   			ScopeConfiguration: &AzureScopeConfigurationProperty{
 //   				ScopeType: jsii.String("scopeType"),
-//   				ScopeValues: []*string{
+//   				ScopeValues: &[]*string{
+//   					jsii.String("scopeValues"),
+//   				},
+//   			},
+//   		},
+//   		Gcp: &GcpProviderConfigurationProperty{
+//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   			GcpRegions: &[]*string{
+//   				jsii.String("gcpRegions"),
+//   			},
+//   			ScopeConfiguration: &GcpScopeConfigurationProperty{
+//   				ScopeType: jsii.String("scopeType"),
+//   				ScopeValues: &[]*string{
 //   					jsii.String("scopeValues"),
 //   				},
 //   			},
@@ -41,6 +53,7 @@ type CfnConnectorMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-connector.html#cfn-securityhub-connector-name
 	//
 	Name *string `field:"optional" json:"name" yaml:"name"`
+	// The CSPM provider configuration for the connector.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-connector.html#cfn-securityhub-connector-provider
 	//
 	Provider interface{} `field:"optional" json:"provider" yaml:"provider"`

@@ -12,7 +12,7 @@ package awsapigateway
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	CacheKeyParameters: []*string{
+//   	CacheKeyParameters: &[]*string{
 //   		jsii.String("cacheKeyParameters"),
 //   	},
 //   	CacheNamespace: jsii.String("cacheNamespace"),
@@ -21,7 +21,7 @@ package awsapigateway
 //   	ContentHandling: jsii.String("contentHandling"),
 //   	Credentials: jsii.String("credentials"),
 //   	IntegrationHttpMethod: jsii.String("integrationHttpMethod"),
-//   	IntegrationResponses: []interface{}{
+//   	IntegrationResponses: &[]interface{}{
 //   		&IntegrationResponseProperty{
 //   			StatusCode: jsii.String("statusCode"),
 //

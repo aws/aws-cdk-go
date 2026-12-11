@@ -17,7 +17,7 @@ package awsquicksight
 //   					ResizeOption: jsii.String("resizeOption"),
 //   				},
 //   			},
-//   			Elements: []interface{}{
+//   			Elements: &[]interface{}{
 //   				&GridLayoutElementProperty{
 //   					BackgroundStyle: &GridLayoutElementBackgroundStyleProperty{
 //   						Color: jsii.String("color"),

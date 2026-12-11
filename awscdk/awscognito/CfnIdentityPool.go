@@ -21,7 +21,7 @@ import (
 //   var myProvider OpenIdConnectProvider
 //
 //   cognito.NewCfnIdentityPool(this, jsii.String("IdentityPool"), &CfnIdentityPoolProps{
-//   	OpenIdConnectProviderArns: []interface{}{
+//   	OpenIdConnectProviderArns: &[]interface{}{
 //   		myProvider.openIdConnectProviderArn,
 //   	},
 //   	// And the other properties for your identity pool

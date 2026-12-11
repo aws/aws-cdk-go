@@ -14,65 +14,65 @@ import (
 //   var names interface{}
 //
 //   aWSXRayInsightUpdateProps := &AWSXRayInsightUpdateProps{
-//   	Categories: []*string{
+//   	Categories: &[]*string{
 //   		jsii.String("categories"),
 //   	},
 //   	ClientRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   		FaultCount: []*string{
+//   		FaultCount: &[]*string{
 //   			jsii.String("faultCount"),
 //   		},
-//   		OkCount: []*string{
+//   		OkCount: &[]*string{
 //   			jsii.String("okCount"),
 //   		},
-//   		TotalCount: []*string{
+//   		TotalCount: &[]*string{
 //   			jsii.String("totalCount"),
 //   		},
 //   	},
-//   	EndTime: []*string{
+//   	EndTime: &[]*string{
 //   		jsii.String("endTime"),
 //   	},
 //   	Event: &Event{
 //   		ClientRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   			FaultCount: []*string{
+//   			FaultCount: &[]*string{
 //   				jsii.String("faultCount"),
 //   			},
-//   			OkCount: []*string{
+//   			OkCount: &[]*string{
 //   				jsii.String("okCount"),
 //   			},
-//   			TotalCount: []*string{
+//   			TotalCount: &[]*string{
 //   				jsii.String("totalCount"),
 //   			},
 //   		},
-//   		EventTime: []*string{
+//   		EventTime: &[]*string{
 //   			jsii.String("eventTime"),
 //   		},
 //   		RootCauseServiceRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   			FaultCount: []*string{
+//   			FaultCount: &[]*string{
 //   				jsii.String("faultCount"),
 //   			},
-//   			OkCount: []*string{
+//   			OkCount: &[]*string{
 //   				jsii.String("okCount"),
 //   			},
-//   			TotalCount: []*string{
+//   			TotalCount: &[]*string{
 //   				jsii.String("totalCount"),
 //   			},
 //   		},
-//   		Summary: []*string{
+//   		Summary: &[]*string{
 //   			jsii.String("summary"),
 //   		},
-//   		TopAnomalousServices: []AwsxRayInsightUpdateItem{
+//   		TopAnomalousServices: &[]AwsxRayInsightUpdateItem{
 //   			&AwsxRayInsightUpdateItem{
 //   				ServiceId: &ServiceId{
-//   					AccountId: []*string{
+//   					AccountId: &[]*string{
 //   						jsii.String("accountId"),
 //   					},
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
-//   					Names: []interface{}{
+//   					Names: &[]interface{}{
 //   						names,
 //   					},
-//   					Type: []*string{
+//   					Type: &[]*string{
 //   						jsii.String("type"),
 //   					},
 //   				},
@@ -80,69 +80,69 @@ import (
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	GroupName: []*string{
+//   	GroupName: &[]*string{
 //   		jsii.String("groupName"),
 //   	},
-//   	InsightId: []*string{
+//   	InsightId: &[]*string{
 //   		jsii.String("insightId"),
 //   	},
 //   	RootCauseServiceId: &RootCauseServiceId{
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		Names: []interface{}{
+//   		Names: &[]interface{}{
 //   			names,
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
 //   	RootCauseServiceRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   		FaultCount: []*string{
+//   		FaultCount: &[]*string{
 //   			jsii.String("faultCount"),
 //   		},
-//   		OkCount: []*string{
+//   		OkCount: &[]*string{
 //   			jsii.String("okCount"),
 //   		},
-//   		TotalCount: []*string{
+//   		TotalCount: &[]*string{
 //   			jsii.String("totalCount"),
 //   		},
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
-//   	Summary: []*string{
+//   	Summary: &[]*string{
 //   		jsii.String("summary"),
 //   	},
-//   	TopAnomalousServices: []AwsxRayInsightUpdateItem{
+//   	TopAnomalousServices: &[]AwsxRayInsightUpdateItem{
 //   		&AwsxRayInsightUpdateItem{
 //   			ServiceId: &ServiceId{
-//   				AccountId: []*string{
+//   				AccountId: &[]*string{
 //   					jsii.String("accountId"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Names: []interface{}{
+//   				Names: &[]interface{}{
 //   					names,
 //   				},
-//   				Type: []*string{
+//   				Type: &[]*string{
 //   					jsii.String("type"),
 //   				},
 //   			},

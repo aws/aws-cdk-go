@@ -45,21 +45,21 @@ import (
 //   	// the properties below are optional
 //   	AllocationStrategy: awscdk.*Aws_batch.AllocationStrategy_BEST_FIT,
 //   	ComputeEnvironmentName: jsii.String("computeEnvironmentName"),
-//   	DefaultInstanceClasses: []DefaultInstanceClass{
+//   	DefaultInstanceClasses: &[]DefaultInstanceClass{
 //   		awscdk.*Aws_batch.DefaultInstanceClass_X86_64,
 //   	},
 //   	Enabled: jsii.Boolean(false),
-//   	Images: []EksMachineImage{
+//   	Images: &[]EksMachineImage{
 //   		&EksMachineImage{
 //   			Image: machineImage,
 //   			ImageType: awscdk.*Aws_batch.EksMachineImageType_EKS_AL2,
 //   		},
 //   	},
-//   	InstanceClasses: []InstanceClass{
+//   	InstanceClasses: &[]InstanceClass{
 //   		awscdk.Aws_ec2.InstanceClass_STANDARD3,
 //   	},
 //   	InstanceRole: role,
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		instanceType,
 //   	},
 //   	LaunchTemplate: launchTemplate,
@@ -67,7 +67,7 @@ import (
 //   	MinvCpus: jsii.Number(123),
 //   	PlacementGroup: placementGroupRef,
 //   	ReplaceComputeEnvironment: jsii.Boolean(false),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	ServiceRole: role,
@@ -78,15 +78,15 @@ import (
 //   	UpdateToLatestImageVersion: jsii.Boolean(false),
 //   	UseOptimalInstanceClasses: jsii.Boolean(false),
 //   	VpcSubnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.*Aws_ec2.SubnetType_PRIVATE_ISOLATED,

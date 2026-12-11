@@ -19,7 +19,7 @@ import (
 //   var secret Secret
 //
 //   zixiPullOutputConfig := &ZixiPullOutputConfig{
-//   	CidrAllowList: []*string{
+//   	CidrAllowList: &[]*string{
 //   		jsii.String("cidrAllowList"),
 //   	},
 //   	MaxLatency: cdk.Duration_Minutes(jsii.Number(30)),

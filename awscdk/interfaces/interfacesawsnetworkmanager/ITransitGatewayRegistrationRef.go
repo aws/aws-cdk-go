@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayRegistration.
-// Experimental.
 type ITransitGatewayRegistrationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayRegistration resource.
-	// Experimental.
 	TransitGatewayRegistrationRef() *TransitGatewayRegistrationReference
 }
 

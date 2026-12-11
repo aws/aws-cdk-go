@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Crawler.
-// Experimental.
 type ICrawlerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Crawler resource.
-	// Experimental.
 	CrawlerRef() *CrawlerReference
 }
 

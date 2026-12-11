@@ -17,26 +17,22 @@ import (
 //   var backupBucket Bucket
 //
 //   firehose.NewDeliveryStream(this, jsii.String("Delivery Stream Backup All"), &DeliveryStreamProps{
-//   	Destination:
-//   	firehose.NewS3Bucket(bucket, &S3BucketProps{
+//   	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 //   		S3Backup: &DestinationS3BackupProps{
 //   			Mode: firehose.BackupMode_ALL,
 //   		},
 //   	}),
 //   })
 //   firehose.NewDeliveryStream(this, jsii.String("Delivery Stream Backup All Explicit Bucket"), &DeliveryStreamProps{
-//   	Destination:
-//   	firehose.NewS3Bucket(bucket, &S3BucketProps{
+//   	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 //   		S3Backup: &DestinationS3BackupProps{
 //   			Bucket: backupBucket,
 //   		},
 //   	}),
 //   })
 //   // Explicitly provide an S3 prefix under which all source records will be backed up.
-//   // Explicitly provide an S3 prefix under which all source records will be backed up.
 //   firehose.NewDeliveryStream(this, jsii.String("Delivery Stream Backup All Explicit Prefix"), &DeliveryStreamProps{
-//   	Destination:
-//   	firehose.NewS3Bucket(bucket, &S3BucketProps{
+//   	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 //   		S3Backup: &DestinationS3BackupProps{
 //   			Mode: firehose.BackupMode_ALL,
 //   			DataOutputPrefix: jsii.String("mybackup"),

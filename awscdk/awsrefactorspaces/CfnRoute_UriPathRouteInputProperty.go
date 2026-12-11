@@ -14,7 +14,7 @@ package awsrefactorspaces
 //   	// the properties below are optional
 //   	AppendSourcePath: jsii.Boolean(false),
 //   	IncludeChildPaths: jsii.Boolean(false),
-//   	Methods: []*string{
+//   	Methods: &[]*string{
 //   		jsii.String("methods"),
 //   	},
 //   	SourcePath: jsii.String("sourcePath"),

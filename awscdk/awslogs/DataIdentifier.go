@@ -27,7 +27,7 @@ import (
 //   dataProtectionPolicy := logs.NewDataProtectionPolicy(&DataProtectionPolicyProps{
 //   	Name: jsii.String("data protection policy"),
 //   	Description: jsii.String("policy description"),
-//   	Identifiers: []DataIdentifier{
+//   	Identifiers: &[]DataIdentifier{
 //   		logs.DataIdentifier_DRIVERSLICENSE_US(),
 //   		 // managed data identifier
 //   		logs.NewDataIdentifier(jsii.String("EmailAddress")),

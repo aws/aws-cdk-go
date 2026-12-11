@@ -7,7 +7,7 @@ package previewawsmediatailormixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnPlaybackConfigurationAdDecisionServerLogsDestProps := &CfnPlaybackConfigurationAdDecisionServerLogsDestProps{
-//   	RecordFields: []CfnPlaybackConfigurationAdDecisionServerLogsRecordFields{
+//   	RecordFields: &[]CfnPlaybackConfigurationAdDecisionServerLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnPlaybackConfigurationAdDecisionServerLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

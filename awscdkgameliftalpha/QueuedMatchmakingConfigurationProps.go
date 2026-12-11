@@ -14,7 +14,7 @@ import (
 //
 //   gamelift.NewQueuedMatchmakingConfiguration(this, jsii.String("QueuedMatchmakingConfiguration"), &QueuedMatchmakingConfigurationProps{
 //   	MatchmakingConfigurationName: jsii.String("test-queued-config-name"),
-//   	GameSessionQueues: []IGameSessionQueue{
+//   	GameSessionQueues: &[]IGameSessionQueue{
 //   		queue,
 //   	},
 //   	RuleSet: ruleSet,

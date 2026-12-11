@@ -7,7 +7,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   autoScalingArnsProperty := &AutoScalingArnsProperty{
-//   	ApplicationAutoScalingPolicies: []*string{
+//   	ApplicationAutoScalingPolicies: &[]*string{
 //   		jsii.String("applicationAutoScalingPolicies"),
 //   	},
 //   	ScalableTarget: jsii.String("scalableTarget"),

@@ -25,14 +25,28 @@ import (
 //   	Provider: &ProviderProperty{
 //   		Azure: &AzureProviderConfigurationProperty{
 //   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   			AzureRegions: []*string{
+//   			AzureRegions: &[]*string{
 //   				jsii.String("azureRegions"),
 //   			},
 //   			ScopeConfiguration: &AzureScopeConfigurationProperty{
 //   				ScopeType: jsii.String("scopeType"),
 //
 //   				// the properties below are optional
-//   				ScopeValues: []*string{
+//   				ScopeValues: &[]*string{
+//   					jsii.String("scopeValues"),
+//   				},
+//   			},
+//   		},
+//   		Gcp: &GcpProviderConfigurationProperty{
+//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   			GcpRegions: &[]*string{
+//   				jsii.String("gcpRegions"),
+//   			},
+//   			ScopeConfiguration: &GcpScopeConfigurationProperty{
+//   				ScopeType: jsii.String("scopeType"),
+//
+//   				// the properties below are optional
+//   				ScopeValues: &[]*string{
 //   					jsii.String("scopeValues"),
 //   				},
 //   			},
@@ -101,6 +115,7 @@ type CfnConnector interface {
 	SetName(val *string)
 	// The tree node.
 	Node() constructs.Node
+	// The CSPM provider configuration for the connector.
 	Provider() interface{}
 	SetProvider(val interface{})
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.

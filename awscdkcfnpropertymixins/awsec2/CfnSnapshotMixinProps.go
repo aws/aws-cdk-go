@@ -10,7 +10,7 @@ package awsec2
 //
 //   cfnSnapshotMixinProps := &CfnSnapshotMixinProps{
 //   	Description: jsii.String("description"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

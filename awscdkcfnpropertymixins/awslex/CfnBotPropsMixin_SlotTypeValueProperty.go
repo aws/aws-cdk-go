@@ -14,7 +14,7 @@ package awslex
 //   	SampleValue: &SampleValueProperty{
 //   		Value: jsii.String("value"),
 //   	},
-//   	Synonyms: []interface{}{
+//   	Synonyms: &[]interface{}{
 //   		&SampleValueProperty{
 //   			Value: jsii.String("value"),
 //   		},

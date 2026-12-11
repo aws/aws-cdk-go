@@ -17,14 +17,14 @@ package awsdevopsagent
 //   	AccountType: jsii.String("accountType"),
 //   	AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
 //   	AssumableRoleArn: jsii.String("assumableRoleArn"),
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&AWSResourceProperty{
 //   			ResourceArn: jsii.String("resourceArn"),
 //   			ResourceMetadata: resourceMetadata,
 //   			ResourceType: jsii.String("resourceType"),
 //   		},
 //   	},
-//   	Tags: []KeyValuePairProperty{
+//   	Tags: &[]KeyValuePairProperty{
 //   		&KeyValuePairProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

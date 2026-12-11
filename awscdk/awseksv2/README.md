@@ -70,7 +70,7 @@ In a nutshell:
 
   // Add a Fargate Profile for specific workloads (e.g., default namespace)
   cluster.AddFargateProfile(jsii.String("FargateProfile"), &FargateProfileOptions{
-  	Selectors: []Selector{
+  	Selectors: &[]Selector{
   		&Selector{
   			Namespace: jsii.String("default"),
   		},
@@ -179,7 +179,7 @@ cluster := eks.NewCluster(this, jsii.String("EksAutoCluster"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
 	DefaultCapacityType: eks.DefaultCapacityType_AUTOMODE,
 	Compute: &ComputeConfig{
-		NodePools: []*string{
+		NodePools: &[]*string{
 			jsii.String("system"),
 			jsii.String("general-purpose"),
 		},
@@ -198,7 +198,7 @@ cluster := eks.NewCluster(this, jsii.String("EksAutoCluster"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
 	DefaultCapacityType: eks.DefaultCapacityType_AUTOMODE,
 	Compute: &ComputeConfig{
-		NodePools: []*string{
+		NodePools: &[]*string{
 		},
 	},
 })
@@ -234,7 +234,7 @@ cluster := eks.NewCluster(this, jsii.String("EksCluster"), &ClusterProps{
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
 	MinSize: jsii.Number(1),
 	MaxSize: jsii.Number(3),
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.InstanceType_Of(ec2.InstanceClass_T3, ec2.InstanceSize_LARGE),
 	},
 })
@@ -251,7 +251,7 @@ cluster := eks.NewCluster(this, jsii.String("Cluster"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
 	DefaultCapacityType: eks.DefaultCapacityType_AUTOMODE,
 	Compute: &ComputeConfig{
-		NodePools: []*string{
+		NodePools: &[]*string{
 			jsii.String("system"),
 			jsii.String("general-purpose"),
 		},
@@ -262,7 +262,7 @@ cluster := eks.NewCluster(this, jsii.String("Cluster"), &ClusterProps{
 cluster.AddNodegroupCapacity(jsii.String("specialized-workload"), &NodegroupOptions{
 	MinSize: jsii.Number(1),
 	MaxSize: jsii.Number(3),
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_XLARGE),
 	},
 	Labels: map[string]*string{
@@ -347,7 +347,7 @@ cluster := eks.NewCluster(this, jsii.String("HelloEKS"), &ClusterProps{
 })
 
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	MinSize: jsii.Number(4),
@@ -388,7 +388,7 @@ var cluster Cluster
 
 // Pin existing node groups to AL2 explicitly before enabling the flag.
 cluster.AddNodegroupCapacity(jsii.String("workers"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	AmiType: eks.NodegroupAmiType_AL2_X86_64,
@@ -418,7 +418,7 @@ that will match all pods from the "default" namespace:
 var cluster Cluster
 
 cluster.AddFargateProfile(jsii.String("MyProfile"), &FargateProfileOptions{
-	Selectors: []Selector{
+	Selectors: &[]Selector{
 		&Selector{
 			Namespace: jsii.String("default"),
 		},
@@ -433,7 +433,7 @@ var cluster Cluster
 
 eks.NewFargateProfile(this, jsii.String("MyProfile"), &FargateProfileProps{
 	Cluster: Cluster,
-	Selectors: []Selector{
+	Selectors: &[]Selector{
 		&Selector{
 			Namespace: jsii.String("default"),
 		},
@@ -681,7 +681,7 @@ var vpc Vpc
 eks.NewCluster(this, jsii.String("HelloEKS"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
 	Vpc: Vpc,
-	VpcSubnets: []SubnetSelection{
+	VpcSubnets: &[]SubnetSelection{
 		&SubnetSelection{
 			SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 		},
@@ -829,7 +829,7 @@ var cluster Cluster
 
 // add a managed ARM64 nodegroup
 cluster.AddNodegroupCapacity(jsii.String("extra-ng-arm"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m6g.medium")),
 	},
 	MinSize: jsii.Number(2),
@@ -905,16 +905,16 @@ import "github.com/cdklabs/awscdk-kubectl-go/kubectlv37"
 
 eks.NewCluster(this, jsii.String("Cluster"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
-	RemoteNodeNetworks: []RemoteNodeNetwork{
+	RemoteNodeNetworks: &[]RemoteNodeNetwork{
 		&RemoteNodeNetwork{
-			Cidrs: []*string{
+			Cidrs: &[]*string{
 				jsii.String("10.0.0.0/16"),
 			},
 		},
 	},
-	RemotePodNetworks: []RemotePodNetwork{
+	RemotePodNetworks: &[]RemotePodNetwork{
 		&RemotePodNetwork{
-			Cidrs: []*string{
+			Cidrs: &[]*string{
 				jsii.String("192.168.0.0/16"),
 			},
 		},
@@ -952,7 +952,7 @@ eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSClusterAdminPolicy")
 // AmazonEKSAdminPolicy with `namespace` scope
 eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSAdminPolicy"), &AccessPolicyNameOptions{
 	AccessScopeType: eks.AccessScopeType_NAMESPACE,
-	Namespaces: []*string{
+	Namespaces: &[]*string{
 		jsii.String("foo"),
 		jsii.String("bar"),
 	},
@@ -995,7 +995,7 @@ cluster.GrantAccess(jsii.String("clusterAdminAccess"), clusterAdminRole.roleArn,
 cluster.GrantAccess(jsii.String("eksAdminRoleAccess"), eksAdminRole.roleArn, []IAccessPolicy{
 	eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSAdminPolicy"), &AccessPolicyNameOptions{
 		AccessScopeType: eks.AccessScopeType_NAMESPACE,
-		Namespaces: []*string{
+		Namespaces: &[]*string{
 			jsii.String("foo"),
 			jsii.String("bar"),
 		},
@@ -1078,7 +1078,6 @@ mypod := cluster.addManifest(jsii.String("mypod"), map[string]interface{}{
 // create the resource after the service account.
 mypod.Node.AddDependency(serviceAccount)
 
-// print the IAM role arn for this service account
 // print the IAM role arn for this service account
 awscdk.NewCfnOutput(this, jsii.String("ServiceAccountIamRole"), &CfnOutputProps{
 	Value: serviceAccount.Role.RoleArn,
@@ -1298,10 +1297,9 @@ service := map[string]interface{}{
 }
 
 // option 1: use a construct
-// option 1: use a construct
 eks.NewKubernetesManifest(this, jsii.String("hello-kub"), &KubernetesManifestProps{
 	Cluster: Cluster,
-	Manifest: []map[string]interface{}{
+	Manifest: &[]map[string]interface{}{
 		deployment,
 		service,
 	},
@@ -1409,7 +1407,7 @@ var cluster Cluster
 
 eks.NewKubernetesManifest(this, jsii.String("HelloAppWithoutValidation"), &KubernetesManifestProps{
 	Cluster: Cluster,
-	Manifest: []map[string]interface{}{
+	Manifest: &[]map[string]interface{}{
 		map[string]interface{}{
 			"foo": jsii.String("bar"),
 		},
@@ -1432,7 +1430,6 @@ The following example will install the [NGINX Ingress Controller](https://kubern
 ```go
 var cluster Cluster
 
-// option 1: use a construct
 // option 1: use a construct
 eks.NewHelmChart(this, jsii.String("NginxIngress"), &HelmChartProps{
 	Cluster: Cluster,
@@ -1519,7 +1516,6 @@ Helm chart can come with Custom Resource Definitions (CRDs) defined that by defa
 var cluster Cluster
 
 // option 1: use a construct
-// option 1: use a construct
 eks.NewHelmChart(this, jsii.String("NginxIngress"), &HelmChartProps{
 	Cluster: Cluster,
 	Chart: jsii.String("nginx-ingress"),
@@ -1537,7 +1533,6 @@ Also replace the `${VARS}` with appropriate values.
 ```go
 var cluster Cluster
 
-// option 1: use a construct
 // option 1: use a construct
 eks.NewHelmChart(this, jsii.String("MyOCIChart"), &HelmChartProps{
 	Cluster: Cluster,
@@ -1606,7 +1601,7 @@ func newLoadBalancedWebService(scope Construct, id *string, props loadBalancedWe
 
 	deployment := kplus.NewDeployment(chart, jsii.String("Deployment"), &DeploymentProps{
 		Replicas: props.replicas,
-		Containers: []ContainerProps{
+		Containers: &[]ContainerProps{
 			kplus.NewContainer(&ContainerProps{
 				Image: props.image,
 			}),
@@ -1614,7 +1609,7 @@ func newLoadBalancedWebService(scope Construct, id *string, props loadBalancedWe
 	})
 
 	deployment.ExposeViaService(&DeploymentExposeViaServiceOptions{
-		Ports: []ServicePort{
+		Ports: &[]ServicePort{
 			&ServicePort{
 				Port: props.port,
 			},
@@ -1771,7 +1766,7 @@ property. For example:
 cluster := eks.NewCluster(this, jsii.String("Cluster"), &ClusterProps{
 	// ...
 	Version: eks.KubernetesVersion_V1_37(),
-	ClusterLogging: []ClusterLoggingTypes{
+	ClusterLogging: &[]ClusterLoggingTypes{
 		eks.ClusterLoggingTypes_API,
 		eks.ClusterLoggingTypes_AUTHENTICATOR,
 		eks.ClusterLoggingTypes_SCHEDULER,

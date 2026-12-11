@@ -9,7 +9,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   mediaResourceProperty := &MediaResourceProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&MediaResourceNeighborProperty{
 //   			Arn: jsii.String("arn"),
 //
@@ -18,7 +18,7 @@ package awsmedialive
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&MediaResourceNeighborProperty{
 //   			Arn: jsii.String("arn"),
 //

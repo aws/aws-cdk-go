@@ -11,7 +11,7 @@ package awskinesisanalytics
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   inputSchemaProperty := &InputSchemaProperty{
-//   	RecordColumns: []interface{}{
+//   	RecordColumns: &[]interface{}{
 //   		&RecordColumnProperty{
 //   			Mapping: jsii.String("mapping"),
 //   			Name: jsii.String("name"),

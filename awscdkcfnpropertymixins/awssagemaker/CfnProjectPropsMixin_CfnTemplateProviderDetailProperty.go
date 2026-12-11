@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnTemplateProviderDetailProperty := &CfnTemplateProviderDetailProperty{
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&CfnStackParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,13 +9,13 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   registrationConfig := &RegistrationConfig{
-//   	DuplicateRegistrationAction: []*string{
+//   	DuplicateRegistrationAction: &[]*string{
 //   		jsii.String("duplicateRegistrationAction"),
 //   	},
-//   	FraudsterSimilarityThreshold: []*string{
+//   	FraudsterSimilarityThreshold: &[]*string{
 //   		jsii.String("fraudsterSimilarityThreshold"),
 //   	},
-//   	WatchlistIds: []*string{
+//   	WatchlistIds: &[]*string{
 //   		jsii.String("watchlistIds"),
 //   	},
 //   }

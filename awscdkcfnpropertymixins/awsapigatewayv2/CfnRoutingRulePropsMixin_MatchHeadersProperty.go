@@ -9,7 +9,7 @@ package awsapigatewayv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   matchHeadersProperty := &MatchHeadersProperty{
-//   	AnyOf: []interface{}{
+//   	AnyOf: &[]interface{}{
 //   		&MatchHeaderValueProperty{
 //   			Header: jsii.String("header"),
 //   			ValueGlob: jsii.String("valueGlob"),

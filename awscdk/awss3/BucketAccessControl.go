@@ -10,7 +10,7 @@ package awss3
 //   })
 //
 //   s3deploy.NewBucketDeployment(this, jsii.String("DeployWebsite"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Asset(jsii.String("./website-dist")),
 //   	},
 //   	DestinationBucket: websiteBucket,
@@ -27,7 +27,7 @@ package awss3
 //   	ContentLanguage: jsii.String("en"),
 //   	StorageClass: s3deploy.StorageClass_INTELLIGENT_TIERING,
 //   	ServerSideEncryption: s3deploy.ServerSideEncryption_AES_256,
-//   	CacheControl: []CacheControl{
+//   	CacheControl: &[]CacheControl{
 //   		s3deploy.CacheControl_SetPublic(),
 //   		s3deploy.CacheControl_MaxAge(awscdk.Duration_Hours(jsii.Number(1))),
 //   	},

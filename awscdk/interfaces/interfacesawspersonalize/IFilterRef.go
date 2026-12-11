@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Filter.
-// Experimental.
 type IFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Filter resource.
-	// Experimental.
 	FilterRef() *FilterReference
 }
 

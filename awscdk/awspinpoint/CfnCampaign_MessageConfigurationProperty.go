@@ -91,7 +91,7 @@ package awspinpoint
 //   		Url: jsii.String("url"),
 //   	},
 //   	InAppMessage: &CampaignInAppMessageProperty{
-//   		Content: []interface{}{
+//   		Content: &[]interface{}{
 //   			&InAppMessageContentProperty{
 //   				BackgroundColor: jsii.String("backgroundColor"),
 //   				BodyConfig: &InAppMessageBodyConfigProperty{

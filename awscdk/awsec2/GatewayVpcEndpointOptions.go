@@ -41,7 +41,7 @@ type GatewayVpcEndpointOptions struct {
 	//   vpc.addGatewayEndpoint(jsii.String("DynamoDbEndpoint"), &GatewayVpcEndpointOptions{
 	//   	Service: ec2.GatewayVpcEndpointAwsService_DYNAMODB(),
 	//   	// Add only to ISOLATED subnets
-	//   	Subnets: []SubnetSelection{
+	//   	Subnets: &[]SubnetSelection{
 	//   		&SubnetSelection{
 	//   			SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
 	//   		},

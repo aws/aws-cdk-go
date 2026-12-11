@@ -11,14 +11,14 @@ package awsapplicationsignals
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   monitoredRequestCountMetricProperty := &MonitoredRequestCountMetricProperty{
-//   	BadCountMetric: []interface{}{
+//   	BadCountMetric: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			Expression: jsii.String("expression"),
 //   			Id: jsii.String("id"),
 //   			MetricStat: &MetricStatProperty{
 //   				Metric: &MetricProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
@@ -34,14 +34,14 @@ package awsapplicationsignals
 //   			ReturnData: jsii.Boolean(false),
 //   		},
 //   	},
-//   	GoodCountMetric: []interface{}{
+//   	GoodCountMetric: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			Expression: jsii.String("expression"),
 //   			Id: jsii.String("id"),
 //   			MetricStat: &MetricStatProperty{
 //   				Metric: &MetricProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

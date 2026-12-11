@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Field.
-// Experimental.
 type IFieldRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Field resource.
-	// Experimental.
 	FieldRef() *FieldReference
 }
 

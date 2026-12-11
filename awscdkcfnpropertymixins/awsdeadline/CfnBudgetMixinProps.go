@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnBudgetMixinProps := &CfnBudgetMixinProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&BudgetActionToAddProperty{
 //   			Description: jsii.String("description"),
 //   			ThresholdPercentage: jsii.Number(123),
@@ -29,7 +29,7 @@ import (
 //   			StartTime: jsii.String("startTime"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

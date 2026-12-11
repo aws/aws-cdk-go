@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Room.
-// Experimental.
 type IRoomRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Room resource.
-	// Experimental.
 	RoomRef() *RoomReference
 }
 

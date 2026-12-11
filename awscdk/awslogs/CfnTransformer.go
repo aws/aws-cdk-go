@@ -34,10 +34,10 @@ import (
 //
 //   cfnTransformer := awscdk.Aws_logs.NewCfnTransformer(this, jsii.String("MyCfnTransformer"), &CfnTransformerProps{
 //   	LogGroupIdentifier: jsii.String("logGroupIdentifier"),
-//   	TransformerConfig: []interface{}{
+//   	TransformerConfig: &[]interface{}{
 //   		&ProcessorProperty{
 //   			AddKeys: &AddKeysProperty{
-//   				Entries: []interface{}{
+//   				Entries: &[]interface{}{
 //   					&AddKeyEntryProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -48,7 +48,7 @@ import (
 //   				},
 //   			},
 //   			CopyValue: &CopyValueProperty{
-//   				Entries: []interface{}{
+//   				Entries: &[]interface{}{
 //   					&CopyValueEntryProperty{
 //   						Source: jsii.String("source"),
 //   						Target: jsii.String("target"),
@@ -59,7 +59,7 @@ import (
 //   				},
 //   			},
 //   			Csv: &CsvProperty{
-//   				Columns: []*string{
+//   				Columns: &[]*string{
 //   					jsii.String("columns"),
 //   				},
 //   				Delimiter: jsii.String("delimiter"),
@@ -67,7 +67,7 @@ import (
 //   				Source: jsii.String("source"),
 //   			},
 //   			DateTimeConverter: &DateTimeConverterProperty{
-//   				MatchPatterns: []*string{
+//   				MatchPatterns: &[]*string{
 //   					jsii.String("matchPatterns"),
 //   				},
 //   				Source: jsii.String("source"),
@@ -80,7 +80,7 @@ import (
 //   				TargetTimezone: jsii.String("targetTimezone"),
 //   			},
 //   			DeleteKeys: &DeleteKeysProperty{
-//   				WithKeys: []*string{
+//   				WithKeys: &[]*string{
 //   					jsii.String("withKeys"),
 //   				},
 //   			},
@@ -101,12 +101,12 @@ import (
 //   				ValueKey: jsii.String("valueKey"),
 //   			},
 //   			LowerCaseString: &LowerCaseStringProperty{
-//   				WithKeys: []*string{
+//   				WithKeys: &[]*string{
 //   					jsii.String("withKeys"),
 //   				},
 //   			},
 //   			MoveKeys: &MoveKeysProperty{
-//   				Entries: []interface{}{
+//   				Entries: &[]interface{}{
 //   					&MoveKeyEntryProperty{
 //   						Source: jsii.String("source"),
 //   						Target: jsii.String("target"),
@@ -153,7 +153,7 @@ import (
 //   				Source: jsii.String("source"),
 //   			},
 //   			RenameKeys: &RenameKeysProperty{
-//   				Entries: []interface{}{
+//   				Entries: &[]interface{}{
 //   					&RenameKeyEntryProperty{
 //   						Key: jsii.String("key"),
 //   						RenameTo: jsii.String("renameTo"),
@@ -164,7 +164,7 @@ import (
 //   				},
 //   			},
 //   			SplitString: &SplitStringProperty{
-//   				Entries: []interface{}{
+//   				Entries: &[]interface{}{
 //   					&SplitStringEntryProperty{
 //   						Delimiter: jsii.String("delimiter"),
 //   						Source: jsii.String("source"),
@@ -172,7 +172,7 @@ import (
 //   				},
 //   			},
 //   			SubstituteString: &SubstituteStringProperty{
-//   				Entries: []interface{}{
+//   				Entries: &[]interface{}{
 //   					&SubstituteStringEntryProperty{
 //   						From: jsii.String("from"),
 //   						Source: jsii.String("source"),
@@ -181,12 +181,12 @@ import (
 //   				},
 //   			},
 //   			TrimString: &TrimStringProperty{
-//   				WithKeys: []*string{
+//   				WithKeys: &[]*string{
 //   					jsii.String("withKeys"),
 //   				},
 //   			},
 //   			TypeConverter: &TypeConverterProperty{
-//   				Entries: []interface{}{
+//   				Entries: &[]interface{}{
 //   					&TypeConverterEntryProperty{
 //   						Key: jsii.String("key"),
 //   						Type: jsii.String("type"),
@@ -194,7 +194,7 @@ import (
 //   				},
 //   			},
 //   			UpperCaseString: &UpperCaseStringProperty{
-//   				WithKeys: []*string{
+//   				WithKeys: &[]*string{
 //   					jsii.String("withKeys"),
 //   				},
 //   			},

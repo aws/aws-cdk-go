@@ -292,6 +292,38 @@ func init() {
 		},
 	)
 	_jsii_.RegisterInterface(
+		"aws-cdk-lib.interfaces.aws_networkmanager.ISseConnectRef",
+		reflect.TypeOf((*ISseConnectRef)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "sseConnectRef", GoGetter: "SseConnectRef"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_ISseConnectRef{}
+			_jsii_.InitJsiiProxy(&j.Type__constructsIConstruct)
+			_jsii_.InitJsiiProxy(&j.Type__interfacesIEnvironmentAware)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
+		"aws-cdk-lib.interfaces.aws_networkmanager.ISseConnectTransitGatewayAttachmentRef",
+		reflect.TypeOf((*ISseConnectTransitGatewayAttachmentRef)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "sseConnectTransitGatewayAttachmentRef", GoGetter: "SseConnectTransitGatewayAttachmentRef"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_ISseConnectTransitGatewayAttachmentRef{}
+			_jsii_.InitJsiiProxy(&j.Type__constructsIConstruct)
+			_jsii_.InitJsiiProxy(&j.Type__interfacesIEnvironmentAware)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
 		"aws-cdk-lib.interfaces.aws_networkmanager.ITransitGatewayPeeringRef",
 		reflect.TypeOf((*ITransitGatewayPeeringRef)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -370,6 +402,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.interfaces.aws_networkmanager.SiteToSiteVpnAttachmentReference",
 		reflect.TypeOf((*SiteToSiteVpnAttachmentReference)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.interfaces.aws_networkmanager.SseConnectReference",
+		reflect.TypeOf((*SseConnectReference)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.interfaces.aws_networkmanager.SseConnectTransitGatewayAttachmentReference",
+		reflect.TypeOf((*SseConnectTransitGatewayAttachmentReference)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.interfaces.aws_networkmanager.TransitGatewayPeeringReference",

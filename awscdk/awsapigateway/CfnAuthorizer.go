@@ -32,7 +32,34 @@ import (
 //   	AuthType: jsii.String("authType"),
 //   	IdentitySource: jsii.String("identitySource"),
 //   	IdentityValidationExpression: jsii.String("identityValidationExpression"),
-//   	ProviderArns: []interface{}{
+//   	JwtConfiguration: &JwtConfigurationProperty{
+//   		DefaultAlgorithms: &[]*string{
+//   			jsii.String("defaultAlgorithms"),
+//   		},
+//   		Issuers: &[]interface{}{
+//   			&JwtIssuerProperty{
+//   				Audiences: &[]*string{
+//   					jsii.String("audiences"),
+//   				},
+//   				Issuer: jsii.String("issuer"),
+//
+//   				// the properties below are optional
+//   				AdditionalClaims: &[]interface{}{
+//   					&JwtAdditionalClaimProperty{
+//   						ClaimName: jsii.String("claimName"),
+//   						Format: jsii.String("format"),
+//
+//   						// the properties below are optional
+//   						ExpectedValues: &[]*string{
+//   							jsii.String("expectedValues"),
+//   						},
+//   						Required: jsii.Boolean(false),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	ProviderArns: &[]interface{}{
 //   		jsii.String("providerArns"),
 //   	},
 //   })
@@ -78,6 +105,8 @@ type CfnAuthorizer interface {
 	// A validation expression for the incoming identity token.
 	IdentityValidationExpression() *string
 	SetIdentityValidationExpression(val *string)
+	JwtConfiguration() interface{}
+	SetJwtConfiguration(val interface{})
 	// The logical ID for this CloudFormation stack element.
 	//
 	// The logical ID of the element
@@ -434,6 +463,16 @@ func (j *jsiiProxy_CfnAuthorizer) IdentityValidationExpression() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnAuthorizer) JwtConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"jwtConfiguration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnAuthorizer) LogicalId() *string {
 	var returns *string
 	_jsii_.Get(
@@ -608,6 +647,17 @@ func (j *jsiiProxy_CfnAuthorizer)SetIdentityValidationExpression(val *string) {
 	_jsii_.Set(
 		j,
 		"identityValidationExpression",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnAuthorizer)SetJwtConfiguration(val interface{}) {
+	if err := j.validateSetJwtConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"jwtConfiguration",
 		val,
 	)
 }

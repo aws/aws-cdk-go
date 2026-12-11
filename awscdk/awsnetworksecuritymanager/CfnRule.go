@@ -28,7 +28,7 @@ import (
 //   	FirewallType: jsii.String("firewallType"),
 //   	RuleDescription: jsii.String("ruleDescription"),
 //   	RuleType: jsii.String("ruleType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

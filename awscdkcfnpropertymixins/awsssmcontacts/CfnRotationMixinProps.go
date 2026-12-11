@@ -12,15 +12,15 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnRotationMixinProps := &CfnRotationMixinProps{
-//   	ContactIds: []*string{
+//   	ContactIds: &[]*string{
 //   		jsii.String("contactIds"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	Recurrence: &RecurrenceSettingsProperty{
-//   		DailySettings: []*string{
+//   		DailySettings: &[]*string{
 //   			jsii.String("dailySettings"),
 //   		},
-//   		MonthlySettings: []interface{}{
+//   		MonthlySettings: &[]interface{}{
 //   			&MonthlySettingProperty{
 //   				DayOfMonth: jsii.Number(123),
 //   				HandOffTime: jsii.String("handOffTime"),
@@ -28,9 +28,9 @@ import (
 //   		},
 //   		NumberOfOnCalls: jsii.Number(123),
 //   		RecurrenceMultiplier: jsii.Number(123),
-//   		ShiftCoverages: []interface{}{
+//   		ShiftCoverages: &[]interface{}{
 //   			&ShiftCoverageProperty{
-//   				CoverageTimes: []interface{}{
+//   				CoverageTimes: &[]interface{}{
 //   					&CoverageTimeProperty{
 //   						EndTime: jsii.String("endTime"),
 //   						StartTime: jsii.String("startTime"),
@@ -39,7 +39,7 @@ import (
 //   				DayOfWeek: jsii.String("dayOfWeek"),
 //   			},
 //   		},
-//   		WeeklySettings: []interface{}{
+//   		WeeklySettings: &[]interface{}{
 //   			&WeeklySettingProperty{
 //   				DayOfWeek: jsii.String("dayOfWeek"),
 //   				HandOffTime: jsii.String("handOffTime"),
@@ -47,7 +47,7 @@ import (
 //   		},
 //   	},
 //   	StartTime: jsii.String("startTime"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

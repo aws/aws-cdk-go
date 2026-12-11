@@ -20,7 +20,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ApplicationConfig: &PartnerAppConfigProperty{
-//   		AdminUsers: []*string{
+//   		AdminUsers: &[]*string{
 //   			jsii.String("adminUsers"),
 //   		},
 //   		Arguments: map[string]*string{
@@ -35,7 +35,7 @@ import (
 //   	MaintenanceConfig: &PartnerAppMaintenanceConfigProperty{
 //   		MaintenanceWindowStart: jsii.String("maintenanceWindowStart"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

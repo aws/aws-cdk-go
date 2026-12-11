@@ -14,7 +14,7 @@ package awsapplicationautoscaling
 //
 //   targetTrackingMetricStatProperty := &TargetTrackingMetricStatProperty{
 //   	Metric: &TargetTrackingMetricProperty{
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&TargetTrackingMetricDimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

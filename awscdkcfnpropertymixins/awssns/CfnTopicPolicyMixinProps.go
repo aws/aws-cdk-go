@@ -12,7 +12,7 @@ package awssns
 //
 //   cfnTopicPolicyMixinProps := &CfnTopicPolicyMixinProps{
 //   	PolicyDocument: policyDocument,
-//   	Topics: []*string{
+//   	Topics: &[]*string{
 //   		jsii.String("topics"),
 //   	},
 //   }

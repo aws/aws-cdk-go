@@ -10,7 +10,7 @@ package awslogs
 //
 //   metricTransformationProperty := &MetricTransformationProperty{
 //   	DefaultValue: jsii.Number(123),
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&DimensionProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

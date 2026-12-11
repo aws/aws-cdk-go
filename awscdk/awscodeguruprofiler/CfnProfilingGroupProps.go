@@ -18,7 +18,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AgentPermissions: agentPermissions,
-//   	AnomalyDetectionNotificationConfiguration: []interface{}{
+//   	AnomalyDetectionNotificationConfiguration: &[]interface{}{
 //   		&ChannelProperty{
 //   			ChannelUri: jsii.String("channelUri"),
 //
@@ -27,7 +27,7 @@ import (
 //   		},
 //   	},
 //   	ComputePlatform: jsii.String("computePlatform"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

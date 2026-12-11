@@ -30,7 +30,7 @@ import (
 //   		PreloadDataType: jsii.String("preloadDataType"),
 //   	},
 //   	ProfileConfiguration: &ProfileConfigurationProperty{
-//   		DefaultProfiles: []*string{
+//   		DefaultProfiles: &[]*string{
 //   			jsii.String("defaultProfiles"),
 //   		},
 //   	},
@@ -40,7 +40,7 @@ import (
 //   			KmsKeyId: jsii.String("kmsKeyId"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

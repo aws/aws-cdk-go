@@ -9,9 +9,9 @@ package awsecr
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRegistryScanningConfigurationProps := &CfnRegistryScanningConfigurationProps{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ScanningRuleProperty{
-//   			RepositoryFilters: []interface{}{
+//   			RepositoryFilters: &[]interface{}{
 //   				&RepositoryFilterProperty{
 //   					Filter: jsii.String("filter"),
 //   					FilterType: jsii.String("filterType"),

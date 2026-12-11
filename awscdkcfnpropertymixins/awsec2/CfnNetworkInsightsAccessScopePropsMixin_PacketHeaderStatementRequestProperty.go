@@ -9,25 +9,25 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   packetHeaderStatementRequestProperty := &PacketHeaderStatementRequestProperty{
-//   	DestinationAddresses: []*string{
+//   	DestinationAddresses: &[]*string{
 //   		jsii.String("destinationAddresses"),
 //   	},
-//   	DestinationPorts: []*string{
+//   	DestinationPorts: &[]*string{
 //   		jsii.String("destinationPorts"),
 //   	},
-//   	DestinationPrefixLists: []*string{
+//   	DestinationPrefixLists: &[]*string{
 //   		jsii.String("destinationPrefixLists"),
 //   	},
-//   	Protocols: []*string{
+//   	Protocols: &[]*string{
 //   		jsii.String("protocols"),
 //   	},
-//   	SourceAddresses: []*string{
+//   	SourceAddresses: &[]*string{
 //   		jsii.String("sourceAddresses"),
 //   	},
-//   	SourcePorts: []*string{
+//   	SourcePorts: &[]*string{
 //   		jsii.String("sourcePorts"),
 //   	},
-//   	SourcePrefixLists: []*string{
+//   	SourcePrefixLists: &[]*string{
 //   		jsii.String("sourcePrefixLists"),
 //   	},
 //   }

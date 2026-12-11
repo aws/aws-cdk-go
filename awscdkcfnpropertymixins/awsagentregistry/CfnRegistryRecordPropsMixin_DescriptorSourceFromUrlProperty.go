@@ -9,7 +9,7 @@ package awsagentregistry
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   descriptorSourceFromUrlProperty := &DescriptorSourceFromUrlProperty{
-//   	CredentialProviderConfigurations: []interface{}{
+//   	CredentialProviderConfigurations: &[]interface{}{
 //   		&RegistryRecordCredentialProviderConfigurationProperty{
 //   			CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   				IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -23,7 +23,7 @@ package awsagentregistry
 //   					},
 //   					GrantType: jsii.String("grantType"),
 //   					ProviderArn: jsii.String("providerArn"),
-//   					Scopes: []*string{
+//   					Scopes: &[]*string{
 //   						jsii.String("scopes"),
 //   					},
 //   				},

@@ -10,11 +10,11 @@ package awscloudwatch
 //
 //   dashboard.AddWidgets(cloudwatch.NewAlarmStatusWidget(&AlarmStatusWidgetProps{
 //   	Title: jsii.String("Errors"),
-//   	Alarms: []IAlarmRef{
+//   	Alarms: &[]IAlarmRef{
 //   		errorAlarm,
 //   	},
 //   	SortBy: cloudwatch.AlarmStatusWidgetSortBy_STATE_UPDATED_TIMESTAMP,
-//   	States: []AlarmState{
+//   	States: &[]AlarmState{
 //   		cloudwatch.AlarmState_ALARM,
 //   	},
 //   }))

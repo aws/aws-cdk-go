@@ -174,7 +174,6 @@ zone := route53.HostedZone_FromLookup(this, jsii.String("Zone"), &HostedZoneProv
 	DomainName: jsii.String(DomainName),
 }) // example.com
 
- // example.com
 route53.NewARecord(this, jsii.String("AliasRecord"), &ARecordProps{
 	Zone: Zone,
 	RecordName: jsii.String(RecordName),

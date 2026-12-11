@@ -10,10 +10,10 @@ package awsuxc
 //
 //   cfnAccountCustomizationMixinProps := &CfnAccountCustomizationMixinProps{
 //   	AccountColor: jsii.String("accountColor"),
-//   	VisibleRegions: []*string{
+//   	VisibleRegions: &[]*string{
 //   		jsii.String("visibleRegions"),
 //   	},
-//   	VisibleServices: []*string{
+//   	VisibleServices: &[]*string{
 //   		jsii.String("visibleServices"),
 //   	},
 //   }

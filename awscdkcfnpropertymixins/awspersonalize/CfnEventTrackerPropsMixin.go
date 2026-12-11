@@ -23,7 +23,7 @@ import (
 //   cfnEventTrackerPropsMixin := awscdkcfnpropertymixins.Aws_personalize.NewCfnEventTrackerPropsMixin(&CfnEventTrackerMixinProps{
 //   	DatasetGroupArn: jsii.String("datasetGroupArn"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

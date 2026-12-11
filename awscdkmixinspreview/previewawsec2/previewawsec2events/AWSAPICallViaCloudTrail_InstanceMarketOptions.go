@@ -9,14 +9,14 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   instanceMarketOptions := &InstanceMarketOptions{
-//   	MarketType: []*string{
+//   	MarketType: &[]*string{
 //   		jsii.String("marketType"),
 //   	},
 //   	SpotOptions: &SpotOptions1{
-//   		MaxPrice: []*string{
+//   		MaxPrice: &[]*string{
 //   			jsii.String("maxPrice"),
 //   		},
-//   		SpotInstanceType: []*string{
+//   		SpotInstanceType: &[]*string{
 //   			jsii.String("spotInstanceType"),
 //   		},
 //   	},

@@ -42,7 +42,7 @@ import (
 //   			},
 //   		},
 //   		InvocationHttpParameters: &ConnectionHttpParametersProperty{
-//   			BodyParameters: []interface{}{
+//   			BodyParameters: &[]interface{}{
 //   				&ParameterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -51,7 +51,7 @@ import (
 //   					IsValueSecret: jsii.Boolean(false),
 //   				},
 //   			},
-//   			HeaderParameters: []interface{}{
+//   			HeaderParameters: &[]interface{}{
 //   				&ParameterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -60,7 +60,7 @@ import (
 //   					IsValueSecret: jsii.Boolean(false),
 //   				},
 //   			},
-//   			QueryStringParameters: []interface{}{
+//   			QueryStringParameters: &[]interface{}{
 //   				&ParameterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -80,7 +80,7 @@ import (
 //
 //   			// the properties below are optional
 //   			OAuthHttpParameters: &ConnectionHttpParametersProperty{
-//   				BodyParameters: []interface{}{
+//   				BodyParameters: &[]interface{}{
 //   					&ParameterProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -89,7 +89,7 @@ import (
 //   						IsValueSecret: jsii.Boolean(false),
 //   					},
 //   				},
-//   				HeaderParameters: []interface{}{
+//   				HeaderParameters: &[]interface{}{
 //   					&ParameterProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -98,7 +98,7 @@ import (
 //   						IsValueSecret: jsii.Boolean(false),
 //   					},
 //   				},
-//   				QueryStringParameters: []interface{}{
+//   				QueryStringParameters: &[]interface{}{
 //   					&ParameterProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),

@@ -29,15 +29,15 @@ import (
 //   	// the properties below are optional
 //   	ComputeEnvironmentName: jsii.String("computeEnvironmentName"),
 //   	Enabled: jsii.Boolean(false),
-//   	InstanceClasses: []InstanceClass{
+//   	InstanceClasses: &[]InstanceClass{
 //   		awscdk.Aws_ec2.InstanceClass_STANDARD3,
 //   	},
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		instanceType,
 //   	},
 //   	MaxvCpus: jsii.Number(123),
 //   	ReplaceComputeEnvironment: jsii.Boolean(false),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	ServiceRole: role,
@@ -46,15 +46,15 @@ import (
 //   	UpdateTimeout: cdk.Duration_Minutes(jsii.Number(30)),
 //   	UpdateToLatestImageVersion: jsii.Boolean(false),
 //   	VpcSubnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.*Aws_ec2.SubnetType_PRIVATE_ISOLATED,

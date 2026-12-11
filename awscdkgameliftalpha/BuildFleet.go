@@ -29,7 +29,7 @@ import (
 //   	Content: build,
 //   	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C4, ec2.InstanceSize_LARGE),
 //   	RuntimeConfiguration: &RuntimeConfiguration{
-//   		ServerProcesses: []ServerProcess{
+//   		ServerProcesses: &[]ServerProcess{
 //   			&ServerProcess{
 //   				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 //   				Parameters: jsii.String("-logFile /local/game/logs/myserver1935.log -port 1935"),

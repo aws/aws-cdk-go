@@ -12,7 +12,7 @@ import (
 
 // Resource Type definition for AWS::CloudWatch::Alert.
 //
-// An alert runs a SQL or PromQL query in a CloudWatch Omni space on a fixed interval, compares the result against warning and critical thresholds, and sends notifications to Amazon SNS topics or integrations when its state changes.
+// An alert runs a SQL or PromQL query in a CloudWatch Omni space on a fixed interval, or reads the burn rate or error budget of a service level objective (SLO), compares the result against warning and critical thresholds, and sends notifications to Amazon SNS topics or integrations, or requests an investigation, when its state changes.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -25,7 +25,7 @@ import (
 //   cfnAlertPropsMixin := awscdkcfnpropertymixins.Aws_cloudwatch.NewCfnAlertPropsMixin(&CfnAlertMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	NotificationRules: []interface{}{
+//   	NotificationRules: &[]interface{}{
 //   		&NotificationRuleProperty{
 //   			Target: &TargetProperty{
 //   				Arn: jsii.String("arn"),
@@ -35,7 +35,7 @@ import (
 //   				Type: jsii.String("type"),
 //   			},
 //   			Trigger: &TriggerProperty{
-//   				StateValues: []*string{
+//   				StateValues: &[]*string{
 //   					jsii.String("stateValues"),
 //   				},
 //   			},
@@ -44,6 +44,29 @@ import (
 //   	NotificationsEnabled: jsii.Boolean(false),
 //   	ProfileId: jsii.String("profileId"),
 //   	Rule: &RuleProperty{
+//   		SloRule: &SloRuleProperty{
+//   			Condition: &SloAlertConditionProperty{
+//   				BurnRate: &SloBurnRateConditionProperty{
+//   					CriticalThreshold: jsii.Number(123),
+//   					ShortWindowMinutes: jsii.Number(123),
+//   					WarningThreshold: jsii.Number(123),
+//   					WindowMinutes: jsii.Number(123),
+//   				},
+//   				ErrorBudget: &SloErrorBudgetConditionProperty{
+//   					CriticalThreshold: jsii.Number(123),
+//   					WarningThreshold: jsii.Number(123),
+//   				},
+//   			},
+//   			Evaluation: &SloEvaluationProperty{
+//   				IntervalSeconds: jsii.Number(123),
+//   				PendingDurationSeconds: jsii.Number(123),
+//   				RecoveryDurationSeconds: jsii.Number(123),
+//   			},
+//   			NoData: &NoDataProperty{
+//   				TreatAs: jsii.String("treatAs"),
+//   			},
+//   			SloId: jsii.String("sloId"),
+//   		},
 //   		TelemetryRule: &TelemetryRuleProperty{
 //   			Condition: &ConditionProperty{
 //   				Comparator: jsii.String("comparator"),
@@ -67,7 +90,7 @@ import (
 //   		},
 //   	},
 //   	SpaceId: jsii.String("spaceId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

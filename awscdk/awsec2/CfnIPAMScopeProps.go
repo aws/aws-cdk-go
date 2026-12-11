@@ -20,7 +20,7 @@ import (
 //   		ExternalResourceIdentifier: jsii.String("externalResourceIdentifier"),
 //   		IpamScopeExternalAuthorityType: jsii.String("ipamScopeExternalAuthorityType"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

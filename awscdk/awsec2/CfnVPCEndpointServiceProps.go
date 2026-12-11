@@ -14,10 +14,10 @@ import (
 //   cfnVPCEndpointServiceProps := &CfnVPCEndpointServiceProps{
 //   	AcceptanceRequired: jsii.Boolean(false),
 //   	ContributorInsightsEnabled: jsii.Boolean(false),
-//   	GatewayLoadBalancerArns: []*string{
+//   	GatewayLoadBalancerArns: &[]*string{
 //   		jsii.String("gatewayLoadBalancerArns"),
 //   	},
-//   	NetworkLoadBalancerArns: []interface{}{
+//   	NetworkLoadBalancerArns: &[]interface{}{
 //   		jsii.String("networkLoadBalancerArns"),
 //   	},
 //   	PayerResponsibility: jsii.String("payerResponsibility"),
@@ -28,13 +28,13 @@ import (
 //   		Type: jsii.String("type"),
 //   		Value: jsii.String("value"),
 //   	},
-//   	SupportedIpAddressTypes: []*string{
+//   	SupportedIpAddressTypes: &[]*string{
 //   		jsii.String("supportedIpAddressTypes"),
 //   	},
-//   	SupportedRegions: []*string{
+//   	SupportedRegions: &[]*string{
 //   		jsii.String("supportedRegions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

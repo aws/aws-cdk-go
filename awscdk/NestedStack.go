@@ -38,7 +38,7 @@ import (
 //   websiteBucketA := s3.NewBucket(nestedStackA, jsii.String("WebsiteBucketA"), &BucketProps{
 //   })
 //   s3deploy.NewBucketDeployment(nestedStackA, jsii.String("s3deployA"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_JsonData(jsii.String("file.json"), map[string]*string{
 //   			"a": jsii.String("b"),
 //   		}),
@@ -51,7 +51,7 @@ import (
 //   websiteBucketB := s3.NewBucket(nestedStackB, jsii.String("WebsiteBucketB"), &BucketProps{
 //   })
 //   s3deploy.NewBucketDeployment(nestedStackB, jsii.String("s3deployB"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_*JsonData(jsii.String("file.json"), map[string]*string{
 //   			"a": jsii.String("b"),
 //   		}),
@@ -178,6 +178,8 @@ type NestedStack interface {
 	// Tags to be applied to the stack.
 	Tags() TagManager
 	// The name of the CloudFormation template file emitted to the output directory during synthesis.
+	//
+	// This file name is relative to the containing Stage's output directory.
 	//
 	// Example value: `MyStack.template.json`
 	TemplateFile() *string
@@ -394,7 +396,15 @@ type NestedStack interface {
 	// the key should be supplied.
 	ReportMissingContextKey(report *cloudassemblyschema.MissingContext)
 	// Resolve a tokenized value in the context of the current stack.
-	Resolve(obj interface{}) interface{}
+	//
+	// `scope` will be passed as the resolution context for the token,
+	// and should preferably be set. It will be set to the Stack
+	// if not given.
+	//
+	// References will resolve to their in-scope values. If the input contains
+	// cross-stack references, the output may not be valid deployable
+	// CloudFormation.
+	Resolve(obj interface{}, scope constructs.IConstruct) interface{}
 	// Assign a value to one of the nested stack parameters.
 	SetParameter(name *string, value *string)
 	// Splits the provided ARN into its components.
@@ -1028,7 +1038,7 @@ func (n *jsiiProxy_NestedStack) ReportMissingContextKey(report *cloudassemblysch
 	)
 }
 
-func (n *jsiiProxy_NestedStack) Resolve(obj interface{}) interface{} {
+func (n *jsiiProxy_NestedStack) Resolve(obj interface{}, scope constructs.IConstruct) interface{} {
 	if err := n.validateResolveParameters(obj); err != nil {
 		panic(err)
 	}
@@ -1037,7 +1047,7 @@ func (n *jsiiProxy_NestedStack) Resolve(obj interface{}) interface{} {
 	_jsii_.Invoke(
 		n,
 		"resolve",
-		[]interface{}{obj},
+		[]interface{}{obj, scope},
 		&returns,
 	)
 

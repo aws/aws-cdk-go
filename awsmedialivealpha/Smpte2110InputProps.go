@@ -12,7 +12,7 @@ package awsmedialivealpha
 //   import medialive_alpha "github.com/aws/aws-cdk-go/awsmedialivealpha"
 //
 //   smpte2110InputProps := &Smpte2110InputProps{
-//   	AncillarySdps: []Smpte2110SdpLocation{
+//   	AncillarySdps: &[]Smpte2110SdpLocation{
 //   		&Smpte2110SdpLocation{
 //   			SdpUrl: jsii.String("sdpUrl"),
 //
@@ -20,7 +20,7 @@ package awsmedialivealpha
 //   			MediaIndex: jsii.Number(123),
 //   		},
 //   	},
-//   	AudioSdps: []Smpte2110SdpLocation{
+//   	AudioSdps: &[]Smpte2110SdpLocation{
 //   		&Smpte2110SdpLocation{
 //   			SdpUrl: jsii.String("sdpUrl"),
 //

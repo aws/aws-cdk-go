@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a System.
-// Experimental.
 type ISystemRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a System resource.
-	// Experimental.
 	SystemRef() *SystemReference
 }
 

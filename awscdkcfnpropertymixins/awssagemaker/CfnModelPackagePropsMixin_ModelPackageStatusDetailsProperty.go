@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   modelPackageStatusDetailsProperty := &ModelPackageStatusDetailsProperty{
-//   	ValidationStatuses: []interface{}{
+//   	ValidationStatuses: &[]interface{}{
 //   		&ModelPackageStatusItemProperty{
 //   			FailureReason: jsii.String("failureReason"),
 //   			Name: jsii.String("name"),

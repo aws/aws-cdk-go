@@ -17,7 +17,7 @@ import (
 //
 //
 //   deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployFiles"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Asset(path.join(__dirname, jsii.String("source-files"))),
 //   	},
 //   	DestinationBucket: DestinationBucket,
@@ -25,12 +25,12 @@ import (
 //
 //   deployment.HandlerRole.AddToPolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("kms:Decrypt"),
 //   		jsii.String("kms:DescribeKey"),
 //   	},
 //   	Effect: iam.Effect_ALLOW,
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("<encryption key ARN>"),
 //   	},
 //   }))
@@ -59,6 +59,19 @@ type BucketDeploymentProps struct {
 	//
 	ContentDisposition *string `field:"optional" json:"contentDisposition" yaml:"contentDisposition"`
 	// System-defined content-encoding metadata to be set on all objects in the deployment.
+	//
+	// This constrols the HTTP `Content-Encoding` header when S3 serves the file.
+	//
+	// The only correct use is on a deployment where all the files are already
+	// compressed with the indicated encoding (`gzip`, `br`, `deflate`, `zstd`).
+	//
+	// If unset, `Content-Type` will be guessed from the second extension, so
+	// files uploaded as `app.js.gz` will be served with:
+	//
+	// ```
+	// Content-Type: text/javascript
+	// Content-Encoding: gzip
+	// ```.
 	// See: https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingMetadata.html#SysMetadata
 	//
 	// Default: - Not set.
@@ -71,9 +84,11 @@ type BucketDeploymentProps struct {
 	//
 	ContentLanguage *string `field:"optional" json:"contentLanguage" yaml:"contentLanguage"`
 	// System-defined content-type metadata to be set on all objects in the deployment.
+	//
+	// If not set, `Content-Type` will be guessed from the file extension.
 	// See: https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingMetadata.html#SysMetadata
 	//
-	// Default: - Not set.
+	// Default: - Guessed from the file extension.
 	//
 	ContentType *string `field:"optional" json:"contentType" yaml:"contentType"`
 	// Key prefix in the destination bucket. Must be <=104 characters.
@@ -218,6 +233,14 @@ type BucketDeploymentProps struct {
 	//
 	ServerSideEncryptionCustomerAlgorithm *string `field:"optional" json:"serverSideEncryptionCustomerAlgorithm" yaml:"serverSideEncryptionCustomerAlgorithm"`
 	// If set to true, uploads will precompute the value of `x-amz-content-sha256` and include it in the signed S3 request headers.
+	//
+	// Use this if the bucket has been configured to require file content
+	// to be part of the SigV4 signature.
+	//
+	// `BucketDeployment` does not currently support signed streaming
+	// (`STREAMING-AWS4-HMAC-SHA256-PAYLOAD`), so switching this on requires
+	// in-memory buffering of every file that is being copied, which increases
+	// memory usage and upload latency.
 	// Default: - `x-amz-content-sha256` will not be computed.
 	//
 	SignContent *bool `field:"optional" json:"signContent" yaml:"signContent"`

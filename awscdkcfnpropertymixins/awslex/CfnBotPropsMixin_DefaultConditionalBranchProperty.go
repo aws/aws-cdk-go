@@ -19,7 +19,7 @@ package awslex
 //   		},
 //   		Intent: &IntentOverrideProperty{
 //   			Name: jsii.String("name"),
-//   			Slots: []interface{}{
+//   			Slots: &[]interface{}{
 //   				&SlotValueOverrideMapProperty{
 //   					SlotName: jsii.String("slotName"),
 //   					SlotValueOverride: &SlotValueOverrideProperty{
@@ -27,14 +27,14 @@ package awslex
 //   						Value: &SlotValueProperty{
 //   							InterpretedValue: jsii.String("interpretedValue"),
 //   						},
-//   						Values: []interface{}{
+//   						Values: &[]interface{}{
 //   							slotValueOverrideProperty_,
 //   						},
 //   					},
 //   				},
 //   			},
 //   		},
-//   		SessionAttributes: []interface{}{
+//   		SessionAttributes: &[]interface{}{
 //   			&SessionAttributeProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -43,14 +43,14 @@ package awslex
 //   	},
 //   	Response: &ResponseSpecificationProperty{
 //   		AllowInterrupt: jsii.Boolean(false),
-//   		MessageGroupsList: []interface{}{
+//   		MessageGroupsList: &[]interface{}{
 //   			&MessageGroupProperty{
 //   				Message: &MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
 //   						Value: jsii.String("value"),
 //   					},
 //   					ImageResponseCard: &ImageResponseCardProperty{
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),
@@ -67,13 +67,13 @@ package awslex
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				Variations: []interface{}{
+//   				Variations: &[]interface{}{
 //   					&MessageProperty{
 //   						CustomPayload: &CustomPayloadProperty{
 //   							Value: jsii.String("value"),
 //   						},
 //   						ImageResponseCard: &ImageResponseCardProperty{
-//   							Buttons: []interface{}{
+//   							Buttons: &[]interface{}{
 //   								&ButtonProperty{
 //   									Text: jsii.String("text"),
 //   									Value: jsii.String("value"),

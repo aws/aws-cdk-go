@@ -17,33 +17,33 @@ package awscodepipeline
 //   		Provider: jsii.String("provider"),
 //   		Version: jsii.String("version"),
 //   	},
-//   	Commands: []*string{
+//   	Commands: &[]*string{
 //   		jsii.String("commands"),
 //   	},
 //   	Configuration: configuration,
-//   	EnvironmentVariables: []interface{}{
+//   	EnvironmentVariables: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	InputArtifacts: []interface{}{
+//   	InputArtifacts: &[]interface{}{
 //   		&InputArtifactProperty{
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
 //   	Namespace: jsii.String("namespace"),
-//   	OutputArtifacts: []interface{}{
+//   	OutputArtifacts: &[]interface{}{
 //   		&OutputArtifactProperty{
-//   			Files: []*string{
+//   			Files: &[]*string{
 //   				jsii.String("files"),
 //   			},
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	OutputVariables: []*string{
+//   	OutputVariables: &[]*string{
 //   		jsii.String("outputVariables"),
 //   	},
 //   	Region: jsii.String("region"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DeliveryChannel.
-// Experimental.
 type IDeliveryChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DeliveryChannel resource.
-	// Experimental.
 	DeliveryChannelRef() *DeliveryChannelReference
 }
 

@@ -14,19 +14,19 @@ package awscognito
 //   	IdentityPoolId: jsii.String("identityPoolId"),
 //   	RoleMappings: map[string]interface{}{
 //   		"roleMappingsKey": &RoleMappingProperty{
-//   			"ambiguousRoleResolution": jsii.String("ambiguousRoleResolution"),
-//   			"identityProvider": jsii.String("identityProvider"),
-//   			"rulesConfiguration": &RulesConfigurationTypeProperty{
-//   				"rules": []interface{}{
+//   			AmbiguousRoleResolution: jsii.String("ambiguousRoleResolution"),
+//   			IdentityProvider: jsii.String("identityProvider"),
+//   			RulesConfiguration: &RulesConfigurationTypeProperty{
+//   				Rules: &[]interface{}{
 //   					&MappingRuleProperty{
-//   						"claim": jsii.String("claim"),
-//   						"matchType": jsii.String("matchType"),
-//   						"roleArn": jsii.String("roleArn"),
-//   						"value": jsii.String("value"),
+//   						Claim: jsii.String("claim"),
+//   						MatchType: jsii.String("matchType"),
+//   						RoleArn: jsii.String("roleArn"),
+//   						Value: jsii.String("value"),
 //   					},
 //   				},
 //   			},
-//   			"type": jsii.String("type"),
+//   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	Roles: roles,

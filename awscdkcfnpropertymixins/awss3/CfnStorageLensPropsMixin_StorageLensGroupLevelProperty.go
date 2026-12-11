@@ -10,10 +10,10 @@ package awss3
 //
 //   storageLensGroupLevelProperty := &StorageLensGroupLevelProperty{
 //   	StorageLensGroupSelectionCriteria: &StorageLensGroupSelectionCriteriaProperty{
-//   		Exclude: []*string{
+//   		Exclude: &[]*string{
 //   			jsii.String("exclude"),
 //   		},
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},

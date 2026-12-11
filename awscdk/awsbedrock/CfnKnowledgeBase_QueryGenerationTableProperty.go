@@ -12,7 +12,7 @@ package awsbedrock
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&QueryGenerationColumnProperty{
 //   			Description: jsii.String("description"),
 //   			Inclusion: jsii.String("inclusion"),

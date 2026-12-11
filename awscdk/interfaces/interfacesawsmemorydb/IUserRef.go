@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a User.
-// Experimental.
 type IUserRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a User resource.
-	// Experimental.
 	UserRef() *UserReference
 }
 

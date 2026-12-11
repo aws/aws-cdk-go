@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   instanceDetailsItem1 := &InstanceDetailsItem1{
-//   	ProductCodeId: []*string{
+//   	ProductCodeId: &[]*string{
 //   		jsii.String("productCodeId"),
 //   	},
-//   	ProductCodeType: []*string{
+//   	ProductCodeType: &[]*string{
 //   		jsii.String("productCodeType"),
 //   	},
 //   }

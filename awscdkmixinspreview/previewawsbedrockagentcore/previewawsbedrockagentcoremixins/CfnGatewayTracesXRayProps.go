@@ -7,7 +7,7 @@ package previewawsbedrockagentcoremixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnGatewayTracesXRayProps := &CfnGatewayTracesXRayProps{
-//   	RecordFields: []CfnGatewayTracesRecordFields{
+//   	RecordFields: &[]CfnGatewayTracesRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnGatewayTracesRecordFields_TIMESTAMP,
 //   	},
 //   }

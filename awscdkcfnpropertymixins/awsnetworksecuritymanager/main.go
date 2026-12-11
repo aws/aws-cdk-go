@@ -64,8 +64,16 @@ func init() {
 		reflect.TypeOf((*CfnPolicyPropsMixin_AssociatedTemplateAndRuleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_networksecuritymanager.CfnPolicyPropsMixin.IgwFirewallConfigProperty",
+		reflect.TypeOf((*CfnPolicyPropsMixin_IgwFirewallConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_networksecuritymanager.CfnPolicyPropsMixin.PolicyConfigurationProperty",
 		reflect.TypeOf((*CfnPolicyPropsMixin_PolicyConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_networksecuritymanager.CfnPolicyPropsMixin.SubnetConnectivityOverrideProperty",
+		reflect.TypeOf((*CfnPolicyPropsMixin_SubnetConnectivityOverrideProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_networksecuritymanager.CfnPolicyPropsMixin.WafConfigProperty",

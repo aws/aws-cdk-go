@@ -12,13 +12,13 @@ package awscodecommit
 //
 //   repositoryTriggerProperty := &RepositoryTriggerProperty{
 //   	DestinationArn: jsii.String("destinationArn"),
-//   	Events: []*string{
+//   	Events: &[]*string{
 //   		jsii.String("events"),
 //   	},
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Branches: []*string{
+//   	Branches: &[]*string{
 //   		jsii.String("branches"),
 //   	},
 //   	CustomData: jsii.String("customData"),

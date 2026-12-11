@@ -12,10 +12,10 @@ package awscognitoidentitypool
 //   awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 //   	IdentityPoolName: jsii.String("myidentitypool"),
 //   	// Assign specific roles to users based on whether or not the custom admin claim is passed from the identity provider
-//   	RoleMappings: []IdentityPoolRoleMapping{
+//   	RoleMappings: &[]IdentityPoolRoleMapping{
 //   		&IdentityPoolRoleMapping{
 //   			ProviderUrl: awscdk.IdentityPoolProviderUrl_AMAZON(),
-//   			Rules: []RoleMappingRule{
+//   			Rules: &[]RoleMappingRule{
 //   				&RoleMappingRule{
 //   					Claim: jsii.String("custom:admin"),
 //   					ClaimValue: jsii.String("admin"),

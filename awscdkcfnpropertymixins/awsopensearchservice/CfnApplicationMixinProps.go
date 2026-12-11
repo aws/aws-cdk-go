@@ -12,13 +12,13 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnApplicationMixinProps := &CfnApplicationMixinProps{
-//   	AppConfigs: []interface{}{
+//   	AppConfigs: &[]interface{}{
 //   		&AppConfigProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	DataSources: []interface{}{
+//   	DataSources: &[]interface{}{
 //   		&DataSourceProperty{
 //   			DataSourceArn: jsii.String("dataSourceArn"),
 //   			DataSourceDescription: jsii.String("dataSourceDescription"),
@@ -32,7 +32,7 @@ import (
 //   	},
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

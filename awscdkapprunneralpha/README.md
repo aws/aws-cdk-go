@@ -152,10 +152,10 @@ service := apprunner.NewService(this, jsii.String("Service"), &ServiceProps{
 
 service.AddToRolePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
 }))
@@ -308,10 +308,10 @@ service := apprunner.NewService(stack, jsii.String("Service"), &ServiceProps{
 				"SECRET": apprunner.Secret_fromSecretsManager(secret),
 				"PARAMETER": apprunner.Secret_fromSsmParameter(parameter),
 				"SECRET_ID": apprunner.Secret_fromSecretsManagerVersion(secret, &SecretVersionInfo{
-					"versionId": jsii.String("version-id"),
+					VersionId: jsii.String("version-id"),
 				}),
 				"SECRET_STAGE": apprunner.Secret_fromSecretsManagerVersion(secret, &SecretVersionInfo{
-					"versionStage": jsii.String("version-stage"),
+					VersionStage: jsii.String("version-stage"),
 				}),
 			},
 		},

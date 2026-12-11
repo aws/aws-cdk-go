@@ -18,12 +18,12 @@ import (
 //   vpcCidrOptions := &VpcCidrOptions{
 //   	AmazonProvided: jsii.Boolean(false),
 //   	CidrBlockName: jsii.String("cidrBlockName"),
-//   	Dependencies: []CfnResource{
+//   	Dependencies: &[]CfnResource{
 //   		cfnResource,
 //   	},
 //   	Ipv4CidrBlock: jsii.String("ipv4CidrBlock"),
 //   	Ipv4IpamPool: ipamPool,
-//   	Ipv4IpamProvisionedCidrs: []*string{
+//   	Ipv4IpamProvisionedCidrs: &[]*string{
 //   		jsii.String("ipv4IpamProvisionedCidrs"),
 //   	},
 //   	Ipv4NetmaskLength: jsii.Number(123),

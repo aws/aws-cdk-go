@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnabledControl.
-// Experimental.
 type IEnabledControlRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnabledControl resource.
-	// Experimental.
 	EnabledControlRef() *EnabledControlReference
 }
 

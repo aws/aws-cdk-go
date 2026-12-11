@@ -11,7 +11,7 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   networkAccessProperty := &NetworkAccessProperty{
-//   	VpceIds: []*string{
+//   	VpceIds: &[]*string{
 //   		jsii.String("vpceIds"),
 //   	},
 //   }

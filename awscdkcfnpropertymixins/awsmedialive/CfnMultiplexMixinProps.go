@@ -12,10 +12,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnMultiplexMixinProps := &CfnMultiplexMixinProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&MultiplexOutputDestinationProperty{
 //   			MultiplexMediaConnectOutputDestinationSettings: &MultiplexMediaConnectOutputDestinationSettingsProperty{
 //   				EntitlementArn: jsii.String("entitlementArn"),
@@ -29,7 +29,7 @@ import (
 //   		TransportStreamReservedBitrate: jsii.Number(123),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

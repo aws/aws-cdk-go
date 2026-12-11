@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessLogSubscription.
-// Experimental.
 type IAccessLogSubscriptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessLogSubscription resource.
-	// Experimental.
 	AccessLogSubscriptionRef() *AccessLogSubscriptionReference
 }
 

@@ -24,7 +24,7 @@ import (
 //
 //   cfnLocationObjectStoragePropsMixin := awscdkcfnpropertymixins.Aws_datasync.NewCfnLocationObjectStoragePropsMixin(&CfnLocationObjectStorageMixinProps{
 //   	AccessKey: jsii.String("accessKey"),
-//   	AgentArns: []*string{
+//   	AgentArns: &[]*string{
 //   		jsii.String("agentArns"),
 //   	},
 //   	BucketName: jsii.String("bucketName"),
@@ -53,7 +53,7 @@ import (
 //   	ServerPort: jsii.Number(123),
 //   	ServerProtocol: jsii.String("serverProtocol"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

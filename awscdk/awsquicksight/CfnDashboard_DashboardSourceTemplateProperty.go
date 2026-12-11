@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   dashboardSourceTemplateProperty := &DashboardSourceTemplateProperty{
 //   	Arn: jsii.String("arn"),
-//   	DataSetReferences: []interface{}{
+//   	DataSetReferences: &[]interface{}{
 //   		&DataSetReferenceProperty{
 //   			DataSetArn: jsii.String("dataSetArn"),
 //   			DataSetPlaceholder: jsii.String("dataSetPlaceholder"),
@@ -18,7 +18,7 @@ package awsquicksight
 //   	},
 //
 //   	// the properties below are optional
-//   	TopicReferences: []interface{}{
+//   	TopicReferences: &[]interface{}{
 //   		&TopicReferenceProperty{
 //   			TopicArn: jsii.String("topicArn"),
 //   			TopicPlaceholder: jsii.String("topicPlaceholder"),

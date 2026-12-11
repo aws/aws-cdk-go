@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClientVpnTargetNetworkAssociation.
-// Experimental.
 type IClientVpnTargetNetworkAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClientVpnTargetNetworkAssociation resource.
-	// Experimental.
 	ClientVpnTargetNetworkAssociationRef() *ClientVpnTargetNetworkAssociationReference
 }
 

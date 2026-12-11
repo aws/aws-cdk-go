@@ -13,10 +13,16 @@ package awsfsx
 //
 //   	// the properties below are optional
 //   	AggregateConfiguration: &AggregateConfigurationProperty{
-//   		Aggregates: []*string{
+//   		Aggregates: &[]*string{
 //   			jsii.String("aggregates"),
 //   		},
 //   		ConstituentsPerAggregate: jsii.Number(123),
+//   	},
+//   	CloneConfiguration: &CloneConfigurationProperty{
+//   		ParentVolumeId: jsii.String("parentVolumeId"),
+//
+//   		// the properties below are optional
+//   		SnapshotId: jsii.String("snapshotId"),
 //   	},
 //   	CopyTagsToBackups: jsii.String("copyTagsToBackups"),
 //   	JunctionPath: jsii.String("junctionPath"),
@@ -78,6 +84,12 @@ type CfnVolume_OntapConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-fsx-volume-ontapconfiguration.html#cfn-fsx-volume-ontapconfiguration-aggregateconfiguration
 	//
 	AggregateConfiguration interface{} `field:"optional" json:"aggregateConfiguration" yaml:"aggregateConfiguration"`
+	// Creates the volume as an ONTAP FlexClone of an existing volume in the same SVM.
+	//
+	// After the volume is created, changing or removing CloneConfiguration isn't supported: the update fails and the clone is unchanged.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-fsx-volume-ontapconfiguration.html#cfn-fsx-volume-ontapconfiguration-cloneconfiguration
+	//
+	CloneConfiguration interface{} `field:"optional" json:"cloneConfiguration" yaml:"cloneConfiguration"`
 	// A boolean flag indicating whether tags for the volume should be copied to backups.
 	//
 	// This value defaults to false. If it's set to true, all tags for the volume are copied to all automatic and user-initiated backups where the user doesn't specify tags. If this value is true, and you specify one or more tags, only the specified tags are copied to backups. If you specify one or more tags when creating a user-initiated backup, no tags are copied from the volume, regardless of this value.

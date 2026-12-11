@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceGroupConfig.
-// Experimental.
 type IInstanceGroupConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceGroupConfig resource.
-	// Experimental.
 	InstanceGroupConfigRef() *InstanceGroupConfigReference
 }
 

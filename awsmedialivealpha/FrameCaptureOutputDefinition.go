@@ -11,7 +11,7 @@ package awsmedialivealpha
 //   var encodeConfiguration EncodeConfiguration
 //
 //   frameCaptureOutputDefinition := &FrameCaptureOutputDefinition{
-//   	Encodes: []EncodeConfiguration{
+//   	Encodes: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	OutputName: jsii.String("outputName"),

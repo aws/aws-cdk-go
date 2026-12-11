@@ -9,35 +9,35 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   trainingJobDetailsProperty := &TrainingJobDetailsProperty{
-//   	HyperParameters: []interface{}{
+//   	HyperParameters: &[]interface{}{
 //   		&TrainingHyperParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TrainingArn: jsii.String("trainingArn"),
-//   	TrainingDatasets: []*string{
+//   	TrainingDatasets: &[]*string{
 //   		jsii.String("trainingDatasets"),
 //   	},
 //   	TrainingEnvironment: &TrainingEnvironmentProperty{
-//   		ContainerImage: []*string{
+//   		ContainerImage: &[]*string{
 //   			jsii.String("containerImage"),
 //   		},
 //   	},
-//   	TrainingMetrics: []interface{}{
+//   	TrainingMetrics: &[]interface{}{
 //   		&TrainingMetricProperty{
 //   			Name: jsii.String("name"),
 //   			Notes: jsii.String("notes"),
 //   			Value: jsii.Number(123),
 //   		},
 //   	},
-//   	UserProvidedHyperParameters: []interface{}{
+//   	UserProvidedHyperParameters: &[]interface{}{
 //   		&TrainingHyperParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	UserProvidedTrainingMetrics: []interface{}{
+//   	UserProvidedTrainingMetrics: &[]interface{}{
 //   		&TrainingMetricProperty{
 //   			Name: jsii.String("name"),
 //   			Notes: jsii.String("notes"),

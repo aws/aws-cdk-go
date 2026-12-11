@@ -12,7 +12,7 @@ package awsgreengrass
 //
 //   cfnLoggerDefinitionMixinProps := &CfnLoggerDefinitionMixinProps{
 //   	InitialVersion: &LoggerDefinitionVersionProperty{
-//   		Loggers: []interface{}{
+//   		Loggers: &[]interface{}{
 //   			&LoggerProperty{
 //   				Component: jsii.String("component"),
 //   				Id: jsii.String("id"),

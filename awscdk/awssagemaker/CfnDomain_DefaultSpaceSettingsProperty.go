@@ -14,7 +14,7 @@ package awssagemaker
 //   	ExecutionRole: jsii.String("executionRole"),
 //
 //   	// the properties below are optional
-//   	CustomFileSystemConfigs: []interface{}{
+//   	CustomFileSystemConfigs: &[]interface{}{
 //   		&CustomFileSystemConfigProperty{
 //   			EfsFileSystemConfig: &EFSFileSystemConfigProperty{
 //   				FileSystemId: jsii.String("fileSystemId"),
@@ -48,12 +48,12 @@ package awssagemaker
 //   			},
 //   		},
 //   		BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
-//   		CodeRepositories: []interface{}{
+//   		CodeRepositories: &[]interface{}{
 //   			&CodeRepositoryProperty{
 //   				RepositoryUrl: jsii.String("repositoryUrl"),
 //   			},
 //   		},
-//   		CustomImages: []interface{}{
+//   		CustomImages: &[]interface{}{
 //   			&CustomImageProperty{
 //   				AppImageConfigName: jsii.String("appImageConfigName"),
 //   				ImageName: jsii.String("imageName"),
@@ -69,7 +69,7 @@ package awssagemaker
 //   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   			TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   		},
-//   		LifecycleConfigArns: []*string{
+//   		LifecycleConfigArns: &[]*string{
 //   			jsii.String("lifecycleConfigArns"),
 //   		},
 //   	},
@@ -81,12 +81,12 @@ package awssagemaker
 //   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   			TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   		},
-//   		LifecycleConfigArns: []*string{
+//   		LifecycleConfigArns: &[]*string{
 //   			jsii.String("lifecycleConfigArns"),
 //   		},
 //   	},
 //   	KernelGatewayAppSettings: &KernelGatewayAppSettingsProperty{
-//   		CustomImages: []interface{}{
+//   		CustomImages: &[]interface{}{
 //   			&CustomImageProperty{
 //   				AppImageConfigName: jsii.String("appImageConfigName"),
 //   				ImageName: jsii.String("imageName"),
@@ -102,11 +102,11 @@ package awssagemaker
 //   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   			TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   		},
-//   		LifecycleConfigArns: []*string{
+//   		LifecycleConfigArns: &[]*string{
 //   			jsii.String("lifecycleConfigArns"),
 //   		},
 //   	},
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	SpaceStorageSettings: &DefaultSpaceStorageSettingsProperty{

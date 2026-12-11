@@ -11,20 +11,20 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   corsConfigurationProperty := &CorsConfigurationProperty{
-//   	CorsRules: []interface{}{
+//   	CorsRules: &[]interface{}{
 //   		&CorsRuleProperty{
-//   			AllowedMethods: []*string{
+//   			AllowedMethods: &[]*string{
 //   				jsii.String("allowedMethods"),
 //   			},
-//   			AllowedOrigins: []*string{
+//   			AllowedOrigins: &[]*string{
 //   				jsii.String("allowedOrigins"),
 //   			},
 //
 //   			// the properties below are optional
-//   			AllowedHeaders: []*string{
+//   			AllowedHeaders: &[]*string{
 //   				jsii.String("allowedHeaders"),
 //   			},
-//   			ExposedHeaders: []*string{
+//   			ExposedHeaders: &[]*string{
 //   				jsii.String("exposedHeaders"),
 //   			},
 //   			Id: jsii.String("id"),

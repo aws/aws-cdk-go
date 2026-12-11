@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrustStore.
-// Experimental.
 type ITrustStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrustStore resource.
-	// Experimental.
 	TrustStoreRef() *TrustStoreReference
 }
 

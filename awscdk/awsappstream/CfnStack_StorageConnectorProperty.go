@@ -12,7 +12,7 @@ package awsappstream
 //   	ConnectorType: jsii.String("connectorType"),
 //
 //   	// the properties below are optional
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   	ResourceIdentifier: jsii.String("resourceIdentifier"),

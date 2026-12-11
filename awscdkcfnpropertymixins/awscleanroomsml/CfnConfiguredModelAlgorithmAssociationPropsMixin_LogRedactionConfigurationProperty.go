@@ -8,11 +8,11 @@ package awscleanroomsml
 //
 //   logRedactionConfigurationProperty := &LogRedactionConfigurationProperty{
 //   	CustomEntityConfig: &CustomEntityConfigProperty{
-//   		CustomDataIdentifiers: []*string{
+//   		CustomDataIdentifiers: &[]*string{
 //   			jsii.String("customDataIdentifiers"),
 //   		},
 //   	},
-//   	EntitiesToRedact: []*string{
+//   	EntitiesToRedact: &[]*string{
 //   		jsii.String("entitiesToRedact"),
 //   	},
 //   }

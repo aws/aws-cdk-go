@@ -10,7 +10,7 @@ package awsappstream
 //
 //   storageConnectorProperty := &StorageConnectorProperty{
 //   	ConnectorType: jsii.String("connectorType"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   	ResourceIdentifier: jsii.String("resourceIdentifier"),

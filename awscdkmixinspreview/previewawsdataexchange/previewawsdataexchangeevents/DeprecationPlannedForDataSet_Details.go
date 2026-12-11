@@ -10,7 +10,7 @@ package previewawsdataexchangeevents
 //
 //   details := &Details{
 //   	Deprecation: &Deprecation{
-//   		DeprecationAt: []*string{
+//   		DeprecationAt: &[]*string{
 //   			jsii.String("deprecationAt"),
 //   		},
 //   	},

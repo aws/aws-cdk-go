@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataRepositoryAssociation.
-// Experimental.
 type IDataRepositoryAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataRepositoryAssociation resource.
-	// Experimental.
 	DataRepositoryAssociationRef() *DataRepositoryAssociationReference
 }
 

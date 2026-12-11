@@ -12,13 +12,13 @@ package awsecr
 //   	DeleteReplication: &DeleteReplicationProperty{
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&ReplicationDestinationProperty{
 //   			Region: jsii.String("region"),
 //   			RegistryId: jsii.String("registryId"),
 //   		},
 //   	},
-//   	RepositoryFilters: []interface{}{
+//   	RepositoryFilters: &[]interface{}{
 //   		&RepositoryFilterProperty{
 //   			Filter: jsii.String("filter"),
 //   			FilterType: jsii.String("filterType"),

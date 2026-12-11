@@ -10,10 +10,10 @@ package awsopensearchserverless
 //
 //   cfnVpcEndpointMixinProps := &CfnVpcEndpointMixinProps{
 //   	Name: jsii.String("name"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),

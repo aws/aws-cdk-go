@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BillingGroup.
-// Experimental.
 type IBillingGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BillingGroup resource.
-	// Experimental.
 	BillingGroupRef() *BillingGroupReference
 }
 

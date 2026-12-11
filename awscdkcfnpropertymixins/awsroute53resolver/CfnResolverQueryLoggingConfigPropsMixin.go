@@ -23,7 +23,7 @@ import (
 //   cfnResolverQueryLoggingConfigPropsMixin := awscdkcfnpropertymixins.Aws_route53resolver.NewCfnResolverQueryLoggingConfigPropsMixin(&CfnResolverQueryLoggingConfigMixinProps{
 //   	DestinationArn: jsii.String("destinationArn"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

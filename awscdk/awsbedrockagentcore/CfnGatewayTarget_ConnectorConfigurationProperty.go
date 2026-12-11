@@ -13,7 +13,7 @@ package awsbedrockagentcore
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	ParameterOverrides: []interface{}{
+//   	ParameterOverrides: &[]interface{}{
 //   		&ConnectorParameterOverrideProperty{
 //   			Path: jsii.String("path"),
 //

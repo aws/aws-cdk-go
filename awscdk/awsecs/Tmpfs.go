@@ -13,7 +13,7 @@ package awsecs
 //   	Size: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	MountOptions: []TmpfsMountOption{
+//   	MountOptions: &[]TmpfsMountOption{
 //   		awscdk.Aws_ecs.TmpfsMountOption_DEFAULTS,
 //   	},
 //   }

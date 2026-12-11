@@ -24,10 +24,10 @@ import (
 //
 //   cfnHealthCheckSource := awscdk.Aws_route53.NewCfnHealthCheckSource(this, jsii.String("MyCfnHealthCheckSource"), &CfnHealthCheckSourceProps{
 //   	HealthCheckSourceConfig: &HealthCheckSourceConfigProperty{
-//   		SubnetConfigurationList: []interface{}{
+//   		SubnetConfigurationList: &[]interface{}{
 //   			&SubnetConfigurationProperty{
 //   				AvailabilityZoneId: jsii.String("availabilityZoneId"),
-//   				SecurityGroupIdList: []*string{
+//   				SecurityGroupIdList: &[]*string{
 //   					jsii.String("securityGroupIdList"),
 //   				},
 //   				SubnetId: jsii.String("subnetId"),
@@ -37,7 +37,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

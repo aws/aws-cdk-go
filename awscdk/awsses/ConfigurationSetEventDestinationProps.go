@@ -22,7 +22,7 @@ import (
 //   	// the properties below are optional
 //   	ConfigurationSetEventDestinationName: jsii.String("configurationSetEventDestinationName"),
 //   	Enabled: jsii.Boolean(false),
-//   	Events: []EmailSendingEvent{
+//   	Events: &[]EmailSendingEvent{
 //   		awscdk.Aws_ses.EmailSendingEvent_SEND,
 //   	},
 //   }

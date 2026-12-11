@@ -24,23 +24,23 @@ package awsdlm
 //   		Interval: jsii.Number(123),
 //   		IntervalUnit: jsii.String("intervalUnit"),
 //   		Location: jsii.String("location"),
-//   		Scripts: []interface{}{
+//   		Scripts: &[]interface{}{
 //   			&ScriptProperty{
 //   				ExecuteOperationOnScriptFailure: jsii.Boolean(false),
 //   				ExecutionHandler: jsii.String("executionHandler"),
 //   				ExecutionHandlerService: jsii.String("executionHandlerService"),
 //   				ExecutionTimeout: jsii.Number(123),
 //   				MaximumRetryCount: jsii.Number(123),
-//   				Stages: []*string{
+//   				Stages: &[]*string{
 //   					jsii.String("stages"),
 //   				},
 //   			},
 //   		},
-//   		Times: []*string{
+//   		Times: &[]*string{
 //   			jsii.String("times"),
 //   		},
 //   	},
-//   	CrossRegionCopyRules: []interface{}{
+//   	CrossRegionCopyRules: &[]interface{}{
 //   		&CrossRegionCopyRuleProperty{
 //   			Encrypted: jsii.Boolean(false),
 //
@@ -65,10 +65,10 @@ package awsdlm
 //   		IntervalUnit: jsii.String("intervalUnit"),
 //   	},
 //   	FastRestoreRule: &FastRestoreRuleProperty{
-//   		AvailabilityZoneIds: []*string{
+//   		AvailabilityZoneIds: &[]*string{
 //   			jsii.String("availabilityZoneIds"),
 //   		},
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		Count: jsii.Number(123),
@@ -81,22 +81,22 @@ package awsdlm
 //   		Interval: jsii.Number(123),
 //   		IntervalUnit: jsii.String("intervalUnit"),
 //   	},
-//   	ShareRules: []interface{}{
+//   	ShareRules: &[]interface{}{
 //   		&ShareRuleProperty{
-//   			TargetAccounts: []*string{
+//   			TargetAccounts: &[]*string{
 //   				jsii.String("targetAccounts"),
 //   			},
 //   			UnshareInterval: jsii.Number(123),
 //   			UnshareIntervalUnit: jsii.String("unshareIntervalUnit"),
 //   		},
 //   	},
-//   	TagsToAdd: []interface{}{
+//   	TagsToAdd: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VariableTags: []interface{}{
+//   	VariableTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

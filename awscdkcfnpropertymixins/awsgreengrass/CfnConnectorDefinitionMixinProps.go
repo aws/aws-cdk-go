@@ -13,7 +13,7 @@ package awsgreengrass
 //
 //   cfnConnectorDefinitionMixinProps := &CfnConnectorDefinitionMixinProps{
 //   	InitialVersion: &ConnectorDefinitionVersionProperty{
-//   		Connectors: []interface{}{
+//   		Connectors: &[]interface{}{
 //   			&ConnectorProperty{
 //   				ConnectorArn: jsii.String("connectorArn"),
 //   				Id: jsii.String("id"),

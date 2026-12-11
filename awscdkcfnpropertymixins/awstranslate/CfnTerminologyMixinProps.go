@@ -16,7 +16,7 @@ package awstranslate
 //   	},
 //   	MergeStrategy: jsii.String("mergeStrategy"),
 //   	Name: jsii.String("name"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

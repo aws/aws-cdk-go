@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   grpcRouteActionProperty := &GrpcRouteActionProperty{
-//   	WeightedTargets: []interface{}{
+//   	WeightedTargets: &[]interface{}{
 //   		&WeightedTargetProperty{
 //   			Port: jsii.Number(123),
 //   			VirtualNode: jsii.String("virtualNode"),

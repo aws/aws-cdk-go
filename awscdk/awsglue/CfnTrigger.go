@@ -24,7 +24,7 @@ import (
 //   var tags interface{}
 //
 //   cfnTrigger := awscdk.Aws_glue.NewCfnTrigger(this, jsii.String("MyCfnTrigger"), &CfnTriggerProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			Arguments: arguments_,
 //   			CrawlerName: jsii.String("crawlerName"),
@@ -48,7 +48,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	Predicate: &PredicateProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&ConditionProperty{
 //   				CrawlerName: jsii.String("crawlerName"),
 //   				CrawlState: jsii.String("crawlState"),

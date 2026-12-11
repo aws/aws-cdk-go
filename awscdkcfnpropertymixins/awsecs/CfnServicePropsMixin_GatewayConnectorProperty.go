@@ -11,7 +11,7 @@ package awsecs
 //   		TimeoutSeconds: jsii.Number(123),
 //   	},
 //   	Filters: &GatewayConnectorFiltersProperty{
-//   		AccessTypes: []*string{
+//   		AccessTypes: &[]*string{
 //   			jsii.String("accessTypes"),
 //   		},
 //   	},

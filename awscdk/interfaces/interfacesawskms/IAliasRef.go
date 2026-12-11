@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Alias.
-// Experimental.
 type IAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Alias resource.
-	// Experimental.
 	AliasRef() *AliasReference
 }
 

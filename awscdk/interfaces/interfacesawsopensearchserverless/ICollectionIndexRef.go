@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CollectionIndex.
-// Experimental.
 type ICollectionIndexRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CollectionIndex resource.
-	// Experimental.
 	CollectionIndexRef() *CollectionIndexReference
 }
 

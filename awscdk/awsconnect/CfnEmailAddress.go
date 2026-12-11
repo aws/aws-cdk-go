@@ -25,14 +25,14 @@ import (
 //   	InstanceArn: jsii.String("instanceArn"),
 //
 //   	// the properties below are optional
-//   	AliasConfigurations: []interface{}{
+//   	AliasConfigurations: &[]interface{}{
 //   		&AliasConfigurationProperty{
 //   			EmailAddressArn: jsii.String("emailAddressArn"),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

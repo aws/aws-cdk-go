@@ -13,7 +13,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   globIgnoreStrategy := cdk.GlobIgnoreStrategy_FromCopyOptions(&CopyOptions{
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
 //   	Follow: cdk.SymlinkFollowMode_NEVER,

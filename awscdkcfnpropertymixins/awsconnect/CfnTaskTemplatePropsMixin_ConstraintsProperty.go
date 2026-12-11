@@ -9,21 +9,21 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   constraintsProperty := &ConstraintsProperty{
-//   	InvisibleFields: []interface{}{
+//   	InvisibleFields: &[]interface{}{
 //   		&InvisibleFieldInfoProperty{
 //   			Id: &FieldIdentifierProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
 //   	},
-//   	ReadOnlyFields: []interface{}{
+//   	ReadOnlyFields: &[]interface{}{
 //   		&ReadOnlyFieldInfoProperty{
 //   			Id: &FieldIdentifierProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
 //   	},
-//   	RequiredFields: []interface{}{
+//   	RequiredFields: &[]interface{}{
 //   		&RequiredFieldInfoProperty{
 //   			Id: &FieldIdentifierProperty{
 //   				Name: jsii.String("name"),

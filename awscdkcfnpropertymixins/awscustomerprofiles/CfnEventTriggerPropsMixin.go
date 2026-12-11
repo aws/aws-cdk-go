@@ -23,16 +23,16 @@ import (
 //   cfnEventTriggerPropsMixin := awscdkcfnpropertymixins.Aws_customerprofiles.NewCfnEventTriggerPropsMixin(&CfnEventTriggerMixinProps{
 //   	Description: jsii.String("description"),
 //   	DomainName: jsii.String("domainName"),
-//   	EventTriggerConditions: []interface{}{
+//   	EventTriggerConditions: &[]interface{}{
 //   		&EventTriggerConditionProperty{
-//   			EventTriggerDimensions: []interface{}{
+//   			EventTriggerDimensions: &[]interface{}{
 //   				&EventTriggerDimensionProperty{
-//   					ObjectAttributes: []interface{}{
+//   					ObjectAttributes: &[]interface{}{
 //   						&ObjectAttributeProperty{
 //   							ComparisonOperator: jsii.String("comparisonOperator"),
 //   							FieldName: jsii.String("fieldName"),
 //   							Source: jsii.String("source"),
-//   							Values: []*string{
+//   							Values: &[]*string{
 //   								jsii.String("values"),
 //   							},
 //   						},
@@ -44,7 +44,7 @@ import (
 //   	},
 //   	EventTriggerLimits: &EventTriggerLimitsProperty{
 //   		EventExpiration: jsii.Number(123),
-//   		Periods: []interface{}{
+//   		Periods: &[]interface{}{
 //   			&PeriodProperty{
 //   				MaxInvocationsPerProfile: jsii.Number(123),
 //   				Unit: jsii.String("unit"),
@@ -55,16 +55,16 @@ import (
 //   	},
 //   	EventTriggerName: jsii.String("eventTriggerName"),
 //   	IntentFilterDefinition: &IntentFilterDefinitionProperty{
-//   		Groups: []interface{}{
+//   		Groups: &[]interface{}{
 //   			&IntentFilterGroupProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&IntentFilterConditionProperty{
 //   						ComparisonOperator: jsii.String("comparisonOperator"),
 //   						Intent: &IntentProperty{
 //   							IntentDomain: jsii.String("intentDomain"),
 //   							Type: jsii.String("type"),
 //   						},
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -76,7 +76,7 @@ import (
 //   	},
 //   	ObjectTypeName: jsii.String("objectTypeName"),
 //   	SegmentFilter: jsii.String("segmentFilter"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

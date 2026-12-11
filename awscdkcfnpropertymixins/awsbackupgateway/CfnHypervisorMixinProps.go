@@ -17,7 +17,7 @@ import (
 //   	LogGroupArn: jsii.String("logGroupArn"),
 //   	Name: jsii.String("name"),
 //   	Password: jsii.String("password"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainConfiguration.
-// Experimental.
 type IDomainConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainConfiguration resource.
-	// Experimental.
 	DomainConfigurationRef() *DomainConfigurationReference
 }
 

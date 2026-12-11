@@ -15,7 +15,7 @@ package awsbedrock
 //   var json interface{}
 //
 //   toolConfigurationProperty := &ToolConfigurationProperty{
-//   	Tools: []interface{}{
+//   	Tools: &[]interface{}{
 //   		&ToolProperty{
 //   			CachePoint: &CachePointBlockProperty{
 //   				Type: jsii.String("type"),

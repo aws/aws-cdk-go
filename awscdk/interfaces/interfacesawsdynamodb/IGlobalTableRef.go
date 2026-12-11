@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GlobalTable.
-// Experimental.
 type IGlobalTableRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GlobalTable resource.
-	// Experimental.
 	GlobalTableRef() *GlobalTableReference
 }
 

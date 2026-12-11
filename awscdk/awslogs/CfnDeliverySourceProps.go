@@ -20,7 +20,7 @@ import (
 //   	},
 //   	LogType: jsii.String("logType"),
 //   	ResourceArn: jsii.String("resourceArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

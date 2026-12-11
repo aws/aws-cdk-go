@@ -19,13 +19,13 @@ import (
 //
 //   glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 //   	Database: myDatabase,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("data"),
 //   			Type: glue.Schema_STRING(),
 //   		},
 //   	},
-//   	PartitionKeys: []Column{
+//   	PartitionKeys: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("date"),
 //   			Type: glue.Schema_STRING(),
@@ -34,9 +34,9 @@ import (
 //   	DataFormat: glue.DataFormat_JSON(),
 //   	PartitionProjection: map[string]PartitionProjectionConfiguration{
 //   		"date": glue.PartitionProjectionConfiguration_date(&DatePartitionProjectionConfigurationProps{
-//   			"min": jsii.String("NOW-3YEARS"),
-//   			"max": jsii.String("NOW"),
-//   			"format": jsii.String("yyyy-MM-dd"),
+//   			Min: jsii.String("NOW-3YEARS"),
+//   			Max: jsii.String("NOW"),
+//   			Format: jsii.String("yyyy-MM-dd"),
 //   		}),
 //   	},
 //   })

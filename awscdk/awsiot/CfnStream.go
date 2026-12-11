@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnStream := awscdk.Aws_iot.NewCfnStream(this, jsii.String("MyCfnStream"), &CfnStreamProps{
-//   	Files: []interface{}{
+//   	Files: &[]interface{}{
 //   		&StreamFileProperty{
 //   			FileId: jsii.Number(123),
 //   			S3Location: &S3LocationProperty{
@@ -36,7 +36,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

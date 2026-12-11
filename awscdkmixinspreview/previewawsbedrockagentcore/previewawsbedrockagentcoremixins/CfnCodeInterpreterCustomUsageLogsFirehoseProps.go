@@ -8,7 +8,7 @@ package previewawsbedrockagentcoremixins
 //
 //   cfnCodeInterpreterCustomUsageLogsFirehoseProps := &CfnCodeInterpreterCustomUsageLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnCodeInterpreterCustomUsageLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnCodeInterpreterCustomUsageLogsRecordFields{
+//   	RecordFields: &[]CfnCodeInterpreterCustomUsageLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnCodeInterpreterCustomUsageLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

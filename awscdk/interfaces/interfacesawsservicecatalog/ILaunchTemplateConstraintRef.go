@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LaunchTemplateConstraint.
-// Experimental.
 type ILaunchTemplateConstraintRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LaunchTemplateConstraint resource.
-	// Experimental.
 	LaunchTemplateConstraintRef() *LaunchTemplateConstraintReference
 }
 

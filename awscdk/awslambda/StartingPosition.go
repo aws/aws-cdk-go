@@ -23,7 +23,7 @@ package awslambda
 //   		MaximumPollers: jsii.Number(10),
 //   	},
 //   	MetricsConfig: &MetricsConfig{
-//   		Metrics: []MetricType{
+//   		Metrics: &[]MetricType{
 //   			lambda.MetricType_EVENT_COUNT,
 //   			lambda.MetricType_ERROR_COUNT,
 //   		},

@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cpuProperty := &CpuProperty{
-//   	References: []interface{}{
+//   	References: &[]interface{}{
 //   		&ReferenceProperty{
 //   			InstanceFamily: jsii.String("instanceFamily"),
 //   		},

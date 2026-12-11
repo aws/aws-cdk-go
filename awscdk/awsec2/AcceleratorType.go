@@ -19,7 +19,7 @@ package awsec2
 //
 //   miCapacityProvider := ecs.NewManagedInstancesCapacityProvider(this, jsii.String("MICapacityProvider"), &ManagedInstancesCapacityProviderProps{
 //   	Subnets: vpc.PrivateSubnets,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	InstanceRequirements: &InstanceRequirementsConfig{
@@ -30,16 +30,16 @@ package awsec2
 //   		MemoryMax: awscdk.Size_*Gibibytes(jsii.Number(32)),
 //
 //   		// CPU preferences
-//   		CpuManufacturers: []CpuManufacturer{
+//   		CpuManufacturers: &[]CpuManufacturer{
 //   			ec2.CpuManufacturer_INTEL,
 //   			ec2.CpuManufacturer_AMD,
 //   		},
-//   		InstanceGenerations: []InstanceGeneration{
+//   		InstanceGenerations: &[]InstanceGeneration{
 //   			ec2.InstanceGeneration_CURRENT,
 //   		},
 //
 //   		// Instance type filtering
-//   		AllowedInstanceTypes: []*string{
+//   		AllowedInstanceTypes: &[]*string{
 //   			jsii.String("m5.*"),
 //   			jsii.String("c5.*"),
 //   		},
@@ -49,13 +49,13 @@ package awsec2
 //   		BareMetal: ec2.BareMetal_EXCLUDED,
 //
 //   		// Accelerator requirements (for ML/AI workloads)
-//   		AcceleratorTypes: []AcceleratorType{
+//   		AcceleratorTypes: &[]AcceleratorType{
 //   			ec2.AcceleratorType_GPU,
 //   		},
-//   		AcceleratorManufacturers: []AcceleratorManufacturer{
+//   		AcceleratorManufacturers: &[]AcceleratorManufacturer{
 //   			ec2.AcceleratorManufacturer_NVIDIA,
 //   		},
-//   		AcceleratorNames: []AcceleratorName{
+//   		AcceleratorNames: &[]AcceleratorName{
 //   			ec2.AcceleratorName_T4,
 //   			ec2.AcceleratorName_V100,
 //   		},
@@ -63,7 +63,7 @@ package awsec2
 //
 //   		// Storage requirements
 //   		LocalStorage: ec2.LocalStorage_REQUIRED,
-//   		LocalStorageTypes: []LocalStorageType{
+//   		LocalStorageTypes: &[]LocalStorageType{
 //   			ec2.LocalStorageType_SSD,
 //   		},
 //   		TotalLocalStorageGBMin: jsii.Number(100),

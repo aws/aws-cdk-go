@@ -9,10 +9,10 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   projectItem := &ProjectItem{
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

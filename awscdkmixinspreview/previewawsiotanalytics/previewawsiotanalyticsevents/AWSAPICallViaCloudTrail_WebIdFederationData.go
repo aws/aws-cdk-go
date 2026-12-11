@@ -12,7 +12,7 @@ package previewawsiotanalyticsevents
 //   	Attributes: map[string]*string{
 //   		"attributesKey": jsii.String("attributes"),
 //   	},
-//   	FederatedProvider: []*string{
+//   	FederatedProvider: &[]*string{
 //   		jsii.String("federatedProvider"),
 //   	},
 //   }

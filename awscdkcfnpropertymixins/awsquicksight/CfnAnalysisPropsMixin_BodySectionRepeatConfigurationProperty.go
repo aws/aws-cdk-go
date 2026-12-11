@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   bodySectionRepeatConfigurationProperty := &BodySectionRepeatConfigurationProperty{
-//   	DimensionConfigurations: []interface{}{
+//   	DimensionConfigurations: &[]interface{}{
 //   		&BodySectionRepeatDimensionConfigurationProperty{
 //   			DynamicCategoryDimensionConfiguration: &BodySectionDynamicCategoryDimensionConfigurationProperty{
 //   				Column: &ColumnIdentifierProperty{
@@ -18,7 +18,7 @@ package awsquicksight
 //   					TopicIdentifier: jsii.String("topicIdentifier"),
 //   				},
 //   				Limit: jsii.Number(123),
-//   				SortByMetrics: []interface{}{
+//   				SortByMetrics: &[]interface{}{
 //   					&ColumnSortProperty{
 //   						AggregationFunction: &AggregationFunctionProperty{
 //   							AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
@@ -50,7 +50,7 @@ package awsquicksight
 //   					TopicIdentifier: jsii.String("topicIdentifier"),
 //   				},
 //   				Limit: jsii.Number(123),
-//   				SortByMetrics: []interface{}{
+//   				SortByMetrics: &[]interface{}{
 //   					&ColumnSortProperty{
 //   						AggregationFunction: &AggregationFunctionProperty{
 //   							AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
@@ -77,7 +77,7 @@ package awsquicksight
 //   			},
 //   		},
 //   	},
-//   	NonRepeatingVisuals: []*string{
+//   	NonRepeatingVisuals: &[]*string{
 //   		jsii.String("nonRepeatingVisuals"),
 //   	},
 //   	PageBreakConfiguration: &BodySectionRepeatPageBreakConfigurationProperty{

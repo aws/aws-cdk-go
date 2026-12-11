@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Bot.
-// Experimental.
 type IBotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Bot resource.
-	// Experimental.
 	BotRef() *BotReference
 }
 

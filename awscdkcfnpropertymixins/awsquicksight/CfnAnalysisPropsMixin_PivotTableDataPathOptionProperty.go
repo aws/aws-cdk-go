@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pivotTableDataPathOptionProperty := &PivotTableDataPathOptionProperty{
-//   	DataPathList: []interface{}{
+//   	DataPathList: &[]interface{}{
 //   		&DataPathValueProperty{
 //   			DataPathType: &DataPathTypeProperty{
 //   				PivotTableDataPathType: jsii.String("pivotTableDataPathType"),

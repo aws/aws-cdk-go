@@ -17,7 +17,7 @@ package awscloudfront
 //   	HttpPort: jsii.Number(123),
 //   	HttpsPort: jsii.Number(123),
 //   	OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
-//   	OriginSslProtocols: []*string{
+//   	OriginSslProtocols: &[]*string{
 //   		jsii.String("originSslProtocols"),
 //   	},
 //   }

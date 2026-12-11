@@ -39,7 +39,7 @@ route53.NewTxtRecord(this, jsii.String("TXTRecord"), &TxtRecordProps{
 	// if it ends with a "." followed by the zone name, a trailing "." will be added automatically;
 	// otherwise, a ".", the zone name, and a trailing "." will be added automatically.
 	// Defaults to zone root if not specified.
-	Values: []*string{
+	Values: &[]*string{
 		jsii.String("Bar!"),
 		jsii.String("Baz?"),
 	},
@@ -56,7 +56,7 @@ var myZone HostedZone
 route53.NewNsRecord(this, jsii.String("NSRecord"), &NsRecordProps{
 	Zone: myZone,
 	RecordName: jsii.String("foo"),
-	Values: []*string{
+	Values: &[]*string{
 		jsii.String("ns-1.awsdns.co.uk."),
 		jsii.String("ns-2.awsdns.com."),
 	},
@@ -73,7 +73,7 @@ var myZone HostedZone
 route53.NewDsRecord(this, jsii.String("DSRecord"), &DsRecordProps{
 	Zone: myZone,
 	RecordName: jsii.String("foo"),
-	Values: []*string{
+	Values: &[]*string{
 		jsii.String("12345 3 1 123456789abcdef67890123456789abcdef67890"),
 	},
 	Ttl: awscdk.Duration_Minutes(jsii.Number(90)),
@@ -151,18 +151,16 @@ var myZone HostedZone
 var distribution CloudFrontWebDistribution
 
 // Alias to CloudFront target
-// Alias to CloudFront target
 route53.NewHttpsRecord(this, jsii.String("HttpsRecord-CloudFrontAlias"), &HttpsRecordProps{
 	Zone: myZone,
 	Target: route53.RecordTarget_FromAlias(targets.NewCloudFrontTarget(distribution)),
 })
 // ServiceMode (priority >= 1)
-// ServiceMode (priority >= 1)
 route53.NewHttpsRecord(this, jsii.String("HttpsRecord-ServiceMode"), &HttpsRecordProps{
 	Zone: myZone,
-	Values: []HttpsRecordValue{
+	Values: &[]HttpsRecordValue{
 		route53.HttpsRecordValue_Service(&HttpsRecordServiceModeProps{
-			Alpn: []Alpn{
+			Alpn: &[]Alpn{
 				route53.Alpn_H3(),
 				route53.Alpn_H2(),
 			},
@@ -170,10 +168,9 @@ route53.NewHttpsRecord(this, jsii.String("HttpsRecord-ServiceMode"), &HttpsRecor
 	},
 })
 // AliasMode (priority = 0)
-// AliasMode (priority = 0)
 route53.NewHttpsRecord(this, jsii.String("HttpsRecord-AliasMode"), &HttpsRecordProps{
 	Zone: myZone,
-	Values: []HttpsRecordValue{
+	Values: &[]HttpsRecordValue{
 		route53.HttpsRecordValue_Alias(jsii.String("service.example.com")),
 	},
 })
@@ -186,14 +183,12 @@ var myZone HostedZone
 
 
 // continent
-// continent
 route53.NewARecord(this, jsii.String("ARecordGeoLocationContinent"), &ARecordProps{
 	Zone: myZone,
 	Target: route53.RecordTarget_FromIpAddresses(jsii.String("1.2.3.0"), jsii.String("5.6.7.0")),
 	GeoLocation: route53.GeoLocation_Continent(route53.Continent_EUROPE),
 })
 
-// country
 // country
 route53.NewARecord(this, jsii.String("ARecordGeoLocationCountry"), &ARecordProps{
 	Zone: myZone,
@@ -202,14 +197,12 @@ route53.NewARecord(this, jsii.String("ARecordGeoLocationCountry"), &ARecordProps
 })
 
 // subdivision
-// subdivision
 route53.NewARecord(this, jsii.String("ARecordGeoLocationSubDividion"), &ARecordProps{
 	Zone: myZone,
 	Target: route53.RecordTarget_*FromIpAddresses(jsii.String("1.2.3.2"), jsii.String("5.6.7.2")),
 	GeoLocation: route53.GeoLocation_Subdivision(jsii.String("WA")),
 })
 
-// default (wildcard record if no specific record is found)
 // default (wildcard record if no specific record is found)
 route53.NewARecord(this, jsii.String("ARecordGeoLocationDefault"), &ARecordProps{
 	Zone: myZone,
@@ -296,9 +289,9 @@ var myZone HostedZone
 
 cidrCollection := route53.NewCfnCidrCollection(this, jsii.String("CidrCollection"), &CfnCidrCollectionProps{
 	Name: jsii.String("test-collection"),
-	Locations: []interface{}{
+	Locations: &[]interface{}{
 		&LocationProperty{
-			CidrList: []*string{
+			CidrList: &[]*string{
 				jsii.String("192.168.1.0/24"),
 			},
 			LocationName: jsii.String("my_location"),
@@ -325,9 +318,9 @@ var myZone HostedZone
 
 cidrCollection := route53.NewCfnCidrCollection(this, jsii.String("CidrCollection"), &CfnCidrCollectionProps{
 	Name: jsii.String("test-collection"),
-	Locations: []interface{}{
+	Locations: &[]interface{}{
 		&LocationProperty{
-			CidrList: []*string{
+			CidrList: &[]*string{
 				jsii.String("192.168.1.0/24"),
 			},
 			LocationName: jsii.String("my_location"),
@@ -468,12 +461,12 @@ parentZone := route53.NewPublicHostedZone(this, jsii.String("HostedZone"), &Publ
 	ZoneName: jsii.String("someexample.com"),
 })
 parentZone.GrantDelegation(betaCrossAccountRole, &GrantDelegationOptions{
-	DelegatedZoneNames: []*string{
+	DelegatedZoneNames: &[]*string{
 		jsii.String("beta.someexample.com"),
 	},
 })
 parentZone.GrantDelegation(prodCrossAccountRole, &GrantDelegationOptions{
-	DelegatedZoneNames: []*string{
+	DelegatedZoneNames: &[]*string{
 		jsii.String("prod.someexample.com"),
 	},
 })
@@ -497,7 +490,6 @@ delegationRoleArn := awscdk.stack_Of(this).FormatArn(&ArnComponents{
 })
 delegationRole := iam.Role_FromRoleArn(this, jsii.String("DelegationRole"), delegationRoleArn)
 
-// create the record
 // create the record
 route53.NewCrossAccountZoneDelegationRecord(this, jsii.String("delegate"), &CrossAccountZoneDelegationRecordProps{
 	DelegatedZone: subZone,
@@ -725,7 +717,7 @@ nlb := awscdk.NewNetworkLoadBalancer(this, jsii.String("NLB"), &NetworkLoadBalan
 	Vpc: Vpc,
 })
 vpces := ec2.NewVpcEndpointService(this, jsii.String("VPCES"), &VpcEndpointServiceProps{
-	VpcEndpointServiceLoadBalancers: []IVpcEndpointServiceLoadBalancer{
+	VpcEndpointServiceLoadBalancers: &[]IVpcEndpointServiceLoadBalancer{
 		nlb,
 	},
 })

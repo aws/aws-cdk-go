@@ -23,7 +23,7 @@ import (
 //   	// the properties below are optional
 //   	CaName: jsii.String("caName"),
 //   	CaPath: jsii.String("caPath"),
-//   	Env: []*string{
+//   	Env: &[]*string{
 //   		jsii.String("env"),
 //   	},
 //   	EnvRegex: jsii.String("envRegex"),
@@ -32,7 +32,7 @@ import (
 //   	GzipLevel: jsii.Number(123),
 //   	Index: jsii.String("index"),
 //   	InsecureSkipVerify: jsii.String("insecureSkipVerify"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	Source: jsii.String("source"),

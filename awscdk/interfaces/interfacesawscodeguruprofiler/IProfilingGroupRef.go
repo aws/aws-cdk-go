@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProfilingGroup.
-// Experimental.
 type IProfilingGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProfilingGroup resource.
-	// Experimental.
 	ProfilingGroupRef() *ProfilingGroupReference
 }
 

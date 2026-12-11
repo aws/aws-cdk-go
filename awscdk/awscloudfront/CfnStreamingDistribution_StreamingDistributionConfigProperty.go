@@ -19,13 +19,13 @@ package awscloudfront
 //   		Enabled: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AwsAccountNumbers: []*string{
+//   		AwsAccountNumbers: &[]*string{
 //   			jsii.String("awsAccountNumbers"),
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	Aliases: []*string{
+//   	Aliases: &[]*string{
 //   		jsii.String("aliases"),
 //   	},
 //   	Logging: &LoggingProperty{

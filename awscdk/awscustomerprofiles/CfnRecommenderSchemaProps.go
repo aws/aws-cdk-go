@@ -13,18 +13,18 @@ package awscustomerprofiles
 //   	Fields: map[string]interface{}{
 //   		"fieldsKey": []interface{}{
 //   			&RecommenderSchemaFieldProperty{
-//   				"targetFieldName": jsii.String("targetFieldName"),
+//   				TargetFieldName: jsii.String("targetFieldName"),
 //
 //   				// the properties below are optional
-//   				"contentType": jsii.String("contentType"),
-//   				"featureType": jsii.String("featureType"),
+//   				ContentType: jsii.String("contentType"),
+//   				FeatureType: jsii.String("featureType"),
 //   			},
 //   		},
 //   	},
 //   	RecommenderSchemaName: jsii.String("recommenderSchemaName"),
 //
 //   	// the properties below are optional
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowLog.
-// Experimental.
 type IFlowLogRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowLog resource.
-	// Experimental.
 	FlowLogRef() *FlowLogReference
 }
 

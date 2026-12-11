@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnGatewayRuleProps := &CfnGatewayRuleProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			ConfigurationBundle: &ConfigurationBundleActionProperty{
 //   				StaticOverride: &StaticOverrideProperty{
@@ -17,7 +17,7 @@ package awsbedrockagentcore
 //   					BundleVersion: jsii.String("bundleVersion"),
 //   				},
 //   				WeightedOverride: &WeightedOverrideProperty{
-//   					TrafficSplit: []interface{}{
+//   					TrafficSplit: &[]interface{}{
 //   						&TrafficSplitEntryProperty{
 //   							ConfigurationBundle: &ConfigurationBundleReferenceProperty{
 //   								BundleArn: jsii.String("bundleArn"),
@@ -41,7 +41,7 @@ package awsbedrockagentcore
 //
 //   					// the properties below are optional
 //   					Fallback: &FallbackProperty{
-//   						TargetFallback: []interface{}{
+//   						TargetFallback: &[]interface{}{
 //   							&FallbackTargetProperty{
 //   								TargetName: jsii.String("targetName"),
 //
@@ -49,10 +49,10 @@ package awsbedrockagentcore
 //   								FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   								Model: jsii.String("model"),
 //   								TriggerOn: &FallbackTriggersProperty{
-//   									Errors: []*string{
+//   									Errors: &[]*string{
 //   										jsii.String("errors"),
 //   									},
-//   									StatusCodes: []*string{
+//   									StatusCodes: &[]*string{
 //   										jsii.String("statusCodes"),
 //   									},
 //   								},
@@ -65,10 +65,10 @@ package awsbedrockagentcore
 //   						},
 //   						FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   						TriggerOn: &FallbackTriggersProperty{
-//   							Errors: []*string{
+//   							Errors: &[]*string{
 //   								jsii.String("errors"),
 //   							},
-//   							StatusCodes: []*string{
+//   							StatusCodes: &[]*string{
 //   								jsii.String("statusCodes"),
 //   							},
 //   						},
@@ -76,7 +76,7 @@ package awsbedrockagentcore
 //   					Model: jsii.String("model"),
 //   				},
 //   				WeightedRoute: &WeightedRouteProperty{
-//   					TrafficSplit: []interface{}{
+//   					TrafficSplit: &[]interface{}{
 //   						&TargetTrafficSplitEntryProperty{
 //   							Name: jsii.String("name"),
 //   							TargetName: jsii.String("targetName"),
@@ -85,7 +85,7 @@ package awsbedrockagentcore
 //   							// the properties below are optional
 //   							Description: jsii.String("description"),
 //   							Fallback: &FallbackProperty{
-//   								TargetFallback: []interface{}{
+//   								TargetFallback: &[]interface{}{
 //   									&FallbackTargetProperty{
 //   										TargetName: jsii.String("targetName"),
 //
@@ -93,10 +93,10 @@ package awsbedrockagentcore
 //   										FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   										Model: jsii.String("model"),
 //   										TriggerOn: &FallbackTriggersProperty{
-//   											Errors: []*string{
+//   											Errors: &[]*string{
 //   												jsii.String("errors"),
 //   											},
-//   											StatusCodes: []*string{
+//   											StatusCodes: &[]*string{
 //   												jsii.String("statusCodes"),
 //   											},
 //   										},
@@ -109,10 +109,10 @@ package awsbedrockagentcore
 //   								},
 //   								FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   								TriggerOn: &FallbackTriggersProperty{
-//   									Errors: []*string{
+//   									Errors: &[]*string{
 //   										jsii.String("errors"),
 //   									},
-//   									StatusCodes: []*string{
+//   									StatusCodes: &[]*string{
 //   										jsii.String("statusCodes"),
 //   									},
 //   								},
@@ -130,10 +130,10 @@ package awsbedrockagentcore
 //   	Priority: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			MatchModels: &MatchModelsProperty{
-//   				AnyOf: []interface{}{
+//   				AnyOf: &[]interface{}{
 //   					&MatchModelEntryProperty{
 //   						Value: jsii.String("value"),
 //
@@ -143,12 +143,12 @@ package awsbedrockagentcore
 //   				},
 //   			},
 //   			MatchPaths: &MatchPathsProperty{
-//   				AnyOf: []*string{
+//   				AnyOf: &[]*string{
 //   					jsii.String("anyOf"),
 //   				},
 //   			},
 //   			MatchPrincipals: &MatchPrincipalsProperty{
-//   				AnyOf: []interface{}{
+//   				AnyOf: &[]interface{}{
 //   					&MatchPrincipalEntryProperty{
 //   						IamPrincipal: &IamPrincipalProperty{
 //   							Arn: jsii.String("arn"),

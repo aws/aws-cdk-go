@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   managedBlockchainProposalStatusChangeProps := &ManagedBlockchainProposalStatusChangeProps{
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExpirationDate: []*string{
+//   	ExpirationDate: &[]*string{
 //   		jsii.String("expirationDate"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	NetworkId: []*string{
+//   	NetworkId: &[]*string{
 //   		jsii.String("networkId"),
 //   	},
-//   	ProposalId: []*string{
+//   	ProposalId: &[]*string{
 //   		jsii.String("proposalId"),
 //   	},
-//   	ProposedByMemberId: []*string{
+//   	ProposedByMemberId: &[]*string{
 //   		jsii.String("proposedByMemberId"),
 //   	},
-//   	ProposedByMemberName: []*string{
+//   	ProposedByMemberName: &[]*string{
 //   		jsii.String("proposedByMemberName"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

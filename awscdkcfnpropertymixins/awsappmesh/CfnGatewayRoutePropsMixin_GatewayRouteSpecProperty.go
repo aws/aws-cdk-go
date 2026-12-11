@@ -30,7 +30,7 @@ package awsappmesh
 //   				Exact: jsii.String("exact"),
 //   				Suffix: jsii.String("suffix"),
 //   			},
-//   			Metadata: []interface{}{
+//   			Metadata: &[]interface{}{
 //   				&GrpcGatewayRouteMetadataProperty{
 //   					Invert: jsii.Boolean(false),
 //   					Match: &GatewayRouteMetadataMatchProperty{
@@ -72,7 +72,7 @@ package awsappmesh
 //   			},
 //   		},
 //   		Match: &HttpGatewayRouteMatchProperty{
-//   			Headers: []interface{}{
+//   			Headers: &[]interface{}{
 //   				&HttpGatewayRouteHeaderProperty{
 //   					Invert: jsii.Boolean(false),
 //   					Match: &HttpGatewayRouteHeaderMatchProperty{
@@ -99,7 +99,7 @@ package awsappmesh
 //   			},
 //   			Port: jsii.Number(123),
 //   			Prefix: jsii.String("prefix"),
-//   			QueryParameters: []interface{}{
+//   			QueryParameters: &[]interface{}{
 //   				&QueryParameterProperty{
 //   					Match: &HttpQueryParameterMatchProperty{
 //   						Exact: jsii.String("exact"),
@@ -131,7 +131,7 @@ package awsappmesh
 //   			},
 //   		},
 //   		Match: &HttpGatewayRouteMatchProperty{
-//   			Headers: []interface{}{
+//   			Headers: &[]interface{}{
 //   				&HttpGatewayRouteHeaderProperty{
 //   					Invert: jsii.Boolean(false),
 //   					Match: &HttpGatewayRouteHeaderMatchProperty{
@@ -158,7 +158,7 @@ package awsappmesh
 //   			},
 //   			Port: jsii.Number(123),
 //   			Prefix: jsii.String("prefix"),
-//   			QueryParameters: []interface{}{
+//   			QueryParameters: &[]interface{}{
 //   				&QueryParameterProperty{
 //   					Match: &HttpQueryParameterMatchProperty{
 //   						Exact: jsii.String("exact"),

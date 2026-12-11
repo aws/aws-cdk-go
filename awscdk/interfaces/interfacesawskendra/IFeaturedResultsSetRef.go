@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FeaturedResultsSet.
-// Experimental.
 type IFeaturedResultsSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FeaturedResultsSet resource.
-	// Experimental.
 	FeaturedResultsSetRef() *FeaturedResultsSetReference
 }
 

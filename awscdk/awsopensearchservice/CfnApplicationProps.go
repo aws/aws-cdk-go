@@ -15,13 +15,13 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	AppConfigs: []interface{}{
+//   	AppConfigs: &[]interface{}{
 //   		&AppConfigProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	DataSources: []interface{}{
+//   	DataSources: &[]interface{}{
 //   		&DataSourceProperty{
 //   			DataSourceArn: jsii.String("dataSourceArn"),
 //
@@ -36,7 +36,7 @@ import (
 //   		IamRoleForIdentityCenterApplicationArn: jsii.String("iamRoleForIdentityCenterApplicationArn"),
 //   	},
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

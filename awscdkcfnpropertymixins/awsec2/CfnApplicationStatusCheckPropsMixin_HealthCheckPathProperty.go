@@ -7,7 +7,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   healthCheckPathProperty := &HealthCheckPathProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&HealthCheckPathDestinationProperty{
 //   			SecurityGroupId: jsii.String("securityGroupId"),
 //   			SubnetId: jsii.String("subnetId"),

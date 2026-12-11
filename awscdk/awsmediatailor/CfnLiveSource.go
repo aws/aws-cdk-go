@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLiveSource := awscdk.Aws_mediatailor.NewCfnLiveSource(this, jsii.String("MyCfnLiveSource"), &CfnLiveSourceProps{
-//   	HttpPackageConfigurations: []interface{}{
+//   	HttpPackageConfigurations: &[]interface{}{
 //   		&HttpPackageConfigurationProperty{
 //   			Path: jsii.String("path"),
 //   			SourceGroup: jsii.String("sourceGroup"),
@@ -30,7 +30,7 @@ import (
 //   	SourceLocationName: jsii.String("sourceLocationName"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

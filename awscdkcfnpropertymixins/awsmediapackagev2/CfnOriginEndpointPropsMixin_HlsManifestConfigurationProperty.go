@@ -17,7 +17,7 @@ package awsmediapackagev2
 //   		ManifestFilter: jsii.String("manifestFilter"),
 //   		Multiview: &MultiviewFilterConfigurationProperty{
 //   			Layout: jsii.String("layout"),
-//   			Sources: []*string{
+//   			Sources: &[]*string{
 //   				jsii.String("sources"),
 //   			},
 //   		},

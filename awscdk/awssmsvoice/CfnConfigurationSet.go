@@ -27,11 +27,11 @@ import (
 //   cfnConfigurationSet := awscdk.Aws_smsvoice.NewCfnConfigurationSet(this, jsii.String("MyCfnConfigurationSet"), &CfnConfigurationSetProps{
 //   	ConfigurationSetName: jsii.String("configurationSetName"),
 //   	DefaultSenderId: jsii.String("defaultSenderId"),
-//   	EventDestinations: []interface{}{
+//   	EventDestinations: &[]interface{}{
 //   		&EventDestinationProperty{
 //   			Enabled: jsii.Boolean(false),
 //   			EventDestinationName: jsii.String("eventDestinationName"),
-//   			MatchingEventTypes: []*string{
+//   			MatchingEventTypes: &[]*string{
 //   				jsii.String("matchingEventTypes"),
 //   			},
 //
@@ -51,7 +51,7 @@ import (
 //   	},
 //   	MessageFeedbackEnabled: jsii.Boolean(false),
 //   	ProtectConfigurationId: jsii.String("protectConfigurationId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

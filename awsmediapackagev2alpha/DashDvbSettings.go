@@ -9,7 +9,7 @@ package awsmediapackagev2alpha
 //   import mediapackagev2_alpha "github.com/aws/aws-cdk-go/awsmediapackagev2alpha"
 //
 //   dashDvbSettings := &DashDvbSettings{
-//   	ErrorMetrics: []DashDvbMetricsReporting{
+//   	ErrorMetrics: &[]DashDvbMetricsReporting{
 //   		&DashDvbMetricsReporting{
 //   			ReportingUrl: jsii.String("reportingUrl"),
 //

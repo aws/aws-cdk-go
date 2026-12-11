@@ -9,32 +9,32 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   ebsVolumeDetails := &EbsVolumeDetails{
-//   	ScannedVolumeDetails: []EbsVolumeDetailsItem{
+//   	ScannedVolumeDetails: &[]EbsVolumeDetailsItem{
 //   		&EbsVolumeDetailsItem{
-//   			DeviceName: []*string{
+//   			DeviceName: &[]*string{
 //   				jsii.String("deviceName"),
 //   			},
-//   			EncryptionType: []*string{
+//   			EncryptionType: &[]*string{
 //   				jsii.String("encryptionType"),
 //   			},
-//   			KmsKeyArn: []*string{
+//   			KmsKeyArn: &[]*string{
 //   				jsii.String("kmsKeyArn"),
 //   			},
-//   			SnapshotArn: []*string{
+//   			SnapshotArn: &[]*string{
 //   				jsii.String("snapshotArn"),
 //   			},
-//   			VolumeArn: []*string{
+//   			VolumeArn: &[]*string{
 //   				jsii.String("volumeArn"),
 //   			},
-//   			VolumeSizeInGb: []*string{
+//   			VolumeSizeInGb: &[]*string{
 //   				jsii.String("volumeSizeInGb"),
 //   			},
-//   			VolumeType: []*string{
+//   			VolumeType: &[]*string{
 //   				jsii.String("volumeType"),
 //   			},
 //   		},
 //   	},
-//   	SkippedVolumeDetails: []*string{
+//   	SkippedVolumeDetails: &[]*string{
 //   		jsii.String("skippedVolumeDetails"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pluginVisualOptionsProperty := &PluginVisualOptionsProperty{
-//   	VisualProperties: []interface{}{
+//   	VisualProperties: &[]interface{}{
 //   		&PluginVisualPropertyProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

@@ -38,13 +38,13 @@ import (
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	InstructionsDocuments: []interface{}{
+//   	InstructionsDocuments: &[]interface{}{
 //   		&S3LocationProperty{
 //   			BucketName: jsii.String("bucketName"),
 //   			Key: jsii.String("key"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

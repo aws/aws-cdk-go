@@ -9,21 +9,21 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnApprovalPolicyProps := &CfnApprovalPolicyProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ApplicableTo: &ApplicableToProperty{
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		GroupArns: []*string{
+//   		GroupArns: &[]*string{
 //   			jsii.String("groupArns"),
 //   		},
 //   	},
-//   	ApprovalGroups: []*string{
+//   	ApprovalGroups: &[]*string{
 //   		jsii.String("approvalGroups"),
 //   	},
-//   	AssetTypes: []*string{
+//   	AssetTypes: &[]*string{
 //   		jsii.String("assetTypes"),
 //   	},
 //   	Name: jsii.String("name"),

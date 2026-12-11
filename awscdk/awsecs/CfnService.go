@@ -53,7 +53,7 @@ import (
 //   service := ecs.NewFargateService(this, jsii.String("Service"), &FargateServiceProps{
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: miCapacityProvider.CapacityProviderName,
 //   			Weight: jsii.Number(1),

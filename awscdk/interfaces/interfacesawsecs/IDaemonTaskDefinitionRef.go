@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DaemonTaskDefinition.
-// Experimental.
 type IDaemonTaskDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DaemonTaskDefinition resource.
-	// Experimental.
 	DaemonTaskDefinitionRef() *DaemonTaskDefinitionReference
 }
 

@@ -15,11 +15,11 @@ import (
 //   	ResiliencyGroupName: jsii.String("resiliencyGroupName"),
 //
 //   	// the properties below are optional
-//   	ConnectionArns: []interface{}{
+//   	ConnectionArns: &[]interface{}{
 //   		jsii.String("connectionArns"),
 //   	},
 //   	IntendedResiliencyModel: jsii.String("intendedResiliencyModel"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

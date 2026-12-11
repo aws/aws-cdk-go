@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   mediaLiveChannelAlertProps := &MediaLiveChannelAlertProps{
-//   	AlarmId: []*string{
+//   	AlarmId: &[]*string{
 //   		jsii.String("alarmId"),
 //   	},
-//   	AlarmState: []*string{
+//   	AlarmState: &[]*string{
 //   		jsii.String("alarmState"),
 //   	},
-//   	AlertType: []*string{
+//   	AlertType: &[]*string{
 //   		jsii.String("alertType"),
 //   	},
-//   	ChannelArn: []*string{
+//   	ChannelArn: &[]*string{
 //   		jsii.String("channelArn"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	Pipeline: []*string{
+//   	Pipeline: &[]*string{
 //   		jsii.String("pipeline"),
 //   	},
 //   }

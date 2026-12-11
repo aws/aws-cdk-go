@@ -9,31 +9,31 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   oldPolicy := &OldPolicy{
-//   	AllowUsersToChangePassword: []*string{
+//   	AllowUsersToChangePassword: &[]*string{
 //   		jsii.String("allowUsersToChangePassword"),
 //   	},
-//   	HardExpiry: []*string{
+//   	HardExpiry: &[]*string{
 //   		jsii.String("hardExpiry"),
 //   	},
-//   	MaxPasswordAge: []*string{
+//   	MaxPasswordAge: &[]*string{
 //   		jsii.String("maxPasswordAge"),
 //   	},
-//   	MinimumPasswordLength: []*string{
+//   	MinimumPasswordLength: &[]*string{
 //   		jsii.String("minimumPasswordLength"),
 //   	},
-//   	PasswordReusePrevention: []*string{
+//   	PasswordReusePrevention: &[]*string{
 //   		jsii.String("passwordReusePrevention"),
 //   	},
-//   	RequireLowercaseCharacters: []*string{
+//   	RequireLowercaseCharacters: &[]*string{
 //   		jsii.String("requireLowercaseCharacters"),
 //   	},
-//   	RequireNumbers: []*string{
+//   	RequireNumbers: &[]*string{
 //   		jsii.String("requireNumbers"),
 //   	},
-//   	RequireSymbols: []*string{
+//   	RequireSymbols: &[]*string{
 //   		jsii.String("requireSymbols"),
 //   	},
-//   	RequireUppercaseCharacters: []*string{
+//   	RequireUppercaseCharacters: &[]*string{
 //   		jsii.String("requireUppercaseCharacters"),
 //   	},
 //   }

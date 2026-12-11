@@ -80,7 +80,7 @@ package awsdatabrew
 //   	RightColumns: jsii.String("rightColumns"),
 //   	SampleSize: jsii.String("sampleSize"),
 //   	SampleType: jsii.String("sampleType"),
-//   	SecondaryInputs: []interface{}{
+//   	SecondaryInputs: &[]interface{}{
 //   		&SecondaryInputProperty{
 //   			DataCatalogInputDefinition: &DataCatalogInputDefinitionProperty{
 //   				CatalogId: jsii.String("catalogId"),
@@ -102,10 +102,10 @@ package awsdatabrew
 //   		},
 //   	},
 //   	SecondInput: jsii.String("secondInput"),
-//   	SheetIndexes: []interface{}{
+//   	SheetIndexes: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	SheetNames: []*string{
+//   	SheetNames: &[]*string{
 //   		jsii.String("sheetNames"),
 //   	},
 //   	SourceColumn: jsii.String("sourceColumn"),

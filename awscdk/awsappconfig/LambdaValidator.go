@@ -17,7 +17,7 @@ import (
 //   appconfig.NewHostedConfiguration(this, jsii.String("MyHostedConfiguration"), &HostedConfigurationProps{
 //   	Application: Application,
 //   	Content: appconfig.ConfigurationContent_FromInlineText(jsii.String("This is my configuration content.")),
-//   	Validators: []IValidator{
+//   	Validators: &[]IValidator{
 //   		appconfig.JsonSchemaValidator_FromFile(jsii.String("schema.json")),
 //   		appconfig.LambdaValidator_FromFunction(fn),
 //   	},
@@ -69,8 +69,7 @@ func NewLambdaValidator_Override(l LambdaValidator) {
 
 // Defines an AWS Lambda validator from a Lambda function.
 //
-// This will call
-// `addPermission` to your function to grant AWS AppConfig permissions.
+// The configuration that uses the validator lets AWS AppConfig invoke the function.
 func LambdaValidator_FromFunction(func_ awslambda.Function) LambdaValidator {
 	_init_.Initialize()
 

@@ -11,7 +11,7 @@ package awsconnect
 //   primaryAttributeValueProperty := &PrimaryAttributeValueProperty{
 //   	AccessType: jsii.String("accessType"),
 //   	AttributeName: jsii.String("attributeName"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

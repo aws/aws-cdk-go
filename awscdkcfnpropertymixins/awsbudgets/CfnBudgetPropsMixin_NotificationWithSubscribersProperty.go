@@ -17,7 +17,7 @@ package awsbudgets
 //   		Threshold: jsii.Number(123),
 //   		ThresholdType: jsii.String("thresholdType"),
 //   	},
-//   	Subscribers: []interface{}{
+//   	Subscribers: &[]interface{}{
 //   		&SubscriberProperty{
 //   			Address: jsii.String("address"),
 //   			SubscriptionType: jsii.String("subscriptionType"),

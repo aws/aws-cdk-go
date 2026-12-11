@@ -17,13 +17,13 @@ import (
 //   	DbClusterIdentifier: jsii.String("dbClusterIdentifier"),
 //
 //   	// the properties below are optional
-//   	ExcludedMembers: []*string{
+//   	ExcludedMembers: &[]*string{
 //   		jsii.String("excludedMembers"),
 //   	},
-//   	StaticMembers: []*string{
+//   	StaticMembers: &[]*string{
 //   		jsii.String("staticMembers"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,7 +11,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   configurationProperty := &ConfigurationProperty{
-//   	ExcludedTimeRanges: []interface{}{
+//   	ExcludedTimeRanges: &[]interface{}{
 //   		&RangeProperty{
 //   			EndTime: jsii.String("endTime"),
 //   			StartTime: jsii.String("startTime"),

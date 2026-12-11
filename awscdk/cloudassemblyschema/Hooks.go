@@ -9,16 +9,16 @@ package cloudassemblyschema
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   hooks := &Hooks{
-//   	PostDeploy: []*string{
+//   	PostDeploy: &[]*string{
 //   		jsii.String("postDeploy"),
 //   	},
-//   	PostDestroy: []*string{
+//   	PostDestroy: &[]*string{
 //   		jsii.String("postDestroy"),
 //   	},
-//   	PreDeploy: []*string{
+//   	PreDeploy: &[]*string{
 //   		jsii.String("preDeploy"),
 //   	},
-//   	PreDestroy: []*string{
+//   	PreDestroy: &[]*string{
 //   		jsii.String("preDestroy"),
 //   	},
 //   }

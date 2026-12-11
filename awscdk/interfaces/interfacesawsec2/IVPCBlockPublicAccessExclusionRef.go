@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCBlockPublicAccessExclusion.
-// Experimental.
 type IVPCBlockPublicAccessExclusionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCBlockPublicAccessExclusion resource.
-	// Experimental.
 	VpcBlockPublicAccessExclusionRef() *VPCBlockPublicAccessExclusionReference
 }
 

@@ -17,7 +17,7 @@ import (
 //   	Path: jsii.String("path"),
 //   	PrivateKey: jsii.String("privateKey"),
 //   	ServerCertificateName: jsii.String("serverCertificateName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

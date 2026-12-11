@@ -9,25 +9,25 @@ package previewawscloudwatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   state := &State{
-//   	ActionsSuppressedBy: []*string{
+//   	ActionsSuppressedBy: &[]*string{
 //   		jsii.String("actionsSuppressedBy"),
 //   	},
-//   	ActionsSuppressedReason: []*string{
+//   	ActionsSuppressedReason: &[]*string{
 //   		jsii.String("actionsSuppressedReason"),
 //   	},
-//   	EvaluationState: []*string{
+//   	EvaluationState: &[]*string{
 //   		jsii.String("evaluationState"),
 //   	},
-//   	Reason: []*string{
+//   	Reason: &[]*string{
 //   		jsii.String("reason"),
 //   	},
-//   	ReasonData: []*string{
+//   	ReasonData: &[]*string{
 //   		jsii.String("reasonData"),
 //   	},
-//   	Timestamp: []*string{
+//   	Timestamp: &[]*string{
 //   		jsii.String("timestamp"),
 //   	},
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

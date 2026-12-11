@@ -12,13 +12,13 @@ package awssagemaker
 //
 //   codeEditorAppImageConfigProperty := &CodeEditorAppImageConfigProperty{
 //   	ContainerConfig: &ContainerConfigProperty{
-//   		ContainerArguments: []*string{
+//   		ContainerArguments: &[]*string{
 //   			jsii.String("containerArguments"),
 //   		},
-//   		ContainerEntrypoint: []*string{
+//   		ContainerEntrypoint: &[]*string{
 //   			jsii.String("containerEntrypoint"),
 //   		},
-//   		ContainerEnvironmentVariables: []interface{}{
+//   		ContainerEnvironmentVariables: &[]interface{}{
 //   			&CustomImageContainerEnvironmentVariableProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

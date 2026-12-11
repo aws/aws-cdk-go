@@ -9,13 +9,13 @@ package previewawsbatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   uLimit := &ULimit{
-//   	HardLimit: []*string{
+//   	HardLimit: &[]*string{
 //   		jsii.String("hardLimit"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	SoftLimit: []*string{
+//   	SoftLimit: &[]*string{
 //   		jsii.String("softLimit"),
 //   	},
 //   }

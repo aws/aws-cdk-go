@@ -9,19 +9,19 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   createFleetResponse := &CreateFleetResponse{
-//   	ErrorSet: []*string{
+//   	ErrorSet: &[]*string{
 //   		jsii.String("errorSet"),
 //   	},
-//   	FleetId: []*string{
+//   	FleetId: &[]*string{
 //   		jsii.String("fleetId"),
 //   	},
-//   	FleetInstanceSet: []*string{
+//   	FleetInstanceSet: &[]*string{
 //   		jsii.String("fleetInstanceSet"),
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
-//   	Xmlns: []*string{
+//   	Xmlns: &[]*string{
 //   		jsii.String("xmlns"),
 //   	},
 //   }

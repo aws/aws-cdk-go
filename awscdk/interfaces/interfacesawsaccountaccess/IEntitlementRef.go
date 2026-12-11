@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Entitlement.
-// Experimental.
 type IEntitlementRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Entitlement resource.
-	// Experimental.
 	EntitlementRef() *EntitlementReference
 }
 

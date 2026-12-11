@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   icebergSchemaProperty := &IcebergSchemaProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&IcebergStructFieldProperty{
 //   			Doc: jsii.String("doc"),
 //   			Id: jsii.Number(123),
@@ -18,7 +18,7 @@ package awsglue
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	IdentifierFieldIds: []interface{}{
+//   	IdentifierFieldIds: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	SchemaId: jsii.Number(123),

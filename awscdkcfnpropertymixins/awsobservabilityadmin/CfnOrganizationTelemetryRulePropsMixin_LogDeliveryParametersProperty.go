@@ -9,7 +9,7 @@ package awsobservabilityadmin
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   logDeliveryParametersProperty := &LogDeliveryParametersProperty{
-//   	LogTypes: []*string{
+//   	LogTypes: &[]*string{
 //   		jsii.String("logTypes"),
 //   	},
 //   }

@@ -68,6 +68,14 @@ func init() {
 		reflect.TypeOf((*CfnSchedulePropsMixin_EventBridgeParametersProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_scheduler.CfnSchedulePropsMixin.EventBridgePutEventsV2ParametersProperty",
+		reflect.TypeOf((*CfnSchedulePropsMixin_EventBridgePutEventsV2ParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_scheduler.CfnSchedulePropsMixin.EventBridgePutRawEventsParametersProperty",
+		reflect.TypeOf((*CfnSchedulePropsMixin_EventBridgePutRawEventsParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_scheduler.CfnSchedulePropsMixin.FlexibleTimeWindowProperty",
 		reflect.TypeOf((*CfnSchedulePropsMixin_FlexibleTimeWindowProperty)(nil)).Elem(),
 	)

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnvironmentEC2.
-// Experimental.
 type IEnvironmentEC2Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnvironmentEC2 resource.
-	// Experimental.
 	EnvironmentEc2Ref() *EnvironmentEC2Reference
 }
 

@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   customAuthenticationPropertiesProperty := &CustomAuthenticationPropertiesProperty{
-//   	AuthenticationParameters: []interface{}{
+//   	AuthenticationParameters: &[]interface{}{
 //   		&SecretConnectorPropertyProperty{
 //   			KeyOverride: jsii.String("keyOverride"),
 //   			Name: jsii.String("name"),

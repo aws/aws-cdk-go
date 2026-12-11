@@ -27,13 +27,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnNetworkSettingsPropsMixin := awscdkcfnpropertymixins.Aws_workspacesweb.NewCfnNetworkSettingsPropsMixin(&CfnNetworkSettingsMixinProps{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

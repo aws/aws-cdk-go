@@ -9,7 +9,7 @@ package awscloudfront
 //   		Origin: origins.NewOriginGroup(&OriginGroupProps{
 //   			PrimaryOrigin: origins.NewHttpOrigin(jsii.String("<AWS Elemental MediaPackageV2 origin 1>")),
 //   			FallbackOrigin: origins.NewHttpOrigin(jsii.String("<AWS Elemental MediaPackageV2 origin 2>")),
-//   			FallbackStatusCodes: []*f64{
+//   			FallbackStatusCodes: &[]*f64{
 //   				jsii.Number(404),
 //   			},
 //   			SelectionCriteria: cloudfront.OriginSelectionCriteria_MEDIA_QUALITY_BASED,

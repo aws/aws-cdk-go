@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   memoryConfigurationProperty := &MemoryConfigurationProperty{
-//   	EnabledMemoryTypes: []*string{
+//   	EnabledMemoryTypes: &[]*string{
 //   		jsii.String("enabledMemoryTypes"),
 //   	},
 //   	SessionSummaryConfiguration: &SessionSummaryConfigurationProperty{

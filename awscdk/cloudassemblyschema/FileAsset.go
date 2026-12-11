@@ -13,20 +13,20 @@ package cloudassemblyschema
 //   fileAsset := &FileAsset{
 //   	Destinations: map[string]FileDestination{
 //   		"destinationsKey": &FileDestination{
-//   			"bucketName": jsii.String("bucketName"),
-//   			"objectKey": jsii.String("objectKey"),
+//   			BucketName: jsii.String("bucketName"),
+//   			ObjectKey: jsii.String("objectKey"),
 //
 //   			// the properties below are optional
-//   			"assumeRoleAdditionalOptions": map[string]interface{}{
+//   			AssumeRoleAdditionalOptions: map[string]interface{}{
 //   				"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
 //   			},
-//   			"assumeRoleArn": jsii.String("assumeRoleArn"),
-//   			"assumeRoleExternalId": jsii.String("assumeRoleExternalId"),
-//   			"region": jsii.String("region"),
+//   			AssumeRoleArn: jsii.String("assumeRoleArn"),
+//   			AssumeRoleExternalId: jsii.String("assumeRoleExternalId"),
+//   			Region: jsii.String("region"),
 //   		},
 //   	},
 //   	Source: &FileSource{
-//   		Executable: []*string{
+//   		Executable: &[]*string{
 //   			jsii.String("executable"),
 //   		},
 //   		Packaging: awscdk.Cloud_assembly_schema.FileAssetPackaging_FILE,

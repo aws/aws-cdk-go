@@ -13,7 +13,7 @@ package awsssm
 //   patchSourceProperty := &PatchSourceProperty{
 //   	Configuration: jsii.String("configuration"),
 //   	Name: jsii.String("name"),
-//   	Products: []*string{
+//   	Products: &[]*string{
 //   		jsii.String("products"),
 //   	},
 //   }

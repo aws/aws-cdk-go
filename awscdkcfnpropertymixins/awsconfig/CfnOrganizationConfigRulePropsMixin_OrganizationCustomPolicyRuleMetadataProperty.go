@@ -11,18 +11,18 @@ package awsconfig
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   organizationCustomPolicyRuleMetadataProperty := &OrganizationCustomPolicyRuleMetadataProperty{
-//   	DebugLogDeliveryAccounts: []*string{
+//   	DebugLogDeliveryAccounts: &[]*string{
 //   		jsii.String("debugLogDeliveryAccounts"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	InputParameters: jsii.String("inputParameters"),
 //   	MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
-//   	OrganizationConfigRuleTriggerTypes: []*string{
+//   	OrganizationConfigRuleTriggerTypes: &[]*string{
 //   		jsii.String("organizationConfigRuleTriggerTypes"),
 //   	},
 //   	PolicyText: jsii.String("policyText"),
 //   	ResourceIdScope: jsii.String("resourceIdScope"),
-//   	ResourceTypesScope: []*string{
+//   	ResourceTypesScope: &[]*string{
 //   		jsii.String("resourceTypesScope"),
 //   	},
 //   	Runtime: jsii.String("runtime"),

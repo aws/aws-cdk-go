@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApiMapping.
-// Experimental.
 type IApiMappingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApiMapping resource.
-	// Experimental.
 	ApiMappingRef() *ApiMappingReference
 }
 

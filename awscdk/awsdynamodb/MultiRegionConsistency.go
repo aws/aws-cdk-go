@@ -20,7 +20,7 @@ package awsdynamodb
 //   		Type: dynamodb.AttributeType_STRING,
 //   	},
 //   	MultiRegionConsistency: dynamodb.MultiRegionConsistency_STRONG,
-//   	Replicas: []ReplicaTableProps{
+//   	Replicas: &[]ReplicaTableProps{
 //   		&ReplicaTableProps{
 //   			Region: jsii.String("us-east-1"),
 //   		},

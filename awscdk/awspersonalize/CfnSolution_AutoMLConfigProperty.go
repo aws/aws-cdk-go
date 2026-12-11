@@ -10,7 +10,7 @@ package awspersonalize
 //
 //   autoMLConfigProperty := &AutoMLConfigProperty{
 //   	MetricName: jsii.String("metricName"),
-//   	RecipeList: []*string{
+//   	RecipeList: &[]*string{
 //   		jsii.String("recipeList"),
 //   	},
 //   }

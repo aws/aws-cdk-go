@@ -9,7 +9,7 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   remoteNodeNetwork := &RemoteNodeNetwork{
-//   	Cidrs: []*string{
+//   	Cidrs: &[]*string{
 //   		jsii.String("cidrs"),
 //   	},
 //   }

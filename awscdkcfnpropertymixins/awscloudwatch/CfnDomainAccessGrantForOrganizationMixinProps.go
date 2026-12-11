@@ -16,7 +16,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	Permission: jsii.String("permission"),
 //   	Principal: &OrganizationAccessGrantPrincipalProperty{
-//   		PrincipalAttributes: []interface{}{
+//   		PrincipalAttributes: &[]interface{}{
 //   			&PrincipalAttributeProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -25,7 +25,7 @@ import (
 //   		PrincipalId: jsii.String("principalId"),
 //   		PrincipalType: jsii.String("principalType"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -21,7 +21,7 @@ import (
 //   awscdk.NewSchedule(this, jsii.String("Schedule"), &ScheduleProps{
 //   	Schedule: awscdk.ScheduleExpression_Rate(awscdk.Duration_Minutes(jsii.Number(60))),
 //   	Target: targets.NewSageMakerStartPipelineExecution(pipeline, &SageMakerStartPipelineExecutionProps{
-//   		PipelineParameterList: []SageMakerPipelineParameter{
+//   		PipelineParameterList: &[]SageMakerPipelineParameter{
 //   			&SageMakerPipelineParameter{
 //   				Name: jsii.String("parameter-name"),
 //   				Value: jsii.String("parameter-value"),

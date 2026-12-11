@@ -14,7 +14,7 @@ import (
 //   dashboard.AddWidgets(cloudwatch.NewTableWidget(&TableWidgetProps{
 //   	// ...
 //
-//   	Thresholds: []TableThreshold{
+//   	Thresholds: &[]TableThreshold{
 //   		cloudwatch.TableThreshold_Above(jsii.Number(1000), cloudwatch.Color_RED()),
 //   		cloudwatch.TableThreshold_Between(jsii.Number(500), jsii.Number(1000), cloudwatch.Color_ORANGE()),
 //   		cloudwatch.TableThreshold_Below(jsii.Number(500), cloudwatch.Color_GREEN()),

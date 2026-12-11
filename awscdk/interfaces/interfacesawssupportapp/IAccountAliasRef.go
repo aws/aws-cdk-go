@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccountAlias.
-// Experimental.
 type IAccountAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccountAlias resource.
-	// Experimental.
 	AccountAliasRef() *AccountAliasReference
 }
 

@@ -14,6 +14,9 @@ package awsdatazone
 //   		GroupIdentifier: jsii.String("groupIdentifier"),
 //   		UserIdentifier: jsii.String("userIdentifier"),
 //   	},
+//
+//   	// the properties below are optional
+//   	UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-project-projectmembershipassignment.html
@@ -26,5 +29,8 @@ type CfnProject_ProjectMembershipAssignmentProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-project-projectmembershipassignment.html#cfn-datazone-project-projectmembershipassignment-member
 	//
 	Member interface{} `field:"required" json:"member" yaml:"member"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-project-projectmembershipassignment.html#cfn-datazone-project-projectmembershipassignment-usercreateddesignationid
+	//
+	UserCreatedDesignationId *string `field:"optional" json:"userCreatedDesignationId" yaml:"userCreatedDesignationId"`
 }
 

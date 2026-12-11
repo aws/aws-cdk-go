@@ -6,7 +6,7 @@ package awsapigateway
 // Example:
 //   api := apigateway.NewRestApi(this, jsii.String("api"), &RestApiProps{
 //   	EndpointConfiguration: &EndpointConfiguration{
-//   		Types: []EndpointType{
+//   		Types: &[]EndpointType{
 //   			apigateway.EndpointType_REGIONAL,
 //   		},
 //   		IpAddressType: apigateway.IpAddressType_DUAL_STACK,

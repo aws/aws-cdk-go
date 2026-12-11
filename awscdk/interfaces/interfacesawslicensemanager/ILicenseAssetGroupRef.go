@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LicenseAssetGroup.
-// Experimental.
 type ILicenseAssetGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LicenseAssetGroup resource.
-	// Experimental.
 	LicenseAssetGroupRef() *LicenseAssetGroupReference
 }
 

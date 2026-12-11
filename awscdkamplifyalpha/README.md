@@ -140,7 +140,7 @@ var dev Branch
 domain := amplifyApp.AddDomain(jsii.String("example.com"), &DomainOptions{
 	EnableAutoSubdomain: jsii.Boolean(true),
 	 // in case subdomains should be auto registered for branches
-	AutoSubdomainCreationPatterns: []*string{
+	AutoSubdomainCreationPatterns: &[]*string{
 		jsii.String("*"),
 		jsii.String("pr*"),
 	},
@@ -216,7 +216,7 @@ amplifyApp := amplify.NewApp(this, jsii.String("MyApp"), &AppProps{
 	}),
 	AutoBranchCreation: &AutoBranchCreation{
 		 // Automatically connect branches that match a pattern set
-		Patterns: []*string{
+		Patterns: &[]*string{
 			jsii.String("feature/*"),
 			jsii.String("test/*"),
 		},
@@ -236,7 +236,7 @@ amplifyApp := amplify.NewApp(this, jsii.String("App"), &AppProps{
 		Repository: jsii.String("<repo>"),
 		OauthToken: awscdk.SecretValue_SecretsManager(jsii.String("my-github-token")),
 	}),
-	CustomResponseHeaders: []CustomResponseHeader{
+	CustomResponseHeaders: &[]CustomResponseHeader{
 		&CustomResponseHeader{
 			Pattern: jsii.String("*.json"),
 			Headers: map[string]*string{
@@ -305,7 +305,7 @@ amplifyApp := amplify.NewApp(this, jsii.String("App"), &AppProps{
 			},
 		},
 	}),
-	CustomResponseHeaders: []CustomResponseHeader{
+	CustomResponseHeaders: &[]CustomResponseHeader{
 		&CustomResponseHeader{
 			AppRoot: jsii.String("frontend"),
 			Pattern: jsii.String("*.json"),

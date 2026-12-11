@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   remoteAccountDetails := &RemoteAccountDetails{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Affiliated: []*string{
+//   	Affiliated: &[]*string{
 //   		jsii.String("affiliated"),
 //   	},
 //   }

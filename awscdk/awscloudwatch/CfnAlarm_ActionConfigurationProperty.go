@@ -11,10 +11,10 @@ package awscloudwatch
 //   		Enabled: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		ExcludedTagKeys: []*string{
+//   		ExcludedTagKeys: &[]*string{
 //   			jsii.String("excludedTagKeys"),
 //   		},
-//   		IncludedTagKeys: []*string{
+//   		IncludedTagKeys: &[]*string{
 //   			jsii.String("includedTagKeys"),
 //   		},
 //   	},

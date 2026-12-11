@@ -18,7 +18,7 @@ package awsfis
 //   	Parameters: map[string]*string{
 //   		"parametersKey": jsii.String("parameters"),
 //   	},
-//   	StartAfter: []*string{
+//   	StartAfter: &[]*string{
 //   		jsii.String("startAfter"),
 //   	},
 //   	Targets: map[string]*string{

@@ -12,24 +12,24 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   calendarStateChangeProps := &CalendarStateChangeProps{
-//   	AtTime: []*string{
+//   	AtTime: &[]*string{
 //   		jsii.String("atTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	NextTransitionTime: []*string{
+//   	NextTransitionTime: &[]*string{
 //   		jsii.String("nextTransitionTime"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
 //   }

@@ -8,7 +8,7 @@ package awsinspectorv2
 //
 //   azureProviderConfigurationProperty := &AzureProviderConfigurationProperty{
 //   	AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   	AzureRegions: []*string{
+//   	AzureRegions: &[]*string{
 //   		jsii.String("azureRegions"),
 //   	},
 //   	ScopeConfiguration: &AzureScopeConfigurationMapProperty{
@@ -16,7 +16,7 @@ package awsinspectorv2
 //   			ScopeType: jsii.String("scopeType"),
 //
 //   			// the properties below are optional
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   			State: jsii.String("state"),
@@ -26,7 +26,7 @@ package awsinspectorv2
 //   			ScopeType: jsii.String("scopeType"),
 //
 //   			// the properties below are optional
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   			State: jsii.String("state"),
@@ -36,7 +36,7 @@ package awsinspectorv2
 //   			ScopeType: jsii.String("scopeType"),
 //
 //   			// the properties below are optional
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   			State: jsii.String("state"),

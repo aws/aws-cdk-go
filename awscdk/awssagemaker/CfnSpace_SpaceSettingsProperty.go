@@ -24,7 +24,7 @@ package awssagemaker
 //   			TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   		},
 //   	},
-//   	CustomFileSystems: []interface{}{
+//   	CustomFileSystems: &[]interface{}{
 //   		&CustomFileSystemProperty{
 //   			EfsFileSystem: &EFSFileSystemProperty{
 //   				FileSystemId: jsii.String("fileSystemId"),
@@ -43,7 +43,7 @@ package awssagemaker
 //   				IdleTimeoutInMinutes: jsii.Number(123),
 //   			},
 //   		},
-//   		CodeRepositories: []interface{}{
+//   		CodeRepositories: &[]interface{}{
 //   			&CodeRepositoryProperty{
 //   				RepositoryUrl: jsii.String("repositoryUrl"),
 //   			},
@@ -64,12 +64,12 @@ package awssagemaker
 //   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   			TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   		},
-//   		LifecycleConfigArns: []*string{
+//   		LifecycleConfigArns: &[]*string{
 //   			jsii.String("lifecycleConfigArns"),
 //   		},
 //   	},
 //   	KernelGatewayAppSettings: &KernelGatewayAppSettingsProperty{
-//   		CustomImages: []interface{}{
+//   		CustomImages: &[]interface{}{
 //   			&CustomImageProperty{
 //   				AppImageConfigName: jsii.String("appImageConfigName"),
 //   				ImageName: jsii.String("imageName"),
@@ -85,7 +85,7 @@ package awssagemaker
 //   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   			TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   		},
-//   		LifecycleConfigArns: []*string{
+//   		LifecycleConfigArns: &[]*string{
 //   			jsii.String("lifecycleConfigArns"),
 //   		},
 //   	},

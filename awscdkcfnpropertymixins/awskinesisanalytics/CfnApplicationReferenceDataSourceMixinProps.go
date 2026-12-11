@@ -12,7 +12,7 @@ package awskinesisanalytics
 //   	ApplicationName: jsii.String("applicationName"),
 //   	ReferenceDataSource: &ReferenceDataSourceProperty{
 //   		ReferenceSchema: &ReferenceSchemaProperty{
-//   			RecordColumns: []interface{}{
+//   			RecordColumns: &[]interface{}{
 //   				&RecordColumnProperty{
 //   					Mapping: jsii.String("mapping"),
 //   					Name: jsii.String("name"),

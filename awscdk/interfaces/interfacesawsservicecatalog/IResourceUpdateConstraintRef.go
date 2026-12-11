@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourceUpdateConstraint.
-// Experimental.
 type IResourceUpdateConstraintRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourceUpdateConstraint resource.
-	// Experimental.
 	ResourceUpdateConstraintRef() *ResourceUpdateConstraintReference
 }
 

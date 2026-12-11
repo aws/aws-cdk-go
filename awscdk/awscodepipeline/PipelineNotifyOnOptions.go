@@ -13,7 +13,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pipelineNotifyOnOptions := &PipelineNotifyOnOptions{
-//   	Events: []PipelineNotificationEvents{
+//   	Events: &[]PipelineNotificationEvents{
 //   		awscdk.Aws_codepipeline.PipelineNotificationEvents_PIPELINE_EXECUTION_FAILED,
 //   	},
 //

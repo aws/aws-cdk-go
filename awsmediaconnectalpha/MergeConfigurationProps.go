@@ -18,7 +18,7 @@ import (
 //   mergeConfigurationProps := &MergeConfigurationProps{
 //   	MergeRecoveryWindow: cdk.Duration_Minutes(jsii.Number(30)),
 //   	NetworkInterface: routerNetworkInterface,
-//   	Protocols: []RouterInputProtocol{
+//   	Protocols: &[]RouterInputProtocol{
 //   		routerInputProtocol,
 //   	},
 //

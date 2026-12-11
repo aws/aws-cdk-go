@@ -71,14 +71,14 @@ A resource policy is automatically created when `addToResourcePolicy` is called 
 ```go
 logGroup := logs.NewLogGroup(this, jsii.String("LogGroup"))
 logGroup.addToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("logs:CreateLogStream"),
 		jsii.String("logs:PutLogEvents"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewServicePrincipal(jsii.String("es.amazonaws.com")),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		logGroup.logGroupArn,
 	},
 }))
@@ -253,7 +253,6 @@ mf := logs.NewMetricFilter(this, jsii.String("MetricFilter"), &MetricFilterProps
 metric := mf.Metric()
 
 //you can use the metric to create a new alarm
-//you can use the metric to create a new alarm
 cloudwatch.NewAlarm(this, jsii.String("alarm from metric filter"), &AlarmProps{
 	Metric: Metric,
 	Threshold: jsii.Number(100),
@@ -427,19 +426,19 @@ Example:
 logs.NewQueryDefinition(this, jsii.String("QueryDefinition"), &QueryDefinitionProps{
 	QueryDefinitionName: jsii.String("MyQuery"),
 	QueryString: logs.NewQueryString(&QueryStringProps{
-		Fields: []*string{
+		Fields: &[]*string{
 			jsii.String("@timestamp"),
 			jsii.String("@message"),
 		},
-		ParseStatements: []*string{
+		ParseStatements: &[]*string{
 			jsii.String("@message \"[*] *\" as loggingType, loggingMessage"),
 			jsii.String("@message \"<*>: *\" as differentLoggingType, differentLoggingMessage"),
 		},
-		FilterStatements: []*string{
+		FilterStatements: &[]*string{
 			jsii.String("loggingType = \"ERROR\""),
 			jsii.String("loggingMessage = \"A very strange error occurred!\""),
 		},
-		StatsStatements: []*string{
+		StatsStatements: &[]*string{
 			jsii.String("count(loggingMessage) as loggingErrors"),
 			jsii.String("count(differentLoggingMessage) as differentLoggingErrors"),
 		},
@@ -484,7 +483,7 @@ deliveryStream := firehose.NewDeliveryStream(this, jsii.String("Delivery Stream"
 dataProtectionPolicy := logs.NewDataProtectionPolicy(&DataProtectionPolicyProps{
 	Name: jsii.String("data protection policy"),
 	Description: jsii.String("policy description"),
-	Identifiers: []DataIdentifier{
+	Identifiers: &[]DataIdentifier{
 		logs.DataIdentifier_DRIVERSLICENSE_US(),
 		 // managed data identifier
 		logs.NewDataIdentifier(jsii.String("EmailAddress")),
@@ -528,7 +527,7 @@ Example:
 
 ```go
 fieldIndexPolicy := logs.NewFieldIndexPolicy(&FieldIndexPolicyProps{
-	Fields: []*string{
+	Fields: &[]*string{
 		jsii.String("Operation"),
 		jsii.String("RequestId"),
 	},
@@ -536,7 +535,7 @@ fieldIndexPolicy := logs.NewFieldIndexPolicy(&FieldIndexPolicyProps{
 
 logs.NewLogGroup(this, jsii.String("LogGroup"), &LogGroupProps{
 	LogGroupName: jsii.String("cdkIntegLogGroup"),
-	FieldIndexPolicies: []FieldIndexPolicy{
+	FieldIndexPolicies: &[]FieldIndexPolicy{
 		fieldIndexPolicy,
 	},
 })
@@ -581,7 +580,7 @@ jsonParser := logs.NewParserProcessor(&ParserProcessorProps{
 addKeysProcessor := logs.NewJsonMutatorProcessor(&JsonMutatorProps{
 	Type: logs.JsonMutatorType_ADD_KEYS,
 	AddKeysOptions: &AddKeysProperty{
-		Entries: []AddKeyEntryProperty{
+		Entries: &[]AddKeyEntryProperty{
 			&AddKeyEntryProperty{
 				Key: jsii.String("metadata.transformed_in"),
 				Value: jsii.String("CloudWatchLogs"),
@@ -591,11 +590,10 @@ addKeysProcessor := logs.NewJsonMutatorProcessor(&JsonMutatorProps{
 })
 
 // Create a transformer with these processors
-// Create a transformer with these processors
 logs.NewTransformer(this, jsii.String("Transformer"), &TransformerProps{
 	TransformerName: jsii.String("MyTransformer"),
 	LogGroup: logGroup,
-	TransformerConfig: []IProcessor{
+	TransformerConfig: &[]IProcessor{
 		jsonParser,
 		addKeysProcessor,
 	},

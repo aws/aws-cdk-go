@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SigningConfiguration.
-// Experimental.
 type ISigningConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SigningConfiguration resource.
-	// Experimental.
 	SigningConfigurationRef() *SigningConfigurationReference
 }
 

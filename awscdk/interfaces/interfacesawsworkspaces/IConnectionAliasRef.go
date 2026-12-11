@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConnectionAlias.
-// Experimental.
 type IConnectionAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConnectionAlias resource.
-	// Experimental.
 	ConnectionAliasRef() *ConnectionAliasReference
 }
 

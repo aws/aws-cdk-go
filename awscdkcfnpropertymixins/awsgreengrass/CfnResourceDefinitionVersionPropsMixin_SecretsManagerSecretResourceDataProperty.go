@@ -13,7 +13,7 @@ package awsgreengrass
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   secretsManagerSecretResourceDataProperty := &SecretsManagerSecretResourceDataProperty{
-//   	AdditionalStagingLabelsToDownload: []*string{
+//   	AdditionalStagingLabelsToDownload: &[]*string{
 //   		jsii.String("additionalStagingLabelsToDownload"),
 //   	},
 //   	Arn: jsii.String("arn"),

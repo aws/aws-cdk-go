@@ -21,7 +21,7 @@ package awsecs
 //   })
 //
 //   service.AddLifecycleHook(ecs.NewDeploymentLifecycleLambdaTarget(lambdaHook, jsii.String("PreScaleHook"), &DeploymentLifecycleLambdaTargetProps{
-//   	LifecycleStages: []DeploymentLifecycleStage{
+//   	LifecycleStages: &[]DeploymentLifecycleStage{
 //   		ecs.DeploymentLifecycleStage_PRE_SCALE_UP,
 //   	},
 //   }))

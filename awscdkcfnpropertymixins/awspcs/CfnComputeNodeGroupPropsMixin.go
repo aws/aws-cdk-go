@@ -30,7 +30,7 @@ import (
 //   		Version: jsii.String("version"),
 //   	},
 //   	IamInstanceProfileArn: jsii.String("iamInstanceProfileArn"),
-//   	InstanceConfigs: []interface{}{
+//   	InstanceConfigs: &[]interface{}{
 //   		&InstanceConfigProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //   		},
@@ -40,9 +40,9 @@ import (
 //   	NodeLifecycleActions: &NodeLifecycleActionsProperty{
 //   		ScriptCachingPolicy: jsii.String("scriptCachingPolicy"),
 //   		Stages: &NodeLifecycleStagesProperty{
-//   			NodeBootstrapped: []interface{}{
+//   			NodeBootstrapped: &[]interface{}{
 //   				&NodeLifecycleScriptProperty{
-//   					Arguments: []*string{
+//   					Arguments: &[]*string{
 //   						jsii.String("arguments"),
 //   					},
 //   					ExecutionPolicy: jsii.String("executionPolicy"),
@@ -55,9 +55,9 @@ import (
 //   					},
 //   				},
 //   			},
-//   			NodeReady: []interface{}{
+//   			NodeReady: &[]interface{}{
 //   				&NodeLifecycleScriptProperty{
-//   					Arguments: []*string{
+//   					Arguments: &[]*string{
 //   						jsii.String("arguments"),
 //   					},
 //   					ExecutionPolicy: jsii.String("executionPolicy"),
@@ -77,17 +77,17 @@ import (
 //   		MaxInstanceCount: jsii.Number(123),
 //   		MinInstanceCount: jsii.Number(123),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SlurmConfiguration: &SlurmConfigurationProperty{
-//   		GresCustomSettings: []interface{}{
+//   		GresCustomSettings: &[]interface{}{
 //   			map[string]*string{
 //   				"gresCustomSettingsKey": jsii.String("gresCustomSettings"),
 //   			},
 //   		},
 //   		ScaleDownIdleTimeInSeconds: jsii.Number(123),
-//   		SlurmCustomSettings: []interface{}{
+//   		SlurmCustomSettings: &[]interface{}{
 //   			&SlurmCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),
@@ -98,7 +98,7 @@ import (
 //   		AllocationStrategy: jsii.String("allocationStrategy"),
 //   	},
 //   	SshKeyName: jsii.String("sshKeyName"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	Tags: map[string]*string{

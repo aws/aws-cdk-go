@@ -9,17 +9,17 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   enrollmentConfig := &EnrollmentConfig{
-//   	ExistingEnrollmentAction: []*string{
+//   	ExistingEnrollmentAction: &[]*string{
 //   		jsii.String("existingEnrollmentAction"),
 //   	},
 //   	FraudDetectionConfig: &FraudDetectionConfig{
-//   		FraudDetectionAction: []*string{
+//   		FraudDetectionAction: &[]*string{
 //   			jsii.String("fraudDetectionAction"),
 //   		},
-//   		FraudDetectionThreshold: []*string{
+//   		FraudDetectionThreshold: &[]*string{
 //   			jsii.String("fraudDetectionThreshold"),
 //   		},
-//   		WatchlistIds: []*string{
+//   		WatchlistIds: &[]*string{
 //   			jsii.String("watchlistIds"),
 //   		},
 //   	},

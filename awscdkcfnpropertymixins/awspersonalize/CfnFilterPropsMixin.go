@@ -24,7 +24,7 @@ import (
 //   	DatasetGroupArn: jsii.String("datasetGroupArn"),
 //   	FilterExpression: jsii.String("filterExpression"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

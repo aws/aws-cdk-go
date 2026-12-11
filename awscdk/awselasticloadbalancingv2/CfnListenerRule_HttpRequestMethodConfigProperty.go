@@ -11,7 +11,7 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   httpRequestMethodConfigProperty := &HttpRequestMethodConfigProperty{
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

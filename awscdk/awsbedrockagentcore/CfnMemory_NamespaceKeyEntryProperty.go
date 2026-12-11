@@ -13,7 +13,7 @@ package awsbedrockagentcore
 //
 //   	// the properties below are optional
 //   	Validation: &NamespaceKeyValidationProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		RegexPattern: jsii.String("regexPattern"),

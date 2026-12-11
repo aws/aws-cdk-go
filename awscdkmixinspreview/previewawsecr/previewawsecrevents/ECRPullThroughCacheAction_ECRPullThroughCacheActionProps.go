@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eCRPullThroughCacheActionProps := &ECRPullThroughCacheActionProps{
-//   	EcrRepositoryPrefix: []*string{
+//   	EcrRepositoryPrefix: &[]*string{
 //   		jsii.String("ecrRepositoryPrefix"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FailureCode: []*string{
+//   	FailureCode: &[]*string{
 //   		jsii.String("failureCode"),
 //   	},
-//   	FailureReason: []*string{
+//   	FailureReason: &[]*string{
 //   		jsii.String("failureReason"),
 //   	},
-//   	ImageDigest: []*string{
+//   	ImageDigest: &[]*string{
 //   		jsii.String("imageDigest"),
 //   	},
-//   	ImageTag: []*string{
+//   	ImageTag: &[]*string{
 //   		jsii.String("imageTag"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	SyncStatus: []*string{
+//   	SyncStatus: &[]*string{
 //   		jsii.String("syncStatus"),
 //   	},
-//   	UpstreamRegistryUrl: []*string{
+//   	UpstreamRegistryUrl: &[]*string{
 //   		jsii.String("upstreamRegistryUrl"),
 //   	},
 //   }

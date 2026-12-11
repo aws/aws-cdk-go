@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SafetyRule.
-// Experimental.
 type ISafetyRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SafetyRule resource.
-	// Experimental.
 	SafetyRuleRef() *SafetyRuleReference
 }
 

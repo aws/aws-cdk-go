@@ -21,7 +21,7 @@ import (
 //   cfnEntityRecognizer := awscdk.Aws_comprehend.NewCfnEntityRecognizer(this, jsii.String("MyCfnEntityRecognizer"), &CfnEntityRecognizerProps{
 //   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
 //   	InputDataConfig: &EntityRecognizerInputDataConfigProperty{
-//   		EntityTypes: []interface{}{
+//   		EntityTypes: &[]interface{}{
 //   			&EntityTypesListItemProperty{
 //   				Type: jsii.String("type"),
 //   			},
@@ -34,9 +34,9 @@ import (
 //   			// the properties below are optional
 //   			TestS3Uri: jsii.String("testS3Uri"),
 //   		},
-//   		AugmentedManifests: []interface{}{
+//   		AugmentedManifests: &[]interface{}{
 //   			&AugmentedManifestsListItemProperty{
-//   				AttributeNames: []*string{
+//   				AttributeNames: &[]*string{
 //   					jsii.String("attributeNames"),
 //   				},
 //   				S3Uri: jsii.String("s3Uri"),
@@ -66,7 +66,7 @@ import (
 //   	// the properties below are optional
 //   	ModelKmsKeyId: jsii.String("modelKmsKeyId"),
 //   	ModelPolicy: jsii.String("modelPolicy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -75,10 +75,10 @@ import (
 //   	VersionName: jsii.String("versionName"),
 //   	VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

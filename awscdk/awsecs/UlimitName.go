@@ -7,7 +7,7 @@ package awsecs
 //   taskDefinition := ecs.NewEc2TaskDefinition(this, jsii.String("TaskDef"))
 //   taskDefinition.AddContainer(jsii.String("TheContainer"), &ContainerDefinitionOptions{
 //   	Image: ecs.ContainerImage_FromRegistry(jsii.String("example-image")),
-//   	Ulimits: []Ulimit{
+//   	Ulimits: &[]Ulimit{
 //   		&Ulimit{
 //   			HardLimit: jsii.Number(128),
 //   			Name: ecs.UlimitName_RSS,

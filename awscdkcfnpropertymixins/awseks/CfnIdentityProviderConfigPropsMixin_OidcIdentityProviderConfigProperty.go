@@ -13,7 +13,7 @@ package awseks
 //   	GroupsClaim: jsii.String("groupsClaim"),
 //   	GroupsPrefix: jsii.String("groupsPrefix"),
 //   	IssuerUrl: jsii.String("issuerUrl"),
-//   	RequiredClaims: []interface{}{
+//   	RequiredClaims: &[]interface{}{
 //   		&RequiredClaimProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

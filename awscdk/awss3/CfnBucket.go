@@ -26,10 +26,10 @@ import (
 //   	AssumedBy: iam.NewAnyPrincipal(),
 //   })
 //   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("s3:*"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		cfnBucket.attrArn,
 //   	},
 //   }))
@@ -124,6 +124,8 @@ type CfnBucket interface {
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	DefaultStorageClass() *string
+	SetDefaultStorageClass(val *string)
 	Env() *interfaces.ResourceEnvironment
 	// Defines how Amazon S3 handles Intelligent-Tiering storage.
 	IntelligentTieringConfigurations() interface{}
@@ -670,6 +672,16 @@ func (j *jsiiProxy_CfnBucket) CreationStack() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnBucket) DefaultStorageClass() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"defaultStorageClass",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnBucket) Env() *interfaces.ResourceEnvironment {
 	var returns *interfaces.ResourceEnvironment
 	_jsii_.Get(
@@ -1020,6 +1032,14 @@ func (j *jsiiProxy_CfnBucket)SetCorsConfiguration(val interface{}) {
 	_jsii_.Set(
 		j,
 		"corsConfiguration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnBucket)SetDefaultStorageClass(val *string) {
+	_jsii_.Set(
+		j,
+		"defaultStorageClass",
 		val,
 	)
 }

@@ -20,7 +20,7 @@ package awsfsx
 //   	},
 //   	EndpointIpAddressRange: jsii.String("endpointIpAddressRange"),
 //   	EndpointIpv6AddressRange: jsii.String("endpointIpv6AddressRange"),
-//   	Options: []*string{
+//   	Options: &[]*string{
 //   		jsii.String("options"),
 //   	},
 //   	PreferredSubnetId: jsii.String("preferredSubnetId"),
@@ -31,12 +31,12 @@ package awsfsx
 //   	RootVolumeConfiguration: &RootVolumeConfigurationProperty{
 //   		CopyTagsToSnapshots: jsii.Boolean(false),
 //   		DataCompressionType: jsii.String("dataCompressionType"),
-//   		NfsExports: []interface{}{
+//   		NfsExports: &[]interface{}{
 //   			&NfsExportsProperty{
-//   				ClientConfigurations: []interface{}{
+//   				ClientConfigurations: &[]interface{}{
 //   					&ClientConfigurationsProperty{
 //   						Clients: jsii.String("clients"),
-//   						Options: []*string{
+//   						Options: &[]*string{
 //   							jsii.String("options"),
 //   						},
 //   					},
@@ -45,7 +45,7 @@ package awsfsx
 //   		},
 //   		ReadOnly: jsii.Boolean(false),
 //   		RecordSizeKiB: jsii.Number(123),
-//   		UserAndGroupQuotas: []interface{}{
+//   		UserAndGroupQuotas: &[]interface{}{
 //   			&UserAndGroupQuotasProperty{
 //   				Id: jsii.Number(123),
 //   				StorageCapacityQuotaGiB: jsii.Number(123),
@@ -53,7 +53,7 @@ package awsfsx
 //   			},
 //   		},
 //   	},
-//   	RouteTableIds: []*string{
+//   	RouteTableIds: &[]*string{
 //   		jsii.String("routeTableIds"),
 //   	},
 //   	ThroughputCapacity: jsii.Number(123),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VpcLink.
-// Experimental.
 type IVpcLinkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VpcLink resource.
-	// Experimental.
 	VpcLinkRef() *VpcLinkReference
 }
 

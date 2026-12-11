@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a App.
-// Experimental.
 type IAppRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a App resource.
-	// Experimental.
 	AppRef() *AppReference
 }
 

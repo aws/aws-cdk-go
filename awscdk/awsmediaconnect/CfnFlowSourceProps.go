@@ -60,7 +60,7 @@ import (
 //   	SourceListenerAddress: jsii.String("sourceListenerAddress"),
 //   	SourceListenerPort: jsii.Number(123),
 //   	StreamId: jsii.String("streamId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

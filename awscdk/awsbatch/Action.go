@@ -11,7 +11,7 @@ package awsbatch
 //   		Cpu: jsii.Number(256),
 //   	}),
 //   	RetryAttempts: jsii.Number(5),
-//   	RetryStrategies: []RetryStrategy{
+//   	RetryStrategies: &[]RetryStrategy{
 //   		batch.RetryStrategy_Of(batch.Action_EXIT, batch.Reason_CANNOT_PULL_CONTAINER()),
 //   	},
 //   })

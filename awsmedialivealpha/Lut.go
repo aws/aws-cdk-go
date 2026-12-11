@@ -25,27 +25,27 @@ import (
 //
 //
 //   medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-//   	Inputs: []InputAttachment{
+//   	Inputs: &[]InputAttachment{
 //   		&InputAttachment{
 //   			Input: *Input,
 //   		},
 //   	},
-//   	ColorCorrections: []ColorCorrection{
+//   	ColorCorrections: &[]ColorCorrection{
 //   		&ColorCorrection{
 //   			InputColorSpace: medialive.ColorSpace_REC_601(),
 //   			OutputColorSpace: medialive.ColorSpace_REC_709(),
 //   			Lut: medialive.Lut_FromBucket(bucket, jsii.String("luts/rec601-to-rec709.cube")),
 //   		},
 //   	},
-//   	OutputGroups: []OutputGroupConfiguration{
+//   	OutputGroups: &[]OutputGroupConfiguration{
 //   		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   			Name: jsii.String("hls"),
-//   			Destinations: []OutputDestination{
+//   			Destinations: &[]OutputDestination{
 //   				destination,
 //   			},
-//   			Outputs: []HlsOutputDefinition{
+//   			Outputs: &[]HlsOutputDefinition{
 //   				&HlsOutputDefinition{
-//   					Encodes: []EncodeConfiguration{
+//   					Encodes: &[]EncodeConfiguration{
 //   						video,
 //   					},
 //   					OutputName: jsii.String("video"),

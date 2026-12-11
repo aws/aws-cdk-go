@@ -176,7 +176,7 @@ func newPetsStack(scope Construct, props resourceNestedStackProps) *petsStack {
 	})
 
 	method := api.Root.AddResource(jsii.String("pets")).AddMethod(jsii.String("GET"), awscdk.NewMockIntegration(&IntegrationOptions{
-		IntegrationResponses: []IntegrationResponse{
+		IntegrationResponses: &[]IntegrationResponse{
 			&IntegrationResponse{
 				StatusCode: jsii.String("200"),
 			},
@@ -186,7 +186,7 @@ func newPetsStack(scope Construct, props resourceNestedStackProps) *petsStack {
 			"application/json": jsii.String("{ \"statusCode\": 200 }"),
 		},
 	}), &MethodOptions{
-		MethodResponses: []MethodResponse{
+		MethodResponses: &[]MethodResponse{
 			&MethodResponse{
 				StatusCode: jsii.String("200"),
 			},
@@ -212,7 +212,7 @@ func newBooksStack(scope Construct, props resourceNestedStackProps) *booksStack 
 	})
 
 	method := api.Root.AddResource(jsii.String("books")).AddMethod(jsii.String("GET"), awscdk.NewMockIntegration(&IntegrationOptions{
-		IntegrationResponses: []IntegrationResponse{
+		IntegrationResponses: &[]IntegrationResponse{
 			&IntegrationResponse{
 				StatusCode: jsii.String("200"),
 			},
@@ -222,7 +222,7 @@ func newBooksStack(scope Construct, props resourceNestedStackProps) *booksStack 
 			"application/json": jsii.String("{ \"statusCode\": 200 }"),
 		},
 	}), &MethodOptions{
-		MethodResponses: []MethodResponse{
+		MethodResponses: &[]MethodResponse{
 			&MethodResponse{
 				StatusCode: jsii.String("200"),
 			},
@@ -261,7 +261,10 @@ func newDeployStack(scope Construct, props deployStackProps) *deployStack {
 	return this
 }
 
-newRootStack(awscdk.NewApp())
+app := awscdk.NewApp()
+newRootStack(app)
+
+app.Synth()
 ```
 
 > **Warning:** In the code above, an API Gateway deployment is created during the initial CDK deployment.
@@ -334,7 +337,7 @@ The construct sets up an API endpoint and maps the `ANY` HTTP method and any cal
 
 Invoking the endpoint with any HTTP method (`GET`, `POST`, `PUT`, `DELETE`, ...) in the example below will send the request to the state machine as a new execution. On success, an HTTP code `200` is returned with the execution output as the Response Body.
 
-If the execution fails, an HTTP `500` response is returned with the `error` and `cause` from the execution output as the Response Body. If the request is invalid (ex. bad execution input) HTTP code `400` is returned.
+If the execution fails, an HTTP `500` response is returned with the `error` and `cause` from the execution output as the Response Body. If `StartSyncExecution` returns a 4xx response, for example when the execution input is over the size limit, the integration returns HTTP code `400`.
 
 To disable default response models generation use the `useDefaultMethodResponses` property:
 
@@ -451,6 +454,12 @@ AWS Step Functions will receive the following execution input:
   "body": {}
 }
 ```
+
+> The request body, headers, query string, path, authorizer, and request context values
+> are escaped before they are placed into the execution input, so values that contain
+> quotes, backslashes, or newlines stay valid JSON strings. The body is forwarded as a parsed JSON value, so `$.body`
+> keeps its object shape.
+> For an `application/json` request, an empty body arrives as `{}`, and a body that is not valid JSON arrives as a JSON string.
 
 ## Integration Targets
 
@@ -597,7 +606,7 @@ var echoMethod Method
 
 plan.AddApiStage(&UsagePlanPerApiStage{
 	Stage: api.DeploymentStage,
-	Throttle: []ThrottlingPerMethod{
+	Throttle: &[]ThrottlingPerMethod{
 		&ThrottlingPerMethod{
 			Method: echoMethod,
 			Throttle: &ThrottleSettings{
@@ -696,7 +705,7 @@ var api RestApi
 
 key := apigateway.NewRateLimitedApiKey(this, jsii.String("rate-limited-api-key"), &RateLimitedApiKeyProps{
 	CustomerId: jsii.String("hello-customer"),
-	ApiStages: []UsagePlanPerApiStage{
+	ApiStages: &[]UsagePlanPerApiStage{
 		&UsagePlanPerApiStage{
 			Stage: api.DeploymentStage,
 		},
@@ -752,7 +761,7 @@ integration := apigateway.NewLambdaIntegration(hello, &LambdaIntegrationOptions{
 	},
 	// This parameter defines the behavior of the engine is no suitable response template is found
 	PassthroughBehavior: apigateway.PassthroughBehavior_NEVER,
-	IntegrationResponses: []IntegrationResponse{
+	IntegrationResponses: &[]IntegrationResponse{
 		&IntegrationResponse{
 			// Successful response from the Lambda function, no filter defined
 			//  - the selectionPattern filter only tests the error message
@@ -812,10 +821,10 @@ responseModel := api.AddModel(jsii.String("ResponseModel"), &ModelOptions{
 		Type: apigateway.JsonSchemaType_OBJECT,
 		Properties: map[string]JsonSchema{
 			"state": &JsonSchema{
-				"type": apigateway.JsonSchemaType_STRING,
+				Type: apigateway.JsonSchemaType_STRING,
 			},
 			"greeting": &JsonSchema{
-				"type": apigateway.JsonSchemaType_STRING,
+				Type: apigateway.JsonSchemaType_STRING,
 			},
 		},
 	},
@@ -831,10 +840,10 @@ errorResponseModel := api.AddModel(jsii.String("ErrorResponseModel"), &ModelOpti
 		Type: apigateway.JsonSchemaType_OBJECT,
 		Properties: map[string]JsonSchema{
 			"state": &JsonSchema{
-				"type": apigateway.JsonSchemaType_STRING,
+				Type: apigateway.JsonSchemaType_STRING,
 			},
 			"message": &JsonSchema{
-				"type": apigateway.JsonSchemaType_STRING,
+				Type: apigateway.JsonSchemaType_STRING,
 			},
 		},
 	},
@@ -861,7 +870,7 @@ resource.AddMethod(jsii.String("GET"), integration, &MethodOptions{
 		ValidateRequestBody: jsii.Boolean(true),
 		ValidateRequestParameters: jsii.Boolean(false),
 	},
-	MethodResponses: []MethodResponse{
+	MethodResponses: &[]MethodResponse{
 		&MethodResponse{
 			// Successful response from the integration
 			StatusCode: jsii.String("200"),
@@ -974,7 +983,7 @@ var books Resource
 
 books.AddMethod(jsii.String("GET"), apigateway.NewHttpIntegration(jsii.String("http://amazon.com")), &MethodOptions{
 	AuthorizationType: apigateway.AuthorizationType_COGNITO,
-	AuthorizationScopes: []*string{
+	AuthorizationScopes: &[]*string{
 		jsii.String("Scope1"),
 		jsii.String("Scope2"),
 	},
@@ -1066,13 +1075,13 @@ getBooks := books.AddMethod(jsii.String("GET"), apigateway.NewHttpIntegration(js
 })
 
 iamUser.AttachInlinePolicy(iam.NewPolicy(this, jsii.String("AllowBooks"), &PolicyProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("execute-api:Invoke"),
 			},
 			Effect: iam.Effect_ALLOW,
-			Resources: []*string{
+			Resources: &[]*string{
 				getBooks.methodArn,
 			},
 		}),
@@ -1144,7 +1153,7 @@ func newMyStack(scope Construct, id *string) *myStack {
 	})
 
 	restapi.Root.AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&IntegrationOptions{
-		IntegrationResponses: []IntegrationResponse{
+		IntegrationResponses: &[]IntegrationResponse{
 			&IntegrationResponse{
 				StatusCode: jsii.String("200"),
 			},
@@ -1154,7 +1163,7 @@ func newMyStack(scope Construct, id *string) *myStack {
 			"application/json": jsii.String("{ \"statusCode\": 200 }"),
 		},
 	}), &MethodOptions{
-		MethodResponses: []MethodResponse{
+		MethodResponses: &[]MethodResponse{
 			&MethodResponse{
 				StatusCode: jsii.String("200"),
 			},
@@ -1194,7 +1203,7 @@ var books Resource
 
 auth := apigateway.NewRequestAuthorizer(this, jsii.String("booksAuthorizer"), &RequestAuthorizerProps{
 	Handler: authFn,
-	IdentitySources: []*string{
+	IdentitySources: &[]*string{
 		apigateway.IdentitySource_Header(jsii.String("Authorization")),
 	},
 })
@@ -1232,7 +1241,7 @@ restapi := awscdk.NewRestApi(stack, jsii.String("MyRestApi"), &RestApiProps{
 
 authorizer := awscdk.NewRequestAuthorizer(stack, jsii.String("MyAuthorizer"), &RequestAuthorizerProps{
 	Handler: authorizerFn,
-	IdentitySources: []*string{
+	IdentitySources: &[]*string{
 		awscdk.IdentitySource_Header(jsii.String("Authorization")),
 		awscdk.IdentitySource_QueryString(jsii.String("allow")),
 	},
@@ -1240,14 +1249,14 @@ authorizer := awscdk.NewRequestAuthorizer(stack, jsii.String("MyAuthorizer"), &R
 
 secondAuthorizer := awscdk.NewRequestAuthorizer(stack, jsii.String("MySecondAuthorizer"), &RequestAuthorizerProps{
 	Handler: authorizerFn,
-	IdentitySources: []*string{
+	IdentitySources: &[]*string{
 		awscdk.IdentitySource_*Header(jsii.String("Authorization")),
 		awscdk.IdentitySource_*QueryString(jsii.String("allow")),
 	},
 })
 
 restapi.Root.AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&IntegrationOptions{
-	IntegrationResponses: []IntegrationResponse{
+	IntegrationResponses: &[]IntegrationResponse{
 		&IntegrationResponse{
 			StatusCode: jsii.String("200"),
 		},
@@ -1257,7 +1266,7 @@ restapi.Root.AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&Integratio
 		"application/json": jsii.String("{ \"statusCode\": 200 }"),
 	},
 }), &MethodOptions{
-	MethodResponses: []MethodResponse{
+	MethodResponses: &[]MethodResponse{
 		&MethodResponse{
 			StatusCode: jsii.String("200"),
 		},
@@ -1266,7 +1275,7 @@ restapi.Root.AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&Integratio
 })
 
 restapi.Root.ResourceForPath(jsii.String("auth")).AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&IntegrationOptions{
-	IntegrationResponses: []IntegrationResponse{
+	IntegrationResponses: &[]IntegrationResponse{
 		&IntegrationResponse{
 			StatusCode: jsii.String("200"),
 		},
@@ -1276,13 +1285,15 @@ restapi.Root.ResourceForPath(jsii.String("auth")).AddMethod(jsii.String("ANY"), 
 		"application/json": jsii.String("{ \"statusCode\": 200 }"),
 	},
 }), &MethodOptions{
-	MethodResponses: []MethodResponse{
+	MethodResponses: &[]MethodResponse{
 		&MethodResponse{
 			StatusCode: jsii.String("200"),
 		},
 	},
 	Authorizer: secondAuthorizer,
 })
+
+app.Synth()
 ```
 
 By default, the `RequestAuthorizer` does not pass any kind of information from the request. This can,
@@ -1303,7 +1314,7 @@ var books Resource
 userPool := cognito.NewUserPool(this, jsii.String("UserPool"))
 
 auth := apigateway.NewCognitoUserPoolsAuthorizer(this, jsii.String("booksAuthorizer"), &CognitoUserPoolsAuthorizerProps{
-	CognitoUserPools: []IUserPool{
+	CognitoUserPools: &[]IUserPool{
 		userPool,
 	},
 })
@@ -1459,7 +1470,6 @@ restApi := apigateway.NewRestApi(this, jsii.String("my-api"), &RestApiProps{
 })
 
 deploymentRevision := 5 // Bump this counter to trigger a new deployment
- // Bump this counter to trigger a new deployment
 apigateway.NewDeployment(this, fmt.Sprintf("Deployment%v", deploymentRevision), &DeploymentProps{
 	Api: restApi,
 })
@@ -1561,7 +1571,6 @@ var acmCertificateForExampleCom interface{}
 
 
 // For regional or private APIs with enhanced security policy
-// For regional or private APIs with enhanced security policy
 apigateway.NewDomainName(this, jsii.String("custom-domain-tls13"), &DomainNameProps{
 	DomainName: jsii.String("example.com"),
 	Certificate: acmCertificateForExampleCom,
@@ -1570,7 +1579,6 @@ apigateway.NewDomainName(this, jsii.String("custom-domain-tls13"), &DomainNamePr
 	EndpointAccessMode: apigateway.EndpointAccessMode_STRICT,
 })
 
-// For edge-optimized APIs with enhanced security policy
 // For edge-optimized APIs with enhanced security policy
 apigateway.NewDomainName(this, jsii.String("custom-domain-edge-tls13"), &DomainNameProps{
 	DomainName: jsii.String("example.com"),
@@ -1812,8 +1820,8 @@ stage := apigateway.NewStage(this, jsii.String("my-stage"), &StageProps{
 	MethodOptions: map[string]MethodDeploymentOptions{
 		"/*/*": &MethodDeploymentOptions{
 			 // This special path applies to all resource paths and all HTTP methods
-			"throttlingRateLimit": jsii.Number(100),
-			"throttlingBurstLimit": jsii.Number(200),
+			ThrottlingRateLimit: jsii.Number(100),
+			ThrottlingBurstLimit: jsii.Number(200),
 		},
 	},
 })
@@ -1828,8 +1836,8 @@ api := apigateway.NewRestApi(this, jsii.String("books"), &RestApiProps{
 		MethodOptions: map[string]MethodDeploymentOptions{
 			"/*/*": &MethodDeploymentOptions{
 				 // This special path applies to all resource paths and all HTTP methods
-				"throttlingRateLimit": jsii.Number(100),
-				"throttlingBurstLimit": jsii.Number(1000),
+				ThrottlingRateLimit: jsii.Number(100),
+				ThrottlingBurstLimit: jsii.Number(1000),
 			},
 		},
 	},
@@ -1894,10 +1902,10 @@ var myResource Resource
 
 
 myResource.AddCorsPreflight(&CorsOptions{
-	AllowOrigins: []*string{
+	AllowOrigins: &[]*string{
 		jsii.String("https://amazon.com"),
 	},
-	AllowMethods: []*string{
+	AllowMethods: &[]*string{
 		jsii.String("GET"),
 		jsii.String("PUT"),
 	},
@@ -1916,7 +1924,7 @@ var resource Resource
 
 subtree := resource.AddResource(jsii.String("subtree"), &ResourceOptions{
 	DefaultCorsPreflightOptions: &CorsOptions{
-		AllowOrigins: []*string{
+		AllowOrigins: &[]*string{
 			jsii.String("https://amazon.com"),
 		},
 	},
@@ -1938,7 +1946,7 @@ To define an endpoint type for the API gateway, use `endpointConfiguration` prop
 ```go
 api := apigateway.NewRestApi(this, jsii.String("api"), &RestApiProps{
 	EndpointConfiguration: &EndpointConfiguration{
-		Types: []EndpointType{
+		Types: &[]EndpointType{
 			apigateway.EndpointType_EDGE,
 		},
 	},
@@ -1951,7 +1959,7 @@ The default value is `IpAddressType.DUAL_STACK` for private API, and `IpAddressT
 ```go
 api := apigateway.NewRestApi(this, jsii.String("api"), &RestApiProps{
 	EndpointConfiguration: &EndpointConfiguration{
-		Types: []EndpointType{
+		Types: &[]EndpointType{
 			apigateway.EndpointType_REGIONAL,
 		},
 		IpAddressType: apigateway.IpAddressType_DUAL_STACK,
@@ -1974,10 +1982,10 @@ var someEndpoint IVpcEndpoint
 
 api := apigateway.NewRestApi(this, jsii.String("api"), &RestApiProps{
 	EndpointConfiguration: &EndpointConfiguration{
-		Types: []EndpointType{
+		Types: &[]EndpointType{
 			apigateway.EndpointType_PRIVATE,
 		},
-		VpcEndpoints: []IVpcEndpoint{
+		VpcEndpoints: &[]IVpcEndpoint{
 			someEndpoint,
 		},
 	},
@@ -1998,10 +2006,10 @@ var apiGwVpcEndpoint IVpcEndpoint
 
 api := apigateway.NewRestApi(this, jsii.String("PrivateApi"), &RestApiProps{
 	EndpointConfiguration: &EndpointConfiguration{
-		Types: []EndpointType{
+		Types: &[]EndpointType{
 			apigateway.EndpointType_PRIVATE,
 		},
-		VpcEndpoints: []IVpcEndpoint{
+		VpcEndpoints: &[]IVpcEndpoint{
 			apiGwVpcEndpoint,
 		},
 	},
@@ -2030,7 +2038,7 @@ nlb := elbv2.NewNetworkLoadBalancer(this, jsii.String("NLB"), &NetworkLoadBalanc
 	Vpc: Vpc,
 })
 link := apigateway.NewVpcLink(this, jsii.String("link"), &VpcLinkProps{
-	Targets: []INetworkLoadBalancer{
+	Targets: &[]INetworkLoadBalancer{
 		nlb,
 	},
 })
@@ -2145,7 +2153,7 @@ api := apigateway.NewSpecRestApi(this, jsii.String("books-api"), &SpecRestApiPro
 ```go
 api := apigateway.NewSpecRestApi(this, jsii.String("books-api"), &SpecRestApiProps{
 	ApiDefinition: apigateway.ApiDefinition_FromAsset(jsii.String("path-to-file.json")),
-	BinaryMediaTypes: []*string{
+	BinaryMediaTypes: &[]*string{
 		jsii.String("image/png"),
 		jsii.String("application/pdf"),
 	},
@@ -2164,7 +2172,7 @@ var apiDefinition ApiDefinition
 
 api := apigateway.NewSpecRestApi(this, jsii.String("ExampleRestApi"), &SpecRestApiProps{
 	ApiDefinition: ApiDefinition,
-	EndpointTypes: []EndpointType{
+	EndpointTypes: &[]EndpointType{
 		apigateway.EndpointType_PRIVATE,
 	},
 })

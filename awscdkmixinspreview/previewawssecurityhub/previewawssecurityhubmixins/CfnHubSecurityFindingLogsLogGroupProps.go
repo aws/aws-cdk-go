@@ -8,7 +8,7 @@ package previewawssecurityhubmixins
 //
 //   cfnHubSecurityFindingLogsLogGroupProps := &CfnHubSecurityFindingLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnHubSecurityFindingLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []eVENT{
+//   	RecordFields: &[]eVENT{
 //   		awscdkmixinspreview.*Mixins.CfnHubSecurityFindingLogsRecordFields_*eVENT,
 //   	},
 //   }

@@ -26,9 +26,9 @@ import (
 //
 //   cfnPipeline := awscdk.Aws_codepipeline.NewCfnPipeline(this, jsii.String("MyCfnPipeline"), &CfnPipelineProps{
 //   	RoleArn: jsii.String("roleArn"),
-//   	Stages: []interface{}{
+//   	Stages: &[]interface{}{
 //   		&StageDeclarationProperty{
-//   			Actions: []interface{}{
+//   			Actions: &[]interface{}{
 //   				&ActionDeclarationProperty{
 //   					ActionTypeId: &ActionTypeIdProperty{
 //   						Category: jsii.String("category"),
@@ -39,11 +39,11 @@ import (
 //   					Name: jsii.String("name"),
 //
 //   					// the properties below are optional
-//   					Commands: []*string{
+//   					Commands: &[]*string{
 //   						jsii.String("commands"),
 //   					},
 //   					Configuration: configuration,
-//   					EnvironmentVariables: []interface{}{
+//   					EnvironmentVariables: &[]interface{}{
 //   						&EnvironmentVariableProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
@@ -52,23 +52,23 @@ import (
 //   							Type: jsii.String("type"),
 //   						},
 //   					},
-//   					InputArtifacts: []interface{}{
+//   					InputArtifacts: &[]interface{}{
 //   						&InputArtifactProperty{
 //   							Name: jsii.String("name"),
 //   						},
 //   					},
 //   					Namespace: jsii.String("namespace"),
-//   					OutputArtifacts: []interface{}{
+//   					OutputArtifacts: &[]interface{}{
 //   						&OutputArtifactProperty{
 //   							Name: jsii.String("name"),
 //
 //   							// the properties below are optional
-//   							Files: []*string{
+//   							Files: &[]*string{
 //   								jsii.String("files"),
 //   							},
 //   						},
 //   					},
-//   					OutputVariables: []*string{
+//   					OutputVariables: &[]*string{
 //   						jsii.String("outputVariables"),
 //   					},
 //   					Region: jsii.String("region"),
@@ -81,16 +81,16 @@ import (
 //
 //   			// the properties below are optional
 //   			BeforeEntry: &BeforeEntryConditionsProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&ConditionProperty{
 //   						Result: jsii.String("result"),
-//   						Rules: []interface{}{
+//   						Rules: &[]interface{}{
 //   							&RuleDeclarationProperty{
-//   								Commands: []*string{
+//   								Commands: &[]*string{
 //   									jsii.String("commands"),
 //   								},
 //   								Configuration: configuration,
-//   								InputArtifacts: []interface{}{
+//   								InputArtifacts: &[]interface{}{
 //   									&InputArtifactProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -109,23 +109,23 @@ import (
 //   					},
 //   				},
 //   			},
-//   			Blockers: []interface{}{
+//   			Blockers: &[]interface{}{
 //   				&BlockerDeclarationProperty{
 //   					Name: jsii.String("name"),
 //   					Type: jsii.String("type"),
 //   				},
 //   			},
 //   			OnFailure: &FailureConditionsProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&ConditionProperty{
 //   						Result: jsii.String("result"),
-//   						Rules: []interface{}{
+//   						Rules: &[]interface{}{
 //   							&RuleDeclarationProperty{
-//   								Commands: []*string{
+//   								Commands: &[]*string{
 //   									jsii.String("commands"),
 //   								},
 //   								Configuration: configuration,
-//   								InputArtifacts: []interface{}{
+//   								InputArtifacts: &[]interface{}{
 //   									&InputArtifactProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -149,16 +149,16 @@ import (
 //   				},
 //   			},
 //   			OnSuccess: &SuccessConditionsProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&ConditionProperty{
 //   						Result: jsii.String("result"),
-//   						Rules: []interface{}{
+//   						Rules: &[]interface{}{
 //   							&RuleDeclarationProperty{
-//   								Commands: []*string{
+//   								Commands: &[]*string{
 //   									jsii.String("commands"),
 //   								},
 //   								Configuration: configuration,
-//   								InputArtifacts: []interface{}{
+//   								InputArtifacts: &[]interface{}{
 //   									&InputArtifactProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -191,7 +191,7 @@ import (
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	ArtifactStores: []interface{}{
+//   	ArtifactStores: &[]interface{}{
 //   		&ArtifactStoreMapProperty{
 //   			ArtifactStore: &ArtifactStoreProperty{
 //   				Location: jsii.String("location"),
@@ -206,7 +206,7 @@ import (
 //   			Region: jsii.String("region"),
 //   		},
 //   	},
-//   	DisableInboundStageTransitions: []interface{}{
+//   	DisableInboundStageTransitions: &[]interface{}{
 //   		&StageTransitionProperty{
 //   			Reason: jsii.String("reason"),
 //   			StageName: jsii.String("stageName"),
@@ -216,13 +216,13 @@ import (
 //   	Name: jsii.String("name"),
 //   	PipelineType: jsii.String("pipelineType"),
 //   	RestartExecutionOnUpdate: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Triggers: []interface{}{
+//   	Triggers: &[]interface{}{
 //   		&PipelineTriggerDeclarationProperty{
 //   			ProviderType: jsii.String("providerType"),
 //
@@ -231,52 +231,52 @@ import (
 //   				SourceActionName: jsii.String("sourceActionName"),
 //
 //   				// the properties below are optional
-//   				PullRequest: []interface{}{
+//   				PullRequest: &[]interface{}{
 //   					&GitPullRequestFilterProperty{
 //   						Branches: &GitBranchFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
-//   						Events: []*string{
+//   						Events: &[]*string{
 //   							jsii.String("events"),
 //   						},
 //   						FilePaths: &GitFilePathFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
 //   					},
 //   				},
-//   				Push: []interface{}{
+//   				Push: &[]interface{}{
 //   					&GitPushFilterProperty{
 //   						Branches: &GitBranchFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
 //   						FilePaths: &GitFilePathFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
 //   						Tags: &GitTagFilterCriteriaProperty{
-//   							Excludes: []*string{
+//   							Excludes: &[]*string{
 //   								jsii.String("excludes"),
 //   							},
-//   							Includes: []*string{
+//   							Includes: &[]*string{
 //   								jsii.String("includes"),
 //   							},
 //   						},
@@ -285,7 +285,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Variables: []interface{}{
+//   	Variables: &[]interface{}{
 //   		&VariableDeclarationProperty{
 //   			Name: jsii.String("name"),
 //

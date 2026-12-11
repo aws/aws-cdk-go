@@ -12,7 +12,7 @@ package awssagemaker
 //
 //   hiddenSageMakerImageProperty := &HiddenSageMakerImageProperty{
 //   	SageMakerImageName: jsii.String("sageMakerImageName"),
-//   	VersionAliases: []*string{
+//   	VersionAliases: &[]*string{
 //   		jsii.String("versionAliases"),
 //   	},
 //   }

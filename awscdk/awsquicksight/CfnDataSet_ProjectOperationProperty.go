@@ -12,14 +12,14 @@ package awsquicksight
 //
 //   projectOperationProperty := &ProjectOperationProperty{
 //   	Alias: jsii.String("alias"),
-//   	ProjectedColumns: []*string{
+//   	ProjectedColumns: &[]*string{
 //   		jsii.String("projectedColumns"),
 //   	},
 //   	Source: &TransformOperationSourceProperty{
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

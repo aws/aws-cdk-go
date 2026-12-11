@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   decimalDatasetParameterProperty := &DecimalDatasetParameterProperty{
 //   	DefaultValues: &DecimalDatasetParameterDefaultValuesProperty{
-//   		StaticValues: []interface{}{
+//   		StaticValues: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   	},

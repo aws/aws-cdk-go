@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrincipalPermissions.
-// Experimental.
 type IPrincipalPermissionsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrincipalPermissions resource.
-	// Experimental.
 	PrincipalPermissionsRef() *PrincipalPermissionsReference
 }
 

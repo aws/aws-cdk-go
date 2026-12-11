@@ -9,7 +9,7 @@ package awsimagebuilder
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   resourceSelectionProperty := &ResourceSelectionProperty{
-//   	Recipes: []interface{}{
+//   	Recipes: &[]interface{}{
 //   		&RecipeSelectionProperty{
 //   			Name: jsii.String("name"),
 //   			SemanticVersion: jsii.String("semanticVersion"),

@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTrustStoreRevocationPropsMixin := awscdkcfnpropertymixins.Aws_elasticloadbalancingv2.NewCfnTrustStoreRevocationPropsMixin(&CfnTrustStoreRevocationMixinProps{
-//   	RevocationContents: []interface{}{
+//   	RevocationContents: &[]interface{}{
 //   		&RevocationContentProperty{
 //   			RevocationType: jsii.String("revocationType"),
 //   			S3Bucket: jsii.String("s3Bucket"),

@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   autoRollbackConfigProperty := &AutoRollbackConfigProperty{
-//   	Alarms: []interface{}{
+//   	Alarms: &[]interface{}{
 //   		&AlarmProperty{
 //   			AlarmName: jsii.String("alarmName"),
 //   		},

@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   histogramFieldWellsProperty := &HistogramFieldWellsProperty{
 //   	HistogramAggregatedFieldWells: &HistogramAggregatedFieldWellsProperty{
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			&MeasureFieldProperty{
 //   				CalculatedMeasureField: &CalculatedMeasureFieldProperty{
 //   					Expression: jsii.String("expression"),

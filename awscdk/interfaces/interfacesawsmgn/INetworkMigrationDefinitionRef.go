@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkMigrationDefinition.
-// Experimental.
 type INetworkMigrationDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkMigrationDefinition resource.
-	// Experimental.
 	NetworkMigrationDefinitionRef() *NetworkMigrationDefinitionReference
 }
 

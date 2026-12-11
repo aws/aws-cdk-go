@@ -25,7 +25,7 @@ import (
 //   cfnClusterPropsMixin := awscdkcfnpropertymixins.Aws_route53recoverycontrol.NewCfnClusterPropsMixin(&CfnClusterMixinProps{
 //   	Name: jsii.String("name"),
 //   	NetworkType: jsii.String("networkType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

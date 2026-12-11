@@ -12,22 +12,22 @@ package awssso
 //   	InstanceArn: jsii.String("instanceArn"),
 //
 //   	// the properties below are optional
-//   	AccessControlAttributes: []interface{}{
+//   	AccessControlAttributes: &[]interface{}{
 //   		&AccessControlAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: &AccessControlAttributeValueProperty{
-//   				Source: []*string{
+//   				Source: &[]*string{
 //   					jsii.String("source"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	InstanceAccessControlAttributeConfiguration: &InstanceAccessControlAttributeConfigurationProperty{
-//   		AccessControlAttributes: []interface{}{
+//   		AccessControlAttributes: &[]interface{}{
 //   			&AccessControlAttributeProperty{
 //   				Key: jsii.String("key"),
 //   				Value: &AccessControlAttributeValueProperty{
-//   					Source: []*string{
+//   					Source: &[]*string{
 //   						jsii.String("source"),
 //   					},
 //   				},

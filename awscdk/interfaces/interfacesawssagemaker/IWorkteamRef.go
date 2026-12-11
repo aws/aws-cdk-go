@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Workteam.
-// Experimental.
 type IWorkteamRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Workteam resource.
-	// Experimental.
 	WorkteamRef() *WorkteamReference
 }
 

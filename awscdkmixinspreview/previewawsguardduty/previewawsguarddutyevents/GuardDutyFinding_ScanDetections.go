@@ -10,69 +10,69 @@ package previewawsguarddutyevents
 //
 //   scanDetections := &ScanDetections{
 //   	HighestSeverityThreatDetails: &HighestSeverityThreatDetails{
-//   		Count: []*string{
+//   		Count: &[]*string{
 //   			jsii.String("count"),
 //   		},
-//   		Severity: []*string{
+//   		Severity: &[]*string{
 //   			jsii.String("severity"),
 //   		},
-//   		ThreatName: []*string{
+//   		ThreatName: &[]*string{
 //   			jsii.String("threatName"),
 //   		},
 //   	},
 //   	ScannedItemCount: &ScannedItemCount{
-//   		Files: []*string{
+//   		Files: &[]*string{
 //   			jsii.String("files"),
 //   		},
-//   		TotalGb: []*string{
+//   		TotalGb: &[]*string{
 //   			jsii.String("totalGb"),
 //   		},
-//   		Volumes: []*string{
+//   		Volumes: &[]*string{
 //   			jsii.String("volumes"),
 //   		},
 //   	},
 //   	ThreatDetectedByName: &ThreatDetectedByName{
-//   		ItemCount: []*string{
+//   		ItemCount: &[]*string{
 //   			jsii.String("itemCount"),
 //   		},
-//   		Shortened: []*string{
+//   		Shortened: &[]*string{
 //   			jsii.String("shortened"),
 //   		},
-//   		ThreatNames: []ThreatDetectedByNameItem{
+//   		ThreatNames: &[]ThreatDetectedByNameItem{
 //   			&ThreatDetectedByNameItem{
-//   				FilePaths: []ThreatDetectedByNameItemItem{
+//   				FilePaths: &[]ThreatDetectedByNameItemItem{
 //   					&ThreatDetectedByNameItemItem{
-//   						FileName: []*string{
+//   						FileName: &[]*string{
 //   							jsii.String("fileName"),
 //   						},
-//   						FilePath: []*string{
+//   						FilePath: &[]*string{
 //   							jsii.String("filePath"),
 //   						},
-//   						Hash: []*string{
+//   						Hash: &[]*string{
 //   							jsii.String("hash"),
 //   						},
-//   						VolumeArn: []*string{
+//   						VolumeArn: &[]*string{
 //   							jsii.String("volumeArn"),
 //   						},
 //   					},
 //   				},
-//   				ItemCount: []*string{
+//   				ItemCount: &[]*string{
 //   					jsii.String("itemCount"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Severity: []*string{
+//   				Severity: &[]*string{
 //   					jsii.String("severity"),
 //   				},
 //   			},
 //   		},
-//   		UniqueThreatNameCount: []*string{
+//   		UniqueThreatNameCount: &[]*string{
 //   			jsii.String("uniqueThreatNameCount"),
 //   		},
 //   	},
 //   	ThreatsDetectedItemCount: &ThreatsDetectedItemCount{
-//   		Files: []*string{
+//   		Files: &[]*string{
 //   			jsii.String("files"),
 //   		},
 //   	},

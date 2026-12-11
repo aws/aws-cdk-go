@@ -10,7 +10,7 @@ package awsdatazone
 //
 //   relationalFilterConfigurationProperty := &RelationalFilterConfigurationProperty{
 //   	DatabaseName: jsii.String("databaseName"),
-//   	FilterExpressions: []interface{}{
+//   	FilterExpressions: &[]interface{}{
 //   		&FilterExpressionProperty{
 //   			Expression: jsii.String("expression"),
 //   			Type: jsii.String("type"),

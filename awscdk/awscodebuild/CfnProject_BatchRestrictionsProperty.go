@@ -9,10 +9,10 @@ package awscodebuild
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   batchRestrictionsProperty := &BatchRestrictionsProperty{
-//   	ComputeTypesAllowed: []*string{
+//   	ComputeTypesAllowed: &[]*string{
 //   		jsii.String("computeTypesAllowed"),
 //   	},
-//   	FleetsAllowed: []*string{
+//   	FleetsAllowed: &[]*string{
 //   		jsii.String("fleetsAllowed"),
 //   	},
 //   	MaximumBuildsAllowed: jsii.Number(123),

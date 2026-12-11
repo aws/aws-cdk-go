@@ -11,12 +11,12 @@ package awsroute53
 //   	ZoneName: jsii.String("someexample.com"),
 //   })
 //   parentZone.GrantDelegation(betaCrossAccountRole, &GrantDelegationOptions{
-//   	DelegatedZoneNames: []*string{
+//   	DelegatedZoneNames: &[]*string{
 //   		jsii.String("beta.someexample.com"),
 //   	},
 //   })
 //   parentZone.GrantDelegation(prodCrossAccountRole, &GrantDelegationOptions{
-//   	DelegatedZoneNames: []*string{
+//   	DelegatedZoneNames: &[]*string{
 //   		jsii.String("prod.someexample.com"),
 //   	},
 //   })

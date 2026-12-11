@@ -10,7 +10,7 @@ package awsefs
 //
 //   posixUserProperty := &PosixUserProperty{
 //   	Gid: jsii.String("gid"),
-//   	SecondaryGids: []*string{
+//   	SecondaryGids: &[]*string{
 //   		jsii.String("secondaryGids"),
 //   	},
 //   	Uid: jsii.String("uid"),

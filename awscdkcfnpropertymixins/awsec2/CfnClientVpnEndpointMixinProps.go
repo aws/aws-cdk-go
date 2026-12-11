@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnClientVpnEndpointMixinProps := &CfnClientVpnEndpointMixinProps{
-//   	AuthenticationOptions: []interface{}{
+//   	AuthenticationOptions: &[]interface{}{
 //   		&ClientAuthenticationRequestProperty{
 //   			ActiveDirectory: &DirectoryServiceAuthenticationRequestProperty{
 //   				DirectoryId: jsii.String("directoryId"),
@@ -50,7 +50,7 @@ package awsec2
 //   	Description: jsii.String("description"),
 //   	DevicePostureOptions: &DevicePostureOptionsProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		TrustProviders: []interface{}{
+//   		TrustProviders: &[]interface{}{
 //   			&DevicePostureTrustProviderProperty{
 //   				PublicSigningKeyUrl: jsii.String("publicSigningKeyUrl"),
 //   				TenantId: jsii.String("tenantId"),
@@ -59,21 +59,21 @@ package awsec2
 //   		},
 //   	},
 //   	DisconnectOnSessionTimeout: jsii.Boolean(false),
-//   	DnsServers: []*string{
+//   	DnsServers: &[]*string{
 //   		jsii.String("dnsServers"),
 //   	},
 //   	EndpointIpAddressType: jsii.String("endpointIpAddressType"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SelfServicePortal: jsii.String("selfServicePortal"),
 //   	ServerCertificateArn: jsii.String("serverCertificateArn"),
 //   	SessionTimeoutHours: jsii.Number(123),
 //   	SplitTunnel: jsii.Boolean(false),
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&TagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -83,10 +83,10 @@ package awsec2
 //   	},
 //   	TrafficIpAddressType: jsii.String("trafficIpAddressType"),
 //   	TransitGatewayConfiguration: &TransitGatewayConfigurationProperty{
-//   		AvailabilityZoneIds: []*string{
+//   		AvailabilityZoneIds: &[]*string{
 //   			jsii.String("availabilityZoneIds"),
 //   		},
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		TransitGatewayId: jsii.String("transitGatewayId"),

@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   customActionFilterOperationProperty := &CustomActionFilterOperationProperty{
 //   	SelectedFieldsConfiguration: &FilterOperationSelectedFieldsConfigurationProperty{
-//   		SelectedColumns: []interface{}{
+//   		SelectedColumns: &[]interface{}{
 //   			&ColumnIdentifierProperty{
 //   				ColumnName: jsii.String("columnName"),
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
@@ -18,14 +18,14 @@ package awsquicksight
 //   			},
 //   		},
 //   		SelectedFieldOptions: jsii.String("selectedFieldOptions"),
-//   		SelectedFields: []*string{
+//   		SelectedFields: &[]*string{
 //   			jsii.String("selectedFields"),
 //   		},
 //   	},
 //   	TargetVisualsConfiguration: &FilterOperationTargetVisualsConfigurationProperty{
 //   		SameSheetTargetVisualConfiguration: &SameSheetTargetVisualConfigurationProperty{
 //   			TargetVisualOptions: jsii.String("targetVisualOptions"),
-//   			TargetVisuals: []*string{
+//   			TargetVisuals: &[]*string{
 //   				jsii.String("targetVisuals"),
 //   			},
 //   		},

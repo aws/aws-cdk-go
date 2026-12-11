@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Collaboration.
-// Experimental.
 type ICollaborationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Collaboration resource.
-	// Experimental.
 	CollaborationRef() *CollaborationReference
 }
 

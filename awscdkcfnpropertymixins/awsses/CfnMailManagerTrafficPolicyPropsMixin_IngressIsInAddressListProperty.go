@@ -9,7 +9,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ingressIsInAddressListProperty := &IngressIsInAddressListProperty{
-//   	AddressLists: []*string{
+//   	AddressLists: &[]*string{
 //   		jsii.String("addressLists"),
 //   	},
 //   	Attribute: jsii.String("attribute"),

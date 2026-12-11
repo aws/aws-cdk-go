@@ -11,7 +11,7 @@ package awssynthetics
 //   		Handler: jsii.String("index.handler"),
 //   	}),
 //   	Runtime: synthetics.Runtime_SYNTHETICS_NODEJS_PUPPETEER_7_0(),
-//   	ResourcesToReplicateTags: []lAMBDA_FUNCTION{
+//   	ResourcesToReplicateTags: &[]lAMBDA_FUNCTION{
 //   		synthetics.ResourceToReplicateTags_*lAMBDA_FUNCTION,
 //   	},
 //   })

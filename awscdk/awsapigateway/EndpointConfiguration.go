@@ -14,10 +14,10 @@ import (
 //
 //   api := apigateway.NewRestApi(this, jsii.String("api"), &RestApiProps{
 //   	EndpointConfiguration: &EndpointConfiguration{
-//   		Types: []EndpointType{
+//   		Types: &[]EndpointType{
 //   			apigateway.EndpointType_PRIVATE,
 //   		},
-//   		VpcEndpoints: []IVpcEndpoint{
+//   		VpcEndpoints: &[]IVpcEndpoint{
 //   			someEndpoint,
 //   		},
 //   	},

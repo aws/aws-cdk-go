@@ -25,7 +25,7 @@ package awsbedrockalpha
 //   	Model: bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_3_5_SONNET_V1_0(),
 //   	AgentAlias: agentAlias,
 //   	PromptText: jsii.String("Use the agent to help with: {{task}}. Please be thorough and provide detailed explanations."),
-//   	PromptVariables: []*string{
+//   	PromptVariables: &[]*string{
 //   		jsii.String("task"),
 //   	},
 //   })
@@ -34,7 +34,7 @@ package awsbedrockalpha
 //   	PromptName: jsii.String("agent-prompt"),
 //   	Description: jsii.String("Prompt for agent interactions"),
 //   	DefaultVariant: agentVariant,
-//   	Variants: []IPromptVariant{
+//   	Variants: &[]IPromptVariant{
 //   		agentVariant,
 //   	},
 //   	KmsKey: cmk,

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Graph.
-// Experimental.
 type IGraphRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Graph resource.
-	// Experimental.
 	GraphRef() *GraphReference
 }
 

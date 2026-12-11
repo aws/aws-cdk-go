@@ -17,25 +17,39 @@ import (
 //
 //   	// the properties below are optional
 //   	AvailabilityZoneChangeProtection: jsii.Boolean(false),
-//   	AvailabilityZoneMappings: []interface{}{
+//   	AvailabilityZoneMappings: &[]interface{}{
 //   		&AvailabilityZoneMappingProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   		},
 //   	},
+//   	DeleteAssociatedNatGateways: jsii.Boolean(false),
 //   	DeleteProtection: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
-//   	EnabledAnalysisTypes: []*string{
+//   	EnabledAnalysisTypes: &[]*string{
 //   		jsii.String("enabledAnalysisTypes"),
 //   	},
 //   	FirewallPolicyChangeProtection: jsii.Boolean(false),
-//   	NatGatewayMappings: []interface{}{
+//   	NatGatewayCreateMappings: &[]interface{}{
+//   		&NatGatewayCreateMappingProperty{
+//   			AllocationIds: &[]*string{
+//   				jsii.String("allocationIds"),
+//   			},
+//   			SubnetId: jsii.String("subnetId"),
+//
+//   			// the properties below are optional
+//   			PrivateIps: &[]*string{
+//   				jsii.String("privateIps"),
+//   			},
+//   		},
+//   	},
+//   	NatGatewayMappings: &[]interface{}{
 //   		&NatGatewayMappingProperty{
 //   			NatGatewayId: jsii.String("natGatewayId"),
 //   		},
 //   	},
 //   	NoSourcePreservation: jsii.Boolean(false),
 //   	ProxySettings: &ProxySettingsProperty{
-//   		ListenerProperties: []interface{}{
+//   		ListenerProperties: &[]interface{}{
 //   			&ListenerPropertyProperty{
 //   				Port: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -43,7 +57,7 @@ import (
 //   		},
 //   	},
 //   	SubnetChangeProtection: jsii.Boolean(false),
-//   	SubnetMappings: []interface{}{
+//   	SubnetMappings: &[]interface{}{
 //   		&SubnetMappingProperty{
 //   			SubnetId: jsii.String("subnetId"),
 //
@@ -51,15 +65,16 @@ import (
 //   			IpAddressType: jsii.String("ipAddressType"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TransitGatewayId: jsii.String("transitGatewayId"),
+//   	TransparentFilteringNatScope: jsii.String("transparentFilteringNatScope"),
 //   	VpcEndpoint: &VpcEndpointProperty{
-//   		SubnetMappings: []interface{}{
+//   		SubnetMappings: &[]interface{}{
 //   			&SubnetMappingProperty{
 //   				SubnetId: jsii.String("subnetId"),
 //
@@ -99,6 +114,14 @@ type CfnFirewallProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-availabilityzonemappings
 	//
 	AvailabilityZoneMappings interface{} `field:"optional" json:"availabilityZoneMappings" yaml:"availabilityZoneMappings"`
+	// Whether deleting a proxy-mode firewall also deletes the NAT gateways that Network Firewall created for it from NatGatewayCreateMappings.
+	//
+	// Defaults to true. Set to false to keep the NAT gateways; they are released from the firewall and keep working as regular NAT gateways. Elastic IP addresses are never released. NAT gateways that Network Firewall did not create are never deleted. Ignored for a firewall that preserves source IP addresses. This property is write-only.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-deleteassociatednatgateways
+	//
+	// Default: - true.
+	//
+	DeleteAssociatedNatGateways interface{} `field:"optional" json:"deleteAssociatedNatGateways" yaml:"deleteAssociatedNatGateways"`
 	// A flag indicating whether it is possible to delete the firewall.
 	//
 	// A setting of `TRUE` indicates that the firewall is protected against deletion. Use this setting to protect against accidentally deleting a firewall that is in use. When you create a firewall, the operation initializes this flag to `TRUE` .
@@ -119,15 +142,23 @@ type CfnFirewallProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-firewallpolicychangeprotection
 	//
 	FirewallPolicyChangeProtection interface{} `field:"optional" json:"firewallPolicyChangeProtection" yaml:"firewallPolicyChangeProtection"`
+	// NAT gateways for Network Firewall to create and manage for a proxy-mode firewall, one per Availability Zone the firewall serves.
+	//
+	// Network Firewall creates each NAT gateway in the given subnet with the given Elastic IPs. To expand the firewall into a new Availability Zone, add an endpoint subnet in that zone to VpcEndpoint.SubnetMappings and a matching entry here. This property is write-only: Network Firewall does not return it.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-natgatewaycreatemappings
+	//
+	NatGatewayCreateMappings interface{} `field:"optional" json:"natGatewayCreateMappings" yaml:"natGatewayCreateMappings"`
 	// The NAT gateways that the firewall proxies egress traffic through when NoSourcePreservation is true.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-natgatewaymappings
 	//
+	// Deprecated: this property has been deprecated.
 	NatGatewayMappings interface{} `field:"optional" json:"natGatewayMappings" yaml:"natGatewayMappings"`
 	// Indicates whether the firewall operates in proxy mode, where the source IP address of traffic is not preserved.
 	//
 	// When true, specify NatGatewayMappings and VpcEndpoint instead of the top-level VpcId and SubnetMappings. You can't change this setting after you create the firewall.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-nosourcepreservation
 	//
+	// Deprecated: this property has been deprecated.
 	NoSourcePreservation interface{} `field:"optional" json:"noSourcePreservation" yaml:"noSourcePreservation"`
 	// The proxy listener configuration for a proxy-mode (no source preservation) firewall.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-proxysettings
@@ -161,6 +192,12 @@ type CfnFirewallProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-transitgatewayid
 	//
 	TransitGatewayId *string `field:"optional" json:"transitGatewayId" yaml:"transitGatewayId"`
+	// For a proxy-mode firewall, how Network Firewall handles traffic that isn't sent to the proxy (transparent traffic) after inspecting it.
+	//
+	// NAT_ALL sends it out through the firewall's NAT gateway, translating its source address. NAT_NONE returns it to the network without translation. If you don't specify it for a proxy-mode firewall, Network Firewall uses NAT_ALL. You can't change this setting after you create the firewall.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-transparentfilteringnatscope
+	//
+	TransparentFilteringNatScope *string `field:"optional" json:"transparentFilteringNatScope" yaml:"transparentFilteringNatScope"`
 	// The VPC and subnets for a proxy-mode firewall's endpoint.
 	//
 	// Provide this instead of the top-level VpcId and SubnetMappings when NoSourcePreservation is true.

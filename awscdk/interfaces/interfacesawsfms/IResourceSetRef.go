@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourceSet.
-// Experimental.
 type IResourceSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourceSet resource.
-	// Experimental.
 	ResourceSetRef() *ResourceSetReference
 }
 

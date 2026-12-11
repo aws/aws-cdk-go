@@ -24,7 +24,7 @@ import (
 //
 //   cfnTopicPolicy := awscdk.Aws_sns.NewCfnTopicPolicy(this, jsii.String("MyCfnTopicPolicy"), &CfnTopicPolicyProps{
 //   	PolicyDocument: policyDocument,
-//   	Topics: []*string{
+//   	Topics: &[]*string{
 //   		jsii.String("topics"),
 //   	},
 //   })

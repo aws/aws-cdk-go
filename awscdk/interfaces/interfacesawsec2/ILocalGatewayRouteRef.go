@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocalGatewayRoute.
-// Experimental.
 type ILocalGatewayRouteRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocalGatewayRoute resource.
-	// Experimental.
 	LocalGatewayRouteRef() *LocalGatewayRouteReference
 }
 

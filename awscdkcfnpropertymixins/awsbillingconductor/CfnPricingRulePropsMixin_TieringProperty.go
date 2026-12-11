@@ -9,7 +9,7 @@ package awsbillingconductor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   tieringProperty := &TieringProperty{
-//   	CustomTiers: []interface{}{
+//   	CustomTiers: &[]interface{}{
 //   		&CustomTierProperty{
 //   			BeginRangeInclusive: jsii.Number(123),
 //   			EndRangeExclusive: jsii.Number(123),

@@ -13,29 +13,29 @@ package previewawsecsevents
 //   var resourceRequirements interface{}
 //
 //   overrides1 := &Overrides1{
-//   	ContainerOverrides: []Overrides1Item{
+//   	ContainerOverrides: &[]Overrides1Item{
 //   		&Overrides1Item{
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
-//   			Cpu: []*string{
+//   			Cpu: &[]*string{
 //   				jsii.String("cpu"),
 //   			},
-//   			Environment: []interface{}{
+//   			Environment: &[]interface{}{
 //   				environment,
 //   			},
-//   			Memory: []*string{
+//   			Memory: &[]*string{
 //   				jsii.String("memory"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			ResourceRequirements: []interface{}{
+//   			ResourceRequirements: &[]interface{}{
 //   				resourceRequirements,
 //   			},
 //   		},
 //   	},
-//   	InferenceAcceleratorOverrides: []interface{}{
+//   	InferenceAcceleratorOverrides: &[]interface{}{
 //   		inferenceAcceleratorOverrides,
 //   	},
 //   }

@@ -11,8 +11,8 @@ package cxapi
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	Data: jsii.String("data"),
-//   	Trace: []*string{
+//   	Data: jsii.Boolean(false),
+//   	Trace: &[]*string{
 //   		jsii.String("trace"),
 //   	},
 //   }

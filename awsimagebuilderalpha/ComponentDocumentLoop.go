@@ -14,7 +14,7 @@ package awsimagebuilderalpha
 //   		Start: jsii.Number(123),
 //   		UpdateBy: jsii.Number(123),
 //   	},
-//   	ForEach: []*string{
+//   	ForEach: &[]*string{
 //   		jsii.String("forEach"),
 //   	},
 //   	Name: jsii.String("name"),

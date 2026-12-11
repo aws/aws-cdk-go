@@ -19,7 +19,7 @@ import (
 //   		"buildContextsKey": jsii.String("buildContexts"),
 //   	},
 //   	CacheDisabled: jsii.Boolean(false),
-//   	CacheFrom: []DockerCacheOption{
+//   	CacheFrom: &[]DockerCacheOption{
 //   		&DockerCacheOption{
 //   			Type: jsii.String("type"),
 //

@@ -21,10 +21,10 @@ import (
 //   cfnChannelPlacementGroup := awscdk.Aws_medialive.NewCfnChannelPlacementGroup(this, jsii.String("MyCfnChannelPlacementGroup"), &CfnChannelPlacementGroupProps{
 //   	ClusterId: jsii.String("clusterId"),
 //   	Name: jsii.String("name"),
-//   	Nodes: []*string{
+//   	Nodes: &[]*string{
 //   		jsii.String("nodes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -21,15 +21,15 @@ package awscloudfront
 //   forwardedValuesProperty := &ForwardedValuesProperty{
 //   	Cookies: &CookiesProperty{
 //   		Forward: jsii.String("forward"),
-//   		WhitelistedNames: []*string{
+//   		WhitelistedNames: &[]*string{
 //   			jsii.String("whitelistedNames"),
 //   		},
 //   	},
-//   	Headers: []*string{
+//   	Headers: &[]*string{
 //   		jsii.String("headers"),
 //   	},
 //   	QueryString: jsii.Boolean(false),
-//   	QueryStringCacheKeys: []*string{
+//   	QueryStringCacheKeys: &[]*string{
 //   		jsii.String("queryStringCacheKeys"),
 //   	},
 //   }

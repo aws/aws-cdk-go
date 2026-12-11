@@ -8,7 +8,7 @@ package awselasticloadbalancingv2
 //
 //   transformProperty := &TransformProperty{
 //   	HostHeaderRewriteConfig: &RewriteConfigObjectProperty{
-//   		Rewrites: []interface{}{
+//   		Rewrites: &[]interface{}{
 //   			&RewriteConfigProperty{
 //   				Regex: jsii.String("regex"),
 //   				Replace: jsii.String("replace"),
@@ -17,7 +17,7 @@ package awselasticloadbalancingv2
 //   	},
 //   	Type: jsii.String("type"),
 //   	UrlRewriteConfig: &RewriteConfigObjectProperty{
-//   		Rewrites: []interface{}{
+//   		Rewrites: &[]interface{}{
 //   			&RewriteConfigProperty{
 //   				Regex: jsii.String("regex"),
 //   				Replace: jsii.String("replace"),

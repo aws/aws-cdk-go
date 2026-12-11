@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ObjectType.
-// Experimental.
 type IObjectTypeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ObjectType resource.
-	// Experimental.
 	ObjectTypeRef() *ObjectTypeReference
 }
 

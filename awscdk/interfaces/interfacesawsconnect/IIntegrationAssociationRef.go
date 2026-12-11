@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IntegrationAssociation.
-// Experimental.
 type IIntegrationAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IntegrationAssociation resource.
-	// Experimental.
 	IntegrationAssociationRef() *IntegrationAssociationReference
 }
 

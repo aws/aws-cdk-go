@@ -13,103 +13,103 @@ package previewawsecsevents
 //   var resourceRequirements interface{}
 //
 //   requestParameters := &RequestParameters{
-//   	Cluster: []*string{
+//   	Cluster: &[]*string{
 //   		jsii.String("cluster"),
 //   	},
-//   	ContainerInstance: []*string{
+//   	ContainerInstance: &[]*string{
 //   		jsii.String("containerInstance"),
 //   	},
-//   	Containers: []RequestParametersItem1{
+//   	Containers: &[]RequestParametersItem1{
 //   		&RequestParametersItem1{
-//   			ContainerName: []*string{
+//   			ContainerName: &[]*string{
 //   				jsii.String("containerName"),
 //   			},
-//   			ExitCode: []*string{
+//   			ExitCode: &[]*string{
 //   				jsii.String("exitCode"),
 //   			},
-//   			NetworkBindings: []interface{}{
+//   			NetworkBindings: &[]interface{}{
 //   				networkBindings,
 //   			},
-//   			Status: []*string{
+//   			Status: &[]*string{
 //   				jsii.String("status"),
 //   			},
 //   		},
 //   	},
-//   	Count: []*string{
+//   	Count: &[]*string{
 //   		jsii.String("count"),
 //   	},
-//   	EnableEcsManagedTags: []*string{
+//   	EnableEcsManagedTags: &[]*string{
 //   		jsii.String("enableEcsManagedTags"),
 //   	},
-//   	ExecutionStoppedAt: []*string{
+//   	ExecutionStoppedAt: &[]*string{
 //   		jsii.String("executionStoppedAt"),
 //   	},
-//   	LaunchType: []*string{
+//   	LaunchType: &[]*string{
 //   		jsii.String("launchType"),
 //   	},
 //   	NetworkConfiguration: &NetworkConfiguration{
 //   		AwsvpcConfiguration: &AwsvpcConfiguration{
-//   			AssignPublicIp: []*string{
+//   			AssignPublicIp: &[]*string{
 //   				jsii.String("assignPublicIp"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
 //   	},
 //   	Overrides: &Overrides{
-//   		ContainerOverrides: []OverridesItem{
+//   		ContainerOverrides: &[]OverridesItem{
 //   			&OverridesItem{
-//   				Command: []*string{
+//   				Command: &[]*string{
 //   					jsii.String("command"),
 //   				},
-//   				Cpu: []*string{
+//   				Cpu: &[]*string{
 //   					jsii.String("cpu"),
 //   				},
-//   				Environment: []interface{}{
+//   				Environment: &[]interface{}{
 //   					environment,
 //   				},
-//   				Memory: []*string{
+//   				Memory: &[]*string{
 //   					jsii.String("memory"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				ResourceRequirements: []interface{}{
+//   				ResourceRequirements: &[]interface{}{
 //   					resourceRequirements,
 //   				},
 //   			},
 //   		},
 //   	},
-//   	PlacementConstraints: []RequestParametersItem{
+//   	PlacementConstraints: &[]RequestParametersItem{
 //   		&RequestParametersItem{
-//   			Expression: []*string{
+//   			Expression: &[]*string{
 //   				jsii.String("expression"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
 //   	},
-//   	PullStartedAt: []*string{
+//   	PullStartedAt: &[]*string{
 //   		jsii.String("pullStartedAt"),
 //   	},
-//   	PullStoppedAt: []*string{
+//   	PullStoppedAt: &[]*string{
 //   		jsii.String("pullStoppedAt"),
 //   	},
-//   	Reason: []*string{
+//   	Reason: &[]*string{
 //   		jsii.String("reason"),
 //   	},
-//   	StartedBy: []*string{
+//   	StartedBy: &[]*string{
 //   		jsii.String("startedBy"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	Task: []*string{
+//   	Task: &[]*string{
 //   		jsii.String("task"),
 //   	},
-//   	TaskDefinition: []*string{
+//   	TaskDefinition: &[]*string{
 //   		jsii.String("taskDefinition"),
 //   	},
 //   }

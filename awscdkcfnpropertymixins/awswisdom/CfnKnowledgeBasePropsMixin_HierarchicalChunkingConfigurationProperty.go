@@ -11,7 +11,7 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   hierarchicalChunkingConfigurationProperty := &HierarchicalChunkingConfigurationProperty{
-//   	LevelConfigurations: []interface{}{
+//   	LevelConfigurations: &[]interface{}{
 //   		&HierarchicalChunkingLevelConfigurationProperty{
 //   			MaxTokens: jsii.Number(123),
 //   		},

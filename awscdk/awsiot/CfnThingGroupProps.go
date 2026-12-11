@@ -14,7 +14,7 @@ import (
 //   cfnThingGroupProps := &CfnThingGroupProps{
 //   	ParentGroupName: jsii.String("parentGroupName"),
 //   	QueryString: jsii.String("queryString"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

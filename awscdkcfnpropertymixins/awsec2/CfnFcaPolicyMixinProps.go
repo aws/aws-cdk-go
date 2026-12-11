@@ -15,7 +15,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	InstanceFcaPolicyDocument: &InstanceFcaPolicyDocumentProperty{
 //   		CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   			Prefixes: []interface{}{
+//   			Prefixes: &[]interface{}{
 //   				&CidrMappingProperty{
 //   					CidrLabel: jsii.String("cidrLabel"),
 //   					CidrRange: jsii.String("cidrRange"),
@@ -23,16 +23,16 @@ import (
 //   			},
 //   			PrefixesType: jsii.String("prefixesType"),
 //   		},
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		ReportingGranularity: []*string{
+//   		ReportingGranularity: &[]*string{
 //   			jsii.String("reportingGranularity"),
 //   		},
 //   	},
 //   	NatFcaPolicyDocument: &NatFcaPolicyDocumentProperty{
 //   		CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   			Prefixes: []interface{}{
+//   			Prefixes: &[]interface{}{
 //   				&CidrMappingProperty{
 //   					CidrLabel: jsii.String("cidrLabel"),
 //   					CidrRange: jsii.String("cidrRange"),
@@ -40,17 +40,17 @@ import (
 //   			},
 //   			PrefixesType: jsii.String("prefixesType"),
 //   		},
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		ReportingGranularity: []*string{
+//   		ReportingGranularity: &[]*string{
 //   			jsii.String("reportingGranularity"),
 //   		},
 //   	},
 //   	NetworkResourceType: jsii.String("networkResourceType"),
 //   	PcxFcaPolicyDocument: &PcxFcaPolicyDocumentProperty{
 //   		CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   			Prefixes: []interface{}{
+//   			Prefixes: &[]interface{}{
 //   				&CidrMappingProperty{
 //   					CidrLabel: jsii.String("cidrLabel"),
 //   					CidrRange: jsii.String("cidrRange"),
@@ -58,15 +58,15 @@ import (
 //   			},
 //   			PrefixesType: jsii.String("prefixesType"),
 //   		},
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		ReportingGranularity: []*string{
+//   		ReportingGranularity: &[]*string{
 //   			jsii.String("reportingGranularity"),
 //   		},
 //   	},
 //   	ShowBackEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

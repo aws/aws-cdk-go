@@ -11,48 +11,48 @@ package previewawsguarddutyevents
 //   var ipv6Addresses interface{}
 //
 //   instanceDetailsItem := &InstanceDetailsItem{
-//   	Ipv6Addresses: []interface{}{
+//   	Ipv6Addresses: &[]interface{}{
 //   		ipv6Addresses,
 //   	},
-//   	NetworkInterfaceId: []*string{
+//   	NetworkInterfaceId: &[]*string{
 //   		jsii.String("networkInterfaceId"),
 //   	},
-//   	PrivateDnsName: []*string{
+//   	PrivateDnsName: &[]*string{
 //   		jsii.String("privateDnsName"),
 //   	},
-//   	PrivateIpAddress: []*string{
+//   	PrivateIpAddress: &[]*string{
 //   		jsii.String("privateIpAddress"),
 //   	},
-//   	PrivateIpAddresses: []InstanceDetailsItemItem{
+//   	PrivateIpAddresses: &[]InstanceDetailsItemItem{
 //   		&InstanceDetailsItemItem{
-//   			PrivateDnsName: []*string{
+//   			PrivateDnsName: &[]*string{
 //   				jsii.String("privateDnsName"),
 //   			},
-//   			PrivateIpAddress: []*string{
+//   			PrivateIpAddress: &[]*string{
 //   				jsii.String("privateIpAddress"),
 //   			},
 //   		},
 //   	},
-//   	PublicDnsName: []*string{
+//   	PublicDnsName: &[]*string{
 //   		jsii.String("publicDnsName"),
 //   	},
-//   	PublicIp: []*string{
+//   	PublicIp: &[]*string{
 //   		jsii.String("publicIp"),
 //   	},
-//   	SecurityGroups: []InstanceDetailsItemItem1{
+//   	SecurityGroups: &[]InstanceDetailsItemItem1{
 //   		&InstanceDetailsItemItem1{
-//   			GroupId: []*string{
+//   			GroupId: &[]*string{
 //   				jsii.String("groupId"),
 //   			},
-//   			GroupName: []*string{
+//   			GroupName: &[]*string{
 //   				jsii.String("groupName"),
 //   			},
 //   		},
 //   	},
-//   	SubnetId: []*string{
+//   	SubnetId: &[]*string{
 //   		jsii.String("subnetId"),
 //   	},
-//   	VpcId: []*string{
+//   	VpcId: &[]*string{
 //   		jsii.String("vpcId"),
 //   	},
 //   }

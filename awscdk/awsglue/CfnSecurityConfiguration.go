@@ -30,7 +30,7 @@ import (
 //   			JobBookmarksEncryptionMode: jsii.String("jobBookmarksEncryptionMode"),
 //   			KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		},
-//   		S3Encryptions: []interface{}{
+//   		S3Encryptions: &[]interface{}{
 //   			&S3EncryptionProperty{
 //   				KmsKeyArn: jsii.String("kmsKeyArn"),
 //   				S3EncryptionMode: jsii.String("s3EncryptionMode"),

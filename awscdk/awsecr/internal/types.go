@@ -5,6 +5,8 @@ import (
 )
 type Type__awscdkCfnResource = awscdk.CfnResource
 type Type__awscdkIInspectable = awscdk.IInspectable
+type Type__interfacesawsecrIPublicPremiumRepositoryRef = interfacesawsecr.IPublicPremiumRepositoryRef
+type Type__awscdkITaggableV2 = awscdk.ITaggableV2
 type Type__interfacesawsecrIPublicRepositoryRef = interfacesawsecr.IPublicRepositoryRef
 type Type__awscdkITaggable = awscdk.ITaggable
 type Type__interfacesawsecrIPullThroughCacheRuleRef = interfacesawsecr.IPullThroughCacheRuleRef

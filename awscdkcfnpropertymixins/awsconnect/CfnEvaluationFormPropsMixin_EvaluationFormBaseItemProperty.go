@@ -10,29 +10,39 @@ package awsconnect
 //   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
+//   var evaluationFormItemEnablementConditionProperty_ EvaluationFormItemEnablementConditionProperty
 //   var evaluationFormSectionProperty_ EvaluationFormSectionProperty
 //
 //   evaluationFormBaseItemProperty := &EvaluationFormBaseItemProperty{
 //   	Section: &EvaluationFormSectionProperty{
 //   		Instructions: jsii.String("instructions"),
 //   		IsExcludedFromScoring: jsii.Boolean(false),
-//   		Items: []interface{}{
+//   		Items: &[]interface{}{
 //   			&EvaluationFormItemProperty{
 //   				Question: &EvaluationFormQuestionProperty{
 //   					Enablement: &EvaluationFormItemEnablementConfigurationProperty{
 //   						Action: jsii.String("action"),
 //   						Condition: &EvaluationFormItemEnablementConditionProperty{
-//   							Operands: []interface{}{
+//   							Operands: &[]interface{}{
 //   								&EvaluationFormItemEnablementConditionOperandProperty{
+//   									Condition: evaluationFormItemEnablementConditionProperty_,
 //   									Expression: &EvaluationFormItemEnablementExpressionProperty{
 //   										Comparator: jsii.String("comparator"),
 //   										Source: &EvaluationFormItemEnablementSourceProperty{
+//   											AiMetricsField: jsii.String("aiMetricsField"),
+//   											ContactAttributeKey: jsii.String("contactAttributeKey"),
+//   											ContactField: jsii.String("contactField"),
+//   											EvaluationMetadataField: jsii.String("evaluationMetadataField"),
 //   											RefId: jsii.String("refId"),
+//   											SegmentAttributeKey: jsii.String("segmentAttributeKey"),
 //   											Type: jsii.String("type"),
 //   										},
-//   										Values: []interface{}{
+//   										Values: &[]interface{}{
 //   											&EvaluationFormItemEnablementSourceValueProperty{
+//   												BooleanValue: jsii.Boolean(false),
+//   												NumericValue: jsii.Number(123),
 //   												RefId: jsii.String("refId"),
+//   												StringValue: jsii.String("stringValue"),
 //   												Type: jsii.String("type"),
 //   											},
 //   										},
@@ -56,15 +66,15 @@ package awsconnect
 //   								AnswerSource: &EvaluationFormQuestionAutomationAnswerSourceProperty{
 //   									SourceType: jsii.String("sourceType"),
 //   								},
-//   								DefaultOptionRefIds: []*string{
+//   								DefaultOptionRefIds: &[]*string{
 //   									jsii.String("defaultOptionRefIds"),
 //   								},
-//   								Options: []interface{}{
+//   								Options: &[]interface{}{
 //   									&EvaluationFormMultiSelectQuestionAutomationOptionProperty{
 //   										RuleCategory: &MultiSelectQuestionRuleCategoryAutomationProperty{
 //   											Category: jsii.String("category"),
 //   											Condition: jsii.String("condition"),
-//   											OptionRefIds: []*string{
+//   											OptionRefIds: &[]*string{
 //   												jsii.String("optionRefIds"),
 //   											},
 //   										},
@@ -72,7 +82,7 @@ package awsconnect
 //   								},
 //   							},
 //   							DisplayAs: jsii.String("displayAs"),
-//   							Options: []interface{}{
+//   							Options: &[]interface{}{
 //   								&EvaluationFormMultiSelectQuestionOptionProperty{
 //   									AutomaticFail: jsii.Boolean(false),
 //   									AutomaticFailConfiguration: &AutomaticFailConfigurationProperty{
@@ -99,7 +109,7 @@ package awsconnect
 //   							},
 //   							MaxValue: jsii.Number(123),
 //   							MinValue: jsii.Number(123),
-//   							Options: []interface{}{
+//   							Options: &[]interface{}{
 //   								&EvaluationFormNumericQuestionOptionProperty{
 //   									AutomaticFail: jsii.Boolean(false),
 //   									AutomaticFailConfiguration: &AutomaticFailConfigurationProperty{
@@ -121,7 +131,7 @@ package awsconnect
 //   									SourceType: jsii.String("sourceType"),
 //   								},
 //   								DefaultOptionRefId: jsii.String("defaultOptionRefId"),
-//   								Options: []interface{}{
+//   								Options: &[]interface{}{
 //   									&EvaluationFormSingleSelectQuestionAutomationOptionProperty{
 //   										RuleCategory: &SingleSelectQuestionRuleCategoryAutomationProperty{
 //   											Category: jsii.String("category"),
@@ -132,7 +142,7 @@ package awsconnect
 //   								},
 //   							},
 //   							DisplayAs: jsii.String("displayAs"),
-//   							Options: []interface{}{
+//   							Options: &[]interface{}{
 //   								&EvaluationFormSingleSelectQuestionOptionProperty{
 //   									AutomaticFail: jsii.Boolean(false),
 //   									AutomaticFailConfiguration: &AutomaticFailConfigurationProperty{
@@ -164,7 +174,7 @@ package awsconnect
 //   							MaxPointValue: jsii.Number(123),
 //   							MinPointValue: jsii.Number(123),
 //   						},
-//   						ScoreThresholds: []interface{}{
+//   						ScoreThresholds: &[]interface{}{
 //   							&EvaluationFormScoreThresholdProperty{
 //   								MaxScorePercentage: jsii.Number(123),
 //   								MinScorePercentage: jsii.Number(123),
@@ -179,7 +189,7 @@ package awsconnect
 //   			},
 //   		},
 //   		RefId: jsii.String("refId"),
-//   		ScoreThresholds: []interface{}{
+//   		ScoreThresholds: &[]interface{}{
 //   			&EvaluationFormScoreThresholdProperty{
 //   				MaxScorePercentage: jsii.Number(123),
 //   				MinScorePercentage: jsii.Number(123),

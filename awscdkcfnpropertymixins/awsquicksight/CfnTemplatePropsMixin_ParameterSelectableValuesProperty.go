@@ -14,7 +14,7 @@ package awsquicksight
 //   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   		TopicIdentifier: jsii.String("topicIdentifier"),
 //   	},
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

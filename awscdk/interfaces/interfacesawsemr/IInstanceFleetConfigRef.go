@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceFleetConfig.
-// Experimental.
 type IInstanceFleetConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceFleetConfig resource.
-	// Experimental.
 	InstanceFleetConfigRef() *InstanceFleetConfigReference
 }
 

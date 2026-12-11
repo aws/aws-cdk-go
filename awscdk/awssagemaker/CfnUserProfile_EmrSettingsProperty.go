@@ -9,10 +9,10 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   emrSettingsProperty := &EmrSettingsProperty{
-//   	AssumableRoleArns: []*string{
+//   	AssumableRoleArns: &[]*string{
 //   		jsii.String("assumableRoleArns"),
 //   	},
-//   	ExecutionRoleArns: []*string{
+//   	ExecutionRoleArns: &[]*string{
 //   		jsii.String("executionRoleArns"),
 //   	},
 //   }

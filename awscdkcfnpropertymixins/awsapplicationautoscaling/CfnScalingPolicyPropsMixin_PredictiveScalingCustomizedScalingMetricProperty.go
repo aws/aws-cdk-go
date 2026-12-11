@@ -9,14 +9,14 @@ package awsapplicationautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   predictiveScalingCustomizedScalingMetricProperty := &PredictiveScalingCustomizedScalingMetricProperty{
-//   	MetricDataQueries: []interface{}{
+//   	MetricDataQueries: &[]interface{}{
 //   		&PredictiveScalingMetricDataQueryProperty{
 //   			Expression: jsii.String("expression"),
 //   			Id: jsii.String("id"),
 //   			Label: jsii.String("label"),
 //   			MetricStat: &PredictiveScalingMetricStatProperty{
 //   				Metric: &PredictiveScalingMetricProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&PredictiveScalingMetricDimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

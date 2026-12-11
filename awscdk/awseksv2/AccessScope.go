@@ -14,7 +14,7 @@ package awseksv2
 //   	Type: awscdk.Aws_eks_v2.AccessScopeType_NAMESPACE,
 //
 //   	// the properties below are optional
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("namespaces"),
 //   	},
 //   }

@@ -26,10 +26,10 @@ import (
 //
 //   cfnHealthCheckSourcePropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnHealthCheckSourcePropsMixin(&CfnHealthCheckSourceMixinProps{
 //   	HealthCheckSourceConfig: &HealthCheckSourceConfigProperty{
-//   		SubnetConfigurationList: []interface{}{
+//   		SubnetConfigurationList: &[]interface{}{
 //   			&SubnetConfigurationProperty{
 //   				AvailabilityZoneId: jsii.String("availabilityZoneId"),
-//   				SecurityGroupIdList: []*string{
+//   				SecurityGroupIdList: &[]*string{
 //   					jsii.String("securityGroupIdList"),
 //   				},
 //   				SubnetId: jsii.String("subnetId"),
@@ -37,7 +37,7 @@ import (
 //   		},
 //   		VpcId: jsii.String("vpcId"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

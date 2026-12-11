@@ -10,7 +10,7 @@ package awsconnect
 //   	CaseSlaConfiguration: &CaseSlaConfigurationProperty{
 //   		FieldId: jsii.String("fieldId"),
 //   		Name: jsii.String("name"),
-//   		TargetFieldValues: []interface{}{
+//   		TargetFieldValues: &[]interface{}{
 //   			&SlaTargetFieldValueProperty{
 //   				StringValue: jsii.String("stringValue"),
 //   			},

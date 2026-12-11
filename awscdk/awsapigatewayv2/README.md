@@ -72,14 +72,14 @@ httpApi := apigwv2.NewHttpApi(this, jsii.String("HttpApi"))
 
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_GET,
 	},
 	Integration: getBooksIntegration,
 })
 httpApi.AddRoutes(&AddRoutesOptions{
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_ANY,
 	},
 	Integration: bookStoreDefaultIntegration,
@@ -139,16 +139,16 @@ The `corsPreflight` option lets you specify a CORS configuration for an API.
 ```go
 apigwv2.NewHttpApi(this, jsii.String("HttpProxyApi"), &HttpApiProps{
 	CorsPreflight: &CorsPreflightOptions{
-		AllowHeaders: []*string{
+		AllowHeaders: &[]*string{
 			jsii.String("Authorization"),
 		},
-		AllowMethods: []CorsHttpMethod{
+		AllowMethods: &[]CorsHttpMethod{
 			apigwv2.CorsHttpMethod_GET,
 			apigwv2.CorsHttpMethod_HEAD,
 			apigwv2.CorsHttpMethod_OPTIONS,
 			apigwv2.CorsHttpMethod_POST,
 		},
-		AllowOrigins: []*string{
+		AllowOrigins: &[]*string{
 			jsii.String("*"),
 		},
 		MaxAge: awscdk.Duration_Days(jsii.Number(10)),
@@ -657,7 +657,7 @@ importedStage := apigwv2.WebSocketStage_FromWebSocketStageAttributes(this, jsii.
 apiKey := apigwv2.NewApiKey(this, jsii.String("MyApiKey"))
 
 usagePlan := apigwv2.NewUsagePlan(this, jsii.String("MyUsagePlan"), &UsagePlanProps{
-	ApiStages: []UsagePlanPerApiStage{
+	ApiStages: &[]UsagePlanPerApiStage{
 		&UsagePlanPerApiStage{
 			Api: webSocketApi,
 			Stage: importedStage,
@@ -699,7 +699,7 @@ var stage WebSocketStage
 
 key := apigwv2.NewRateLimitedApiKey(this, jsii.String("rate-limited-api-key"), &RateLimitedApiKeyProps{
 	CustomerId: jsii.String("test-customer"),
-	ApiStages: []UsagePlanPerApiStage{
+	ApiStages: &[]UsagePlanPerApiStage{
 		&UsagePlanPerApiStage{
 			Api: api,
 			Stage: stage,

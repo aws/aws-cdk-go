@@ -1,7 +1,7 @@
 package awsinspectorv2
 
 
-// Defines the scope of Azure resources to monitor for a specific resource type.
+// Defines the scope of cloud resources to monitor for a specific resource type.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -12,7 +12,7 @@ package awsinspectorv2
 //   	ScopeType: jsii.String("scopeType"),
 //
 //   	// the properties below are optional
-//   	ScopeValues: []*string{
+//   	ScopeValues: &[]*string{
 //   		jsii.String("scopeValues"),
 //   	},
 //   	State: jsii.String("state"),
@@ -25,9 +25,9 @@ type CfnConnector_ScopeConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-connector-scopeconfiguration.html#cfn-inspectorv2-connector-scopeconfiguration-scopetype
 	//
 	ScopeType *string `field:"required" json:"scopeType" yaml:"scopeType"`
-	// List of subscription IDs.
+	// List of scope identifiers.
 	//
-	// Empty for TENANT scope.
+	// For Azure, subscription IDs (empty for TENANT scope). For GCP, project IDs or organization ID (empty for ORGANIZATION scope).
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-connector-scopeconfiguration.html#cfn-inspectorv2-connector-scopeconfiguration-scopevalues
 	//
 	ScopeValues *[]*string `field:"optional" json:"scopeValues" yaml:"scopeValues"`

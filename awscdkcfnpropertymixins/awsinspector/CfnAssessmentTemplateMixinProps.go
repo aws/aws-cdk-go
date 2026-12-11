@@ -12,10 +12,10 @@ package awsinspector
 //   	AssessmentTargetArn: jsii.String("assessmentTargetArn"),
 //   	AssessmentTemplateName: jsii.String("assessmentTemplateName"),
 //   	DurationInSeconds: jsii.Number(123),
-//   	RulesPackageArns: []*string{
+//   	RulesPackageArns: &[]*string{
 //   		jsii.String("rulesPackageArns"),
 //   	},
-//   	UserAttributesForFindings: []interface{}{
+//   	UserAttributesForFindings: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

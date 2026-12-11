@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GroupProfile.
-// Experimental.
 type IGroupProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GroupProfile resource.
-	// Experimental.
 	GroupProfileRef() *GroupProfileReference
 }
 

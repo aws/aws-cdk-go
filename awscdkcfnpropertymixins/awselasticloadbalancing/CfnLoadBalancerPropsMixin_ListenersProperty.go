@@ -14,7 +14,7 @@ package awselasticloadbalancing
 //   	InstancePort: jsii.String("instancePort"),
 //   	InstanceProtocol: jsii.String("instanceProtocol"),
 //   	LoadBalancerPort: jsii.String("loadBalancerPort"),
-//   	PolicyNames: []*string{
+//   	PolicyNames: &[]*string{
 //   		jsii.String("policyNames"),
 //   	},
 //   	Protocol: jsii.String("protocol"),

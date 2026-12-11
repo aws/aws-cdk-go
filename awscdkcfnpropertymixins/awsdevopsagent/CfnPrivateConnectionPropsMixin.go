@@ -31,20 +31,20 @@ import (
 //   			HostAddress: jsii.String("hostAddress"),
 //   			IpAddressType: jsii.String("ipAddressType"),
 //   			Ipv4AddressesPerEni: jsii.Number(123),
-//   			PortRanges: []*string{
+//   			PortRanges: &[]*string{
 //   				jsii.String("portRanges"),
 //   			},
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   			VpcId: jsii.String("vpcId"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

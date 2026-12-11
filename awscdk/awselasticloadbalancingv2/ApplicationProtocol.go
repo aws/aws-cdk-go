@@ -19,7 +19,7 @@ package awselasticloadbalancingv2
 //   lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProps{
 //   	Port: jsii.Number(443),
 //   	Protocol: elbv2.ApplicationProtocol_HTTPS,
-//   	Certificates: []IListenerCertificate{
+//   	Certificates: &[]IListenerCertificate{
 //   		certificate,
 //   	},
 //   	// mTLS settings

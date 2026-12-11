@@ -46,7 +46,7 @@ import (
 //   		KmsKeyId: jsii.String("kmsKeyId"),
 //   	},
 //   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		Destinations: []interface{}{
+//   		Destinations: &[]interface{}{
 //   			&LogDestinationProperty{
 //   				CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
 //   					LogGroupArn: jsii.String("logGroupArn"),
@@ -58,7 +58,7 @@ import (
 //   	},
 //   	StateMachineName: jsii.String("stateMachineName"),
 //   	StateMachineType: jsii.String("stateMachineType"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

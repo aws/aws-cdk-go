@@ -12,7 +12,7 @@ import (
 //   agentRuntimeArtifact := agentcore.AgentRuntimeArtifact_FromCodeAsset(&CodeAssetOptions{
 //   	Path: path.join(__dirname, jsii.String("path/to/agent/code")),
 //   	Runtime: agentcore.AgentCoreRuntime_PYTHON_3_12(),
-//   	Entrypoint: []*string{
+//   	Entrypoint: &[]*string{
 //   		jsii.String("opentelemetry-instrument"),
 //   		jsii.String("main.py"),
 //   	},

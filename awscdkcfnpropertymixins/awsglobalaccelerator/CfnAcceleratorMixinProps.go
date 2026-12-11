@@ -16,12 +16,12 @@ import (
 //   	FlowLogsEnabled: jsii.Boolean(false),
 //   	FlowLogsS3Bucket: jsii.String("flowLogsS3Bucket"),
 //   	FlowLogsS3Prefix: jsii.String("flowLogsS3Prefix"),
-//   	IpAddresses: []*string{
+//   	IpAddresses: &[]*string{
 //   		jsii.String("ipAddresses"),
 //   	},
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

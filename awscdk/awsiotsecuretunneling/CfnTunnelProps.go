@@ -14,14 +14,14 @@ import (
 //   cfnTunnelProps := &CfnTunnelProps{
 //   	Description: jsii.String("description"),
 //   	DestinationConfig: &DestinationConfigProperty{
-//   		Services: []*string{
+//   		Services: &[]*string{
 //   			jsii.String("services"),
 //   		},
 //
 //   		// the properties below are optional
 //   		ThingName: jsii.String("thingName"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -53,12 +53,12 @@ import (
 //   	Enabled: jsii.Boolean(false),
 //   	EventSourceArn: jsii.String("eventSourceArn"),
 //   	FilterEncryption: key,
-//   	Filters: []map[string]interface{}{
+//   	Filters: &[]map[string]interface{}{
 //   		map[string]interface{}{
 //   			"filtersKey": filters,
 //   		},
 //   	},
-//   	KafkaBootstrapServers: []*string{
+//   	KafkaBootstrapServers: &[]*string{
 //   		jsii.String("kafkaBootstrapServers"),
 //   	},
 //   	KafkaConsumerGroupId: jsii.String("kafkaConsumerGroupId"),
@@ -69,7 +69,7 @@ import (
 //   	MaxConcurrency: jsii.Number(123),
 //   	MaxRecordAge: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	MetricsConfig: &MetricsConfig{
-//   		Metrics: []MetricType{
+//   		Metrics: &[]MetricType{
 //   			awscdk.*Aws_lambda.MetricType_EVENT_COUNT,
 //   		},
 //   	},
@@ -83,7 +83,7 @@ import (
 //   	ReportBatchItemFailures: jsii.Boolean(false),
 //   	RetryAttempts: jsii.Number(123),
 //   	SchemaRegistryConfig: schemaRegistry,
-//   	SourceAccessConfigurations: []SourceAccessConfiguration{
+//   	SourceAccessConfigurations: &[]SourceAccessConfiguration{
 //   		&SourceAccessConfiguration{
 //   			Type: sourceAccessConfigurationType,
 //   			Uri: jsii.String("uri"),

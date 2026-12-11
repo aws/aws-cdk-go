@@ -22,7 +22,7 @@ import (
 //
 //   cfnReplicationSetPropsMixin := awscdkcfnpropertymixins.Aws_ssmincidents.NewCfnReplicationSetPropsMixin(&CfnReplicationSetMixinProps{
 //   	DeletionProtected: jsii.Boolean(false),
-//   	Regions: []interface{}{
+//   	Regions: &[]interface{}{
 //   		&ReplicationRegionProperty{
 //   			RegionConfiguration: &RegionConfigurationProperty{
 //   				SseKmsKeyId: jsii.String("sseKmsKeyId"),
@@ -30,7 +30,7 @@ import (
 //   			RegionName: jsii.String("regionName"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

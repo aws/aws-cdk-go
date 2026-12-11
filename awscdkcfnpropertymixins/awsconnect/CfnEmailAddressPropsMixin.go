@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnEmailAddressPropsMixin := awscdkcfnpropertymixins.Aws_connect.NewCfnEmailAddressPropsMixin(&CfnEmailAddressMixinProps{
-//   	AliasConfigurations: []interface{}{
+//   	AliasConfigurations: &[]interface{}{
 //   		&AliasConfigurationProperty{
 //   			EmailAddressArn: jsii.String("emailAddressArn"),
 //   		},
@@ -32,7 +32,7 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	EmailAddress: jsii.String("emailAddress"),
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

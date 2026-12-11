@@ -11,7 +11,7 @@ package awsiam
 //   cfnInstanceProfileMixinProps := &CfnInstanceProfileMixinProps{
 //   	InstanceProfileName: jsii.String("instanceProfileName"),
 //   	Path: jsii.String("path"),
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		jsii.String("roles"),
 //   	},
 //   }

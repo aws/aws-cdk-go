@@ -9,16 +9,16 @@ package previewawss3events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   objectType := &ObjectType{
-//   	Etag: []*string{
+//   	Etag: &[]*string{
 //   		jsii.String("etag"),
 //   	},
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
-//   	Sequencer: []*string{
+//   	Sequencer: &[]*string{
 //   		jsii.String("sequencer"),
 //   	},
-//   	VersionId: []*string{
+//   	VersionId: &[]*string{
 //   		jsii.String("versionId"),
 //   	},
 //   }

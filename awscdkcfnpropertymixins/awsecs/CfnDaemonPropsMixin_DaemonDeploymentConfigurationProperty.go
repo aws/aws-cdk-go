@@ -10,7 +10,7 @@ package awsecs
 //
 //   daemonDeploymentConfigurationProperty := &DaemonDeploymentConfigurationProperty{
 //   	Alarms: &DaemonAlarmConfigurationProperty{
-//   		AlarmNames: []*string{
+//   		AlarmNames: &[]*string{
 //   			jsii.String("alarmNames"),
 //   		},
 //   		Enable: jsii.Boolean(false),

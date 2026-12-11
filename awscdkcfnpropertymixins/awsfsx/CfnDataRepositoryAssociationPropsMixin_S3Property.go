@@ -12,12 +12,12 @@ package awsfsx
 //
 //   s3Property := &S3Property{
 //   	AutoExportPolicy: &AutoExportPolicyProperty{
-//   		Events: []*string{
+//   		Events: &[]*string{
 //   			jsii.String("events"),
 //   		},
 //   	},
 //   	AutoImportPolicy: &AutoImportPolicyProperty{
-//   		Events: []*string{
+//   		Events: &[]*string{
 //   			jsii.String("events"),
 //   		},
 //   	},

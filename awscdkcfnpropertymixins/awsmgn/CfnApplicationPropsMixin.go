@@ -23,7 +23,7 @@ import (
 //   cfnApplicationPropsMixin := awscdkcfnpropertymixins.Aws_mgn.NewCfnApplicationPropsMixin(&CfnApplicationMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

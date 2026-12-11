@@ -23,7 +23,7 @@ import (
 //   cfnDatabaseSnapshotPropsMixin := awscdkcfnpropertymixins.Aws_lightsail.NewCfnDatabaseSnapshotPropsMixin(&CfnDatabaseSnapshotMixinProps{
 //   	RelationalDatabaseName: jsii.String("relationalDatabaseName"),
 //   	RelationalDatabaseSnapshotName: jsii.String("relationalDatabaseSnapshotName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

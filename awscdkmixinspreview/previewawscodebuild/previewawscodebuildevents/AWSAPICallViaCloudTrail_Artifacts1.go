@@ -9,22 +9,22 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   artifacts1 := &Artifacts1{
-//   	EncryptionDisabled: []*string{
+//   	EncryptionDisabled: &[]*string{
 //   		jsii.String("encryptionDisabled"),
 //   	},
-//   	Location: []*string{
+//   	Location: &[]*string{
 //   		jsii.String("location"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	NamespaceType: []*string{
+//   	NamespaceType: &[]*string{
 //   		jsii.String("namespaceType"),
 //   	},
-//   	Packaging: []*string{
+//   	Packaging: &[]*string{
 //   		jsii.String("packaging"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

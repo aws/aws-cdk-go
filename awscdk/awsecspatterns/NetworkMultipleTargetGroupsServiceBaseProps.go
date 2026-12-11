@@ -44,9 +44,9 @@ import (
 //   	EnableECSManagedTags: jsii.Boolean(false),
 //   	EnableExecuteCommand: jsii.Boolean(false),
 //   	HealthCheckGracePeriod: cdk.Duration_*Minutes(jsii.Number(30)),
-//   	LoadBalancers: []NetworkLoadBalancerProps{
+//   	LoadBalancers: &[]NetworkLoadBalancerProps{
 //   		&NetworkLoadBalancerProps{
-//   			Listeners: []NetworkListenerProps{
+//   			Listeners: &[]NetworkListenerProps{
 //   				&NetworkListenerProps{
 //   					Name: jsii.String("name"),
 //
@@ -64,7 +64,7 @@ import (
 //   	},
 //   	PropagateTags: awscdk.Aws_ecs.PropagatedTagSource_SERVICE,
 //   	ServiceName: jsii.String("serviceName"),
-//   	TargetGroups: []NetworkTargetProps{
+//   	TargetGroups: &[]NetworkTargetProps{
 //   		&NetworkTargetProps{
 //   			ContainerPort: jsii.Number(123),
 //
@@ -77,7 +77,7 @@ import (
 //
 //   		// the properties below are optional
 //   		ContainerName: jsii.String("containerName"),
-//   		ContainerPorts: []*f64{
+//   		ContainerPorts: &[]*f64{
 //   			jsii.Number(123),
 //   		},
 //   		DockerLabels: map[string]*string{

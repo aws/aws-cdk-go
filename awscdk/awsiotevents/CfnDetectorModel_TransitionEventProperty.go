@@ -14,7 +14,7 @@ package awsiotevents
 //   	NextState: jsii.String("nextState"),
 //
 //   	// the properties below are optional
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			ClearTimer: &ClearTimerProperty{
 //   				TimerName: jsii.String("timerName"),

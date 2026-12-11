@@ -19,7 +19,7 @@ import (
 //   awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 //   	Channel: Channel,
 //   	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   			StartTag: awsmediapackagev2alpha.StartTag_Of(jsii.Number(10)),

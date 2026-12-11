@@ -34,16 +34,16 @@ import (
 //   	},
 //   	CorsConfiguration: &CorsProperty{
 //   		AllowCredentials: jsii.Boolean(false),
-//   		AllowHeaders: []*string{
+//   		AllowHeaders: &[]*string{
 //   			jsii.String("allowHeaders"),
 //   		},
-//   		AllowMethods: []*string{
+//   		AllowMethods: &[]*string{
 //   			jsii.String("allowMethods"),
 //   		},
-//   		AllowOrigins: []*string{
+//   		AllowOrigins: &[]*string{
 //   			jsii.String("allowOrigins"),
 //   		},
-//   		ExposeHeaders: []*string{
+//   		ExposeHeaders: &[]*string{
 //   			jsii.String("exposeHeaders"),
 //   		},
 //   		MaxAge: jsii.Number(123),

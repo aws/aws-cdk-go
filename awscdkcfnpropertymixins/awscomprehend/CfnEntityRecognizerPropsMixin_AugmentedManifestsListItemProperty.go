@@ -10,7 +10,7 @@ package awscomprehend
 //
 //   augmentedManifestsListItemProperty := &AugmentedManifestsListItemProperty{
 //   	AnnotationDataS3Uri: jsii.String("annotationDataS3Uri"),
-//   	AttributeNames: []*string{
+//   	AttributeNames: &[]*string{
 //   		jsii.String("attributeNames"),
 //   	},
 //   	DocumentType: jsii.String("documentType"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DocumentationPart.
-// Experimental.
 type IDocumentationPartRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DocumentationPart resource.
-	// Experimental.
 	DocumentationPartRef() *DocumentationPartReference
 }
 

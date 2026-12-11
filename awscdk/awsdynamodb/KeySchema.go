@@ -9,13 +9,13 @@ package awsdynamodb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   keySchema := &KeySchema{
-//   	PartitionKeys: []Attribute{
+//   	PartitionKeys: &[]Attribute{
 //   		&Attribute{
 //   			Name: jsii.String("name"),
 //   			Type: awscdk.Aws_dynamodb.AttributeType_BINARY,
 //   		},
 //   	},
-//   	SortKeys: []Attribute{
+//   	SortKeys: &[]Attribute{
 //   		&Attribute{
 //   			Name: jsii.String("name"),
 //   			Type: awscdk.*Aws_dynamodb.AttributeType_BINARY,

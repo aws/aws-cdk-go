@@ -58,7 +58,7 @@ import (
 //   		FsxAdminPassword: jsii.String("fsxAdminPassword"),
 //   		HaPairs: jsii.Number(123),
 //   		PreferredSubnetId: jsii.String("preferredSubnetId"),
-//   		RouteTableIds: []*string{
+//   		RouteTableIds: &[]*string{
 //   			jsii.String("routeTableIds"),
 //   		},
 //   		ThroughputCapacity: jsii.Number(123),
@@ -77,7 +77,7 @@ import (
 //   		},
 //   		EndpointIpAddressRange: jsii.String("endpointIpAddressRange"),
 //   		EndpointIpv6AddressRange: jsii.String("endpointIpv6AddressRange"),
-//   		Options: []*string{
+//   		Options: &[]*string{
 //   			jsii.String("options"),
 //   		},
 //   		PreferredSubnetId: jsii.String("preferredSubnetId"),
@@ -88,12 +88,12 @@ import (
 //   		RootVolumeConfiguration: &RootVolumeConfigurationProperty{
 //   			CopyTagsToSnapshots: jsii.Boolean(false),
 //   			DataCompressionType: jsii.String("dataCompressionType"),
-//   			NfsExports: []interface{}{
+//   			NfsExports: &[]interface{}{
 //   				&NfsExportsProperty{
-//   					ClientConfigurations: []interface{}{
+//   					ClientConfigurations: &[]interface{}{
 //   						&ClientConfigurationsProperty{
 //   							Clients: jsii.String("clients"),
-//   							Options: []*string{
+//   							Options: &[]*string{
 //   								jsii.String("options"),
 //   							},
 //   						},
@@ -102,7 +102,7 @@ import (
 //   			},
 //   			ReadOnly: jsii.Boolean(false),
 //   			RecordSizeKiB: jsii.Number(123),
-//   			UserAndGroupQuotas: []interface{}{
+//   			UserAndGroupQuotas: &[]interface{}{
 //   				&UserAndGroupQuotasProperty{
 //   					Id: jsii.Number(123),
 //   					StorageCapacityQuotaGiB: jsii.Number(123),
@@ -110,21 +110,21 @@ import (
 //   				},
 //   			},
 //   		},
-//   		RouteTableIds: []*string{
+//   		RouteTableIds: &[]*string{
 //   			jsii.String("routeTableIds"),
 //   		},
 //   		ThroughputCapacity: jsii.Number(123),
 //   		WeeklyMaintenanceStartTime: jsii.String("weeklyMaintenanceStartTime"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	StorageCapacity: jsii.Number(123),
 //   	StorageType: jsii.String("storageType"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -132,7 +132,7 @@ import (
 //   	},
 //   	WindowsConfiguration: &WindowsConfigurationProperty{
 //   		ActiveDirectoryId: jsii.String("activeDirectoryId"),
-//   		Aliases: []*string{
+//   		Aliases: &[]*string{
 //   			jsii.String("aliases"),
 //   		},
 //   		AuditLogConfiguration: &AuditLogConfigurationProperty{
@@ -154,7 +154,7 @@ import (
 //   		},
 //   		PreferredSubnetId: jsii.String("preferredSubnetId"),
 //   		SelfManagedActiveDirectoryConfiguration: &SelfManagedActiveDirectoryConfigurationProperty{
-//   			DnsIps: []*string{
+//   			DnsIps: &[]*string{
 //   				jsii.String("dnsIps"),
 //   			},
 //   			DomainJoinServiceAccountSecret: jsii.String("domainJoinServiceAccountSecret"),

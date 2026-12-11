@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FunctionDefinitionVersion.
-// Experimental.
 type IFunctionDefinitionVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FunctionDefinitionVersion resource.
-	// Experimental.
 	FunctionDefinitionVersionRef() *FunctionDefinitionVersionReference
 }
 

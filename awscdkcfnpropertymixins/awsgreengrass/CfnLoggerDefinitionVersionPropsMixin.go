@@ -28,7 +28,7 @@ import (
 //
 //   cfnLoggerDefinitionVersionPropsMixin := awscdkcfnpropertymixins.Aws_greengrass.NewCfnLoggerDefinitionVersionPropsMixin(&CfnLoggerDefinitionVersionMixinProps{
 //   	LoggerDefinitionId: jsii.String("loggerDefinitionId"),
-//   	Loggers: []interface{}{
+//   	Loggers: &[]interface{}{
 //   		&LoggerProperty{
 //   			Component: jsii.String("component"),
 //   			Id: jsii.String("id"),

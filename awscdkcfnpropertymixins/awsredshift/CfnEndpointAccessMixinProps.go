@@ -13,7 +13,7 @@ package awsredshift
 //   	EndpointName: jsii.String("endpointName"),
 //   	ResourceOwner: jsii.String("resourceOwner"),
 //   	SubnetGroupName: jsii.String("subnetGroupName"),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   }

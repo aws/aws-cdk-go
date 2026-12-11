@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SpendingLimit.
-// Experimental.
 type ISpendingLimitRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SpendingLimit resource.
-	// Experimental.
 	SpendingLimitRef() *SpendingLimitReference
 }
 

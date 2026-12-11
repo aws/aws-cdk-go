@@ -13,7 +13,7 @@ package awslex
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   imageResponseCardProperty := &ImageResponseCardProperty{
-//   	Buttons: []interface{}{
+//   	Buttons: &[]interface{}{
 //   		&ButtonProperty{
 //   			Text: jsii.String("text"),
 //   			Value: jsii.String("value"),

@@ -7,7 +7,7 @@ package awsglue
 //   var glueDatabase IDatabase
 //
 //   table := glue.NewS3Table(this, jsii.String("Table"), &S3TableProps{
-//   	StorageParameters: []StorageParameter{
+//   	StorageParameters: &[]StorageParameter{
 //   		glue.StorageParameter_SkipHeaderLineCount(jsii.Number(1)),
 //   		glue.StorageParameter_CompressionType(glue.CompressionType_GZIP),
 //   		glue.StorageParameter_Custom(jsii.String("foo"), jsii.String("bar")),
@@ -16,7 +16,7 @@ package awsglue
 //   	},
 //   	// ...
 //   	Database: glueDatabase,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			Type: glue.Schema_STRING(),

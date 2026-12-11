@@ -22,20 +22,20 @@ package awsappmesh
 //   					},
 //   				},
 //   				Enforce: jsii.Boolean(false),
-//   				Ports: []interface{}{
+//   				Ports: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   				Validation: &TlsValidationContextProperty{
 //   					SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   						Match: &SubjectAlternativeNameMatchersProperty{
-//   							Exact: []*string{
+//   							Exact: &[]*string{
 //   								jsii.String("exact"),
 //   							},
 //   						},
 //   					},
 //   					Trust: &TlsValidationContextTrustProperty{
 //   						Acm: &TlsValidationContextAcmTrustProperty{
-//   							CertificateAuthorityArns: []*string{
+//   							CertificateAuthorityArns: &[]*string{
 //   								jsii.String("certificateAuthorityArns"),
 //   							},
 //   						},
@@ -50,7 +50,7 @@ package awsappmesh
 //   			},
 //   		},
 //   	},
-//   	Backends: []interface{}{
+//   	Backends: &[]interface{}{
 //   		&BackendProperty{
 //   			VirtualService: &VirtualServiceBackendProperty{
 //   				ClientPolicy: &ClientPolicyProperty{
@@ -65,20 +65,20 @@ package awsappmesh
 //   							},
 //   						},
 //   						Enforce: jsii.Boolean(false),
-//   						Ports: []interface{}{
+//   						Ports: &[]interface{}{
 //   							jsii.Number(123),
 //   						},
 //   						Validation: &TlsValidationContextProperty{
 //   							SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   								Match: &SubjectAlternativeNameMatchersProperty{
-//   									Exact: []*string{
+//   									Exact: &[]*string{
 //   										jsii.String("exact"),
 //   									},
 //   								},
 //   							},
 //   							Trust: &TlsValidationContextTrustProperty{
 //   								Acm: &TlsValidationContextAcmTrustProperty{
-//   									CertificateAuthorityArns: []*string{
+//   									CertificateAuthorityArns: &[]*string{
 //   										jsii.String("certificateAuthorityArns"),
 //   									},
 //   								},
@@ -96,7 +96,7 @@ package awsappmesh
 //   			},
 //   		},
 //   	},
-//   	Listeners: []interface{}{
+//   	Listeners: &[]interface{}{
 //   		&ListenerProperty{
 //   			ConnectionPool: &VirtualNodeConnectionPoolProperty{
 //   				Grpc: &VirtualNodeGrpcConnectionPoolProperty{
@@ -193,7 +193,7 @@ package awsappmesh
 //   				Validation: &ListenerTlsValidationContextProperty{
 //   					SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   						Match: &SubjectAlternativeNameMatchersProperty{
-//   							Exact: []*string{
+//   							Exact: &[]*string{
 //   								jsii.String("exact"),
 //   							},
 //   						},
@@ -214,7 +214,7 @@ package awsappmesh
 //   		AccessLog: &AccessLogProperty{
 //   			File: &FileAccessLogProperty{
 //   				Format: &LoggingFormatProperty{
-//   					Json: []interface{}{
+//   					Json: &[]interface{}{
 //   						&JsonFormatRefProperty{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),
@@ -228,7 +228,7 @@ package awsappmesh
 //   	},
 //   	ServiceDiscovery: &ServiceDiscoveryProperty{
 //   		AwsCloudMap: &AwsCloudMapServiceDiscoveryProperty{
-//   			Attributes: []interface{}{
+//   			Attributes: &[]interface{}{
 //   				&AwsCloudMapInstanceAttributeProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

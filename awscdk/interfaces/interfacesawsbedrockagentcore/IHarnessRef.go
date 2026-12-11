@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Harness.
-// Experimental.
 type IHarnessRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Harness resource.
-	// Experimental.
 	HarnessRef() *HarnessReference
 }
 

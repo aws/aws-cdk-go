@@ -30,7 +30,7 @@ import (
 //
 //   	// the properties below are optional
 //   	RelayName: jsii.String("relayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,7 +10,7 @@ package awsfsx
 //
 //   clientConfigurationsProperty := &ClientConfigurationsProperty{
 //   	Clients: jsii.String("clients"),
-//   	Options: []*string{
+//   	Options: &[]*string{
 //   		jsii.String("options"),
 //   	},
 //   }

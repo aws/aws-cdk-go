@@ -6,7 +6,7 @@ package awsimagebuilderalpha
 // Example:
 //   phase := &ComponentDocumentPhase{
 //   	Name: imagebuilder.ComponentPhaseName_BUILD,
-//   	Steps: []ComponentDocumentStep{
+//   	Steps: &[]ComponentDocumentStep{
 //   		&ComponentDocumentStep{
 //   			Name: jsii.String("configure-app"),
 //   			Action: imagebuilder.ComponentAction_CREATE_FILE,

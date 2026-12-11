@@ -42,7 +42,7 @@ package awsapigateway
 //   		Description: jsii.String("description"),
 //   		DocumentationVersion: jsii.String("documentationVersion"),
 //   		LoggingLevel: jsii.String("loggingLevel"),
-//   		MethodSettings: []interface{}{
+//   		MethodSettings: &[]interface{}{
 //   			&MethodSettingProperty{
 //   				CacheDataEncrypted: jsii.Boolean(false),
 //   				CacheTtlInSeconds: jsii.Number(123),
@@ -57,7 +57,7 @@ package awsapigateway
 //   			},
 //   		},
 //   		MetricsEnabled: jsii.Boolean(false),
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

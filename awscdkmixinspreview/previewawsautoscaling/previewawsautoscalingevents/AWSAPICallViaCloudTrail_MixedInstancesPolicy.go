@@ -12,32 +12,32 @@ package previewawsautoscalingevents
 //
 //   mixedInstancesPolicy := &MixedInstancesPolicy{
 //   	InstancesDistribution: &InstancesDistribution{
-//   		OnDemandAllocationStrategy: []*string{
+//   		OnDemandAllocationStrategy: &[]*string{
 //   			jsii.String("onDemandAllocationStrategy"),
 //   		},
-//   		OnDemandBaseCapacity: []*string{
+//   		OnDemandBaseCapacity: &[]*string{
 //   			jsii.String("onDemandBaseCapacity"),
 //   		},
-//   		OnDemandPercentageAboveBaseCapacity: []*string{
+//   		OnDemandPercentageAboveBaseCapacity: &[]*string{
 //   			jsii.String("onDemandPercentageAboveBaseCapacity"),
 //   		},
-//   		SpotAllocationStrategy: []*string{
+//   		SpotAllocationStrategy: &[]*string{
 //   			jsii.String("spotAllocationStrategy"),
 //   		},
-//   		SpotInstancePools: []*string{
+//   		SpotInstancePools: &[]*string{
 //   			jsii.String("spotInstancePools"),
 //   		},
 //   	},
 //   	LaunchTemplate: &LaunchTemplate1{
 //   		LaunchTemplateSpecification: &LaunchTemplateSpecification{
-//   			LaunchTemplateName: []*string{
+//   			LaunchTemplateName: &[]*string{
 //   				jsii.String("launchTemplateName"),
 //   			},
-//   			Version: []*string{
+//   			Version: &[]*string{
 //   				jsii.String("version"),
 //   			},
 //   		},
-//   		Overrides: []interface{}{
+//   		Overrides: &[]interface{}{
 //   			overrides,
 //   		},
 //   	},

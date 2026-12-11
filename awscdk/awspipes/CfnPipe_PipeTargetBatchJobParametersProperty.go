@@ -17,24 +17,24 @@ package awspipes
 //   		Size: jsii.Number(123),
 //   	},
 //   	ContainerOverrides: &BatchContainerOverridesProperty{
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
-//   		Environment: []interface{}{
+//   		Environment: &[]interface{}{
 //   			&BatchEnvironmentVariableProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
 //   		InstanceType: jsii.String("instanceType"),
-//   		ResourceRequirements: []interface{}{
+//   		ResourceRequirements: &[]interface{}{
 //   			&BatchResourceRequirementProperty{
 //   				Type: jsii.String("type"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	DependsOn: []interface{}{
+//   	DependsOn: &[]interface{}{
 //   		&BatchJobDependencyProperty{
 //   			JobId: jsii.String("jobId"),
 //   			Type: jsii.String("type"),

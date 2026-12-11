@@ -11,10 +11,10 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   captureContentTypeHeaderProperty := &CaptureContentTypeHeaderProperty{
-//   	CsvContentTypes: []*string{
+//   	CsvContentTypes: &[]*string{
 //   		jsii.String("csvContentTypes"),
 //   	},
-//   	JsonContentTypes: []*string{
+//   	JsonContentTypes: &[]*string{
 //   		jsii.String("jsonContentTypes"),
 //   	},
 //   }

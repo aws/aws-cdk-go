@@ -18,18 +18,18 @@ import (
 //   	QueryLogStatus: jsii.String("queryLogStatus"),
 //
 //   	// the properties below are optional
-//   	AllowedResultRegions: []*string{
+//   	AllowedResultRegions: &[]*string{
 //   		jsii.String("allowedResultRegions"),
 //   	},
 //   	AnalyticsEngine: jsii.String("analyticsEngine"),
-//   	AutoApprovedChangeTypes: []*string{
+//   	AutoApprovedChangeTypes: &[]*string{
 //   		jsii.String("autoApprovedChangeTypes"),
 //   	},
-//   	CreatorMemberAbilities: []*string{
+//   	CreatorMemberAbilities: &[]*string{
 //   		jsii.String("creatorMemberAbilities"),
 //   	},
 //   	CreatorMlMemberAbilities: &MLMemberAbilitiesProperty{
-//   		CustomMlMemberAbilities: []*string{
+//   		CustomMlMemberAbilities: &[]*string{
 //   			jsii.String("customMlMemberAbilities"),
 //   		},
 //   	},
@@ -62,17 +62,17 @@ import (
 //   	},
 //   	IsMetricsEnabled: jsii.Boolean(false),
 //   	JobLogStatus: jsii.String("jobLogStatus"),
-//   	Members: []interface{}{
+//   	Members: &[]interface{}{
 //   		&MemberSpecificationProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			DisplayName: jsii.String("displayName"),
 //
 //   			// the properties below are optional
-//   			MemberAbilities: []*string{
+//   			MemberAbilities: &[]*string{
 //   				jsii.String("memberAbilities"),
 //   			},
 //   			MlMemberAbilities: &MLMemberAbilitiesProperty{
-//   				CustomMlMemberAbilities: []*string{
+//   				CustomMlMemberAbilities: &[]*string{
 //   					jsii.String("customMlMemberAbilities"),
 //   				},
 //   			},
@@ -99,7 +99,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

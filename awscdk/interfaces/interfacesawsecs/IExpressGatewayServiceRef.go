@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ExpressGatewayService.
-// Experimental.
 type IExpressGatewayServiceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ExpressGatewayService resource.
-	// Experimental.
 	ExpressGatewayServiceRef() *ExpressGatewayServiceReference
 }
 

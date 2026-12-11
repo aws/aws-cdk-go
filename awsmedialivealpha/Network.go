@@ -20,10 +20,10 @@ import (
 //
 //   network := medialive.NewNetwork(stack, jsii.String("Network"), &NetworkProps{
 //   	NetworkName: jsii.String("on-prem-network"),
-//   	IpPools: []*string{
+//   	IpPools: &[]*string{
 //   		jsii.String("10.0.0.0/24"),
 //   	},
-//   	Routes: []NetworkRoute{
+//   	Routes: &[]NetworkRoute{
 //   		&NetworkRoute{
 //   			Cidr: jsii.String("0.0.0.0/0"),
 //   			Gateway: jsii.String("10.0.0.1"),

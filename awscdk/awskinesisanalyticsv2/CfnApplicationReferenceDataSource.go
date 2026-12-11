@@ -24,7 +24,7 @@ import (
 //   	ApplicationName: jsii.String("applicationName"),
 //   	ReferenceDataSource: &ReferenceDataSourceProperty{
 //   		ReferenceSchema: &ReferenceSchemaProperty{
-//   			RecordColumns: []interface{}{
+//   			RecordColumns: &[]interface{}{
 //   				&RecordColumnProperty{
 //   					Name: jsii.String("name"),
 //   					SqlType: jsii.String("sqlType"),

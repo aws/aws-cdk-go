@@ -15,13 +15,13 @@ import (
 //   	Description: jsii.String("description"),
 //   	ParameterGroupFamily: jsii.String("parameterGroupFamily"),
 //   	ParameterGroupName: jsii.String("parameterGroupName"),
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

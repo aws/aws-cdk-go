@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Activity.
-// Experimental.
 type IActivityRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Activity resource.
-	// Experimental.
 	ActivityRef() *ActivityReference
 }
 

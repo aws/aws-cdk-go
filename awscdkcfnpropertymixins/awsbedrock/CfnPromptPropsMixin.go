@@ -34,7 +34,7 @@ import (
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	Variants: []interface{}{
+//   	Variants: &[]interface{}{
 //   		&PromptVariantProperty{
 //   			AdditionalModelRequestFields: additionalModelRequestFields,
 //   			GenAiResource: &PromptGenAiResourceProperty{
@@ -45,14 +45,14 @@ import (
 //   			InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   				Text: &PromptModelInferenceConfigurationProperty{
 //   					MaxTokens: jsii.Number(123),
-//   					StopSequences: []*string{
+//   					StopSequences: &[]*string{
 //   						jsii.String("stopSequences"),
 //   					},
 //   					Temperature: jsii.Number(123),
 //   					TopP: jsii.Number(123),
 //   				},
 //   			},
-//   			Metadata: []interface{}{
+//   			Metadata: &[]interface{}{
 //   				&PromptMetadataEntryProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -62,14 +62,14 @@ import (
 //   			Name: jsii.String("name"),
 //   			TemplateConfiguration: &PromptTemplateConfigurationProperty{
 //   				Chat: &ChatPromptTemplateConfigurationProperty{
-//   					InputVariables: []interface{}{
+//   					InputVariables: &[]interface{}{
 //   						&PromptInputVariableProperty{
 //   							Name: jsii.String("name"),
 //   						},
 //   					},
-//   					Messages: []interface{}{
+//   					Messages: &[]interface{}{
 //   						&MessageProperty{
-//   							Content: []interface{}{
+//   							Content: &[]interface{}{
 //   								&ContentBlockProperty{
 //   									CachePoint: &CachePointBlockProperty{
 //   										Type: jsii.String("type"),
@@ -80,7 +80,7 @@ import (
 //   							Role: jsii.String("role"),
 //   						},
 //   					},
-//   					System: []interface{}{
+//   					System: &[]interface{}{
 //   						&SystemContentBlockProperty{
 //   							CachePoint: &CachePointBlockProperty{
 //   								Type: jsii.String("type"),
@@ -96,7 +96,7 @@ import (
 //   								Name: jsii.String("name"),
 //   							},
 //   						},
-//   						Tools: []interface{}{
+//   						Tools: &[]interface{}{
 //   							&ToolProperty{
 //   								CachePoint: &CachePointBlockProperty{
 //   									Type: jsii.String("type"),
@@ -116,7 +116,7 @@ import (
 //   					CachePoint: &CachePointBlockProperty{
 //   						Type: jsii.String("type"),
 //   					},
-//   					InputVariables: []interface{}{
+//   					InputVariables: &[]interface{}{
 //   						&PromptInputVariableProperty{
 //   							Name: jsii.String("name"),
 //   						},

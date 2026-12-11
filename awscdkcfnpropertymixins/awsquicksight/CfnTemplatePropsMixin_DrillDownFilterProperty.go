@@ -12,7 +12,7 @@ package awsquicksight
 //
 //   drillDownFilterProperty := &DrillDownFilterProperty{
 //   	CategoryFilter: &CategoryDrillDownFilterProperty{
-//   		CategoryValues: []*string{
+//   		CategoryValues: &[]*string{
 //   			jsii.String("categoryValues"),
 //   		},
 //   		Column: &ColumnIdentifierProperty{

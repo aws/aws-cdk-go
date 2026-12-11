@@ -16,7 +16,7 @@ package awss3
 //   		IgnorePublicAcls: jsii.Boolean(false),
 //   		RestrictPublicBuckets: jsii.Boolean(false),
 //   	},
-//   	Regions: []interface{}{
+//   	Regions: &[]interface{}{
 //   		&RegionProperty{
 //   			Bucket: jsii.String("bucket"),
 //   			BucketAccountId: jsii.String("bucketAccountId"),

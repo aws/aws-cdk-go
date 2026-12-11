@@ -15,7 +15,7 @@ import (
 //   	DestinationArn: jsii.String("destinationArn"),
 //   	ResourceIdentifier: jsii.String("resourceIdentifier"),
 //   	ServiceNetworkLogType: jsii.String("serviceNetworkLogType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

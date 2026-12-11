@@ -15,7 +15,7 @@ package awsapptest
 //   	},
 //
 //   	// the properties below are optional
-//   	ExportDataSetNames: []*string{
+//   	ExportDataSetNames: &[]*string{
 //   		jsii.String("exportDataSetNames"),
 //   	},
 //   }

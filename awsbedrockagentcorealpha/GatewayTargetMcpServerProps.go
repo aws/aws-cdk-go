@@ -12,7 +12,7 @@ package awsbedrockagentcorealpha
 //   var gateway Gateway
 //
 //   gatewayTargetMcpServerProps := &GatewayTargetMcpServerProps{
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		credentialProviderConfig,
 //   	},
 //   	Endpoint: jsii.String("endpoint"),

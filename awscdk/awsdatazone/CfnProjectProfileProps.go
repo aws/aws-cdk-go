@@ -16,7 +16,7 @@ package awsdatazone
 //   	Description: jsii.String("description"),
 //   	DomainIdentifier: jsii.String("domainIdentifier"),
 //   	DomainUnitIdentifier: jsii.String("domainUnitIdentifier"),
-//   	EnvironmentConfigurations: []interface{}{
+//   	EnvironmentConfigurations: &[]interface{}{
 //   		&EnvironmentConfigurationProperty{
 //   			AwsRegion: &RegionProperty{
 //   				RegionName: jsii.String("regionName"),
@@ -29,14 +29,14 @@ package awsdatazone
 //   				AwsAccountId: jsii.String("awsAccountId"),
 //   			},
 //   			ConfigurationParameters: &EnvironmentConfigurationParametersDetailsProperty{
-//   				ParameterOverrides: []interface{}{
+//   				ParameterOverrides: &[]interface{}{
 //   					&EnvironmentConfigurationParameterProperty{
 //   						IsEditable: jsii.Boolean(false),
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				ResolvedParameters: []interface{}{
+//   				ResolvedParameters: &[]interface{}{
 //   					&EnvironmentConfigurationParameterProperty{
 //   						IsEditable: jsii.Boolean(false),
 //   						Name: jsii.String("name"),
@@ -51,7 +51,7 @@ package awsdatazone
 //   			EnvironmentConfigurationId: jsii.String("environmentConfigurationId"),
 //   		},
 //   	},
-//   	ProjectResourceTags: []interface{}{
+//   	ProjectResourceTags: &[]interface{}{
 //   		&ResourceTagParameterProperty{
 //   			IsValueEditable: jsii.Boolean(false),
 //   			Key: jsii.String("key"),

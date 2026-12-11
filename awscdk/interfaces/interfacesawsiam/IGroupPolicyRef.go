@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GroupPolicy.
-// Experimental.
 type IGroupPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GroupPolicy resource.
-	// Experimental.
 	GroupPolicyRef() *GroupPolicyReference
 }
 

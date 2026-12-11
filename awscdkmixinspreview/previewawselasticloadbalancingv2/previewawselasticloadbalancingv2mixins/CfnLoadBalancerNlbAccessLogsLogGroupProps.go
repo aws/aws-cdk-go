@@ -8,7 +8,7 @@ package previewawselasticloadbalancingv2mixins
 //
 //   cfnLoadBalancerNlbAccessLogsLogGroupProps := &CfnLoadBalancerNlbAccessLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnLoadBalancerNlbAccessLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnLoadBalancerNlbAccessLogsRecordFields{
+//   	RecordFields: &[]CfnLoadBalancerNlbAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnLoadBalancerNlbAccessLogsRecordFields_TLS_VERIFY_STATUS,
 //   	},
 //   }

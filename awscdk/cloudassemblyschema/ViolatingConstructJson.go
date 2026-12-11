@@ -17,13 +17,13 @@ package cloudassemblyschema
 //   		TemplatePath: jsii.String("templatePath"),
 //
 //   		// the properties below are optional
-//   		PropertyPaths: []*string{
+//   		PropertyPaths: &[]*string{
 //   			jsii.String("propertyPaths"),
 //   		},
 //   	},
 //   	ConstructFqn: jsii.String("constructFqn"),
 //   	LibraryVersion: jsii.String("libraryVersion"),
-//   	StackTraces: []*string{
+//   	StackTraces: &[]*string{
 //   		jsii.String("stackTraces"),
 //   	},
 //   }

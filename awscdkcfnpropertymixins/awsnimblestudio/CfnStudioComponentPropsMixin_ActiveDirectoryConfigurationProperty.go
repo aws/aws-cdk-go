@@ -7,7 +7,7 @@ package awsnimblestudio
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   activeDirectoryConfigurationProperty := &ActiveDirectoryConfigurationProperty{
-//   	ComputerAttributes: []interface{}{
+//   	ComputerAttributes: &[]interface{}{
 //   		&ActiveDirectoryComputerAttributeProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

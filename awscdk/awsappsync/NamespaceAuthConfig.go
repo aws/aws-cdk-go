@@ -11,11 +11,11 @@ package awsappsync
 //   	Api: Api,
 //   	AuthorizationConfig: &NamespaceAuthConfig{
 //   		// Override publishing authorization to API Key
-//   		PublishAuthModeTypes: []AppSyncAuthorizationType{
+//   		PublishAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
 //   		// Override subscribing authorization to Lambda
-//   		SubscribeAuthModeTypes: []AppSyncAuthorizationType{
+//   		SubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_LAMBDA,
 //   		},
 //   	},

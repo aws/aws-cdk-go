@@ -7,7 +7,7 @@ package previewawsmediapackagev2mixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnChannelGroupIngressAccessLogsDestProps := &CfnChannelGroupIngressAccessLogsDestProps{
-//   	RecordFields: []CfnChannelGroupIngressAccessLogsRecordFields{
+//   	RecordFields: &[]CfnChannelGroupIngressAccessLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnChannelGroupIngressAccessLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

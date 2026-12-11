@@ -14,7 +14,7 @@ package awssupportauthz
 //
 //   resourceSetProperty := &ResourceSetProperty{
 //   	AllResourcesInRegion: allResourcesInRegion,
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
 //   }

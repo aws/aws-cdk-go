@@ -29,16 +29,16 @@ import (
 //
 //   cfnManagedPolicyPropsMixin := awscdkcfnpropertymixins.Aws_iam.NewCfnManagedPolicyPropsMixin(&CfnManagedPolicyMixinProps{
 //   	Description: jsii.String("description"),
-//   	Groups: []interface{}{
+//   	Groups: &[]interface{}{
 //   		jsii.String("groups"),
 //   	},
 //   	ManagedPolicyName: jsii.String("managedPolicyName"),
 //   	Path: jsii.String("path"),
 //   	PolicyDocument: policyDocument,
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		jsii.String("roles"),
 //   	},
-//   	Users: []interface{}{
+//   	Users: &[]interface{}{
 //   		jsii.String("users"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

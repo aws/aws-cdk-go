@@ -11,7 +11,7 @@ package awss3outposts
 //   var filter interface{}
 //
 //   lifecycleConfigurationProperty := &LifecycleConfigurationProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
 //   				DaysAfterInitiation: jsii.Number(123),

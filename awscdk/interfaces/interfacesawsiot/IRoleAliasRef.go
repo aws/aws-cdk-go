@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RoleAlias.
-// Experimental.
 type IRoleAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RoleAlias resource.
-	// Experimental.
 	RoleAliasRef() *RoleAliasReference
 }
 

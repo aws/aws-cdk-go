@@ -11,7 +11,7 @@ package awscomprehend
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   augmentedManifestsListItemProperty := &AugmentedManifestsListItemProperty{
-//   	AttributeNames: []*string{
+//   	AttributeNames: &[]*string{
 //   		jsii.String("attributeNames"),
 //   	},
 //   	S3Uri: jsii.String("s3Uri"),

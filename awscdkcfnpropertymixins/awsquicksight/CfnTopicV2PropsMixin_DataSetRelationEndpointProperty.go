@@ -7,7 +7,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   dataSetRelationEndpointProperty := &DataSetRelationEndpointProperty{
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
 //   	DataSetArn: jsii.String("dataSetArn"),

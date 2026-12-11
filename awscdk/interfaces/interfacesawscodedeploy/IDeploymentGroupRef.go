@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DeploymentGroup.
-// Experimental.
 type IDeploymentGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DeploymentGroup resource.
-	// Experimental.
 	DeploymentGroupRef() *DeploymentGroupReference
 }
 

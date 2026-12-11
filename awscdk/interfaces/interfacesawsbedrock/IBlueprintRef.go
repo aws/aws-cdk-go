@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Blueprint.
-// Experimental.
 type IBlueprintRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Blueprint resource.
-	// Experimental.
 	BlueprintRef() *BlueprintReference
 }
 

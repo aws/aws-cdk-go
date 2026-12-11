@@ -27,14 +27,14 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnIPSetPropsMixin := awscdkcfnpropertymixins.Aws_wafv2.NewCfnIPSetPropsMixin(&CfnIPSetMixinProps{
-//   	Addresses: []*string{
+//   	Addresses: &[]*string{
 //   		jsii.String("addresses"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	IpAddressVersion: jsii.String("ipAddressVersion"),
 //   	Name: jsii.String("name"),
 //   	Scope: jsii.String("scope"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

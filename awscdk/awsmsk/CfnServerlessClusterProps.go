@@ -17,14 +17,14 @@ package awsmsk
 //   		},
 //   	},
 //   	ClusterName: jsii.String("clusterName"),
-//   	VpcConfigs: []interface{}{
+//   	VpcConfigs: &[]interface{}{
 //   		&VpcConfigProperty{
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //
 //   			// the properties below are optional
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
 //   		},

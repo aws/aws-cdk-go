@@ -23,7 +23,7 @@ import (
 //   	},
 //   	DisplayName: jsii.String("displayName"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

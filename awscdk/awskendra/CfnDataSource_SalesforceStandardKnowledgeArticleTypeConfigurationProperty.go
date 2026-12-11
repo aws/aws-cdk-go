@@ -13,7 +13,7 @@ package awskendra
 //
 //   	// the properties below are optional
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),

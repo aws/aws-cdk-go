@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnTransitVirtualInterfaceProps := &CfnTransitVirtualInterfaceProps{
-//   	BgpPeers: []interface{}{
+//   	BgpPeers: &[]interface{}{
 //   		&BgpPeerProperty{
 //   			AddressFamily: jsii.String("addressFamily"),
 //   			Asn: jsii.String("asn"),
@@ -34,7 +34,7 @@ import (
 //   	EnableSiteLink: jsii.Boolean(false),
 //   	Mtu: jsii.Number(123),
 //   	RateLimit: jsii.String("rateLimit"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

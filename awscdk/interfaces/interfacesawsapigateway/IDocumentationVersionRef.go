@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DocumentationVersion.
-// Experimental.
 type IDocumentationVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DocumentationVersion resource.
-	// Experimental.
 	DocumentationVersionRef() *DocumentationVersionReference
 }
 

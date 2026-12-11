@@ -10,7 +10,7 @@ package awsmediatailor
 //   	EndTime: jsii.String("endTime"),
 //
 //   	// the properties below are optional
-//   	AvailMatchingCriteria: []interface{}{
+//   	AvailMatchingCriteria: &[]interface{}{
 //   		&AvailMatchingCriteriaProperty{
 //   			DynamicVariable: jsii.String("dynamicVariable"),
 //   			Operator: jsii.String("operator"),

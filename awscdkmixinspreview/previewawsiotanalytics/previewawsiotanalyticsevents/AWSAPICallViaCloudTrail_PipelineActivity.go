@@ -10,13 +10,13 @@ package previewawsiotanalyticsevents
 //
 //   pipelineActivity := &PipelineActivity{
 //   	Math: &MathType{
-//   		Attribute: []*string{
+//   		Attribute: &[]*string{
 //   			jsii.String("attribute"),
 //   		},
-//   		Math: []*string{
+//   		Math: &[]*string{
 //   			jsii.String("math"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
 //   	},

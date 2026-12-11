@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataCatalogEncryptionSettings.
-// Experimental.
 type IDataCatalogEncryptionSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataCatalogEncryptionSettings resource.
-	// Experimental.
 	DataCatalogEncryptionSettingsRef() *DataCatalogEncryptionSettingsReference
 }
 

@@ -22,16 +22,16 @@ import (
 //
 //   cfnCapacityReservationPropsMixin := awscdkcfnpropertymixins.Aws_athena.NewCfnCapacityReservationPropsMixin(&CfnCapacityReservationMixinProps{
 //   	CapacityAssignmentConfiguration: &CapacityAssignmentConfigurationProperty{
-//   		CapacityAssignments: []interface{}{
+//   		CapacityAssignments: &[]interface{}{
 //   			&CapacityAssignmentProperty{
-//   				WorkgroupNames: []*string{
+//   				WorkgroupNames: &[]*string{
 //   					jsii.String("workgroupNames"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

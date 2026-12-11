@@ -13,91 +13,91 @@ import (
 //
 //   dataUpdatedInDataSetProps := &DataUpdatedInDataSetProps{
 //   	DataSet: &DataSet{
-//   		AssetType: []*string{
+//   		AssetType: &[]*string{
 //   			jsii.String("assetType"),
 //   		},
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	Notification: &Notification{
-//   		Comment: []*string{
+//   		Comment: &[]*string{
 //   			jsii.String("comment"),
 //   		},
 //   		Details: &Details{
 //   			DataUpdate: &DataUpdate{
-//   				DataUpdatedAt: []*string{
+//   				DataUpdatedAt: &[]*string{
 //   					jsii.String("dataUpdatedAt"),
 //   				},
 //   			},
 //   		},
 //   		Scope: &Scope{
-//   			LakeFormationTagPolicies: []LakeFormationTagPolicyDetails{
+//   			LakeFormationTagPolicies: &[]LakeFormationTagPolicyDetails{
 //   				&LakeFormationTagPolicyDetails{
-//   					Database: []*string{
+//   					Database: &[]*string{
 //   						jsii.String("database"),
 //   					},
-//   					Table: []*string{
+//   					Table: &[]*string{
 //   						jsii.String("table"),
 //   					},
 //   				},
 //   			},
-//   			RedshiftDataShares: []RedshiftDataShareDetails{
+//   			RedshiftDataShares: &[]RedshiftDataShareDetails{
 //   				&RedshiftDataShareDetails{
-//   					Arn: []*string{
+//   					Arn: &[]*string{
 //   						jsii.String("arn"),
 //   					},
-//   					Database: []*string{
+//   					Database: &[]*string{
 //   						jsii.String("database"),
 //   					},
-//   					Function: []*string{
+//   					Function: &[]*string{
 //   						jsii.String("function"),
 //   					},
-//   					Schema: []*string{
+//   					Schema: &[]*string{
 //   						jsii.String("schema"),
 //   					},
-//   					View: []*string{
+//   					View: &[]*string{
 //   						jsii.String("view"),
 //   					},
 //   				},
 //   			},
-//   			S3DataAccesses: []S3DataAccessDetails{
+//   			S3DataAccesses: &[]S3DataAccessDetails{
 //   				&S3DataAccessDetails{
-//   					KeyPrefixes: []*string{
+//   					KeyPrefixes: &[]*string{
 //   						jsii.String("keyPrefixes"),
 //   					},
-//   					Keys: []*string{
+//   					Keys: &[]*string{
 //   						jsii.String("keys"),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
 //   	Product: &Product{
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		ProviderContact: []*string{
+//   		ProviderContact: &[]*string{
 //   			jsii.String("providerContact"),
 //   		},
 //   	},

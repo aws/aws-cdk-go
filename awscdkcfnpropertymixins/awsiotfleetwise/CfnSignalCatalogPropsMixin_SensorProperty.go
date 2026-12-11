@@ -11,7 +11,7 @@ package awsiotfleetwise
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   sensorProperty := &SensorProperty{
-//   	AllowedValues: []*string{
+//   	AllowedValues: &[]*string{
 //   		jsii.String("allowedValues"),
 //   	},
 //   	DataType: jsii.String("dataType"),

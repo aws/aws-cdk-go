@@ -12,7 +12,7 @@ import (
 // Example:
 //   containerWorkflowPipeline := imagebuilder.NewImagePipeline(this, jsii.String("ContainerWorkflowPipeline"), &ImagePipelineProps{
 //   	Recipe: exampleContainerRecipe,
-//   	Workflows: []WorkflowConfiguration{
+//   	Workflows: &[]WorkflowConfiguration{
 //   		&WorkflowConfiguration{
 //   			Workflow: imagebuilder.AmazonManagedWorkflow_BuildContainer(this, jsii.String("BuildContainer")),
 //   		},

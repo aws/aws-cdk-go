@@ -8,11 +8,14 @@ package awsec2
 //   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
+//   var phase1AdditionalKeyExchanges interface{}
+//   var phase2AdditionalKeyExchanges interface{}
+//
 //   vpnTunnelOptionsSpecificationProperty := &VpnTunnelOptionsSpecificationProperty{
 //   	DpdTimeoutAction: jsii.String("dpdTimeoutAction"),
 //   	DpdTimeoutSeconds: jsii.Number(123),
 //   	EnableTunnelLifecycleControl: jsii.Boolean(false),
-//   	IkeVersions: []interface{}{
+//   	IkeVersions: &[]interface{}{
 //   		map[string]*string{
 //   			"value": jsii.String("value"),
 //   		},
@@ -27,33 +30,39 @@ package awsec2
 //   			LogOutputFormat: jsii.String("logOutputFormat"),
 //   		},
 //   	},
-//   	Phase1DhGroupNumbers: []interface{}{
+//   	Phase1AdditionalKeyExchanges: &[]interface{}{
+//   		phase1AdditionalKeyExchanges,
+//   	},
+//   	Phase1DhGroupNumbers: &[]interface{}{
 //   		&Phase1DHGroupNumbersRequestListValueProperty{
 //   			Value: jsii.Number(123),
 //   		},
 //   	},
-//   	Phase1EncryptionAlgorithms: []interface{}{
+//   	Phase1EncryptionAlgorithms: &[]interface{}{
 //   		&Phase1EncryptionAlgorithmsRequestListValueProperty{
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Phase1IntegrityAlgorithms: []interface{}{
+//   	Phase1IntegrityAlgorithms: &[]interface{}{
 //   		&Phase1IntegrityAlgorithmsRequestListValueProperty{
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Phase1LifetimeSeconds: jsii.Number(123),
-//   	Phase2DhGroupNumbers: []interface{}{
+//   	Phase2AdditionalKeyExchanges: &[]interface{}{
+//   		phase2AdditionalKeyExchanges,
+//   	},
+//   	Phase2DhGroupNumbers: &[]interface{}{
 //   		&Phase2DHGroupNumbersRequestListValueProperty{
 //   			Value: jsii.Number(123),
 //   		},
 //   	},
-//   	Phase2EncryptionAlgorithms: []interface{}{
+//   	Phase2EncryptionAlgorithms: &[]interface{}{
 //   		&Phase2EncryptionAlgorithmsRequestListValueProperty{
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Phase2IntegrityAlgorithms: []interface{}{
+//   	Phase2IntegrityAlgorithms: &[]interface{}{
 //   		&Phase2IntegrityAlgorithmsRequestListValueProperty{
 //   			Value: jsii.String("value"),
 //   		},
@@ -103,6 +112,9 @@ type CfnVPNConnection_VpnTunnelOptionsSpecificationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-logoptions
 	//
 	LogOptions interface{} `field:"optional" json:"logOptions" yaml:"logOptions"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-phase1additionalkeyexchanges
+	//
+	Phase1AdditionalKeyExchanges interface{} `field:"optional" json:"phase1AdditionalKeyExchanges" yaml:"phase1AdditionalKeyExchanges"`
 	// One or more Diffie-Hellman group numbers that are permitted for the VPN tunnel for phase 1 IKE negotiations.
 	//
 	// Valid values: `2` | `14` | `15` | `16` | `17` | `18` | `19` | `20` | `21` | `22` | `23` | `24`.
@@ -129,6 +141,9 @@ type CfnVPNConnection_VpnTunnelOptionsSpecificationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-phase1lifetimeseconds
 	//
 	Phase1LifetimeSeconds *float64 `field:"optional" json:"phase1LifetimeSeconds" yaml:"phase1LifetimeSeconds"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-phase2additionalkeyexchanges
+	//
+	Phase2AdditionalKeyExchanges interface{} `field:"optional" json:"phase2AdditionalKeyExchanges" yaml:"phase2AdditionalKeyExchanges"`
 	// One or more Diffie-Hellman group numbers that are permitted for the VPN tunnel for phase 2 IKE negotiations.
 	//
 	// Valid values: `2` | `5` | `14` | `15` | `16` | `17` | `18` | `19` | `20` | `21` | `22` | `23` | `24`.

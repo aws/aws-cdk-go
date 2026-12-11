@@ -31,7 +31,7 @@ package awscodebuild
 //   	Input: sourceOutput,
 //   	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   		"MyVar": &BuildEnvironmentVariable{
-//   			"value": buildAction.variable(jsii.String("MY_VAR")),
+//   			Value: buildAction.Variable(jsii.String("MY_VAR")),
 //   		},
 //   	},
 //   })

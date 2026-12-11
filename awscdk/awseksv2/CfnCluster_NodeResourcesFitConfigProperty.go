@@ -10,7 +10,7 @@ package awseksv2
 //
 //   nodeResourcesFitConfigProperty := &NodeResourcesFitConfigProperty{
 //   	ScoringStrategy: &ScoringStrategyProperty{
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&ResourceWeightProperty{
 //   				Name: jsii.String("name"),
 //   				Weight: jsii.Number(123),

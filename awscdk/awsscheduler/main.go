@@ -90,6 +90,14 @@ func init() {
 		reflect.TypeOf((*CfnSchedule_EventBridgeParametersProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_scheduler.CfnSchedule.EventBridgePutEventsV2ParametersProperty",
+		reflect.TypeOf((*CfnSchedule_EventBridgePutEventsV2ParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_scheduler.CfnSchedule.EventBridgePutRawEventsParametersProperty",
+		reflect.TypeOf((*CfnSchedule_EventBridgePutRawEventsParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_scheduler.CfnSchedule.FlexibleTimeWindowProperty",
 		reflect.TypeOf((*CfnSchedule_FlexibleTimeWindowProperty)(nil)).Elem(),
 	)

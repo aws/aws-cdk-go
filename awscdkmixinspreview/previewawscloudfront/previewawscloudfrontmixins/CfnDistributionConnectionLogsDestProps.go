@@ -7,7 +7,7 @@ package previewawscloudfrontmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnDistributionConnectionLogsDestProps := &CfnDistributionConnectionLogsDestProps{
-//   	RecordFields: []CfnDistributionConnectionLogsRecordFields{
+//   	RecordFields: &[]CfnDistributionConnectionLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnDistributionConnectionLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

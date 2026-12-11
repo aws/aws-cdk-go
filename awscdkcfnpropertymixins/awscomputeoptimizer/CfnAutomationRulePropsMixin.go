@@ -24,67 +24,67 @@ import (
 //
 //   cfnAutomationRulePropsMixin := awscdkcfnpropertymixins.Aws_computeoptimizer.NewCfnAutomationRulePropsMixin(&CfnAutomationRuleMixinProps{
 //   	Criteria: &CriteriaProperty{
-//   		EbsVolumeSizeInGib: []interface{}{
+//   		EbsVolumeSizeInGib: &[]interface{}{
 //   			&IntegerCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []interface{}{
+//   				Values: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},
 //   		},
-//   		EbsVolumeType: []interface{}{
+//   		EbsVolumeType: &[]interface{}{
 //   			&StringCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
-//   		EstimatedMonthlySavings: []interface{}{
+//   		EstimatedMonthlySavings: &[]interface{}{
 //   			&DoubleCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []interface{}{
+//   				Values: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},
 //   		},
-//   		LookBackPeriodInDays: []interface{}{
+//   		LookBackPeriodInDays: &[]interface{}{
 //   			&IntegerCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []interface{}{
+//   				Values: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},
 //   		},
-//   		Region: []interface{}{
+//   		Region: &[]interface{}{
 //   			&StringCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
-//   		ResourceArn: []interface{}{
+//   		ResourceArn: &[]interface{}{
 //   			&StringCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
-//   		ResourceTag: []interface{}{
+//   		ResourceTag: &[]interface{}{
 //   			&ResourceTagsCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Key: jsii.String("key"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
-//   		RestartNeeded: []interface{}{
+//   		RestartNeeded: &[]interface{}{
 //   			&StringCriteriaConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -93,13 +93,22 @@ import (
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
 //   	OrganizationConfiguration: &OrganizationConfigurationProperty{
-//   		AccountIds: []*string{
+//   		AccountIds: &[]*string{
 //   			jsii.String("accountIds"),
+//   		},
+//   		ExcludedAccountIds: &[]*string{
+//   			jsii.String("excludedAccountIds"),
+//   		},
+//   		ExcludedOrganizationalUnitIds: &[]*string{
+//   			jsii.String("excludedOrganizationalUnitIds"),
+//   		},
+//   		OrganizationalUnitIds: &[]*string{
+//   			jsii.String("organizationalUnitIds"),
 //   		},
 //   		RuleApplyOrder: jsii.String("ruleApplyOrder"),
 //   	},
 //   	Priority: jsii.String("priority"),
-//   	RecommendedActionTypes: []*string{
+//   	RecommendedActionTypes: &[]*string{
 //   		jsii.String("recommendedActionTypes"),
 //   	},
 //   	RuleType: jsii.String("ruleType"),
@@ -109,7 +118,7 @@ import (
 //   		ScheduleExpressionTimezone: jsii.String("scheduleExpressionTimezone"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

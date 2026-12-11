@@ -49,7 +49,7 @@ import (
 //   	},
 //   	BeaconingConfiguration: &BeaconingConfigurationProperty{
 //   		ClientSide: &ClientSideBeaconingConfigurationProperty{
-//   			AdditionalEventTypes: []*string{
+//   			AdditionalEventTypes: &[]*string{
 //   				jsii.String("additionalEventTypes"),
 //   			},
 //   			ReportingMode: jsii.String("reportingMode"),
@@ -89,18 +89,18 @@ import (
 //   	},
 //   	LogConfiguration: &LogConfigurationProperty{
 //   		AdsInteractionLog: &AdsInteractionLogProperty{
-//   			ExcludeEventTypes: []*string{
+//   			ExcludeEventTypes: &[]*string{
 //   				jsii.String("excludeEventTypes"),
 //   			},
-//   			PublishOptInEventTypes: []*string{
+//   			PublishOptInEventTypes: &[]*string{
 //   				jsii.String("publishOptInEventTypes"),
 //   			},
 //   		},
-//   		EnabledLoggingStrategies: []*string{
+//   		EnabledLoggingStrategies: &[]*string{
 //   			jsii.String("enabledLoggingStrategies"),
 //   		},
 //   		ManifestServiceInteractionLog: &ManifestServiceInteractionLogProperty{
-//   			ExcludeEventTypes: []*string{
+//   			ExcludeEventTypes: &[]*string{
 //   				jsii.String("excludeEventTypes"),
 //   			},
 //   		},
@@ -114,7 +114,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	PersonalizationThresholdSeconds: jsii.Number(123),
 //   	SlateAdUrl: jsii.String("slateAdUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

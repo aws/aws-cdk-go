@@ -19,11 +19,11 @@ import (
 //
 //   state := iotevents.NewState(&StateProps{
 //   	StateName: jsii.String("MyState"),
-//   	OnEnter: []Event{
+//   	OnEnter: &[]Event{
 //   		&Event{
 //   			EventName: jsii.String("test-event"),
 //   			Condition: iotevents.Expression_CurrentInput(input),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				actions.NewSetTimerAction(jsii.String("MyTimer"), map[string]interface{}{
 //   					"duration": cdk.Duration_seconds(jsii.Number(60)),
 //   				}),

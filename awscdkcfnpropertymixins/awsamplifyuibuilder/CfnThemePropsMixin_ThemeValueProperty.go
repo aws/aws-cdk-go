@@ -11,7 +11,7 @@ package awsamplifyuibuilder
 //   var themeValueProperty_ ThemeValueProperty
 //
 //   themeValueProperty := &ThemeValueProperty{
-//   	Children: []interface{}{
+//   	Children: &[]interface{}{
 //   		&ThemeValuesProperty{
 //   			Key: jsii.String("key"),
 //   			Value: themeValueProperty_,

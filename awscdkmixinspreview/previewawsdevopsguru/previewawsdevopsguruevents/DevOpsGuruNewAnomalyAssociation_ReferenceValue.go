@@ -9,16 +9,16 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   referenceValue := &ReferenceValue{
-//   	ComparisonOperator: []*string{
+//   	ComparisonOperator: &[]*string{
 //   		jsii.String("comparisonOperator"),
 //   	},
-//   	DatapointsToAlarm: []*string{
+//   	DatapointsToAlarm: &[]*string{
 //   		jsii.String("datapointsToAlarm"),
 //   	},
-//   	EvaluationPeriod: []*string{
+//   	EvaluationPeriod: &[]*string{
 //   		jsii.String("evaluationPeriod"),
 //   	},
-//   	Threshold: []*string{
+//   	Threshold: &[]*string{
 //   		jsii.String("threshold"),
 //   	},
 //   }

@@ -7,7 +7,7 @@ package awsbatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   instanceRequirementsProperty := &InstanceRequirementsProperty{
-//   	AllowedInstanceTypes: []*string{
+//   	AllowedInstanceTypes: &[]*string{
 //   		jsii.String("allowedInstanceTypes"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Faq.
-// Experimental.
 type IFaqRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Faq resource.
-	// Experimental.
 	FaqRef() *FaqReference
 }
 

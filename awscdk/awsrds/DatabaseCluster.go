@@ -30,7 +30,7 @@ import (
 //   	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer"), &ProvisionedClusterInstanceProps{
 //   		PubliclyAccessible: jsii.Boolean(false),
 //   	}),
-//   	Readers: []IClusterInstance{
+//   	Readers: &[]IClusterInstance{
 //   		rds.ClusterInstance_*Provisioned(jsii.String("reader1"), &ProvisionedClusterInstanceProps{
 //   			PromotionTier: jsii.Number(1),
 //   		}),

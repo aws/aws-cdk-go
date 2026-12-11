@@ -34,7 +34,7 @@ import (
 //   		"integrationAttributesKey": jsii.String("integrationAttributes"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,7 +9,7 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem := &RequestParametersItem{
-//   	FilePath: []*string{
+//   	FilePath: &[]*string{
 //   		jsii.String("filePath"),
 //   	},
 //   }

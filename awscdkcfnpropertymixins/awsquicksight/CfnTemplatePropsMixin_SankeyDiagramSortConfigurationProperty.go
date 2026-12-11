@@ -17,7 +17,7 @@ package awsquicksight
 //   		ItemsLimit: jsii.Number(123),
 //   		OtherCategories: jsii.String("otherCategories"),
 //   	},
-//   	WeightSort: []interface{}{
+//   	WeightSort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				AggregationFunction: &AggregationFunctionProperty{

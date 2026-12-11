@@ -11,7 +11,7 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   argoCdRoleMappingProperty := &ArgoCdRoleMappingProperty{
-//   	Identities: []interface{}{
+//   	Identities: &[]interface{}{
 //   		&SsoIdentityProperty{
 //   			Id: jsii.String("id"),
 //   			Type: jsii.String("type"),

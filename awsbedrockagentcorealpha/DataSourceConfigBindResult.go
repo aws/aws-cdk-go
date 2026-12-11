@@ -10,10 +10,10 @@ package awsbedrockagentcorealpha
 //
 //   dataSourceConfigBindResult := &DataSourceConfigBindResult{
 //   	CloudWatchLogs: &CloudWatchLogsDataSourceConfig{
-//   		LogGroupNames: []*string{
+//   		LogGroupNames: &[]*string{
 //   			jsii.String("logGroupNames"),
 //   		},
-//   		ServiceNames: []*string{
+//   		ServiceNames: &[]*string{
 //   			jsii.String("serviceNames"),
 //   		},
 //   	},

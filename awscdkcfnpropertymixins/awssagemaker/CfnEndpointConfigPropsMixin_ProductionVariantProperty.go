@@ -25,7 +25,7 @@ package awssagemaker
 //   	InferenceAmiVersion: jsii.String("inferenceAmiVersion"),
 //   	InitialInstanceCount: jsii.Number(123),
 //   	InitialVariantWeight: jsii.Number(123),
-//   	InstancePools: []interface{}{
+//   	InstancePools: &[]interface{}{
 //   		&InstancePoolProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //   			ModelNameOverride: jsii.String("modelNameOverride"),

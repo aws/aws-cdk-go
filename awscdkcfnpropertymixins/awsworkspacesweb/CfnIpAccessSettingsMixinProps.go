@@ -18,13 +18,13 @@ import (
 //   	CustomerManagedKey: jsii.String("customerManagedKey"),
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	IpRules: []interface{}{
+//   	IpRules: &[]interface{}{
 //   		&IpRuleProperty{
 //   			Description: jsii.String("description"),
 //   			IpRange: jsii.String("ipRange"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

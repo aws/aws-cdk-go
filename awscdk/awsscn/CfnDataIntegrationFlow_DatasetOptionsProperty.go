@@ -15,7 +15,7 @@ package awsscn
 //
 //   		// the properties below are optional
 //   		FieldPriority: &FieldPriorityDedupeStrategyConfigurationProperty{
-//   			Fields: []interface{}{
+//   			Fields: &[]interface{}{
 //   				&FieldPriorityDedupeFieldProperty{
 //   					Name: jsii.String("name"),
 //   					SortOrder: jsii.String("sortOrder"),

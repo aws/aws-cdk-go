@@ -12,12 +12,12 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnSnapshotScheduleMixinProps := &CfnSnapshotScheduleMixinProps{
-//   	ScheduleDefinitions: []*string{
+//   	ScheduleDefinitions: &[]*string{
 //   		jsii.String("scheduleDefinitions"),
 //   	},
 //   	ScheduleDescription: jsii.String("scheduleDescription"),
 //   	ScheduleIdentifier: jsii.String("scheduleIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

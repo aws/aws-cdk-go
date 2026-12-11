@@ -27,7 +27,7 @@ import (
 //
 //   cfnResourcePolicyPropsMixin := awscdkcfnpropertymixins.Aws_organizations.NewCfnResourcePolicyPropsMixin(&CfnResourcePolicyMixinProps{
 //   	Content: content,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

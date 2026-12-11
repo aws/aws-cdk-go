@@ -23,10 +23,10 @@ import (
 //   emrModifyInstanceGroupByNameJsonataProps := &EmrModifyInstanceGroupByNameJsonataProps{
 //   	ClusterId: jsii.String("clusterId"),
 //   	InstanceGroup: &InstanceGroupModifyConfigProperty{
-//   		Configurations: []ConfigurationProperty{
+//   		Configurations: &[]ConfigurationProperty{
 //   			&ConfigurationProperty{
 //   				Classification: jsii.String("classification"),
-//   				Configurations: []ConfigurationProperty{
+//   				Configurations: &[]ConfigurationProperty{
 //   					configurationProperty_,
 //   				},
 //   				Properties: map[string]*string{
@@ -34,17 +34,17 @@ import (
 //   				},
 //   			},
 //   		},
-//   		EC2InstanceIdsToTerminate: []*string{
+//   		EC2InstanceIdsToTerminate: &[]*string{
 //   			jsii.String("eC2InstanceIdsToTerminate"),
 //   		},
 //   		InstanceCount: jsii.Number(123),
 //   		ShrinkPolicy: &ShrinkPolicyProperty{
 //   			DecommissionTimeout: cdk.Duration_Minutes(jsii.Number(30)),
 //   			InstanceResizePolicy: &InstanceResizePolicyProperty{
-//   				InstancesToProtect: []*string{
+//   				InstancesToProtect: &[]*string{
 //   					jsii.String("instancesToProtect"),
 //   				},
-//   				InstancesToTerminate: []*string{
+//   				InstancesToTerminate: &[]*string{
 //   					jsii.String("instancesToTerminate"),
 //   				},
 //   				InstanceTerminationTimeout: cdk.Duration_*Minutes(jsii.Number(30)),

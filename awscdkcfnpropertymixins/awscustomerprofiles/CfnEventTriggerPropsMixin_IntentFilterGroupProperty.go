@@ -9,14 +9,14 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   intentFilterGroupProperty := &IntentFilterGroupProperty{
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&IntentFilterConditionProperty{
 //   			ComparisonOperator: jsii.String("comparisonOperator"),
 //   			Intent: &IntentProperty{
 //   				IntentDomain: jsii.String("intentDomain"),
 //   				Type: jsii.String("type"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

@@ -14,7 +14,7 @@ package awsdirectconnect
 //
 //   	// the properties below are optional
 //   	AcceptDirectConnectGatewayAssociationProposalRoleArn: jsii.String("acceptDirectConnectGatewayAssociationProposalRoleArn"),
-//   	AllowedPrefixesToDirectConnectGateway: []*string{
+//   	AllowedPrefixesToDirectConnectGateway: &[]*string{
 //   		jsii.String("allowedPrefixesToDirectConnectGateway"),
 //   	},
 //   }

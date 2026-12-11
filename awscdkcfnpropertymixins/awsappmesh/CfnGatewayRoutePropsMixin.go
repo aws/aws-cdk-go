@@ -48,7 +48,7 @@ import (
 //   					Exact: jsii.String("exact"),
 //   					Suffix: jsii.String("suffix"),
 //   				},
-//   				Metadata: []interface{}{
+//   				Metadata: &[]interface{}{
 //   					&GrpcGatewayRouteMetadataProperty{
 //   						Invert: jsii.Boolean(false),
 //   						Match: &GatewayRouteMetadataMatchProperty{
@@ -90,7 +90,7 @@ import (
 //   				},
 //   			},
 //   			Match: &HttpGatewayRouteMatchProperty{
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&HttpGatewayRouteHeaderProperty{
 //   						Invert: jsii.Boolean(false),
 //   						Match: &HttpGatewayRouteHeaderMatchProperty{
@@ -117,7 +117,7 @@ import (
 //   				},
 //   				Port: jsii.Number(123),
 //   				Prefix: jsii.String("prefix"),
-//   				QueryParameters: []interface{}{
+//   				QueryParameters: &[]interface{}{
 //   					&QueryParameterProperty{
 //   						Match: &HttpQueryParameterMatchProperty{
 //   							Exact: jsii.String("exact"),
@@ -149,7 +149,7 @@ import (
 //   				},
 //   			},
 //   			Match: &HttpGatewayRouteMatchProperty{
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&HttpGatewayRouteHeaderProperty{
 //   						Invert: jsii.Boolean(false),
 //   						Match: &HttpGatewayRouteHeaderMatchProperty{
@@ -176,7 +176,7 @@ import (
 //   				},
 //   				Port: jsii.Number(123),
 //   				Prefix: jsii.String("prefix"),
-//   				QueryParameters: []interface{}{
+//   				QueryParameters: &[]interface{}{
 //   					&QueryParameterProperty{
 //   						Match: &HttpQueryParameterMatchProperty{
 //   							Exact: jsii.String("exact"),
@@ -188,7 +188,7 @@ import (
 //   		},
 //   		Priority: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

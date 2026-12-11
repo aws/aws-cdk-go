@@ -23,7 +23,7 @@ package awsecs
 //   	NetworkConfiguration: &GatewayElbNetworkConfigurationProperty{
 //   		InboundSecurityGroup: jsii.String("inboundSecurityGroup"),
 //   		IpAddressType: jsii.String("ipAddressType"),
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
@@ -33,7 +33,7 @@ package awsecs
 //   	TestTrafficRules: &GatewayAlbTestTrafficRulesProperty{
 //   		Header: &GatewayTestTrafficHeaderProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

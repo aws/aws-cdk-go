@@ -8,7 +8,7 @@ package previewawsnetworkfirewallmixins
 //
 //   cfnFirewallAllowLogsFirehoseProps := &CfnFirewallAllowLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnFirewallAllowLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnFirewallAllowLogsRecordFields{
+//   	RecordFields: &[]CfnFirewallAllowLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnFirewallAllowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

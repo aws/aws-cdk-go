@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fieldFolderProperty := &FieldFolderProperty{
-//   	Columns: []*string{
+//   	Columns: &[]*string{
 //   		jsii.String("columns"),
 //   	},
 //   	Description: jsii.String("description"),

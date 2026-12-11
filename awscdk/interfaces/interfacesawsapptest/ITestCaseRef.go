@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TestCase.
-// Experimental.
 type ITestCaseRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TestCase resource.
-	// Experimental.
 	TestCaseRef() *TestCaseReference
 }
 

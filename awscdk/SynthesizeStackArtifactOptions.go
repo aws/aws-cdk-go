@@ -17,7 +17,7 @@ import (
 //   var assumeRoleAdditionalOptions interface{}
 //
 //   synthesizeStackArtifactOptions := &SynthesizeStackArtifactOptions{
-//   	AdditionalDependencies: []*string{
+//   	AdditionalDependencies: &[]*string{
 //   		jsii.String("additionalDependencies"),
 //   	},
 //   	AssumeRoleAdditionalOptions: map[string]interface{}{

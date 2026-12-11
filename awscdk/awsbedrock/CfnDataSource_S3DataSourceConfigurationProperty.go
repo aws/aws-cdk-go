@@ -13,7 +13,7 @@ package awsbedrock
 //
 //   	// the properties below are optional
 //   	BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
-//   	InclusionPrefixes: []*string{
+//   	InclusionPrefixes: &[]*string{
 //   		jsii.String("inclusionPrefixes"),
 //   	},
 //   }

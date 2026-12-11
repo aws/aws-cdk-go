@@ -22,14 +22,14 @@ package awsautoscaling
 //
 //   predictiveScalingMetricSpecificationProperty := &PredictiveScalingMetricSpecificationProperty{
 //   	CustomizedCapacityMetricSpecification: &PredictiveScalingCustomizedCapacityMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				Label: jsii.String("label"),
 //   				MetricStat: &MetricStatProperty{
 //   					Metric: &MetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -46,14 +46,14 @@ package awsautoscaling
 //   		},
 //   	},
 //   	CustomizedLoadMetricSpecification: &PredictiveScalingCustomizedLoadMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				Label: jsii.String("label"),
 //   				MetricStat: &MetricStatProperty{
 //   					Metric: &MetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -70,14 +70,14 @@ package awsautoscaling
 //   		},
 //   	},
 //   	CustomizedScalingMetricSpecification: &PredictiveScalingCustomizedScalingMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				Label: jsii.String("label"),
 //   				MetricStat: &MetricStatProperty{
 //   					Metric: &MetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),

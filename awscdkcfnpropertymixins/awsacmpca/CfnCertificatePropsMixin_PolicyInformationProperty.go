@@ -10,7 +10,7 @@ package awsacmpca
 //
 //   policyInformationProperty := &PolicyInformationProperty{
 //   	CertPolicyId: jsii.String("certPolicyId"),
-//   	PolicyQualifiers: []interface{}{
+//   	PolicyQualifiers: &[]interface{}{
 //   		&PolicyQualifierInfoProperty{
 //   			PolicyQualifierId: jsii.String("policyQualifierId"),
 //   			Qualifier: &QualifierProperty{

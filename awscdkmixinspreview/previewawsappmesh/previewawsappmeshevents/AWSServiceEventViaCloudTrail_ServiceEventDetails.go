@@ -9,16 +9,16 @@ package previewawsappmeshevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   serviceEventDetails := &ServiceEventDetails{
-//   	ConnectionId: []*string{
+//   	ConnectionId: &[]*string{
 //   		jsii.String("connectionId"),
 //   	},
-//   	EventStatus: []*string{
+//   	EventStatus: &[]*string{
 //   		jsii.String("eventStatus"),
 //   	},
-//   	FailureReason: []*string{
+//   	FailureReason: &[]*string{
 //   		jsii.String("failureReason"),
 //   	},
-//   	NodeArn: []*string{
+//   	NodeArn: &[]*string{
 //   		jsii.String("nodeArn"),
 //   	},
 //   }

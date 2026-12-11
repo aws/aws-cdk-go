@@ -15,7 +15,7 @@ package awsvpclattice
 //   resourceConfigurationDefinitionProperty := &ResourceConfigurationDefinitionProperty{
 //   	ArnResource: jsii.String("arnResource"),
 //   	CidrResource: &CidrResourceProperty{
-//   		CidrRanges: []*string{
+//   		CidrRanges: &[]*string{
 //   			jsii.String("cidrRanges"),
 //   		},
 //   	},

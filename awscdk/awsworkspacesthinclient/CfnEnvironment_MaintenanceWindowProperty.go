@@ -13,7 +13,7 @@ package awsworkspacesthinclient
 //
 //   	// the properties below are optional
 //   	ApplyTimeOf: jsii.String("applyTimeOf"),
-//   	DaysOfTheWeek: []*string{
+//   	DaysOfTheWeek: &[]*string{
 //   		jsii.String("daysOfTheWeek"),
 //   	},
 //   	EndTimeHour: jsii.Number(123),

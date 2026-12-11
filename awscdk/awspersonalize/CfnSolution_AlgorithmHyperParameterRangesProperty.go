@@ -11,22 +11,22 @@ package awspersonalize
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   algorithmHyperParameterRangesProperty := &AlgorithmHyperParameterRangesProperty{
-//   	CategoricalHyperParameterRanges: []interface{}{
+//   	CategoricalHyperParameterRanges: &[]interface{}{
 //   		&CategoricalHyperParameterRangeProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
-//   	ContinuousHyperParameterRanges: []interface{}{
+//   	ContinuousHyperParameterRanges: &[]interface{}{
 //   		&ContinuousHyperParameterRangeProperty{
 //   			MaxValue: jsii.Number(123),
 //   			MinValue: jsii.Number(123),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	IntegerHyperParameterRanges: []interface{}{
+//   	IntegerHyperParameterRanges: &[]interface{}{
 //   		&IntegerHyperParameterRangeProperty{
 //   			MaxValue: jsii.Number(123),
 //   			MinValue: jsii.Number(123),

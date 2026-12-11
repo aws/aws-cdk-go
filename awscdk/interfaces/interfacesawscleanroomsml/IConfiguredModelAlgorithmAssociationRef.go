@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfiguredModelAlgorithmAssociation.
-// Experimental.
 type IConfiguredModelAlgorithmAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfiguredModelAlgorithmAssociation resource.
-	// Experimental.
 	ConfiguredModelAlgorithmAssociationRef() *ConfiguredModelAlgorithmAssociationReference
 }
 

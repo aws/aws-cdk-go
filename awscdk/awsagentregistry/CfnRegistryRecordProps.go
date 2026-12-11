@@ -23,7 +23,7 @@ import (
 //   					Url: jsii.String("url"),
 //
 //   					// the properties below are optional
-//   					CredentialProviderConfigurations: []interface{}{
+//   					CredentialProviderConfigurations: &[]interface{}{
 //   						&RegistryRecordCredentialProviderConfigurationProperty{
 //   							CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   								IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -39,7 +39,7 @@ import (
 //   										"customParametersKey": jsii.String("customParameters"),
 //   									},
 //   									GrantType: jsii.String("grantType"),
-//   									Scopes: []*string{
+//   									Scopes: &[]*string{
 //   										jsii.String("scopes"),
 //   									},
 //   								},
@@ -58,7 +58,47 @@ import (
 //   					Source: &SkillMdSourceProperty{
 //   						FromUrl: &SkillMdSourceFromUrlProperty{
 //   							Url: jsii.String("url"),
+//
+//   							// the properties below are optional
+//   							CredentialProviderConfigurations: &[]interface{}{
+//   								&SkillSourceCredentialProviderConfigurationProperty{
+//   									CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   										IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   											Region: jsii.String("region"),
+//   											RoleArn: jsii.String("roleArn"),
+//   											Service: jsii.String("service"),
+//   										},
+//   									},
+//   									CredentialProviderType: jsii.String("credentialProviderType"),
+//   								},
+//   							},
 //   						},
+//   					},
+//   				},
+//   				SkillPackage: &AgentSkillsPackageDescriptorProperty{
+//   					Source: &SkillMdSourceProperty{
+//   						FromUrl: &SkillMdSourceFromUrlProperty{
+//   							Url: jsii.String("url"),
+//
+//   							// the properties below are optional
+//   							CredentialProviderConfigurations: &[]interface{}{
+//   								&SkillSourceCredentialProviderConfigurationProperty{
+//   									CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   										IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   											Region: jsii.String("region"),
+//   											RoleArn: jsii.String("roleArn"),
+//   											Service: jsii.String("service"),
+//   										},
+//   									},
+//   									CredentialProviderType: jsii.String("credentialProviderType"),
+//   								},
+//   							},
+//   						},
+//   					},
+//   				},
+//   				SourceConfiguration: &AgentSkillsSourceConfigurationProperty{
+//   					S3: &S3SourceConfigurationProperty{
+//   						BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
 //   					},
 //   				},
 //   			},
@@ -96,7 +136,7 @@ import (
 //   					Url: jsii.String("url"),
 //
 //   					// the properties below are optional
-//   					CredentialProviderConfigurations: []interface{}{
+//   					CredentialProviderConfigurations: &[]interface{}{
 //   						&RegistryRecordCredentialProviderConfigurationProperty{
 //   							CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   								IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -112,7 +152,7 @@ import (
 //   										"customParametersKey": jsii.String("customParameters"),
 //   									},
 //   									GrantType: jsii.String("grantType"),
-//   									Scopes: []*string{
+//   									Scopes: &[]*string{
 //   										jsii.String("scopes"),
 //   									},
 //   								},
@@ -133,7 +173,7 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	RecordVersion: jsii.String("recordVersion"),
 //   	RegistryId: jsii.String("registryId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

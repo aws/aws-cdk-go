@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnStackProps := &CfnStackProps{
-//   	AccessEndpoints: []interface{}{
+//   	AccessEndpoints: &[]interface{}{
 //   		&AccessEndpointProperty{
 //   			EndpointType: jsii.String("endpointType"),
 //   			VpceId: jsii.String("vpceId"),
@@ -21,7 +21,7 @@ import (
 //   	AgentAccessConfig: &AgentAccessConfigProperty{
 //   		ScreenImageFormat: jsii.String("screenImageFormat"),
 //   		ScreenResolution: jsii.String("screenResolution"),
-//   		Settings: []interface{}{
+//   		Settings: &[]interface{}{
 //   			&AgentAccessSettingProperty{
 //   				AgentAction: jsii.String("agentAction"),
 //   				Permission: jsii.String("permission"),
@@ -29,6 +29,8 @@ import (
 //   		},
 //
 //   		// the properties below are optional
+//   		KmsKeyArn: jsii.String("kmsKeyArn"),
+//   		ReplaySessionEnabled: jsii.Boolean(false),
 //   		S3BucketArn: jsii.String("s3BucketArn"),
 //   		ScreenshotsUploadEnabled: jsii.Boolean(false),
 //   		UserControlMode: jsii.String("userControlMode"),
@@ -39,7 +41,7 @@ import (
 //   		// the properties below are optional
 //   		SettingsGroup: jsii.String("settingsGroup"),
 //   	},
-//   	AttributesToDelete: []*string{
+//   	AttributesToDelete: &[]*string{
 //   		jsii.String("attributesToDelete"),
 //   	},
 //   	ContentRedirection: &ContentRedirectionProperty{
@@ -47,10 +49,10 @@ import (
 //   			Enabled: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			AllowedUrls: []*string{
+//   			AllowedUrls: &[]*string{
 //   				jsii.String("allowedUrls"),
 //   			},
-//   			DeniedUrls: []*string{
+//   			DeniedUrls: &[]*string{
 //   				jsii.String("deniedUrls"),
 //   			},
 //   		},
@@ -58,19 +60,19 @@ import (
 //   	DeleteStorageConnectors: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	EmbedHostDomains: []*string{
+//   	EmbedHostDomains: &[]*string{
 //   		jsii.String("embedHostDomains"),
 //   	},
 //   	FeedbackUrl: jsii.String("feedbackUrl"),
 //   	Name: jsii.String("name"),
 //   	RedirectUrl: jsii.String("redirectUrl"),
 //   	StorageConnectorAuthentication: jsii.String("storageConnectorAuthentication"),
-//   	StorageConnectors: []interface{}{
+//   	StorageConnectors: &[]interface{}{
 //   		&StorageConnectorProperty{
 //   			ConnectorType: jsii.String("connectorType"),
 //
 //   			// the properties below are optional
-//   			Domains: []*string{
+//   			Domains: &[]*string{
 //   				jsii.String("domains"),
 //   			},
 //   			ResourceIdentifier: jsii.String("resourceIdentifier"),
@@ -79,13 +81,13 @@ import (
 //   	StreamingExperienceSettings: &StreamingExperienceSettingsProperty{
 //   		PreferredProtocol: jsii.String("preferredProtocol"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	UserSettings: []interface{}{
+//   	UserSettings: &[]interface{}{
 //   		&UserSettingProperty{
 //   			Action: jsii.String("action"),
 //   			Permission: jsii.String("permission"),

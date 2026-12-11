@@ -15,7 +15,7 @@ package awsglue
 //   		Required: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),
@@ -28,7 +28,7 @@ package awsglue
 //   		Required: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),
@@ -60,7 +60,7 @@ package awsglue
 //   		Required: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),
@@ -73,7 +73,7 @@ package awsglue
 //   		Required: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),
@@ -87,7 +87,7 @@ package awsglue
 //   		Required: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),
@@ -100,21 +100,21 @@ package awsglue
 //   		Required: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),
 //   		KeyOverride: jsii.String("keyOverride"),
 //   		PropertyLocation: jsii.String("propertyLocation"),
 //   	},
-//   	TokenUrlParameters: []interface{}{
+//   	TokenUrlParameters: &[]interface{}{
 //   		&ConnectorPropertyProperty{
 //   			Name: jsii.String("name"),
 //   			PropertyType: jsii.String("propertyType"),
 //   			Required: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			AllowedValues: []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
 //   			DefaultValue: jsii.String("defaultValue"),

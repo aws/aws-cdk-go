@@ -9,12 +9,12 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eventTriggerConditionProperty := &EventTriggerConditionProperty{
-//   	EventTriggerDimensions: []interface{}{
+//   	EventTriggerDimensions: &[]interface{}{
 //   		&EventTriggerDimensionProperty{
-//   			ObjectAttributes: []interface{}{
+//   			ObjectAttributes: &[]interface{}{
 //   				&ObjectAttributeProperty{
 //   					ComparisonOperator: jsii.String("comparisonOperator"),
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //

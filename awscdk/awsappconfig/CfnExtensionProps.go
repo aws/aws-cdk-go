@@ -22,14 +22,14 @@ import (
 //   	LatestVersionNumber: jsii.Number(123),
 //   	Parameters: map[string]interface{}{
 //   		"parametersKey": &ParameterProperty{
-//   			"required": jsii.Boolean(false),
+//   			Required: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			"description": jsii.String("description"),
-//   			"dynamic": jsii.Boolean(false),
+//   			Description: jsii.String("description"),
+//   			Dynamic: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

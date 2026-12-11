@@ -15,7 +15,7 @@ import (
 //   	AutoRefresh: jsii.String("autoRefresh"),
 //   	MembershipIdentifier: jsii.String("membershipIdentifier"),
 //   	Parameters: &ParametersProperty{
-//   		BudgetParameters: []interface{}{
+//   		BudgetParameters: &[]interface{}{
 //   			&BudgetParameterProperty{
 //   				AutoRefresh: jsii.String("autoRefresh"),
 //   				Budget: jsii.Number(123),
@@ -27,7 +27,7 @@ import (
 //   		UsersNoisePerQuery: jsii.Number(123),
 //   	},
 //   	PrivacyBudgetType: jsii.String("privacyBudgetType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

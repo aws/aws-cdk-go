@@ -19,7 +19,7 @@ package awscloudwatch
 //   	Label: jsii.String("label"),
 //   	MetricStat: &MetricStatProperty{
 //   		Metric: &MetricProperty{
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&DimensionProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

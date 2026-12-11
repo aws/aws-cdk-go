@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceAccessControlAttributeConfiguration.
-// Experimental.
 type IInstanceAccessControlAttributeConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceAccessControlAttributeConfiguration resource.
-	// Experimental.
 	InstanceAccessControlAttributeConfigurationRef() *InstanceAccessControlAttributeConfigurationReference
 }
 

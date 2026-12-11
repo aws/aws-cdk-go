@@ -15,7 +15,7 @@ import (
 //   // AmazonEKSAdminPolicy with `namespace` scope
 //   eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSAdminPolicy"), &AccessPolicyNameOptions{
 //   	AccessScopeType: eks.AccessScopeType_NAMESPACE,
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("foo"),
 //   		jsii.String("bar"),
 //   	},

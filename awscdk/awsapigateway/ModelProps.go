@@ -16,10 +16,10 @@ package awsapigateway
 //   	Schema: &JsonSchema{
 //   		AdditionalItems: jsii.Boolean(false),
 //   		AdditionalProperties: jsii.Boolean(false),
-//   		AllOf: []JsonSchema{
+//   		AllOf: &[]JsonSchema{
 //   			jsonSchema_,
 //   		},
-//   		AnyOf: []JsonSchema{
+//   		AnyOf: &[]JsonSchema{
 //   			jsonSchema_,
 //   		},
 //   		Contains: jsonSchema_,
@@ -28,12 +28,10 @@ package awsapigateway
 //   			"definitionsKey": jsonSchema_,
 //   		},
 //   		Dependencies: map[string]interface{}{
-//   			"dependenciesKey": []interface{}{
-//   				jsii.String("dependencies"),
-//   			},
+//   			"dependenciesKey": jsonSchema_,
 //   		},
 //   		Description: jsii.String("description"),
-//   		Enum: []interface{}{
+//   		Enum: &[]interface{}{
 //   			enum_,
 //   		},
 //   		ExclusiveMaximum: jsii.Boolean(false),
@@ -51,7 +49,7 @@ package awsapigateway
 //   		MinProperties: jsii.Number(123),
 //   		MultipleOf: jsii.Number(123),
 //   		Not: jsonSchema_,
-//   		OneOf: []JsonSchema{
+//   		OneOf: &[]JsonSchema{
 //   			jsonSchema_,
 //   		},
 //   		Pattern: jsii.String("pattern"),
@@ -63,7 +61,7 @@ package awsapigateway
 //   		},
 //   		PropertyNames: jsonSchema_,
 //   		Ref: jsii.String("ref"),
-//   		Required: []*string{
+//   		Required: &[]*string{
 //   			jsii.String("required"),
 //   		},
 //   		Schema: awscdk.Aws_apigateway.JsonSchemaVersion_DRAFT4,

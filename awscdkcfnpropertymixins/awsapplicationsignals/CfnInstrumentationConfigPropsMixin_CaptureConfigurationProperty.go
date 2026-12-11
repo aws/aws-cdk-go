@@ -10,7 +10,7 @@ package awsapplicationsignals
 //
 //   captureConfigurationProperty := &CaptureConfigurationProperty{
 //   	CodeCapture: &CodeCaptureConfigurationProperty{
-//   		CaptureArguments: []*string{
+//   		CaptureArguments: &[]*string{
 //   			jsii.String("captureArguments"),
 //   		},
 //   		CaptureLimits: &CaptureLimitsConfigProperty{
@@ -23,7 +23,7 @@ package awsapplicationsignals
 //   			MaxStackTraceSize: jsii.Number(123),
 //   			MaxStringLength: jsii.Number(123),
 //   		},
-//   		CaptureLocals: []*string{
+//   		CaptureLocals: &[]*string{
 //   			jsii.String("captureLocals"),
 //   		},
 //   		CaptureReturn: jsii.Boolean(false),

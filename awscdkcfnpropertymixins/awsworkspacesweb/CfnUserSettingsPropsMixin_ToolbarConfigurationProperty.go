@@ -11,7 +11,7 @@ package awsworkspacesweb
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   toolbarConfigurationProperty := &ToolbarConfigurationProperty{
-//   	HiddenToolbarItems: []*string{
+//   	HiddenToolbarItems: &[]*string{
 //   		jsii.String("hiddenToolbarItems"),
 //   	},
 //   	MaxDisplayResolution: jsii.String("maxDisplayResolution"),

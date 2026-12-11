@@ -19,7 +19,7 @@ package awsmediapackagev2alpha
 //   		InputSwitchConfiguration: &InputSwitchConfiguration{
 //   			MqcsInputSwitching: jsii.Boolean(true),
 //   		},
-//   		OutputHeaders: []HeadersCMSD{
+//   		OutputHeaders: &[]HeadersCMSD{
 //   			awsmediapackagev2alpha.HeadersCMSD_MQCS(),
 //   		},
 //   	}),
@@ -28,7 +28,7 @@ package awsmediapackagev2alpha
 //   simpleCmafChannel := awsmediapackagev2alpha.NewChannel(stack, jsii.String("SimpleCmafChannel"), &ChannelProps{
 //   	ChannelGroup: group,
 //   	Input: awsmediapackagev2alpha.InputConfiguration_*Cmaf(&CmafInputProps{
-//   		OutputHeaders: []HeadersCMSD{
+//   		OutputHeaders: &[]HeadersCMSD{
 //   			awsmediapackagev2alpha.HeadersCMSD_MQCS(),
 //   		},
 //   	}),

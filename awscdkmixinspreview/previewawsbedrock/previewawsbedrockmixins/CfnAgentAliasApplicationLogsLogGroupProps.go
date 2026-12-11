@@ -8,7 +8,7 @@ package previewawsbedrockmixins
 //
 //   cfnAgentAliasApplicationLogsLogGroupProps := &CfnAgentAliasApplicationLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnAgentAliasApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnAgentAliasApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnAgentAliasApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnAgentAliasApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

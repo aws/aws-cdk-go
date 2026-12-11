@@ -13,7 +13,7 @@ package awsautoscaling
 //   	MachineImage: ec2.MachineImage_LatestAmazonLinux2(),
 //   	HealthChecks: autoscaling.HealthChecks_WithAdditionalChecks(&AdditionalHealthChecksOptions{
 //   		GracePeriod: awscdk.Duration_Seconds(jsii.Number(100)),
-//   		AdditionalTypes: []AdditionalHealthCheckType{
+//   		AdditionalTypes: &[]AdditionalHealthCheckType{
 //   			autoscaling.AdditionalHealthCheckType_EBS,
 //   			autoscaling.AdditionalHealthCheckType_ELB,
 //   			autoscaling.AdditionalHealthCheckType_VPC_LATTICE,

@@ -9,7 +9,7 @@ package awsconnectcampaignsv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   communicationLimitsProperty := &CommunicationLimitsProperty{
-//   	CommunicationLimitList: []interface{}{
+//   	CommunicationLimitList: &[]interface{}{
 //   		&CommunicationLimitProperty{
 //   			Frequency: jsii.Number(123),
 //   			MaxCountPerRecipient: jsii.Number(123),

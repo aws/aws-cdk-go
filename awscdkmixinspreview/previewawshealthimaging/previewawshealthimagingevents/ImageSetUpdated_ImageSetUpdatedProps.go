@@ -12,30 +12,30 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   imageSetUpdatedProps := &ImageSetUpdatedProps{
-//   	DatastoreId: []*string{
+//   	DatastoreId: &[]*string{
 //   		jsii.String("datastoreId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ImageSetId: []*string{
+//   	ImageSetId: &[]*string{
 //   		jsii.String("imageSetId"),
 //   	},
-//   	ImageSetState: []*string{
+//   	ImageSetState: &[]*string{
 //   		jsii.String("imageSetState"),
 //   	},
-//   	ImageSetWorkflowStatus: []*string{
+//   	ImageSetWorkflowStatus: &[]*string{
 //   		jsii.String("imageSetWorkflowStatus"),
 //   	},
-//   	ImagingVersion: []*string{
+//   	ImagingVersion: &[]*string{
 //   		jsii.String("imagingVersion"),
 //   	},
 //   }

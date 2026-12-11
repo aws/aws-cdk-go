@@ -7,7 +7,7 @@ package awsresiliencehubv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   permissionModelProperty := &PermissionModelProperty{
-//   	CrossAccountRoleArns: []interface{}{
+//   	CrossAccountRoleArns: &[]interface{}{
 //   		&CrossAccountRoleConfigurationProperty{
 //   			CrossAccountRoleArn: jsii.String("crossAccountRoleArn"),
 //   			ExternalId: jsii.String("externalId"),

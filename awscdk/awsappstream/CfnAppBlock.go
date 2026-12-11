@@ -59,7 +59,7 @@ import (
 //   		// the properties below are optional
 //   		ExecutableParameters: jsii.String("executableParameters"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

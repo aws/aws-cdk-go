@@ -7,7 +7,7 @@ package awsrtbfabric
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   listenerConfigProperty := &ListenerConfigProperty{
-//   	Protocols: []*string{
+//   	Protocols: &[]*string{
 //   		jsii.String("protocols"),
 //   	},
 //   }

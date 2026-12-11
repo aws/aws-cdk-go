@@ -27,7 +27,7 @@ import (
 //
 //   	// the properties below are optional
 //   	PolicyName: jsii.String("policyName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

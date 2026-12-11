@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PullThroughCacheRule.
-// Experimental.
 type IPullThroughCacheRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PullThroughCacheRule resource.
-	// Experimental.
 	PullThroughCacheRuleRef() *PullThroughCacheRuleReference
 }
 

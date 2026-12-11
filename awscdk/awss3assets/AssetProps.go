@@ -14,7 +14,7 @@ import (
 //   	Path: jsii.String("/path/to/asset"),
 //   	Bundling: &BundlingOptions{
 //   		Image: cdk.DockerImage_FromRegistry(jsii.String("alpine")),
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command-that-produces-an-archive.sh"),
 //   		},
 //   		OutputType: cdk.BundlingOutput_NOT_ARCHIVED,

@@ -173,6 +173,8 @@ type DefaultStagingStack interface {
 	Tags() awscdk.TagManager
 	// The name of the CloudFormation template file emitted to the output directory during synthesis.
 	//
+	// This file name is relative to the containing Stage's output directory.
+	//
 	// Example value: `MyStack.template.json`
 	// Experimental.
 	TemplateFile() *string
@@ -412,8 +414,16 @@ type DefaultStagingStack interface {
 	// Experimental.
 	ReportMissingContextKey(report *cloudassemblyschema.MissingContext)
 	// Resolve a tokenized value in the context of the current stack.
+	//
+	// `scope` will be passed as the resolution context for the token,
+	// and should preferably be set. It will be set to the Stack
+	// if not given.
+	//
+	// References will resolve to their in-scope values. If the input contains
+	// cross-stack references, the output may not be valid deployable
+	// CloudFormation.
 	// Experimental.
-	Resolve(obj interface{}) interface{}
+	Resolve(obj interface{}, scope constructs.IConstruct) interface{}
 	// Splits the provided ARN into its components.
 	//
 	// Works both if 'arn' is a string like 'arn:aws:s3:::bucket',
@@ -1121,7 +1131,7 @@ func (d *jsiiProxy_DefaultStagingStack) ReportMissingContextKey(report *cloudass
 	)
 }
 
-func (d *jsiiProxy_DefaultStagingStack) Resolve(obj interface{}) interface{} {
+func (d *jsiiProxy_DefaultStagingStack) Resolve(obj interface{}, scope constructs.IConstruct) interface{} {
 	if err := d.validateResolveParameters(obj); err != nil {
 		panic(err)
 	}
@@ -1130,7 +1140,7 @@ func (d *jsiiProxy_DefaultStagingStack) Resolve(obj interface{}) interface{} {
 	_jsii_.Invoke(
 		d,
 		"resolve",
-		[]interface{}{obj},
+		[]interface{}{obj, scope},
 		&returns,
 	)
 

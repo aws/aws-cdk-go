@@ -14,7 +14,7 @@ import (
 //   cfnReplicationConfigurationTemplateProps := &CfnReplicationConfigurationTemplateProps{
 //   	BandwidthThrottling: jsii.Number(123),
 //   	EbsEncryption: jsii.String("ebsEncryption"),
-//   	PitPolicy: []interface{}{
+//   	PitPolicy: &[]interface{}{
 //   		&PITPolicyRuleProperty{
 //   			Interval: jsii.Number(123),
 //   			RetentionDuration: jsii.Number(123),
@@ -25,7 +25,7 @@ import (
 //   			RuleId: jsii.Number(123),
 //   		},
 //   	},
-//   	ReplicationServersSecurityGroupsIDs: []*string{
+//   	ReplicationServersSecurityGroupsIDs: &[]*string{
 //   		jsii.String("replicationServersSecurityGroupsIDs"),
 //   	},
 //   	StagingAreaSubnetId: jsii.String("stagingAreaSubnetId"),
@@ -42,7 +42,7 @@ import (
 //   	EbsEncryptionKeyArn: jsii.String("ebsEncryptionKeyArn"),
 //   	InternetProtocol: jsii.String("internetProtocol"),
 //   	ReplicationServerInstanceType: jsii.String("replicationServerInstanceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

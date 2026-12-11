@@ -12,10 +12,10 @@ package awsopensearchservice
 //
 //   vPCOptionsProperty := &VPCOptionsProperty{
 //   	EgressEnabled: jsii.Boolean(false),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

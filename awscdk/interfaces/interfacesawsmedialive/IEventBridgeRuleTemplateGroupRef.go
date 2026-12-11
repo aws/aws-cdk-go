@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventBridgeRuleTemplateGroup.
-// Experimental.
 type IEventBridgeRuleTemplateGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventBridgeRuleTemplateGroup resource.
-	// Experimental.
 	EventBridgeRuleTemplateGroupRef() *EventBridgeRuleTemplateGroupReference
 }
 

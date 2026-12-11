@@ -17,7 +17,7 @@ package awskinesisfirehose
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   partitionSpecProperty := &PartitionSpecProperty{
-//   	Identity: []interface{}{
+//   	Identity: &[]interface{}{
 //   		&PartitionFieldProperty{
 //   			SourceName: jsii.String("sourceName"),
 //   		},

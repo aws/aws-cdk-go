@@ -38,20 +38,20 @@ import (
 //   cfnDeploymentPropsMixin := awscdkcfnpropertymixins.Aws_greengrassv2.NewCfnDeploymentPropsMixin(&CfnDeploymentMixinProps{
 //   	Components: map[string]interface{}{
 //   		"componentsKey": &ComponentDeploymentSpecificationProperty{
-//   			"componentVersion": jsii.String("componentVersion"),
-//   			"configurationUpdate": &ComponentConfigurationUpdateProperty{
-//   				"merge": jsii.String("merge"),
-//   				"reset": []*string{
+//   			ComponentVersion: jsii.String("componentVersion"),
+//   			ConfigurationUpdate: &ComponentConfigurationUpdateProperty{
+//   				Merge: jsii.String("merge"),
+//   				Reset: &[]*string{
 //   					jsii.String("reset"),
 //   				},
 //   			},
-//   			"runWith": &ComponentRunWithProperty{
-//   				"posixUser": jsii.String("posixUser"),
-//   				"systemResourceLimits": &SystemResourceLimitsProperty{
-//   					"cpus": jsii.Number(123),
-//   					"memory": jsii.Number(123),
+//   			RunWith: &ComponentRunWithProperty{
+//   				PosixUser: jsii.String("posixUser"),
+//   				SystemResourceLimits: &SystemResourceLimitsProperty{
+//   					Cpus: jsii.Number(123),
+//   					Memory: jsii.Number(123),
 //   				},
-//   				"windowsUser": jsii.String("windowsUser"),
+//   				WindowsUser: jsii.String("windowsUser"),
 //   			},
 //   		},
 //   	},
@@ -68,7 +68,7 @@ import (
 //   	},
 //   	IotJobConfiguration: &DeploymentIoTJobConfigurationProperty{
 //   		AbortConfig: &IoTJobAbortConfigProperty{
-//   			CriteriaList: []interface{}{
+//   			CriteriaList: &[]interface{}{
 //   				&IoTJobAbortCriteriaProperty{
 //   					Action: jsii.String("action"),
 //   					FailureType: jsii.String("failureType"),

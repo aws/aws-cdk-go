@@ -15,6 +15,35 @@ import (
 //   	Name: jsii.String("name"),
 //   	ProfileId: jsii.String("profileId"),
 //   	Rule: &RuleProperty{
+//   		SloRule: &SloRuleProperty{
+//   			Condition: &SloAlertConditionProperty{
+//   				BurnRate: &SloBurnRateConditionProperty{
+//   					WindowMinutes: jsii.Number(123),
+//
+//   					// the properties below are optional
+//   					CriticalThreshold: jsii.Number(123),
+//   					ShortWindowMinutes: jsii.Number(123),
+//   					WarningThreshold: jsii.Number(123),
+//   				},
+//   				ErrorBudget: &SloErrorBudgetConditionProperty{
+//   					CriticalThreshold: jsii.Number(123),
+//   					WarningThreshold: jsii.Number(123),
+//   				},
+//   			},
+//   			Evaluation: &SloEvaluationProperty{
+//   				IntervalSeconds: jsii.Number(123),
+//
+//   				// the properties below are optional
+//   				PendingDurationSeconds: jsii.Number(123),
+//   				RecoveryDurationSeconds: jsii.Number(123),
+//   			},
+//   			SloId: jsii.String("sloId"),
+//
+//   			// the properties below are optional
+//   			NoData: &NoDataProperty{
+//   				TreatAs: jsii.String("treatAs"),
+//   			},
+//   		},
 //   		TelemetryRule: &TelemetryRuleProperty{
 //   			Condition: &ConditionProperty{
 //   				Comparator: jsii.String("comparator"),
@@ -45,7 +74,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	NotificationRules: []interface{}{
+//   	NotificationRules: &[]interface{}{
 //   		&NotificationRuleProperty{
 //   			Target: &TargetProperty{
 //   				Arn: jsii.String("arn"),
@@ -57,14 +86,14 @@ import (
 //   				},
 //   			},
 //   			Trigger: &TriggerProperty{
-//   				StateValues: []*string{
+//   				StateValues: &[]*string{
 //   					jsii.String("stateValues"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	NotificationsEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -86,6 +115,8 @@ type CfnAlertProps struct {
 	//
 	ProfileId *string `field:"required" json:"profileId" yaml:"profileId"`
 	// The rule that defines how the alert is evaluated.
+	//
+	// Specify exactly one of TelemetryRule and SloRule. An alert cannot change from one to the other: an update that does so fails. To change the kind, give the alert a new logical ID, so that CloudFormation creates a new alert and deletes the old one.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-alert.html#cfn-cloudwatch-alert-rule
 	//
 	Rule interface{} `field:"required" json:"rule" yaml:"rule"`

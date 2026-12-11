@@ -29,15 +29,15 @@ import (
 //   		RulesSource: &RulesSourceProperty{
 //   			RulesSourceList: &RulesSourceListProperty{
 //   				GeneratedRulesType: jsii.String("generatedRulesType"),
-//   				Targets: []*string{
+//   				Targets: &[]*string{
 //   					jsii.String("targets"),
 //   				},
-//   				TargetTypes: []*string{
+//   				TargetTypes: &[]*string{
 //   					jsii.String("targetTypes"),
 //   				},
 //   			},
 //   			RulesString: jsii.String("rulesString"),
-//   			StatefulRules: []interface{}{
+//   			StatefulRules: &[]interface{}{
 //   				&StatefulRuleProperty{
 //   					Action: jsii.String("action"),
 //   					Header: &HeaderProperty{
@@ -48,12 +48,12 @@ import (
 //   						Source: jsii.String("source"),
 //   						SourcePort: jsii.String("sourcePort"),
 //   					},
-//   					RuleOptions: []interface{}{
+//   					RuleOptions: &[]interface{}{
 //   						&RuleOptionProperty{
 //   							Keyword: jsii.String("keyword"),
 //
 //   							// the properties below are optional
-//   							Settings: []*string{
+//   							Settings: &[]*string{
 //   								jsii.String("settings"),
 //   							},
 //   						},
@@ -61,47 +61,47 @@ import (
 //   				},
 //   			},
 //   			StatelessRulesAndCustomActions: &StatelessRulesAndCustomActionsProperty{
-//   				StatelessRules: []interface{}{
+//   				StatelessRules: &[]interface{}{
 //   					&StatelessRuleProperty{
 //   						Priority: jsii.Number(123),
 //   						RuleDefinition: &RuleDefinitionProperty{
-//   							Actions: []*string{
+//   							Actions: &[]*string{
 //   								jsii.String("actions"),
 //   							},
 //   							MatchAttributes: &MatchAttributesProperty{
-//   								DestinationPorts: []interface{}{
+//   								DestinationPorts: &[]interface{}{
 //   									&PortRangeProperty{
 //   										FromPort: jsii.Number(123),
 //   										ToPort: jsii.Number(123),
 //   									},
 //   								},
-//   								Destinations: []interface{}{
+//   								Destinations: &[]interface{}{
 //   									&AddressProperty{
 //   										AddressDefinition: jsii.String("addressDefinition"),
 //   									},
 //   								},
-//   								Protocols: []interface{}{
+//   								Protocols: &[]interface{}{
 //   									jsii.Number(123),
 //   								},
-//   								SourcePorts: []interface{}{
+//   								SourcePorts: &[]interface{}{
 //   									&PortRangeProperty{
 //   										FromPort: jsii.Number(123),
 //   										ToPort: jsii.Number(123),
 //   									},
 //   								},
-//   								Sources: []interface{}{
+//   								Sources: &[]interface{}{
 //   									&AddressProperty{
 //   										AddressDefinition: jsii.String("addressDefinition"),
 //   									},
 //   								},
-//   								TcpFlags: []interface{}{
+//   								TcpFlags: &[]interface{}{
 //   									&TCPFlagFieldProperty{
-//   										Flags: []*string{
+//   										Flags: &[]*string{
 //   											jsii.String("flags"),
 //   										},
 //
 //   										// the properties below are optional
-//   										Masks: []*string{
+//   										Masks: &[]*string{
 //   											jsii.String("masks"),
 //   										},
 //   									},
@@ -112,11 +112,11 @@ import (
 //   				},
 //
 //   				// the properties below are optional
-//   				CustomActions: []interface{}{
+//   				CustomActions: &[]interface{}{
 //   					&CustomActionProperty{
 //   						ActionDefinition: &ActionDefinitionProperty{
 //   							PublishMetricAction: &PublishMetricActionProperty{
-//   								Dimensions: []interface{}{
+//   								Dimensions: &[]interface{}{
 //   									&DimensionProperty{
 //   										Value: jsii.String("value"),
 //   									},
@@ -138,6 +138,13 @@ import (
 //   			},
 //   		},
 //   		RuleVariables: &RuleVariablesProperty{
+//   			ContextSets: map[string]interface{}{
+//   				"contextSetsKey": &ContextSetProperty{
+//   					Definition: &[]*string{
+//   						jsii.String("definition"),
+//   					},
+//   				},
+//   			},
 //   			IpSets: map[string]interface{}{
 //   				"ipSetsKey": map[string][]*string{
 //   					"definition": []*string{
@@ -147,7 +154,7 @@ import (
 //   			},
 //   			PortSets: map[string]interface{}{
 //   				"portSetsKey": &PortSetProperty{
-//   					"definition": []*string{
+//   					Definition: &[]*string{
 //   						jsii.String("definition"),
 //   					},
 //   				},
@@ -158,11 +165,11 @@ import (
 //   		},
 //   	},
 //   	SummaryConfiguration: &SummaryConfigurationProperty{
-//   		RuleOptions: []*string{
+//   		RuleOptions: &[]*string{
 //   			jsii.String("ruleOptions"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

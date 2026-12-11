@@ -24,7 +24,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	Size: jsii.String("size"),
 //   	VpcSettings: &VpcSettingsProperty{
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),
@@ -36,7 +36,7 @@ import (
 //   	EnableSso: jsii.Boolean(false),
 //   	Password: jsii.String("password"),
 //   	ShortName: jsii.String("shortName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -25,9 +25,9 @@ import (
 //   cfnDatabase := awscdk.Aws_glue.NewCfnDatabase(this, jsii.String("MyCfnDatabase"), &CfnDatabaseProps{
 //   	CatalogId: jsii.String("catalogId"),
 //   	DatabaseInput: &DatabaseInputProperty{
-//   		CreateTableDefaultPermissions: []interface{}{
+//   		CreateTableDefaultPermissions: &[]interface{}{
 //   			&PrincipalPrivilegesProperty{
-//   				Permissions: []*string{
+//   				Permissions: &[]*string{
 //   					jsii.String("permissions"),
 //   				},
 //   				Principal: &DataLakePrincipalProperty{

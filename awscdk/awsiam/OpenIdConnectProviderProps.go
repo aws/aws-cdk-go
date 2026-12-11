@@ -9,7 +9,7 @@ import (
 // Example:
 //   provider := iam.NewOpenIdConnectProvider(this, jsii.String("MyProvider"), &OpenIdConnectProviderProps{
 //   	Url: jsii.String("https://openid/connect"),
-//   	ClientIds: []*string{
+//   	ClientIds: &[]*string{
 //   		jsii.String("myclient1"),
 //   		jsii.String("myclient2"),
 //   	},

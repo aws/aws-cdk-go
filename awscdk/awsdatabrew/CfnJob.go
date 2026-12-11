@@ -24,7 +24,7 @@ import (
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	DatabaseOutputs: []interface{}{
+//   	DatabaseOutputs: &[]interface{}{
 //   		&DatabaseOutputProperty{
 //   			DatabaseOptions: &DatabaseTableOutputOptionsProperty{
 //   				TableName: jsii.String("tableName"),
@@ -44,7 +44,7 @@ import (
 //   			DatabaseOutputMode: jsii.String("databaseOutputMode"),
 //   		},
 //   	},
-//   	DataCatalogOutputs: []interface{}{
+//   	DataCatalogOutputs: &[]interface{}{
 //   		&DataCatalogOutputProperty{
 //   			DatabaseName: jsii.String("databaseName"),
 //   			TableName: jsii.String("tableName"),
@@ -92,7 +92,7 @@ import (
 //   		BucketOwner: jsii.String("bucketOwner"),
 //   		Key: jsii.String("key"),
 //   	},
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&OutputProperty{
 //   			Location: &S3LocationProperty{
 //   				Bucket: jsii.String("bucket"),
@@ -112,19 +112,19 @@ import (
 //   			},
 //   			MaxOutputFiles: jsii.Number(123),
 //   			Overwrite: jsii.Boolean(false),
-//   			PartitionColumns: []*string{
+//   			PartitionColumns: &[]*string{
 //   				jsii.String("partitionColumns"),
 //   			},
 //   		},
 //   	},
 //   	ProfileConfiguration: &ProfileConfigurationProperty{
-//   		ColumnStatisticsConfigurations: []interface{}{
+//   		ColumnStatisticsConfigurations: &[]interface{}{
 //   			&ColumnStatisticsConfigurationProperty{
 //   				Statistics: &StatisticsConfigurationProperty{
-//   					IncludedStatistics: []*string{
+//   					IncludedStatistics: &[]*string{
 //   						jsii.String("includedStatistics"),
 //   					},
-//   					Overrides: []interface{}{
+//   					Overrides: &[]interface{}{
 //   						&StatisticOverrideProperty{
 //   							Parameters: map[string]*string{
 //   								"parametersKey": jsii.String("parameters"),
@@ -135,7 +135,7 @@ import (
 //   				},
 //
 //   				// the properties below are optional
-//   				Selectors: []interface{}{
+//   				Selectors: &[]interface{}{
 //   					&ColumnSelectorProperty{
 //   						Name: jsii.String("name"),
 //   						Regex: jsii.String("regex"),
@@ -144,10 +144,10 @@ import (
 //   			},
 //   		},
 //   		DatasetStatisticsConfiguration: &StatisticsConfigurationProperty{
-//   			IncludedStatistics: []*string{
+//   			IncludedStatistics: &[]*string{
 //   				jsii.String("includedStatistics"),
 //   			},
-//   			Overrides: []interface{}{
+//   			Overrides: &[]interface{}{
 //   				&StatisticOverrideProperty{
 //   					Parameters: map[string]*string{
 //   						"parametersKey": jsii.String("parameters"),
@@ -157,18 +157,18 @@ import (
 //   			},
 //   		},
 //   		EntityDetectorConfiguration: &EntityDetectorConfigurationProperty{
-//   			EntityTypes: []*string{
+//   			EntityTypes: &[]*string{
 //   				jsii.String("entityTypes"),
 //   			},
 //
 //   			// the properties below are optional
 //   			AllowedStatistics: &AllowedStatisticsProperty{
-//   				Statistics: []*string{
+//   				Statistics: &[]*string{
 //   					jsii.String("statistics"),
 //   				},
 //   			},
 //   		},
-//   		ProfileColumns: []interface{}{
+//   		ProfileColumns: &[]interface{}{
 //   			&ColumnSelectorProperty{
 //   				Name: jsii.String("name"),
 //   				Regex: jsii.String("regex"),
@@ -182,14 +182,14 @@ import (
 //   		// the properties below are optional
 //   		Version: jsii.String("version"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Timeout: jsii.Number(123),
-//   	ValidationConfigurations: []interface{}{
+//   	ValidationConfigurations: &[]interface{}{
 //   		&ValidationConfigurationProperty{
 //   			RulesetArn: jsii.String("rulesetArn"),
 //

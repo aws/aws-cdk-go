@@ -33,11 +33,11 @@ import (
 //   	// the properties below are optional
 //   	LinkAttributes: &LinkAttributesProperty{
 //   		CustomerProvidedId: jsii.String("customerProvidedId"),
-//   		ResponderErrorMasking: []interface{}{
+//   		ResponderErrorMasking: &[]interface{}{
 //   			&ResponderErrorMaskingForHttpCodeProperty{
 //   				Action: jsii.String("action"),
 //   				HttpCode: jsii.String("httpCode"),
-//   				LoggingTypes: []*string{
+//   				LoggingTypes: &[]*string{
 //   					jsii.String("loggingTypes"),
 //   				},
 //
@@ -46,7 +46,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

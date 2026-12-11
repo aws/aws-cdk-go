@@ -11,7 +11,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   accessControlAllowMethodsProperty := &AccessControlAllowMethodsProperty{
-//   	Items: []*string{
+//   	Items: &[]*string{
 //   		jsii.String("items"),
 //   	},
 //   }

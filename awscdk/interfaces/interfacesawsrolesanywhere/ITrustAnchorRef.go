@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrustAnchor.
-// Experimental.
 type ITrustAnchorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrustAnchor resource.
-	// Experimental.
 	TrustAnchorRef() *TrustAnchorReference
 }
 

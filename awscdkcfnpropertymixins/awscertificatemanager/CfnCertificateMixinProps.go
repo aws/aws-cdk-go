@@ -15,8 +15,9 @@ import (
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),
 //   	CertificateExport: jsii.String("certificateExport"),
 //   	CertificateTransparencyLoggingPreference: jsii.String("certificateTransparencyLoggingPreference"),
+//   	CertificateUsage: jsii.String("certificateUsage"),
 //   	DomainName: jsii.String("domainName"),
-//   	DomainValidationOptions: []interface{}{
+//   	DomainValidationOptions: &[]interface{}{
 //   		&DomainValidationOptionProperty{
 //   			DomainName: jsii.String("domainName"),
 //   			HostedZoneId: jsii.String("hostedZoneId"),
@@ -24,10 +25,11 @@ import (
 //   		},
 //   	},
 //   	KeyAlgorithm: jsii.String("keyAlgorithm"),
-//   	SubjectAlternativeNames: []*string{
+//   	RootHierarchyType: jsii.String("rootHierarchyType"),
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("subjectAlternativeNames"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -65,6 +67,12 @@ type CfnCertificateMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-certificatetransparencyloggingpreference
 	//
 	CertificateTransparencyLoggingPreference *string `field:"optional" json:"certificateTransparencyLoggingPreference" yaml:"certificateTransparencyLoggingPreference"`
+	// The extended key usage of an Amazon N2 certificate.
+	//
+	// Valid only with RootHierarchyType. Defaults to CLIENT_AND_SERVER_AUTH. CLIENT_AUTH_ONLY requires N2_AMAZON_MANAGED.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-certificateusage
+	//
+	CertificateUsage *string `field:"optional" json:"certificateUsage" yaml:"certificateUsage"`
 	// The fully qualified domain name (FQDN), such as www.example.com, with which you want to secure an ACM certificate. Use an asterisk (*) to create a wildcard certificate that protects several sites in the same domain. For example, `*.example.com` protects `www.example.com` , `site.example.com` , and `images.example.com.`.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-domainname
 	//
@@ -91,6 +99,12 @@ type CfnCertificateMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-keyalgorithm
 	//
 	KeyAlgorithm *string `field:"optional" json:"keyAlgorithm" yaml:"keyAlgorithm"`
+	// The Amazon N2 root hierarchy that issues the certificate.
+	//
+	// Omit for a public TLS certificate. Amazon N2 roots are not trusted by browsers.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-roothierarchytype
+	//
+	RootHierarchyType *string `field:"optional" json:"rootHierarchyType" yaml:"rootHierarchyType"`
 	// Additional FQDNs to be included in the Subject Alternative Name extension of the ACM certificate.
 	//
 	// For example, you can add www.example.net to a certificate for which the `DomainName` field is www.example.com if users can reach your site by using either name.

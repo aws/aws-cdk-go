@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   splitStringProperty := &SplitStringProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&SplitStringEntryProperty{
 //   			Delimiter: jsii.String("delimiter"),
 //   			Source: jsii.String("source"),

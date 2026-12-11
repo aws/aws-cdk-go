@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApiKey.
-// Experimental.
 type IApiKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApiKey resource.
-	// Experimental.
 	ApiKeyRef() *ApiKeyReference
 }
 

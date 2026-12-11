@@ -30,8 +30,8 @@ import (
 //   				SourceName: jsii.String("sourceName"),
 //   			},
 //   			Consolidation: &ConsolidationProperty{
-//   				MatchingAttributesList: []interface{}{
-//   					[]*string{
+//   				MatchingAttributesList: &[]interface{}{
+//   					&[]*string{
 //   						jsii.String("matchingAttributesList"),
 //   					},
 //   				},
@@ -53,14 +53,14 @@ import (
 //   	},
 //   	RuleBasedMatching: &RuleBasedMatchingProperty{
 //   		AttributeTypesSelector: &AttributeTypesSelectorProperty{
-//   			Address: []*string{
+//   			Address: &[]*string{
 //   				jsii.String("address"),
 //   			},
 //   			AttributeMatchingModel: jsii.String("attributeMatchingModel"),
-//   			EmailAddress: []*string{
+//   			EmailAddress: &[]*string{
 //   				jsii.String("emailAddress"),
 //   			},
-//   			PhoneNumber: []*string{
+//   			PhoneNumber: &[]*string{
 //   				jsii.String("phoneNumber"),
 //   			},
 //   		},
@@ -75,9 +75,9 @@ import (
 //   				S3KeyName: jsii.String("s3KeyName"),
 //   			},
 //   		},
-//   		MatchingRules: []interface{}{
+//   		MatchingRules: &[]interface{}{
 //   			&MatchingRuleProperty{
-//   				Rule: []*string{
+//   				Rule: &[]*string{
 //   					jsii.String("rule"),
 //   				},
 //   			},
@@ -86,7 +86,7 @@ import (
 //   		MaxAllowedRuleLevelForMerging: jsii.Number(123),
 //   		Status: jsii.String("status"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

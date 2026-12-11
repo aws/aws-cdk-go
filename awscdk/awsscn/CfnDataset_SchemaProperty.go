@@ -9,7 +9,7 @@ package awsscn
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   schemaProperty := &SchemaProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&DataLakeDatasetSchemaFieldProperty{
 //   			IsRequired: jsii.Boolean(false),
 //   			Name: jsii.String("name"),
@@ -19,7 +19,7 @@ package awsscn
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	PrimaryKeys: []interface{}{
+//   	PrimaryKeys: &[]interface{}{
 //   		&DataLakeDatasetPrimaryKeyFieldProperty{
 //   			Name: jsii.String("name"),
 //   		},

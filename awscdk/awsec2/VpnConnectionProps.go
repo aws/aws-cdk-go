@@ -16,10 +16,10 @@ package awsec2
 //
 //   	// the properties below are optional
 //   	Asn: jsii.Number(123),
-//   	StaticRoutes: []*string{
+//   	StaticRoutes: &[]*string{
 //   		jsii.String("staticRoutes"),
 //   	},
-//   	TunnelOptions: []VpnTunnelOption{
+//   	TunnelOptions: &[]VpnTunnelOption{
 //   		&VpnTunnelOption{
 //   			PreSharedKey: jsii.String("preSharedKey"),
 //   			PreSharedKeySecret: secretValue,

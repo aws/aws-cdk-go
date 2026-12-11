@@ -20,16 +20,16 @@ import (
 //
 //   cfnResourceSet := awscdk.Aws_fms.NewCfnResourceSet(this, jsii.String("MyCfnResourceSet"), &CfnResourceSetProps{
 //   	Name: jsii.String("name"),
-//   	ResourceTypeList: []*string{
+//   	ResourceTypeList: &[]*string{
 //   		jsii.String("resourceTypeList"),
 //   	},
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

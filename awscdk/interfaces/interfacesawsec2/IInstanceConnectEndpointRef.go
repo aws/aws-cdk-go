@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceConnectEndpoint.
-// Experimental.
 type IInstanceConnectEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceConnectEndpoint resource.
-	// Experimental.
 	InstanceConnectEndpointRef() *InstanceConnectEndpointReference
 }
 

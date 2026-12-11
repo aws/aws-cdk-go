@@ -11,10 +11,10 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   responseInspectionStatusCodeProperty := &ResponseInspectionStatusCodeProperty{
-//   	FailureCodes: []interface{}{
+//   	FailureCodes: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	SuccessCodes: []interface{}{
+//   	SuccessCodes: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

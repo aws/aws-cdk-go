@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Rotation.
-// Experimental.
 type IRotationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Rotation resource.
-	// Experimental.
 	RotationRef() *RotationReference
 }
 

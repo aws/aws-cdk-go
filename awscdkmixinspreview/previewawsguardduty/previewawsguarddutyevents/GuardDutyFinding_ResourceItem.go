@@ -9,94 +9,94 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   resourceItem := &ResourceItem{
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	CreatedAt: []*string{
+//   	CreatedAt: &[]*string{
 //   		jsii.String("createdAt"),
 //   	},
 //   	DefaultServerSideEncryption: &DefaultServerSideEncryption{
-//   		EncryptionType: []*string{
+//   		EncryptionType: &[]*string{
 //   			jsii.String("encryptionType"),
 //   		},
-//   		KmsMasterKeyArn: []*string{
+//   		KmsMasterKeyArn: &[]*string{
 //   			jsii.String("kmsMasterKeyArn"),
 //   		},
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   	Owner: &Owner{
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
 //   	},
 //   	PublicAccess: &PublicAccess{
-//   		EffectivePermission: []*string{
+//   		EffectivePermission: &[]*string{
 //   			jsii.String("effectivePermission"),
 //   		},
 //   		PermissionConfiguration: &PermissionConfiguration{
 //   			AccountLevelPermissions: &AccountLevelPermissions{
 //   				BlockPublicAccess: &BlockPublicAccess{
-//   					BlockPublicAcls: []*string{
+//   					BlockPublicAcls: &[]*string{
 //   						jsii.String("blockPublicAcls"),
 //   					},
-//   					BlockPublicPolicy: []*string{
+//   					BlockPublicPolicy: &[]*string{
 //   						jsii.String("blockPublicPolicy"),
 //   					},
-//   					IgnorePublicAcls: []*string{
+//   					IgnorePublicAcls: &[]*string{
 //   						jsii.String("ignorePublicAcls"),
 //   					},
-//   					RestrictPublicBuckets: []*string{
+//   					RestrictPublicBuckets: &[]*string{
 //   						jsii.String("restrictPublicBuckets"),
 //   					},
 //   				},
 //   			},
 //   			BucketLevelPermissions: &BucketLevelPermissions{
 //   				AccessControlList: &AccessControlList{
-//   					AllowsPublicReadAccess: []*string{
+//   					AllowsPublicReadAccess: &[]*string{
 //   						jsii.String("allowsPublicReadAccess"),
 //   					},
-//   					AllowsPublicWriteAccess: []*string{
+//   					AllowsPublicWriteAccess: &[]*string{
 //   						jsii.String("allowsPublicWriteAccess"),
 //   					},
 //   				},
 //   				BlockPublicAccess: &BlockPublicAccess{
-//   					BlockPublicAcls: []*string{
+//   					BlockPublicAcls: &[]*string{
 //   						jsii.String("blockPublicAcls"),
 //   					},
-//   					BlockPublicPolicy: []*string{
+//   					BlockPublicPolicy: &[]*string{
 //   						jsii.String("blockPublicPolicy"),
 //   					},
-//   					IgnorePublicAcls: []*string{
+//   					IgnorePublicAcls: &[]*string{
 //   						jsii.String("ignorePublicAcls"),
 //   					},
-//   					RestrictPublicBuckets: []*string{
+//   					RestrictPublicBuckets: &[]*string{
 //   						jsii.String("restrictPublicBuckets"),
 //   					},
 //   				},
 //   				BucketPolicy: &AccessControlList{
-//   					AllowsPublicReadAccess: []*string{
+//   					AllowsPublicReadAccess: &[]*string{
 //   						jsii.String("allowsPublicReadAccess"),
 //   					},
-//   					AllowsPublicWriteAccess: []*string{
+//   					AllowsPublicWriteAccess: &[]*string{
 //   						jsii.String("allowsPublicWriteAccess"),
 //   					},
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Tags: []EcsClusterDetailsItem{
+//   	Tags: &[]EcsClusterDetailsItem{
 //   		&EcsClusterDetailsItem{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

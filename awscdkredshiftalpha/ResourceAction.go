@@ -12,7 +12,6 @@ package awscdkredshiftalpha
 //
 //
 //   // Pause the cluster
-//   // Pause the cluster
 //   awscdkredshiftalpha.NewCluster(this, jsii.String("PausedCluster"), &ClusterProps{
 //   	MasterUser: &Login{
 //   		MasterUsername: jsii.String("admin"),
@@ -22,7 +21,6 @@ package awscdkredshiftalpha
 //   })
 //
 //   // Resume the cluster
-//   // Resume the cluster
 //   awscdkredshiftalpha.NewCluster(this, jsii.String("ResumedCluster"), &ClusterProps{
 //   	MasterUser: &Login{
 //   		MasterUsername: jsii.String("admin"),
@@ -31,7 +29,6 @@ package awscdkredshiftalpha
 //   	ResourceAction: awscdkredshiftalpha.ResourceAction_RESUME,
 //   })
 //
-//   // Failover the cluster
 //   // Failover the cluster
 //   awscdkredshiftalpha.NewCluster(this, jsii.String("FailOverCluster"), &ClusterProps{
 //   	MasterUser: &Login{

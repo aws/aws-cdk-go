@@ -15,7 +15,7 @@ import (
 //   cfnClusterPcsJobcompLogsS3Props := &CfnClusterPcsJobcompLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterPcsJobcompLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnClusterPcsJobcompLogsRecordFields{
+//   	RecordFields: &[]CfnClusterPcsJobcompLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterPcsJobcompLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

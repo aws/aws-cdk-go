@@ -12,30 +12,30 @@ package awskendra
 //   	ChatterFeedConfiguration: &SalesforceChatterFeedConfigurationProperty{
 //   		DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   		DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
 //   			},
 //   		},
-//   		IncludeFilterTypes: []*string{
+//   		IncludeFilterTypes: &[]*string{
 //   			jsii.String("includeFilterTypes"),
 //   		},
 //   	},
 //   	CrawlAttachments: jsii.Boolean(false),
-//   	ExcludeAttachmentFilePatterns: []*string{
+//   	ExcludeAttachmentFilePatterns: &[]*string{
 //   		jsii.String("excludeAttachmentFilePatterns"),
 //   	},
-//   	IncludeAttachmentFilePatterns: []*string{
+//   	IncludeAttachmentFilePatterns: &[]*string{
 //   		jsii.String("includeAttachmentFilePatterns"),
 //   	},
 //   	KnowledgeArticleConfiguration: &SalesforceKnowledgeArticleConfigurationProperty{
-//   		CustomKnowledgeArticleTypeConfigurations: []interface{}{
+//   		CustomKnowledgeArticleTypeConfigurations: &[]interface{}{
 //   			&SalesforceCustomKnowledgeArticleTypeConfigurationProperty{
 //   				DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   				DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -45,13 +45,13 @@ package awskendra
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		IncludedStates: []*string{
+//   		IncludedStates: &[]*string{
 //   			jsii.String("includedStates"),
 //   		},
 //   		StandardKnowledgeArticleTypeConfiguration: &SalesforceStandardKnowledgeArticleTypeConfigurationProperty{
 //   			DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -64,7 +64,7 @@ package awskendra
 //   	ServerUrl: jsii.String("serverUrl"),
 //   	StandardObjectAttachmentConfiguration: &SalesforceStandardObjectAttachmentConfigurationProperty{
 //   		DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -72,11 +72,11 @@ package awskendra
 //   			},
 //   		},
 //   	},
-//   	StandardObjectConfigurations: []interface{}{
+//   	StandardObjectConfigurations: &[]interface{}{
 //   		&SalesforceStandardObjectConfigurationProperty{
 //   			DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),

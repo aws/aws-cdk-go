@@ -1,9 +1,7 @@
 package awsagentregistry
 
 
-// Source configuration for a SkillMd document.
-//
-// Unlike MCP/A2A sources, SkillMd does not support credential providers.
+// The source that the registry synchronizes agent skills content from: a SKILL.md document in SkillMd.Source, or a skill package in SkillPackage.Source.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -13,15 +11,29 @@ package awsagentregistry
 //   skillMdSourceProperty := &SkillMdSourceProperty{
 //   	FromUrl: &SkillMdSourceFromUrlProperty{
 //   		Url: jsii.String("url"),
+//
+//   		// the properties below are optional
+//   		CredentialProviderConfigurations: &[]interface{}{
+//   			&SkillSourceCredentialProviderConfigurationProperty{
+//   				CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   					IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   						Region: jsii.String("region"),
+//   						RoleArn: jsii.String("roleArn"),
+//   						Service: jsii.String("service"),
+//   					},
+//   				},
+//   				CredentialProviderType: jsii.String("credentialProviderType"),
+//   			},
+//   		},
 //   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-agentregistry-registryrecord-skillmdsource.html
 //
 type CfnRegistryRecord_SkillMdSourceProperty struct {
-	// URL-based source for SkillMd content (sync is skipped;
+	// URL-based source of agent skills content.
 	//
-	// content is provided inline via Data).
+	// With an s3:// URL, the registry reads the Amazon S3 object when the record is created, and again whenever the URL, the credential provider or the bucket owner changes. Each read replaces the SKILL.md Data and sets the record's Name and Description from the name and description in the SKILL.md frontmatter, so set Name and Description to the same values and don't set SkillMd Data. An https:// URL is a reference URL that the registry doesn't synchronize from: where Amazon S3 skill synchronization is available, the registry accepts an https:// URL only on a record that already stores it, with the content provided inline in SkillMd Data.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-agentregistry-registryrecord-skillmdsource.html#cfn-agentregistry-registryrecord-skillmdsource-fromurl
 	//
 	FromUrl interface{} `field:"optional" json:"fromUrl" yaml:"fromUrl"`

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdentitySource.
-// Experimental.
 type IIdentitySourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdentitySource resource.
-	// Experimental.
 	IdentitySourceRef() *IdentitySourceReference
 }
 

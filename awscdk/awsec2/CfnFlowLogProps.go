@@ -26,15 +26,15 @@ import (
 //   	LogFormat: jsii.String("logFormat"),
 //   	LogGroupName: jsii.String("logGroupName"),
 //   	MaxAggregationInterval: jsii.Number(123),
-//   	TagFieldSpecifications: []interface{}{
+//   	TagFieldSpecifications: &[]interface{}{
 //   		&TagFieldSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			TagKeys: []*string{
+//   			TagKeys: &[]*string{
 //   				jsii.String("tagKeys"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -30,7 +30,7 @@ import (
 //   					Url: jsii.String("url"),
 //
 //   					// the properties below are optional
-//   					CredentialProviderConfigurations: []interface{}{
+//   					CredentialProviderConfigurations: &[]interface{}{
 //   						&RegistryRecordCredentialProviderConfigurationProperty{
 //   							CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   								IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -46,7 +46,7 @@ import (
 //   										"customParametersKey": jsii.String("customParameters"),
 //   									},
 //   									GrantType: jsii.String("grantType"),
-//   									Scopes: []*string{
+//   									Scopes: &[]*string{
 //   										jsii.String("scopes"),
 //   									},
 //   								},
@@ -65,7 +65,47 @@ import (
 //   					Source: &SkillMdSourceProperty{
 //   						FromUrl: &SkillMdSourceFromUrlProperty{
 //   							Url: jsii.String("url"),
+//
+//   							// the properties below are optional
+//   							CredentialProviderConfigurations: &[]interface{}{
+//   								&SkillSourceCredentialProviderConfigurationProperty{
+//   									CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   										IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   											Region: jsii.String("region"),
+//   											RoleArn: jsii.String("roleArn"),
+//   											Service: jsii.String("service"),
+//   										},
+//   									},
+//   									CredentialProviderType: jsii.String("credentialProviderType"),
+//   								},
+//   							},
 //   						},
+//   					},
+//   				},
+//   				SkillPackage: &AgentSkillsPackageDescriptorProperty{
+//   					Source: &SkillMdSourceProperty{
+//   						FromUrl: &SkillMdSourceFromUrlProperty{
+//   							Url: jsii.String("url"),
+//
+//   							// the properties below are optional
+//   							CredentialProviderConfigurations: &[]interface{}{
+//   								&SkillSourceCredentialProviderConfigurationProperty{
+//   									CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   										IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   											Region: jsii.String("region"),
+//   											RoleArn: jsii.String("roleArn"),
+//   											Service: jsii.String("service"),
+//   										},
+//   									},
+//   									CredentialProviderType: jsii.String("credentialProviderType"),
+//   								},
+//   							},
+//   						},
+//   					},
+//   				},
+//   				SourceConfiguration: &AgentSkillsSourceConfigurationProperty{
+//   					S3: &S3SourceConfigurationProperty{
+//   						BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
 //   					},
 //   				},
 //   			},
@@ -103,7 +143,7 @@ import (
 //   					Url: jsii.String("url"),
 //
 //   					// the properties below are optional
-//   					CredentialProviderConfigurations: []interface{}{
+//   					CredentialProviderConfigurations: &[]interface{}{
 //   						&RegistryRecordCredentialProviderConfigurationProperty{
 //   							CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   								IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -119,7 +159,7 @@ import (
 //   										"customParametersKey": jsii.String("customParameters"),
 //   									},
 //   									GrantType: jsii.String("grantType"),
-//   									Scopes: []*string{
+//   									Scopes: &[]*string{
 //   										jsii.String("scopes"),
 //   									},
 //   								},
@@ -140,7 +180,7 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	RecordVersion: jsii.String("recordVersion"),
 //   	RegistryId: jsii.String("registryId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -155,6 +195,8 @@ type CfnRegistryRecord interface {
 	awscdk.IInspectable
 	interfacesawsagentregistry.IRegistryRecordRef
 	awscdk.ITaggableV2
+	// The skill package that the registry stores for the record.
+	AttrArtifact() awscdk.IResolvable
 	// The timestamp when the registry record was created.
 	AttrCreatedAt() *string
 	// The identifier of the AWS account that created the registry record.
@@ -166,7 +208,11 @@ type CfnRegistryRecord interface {
 	// The Amazon Resource Name (ARN) of the registry containing the record.
 	AttrRegistryArn() *string
 	// The lifecycle status of the registry record.
+	//
+	// CREATE_PENDING_AUTH and UPDATE_PENDING_AUTH mean that the record waits for a user to authorize access to a GitHub source. CloudFormation doesn't support GitHub sources, so a create or update that reaches one of these states fails.
 	AttrStatus() *string
+	// The source that the registry last synchronized the record's skill content from.
+	AttrSynchronizedSource() awscdk.IResolvable
 	// The timestamp when the registry record was last updated.
 	AttrUpdatedAt() *string
 	// Tag Manager which manages the tags for this resource.
@@ -416,6 +462,16 @@ type jsiiProxy_CfnRegistryRecord struct {
 	internal.Type__awscdkITaggableV2
 }
 
+func (j *jsiiProxy_CfnRegistryRecord) AttrArtifact() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrArtifact",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnRegistryRecord) AttrCreatedAt() *string {
 	var returns *string
 	_jsii_.Get(
@@ -471,6 +527,16 @@ func (j *jsiiProxy_CfnRegistryRecord) AttrStatus() *string {
 	_jsii_.Get(
 		j,
 		"attrStatus",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnRegistryRecord) AttrSynchronizedSource() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrSynchronizedSource",
 		&returns,
 	)
 	return returns

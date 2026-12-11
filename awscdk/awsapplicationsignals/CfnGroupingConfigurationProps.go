@@ -9,10 +9,10 @@ package awsapplicationsignals
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnGroupingConfigurationProps := &CfnGroupingConfigurationProps{
-//   	GroupingAttributeDefinitions: []interface{}{
+//   	GroupingAttributeDefinitions: &[]interface{}{
 //   		&GroupingAttributeDefinitionProperty{
 //   			GroupingName: jsii.String("groupingName"),
-//   			GroupingSourceKeys: []*string{
+//   			GroupingSourceKeys: &[]*string{
 //   				jsii.String("groupingSourceKeys"),
 //   			},
 //

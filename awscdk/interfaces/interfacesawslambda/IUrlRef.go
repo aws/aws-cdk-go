@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Url.
-// Experimental.
 type IUrlRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Url resource.
-	// Experimental.
 	UrlRef() *UrlReference
 }
 

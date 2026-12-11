@@ -9,13 +9,13 @@ package previewawsmediapackageevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   s3Destination := &S3Destination{
-//   	BucketName: []*string{
+//   	BucketName: &[]*string{
 //   		jsii.String("bucketName"),
 //   	},
-//   	ManifestKey: []*string{
+//   	ManifestKey: &[]*string{
 //   		jsii.String("manifestKey"),
 //   	},
-//   	RoleArn: []*string{
+//   	RoleArn: &[]*string{
 //   		jsii.String("roleArn"),
 //   	},
 //   }

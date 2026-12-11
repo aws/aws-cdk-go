@@ -13,7 +13,7 @@ package awsvpclattice
 //   		StatusCode: jsii.Number(123),
 //   	},
 //   	Forward: &ForwardProperty{
-//   		TargetGroups: []interface{}{
+//   		TargetGroups: &[]interface{}{
 //   			&WeightedTargetGroupProperty{
 //   				TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
 //

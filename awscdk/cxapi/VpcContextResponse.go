@@ -9,45 +9,45 @@ package cxapi
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcContextResponse := &VpcContextResponse{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),
 //
 //   	// the properties below are optional
-//   	IsolatedSubnetIds: []*string{
+//   	IsolatedSubnetIds: &[]*string{
 //   		jsii.String("isolatedSubnetIds"),
 //   	},
-//   	IsolatedSubnetNames: []*string{
+//   	IsolatedSubnetNames: &[]*string{
 //   		jsii.String("isolatedSubnetNames"),
 //   	},
-//   	IsolatedSubnetRouteTableIds: []*string{
+//   	IsolatedSubnetRouteTableIds: &[]*string{
 //   		jsii.String("isolatedSubnetRouteTableIds"),
 //   	},
 //   	OwnerAccountId: jsii.String("ownerAccountId"),
-//   	PrivateSubnetIds: []*string{
+//   	PrivateSubnetIds: &[]*string{
 //   		jsii.String("privateSubnetIds"),
 //   	},
-//   	PrivateSubnetNames: []*string{
+//   	PrivateSubnetNames: &[]*string{
 //   		jsii.String("privateSubnetNames"),
 //   	},
-//   	PrivateSubnetRouteTableIds: []*string{
+//   	PrivateSubnetRouteTableIds: &[]*string{
 //   		jsii.String("privateSubnetRouteTableIds"),
 //   	},
-//   	PublicSubnetIds: []*string{
+//   	PublicSubnetIds: &[]*string{
 //   		jsii.String("publicSubnetIds"),
 //   	},
-//   	PublicSubnetNames: []*string{
+//   	PublicSubnetNames: &[]*string{
 //   		jsii.String("publicSubnetNames"),
 //   	},
-//   	PublicSubnetRouteTableIds: []*string{
+//   	PublicSubnetRouteTableIds: &[]*string{
 //   		jsii.String("publicSubnetRouteTableIds"),
 //   	},
 //   	Region: jsii.String("region"),
-//   	SubnetGroups: []VpcSubnetGroup{
+//   	SubnetGroups: &[]VpcSubnetGroup{
 //   		&VpcSubnetGroup{
 //   			Name: jsii.String("name"),
-//   			Subnets: []VpcSubnet{
+//   			Subnets: &[]VpcSubnet{
 //   				&VpcSubnet{
 //   					AvailabilityZone: jsii.String("availabilityZone"),
 //   					RouteTableId: jsii.String("routeTableId"),

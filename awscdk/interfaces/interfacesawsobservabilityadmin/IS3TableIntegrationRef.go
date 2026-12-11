@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a S3TableIntegration.
-// Experimental.
 type IS3TableIntegrationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a S3TableIntegration resource.
-	// Experimental.
 	S3TableIntegrationRef() *S3TableIntegrationReference
 }
 

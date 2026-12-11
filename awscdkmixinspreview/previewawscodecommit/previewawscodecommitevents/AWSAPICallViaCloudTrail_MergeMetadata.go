@@ -9,16 +9,16 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   mergeMetadata := &MergeMetadata{
-//   	IsMerged: []*string{
+//   	IsMerged: &[]*string{
 //   		jsii.String("isMerged"),
 //   	},
-//   	MergeCommitId: []*string{
+//   	MergeCommitId: &[]*string{
 //   		jsii.String("mergeCommitId"),
 //   	},
-//   	MergedBy: []*string{
+//   	MergedBy: &[]*string{
 //   		jsii.String("mergedBy"),
 //   	},
-//   	MergeOption: []*string{
+//   	MergeOption: &[]*string{
 //   		jsii.String("mergeOption"),
 //   	},
 //   }

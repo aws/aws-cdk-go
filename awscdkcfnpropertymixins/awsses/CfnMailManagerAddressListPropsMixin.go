@@ -22,7 +22,7 @@ import (
 //
 //   cfnMailManagerAddressListPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnMailManagerAddressListPropsMixin(&CfnMailManagerAddressListMixinProps{
 //   	AddressListName: jsii.String("addressListName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

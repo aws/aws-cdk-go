@@ -29,7 +29,7 @@ package awslex
 //   			AnswerField: jsii.String("answerField"),
 //   			QuestionField: jsii.String("questionField"),
 //   		},
-//   		IncludeFields: []*string{
+//   		IncludeFields: &[]*string{
 //   			jsii.String("includeFields"),
 //   		},
 //   		IndexName: jsii.String("indexName"),

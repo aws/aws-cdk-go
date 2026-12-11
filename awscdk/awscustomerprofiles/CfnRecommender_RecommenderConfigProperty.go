@@ -10,7 +10,7 @@ package awscustomerprofiles
 //
 //   recommenderConfigProperty := &RecommenderConfigProperty{
 //   	EventsConfig: &EventsConfigProperty{
-//   		EventParametersList: []interface{}{
+//   		EventParametersList: &[]interface{}{
 //   			&EventParametersProperty{
 //   				EventType: jsii.String("eventType"),
 //

@@ -22,7 +22,7 @@ import (
 //   		ManifestPrefixLocation: jsii.String("manifestPrefixLocation"),
 //   		RepoPrefixLocation: jsii.String("repoPrefixLocation"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

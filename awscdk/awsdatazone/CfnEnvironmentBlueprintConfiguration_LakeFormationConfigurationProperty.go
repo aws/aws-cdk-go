@@ -9,7 +9,7 @@ package awsdatazone
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   lakeFormationConfigurationProperty := &LakeFormationConfigurationProperty{
-//   	LocationRegistrationExcludeS3Locations: []*string{
+//   	LocationRegistrationExcludeS3Locations: &[]*string{
 //   		jsii.String("locationRegistrationExcludeS3Locations"),
 //   	},
 //   	LocationRegistrationRole: jsii.String("locationRegistrationRole"),

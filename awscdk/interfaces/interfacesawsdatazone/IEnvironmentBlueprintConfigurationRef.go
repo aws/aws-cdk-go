@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnvironmentBlueprintConfiguration.
-// Experimental.
 type IEnvironmentBlueprintConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnvironmentBlueprintConfiguration resource.
-	// Experimental.
 	EnvironmentBlueprintConfigurationRef() *EnvironmentBlueprintConfigurationReference
 }
 

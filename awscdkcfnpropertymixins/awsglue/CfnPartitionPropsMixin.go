@@ -30,10 +30,10 @@ import (
 //   	PartitionInput: &PartitionInputProperty{
 //   		Parameters: parameters,
 //   		StorageDescriptor: &StorageDescriptorProperty{
-//   			BucketColumns: []*string{
+//   			BucketColumns: &[]*string{
 //   				jsii.String("bucketColumns"),
 //   			},
-//   			Columns: []interface{}{
+//   			Columns: &[]interface{}{
 //   				&ColumnProperty{
 //   					Comment: jsii.String("comment"),
 //   					Name: jsii.String("name"),
@@ -61,15 +61,15 @@ import (
 //   				SerializationLibrary: jsii.String("serializationLibrary"),
 //   			},
 //   			SkewedInfo: &SkewedInfoProperty{
-//   				SkewedColumnNames: []*string{
+//   				SkewedColumnNames: &[]*string{
 //   					jsii.String("skewedColumnNames"),
 //   				},
 //   				SkewedColumnValueLocationMaps: skewedColumnValueLocationMaps,
-//   				SkewedColumnValues: []*string{
+//   				SkewedColumnValues: &[]*string{
 //   					jsii.String("skewedColumnValues"),
 //   				},
 //   			},
-//   			SortColumns: []interface{}{
+//   			SortColumns: &[]interface{}{
 //   				&OrderProperty{
 //   					Column: jsii.String("column"),
 //   					SortOrder: jsii.Number(123),
@@ -77,7 +77,7 @@ import (
 //   			},
 //   			StoredAsSubDirectories: jsii.Boolean(false),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

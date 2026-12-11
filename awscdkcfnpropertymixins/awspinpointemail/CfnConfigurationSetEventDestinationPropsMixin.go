@@ -28,7 +28,7 @@ import (
 //   	ConfigurationSetName: jsii.String("configurationSetName"),
 //   	EventDestination: &EventDestinationProperty{
 //   		CloudWatchDestination: &CloudWatchDestinationProperty{
-//   			DimensionConfigurations: []interface{}{
+//   			DimensionConfigurations: &[]interface{}{
 //   				&DimensionConfigurationProperty{
 //   					DefaultDimensionValue: jsii.String("defaultDimensionValue"),
 //   					DimensionName: jsii.String("dimensionName"),
@@ -41,7 +41,7 @@ import (
 //   			DeliveryStreamArn: jsii.String("deliveryStreamArn"),
 //   			IamRoleArn: jsii.String("iamRoleArn"),
 //   		},
-//   		MatchingEventTypes: []*string{
+//   		MatchingEventTypes: &[]*string{
 //   			jsii.String("matchingEventTypes"),
 //   		},
 //   		PinpointDestination: &PinpointDestinationProperty{

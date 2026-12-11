@@ -14,11 +14,11 @@ import (
 //   var content interface{}
 //
 //   cfnDocumentMixinProps := &CfnDocumentMixinProps{
-//   	Attachments: []interface{}{
+//   	Attachments: &[]interface{}{
 //   		&AttachmentsSourceProperty{
 //   			Key: jsii.String("key"),
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -27,13 +27,13 @@ import (
 //   	DocumentFormat: jsii.String("documentFormat"),
 //   	DocumentType: jsii.String("documentType"),
 //   	Name: jsii.String("name"),
-//   	Requires: []interface{}{
+//   	Requires: &[]interface{}{
 //   		&DocumentRequiresProperty{
 //   			Name: jsii.String("name"),
 //   			Version: jsii.String("version"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

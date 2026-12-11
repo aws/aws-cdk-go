@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VocabularyFilter.
-// Experimental.
 type IVocabularyFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VocabularyFilter resource.
-	// Experimental.
 	VocabularyFilterRef() *VocabularyFilterReference
 }
 

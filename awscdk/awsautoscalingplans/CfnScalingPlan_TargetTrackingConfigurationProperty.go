@@ -18,7 +18,7 @@ package awsautoscalingplans
 //   		Statistic: jsii.String("statistic"),
 //
 //   		// the properties below are optional
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&MetricDimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

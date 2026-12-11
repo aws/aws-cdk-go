@@ -17,7 +17,6 @@ import (
 //
 //
 //   // Example 4: raw Cedar, for features the API does not model
-//   // Example 4: raw Cedar, for features the API does not model
 //   awscdk.NewPolicy(this, jsii.String("CustomPolicy"), &PolicyProps{
 //   	PolicyEngine: engine,
 //   	Statement: awscdk.PolicyStatement_FromCedar(jsii.String("permit(principal, action, resource) when { context.custom > 10 };")),

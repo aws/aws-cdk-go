@@ -28,7 +28,7 @@ import (
 //   		PrincipalType: jsii.String("principalType"),
 //
 //   		// the properties below are optional
-//   		PrincipalAttributes: []interface{}{
+//   		PrincipalAttributes: &[]interface{}{
 //   			&PrincipalAttributeProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -38,7 +38,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

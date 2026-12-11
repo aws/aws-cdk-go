@@ -10,7 +10,7 @@ package awsfinspace
 //
 //   federationParametersProperty := &FederationParametersProperty{
 //   	ApplicationCallBackUrl: jsii.String("applicationCallBackUrl"),
-//   	AttributeMap: []interface{}{
+//   	AttributeMap: &[]interface{}{
 //   		&AttributeMapItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

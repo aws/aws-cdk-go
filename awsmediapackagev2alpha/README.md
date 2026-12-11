@@ -41,7 +41,7 @@ endpoint := awsmediapackagev2alpha.NewOriginEndpoint(stack, jsii.String("MyOrigi
 	Channel: Channel,
 	OriginEndpointName: jsii.String("my-test-endpoint"),
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -70,7 +70,7 @@ channel := group.addChannel(jsii.String("MyChannel"), &ChannelOptions{
 endpoint := channel.addOriginEndpoint(jsii.String("MyEndpoint"), &OriginEndpointOptions{
 	OriginEndpointName: jsii.String("my-endpoint"),
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -145,7 +145,7 @@ cmafChannel := awsmediapackagev2alpha.NewChannel(stack, jsii.String("CmafChannel
 		InputSwitchConfiguration: &InputSwitchConfiguration{
 			MqcsInputSwitching: jsii.Boolean(true),
 		},
-		OutputHeaders: []HeadersCMSD{
+		OutputHeaders: &[]HeadersCMSD{
 			awsmediapackagev2alpha.HeadersCMSD_MQCS(),
 		},
 	}),
@@ -154,7 +154,7 @@ cmafChannel := awsmediapackagev2alpha.NewChannel(stack, jsii.String("CmafChannel
 simpleCmafChannel := awsmediapackagev2alpha.NewChannel(stack, jsii.String("SimpleCmafChannel"), &ChannelProps{
 	ChannelGroup: group,
 	Input: awsmediapackagev2alpha.InputConfiguration_*Cmaf(&CmafInputProps{
-		OutputHeaders: []HeadersCMSD{
+		OutputHeaders: &[]HeadersCMSD{
 			awsmediapackagev2alpha.HeadersCMSD_MQCS(),
 		},
 	}),
@@ -194,14 +194,14 @@ var channel Channel
 
 channel.addToResourcePolicy(awscdk.NewPolicyStatement(&PolicyStatementProps{
 	Sid: jsii.String("AllowMediaLiveRoleToAccessEmpChannel"),
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		awscdk.NewArnPrincipal(jsii.String("arn:aws:iam::AccountID:role/MediaLiveAccessRole")),
 	},
 	Effect: awscdk.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("mediapackagev2:PutObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		channel.ChannelArn,
 	},
 }))
@@ -217,7 +217,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(stack, jsii.String("myendpoint"), &Orig
 	Channel: Channel,
 	OriginEndpointName: jsii.String("my-test-endpoint"),
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -254,15 +254,15 @@ var origin OriginEndpoint
 
 origin.addToResourcePolicy(awscdk.NewPolicyStatement(&PolicyStatementProps{
 	Sid: jsii.String("AllowRequestsFromCloudFront"),
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		awscdk.NewServicePrincipal(jsii.String("cloudfront.amazonaws.com")),
 	},
 	Effect: awscdk.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("mediapackagev2:GetHeadObject"),
 		jsii.String("mediapackagev2:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		origin.OriginEndpointArn,
 	},
 	Conditions: map[string]interface{}{
@@ -304,13 +304,13 @@ var mySecret ISecret
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("OriginEndpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Ts(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
 	},
 	CdnAuth: &CdnAuthConfiguration{
-		Secrets: []ISecret{
+		Secrets: &[]ISecret{
 			mySecret,
 		},
 	},
@@ -367,15 +367,15 @@ var distribution Distribution
 
 originEndpoint.addToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Sid: jsii.String("AllowCloudFrontServicePrincipal"),
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewServicePrincipal(jsii.String("cloudfront.amazonaws.com")),
 	},
 	Effect: iam.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("mediapackagev2:GetObject"),
 		jsii.String("mediapackagev2:GetHeadObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		originEndpoint.OriginEndpointArn,
 	},
 	Conditions: map[string]interface{}{
@@ -401,7 +401,7 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			ManifestWindow: awscdk.Duration_Seconds(jsii.Number(60)),
@@ -421,7 +421,7 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_LowLatencyHLS(&LowLatencyHlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			ManifestWindow: awscdk.Duration_Seconds(jsii.Number(30)),
@@ -441,14 +441,14 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Dash(&DashManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			ManifestWindow: awscdk.Duration_Seconds(jsii.Number(60)),
 			MinBufferTime: awscdk.Duration_*Seconds(jsii.Number(30)),
 			MinUpdatePeriod: awscdk.Duration_*Seconds(jsii.Number(10)),
 			SegmentTemplateFormat: awsmediapackagev2alpha.SegmentTemplateFormat_NUMBER_WITH_TIMELINE,
-			PeriodTriggers: []DashPeriodTriggers{
+			PeriodTriggers: &[]DashPeriodTriggers{
 				awsmediapackagev2alpha.DashPeriodTriggers_AVAILS,
 				awsmediapackagev2alpha.DashPeriodTriggers_DRM_KEY_ROTATION,
 			},
@@ -466,7 +466,7 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Ism(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Mss(&MssManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			ManifestWindow: awscdk.Duration_Seconds(jsii.Number(60)),
@@ -487,7 +487,7 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("hls"),
 		}),
@@ -532,11 +532,11 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			FilterConfiguration: &FilterConfiguration{
-				ManifestFilter: []ManifestFilter{
+				ManifestFilter: &[]ManifestFilter{
 					awsmediapackagev2alpha.ManifestFilter_BitrateRange(awsmediapackagev2alpha.BitrateFilterKey_VIDEO_BITRATE, awscdk.Bitrate_Mbps(jsii.Number(1)), awscdk.Bitrate_*Mbps(jsii.Number(5))),
 					awsmediapackagev2alpha.ManifestFilter_NumericRange(awsmediapackagev2alpha.NumericFilterKey_VIDEO_HEIGHT, jsii.Number(720), jsii.Number(1080)),
 					awsmediapackagev2alpha.ManifestFilter_VideoCodecList([]VideoCodec{
@@ -565,11 +565,11 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			FilterConfiguration: &FilterConfiguration{
-				ManifestFilter: []ManifestFilter{
+				ManifestFilter: &[]ManifestFilter{
 					awsmediapackagev2alpha.ManifestFilter_NumericCombo(awsmediapackagev2alpha.NumericFilterKey_VIDEO_HEIGHT, []NumericExpression{
 						awsmediapackagev2alpha.NumericExpression_Range(jsii.Number(240), jsii.Number(360)),
 						awsmediapackagev2alpha.NumericExpression_*Range(jsii.Number(720), jsii.Number(1080)),
@@ -593,11 +593,11 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			FilterConfiguration: &FilterConfiguration{
-				DrmSettings: []eXCLUDE_SESSION_KEYS{
+				DrmSettings: &[]eXCLUDE_SESSION_KEYS{
 					awsmediapackagev2alpha.DrmSettingsKey_*eXCLUDE_SESSION_KEYS,
 				},
 			},
@@ -617,7 +617,7 @@ var channel Channel
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 			StartTag: awsmediapackagev2alpha.StartTag_Of(jsii.Number(10)),
@@ -642,12 +642,12 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("TsEndpoint"), &Origi
 		IncludeDvbSubtitles: jsii.Boolean(true),
 		UseAudioRenditionGroup: jsii.Boolean(true),
 		IncludeIframeOnlyStreams: jsii.Boolean(false),
-		ScteFilter: []ScteMessageType{
+		ScteFilter: &[]ScteMessageType{
 			awsmediapackagev2alpha.ScteMessageType_BREAK,
 			awsmediapackagev2alpha.ScteMessageType_DISTRIBUTOR_ADVERTISEMENT,
 		},
 	}),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -660,11 +660,11 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("CmafEndpoint"), &Ori
 		Duration: awscdk.Duration_*Seconds(jsii.Number(6)),
 		Name: jsii.String("segment"),
 		IncludeIframeOnlyStreams: jsii.Boolean(true),
-		ScteFilter: []ScteMessageType{
+		ScteFilter: &[]ScteMessageType{
 			awsmediapackagev2alpha.ScteMessageType_DISTRIBUTOR_ADVERTISEMENT,
 		},
 	}),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_*Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -674,7 +674,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("CmafEndpoint"), &Ori
 awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 	Channel: Channel,
 	Segment: awsmediapackagev2alpha.Segment_*Cmaf(),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_*Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -698,7 +698,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginE
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(&CmafSegmentProps{
 		Encryption: awsmediapackagev2alpha.CmafEncryption_Speke(&CmafSpekeEncryptionProps{
 			Method: awsmediapackagev2alpha.CmafEncryptionMethod_CBCS,
-			DrmSystems: []CmafDrmSystem{
+			DrmSystems: &[]CmafDrmSystem{
 				awsmediapackagev2alpha.CmafDrmSystem_FAIRPLAY,
 				awsmediapackagev2alpha.CmafDrmSystem_WIDEVINE,
 			},
@@ -710,7 +710,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginE
 			VideoPreset: awsmediapackagev2alpha.PresetSpeke20Video_PRESET_VIDEO_2,
 		}),
 	}),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -735,7 +735,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("TsEndpoint"), &Origi
 			Role: spekeRole,
 		}),
 	}),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -760,7 +760,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginE
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(&CmafSegmentProps{
 		Encryption: awsmediapackagev2alpha.CmafEncryption_Speke(&CmafSpekeEncryptionProps{
 			Method: awsmediapackagev2alpha.CmafEncryptionMethod_CBCS,
-			DrmSystems: []CmafDrmSystem{
+			DrmSystems: &[]CmafDrmSystem{
 				awsmediapackagev2alpha.CmafDrmSystem_FAIRPLAY,
 			},
 			ResourceId: jsii.String("my-content-id"),
@@ -769,7 +769,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginE
 			Certificate: *Certificate,
 		}),
 	}),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -791,7 +791,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginE
 	Segment: awsmediapackagev2alpha.Segment_Cmaf(&CmafSegmentProps{
 		Encryption: awsmediapackagev2alpha.CmafEncryption_Speke(&CmafSpekeEncryptionProps{
 			Method: awsmediapackagev2alpha.CmafEncryptionMethod_CBCS,
-			DrmSystems: []CmafDrmSystem{
+			DrmSystems: &[]CmafDrmSystem{
 				awsmediapackagev2alpha.CmafDrmSystem_FAIRPLAY,
 			},
 			ResourceId: jsii.String("my-content-id"),
@@ -800,7 +800,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginE
 			ExcludeSegmentDrmMetadata: jsii.Boolean(true),
 		}),
 	}),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),
@@ -826,7 +826,7 @@ awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("IsmEndpoint"), &Orig
 			Role: spekeRole,
 		}),
 	}),
-	Manifests: []Manifest{
+	Manifests: &[]Manifest{
 		awsmediapackagev2alpha.Manifest_Mss(&MssManifestConfiguration{
 			ManifestName: jsii.String("index"),
 		}),

@@ -12,17 +12,17 @@ package awsrds
 //   	DbProxyEndpointName: jsii.String("dbProxyEndpointName"),
 //   	DbProxyName: jsii.String("dbProxyName"),
 //   	EndpointNetworkType: jsii.String("endpointNetworkType"),
-//   	Tags: []TagFormatProperty{
+//   	Tags: &[]TagFormatProperty{
 //   		&TagFormatProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TargetRole: jsii.String("targetRole"),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
-//   	VpcSubnetIds: []interface{}{
+//   	VpcSubnetIds: &[]interface{}{
 //   		jsii.String("vpcSubnetIds"),
 //   	},
 //   }

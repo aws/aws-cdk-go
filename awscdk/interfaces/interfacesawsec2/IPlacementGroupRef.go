@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PlacementGroup.
-// Experimental.
 type IPlacementGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PlacementGroup resource.
-	// Experimental.
 	PlacementGroupRef() *PlacementGroupReference
 }
 

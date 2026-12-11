@@ -9,10 +9,10 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ecrImageCodeProps := &EcrImageCodeProps{
-//   	Cmd: []*string{
+//   	Cmd: &[]*string{
 //   		jsii.String("cmd"),
 //   	},
-//   	Entrypoint: []*string{
+//   	Entrypoint: &[]*string{
 //   		jsii.String("entrypoint"),
 //   	},
 //   	Tag: jsii.String("tag"),

@@ -23,7 +23,7 @@ package awsstepfunctionstasks
 //   			MaxCapacity: jsii.Number(123),
 //   			MinCapacity: jsii.Number(123),
 //   		},
-//   		Rules: []ScalingRuleProperty{
+//   		Rules: &[]ScalingRuleProperty{
 //   			&ScalingRuleProperty{
 //   				Action: &ScalingActionProperty{
 //   					SimpleScalingPolicyConfiguration: &SimpleScalingPolicyConfigurationProperty{
@@ -45,7 +45,7 @@ package awsstepfunctionstasks
 //   						Period: cdk.Duration_Minutes(jsii.Number(30)),
 //
 //   						// the properties below are optional
-//   						Dimensions: []MetricDimensionProperty{
+//   						Dimensions: &[]MetricDimensionProperty{
 //   							&MetricDimensionProperty{
 //   								Key: jsii.String("key"),
 //   								Value: jsii.String("value"),
@@ -65,10 +65,10 @@ package awsstepfunctionstasks
 //   		},
 //   	},
 //   	BidPrice: jsii.String("bidPrice"),
-//   	Configurations: []ConfigurationProperty{
+//   	Configurations: &[]ConfigurationProperty{
 //   		&ConfigurationProperty{
 //   			Classification: jsii.String("classification"),
-//   			Configurations: []ConfigurationProperty{
+//   			Configurations: &[]ConfigurationProperty{
 //   				configurationProperty_,
 //   			},
 //   			Properties: map[string]*string{
@@ -77,7 +77,7 @@ package awsstepfunctionstasks
 //   		},
 //   	},
 //   	EbsConfiguration: &EbsConfigurationProperty{
-//   		EbsBlockDeviceConfigs: []EbsBlockDeviceConfigProperty{
+//   		EbsBlockDeviceConfigs: &[]EbsBlockDeviceConfigProperty{
 //   			&EbsBlockDeviceConfigProperty{
 //   				VolumeSpecification: &VolumeSpecificationProperty{
 //   					VolumeSize: size,

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfiguredTable.
-// Experimental.
 type IConfiguredTableRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfiguredTable resource.
-	// Experimental.
 	ConfiguredTableRef() *ConfiguredTableReference
 }
 

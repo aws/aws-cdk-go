@@ -13,7 +13,7 @@ package awsdynamodb
 //   inputFormatOptionsProperty := &InputFormatOptionsProperty{
 //   	Csv: &CsvProperty{
 //   		Delimiter: jsii.String("delimiter"),
-//   		HeaderList: []*string{
+//   		HeaderList: &[]*string{
 //   			jsii.String("headerList"),
 //   		},
 //   	},

@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   connectionFunctionConfigProperty := &ConnectionFunctionConfigProperty{
 //   	Comment: jsii.String("comment"),
-//   	KeyValueStoreAssociations: []interface{}{
+//   	KeyValueStoreAssociations: &[]interface{}{
 //   		&KeyValueStoreAssociationProperty{
 //   			KeyValueStoreArn: jsii.String("keyValueStoreArn"),
 //   		},

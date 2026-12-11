@@ -12,7 +12,7 @@ package awseksv2
 //   	Ec2SshKey: jsii.String("ec2SshKey"),
 //
 //   	// the properties below are optional
-//   	SourceSecurityGroups: []*string{
+//   	SourceSecurityGroups: &[]*string{
 //   		jsii.String("sourceSecurityGroups"),
 //   	},
 //   }

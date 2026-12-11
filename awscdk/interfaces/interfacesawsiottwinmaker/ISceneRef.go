@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Scene.
-// Experimental.
 type ISceneRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Scene resource.
-	// Experimental.
 	SceneRef() *SceneReference
 }
 

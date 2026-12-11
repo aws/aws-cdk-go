@@ -44,11 +44,11 @@ package awsquicksight
 //   			// the properties below are optional
 //   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   		},
-//   		StaticValues: []*string{
+//   		StaticValues: &[]*string{
 //   			jsii.String("staticValues"),
 //   		},
 //   	},
-//   	MappedDataSetParameters: []interface{}{
+//   	MappedDataSetParameters: &[]interface{}{
 //   		&MappedDataSetParameterProperty{
 //   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   			DataSetParameterName: jsii.String("dataSetParameterName"),

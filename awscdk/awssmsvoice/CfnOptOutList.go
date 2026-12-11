@@ -24,7 +24,7 @@ import (
 //
 //   cfnOptOutList := awscdk.Aws_smsvoice.NewCfnOptOutList(this, jsii.String("MyCfnOptOutList"), &CfnOptOutListProps{
 //   	OptOutListName: jsii.String("optOutListName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

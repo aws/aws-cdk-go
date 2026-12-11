@@ -27,7 +27,7 @@ import (
 //   	SourceApplicationName: jsii.String("sourceApplicationName"),
 //   	SourceApplicationUrl: jsii.String("sourceApplicationUrl"),
 //   	SourceType: jsii.String("sourceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

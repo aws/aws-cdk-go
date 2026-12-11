@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TopicV2.
-// Experimental.
 type ITopicV2Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TopicV2 resource.
-	// Experimental.
 	TopicV2Ref() *TopicV2Reference
 }
 

@@ -14,7 +14,7 @@ import (
 //   cfnSourceNetworkMixinProps := &CfnSourceNetworkMixinProps{
 //   	OriginAccountId: jsii.String("originAccountId"),
 //   	OriginRegion: jsii.String("originRegion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

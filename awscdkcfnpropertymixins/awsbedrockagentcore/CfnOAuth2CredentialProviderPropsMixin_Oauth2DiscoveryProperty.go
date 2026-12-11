@@ -12,7 +12,7 @@ package awsbedrockagentcore
 //   	AuthorizationServerMetadata: &Oauth2AuthorizationServerMetadataProperty{
 //   		AuthorizationEndpoint: jsii.String("authorizationEndpoint"),
 //   		Issuer: jsii.String("issuer"),
-//   		ResponseTypes: []*string{
+//   		ResponseTypes: &[]*string{
 //   			jsii.String("responseTypes"),
 //   		},
 //   		TokenEndpoint: jsii.String("tokenEndpoint"),

@@ -11,16 +11,16 @@ package awscloudformation
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   targetFiltersProperty := &TargetFiltersProperty{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
-//   	InvocationPoints: []*string{
+//   	InvocationPoints: &[]*string{
 //   		jsii.String("invocationPoints"),
 //   	},
-//   	TargetNames: []*string{
+//   	TargetNames: &[]*string{
 //   		jsii.String("targetNames"),
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&HookTargetProperty{
 //   			Action: jsii.String("action"),
 //   			InvocationPoint: jsii.String("invocationPoint"),

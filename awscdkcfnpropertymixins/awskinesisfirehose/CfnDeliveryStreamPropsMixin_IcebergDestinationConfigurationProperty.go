@@ -23,28 +23,28 @@ package awskinesisfirehose
 //   		LogGroupName: jsii.String("logGroupName"),
 //   		LogStreamName: jsii.String("logStreamName"),
 //   	},
-//   	DestinationTableConfigurationList: []interface{}{
+//   	DestinationTableConfigurationList: &[]interface{}{
 //   		&DestinationTableConfigurationProperty{
 //   			DestinationDatabaseName: jsii.String("destinationDatabaseName"),
 //   			DestinationTableName: jsii.String("destinationTableName"),
 //   			PartitionSpec: &PartitionSpecProperty{
-//   				Identity: []interface{}{
+//   				Identity: &[]interface{}{
 //   					&PartitionFieldProperty{
 //   						SourceName: jsii.String("sourceName"),
 //   					},
 //   				},
 //   			},
 //   			S3ErrorOutputPrefix: jsii.String("s3ErrorOutputPrefix"),
-//   			UniqueKeys: []*string{
+//   			UniqueKeys: &[]*string{
 //   				jsii.String("uniqueKeys"),
 //   			},
 //   		},
 //   	},
 //   	ProcessingConfiguration: &ProcessingConfigurationProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		Processors: []interface{}{
+//   		Processors: &[]interface{}{
 //   			&ProcessorProperty{
-//   				Parameters: []interface{}{
+//   				Parameters: &[]interface{}{
 //   					&ProcessorParameterProperty{
 //   						ParameterName: jsii.String("parameterName"),
 //   						ParameterValue: jsii.String("parameterValue"),

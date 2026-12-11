@@ -20,7 +20,7 @@ import (
 //
 //   cfnLocationNFS := awscdk.Aws_datasync.NewCfnLocationNFS(this, jsii.String("MyCfnLocationNFS"), &CfnLocationNFSProps{
 //   	OnPremConfig: &OnPremConfigProperty{
-//   		AgentArns: []*string{
+//   		AgentArns: &[]*string{
 //   			jsii.String("agentArns"),
 //   		},
 //   	},
@@ -31,7 +31,7 @@ import (
 //   	},
 //   	ServerHostname: jsii.String("serverHostname"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

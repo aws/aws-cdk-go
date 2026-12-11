@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MedicalVocabulary.
-// Experimental.
 type IMedicalVocabularyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MedicalVocabulary resource.
-	// Experimental.
 	MedicalVocabularyRef() *MedicalVocabularyReference
 }
 

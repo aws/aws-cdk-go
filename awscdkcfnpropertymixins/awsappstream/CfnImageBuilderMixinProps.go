@@ -12,11 +12,24 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnImageBuilderMixinProps := &CfnImageBuilderMixinProps{
-//   	AccessEndpoints: []interface{}{
+//   	AccessEndpoints: &[]interface{}{
 //   		&AccessEndpointProperty{
 //   			EndpointType: jsii.String("endpointType"),
 //   			VpceId: jsii.String("vpceId"),
 //   		},
+//   	},
+//   	AgentAccessConfig: &AgentAccessConfigProperty{
+//   		S3BucketArn: jsii.String("s3BucketArn"),
+//   		ScreenImageFormat: jsii.String("screenImageFormat"),
+//   		ScreenResolution: jsii.String("screenResolution"),
+//   		ScreenshotsUploadEnabled: jsii.Boolean(false),
+//   		Settings: &[]interface{}{
+//   			&AgentAccessSettingProperty{
+//   				AgentAction: jsii.String("agentAction"),
+//   				Permission: jsii.String("permission"),
+//   			},
+//   		},
+//   		UserControlMode: jsii.String("userControlMode"),
 //   	},
 //   	AppstreamAgentVersion: jsii.String("appstreamAgentVersion"),
 //   	Description: jsii.String("description"),
@@ -35,23 +48,23 @@ import (
 //   	RootVolumeConfig: &VolumeConfigProperty{
 //   		VolumeSizeInGb: jsii.Number(123),
 //   	},
-//   	SoftwaresToInstall: []*string{
+//   	SoftwaresToInstall: &[]*string{
 //   		jsii.String("softwaresToInstall"),
 //   	},
-//   	SoftwaresToUninstall: []*string{
+//   	SoftwaresToUninstall: &[]*string{
 //   		jsii.String("softwaresToUninstall"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
@@ -66,6 +79,12 @@ type CfnImageBuilderMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appstream-imagebuilder.html#cfn-appstream-imagebuilder-accessendpoints
 	//
 	AccessEndpoints interface{} `field:"optional" json:"accessEndpoints" yaml:"accessEndpoints"`
+	// The configuration for agent access on an image builder.
+	//
+	// Agent access enables AI agents to interact with the image builder desktop.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appstream-imagebuilder.html#cfn-appstream-imagebuilder-agentaccessconfig
+	//
+	AgentAccessConfig interface{} `field:"optional" json:"agentAccessConfig" yaml:"agentAccessConfig"`
 	// The version of the WorkSpaces Applications agent to use for this image builder.
 	//
 	// To use the latest version of the WorkSpaces Applications agent, specify [LATEST].

@@ -9,13 +9,13 @@ package previewawsb2bievents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   inputFileS3Attributes := &InputFileS3Attributes{
-//   	Bucket: []*string{
+//   	Bucket: &[]*string{
 //   		jsii.String("bucket"),
 //   	},
-//   	ObjectKey: []*string{
+//   	ObjectKey: &[]*string{
 //   		jsii.String("objectKey"),
 //   	},
-//   	ObjectSizeBytes: []*string{
+//   	ObjectSizeBytes: &[]*string{
 //   		jsii.String("objectSizeBytes"),
 //   	},
 //   }

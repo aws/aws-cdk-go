@@ -13,14 +13,14 @@ package awsworkspaces
 //   		Mode: jsii.String("mode"),
 //   		PreferredProtocol: jsii.String("preferredProtocol"),
 //   	},
-//   	StorageConnectors: []interface{}{
+//   	StorageConnectors: &[]interface{}{
 //   		&StorageConnectorProperty{
 //   			ConnectorType: jsii.String("connectorType"),
 //   			Status: jsii.String("status"),
 //   		},
 //   	},
 //   	StreamingExperiencePreferredProtocol: jsii.String("streamingExperiencePreferredProtocol"),
-//   	UserSettings: []interface{}{
+//   	UserSettings: &[]interface{}{
 //   		&UserSettingProperty{
 //   			Action: jsii.String("action"),
 //   			MaximumLength: jsii.Number(123),

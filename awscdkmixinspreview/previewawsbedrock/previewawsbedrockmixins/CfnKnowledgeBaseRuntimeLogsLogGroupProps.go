@@ -8,7 +8,7 @@ package previewawsbedrockmixins
 //
 //   cfnKnowledgeBaseRuntimeLogsLogGroupProps := &CfnKnowledgeBaseRuntimeLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnKnowledgeBaseRuntimeLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnKnowledgeBaseRuntimeLogsRecordFields{
+//   	RecordFields: &[]CfnKnowledgeBaseRuntimeLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnKnowledgeBaseRuntimeLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -27,7 +27,7 @@ import (
 //
 //   	// the properties below are optional
 //   	HomeDirectory: jsii.String("homeDirectory"),
-//   	HomeDirectoryMappings: []interface{}{
+//   	HomeDirectoryMappings: &[]interface{}{
 //   		&HomeDirectoryMapEntryProperty{
 //   			Entry: jsii.String("entry"),
 //   			Target: jsii.String("target"),
@@ -43,14 +43,14 @@ import (
 //   		Uid: jsii.Number(123),
 //
 //   		// the properties below are optional
-//   		SecondaryGids: []interface{}{
+//   		SecondaryGids: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   	},
-//   	SshPublicKeys: []*string{
+//   	SshPublicKeys: &[]*string{
 //   		jsii.String("sshPublicKeys"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

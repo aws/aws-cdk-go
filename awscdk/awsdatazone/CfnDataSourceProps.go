@@ -15,7 +15,7 @@ package awsdatazone
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	AssetFormsInput: []interface{}{
+//   	AssetFormsInput: &[]interface{}{
 //   		&FormInputProperty{
 //   			FormName: jsii.String("formName"),
 //
@@ -27,12 +27,12 @@ package awsdatazone
 //   	},
 //   	Configuration: &DataSourceConfigurationInputProperty{
 //   		GlueRunConfiguration: &GlueRunConfigurationInputProperty{
-//   			RelationalFilterConfigurations: []interface{}{
+//   			RelationalFilterConfigurations: &[]interface{}{
 //   				&RelationalFilterConfigurationProperty{
 //   					DatabaseName: jsii.String("databaseName"),
 //
 //   					// the properties below are optional
-//   					FilterExpressions: []interface{}{
+//   					FilterExpressions: &[]interface{}{
 //   						&FilterExpressionProperty{
 //   							Expression: jsii.String("expression"),
 //   							Type: jsii.String("type"),
@@ -48,12 +48,12 @@ package awsdatazone
 //   			DataAccessRole: jsii.String("dataAccessRole"),
 //   		},
 //   		RedshiftRunConfiguration: &RedshiftRunConfigurationInputProperty{
-//   			RelationalFilterConfigurations: []interface{}{
+//   			RelationalFilterConfigurations: &[]interface{}{
 //   				&RelationalFilterConfigurationProperty{
 //   					DatabaseName: jsii.String("databaseName"),
 //
 //   					// the properties below are optional
-//   					FilterExpressions: []interface{}{
+//   					FilterExpressions: &[]interface{}{
 //   						&FilterExpressionProperty{
 //   							Expression: jsii.String("expression"),
 //   							Type: jsii.String("type"),

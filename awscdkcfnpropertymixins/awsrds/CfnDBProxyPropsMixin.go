@@ -31,7 +31,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDBProxyPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDBProxyPropsMixin(&CfnDBProxyMixinProps{
-//   	Auth: []interface{}{
+//   	Auth: &[]interface{}{
 //   		&AuthFormatProperty{
 //   			AuthScheme: jsii.String("authScheme"),
 //   			ClientPasswordAuthType: jsii.String("clientPasswordAuthType"),
@@ -48,17 +48,17 @@ import (
 //   	IdleClientTimeout: jsii.Number(123),
 //   	RequireTls: jsii.Boolean(false),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []TagFormatProperty{
+//   	Tags: &[]TagFormatProperty{
 //   		&TagFormatProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TargetConnectionNetworkType: jsii.String("targetConnectionNetworkType"),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
-//   	VpcSubnetIds: []interface{}{
+//   	VpcSubnetIds: &[]interface{}{
 //   		jsii.String("vpcSubnetIds"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

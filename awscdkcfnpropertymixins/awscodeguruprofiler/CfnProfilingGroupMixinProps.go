@@ -15,7 +15,7 @@ import (
 //
 //   cfnProfilingGroupMixinProps := &CfnProfilingGroupMixinProps{
 //   	AgentPermissions: agentPermissions,
-//   	AnomalyDetectionNotificationConfiguration: []interface{}{
+//   	AnomalyDetectionNotificationConfiguration: &[]interface{}{
 //   		&ChannelProperty{
 //   			ChannelId: jsii.String("channelId"),
 //   			ChannelUri: jsii.String("channelUri"),
@@ -23,7 +23,7 @@ import (
 //   	},
 //   	ComputePlatform: jsii.String("computePlatform"),
 //   	ProfilingGroupName: jsii.String("profilingGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

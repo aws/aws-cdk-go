@@ -12,125 +12,125 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: []*string{
+//   	AwsRegion: &[]*string{
 //   		jsii.String("awsRegion"),
 //   	},
-//   	EventId: []*string{
+//   	EventId: &[]*string{
 //   		jsii.String("eventId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventName: []*string{
+//   	EventName: &[]*string{
 //   		jsii.String("eventName"),
 //   	},
-//   	EventSource: []*string{
+//   	EventSource: &[]*string{
 //   		jsii.String("eventSource"),
 //   	},
-//   	EventTime: []*string{
+//   	EventTime: &[]*string{
 //   		jsii.String("eventTime"),
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	EventVersion: []*string{
+//   	EventVersion: &[]*string{
 //   		jsii.String("eventVersion"),
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
 //   	RequestParameters: &RequestParameters{
-//   		AcceptedMediaTypes: []*string{
+//   		AcceptedMediaTypes: &[]*string{
 //   			jsii.String("acceptedMediaTypes"),
 //   		},
-//   		ImageIds: []RequestParametersItem{
+//   		ImageIds: &[]RequestParametersItem{
 //   			&RequestParametersItem{
-//   				ImageTag: []*string{
+//   				ImageTag: &[]*string{
 //   					jsii.String("imageTag"),
 //   				},
 //   			},
 //   		},
-//   		RegistryId: []*string{
+//   		RegistryId: &[]*string{
 //   			jsii.String("registryId"),
 //   		},
-//   		RepositoryName: []*string{
+//   		RepositoryName: &[]*string{
 //   			jsii.String("repositoryName"),
 //   		},
 //   	},
-//   	Resources: []AwsapiCallViaCloudTrailItem{
+//   	Resources: &[]AwsapiCallViaCloudTrailItem{
 //   		&AwsapiCallViaCloudTrailItem{
-//   			AccountId: []*string{
+//   			AccountId: &[]*string{
 //   				jsii.String("accountId"),
 //   			},
-//   			Arn: []*string{
+//   			Arn: &[]*string{
 //   				jsii.String("arn"),
 //   			},
 //   		},
 //   	},
-//   	ResponseElements: []*string{
+//   	ResponseElements: &[]*string{
 //   		jsii.String("responseElements"),
 //   	},
-//   	SourceIpAddress: []*string{
+//   	SourceIpAddress: &[]*string{
 //   		jsii.String("sourceIpAddress"),
 //   	},
-//   	UserAgent: []*string{
+//   	UserAgent: &[]*string{
 //   		jsii.String("userAgent"),
 //   	},
 //   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: []*string{
+//   		AccessKeyId: &[]*string{
 //   			jsii.String("accessKeyId"),
 //   		},
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		InvokedBy: []*string{
+//   		InvokedBy: &[]*string{
 //   			jsii.String("invokedBy"),
 //   		},
-//   		PrincipalId: []*string{
+//   		PrincipalId: &[]*string{
 //   			jsii.String("principalId"),
 //   		},
 //   		SessionContext: &SessionContext{
 //   			Attributes: &Attributes{
-//   				CreationDate: []*string{
+//   				CreationDate: &[]*string{
 //   					jsii.String("creationDate"),
 //   				},
-//   				MfaAuthenticated: []*string{
+//   				MfaAuthenticated: &[]*string{
 //   					jsii.String("mfaAuthenticated"),
 //   				},
 //   			},
 //   			SessionIssuer: &SessionIssuer{
-//   				AccountId: []*string{
+//   				AccountId: &[]*string{
 //   					jsii.String("accountId"),
 //   				},
-//   				Arn: []*string{
+//   				Arn: &[]*string{
 //   					jsii.String("arn"),
 //   				},
-//   				PrincipalId: []*string{
+//   				PrincipalId: &[]*string{
 //   					jsii.String("principalId"),
 //   				},
-//   				Type: []*string{
+//   				Type: &[]*string{
 //   					jsii.String("type"),
 //   				},
-//   				UserName: []*string{
+//   				UserName: &[]*string{
 //   					jsii.String("userName"),
 //   				},
 //   			},
-//   			WebIdFederationData: []*string{
+//   			WebIdFederationData: &[]*string{
 //   				jsii.String("webIdFederationData"),
 //   			},
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},

@@ -11,12 +11,20 @@ package awsconnect
 //   evaluationFormItemEnablementExpressionProperty := &EvaluationFormItemEnablementExpressionProperty{
 //   	Comparator: jsii.String("comparator"),
 //   	Source: &EvaluationFormItemEnablementSourceProperty{
+//   		AiMetricsField: jsii.String("aiMetricsField"),
+//   		ContactAttributeKey: jsii.String("contactAttributeKey"),
+//   		ContactField: jsii.String("contactField"),
+//   		EvaluationMetadataField: jsii.String("evaluationMetadataField"),
 //   		RefId: jsii.String("refId"),
+//   		SegmentAttributeKey: jsii.String("segmentAttributeKey"),
 //   		Type: jsii.String("type"),
 //   	},
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&EvaluationFormItemEnablementSourceValueProperty{
+//   			BooleanValue: jsii.Boolean(false),
+//   			NumericValue: jsii.Number(123),
 //   			RefId: jsii.String("refId"),
+//   			StringValue: jsii.String("stringValue"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},

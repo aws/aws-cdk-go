@@ -22,11 +22,11 @@ import (
 //
 //   cfnProfilePropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnProfilePropsMixin(&CfnProfileMixinProps{
 //   	As2Id: jsii.String("as2Id"),
-//   	CertificateIds: []*string{
+//   	CertificateIds: &[]*string{
 //   		jsii.String("certificateIds"),
 //   	},
 //   	ProfileType: jsii.String("profileType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

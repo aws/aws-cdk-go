@@ -10,20 +10,20 @@ package previewawsdataexchangeevents
 //
 //   details := &Details{
 //   	SchemaChange: &SchemaChange{
-//   		Changes: []SchemaChangeItem{
+//   		Changes: &[]SchemaChangeItem{
 //   			&SchemaChangeItem{
-//   				Description: []*string{
+//   				Description: &[]*string{
 //   					jsii.String("description"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Type: []*string{
+//   				Type: &[]*string{
 //   					jsii.String("type"),
 //   				},
 //   			},
 //   		},
-//   		SchemaChangeAt: []*string{
+//   		SchemaChangeAt: &[]*string{
 //   			jsii.String("schemaChangeAt"),
 //   		},
 //   	},

@@ -23,12 +23,12 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	ExcludeAppPackagesFromCleanup: []*string{
+//   	ExcludeAppPackagesFromCleanup: &[]*string{
 //   		jsii.String("excludeAppPackagesFromCleanup"),
 //   	},
 //   	PackageCleanup: jsii.Boolean(false),
 //   	RebootAfterUse: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

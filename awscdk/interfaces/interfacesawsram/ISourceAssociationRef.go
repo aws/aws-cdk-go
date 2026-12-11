@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SourceAssociation.
-// Experimental.
 type ISourceAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SourceAssociation resource.
-	// Experimental.
 	SourceAssociationRef() *SourceAssociationReference
 }
 

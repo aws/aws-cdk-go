@@ -11,7 +11,7 @@ package awsquicksight
 //   analysisErrorProperty := &AnalysisErrorProperty{
 //   	Message: jsii.String("message"),
 //   	Type: jsii.String("type"),
-//   	ViolatedEntities: []interface{}{
+//   	ViolatedEntities: &[]interface{}{
 //   		&EntityProperty{
 //   			Path: jsii.String("path"),
 //   		},

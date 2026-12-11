@@ -15,7 +15,7 @@ import (
 //   cfnMemoryApplicationLogsS3Props := &CfnMemoryApplicationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnMemoryApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnMemoryApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnMemoryApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnMemoryApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -57,11 +57,11 @@ import (
 //   	Email: jsii.String("email"),
 //
 //   	// the properties below are optional
-//   	ParentIds: []*string{
+//   	ParentIds: &[]*string{
 //   		jsii.String("parentIds"),
 //   	},
 //   	RoleName: jsii.String("roleName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

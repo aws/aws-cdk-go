@@ -10,18 +10,18 @@ package awsecs
 //
 //   linuxParametersProperty := &LinuxParametersProperty{
 //   	Capabilities: &KernelCapabilitiesProperty{
-//   		Add: []*string{
+//   		Add: &[]*string{
 //   			jsii.String("add"),
 //   		},
-//   		Drop: []*string{
+//   		Drop: &[]*string{
 //   			jsii.String("drop"),
 //   		},
 //   	},
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&DeviceProperty{
 //   			ContainerPath: jsii.String("containerPath"),
 //   			HostPath: jsii.String("hostPath"),
-//   			Permissions: []*string{
+//   			Permissions: &[]*string{
 //   				jsii.String("permissions"),
 //   			},
 //   		},
@@ -30,13 +30,13 @@ package awsecs
 //   	MaxSwap: jsii.Number(123),
 //   	SharedMemorySize: jsii.Number(123),
 //   	Swappiness: jsii.Number(123),
-//   	Tmpfs: []interface{}{
+//   	Tmpfs: &[]interface{}{
 //   		&TmpfsProperty{
 //   			Size: jsii.Number(123),
 //
 //   			// the properties below are optional
 //   			ContainerPath: jsii.String("containerPath"),
-//   			MountOptions: []*string{
+//   			MountOptions: &[]*string{
 //   				jsii.String("mountOptions"),
 //   			},
 //   		},

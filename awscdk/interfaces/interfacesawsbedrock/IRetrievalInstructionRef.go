@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RetrievalInstruction.
-// Experimental.
 type IRetrievalInstructionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RetrievalInstruction resource.
-	// Experimental.
 	RetrievalInstructionRef() *RetrievalInstructionReference
 }
 

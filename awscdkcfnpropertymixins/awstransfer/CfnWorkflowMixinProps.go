@@ -18,7 +18,7 @@ import (
 //
 //   cfnWorkflowMixinProps := &CfnWorkflowMixinProps{
 //   	Description: jsii.String("description"),
-//   	OnExceptionSteps: []interface{}{
+//   	OnExceptionSteps: &[]interface{}{
 //   		&WorkflowStepProperty{
 //   			CopyStepDetails: copyStepDetails,
 //   			CustomStepDetails: customStepDetails,
@@ -43,7 +43,7 @@ import (
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	Steps: []interface{}{
+//   	Steps: &[]interface{}{
 //   		&WorkflowStepProperty{
 //   			CopyStepDetails: copyStepDetails,
 //   			CustomStepDetails: customStepDetails,
@@ -68,10 +68,10 @@ import (
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	StructuredLogDestinations: []*string{
+//   	StructuredLogDestinations: &[]*string{
 //   		jsii.String("structuredLogDestinations"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

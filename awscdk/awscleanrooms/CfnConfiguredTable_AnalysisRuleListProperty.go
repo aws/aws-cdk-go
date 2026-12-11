@@ -9,16 +9,16 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   analysisRuleListProperty := &AnalysisRuleListProperty{
-//   	JoinColumns: []*string{
+//   	JoinColumns: &[]*string{
 //   		jsii.String("joinColumns"),
 //   	},
-//   	ListColumns: []*string{
+//   	ListColumns: &[]*string{
 //   		jsii.String("listColumns"),
 //   	},
 //
 //   	// the properties below are optional
 //   	AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   	AllowedJoinOperators: []*string{
+//   	AllowedJoinOperators: &[]*string{
 //   		jsii.String("allowedJoinOperators"),
 //   	},
 //   }

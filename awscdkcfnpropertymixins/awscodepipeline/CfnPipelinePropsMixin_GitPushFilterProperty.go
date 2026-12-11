@@ -10,26 +10,26 @@ package awscodepipeline
 //
 //   gitPushFilterProperty := &GitPushFilterProperty{
 //   	Branches: &GitBranchFilterCriteriaProperty{
-//   		Excludes: []*string{
+//   		Excludes: &[]*string{
 //   			jsii.String("excludes"),
 //   		},
-//   		Includes: []*string{
+//   		Includes: &[]*string{
 //   			jsii.String("includes"),
 //   		},
 //   	},
 //   	FilePaths: &GitFilePathFilterCriteriaProperty{
-//   		Excludes: []*string{
+//   		Excludes: &[]*string{
 //   			jsii.String("excludes"),
 //   		},
-//   		Includes: []*string{
+//   		Includes: &[]*string{
 //   			jsii.String("includes"),
 //   		},
 //   	},
 //   	Tags: &GitTagFilterCriteriaProperty{
-//   		Excludes: []*string{
+//   		Excludes: &[]*string{
 //   			jsii.String("excludes"),
 //   		},
-//   		Includes: []*string{
+//   		Includes: &[]*string{
 //   			jsii.String("includes"),
 //   		},
 //   	},

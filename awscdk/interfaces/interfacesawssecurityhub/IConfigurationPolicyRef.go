@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfigurationPolicy.
-// Experimental.
 type IConfigurationPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfigurationPolicy resource.
-	// Experimental.
 	ConfigurationPolicyRef() *ConfigurationPolicyReference
 }
 

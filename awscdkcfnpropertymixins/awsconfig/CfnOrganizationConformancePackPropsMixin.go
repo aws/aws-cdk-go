@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnOrganizationConformancePackPropsMixin := awscdkcfnpropertymixins.Aws_config.NewCfnOrganizationConformancePackPropsMixin(&CfnOrganizationConformancePackMixinProps{
-//   	ConformancePackInputParameters: []interface{}{
+//   	ConformancePackInputParameters: &[]interface{}{
 //   		&ConformancePackInputParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),
@@ -31,11 +31,11 @@ import (
 //   	},
 //   	DeliveryS3Bucket: jsii.String("deliveryS3Bucket"),
 //   	DeliveryS3KeyPrefix: jsii.String("deliveryS3KeyPrefix"),
-//   	ExcludedAccounts: []*string{
+//   	ExcludedAccounts: &[]*string{
 //   		jsii.String("excludedAccounts"),
 //   	},
 //   	OrganizationConformancePackName: jsii.String("organizationConformancePackName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

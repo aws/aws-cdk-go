@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrafficMirrorTarget.
-// Experimental.
 type ITrafficMirrorTargetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrafficMirrorTarget resource.
-	// Experimental.
 	TrafficMirrorTargetRef() *TrafficMirrorTargetReference
 }
 

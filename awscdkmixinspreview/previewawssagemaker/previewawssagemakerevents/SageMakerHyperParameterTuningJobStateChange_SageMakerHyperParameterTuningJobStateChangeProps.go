@@ -12,162 +12,162 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerHyperParameterTuningJobStateChangeProps := &SageMakerHyperParameterTuningJobStateChangeProps{
-//   	CreationTime: []*string{
+//   	CreationTime: &[]*string{
 //   		jsii.String("creationTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	HyperParameterTuningJobArn: []*string{
+//   	HyperParameterTuningJobArn: &[]*string{
 //   		jsii.String("hyperParameterTuningJobArn"),
 //   	},
-//   	HyperParameterTuningJobName: []*string{
+//   	HyperParameterTuningJobName: &[]*string{
 //   		jsii.String("hyperParameterTuningJobName"),
 //   	},
-//   	HyperParameterTuningJobStatus: []*string{
+//   	HyperParameterTuningJobStatus: &[]*string{
 //   		jsii.String("hyperParameterTuningJobStatus"),
 //   	},
-//   	LastModifiedTime: []*string{
+//   	LastModifiedTime: &[]*string{
 //   		jsii.String("lastModifiedTime"),
 //   	},
 //   	ObjectiveStatusCounters: &ObjectiveStatusCounters{
-//   		Failed: []*string{
+//   		Failed: &[]*string{
 //   			jsii.String("failed"),
 //   		},
-//   		Pending: []*string{
+//   		Pending: &[]*string{
 //   			jsii.String("pending"),
 //   		},
-//   		Succeeded: []*string{
+//   		Succeeded: &[]*string{
 //   			jsii.String("succeeded"),
 //   		},
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
 //   	TrainingJobDefinition: &TrainingJobDefinition{
 //   		AlgorithmSpecification: &AlgorithmSpecification{
-//   			MetricDefinitions: []AlgorithmSpecificationItem{
+//   			MetricDefinitions: &[]AlgorithmSpecificationItem{
 //   				&AlgorithmSpecificationItem{
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
-//   					Regex: []*string{
+//   					Regex: &[]*string{
 //   						jsii.String("regex"),
 //   					},
 //   				},
 //   			},
-//   			TrainingImage: []*string{
+//   			TrainingImage: &[]*string{
 //   				jsii.String("trainingImage"),
 //   			},
-//   			TrainingInputMode: []*string{
+//   			TrainingInputMode: &[]*string{
 //   				jsii.String("trainingInputMode"),
 //   			},
 //   		},
-//   		InputDataConfig: []TrainingJobDefinitionItem{
+//   		InputDataConfig: &[]TrainingJobDefinitionItem{
 //   			&TrainingJobDefinitionItem{
-//   				ChannelName: []*string{
+//   				ChannelName: &[]*string{
 //   					jsii.String("channelName"),
 //   				},
-//   				CompressionType: []*string{
+//   				CompressionType: &[]*string{
 //   					jsii.String("compressionType"),
 //   				},
-//   				ContentType: []*string{
+//   				ContentType: &[]*string{
 //   					jsii.String("contentType"),
 //   				},
 //   				DataSource: &DataSource{
 //   					S3DataSource: &S3DataSource{
-//   						S3DataDistributionType: []*string{
+//   						S3DataDistributionType: &[]*string{
 //   							jsii.String("s3DataDistributionType"),
 //   						},
-//   						S3DataType: []*string{
+//   						S3DataType: &[]*string{
 //   							jsii.String("s3DataType"),
 //   						},
-//   						S3Uri: []*string{
+//   						S3Uri: &[]*string{
 //   							jsii.String("s3Uri"),
 //   						},
 //   					},
 //   				},
-//   				RecordWrapperType: []*string{
+//   				RecordWrapperType: &[]*string{
 //   					jsii.String("recordWrapperType"),
 //   				},
 //   			},
 //   		},
 //   		OutputDataConfig: &OutputDataConfig{
-//   			KmsKeyId: []*string{
+//   			KmsKeyId: &[]*string{
 //   				jsii.String("kmsKeyId"),
 //   			},
-//   			S3OutputPath: []*string{
+//   			S3OutputPath: &[]*string{
 //   				jsii.String("s3OutputPath"),
 //   			},
 //   		},
 //   		ResourceConfig: &ResourceConfig{
-//   			InstanceCount: []*string{
+//   			InstanceCount: &[]*string{
 //   				jsii.String("instanceCount"),
 //   			},
-//   			InstanceType: []*string{
+//   			InstanceType: &[]*string{
 //   				jsii.String("instanceType"),
 //   			},
-//   			VolumeKmsKeyId: []*string{
+//   			VolumeKmsKeyId: &[]*string{
 //   				jsii.String("volumeKmsKeyId"),
 //   			},
-//   			VolumeSizeInGb: []*string{
+//   			VolumeSizeInGb: &[]*string{
 //   				jsii.String("volumeSizeInGb"),
 //   			},
 //   		},
-//   		RoleArn: []*string{
+//   		RoleArn: &[]*string{
 //   			jsii.String("roleArn"),
 //   		},
 //   		StaticHyperParameters: &Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   		StoppingCondition: &StoppingCondition{
-//   			MaxRuntimeInSeconds: []*string{
+//   			MaxRuntimeInSeconds: &[]*string{
 //   				jsii.String("maxRuntimeInSeconds"),
 //   			},
 //   		},
 //   		VpcConfig: &VpcConfig{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
 //   	},
 //   	TrainingJobStatusCounters: &TrainingJobStatusCounters{
-//   		Completed: []*string{
+//   		Completed: &[]*string{
 //   			jsii.String("completed"),
 //   		},
-//   		InProgress: []*string{
+//   		InProgress: &[]*string{
 //   			jsii.String("inProgress"),
 //   		},
-//   		NonRetryableError: []*string{
+//   		NonRetryableError: &[]*string{
 //   			jsii.String("nonRetryableError"),
 //   		},
-//   		RetryableError: []*string{
+//   		RetryableError: &[]*string{
 //   			jsii.String("retryableError"),
 //   		},
-//   		Stopped: []*string{
+//   		Stopped: &[]*string{
 //   			jsii.String("stopped"),
 //   		},
 //   	},

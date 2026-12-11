@@ -34,7 +34,7 @@ import (
 //   		DnsRecordIpType: jsii.String("dnsRecordIpType"),
 //   		PrivateDnsOnlyForInboundResolverEndpoint: jsii.String("privateDnsOnlyForInboundResolverEndpoint"),
 //   		PrivateDnsPreference: jsii.String("privateDnsPreference"),
-//   		PrivateDnsSpecifiedDomains: []*string{
+//   		PrivateDnsSpecifiedDomains: &[]*string{
 //   			jsii.String("privateDnsSpecifiedDomains"),
 //   		},
 //   	},
@@ -42,19 +42,19 @@ import (
 //   	PolicyDocument: policyDocument,
 //   	PrivateDnsEnabled: jsii.Boolean(false),
 //   	ResourceConfigurationArn: jsii.String("resourceConfigurationArn"),
-//   	RouteTableIds: []interface{}{
+//   	RouteTableIds: &[]interface{}{
 //   		jsii.String("routeTableIds"),
 //   	},
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	ServiceName: jsii.String("serviceName"),
 //   	ServiceNetworkArn: jsii.String("serviceNetworkArn"),
 //   	ServiceRegion: jsii.String("serviceRegion"),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

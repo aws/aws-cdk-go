@@ -29,7 +29,7 @@ import (
 //   	Script: code,
 //
 //   	// the properties below are optional
-//   	Connections: []IConnection{
+//   	Connections: &[]IConnection{
 //   		connection,
 //   	},
 //   	ContinuousLogging: &ContinuousLoggingProps{
@@ -47,10 +47,10 @@ import (
 //   	Description: jsii.String("description"),
 //   	EnableMetrics: jsii.Boolean(false),
 //   	EnableObservabilityMetrics: jsii.Boolean(false),
-//   	ExtraFiles: []Code{
+//   	ExtraFiles: &[]Code{
 //   		code,
 //   	},
-//   	ExtraJars: []Code{
+//   	ExtraJars: &[]Code{
 //   		code,
 //   	},
 //   	ExtraJarsFirst: jsii.Boolean(false),

@@ -23,8 +23,8 @@ import (
 //   	ProfileName: jsii.String("profileName"),
 //   	ResourceLimits: map[string]interface{}{
 //   		"resourceLimitsKey": &ProfileLimitValueProperty{
-//   			"maxValue": jsii.Number(123),
-//   			"unit": jsii.String("unit"),
+//   			MaxValue: jsii.Number(123),
+//   			Unit: jsii.String("unit"),
 //   		},
 //   	},
 //

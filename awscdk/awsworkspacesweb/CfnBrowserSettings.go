@@ -26,20 +26,20 @@ import (
 //   	},
 //   	BrowserPolicy: jsii.String("browserPolicy"),
 //   	CustomerManagedKey: jsii.String("customerManagedKey"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	WebContentFilteringPolicy: &WebContentFilteringPolicyProperty{
-//   		AllowedUrls: []*string{
+//   		AllowedUrls: &[]*string{
 //   			jsii.String("allowedUrls"),
 //   		},
-//   		BlockedCategories: []*string{
+//   		BlockedCategories: &[]*string{
 //   			jsii.String("blockedCategories"),
 //   		},
-//   		BlockedUrls: []*string{
+//   		BlockedUrls: &[]*string{
 //   			jsii.String("blockedUrls"),
 //   		},
 //   	},

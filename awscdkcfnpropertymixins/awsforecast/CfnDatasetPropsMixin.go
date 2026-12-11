@@ -45,7 +45,7 @@ import (
 //   	Domain: jsii.String("domain"),
 //   	EncryptionConfig: encryptionConfig,
 //   	Schema: schema,
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -16,11 +16,10 @@ import (
 //
 //
 //   // Internet facing Network Load Balancer with an Elastic IPv4 address
-//   // Internet facing Network Load Balancer with an Elastic IPv4 address
 //   elbv2.NewNetworkLoadBalancer(this, jsii.String("InternetFacingLb"), &NetworkLoadBalancerProps{
 //   	Vpc: Vpc,
 //   	InternetFacing: jsii.Boolean(true),
-//   	SubnetMappings: []SubnetMapping{
+//   	SubnetMappings: &[]SubnetMapping{
 //   		&SubnetMapping{
 //   			Subnet: *Subnet,
 //   			// The allocation ID of the Elastic IP address
@@ -30,11 +29,10 @@ import (
 //   })
 //
 //   // Internal Network Load Balancer with a private IPv4 address
-//   // Internal Network Load Balancer with a private IPv4 address
 //   elbv2.NewNetworkLoadBalancer(this, jsii.String("InternalLb"), &NetworkLoadBalancerProps{
 //   	Vpc: Vpc,
 //   	InternetFacing: jsii.Boolean(false),
-//   	SubnetMappings: []SubnetMapping{
+//   	SubnetMappings: &[]SubnetMapping{
 //   		&SubnetMapping{
 //   			Subnet: *Subnet,
 //   			// The private IPv4 address from the subnet
@@ -46,13 +44,12 @@ import (
 //   })
 //
 //   // Dualstack Network Load Balancer with an IPv6 address and prefix for source NAT
-//   // Dualstack Network Load Balancer with an IPv6 address and prefix for source NAT
 //   elbv2.NewNetworkLoadBalancer(this, jsii.String("DualstackLb"), &NetworkLoadBalancerProps{
 //   	Vpc: dualstackVpc,
 //   	// Configure the dualstack Network Load Balancer
 //   	IpAddressType: elbv2.IpAddressType_DUAL_STACK,
 //   	EnablePrefixForIpv6SourceNat: jsii.Boolean(true),
-//   	SubnetMappings: []SubnetMapping{
+//   	SubnetMappings: &[]SubnetMapping{
 //   		&SubnetMapping{
 //   			Subnet: dualstackSubnet,
 //   			// The IPv6 address from the subnet

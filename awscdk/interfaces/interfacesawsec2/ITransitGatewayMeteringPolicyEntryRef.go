@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayMeteringPolicyEntry.
-// Experimental.
 type ITransitGatewayMeteringPolicyEntryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayMeteringPolicyEntry resource.
-	// Experimental.
 	TransitGatewayMeteringPolicyEntryRef() *TransitGatewayMeteringPolicyEntryReference
 }
 

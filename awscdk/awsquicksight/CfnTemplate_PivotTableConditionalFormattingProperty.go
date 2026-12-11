@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pivotTableConditionalFormattingProperty := &PivotTableConditionalFormattingProperty{
-//   	ConditionalFormattingOptions: []interface{}{
+//   	ConditionalFormattingOptions: &[]interface{}{
 //   		&PivotTableConditionalFormattingOptionProperty{
 //   			Cell: &PivotTableCellConditionalFormattingProperty{
 //   				FieldId: jsii.String("fieldId"),
@@ -18,7 +18,7 @@ package awsquicksight
 //   				Scope: &PivotTableConditionalFormattingScopeProperty{
 //   					Role: jsii.String("role"),
 //   				},
-//   				Scopes: []interface{}{
+//   				Scopes: &[]interface{}{
 //   					&PivotTableConditionalFormattingScopeProperty{
 //   						Role: jsii.String("role"),
 //   					},
@@ -27,7 +27,7 @@ package awsquicksight
 //   					BackgroundColor: &ConditionalFormattingColorProperty{
 //   						Gradient: &ConditionalFormattingGradientColorProperty{
 //   							Color: &GradientColorProperty{
-//   								Stops: []interface{}{
+//   								Stops: &[]interface{}{
 //   									&GradientStopProperty{
 //   										GradientOffset: jsii.Number(123),
 //
@@ -70,7 +70,7 @@ package awsquicksight
 //   					TextColor: &ConditionalFormattingColorProperty{
 //   						Gradient: &ConditionalFormattingGradientColorProperty{
 //   							Color: &GradientColorProperty{
-//   								Stops: []interface{}{
+//   								Stops: &[]interface{}{
 //   									&GradientStopProperty{
 //   										GradientOffset: jsii.Number(123),
 //

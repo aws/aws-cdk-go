@@ -10,21 +10,21 @@ import (
 // Example:
 //   evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("FilteredEval"), &OnlineEvaluationConfigProps{
 //   	OnlineEvaluationConfigName: jsii.String("filtered_evaluation"),
-//   	Evaluators: []EvaluatorSelector{
+//   	Evaluators: &[]EvaluatorSelector{
 //   		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 //   	},
 //   	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-//   		LogGroupNames: []*string{
+//   		LogGroupNames: &[]*string{
 //   			jsii.String("/aws/bedrock-agentcore/my-agent"),
 //   		},
-//   		ServiceNames: []*string{
+//   		ServiceNames: &[]*string{
 //   			jsii.String("my-agent.default"),
 //   		},
 //   	}),
 //   	// Sample 25% of traces
 //   	SamplingPercentage: jsii.Number(25),
 //   	// Only evaluate traces matching these filters
-//   	Filters: []FilterConfig{
+//   	Filters: &[]FilterConfig{
 //   		&FilterConfig{
 //   			Key: jsii.String("user.region"),
 //   			Operator: agentcore.FilterOperator_EQUAL(),

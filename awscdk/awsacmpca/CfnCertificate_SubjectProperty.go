@@ -13,7 +13,7 @@ package awsacmpca
 //   subjectProperty := &SubjectProperty{
 //   	CommonName: jsii.String("commonName"),
 //   	Country: jsii.String("country"),
-//   	CustomAttributes: []interface{}{
+//   	CustomAttributes: &[]interface{}{
 //   		&CustomAttributeProperty{
 //   			ObjectIdentifier: jsii.String("objectIdentifier"),
 //   			Value: jsii.String("value"),

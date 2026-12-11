@@ -19,17 +19,17 @@ package awsautoscaling
 //   	PredictiveScalingConfiguration: &PredictiveScalingConfigurationProperty{
 //   		MaxCapacityBreachBehavior: jsii.String("maxCapacityBreachBehavior"),
 //   		MaxCapacityBuffer: jsii.Number(123),
-//   		MetricSpecifications: []interface{}{
+//   		MetricSpecifications: &[]interface{}{
 //   			&PredictiveScalingMetricSpecificationProperty{
 //   				CustomizedCapacityMetricSpecification: &PredictiveScalingCustomizedCapacityMetricProperty{
-//   					MetricDataQueries: []interface{}{
+//   					MetricDataQueries: &[]interface{}{
 //   						&MetricDataQueryProperty{
 //   							Expression: jsii.String("expression"),
 //   							Id: jsii.String("id"),
 //   							Label: jsii.String("label"),
 //   							MetricStat: &MetricStatProperty{
 //   								Metric: &MetricProperty{
-//   									Dimensions: []interface{}{
+//   									Dimensions: &[]interface{}{
 //   										&MetricDimensionProperty{
 //   											Name: jsii.String("name"),
 //   											Value: jsii.String("value"),
@@ -46,14 +46,14 @@ package awsautoscaling
 //   					},
 //   				},
 //   				CustomizedLoadMetricSpecification: &PredictiveScalingCustomizedLoadMetricProperty{
-//   					MetricDataQueries: []interface{}{
+//   					MetricDataQueries: &[]interface{}{
 //   						&MetricDataQueryProperty{
 //   							Expression: jsii.String("expression"),
 //   							Id: jsii.String("id"),
 //   							Label: jsii.String("label"),
 //   							MetricStat: &MetricStatProperty{
 //   								Metric: &MetricProperty{
-//   									Dimensions: []interface{}{
+//   									Dimensions: &[]interface{}{
 //   										&MetricDimensionProperty{
 //   											Name: jsii.String("name"),
 //   											Value: jsii.String("value"),
@@ -70,14 +70,14 @@ package awsautoscaling
 //   					},
 //   				},
 //   				CustomizedScalingMetricSpecification: &PredictiveScalingCustomizedScalingMetricProperty{
-//   					MetricDataQueries: []interface{}{
+//   					MetricDataQueries: &[]interface{}{
 //   						&MetricDataQueryProperty{
 //   							Expression: jsii.String("expression"),
 //   							Id: jsii.String("id"),
 //   							Label: jsii.String("label"),
 //   							MetricStat: &MetricStatProperty{
 //   								Metric: &MetricProperty{
-//   									Dimensions: []interface{}{
+//   									Dimensions: &[]interface{}{
 //   										&MetricDimensionProperty{
 //   											Name: jsii.String("name"),
 //   											Value: jsii.String("value"),
@@ -112,7 +112,7 @@ package awsautoscaling
 //   		SchedulingBufferTime: jsii.Number(123),
 //   	},
 //   	ScalingAdjustment: jsii.Number(123),
-//   	StepAdjustments: []interface{}{
+//   	StepAdjustments: &[]interface{}{
 //   		&StepAdjustmentProperty{
 //   			MetricIntervalLowerBound: jsii.Number(123),
 //   			MetricIntervalUpperBound: jsii.Number(123),
@@ -121,21 +121,21 @@ package awsautoscaling
 //   	},
 //   	TargetTrackingConfiguration: &TargetTrackingConfigurationProperty{
 //   		CustomizedMetricSpecification: &CustomizedMetricSpecificationProperty{
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&MetricDimensionProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
 //   			MetricName: jsii.String("metricName"),
-//   			Metrics: []interface{}{
+//   			Metrics: &[]interface{}{
 //   				&TargetTrackingMetricDataQueryProperty{
 //   					Expression: jsii.String("expression"),
 //   					Id: jsii.String("id"),
 //   					Label: jsii.String("label"),
 //   					MetricStat: &TargetTrackingMetricStatProperty{
 //   						Metric: &MetricProperty{
-//   							Dimensions: []interface{}{
+//   							Dimensions: &[]interface{}{
 //   								&MetricDimensionProperty{
 //   									Name: jsii.String("name"),
 //   									Value: jsii.String("value"),

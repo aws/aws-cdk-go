@@ -9,28 +9,28 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   datasetMetadataProperty := &DatasetMetadataProperty{
-//   	CalculatedFields: []interface{}{
+//   	CalculatedFields: &[]interface{}{
 //   		&TopicCalculatedFieldProperty{
 //   			Aggregation: jsii.String("aggregation"),
-//   			AllowedAggregations: []*string{
+//   			AllowedAggregations: &[]*string{
 //   				jsii.String("allowedAggregations"),
 //   			},
 //   			CalculatedFieldDescription: jsii.String("calculatedFieldDescription"),
 //   			CalculatedFieldName: jsii.String("calculatedFieldName"),
-//   			CalculatedFieldSynonyms: []*string{
+//   			CalculatedFieldSynonyms: &[]*string{
 //   				jsii.String("calculatedFieldSynonyms"),
 //   			},
-//   			CellValueSynonyms: []interface{}{
+//   			CellValueSynonyms: &[]interface{}{
 //   				&CellValueSynonymProperty{
 //   					CellValue: jsii.String("cellValue"),
-//   					Synonyms: []*string{
+//   					Synonyms: &[]*string{
 //   						jsii.String("synonyms"),
 //   					},
 //   				},
 //   			},
 //   			ColumnDataRole: jsii.String("columnDataRole"),
 //   			ComparativeOrder: &ComparativeOrderProperty{
-//   				SpecifedOrder: []*string{
+//   				SpecifedOrder: &[]*string{
 //   					jsii.String("specifedOrder"),
 //   				},
 //   				TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),
@@ -61,17 +61,17 @@ package awsquicksight
 //   			IsIncludedInTopic: jsii.Boolean(false),
 //   			NeverAggregateInFilter: jsii.Boolean(false),
 //   			NonAdditive: jsii.Boolean(false),
-//   			NotAllowedAggregations: []*string{
+//   			NotAllowedAggregations: &[]*string{
 //   				jsii.String("notAllowedAggregations"),
 //   			},
 //   			SemanticType: &SemanticTypeProperty{
 //   				FalseyCellValue: jsii.String("falseyCellValue"),
-//   				FalseyCellValueSynonyms: []*string{
+//   				FalseyCellValueSynonyms: &[]*string{
 //   					jsii.String("falseyCellValueSynonyms"),
 //   				},
 //   				SubTypeName: jsii.String("subTypeName"),
 //   				TruthyCellValue: jsii.String("truthyCellValue"),
-//   				TruthyCellValueSynonyms: []*string{
+//   				TruthyCellValueSynonyms: &[]*string{
 //   					jsii.String("truthyCellValueSynonyms"),
 //   				},
 //   				TypeName: jsii.String("typeName"),
@@ -82,16 +82,16 @@ package awsquicksight
 //   			TimeGranularity: jsii.String("timeGranularity"),
 //   		},
 //   	},
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&TopicColumnProperty{
 //   			Aggregation: jsii.String("aggregation"),
-//   			AllowedAggregations: []*string{
+//   			AllowedAggregations: &[]*string{
 //   				jsii.String("allowedAggregations"),
 //   			},
-//   			CellValueSynonyms: []interface{}{
+//   			CellValueSynonyms: &[]interface{}{
 //   				&CellValueSynonymProperty{
 //   					CellValue: jsii.String("cellValue"),
-//   					Synonyms: []*string{
+//   					Synonyms: &[]*string{
 //   						jsii.String("synonyms"),
 //   					},
 //   				},
@@ -100,11 +100,11 @@ package awsquicksight
 //   			ColumnDescription: jsii.String("columnDescription"),
 //   			ColumnFriendlyName: jsii.String("columnFriendlyName"),
 //   			ColumnName: jsii.String("columnName"),
-//   			ColumnSynonyms: []*string{
+//   			ColumnSynonyms: &[]*string{
 //   				jsii.String("columnSynonyms"),
 //   			},
 //   			ComparativeOrder: &ComparativeOrderProperty{
-//   				SpecifedOrder: []*string{
+//   				SpecifedOrder: &[]*string{
 //   					jsii.String("specifedOrder"),
 //   				},
 //   				TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),
@@ -134,17 +134,17 @@ package awsquicksight
 //   			IsIncludedInTopic: jsii.Boolean(false),
 //   			NeverAggregateInFilter: jsii.Boolean(false),
 //   			NonAdditive: jsii.Boolean(false),
-//   			NotAllowedAggregations: []*string{
+//   			NotAllowedAggregations: &[]*string{
 //   				jsii.String("notAllowedAggregations"),
 //   			},
 //   			SemanticType: &SemanticTypeProperty{
 //   				FalseyCellValue: jsii.String("falseyCellValue"),
-//   				FalseyCellValueSynonyms: []*string{
+//   				FalseyCellValueSynonyms: &[]*string{
 //   					jsii.String("falseyCellValueSynonyms"),
 //   				},
 //   				SubTypeName: jsii.String("subTypeName"),
 //   				TruthyCellValue: jsii.String("truthyCellValue"),
-//   				TruthyCellValueSynonyms: []*string{
+//   				TruthyCellValueSynonyms: &[]*string{
 //   					jsii.String("truthyCellValueSynonyms"),
 //   				},
 //   				TypeName: jsii.String("typeName"),
@@ -162,14 +162,14 @@ package awsquicksight
 //   	DatasetArn: jsii.String("datasetArn"),
 //   	DatasetDescription: jsii.String("datasetDescription"),
 //   	DatasetName: jsii.String("datasetName"),
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&TopicFilterProperty{
 //   			CategoryFilter: &TopicCategoryFilterProperty{
 //   				CategoryFilterFunction: jsii.String("categoryFilterFunction"),
 //   				CategoryFilterType: jsii.String("categoryFilterType"),
 //   				Constant: &TopicCategoryFilterConstantProperty{
 //   					CollectiveConstant: &CollectiveConstantProperty{
-//   						ValueList: []*string{
+//   						ValueList: &[]*string{
 //   							jsii.String("valueList"),
 //   						},
 //   					},
@@ -191,7 +191,7 @@ package awsquicksight
 //   			FilterClass: jsii.String("filterClass"),
 //   			FilterDescription: jsii.String("filterDescription"),
 //   			FilterName: jsii.String("filterName"),
-//   			FilterSynonyms: []*string{
+//   			FilterSynonyms: &[]*string{
 //   				jsii.String("filterSynonyms"),
 //   			},
 //   			FilterType: jsii.String("filterType"),
@@ -224,9 +224,9 @@ package awsquicksight
 //   			},
 //   		},
 //   	},
-//   	NamedEntities: []interface{}{
+//   	NamedEntities: &[]interface{}{
 //   		&TopicNamedEntityProperty{
-//   			Definition: []interface{}{
+//   			Definition: &[]interface{}{
 //   				&NamedEntityDefinitionProperty{
 //   					FieldName: jsii.String("fieldName"),
 //   					Metric: &NamedEntityDefinitionMetricProperty{
@@ -242,7 +242,7 @@ package awsquicksight
 //   			},
 //   			EntityDescription: jsii.String("entityDescription"),
 //   			EntityName: jsii.String("entityName"),
-//   			EntitySynonyms: []*string{
+//   			EntitySynonyms: &[]*string{
 //   				jsii.String("entitySynonyms"),
 //   			},
 //   			SemanticEntityType: &SemanticEntityTypeProperty{

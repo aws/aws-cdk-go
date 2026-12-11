@@ -22,7 +22,7 @@ import (
 //   	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer"), &ProvisionedClusterInstanceProps{
 //   		PubliclyAccessible: jsii.Boolean(false),
 //   	}),
-//   	Readers: []IClusterInstance{
+//   	Readers: &[]IClusterInstance{
 //   		rds.ClusterInstance_*Provisioned(jsii.String("reader")),
 //   	},
 //   	StorageType: rds.DBClusterStorageType_AURORA_IOPT1,

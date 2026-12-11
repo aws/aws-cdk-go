@@ -31,7 +31,7 @@ import (
 //   	IpamPoolId: jsii.String("ipamPoolId"),
 //   	NetworkBorderGroup: jsii.String("networkBorderGroup"),
 //   	PublicIpv4Pool: jsii.String("publicIpv4Pool"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

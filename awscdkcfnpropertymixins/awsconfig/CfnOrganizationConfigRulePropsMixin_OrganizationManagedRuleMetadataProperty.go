@@ -15,7 +15,7 @@ package awsconfig
 //   	InputParameters: jsii.String("inputParameters"),
 //   	MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
 //   	ResourceIdScope: jsii.String("resourceIdScope"),
-//   	ResourceTypesScope: []*string{
+//   	ResourceTypesScope: &[]*string{
 //   		jsii.String("resourceTypesScope"),
 //   	},
 //   	RuleIdentifier: jsii.String("ruleIdentifier"),

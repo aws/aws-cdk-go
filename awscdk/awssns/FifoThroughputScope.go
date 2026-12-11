@@ -6,7 +6,7 @@ package awssns
 // Example:
 //   topic := sns.NewTopic(this, jsii.String("MyTopic"), &TopicProps{
 //   	Fifo: jsii.Boolean(true),
-//   	FifoThroughputScope: sns.FifoThroughputScope_TOPIC,
+//   	FifoThroughputScope: sns.FifoThroughputScope_MESSAGE_GROUP,
 //   })
 //
 type FifoThroughputScope string

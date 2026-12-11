@@ -10,7 +10,7 @@ package awssecurityhub
 //
 //   cfnFindingAggregatorMixinProps := &CfnFindingAggregatorMixinProps{
 //   	RegionLinkingMode: jsii.String("regionLinkingMode"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   }

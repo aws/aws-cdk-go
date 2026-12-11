@@ -13,7 +13,7 @@ package awsiot
 //   		"clientPropertiesKey": jsii.String("clientProperties"),
 //   	},
 //   	DestinationArn: jsii.String("destinationArn"),
-//   	Headers: []interface{}{
+//   	Headers: &[]interface{}{
 //   		&KafkaActionHeaderProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

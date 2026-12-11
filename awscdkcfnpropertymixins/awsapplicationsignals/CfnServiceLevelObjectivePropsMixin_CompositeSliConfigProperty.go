@@ -7,7 +7,7 @@ package awsapplicationsignals
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   compositeSliConfigProperty := &CompositeSliConfigProperty{
-//   	CompositeSliComponents: []interface{}{
+//   	CompositeSliComponents: &[]interface{}{
 //   		&CompositeSliComponentProperty{
 //   			OperationName: jsii.String("operationName"),
 //   		},

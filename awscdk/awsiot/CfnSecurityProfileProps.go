@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSecurityProfileProps := &CfnSecurityProfileProps{
-//   	AdditionalMetricsToRetainV2: []interface{}{
+//   	AdditionalMetricsToRetainV2: &[]interface{}{
 //   		&MetricToRetainProperty{
 //   			Metric: jsii.String("metric"),
 //
@@ -28,11 +28,11 @@ import (
 //   	},
 //   	AlertTargets: map[string]interface{}{
 //   		"alertTargetsKey": &AlertTargetProperty{
-//   			"alertTargetArn": jsii.String("alertTargetArn"),
-//   			"roleArn": jsii.String("roleArn"),
+//   			AlertTargetArn: jsii.String("alertTargetArn"),
+//   			RoleArn: jsii.String("roleArn"),
 //   		},
 //   	},
-//   	Behaviors: []interface{}{
+//   	Behaviors: &[]interface{}{
 //   		&BehaviorProperty{
 //   			Name: jsii.String("name"),
 //
@@ -49,18 +49,18 @@ import (
 //   					Statistic: jsii.String("statistic"),
 //   				},
 //   				Value: &MetricValueProperty{
-//   					Cidrs: []*string{
+//   					Cidrs: &[]*string{
 //   						jsii.String("cidrs"),
 //   					},
 //   					Count: jsii.String("count"),
 //   					Number: jsii.Number(123),
-//   					Numbers: []interface{}{
+//   					Numbers: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					Ports: []interface{}{
+//   					Ports: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					Strings: []*string{
+//   					Strings: &[]*string{
 //   						jsii.String("strings"),
 //   					},
 //   				},
@@ -82,13 +82,13 @@ import (
 //   	},
 //   	SecurityProfileDescription: jsii.String("securityProfileDescription"),
 //   	SecurityProfileName: jsii.String("securityProfileName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetArns: []*string{
+//   	TargetArns: &[]*string{
 //   		jsii.String("targetArns"),
 //   	},
 //   }

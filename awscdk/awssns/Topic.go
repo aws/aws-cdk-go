@@ -24,7 +24,7 @@ import (
 //
 //   topicRule := iot.NewTopicRule(this, jsii.String("TopicRule"), &TopicRuleProps{
 //   	Sql: iot.IotSql_FromStringAsVer20160323(jsii.String("SELECT topic(2) as device_id, year, month, day FROM 'device/+/data'")),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		actions.NewSnsTopicAction(topic, &SnsTopicActionProps{
 //   			MessageFormat: actions.SnsActionMessageFormat_JSON,
 //   		}),

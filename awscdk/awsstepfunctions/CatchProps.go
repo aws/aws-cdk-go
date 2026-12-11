@@ -15,7 +15,7 @@ package awsstepfunctions
 //   	Assign: map[string]interface{}{
 //   		"assignKey": assign,
 //   	},
-//   	Errors: []*string{
+//   	Errors: &[]*string{
 //   		jsii.String("errors"),
 //   	},
 //   	Outputs: outputs,

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PublicRepository.
-// Experimental.
 type IPublicRepositoryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PublicRepository resource.
-	// Experimental.
 	PublicRepositoryRef() *PublicRepositoryReference
 }
 

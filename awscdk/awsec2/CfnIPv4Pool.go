@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnIPv4Pool := awscdk.Aws_ec2.NewCfnIPv4Pool(this, jsii.String("MyCfnIPv4Pool"), &CfnIPv4PoolProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,7 +12,7 @@ package awscomprehend
 //   	Mode: jsii.String("mode"),
 //
 //   	// the properties below are optional
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   }

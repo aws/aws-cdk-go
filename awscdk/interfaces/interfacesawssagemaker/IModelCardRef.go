@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ModelCard.
-// Experimental.
 type IModelCardRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ModelCard resource.
-	// Experimental.
 	ModelCardRef() *ModelCardReference
 }
 

@@ -7,7 +7,7 @@ package previewawselasticloadbalancingv2mixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnLoadBalancerNlbAccessLogsDestProps := &CfnLoadBalancerNlbAccessLogsDestProps{
-//   	RecordFields: []CfnLoadBalancerNlbAccessLogsRecordFields{
+//   	RecordFields: &[]CfnLoadBalancerNlbAccessLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnLoadBalancerNlbAccessLogsRecordFields_TLS_VERIFY_STATUS,
 //   	},
 //   }

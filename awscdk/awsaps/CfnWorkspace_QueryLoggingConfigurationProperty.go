@@ -9,7 +9,7 @@ package awsaps
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   queryLoggingConfigurationProperty := &QueryLoggingConfigurationProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&LoggingDestinationProperty{
 //   			CloudWatchLogs: &CloudWatchLogDestinationProperty{
 //   				LogGroupArn: jsii.String("logGroupArn"),

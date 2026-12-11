@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnTransitGatewayAttachmentNatConfigurationProps := &CfnTransitGatewayAttachmentNatConfigurationProps{
-//   	NatGatewayRules: []interface{}{
+//   	NatGatewayRules: &[]interface{}{
 //   		&NatRuleProperty{
 //   			MatchSourceCidr: jsii.String("matchSourceCidr"),
 //   			NatCidr: jsii.String("natCidr"),

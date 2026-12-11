@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SubscriptionTarget.
-// Experimental.
 type ISubscriptionTargetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SubscriptionTarget resource.
-	// Experimental.
 	SubscriptionTargetRef() *SubscriptionTargetReference
 }
 

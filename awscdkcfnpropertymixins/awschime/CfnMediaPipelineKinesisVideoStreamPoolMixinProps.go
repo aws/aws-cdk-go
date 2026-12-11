@@ -14,7 +14,7 @@ package awschime
 //   		DataRetentionInHours: jsii.Number(123),
 //   		Region: jsii.String("region"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

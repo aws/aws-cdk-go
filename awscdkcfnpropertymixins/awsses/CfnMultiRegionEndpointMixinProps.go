@@ -13,14 +13,14 @@ import (
 //
 //   cfnMultiRegionEndpointMixinProps := &CfnMultiRegionEndpointMixinProps{
 //   	Details: &DetailsProperty{
-//   		RouteDetails: []interface{}{
+//   		RouteDetails: &[]interface{}{
 //   			&RouteDetailsItemsProperty{
 //   				Region: jsii.String("region"),
 //   			},
 //   		},
 //   	},
 //   	EndpointName: jsii.String("endpointName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

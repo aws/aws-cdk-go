@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a KeySigningKey.
-// Experimental.
 type IKeySigningKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a KeySigningKey resource.
-	// Experimental.
 	KeySigningKeyRef() *KeySigningKeyReference
 }
 

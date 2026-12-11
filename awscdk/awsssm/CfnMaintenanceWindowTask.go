@@ -43,10 +43,10 @@ import (
 //   	MaxErrors: jsii.String("maxErrors"),
 //   	Name: jsii.String("name"),
 //   	ServiceRoleArn: jsii.String("serviceRoleArn"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -74,7 +74,7 @@ import (
 //   				NotificationArn: jsii.String("notificationArn"),
 //
 //   				// the properties below are optional
-//   				NotificationEvents: []*string{
+//   				NotificationEvents: &[]*string{
 //   					jsii.String("notificationEvents"),
 //   				},
 //   				NotificationType: jsii.String("notificationType"),

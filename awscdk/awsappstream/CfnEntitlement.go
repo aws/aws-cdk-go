@@ -22,7 +22,7 @@ import (
 //
 //   cfnEntitlement := awscdk.Aws_appstream.NewCfnEntitlement(this, jsii.String("MyCfnEntitlement"), &CfnEntitlementProps{
 //   	AppVisibility: jsii.String("appVisibility"),
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&AttributeProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

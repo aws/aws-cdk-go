@@ -23,17 +23,17 @@ import (
 //   var timedMetadataPassthrough TimedMetadataPassthrough
 //
 //   cmafIngestOutputGroupProps := &CmafIngestOutputGroupProps{
-//   	Destinations: []OutputDestination{
+//   	Destinations: &[]OutputDestination{
 //   		outputDestination,
 //   	},
 //   	Name: jsii.String("name"),
-//   	Outputs: []CmafIngestOutputDefinition{
+//   	Outputs: &[]CmafIngestOutputDefinition{
 //   		&CmafIngestOutputDefinition{
 //   			Encode: encodeConfiguration,
 //   			OutputName: jsii.String("outputName"),
 //
 //   			// the properties below are optional
-//   			Captions: []EncodeConfiguration{
+//   			Captions: &[]EncodeConfiguration{
 //   				encodeConfiguration,
 //   			},
 //   			NameModifier: jsii.String("nameModifier"),
@@ -41,10 +41,10 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AdditionalDestinations: []OutputDestination{
+//   	AdditionalDestinations: &[]OutputDestination{
 //   		outputDestination,
 //   	},
-//   	CaptionLanguageMappings: []CmafCaptionLanguageMapping{
+//   	CaptionLanguageMappings: &[]CmafCaptionLanguageMapping{
 //   		&CmafCaptionLanguageMapping{
 //   			CaptionChannel: jsii.Number(123),
 //   			LanguageCode: jsii.String("languageCode"),

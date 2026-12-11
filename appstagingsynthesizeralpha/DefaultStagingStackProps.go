@@ -38,11 +38,11 @@ import (
 //   	FileAssetPublishingRole: bootstrapRole,
 //   	ImageAssetPublishingRole: bootstrapRole,
 //   	ImageAssetVersionCount: jsii.Number(123),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	PermissionsBoundary: permissionsBoundary,
-//   	PropertyInjectors: []IPropertyInjector{
+//   	PropertyInjectors: &[]IPropertyInjector{
 //   		propertyInjector,
 //   	},
 //   	StackName: jsii.String("stackName"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FieldLevelEncryptionConfig.
-// Experimental.
 type IFieldLevelEncryptionConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FieldLevelEncryptionConfig resource.
-	// Experimental.
 	FieldLevelEncryptionConfigRef() *FieldLevelEncryptionConfigReference
 }
 

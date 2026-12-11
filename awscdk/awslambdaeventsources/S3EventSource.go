@@ -19,11 +19,11 @@ import (
 //
 //   bucket := s3.NewBucket(this, jsii.String("Bucket"))
 //   fn.AddEventSource(eventsources.NewS3EventSource(bucket, &S3EventSourceProps{
-//   	Events: []EventType{
+//   	Events: &[]EventType{
 //   		s3.EventType_OBJECT_CREATED,
 //   		s3.EventType_OBJECT_REMOVED,
 //   	},
-//   	Filters: []NotificationKeyFilter{
+//   	Filters: &[]NotificationKeyFilter{
 //   		&NotificationKeyFilter{
 //   			Prefix: jsii.String("subdir/"),
 //   		},

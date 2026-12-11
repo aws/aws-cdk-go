@@ -18,7 +18,7 @@ package awsimagebuilder
 //   	Data: jsii.String("data"),
 //   	Description: jsii.String("description"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	SupportedOsVersions: []*string{
+//   	SupportedOsVersions: &[]*string{
 //   		jsii.String("supportedOsVersions"),
 //   	},
 //   	Tags: map[string]*string{

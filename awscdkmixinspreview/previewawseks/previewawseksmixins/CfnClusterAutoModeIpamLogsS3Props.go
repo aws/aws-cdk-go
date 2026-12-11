@@ -15,7 +15,7 @@ import (
 //   cfnClusterAutoModeIpamLogsS3Props := &CfnClusterAutoModeIpamLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeIpamLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnClusterAutoModeIpamLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAutoModeIpamLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeIpamLogsRecordFields_LEVEL,
 //   	},
 //   }

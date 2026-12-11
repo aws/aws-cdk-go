@@ -9,27 +9,27 @@ package awssecurityagent
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   aWSResourcesProperty := &AWSResourcesProperty{
-//   	IamRoles: []*string{
+//   	IamRoles: &[]*string{
 //   		jsii.String("iamRoles"),
 //   	},
-//   	LambdaFunctionArns: []*string{
+//   	LambdaFunctionArns: &[]*string{
 //   		jsii.String("lambdaFunctionArns"),
 //   	},
-//   	LogGroups: []*string{
+//   	LogGroups: &[]*string{
 //   		jsii.String("logGroups"),
 //   	},
-//   	S3Buckets: []*string{
+//   	S3Buckets: &[]*string{
 //   		jsii.String("s3Buckets"),
 //   	},
-//   	SecretArns: []*string{
+//   	SecretArns: &[]*string{
 //   		jsii.String("secretArns"),
 //   	},
-//   	Vpcs: []interface{}{
+//   	Vpcs: &[]interface{}{
 //   		&VpcConfigProperty{
-//   			SecurityGroupArns: []*string{
+//   			SecurityGroupArns: &[]*string{
 //   				jsii.String("securityGroupArns"),
 //   			},
-//   			SubnetArns: []*string{
+//   			SubnetArns: &[]*string{
 //   				jsii.String("subnetArns"),
 //   			},
 //   			VpcArn: jsii.String("vpcArn"),

@@ -11,7 +11,7 @@ package awsbedrock
 //   policyDefinitionTypeProperty := &PolicyDefinitionTypeProperty{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&PolicyDefinitionTypeValueProperty{
 //   			Description: jsii.String("description"),
 //   			Value: jsii.String("value"),

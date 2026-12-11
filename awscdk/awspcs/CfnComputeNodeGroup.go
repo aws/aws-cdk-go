@@ -23,7 +23,7 @@ import (
 //   cfnComputeNodeGroup := awscdk.Aws_pcs.NewCfnComputeNodeGroup(this, jsii.String("MyCfnComputeNodeGroup"), &CfnComputeNodeGroupProps{
 //   	ClusterId: jsii.String("clusterId"),
 //   	IamInstanceProfileArn: jsii.String("iamInstanceProfileArn"),
-//   	InstanceConfigs: []interface{}{
+//   	InstanceConfigs: &[]interface{}{
 //   		&InstanceConfigProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //   		},
@@ -32,7 +32,7 @@ import (
 //   		MaxInstanceCount: jsii.Number(123),
 //   		MinInstanceCount: jsii.Number(123),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //
@@ -46,7 +46,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	NodeLifecycleActions: &NodeLifecycleActionsProperty{
 //   		Stages: &NodeLifecycleStagesProperty{
-//   			NodeBootstrapped: []interface{}{
+//   			NodeBootstrapped: &[]interface{}{
 //   				&NodeLifecycleScriptProperty{
 //   					Name: jsii.String("name"),
 //   					ScriptSource: &ScriptSourceProperty{
@@ -58,14 +58,14 @@ import (
 //   					},
 //
 //   					// the properties below are optional
-//   					Arguments: []*string{
+//   					Arguments: &[]*string{
 //   						jsii.String("arguments"),
 //   					},
 //   					ExecutionPolicy: jsii.String("executionPolicy"),
 //   					OnError: jsii.String("onError"),
 //   				},
 //   			},
-//   			NodeReady: []interface{}{
+//   			NodeReady: &[]interface{}{
 //   				&NodeLifecycleScriptProperty{
 //   					Name: jsii.String("name"),
 //   					ScriptSource: &ScriptSourceProperty{
@@ -77,7 +77,7 @@ import (
 //   					},
 //
 //   					// the properties below are optional
-//   					Arguments: []*string{
+//   					Arguments: &[]*string{
 //   						jsii.String("arguments"),
 //   					},
 //   					ExecutionPolicy: jsii.String("executionPolicy"),
@@ -90,17 +90,17 @@ import (
 //   		ScriptCachingPolicy: jsii.String("scriptCachingPolicy"),
 //   	},
 //   	PurchaseOption: jsii.String("purchaseOption"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SlurmConfiguration: &SlurmConfigurationProperty{
-//   		GresCustomSettings: []interface{}{
+//   		GresCustomSettings: &[]interface{}{
 //   			map[string]*string{
 //   				"gresCustomSettingsKey": jsii.String("gresCustomSettings"),
 //   			},
 //   		},
 //   		ScaleDownIdleTimeInSeconds: jsii.Number(123),
-//   		SlurmCustomSettings: []interface{}{
+//   		SlurmCustomSettings: &[]interface{}{
 //   			&SlurmCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),

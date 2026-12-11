@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   colorScaleProperty := &ColorScaleProperty{
 //   	ColorFillType: jsii.String("colorFillType"),
-//   	Colors: []interface{}{
+//   	Colors: &[]interface{}{
 //   		&DataColorProperty{
 //   			Color: jsii.String("color"),
 //   			DataValue: jsii.Number(123),

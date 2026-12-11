@@ -26,17 +26,17 @@ import (
 //   	Name: jsii.String("name"),
 //   	ProviderEndpoint: jsii.String("providerEndpoint"),
 //   	ProviderType: jsii.String("providerType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfiguration: &VpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		TlsCertificate: jsii.String("tlsCertificate"),

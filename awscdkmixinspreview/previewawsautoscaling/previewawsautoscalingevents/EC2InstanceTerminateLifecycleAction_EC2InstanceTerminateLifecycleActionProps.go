@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eC2InstanceTerminateLifecycleActionProps := &EC2InstanceTerminateLifecycleActionProps{
-//   	AutoScalingGroupName: []*string{
+//   	AutoScalingGroupName: &[]*string{
 //   		jsii.String("autoScalingGroupName"),
 //   	},
-//   	Destination: []*string{
+//   	Destination: &[]*string{
 //   		jsii.String("destination"),
 //   	},
-//   	Ec2InstanceId: []*string{
+//   	Ec2InstanceId: &[]*string{
 //   		jsii.String("ec2InstanceId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	LifecycleActionToken: []*string{
+//   	LifecycleActionToken: &[]*string{
 //   		jsii.String("lifecycleActionToken"),
 //   	},
-//   	LifecycleHookName: []*string{
+//   	LifecycleHookName: &[]*string{
 //   		jsii.String("lifecycleHookName"),
 //   	},
-//   	LifecycleTransition: []*string{
+//   	LifecycleTransition: &[]*string{
 //   		jsii.String("lifecycleTransition"),
 //   	},
-//   	NotificationMetadata: []*string{
+//   	NotificationMetadata: &[]*string{
 //   		jsii.String("notificationMetadata"),
 //   	},
-//   	Origin: []*string{
+//   	Origin: &[]*string{
 //   		jsii.String("origin"),
 //   	},
 //   }

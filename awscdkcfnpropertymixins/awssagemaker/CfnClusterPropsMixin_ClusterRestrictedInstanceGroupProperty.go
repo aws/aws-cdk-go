@@ -19,7 +19,7 @@ package awssagemaker
 //   	ExecutionRole: jsii.String("executionRole"),
 //   	InstanceCount: jsii.Number(123),
 //   	InstanceGroupName: jsii.String("instanceGroupName"),
-//   	InstanceStorageConfigs: []interface{}{
+//   	InstanceStorageConfigs: &[]interface{}{
 //   		&ClusterInstanceStorageConfigProperty{
 //   			EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
 //   				RootVolume: jsii.Boolean(false),
@@ -38,14 +38,14 @@ package awssagemaker
 //   		},
 //   	},
 //   	InstanceType: jsii.String("instanceType"),
-//   	OnStartDeepHealthChecks: []*string{
+//   	OnStartDeepHealthChecks: &[]*string{
 //   		jsii.String("onStartDeepHealthChecks"),
 //   	},
 //   	OverrideVpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

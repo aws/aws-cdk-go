@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayPeeringAttachment.
-// Experimental.
 type ITransitGatewayPeeringAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayPeeringAttachment resource.
-	// Experimental.
 	TransitGatewayPeeringAttachmentRef() *TransitGatewayPeeringAttachmentReference
 }
 

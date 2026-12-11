@@ -12,7 +12,7 @@ package awsscn
 //   	DedupeRecords: jsii.Boolean(false),
 //   	DedupeStrategy: &DedupeStrategyProperty{
 //   		FieldPriority: &FieldPriorityDedupeStrategyConfigurationProperty{
-//   			Fields: []interface{}{
+//   			Fields: &[]interface{}{
 //   				&FieldPriorityDedupeFieldProperty{
 //   					Name: jsii.String("name"),
 //   					SortOrder: jsii.String("sortOrder"),

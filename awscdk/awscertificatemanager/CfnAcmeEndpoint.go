@@ -22,21 +22,21 @@ import (
 //   	AuthorizationBehavior: jsii.String("authorizationBehavior"),
 //   	CertificateAuthority: &CertificateAuthorityProperty{
 //   		PublicCertificateAuthority: &PublicCertificateAuthorityProperty{
-//   			AllowedKeyAlgorithms: []*string{
+//   			AllowedKeyAlgorithms: &[]*string{
 //   				jsii.String("allowedKeyAlgorithms"),
 //   			},
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	CertificateTags: []interface{}{
+//   	CertificateTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Contact: jsii.String("contact"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

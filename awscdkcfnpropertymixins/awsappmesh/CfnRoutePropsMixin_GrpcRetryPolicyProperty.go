@@ -11,10 +11,10 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   grpcRetryPolicyProperty := &GrpcRetryPolicyProperty{
-//   	GrpcRetryEvents: []*string{
+//   	GrpcRetryEvents: &[]*string{
 //   		jsii.String("grpcRetryEvents"),
 //   	},
-//   	HttpRetryEvents: []*string{
+//   	HttpRetryEvents: &[]*string{
 //   		jsii.String("httpRetryEvents"),
 //   	},
 //   	MaxRetries: jsii.Number(123),
@@ -22,7 +22,7 @@ package awsappmesh
 //   		Unit: jsii.String("unit"),
 //   		Value: jsii.Number(123),
 //   	},
-//   	TcpRetryEvents: []*string{
+//   	TcpRetryEvents: &[]*string{
 //   		jsii.String("tcpRetryEvents"),
 //   	},
 //   }

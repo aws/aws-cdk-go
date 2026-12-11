@@ -13,53 +13,53 @@ import (
 //
 //   sageMakerModelBuildingPipelineExecutionStepStatusChangeProps := &SageMakerModelBuildingPipelineExecutionStepStatusChangeProps{
 //   	CacheHitResult: &CacheHitResult{
-//   		SourcePipelineExecutionArn: []*string{
+//   		SourcePipelineExecutionArn: &[]*string{
 //   			jsii.String("sourcePipelineExecutionArn"),
 //   		},
 //   	},
-//   	CurrentStepStatus: []*string{
+//   	CurrentStepStatus: &[]*string{
 //   		jsii.String("currentStepStatus"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FailureReason: []*string{
+//   	FailureReason: &[]*string{
 //   		jsii.String("failureReason"),
 //   	},
 //   	Metadata: &Metadata{
 //   		ProcessingJob: &ProcessingJob{
-//   			Arn: []*string{
+//   			Arn: &[]*string{
 //   				jsii.String("arn"),
 //   			},
 //   		},
 //   	},
-//   	PipelineArn: []*string{
+//   	PipelineArn: &[]*string{
 //   		jsii.String("pipelineArn"),
 //   	},
-//   	PipelineExecutionArn: []*string{
+//   	PipelineExecutionArn: &[]*string{
 //   		jsii.String("pipelineExecutionArn"),
 //   	},
-//   	PreviousStepStatus: []*string{
+//   	PreviousStepStatus: &[]*string{
 //   		jsii.String("previousStepStatus"),
 //   	},
-//   	StepEndTime: []*string{
+//   	StepEndTime: &[]*string{
 //   		jsii.String("stepEndTime"),
 //   	},
-//   	StepName: []*string{
+//   	StepName: &[]*string{
 //   		jsii.String("stepName"),
 //   	},
-//   	StepStartTime: []*string{
+//   	StepStartTime: &[]*string{
 //   		jsii.String("stepStartTime"),
 //   	},
-//   	StepType: []*string{
+//   	StepType: &[]*string{
 //   		jsii.String("stepType"),
 //   	},
 //   }

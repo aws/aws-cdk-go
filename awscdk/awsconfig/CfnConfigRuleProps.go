@@ -20,7 +20,7 @@ package awsconfig
 //   			PolicyRuntime: jsii.String("policyRuntime"),
 //   			PolicyText: jsii.String("policyText"),
 //   		},
-//   		SourceDetails: []interface{}{
+//   		SourceDetails: &[]interface{}{
 //   			&SourceDetailProperty{
 //   				EventSource: jsii.String("eventSource"),
 //   				MessageType: jsii.String("messageType"),
@@ -38,7 +38,7 @@ package awsconfig
 //   	},
 //   	ConfigRuleName: jsii.String("configRuleName"),
 //   	Description: jsii.String("description"),
-//   	EvaluationModes: []interface{}{
+//   	EvaluationModes: &[]interface{}{
 //   		&EvaluationModeConfigurationProperty{
 //   			Mode: jsii.String("mode"),
 //   		},
@@ -47,7 +47,7 @@ package awsconfig
 //   	MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
 //   	Scope: &ScopeProperty{
 //   		ComplianceResourceId: jsii.String("complianceResourceId"),
-//   		ComplianceResourceTypes: []*string{
+//   		ComplianceResourceTypes: &[]*string{
 //   			jsii.String("complianceResourceTypes"),
 //   		},
 //   		TagKey: jsii.String("tagKey"),

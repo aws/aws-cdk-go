@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StudioComponent.
-// Experimental.
 type IStudioComponentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StudioComponent resource.
-	// Experimental.
 	StudioComponentRef() *StudioComponentReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LifecycleHook.
-// Experimental.
 type ILifecycleHookRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LifecycleHook resource.
-	// Experimental.
 	LifecycleHookRef() *LifecycleHookReference
 }
 

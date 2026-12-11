@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Plugin.
-// Experimental.
 type IPluginRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Plugin resource.
-	// Experimental.
 	PluginRef() *PluginReference
 }
 

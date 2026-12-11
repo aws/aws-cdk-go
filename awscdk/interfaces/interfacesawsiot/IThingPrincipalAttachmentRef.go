@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ThingPrincipalAttachment.
-// Experimental.
 type IThingPrincipalAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ThingPrincipalAttachment resource.
-	// Experimental.
 	ThingPrincipalAttachmentRef() *ThingPrincipalAttachmentReference
 }
 

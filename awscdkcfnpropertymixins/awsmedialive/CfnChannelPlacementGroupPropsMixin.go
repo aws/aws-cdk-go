@@ -23,10 +23,10 @@ import (
 //   cfnChannelPlacementGroupPropsMixin := awscdkcfnpropertymixins.Aws_medialive.NewCfnChannelPlacementGroupPropsMixin(&CfnChannelPlacementGroupMixinProps{
 //   	ClusterId: jsii.String("clusterId"),
 //   	Name: jsii.String("name"),
-//   	Nodes: []*string{
+//   	Nodes: &[]*string{
 //   		jsii.String("nodes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

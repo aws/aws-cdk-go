@@ -27,14 +27,14 @@ import (
 //   cfnJobTemplatePropsMixin := awscdkcfnpropertymixins.Aws_iot.NewCfnJobTemplatePropsMixin(&CfnJobTemplateMixinProps{
 //   	AbortConfig: abortConfig,
 //   	Description: jsii.String("description"),
-//   	DestinationPackageVersions: []*string{
+//   	DestinationPackageVersions: &[]*string{
 //   		jsii.String("destinationPackageVersions"),
 //   	},
 //   	Document: jsii.String("document"),
 //   	DocumentSource: jsii.String("documentSource"),
 //   	JobArn: jsii.String("jobArn"),
 //   	JobExecutionsRetryConfig: &JobExecutionsRetryConfigProperty{
-//   		RetryCriteriaList: []interface{}{
+//   		RetryCriteriaList: &[]interface{}{
 //   			&RetryCriteriaProperty{
 //   				FailureType: jsii.String("failureType"),
 //   				NumberOfRetries: jsii.Number(123),
@@ -43,14 +43,14 @@ import (
 //   	},
 //   	JobExecutionsRolloutConfig: jobExecutionsRolloutConfig,
 //   	JobTemplateId: jsii.String("jobTemplateId"),
-//   	MaintenanceWindows: []interface{}{
+//   	MaintenanceWindows: &[]interface{}{
 //   		&MaintenanceWindowProperty{
 //   			DurationInMinutes: jsii.Number(123),
 //   			StartTime: jsii.String("startTime"),
 //   		},
 //   	},
 //   	PresignedUrlConfig: presignedUrlConfig,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

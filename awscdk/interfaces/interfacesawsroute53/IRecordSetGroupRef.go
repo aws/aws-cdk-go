@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RecordSetGroup.
-// Experimental.
 type IRecordSetGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RecordSetGroup resource.
-	// Experimental.
 	RecordSetGroupRef() *RecordSetGroupReference
 }
 

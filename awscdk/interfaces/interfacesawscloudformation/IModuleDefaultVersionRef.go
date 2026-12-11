@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ModuleDefaultVersion.
-// Experimental.
 type IModuleDefaultVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ModuleDefaultVersion resource.
-	// Experimental.
 	ModuleDefaultVersionRef() *ModuleDefaultVersionReference
 }
 

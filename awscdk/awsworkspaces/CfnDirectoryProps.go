@@ -23,7 +23,7 @@ import (
 //   	EnableSelfService: jsii.Boolean(false),
 //   	EndpointEncryptionMode: jsii.String("endpointEncryptionMode"),
 //   	IdcInstanceArn: jsii.String("idcInstanceArn"),
-//   	IpGroupIds: []*string{
+//   	IpGroupIds: &[]*string{
 //   		jsii.String("ipGroupIds"),
 //   	},
 //   	MicrosoftEntraConfig: &MicrosoftEntraConfigProperty{
@@ -49,14 +49,14 @@ import (
 //   			// the properties below are optional
 //   			PreferredProtocol: jsii.String("preferredProtocol"),
 //   		},
-//   		StorageConnectors: []interface{}{
+//   		StorageConnectors: &[]interface{}{
 //   			&StorageConnectorProperty{
 //   				ConnectorType: jsii.String("connectorType"),
 //   				Status: jsii.String("status"),
 //   			},
 //   		},
 //   		StreamingExperiencePreferredProtocol: jsii.String("streamingExperiencePreferredProtocol"),
-//   		UserSettings: []interface{}{
+//   		UserSettings: &[]interface{}{
 //   			&UserSettingProperty{
 //   				Action: jsii.String("action"),
 //   				Permission: jsii.String("permission"),
@@ -66,10 +66,10 @@ import (
 //   			},
 //   		},
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -79,7 +79,7 @@ import (
 //   	UserIdentityType: jsii.String("userIdentityType"),
 //   	WorkspaceAccessProperties: &WorkspaceAccessPropertiesProperty{
 //   		AccessEndpointConfig: &AccessEndpointConfigProperty{
-//   			AccessEndpoints: []interface{}{
+//   			AccessEndpoints: &[]interface{}{
 //   				&AccessEndpointProperty{
 //   					AccessEndpointType: jsii.String("accessEndpointType"),
 //   					VpcEndpointId: jsii.String("vpcEndpointId"),
@@ -87,7 +87,7 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			InternetFallbackProtocols: []*string{
+//   			InternetFallbackProtocols: &[]*string{
 //   				jsii.String("internetFallbackProtocols"),
 //   			},
 //   		},

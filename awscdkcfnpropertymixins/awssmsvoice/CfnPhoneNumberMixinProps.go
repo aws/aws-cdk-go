@@ -22,11 +22,11 @@ import (
 //   			Message: jsii.String("message"),
 //   		},
 //   	},
-//   	NumberCapabilities: []*string{
+//   	NumberCapabilities: &[]*string{
 //   		jsii.String("numberCapabilities"),
 //   	},
 //   	NumberType: jsii.String("numberType"),
-//   	OptionalKeywords: []interface{}{
+//   	OptionalKeywords: &[]interface{}{
 //   		&OptionalKeywordProperty{
 //   			Action: jsii.String("action"),
 //   			Keyword: jsii.String("keyword"),
@@ -35,7 +35,7 @@ import (
 //   	},
 //   	OptOutListName: jsii.String("optOutListName"),
 //   	SelfManagedOptOutsEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

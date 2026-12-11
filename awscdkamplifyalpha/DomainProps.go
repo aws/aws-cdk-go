@@ -23,14 +23,14 @@ import (
 //   	App: app,
 //
 //   	// the properties below are optional
-//   	AutoSubdomainCreationPatterns: []*string{
+//   	AutoSubdomainCreationPatterns: &[]*string{
 //   		jsii.String("autoSubdomainCreationPatterns"),
 //   	},
 //   	AutoSubDomainIamRole: role,
 //   	CustomCertificate: certificate,
 //   	DomainName: jsii.String("domainName"),
 //   	EnableAutoSubdomain: jsii.Boolean(false),
-//   	SubDomains: []SubDomain{
+//   	SubDomains: &[]SubDomain{
 //   		&SubDomain{
 //   			Branch: branch,
 //

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StreamGroup.
-// Experimental.
 type IStreamGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StreamGroup resource.
-	// Experimental.
 	StreamGroupRef() *StreamGroupReference
 }
 

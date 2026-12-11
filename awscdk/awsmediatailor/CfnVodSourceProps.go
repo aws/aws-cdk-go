@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVodSourceProps := &CfnVodSourceProps{
-//   	HttpPackageConfigurations: []interface{}{
+//   	HttpPackageConfigurations: &[]interface{}{
 //   		&HttpPackageConfigurationProperty{
 //   			Path: jsii.String("path"),
 //   			SourceGroup: jsii.String("sourceGroup"),
@@ -23,7 +23,7 @@ import (
 //   	VodSourceName: jsii.String("vodSourceName"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

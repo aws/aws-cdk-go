@@ -24,7 +24,7 @@ import (
 //   	AggregationField: jsii.String("aggregationField"),
 //   	AggregationType: &AggregationTypeProperty{
 //   		Name: jsii.String("name"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
@@ -34,7 +34,7 @@ import (
 //   	Period: jsii.Number(123),
 //   	QueryString: jsii.String("queryString"),
 //   	QueryVersion: jsii.String("queryVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

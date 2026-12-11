@@ -8,7 +8,7 @@ package awsemrserverless
 //
 //   logTypeMapKeyValuePairProperty := &LogTypeMapKeyValuePairProperty{
 //   	Key: jsii.String("key"),
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

@@ -21,23 +21,23 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLicenseAssetGroupPropsMixin := awscdkcfnpropertymixins.Aws_licensemanager.NewCfnLicenseAssetGroupPropsMixin(&CfnLicenseAssetGroupMixinProps{
-//   	AssociatedLicenseAssetRulesetArns: []*string{
+//   	AssociatedLicenseAssetRulesetArns: &[]*string{
 //   		jsii.String("associatedLicenseAssetRulesetArns"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	LicenseAssetGroupConfigurations: []interface{}{
+//   	LicenseAssetGroupConfigurations: &[]interface{}{
 //   		&LicenseAssetGroupConfigurationProperty{
 //   			UsageDimension: jsii.String("usageDimension"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Properties: []interface{}{
+//   	Properties: &[]interface{}{
 //   		&LicenseAssetGroupPropertyProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

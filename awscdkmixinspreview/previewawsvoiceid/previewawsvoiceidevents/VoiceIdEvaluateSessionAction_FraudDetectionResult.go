@@ -9,40 +9,40 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   fraudDetectionResult := &FraudDetectionResult{
-//   	AudioAggregationEndedAt: []*string{
+//   	AudioAggregationEndedAt: &[]*string{
 //   		jsii.String("audioAggregationEndedAt"),
 //   	},
-//   	AudioAggregationStartedAt: []*string{
+//   	AudioAggregationStartedAt: &[]*string{
 //   		jsii.String("audioAggregationStartedAt"),
 //   	},
 //   	Configuration: &ConfigurationFraud{
-//   		RiskThreshold: []*string{
+//   		RiskThreshold: &[]*string{
 //   			jsii.String("riskThreshold"),
 //   		},
-//   		WatchlistId: []*string{
+//   		WatchlistId: &[]*string{
 //   			jsii.String("watchlistId"),
 //   		},
 //   	},
-//   	Decision: []*string{
+//   	Decision: &[]*string{
 //   		jsii.String("decision"),
 //   	},
-//   	FraudDetectionResultId: []*string{
+//   	FraudDetectionResultId: &[]*string{
 //   		jsii.String("fraudDetectionResultId"),
 //   	},
-//   	Reasons: []*string{
+//   	Reasons: &[]*string{
 //   		jsii.String("reasons"),
 //   	},
 //   	RiskDetails: &RiskDetails{
 //   		KnownFraudsterRisk: &KnownFraudsterRisk{
-//   			GeneratedFraudsterId: []*string{
+//   			GeneratedFraudsterId: &[]*string{
 //   				jsii.String("generatedFraudsterId"),
 //   			},
-//   			RiskScore: []*string{
+//   			RiskScore: &[]*string{
 //   				jsii.String("riskScore"),
 //   			},
 //   		},
 //   		VoiceSpoofingRisk: &VoiceSpoofingRisk{
-//   			RiskScore: []*string{
+//   			RiskScore: &[]*string{
 //   				jsii.String("riskScore"),
 //   			},
 //   		},

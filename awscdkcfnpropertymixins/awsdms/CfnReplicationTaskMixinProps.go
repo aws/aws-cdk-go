@@ -22,7 +22,7 @@ import (
 //   	ResourceIdentifier: jsii.String("resourceIdentifier"),
 //   	SourceEndpointArn: jsii.String("sourceEndpointArn"),
 //   	TableMappings: jsii.String("tableMappings"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

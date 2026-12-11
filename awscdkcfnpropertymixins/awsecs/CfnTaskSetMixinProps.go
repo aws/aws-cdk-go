@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnTaskSetMixinProps := &CfnTaskSetMixinProps{
-//   	CapacityProviderStrategy: []interface{}{
+//   	CapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyItemProperty{
 //   			Base: jsii.Number(123),
 //   			CapacityProvider: jsii.String("capacityProvider"),
@@ -22,7 +22,7 @@ import (
 //   	Cluster: jsii.String("cluster"),
 //   	ExternalId: jsii.String("externalId"),
 //   	LaunchType: jsii.String("launchType"),
-//   	LoadBalancers: []interface{}{
+//   	LoadBalancers: &[]interface{}{
 //   		&LoadBalancerProperty{
 //   			ContainerName: jsii.String("containerName"),
 //   			ContainerPort: jsii.Number(123),
@@ -32,10 +32,10 @@ import (
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		AwsVpcConfiguration: &AwsVpcConfigurationProperty{
 //   			AssignPublicIp: jsii.String("assignPublicIp"),
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
@@ -46,7 +46,7 @@ import (
 //   		Value: jsii.Number(123),
 //   	},
 //   	Service: jsii.String("service"),
-//   	ServiceRegistries: []interface{}{
+//   	ServiceRegistries: &[]interface{}{
 //   		&ServiceRegistryProperty{
 //   			ContainerName: jsii.String("containerName"),
 //   			ContainerPort: jsii.Number(123),
@@ -54,7 +54,7 @@ import (
 //   			RegistryArn: jsii.String("registryArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

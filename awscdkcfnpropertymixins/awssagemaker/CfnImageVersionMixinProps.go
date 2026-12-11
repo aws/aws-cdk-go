@@ -10,7 +10,7 @@ package awssagemaker
 //
 //   cfnImageVersionMixinProps := &CfnImageVersionMixinProps{
 //   	Alias: jsii.String("alias"),
-//   	Aliases: []*string{
+//   	Aliases: &[]*string{
 //   		jsii.String("aliases"),
 //   	},
 //   	BaseImage: jsii.String("baseImage"),

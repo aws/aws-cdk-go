@@ -27,7 +27,7 @@ import (
 //   	ETagAlgorithmFamily: jsii.String("eTagAlgorithmFamily"),
 //   	FallbackLocation: jsii.String("fallbackLocation"),
 //   	Name: jsii.String("name"),
-//   	PropagatedSetLevelTags: []*string{
+//   	PropagatedSetLevelTags: &[]*string{
 //   		jsii.String("propagatedSetLevelTags"),
 //   	},
 //   	S3AccessPolicy: s3AccessPolicy,

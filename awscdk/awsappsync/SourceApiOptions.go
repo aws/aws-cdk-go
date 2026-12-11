@@ -26,7 +26,7 @@ import (
 //   mergedApi := appsync.NewGraphqlApi(this, jsii.String("MergedAPI"), &GraphqlApiProps{
 //   	Name: jsii.String("MergedAPI"),
 //   	Definition: appsync.Definition_FromSourceApis(&SourceApiOptions{
-//   		SourceApis: []SourceApi{
+//   		SourceApis: &[]SourceApi{
 //   			&SourceApi{
 //   				SourceApi: firstApi,
 //   				MergeType: appsync.MergeType_MANUAL_MERGE,

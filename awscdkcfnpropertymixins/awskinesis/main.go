@@ -76,6 +76,42 @@ func init() {
 		reflect.TypeOf((*CfnChannelPropsMixin_StreamConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_kinesis.CfnQueueMixinProps",
+		reflect.TypeOf((*CfnQueueMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_kinesis.CfnQueuePropsMixin",
+		reflect.TypeOf((*CfnQueuePropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnQueuePropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_kinesis.CfnQueuePropsMixin.DeadLetterConfigurationProperty",
+		reflect.TypeOf((*CfnQueuePropsMixin_DeadLetterConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_kinesis.CfnQueuePropsMixin.QueueAttributesProperty",
+		reflect.TypeOf((*CfnQueuePropsMixin_QueueAttributesProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_kinesis.CfnQueuePropsMixin.QueueStartingPositionProperty",
+		reflect.TypeOf((*CfnQueuePropsMixin_QueueStartingPositionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_kinesis.CfnQueuePropsMixin.QueueStreamConfigurationProperty",
+		reflect.TypeOf((*CfnQueuePropsMixin_QueueStreamConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_kinesis.CfnResourcePolicyMixinProps",
 		reflect.TypeOf((*CfnResourcePolicyMixinProps)(nil)).Elem(),
 	)

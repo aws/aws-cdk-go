@@ -9,13 +9,13 @@ package awsbedrockagentcorealpha
 //   import bedrock_agentcore_alpha "github.com/aws/aws-cdk-go/awsbedrockagentcorealpha"
 //
 //   metadataConfiguration := &MetadataConfiguration{
-//   	AllowedQueryParameters: []*string{
+//   	AllowedQueryParameters: &[]*string{
 //   		jsii.String("allowedQueryParameters"),
 //   	},
-//   	AllowedRequestHeaders: []*string{
+//   	AllowedRequestHeaders: &[]*string{
 //   		jsii.String("allowedRequestHeaders"),
 //   	},
-//   	AllowedResponseHeaders: []*string{
+//   	AllowedResponseHeaders: &[]*string{
 //   		jsii.String("allowedResponseHeaders"),
 //   	},
 //   }

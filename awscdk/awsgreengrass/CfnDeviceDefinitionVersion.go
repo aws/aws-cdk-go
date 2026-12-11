@@ -26,7 +26,7 @@ import (
 //
 //   cfnDeviceDefinitionVersion := awscdk.Aws_greengrass.NewCfnDeviceDefinitionVersion(this, jsii.String("MyCfnDeviceDefinitionVersion"), &CfnDeviceDefinitionVersionProps{
 //   	DeviceDefinitionId: jsii.String("deviceDefinitionId"),
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&DeviceProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			Id: jsii.String("id"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Index.
-// Experimental.
 type IIndexRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Index resource.
-	// Experimental.
 	IndexRef() *IndexReference
 }
 

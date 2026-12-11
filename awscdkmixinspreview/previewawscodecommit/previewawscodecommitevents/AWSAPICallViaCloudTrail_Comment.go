@@ -9,28 +9,28 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   comment := &Comment{
-//   	AuthorArn: []*string{
+//   	AuthorArn: &[]*string{
 //   		jsii.String("authorArn"),
 //   	},
-//   	ClientRequestToken: []*string{
+//   	ClientRequestToken: &[]*string{
 //   		jsii.String("clientRequestToken"),
 //   	},
-//   	CommentId: []*string{
+//   	CommentId: &[]*string{
 //   		jsii.String("commentId"),
 //   	},
-//   	Content: []*string{
+//   	Content: &[]*string{
 //   		jsii.String("content"),
 //   	},
-//   	CreationDate: []*string{
+//   	CreationDate: &[]*string{
 //   		jsii.String("creationDate"),
 //   	},
-//   	Deleted: []*string{
+//   	Deleted: &[]*string{
 //   		jsii.String("deleted"),
 //   	},
-//   	InReplyTo: []*string{
+//   	InReplyTo: &[]*string{
 //   		jsii.String("inReplyTo"),
 //   	},
-//   	LastModifiedDate: []*string{
+//   	LastModifiedDate: &[]*string{
 //   		jsii.String("lastModifiedDate"),
 //   	},
 //   }

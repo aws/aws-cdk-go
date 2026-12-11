@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a KnowledgeBasePolicy.
-// Experimental.
 type IKnowledgeBasePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a KnowledgeBasePolicy resource.
-	// Experimental.
 	KnowledgeBasePolicyRef() *KnowledgeBasePolicyReference
 }
 

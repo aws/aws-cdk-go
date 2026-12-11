@@ -12,7 +12,7 @@ package awsshield
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	LogBucketList: []*string{
+//   	LogBucketList: &[]*string{
 //   		jsii.String("logBucketList"),
 //   	},
 //   }

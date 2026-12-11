@@ -9,13 +9,13 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   objectiveStatusCounters := &ObjectiveStatusCounters{
-//   	Failed: []*string{
+//   	Failed: &[]*string{
 //   		jsii.String("failed"),
 //   	},
-//   	Pending: []*string{
+//   	Pending: &[]*string{
 //   		jsii.String("pending"),
 //   	},
-//   	Succeeded: []*string{
+//   	Succeeded: &[]*string{
 //   		jsii.String("succeeded"),
 //   	},
 //   }

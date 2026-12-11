@@ -14,13 +14,13 @@ package awsssmincidents
 //
 //   	// the properties below are optional
 //   	DedupeString: jsii.String("dedupeString"),
-//   	IncidentTags: []interface{}{
+//   	IncidentTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	NotificationTargets: []interface{}{
+//   	NotificationTargets: &[]interface{}{
 //   		&NotificationTargetItemProperty{
 //   			SnsTopicArn: jsii.String("snsTopicArn"),
 //   		},

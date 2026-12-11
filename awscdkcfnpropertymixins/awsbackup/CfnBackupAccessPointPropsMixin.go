@@ -28,7 +28,7 @@ import (
 //   	AccessPointPolicy: accessPointPolicy,
 //   	Name: jsii.String("name"),
 //   	RecoveryPointArn: jsii.String("recoveryPointArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

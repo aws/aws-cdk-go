@@ -13,47 +13,47 @@ import (
 //
 //   codeConnectContactProps := &CodeConnectContactProps{
 //   	AgentInfo: &AgentInfo{
-//   		AgentArn: []*string{
+//   		AgentArn: &[]*string{
 //   			jsii.String("agentArn"),
 //   		},
 //   	},
-//   	Channel: []*string{
+//   	Channel: &[]*string{
 //   		jsii.String("channel"),
 //   	},
-//   	ContactId: []*string{
+//   	ContactId: &[]*string{
 //   		jsii.String("contactId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	InitialContactId: []*string{
+//   	InitialContactId: &[]*string{
 //   		jsii.String("initialContactId"),
 //   	},
-//   	InitiationMethod: []*string{
+//   	InitiationMethod: &[]*string{
 //   		jsii.String("initiationMethod"),
 //   	},
-//   	InstanceArn: []*string{
+//   	InstanceArn: &[]*string{
 //   		jsii.String("instanceArn"),
 //   	},
-//   	PreviousContactId: []*string{
+//   	PreviousContactId: &[]*string{
 //   		jsii.String("previousContactId"),
 //   	},
 //   	QueueInfo: &QueueInfo{
-//   		QueueArn: []*string{
+//   		QueueArn: &[]*string{
 //   			jsii.String("queueArn"),
 //   		},
-//   		QueueType: []*string{
+//   		QueueType: &[]*string{
 //   			jsii.String("queueType"),
 //   		},
 //   	},

@@ -12,11 +12,11 @@ package awsquicksight
 //
 //   themeConfigurationProperty := &ThemeConfigurationProperty{
 //   	DataColorPalette: &DataColorPaletteProperty{
-//   		Colors: []*string{
+//   		Colors: &[]*string{
 //   			jsii.String("colors"),
 //   		},
 //   		EmptyFillColor: jsii.String("emptyFillColor"),
-//   		MinMaxGradient: []*string{
+//   		MinMaxGradient: &[]*string{
 //   			jsii.String("minMaxGradient"),
 //   		},
 //   	},
@@ -81,7 +81,7 @@ package awsquicksight
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		FontFamilies: []interface{}{
+//   		FontFamilies: &[]interface{}{
 //   			&FontProperty{
 //   				FontFamily: jsii.String("fontFamily"),
 //   			},

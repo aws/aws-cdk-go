@@ -208,6 +208,26 @@ func init() {
 		reflect.TypeOf((*CfnAlertPropsMixin_RuleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnAlertPropsMixin.SloAlertConditionProperty",
+		reflect.TypeOf((*CfnAlertPropsMixin_SloAlertConditionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnAlertPropsMixin.SloBurnRateConditionProperty",
+		reflect.TypeOf((*CfnAlertPropsMixin_SloBurnRateConditionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnAlertPropsMixin.SloErrorBudgetConditionProperty",
+		reflect.TypeOf((*CfnAlertPropsMixin_SloErrorBudgetConditionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnAlertPropsMixin.SloEvaluationProperty",
+		reflect.TypeOf((*CfnAlertPropsMixin_SloEvaluationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnAlertPropsMixin.SloRuleProperty",
+		reflect.TypeOf((*CfnAlertPropsMixin_SloRuleProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnAlertPropsMixin.TargetProperty",
 		reflect.TypeOf((*CfnAlertPropsMixin_TargetProperty)(nil)).Elem(),
 	)
@@ -406,6 +426,50 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnDomainPropsMixin.IdentityProviderConfigurationProperty",
 		reflect.TypeOf((*CfnDomainPropsMixin_IdentityProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentMixinProps",
+		reflect.TypeOf((*CfnExperimentMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentPropsMixin",
+		reflect.TypeOf((*CfnExperimentPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnExperimentPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentPropsMixin.AgentCoreRuntimeDefinitionProperty",
+		reflect.TypeOf((*CfnExperimentPropsMixin_AgentCoreRuntimeDefinitionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentPropsMixin.DatasetExperimentConfigProperty",
+		reflect.TypeOf((*CfnExperimentPropsMixin_DatasetExperimentConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentPropsMixin.ExperimentConfigProperty",
+		reflect.TypeOf((*CfnExperimentPropsMixin_ExperimentConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentPropsMixin.ExperimentTargetProperty",
+		reflect.TypeOf((*CfnExperimentPropsMixin_ExperimentTargetProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentPropsMixin.HttpsEndpointDefinitionProperty",
+		reflect.TypeOf((*CfnExperimentPropsMixin_HttpsEndpointDefinitionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnExperimentPropsMixin.TargetDefinitionProperty",
+		reflect.TypeOf((*CfnExperimentPropsMixin_TargetDefinitionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cloudwatch.CfnInsightRuleMixinProps",

@@ -12,7 +12,7 @@ package awsagentregistry
 //
 //   customMetadataSchemaConfigurationProperty := &CustomMetadataSchemaConfigurationProperty{
 //   	DefaultSchema: jsii.String("defaultSchema"),
-//   	RecordTypeSchemaOverrides: []interface{}{
+//   	RecordTypeSchemaOverrides: &[]interface{}{
 //   		&RecordTypeSchemaOverrideProperty{
 //   			RecordType: jsii.String("recordType"),
 //   			Schema: jsii.String("schema"),

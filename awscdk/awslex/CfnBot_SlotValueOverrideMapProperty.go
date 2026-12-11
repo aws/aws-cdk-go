@@ -17,7 +17,7 @@ package awslex
 //   		Value: &SlotValueProperty{
 //   			InterpretedValue: jsii.String("interpretedValue"),
 //   		},
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			slotValueOverrideProperty_,
 //   		},
 //   	},

@@ -27,7 +27,7 @@ import (
 //
 //   cfnSizeConstraintSet := awscdk.Aws_waf.NewCfnSizeConstraintSet(this, jsii.String("MyCfnSizeConstraintSet"), &CfnSizeConstraintSetProps{
 //   	Name: jsii.String("name"),
-//   	SizeConstraints: []interface{}{
+//   	SizeConstraints: &[]interface{}{
 //   		&SizeConstraintProperty{
 //   			ComparisonOperator: jsii.String("comparisonOperator"),
 //   			FieldToMatch: &FieldToMatchProperty{

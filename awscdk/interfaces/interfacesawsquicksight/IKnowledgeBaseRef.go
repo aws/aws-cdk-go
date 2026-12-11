@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a KnowledgeBase.
-// Experimental.
 type IKnowledgeBaseRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a KnowledgeBase resource.
-	// Experimental.
 	KnowledgeBaseRef() *KnowledgeBaseReference
 }
 

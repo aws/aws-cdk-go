@@ -16,7 +16,7 @@ import (
 //   var myBlockList FirewallDomainList
 //
 //   route53resolver.NewFirewallRuleGroup(this, jsii.String("RuleGroup"), &FirewallRuleGroupProps{
-//   	Rules: []FirewallRule{
+//   	Rules: &[]FirewallRule{
 //   		&FirewallRule{
 //   			Priority: jsii.Number(10),
 //   			FirewallDomainList: myBlockList,

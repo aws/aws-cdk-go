@@ -12,7 +12,7 @@ package awsiotfleetwise
 //   	BitMaskLength: jsii.String("bitMaskLength"),
 //   	BitRightShift: jsii.String("bitRightShift"),
 //   	ByteLength: jsii.String("byteLength"),
-//   	IsSigned: jsii.String("isSigned"),
+//   	IsSigned: jsii.Boolean(false),
 //   	Offset: jsii.String("offset"),
 //   	Pid: jsii.String("pid"),
 //   	PidResponseLength: jsii.String("pidResponseLength"),

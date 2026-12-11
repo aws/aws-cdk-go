@@ -16,7 +16,7 @@ package awseventschemas
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	SchemaName: jsii.String("schemaName"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

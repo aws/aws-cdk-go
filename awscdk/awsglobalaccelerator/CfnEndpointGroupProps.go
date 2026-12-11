@@ -13,7 +13,7 @@ package awsglobalaccelerator
 //   	ListenerArn: jsii.String("listenerArn"),
 //
 //   	// the properties below are optional
-//   	EndpointConfigurations: []interface{}{
+//   	EndpointConfigurations: &[]interface{}{
 //   		&EndpointConfigurationProperty{
 //   			EndpointId: jsii.String("endpointId"),
 //
@@ -27,7 +27,7 @@ package awsglobalaccelerator
 //   	HealthCheckPath: jsii.String("healthCheckPath"),
 //   	HealthCheckPort: jsii.Number(123),
 //   	HealthCheckProtocol: jsii.String("healthCheckProtocol"),
-//   	PortOverrides: []interface{}{
+//   	PortOverrides: &[]interface{}{
 //   		&PortOverrideProperty{
 //   			EndpointPort: jsii.Number(123),
 //   			ListenerPort: jsii.Number(123),

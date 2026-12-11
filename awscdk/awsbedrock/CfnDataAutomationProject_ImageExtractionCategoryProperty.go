@@ -12,7 +12,7 @@ package awsbedrock
 //   	State: jsii.String("state"),
 //
 //   	// the properties below are optional
-//   	Types: []*string{
+//   	Types: &[]*string{
 //   		jsii.String("types"),
 //   	},
 //   }

@@ -11,9 +11,9 @@ package awsredshiftserverless
 //   endpointProperty := &EndpointProperty{
 //   	Address: jsii.String("address"),
 //   	Port: jsii.Number(123),
-//   	VpcEndpoints: []interface{}{
+//   	VpcEndpoints: &[]interface{}{
 //   		&VpcEndpointProperty{
-//   			NetworkInterfaces: []interface{}{
+//   			NetworkInterfaces: &[]interface{}{
 //   				&NetworkInterfaceProperty{
 //   					AvailabilityZone: jsii.String("availabilityZone"),
 //   					NetworkInterfaceId: jsii.String("networkInterfaceId"),

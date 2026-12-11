@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LambdaHook.
-// Experimental.
 type ILambdaHookRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LambdaHook resource.
-	// Experimental.
 	LambdaHookRef() *LambdaHookReference
 }
 

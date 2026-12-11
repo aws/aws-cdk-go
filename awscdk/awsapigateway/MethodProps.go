@@ -20,12 +20,12 @@ package awsapigateway
 //   	Integration: integration,
 //   	Options: &MethodOptions{
 //   		ApiKeyRequired: jsii.Boolean(false),
-//   		AuthorizationScopes: []*string{
+//   		AuthorizationScopes: &[]*string{
 //   			jsii.String("authorizationScopes"),
 //   		},
 //   		AuthorizationType: awscdk.Aws_apigateway.AuthorizationType_NONE,
 //   		Authorizer: authorizer,
-//   		MethodResponses: []MethodResponse{
+//   		MethodResponses: &[]MethodResponse{
 //   			&MethodResponse{
 //   				StatusCode: jsii.String("statusCode"),
 //

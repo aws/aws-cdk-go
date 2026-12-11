@@ -12,7 +12,7 @@ package awsssm
 //   	OrganizationId: jsii.String("organizationId"),
 //   	ServiceAccountEmail: jsii.String("serviceAccountEmail"),
 //   	Targets: &GcpConfigurationTargetsProperty{
-//   		Projects: []interface{}{
+//   		Projects: &[]interface{}{
 //   			&GcpProjectProperty{
 //   				ProjectDisplayName: jsii.String("projectDisplayName"),
 //   				ProjectId: jsii.String("projectId"),

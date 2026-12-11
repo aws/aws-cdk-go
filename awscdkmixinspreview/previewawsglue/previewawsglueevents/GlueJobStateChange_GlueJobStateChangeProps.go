@@ -13,29 +13,29 @@ import (
 //
 //   glueJobStateChangeProps := &GlueJobStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	JobName: []*string{
+//   	JobName: &[]*string{
 //   		jsii.String("jobName"),
 //   	},
-//   	JobRunId: []*string{
+//   	JobRunId: &[]*string{
 //   		jsii.String("jobRunId"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	Severity: []*string{
+//   	Severity: &[]*string{
 //   		jsii.String("severity"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
 //   }

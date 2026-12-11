@@ -12,7 +12,7 @@ package awsappintegrations
 //   	AccessUrl: jsii.String("accessUrl"),
 //
 //   	// the properties below are optional
-//   	ApprovedOrigins: []*string{
+//   	ApprovedOrigins: &[]*string{
 //   		jsii.String("approvedOrigins"),
 //   	},
 //   }

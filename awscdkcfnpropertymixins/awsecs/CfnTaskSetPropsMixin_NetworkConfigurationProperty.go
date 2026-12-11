@@ -11,10 +11,10 @@ package awsecs
 //   networkConfigurationProperty := &NetworkConfigurationProperty{
 //   	AwsVpcConfiguration: &AwsVpcConfigurationProperty{
 //   		AssignPublicIp: jsii.String("assignPublicIp"),
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

@@ -15,7 +15,7 @@ import (
 //   	App: jsii.String("app"),
 //   	AppBundleArn: jsii.String("appBundleArn"),
 //   	IngestionType: jsii.String("ingestionType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

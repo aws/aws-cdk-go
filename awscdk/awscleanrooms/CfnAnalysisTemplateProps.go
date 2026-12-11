@@ -26,7 +26,7 @@ import (
 //   			RoleArn: jsii.String("roleArn"),
 //
 //   			// the properties below are optional
-//   			AdditionalArtifacts: []interface{}{
+//   			AdditionalArtifacts: &[]interface{}{
 //   				&AnalysisTemplateArtifactProperty{
 //   					Location: &S3LocationProperty{
 //   						Bucket: jsii.String("bucket"),
@@ -39,7 +39,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AnalysisParameters: []interface{}{
+//   	AnalysisParameters: &[]interface{}{
 //   		&AnalysisParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
@@ -53,7 +53,7 @@ import (
 //   		Type: jsii.String("type"),
 //   	},
 //   	Schema: &AnalysisSchemaProperty{
-//   		ReferencedTables: []*string{
+//   		ReferencedTables: &[]*string{
 //   			jsii.String("referencedTables"),
 //   		},
 //   	},
@@ -64,7 +64,7 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			AdditionalArtifactHashes: []interface{}{
+//   			AdditionalArtifactHashes: &[]interface{}{
 //   				&HashProperty{
 //   					Sha256: jsii.String("sha256"),
 //   				},
@@ -74,7 +74,7 @@ import (
 //   	SyntheticDataParameters: &SyntheticDataParametersProperty{
 //   		MlSyntheticDataParameters: &MLSyntheticDataParametersProperty{
 //   			ColumnClassification: &ColumnClassificationDetailsProperty{
-//   				ColumnMapping: []interface{}{
+//   				ColumnMapping: &[]interface{}{
 //   					&SyntheticDataColumnPropertiesProperty{
 //   						ColumnName: jsii.String("columnName"),
 //   						ColumnType: jsii.String("columnType"),
@@ -86,7 +86,7 @@ import (
 //   			MaxMembershipInferenceAttackScore: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -16,7 +16,47 @@ package awsagentregistry
 //   			Source: &SkillMdSourceProperty{
 //   				FromUrl: &SkillMdSourceFromUrlProperty{
 //   					Url: jsii.String("url"),
+//
+//   					// the properties below are optional
+//   					CredentialProviderConfigurations: &[]interface{}{
+//   						&SkillSourceCredentialProviderConfigurationProperty{
+//   							CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   								IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   									Region: jsii.String("region"),
+//   									RoleArn: jsii.String("roleArn"),
+//   									Service: jsii.String("service"),
+//   								},
+//   							},
+//   							CredentialProviderType: jsii.String("credentialProviderType"),
+//   						},
+//   					},
 //   				},
+//   			},
+//   		},
+//   		SkillPackage: &AgentSkillsPackageDescriptorProperty{
+//   			Source: &SkillMdSourceProperty{
+//   				FromUrl: &SkillMdSourceFromUrlProperty{
+//   					Url: jsii.String("url"),
+//
+//   					// the properties below are optional
+//   					CredentialProviderConfigurations: &[]interface{}{
+//   						&SkillSourceCredentialProviderConfigurationProperty{
+//   							CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   								IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   									Region: jsii.String("region"),
+//   									RoleArn: jsii.String("roleArn"),
+//   									Service: jsii.String("service"),
+//   								},
+//   							},
+//   							CredentialProviderType: jsii.String("credentialProviderType"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   		},
+//   		SourceConfiguration: &AgentSkillsSourceConfigurationProperty{
+//   			S3: &S3SourceConfigurationProperty{
+//   				BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
 //   			},
 //   		},
 //   	},

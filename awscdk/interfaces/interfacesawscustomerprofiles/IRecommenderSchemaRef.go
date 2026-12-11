@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RecommenderSchema.
-// Experimental.
 type IRecommenderSchemaRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RecommenderSchema resource.
-	// Experimental.
 	RecommenderSchemaRef() *RecommenderSchemaReference
 }
 

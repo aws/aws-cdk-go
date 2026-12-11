@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IpamExternalResourceVerificationToken.
-// Experimental.
 type IIpamExternalResourceVerificationTokenRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IpamExternalResourceVerificationToken resource.
-	// Experimental.
 	IpamExternalResourceVerificationTokenRef() *IpamExternalResourceVerificationTokenReference
 }
 

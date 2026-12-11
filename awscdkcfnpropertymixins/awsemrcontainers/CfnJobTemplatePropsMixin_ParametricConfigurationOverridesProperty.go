@@ -13,10 +13,10 @@ package awsemrcontainers
 //   var configurationProperty_ ConfigurationProperty
 //
 //   parametricConfigurationOverridesProperty := &ParametricConfigurationOverridesProperty{
-//   	ApplicationConfiguration: []interface{}{
+//   	ApplicationConfiguration: &[]interface{}{
 //   		&ConfigurationProperty{
 //   			Classification: jsii.String("classification"),
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				configurationProperty_,
 //   			},
 //   			Properties: map[string]*string{

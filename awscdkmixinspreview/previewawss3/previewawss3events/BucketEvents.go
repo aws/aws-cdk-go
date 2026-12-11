@@ -20,7 +20,7 @@ import (
 //   pattern := bucketEvents.ObjectCreatedPattern(&ObjectCreatedProps{
 //   	EventMetadata: &AWSEventMetadataProps{
 //   		Region: events.Match_Prefix(jsii.String("us-")),
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("0"),
 //   		},
 //   	},

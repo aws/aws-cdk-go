@@ -32,7 +32,7 @@ package cloudassemblyschema
 //   		BootstrapStackVersionSsmParameter: jsii.String("bootstrapStackVersionSsmParameter"),
 //   		RequiresBootstrapStackVersion: jsii.Number(123),
 //   	},
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	Parameters: map[string]*string{

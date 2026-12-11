@@ -21,7 +21,7 @@ import (
 //   	EbsEncryptionKeyArn: jsii.String("ebsEncryptionKeyArn"),
 //   	InternetProtocol: jsii.String("internetProtocol"),
 //   	ReplicationServerInstanceType: jsii.String("replicationServerInstanceType"),
-//   	ReplicationServersSecurityGroupsIDs: []*string{
+//   	ReplicationServersSecurityGroupsIDs: &[]*string{
 //   		jsii.String("replicationServersSecurityGroupsIDs"),
 //   	},
 //   	StagingAreaSubnetId: jsii.String("stagingAreaSubnetId"),
@@ -29,7 +29,7 @@ import (
 //   		"stagingAreaTagsKey": jsii.String("stagingAreaTags"),
 //   	},
 //   	StoreSnapshotOnLocalZone: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

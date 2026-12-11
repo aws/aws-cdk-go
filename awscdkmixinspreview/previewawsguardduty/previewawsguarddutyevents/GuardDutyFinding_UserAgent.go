@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   userAgent := &UserAgent{
-//   	FullUserAgent: []*string{
+//   	FullUserAgent: &[]*string{
 //   		jsii.String("fullUserAgent"),
 //   	},
-//   	UserAgentCategory: []*string{
+//   	UserAgentCategory: &[]*string{
 //   		jsii.String("userAgentCategory"),
 //   	},
 //   }

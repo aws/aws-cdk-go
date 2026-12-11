@@ -172,7 +172,7 @@ import (
 //   		DirectPathNoLog: jsii.Boolean(false),
 //   		DirectPathParallelLoad: jsii.Boolean(false),
 //   		EnableHomogenousTablespace: jsii.Boolean(false),
-//   		ExtraArchivedLogDestIds: []interface{}{
+//   		ExtraArchivedLogDestIds: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		FailTasksOnLobTruncation: jsii.Boolean(false),
@@ -304,7 +304,7 @@ import (
 //   		SecretsManagerAccessRoleArn: jsii.String("secretsManagerAccessRoleArn"),
 //   		SecretsManagerSecretId: jsii.String("secretsManagerSecretId"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

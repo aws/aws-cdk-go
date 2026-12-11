@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AgentAlias.
-// Experimental.
 type IAgentAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AgentAlias resource.
-	// Experimental.
 	AgentAliasRef() *AgentAliasReference
 }
 

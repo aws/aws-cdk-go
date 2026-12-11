@@ -16,7 +16,8 @@ package awsmediapackagev2
 //   	AvailabilityStartTimeConfiguration: &DashAvailabilityStartTimeConfigurationProperty{
 //   		FixedAvailabilityStartTime: jsii.String("fixedAvailabilityStartTime"),
 //   	},
-//   	BaseUrls: []interface{}{
+//   	BandwidthReportingMode: jsii.String("bandwidthReportingMode"),
+//   	BaseUrls: &[]interface{}{
 //   		&DashBaseUrlProperty{
 //   			Url: jsii.String("url"),
 //
@@ -29,7 +30,7 @@ package awsmediapackagev2
 //   	Compactness: jsii.String("compactness"),
 //   	DrmSignaling: jsii.String("drmSignaling"),
 //   	DvbSettings: &DashDvbSettingsProperty{
-//   		ErrorMetrics: []interface{}{
+//   		ErrorMetrics: &[]interface{}{
 //   			&DashDvbMetricsReportingProperty{
 //   				ReportingUrl: jsii.String("reportingUrl"),
 //
@@ -50,7 +51,7 @@ package awsmediapackagev2
 //   		ManifestFilter: jsii.String("manifestFilter"),
 //   		Multiview: &MultiviewFilterConfigurationProperty{
 //   			Layout: jsii.String("layout"),
-//   			Sources: []*string{
+//   			Sources: &[]*string{
 //   				jsii.String("sources"),
 //   			},
 //   		},
@@ -60,10 +61,10 @@ package awsmediapackagev2
 //   	ManifestWindowSeconds: jsii.Number(123),
 //   	MinBufferTimeSeconds: jsii.Number(123),
 //   	MinUpdatePeriodSeconds: jsii.Number(123),
-//   	PeriodTriggers: []*string{
+//   	PeriodTriggers: &[]*string{
 //   		jsii.String("periodTriggers"),
 //   	},
-//   	Profiles: []*string{
+//   	Profiles: &[]*string{
 //   		jsii.String("profiles"),
 //   	},
 //   	ProgramInformation: &DashProgramInformationProperty{
@@ -109,6 +110,9 @@ type CfnOriginEndpoint_DashManifestConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediapackagev2-originendpoint-dashmanifestconfiguration.html#cfn-mediapackagev2-originendpoint-dashmanifestconfiguration-availabilitystarttimeconfiguration
 	//
 	AvailabilityStartTimeConfiguration interface{} `field:"optional" json:"availabilityStartTimeConfiguration" yaml:"availabilityStartTimeConfiguration"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediapackagev2-originendpoint-dashmanifestconfiguration.html#cfn-mediapackagev2-originendpoint-dashmanifestconfiguration-bandwidthreportingmode
+	//
+	BandwidthReportingMode *string `field:"optional" json:"bandwidthReportingMode" yaml:"bandwidthReportingMode"`
 	// The base URLs to use for retrieving segments.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediapackagev2-originendpoint-dashmanifestconfiguration.html#cfn-mediapackagev2-originendpoint-dashmanifestconfiguration-baseurls
 	//

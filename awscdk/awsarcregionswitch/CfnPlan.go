@@ -26,23 +26,23 @@ import (
 //   	ExecutionRole: jsii.String("executionRole"),
 //   	Name: jsii.String("name"),
 //   	RecoveryApproach: jsii.String("recoveryApproach"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
-//   	Workflows: []interface{}{
+//   	Workflows: &[]interface{}{
 //   		&WorkflowProperty{
 //   			WorkflowTargetAction: jsii.String("workflowTargetAction"),
 //
 //   			// the properties below are optional
-//   			Steps: []interface{}{
+//   			Steps: &[]interface{}{
 //   				&StepProperty{
 //   					ExecutionBlockConfiguration: &ExecutionBlockConfigurationProperty{
 //   						ArcRoutingControlConfig: &ArcRoutingControlConfigurationProperty{
 //   							RegionAndRoutingControls: map[string]interface{}{
 //   								"regionAndRoutingControlsKey": []interface{}{
 //   									&ArcRoutingControlStateProperty{
-//   										"routingControlArn": jsii.String("routingControlArn"),
-//   										"state": jsii.String("state"),
+//   										RoutingControlArn: jsii.String("routingControlArn"),
+//   										State: jsii.String("state"),
 //   									},
 //   								},
 //   							},
@@ -79,7 +79,7 @@ import (
 //   							TimeoutMinutes: jsii.Number(123),
 //   						},
 //   						CustomActionLambdaConfig: &CustomActionLambdaConfigurationProperty{
-//   							Lambdas: []interface{}{
+//   							Lambdas: &[]interface{}{
 //   								&LambdasProperty{
 //   									Arn: jsii.String("arn"),
 //   									CrossAccountRole: jsii.String("crossAccountRole"),
@@ -98,7 +98,7 @@ import (
 //   						},
 //   						DocumentDbConfig: &DocumentDbConfigurationProperty{
 //   							Behavior: jsii.String("behavior"),
-//   							DatabaseClusterArns: []*string{
+//   							DatabaseClusterArns: &[]*string{
 //   								jsii.String("databaseClusterArns"),
 //   							},
 //   							GlobalClusterIdentifier: jsii.String("globalClusterIdentifier"),
@@ -112,7 +112,7 @@ import (
 //   							},
 //   						},
 //   						Ec2AsgCapacityIncreaseConfig: &Ec2AsgCapacityIncreaseConfigurationProperty{
-//   							Asgs: []interface{}{
+//   							Asgs: &[]interface{}{
 //   								&AsgProperty{
 //   									Arn: jsii.String("arn"),
 //   									CrossAccountRole: jsii.String("crossAccountRole"),
@@ -130,7 +130,7 @@ import (
 //   							WaitElbTargetGroupHealthy: jsii.String("waitElbTargetGroupHealthy"),
 //   						},
 //   						EcsCapacityIncreaseConfig: &EcsCapacityIncreaseConfigurationProperty{
-//   							Services: []interface{}{
+//   							Services: &[]interface{}{
 //   								&ServiceProperty{
 //   									ClusterArn: jsii.String("clusterArn"),
 //   									CrossAccountRole: jsii.String("crossAccountRole"),
@@ -156,7 +156,7 @@ import (
 //
 //   							// the properties below are optional
 //   							CapacityMonitoringApproach: jsii.String("capacityMonitoringApproach"),
-//   							EksClusters: []interface{}{
+//   							EksClusters: &[]interface{}{
 //   								&EksClusterProperty{
 //   									ClusterArn: jsii.String("clusterArn"),
 //
@@ -165,15 +165,15 @@ import (
 //   									ExternalId: jsii.String("externalId"),
 //   								},
 //   							},
-//   							ScalingResources: []interface{}{
+//   							ScalingResources: &[]interface{}{
 //   								map[string]interface{}{
 //   									"scalingResourcesKey": map[string]interface{}{
 //   										"scalingResourcesKey": &KubernetesScalingResourceProperty{
-//   											"name": jsii.String("name"),
-//   											"namespace": jsii.String("namespace"),
+//   											Name: jsii.String("name"),
+//   											Namespace: jsii.String("namespace"),
 //
 //   											// the properties below are optional
-//   											"hpaName": jsii.String("hpaName"),
+//   											HpaName: jsii.String("hpaName"),
 //   										},
 //   									},
 //   								},
@@ -192,7 +192,7 @@ import (
 //   						},
 //   						GlobalAuroraConfig: &GlobalAuroraConfigurationProperty{
 //   							Behavior: jsii.String("behavior"),
-//   							DatabaseClusterArns: []*string{
+//   							DatabaseClusterArns: &[]*string{
 //   								jsii.String("databaseClusterArns"),
 //   							},
 //   							GlobalClusterIdentifier: jsii.String("globalClusterIdentifier"),
@@ -209,11 +209,11 @@ import (
 //   							Action: jsii.String("action"),
 //   							RegionEventSourceMappings: map[string]interface{}{
 //   								"regionEventSourceMappingsKey": &EventSourceMappingProperty{
-//   									"arn": jsii.String("arn"),
+//   									Arn: jsii.String("arn"),
 //
 //   									// the properties below are optional
-//   									"crossAccountRole": jsii.String("crossAccountRole"),
-//   									"externalId": jsii.String("externalId"),
+//   									CrossAccountRole: jsii.String("crossAccountRole"),
+//   									ExternalId: jsii.String("externalId"),
 //   								},
 //   							},
 //
@@ -239,7 +239,7 @@ import (
 //   							},
 //   						},
 //   						ParallelConfig: &ParallelExecutionBlockConfigurationProperty{
-//   							Steps: []interface{}{
+//   							Steps: &[]interface{}{
 //   								stepProperty_,
 //   							},
 //   						},
@@ -290,7 +290,7 @@ import (
 //   							// the properties below are optional
 //   							CrossAccountRole: jsii.String("crossAccountRole"),
 //   							ExternalId: jsii.String("externalId"),
-//   							RecordSets: []interface{}{
+//   							RecordSets: &[]interface{}{
 //   								&Route53ResourceRecordSetProperty{
 //   									RecordSetIdentifier: jsii.String("recordSetIdentifier"),
 //   									Region: jsii.String("region"),
@@ -301,21 +301,21 @@ import (
 //   						SsmSendCommandConfig: &SsmSendCommandConfigurationProperty{
 //   							RegionDocuments: map[string]interface{}{
 //   								"regionDocumentsKey": &SsmDocumentConfigProperty{
-//   									"documentArn": jsii.String("documentArn"),
-//   									"targets": []interface{}{
+//   									DocumentArn: jsii.String("documentArn"),
+//   									Targets: &[]interface{}{
 //   										&SsmTargetProperty{
-//   											"key": jsii.String("key"),
-//   											"values": []*string{
+//   											Key: jsii.String("key"),
+//   											Values: &[]*string{
 //   												jsii.String("values"),
 //   											},
 //   										},
 //   									},
 //
 //   									// the properties below are optional
-//   									"crossAccountRole": jsii.String("crossAccountRole"),
-//   									"documentVersion": jsii.String("documentVersion"),
-//   									"externalId": jsii.String("externalId"),
-//   									"parameters": map[string][]*string{
+//   									CrossAccountRole: jsii.String("crossAccountRole"),
+//   									DocumentVersion: jsii.String("documentVersion"),
+//   									ExternalId: jsii.String("externalId"),
+//   									Parameters: map[string][]*string{
 //   										"parametersKey": []*string{
 //   											jsii.String("parameters"),
 //   										},
@@ -346,19 +346,19 @@ import (
 //   	// the properties below are optional
 //   	AssociatedAlarms: map[string]interface{}{
 //   		"associatedAlarmsKey": &AssociatedAlarmProperty{
-//   			"alarmType": jsii.String("alarmType"),
-//   			"resourceIdentifier": jsii.String("resourceIdentifier"),
+//   			AlarmType: jsii.String("alarmType"),
+//   			ResourceIdentifier: jsii.String("resourceIdentifier"),
 //
 //   			// the properties below are optional
-//   			"crossAccountRole": jsii.String("crossAccountRole"),
-//   			"externalId": jsii.String("externalId"),
+//   			CrossAccountRole: jsii.String("crossAccountRole"),
+//   			ExternalId: jsii.String("externalId"),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
 //   	PrimaryRegion: jsii.String("primaryRegion"),
 //   	RecoveryTimeObjectiveMinutes: jsii.Number(123),
 //   	ReportConfiguration: &ReportConfigurationProperty{
-//   		ReportOutput: []interface{}{
+//   		ReportOutput: &[]interface{}{
 //   			&ReportOutputConfigurationProperty{
 //   				S3Configuration: &S3ReportOutputConfigurationProperty{
 //   					BucketOwner: jsii.String("bucketOwner"),
@@ -371,10 +371,10 @@ import (
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	Triggers: []interface{}{
+//   	Triggers: &[]interface{}{
 //   		&TriggerProperty{
 //   			Action: jsii.String("action"),
-//   			Conditions: []interface{}{
+//   			Conditions: &[]interface{}{
 //   				&TriggerConditionProperty{
 //   					AssociatedAlarmName: jsii.String("associatedAlarmName"),
 //   					Condition: jsii.String("condition"),

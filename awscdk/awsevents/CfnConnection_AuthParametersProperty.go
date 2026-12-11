@@ -26,7 +26,7 @@ package awsevents
 //   		},
 //   	},
 //   	InvocationHttpParameters: &ConnectionHttpParametersProperty{
-//   		BodyParameters: []interface{}{
+//   		BodyParameters: &[]interface{}{
 //   			&ParameterProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -35,7 +35,7 @@ package awsevents
 //   				IsValueSecret: jsii.Boolean(false),
 //   			},
 //   		},
-//   		HeaderParameters: []interface{}{
+//   		HeaderParameters: &[]interface{}{
 //   			&ParameterProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -44,7 +44,7 @@ package awsevents
 //   				IsValueSecret: jsii.Boolean(false),
 //   			},
 //   		},
-//   		QueryStringParameters: []interface{}{
+//   		QueryStringParameters: &[]interface{}{
 //   			&ParameterProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -64,7 +64,7 @@ package awsevents
 //
 //   		// the properties below are optional
 //   		OAuthHttpParameters: &ConnectionHttpParametersProperty{
-//   			BodyParameters: []interface{}{
+//   			BodyParameters: &[]interface{}{
 //   				&ParameterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -73,7 +73,7 @@ package awsevents
 //   					IsValueSecret: jsii.Boolean(false),
 //   				},
 //   			},
-//   			HeaderParameters: []interface{}{
+//   			HeaderParameters: &[]interface{}{
 //   				&ParameterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -82,7 +82,7 @@ package awsevents
 //   					IsValueSecret: jsii.Boolean(false),
 //   				},
 //   			},
-//   			QueryStringParameters: []interface{}{
+//   			QueryStringParameters: &[]interface{}{
 //   				&ParameterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

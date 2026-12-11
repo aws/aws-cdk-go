@@ -7,10 +7,10 @@ package awssam
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   imageConfigProperty := &ImageConfigProperty{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
-//   	EntryPoint: []*string{
+//   	EntryPoint: &[]*string{
 //   		jsii.String("entryPoint"),
 //   	},
 //   	WorkingDirectory: jsii.String("workingDirectory"),

@@ -11,7 +11,7 @@ package awssagemaker
 //   var modelInput interface{}
 //
 //   inferenceSpecificationProperty := &InferenceSpecificationProperty{
-//   	Containers: []interface{}{
+//   	Containers: &[]interface{}{
 //   		&ModelPackageContainerDefinitionProperty{
 //   			Image: jsii.String("image"),
 //
@@ -40,18 +40,18 @@ package awssagemaker
 //   			NearestModelName: jsii.String("nearestModelName"),
 //   		},
 //   	},
-//   	SupportedContentTypes: []*string{
+//   	SupportedContentTypes: &[]*string{
 //   		jsii.String("supportedContentTypes"),
 //   	},
-//   	SupportedResponseMimeTypes: []*string{
+//   	SupportedResponseMimeTypes: &[]*string{
 //   		jsii.String("supportedResponseMimeTypes"),
 //   	},
 //
 //   	// the properties below are optional
-//   	SupportedRealtimeInferenceInstanceTypes: []*string{
+//   	SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   		jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   	},
-//   	SupportedTransformInstanceTypes: []*string{
+//   	SupportedTransformInstanceTypes: &[]*string{
 //   		jsii.String("supportedTransformInstanceTypes"),
 //   	},
 //   }

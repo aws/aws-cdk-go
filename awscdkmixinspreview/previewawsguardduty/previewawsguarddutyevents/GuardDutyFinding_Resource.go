@@ -12,238 +12,238 @@ package previewawsguarddutyevents
 //
 //   resource := &Resource{
 //   	AccessKeyDetails: &AccessKeyDetails{
-//   		AccessKeyId: []*string{
+//   		AccessKeyId: &[]*string{
 //   			jsii.String("accessKeyId"),
 //   		},
-//   		PrincipalId: []*string{
+//   		PrincipalId: &[]*string{
 //   			jsii.String("principalId"),
 //   		},
-//   		UserName: []*string{
+//   		UserName: &[]*string{
 //   			jsii.String("userName"),
 //   		},
-//   		UserType: []*string{
+//   		UserType: &[]*string{
 //   			jsii.String("userType"),
 //   		},
 //   	},
 //   	ContainerDetails: &ContainerDetails{
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
-//   		Image: []*string{
+//   		Image: &[]*string{
 //   			jsii.String("image"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
 //   	},
 //   	EbsVolumeDetails: &EbsVolumeDetails{
-//   		ScannedVolumeDetails: []EbsVolumeDetailsItem{
+//   		ScannedVolumeDetails: &[]EbsVolumeDetailsItem{
 //   			&EbsVolumeDetailsItem{
-//   				DeviceName: []*string{
+//   				DeviceName: &[]*string{
 //   					jsii.String("deviceName"),
 //   				},
-//   				EncryptionType: []*string{
+//   				EncryptionType: &[]*string{
 //   					jsii.String("encryptionType"),
 //   				},
-//   				KmsKeyArn: []*string{
+//   				KmsKeyArn: &[]*string{
 //   					jsii.String("kmsKeyArn"),
 //   				},
-//   				SnapshotArn: []*string{
+//   				SnapshotArn: &[]*string{
 //   					jsii.String("snapshotArn"),
 //   				},
-//   				VolumeArn: []*string{
+//   				VolumeArn: &[]*string{
 //   					jsii.String("volumeArn"),
 //   				},
-//   				VolumeSizeInGb: []*string{
+//   				VolumeSizeInGb: &[]*string{
 //   					jsii.String("volumeSizeInGb"),
 //   				},
-//   				VolumeType: []*string{
+//   				VolumeType: &[]*string{
 //   					jsii.String("volumeType"),
 //   				},
 //   			},
 //   		},
-//   		SkippedVolumeDetails: []*string{
+//   		SkippedVolumeDetails: &[]*string{
 //   			jsii.String("skippedVolumeDetails"),
 //   		},
 //   	},
 //   	EcsClusterDetails: &EcsClusterDetails{
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
-//   		Tags: []EcsClusterDetailsItem{
+//   		Tags: &[]EcsClusterDetailsItem{
 //   			&EcsClusterDetailsItem{
-//   				Key: []*string{
+//   				Key: &[]*string{
 //   					jsii.String("key"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
 //   		},
 //   		TaskDetails: &TaskDetails{
-//   			Arn: []*string{
+//   			Arn: &[]*string{
 //   				jsii.String("arn"),
 //   			},
-//   			Containers: []TaskDetailsItem{
+//   			Containers: &[]TaskDetailsItem{
 //   				&TaskDetailsItem{
-//   					Image: []*string{
+//   					Image: &[]*string{
 //   						jsii.String("image"),
 //   					},
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
 //   				},
 //   			},
-//   			CreatedAt: []*string{
+//   			CreatedAt: &[]*string{
 //   				jsii.String("createdAt"),
 //   			},
-//   			DefinitionArn: []*string{
+//   			DefinitionArn: &[]*string{
 //   				jsii.String("definitionArn"),
 //   			},
-//   			StartedAt: []*string{
+//   			StartedAt: &[]*string{
 //   				jsii.String("startedAt"),
 //   			},
-//   			StartedBy: []*string{
+//   			StartedBy: &[]*string{
 //   				jsii.String("startedBy"),
 //   			},
-//   			Version: []*string{
+//   			Version: &[]*string{
 //   				jsii.String("version"),
 //   			},
 //   		},
 //   	},
 //   	EksClusterDetails: &EksClusterDetails{
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		CreatedAt: []*string{
+//   		CreatedAt: &[]*string{
 //   			jsii.String("createdAt"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
-//   		Tags: []EcsClusterDetailsItem{
+//   		Tags: &[]EcsClusterDetailsItem{
 //   			&EcsClusterDetailsItem{
-//   				Key: []*string{
+//   				Key: &[]*string{
 //   					jsii.String("key"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
 //   		},
-//   		VpcId: []*string{
+//   		VpcId: &[]*string{
 //   			jsii.String("vpcId"),
 //   		},
 //   	},
 //   	InstanceDetails: &InstanceDetails{
-//   		AvailabilityZone: []*string{
+//   		AvailabilityZone: &[]*string{
 //   			jsii.String("availabilityZone"),
 //   		},
 //   		IamInstanceProfile: &IamInstanceProfile{
-//   			Arn: []*string{
+//   			Arn: &[]*string{
 //   				jsii.String("arn"),
 //   			},
-//   			Id: []*string{
+//   			Id: &[]*string{
 //   				jsii.String("id"),
 //   			},
 //   		},
-//   		ImageDescription: []*string{
+//   		ImageDescription: &[]*string{
 //   			jsii.String("imageDescription"),
 //   		},
-//   		ImageId: []*string{
+//   		ImageId: &[]*string{
 //   			jsii.String("imageId"),
 //   		},
-//   		InstanceId: []*string{
+//   		InstanceId: &[]*string{
 //   			jsii.String("instanceId"),
 //   		},
-//   		InstanceState: []*string{
+//   		InstanceState: &[]*string{
 //   			jsii.String("instanceState"),
 //   		},
-//   		InstanceType: []*string{
+//   		InstanceType: &[]*string{
 //   			jsii.String("instanceType"),
 //   		},
-//   		LaunchTime: []*string{
+//   		LaunchTime: &[]*string{
 //   			jsii.String("launchTime"),
 //   		},
-//   		NetworkInterfaces: []InstanceDetailsItem{
+//   		NetworkInterfaces: &[]InstanceDetailsItem{
 //   			&InstanceDetailsItem{
-//   				Ipv6Addresses: []interface{}{
+//   				Ipv6Addresses: &[]interface{}{
 //   					ipv6Addresses,
 //   				},
-//   				NetworkInterfaceId: []*string{
+//   				NetworkInterfaceId: &[]*string{
 //   					jsii.String("networkInterfaceId"),
 //   				},
-//   				PrivateDnsName: []*string{
+//   				PrivateDnsName: &[]*string{
 //   					jsii.String("privateDnsName"),
 //   				},
-//   				PrivateIpAddress: []*string{
+//   				PrivateIpAddress: &[]*string{
 //   					jsii.String("privateIpAddress"),
 //   				},
-//   				PrivateIpAddresses: []InstanceDetailsItemItem{
+//   				PrivateIpAddresses: &[]InstanceDetailsItemItem{
 //   					&InstanceDetailsItemItem{
-//   						PrivateDnsName: []*string{
+//   						PrivateDnsName: &[]*string{
 //   							jsii.String("privateDnsName"),
 //   						},
-//   						PrivateIpAddress: []*string{
+//   						PrivateIpAddress: &[]*string{
 //   							jsii.String("privateIpAddress"),
 //   						},
 //   					},
 //   				},
-//   				PublicDnsName: []*string{
+//   				PublicDnsName: &[]*string{
 //   					jsii.String("publicDnsName"),
 //   				},
-//   				PublicIp: []*string{
+//   				PublicIp: &[]*string{
 //   					jsii.String("publicIp"),
 //   				},
-//   				SecurityGroups: []InstanceDetailsItemItem1{
+//   				SecurityGroups: &[]InstanceDetailsItemItem1{
 //   					&InstanceDetailsItemItem1{
-//   						GroupId: []*string{
+//   						GroupId: &[]*string{
 //   							jsii.String("groupId"),
 //   						},
-//   						GroupName: []*string{
+//   						GroupName: &[]*string{
 //   							jsii.String("groupName"),
 //   						},
 //   					},
 //   				},
-//   				SubnetId: []*string{
+//   				SubnetId: &[]*string{
 //   					jsii.String("subnetId"),
 //   				},
-//   				VpcId: []*string{
+//   				VpcId: &[]*string{
 //   					jsii.String("vpcId"),
 //   				},
 //   			},
 //   		},
-//   		OutpostArn: []*string{
+//   		OutpostArn: &[]*string{
 //   			jsii.String("outpostArn"),
 //   		},
-//   		Platform: []*string{
+//   		Platform: &[]*string{
 //   			jsii.String("platform"),
 //   		},
-//   		ProductCodes: []InstanceDetailsItem1{
+//   		ProductCodes: &[]InstanceDetailsItem1{
 //   			&InstanceDetailsItem1{
-//   				ProductCodeId: []*string{
+//   				ProductCodeId: &[]*string{
 //   					jsii.String("productCodeId"),
 //   				},
-//   				ProductCodeType: []*string{
+//   				ProductCodeType: &[]*string{
 //   					jsii.String("productCodeType"),
 //   				},
 //   			},
 //   		},
-//   		Tags: []EcsClusterDetailsItem{
+//   		Tags: &[]EcsClusterDetailsItem{
 //   			&EcsClusterDetailsItem{
-//   				Key: []*string{
+//   				Key: &[]*string{
 //   					jsii.String("key"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
@@ -251,142 +251,142 @@ package previewawsguarddutyevents
 //   	},
 //   	KubernetesDetails: &KubernetesDetails{
 //   		KubernetesUserDetails: &KubernetesUserDetails{
-//   			Groups: []*string{
+//   			Groups: &[]*string{
 //   				jsii.String("groups"),
 //   			},
-//   			Uid: []*string{
+//   			Uid: &[]*string{
 //   				jsii.String("uid"),
 //   			},
-//   			Username: []*string{
+//   			Username: &[]*string{
 //   				jsii.String("username"),
 //   			},
 //   		},
 //   		KubernetesWorkloadDetails: &KubernetesWorkloadDetails{
-//   			Containers: []KubernetesWorkloadDetailsItem{
+//   			Containers: &[]KubernetesWorkloadDetailsItem{
 //   				&KubernetesWorkloadDetailsItem{
-//   					Image: []*string{
+//   					Image: &[]*string{
 //   						jsii.String("image"),
 //   					},
-//   					ImagePrefix: []*string{
+//   					ImagePrefix: &[]*string{
 //   						jsii.String("imagePrefix"),
 //   					},
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
 //   					SecurityContext: &SecurityContext{
-//   						Privileged: []*string{
+//   						Privileged: &[]*string{
 //   							jsii.String("privileged"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Namespace: []*string{
+//   			Namespace: &[]*string{
 //   				jsii.String("namespace"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
-//   			Uid: []*string{
+//   			Uid: &[]*string{
 //   				jsii.String("uid"),
 //   			},
 //   		},
 //   	},
-//   	ResourceType: []*string{
+//   	ResourceType: &[]*string{
 //   		jsii.String("resourceType"),
 //   	},
-//   	S3BucketDetails: []ResourceItem{
+//   	S3BucketDetails: &[]ResourceItem{
 //   		&ResourceItem{
-//   			Arn: []*string{
+//   			Arn: &[]*string{
 //   				jsii.String("arn"),
 //   			},
-//   			CreatedAt: []*string{
+//   			CreatedAt: &[]*string{
 //   				jsii.String("createdAt"),
 //   			},
 //   			DefaultServerSideEncryption: &DefaultServerSideEncryption{
-//   				EncryptionType: []*string{
+//   				EncryptionType: &[]*string{
 //   					jsii.String("encryptionType"),
 //   				},
-//   				KmsMasterKeyArn: []*string{
+//   				KmsMasterKeyArn: &[]*string{
 //   					jsii.String("kmsMasterKeyArn"),
 //   				},
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
 //   			Owner: &Owner{
-//   				Id: []*string{
+//   				Id: &[]*string{
 //   					jsii.String("id"),
 //   				},
 //   			},
 //   			PublicAccess: &PublicAccess{
-//   				EffectivePermission: []*string{
+//   				EffectivePermission: &[]*string{
 //   					jsii.String("effectivePermission"),
 //   				},
 //   				PermissionConfiguration: &PermissionConfiguration{
 //   					AccountLevelPermissions: &AccountLevelPermissions{
 //   						BlockPublicAccess: &BlockPublicAccess{
-//   							BlockPublicAcls: []*string{
+//   							BlockPublicAcls: &[]*string{
 //   								jsii.String("blockPublicAcls"),
 //   							},
-//   							BlockPublicPolicy: []*string{
+//   							BlockPublicPolicy: &[]*string{
 //   								jsii.String("blockPublicPolicy"),
 //   							},
-//   							IgnorePublicAcls: []*string{
+//   							IgnorePublicAcls: &[]*string{
 //   								jsii.String("ignorePublicAcls"),
 //   							},
-//   							RestrictPublicBuckets: []*string{
+//   							RestrictPublicBuckets: &[]*string{
 //   								jsii.String("restrictPublicBuckets"),
 //   							},
 //   						},
 //   					},
 //   					BucketLevelPermissions: &BucketLevelPermissions{
 //   						AccessControlList: &AccessControlList{
-//   							AllowsPublicReadAccess: []*string{
+//   							AllowsPublicReadAccess: &[]*string{
 //   								jsii.String("allowsPublicReadAccess"),
 //   							},
-//   							AllowsPublicWriteAccess: []*string{
+//   							AllowsPublicWriteAccess: &[]*string{
 //   								jsii.String("allowsPublicWriteAccess"),
 //   							},
 //   						},
 //   						BlockPublicAccess: &BlockPublicAccess{
-//   							BlockPublicAcls: []*string{
+//   							BlockPublicAcls: &[]*string{
 //   								jsii.String("blockPublicAcls"),
 //   							},
-//   							BlockPublicPolicy: []*string{
+//   							BlockPublicPolicy: &[]*string{
 //   								jsii.String("blockPublicPolicy"),
 //   							},
-//   							IgnorePublicAcls: []*string{
+//   							IgnorePublicAcls: &[]*string{
 //   								jsii.String("ignorePublicAcls"),
 //   							},
-//   							RestrictPublicBuckets: []*string{
+//   							RestrictPublicBuckets: &[]*string{
 //   								jsii.String("restrictPublicBuckets"),
 //   							},
 //   						},
 //   						BucketPolicy: &AccessControlList{
-//   							AllowsPublicReadAccess: []*string{
+//   							AllowsPublicReadAccess: &[]*string{
 //   								jsii.String("allowsPublicReadAccess"),
 //   							},
-//   							AllowsPublicWriteAccess: []*string{
+//   							AllowsPublicWriteAccess: &[]*string{
 //   								jsii.String("allowsPublicWriteAccess"),
 //   							},
 //   						},
 //   					},
 //   				},
 //   			},
-//   			Tags: []EcsClusterDetailsItem{
+//   			Tags: &[]EcsClusterDetailsItem{
 //   				&EcsClusterDetailsItem{
-//   					Key: []*string{
+//   					Key: &[]*string{
 //   						jsii.String("key"),
 //   					},
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},

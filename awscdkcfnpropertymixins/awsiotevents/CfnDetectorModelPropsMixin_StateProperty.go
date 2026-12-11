@@ -10,9 +10,9 @@ package awsiotevents
 //
 //   stateProperty := &StateProperty{
 //   	OnEnter: &OnEnterProperty{
-//   		Events: []interface{}{
+//   		Events: &[]interface{}{
 //   			&EventProperty{
-//   				Actions: []interface{}{
+//   				Actions: &[]interface{}{
 //   					&ActionProperty{
 //   						ClearTimer: &ClearTimerProperty{
 //   							TimerName: jsii.String("timerName"),
@@ -122,9 +122,9 @@ package awsiotevents
 //   		},
 //   	},
 //   	OnExit: &OnExitProperty{
-//   		Events: []interface{}{
+//   		Events: &[]interface{}{
 //   			&EventProperty{
-//   				Actions: []interface{}{
+//   				Actions: &[]interface{}{
 //   					&ActionProperty{
 //   						ClearTimer: &ClearTimerProperty{
 //   							TimerName: jsii.String("timerName"),
@@ -234,9 +234,9 @@ package awsiotevents
 //   		},
 //   	},
 //   	OnInput: &OnInputProperty{
-//   		Events: []interface{}{
+//   		Events: &[]interface{}{
 //   			&EventProperty{
-//   				Actions: []interface{}{
+//   				Actions: &[]interface{}{
 //   					&ActionProperty{
 //   						ClearTimer: &ClearTimerProperty{
 //   							TimerName: jsii.String("timerName"),
@@ -344,9 +344,9 @@ package awsiotevents
 //   				EventName: jsii.String("eventName"),
 //   			},
 //   		},
-//   		TransitionEvents: []interface{}{
+//   		TransitionEvents: &[]interface{}{
 //   			&TransitionEventProperty{
-//   				Actions: []interface{}{
+//   				Actions: &[]interface{}{
 //   					&ActionProperty{
 //   						ClearTimer: &ClearTimerProperty{
 //   							TimerName: jsii.String("timerName"),

@@ -29,7 +29,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	GatewayCapabilitySummaries: []interface{}{
+//   	GatewayCapabilitySummaries: &[]interface{}{
 //   		&GatewayCapabilitySummaryProperty{
 //   			CapabilityNamespace: jsii.String("capabilityNamespace"),
 //
@@ -38,7 +38,7 @@ import (
 //   		},
 //   	},
 //   	GatewayVersion: jsii.String("gatewayVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

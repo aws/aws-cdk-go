@@ -15,7 +15,7 @@ import (
 //   	BlockedOutputsMessaging: jsii.String("blockedOutputsMessaging"),
 //   	Name: jsii.String("namemycfnguardrails"),
 //   	WordPolicyConfig: &WordPolicyConfigProperty{
-//   		WordsConfig: []interface{}{
+//   		WordsConfig: &[]interface{}{
 //   			&WordConfigProperty{
 //   				Text: jsii.String("drugs"),
 //   			},

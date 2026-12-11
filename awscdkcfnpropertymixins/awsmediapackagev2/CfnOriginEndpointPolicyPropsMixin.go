@@ -23,7 +23,7 @@ import (
 //
 //   cfnOriginEndpointPolicyPropsMixin := awscdkcfnpropertymixins.Aws_mediapackagev2.NewCfnOriginEndpointPolicyPropsMixin(&CfnOriginEndpointPolicyMixinProps{
 //   	CdnAuthConfiguration: &CdnAuthConfigurationProperty{
-//   		CdnIdentifierSecretArns: []*string{
+//   		CdnIdentifierSecretArns: &[]*string{
 //   			jsii.String("cdnIdentifierSecretArns"),
 //   		},
 //   		SecretsRoleArn: jsii.String("secretsRoleArn"),

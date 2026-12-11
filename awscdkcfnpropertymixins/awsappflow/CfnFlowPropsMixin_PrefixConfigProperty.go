@@ -9,7 +9,7 @@ package awsappflow
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   prefixConfigProperty := &PrefixConfigProperty{
-//   	PathPrefixHierarchy: []*string{
+//   	PathPrefixHierarchy: &[]*string{
 //   		jsii.String("pathPrefixHierarchy"),
 //   	},
 //   	PrefixFormat: jsii.String("prefixFormat"),

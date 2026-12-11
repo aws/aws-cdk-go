@@ -25,7 +25,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAwsLogSourcePropsMixin := awscdkcfnpropertymixins.Aws_securitylake.NewCfnAwsLogSourcePropsMixin(&CfnAwsLogSourceMixinProps{
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("accounts"),
 //   	},
 //   	DataLakeArn: jsii.String("dataLakeArn"),

@@ -14,7 +14,7 @@ package awscognito
 //   	},
 //
 //   	// the properties below are optional
-//   	EventFilter: []*string{
+//   	EventFilter: &[]*string{
 //   		jsii.String("eventFilter"),
 //   	},
 //   }

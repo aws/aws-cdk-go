@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NatGateway.
-// Experimental.
 type INatGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NatGateway resource.
-	// Experimental.
 	NatGatewayRef() *NatGatewayReference
 }
 

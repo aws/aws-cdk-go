@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnJobQueuePropsMixin := awscdkcfnpropertymixins.Aws_batch.NewCfnJobQueuePropsMixin(&CfnJobQueueMixinProps{
-//   	ComputeEnvironmentOrder: []interface{}{
+//   	ComputeEnvironmentOrder: &[]interface{}{
 //   		&ComputeEnvironmentOrderProperty{
 //   			ComputeEnvironment: jsii.String("computeEnvironment"),
 //   			Order: jsii.Number(123),
@@ -31,7 +31,7 @@ import (
 //   	},
 //   	JobQueueName: jsii.String("jobQueueName"),
 //   	JobQueueType: jsii.String("jobQueueType"),
-//   	JobStateTimeLimitActions: []interface{}{
+//   	JobStateTimeLimitActions: &[]interface{}{
 //   		&JobStateTimeLimitActionProperty{
 //   			Action: jsii.String("action"),
 //   			MaxTimeSeconds: jsii.Number(123),
@@ -41,7 +41,7 @@ import (
 //   	},
 //   	Priority: jsii.Number(123),
 //   	SchedulingPolicyArn: jsii.String("schedulingPolicyArn"),
-//   	ServiceEnvironmentOrder: []interface{}{
+//   	ServiceEnvironmentOrder: &[]interface{}{
 //   		&ServiceEnvironmentOrderProperty{
 //   			Order: jsii.Number(123),
 //   			ServiceEnvironment: jsii.String("serviceEnvironment"),

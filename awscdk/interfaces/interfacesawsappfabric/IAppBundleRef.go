@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AppBundle.
-// Experimental.
 type IAppBundleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AppBundle resource.
-	// Experimental.
 	AppBundleRef() *AppBundleReference
 }
 

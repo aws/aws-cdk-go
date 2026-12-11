@@ -24,7 +24,7 @@ import (
 //
 //   cfnInputPropsMixin := awscdkcfnpropertymixins.Aws_iotevents.NewCfnInputPropsMixin(&CfnInputMixinProps{
 //   	InputDefinition: &InputDefinitionProperty{
-//   		Attributes: []interface{}{
+//   		Attributes: &[]interface{}{
 //   			&AttributeProperty{
 //   				JsonPath: jsii.String("jsonPath"),
 //   			},
@@ -32,7 +32,7 @@ import (
 //   	},
 //   	InputDescription: jsii.String("inputDescription"),
 //   	InputName: jsii.String("inputName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

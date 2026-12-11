@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OrganizationalUnitAssociation.
-// Experimental.
 type IOrganizationalUnitAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OrganizationalUnitAssociation resource.
-	// Experimental.
 	OrganizationalUnitAssociationRef() *OrganizationalUnitAssociationReference
 }
 

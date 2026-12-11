@@ -9,59 +9,59 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   kubernetesApiCallAction := &KubernetesApiCallAction{
-//   	Parameters: []*string{
+//   	Parameters: &[]*string{
 //   		jsii.String("parameters"),
 //   	},
 //   	RemoteIpDetails: &RemoteIpDetails2{
 //   		City: &City2{
-//   			CityName: []*string{
+//   			CityName: &[]*string{
 //   				jsii.String("cityName"),
 //   			},
 //   		},
 //   		Country: &Country2{
-//   			CountryName: []*string{
+//   			CountryName: &[]*string{
 //   				jsii.String("countryName"),
 //   			},
 //   		},
 //   		GeoLocation: &GeoLocation{
-//   			Lat: []*string{
+//   			Lat: &[]*string{
 //   				jsii.String("lat"),
 //   			},
-//   			Lon: []*string{
+//   			Lon: &[]*string{
 //   				jsii.String("lon"),
 //   			},
 //   		},
-//   		IpAddressV4: []*string{
+//   		IpAddressV4: &[]*string{
 //   			jsii.String("ipAddressV4"),
 //   		},
 //   		Organization: &Organization2{
-//   			Asn: []*string{
+//   			Asn: &[]*string{
 //   				jsii.String("asn"),
 //   			},
-//   			AsnOrg: []*string{
+//   			AsnOrg: &[]*string{
 //   				jsii.String("asnOrg"),
 //   			},
-//   			Isp: []*string{
+//   			Isp: &[]*string{
 //   				jsii.String("isp"),
 //   			},
-//   			Org: []*string{
+//   			Org: &[]*string{
 //   				jsii.String("org"),
 //   			},
 //   		},
 //   	},
-//   	RequestUri: []*string{
+//   	RequestUri: &[]*string{
 //   		jsii.String("requestUri"),
 //   	},
-//   	SourceIPs: []*string{
+//   	SourceIPs: &[]*string{
 //   		jsii.String("sourceIPs"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	UserAgent: []*string{
+//   	UserAgent: &[]*string{
 //   		jsii.String("userAgent"),
 //   	},
-//   	Verb: []*string{
+//   	Verb: &[]*string{
 //   		jsii.String("verb"),
 //   	},
 //   }

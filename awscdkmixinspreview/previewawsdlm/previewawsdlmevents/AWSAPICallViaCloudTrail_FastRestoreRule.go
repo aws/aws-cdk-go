@@ -9,10 +9,10 @@ package previewawsdlmevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   fastRestoreRule := &FastRestoreRule{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
-//   	Count: []*string{
+//   	Count: &[]*string{
 //   		jsii.String("count"),
 //   	},
 //   }

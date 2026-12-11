@@ -7,7 +7,7 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   rewriteConfigObjectProperty := &RewriteConfigObjectProperty{
-//   	Rewrites: []interface{}{
+//   	Rewrites: &[]interface{}{
 //   		&RewriteConfigProperty{
 //   			Regex: jsii.String("regex"),
 //   			Replace: jsii.String("replace"),

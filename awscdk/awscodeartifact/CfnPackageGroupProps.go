@@ -25,7 +25,7 @@ import (
 //   				RestrictionMode: jsii.String("restrictionMode"),
 //
 //   				// the properties below are optional
-//   				Repositories: []*string{
+//   				Repositories: &[]*string{
 //   					jsii.String("repositories"),
 //   				},
 //   			},
@@ -33,7 +33,7 @@ import (
 //   				RestrictionMode: jsii.String("restrictionMode"),
 //
 //   				// the properties below are optional
-//   				Repositories: []*string{
+//   				Repositories: &[]*string{
 //   					jsii.String("repositories"),
 //   				},
 //   			},
@@ -41,13 +41,13 @@ import (
 //   				RestrictionMode: jsii.String("restrictionMode"),
 //
 //   				// the properties below are optional
-//   				Repositories: []*string{
+//   				Repositories: &[]*string{
 //   					jsii.String("repositories"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

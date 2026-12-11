@@ -13,7 +13,7 @@ package awsverifiedpermissions
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   openIdConnectAccessTokenConfigurationProperty := &OpenIdConnectAccessTokenConfigurationProperty{
-//   	Audiences: []*string{
+//   	Audiences: &[]*string{
 //   		jsii.String("audiences"),
 //   	},
 //   	PrincipalIdClaim: jsii.String("principalIdClaim"),

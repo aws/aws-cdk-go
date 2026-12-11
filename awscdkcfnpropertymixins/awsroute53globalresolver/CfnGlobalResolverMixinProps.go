@@ -18,10 +18,10 @@ import (
 //   	Name: jsii.String("name"),
 //   	ObservabilityRegion: jsii.String("observabilityRegion"),
 //   	PublicIpStatus: jsii.String("publicIpStatus"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

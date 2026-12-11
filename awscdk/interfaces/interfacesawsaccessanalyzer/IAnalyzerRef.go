@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Analyzer.
-// Experimental.
 type IAnalyzerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Analyzer resource.
-	// Experimental.
 	AnalyzerRef() *AnalyzerReference
 }
 

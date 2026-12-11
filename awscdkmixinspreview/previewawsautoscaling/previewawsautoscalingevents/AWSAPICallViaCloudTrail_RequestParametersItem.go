@@ -9,19 +9,19 @@ package previewawsautoscalingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem := &RequestParametersItem{
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
-//   	PropagateAtLaunch: []*string{
+//   	PropagateAtLaunch: &[]*string{
 //   		jsii.String("propagateAtLaunch"),
 //   	},
-//   	ResourceId: []*string{
+//   	ResourceId: &[]*string{
 //   		jsii.String("resourceId"),
 //   	},
-//   	ResourceType: []*string{
+//   	ResourceType: &[]*string{
 //   		jsii.String("resourceType"),
 //   	},
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

@@ -159,7 +159,7 @@ rule := events.NewRule(this, jsii.String("rule"), &RuleProps{
 		},
 
 		// If you prefer, you can use a low level array of strings, as directly consumed by EventBridge
-		Source: []*string{
+		Source: &[]*string{
 			jsii.String("aws.s3"),
 		},
 
@@ -243,7 +243,7 @@ awscdk.NewRule(this, jsii.String("ScheduleRule"), &RuleProps{
 		Minute: jsii.String("0"),
 		Hour: jsii.String("4"),
 	}),
-	Targets: []IRuleTarget{
+	Targets: &[]IRuleTarget{
 		ecsTaskTarget,
 	},
 })
@@ -337,7 +337,7 @@ bus.archive(jsii.String("MyArchive"), &BaseArchiveProps{
 	ArchiveName: jsii.String("MyCustomEventBusArchive"),
 	Description: jsii.String("MyCustomerEventBus Archive"),
 	EventPattern: &EventPattern{
-		Account: []*string{
+		Account: &[]*string{
 			awscdk.*stack_Of(this).Account,
 		},
 	},
@@ -413,7 +413,7 @@ archive := awscdk.NewArchive(stack, jsii.String("Archive"), &ArchiveProps{
 	KmsKey: kmsKey,
 	SourceEventBus: eventBus,
 	EventPattern: &EventPattern{
-		Source: []*string{
+		Source: &[]*string{
 			jsii.String("aws.ec2"),
 		},
 	},

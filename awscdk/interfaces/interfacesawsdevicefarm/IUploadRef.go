@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Upload.
-// Experimental.
 type IUploadRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Upload resource.
-	// Experimental.
 	UploadRef() *UploadReference
 }
 

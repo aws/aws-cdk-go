@@ -23,16 +23,16 @@ import (
 //   	ShardCapacity: jsii.Number(123),
 //   	ShardCount: jsii.Number(123),
 //   	ShardInstanceCount: jsii.Number(123),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   }

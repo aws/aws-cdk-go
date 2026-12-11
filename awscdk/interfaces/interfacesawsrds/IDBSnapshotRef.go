@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBSnapshot.
-// Experimental.
 type IDBSnapshotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBSnapshot resource.
-	// Experimental.
 	DbSnapshotRef() *DBSnapshotReference
 }
 

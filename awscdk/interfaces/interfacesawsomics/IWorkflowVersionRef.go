@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkflowVersion.
-// Experimental.
 type IWorkflowVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkflowVersion resource.
-	// Experimental.
 	WorkflowVersionRef() *WorkflowVersionReference
 }
 

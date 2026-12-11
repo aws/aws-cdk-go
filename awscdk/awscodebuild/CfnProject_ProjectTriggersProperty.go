@@ -12,8 +12,8 @@ package awscodebuild
 //
 //   projectTriggersProperty := &ProjectTriggersProperty{
 //   	BuildType: jsii.String("buildType"),
-//   	FilterGroups: []interface{}{
-//   		[]interface{}{
+//   	FilterGroups: &[]interface{}{
+//   		&[]interface{}{
 //   			&WebhookFilterProperty{
 //   				Pattern: jsii.String("pattern"),
 //   				Type: jsii.String("type"),
@@ -27,7 +27,7 @@ package awscodebuild
 //   		RequiresCommentApproval: jsii.String("requiresCommentApproval"),
 //
 //   		// the properties below are optional
-//   		ApproverRoles: []*string{
+//   		ApproverRoles: &[]*string{
 //   			jsii.String("approverRoles"),
 //   		},
 //   	},

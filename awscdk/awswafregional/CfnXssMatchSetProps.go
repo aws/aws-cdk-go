@@ -12,7 +12,7 @@ package awswafregional
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	XssMatchTuples: []interface{}{
+//   	XssMatchTuples: &[]interface{}{
 //   		&XssMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Type: jsii.String("type"),

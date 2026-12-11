@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Logging.
-// Experimental.
 type ILoggingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Logging resource.
-	// Experimental.
 	LoggingRef() *LoggingReference
 }
 

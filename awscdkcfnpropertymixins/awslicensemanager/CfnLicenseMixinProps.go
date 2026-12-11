@@ -23,7 +23,7 @@ import (
 //   		},
 //   		RenewType: jsii.String("renewType"),
 //   	},
-//   	Entitlements: []interface{}{
+//   	Entitlements: &[]interface{}{
 //   		&EntitlementProperty{
 //   			AllowCheckIn: jsii.Boolean(false),
 //   			MaxCount: jsii.Number(123),
@@ -38,7 +38,7 @@ import (
 //   		Name: jsii.String("name"),
 //   		SignKey: jsii.String("signKey"),
 //   	},
-//   	LicenseMetadata: []interface{}{
+//   	LicenseMetadata: &[]interface{}{
 //   		&MetadataProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -48,7 +48,7 @@ import (
 //   	ProductName: jsii.String("productName"),
 //   	ProductSku: jsii.String("productSku"),
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GeofenceCollection.
-// Experimental.
 type IGeofenceCollectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GeofenceCollection resource.
-	// Experimental.
 	GeofenceCollectionRef() *GeofenceCollectionReference
 }
 

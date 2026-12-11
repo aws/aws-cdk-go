@@ -9,7 +9,7 @@ package awsworkspacesinstances
 //   instanceNetworkInterfaceSpecificationProperty := &InstanceNetworkInterfaceSpecificationProperty{
 //   	Description: jsii.String("description"),
 //   	DeviceIndex: jsii.Number(123),
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),

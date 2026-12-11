@@ -21,15 +21,15 @@ import (
 //   cfnOnlineEvaluationConfig := awscdk.Aws_bedrockagentcore.NewCfnOnlineEvaluationConfig(this, jsii.String("MyCfnOnlineEvaluationConfig"), &CfnOnlineEvaluationConfigProps{
 //   	DataSourceConfig: &DataSourceConfigProperty{
 //   		CloudWatchLogs: &CloudWatchLogsInputConfigProperty{
-//   			ServiceNames: []*string{
+//   			ServiceNames: &[]*string{
 //   				jsii.String("serviceNames"),
 //   			},
 //
 //   			// the properties below are optional
-//   			LogGroupNamePrefixes: []*string{
+//   			LogGroupNamePrefixes: &[]*string{
 //   				jsii.String("logGroupNamePrefixes"),
 //   			},
-//   			LogGroupNames: []*string{
+//   			LogGroupNames: &[]*string{
 //   				jsii.String("logGroupNames"),
 //   			},
 //   		},
@@ -42,7 +42,7 @@ import (
 //   		},
 //
 //   		// the properties below are optional
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				Key: jsii.String("key"),
 //   				Operator: jsii.String("operator"),
@@ -60,18 +60,18 @@ import (
 //
 //   	// the properties below are optional
 //   	ClusteringConfig: &ClusteringConfigProperty{
-//   		Frequencies: []*string{
+//   		Frequencies: &[]*string{
 //   			jsii.String("frequencies"),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	Evaluators: []interface{}{
+//   	Evaluators: &[]interface{}{
 //   		&EvaluatorReferenceProperty{
 //   			EvaluatorId: jsii.String("evaluatorId"),
 //   		},
 //   	},
 //   	ExecutionStatus: jsii.String("executionStatus"),
-//   	Insights: []interface{}{
+//   	Insights: &[]interface{}{
 //   		&InsightProperty{
 //   			InsightId: jsii.String("insightId"),
 //   		},
@@ -83,7 +83,7 @@ import (
 //   			ResultDestination: jsii.String("resultDestination"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

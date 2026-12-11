@@ -21,7 +21,7 @@ package awstranslate
 //   		Id: jsii.String("id"),
 //   		Type: jsii.String("type"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

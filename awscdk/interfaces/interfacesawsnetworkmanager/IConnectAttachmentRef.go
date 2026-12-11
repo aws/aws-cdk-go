@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConnectAttachment.
-// Experimental.
 type IConnectAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConnectAttachment resource.
-	// Experimental.
 	ConnectAttachmentRef() *ConnectAttachmentReference
 }
 

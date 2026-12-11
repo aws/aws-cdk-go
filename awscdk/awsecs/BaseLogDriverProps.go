@@ -7,11 +7,11 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   baseLogDriverProps := &BaseLogDriverProps{
-//   	Env: []*string{
+//   	Env: &[]*string{
 //   		jsii.String("env"),
 //   	},
 //   	EnvRegex: jsii.String("envRegex"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	Tag: jsii.String("tag"),

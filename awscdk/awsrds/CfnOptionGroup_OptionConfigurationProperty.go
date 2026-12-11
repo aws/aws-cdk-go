@@ -12,10 +12,10 @@ package awsrds
 //   	OptionName: jsii.String("optionName"),
 //
 //   	// the properties below are optional
-//   	DbSecurityGroupMemberships: []*string{
+//   	DbSecurityGroupMemberships: &[]*string{
 //   		jsii.String("dbSecurityGroupMemberships"),
 //   	},
-//   	OptionSettings: []interface{}{
+//   	OptionSettings: &[]interface{}{
 //   		&OptionSettingProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -23,7 +23,7 @@ package awsrds
 //   	},
 //   	OptionVersion: jsii.String("optionVersion"),
 //   	Port: jsii.Number(123),
-//   	VpcSecurityGroupMemberships: []*string{
+//   	VpcSecurityGroupMemberships: &[]*string{
 //   		jsii.String("vpcSecurityGroupMemberships"),
 //   	},
 //   }

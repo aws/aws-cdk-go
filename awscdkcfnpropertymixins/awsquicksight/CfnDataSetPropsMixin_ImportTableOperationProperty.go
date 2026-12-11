@@ -11,7 +11,7 @@ package awsquicksight
 //   importTableOperationProperty := &ImportTableOperationProperty{
 //   	Alias: jsii.String("alias"),
 //   	Source: &ImportTableOperationSourceProperty{
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

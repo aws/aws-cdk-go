@@ -14,11 +14,11 @@ package awsbedrock
 //   	},
 //   	SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   		DetectionMode: jsii.String("detectionMode"),
-//   		DetectionScope: []*string{
+//   		DetectionScope: &[]*string{
 //   			jsii.String("detectionScope"),
 //   		},
 //   		PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   			PiiEntityTypes: []*string{
+//   			PiiEntityTypes: &[]*string{
 //   				jsii.String("piiEntityTypes"),
 //   			},
 //   			RedactionMaskMode: jsii.String("redactionMaskMode"),

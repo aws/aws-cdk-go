@@ -9,7 +9,7 @@ package awsodb
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   managedS3BackupAccessProperty := &ManagedS3BackupAccessProperty{
-//   	Ipv4Addresses: []*string{
+//   	Ipv4Addresses: &[]*string{
 //   		jsii.String("ipv4Addresses"),
 //   	},
 //   	Status: jsii.String("status"),

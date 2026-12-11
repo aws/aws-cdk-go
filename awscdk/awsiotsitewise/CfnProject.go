@@ -29,11 +29,11 @@ import (
 //   	ProjectName: jsii.String("projectName"),
 //
 //   	// the properties below are optional
-//   	AssetIds: []*string{
+//   	AssetIds: &[]*string{
 //   		jsii.String("assetIds"),
 //   	},
 //   	ProjectDescription: jsii.String("projectDescription"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

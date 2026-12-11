@@ -12,7 +12,7 @@ import (
 
 // Resource schema for AWS::EventsV2::EventSource.
 //
-// A managed event source that forwards AWS service events or partner events onto a custom event bus.
+// A managed event source that forwards AWS service events, partner events, or events a third-party provider sends to an inbound webhook URL, onto a custom event bus.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -39,11 +39,55 @@ import (
 //   			PartnerEventSourceArn: jsii.String("partnerEventSourceArn"),
 //   			Pattern: jsii.String("pattern"),
 //   		},
+//   		WebhookEventsConfiguration: &WebhookEventsConfigurationProperty{
+//   			AuthConfiguration: &WebhookAuthConfigurationProperty{
+//   				BasicHttpAuthConfiguration: &WebhookBasicHttpAuthConfigurationProperty{
+//   					Password: jsii.String("password"),
+//   					Username: jsii.String("username"),
+//   				},
+//   				HmacAuthConfiguration: &WebhookHmacAuthConfigurationProperty{
+//   					Algorithm: jsii.String("algorithm"),
+//   					Delimiter: jsii.String("delimiter"),
+//   					Encoding: jsii.String("encoding"),
+//   					MessageIdHttpHeader: jsii.String("messageIdHttpHeader"),
+//   					SecretEncoding: jsii.String("secretEncoding"),
+//   					SecretValue: jsii.String("secretValue"),
+//   					SignatureHttpHeader: jsii.String("signatureHttpHeader"),
+//   					SignaturePrefix: jsii.String("signaturePrefix"),
+//   					SignedMessageComposition: jsii.String("signedMessageComposition"),
+//   					TimestampHttpHeader: jsii.String("timestampHttpHeader"),
+//   					TimestampPrefix: jsii.String("timestampPrefix"),
+//   					TimestampToleranceInSeconds: jsii.Number(123),
+//   				},
+//   				StaticTokenAuthConfiguration: &WebhookStaticTokenAuthConfigurationProperty{
+//   					SecretValue: jsii.String("secretValue"),
+//   					TokenHttpHeader: jsii.String("tokenHttpHeader"),
+//   				},
+//   			},
+//   			DeduplicationConfiguration: &WebhookDeduplicationConfigurationProperty{
+//   				DeduplicationType: jsii.String("deduplicationType"),
+//   			},
+//   			KmsKeyIdentifier: jsii.String("kmsKeyIdentifier"),
+//   			LogConfiguration: &LogConfigurationProperty{
+//   				IncludePayload: jsii.String("includePayload"),
+//   				Level: jsii.String("level"),
+//   			},
+//   			MetadataHttpHeaders: &[]*string{
+//   				jsii.String("metadataHttpHeaders"),
+//   			},
+//   			RoleArn: jsii.String("roleArn"),
+//   		},
 //   	},
 //   	Description: jsii.String("description"),
+//   	Details: &EventSourceDetailsProperty{
+//   		WebhookDetails: &WebhookDetailsProperty{
+//   			SecretArn: jsii.String("secretArn"),
+//   			WebhookUrl: jsii.String("webhookUrl"),
+//   		},
+//   	},
 //   	EventBusArn: jsii.String("eventBusArn"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

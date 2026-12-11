@@ -23,7 +23,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnIPAM := awscdk.Aws_ec2.NewCfnIPAM(this, jsii.String("MyCfnIPAM"), &CfnIPAMProps{
-//   	DefaultResourceDiscoveryOrganizationalUnitExclusions: []interface{}{
+//   	DefaultResourceDiscoveryOrganizationalUnitExclusions: &[]interface{}{
 //   		&IpamOrganizationalUnitExclusionProperty{
 //   			OrganizationsEntityPath: jsii.String("organizationsEntityPath"),
 //   		},
@@ -31,12 +31,12 @@ import (
 //   	Description: jsii.String("description"),
 //   	EnablePrivateGua: jsii.Boolean(false),
 //   	MeteredAccount: jsii.String("meteredAccount"),
-//   	OperatingRegions: []interface{}{
+//   	OperatingRegions: &[]interface{}{
 //   		&IpamOperatingRegionProperty{
 //   			RegionName: jsii.String("regionName"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

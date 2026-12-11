@@ -9,7 +9,7 @@ package awssecuritylake
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   replicationConfigurationProperty := &ReplicationConfigurationProperty{
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),

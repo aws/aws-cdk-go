@@ -19,12 +19,12 @@ import (
 //
 //   	// the properties below are optional
 //   	ConnectivityInfo: &ConnectivityInfoProperty{
-//   		PrivateRouteServerPeerings: []*string{
+//   		PrivateRouteServerPeerings: &[]*string{
 //   			jsii.String("privateRouteServerPeerings"),
 //   		},
 //   	},
 //   	EnvironmentName: jsii.String("environmentName"),
-//   	Hosts: []interface{}{
+//   	Hosts: &[]interface{}{
 //   		&HostInfoForCreateProperty{
 //   			HostName: jsii.String("hostName"),
 //   			InstanceType: jsii.String("instanceType"),
@@ -77,12 +77,12 @@ import (
 //   		VsanKey: jsii.String("vsanKey"),
 //   	},
 //   	ServiceAccessSecurityGroups: &ServiceAccessSecurityGroupsProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
 //   	},
 //   	SiteId: jsii.String("siteId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

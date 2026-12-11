@@ -29,7 +29,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	ExecutionRole: role,
 //   	ExecutionStatus: executionStatus,
-//   	Filters: []FilterConfig{
+//   	Filters: &[]FilterConfig{
 //   		&FilterConfig{
 //   			Key: jsii.String("key"),
 //   			Operator: filterOperator,

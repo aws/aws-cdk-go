@@ -32,15 +32,15 @@ import (
 //   	SecurityPolicyName: jsii.String("securityPolicyName"),
 //   	SftpConfig: &SftpConfigProperty{
 //   		MaxConcurrentConnections: jsii.Number(123),
-//   		OrderedUserSecretVersionStages: []*string{
+//   		OrderedUserSecretVersionStages: &[]*string{
 //   			jsii.String("orderedUserSecretVersionStages"),
 //   		},
-//   		TrustedHostKeys: []*string{
+//   		TrustedHostKeys: &[]*string{
 //   			jsii.String("trustedHostKeys"),
 //   		},
 //   		UserSecretId: jsii.String("userSecretId"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

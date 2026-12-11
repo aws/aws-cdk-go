@@ -25,7 +25,7 @@ import (
 //   cfnMetricDataQueryDefinitionPropsMixin := awscdkcfnpropertymixins.Aws_cloudwatch.NewCfnMetricDataQueryDefinitionPropsMixin(&CfnMetricDataQueryDefinitionMixinProps{
 //   	Expression: jsii.String("expression"),
 //   	Path: jsii.String("path"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

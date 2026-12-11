@@ -9,7 +9,7 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   attributeDetailsProperty := &AttributeDetailsProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&AttributeItemProperty{
 //   			Name: jsii.String("name"),
 //   		},

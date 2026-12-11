@@ -9,13 +9,13 @@ package awsworkspaces
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   accessEndpointConfigProperty := &AccessEndpointConfigProperty{
-//   	AccessEndpoints: []interface{}{
+//   	AccessEndpoints: &[]interface{}{
 //   		&AccessEndpointProperty{
 //   			AccessEndpointType: jsii.String("accessEndpointType"),
 //   			VpcEndpointId: jsii.String("vpcEndpointId"),
 //   		},
 //   	},
-//   	InternetFallbackProtocols: []*string{
+//   	InternetFallbackProtocols: &[]*string{
 //   		jsii.String("internetFallbackProtocols"),
 //   	},
 //   }

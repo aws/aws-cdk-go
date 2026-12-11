@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dateTimeConverterProperty := &DateTimeConverterProperty{
-//   	MatchPatterns: []*string{
+//   	MatchPatterns: &[]*string{
 //   		jsii.String("matchPatterns"),
 //   	},
 //   	Source: jsii.String("source"),

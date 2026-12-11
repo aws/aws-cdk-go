@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NFSFileShare.
-// Experimental.
 type INFSFileShareRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NFSFileShare resource.
-	// Experimental.
 	NfsFileShareRef() *NFSFileShareReference
 }
 

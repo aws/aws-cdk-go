@@ -11,7 +11,7 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   forwardConfigProperty := &ForwardConfigProperty{
-//   	TargetGroups: []interface{}{
+//   	TargetGroups: &[]interface{}{
 //   		&TargetGroupTupleProperty{
 //   			TargetGroupArn: jsii.String("targetGroupArn"),
 //   			Weight: jsii.Number(123),

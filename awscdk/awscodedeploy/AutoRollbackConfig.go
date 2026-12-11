@@ -14,7 +14,7 @@ package awscodedeploy
 //   deploymentGroup := codedeploy.NewServerDeploymentGroup(this, jsii.String("CodeDeployDeploymentGroup"), &ServerDeploymentGroupProps{
 //   	Application: Application,
 //   	DeploymentGroupName: jsii.String("MyDeploymentGroup"),
-//   	AutoScalingGroups: []IAutoScalingGroup{
+//   	AutoScalingGroups: &[]IAutoScalingGroup{
 //   		asg,
 //   	},
 //   	// adds User Data that installs the CodeDeploy agent on your auto-scaling groups hosts
@@ -47,7 +47,7 @@ package awscodedeploy
 //   		},
 //   	}),
 //   	// CloudWatch alarms
-//   	Alarms: []IAlarmRef{
+//   	Alarms: &[]IAlarmRef{
 //   		alarm,
 //   	},
 //   	// whether to ignore failure to fetch the status of alarms from CloudWatch

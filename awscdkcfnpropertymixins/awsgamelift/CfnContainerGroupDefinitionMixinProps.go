@@ -15,13 +15,13 @@ import (
 //   	ContainerGroupType: jsii.String("containerGroupType"),
 //   	GameServerContainerDefinition: &GameServerContainerDefinitionProperty{
 //   		ContainerName: jsii.String("containerName"),
-//   		DependsOn: []interface{}{
+//   		DependsOn: &[]interface{}{
 //   			&ContainerDependencyProperty{
 //   				Condition: jsii.String("condition"),
 //   				ContainerName: jsii.String("containerName"),
 //   			},
 //   		},
-//   		EnvironmentOverride: []interface{}{
+//   		EnvironmentOverride: &[]interface{}{
 //   			&ContainerEnvironmentProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -29,11 +29,11 @@ import (
 //   		},
 //   		ImageUri: jsii.String("imageUri"),
 //   		LinuxCapabilities: &LinuxCapabilitiesProperty{
-//   			Include: []*string{
+//   			Include: &[]*string{
 //   				jsii.String("include"),
 //   			},
 //   		},
-//   		MountPoints: []interface{}{
+//   		MountPoints: &[]interface{}{
 //   			&ContainerMountPointProperty{
 //   				AccessLevel: jsii.String("accessLevel"),
 //   				ContainerPath: jsii.String("containerPath"),
@@ -41,7 +41,7 @@ import (
 //   			},
 //   		},
 //   		PortConfiguration: &PortConfigurationProperty{
-//   			ContainerPortRanges: []interface{}{
+//   			ContainerPortRanges: &[]interface{}{
 //   				&ContainerPortRangeProperty{
 //   					FromPort: jsii.Number(123),
 //   					Protocol: jsii.String("protocol"),
@@ -56,16 +56,16 @@ import (
 //   	Name: jsii.String("name"),
 //   	OperatingSystem: jsii.String("operatingSystem"),
 //   	SourceVersionNumber: jsii.Number(123),
-//   	SupportContainerDefinitions: []interface{}{
+//   	SupportContainerDefinitions: &[]interface{}{
 //   		&SupportContainerDefinitionProperty{
 //   			ContainerName: jsii.String("containerName"),
-//   			DependsOn: []interface{}{
+//   			DependsOn: &[]interface{}{
 //   				&ContainerDependencyProperty{
 //   					Condition: jsii.String("condition"),
 //   					ContainerName: jsii.String("containerName"),
 //   				},
 //   			},
-//   			EnvironmentOverride: []interface{}{
+//   			EnvironmentOverride: &[]interface{}{
 //   				&ContainerEnvironmentProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -73,7 +73,7 @@ import (
 //   			},
 //   			Essential: jsii.Boolean(false),
 //   			HealthCheck: &ContainerHealthCheckProperty{
-//   				Command: []*string{
+//   				Command: &[]*string{
 //   					jsii.String("command"),
 //   				},
 //   				Interval: jsii.Number(123),
@@ -83,12 +83,12 @@ import (
 //   			},
 //   			ImageUri: jsii.String("imageUri"),
 //   			LinuxCapabilities: &LinuxCapabilitiesProperty{
-//   				Include: []*string{
+//   				Include: &[]*string{
 //   					jsii.String("include"),
 //   				},
 //   			},
 //   			MemoryHardLimitMebibytes: jsii.Number(123),
-//   			MountPoints: []interface{}{
+//   			MountPoints: &[]interface{}{
 //   				&ContainerMountPointProperty{
 //   					AccessLevel: jsii.String("accessLevel"),
 //   					ContainerPath: jsii.String("containerPath"),
@@ -96,7 +96,7 @@ import (
 //   				},
 //   			},
 //   			PortConfiguration: &PortConfigurationProperty{
-//   				ContainerPortRanges: []interface{}{
+//   				ContainerPortRanges: &[]interface{}{
 //   					&ContainerPortRangeProperty{
 //   						FromPort: jsii.Number(123),
 //   						Protocol: jsii.String("protocol"),
@@ -108,7 +108,7 @@ import (
 //   			Vcpu: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   storageGatewayObjectUploadEventProps := &StorageGatewayObjectUploadEventProps{
-//   	BucketName: []*string{
+//   	BucketName: &[]*string{
 //   		jsii.String("bucketName"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	ModificationTime: []*string{
+//   	ModificationTime: &[]*string{
 //   		jsii.String("modificationTime"),
 //   	},
-//   	ObjectKey: []*string{
+//   	ObjectKey: &[]*string{
 //   		jsii.String("objectKey"),
 //   	},
-//   	ObjectSize: []*string{
+//   	ObjectSize: &[]*string{
 //   		jsii.String("objectSize"),
 //   	},
-//   	Prefix: []*string{
+//   	Prefix: &[]*string{
 //   		jsii.String("prefix"),
 //   	},
 //   }

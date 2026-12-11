@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   ecsClusterDetailsItem := &EcsClusterDetailsItem{
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

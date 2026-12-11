@@ -13,15 +13,15 @@ package awsconnect
 //   var endAssociatedTasksActions interface{}
 //
 //   actionsProperty := &ActionsProperty{
-//   	AssignContactCategoryActions: []interface{}{
+//   	AssignContactCategoryActions: &[]interface{}{
 //   		assignContactCategoryActions,
 //   	},
-//   	AssignSlaActions: []interface{}{
+//   	AssignSlaActions: &[]interface{}{
 //   		&AssignSlaActionProperty{
 //   			CaseSlaConfiguration: &CaseSlaConfigurationProperty{
 //   				FieldId: jsii.String("fieldId"),
 //   				Name: jsii.String("name"),
-//   				TargetFieldValues: []interface{}{
+//   				TargetFieldValues: &[]interface{}{
 //   					&SlaTargetFieldValueProperty{
 //   						StringValue: jsii.String("stringValue"),
 //   					},
@@ -32,9 +32,9 @@ package awsconnect
 //   			SlaAssignmentType: jsii.String("slaAssignmentType"),
 //   		},
 //   	},
-//   	CreateCaseActions: []interface{}{
+//   	CreateCaseActions: &[]interface{}{
 //   		&CreateCaseActionProperty{
-//   			Fields: []interface{}{
+//   			Fields: &[]interface{}{
 //   				&FieldProperty{
 //   					Id: jsii.String("id"),
 //   					Value: &FieldValueProperty{
@@ -48,15 +48,15 @@ package awsconnect
 //   			TemplateId: jsii.String("templateId"),
 //   		},
 //   	},
-//   	EndAssociatedTasksActions: []interface{}{
+//   	EndAssociatedTasksActions: &[]interface{}{
 //   		endAssociatedTasksActions,
 //   	},
-//   	EventBridgeActions: []interface{}{
+//   	EventBridgeActions: &[]interface{}{
 //   		&EventBridgeActionProperty{
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	SendInAppNotificationActions: []interface{}{
+//   	SendInAppNotificationActions: &[]interface{}{
 //   		&SendInAppNotificationActionProperty{
 //   			Content: &NotificationContentProperty{
 //   				DeDe: jsii.String("deDe"),
@@ -72,7 +72,7 @@ package awsconnect
 //   				ZhTw: jsii.String("zhTw"),
 //   			},
 //   			Exclusion: &InAppNotificationRecipientTypeProperty{
-//   				UserArns: []*string{
+//   				UserArns: &[]*string{
 //   					jsii.String("userArns"),
 //   				},
 //   				UserTags: map[string]*string{
@@ -81,7 +81,7 @@ package awsconnect
 //   			},
 //   			Priority: jsii.String("priority"),
 //   			Recipient: &InAppNotificationRecipientTypeProperty{
-//   				UserArns: []*string{
+//   				UserArns: &[]*string{
 //   					jsii.String("userArns"),
 //   				},
 //   				UserTags: map[string]*string{
@@ -90,13 +90,13 @@ package awsconnect
 //   			},
 //   		},
 //   	},
-//   	SendNotificationActions: []interface{}{
+//   	SendNotificationActions: &[]interface{}{
 //   		&SendNotificationActionProperty{
 //   			Content: jsii.String("content"),
 //   			ContentType: jsii.String("contentType"),
 //   			DeliveryMethod: jsii.String("deliveryMethod"),
 //   			Exclusion: &NotificationRecipientTypeProperty{
-//   				UserArns: []*string{
+//   				UserArns: &[]*string{
 //   					jsii.String("userArns"),
 //   				},
 //   				UserTags: map[string]*string{
@@ -104,7 +104,7 @@ package awsconnect
 //   				},
 //   			},
 //   			Recipient: &NotificationRecipientTypeProperty{
-//   				UserArns: []*string{
+//   				UserArns: &[]*string{
 //   					jsii.String("userArns"),
 //   				},
 //   				UserTags: map[string]*string{
@@ -114,27 +114,27 @@ package awsconnect
 //   			Subject: jsii.String("subject"),
 //   		},
 //   	},
-//   	SubmitAutoEvaluationActions: []interface{}{
+//   	SubmitAutoEvaluationActions: &[]interface{}{
 //   		&SubmitAutoEvaluationActionProperty{
 //   			EvaluationFormArn: jsii.String("evaluationFormArn"),
 //   		},
 //   	},
-//   	TaskActions: []interface{}{
+//   	TaskActions: &[]interface{}{
 //   		&TaskActionProperty{
 //   			ContactFlowArn: jsii.String("contactFlowArn"),
 //   			Description: jsii.String("description"),
 //   			Name: jsii.String("name"),
 //   			References: map[string]interface{}{
 //   				"referencesKey": &ReferenceProperty{
-//   					"type": jsii.String("type"),
-//   					"value": jsii.String("value"),
+//   					Type: jsii.String("type"),
+//   					Value: jsii.String("value"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	UpdateCaseActions: []interface{}{
+//   	UpdateCaseActions: &[]interface{}{
 //   		&UpdateCaseActionProperty{
-//   			Fields: []interface{}{
+//   			Fields: &[]interface{}{
 //   				&FieldProperty{
 //   					Id: jsii.String("id"),
 //   					Value: &FieldValueProperty{

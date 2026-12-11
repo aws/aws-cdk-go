@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ByteMatchSet.
-// Experimental.
 type IByteMatchSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ByteMatchSet resource.
-	// Experimental.
 	ByteMatchSetRef() *ByteMatchSetReference
 }
 

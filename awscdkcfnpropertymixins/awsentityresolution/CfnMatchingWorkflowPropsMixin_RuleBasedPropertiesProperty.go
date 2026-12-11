@@ -11,9 +11,9 @@ package awsentityresolution
 //   ruleBasedPropertiesProperty := &RuleBasedPropertiesProperty{
 //   	AttributeMatchingModel: jsii.String("attributeMatchingModel"),
 //   	MatchPurpose: jsii.String("matchPurpose"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
-//   			MatchingKeys: []*string{
+//   			MatchingKeys: &[]*string{
 //   				jsii.String("matchingKeys"),
 //   			},
 //   			RuleName: jsii.String("ruleName"),

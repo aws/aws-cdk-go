@@ -13,11 +13,11 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   responseInspectionJsonProperty := &ResponseInspectionJsonProperty{
-//   	FailureValues: []*string{
+//   	FailureValues: &[]*string{
 //   		jsii.String("failureValues"),
 //   	},
 //   	Identifier: jsii.String("identifier"),
-//   	SuccessValues: []*string{
+//   	SuccessValues: &[]*string{
 //   		jsii.String("successValues"),
 //   	},
 //   }

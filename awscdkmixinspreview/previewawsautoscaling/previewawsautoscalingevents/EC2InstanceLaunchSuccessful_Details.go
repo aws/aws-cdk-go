@@ -9,10 +9,10 @@ package previewawsautoscalingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   details := &Details{
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
-//   	SubnetId: []*string{
+//   	SubnetId: &[]*string{
 //   		jsii.String("subnetId"),
 //   	},
 //   }

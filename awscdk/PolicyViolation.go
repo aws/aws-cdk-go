@@ -11,9 +11,9 @@ package awscdk
 //   policyViolation := &PolicyViolation{
 //   	Description: jsii.String("description"),
 //   	RuleName: jsii.String("ruleName"),
-//   	ViolatingResources: []PolicyViolatingResource{
+//   	ViolatingResources: &[]PolicyViolatingResource{
 //   		&PolicyViolatingResource{
-//   			Locations: []*string{
+//   			Locations: &[]*string{
 //   				jsii.String("locations"),
 //   			},
 //

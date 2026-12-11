@@ -13,7 +13,7 @@ package awsbedrockagentcore
 //   mcpLambdaTargetConfigurationProperty := &McpLambdaTargetConfigurationProperty{
 //   	LambdaArn: jsii.String("lambdaArn"),
 //   	ToolSchema: &ToolSchemaProperty{
-//   		InlinePayload: []interface{}{
+//   		InlinePayload: &[]interface{}{
 //   			&ToolDefinitionProperty{
 //   				Description: jsii.String("description"),
 //   				InputSchema: &SchemaDefinitionProperty{
@@ -25,7 +25,7 @@ package awsbedrockagentcore
 //   					Properties: map[string]interface{}{
 //   						"propertiesKey": schemaDefinitionProperty_,
 //   					},
-//   					Required: []*string{
+//   					Required: &[]*string{
 //   						jsii.String("required"),
 //   					},
 //   				},
@@ -41,7 +41,7 @@ package awsbedrockagentcore
 //   					Properties: map[string]interface{}{
 //   						"propertiesKey": schemaDefinitionProperty_,
 //   					},
-//   					Required: []*string{
+//   					Required: &[]*string{
 //   						jsii.String("required"),
 //   					},
 //   				},

@@ -14,7 +14,7 @@ package awsamazonmq
 //
 //   userProperty := &UserProperty{
 //   	ConsoleAccess: jsii.Boolean(false),
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	Password: jsii.String("password"),

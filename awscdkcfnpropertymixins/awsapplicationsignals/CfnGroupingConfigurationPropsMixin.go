@@ -21,11 +21,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnGroupingConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_applicationsignals.NewCfnGroupingConfigurationPropsMixin(&CfnGroupingConfigurationMixinProps{
-//   	GroupingAttributeDefinitions: []interface{}{
+//   	GroupingAttributeDefinitions: &[]interface{}{
 //   		&GroupingAttributeDefinitionProperty{
 //   			DefaultGroupingValue: jsii.String("defaultGroupingValue"),
 //   			GroupingName: jsii.String("groupingName"),
-//   			GroupingSourceKeys: []*string{
+//   			GroupingSourceKeys: &[]*string{
 //   				jsii.String("groupingSourceKeys"),
 //   			},
 //   		},

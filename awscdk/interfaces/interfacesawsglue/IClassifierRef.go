@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Classifier.
-// Experimental.
 type IClassifierRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Classifier resource.
-	// Experimental.
 	ClassifierRef() *ClassifierReference
 }
 

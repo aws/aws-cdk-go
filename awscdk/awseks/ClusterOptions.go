@@ -57,7 +57,7 @@ import (
 //   		"clusterHandlerEnvironmentKey": jsii.String("clusterHandlerEnvironment"),
 //   	},
 //   	ClusterHandlerSecurityGroup: securityGroup,
-//   	ClusterLogging: []ClusterLoggingTypes{
+//   	ClusterLogging: &[]ClusterLoggingTypes{
 //   		awscdk.*Aws_eks.ClusterLoggingTypes_API,
 //   	},
 //   	ClusterName: jsii.String("clusterName"),
@@ -77,16 +77,16 @@ import (
 //   	OutputMastersRoleArn: jsii.Boolean(false),
 //   	PlaceClusterHandlerInVpc: jsii.Boolean(false),
 //   	Prune: jsii.Boolean(false),
-//   	RemoteNodeNetworks: []RemoteNodeNetwork{
+//   	RemoteNodeNetworks: &[]RemoteNodeNetwork{
 //   		&RemoteNodeNetwork{
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   		},
 //   	},
-//   	RemotePodNetworks: []RemotePodNetwork{
+//   	RemotePodNetworks: &[]RemotePodNetwork{
 //   		&RemotePodNetwork{
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   		},
@@ -97,17 +97,17 @@ import (
 //   	SecurityGroup: securityGroup,
 //   	ServiceIpv4Cidr: jsii.String("serviceIpv4Cidr"),
 //   	Vpc: vpc,
-//   	VpcSubnets: []SubnetSelection{
+//   	VpcSubnets: &[]SubnetSelection{
 //   		&SubnetSelection{
-//   			AvailabilityZones: []*string{
+//   			AvailabilityZones: &[]*string{
 //   				jsii.String("availabilityZones"),
 //   			},
 //   			OnePerAz: jsii.Boolean(false),
-//   			SubnetFilters: []SubnetFilter{
+//   			SubnetFilters: &[]SubnetFilter{
 //   				subnetFilter,
 //   			},
 //   			SubnetGroupName: jsii.String("subnetGroupName"),
-//   			Subnets: []ISubnet{
+//   			Subnets: &[]ISubnet{
 //   				subnet,
 //   			},
 //   			SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,
@@ -242,9 +242,10 @@ type ClusterOptions struct {
 	// Default: - IpFamily.IP_V4
 	//
 	IpFamily IpFamily `field:"optional" json:"ipFamily" yaml:"ipFamily"`
-	// Environment variables for the kubectl execution.
+	// Environment variables for the kubectl execution. Only relevant for kubectl enabled clusters.
 	//
-	// Only relevant for kubectl enabled clusters.
+	// `AWS_URL_SUFFIX` is reserved: the kubectl provider always sets it to the stack's URL suffix
+	// and ignores any value given here.
 	// Default: - No environment variables.
 	//
 	KubectlEnvironment *map[string]*string `field:"optional" json:"kubectlEnvironment" yaml:"kubectlEnvironment"`

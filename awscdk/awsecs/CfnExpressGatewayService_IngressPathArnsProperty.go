@@ -11,10 +11,10 @@ package awsecs
 //   	ListenerArn: jsii.String("listenerArn"),
 //   	ListenerRuleArn: jsii.String("listenerRuleArn"),
 //   	LoadBalancerArn: jsii.String("loadBalancerArn"),
-//   	LoadBalancerSecurityGroups: []*string{
+//   	LoadBalancerSecurityGroups: &[]*string{
 //   		jsii.String("loadBalancerSecurityGroups"),
 //   	},
-//   	TargetGroupArns: []*string{
+//   	TargetGroupArns: &[]*string{
 //   		jsii.String("targetGroupArns"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Type.
-// Experimental.
 type ITypeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Type resource.
-	// Experimental.
 	TypeRef() *TypeReference
 }
 

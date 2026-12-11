@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PullTimeUpdateExclusion.
-// Experimental.
 type IPullTimeUpdateExclusionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PullTimeUpdateExclusion resource.
-	// Experimental.
 	PullTimeUpdateExclusionRef() *PullTimeUpdateExclusionReference
 }
 

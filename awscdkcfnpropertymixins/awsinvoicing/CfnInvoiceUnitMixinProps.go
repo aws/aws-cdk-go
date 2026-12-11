@@ -12,14 +12,14 @@ package awsinvoicing
 //   	Description: jsii.String("description"),
 //   	InvoiceReceiver: jsii.String("invoiceReceiver"),
 //   	Name: jsii.String("name"),
-//   	ResourceTags: []ResourceTagProperty{
+//   	ResourceTags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Rule: &RuleProperty{
-//   		LinkedAccounts: []*string{
+//   		LinkedAccounts: &[]*string{
 //   			jsii.String("linkedAccounts"),
 //   		},
 //   	},

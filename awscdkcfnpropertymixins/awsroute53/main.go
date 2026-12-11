@@ -152,6 +152,14 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_route53.CfnHostedZonePropsMixin.ChangeGuardrailProperty",
+		reflect.TypeOf((*CfnHostedZonePropsMixin_ChangeGuardrailProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_route53.CfnHostedZonePropsMixin.ChangeHistoryProperty",
+		reflect.TypeOf((*CfnHostedZonePropsMixin_ChangeHistoryProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_route53.CfnHostedZonePropsMixin.HostedZoneConfigProperty",
 		reflect.TypeOf((*CfnHostedZonePropsMixin_HostedZoneConfigProperty)(nil)).Elem(),
 	)
@@ -274,6 +282,10 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_route53.CfnRecordSetPropsMixin.AZAffinityProperty",
+		reflect.TypeOf((*CfnRecordSetPropsMixin_AZAffinityProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_route53.CfnRecordSetPropsMixin.AliasTargetProperty",

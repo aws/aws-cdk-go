@@ -7,10 +7,10 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   comparisonControlsProperty := &ComparisonControlsProperty{
-//   	AllowedColumnComparisonColumns: []*string{
+//   	AllowedColumnComparisonColumns: &[]*string{
 //   		jsii.String("allowedColumnComparisonColumns"),
 //   	},
-//   	AllowedLiteralComparisonColumns: []*string{
+//   	AllowedLiteralComparisonColumns: &[]*string{
 //   		jsii.String("allowedLiteralComparisonColumns"),
 //   	},
 //   }

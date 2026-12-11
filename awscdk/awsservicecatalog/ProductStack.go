@@ -41,7 +41,7 @@ import (
 //   product := servicecatalog.NewCloudFormationProduct(this, jsii.String("MyFirstProduct"), &CloudFormationProductProps{
 //   	ProductName: jsii.String("My Product"),
 //   	Owner: jsii.String("Product Owner"),
-//   	ProductVersions: []CloudFormationProductVersion{
+//   	ProductVersions: &[]CloudFormationProductVersion{
 //   		productStackHistory.CurrentVersion(),
 //   		productStackHistory.VersionFromSnapshot(jsii.String("v1")),
 //   	},
@@ -167,6 +167,8 @@ type ProductStack interface {
 	// Tags to be applied to the stack.
 	Tags() awscdk.TagManager
 	// The name of the CloudFormation template file emitted to the output directory during synthesis.
+	//
+	// This file name is relative to the containing Stage's output directory.
 	//
 	// Example value: `MyStack.template.json`
 	TemplateFile() *string
@@ -383,7 +385,15 @@ type ProductStack interface {
 	// the key should be supplied.
 	ReportMissingContextKey(report *cloudassemblyschema.MissingContext)
 	// Resolve a tokenized value in the context of the current stack.
-	Resolve(obj interface{}) interface{}
+	//
+	// `scope` will be passed as the resolution context for the token,
+	// and should preferably be set. It will be set to the Stack
+	// if not given.
+	//
+	// References will resolve to their in-scope values. If the input contains
+	// cross-stack references, the output may not be valid deployable
+	// CloudFormation.
+	Resolve(obj interface{}, scope constructs.IConstruct) interface{}
 	// Splits the provided ARN into its components.
 	//
 	// Works both if 'arn' is a string like 'arn:aws:s3:::bucket',
@@ -996,7 +1006,7 @@ func (p *jsiiProxy_ProductStack) ReportMissingContextKey(report *cloudassemblysc
 	)
 }
 
-func (p *jsiiProxy_ProductStack) Resolve(obj interface{}) interface{} {
+func (p *jsiiProxy_ProductStack) Resolve(obj interface{}, scope constructs.IConstruct) interface{} {
 	if err := p.validateResolveParameters(obj); err != nil {
 		panic(err)
 	}
@@ -1005,7 +1015,7 @@ func (p *jsiiProxy_ProductStack) Resolve(obj interface{}) interface{} {
 	_jsii_.Invoke(
 		p,
 		"resolve",
-		[]interface{}{obj},
+		[]interface{}{obj, scope},
 		&returns,
 	)
 

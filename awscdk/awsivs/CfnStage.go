@@ -30,14 +30,14 @@ import (
 //   				TargetSegmentDurationSeconds: jsii.Number(123),
 //   			},
 //   		},
-//   		MediaTypes: []*string{
+//   		MediaTypes: &[]*string{
 //   			jsii.String("mediaTypes"),
 //   		},
 //   		RecordingReconnectWindowSeconds: jsii.Number(123),
 //   		ThumbnailConfiguration: &ThumbnailConfigurationProperty{
 //   			ParticipantThumbnailConfiguration: &ParticipantThumbnailConfigurationProperty{
 //   				RecordingMode: jsii.String("recordingMode"),
-//   				Storage: []*string{
+//   				Storage: &[]*string{
 //   					jsii.String("storage"),
 //   				},
 //   				TargetIntervalSeconds: jsii.Number(123),
@@ -45,7 +45,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

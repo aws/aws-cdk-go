@@ -9,10 +9,10 @@ package previewawsautoscalingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem1 := &RequestParametersItem1{
-//   	MetricIntervalLowerBound: []*string{
+//   	MetricIntervalLowerBound: &[]*string{
 //   		jsii.String("metricIntervalLowerBound"),
 //   	},
-//   	ScalingAdjustment: []*string{
+//   	ScalingAdjustment: &[]*string{
 //   		jsii.String("scalingAdjustment"),
 //   	},
 //   }

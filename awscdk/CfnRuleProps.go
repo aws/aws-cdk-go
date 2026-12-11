@@ -30,7 +30,7 @@ package awscdk
 //   var cfnConditionExpression ICfnConditionExpression
 //
 //   cfnRuleProps := &CfnRuleProps{
-//   	Assertions: []CfnRuleAssertion{
+//   	Assertions: &[]CfnRuleAssertion{
 //   		&CfnRuleAssertion{
 //   			Assert: cfnConditionExpression,
 //   			AssertDescription: jsii.String("assertDescription"),

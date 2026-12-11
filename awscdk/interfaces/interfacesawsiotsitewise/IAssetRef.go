@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Asset.
-// Experimental.
 type IAssetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Asset resource.
-	// Experimental.
 	AssetRef() *AssetReference
 }
 

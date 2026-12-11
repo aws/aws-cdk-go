@@ -9,7 +9,7 @@ package awsssmincidents
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   chatChannelProperty := &ChatChannelProperty{
-//   	ChatbotSns: []*string{
+//   	ChatbotSns: &[]*string{
 //   		jsii.String("chatbotSns"),
 //   	},
 //   }

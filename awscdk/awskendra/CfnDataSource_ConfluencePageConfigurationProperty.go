@@ -9,7 +9,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   confluencePageConfigurationProperty := &ConfluencePageConfigurationProperty{
-//   	PageFieldMappings: []interface{}{
+//   	PageFieldMappings: &[]interface{}{
 //   		&ConfluencePageToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),

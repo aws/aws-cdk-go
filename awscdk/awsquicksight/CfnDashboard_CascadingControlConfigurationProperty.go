@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cascadingControlConfigurationProperty := &CascadingControlConfigurationProperty{
-//   	SourceControls: []interface{}{
+//   	SourceControls: &[]interface{}{
 //   		&CascadingControlSourceProperty{
 //   			ColumnToMatch: &ColumnIdentifierProperty{
 //   				ColumnName: jsii.String("columnName"),

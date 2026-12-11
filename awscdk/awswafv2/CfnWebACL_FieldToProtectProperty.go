@@ -14,7 +14,7 @@ package awswafv2
 //   	FieldType: jsii.String("fieldType"),
 //
 //   	// the properties below are optional
-//   	FieldKeys: []*string{
+//   	FieldKeys: &[]*string{
 //   		jsii.String("fieldKeys"),
 //   	},
 //   }

@@ -68,7 +68,7 @@ package awsquicksight
 //   			RotationAngle: jsii.Number(123),
 //   		},
 //   	},
-//   	MissingDataConfigurations: []interface{}{
+//   	MissingDataConfigurations: &[]interface{}{
 //   		&MissingDataConfigurationProperty{
 //   			TreatmentOption: jsii.String("treatmentOption"),
 //   		},

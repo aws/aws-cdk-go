@@ -26,7 +26,7 @@ import (
 //   	ActiveDirectoryConfiguration: &ActiveDirectoryConfigurationProperty{
 //   		NetBiosName: jsii.String("netBiosName"),
 //   		SelfManagedActiveDirectoryConfiguration: &SelfManagedActiveDirectoryConfigurationProperty{
-//   			DnsIps: []*string{
+//   			DnsIps: &[]*string{
 //   				jsii.String("dnsIps"),
 //   			},
 //   			DomainJoinServiceAccountSecret: jsii.String("domainJoinServiceAccountSecret"),
@@ -39,7 +39,7 @@ import (
 //   	},
 //   	RootVolumeSecurityStyle: jsii.String("rootVolumeSecurityStyle"),
 //   	SvmAdminPassword: jsii.String("svmAdminPassword"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

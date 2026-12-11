@@ -14,7 +14,7 @@ import (
 //   dashboard.AddWidgets(cloudwatch.NewGraphWidget(&GraphWidgetProps{
 //   	// ...
 //
-//   	LeftAnnotations: []HorizontalAnnotation{
+//   	LeftAnnotations: &[]HorizontalAnnotation{
 //   		&HorizontalAnnotation{
 //   			Value: jsii.Number(1800),
 //   			Label: awscdk.Duration_Minutes(jsii.Number(30)).ToHumanString(),
@@ -26,7 +26,7 @@ import (
 //   			Color: jsii.String("#2ca02c"),
 //   		},
 //   	},
-//   	VerticalAnnotations: []VerticalAnnotation{
+//   	VerticalAnnotations: &[]VerticalAnnotation{
 //   		&VerticalAnnotation{
 //   			Date: jsii.String("2022-10-19T00:00:00Z"),
 //   			Label: jsii.String("Deployment"),

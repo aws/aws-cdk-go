@@ -2,6 +2,7 @@ package awslambda
 
 import (
 	"github.com/aws/aws-cdk-go/awscdk/v2"
+	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces/interfacesawskms"
 )
 
 // Configuration for durable functions.
@@ -24,6 +25,18 @@ type DurableConfig struct {
 	//
 	// Must be between 1 and 31,622,400 seconds (366 days).
 	ExecutionTimeout awscdk.Duration `field:"required" json:"executionTimeout" yaml:"executionTimeout"`
+	// The AWS KMS customer managed key that encrypts durable execution data at rest.
+	//
+	// The key must be a symmetric encryption key in the function's Region. CDK requires the key itself,
+	// not an alias. It is separate from `environmentEncryption`. CDK grants the execution role `kms:Decrypt`
+	// through its IAM policy, and adds the Lambda service principal statement to the key policy when CDK can
+	// edit it. Set `functionName` to a literal string to scope both to this function; without one, they match
+	// every function in the account and Region.
+	// See: https://docs.aws.amazon.com/lambda/latest/dg/durable-encryption.html
+	//
+	// Default: - Lambda encrypts durable execution data at rest by default.
+	//
+	KmsKey interfacesawskms.IKeyRef `field:"optional" json:"kmsKey" yaml:"kmsKey"`
 	// The number of days after a durable execution is closed that Lambda retains its history.
 	//
 	// Must be between 1 and 90 days.

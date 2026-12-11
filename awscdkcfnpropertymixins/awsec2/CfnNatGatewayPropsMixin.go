@@ -31,9 +31,9 @@ import (
 //   cfnNatGatewayPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnNatGatewayPropsMixin(&CfnNatGatewayMixinProps{
 //   	AllocationId: jsii.String("allocationId"),
 //   	AvailabilityMode: jsii.String("availabilityMode"),
-//   	AvailabilityZoneAddresses: []interface{}{
+//   	AvailabilityZoneAddresses: &[]interface{}{
 //   		&AvailabilityZoneAddressProperty{
-//   			AllocationIds: []*string{
+//   			AllocationIds: &[]*string{
 //   				jsii.String("allocationIds"),
 //   			},
 //   			AvailabilityZone: jsii.String("availabilityZone"),
@@ -43,15 +43,15 @@ import (
 //   	ConnectivityType: jsii.String("connectivityType"),
 //   	MaxDrainDurationSeconds: jsii.Number(123),
 //   	PrivateIpAddress: jsii.String("privateIpAddress"),
-//   	SecondaryAllocationIds: []*string{
+//   	SecondaryAllocationIds: &[]*string{
 //   		jsii.String("secondaryAllocationIds"),
 //   	},
 //   	SecondaryPrivateIpAddressCount: jsii.Number(123),
-//   	SecondaryPrivateIpAddresses: []*string{
+//   	SecondaryPrivateIpAddresses: &[]*string{
 //   		jsii.String("secondaryPrivateIpAddresses"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -22,7 +22,7 @@ import (
 //   	TaskImageOptions: &ApplicationLoadBalancedTaskImageProps{
 //   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 //   	},
-//   	TargetGroups: []ApplicationTargetProps{
+//   	TargetGroups: &[]ApplicationTargetProps{
 //   		&ApplicationTargetProps{
 //   			ContainerPort: jsii.Number(80),
 //   		},

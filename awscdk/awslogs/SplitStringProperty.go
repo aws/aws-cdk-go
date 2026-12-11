@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   splitStringProperty := &SplitStringProperty{
-//   	Entries: []SplitStringEntryProperty{
+//   	Entries: &[]SplitStringEntryProperty{
 //   		&SplitStringEntryProperty{
 //   			Delimiter: awscdk.Aws_logs.DelimiterCharacter_COMMA,
 //   			Source: jsii.String("source"),

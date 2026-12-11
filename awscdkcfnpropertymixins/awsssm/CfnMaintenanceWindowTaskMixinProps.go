@@ -24,10 +24,10 @@ package awsssm
 //   	Name: jsii.String("name"),
 //   	Priority: jsii.Number(123),
 //   	ServiceRoleArn: jsii.String("serviceRoleArn"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -54,7 +54,7 @@ package awsssm
 //   			DocumentVersion: jsii.String("documentVersion"),
 //   			NotificationConfig: &NotificationConfigProperty{
 //   				NotificationArn: jsii.String("notificationArn"),
-//   				NotificationEvents: []*string{
+//   				NotificationEvents: &[]*string{
 //   					jsii.String("notificationEvents"),
 //   				},
 //   				NotificationType: jsii.String("notificationType"),

@@ -15,10 +15,10 @@ import (
 //
 //   cfnLandingZoneMixinProps := &CfnLandingZoneMixinProps{
 //   	Manifest: manifest,
-//   	RemediationTypes: []*string{
+//   	RemediationTypes: &[]*string{
 //   		jsii.String("remediationTypes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

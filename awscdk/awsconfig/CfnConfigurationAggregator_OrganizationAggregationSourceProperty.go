@@ -13,7 +13,7 @@ package awsconfig
 //
 //   	// the properties below are optional
 //   	AllAwsRegions: jsii.Boolean(false),
-//   	AwsRegions: []*string{
+//   	AwsRegions: &[]*string{
 //   		jsii.String("awsRegions"),
 //   	},
 //   }

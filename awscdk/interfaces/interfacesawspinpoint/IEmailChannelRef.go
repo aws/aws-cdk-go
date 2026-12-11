@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EmailChannel.
-// Experimental.
 type IEmailChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EmailChannel resource.
-	// Experimental.
 	EmailChannelRef() *EmailChannelReference
 }
 

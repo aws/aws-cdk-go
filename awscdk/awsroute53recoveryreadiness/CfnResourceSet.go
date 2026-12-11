@@ -27,7 +27,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnResourceSet := awscdk.Aws_route53recoveryreadiness.NewCfnResourceSet(this, jsii.String("MyCfnResourceSet"), &CfnResourceSetProps{
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceProperty{
 //   			ComponentId: jsii.String("componentId"),
 //   			DnsTargetResource: &DNSTargetResourceProperty{
@@ -45,7 +45,7 @@ import (
 //   					},
 //   				},
 //   			},
-//   			ReadinessScopes: []*string{
+//   			ReadinessScopes: &[]*string{
 //   				jsii.String("readinessScopes"),
 //   			},
 //   			ResourceArn: jsii.String("resourceArn"),
@@ -55,7 +55,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ResourceSetName: jsii.String("resourceSetName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

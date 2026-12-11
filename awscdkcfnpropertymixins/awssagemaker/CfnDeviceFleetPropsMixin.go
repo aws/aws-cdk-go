@@ -30,7 +30,7 @@ import (
 //   		S3OutputLocation: jsii.String("s3OutputLocation"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

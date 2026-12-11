@@ -17,7 +17,7 @@ package awscloudwatch
 //   		Type: jsii.String("type"),
 //   	},
 //   	Trigger: &TriggerProperty{
-//   		StateValues: []*string{
+//   		StateValues: &[]*string{
 //   			jsii.String("stateValues"),
 //   		},
 //   	},

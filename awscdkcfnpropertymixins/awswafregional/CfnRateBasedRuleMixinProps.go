@@ -9,7 +9,7 @@ package awswafregional
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnRateBasedRuleMixinProps := &CfnRateBasedRuleMixinProps{
-//   	MatchPredicates: []interface{}{
+//   	MatchPredicates: &[]interface{}{
 //   		&PredicateProperty{
 //   			DataId: jsii.String("dataId"),
 //   			Negated: jsii.Boolean(false),

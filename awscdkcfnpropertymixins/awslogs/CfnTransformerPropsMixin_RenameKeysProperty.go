@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   renameKeysProperty := &RenameKeysProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&RenameKeyEntryProperty{
 //   			Key: jsii.String("key"),
 //   			OverwriteIfExists: jsii.Boolean(false),

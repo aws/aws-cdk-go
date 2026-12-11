@@ -17,8 +17,8 @@ package awsarcregionswitch
 //   		RegionAndRoutingControls: map[string]interface{}{
 //   			"regionAndRoutingControlsKey": []interface{}{
 //   				&ArcRoutingControlStateProperty{
-//   					"routingControlArn": jsii.String("routingControlArn"),
-//   					"state": jsii.String("state"),
+//   					RoutingControlArn: jsii.String("routingControlArn"),
+//   					State: jsii.String("state"),
 //   				},
 //   			},
 //   		},
@@ -55,7 +55,7 @@ package awsarcregionswitch
 //   		TimeoutMinutes: jsii.Number(123),
 //   	},
 //   	CustomActionLambdaConfig: &CustomActionLambdaConfigurationProperty{
-//   		Lambdas: []interface{}{
+//   		Lambdas: &[]interface{}{
 //   			&LambdasProperty{
 //   				Arn: jsii.String("arn"),
 //   				CrossAccountRole: jsii.String("crossAccountRole"),
@@ -74,7 +74,7 @@ package awsarcregionswitch
 //   	},
 //   	DocumentDbConfig: &DocumentDbConfigurationProperty{
 //   		Behavior: jsii.String("behavior"),
-//   		DatabaseClusterArns: []*string{
+//   		DatabaseClusterArns: &[]*string{
 //   			jsii.String("databaseClusterArns"),
 //   		},
 //   		GlobalClusterIdentifier: jsii.String("globalClusterIdentifier"),
@@ -88,7 +88,7 @@ package awsarcregionswitch
 //   		},
 //   	},
 //   	Ec2AsgCapacityIncreaseConfig: &Ec2AsgCapacityIncreaseConfigurationProperty{
-//   		Asgs: []interface{}{
+//   		Asgs: &[]interface{}{
 //   			&AsgProperty{
 //   				Arn: jsii.String("arn"),
 //   				CrossAccountRole: jsii.String("crossAccountRole"),
@@ -106,7 +106,7 @@ package awsarcregionswitch
 //   		WaitElbTargetGroupHealthy: jsii.String("waitElbTargetGroupHealthy"),
 //   	},
 //   	EcsCapacityIncreaseConfig: &EcsCapacityIncreaseConfigurationProperty{
-//   		Services: []interface{}{
+//   		Services: &[]interface{}{
 //   			&ServiceProperty{
 //   				ClusterArn: jsii.String("clusterArn"),
 //   				CrossAccountRole: jsii.String("crossAccountRole"),
@@ -132,7 +132,7 @@ package awsarcregionswitch
 //
 //   		// the properties below are optional
 //   		CapacityMonitoringApproach: jsii.String("capacityMonitoringApproach"),
-//   		EksClusters: []interface{}{
+//   		EksClusters: &[]interface{}{
 //   			&EksClusterProperty{
 //   				ClusterArn: jsii.String("clusterArn"),
 //
@@ -141,15 +141,15 @@ package awsarcregionswitch
 //   				ExternalId: jsii.String("externalId"),
 //   			},
 //   		},
-//   		ScalingResources: []interface{}{
+//   		ScalingResources: &[]interface{}{
 //   			map[string]interface{}{
 //   				"scalingResourcesKey": map[string]interface{}{
 //   					"scalingResourcesKey": &KubernetesScalingResourceProperty{
-//   						"name": jsii.String("name"),
-//   						"namespace": jsii.String("namespace"),
+//   						Name: jsii.String("name"),
+//   						Namespace: jsii.String("namespace"),
 //
 //   						// the properties below are optional
-//   						"hpaName": jsii.String("hpaName"),
+//   						HpaName: jsii.String("hpaName"),
 //   					},
 //   				},
 //   			},
@@ -168,7 +168,7 @@ package awsarcregionswitch
 //   	},
 //   	GlobalAuroraConfig: &GlobalAuroraConfigurationProperty{
 //   		Behavior: jsii.String("behavior"),
-//   		DatabaseClusterArns: []*string{
+//   		DatabaseClusterArns: &[]*string{
 //   			jsii.String("databaseClusterArns"),
 //   		},
 //   		GlobalClusterIdentifier: jsii.String("globalClusterIdentifier"),
@@ -185,11 +185,11 @@ package awsarcregionswitch
 //   		Action: jsii.String("action"),
 //   		RegionEventSourceMappings: map[string]interface{}{
 //   			"regionEventSourceMappingsKey": &EventSourceMappingProperty{
-//   				"arn": jsii.String("arn"),
+//   				Arn: jsii.String("arn"),
 //
 //   				// the properties below are optional
-//   				"crossAccountRole": jsii.String("crossAccountRole"),
-//   				"externalId": jsii.String("externalId"),
+//   				CrossAccountRole: jsii.String("crossAccountRole"),
+//   				ExternalId: jsii.String("externalId"),
 //   			},
 //   		},
 //
@@ -215,7 +215,7 @@ package awsarcregionswitch
 //   		},
 //   	},
 //   	ParallelConfig: &ParallelExecutionBlockConfigurationProperty{
-//   		Steps: []interface{}{
+//   		Steps: &[]interface{}{
 //   			&StepProperty{
 //   				ExecutionBlockConfiguration: executionBlockConfigurationProperty_,
 //   				ExecutionBlockType: jsii.String("executionBlockType"),
@@ -273,7 +273,7 @@ package awsarcregionswitch
 //   		// the properties below are optional
 //   		CrossAccountRole: jsii.String("crossAccountRole"),
 //   		ExternalId: jsii.String("externalId"),
-//   		RecordSets: []interface{}{
+//   		RecordSets: &[]interface{}{
 //   			&Route53ResourceRecordSetProperty{
 //   				RecordSetIdentifier: jsii.String("recordSetIdentifier"),
 //   				Region: jsii.String("region"),
@@ -284,21 +284,21 @@ package awsarcregionswitch
 //   	SsmSendCommandConfig: &SsmSendCommandConfigurationProperty{
 //   		RegionDocuments: map[string]interface{}{
 //   			"regionDocumentsKey": &SsmDocumentConfigProperty{
-//   				"documentArn": jsii.String("documentArn"),
-//   				"targets": []interface{}{
+//   				DocumentArn: jsii.String("documentArn"),
+//   				Targets: &[]interface{}{
 //   					&SsmTargetProperty{
-//   						"key": jsii.String("key"),
-//   						"values": []*string{
+//   						Key: jsii.String("key"),
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
 //   				},
 //
 //   				// the properties below are optional
-//   				"crossAccountRole": jsii.String("crossAccountRole"),
-//   				"documentVersion": jsii.String("documentVersion"),
-//   				"externalId": jsii.String("externalId"),
-//   				"parameters": map[string][]*string{
+//   				CrossAccountRole: jsii.String("crossAccountRole"),
+//   				DocumentVersion: jsii.String("documentVersion"),
+//   				ExternalId: jsii.String("externalId"),
+//   				Parameters: map[string][]*string{
 //   					"parametersKey": []*string{
 //   						jsii.String("parameters"),
 //   					},

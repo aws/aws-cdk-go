@@ -13,10 +13,10 @@ import (
 //
 //   cfnFirewallPolicyProps := &CfnFirewallPolicyProps{
 //   	FirewallPolicy: &FirewallPolicyProperty{
-//   		StatelessDefaultActions: []*string{
+//   		StatelessDefaultActions: &[]*string{
 //   			jsii.String("statelessDefaultActions"),
 //   		},
-//   		StatelessFragmentDefaultActions: []*string{
+//   		StatelessFragmentDefaultActions: &[]*string{
 //   			jsii.String("statelessFragmentDefaultActions"),
 //   		},
 //
@@ -37,18 +37,18 @@ import (
 //   			DnsFirewallRuleGroupId: jsii.String("dnsFirewallRuleGroupId"),
 //
 //   			// the properties below are optional
-//   			BypassDestinationValidationIpRanges: []interface{}{
+//   			BypassDestinationValidationIpRanges: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
-//   			SourceIpRanges: []interface{}{
+//   			SourceIpRanges: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
 //   		},
-//   		StatefulDefaultActions: []*string{
+//   		StatefulDefaultActions: &[]*string{
 //   			jsii.String("statefulDefaultActions"),
 //   		},
 //   		StatefulEngineOptions: &StatefulEngineOptionsProperty{
@@ -58,7 +58,7 @@ import (
 //   			RuleOrder: jsii.String("ruleOrder"),
 //   			StreamExceptionPolicy: jsii.String("streamExceptionPolicy"),
 //   		},
-//   		StatefulRuleGroupReferences: []interface{}{
+//   		StatefulRuleGroupReferences: &[]interface{}{
 //   			&StatefulRuleGroupReferenceProperty{
 //   				ResourceArn: jsii.String("resourceArn"),
 //
@@ -70,11 +70,11 @@ import (
 //   				Priority: jsii.Number(123),
 //   			},
 //   		},
-//   		StatelessCustomActions: []interface{}{
+//   		StatelessCustomActions: &[]interface{}{
 //   			&CustomActionProperty{
 //   				ActionDefinition: &ActionDefinitionProperty{
 //   					PublishMetricAction: &PublishMetricActionProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&DimensionProperty{
 //   								Value: jsii.String("value"),
 //   							},
@@ -84,7 +84,7 @@ import (
 //   				ActionName: jsii.String("actionName"),
 //   			},
 //   		},
-//   		StatelessRuleGroupReferences: []interface{}{
+//   		StatelessRuleGroupReferences: &[]interface{}{
 //   			&StatelessRuleGroupReferenceProperty{
 //   				Priority: jsii.Number(123),
 //   				ResourceArn: jsii.String("resourceArn"),
@@ -96,7 +96,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

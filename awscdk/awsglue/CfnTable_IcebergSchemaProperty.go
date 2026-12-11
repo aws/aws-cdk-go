@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   icebergSchemaProperty := &IcebergSchemaProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&IcebergStructFieldProperty{
 //   			Id: jsii.Number(123),
 //   			Name: jsii.String("name"),
@@ -22,7 +22,7 @@ package awsglue
 //   	},
 //
 //   	// the properties below are optional
-//   	IdentifierFieldIds: []interface{}{
+//   	IdentifierFieldIds: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	SchemaId: jsii.Number(123),

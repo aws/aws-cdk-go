@@ -11,7 +11,7 @@ package awsamplify
 //   cfnDomainProps := &CfnDomainProps{
 //   	AppId: jsii.String("appId"),
 //   	DomainName: jsii.String("domainName"),
-//   	SubDomainSettings: []interface{}{
+//   	SubDomainSettings: &[]interface{}{
 //   		&SubDomainSettingProperty{
 //   			BranchName: jsii.String("branchName"),
 //   			Prefix: jsii.String("prefix"),
@@ -19,7 +19,7 @@ package awsamplify
 //   	},
 //
 //   	// the properties below are optional
-//   	AutoSubDomainCreationPatterns: []*string{
+//   	AutoSubDomainCreationPatterns: &[]*string{
 //   		jsii.String("autoSubDomainCreationPatterns"),
 //   	},
 //   	AutoSubDomainIamRole: jsii.String("autoSubDomainIamRole"),

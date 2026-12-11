@@ -11,16 +11,16 @@ package awsaccessanalyzer
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   archiveRuleProperty := &ArchiveRuleProperty{
-//   	Filter: []interface{}{
+//   	Filter: &[]interface{}{
 //   		&FilterProperty{
-//   			Contains: []*string{
+//   			Contains: &[]*string{
 //   				jsii.String("contains"),
 //   			},
-//   			Eq: []*string{
+//   			Eq: &[]*string{
 //   				jsii.String("eq"),
 //   			},
 //   			Exists: jsii.Boolean(false),
-//   			Neq: []*string{
+//   			Neq: &[]*string{
 //   				jsii.String("neq"),
 //   			},
 //   			Property: jsii.String("property"),

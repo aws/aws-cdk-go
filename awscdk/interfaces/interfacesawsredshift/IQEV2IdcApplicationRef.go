@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QEV2IdcApplication.
-// Experimental.
 type IQEV2IdcApplicationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QEV2IdcApplication resource.
-	// Experimental.
 	Qev2IdcApplicationRef() *QEV2IdcApplicationReference
 }
 

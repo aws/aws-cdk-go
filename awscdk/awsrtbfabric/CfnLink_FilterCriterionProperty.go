@@ -10,7 +10,7 @@ package awsrtbfabric
 //
 //   filterCriterionProperty := &FilterCriterionProperty{
 //   	Path: jsii.String("path"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

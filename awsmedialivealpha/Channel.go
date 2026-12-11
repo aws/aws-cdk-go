@@ -23,13 +23,13 @@ import (
 //
 //
 //   medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-//   	Inputs: []InputAttachment{
+//   	Inputs: &[]InputAttachment{
 //   		&InputAttachment{
 //   			Input: *Input,
-//   			AudioSelectors: []AudioSelector{
+//   			AudioSelectors: &[]AudioSelector{
 //   				medialive.AudioSelector_ByLanguage(jsii.String("eng"), jsii.String("eng"), medialive.AudioLanguageSelectionPolicy_STRICT()),
 //   			},
-//   			CaptionSelectors: []CaptionSelector{
+//   			CaptionSelectors: &[]CaptionSelector{
 //   				medialive.CaptionSelector_Embedded(jsii.String("embedded")),
 //   			},
 //   			VideoSelector: &VideoSelectorSettings{
@@ -39,15 +39,15 @@ import (
 //   			},
 //   		},
 //   	},
-//   	OutputGroups: []OutputGroupConfiguration{
+//   	OutputGroups: &[]OutputGroupConfiguration{
 //   		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   			Name: jsii.String("hls"),
-//   			Destinations: []OutputDestination{
+//   			Destinations: &[]OutputDestination{
 //   				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 //   			},
-//   			Outputs: []HlsOutputDefinition{
+//   			Outputs: &[]HlsOutputDefinition{
 //   				&HlsOutputDefinition{
-//   					Encodes: []EncodeConfiguration{
+//   					Encodes: &[]EncodeConfiguration{
 //   						video,
 //   					},
 //   					OutputName: jsii.String("hls_out"),
@@ -156,7 +156,7 @@ type Channel interface {
 	// redundant pipelines (`PIPELINE_0` and `PIPELINE_1`); to cover both, build
 	// a metric for each. `SINGLE_PIPELINE` channels only publish on `PIPELINE_0`.
 	// See the
-	// {@link https://docs.aws.amazon.com/medialive/latest/ug/monitoring-eml-metrics.html MediaLive metrics docs}
+	// {@link https://docs.aws.amazon.com/medialive/latest/ug/monitoring-eml-metrics.html | MediaLive metrics docs}
 	// for the full set of metric names and recommended statistics.
 	// Experimental.
 	Metric(metricName *string, pipeline Pipeline, props *awscloudwatch.MetricOptions) awscloudwatch.Metric

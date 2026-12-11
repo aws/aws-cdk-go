@@ -22,16 +22,16 @@ import (
 //
 //   cfnDistributionPropsMixin := awscdkcfnpropertymixins.Aws_cloudfront.NewCfnDistributionPropsMixin(&CfnDistributionMixinProps{
 //   	DistributionConfig: &DistributionConfigProperty{
-//   		Aliases: []*string{
+//   		Aliases: &[]*string{
 //   			jsii.String("aliases"),
 //   		},
 //   		AnycastIpListId: jsii.String("anycastIpListId"),
-//   		CacheBehaviors: []interface{}{
+//   		CacheBehaviors: &[]interface{}{
 //   			&CacheBehaviorProperty{
-//   				AllowedMethods: []*string{
+//   				AllowedMethods: &[]*string{
 //   					jsii.String("allowedMethods"),
 //   				},
-//   				CachedMethods: []*string{
+//   				CachedMethods: &[]*string{
 //   					jsii.String("cachedMethods"),
 //   				},
 //   				CachePolicyId: jsii.String("cachePolicyId"),
@@ -41,19 +41,19 @@ import (
 //   				ForwardedValues: &ForwardedValuesProperty{
 //   					Cookies: &CookiesProperty{
 //   						Forward: jsii.String("forward"),
-//   						WhitelistedNames: []*string{
+//   						WhitelistedNames: &[]*string{
 //   							jsii.String("whitelistedNames"),
 //   						},
 //   					},
-//   					Headers: []*string{
+//   					Headers: &[]*string{
 //   						jsii.String("headers"),
 //   					},
 //   					QueryString: jsii.Boolean(false),
-//   					QueryStringCacheKeys: []*string{
+//   					QueryStringCacheKeys: &[]*string{
 //   						jsii.String("queryStringCacheKeys"),
 //   					},
 //   				},
-//   				FunctionAssociations: []interface{}{
+//   				FunctionAssociations: &[]interface{}{
 //   					&FunctionAssociationProperty{
 //   						EventType: jsii.String("eventType"),
 //   						FunctionArn: jsii.String("functionArn"),
@@ -62,7 +62,7 @@ import (
 //   				GrpcConfig: &GrpcConfigProperty{
 //   					Enabled: jsii.Boolean(false),
 //   				},
-//   				LambdaFunctionAssociations: []interface{}{
+//   				LambdaFunctionAssociations: &[]interface{}{
 //   					&LambdaFunctionAssociationProperty{
 //   						EventType: jsii.String("eventType"),
 //   						IncludeBody: jsii.Boolean(false),
@@ -77,10 +77,10 @@ import (
 //   				ResponseHeadersPolicyId: jsii.String("responseHeadersPolicyId"),
 //   				SmoothStreaming: jsii.Boolean(false),
 //   				TargetOriginId: jsii.String("targetOriginId"),
-//   				TrustedKeyGroups: []interface{}{
+//   				TrustedKeyGroups: &[]interface{}{
 //   					jsii.String("trustedKeyGroups"),
 //   				},
-//   				TrustedSigners: []*string{
+//   				TrustedSigners: &[]*string{
 //   					jsii.String("trustedSigners"),
 //   				},
 //   				ViewerProtocolPolicy: jsii.String("viewerProtocolPolicy"),
@@ -89,7 +89,7 @@ import (
 //   		CacheTagConfig: &CacheTagConfigProperty{
 //   			HeaderName: jsii.String("headerName"),
 //   		},
-//   		CnamEs: []*string{
+//   		CnamEs: &[]*string{
 //   			jsii.String("cnamEs"),
 //   		},
 //   		Comment: jsii.String("comment"),
@@ -98,7 +98,7 @@ import (
 //   		},
 //   		ConnectionMode: jsii.String("connectionMode"),
 //   		ContinuousDeploymentPolicyId: jsii.String("continuousDeploymentPolicyId"),
-//   		CustomErrorResponses: []interface{}{
+//   		CustomErrorResponses: &[]interface{}{
 //   			&CustomErrorResponseProperty{
 //   				ErrorCachingMinTtl: jsii.Number(123),
 //   				ErrorCode: jsii.Number(123),
@@ -111,15 +111,15 @@ import (
 //   			HttpPort: jsii.Number(123),
 //   			HttpsPort: jsii.Number(123),
 //   			OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
-//   			OriginSslProtocols: []*string{
+//   			OriginSslProtocols: &[]*string{
 //   				jsii.String("originSslProtocols"),
 //   			},
 //   		},
 //   		DefaultCacheBehavior: &DefaultCacheBehaviorProperty{
-//   			AllowedMethods: []*string{
+//   			AllowedMethods: &[]*string{
 //   				jsii.String("allowedMethods"),
 //   			},
-//   			CachedMethods: []*string{
+//   			CachedMethods: &[]*string{
 //   				jsii.String("cachedMethods"),
 //   			},
 //   			CachePolicyId: jsii.String("cachePolicyId"),
@@ -129,19 +129,19 @@ import (
 //   			ForwardedValues: &ForwardedValuesProperty{
 //   				Cookies: &CookiesProperty{
 //   					Forward: jsii.String("forward"),
-//   					WhitelistedNames: []*string{
+//   					WhitelistedNames: &[]*string{
 //   						jsii.String("whitelistedNames"),
 //   					},
 //   				},
-//   				Headers: []*string{
+//   				Headers: &[]*string{
 //   					jsii.String("headers"),
 //   				},
 //   				QueryString: jsii.Boolean(false),
-//   				QueryStringCacheKeys: []*string{
+//   				QueryStringCacheKeys: &[]*string{
 //   					jsii.String("queryStringCacheKeys"),
 //   				},
 //   			},
-//   			FunctionAssociations: []interface{}{
+//   			FunctionAssociations: &[]interface{}{
 //   				&FunctionAssociationProperty{
 //   					EventType: jsii.String("eventType"),
 //   					FunctionArn: jsii.String("functionArn"),
@@ -150,7 +150,7 @@ import (
 //   			GrpcConfig: &GrpcConfigProperty{
 //   				Enabled: jsii.Boolean(false),
 //   			},
-//   			LambdaFunctionAssociations: []interface{}{
+//   			LambdaFunctionAssociations: &[]interface{}{
 //   				&LambdaFunctionAssociationProperty{
 //   					EventType: jsii.String("eventType"),
 //   					IncludeBody: jsii.Boolean(false),
@@ -164,10 +164,10 @@ import (
 //   			ResponseHeadersPolicyId: jsii.String("responseHeadersPolicyId"),
 //   			SmoothStreaming: jsii.Boolean(false),
 //   			TargetOriginId: jsii.String("targetOriginId"),
-//   			TrustedKeyGroups: []interface{}{
+//   			TrustedKeyGroups: &[]interface{}{
 //   				jsii.String("trustedKeyGroups"),
 //   			},
-//   			TrustedSigners: []*string{
+//   			TrustedSigners: &[]*string{
 //   				jsii.String("trustedSigners"),
 //   			},
 //   			ViewerProtocolPolicy: jsii.String("viewerProtocolPolicy"),
@@ -182,11 +182,11 @@ import (
 //   			Prefix: jsii.String("prefix"),
 //   		},
 //   		OriginGroups: &OriginGroupsProperty{
-//   			Items: []interface{}{
+//   			Items: &[]interface{}{
 //   				&OriginGroupProperty{
 //   					FailoverCriteria: &OriginGroupFailoverCriteriaProperty{
 //   						StatusCodes: &StatusCodesProperty{
-//   							Items: []interface{}{
+//   							Items: &[]interface{}{
 //   								jsii.Number(123),
 //   							},
 //   							Quantity: jsii.Number(123),
@@ -194,7 +194,7 @@ import (
 //   					},
 //   					Id: jsii.String("id"),
 //   					Members: &OriginGroupMembersProperty{
-//   						Items: []interface{}{
+//   						Items: &[]interface{}{
 //   							&OriginGroupMemberProperty{
 //   								OriginId: jsii.String("originId"),
 //   							},
@@ -206,7 +206,7 @@ import (
 //   			},
 //   			Quantity: jsii.Number(123),
 //   		},
-//   		Origins: []interface{}{
+//   		Origins: &[]interface{}{
 //   			&OriginProperty{
 //   				ConnectionAttempts: jsii.Number(123),
 //   				ConnectionTimeout: jsii.Number(123),
@@ -214,20 +214,21 @@ import (
 //   					HttpPort: jsii.Number(123),
 //   					HttpsPort: jsii.Number(123),
 //   					IpAddressType: jsii.String("ipAddressType"),
+//   					OriginHttpVersion: jsii.String("originHttpVersion"),
 //   					OriginKeepaliveTimeout: jsii.Number(123),
 //   					OriginMtlsConfig: &OriginMtlsConfigProperty{
 //   						ClientCertificateArn: jsii.String("clientCertificateArn"),
 //   					},
 //   					OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
 //   					OriginReadTimeout: jsii.Number(123),
-//   					OriginSslProtocols: []*string{
+//   					OriginSslProtocols: &[]*string{
 //   						jsii.String("originSslProtocols"),
 //   					},
 //   				},
 //   				DomainName: jsii.String("domainName"),
 //   				Id: jsii.String("id"),
 //   				OriginAccessControlId: jsii.String("originAccessControlId"),
-//   				OriginCustomHeaders: []interface{}{
+//   				OriginCustomHeaders: &[]interface{}{
 //   					&OriginCustomHeaderProperty{
 //   						HeaderName: jsii.String("headerName"),
 //   						HeaderValue: jsii.String("headerValue"),
@@ -244,6 +245,7 @@ import (
 //   					OriginReadTimeout: jsii.Number(123),
 //   				},
 //   				VpcOriginConfig: &VpcOriginConfigProperty{
+//   					OriginHttpVersion: jsii.String("originHttpVersion"),
 //   					OriginKeepaliveTimeout: jsii.Number(123),
 //   					OriginReadTimeout: jsii.Number(123),
 //   					OwnerAccountId: jsii.String("ownerAccountId"),
@@ -254,7 +256,7 @@ import (
 //   		PriceClass: jsii.String("priceClass"),
 //   		Restrictions: &RestrictionsProperty{
 //   			GeoRestriction: &GeoRestrictionProperty{
-//   				Locations: []*string{
+//   				Locations: &[]*string{
 //   					jsii.String("locations"),
 //   				},
 //   				RestrictionType: jsii.String("restrictionType"),
@@ -266,7 +268,7 @@ import (
 //   		},
 //   		Staging: jsii.Boolean(false),
 //   		TenantConfig: &TenantConfigProperty{
-//   			ParameterDefinitions: []interface{}{
+//   			ParameterDefinitions: &[]interface{}{
 //   				&ParameterDefinitionProperty{
 //   					Definition: &DefinitionProperty{
 //   						StringSchema: &StringSchemaProperty{
@@ -296,7 +298,7 @@ import (
 //   		},
 //   		WebAclId: jsii.String("webAclId"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

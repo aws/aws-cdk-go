@@ -20,24 +20,24 @@ package awsbudgets
 //   			PolicyArn: jsii.String("policyArn"),
 //
 //   			// the properties below are optional
-//   			Groups: []*string{
+//   			Groups: &[]*string{
 //   				jsii.String("groups"),
 //   			},
-//   			Roles: []*string{
+//   			Roles: &[]*string{
 //   				jsii.String("roles"),
 //   			},
-//   			Users: []*string{
+//   			Users: &[]*string{
 //   				jsii.String("users"),
 //   			},
 //   		},
 //   		ScpActionDefinition: &ScpActionDefinitionProperty{
 //   			PolicyId: jsii.String("policyId"),
-//   			TargetIds: []*string{
+//   			TargetIds: &[]*string{
 //   				jsii.String("targetIds"),
 //   			},
 //   		},
 //   		SsmActionDefinition: &SsmActionDefinitionProperty{
-//   			InstanceIds: []*string{
+//   			InstanceIds: &[]*string{
 //   				jsii.String("instanceIds"),
 //   			},
 //   			Region: jsii.String("region"),
@@ -46,7 +46,7 @@ package awsbudgets
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	NotificationType: jsii.String("notificationType"),
-//   	Subscribers: []interface{}{
+//   	Subscribers: &[]interface{}{
 //   		&SubscriberProperty{
 //   			Address: jsii.String("address"),
 //   			Type: jsii.String("type"),
@@ -55,7 +55,7 @@ package awsbudgets
 //
 //   	// the properties below are optional
 //   	ApprovalModel: jsii.String("approvalModel"),
-//   	ResourceTags: []ResourceTagProperty{
+//   	ResourceTags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

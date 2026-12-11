@@ -9,7 +9,7 @@ package previewawsconnectevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   agentInfo := &AgentInfo{
-//   	AgentArn: []*string{
+//   	AgentArn: &[]*string{
 //   		jsii.String("agentArn"),
 //   	},
 //   }

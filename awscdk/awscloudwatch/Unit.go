@@ -22,7 +22,6 @@ package awscloudwatch
 //   metric := mf.Metric()
 //
 //   //you can use the metric to create a new alarm
-//   //you can use the metric to create a new alarm
 //   cloudwatch.NewAlarm(this, jsii.String("alarm from metric filter"), &AlarmProps{
 //   	Metric: Metric,
 //   	Threshold: jsii.Number(100),

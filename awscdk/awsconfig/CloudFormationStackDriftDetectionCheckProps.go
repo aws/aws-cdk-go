@@ -9,8 +9,6 @@ import (
 // Example:
 //   // compliant if stack's status is 'IN_SYNC'
 //   // non-compliant if the stack's drift status is 'DRIFTED'
-//   // compliant if stack's status is 'IN_SYNC'
-//   // non-compliant if the stack's drift status is 'DRIFTED'
 //   config.NewCloudFormationStackDriftDetectionCheck(this, jsii.String("Drift"), &CloudFormationStackDriftDetectionCheckProps{
 //   	OwnStackOnly: jsii.Boolean(true),
 //   })

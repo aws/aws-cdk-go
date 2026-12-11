@@ -13,7 +13,7 @@ package awsmediapackagev2
 //   	ContentKeyPeriodConfiguration: &ContentKeyPeriodConfigurationProperty{
 //   		ContentKeyPeriodTiming: jsii.String("contentKeyPeriodTiming"),
 //   	},
-//   	DrmSystems: []*string{
+//   	DrmSystems: &[]*string{
 //   		jsii.String("drmSystems"),
 //   	},
 //   	EncryptionContractConfiguration: &EncryptionContractConfigurationProperty{

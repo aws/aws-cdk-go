@@ -23,13 +23,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnContainerRecipePropsMixin := awscdkcfnpropertymixins.Aws_imagebuilder.NewCfnContainerRecipePropsMixin(&CfnContainerRecipeMixinProps{
-//   	Components: []interface{}{
+//   	Components: &[]interface{}{
 //   		&ComponentConfigurationProperty{
 //   			ComponentArn: jsii.String("componentArn"),
-//   			Parameters: []interface{}{
+//   			Parameters: &[]interface{}{
 //   				&ComponentParameterProperty{
 //   					Name: jsii.String("name"),
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},
@@ -42,7 +42,7 @@ import (
 //   	DockerfileTemplateUri: jsii.String("dockerfileTemplateUri"),
 //   	ImageOsVersionOverride: jsii.String("imageOsVersionOverride"),
 //   	InstanceConfiguration: &InstanceConfigurationProperty{
-//   		BlockDeviceMappings: []interface{}{
+//   		BlockDeviceMappings: &[]interface{}{
 //   			&InstanceBlockDeviceMappingProperty{
 //   				DeviceName: jsii.String("deviceName"),
 //   				Ebs: &EbsInstanceBlockDeviceSpecificationProperty{

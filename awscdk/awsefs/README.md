@@ -85,7 +85,7 @@ efs.NewFileSystem(this, jsii.String("OneZoneFileSystem"), &FileSystemProps{
 	Vpc: Vpc,
 	OneZone: jsii.Boolean(true),
 	VpcSubnets: &SubnetSelection{
-		AvailabilityZones: []*string{
+		AvailabilityZones: &[]*string{
 			jsii.String("us-east-1b"),
 		},
 	},
@@ -107,13 +107,11 @@ var vpc Vpc
 
 
 // auto generate a regional replication destination file system
-// auto generate a regional replication destination file system
 efs.NewFileSystem(this, jsii.String("RegionalReplicationFileSystem"), &FileSystemProps{
 	Vpc: Vpc,
 	ReplicationConfiguration: efs.ReplicationConfiguration_RegionalFileSystem(jsii.String("us-west-2")),
 })
 
-// auto generate a one zone replication destination file system
 // auto generate a one zone replication destination file system
 efs.NewFileSystem(this, jsii.String("OneZoneReplicationFileSystem"), &FileSystemProps{
 	Vpc: Vpc,
@@ -125,7 +123,6 @@ destinationFileSystem := efs.NewFileSystem(this, jsii.String("DestinationFileSys
 	// set as the read-only file system for use as a replication destination
 	ReplicationOverwriteProtection: efs.ReplicationOverwriteProtection_DISABLED,
 })
-// specify the replication destination file system
 // specify the replication destination file system
 efs.NewFileSystem(this, jsii.String("ReplicationFileSystem"), &FileSystemProps{
 	Vpc: Vpc,
@@ -146,16 +143,16 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 
 myFileSystemPolicy := iam.NewPolicyDocument(&PolicyDocumentProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("elasticfilesystem:ClientWrite"),
 				jsii.String("elasticfilesystem:ClientMount"),
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAccountRootPrincipal(),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				jsii.String("*"),
 			},
 			Conditions: map[string]interface{}{

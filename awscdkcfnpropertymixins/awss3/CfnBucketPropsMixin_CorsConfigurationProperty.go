@@ -11,18 +11,18 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   corsConfigurationProperty := &CorsConfigurationProperty{
-//   	CorsRules: []interface{}{
+//   	CorsRules: &[]interface{}{
 //   		&CorsRuleProperty{
-//   			AllowedHeaders: []*string{
+//   			AllowedHeaders: &[]*string{
 //   				jsii.String("allowedHeaders"),
 //   			},
-//   			AllowedMethods: []*string{
+//   			AllowedMethods: &[]*string{
 //   				jsii.String("allowedMethods"),
 //   			},
-//   			AllowedOrigins: []*string{
+//   			AllowedOrigins: &[]*string{
 //   				jsii.String("allowedOrigins"),
 //   			},
-//   			ExposedHeaders: []*string{
+//   			ExposedHeaders: &[]*string{
 //   				jsii.String("exposedHeaders"),
 //   			},
 //   			Id: jsii.String("id"),

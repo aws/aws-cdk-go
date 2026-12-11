@@ -12,7 +12,7 @@ package awscodepipeline
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Files: []*string{
+//   	Files: &[]*string{
 //   		jsii.String("files"),
 //   	},
 //   }

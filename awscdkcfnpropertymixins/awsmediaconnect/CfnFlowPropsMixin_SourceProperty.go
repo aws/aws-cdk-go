@@ -44,10 +44,10 @@ import (
 //   	MaxBitrate: jsii.Number(123),
 //   	MaxLatency: jsii.Number(123),
 //   	MaxSyncBuffer: jsii.Number(123),
-//   	MediaStreamSourceConfigurations: []interface{}{
+//   	MediaStreamSourceConfigurations: &[]interface{}{
 //   		&MediaStreamSourceConfigurationProperty{
 //   			EncodingName: jsii.String("encodingName"),
-//   			InputConfigurations: []interface{}{
+//   			InputConfigurations: &[]interface{}{
 //   				&InputConfigurationProperty{
 //   					InputPort: jsii.Number(123),
 //   					Interface: &InterfaceProperty{
@@ -96,7 +96,7 @@ import (
 //   	SourceListenerAddress: jsii.String("sourceListenerAddress"),
 //   	SourceListenerPort: jsii.Number(123),
 //   	StreamId: jsii.String("streamId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

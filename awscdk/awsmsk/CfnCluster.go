@@ -20,7 +20,7 @@ import (
 //
 //   cfnCluster := awscdk.Aws_msk.NewCfnCluster(this, jsii.String("MyCfnCluster"), &CfnClusterProps{
 //   	BrokerNodeGroupInfo: &BrokerNodeGroupInfoProperty{
-//   		ClientSubnets: []*string{
+//   		ClientSubnets: &[]*string{
 //   			jsii.String("clientSubnets"),
 //   		},
 //   		InstanceType: jsii.String("instanceType"),
@@ -48,7 +48,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
 //   		StorageInfo: &StorageInfoProperty{
@@ -77,7 +77,7 @@ import (
 //   			},
 //   		},
 //   		Tls: &TlsProperty{
-//   			CertificateAuthorityArnList: []*string{
+//   			CertificateAuthorityArnList: &[]*string{
 //   				jsii.String("certificateAuthorityArnList"),
 //   			},
 //   			Enabled: jsii.Boolean(false),

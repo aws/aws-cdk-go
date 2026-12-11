@@ -15,7 +15,7 @@ import (
 //   	}),
 //   	AutoBranchCreation: &AutoBranchCreation{
 //   		 // Automatically connect branches that match a pattern set
-//   		Patterns: []*string{
+//   		Patterns: &[]*string{
 //   			jsii.String("feature/*"),
 //   			jsii.String("test/*"),
 //   		},

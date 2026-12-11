@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GatewayClusterAssociations.
-// Experimental.
 type IGatewayClusterAssociationsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GatewayClusterAssociations resource.
-	// Experimental.
 	GatewayClusterAssociationsRef() *GatewayClusterAssociationsReference
 }
 

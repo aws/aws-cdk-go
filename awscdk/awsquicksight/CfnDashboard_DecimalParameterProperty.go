@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   decimalParameterProperty := &DecimalParameterProperty{
 //   	Name: jsii.String("name"),
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

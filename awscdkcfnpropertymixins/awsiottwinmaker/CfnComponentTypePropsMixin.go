@@ -27,84 +27,84 @@ import (
 //   	ComponentTypeId: jsii.String("componentTypeId"),
 //   	CompositeComponentTypes: map[string]interface{}{
 //   		"compositeComponentTypesKey": &CompositeComponentTypeProperty{
-//   			"componentTypeId": jsii.String("componentTypeId"),
+//   			ComponentTypeId: jsii.String("componentTypeId"),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	ExtendsFrom: []*string{
+//   	ExtendsFrom: &[]*string{
 //   		jsii.String("extendsFrom"),
 //   	},
 //   	Functions: map[string]interface{}{
 //   		"functionsKey": &FunctionProperty{
-//   			"implementedBy": &DataConnectorProperty{
-//   				"isNative": jsii.Boolean(false),
-//   				"lambda": &LambdaFunctionProperty{
-//   					"arn": jsii.String("arn"),
+//   			ImplementedBy: &DataConnectorProperty{
+//   				IsNative: jsii.Boolean(false),
+//   				Lambda: &LambdaFunctionProperty{
+//   					Arn: jsii.String("arn"),
 //   				},
 //   			},
-//   			"requiredProperties": []*string{
+//   			RequiredProperties: &[]*string{
 //   				jsii.String("requiredProperties"),
 //   			},
-//   			"scope": jsii.String("scope"),
+//   			Scope: jsii.String("scope"),
 //   		},
 //   	},
 //   	IsSingleton: jsii.Boolean(false),
 //   	PropertyDefinitions: map[string]interface{}{
 //   		"propertyDefinitionsKey": &PropertyDefinitionProperty{
-//   			"configurations": map[string]*string{
+//   			Configurations: map[string]*string{
 //   				"configurationsKey": jsii.String("configurations"),
 //   			},
-//   			"dataType": &DataTypeProperty{
-//   				"allowedValues": []interface{}{
+//   			DataType: &DataTypeProperty{
+//   				AllowedValues: &[]interface{}{
 //   					&DataValueProperty{
-//   						"booleanValue": jsii.Boolean(false),
-//   						"doubleValue": jsii.Number(123),
-//   						"expression": jsii.String("expression"),
-//   						"integerValue": jsii.Number(123),
-//   						"listValue": []interface{}{
+//   						BooleanValue: jsii.Boolean(false),
+//   						DoubleValue: jsii.Number(123),
+//   						Expression: jsii.String("expression"),
+//   						IntegerValue: jsii.Number(123),
+//   						ListValue: &[]interface{}{
 //   							dataValueProperty_,
 //   						},
-//   						"longValue": jsii.Number(123),
-//   						"mapValue": map[string]interface{}{
+//   						LongValue: jsii.Number(123),
+//   						MapValue: map[string]interface{}{
 //   							"mapValueKey": dataValueProperty_,
 //   						},
-//   						"relationshipValue": relationshipValue,
-//   						"stringValue": jsii.String("stringValue"),
+//   						RelationshipValue: relationshipValue,
+//   						StringValue: jsii.String("stringValue"),
 //   					},
 //   				},
-//   				"nestedType": dataTypeProperty_,
-//   				"relationship": &RelationshipProperty{
-//   					"relationshipType": jsii.String("relationshipType"),
-//   					"targetComponentTypeId": jsii.String("targetComponentTypeId"),
+//   				NestedType: dataTypeProperty_,
+//   				Relationship: &RelationshipProperty{
+//   					RelationshipType: jsii.String("relationshipType"),
+//   					TargetComponentTypeId: jsii.String("targetComponentTypeId"),
 //   				},
-//   				"type": jsii.String("type"),
-//   				"unitOfMeasure": jsii.String("unitOfMeasure"),
+//   				Type: jsii.String("type"),
+//   				UnitOfMeasure: jsii.String("unitOfMeasure"),
 //   			},
-//   			"defaultValue": &DataValueProperty{
-//   				"booleanValue": jsii.Boolean(false),
-//   				"doubleValue": jsii.Number(123),
-//   				"expression": jsii.String("expression"),
-//   				"integerValue": jsii.Number(123),
-//   				"listValue": []interface{}{
+//   			DefaultValue: &DataValueProperty{
+//   				BooleanValue: jsii.Boolean(false),
+//   				DoubleValue: jsii.Number(123),
+//   				Expression: jsii.String("expression"),
+//   				IntegerValue: jsii.Number(123),
+//   				ListValue: &[]interface{}{
 //   					dataValueProperty_,
 //   				},
-//   				"longValue": jsii.Number(123),
-//   				"mapValue": map[string]interface{}{
+//   				LongValue: jsii.Number(123),
+//   				MapValue: map[string]interface{}{
 //   					"mapValueKey": dataValueProperty_,
 //   				},
-//   				"relationshipValue": relationshipValue,
-//   				"stringValue": jsii.String("stringValue"),
+//   				RelationshipValue: relationshipValue,
+//   				StringValue: jsii.String("stringValue"),
 //   			},
-//   			"isExternalId": jsii.Boolean(false),
-//   			"isRequiredInEntity": jsii.Boolean(false),
-//   			"isStoredExternally": jsii.Boolean(false),
-//   			"isTimeSeries": jsii.Boolean(false),
+//   			IsExternalId: jsii.Boolean(false),
+//   			IsRequiredInEntity: jsii.Boolean(false),
+//   			IsStoredExternally: jsii.Boolean(false),
+//   			IsTimeSeries: jsii.Boolean(false),
 //   		},
 //   	},
 //   	PropertyGroups: map[string]interface{}{
 //   		"propertyGroupsKey": &PropertyGroupProperty{
-//   			"groupType": jsii.String("groupType"),
-//   			"propertyNames": []*string{
+//   			GroupType: jsii.String("groupType"),
+//   			PropertyNames: &[]*string{
 //   				jsii.String("propertyNames"),
 //   			},
 //   		},

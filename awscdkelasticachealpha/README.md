@@ -157,7 +157,7 @@ serverlessCache := elasticache.NewServerlessCache(this, jsii.String("ServerlessC
 	Engine: elasticache.CacheEngine_VALKEY_LATEST(),
 	Backup: &BackupSettings{
 		// set the backup(s) to restore
-		BackupArnsToRestore: []*string{
+		BackupArnsToRestore: &[]*string{
 			jsii.String("arn:aws:elasticache:us-east-1:123456789012:serverlesscachesnapshot:my-final-backup-name"),
 		},
 	},
@@ -232,7 +232,7 @@ var securityGroup SecurityGroup
 
 importedServerlessCache := elasticache.ServerlessCache_FromServerlessCacheAttributes(this, jsii.String("ImportedServerlessCache"), &ServerlessCacheAttributes{
 	ServerlessCacheName: jsii.String("my-serverless-cache"),
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 })
@@ -249,7 +249,7 @@ newDefaultUser := elasticache.NewNoPasswordUser(this, jsii.String("NoPasswordUse
 })
 
 userGroup := elasticache.NewUserGroup(this, jsii.String("UserGroup"), &UserGroupProps{
-	Users: []IUser{
+	Users: &[]IUser{
 		newDefaultUser,
 	},
 })
@@ -314,7 +314,7 @@ user := elasticache.NewPasswordUser(this, jsii.String("User"), &PasswordUserProp
 	UserName: jsii.String("my-user-name"),
 
 	// set up to two passwords
-	Passwords: []SecretValue{
+	Passwords: &[]SecretValue{
 		awscdk.SecretValue_SecretsManager(jsii.String("SecretIdForPassword")),
 		awscdk.SecretValue_*SecretsManager(jsii.String("AnotherSecretIdForPassword")),
 	},
@@ -390,7 +390,7 @@ var anotherUser IUser
 
 userGroup := elasticache.NewUserGroup(this, jsii.String("UserGroup"), &UserGroupProps{
 	// add users including default user
-	Users: []IUser{
+	Users: &[]IUser{
 		newDefaultUser,
 		user,
 	},

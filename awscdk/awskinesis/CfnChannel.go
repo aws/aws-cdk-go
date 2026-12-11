@@ -21,7 +21,7 @@ import (
 //   cfnChannel := awscdk.Aws_kinesis.NewCfnChannel(this, jsii.String("MyCfnChannel"), &CfnChannelProps{
 //   	ChannelName: jsii.String("channelName"),
 //   	ServiceExecutionRoleArn: jsii.String("serviceExecutionRoleArn"),
-//   	StreamConfigurationList: []interface{}{
+//   	StreamConfigurationList: &[]interface{}{
 //   		&StreamConfigurationProperty{
 //   			RecordConfiguration: &RecordConfigurationProperty{
 //   				RecordFormatType: jsii.String("recordFormatType"),
@@ -76,7 +76,7 @@ import (
 //   			// the properties below are optional
 //   			ErrorOutputPrefix: jsii.String("errorOutputPrefix"),
 //   		},
-//   		S3TablesConfigurationList: []interface{}{
+//   		S3TablesConfigurationList: &[]interface{}{
 //   			&S3TableConfigurationProperty{
 //   				CompressionType: jsii.String("compressionType"),
 //   				Namespace: jsii.String("namespace"),
@@ -85,7 +85,7 @@ import (
 //
 //   				// the properties below are optional
 //   				PartitionSpec: &PartitionSpecProperty{
-//   					PartitionFields: []interface{}{
+//   					PartitionFields: &[]interface{}{
 //   						&PartitionFieldProperty{
 //   							SourceName: jsii.String("sourceName"),
 //   							Transform: jsii.String("transform"),
@@ -98,7 +98,7 @@ import (
 //   		// the properties below are optional
 //   		DataFreshnessInSeconds: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,11 +13,11 @@ package awscodebuild
 //   	ComputeType: jsii.String("computeType"),
 //   	DockerServer: &DockerServerProperty{
 //   		ComputeType: jsii.String("computeType"),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   	},
-//   	EnvironmentVariables: []interface{}{
+//   	EnvironmentVariables: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),

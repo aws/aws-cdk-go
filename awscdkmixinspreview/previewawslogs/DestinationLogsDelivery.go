@@ -19,10 +19,10 @@ import (
 //   var deliveryDestinationRef IDeliveryDestinationRef
 //
 //   destinationLogsDelivery := awscdkmixinspreview.Aws_logs.NewDestinationLogsDelivery(deliveryDestinationRef, &RecordFieldDeliveryProps{
-//   	MandatoryFields: []*string{
+//   	MandatoryFields: &[]*string{
 //   		jsii.String("mandatoryFields"),
 //   	},
-//   	ProvidedFields: []*string{
+//   	ProvidedFields: &[]*string{
 //   		jsii.String("providedFields"),
 //   	},
 //   })

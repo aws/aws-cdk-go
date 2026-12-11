@@ -13,45 +13,45 @@ import (
 //
 //   objectAccessTierChangedProps := &ObjectAccessTierChangedProps{
 //   	Bucket: &Bucket{
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
 //   	},
-//   	DestinationAccessTier: []*string{
+//   	DestinationAccessTier: &[]*string{
 //   		jsii.String("destinationAccessTier"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	Object: &ObjectType{
-//   		Etag: []*string{
+//   		Etag: &[]*string{
 //   			jsii.String("etag"),
 //   		},
-//   		Key: []*string{
+//   		Key: &[]*string{
 //   			jsii.String("key"),
 //   		},
-//   		Size: []*string{
+//   		Size: &[]*string{
 //   			jsii.String("size"),
 //   		},
-//   		VersionId: []*string{
+//   		VersionId: &[]*string{
 //   			jsii.String("versionId"),
 //   		},
 //   	},
-//   	Requester: []*string{
+//   	Requester: &[]*string{
 //   		jsii.String("requester"),
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

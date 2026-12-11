@@ -10,7 +10,7 @@ package awswellarchitected
 //
 //   cfnAgentGoalMixinProps := &CfnAgentGoalMixinProps{
 //   	Description: jsii.String("description"),
-//   	Pillars: []*string{
+//   	Pillars: &[]*string{
 //   		jsii.String("pillars"),
 //   	},
 //   	ProfileArn: jsii.String("profileArn"),

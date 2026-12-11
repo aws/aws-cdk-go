@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnServiceEnvironmentPropsMixin := awscdkcfnpropertymixins.Aws_batch.NewCfnServiceEnvironmentPropsMixin(&CfnServiceEnvironmentMixinProps{
-//   	CapacityLimits: []interface{}{
+//   	CapacityLimits: &[]interface{}{
 //   		&CapacityLimitProperty{
 //   			CapacityUnit: jsii.String("capacityUnit"),
 //   			MaxCapacity: jsii.Number(123),

@@ -22,7 +22,7 @@ import (
 //
 //   cfnDomainPropsMixin := awscdkcfnpropertymixins.Aws_amplify.NewCfnDomainPropsMixin(&CfnDomainMixinProps{
 //   	AppId: jsii.String("appId"),
-//   	AutoSubDomainCreationPatterns: []*string{
+//   	AutoSubDomainCreationPatterns: &[]*string{
 //   		jsii.String("autoSubDomainCreationPatterns"),
 //   	},
 //   	AutoSubDomainIamRole: jsii.String("autoSubDomainIamRole"),
@@ -32,7 +32,7 @@ import (
 //   	},
 //   	DomainName: jsii.String("domainName"),
 //   	EnableAutoSubDomain: jsii.Boolean(false),
-//   	SubDomainSettings: []interface{}{
+//   	SubDomainSettings: &[]interface{}{
 //   		&SubDomainSettingProperty{
 //   			BranchName: jsii.String("branchName"),
 //   			Prefix: jsii.String("prefix"),

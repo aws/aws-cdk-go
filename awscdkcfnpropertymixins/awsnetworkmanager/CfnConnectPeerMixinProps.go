@@ -17,12 +17,12 @@ import (
 //   	},
 //   	ConnectAttachmentId: jsii.String("connectAttachmentId"),
 //   	CoreNetworkAddress: jsii.String("coreNetworkAddress"),
-//   	InsideCidrBlocks: []*string{
+//   	InsideCidrBlocks: &[]*string{
 //   		jsii.String("insideCidrBlocks"),
 //   	},
 //   	PeerAddress: jsii.String("peerAddress"),
 //   	SubnetArn: jsii.String("subnetArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

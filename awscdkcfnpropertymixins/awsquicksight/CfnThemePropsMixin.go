@@ -27,11 +27,11 @@ import (
 //   	BaseThemeId: jsii.String("baseThemeId"),
 //   	Configuration: &ThemeConfigurationProperty{
 //   		DataColorPalette: &DataColorPaletteProperty{
-//   			Colors: []*string{
+//   			Colors: &[]*string{
 //   				jsii.String("colors"),
 //   			},
 //   			EmptyFillColor: jsii.String("emptyFillColor"),
-//   			MinMaxGradient: []*string{
+//   			MinMaxGradient: &[]*string{
 //   				jsii.String("minMaxGradient"),
 //   			},
 //   		},
@@ -96,7 +96,7 @@ import (
 //   					Name: jsii.String("name"),
 //   				},
 //   			},
-//   			FontFamilies: []interface{}{
+//   			FontFamilies: &[]interface{}{
 //   				&FontProperty{
 //   					FontFamily: jsii.String("fontFamily"),
 //   				},
@@ -178,16 +178,16 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
 //   			Resource: jsii.String("resource"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -41,7 +41,7 @@ import (
 //   		Failover: &FailoverRouterInputConfigurationProperty{
 //   			NetworkInterfaceArn: jsii.String("networkInterfaceArn"),
 //   			PrimarySourceIndex: jsii.Number(123),
-//   			ProtocolConfigurations: []interface{}{
+//   			ProtocolConfigurations: &[]interface{}{
 //   				&FailoverRouterInputProtocolConfigurationProperty{
 //   					Rist: &RistRouterInputConfigurationProperty{
 //   						Port: jsii.Number(123),
@@ -120,7 +120,7 @@ import (
 //   		Merge: &MergeRouterInputConfigurationProperty{
 //   			MergeRecoveryWindowMilliseconds: jsii.Number(123),
 //   			NetworkInterfaceArn: jsii.String("networkInterfaceArn"),
-//   			ProtocolConfigurations: []interface{}{
+//   			ProtocolConfigurations: &[]interface{}{
 //   				&MergeRouterInputProtocolConfigurationProperty{
 //   					Rist: &RistRouterInputConfigurationProperty{
 //   						Port: jsii.Number(123),
@@ -230,7 +230,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	RegionName: jsii.String("regionName"),
 //   	RoutingScope: jsii.String("routingScope"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -22,14 +22,14 @@ import (
 //
 //   cfnMethodPropsMixin := awscdkcfnpropertymixins.Aws_apigateway.NewCfnMethodPropsMixin(&CfnMethodMixinProps{
 //   	ApiKeyRequired: jsii.Boolean(false),
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	AuthorizationType: jsii.String("authorizationType"),
 //   	AuthorizerId: jsii.String("authorizerId"),
 //   	HttpMethod: jsii.String("httpMethod"),
 //   	Integration: &IntegrationProperty{
-//   		CacheKeyParameters: []*string{
+//   		CacheKeyParameters: &[]*string{
 //   			jsii.String("cacheKeyParameters"),
 //   		},
 //   		CacheNamespace: jsii.String("cacheNamespace"),
@@ -38,7 +38,7 @@ import (
 //   		ContentHandling: jsii.String("contentHandling"),
 //   		Credentials: jsii.String("credentials"),
 //   		IntegrationHttpMethod: jsii.String("integrationHttpMethod"),
-//   		IntegrationResponses: []interface{}{
+//   		IntegrationResponses: &[]interface{}{
 //   			&IntegrationResponseProperty{
 //   				ContentHandling: jsii.String("contentHandling"),
 //   				ResponseParameters: map[string]*string{
@@ -64,7 +64,7 @@ import (
 //   		Type: jsii.String("type"),
 //   		Uri: jsii.String("uri"),
 //   	},
-//   	MethodResponses: []interface{}{
+//   	MethodResponses: &[]interface{}{
 //   		&MethodResponseProperty{
 //   			ResponseModels: map[string]*string{
 //   				"responseModelsKey": jsii.String("responseModels"),

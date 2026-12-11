@@ -16,7 +16,7 @@ import (
 //   	// Custom ECS-optimized AMI for building
 //   	InstanceImage: imagebuilder.ContainerInstanceImage_FromSsmParameterName(jsii.String("/aws/service/ecs/optimized-ami/amazon-linux-2023/recommended/image_id")),
 //   	// Additional storage for build process
-//   	InstanceBlockDevices: []BlockDevice{
+//   	InstanceBlockDevices: &[]BlockDevice{
 //   		&BlockDevice{
 //   			DeviceName: jsii.String("/dev/xvda"),
 //   			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(50), &EbsDeviceOptions{

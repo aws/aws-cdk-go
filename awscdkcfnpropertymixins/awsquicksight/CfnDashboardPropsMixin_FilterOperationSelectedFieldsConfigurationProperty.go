@@ -11,7 +11,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   filterOperationSelectedFieldsConfigurationProperty := &FilterOperationSelectedFieldsConfigurationProperty{
-//   	SelectedColumns: []interface{}{
+//   	SelectedColumns: &[]interface{}{
 //   		&ColumnIdentifierProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
@@ -19,7 +19,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	SelectedFieldOptions: jsii.String("selectedFieldOptions"),
-//   	SelectedFields: []*string{
+//   	SelectedFields: &[]*string{
 //   		jsii.String("selectedFields"),
 //   	},
 //   }

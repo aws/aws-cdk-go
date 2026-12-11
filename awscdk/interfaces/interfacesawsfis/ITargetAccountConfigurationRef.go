@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TargetAccountConfiguration.
-// Experimental.
 type ITargetAccountConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TargetAccountConfiguration resource.
-	// Experimental.
 	TargetAccountConfigurationRef() *TargetAccountConfigurationReference
 }
 

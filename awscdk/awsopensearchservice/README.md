@@ -309,17 +309,17 @@ For simple permissions the `accessPolicies` constructor may be sufficient:
 ```go
 domain := awscdk.NewDomain(this, jsii.String("Domain"), &DomainProps{
 	Version: awscdk.EngineVersion_OPENSEARCH_1_0(),
-	AccessPolicies: []PolicyStatement{
+	AccessPolicies: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("es:*ESHttpPost"),
 				jsii.String("es:ESHttpPut*"),
 			},
 			Effect: iam.Effect_ALLOW,
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAccountPrincipal(jsii.String("123456789012")),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				jsii.String("*"),
 			},
 		}),
@@ -337,28 +337,28 @@ domain := awscdk.NewDomain(this, jsii.String("Domain"), &DomainProps{
 })
 domain.AddAccessPolicies(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("es:ESHttpPost"),
 		jsii.String("es:ESHttpPut"),
 	},
 	Effect: iam.Effect_ALLOW,
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountPrincipal(jsii.String("123456789012")),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		domain.domainArn,
 		fmt.Sprintf("%v/*", domain.domainArn),
 	},
 }),
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("es:ESHttpGet"),
 	},
 	Effect: iam.Effect_ALLOW,
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountPrincipal(jsii.String("123456789012")),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		fmt.Sprintf("%v/_all/_settings", domain.domainArn),
 		fmt.Sprintf("%v/_cluster/stats", domain.domainArn),
 		fmt.Sprintf("%v/index-name*/_mapping/type-name", domain.domainArn),
@@ -622,7 +622,7 @@ import opensearch "github.com/aws/aws-cdk-go/awscdk"
 domain := awscdk.NewDomain(this, jsii.String("Domain"), &DomainProps{
 	Version: awscdk.EngineVersion_OPENSEARCH_1_3(),
 	Capacity: &CapacityConfig{
-		NodeOptions: []NodeOptions{
+		NodeOptions: &[]NodeOptions{
 			&NodeOptions{
 				NodeType: opensearch.NodeType_COORDINATOR,
 				NodeConfig: &NodeConfig{

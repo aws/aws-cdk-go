@@ -11,7 +11,7 @@ package awsquicksight
 //   sourceTableProperty := &SourceTableProperty{
 //   	DataSet: &ParentDataSetProperty{
 //   		DataSetArn: jsii.String("dataSetArn"),
-//   		InputColumns: []interface{}{
+//   		InputColumns: &[]interface{}{
 //   			&InputColumnProperty{
 //   				Name: jsii.String("name"),
 //   				Type: jsii.String("type"),

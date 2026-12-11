@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RateBasedRule.
-// Experimental.
 type IRateBasedRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RateBasedRule resource.
-	// Experimental.
 	RateBasedRuleRef() *RateBasedRuleReference
 }
 

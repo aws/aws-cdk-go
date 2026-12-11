@@ -11,17 +11,17 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ecsContainerOverrideProperty := &EcsContainerOverrideProperty{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	Cpu: jsii.Number(123),
-//   	Environment: []interface{}{
+//   	Environment: &[]interface{}{
 //   		&EcsEnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	EnvironmentFiles: []interface{}{
+//   	EnvironmentFiles: &[]interface{}{
 //   		&EcsEnvironmentFileProperty{
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),
@@ -30,7 +30,7 @@ package awspipes
 //   	Memory: jsii.Number(123),
 //   	MemoryReservation: jsii.Number(123),
 //   	Name: jsii.String("name"),
-//   	ResourceRequirements: []interface{}{
+//   	ResourceRequirements: &[]interface{}{
 //   		&EcsResourceRequirementProperty{
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),

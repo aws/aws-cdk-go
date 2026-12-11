@@ -10,7 +10,7 @@ package awsbedrock
 //
 //   automatedReasoningPolicyConfigProperty := &AutomatedReasoningPolicyConfigProperty{
 //   	ConfidenceThreshold: jsii.Number(123),
-//   	Policies: []*string{
+//   	Policies: &[]*string{
 //   		jsii.String("policies"),
 //   	},
 //   }

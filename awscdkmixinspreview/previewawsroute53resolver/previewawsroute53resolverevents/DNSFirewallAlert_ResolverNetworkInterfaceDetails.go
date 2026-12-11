@@ -9,7 +9,7 @@ package previewawsroute53resolverevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   resolverNetworkInterfaceDetails := &ResolverNetworkInterfaceDetails{
-//   	Id: []*string{
+//   	Id: &[]*string{
 //   		jsii.String("id"),
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awswellarchitected
 //   cfnLensProps := &CfnLensProps{
 //   	JsonString: jsii.String("jsonString"),
 //   	LensVersion: jsii.String("lensVersion"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

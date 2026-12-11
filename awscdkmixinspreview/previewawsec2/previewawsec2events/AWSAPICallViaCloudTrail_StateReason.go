@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   stateReason := &StateReason{
-//   	Code: []*string{
+//   	Code: &[]*string{
 //   		jsii.String("code"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
 //   }

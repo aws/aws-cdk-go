@@ -16,7 +16,7 @@ import (
 //   	RetentionLockTimeInDays: jsii.Number(123),
 //   	RetentionLockType: jsii.String("retentionLockType"),
 //   	StorageClass: jsii.String("storageClass"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

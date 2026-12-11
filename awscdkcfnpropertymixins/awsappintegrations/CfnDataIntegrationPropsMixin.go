@@ -26,7 +26,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	FileConfiguration: &FileConfigurationProperty{
 //   		Filters: filters,
-//   		Folders: []*string{
+//   		Folders: &[]*string{
 //   			jsii.String("folders"),
 //   		},
 //   	},
@@ -39,7 +39,7 @@ import (
 //   		ScheduleExpression: jsii.String("scheduleExpression"),
 //   	},
 //   	SourceUri: jsii.String("sourceUri"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

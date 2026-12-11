@@ -23,7 +23,7 @@ import (
 //   	SizeInGb: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	AddOns: []interface{}{
+//   	AddOns: &[]interface{}{
 //   		&AddOnProperty{
 //   			AddOnType: jsii.String("addOnType"),
 //
@@ -39,7 +39,7 @@ import (
 //   		AvailabilityZone: jsii.String("availabilityZone"),
 //   		RegionName: jsii.String("regionName"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

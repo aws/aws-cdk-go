@@ -22,7 +22,7 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   remoteNodeNetworkProperty := &RemoteNodeNetworkProperty{
-//   	Cidrs: []*string{
+//   	Cidrs: &[]*string{
 //   		jsii.String("cidrs"),
 //   	},
 //   }

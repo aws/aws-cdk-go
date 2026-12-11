@@ -13,7 +13,7 @@ package awssam
 //   	// the properties below are optional
 //   	Filter: &S3NotificationFilterProperty{
 //   		S3Key: &S3KeyFilterProperty{
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&S3KeyFilterRuleProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

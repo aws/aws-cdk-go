@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccountPolicy.
-// Experimental.
 type IAccountPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccountPolicy resource.
-	// Experimental.
 	AccountPolicyRef() *AccountPolicyReference
 }
 

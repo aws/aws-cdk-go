@@ -22,10 +22,10 @@ import (
 //   	TransitGatewayId: jsii.String("transitGatewayId"),
 //
 //   	// the properties below are optional
-//   	MiddleboxAttachmentIds: []*string{
+//   	MiddleboxAttachmentIds: &[]*string{
 //   		jsii.String("middleboxAttachmentIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

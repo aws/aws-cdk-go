@@ -34,7 +34,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	ModelManifestArn: jsii.String("modelManifestArn"),
 //   	Name: jsii.String("name"),
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		&NetworkInterfacesItemsProperty{
 //   			CanInterface: &CanInterfaceProperty{
 //   				Name: jsii.String("name"),
@@ -54,7 +54,7 @@ import (
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	SignalDecoders: []interface{}{
+//   	SignalDecoders: &[]interface{}{
 //   		&SignalDecodersItemsProperty{
 //   			CanSignal: &CanSignalProperty{
 //   				Factor: jsii.String("factor"),
@@ -73,7 +73,7 @@ import (
 //   				BitMaskLength: jsii.String("bitMaskLength"),
 //   				BitRightShift: jsii.String("bitRightShift"),
 //   				ByteLength: jsii.String("byteLength"),
-//   				IsSigned: jsii.String("isSigned"),
+//   				IsSigned: jsii.Boolean(false),
 //   				Offset: jsii.String("offset"),
 //   				Pid: jsii.String("pid"),
 //   				PidResponseLength: jsii.String("pidResponseLength"),
@@ -86,7 +86,7 @@ import (
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

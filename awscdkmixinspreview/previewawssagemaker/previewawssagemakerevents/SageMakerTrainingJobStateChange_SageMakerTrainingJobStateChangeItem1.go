@@ -9,13 +9,13 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerTrainingJobStateChangeItem1 := &SageMakerTrainingJobStateChangeItem1{
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	StatusMessage: []*string{
+//   	StatusMessage: &[]*string{
 //   		jsii.String("statusMessage"),
 //   	},
 //   }

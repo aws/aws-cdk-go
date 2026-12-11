@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContainerFleet.
-// Experimental.
 type IContainerFleetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContainerFleet resource.
-	// Experimental.
 	ContainerFleetRef() *ContainerFleetReference
 }
 

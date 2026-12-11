@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceAction.
-// Experimental.
 type IServiceActionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceAction resource.
-	// Experimental.
 	ServiceActionRef() *ServiceActionReference
 }
 

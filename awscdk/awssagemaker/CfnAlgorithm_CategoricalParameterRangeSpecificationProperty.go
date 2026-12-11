@@ -7,7 +7,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   categoricalParameterRangeSpecificationProperty := &CategoricalParameterRangeSpecificationProperty{
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

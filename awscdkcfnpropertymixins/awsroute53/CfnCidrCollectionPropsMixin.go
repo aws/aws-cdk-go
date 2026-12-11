@@ -21,9 +21,9 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnCidrCollectionPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnCidrCollectionPropsMixin(&CfnCidrCollectionMixinProps{
-//   	Locations: []interface{}{
+//   	Locations: &[]interface{}{
 //   		&LocationProperty{
-//   			CidrList: []*string{
+//   			CidrList: &[]*string{
 //   				jsii.String("cidrList"),
 //   			},
 //   			LocationName: jsii.String("locationName"),

@@ -15,7 +15,7 @@ import (
 //   cfnMatchingWorkflowWorkflowLogsS3Props := &CfnMatchingWorkflowWorkflowLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnMatchingWorkflowWorkflowLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnMatchingWorkflowWorkflowLogsRecordFields{
+//   	RecordFields: &[]CfnMatchingWorkflowWorkflowLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnMatchingWorkflowWorkflowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

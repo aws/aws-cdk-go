@@ -12,7 +12,7 @@ package awssagemaker
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
 //   	ExperimentName: jsii.String("experimentName"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

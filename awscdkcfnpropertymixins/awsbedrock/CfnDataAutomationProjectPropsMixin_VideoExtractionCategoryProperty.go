@@ -10,7 +10,7 @@ package awsbedrock
 //
 //   videoExtractionCategoryProperty := &VideoExtractionCategoryProperty{
 //   	State: jsii.String("state"),
-//   	Types: []*string{
+//   	Types: &[]*string{
 //   		jsii.String("types"),
 //   	},
 //   }

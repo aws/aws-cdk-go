@@ -23,7 +23,7 @@ import (
 //   cfnRegistrationAttachmentPropsMixin := awscdkcfnpropertymixins.Aws_smsvoice.NewCfnRegistrationAttachmentPropsMixin(&CfnRegistrationAttachmentMixinProps{
 //   	AttachmentBody: jsii.String("attachmentBody"),
 //   	AttachmentUrl: jsii.String("attachmentUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

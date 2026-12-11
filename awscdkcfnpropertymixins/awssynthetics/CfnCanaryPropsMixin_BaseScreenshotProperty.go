@@ -9,7 +9,7 @@ package awssynthetics
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   baseScreenshotProperty := &BaseScreenshotProperty{
-//   	IgnoreCoordinates: []*string{
+//   	IgnoreCoordinates: &[]*string{
 //   		jsii.String("ignoreCoordinates"),
 //   	},
 //   	ScreenshotName: jsii.String("screenshotName"),

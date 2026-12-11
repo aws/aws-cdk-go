@@ -22,7 +22,7 @@ import (
 //
 //   cfnDomainForOrganization := awscdk.Aws_cloudwatch.NewCfnDomainForOrganization(this, jsii.String("MyCfnDomainForOrganization"), &CfnDomainForOrganizationProps{
 //   	DomainAccessRoleArn: jsii.String("domainAccessRoleArn"),
-//   	IdentityProviders: []*string{
+//   	IdentityProviders: &[]*string{
 //   		jsii.String("identityProviders"),
 //   	},
 //   	Name: jsii.String("name"),
@@ -33,7 +33,7 @@ import (
 //   			IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -21,13 +21,13 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	ExternalIds: []*string{
+//   	ExternalIds: &[]*string{
 //   		jsii.String("externalIds"),
 //   	},
 //   	InlinePolicies: map[string]PolicyDocument{
 //   		"inlinePoliciesKey": policyDocument,
 //   	},
-//   	ManagedPolicies: []IManagedPolicy{
+//   	ManagedPolicies: &[]IManagedPolicy{
 //   		managedPolicy,
 //   	},
 //   	MaxSessionDuration: cdk.Duration_Minutes(jsii.Number(30)),

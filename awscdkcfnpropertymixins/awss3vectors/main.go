@@ -36,6 +36,10 @@ func init() {
 		reflect.TypeOf((*CfnIndexPropsMixin_MetadataConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3vectors.CfnIndexPropsMixin.TextSearchConfigurationProperty",
+		reflect.TypeOf((*CfnIndexPropsMixin_TextSearchConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_s3vectors.CfnVectorBucketMixinProps",
 		reflect.TypeOf((*CfnVectorBucketMixinProps)(nil)).Elem(),
 	)

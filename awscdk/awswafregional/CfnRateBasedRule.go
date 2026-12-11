@@ -40,7 +40,7 @@ import (
 //   	RateLimit: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	MatchPredicates: []interface{}{
+//   	MatchPredicates: &[]interface{}{
 //   		&PredicateProperty{
 //   			DataId: jsii.String("dataId"),
 //   			Negated: jsii.Boolean(false),

@@ -11,14 +11,14 @@ package awsec2
 //   loadBalancerOptionsProperty := &LoadBalancerOptionsProperty{
 //   	LoadBalancerArn: jsii.String("loadBalancerArn"),
 //   	Port: jsii.Number(123),
-//   	PortRanges: []interface{}{
+//   	PortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
 //   	Protocol: jsii.String("protocol"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

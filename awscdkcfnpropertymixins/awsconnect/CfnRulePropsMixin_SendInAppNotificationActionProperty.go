@@ -21,7 +21,7 @@ package awsconnect
 //   		ZhTw: jsii.String("zhTw"),
 //   	},
 //   	Exclusion: &InAppNotificationRecipientTypeProperty{
-//   		UserArns: []*string{
+//   		UserArns: &[]*string{
 //   			jsii.String("userArns"),
 //   		},
 //   		UserTags: map[string]*string{
@@ -30,7 +30,7 @@ package awsconnect
 //   	},
 //   	Priority: jsii.String("priority"),
 //   	Recipient: &InAppNotificationRecipientTypeProperty{
-//   		UserArns: []*string{
+//   		UserArns: &[]*string{
 //   			jsii.String("userArns"),
 //   		},
 //   		UserTags: map[string]*string{

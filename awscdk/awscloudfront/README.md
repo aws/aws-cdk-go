@@ -66,7 +66,6 @@ Origins can also be created from any other HTTP endpoint, given the domain name,
 
 ```go
 // Creates a distribution from an HTTP endpoint
-// Creates a distribution from an HTTP endpoint
 cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewHttpOrigin(jsii.String("www.example.com")),
@@ -88,7 +87,7 @@ Then create a tenant
 // Create the simple Origin
 myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-	OriginAccessLevels: []AccessLevel{
+	OriginAccessLevels: &[]AccessLevel{
 		cloudfront.AccessLevel_READ,
 		cloudfront.AccessLevel_LIST,
 	},
@@ -109,7 +108,7 @@ defaultCacheBehavior := &DefaultCacheBehaviorProperty{
 	TargetOriginId: myBucket.bucketArn,
 	ViewerProtocolPolicy: jsii.String("allow-all"),
 	Compress: jsii.Boolean(false),
-	AllowedMethods: []*string{
+	AllowedMethods: &[]*string{
 		jsii.String("GET"),
 		jsii.String("HEAD"),
 	},
@@ -121,7 +120,7 @@ distributionConfig := &DistributionConfigProperty{
 	Enabled: jsii.Boolean(true),
 	// the properties below are optional
 	ConnectionMode: jsii.String("tenant-only"),
-	Origins: []interface{}{
+	Origins: &[]interface{}{
 		&OriginProperty{
 			Id: myBucket.bucketArn,
 			DomainName: myBucket.BucketDomainName,
@@ -131,7 +130,7 @@ distributionConfig := &DistributionConfigProperty{
 		},
 	},
 	TenantConfig: &TenantConfigProperty{
-		ParameterDefinitions: []interface{}{
+		ParameterDefinitions: &[]interface{}{
 			&ParameterDefinitionProperty{
 				Definition: &DefinitionProperty{
 					StringSchema: &StringSchemaProperty{
@@ -153,12 +152,12 @@ cfnDistribution.distributionConfig = distributionConfig
 // Create a distribution tenant using an existing ACM certificate
 cfnDistributionTenant := cloudfront.NewCfnDistributionTenant(this, jsii.String("distribution-tenant"), &CfnDistributionTenantProps{
 	DistributionId: myMultiTenantDistribution.DistributionId,
-	Domains: []*string{
+	Domains: &[]*string{
 		jsii.String("my-tenant.my.domain.com"),
 	},
 	Name: jsii.String("my-tenant"),
 	Enabled: jsii.Boolean(true),
-	Parameters: []interface{}{
+	Parameters: &[]interface{}{
 		&ParameterProperty{
 			Name: jsii.String("tenantName"),
 			Value: jsii.String("app"),
@@ -185,7 +184,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 // Create the simple Origin
 myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-	OriginAccessLevels: []AccessLevel{
+	OriginAccessLevels: &[]AccessLevel{
 		cloudfront.AccessLevel_READ,
 		cloudfront.AccessLevel_LIST,
 	},
@@ -206,7 +205,7 @@ defaultCacheBehavior := &DefaultCacheBehaviorProperty{
 	TargetOriginId: myBucket.bucketArn,
 	ViewerProtocolPolicy: jsii.String("allow-all"),
 	Compress: jsii.Boolean(false),
-	AllowedMethods: []*string{
+	AllowedMethods: &[]*string{
 		jsii.String("GET"),
 		jsii.String("HEAD"),
 	},
@@ -218,7 +217,7 @@ distributionConfig := &DistributionConfigProperty{
 	Enabled: jsii.Boolean(true),
 	// the properties below are optional
 	ConnectionMode: jsii.String("tenant-only"),
-	Origins: []interface{}{
+	Origins: &[]interface{}{
 		&OriginProperty{
 			Id: myBucket.bucketArn,
 			DomainName: myBucket.BucketDomainName,
@@ -228,7 +227,7 @@ distributionConfig := &DistributionConfigProperty{
 		},
 	},
 	TenantConfig: &TenantConfigProperty{
-		ParameterDefinitions: []interface{}{
+		ParameterDefinitions: &[]interface{}{
 			&ParameterDefinitionProperty{
 				Definition: &DefinitionProperty{
 					StringSchema: &StringSchemaProperty{
@@ -272,7 +271,7 @@ record := route53.NewCnameRecord(this, jsii.String("cname-record"), &CnameRecord
 cloudfrontHostedTenant := cloudfront.NewCfnDistributionTenant(this, jsii.String("cf-hosted-tenant"), &CfnDistributionTenantProps{
 	DistributionId: myMultiTenantDistribution.DistributionId,
 	Name: jsii.String("cf-hosted-tenant"),
-	Domains: []*string{
+	Domains: &[]*string{
 		jsii.String("cf-hosted-tenant.my.domain.com"),
 	},
 	ConnectionGroupId: connectionGroup.attrId,
@@ -297,7 +296,7 @@ Start by creating a parent multi-tenant distribution
 // Create the simple Origin
 myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-	OriginAccessLevels: []AccessLevel{
+	OriginAccessLevels: &[]AccessLevel{
 		cloudfront.AccessLevel_READ,
 		cloudfront.AccessLevel_LIST,
 	},
@@ -318,7 +317,7 @@ defaultCacheBehavior := &DefaultCacheBehaviorProperty{
 	TargetOriginId: myBucket.bucketArn,
 	ViewerProtocolPolicy: jsii.String("allow-all"),
 	Compress: jsii.Boolean(false),
-	AllowedMethods: []*string{
+	AllowedMethods: &[]*string{
 		jsii.String("GET"),
 		jsii.String("HEAD"),
 	},
@@ -330,7 +329,7 @@ distributionConfig := &DistributionConfigProperty{
 	Enabled: jsii.Boolean(true),
 	// the properties below are optional
 	ConnectionMode: jsii.String("tenant-only"),
-	Origins: []interface{}{
+	Origins: &[]interface{}{
 		&OriginProperty{
 			Id: myBucket.bucketArn,
 			DomainName: myBucket.BucketDomainName,
@@ -340,7 +339,7 @@ distributionConfig := &DistributionConfigProperty{
 		},
 	},
 	TenantConfig: &TenantConfigProperty{
-		ParameterDefinitions: []interface{}{
+		ParameterDefinitions: &[]interface{}{
 			&ParameterDefinitionProperty{
 				Definition: &DefinitionProperty{
 					StringSchema: &StringSchemaProperty{
@@ -367,7 +366,6 @@ connectionGroup := cloudfront.NewCfnConnectionGroup(this, jsii.String("self-host
 })
 
 // Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
-// Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
 awscdk.NewCfnOutput(this, jsii.String("RoutingEndpoint"), &CfnOutputProps{
 	Value: connectionGroup.attrRoutingEndpoint,
 	Description: jsii.String("CloudFront Routing Endpoint to be added to my hosted zone CNAME records"),
@@ -378,7 +376,7 @@ selfHostedTenant := cloudfront.NewCfnDistributionTenant(this, jsii.String("self-
 	DistributionId: myMultiTenantDistribution.DistributionId,
 	ConnectionGroupId: connectionGroup.attrId,
 	Name: jsii.String("self-hosted-tenant"),
-	Domains: []*string{
+	Domains: &[]*string{
 		jsii.String("self-hosted-tenant.my.domain.com"),
 	},
 	Enabled: jsii.Boolean(true),
@@ -440,7 +438,7 @@ cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewS3Origin(myBucket),
 	},
-	DomainNames: []*string{
+	DomainNames: &[]*string{
 		jsii.String("www.example.com"),
 	},
 	Certificate: myCertificate,
@@ -457,7 +455,7 @@ cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewS3Origin(myBucket),
 	},
-	DomainNames: []*string{
+	DomainNames: &[]*string{
 		jsii.String("www.example.com"),
 	},
 	MinimumProtocolVersion: cloudfront.SecurityPolicyProtocol_TLS_V1_2016,
@@ -512,7 +510,7 @@ cloudfront.NewDistribution(stack2, jsii.String("Distribution"), &DistributionPro
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewHttpOrigin(jsii.String("example.com")),
 	},
-	DomainNames: []*string{
+	DomainNames: &[]*string{
 		jsii.String("dev.example.com"),
 	},
 	Certificate: cert,
@@ -570,8 +568,8 @@ cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	},
 	AdditionalBehaviors: map[string]BehaviorOptions{
 		"/images/*.jpg": &BehaviorOptions{
-			"origin": bucketOrigin,
-			"viewerProtocolPolicy": cloudfront.ViewerProtocolPolicy_REDIRECT_TO_HTTPS,
+			Origin: bucketOrigin,
+			ViewerProtocolPolicy: cloudfront.ViewerProtocolPolicy_REDIRECT_TO_HTTPS,
 		},
 	},
 })
@@ -768,18 +766,18 @@ myResponseHeadersPolicy := cloudfront.NewResponseHeadersPolicy(this, jsii.String
 	Comment: jsii.String("A default policy"),
 	CorsBehavior: &ResponseHeadersCorsBehavior{
 		AccessControlAllowCredentials: jsii.Boolean(false),
-		AccessControlAllowHeaders: []*string{
+		AccessControlAllowHeaders: &[]*string{
 			jsii.String("X-Custom-Header-1"),
 			jsii.String("X-Custom-Header-2"),
 		},
-		AccessControlAllowMethods: []*string{
+		AccessControlAllowMethods: &[]*string{
 			jsii.String("GET"),
 			jsii.String("POST"),
 		},
-		AccessControlAllowOrigins: []*string{
+		AccessControlAllowOrigins: &[]*string{
 			jsii.String("*"),
 		},
-		AccessControlExposeHeaders: []*string{
+		AccessControlExposeHeaders: &[]*string{
 			jsii.String("X-Custom-Header-1"),
 			jsii.String("X-Custom-Header-2"),
 		},
@@ -787,7 +785,7 @@ myResponseHeadersPolicy := cloudfront.NewResponseHeadersPolicy(this, jsii.String
 		OriginOverride: jsii.Boolean(true),
 	},
 	CustomHeadersBehavior: &ResponseCustomHeadersBehavior{
-		CustomHeaders: []ResponseCustomHeader{
+		CustomHeaders: &[]ResponseCustomHeader{
 			&ResponseCustomHeader{
 				Header: jsii.String("X-Amz-Date"),
 				Value: jsii.String("some-value"),
@@ -828,7 +826,7 @@ myResponseHeadersPolicy := cloudfront.NewResponseHeadersPolicy(this, jsii.String
 			Override: jsii.Boolean(true),
 		},
 	},
-	RemoveHeaders: []*string{
+	RemoveHeaders: &[]*string{
 		jsii.String("Server"),
 	},
 	ServerTimingSamplingRate: jsii.Number(50),
@@ -858,7 +856,7 @@ pubKey := cloudfront.NewPublicKey(this, jsii.String("MyPubKey"), &PublicKeyProps
 })
 
 keyGroup := cloudfront.NewKeyGroup(this, jsii.String("MyKeyGroup"), &KeyGroupProps{
-	Items: []IPublicKeyRef{
+	Items: &[]IPublicKeyRef{
 		pubKey,
 	},
 })
@@ -866,7 +864,7 @@ keyGroup := cloudfront.NewKeyGroup(this, jsii.String("MyKeyGroup"), &KeyGroupPro
 cloudfront.NewDistribution(this, jsii.String("Dist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewHttpOrigin(jsii.String("www.example.com")),
-		TrustedKeyGroups: []IKeyGroupRef{
+		TrustedKeyGroups: &[]IKeyGroupRef{
 			keyGroup,
 		},
 	},
@@ -898,7 +896,7 @@ myFunc := experimental.NewEdgeFunction(this, jsii.String("MyFunction"), &EdgeFun
 cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewS3Origin(myBucket),
-		EdgeLambdas: []EdgeLambda{
+		EdgeLambdas: &[]EdgeLambda{
 			&EdgeLambda{
 				FunctionVersion: myFunc.currentVersion,
 				EventType: cloudfront.LambdaEdgeEventType_VIEWER_REQUEST,
@@ -964,12 +962,12 @@ myDistribution := cloudfront.NewDistribution(this, jsii.String("myDist"), &Distr
 	},
 	AdditionalBehaviors: map[string]BehaviorOptions{
 		"images/*": &BehaviorOptions{
-			"origin": myOrigin,
-			"edgeLambdas": []EdgeLambda{
+			Origin: myOrigin,
+			EdgeLambdas: &[]EdgeLambda{
 				&EdgeLambda{
-					"functionVersion": myFunc.currentVersion,
-					"eventType": cloudfront.LambdaEdgeEventType_ORIGIN_REQUEST,
-					"includeBody": jsii.Boolean(true),
+					FunctionVersion: myFunc.currentVersion,
+					EventType: cloudfront.LambdaEdgeEventType_ORIGIN_REQUEST,
+					IncludeBody: jsii.Boolean(true),
 				},
 			},
 		},
@@ -978,7 +976,7 @@ myDistribution := cloudfront.NewDistribution(this, jsii.String("myDist"), &Distr
 
 // assigning after creation
 myDistribution.AddBehavior(jsii.String("images/*"), myOrigin, &AddBehaviorOptions{
-	EdgeLambdas: []EdgeLambda{
+	EdgeLambdas: &[]EdgeLambda{
 		&EdgeLambda{
 			FunctionVersion: myFunc.currentVersion,
 			EventType: cloudfront.LambdaEdgeEventType_VIEWER_RESPONSE,
@@ -999,7 +997,7 @@ functionVersion := lambda.Version_FromVersionArn(this, jsii.String("Version"), j
 cloudfront.NewDistribution(this, jsii.String("distro"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.S3BucketOrigin_WithOriginAccessControl(s3Bucket),
-		EdgeLambdas: []EdgeLambda{
+		EdgeLambdas: &[]EdgeLambda{
 			&EdgeLambda{
 				FunctionVersion: *FunctionVersion,
 				EventType: cloudfront.LambdaEdgeEventType_VIEWER_REQUEST,
@@ -1023,7 +1021,7 @@ cfFunction := cloudfront.NewFunction(this, jsii.String("Function"), &FunctionPro
 cloudfront.NewDistribution(this, jsii.String("distro"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewS3Origin(s3Bucket),
-		FunctionAssociations: []FunctionAssociation{
+		FunctionAssociations: &[]FunctionAssociation{
 			&FunctionAssociation{
 				Function: cfFunction,
 				EventType: cloudfront.FunctionEventType_VIEWER_REQUEST,
@@ -1057,13 +1055,11 @@ You can explicitly specify the runtime version:
 
 ```go
 // Use v2.0 explicitly (same as default for new projects)
-// Use v2.0 explicitly (same as default for new projects)
 cloudfront.NewFunction(this, jsii.String("Function"), &FunctionProps{
 	Code: cloudfront.FunctionCode_FromInline(jsii.String("function handler(event) { return event.request }")),
 	Runtime: cloudfront.FunctionRuntime_JS_2_0(),
 })
 
-// Use v1.0 for legacy compatibility
 // Use v1.0 for legacy compatibility
 cloudfront.NewFunction(this, jsii.String("Function"), &FunctionProps{
 	Code: cloudfront.FunctionCode_*FromInline(jsii.String("function handler(event) { return event.request }")),
@@ -1136,8 +1132,6 @@ The logs can go to either an existing bucket, or a bucket will be created for yo
 // Configure logging for Distributions
 
 // Simplest form - creates a new bucket and logs to it.
-// Configure logging for Distributions
-// Simplest form - creates a new bucket and logs to it.
 cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewHttpOrigin(jsii.String("www.example.com")),
@@ -1145,7 +1139,6 @@ cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	EnableLogging: jsii.Boolean(true),
 })
 
-// You can optionally log to a specific bucket, configure whether cookies are logged, and give the log files a prefix.
 // You can optionally log to a specific bucket, configure whether cookies are logged, and give the log files a prefix.
 cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
@@ -1227,7 +1220,6 @@ just HTTP/3. For all supported HTTP versions, see the `HttpVerson` enum.
 
 ```go
 // Configure a distribution to use HTTP/2 and HTTP/3
-// Configure a distribution to use HTTP/2 and HTTP/3
 cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewHttpOrigin(jsii.String("www.example.com")),
@@ -1278,10 +1270,10 @@ var stream Stream
 
 
 realTimeConfig := cloudfront.NewRealtimeLogConfig(this, jsii.String("realtimeLog"), &RealtimeLogConfigProps{
-	EndPoints: []Endpoint{
+	EndPoints: &[]Endpoint{
 		cloudfront.Endpoint_FromKinesisStream(stream),
 	},
-	Fields: []*string{
+	Fields: &[]*string{
 		jsii.String("timestamp"),
 		jsii.String("c-ip"),
 		jsii.String("time-to-first-byte"),
@@ -1369,13 +1361,13 @@ var oai OriginAccessIdentity
 
 
 cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyCfWebDistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: sourceBucket,
 				OriginAccessIdentity: oai,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1406,13 +1398,13 @@ var oai OriginAccessIdentity
 
 
 cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyCfWebDistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: sourceBucket,
 				OriginAccessIdentity: oai,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1422,7 +1414,7 @@ cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyCfWebDistribution")
 			CustomOriginSource: &CustomOriginConfig{
 				DomainName: jsii.String("MYALIAS"),
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					PathPattern: jsii.String("/somewhere"),
 				},
@@ -1444,7 +1436,7 @@ distribution := cloudfront.NewDistribution(this, jsii.String("MyCfWebDistributio
 	},
 	AdditionalBehaviors: map[string]BehaviorOptions{
 		"/somewhere": &BehaviorOptions{
-			"origin": origins.NewHttpOrigin(jsii.String("MYALIAS")),
+			Origin: origins.NewHttpOrigin(jsii.String("MYALIAS")),
 		},
 	},
 })
@@ -1462,18 +1454,18 @@ var sourceBucket Bucket
 
 
 viewerCertificate := cloudfront.ViewerCertificate_FromAcmCertificate(certificate, &ViewerCertificateOptions{
-	Aliases: []*string{
+	Aliases: &[]*string{
 		jsii.String("MYALIAS"),
 	},
 })
 
 cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyCfWebDistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: sourceBucket,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1496,7 +1488,7 @@ distribution := cloudfront.NewDistribution(this, jsii.String("MyCfWebDistributio
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewS3Origin(sourceBucket),
 	},
-	DomainNames: []*string{
+	DomainNames: &[]*string{
 		jsii.String("MYALIAS"),
 	},
 	Certificate: certificate,
@@ -1509,18 +1501,18 @@ IAM certificates aren't directly supported by the new API, but can be easily con
 var sourceBucket Bucket
 
 viewerCertificate := cloudfront.ViewerCertificate_FromIamCertificate(jsii.String("MYIAMROLEIDENTIFIER"), &ViewerCertificateOptions{
-	Aliases: []*string{
+	Aliases: &[]*string{
 		jsii.String("MYALIAS"),
 	},
 })
 
 cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyCfWebDistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: sourceBucket,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1540,7 +1532,7 @@ distribution := cloudfront.NewDistribution(this, jsii.String("MyCfWebDistributio
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewS3Origin(sourceBucket),
 	},
-	DomainNames: []*string{
+	DomainNames: &[]*string{
 		jsii.String("MYALIAS"),
 	},
 })
@@ -1570,12 +1562,12 @@ Example usage:
 var sourceBucket Bucket
 
 distribution := cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyDistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: sourceBucket,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1603,12 +1595,12 @@ Example:
 s3BucketSource := s3.NewBucket(this, jsii.String("Bucket"))
 
 distribution := cloudfront.NewCloudFrontWebDistribution(this, jsii.String("AnAmazingWebsiteProbably"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: *S3BucketSource,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1636,18 +1628,18 @@ s3BucketSource := s3.NewBucket(this, jsii.String("Bucket"))
 
 certificate := certificatemanager.NewCertificate(this, jsii.String("Certificate"), &CertificateProps{
 	DomainName: jsii.String("example.com"),
-	SubjectAlternativeNames: []*string{
+	SubjectAlternativeNames: &[]*string{
 		jsii.String("*.example.com"),
 	},
 })
 
 distribution := cloudfront.NewCloudFrontWebDistribution(this, jsii.String("AnAmazingWebsiteProbably"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: *S3BucketSource,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1655,7 +1647,7 @@ distribution := cloudfront.NewCloudFrontWebDistribution(this, jsii.String("AnAma
 		},
 	},
 	ViewerCertificate: cloudfront.ViewerCertificate_FromAcmCertificate(certificate, &ViewerCertificateOptions{
-		Aliases: []*string{
+		Aliases: &[]*string{
 			jsii.String("example.com"),
 			jsii.String("www.example.com"),
 		},
@@ -1678,12 +1670,12 @@ Example:
 s3BucketSource := s3.NewBucket(this, jsii.String("Bucket"))
 
 distribution := cloudfront.NewCloudFrontWebDistribution(this, jsii.String("AnAmazingWebsiteProbably"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: *S3BucketSource,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1691,7 +1683,7 @@ distribution := cloudfront.NewCloudFrontWebDistribution(this, jsii.String("AnAma
 		},
 	},
 	ViewerCertificate: cloudfront.ViewerCertificate_FromIamCertificate(jsii.String("certificateId"), &ViewerCertificateOptions{
-		Aliases: []*string{
+		Aliases: &[]*string{
 			jsii.String("example.com"),
 		},
 		SecurityPolicy: cloudfront.SecurityPolicyProtocol_SSL_V3,
@@ -1718,21 +1710,21 @@ pubKey := cloudfront.NewPublicKey(this, jsii.String("MyPubKey"), &PublicKeyProps
 })
 
 keyGroup := cloudfront.NewKeyGroup(this, jsii.String("MyKeyGroup"), &KeyGroupProps{
-	Items: []IPublicKeyRef{
+	Items: &[]IPublicKeyRef{
 		pubKey,
 	},
 })
 
 cloudfront.NewCloudFrontWebDistribution(this, jsii.String("AnAmazingWebsiteProbably"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: sourceBucket,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
-					TrustedKeyGroups: []IKeyGroupRef{
+					TrustedKeyGroups: &[]IKeyGroupRef{
 						keyGroup,
 					},
 				},
@@ -1755,12 +1747,12 @@ Example:
 var sourceBucket Bucket
 
 cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyDistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: sourceBucket,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1785,11 +1777,11 @@ Example usage:
 ```go
 // Configuring connection behaviors between Cloudfront and your origin
 distribution := cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyDistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			ConnectionAttempts: jsii.Number(3),
 			ConnectionTimeout: awscdk.Duration_Seconds(jsii.Number(10)),
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1806,9 +1798,8 @@ specified status codes the failover origin source will be used.
 
 ```go
 // Configuring origin fallback options for the CloudFrontWebDistribution
-// Configuring origin fallback options for the CloudFrontWebDistribution
 cloudfront.NewCloudFrontWebDistribution(this, jsii.String("ADistribution"), &CloudFrontWebDistributionProps{
-	OriginConfigs: []SourceConfiguration{
+	OriginConfigs: &[]SourceConfiguration{
 		&SourceConfiguration{
 			S3OriginSource: &S3OriginConfig{
 				S3BucketSource: s3.Bucket_FromBucketName(this, jsii.String("aBucket"), jsii.String("amzn-s3-demo-bucket")),
@@ -1826,10 +1817,10 @@ cloudfront.NewCloudFrontWebDistribution(this, jsii.String("ADistribution"), &Clo
 				},
 				OriginShieldRegion: jsii.String("us-east-1"),
 			},
-			FailoverCriteriaStatusCodes: []FailoverStatusCode{
+			FailoverCriteriaStatusCodes: &[]FailoverStatusCode{
 				cloudfront.FailoverStatusCode_INTERNAL_SERVER_ERROR,
 			},
-			Behaviors: []Behavior{
+			Behaviors: &[]Behavior{
 				&Behavior{
 					IsDefaultBehavior: jsii.Boolean(true),
 				},
@@ -1862,9 +1853,8 @@ Example:
 
 ```go
 // Create a key group to use with CloudFront signed URLs and signed cookies.
-// Create a key group to use with CloudFront signed URLs and signed cookies.
 cloudfront.NewKeyGroup(this, jsii.String("MyKeyGroup"), &KeyGroupProps{
-	Items: []IPublicKeyRef{
+	Items: &[]IPublicKeyRef{
 		cloudfront.NewPublicKey(this, jsii.String("MyPublicKey"), &PublicKeyProps{
 			EncodedKey: jsii.String("..."),
 		}),

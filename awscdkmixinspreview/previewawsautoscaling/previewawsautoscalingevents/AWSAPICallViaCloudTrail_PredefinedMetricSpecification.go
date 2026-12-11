@@ -9,7 +9,7 @@ package previewawsautoscalingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   predefinedMetricSpecification := &PredefinedMetricSpecification{
-//   	PredefinedMetricType: []*string{
+//   	PredefinedMetricType: &[]*string{
 //   		jsii.String("predefinedMetricType"),
 //   	},
 //   }

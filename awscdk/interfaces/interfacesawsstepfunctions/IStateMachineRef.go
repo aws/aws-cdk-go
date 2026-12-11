@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StateMachine.
-// Experimental.
 type IStateMachineRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StateMachine resource.
-	// Experimental.
 	StateMachineRef() *StateMachineReference
 }
 

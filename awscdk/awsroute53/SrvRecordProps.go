@@ -18,7 +18,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   srvRecordProps := &SrvRecordProps{
-//   	Values: []SrvRecordValue{
+//   	Values: &[]SrvRecordValue{
 //   		&SrvRecordValue{
 //   			HostName: jsii.String("hostName"),
 //   			Port: jsii.Number(123),

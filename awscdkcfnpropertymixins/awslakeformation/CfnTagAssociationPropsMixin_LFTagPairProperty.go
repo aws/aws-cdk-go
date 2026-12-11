@@ -11,7 +11,7 @@ package awslakeformation
 //   lFTagPairProperty := &LFTagPairProperty{
 //   	CatalogId: jsii.String("catalogId"),
 //   	TagKey: jsii.String("tagKey"),
-//   	TagValues: []*string{
+//   	TagValues: &[]*string{
 //   		jsii.String("tagValues"),
 //   	},
 //   }

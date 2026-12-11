@@ -18,7 +18,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
 //   	LastUpdatedAt: jsii.String("lastUpdatedAt"),
-//   	MandatoryParameters: []interface{}{
+//   	MandatoryParameters: &[]interface{}{
 //   		&CommandParameterProperty{
 //   			DefaultValue: &CommandParameterValueProperty{
 //   				B: jsii.Boolean(false),
@@ -41,7 +41,7 @@ import (
 //   				S: jsii.String("s"),
 //   				Ul: jsii.String("ul"),
 //   			},
-//   			ValueConditions: []interface{}{
+//   			ValueConditions: &[]interface{}{
 //   				&CommandParameterValueConditionProperty{
 //   					ComparisonOperator: jsii.String("comparisonOperator"),
 //   					Operand: &CommandParameterValueComparisonOperandProperty{
@@ -50,11 +50,11 @@ import (
 //   							Max: jsii.String("max"),
 //   							Min: jsii.String("min"),
 //   						},
-//   						Numbers: []*string{
+//   						Numbers: &[]*string{
 //   							jsii.String("numbers"),
 //   						},
 //   						String: jsii.String("string"),
-//   						Strings: []*string{
+//   						Strings: &[]*string{
 //   							jsii.String("strings"),
 //   						},
 //   					},
@@ -75,7 +75,7 @@ import (
 //   		},
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

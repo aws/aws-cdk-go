@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AggregationAuthorization.
-// Experimental.
 type IAggregationAuthorizationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AggregationAuthorization resource.
-	// Experimental.
 	AggregationAuthorizationRef() *AggregationAuthorizationReference
 }
 

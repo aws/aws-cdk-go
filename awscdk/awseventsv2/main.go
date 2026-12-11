@@ -95,6 +95,8 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "attrCreationTime", GoGetter: "AttrCreationTime"},
+			_jsii_.MemberProperty{JsiiProperty: "attrDetailsWebhookDetailsSecretArn", GoGetter: "AttrDetailsWebhookDetailsSecretArn"},
+			_jsii_.MemberProperty{JsiiProperty: "attrDetailsWebhookDetailsWebhookUrl", GoGetter: "AttrDetailsWebhookDetailsWebhookUrl"},
 			_jsii_.MemberProperty{JsiiProperty: "attrEventSourceArn", GoGetter: "AttrEventSourceArn"},
 			_jsii_.MemberProperty{JsiiProperty: "attrLastModifiedTime", GoGetter: "AttrLastModifiedTime"},
 			_jsii_.MemberProperty{JsiiProperty: "attrRevoked", GoGetter: "AttrRevoked"},
@@ -108,6 +110,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "configuration", GoGetter: "Configuration"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
+			_jsii_.MemberProperty{JsiiProperty: "details", GoGetter: "Details"},
 			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
 			_jsii_.MemberProperty{JsiiProperty: "eventBusArn", GoGetter: "EventBusArn"},
 			_jsii_.MemberProperty{JsiiProperty: "eventSourceRef", GoGetter: "EventSourceRef"},
@@ -151,12 +154,48 @@ func init() {
 		reflect.TypeOf((*CfnEventSource_EventSourceConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.EventSourceDetailsProperty",
+		reflect.TypeOf((*CfnEventSource_EventSourceDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.LogConfigurationProperty",
+		reflect.TypeOf((*CfnEventSource_LogConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_eventsv2.CfnEventSource.OnFailureConfigurationProperty",
 		reflect.TypeOf((*CfnEventSource_OnFailureConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_eventsv2.CfnEventSource.PartnerEventsConfigurationProperty",
 		reflect.TypeOf((*CfnEventSource_PartnerEventsConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.WebhookAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSource_WebhookAuthConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.WebhookBasicHttpAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSource_WebhookBasicHttpAuthConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.WebhookDeduplicationConfigurationProperty",
+		reflect.TypeOf((*CfnEventSource_WebhookDeduplicationConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.WebhookDetailsProperty",
+		reflect.TypeOf((*CfnEventSource_WebhookDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.WebhookEventsConfigurationProperty",
+		reflect.TypeOf((*CfnEventSource_WebhookEventsConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.WebhookHmacAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSource_WebhookHmacAuthConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnEventSource.WebhookStaticTokenAuthConfigurationProperty",
+		reflect.TypeOf((*CfnEventSource_WebhookStaticTokenAuthConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_eventsv2.CfnEventSourceProps",
@@ -342,6 +381,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_eventsv2.CfnSubscriber.MessageAttributeValueProperty",
 		reflect.TypeOf((*CfnSubscriber_MessageAttributeValueProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnSubscriber.MskHeaderProperty",
+		reflect.TypeOf((*CfnSubscriber_MskHeaderProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_eventsv2.CfnSubscriber.MskParametersProperty",
+		reflect.TypeOf((*CfnSubscriber_MskParametersProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_eventsv2.CfnSubscriber.OnFailureConfigurationProperty",

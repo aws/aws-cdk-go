@@ -32,7 +32,7 @@ import (
 //   	ResourceConfig: &ResourceConfigProperty{
 //   		OpenSearchResourceConfig: &OpenSearchResourceConfigProperty{
 //   			ApplicationArn: jsii.String("applicationArn"),
-//   			DashboardViewerPrincipals: []*string{
+//   			DashboardViewerPrincipals: &[]*string{
 //   				jsii.String("dashboardViewerPrincipals"),
 //   			},
 //   			DataSourceRoleArn: jsii.String("dataSourceRoleArn"),

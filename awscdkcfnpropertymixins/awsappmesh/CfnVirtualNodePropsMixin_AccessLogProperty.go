@@ -11,7 +11,7 @@ package awsappmesh
 //   accessLogProperty := &AccessLogProperty{
 //   	File: &FileAccessLogProperty{
 //   		Format: &LoggingFormatProperty{
-//   			Json: []interface{}{
+//   			Json: &[]interface{}{
 //   				&JsonFormatRefProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

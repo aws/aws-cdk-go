@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   messageProperty := &MessageProperty{
-//   	Content: []interface{}{
+//   	Content: &[]interface{}{
 //   		&ContentBlockProperty{
 //   			CachePoint: &CachePointBlockProperty{
 //   				Type: jsii.String("type"),

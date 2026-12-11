@@ -11,7 +11,7 @@ package awsquicksight
 //   datasetParameterProperty := &DatasetParameterProperty{
 //   	DateTimeDatasetParameter: &DateTimeDatasetParameterProperty{
 //   		DefaultValues: &DateTimeDatasetParameterDefaultValuesProperty{
-//   			StaticValues: []*string{
+//   			StaticValues: &[]*string{
 //   				jsii.String("staticValues"),
 //   			},
 //   		},
@@ -22,7 +22,7 @@ package awsquicksight
 //   	},
 //   	DecimalDatasetParameter: &DecimalDatasetParameterProperty{
 //   		DefaultValues: &DecimalDatasetParameterDefaultValuesProperty{
-//   			StaticValues: []interface{}{
+//   			StaticValues: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   		},
@@ -32,7 +32,7 @@ package awsquicksight
 //   	},
 //   	IntegerDatasetParameter: &IntegerDatasetParameterProperty{
 //   		DefaultValues: &IntegerDatasetParameterDefaultValuesProperty{
-//   			StaticValues: []interface{}{
+//   			StaticValues: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   		},
@@ -42,7 +42,7 @@ package awsquicksight
 //   	},
 //   	StringDatasetParameter: &StringDatasetParameterProperty{
 //   		DefaultValues: &StringDatasetParameterDefaultValuesProperty{
-//   			StaticValues: []*string{
+//   			StaticValues: &[]*string{
 //   				jsii.String("staticValues"),
 //   			},
 //   		},

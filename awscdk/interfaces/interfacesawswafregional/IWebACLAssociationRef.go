@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WebACLAssociation.
-// Experimental.
 type IWebACLAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WebACLAssociation resource.
-	// Experimental.
 	WebAclAssociationRef() *WebACLAssociationReference
 }
 

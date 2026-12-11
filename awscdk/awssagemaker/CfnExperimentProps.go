@@ -14,7 +14,7 @@ package awssagemaker
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

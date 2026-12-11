@@ -30,7 +30,7 @@ package awsrobomaker
 //   		Name: jsii.String("name"),
 //   		Version: jsii.String("version"),
 //   	},
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&SourceConfigProperty{
 //   			Architecture: jsii.String("architecture"),
 //   			S3Bucket: jsii.String("s3Bucket"),

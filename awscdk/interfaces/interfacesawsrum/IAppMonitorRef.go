@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AppMonitor.
-// Experimental.
 type IAppMonitorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AppMonitor resource.
-	// Experimental.
 	AppMonitorRef() *AppMonitorReference
 }
 

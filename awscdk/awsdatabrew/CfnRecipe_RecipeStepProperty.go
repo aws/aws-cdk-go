@@ -19,7 +19,7 @@ package awsdatabrew
 //   	},
 //
 //   	// the properties below are optional
-//   	ConditionExpressions: []interface{}{
+//   	ConditionExpressions: &[]interface{}{
 //   		&ConditionExpressionProperty{
 //   			Condition: jsii.String("condition"),
 //   			TargetColumn: jsii.String("targetColumn"),

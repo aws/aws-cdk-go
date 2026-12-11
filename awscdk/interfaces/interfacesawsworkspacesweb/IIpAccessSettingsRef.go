@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IpAccessSettings.
-// Experimental.
 type IIpAccessSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IpAccessSettings resource.
-	// Experimental.
 	IpAccessSettingsRef() *IpAccessSettingsReference
 }
 

@@ -10,7 +10,7 @@ package awselasticloadbalancingv2
 //
 //   elbv2.NewTrustStoreRevocation(this, jsii.String("Revocation"), &TrustStoreRevocationProps{
 //   	TrustStore: TrustStore,
-//   	RevocationContents: []RevocationContent{
+//   	RevocationContents: &[]RevocationContent{
 //   		&RevocationContent{
 //   			RevocationType: elbv2.RevocationType_CRL,
 //   			Bucket: *Bucket,

@@ -14,7 +14,7 @@ package awsiottwinmaker
 //   	WorkspaceId: jsii.String("workspaceId"),
 //
 //   	// the properties below are optional
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	Description: jsii.String("description"),

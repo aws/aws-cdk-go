@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RecordingConfiguration.
-// Experimental.
 type IRecordingConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RecordingConfiguration resource.
-	// Experimental.
 	RecordingConfigurationRef() *RecordingConfigurationReference
 }
 

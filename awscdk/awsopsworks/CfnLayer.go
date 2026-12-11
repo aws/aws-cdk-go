@@ -36,23 +36,23 @@ import (
 //   	CustomInstanceProfileArn: jsii.String("customInstanceProfileArn"),
 //   	CustomJson: customJson,
 //   	CustomRecipes: &RecipesProperty{
-//   		Configure: []*string{
+//   		Configure: &[]*string{
 //   			jsii.String("configure"),
 //   		},
-//   		Deploy: []*string{
+//   		Deploy: &[]*string{
 //   			jsii.String("deploy"),
 //   		},
-//   		Setup: []*string{
+//   		Setup: &[]*string{
 //   			jsii.String("setup"),
 //   		},
-//   		Shutdown: []*string{
+//   		Shutdown: &[]*string{
 //   			jsii.String("shutdown"),
 //   		},
-//   		Undeploy: []*string{
+//   		Undeploy: &[]*string{
 //   			jsii.String("undeploy"),
 //   		},
 //   	},
-//   	CustomSecurityGroupIds: []*string{
+//   	CustomSecurityGroupIds: &[]*string{
 //   		jsii.String("customSecurityGroupIds"),
 //   	},
 //   	InstallUpdatesOnBoot: jsii.Boolean(false),
@@ -81,17 +81,17 @@ import (
 //   			ThresholdsWaitTime: jsii.Number(123),
 //   		},
 //   	},
-//   	Packages: []*string{
+//   	Packages: &[]*string{
 //   		jsii.String("packages"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	UseEbsOptimizedInstances: jsii.Boolean(false),
-//   	VolumeConfigurations: []interface{}{
+//   	VolumeConfigurations: &[]interface{}{
 //   		&VolumeConfigurationProperty{
 //   			Encrypted: jsii.Boolean(false),
 //   			Iops: jsii.Number(123),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CertificateProvider.
-// Experimental.
 type ICertificateProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CertificateProvider resource.
-	// Experimental.
 	CertificateProviderRef() *CertificateProviderReference
 }
 

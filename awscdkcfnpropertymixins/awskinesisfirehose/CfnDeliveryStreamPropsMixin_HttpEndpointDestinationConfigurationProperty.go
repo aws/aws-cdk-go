@@ -27,9 +27,9 @@ package awskinesisfirehose
 //   	},
 //   	ProcessingConfiguration: &ProcessingConfigurationProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		Processors: []interface{}{
+//   		Processors: &[]interface{}{
 //   			&ProcessorProperty{
-//   				Parameters: []interface{}{
+//   				Parameters: &[]interface{}{
 //   					&ProcessorParameterProperty{
 //   						ParameterName: jsii.String("parameterName"),
 //   						ParameterValue: jsii.String("parameterValue"),
@@ -40,7 +40,7 @@ package awskinesisfirehose
 //   		},
 //   	},
 //   	RequestConfiguration: &HttpEndpointRequestConfigurationProperty{
-//   		CommonAttributes: []interface{}{
+//   		CommonAttributes: &[]interface{}{
 //   			&HttpEndpointCommonAttributeProperty{
 //   				AttributeName: jsii.String("attributeName"),
 //   				AttributeValue: jsii.String("attributeValue"),

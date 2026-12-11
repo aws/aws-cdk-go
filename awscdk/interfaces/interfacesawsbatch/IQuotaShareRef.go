@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QuotaShare.
-// Experimental.
 type IQuotaShareRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QuotaShare resource.
-	// Experimental.
 	QuotaShareRef() *QuotaShareReference
 }
 

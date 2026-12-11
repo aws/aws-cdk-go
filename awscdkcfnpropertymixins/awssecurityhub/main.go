@@ -276,6 +276,14 @@ func init() {
 		reflect.TypeOf((*CfnConnectorPropsMixin_AzureScopeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_securityhub.CfnConnectorPropsMixin.GcpProviderConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_GcpProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_securityhub.CfnConnectorPropsMixin.GcpScopeConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_GcpScopeConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_securityhub.CfnConnectorPropsMixin.HealthIssueProperty",
 		reflect.TypeOf((*CfnConnectorPropsMixin_HealthIssueProperty)(nil)).Elem(),
 	)
@@ -310,6 +318,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_securityhub.CfnConnectorV2PropsMixin.AzureScopeConfigurationProperty",
 		reflect.TypeOf((*CfnConnectorV2PropsMixin_AzureScopeConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_securityhub.CfnConnectorV2PropsMixin.GcpProviderConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorV2PropsMixin_GcpProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_securityhub.CfnConnectorV2PropsMixin.GcpScopeConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorV2PropsMixin_GcpScopeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_securityhub.CfnConnectorV2PropsMixin.HealthIssueProperty",

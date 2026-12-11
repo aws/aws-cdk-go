@@ -9,7 +9,7 @@ package awsnetworkmanager
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   connectPeerConfigurationProperty := &ConnectPeerConfigurationProperty{
-//   	BgpConfigurations: []interface{}{
+//   	BgpConfigurations: &[]interface{}{
 //   		&ConnectPeerBgpConfigurationProperty{
 //   			CoreNetworkAddress: jsii.String("coreNetworkAddress"),
 //   			CoreNetworkAsn: jsii.Number(123),
@@ -18,7 +18,7 @@ package awsnetworkmanager
 //   		},
 //   	},
 //   	CoreNetworkAddress: jsii.String("coreNetworkAddress"),
-//   	InsideCidrBlocks: []*string{
+//   	InsideCidrBlocks: &[]*string{
 //   		jsii.String("insideCidrBlocks"),
 //   	},
 //   	PeerAddress: jsii.String("peerAddress"),

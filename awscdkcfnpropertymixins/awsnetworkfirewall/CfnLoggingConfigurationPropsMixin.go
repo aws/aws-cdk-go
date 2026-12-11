@@ -35,7 +35,7 @@ import (
 //   	FirewallArn: jsii.String("firewallArn"),
 //   	FirewallName: jsii.String("firewallName"),
 //   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		LogDestinationConfigs: []interface{}{
+//   		LogDestinationConfigs: &[]interface{}{
 //   			&LogDestinationConfigProperty{
 //   				LogDestination: map[string]*string{
 //   					"logDestinationKey": jsii.String("logDestination"),

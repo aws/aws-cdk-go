@@ -15,20 +15,20 @@ package awslightsail
 //   	CachedHttpMethods: jsii.String("cachedHttpMethods"),
 //   	DefaultTtl: jsii.Number(123),
 //   	ForwardedCookies: &CookieObjectProperty{
-//   		CookiesAllowList: []*string{
+//   		CookiesAllowList: &[]*string{
 //   			jsii.String("cookiesAllowList"),
 //   		},
 //   		Option: jsii.String("option"),
 //   	},
 //   	ForwardedHeaders: &HeaderObjectProperty{
-//   		HeadersAllowList: []*string{
+//   		HeadersAllowList: &[]*string{
 //   			jsii.String("headersAllowList"),
 //   		},
 //   		Option: jsii.String("option"),
 //   	},
 //   	ForwardedQueryStrings: &QueryStringObjectProperty{
 //   		Option: jsii.Boolean(false),
-//   		QueryStringsAllowList: []*string{
+//   		QueryStringsAllowList: &[]*string{
 //   			jsii.String("queryStringsAllowList"),
 //   		},
 //   	},

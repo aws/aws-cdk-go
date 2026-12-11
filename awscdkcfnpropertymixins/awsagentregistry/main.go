@@ -8,6 +8,30 @@ import (
 
 func init() {
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnPublisherMixinProps",
+		reflect.TypeOf((*CfnPublisherMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnPublisherPropsMixin",
+		reflect.TypeOf((*CfnPublisherPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnPublisherPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnPublisherPropsMixin.IdentifierProperty",
+		reflect.TypeOf((*CfnPublisherPropsMixin_IdentifierProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryMixinProps",
 		reflect.TypeOf((*CfnRegistryMixinProps)(nil)).Elem(),
 	)
@@ -108,6 +132,14 @@ func init() {
 		reflect.TypeOf((*CfnRegistryRecordPropsMixin_AgentSkillsMdDescriptorProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.AgentSkillsPackageDescriptorProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_AgentSkillsPackageDescriptorProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.AgentSkillsSourceConfigurationProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_AgentSkillsSourceConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.CustomDescriptorProperty",
 		reflect.TypeOf((*CfnRegistryRecordPropsMixin_CustomDescriptorProperty)(nil)).Elem(),
 	)
@@ -140,6 +172,10 @@ func init() {
 		reflect.TypeOf((*CfnRegistryRecordPropsMixin_McpToolsDescriptorProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.RegistryRecordArtifactProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_RegistryRecordArtifactProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.RegistryRecordCredentialProviderConfigurationProperty",
 		reflect.TypeOf((*CfnRegistryRecordPropsMixin_RegistryRecordCredentialProviderConfigurationProperty)(nil)).Elem(),
 	)
@@ -156,12 +192,32 @@ func init() {
 		reflect.TypeOf((*CfnRegistryRecordPropsMixin_RegistryRecordOAuthCredentialProviderProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.RegistryRecordSynchronizedSourceProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_RegistryRecordSynchronizedSourceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.S3SourceConfigurationProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_S3SourceConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.S3SynchronizedSourceProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_S3SynchronizedSourceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.SkillMdSourceFromUrlProperty",
 		reflect.TypeOf((*CfnRegistryRecordPropsMixin_SkillMdSourceFromUrlProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.SkillMdSourceProperty",
 		reflect.TypeOf((*CfnRegistryRecordPropsMixin_SkillMdSourceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.SkillSourceCredentialProviderConfigurationProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_SkillSourceCredentialProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.SkillSourceCredentialProviderUnionProperty",
+		reflect.TypeOf((*CfnRegistryRecordPropsMixin_SkillSourceCredentialProviderUnionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_agentregistry.CfnRegistryRecordPropsMixin.SourceOnlyDescriptorSourceFromUrlProperty",

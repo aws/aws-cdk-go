@@ -18,11 +18,11 @@ import (
 //   	ContainerDefinition: containerDefinition,
 //
 //   	// the properties below are optional
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	Cpu: jsii.Number(123),
-//   	Environment: []TaskEnvironmentVariable{
+//   	Environment: &[]TaskEnvironmentVariable{
 //   		&TaskEnvironmentVariable{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

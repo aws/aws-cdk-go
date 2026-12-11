@@ -10,7 +10,7 @@ package awsecs
 //
 //   gatewayTestTrafficHeaderProperty := &GatewayTestTrafficHeaderProperty{
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

@@ -22,7 +22,7 @@ import (
 //
 //   cfnStackSetConstraintPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnStackSetConstraintPropsMixin(&CfnStackSetConstraintMixinProps{
 //   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	AccountList: []*string{
+//   	AccountList: &[]*string{
 //   		jsii.String("accountList"),
 //   	},
 //   	AdminRole: jsii.String("adminRole"),
@@ -30,7 +30,7 @@ import (
 //   	ExecutionRole: jsii.String("executionRole"),
 //   	PortfolioId: jsii.String("portfolioId"),
 //   	ProductId: jsii.String("productId"),
-//   	RegionList: []*string{
+//   	RegionList: &[]*string{
 //   		jsii.String("regionList"),
 //   	},
 //   	StackInstanceControl: jsii.String("stackInstanceControl"),

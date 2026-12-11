@@ -19,7 +19,7 @@ package awsbedrockagentcore
 //   				VersionId: jsii.String("versionId"),
 //   			},
 //   		},
-//   		EntryPoint: []*string{
+//   		EntryPoint: &[]*string{
 //   			jsii.String("entryPoint"),
 //   		},
 //   		Runtime: jsii.String("runtime"),

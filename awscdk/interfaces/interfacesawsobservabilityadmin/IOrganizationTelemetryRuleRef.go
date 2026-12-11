@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OrganizationTelemetryRule.
-// Experimental.
 type IOrganizationTelemetryRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OrganizationTelemetryRule resource.
-	// Experimental.
 	OrganizationTelemetryRuleRef() *OrganizationTelemetryRuleReference
 }
 

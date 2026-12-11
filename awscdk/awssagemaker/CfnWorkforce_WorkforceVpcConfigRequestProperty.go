@@ -9,10 +9,10 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   workforceVpcConfigRequestProperty := &WorkforceVpcConfigRequestProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),

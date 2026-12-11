@@ -32,7 +32,7 @@ package awsemr
 //   			Threshold: jsii.Number(123),
 //
 //   			// the properties below are optional
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&MetricDimensionProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

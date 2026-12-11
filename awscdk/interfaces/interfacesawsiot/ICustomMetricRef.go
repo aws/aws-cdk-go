@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomMetric.
-// Experimental.
 type ICustomMetricRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomMetric resource.
-	// Experimental.
 	CustomMetricRef() *CustomMetricReference
 }
 

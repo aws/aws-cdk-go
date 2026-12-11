@@ -9,7 +9,7 @@ package awsefs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnAccessPointMixinProps := &CfnAccessPointMixinProps{
-//   	AccessPointTags: []AccessPointTagProperty{
+//   	AccessPointTags: &[]AccessPointTagProperty{
 //   		&AccessPointTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -19,7 +19,7 @@ package awsefs
 //   	FileSystemId: jsii.String("fileSystemId"),
 //   	PosixUser: &PosixUserProperty{
 //   		Gid: jsii.String("gid"),
-//   		SecondaryGids: []*string{
+//   		SecondaryGids: &[]*string{
 //   			jsii.String("secondaryGids"),
 //   		},
 //   		Uid: jsii.String("uid"),

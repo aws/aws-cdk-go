@@ -13,13 +13,13 @@ import (
 //
 //   cfnVirtualMFADeviceMixinProps := &CfnVirtualMFADeviceMixinProps{
 //   	Path: jsii.String("path"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Users: []*string{
+//   	Users: &[]*string{
 //   		jsii.String("users"),
 //   	},
 //   	VirtualMfaDeviceName: jsii.String("virtualMfaDeviceName"),

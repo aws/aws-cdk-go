@@ -22,7 +22,7 @@ import (
 //   	InstanceArn: jsii.String("instanceArn"),
 //
 //   	// the properties below are optional
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   	UserBackgroundSessionsEnabled: jsii.Boolean(false),

@@ -7,7 +7,7 @@ package awssam
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   httpApiFunctionAuthProperty := &HttpApiFunctionAuthProperty{
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	Authorizer: jsii.String("authorizer"),

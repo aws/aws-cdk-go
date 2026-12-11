@@ -23,37 +23,37 @@ package awspinpoint
 //   	Demographic: &DemographicProperty{
 //   		AppVersion: &SetDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Channel: &SetDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		DeviceType: &SetDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Make: &SetDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Model: &SetDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Platform: &SetDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -61,7 +61,7 @@ package awspinpoint
 //   	Location: &LocationProperty{
 //   		Country: &SetDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

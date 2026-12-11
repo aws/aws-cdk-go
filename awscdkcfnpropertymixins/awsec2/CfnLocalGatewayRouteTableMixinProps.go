@@ -14,7 +14,7 @@ import (
 //   cfnLocalGatewayRouteTableMixinProps := &CfnLocalGatewayRouteTableMixinProps{
 //   	LocalGatewayId: jsii.String("localGatewayId"),
 //   	Mode: jsii.String("mode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Accelerator.
-// Experimental.
 type IAcceleratorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Accelerator resource.
-	// Experimental.
 	AcceleratorRef() *AcceleratorReference
 }
 

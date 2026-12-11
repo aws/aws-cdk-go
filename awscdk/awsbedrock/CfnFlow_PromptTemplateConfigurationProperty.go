@@ -15,7 +15,7 @@ package awsbedrock
 //   		Text: jsii.String("text"),
 //
 //   		// the properties below are optional
-//   		InputVariables: []interface{}{
+//   		InputVariables: &[]interface{}{
 //   			&PromptInputVariableProperty{
 //   				Name: jsii.String("name"),
 //   			},

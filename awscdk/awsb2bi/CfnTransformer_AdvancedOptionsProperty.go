@@ -16,16 +16,16 @@ package awsb2bi
 //   			SplitBy: jsii.String("splitBy"),
 //   		},
 //   		ValidationOptions: &X12ValidationOptionsProperty{
-//   			ValidationRules: []interface{}{
+//   			ValidationRules: &[]interface{}{
 //   				&X12ValidationRuleProperty{
 //   					CodeListValidationRule: &X12CodeListValidationRuleProperty{
 //   						ElementId: jsii.String("elementId"),
 //
 //   						// the properties below are optional
-//   						CodesToAdd: []*string{
+//   						CodesToAdd: &[]*string{
 //   							jsii.String("codesToAdd"),
 //   						},
-//   						CodesToRemove: []*string{
+//   						CodesToRemove: &[]*string{
 //   							jsii.String("codesToRemove"),
 //   						},
 //   					},

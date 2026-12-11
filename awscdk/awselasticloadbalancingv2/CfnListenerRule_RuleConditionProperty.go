@@ -11,53 +11,53 @@ package awselasticloadbalancingv2
 //   ruleConditionProperty := &RuleConditionProperty{
 //   	Field: jsii.String("field"),
 //   	HostHeaderConfig: &HostHeaderConfigProperty{
-//   		RegexValues: []*string{
+//   		RegexValues: &[]*string{
 //   			jsii.String("regexValues"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	HttpHeaderConfig: &HttpHeaderConfigProperty{
 //   		HttpHeaderName: jsii.String("httpHeaderName"),
-//   		RegexValues: []*string{
+//   		RegexValues: &[]*string{
 //   			jsii.String("regexValues"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	HttpRequestMethodConfig: &HttpRequestMethodConfigProperty{
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	PathPatternConfig: &PathPatternConfigProperty{
-//   		RegexValues: []*string{
+//   		RegexValues: &[]*string{
 //   			jsii.String("regexValues"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	QueryStringConfig: &QueryStringConfigProperty{
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			&QueryStringKeyValueProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	RegexValues: []*string{
+//   	RegexValues: &[]*string{
 //   		jsii.String("regexValues"),
 //   	},
 //   	SourceIpConfig: &SourceIpConfigProperty{
 //   		IpAddressType: jsii.String("ipAddressType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

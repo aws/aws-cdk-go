@@ -28,16 +28,16 @@ import (
 //
 //   cfnAnomalySubscriptionPropsMixin := awscdkcfnpropertymixins.Aws_ce.NewCfnAnomalySubscriptionPropsMixin(&CfnAnomalySubscriptionMixinProps{
 //   	Frequency: jsii.String("frequency"),
-//   	MonitorArnList: []interface{}{
+//   	MonitorArnList: &[]interface{}{
 //   		jsii.String("monitorArnList"),
 //   	},
-//   	ResourceTags: []ResourceTagProperty{
+//   	ResourceTags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Subscribers: []interface{}{
+//   	Subscribers: &[]interface{}{
 //   		&SubscriberProperty{
 //   			Address: jsii.String("address"),
 //   			Status: jsii.String("status"),

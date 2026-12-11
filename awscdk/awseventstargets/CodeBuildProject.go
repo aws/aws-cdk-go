@@ -24,7 +24,7 @@ import (
 //   // starts a CodeBuild project when a commit is pushed to the "main" branch of the repo
 //   repo.onCommit(jsii.String("CommitToMain"), &OnCommitOptions{
 //   	Target: targets.NewCodeBuildProject(project),
-//   	Branches: []*string{
+//   	Branches: &[]*string{
 //   		jsii.String("main"),
 //   	},
 //   })

@@ -11,7 +11,7 @@ package awslightsail
 //   cfnAlarmMixinProps := &CfnAlarmMixinProps{
 //   	AlarmName: jsii.String("alarmName"),
 //   	ComparisonOperator: jsii.String("comparisonOperator"),
-//   	ContactProtocols: []*string{
+//   	ContactProtocols: &[]*string{
 //   		jsii.String("contactProtocols"),
 //   	},
 //   	DatapointsToAlarm: jsii.Number(123),
@@ -19,7 +19,7 @@ package awslightsail
 //   	MetricName: jsii.String("metricName"),
 //   	MonitoredResourceName: jsii.String("monitoredResourceName"),
 //   	NotificationEnabled: jsii.Boolean(false),
-//   	NotificationTriggers: []*string{
+//   	NotificationTriggers: &[]*string{
 //   		jsii.String("notificationTriggers"),
 //   	},
 //   	Threshold: jsii.Number(123),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkloadIdentity.
-// Experimental.
 type IWorkloadIdentityRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkloadIdentity resource.
-	// Experimental.
 	WorkloadIdentityRef() *WorkloadIdentityReference
 }
 

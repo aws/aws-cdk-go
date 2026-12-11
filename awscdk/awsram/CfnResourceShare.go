@@ -27,23 +27,23 @@ import (
 //
 //   	// the properties below are optional
 //   	AllowExternalPrincipals: jsii.Boolean(false),
-//   	PermissionArns: []*string{
+//   	PermissionArns: &[]*string{
 //   		jsii.String("permissionArns"),
 //   	},
-//   	Principals: []*string{
+//   	Principals: &[]*string{
 //   		jsii.String("principals"),
 //   	},
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //   	ResourceShareConfiguration: &ResourceShareConfigurationProperty{
 //   		ExclusiveAccountAccess: jsii.Boolean(false),
 //   		RetainSharingOnAccountLeaveOrganization: jsii.Boolean(false),
 //   	},
-//   	Sources: []*string{
+//   	Sources: &[]*string{
 //   		jsii.String("sources"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

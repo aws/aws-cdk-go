@@ -23,11 +23,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnGatewayPropsMixin := awscdkcfnpropertymixins.Aws_mediaconnect.NewCfnGatewayPropsMixin(&CfnGatewayMixinProps{
-//   	EgressCidrBlocks: []*string{
+//   	EgressCidrBlocks: &[]*string{
 //   		jsii.String("egressCidrBlocks"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Networks: []interface{}{
+//   	Networks: &[]interface{}{
 //   		&GatewayNetworkProperty{
 //   			CidrBlock: jsii.String("cidrBlock"),
 //   			Name: jsii.String("name"),

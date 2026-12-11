@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProtectionGroup.
-// Experimental.
 type IProtectionGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProtectionGroup resource.
-	// Experimental.
 	ProtectionGroupRef() *ProtectionGroupReference
 }
 

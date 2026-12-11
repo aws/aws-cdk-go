@@ -9,7 +9,7 @@ package awsobservabilityadmin
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   centralizationRuleSourceProperty := &CentralizationRuleSourceProperty{
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	Scope: jsii.String("scope"),

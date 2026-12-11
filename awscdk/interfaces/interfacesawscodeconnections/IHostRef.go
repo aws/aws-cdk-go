@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Host.
-// Experimental.
 type IHostRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Host resource.
-	// Experimental.
 	HostRef() *HostReference
 }
 

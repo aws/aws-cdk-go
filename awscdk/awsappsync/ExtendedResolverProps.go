@@ -28,7 +28,7 @@ import (
 //   		Ttl: cdk.Duration_Minutes(jsii.Number(30)),
 //
 //   		// the properties below are optional
-//   		CachingKeys: []*string{
+//   		CachingKeys: &[]*string{
 //   			jsii.String("cachingKeys"),
 //   		},
 //   	},
@@ -36,7 +36,7 @@ import (
 //   	DataSource: baseDataSource,
 //   	MaxBatchSize: jsii.Number(123),
 //   	MetricsConfig: awscdk.Aws_appsync.ResolverMetricsConfig_ENABLED,
-//   	PipelineConfig: []IFunctionConfigurationRef{
+//   	PipelineConfig: &[]IFunctionConfigurationRef{
 //   		functionConfigurationRef,
 //   	},
 //   	RequestMappingTemplate: mappingTemplate,

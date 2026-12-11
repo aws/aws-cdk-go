@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ManagedLoginBranding.
-// Experimental.
 type IManagedLoginBrandingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ManagedLoginBranding resource.
-	// Experimental.
 	ManagedLoginBrandingRef() *ManagedLoginBrandingReference
 }
 

@@ -10,12 +10,12 @@ package awsquicksight
 //
 //   semanticTypeProperty := &SemanticTypeProperty{
 //   	FalseyCellValue: jsii.String("falseyCellValue"),
-//   	FalseyCellValueSynonyms: []*string{
+//   	FalseyCellValueSynonyms: &[]*string{
 //   		jsii.String("falseyCellValueSynonyms"),
 //   	},
 //   	SubTypeName: jsii.String("subTypeName"),
 //   	TruthyCellValue: jsii.String("truthyCellValue"),
-//   	TruthyCellValueSynonyms: []*string{
+//   	TruthyCellValueSynonyms: &[]*string{
 //   		jsii.String("truthyCellValueSynonyms"),
 //   	},
 //   	TypeName: jsii.String("typeName"),

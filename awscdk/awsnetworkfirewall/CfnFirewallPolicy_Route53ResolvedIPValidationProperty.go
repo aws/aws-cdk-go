@@ -12,12 +12,12 @@ package awsnetworkfirewall
 //   	DnsFirewallRuleGroupId: jsii.String("dnsFirewallRuleGroupId"),
 //
 //   	// the properties below are optional
-//   	BypassDestinationValidationIpRanges: []interface{}{
+//   	BypassDestinationValidationIpRanges: &[]interface{}{
 //   		&AddressProperty{
 //   			AddressDefinition: jsii.String("addressDefinition"),
 //   		},
 //   	},
-//   	SourceIpRanges: []interface{}{
+//   	SourceIpRanges: &[]interface{}{
 //   		&AddressProperty{
 //   			AddressDefinition: jsii.String("addressDefinition"),
 //   		},

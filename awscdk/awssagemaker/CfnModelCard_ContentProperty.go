@@ -25,12 +25,12 @@ package awssagemaker
 //   		BusinessStakeholders: jsii.String("businessStakeholders"),
 //   		LineOfBusiness: jsii.String("lineOfBusiness"),
 //   	},
-//   	EvaluationDetails: []interface{}{
+//   	EvaluationDetails: &[]interface{}{
 //   		&EvaluationDetailProperty{
 //   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			Datasets: []*string{
+//   			Datasets: &[]*string{
 //   				jsii.String("datasets"),
 //   			},
 //   			EvaluationJobArn: jsii.String("evaluationJobArn"),
@@ -38,9 +38,9 @@ package awssagemaker
 //   			Metadata: map[string]*string{
 //   				"metadataKey": jsii.String("metadata"),
 //   			},
-//   			MetricGroups: []interface{}{
+//   			MetricGroups: &[]interface{}{
 //   				&MetricGroupProperty{
-//   					MetricData: []interface{}{
+//   					MetricData: &[]interface{}{
 //   						&MetricDataItemsProperty{
 //   							Name: jsii.String("name"),
 //   							Type: jsii.String("type"),
@@ -48,10 +48,10 @@ package awssagemaker
 //
 //   							// the properties below are optional
 //   							Notes: jsii.String("notes"),
-//   							XAxisName: []*string{
+//   							XAxisName: &[]*string{
 //   								jsii.String("xAxisName"),
 //   							},
-//   							YAxisName: []*string{
+//   							YAxisName: &[]*string{
 //   								jsii.String("yAxisName"),
 //   							},
 //   						},
@@ -71,11 +71,11 @@ package awssagemaker
 //   	ModelOverview: &ModelOverviewProperty{
 //   		AlgorithmType: jsii.String("algorithmType"),
 //   		InferenceEnvironment: &InferenceEnvironmentProperty{
-//   			ContainerImage: []*string{
+//   			ContainerImage: &[]*string{
 //   				jsii.String("containerImage"),
 //   			},
 //   		},
-//   		ModelArtifact: []*string{
+//   		ModelArtifact: &[]*string{
 //   			jsii.String("modelArtifact"),
 //   		},
 //   		ModelCreator: jsii.String("modelCreator"),
@@ -93,7 +93,7 @@ package awssagemaker
 //   		},
 //   		Domain: jsii.String("domain"),
 //   		InferenceSpecification: &InferenceSpecificationProperty{
-//   			Containers: []interface{}{
+//   			Containers: &[]interface{}{
 //   				&ContainerProperty{
 //   					Image: jsii.String("image"),
 //
@@ -110,7 +110,7 @@ package awssagemaker
 //   		ModelPackageName: jsii.String("modelPackageName"),
 //   		ModelPackageStatus: jsii.String("modelPackageStatus"),
 //   		ModelPackageVersion: jsii.Number(123),
-//   		SourceAlgorithms: []interface{}{
+//   		SourceAlgorithms: &[]interface{}{
 //   			&SourceAlgorithmProperty{
 //   				AlgorithmName: jsii.String("algorithmName"),
 //
@@ -130,22 +130,22 @@ package awssagemaker
 //   			Notes: jsii.String("notes"),
 //   		},
 //   		TrainingJobDetails: &TrainingJobDetailsProperty{
-//   			HyperParameters: []interface{}{
+//   			HyperParameters: &[]interface{}{
 //   				&TrainingHyperParameterProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
 //   			TrainingArn: jsii.String("trainingArn"),
-//   			TrainingDatasets: []*string{
+//   			TrainingDatasets: &[]*string{
 //   				jsii.String("trainingDatasets"),
 //   			},
 //   			TrainingEnvironment: &TrainingEnvironmentProperty{
-//   				ContainerImage: []*string{
+//   				ContainerImage: &[]*string{
 //   					jsii.String("containerImage"),
 //   				},
 //   			},
-//   			TrainingMetrics: []interface{}{
+//   			TrainingMetrics: &[]interface{}{
 //   				&TrainingMetricProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.Number(123),
@@ -154,13 +154,13 @@ package awssagemaker
 //   					Notes: jsii.String("notes"),
 //   				},
 //   			},
-//   			UserProvidedHyperParameters: []interface{}{
+//   			UserProvidedHyperParameters: &[]interface{}{
 //   				&TrainingHyperParameterProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			UserProvidedTrainingMetrics: []interface{}{
+//   			UserProvidedTrainingMetrics: &[]interface{}{
 //   				&TrainingMetricProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.Number(123),

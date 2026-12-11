@@ -12,7 +12,7 @@ package awselasticloadbalancingv2
 //
 //   sourceIpConfigProperty := &SourceIpConfigProperty{
 //   	IpAddressType: jsii.String("ipAddressType"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

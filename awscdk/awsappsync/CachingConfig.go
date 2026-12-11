@@ -16,7 +16,7 @@ import (
 //   	Ttl: cdk.Duration_Minutes(jsii.Number(30)),
 //
 //   	// the properties below are optional
-//   	CachingKeys: []*string{
+//   	CachingKeys: &[]*string{
 //   		jsii.String("cachingKeys"),
 //   	},
 //   }

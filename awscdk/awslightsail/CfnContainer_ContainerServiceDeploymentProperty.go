@@ -11,20 +11,20 @@ package awslightsail
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   containerServiceDeploymentProperty := &ContainerServiceDeploymentProperty{
-//   	Containers: []interface{}{
+//   	Containers: &[]interface{}{
 //   		&ContainerProperty{
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
 //   			ContainerName: jsii.String("containerName"),
-//   			Environment: []interface{}{
+//   			Environment: &[]interface{}{
 //   				&EnvironmentVariableProperty{
 //   					Value: jsii.String("value"),
 //   					Variable: jsii.String("variable"),
 //   				},
 //   			},
 //   			Image: jsii.String("image"),
-//   			Ports: []interface{}{
+//   			Ports: &[]interface{}{
 //   				&PortInfoProperty{
 //   					Port: jsii.String("port"),
 //   					Protocol: jsii.String("protocol"),

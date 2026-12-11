@@ -11,7 +11,7 @@ package awsapigatewayv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   jWTConfigurationProperty := &JWTConfigurationProperty{
-//   	Audience: []*string{
+//   	Audience: &[]*string{
 //   		jsii.String("audience"),
 //   	},
 //   	Issuer: jsii.String("issuer"),

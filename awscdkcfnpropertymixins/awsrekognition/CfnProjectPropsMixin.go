@@ -24,7 +24,7 @@ import (
 //
 //   cfnProjectPropsMixin := awscdkcfnpropertymixins.Aws_rekognition.NewCfnProjectPropsMixin(&CfnProjectMixinProps{
 //   	ProjectName: jsii.String("projectName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

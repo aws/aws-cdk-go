@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PricingPlan.
-// Experimental.
 type IPricingPlanRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PricingPlan resource.
-	// Experimental.
 	PricingPlanRef() *PricingPlanReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VolumeAssociation.
-// Experimental.
 type IVolumeAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VolumeAssociation resource.
-	// Experimental.
 	VolumeAssociationRef() *VolumeAssociationReference
 }
 

@@ -11,7 +11,7 @@ import (
 //   vpc := ec2.NewVpc(this, jsii.String("Vpc"))
 //
 //   vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
-//   	LogFormat: []LogFormat{
+//   	LogFormat: &[]LogFormat{
 //   		ec2.LogFormat_DST_PORT(),
 //   		ec2.LogFormat_SRC_PORT(),
 //   	},
@@ -19,7 +19,7 @@ import (
 //
 //   // If you just want to add a field to the default field
 //   vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
-//   	LogFormat: []LogFormat{
+//   	LogFormat: &[]LogFormat{
 //   		ec2.LogFormat_VERSION(),
 //   		ec2.LogFormat_ALL_DEFAULT_FIELDS(),
 //   	},
@@ -27,7 +27,7 @@ import (
 //
 //   // If AWS CDK does not support the new fields
 //   vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
-//   	LogFormat: []LogFormat{
+//   	LogFormat: &[]LogFormat{
 //   		ec2.LogFormat_SRC_PORT(),
 //   		ec2.LogFormat_Custom(jsii.String("${new-field}")),
 //   	},

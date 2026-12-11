@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SegmentDefinition.
-// Experimental.
 type ISegmentDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SegmentDefinition resource.
-	// Experimental.
 	SegmentDefinitionRef() *SegmentDefinitionReference
 }
 

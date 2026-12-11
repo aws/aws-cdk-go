@@ -7,7 +7,7 @@ package awssam
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   deploymentPreferenceProperty := &DeploymentPreferenceProperty{
-//   	Alarms: []*string{
+//   	Alarms: &[]*string{
 //   		jsii.String("alarms"),
 //   	},
 //   	Enabled: jsii.Boolean(false),

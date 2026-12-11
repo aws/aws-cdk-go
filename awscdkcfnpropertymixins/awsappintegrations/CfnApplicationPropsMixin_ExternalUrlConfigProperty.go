@@ -10,7 +10,7 @@ package awsappintegrations
 //
 //   externalUrlConfigProperty := &ExternalUrlConfigProperty{
 //   	AccessUrl: jsii.String("accessUrl"),
-//   	ApprovedOrigins: []*string{
+//   	ApprovedOrigins: &[]*string{
 //   		jsii.String("approvedOrigins"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MediaPipelineKinesisVideoStreamPool.
-// Experimental.
 type IMediaPipelineKinesisVideoStreamPoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MediaPipelineKinesisVideoStreamPool resource.
-	// Experimental.
 	MediaPipelineKinesisVideoStreamPoolRef() *MediaPipelineKinesisVideoStreamPoolReference
 }
 

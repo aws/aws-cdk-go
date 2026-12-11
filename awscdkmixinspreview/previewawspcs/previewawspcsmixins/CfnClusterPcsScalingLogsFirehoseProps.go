@@ -8,7 +8,7 @@ package previewawspcsmixins
 //
 //   cfnClusterPcsScalingLogsFirehoseProps := &CfnClusterPcsScalingLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterPcsScalingLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnClusterPcsScalingLogsRecordFields{
+//   	RecordFields: &[]CfnClusterPcsScalingLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterPcsScalingLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

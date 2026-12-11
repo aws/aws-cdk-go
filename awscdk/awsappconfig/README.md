@@ -20,7 +20,7 @@ env := appconfig.NewEnvironment(this, jsii.String("MyEnv"), &EnvironmentProps{
 
 appconfig.NewHostedConfiguration(this, jsii.String("MyHostedConfig"), &HostedConfigurationProps{
 	Application: app,
-	DeployTo: []IEnvironment{
+	DeployTo: &[]IEnvironment{
 		env,
 	},
 	Content: appconfig.ConfigurationContent_FromInlineText(jsii.String("This is my configuration content.")),
@@ -70,7 +70,7 @@ var compositeAlarm CompositeAlarm
 
 appconfig.NewEnvironment(this, jsii.String("MyEnvironment"), &EnvironmentProps{
 	Application: Application,
-	Monitors: []Monitor{
+	Monitors: &[]Monitor{
 		appconfig.Monitor_FromCloudWatchAlarm(alarm),
 		appconfig.Monitor_*FromCloudWatchAlarm(compositeAlarm),
 	},
@@ -248,12 +248,22 @@ var fn Function
 appconfig.NewHostedConfiguration(this, jsii.String("MyHostedConfiguration"), &HostedConfigurationProps{
 	Application: Application,
 	Content: appconfig.ConfigurationContent_FromInlineText(jsii.String("This is my configuration content.")),
-	Validators: []IValidator{
+	Validators: &[]IValidator{
 		appconfig.JsonSchemaValidator_FromFile(jsii.String("schema.json")),
 		appconfig.LambdaValidator_FromFunction(fn),
 	},
 })
 ```
+
+A Lambda validator lets AWS AppConfig call the function only for the configuration profiles that use it. If you
+use the function another way, for example with a `CfnConfigurationProfile`, add a permission to the function
+yourself, limited to your account and the ARN of that configuration profile.
+
+Each configuration profile adds a statement to the function's resource policy, which has a size limit. If many
+profiles share one validator function, add one permission yourself, limited to your account and the application
+(`application/<id>/*`), and pass the validator as
+`{ type: appconfig.ValidatorType.LAMBDA, content: fn.functionArn }`, which adds none. Make the configuration depend
+on your permission so that its deployments wait for it.
 
 You can attach a deployment strategy (as described in the previous section) to your configuration to specify how you want your
 configuration to roll out.
@@ -289,7 +299,7 @@ var env Environment
 appconfig.NewHostedConfiguration(this, jsii.String("MyHostedConfiguration"), &HostedConfigurationProps{
 	Application: Application,
 	Content: appconfig.ConfigurationContent_FromInlineText(jsii.String("This is my configuration content.")),
-	DeployTo: []IEnvironment{
+	DeployTo: &[]IEnvironment{
 		env,
 	},
 })
@@ -313,7 +323,7 @@ env := appconfig.NewEnvironment(this, jsii.String("MyEnv"), &EnvironmentProps{
 
 appconfig.NewHostedConfiguration(this, jsii.String("MyFirstHostedConfig"), &HostedConfigurationProps{
 	Application: app,
-	DeployTo: []IEnvironment{
+	DeployTo: &[]IEnvironment{
 		env,
 	},
 	Content: appconfig.ConfigurationContent_FromInlineText(jsii.String("This is my first configuration content.")),
@@ -321,7 +331,7 @@ appconfig.NewHostedConfiguration(this, jsii.String("MyFirstHostedConfig"), &Host
 
 appconfig.NewHostedConfiguration(this, jsii.String("MySecondHostedConfig"), &HostedConfigurationProps{
 	Application: app,
-	DeployTo: []IEnvironment{
+	DeployTo: &[]IEnvironment{
 		env,
 	},
 	Content: appconfig.ConfigurationContent_*FromInlineText(jsii.String("This is my second configuration content.")),
@@ -346,7 +356,7 @@ secondConfig := appconfig.NewHostedConfiguration(this, jsii.String("MySecondHost
 
 firstConfig := appconfig.NewHostedConfiguration(this, jsii.String("MyFirstHostedConfig"), &HostedConfigurationProps{
 	Application: app,
-	DeployTo: []IEnvironment{
+	DeployTo: &[]IEnvironment{
 		env,
 	},
 	Content: appconfig.ConfigurationContent_*FromInlineText(jsii.String("This is my first configuration content.")),
@@ -546,7 +556,7 @@ var fn Function
 appconfig.NewSourcedConfiguration(this, jsii.String("MySourcedConfiguration"), &SourcedConfigurationProps{
 	Application: Application,
 	Location: appconfig.ConfigurationSource_FromBucket(bucket, jsii.String("path/to/file.json")),
-	Validators: []IValidator{
+	Validators: &[]IValidator{
 		appconfig.JsonSchemaValidator_FromFile(jsii.String("schema.json")),
 		appconfig.LambdaValidator_FromFunction(fn),
 	},
@@ -589,13 +599,11 @@ var bucket Bucket
 
 
 // Environment deletion protection check
-// Environment deletion protection check
 appconfig.NewEnvironment(this, jsii.String("MyEnvironment"), &EnvironmentProps{
 	Application: Application,
 	DeletionProtectionCheck: appconfig.DeletionProtectionCheck_APPLY,
 })
 
-// configuration profile with deletion protection check
 // configuration profile with deletion protection check
 appconfig.NewHostedConfiguration(this, jsii.String("MyHostedConfigFromFile"), &HostedConfigurationProps{
 	Application: Application,
@@ -633,14 +641,32 @@ See: https://docs.aws.amazon.com/appconfig/latest/userguide/working-with-appconf
 
 Use an AWS Lambda as the event destination for an extension.
 
+By default, AWS AppConfig calls the function with the action's execution role. With `invokeWithoutExecutionRole`,
+each extension association instead adds a permission that lets AWS AppConfig call the function only for that
+association. Configurations in the same stack as the application or environment that uses the extension wait for
+the permission.
+
+Keep the execution role when:
+
+* the extension is imported without its `actions`, or many associations share the function, whose resource policy
+  has a size limit;
+* the configuration is in a nested stack below the application or environment, or in another stack than an
+  imported application: it can be created before the permission exists;
+* the function refers to the version of a hosted configuration that uses the extension, directly or through its
+  application, or is in another top-level or sibling nested stack that refers back to the stack of the application
+  or environment: the app then has a dependency cycle.
+
+For an association created outside of this library, add a permission to the function yourself, limited to your
+account and the ARN of that association.
+
 ```go
 var fn Function
 
 
 appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-	Actions: []Action{
+	Actions: &[]Action{
 		appconfig.NewAction(&ActionProps{
-			ActionPoints: []ActionPoint{
+			ActionPoints: &[]ActionPoint{
 				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 			},
 			EventDestination: appconfig.NewLambdaDestination(fn),
@@ -656,15 +682,15 @@ var fn Function
 
 
 appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-	Actions: []Action{
+	Actions: &[]Action{
 		appconfig.NewAction(&ActionProps{
-			ActionPoints: []ActionPoint{
+			ActionPoints: &[]ActionPoint{
 				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 			},
 			EventDestination: appconfig.NewLambdaDestination(fn),
 		}),
 	},
-	Parameters: []Parameter{
+	Parameters: &[]Parameter{
 		appconfig.Parameter_Required(jsii.String("testParam"), jsii.String("true")),
 		appconfig.Parameter_NotRequired(jsii.String("testNotRequiredParam")),
 	},
@@ -680,9 +706,9 @@ var queue Queue
 
 
 appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-	Actions: []Action{
+	Actions: &[]Action{
 		appconfig.NewAction(&ActionProps{
-			ActionPoints: []ActionPoint{
+			ActionPoints: &[]ActionPoint{
 				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 			},
 			EventDestination: appconfig.NewSqsDestination(queue),
@@ -700,9 +726,9 @@ var topic Topic
 
 
 appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-	Actions: []Action{
+	Actions: &[]Action{
 		appconfig.NewAction(&ActionProps{
-			ActionPoints: []ActionPoint{
+			ActionPoints: &[]ActionPoint{
 				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 			},
 			EventDestination: appconfig.NewSnsDestination(topic),
@@ -719,9 +745,9 @@ Use the default event bus as the event destination for an extension.
 bus := events.EventBus_FromEventBusName(this, jsii.String("MyEventBus"), jsii.String("default"))
 
 appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-	Actions: []Action{
+	Actions: &[]Action{
 		appconfig.NewAction(&ActionProps{
-			ActionPoints: []ActionPoint{
+			ActionPoints: &[]ActionPoint{
 				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 			},
 			EventDestination: appconfig.NewEventBridgeDestination(bus),

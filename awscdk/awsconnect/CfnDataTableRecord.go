@@ -21,7 +21,7 @@ import (
 //   cfnDataTableRecord := awscdk.Aws_connect.NewCfnDataTableRecord(this, jsii.String("MyCfnDataTableRecord"), &CfnDataTableRecordProps{
 //   	DataTableArn: jsii.String("dataTableArn"),
 //   	DataTableRecord: &DataTableRecordProperty{
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			&ValueProperty{
 //   				AttributeId: jsii.String("attributeId"),
 //   				AttributeValue: jsii.String("attributeValue"),
@@ -29,7 +29,7 @@ import (
 //   		},
 //
 //   		// the properties below are optional
-//   		PrimaryValues: []interface{}{
+//   		PrimaryValues: &[]interface{}{
 //   			&ValueProperty{
 //   				AttributeId: jsii.String("attributeId"),
 //   				AttributeValue: jsii.String("attributeValue"),

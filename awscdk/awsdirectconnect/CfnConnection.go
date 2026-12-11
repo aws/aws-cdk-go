@@ -27,7 +27,7 @@ import (
 //   	LagId: jsii.String("lagId"),
 //   	ProviderName: jsii.String("providerName"),
 //   	RequestMacSec: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

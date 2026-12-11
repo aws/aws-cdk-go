@@ -12,7 +12,7 @@ import (
 //   		Bundling: &BundlingOptions{
 //   			Image: awscdk.DockerImage_FromRegistry(jsii.String("public.ecr.aws/sam/build-java21:1.153")),
 //   			 // example: the last image with Gradle 8.x
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("bash"),
 //   				jsii.String("-c"),
 //   				jsii.String("gradle build && cp build/distributions/*.zip /asset-output/"),

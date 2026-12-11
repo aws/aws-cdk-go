@@ -9,7 +9,7 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   processingJob := &ProcessingJob{
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
 //   }

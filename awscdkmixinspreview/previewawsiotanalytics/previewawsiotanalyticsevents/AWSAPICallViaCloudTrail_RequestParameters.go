@@ -9,168 +9,168 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	ChannelName: []*string{
+//   	ChannelName: &[]*string{
 //   		jsii.String("channelName"),
 //   	},
 //   	ChannelStorage: &ChannelStorage{
 //   		CustomerManagedS3: &CustomerManagedS3{
-//   			Bucket: []*string{
+//   			Bucket: &[]*string{
 //   				jsii.String("bucket"),
 //   			},
-//   			KeyPrefix: []*string{
+//   			KeyPrefix: &[]*string{
 //   				jsii.String("keyPrefix"),
 //   			},
-//   			RoleArn: []*string{
+//   			RoleArn: &[]*string{
 //   				jsii.String("roleArn"),
 //   			},
 //   		},
 //   	},
-//   	DatasetName: []*string{
+//   	DatasetName: &[]*string{
 //   		jsii.String("datasetName"),
 //   	},
-//   	DatastoreIndexName: []*string{
+//   	DatastoreIndexName: &[]*string{
 //   		jsii.String("datastoreIndexName"),
 //   	},
-//   	DatastoreName: []*string{
+//   	DatastoreName: &[]*string{
 //   		jsii.String("datastoreName"),
 //   	},
 //   	DatastoreStorage: &ChannelStorage{
 //   		CustomerManagedS3: &CustomerManagedS3{
-//   			Bucket: []*string{
+//   			Bucket: &[]*string{
 //   				jsii.String("bucket"),
 //   			},
-//   			KeyPrefix: []*string{
+//   			KeyPrefix: &[]*string{
 //   				jsii.String("keyPrefix"),
 //   			},
-//   			RoleArn: []*string{
+//   			RoleArn: &[]*string{
 //   				jsii.String("roleArn"),
 //   			},
 //   		},
 //   	},
-//   	EndTime: []*string{
+//   	EndTime: &[]*string{
 //   		jsii.String("endTime"),
 //   	},
 //   	LoggingOptions: &LoggingOptions{
-//   		Enabled: []*string{
+//   		Enabled: &[]*string{
 //   			jsii.String("enabled"),
 //   		},
 //   	},
-//   	MaxMessages: []*string{
+//   	MaxMessages: &[]*string{
 //   		jsii.String("maxMessages"),
 //   	},
-//   	Payloads: []RequestParametersItem{
+//   	Payloads: &[]RequestParametersItem{
 //   		&RequestParametersItem{
-//   			Address: []*string{
+//   			Address: &[]*string{
 //   				jsii.String("address"),
 //   			},
-//   			BigEndian: []*string{
+//   			BigEndian: &[]*string{
 //   				jsii.String("bigEndian"),
 //   			},
-//   			Capacity: []*string{
+//   			Capacity: &[]*string{
 //   				jsii.String("capacity"),
 //   			},
-//   			Hb: []*f64{
+//   			Hb: &[]*f64{
 //   				jsii.Number(123),
 //   			},
-//   			IsReadOnly: []*string{
+//   			IsReadOnly: &[]*string{
 //   				jsii.String("isReadOnly"),
 //   			},
-//   			Limit: []*string{
+//   			Limit: &[]*string{
 //   				jsii.String("limit"),
 //   			},
-//   			Mark: []*string{
+//   			Mark: &[]*string{
 //   				jsii.String("mark"),
 //   			},
-//   			NativeByteOrder: []*string{
+//   			NativeByteOrder: &[]*string{
 //   				jsii.String("nativeByteOrder"),
 //   			},
-//   			Offset: []*string{
+//   			Offset: &[]*string{
 //   				jsii.String("offset"),
 //   			},
-//   			Position: []*string{
+//   			Position: &[]*string{
 //   				jsii.String("position"),
 //   			},
 //   		},
 //   	},
 //   	PipelineActivity: &PipelineActivity{
 //   		Math: &MathType{
-//   			Attribute: []*string{
+//   			Attribute: &[]*string{
 //   				jsii.String("attribute"),
 //   			},
-//   			Math: []*string{
+//   			Math: &[]*string{
 //   				jsii.String("math"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
 //   		},
 //   	},
-//   	PipelineName: []*string{
+//   	PipelineName: &[]*string{
 //   		jsii.String("pipelineName"),
 //   	},
 //   	QueryAction: &QueryAction{
-//   		SqlQuery: []*string{
+//   		SqlQuery: &[]*string{
 //   			jsii.String("sqlQuery"),
 //   		},
 //   	},
-//   	ReprocessingId: []*string{
+//   	ReprocessingId: &[]*string{
 //   		jsii.String("reprocessingId"),
 //   	},
-//   	ResourceArn: []*string{
+//   	ResourceArn: &[]*string{
 //   		jsii.String("resourceArn"),
 //   	},
 //   	RetentionPeriod: &RetentionPeriod{
-//   		NumberOfDays: []*string{
+//   		NumberOfDays: &[]*string{
 //   			jsii.String("numberOfDays"),
 //   		},
-//   		Unlimited: []*string{
+//   		Unlimited: &[]*string{
 //   			jsii.String("unlimited"),
 //   		},
 //   	},
 //   	Settings: &Settings{
 //   		Timeseries: &Timeseries{
-//   			DimensionAttributes: []TimeseriesItem{
+//   			DimensionAttributes: &[]TimeseriesItem{
 //   				&TimeseriesItem{
-//   					Attribute: []*string{
+//   					Attribute: &[]*string{
 //   						jsii.String("attribute"),
 //   					},
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
 //   				},
 //   			},
-//   			MeasureAttributes: []TimeseriesItem{
+//   			MeasureAttributes: &[]TimeseriesItem{
 //   				&TimeseriesItem{
-//   					Attribute: []*string{
+//   					Attribute: &[]*string{
 //   						jsii.String("attribute"),
 //   					},
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
 //   				},
 //   			},
-//   			TimestampAttribute: []*string{
+//   			TimestampAttribute: &[]*string{
 //   				jsii.String("timestampAttribute"),
 //   			},
 //   		},
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	TagKeys: []*string{
+//   	TagKeys: &[]*string{
 //   		jsii.String("tagKeys"),
 //   	},
-//   	Tags: []RequestParametersItem1{
+//   	Tags: &[]RequestParametersItem1{
 //   		&RequestParametersItem1{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	VersionId: []*string{
+//   	VersionId: &[]*string{
 //   		jsii.String("versionId"),
 //   	},
 //   }

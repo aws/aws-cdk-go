@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayMulticastGroupSource.
-// Experimental.
 type ITransitGatewayMulticastGroupSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayMulticastGroupSource resource.
-	// Experimental.
 	TransitGatewayMulticastGroupSourceRef() *TransitGatewayMulticastGroupSourceReference
 }
 

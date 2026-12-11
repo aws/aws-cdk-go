@@ -15,7 +15,7 @@ import (
 //   cfnClusterPcsScalingLogsS3Props := &CfnClusterPcsScalingLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterPcsScalingLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnClusterPcsScalingLogsRecordFields{
+//   	RecordFields: &[]CfnClusterPcsScalingLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterPcsScalingLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   metricsConfigProperty := &MetricsConfigProperty{
-//   	Metrics: []*string{
+//   	Metrics: &[]*string{
 //   		jsii.String("metrics"),
 //   	},
 //   }

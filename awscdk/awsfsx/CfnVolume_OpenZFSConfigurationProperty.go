@@ -14,19 +14,19 @@ package awsfsx
 //   	// the properties below are optional
 //   	CopyTagsToSnapshots: jsii.Boolean(false),
 //   	DataCompressionType: jsii.String("dataCompressionType"),
-//   	NfsExports: []interface{}{
+//   	NfsExports: &[]interface{}{
 //   		&NfsExportsProperty{
-//   			ClientConfigurations: []interface{}{
+//   			ClientConfigurations: &[]interface{}{
 //   				&ClientConfigurationsProperty{
 //   					Clients: jsii.String("clients"),
-//   					Options: []*string{
+//   					Options: &[]*string{
 //   						jsii.String("options"),
 //   					},
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Options: []*string{
+//   	Options: &[]*string{
 //   		jsii.String("options"),
 //   	},
 //   	OriginSnapshot: &OriginSnapshotProperty{
@@ -37,7 +37,7 @@ package awsfsx
 //   	RecordSizeKiB: jsii.Number(123),
 //   	StorageCapacityQuotaGiB: jsii.Number(123),
 //   	StorageCapacityReservationGiB: jsii.Number(123),
-//   	UserAndGroupQuotas: []interface{}{
+//   	UserAndGroupQuotas: &[]interface{}{
 //   		&UserAndGroupQuotasProperty{
 //   			Id: jsii.Number(123),
 //   			StorageCapacityQuotaGiB: jsii.Number(123),

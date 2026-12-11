@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QueueFleetAssociation.
-// Experimental.
 type IQueueFleetAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QueueFleetAssociation resource.
-	// Experimental.
 	QueueFleetAssociationRef() *QueueFleetAssociationReference
 }
 

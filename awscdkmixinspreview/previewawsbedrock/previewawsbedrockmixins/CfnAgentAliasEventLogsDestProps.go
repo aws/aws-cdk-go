@@ -7,7 +7,7 @@ package previewawsbedrockmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnAgentAliasEventLogsDestProps := &CfnAgentAliasEventLogsDestProps{
-//   	RecordFields: []CfnAgentAliasEventLogsRecordFields{
+//   	RecordFields: &[]CfnAgentAliasEventLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnAgentAliasEventLogsRecordFields_RESOURCE_ID,
 //   	},
 //   }

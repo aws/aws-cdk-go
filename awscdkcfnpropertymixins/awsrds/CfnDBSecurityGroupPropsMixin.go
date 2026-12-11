@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDBSecurityGroupPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDBSecurityGroupPropsMixin(&CfnDBSecurityGroupMixinProps{
-//   	DbSecurityGroupIngress: []interface{}{
+//   	DbSecurityGroupIngress: &[]interface{}{
 //   		&IngressProperty{
 //   			Cidrip: jsii.String("cidrip"),
 //   			Ec2SecurityGroupId: jsii.String("ec2SecurityGroupId"),
@@ -33,7 +33,7 @@ import (
 //   	},
 //   	Ec2VpcId: jsii.String("ec2VpcId"),
 //   	GroupDescription: jsii.String("groupDescription"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

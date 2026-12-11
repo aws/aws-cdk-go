@@ -17,7 +17,7 @@ import (
 //   	EncryptionKey: jsii.String("encryptionKey"),
 //   	Name: jsii.String("name"),
 //   	PipelineProvisioning: jsii.String("pipelineProvisioning"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

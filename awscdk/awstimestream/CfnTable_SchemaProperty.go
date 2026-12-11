@@ -9,7 +9,7 @@ package awstimestream
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   schemaProperty := &SchemaProperty{
-//   	CompositePartitionKey: []interface{}{
+//   	CompositePartitionKey: &[]interface{}{
 //   		&PartitionKeyProperty{
 //   			Type: jsii.String("type"),
 //

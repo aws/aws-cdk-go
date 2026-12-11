@@ -10,7 +10,7 @@ package awsmsk
 //
 //   cfnConfigurationMixinProps := &CfnConfigurationMixinProps{
 //   	Description: jsii.String("description"),
-//   	KafkaVersionsList: []*string{
+//   	KafkaVersionsList: &[]*string{
 //   		jsii.String("kafkaVersionsList"),
 //   	},
 //   	LatestRevision: &LatestRevisionProperty{

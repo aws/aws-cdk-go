@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLayerVersion := awscdk.Aws_sam.NewCfnLayerVersion(this, jsii.String("MyCfnLayerVersion"), &CfnLayerVersionProps{
-//   	CompatibleRuntimes: []*string{
+//   	CompatibleRuntimes: &[]*string{
 //   		jsii.String("compatibleRuntimes"),
 //   	},
 //   	ContentUri: jsii.String("contentUri"),

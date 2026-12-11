@@ -15,7 +15,7 @@ import (
 //   cfnLoadBalancerAlbAccessLogsS3Props := &CfnLoadBalancerAlbAccessLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnLoadBalancerAlbAccessLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnLoadBalancerAlbAccessLogsRecordFields{
+//   	RecordFields: &[]CfnLoadBalancerAlbAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnLoadBalancerAlbAccessLogsRecordFields_TYPE,
 //   	},
 //   }

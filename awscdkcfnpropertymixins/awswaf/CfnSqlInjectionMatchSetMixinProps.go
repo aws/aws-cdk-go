@@ -10,7 +10,7 @@ package awswaf
 //
 //   cfnSqlInjectionMatchSetMixinProps := &CfnSqlInjectionMatchSetMixinProps{
 //   	Name: jsii.String("name"),
-//   	SqlInjectionMatchTuples: []interface{}{
+//   	SqlInjectionMatchTuples: &[]interface{}{
 //   		&SqlInjectionMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Data: jsii.String("data"),

@@ -5,7 +5,6 @@ package awssqs
 //
 // Example:
 //   // Use managed key
-//   // Use managed key
 //   sqs.NewQueue(this, jsii.String("Queue"), &QueueProps{
 //   	Encryption: sqs.QueueEncryption_KMS_MANAGED,
 //   })
@@ -19,12 +18,10 @@ package awssqs
 //   })
 //
 //   // Use SQS managed server side encryption (SSE-SQS)
-//   // Use SQS managed server side encryption (SSE-SQS)
 //   sqs.NewQueue(this, jsii.String("Queue"), &QueueProps{
 //   	Encryption: sqs.QueueEncryption_SQS_MANAGED,
 //   })
 //
-//   // Unencrypted queue
 //   // Unencrypted queue
 //   sqs.NewQueue(this, jsii.String("Queue"), &QueueProps{
 //   	Encryption: sqs.QueueEncryption_UNENCRYPTED,

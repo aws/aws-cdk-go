@@ -37,7 +37,7 @@ import (
 //
 //   gamelift.NewGameServerGroup(this, jsii.String("GameServerGroup"), &GameServerGroupProps{
 //   	GameServerGroupName: jsii.String("sample-gameservergroup-name"),
-//   	InstanceDefinitions: []InstanceDefinition{
+//   	InstanceDefinitions: &[]InstanceDefinition{
 //   		&InstanceDefinition{
 //   			InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 //   		},

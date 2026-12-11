@@ -16,7 +16,7 @@ package awsecs
 //   	TaskDefinition: TaskDefinition,
 //   	MinHealthyPercent: jsii.Number(100),
 //   	DeploymentAlarms: &DeploymentAlarmConfig{
-//   		AlarmNames: []*string{
+//   		AlarmNames: &[]*string{
 //   			elbAlarm.alarmName,
 //   		},
 //   		Behavior: ecs.AlarmBehavior_ROLLBACK_ON_ALARM,

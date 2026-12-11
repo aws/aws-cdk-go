@@ -10,7 +10,7 @@ package awsstepfunctionstasks
 //
 //   placementTypeProperty := &PlacementTypeProperty{
 //   	AvailabilityZone: jsii.String("availabilityZone"),
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   }

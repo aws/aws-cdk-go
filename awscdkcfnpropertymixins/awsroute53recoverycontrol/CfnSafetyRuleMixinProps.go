@@ -13,17 +13,17 @@ import (
 //
 //   cfnSafetyRuleMixinProps := &CfnSafetyRuleMixinProps{
 //   	AssertionRule: &AssertionRuleProperty{
-//   		AssertedControls: []interface{}{
+//   		AssertedControls: &[]interface{}{
 //   			jsii.String("assertedControls"),
 //   		},
 //   		WaitPeriodMs: jsii.Number(123),
 //   	},
 //   	ControlPanelArn: jsii.String("controlPanelArn"),
 //   	GatingRule: &GatingRuleProperty{
-//   		GatingControls: []*string{
+//   		GatingControls: &[]*string{
 //   			jsii.String("gatingControls"),
 //   		},
-//   		TargetControls: []*string{
+//   		TargetControls: &[]*string{
 //   			jsii.String("targetControls"),
 //   		},
 //   		WaitPeriodMs: jsii.Number(123),
@@ -34,7 +34,7 @@ import (
 //   		Threshold: jsii.Number(123),
 //   		Type: jsii.String("type"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

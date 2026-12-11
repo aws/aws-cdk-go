@@ -12,7 +12,7 @@ package awsappmesh
 //   node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 //   	Mesh: Mesh,
 //   	ServiceDiscovery: appmesh.ServiceDiscovery_Dns(jsii.String("node")),
-//   	Listeners: []VirtualNodeListener{
+//   	Listeners: &[]VirtualNodeListener{
 //   		appmesh.VirtualNodeListener_Grpc(&GrpcVirtualNodeListenerOptions{
 //   			Port: jsii.Number(80),
 //   			Tls: &ListenerTlsOptions{
@@ -26,7 +26,7 @@ package awsappmesh
 //   // A Virtual Gateway with listener TLS from a customer provided file certificate
 //   gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatewayProps{
 //   	Mesh: Mesh,
-//   	Listeners: []VirtualGatewayListener{
+//   	Listeners: &[]VirtualGatewayListener{
 //   		appmesh.VirtualGatewayListener_Grpc(&GrpcGatewayListenerOptions{
 //   			Port: jsii.Number(8080),
 //   			Tls: &ListenerTlsOptions{
@@ -41,7 +41,7 @@ package awsappmesh
 //   // A Virtual Gateway with listener TLS from a SDS provided certificate
 //   gateway2 := appmesh.NewVirtualGateway(this, jsii.String("gateway2"), &VirtualGatewayProps{
 //   	Mesh: Mesh,
-//   	Listeners: []VirtualGatewayListener{
+//   	Listeners: &[]VirtualGatewayListener{
 //   		appmesh.VirtualGatewayListener_Http2(&Http2GatewayListenerOptions{
 //   			Port: jsii.Number(8080),
 //   			Tls: &ListenerTlsOptions{

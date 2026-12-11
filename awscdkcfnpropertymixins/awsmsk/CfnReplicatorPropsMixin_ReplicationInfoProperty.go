@@ -11,10 +11,10 @@ package awsmsk
 //   replicationInfoProperty := &ReplicationInfoProperty{
 //   	ConsumerGroupReplication: &ConsumerGroupReplicationProperty{
 //   		ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
-//   		ConsumerGroupsToExclude: []*string{
+//   		ConsumerGroupsToExclude: &[]*string{
 //   			jsii.String("consumerGroupsToExclude"),
 //   		},
-//   		ConsumerGroupsToReplicate: []*string{
+//   		ConsumerGroupsToReplicate: &[]*string{
 //   			jsii.String("consumerGroupsToReplicate"),
 //   		},
 //   		DetectAndCopyNewConsumerGroups: jsii.Boolean(false),
@@ -35,10 +35,10 @@ package awsmsk
 //   		TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
 //   			Type: jsii.String("type"),
 //   		},
-//   		TopicsToExclude: []*string{
+//   		TopicsToExclude: &[]*string{
 //   			jsii.String("topicsToExclude"),
 //   		},
-//   		TopicsToReplicate: []*string{
+//   		TopicsToReplicate: &[]*string{
 //   			jsii.String("topicsToReplicate"),
 //   		},
 //   	},

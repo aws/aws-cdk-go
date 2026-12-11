@@ -12,13 +12,13 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnPipelineProps := &CfnPipelineProps{
-//   	Computations: []interface{}{
+//   	Computations: &[]interface{}{
 //   		&ComputeNodeProperty{
 //   			ComputeNodeName: jsii.String("computeNodeName"),
 //   			TaskName: jsii.String("taskName"),
 //
 //   			// the properties below are optional
-//   			DependsOn: []*string{
+//   			DependsOn: &[]*string{
 //   				jsii.String("dependsOn"),
 //   			},
 //   			EnvironmentVariables: map[string]*string{
@@ -34,7 +34,7 @@ import (
 //   	EnvironmentVariables: map[string]*string{
 //   		"environmentVariablesKey": jsii.String("environmentVariables"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

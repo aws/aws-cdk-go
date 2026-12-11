@@ -9,15 +9,15 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   queryGenerationContextProperty := &QueryGenerationContextProperty{
-//   	CuratedQueries: []interface{}{
+//   	CuratedQueries: &[]interface{}{
 //   		&CuratedQueryProperty{
 //   			NaturalLanguage: jsii.String("naturalLanguage"),
 //   			Sql: jsii.String("sql"),
 //   		},
 //   	},
-//   	Tables: []interface{}{
+//   	Tables: &[]interface{}{
 //   		&QueryGenerationTableProperty{
-//   			Columns: []interface{}{
+//   			Columns: &[]interface{}{
 //   				&QueryGenerationColumnProperty{
 //   					Description: jsii.String("description"),
 //   					Inclusion: jsii.String("inclusion"),

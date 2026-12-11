@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Transformer.
-// Experimental.
 type ITransformerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Transformer resource.
-	// Experimental.
 	TransformerRef() *TransformerReference
 }
 

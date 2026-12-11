@@ -16,7 +16,7 @@ package awssagemaker
 //   	// the properties below are optional
 //   	PathId: jsii.String("pathId"),
 //   	ProvisioningArtifactId: jsii.String("provisioningArtifactId"),
-//   	ProvisioningParameters: []interface{}{
+//   	ProvisioningParameters: &[]interface{}{
 //   		&ProvisioningParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

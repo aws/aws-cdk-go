@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StackFleetAssociation.
-// Experimental.
 type IStackFleetAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StackFleetAssociation resource.
-	// Experimental.
 	StackFleetAssociationRef() *StackFleetAssociationReference
 }
 

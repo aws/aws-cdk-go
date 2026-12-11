@@ -7,7 +7,7 @@ package previewawsdevopsagentmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnAgentSpaceApplicationLogsDestProps := &CfnAgentSpaceApplicationLogsDestProps{
-//   	RecordFields: []CfnAgentSpaceApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnAgentSpaceApplicationLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnAgentSpaceApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

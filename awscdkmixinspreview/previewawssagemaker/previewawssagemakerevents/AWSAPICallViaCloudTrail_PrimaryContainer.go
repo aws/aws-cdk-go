@@ -9,13 +9,13 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   primaryContainer := &PrimaryContainer{
-//   	ContainerHostname: []*string{
+//   	ContainerHostname: &[]*string{
 //   		jsii.String("containerHostname"),
 //   	},
-//   	Image: []*string{
+//   	Image: &[]*string{
 //   		jsii.String("image"),
 //   	},
-//   	ModelDataUrl: []*string{
+//   	ModelDataUrl: &[]*string{
 //   		jsii.String("modelDataUrl"),
 //   	},
 //   }

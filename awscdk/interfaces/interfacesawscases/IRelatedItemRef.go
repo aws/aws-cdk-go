@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RelatedItem.
-// Experimental.
 type IRelatedItemRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RelatedItem resource.
-	// Experimental.
 	RelatedItemRef() *RelatedItemReference
 }
 

@@ -15,7 +15,7 @@ import (
 //
 //   cfnServiceProps := &CfnServiceProps{
 //   	AvailabilityZoneRebalancing: jsii.String("availabilityZoneRebalancing"),
-//   	CapacityProviderStrategy: []interface{}{
+//   	CapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyItemProperty{
 //   			Base: jsii.Number(123),
 //   			CapacityProvider: jsii.String("capacityProvider"),
@@ -25,7 +25,7 @@ import (
 //   	Cluster: jsii.String("cluster"),
 //   	DeploymentConfiguration: &DeploymentConfigurationProperty{
 //   		Alarms: &DeploymentAlarmsProperty{
-//   			AlarmNames: []*string{
+//   			AlarmNames: &[]*string{
 //   				jsii.String("alarmNames"),
 //   			},
 //   			Enable: jsii.Boolean(false),
@@ -52,9 +52,9 @@ import (
 //   			HealthyPercent: jsii.Number(123),
 //   			SourceServiceRevisionCleanup: jsii.String("sourceServiceRevisionCleanup"),
 //   		},
-//   		LifecycleHooks: []interface{}{
+//   		LifecycleHooks: &[]interface{}{
 //   			&DeploymentLifecycleHookProperty{
-//   				LifecycleStages: []*string{
+//   				LifecycleStages: &[]*string{
 //   					jsii.String("lifecycleStages"),
 //   				},
 //
@@ -89,7 +89,7 @@ import (
 //   		// the properties below are optional
 //   		ForceNewDeploymentNonce: jsii.String("forceNewDeploymentNonce"),
 //   	},
-//   	GatewayConnectors: []interface{}{
+//   	GatewayConnectors: &[]interface{}{
 //   		&GatewayConnectorProperty{
 //   			PortName: jsii.String("portName"),
 //
@@ -98,7 +98,7 @@ import (
 //   				TimeoutSeconds: jsii.Number(123),
 //   			},
 //   			Filters: &GatewayConnectorFiltersProperty{
-//   				AccessTypes: []*string{
+//   				AccessTypes: &[]*string{
 //   					jsii.String("accessTypes"),
 //   				},
 //   			},
@@ -119,7 +119,7 @@ import (
 //   	},
 //   	HealthCheckGracePeriodSeconds: jsii.Number(123),
 //   	LaunchType: jsii.String("launchType"),
-//   	LoadBalancers: []interface{}{
+//   	LoadBalancers: &[]interface{}{
 //   		&LoadBalancerProperty{
 //   			AdvancedConfiguration: &AdvancedConfigurationProperty{
 //   				AlternateTargetGroupArn: jsii.String("alternateTargetGroupArn"),
@@ -136,9 +136,9 @@ import (
 //   		},
 //   	},
 //   	Monitoring: &MonitoringConfigurationProperty{
-//   		MetricConfigurations: []interface{}{
+//   		MetricConfigurations: &[]interface{}{
 //   			&MetricConfigurationProperty{
-//   				MetricNames: []*string{
+//   				MetricNames: &[]*string{
 //   					jsii.String("metricNames"),
 //   				},
 //   				ResolutionSeconds: jsii.Number(123),
@@ -148,15 +148,15 @@ import (
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		AwsvpcConfiguration: &AwsVpcConfigurationProperty{
 //   			AssignPublicIp: jsii.String("assignPublicIp"),
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
 //   	},
-//   	PlacementConstraints: []interface{}{
+//   	PlacementConstraints: &[]interface{}{
 //   		&PlacementConstraintProperty{
 //   			Type: jsii.String("type"),
 //
@@ -164,7 +164,7 @@ import (
 //   			Expression: jsii.String("expression"),
 //   		},
 //   	},
-//   	PlacementStrategies: []interface{}{
+//   	PlacementStrategies: &[]interface{}{
 //   		&PlacementStrategyProperty{
 //   			Type: jsii.String("type"),
 //
@@ -186,7 +186,7 @@ import (
 //   			// the properties below are optional
 //   			IncludeQueryParameters: jsii.String("includeQueryParameters"),
 //   		},
-//   		ContainerConfigurations: []interface{}{
+//   		ContainerConfigurations: &[]interface{}{
 //   			&ServiceConnectContainerConfigurationProperty{
 //   				LogLevel: jsii.String("logLevel"),
 //   			},
@@ -196,7 +196,7 @@ import (
 //   			Options: map[string]*string{
 //   				"optionsKey": jsii.String("options"),
 //   			},
-//   			SecretOptions: []interface{}{
+//   			SecretOptions: &[]interface{}{
 //   				&SecretProperty{
 //   					Name: jsii.String("name"),
 //   					ValueFrom: jsii.String("valueFrom"),
@@ -204,12 +204,12 @@ import (
 //   			},
 //   		},
 //   		Namespace: jsii.String("namespace"),
-//   		Services: []interface{}{
+//   		Services: &[]interface{}{
 //   			&ServiceConnectServiceProperty{
 //   				PortName: jsii.String("portName"),
 //
 //   				// the properties below are optional
-//   				ClientAliases: []interface{}{
+//   				ClientAliases: &[]interface{}{
 //   					&ServiceConnectClientAliasProperty{
 //   						Port: jsii.Number(123),
 //
@@ -246,7 +246,7 @@ import (
 //   		},
 //   	},
 //   	ServiceName: jsii.String("serviceName"),
-//   	ServiceRegistries: []interface{}{
+//   	ServiceRegistries: &[]interface{}{
 //   		&ServiceRegistryProperty{
 //   			ContainerName: jsii.String("containerName"),
 //   			ContainerPort: jsii.Number(123),
@@ -254,14 +254,14 @@ import (
 //   			RegistryArn: jsii.String("registryArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TaskDefinition: jsii.String("taskDefinition"),
-//   	VolumeConfigurations: []interface{}{
+//   	VolumeConfigurations: &[]interface{}{
 //   		&ServiceVolumeConfigurationProperty{
 //   			Name: jsii.String("name"),
 //
@@ -276,13 +276,13 @@ import (
 //   				KmsKeyId: jsii.String("kmsKeyId"),
 //   				SizeInGiB: jsii.Number(123),
 //   				SnapshotId: jsii.String("snapshotId"),
-//   				TagSpecifications: []interface{}{
+//   				TagSpecifications: &[]interface{}{
 //   					&EBSTagSpecificationProperty{
 //   						ResourceType: jsii.String("resourceType"),
 //
 //   						// the properties below are optional
 //   						PropagateTags: jsii.String("propagateTags"),
-//   						Tags: []CfnTag{
+//   						Tags: &[]CfnTag{
 //   							&CfnTag{
 //   								Key: jsii.String("key"),
 //   								Value: jsii.String("value"),
@@ -296,7 +296,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	VpcLatticeConfigurations: []interface{}{
+//   	VpcLatticeConfigurations: &[]interface{}{
 //   		&VpcLatticeConfigurationProperty{
 //   			PortName: jsii.String("portName"),
 //   			RoleArn: jsii.String("roleArn"),

@@ -10,11 +10,11 @@ package awswellarchitected
 //
 //   cfnReviewTemplateMixinProps := &CfnReviewTemplateMixinProps{
 //   	Description: jsii.String("description"),
-//   	Lenses: []*string{
+//   	Lenses: &[]*string{
 //   		jsii.String("lenses"),
 //   	},
 //   	Notes: jsii.String("notes"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

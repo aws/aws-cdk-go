@@ -27,10 +27,10 @@ import (
 //   	Name: jsii.String("name"),
 //   	OwnerInformation: jsii.String("ownerInformation"),
 //   	ResourceType: jsii.String("resourceType"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetsProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

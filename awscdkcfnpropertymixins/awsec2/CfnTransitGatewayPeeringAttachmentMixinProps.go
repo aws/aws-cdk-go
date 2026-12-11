@@ -19,7 +19,7 @@ import (
 //   	PeerAccountId: jsii.String("peerAccountId"),
 //   	PeerRegion: jsii.String("peerRegion"),
 //   	PeerTransitGatewayId: jsii.String("peerTransitGatewayId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

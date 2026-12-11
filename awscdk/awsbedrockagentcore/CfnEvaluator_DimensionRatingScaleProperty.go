@@ -9,13 +9,13 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dimensionRatingScaleProperty := &DimensionRatingScaleProperty{
-//   	Categorical: []interface{}{
+//   	Categorical: &[]interface{}{
 //   		&CategoricalScaleDefinitionProperty{
 //   			Definition: jsii.String("definition"),
 //   			Label: jsii.String("label"),
 //   		},
 //   	},
-//   	Numerical: []interface{}{
+//   	Numerical: &[]interface{}{
 //   		&NumericalScaleDefinitionProperty{
 //   			Definition: jsii.String("definition"),
 //   			Label: jsii.String("label"),

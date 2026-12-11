@@ -12,7 +12,7 @@ package awsdynamodb
 //   	IndexName: jsii.String("indexName"),
 //
 //   	// the properties below are optional
-//   	NonKeyAttributes: []*string{
+//   	NonKeyAttributes: &[]*string{
 //   		jsii.String("nonKeyAttributes"),
 //   	},
 //   	ProjectionType: awscdk.Aws_dynamodb.ProjectionType_KEYS_ONLY,

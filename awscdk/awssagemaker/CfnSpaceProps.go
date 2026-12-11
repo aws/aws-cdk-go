@@ -36,7 +36,7 @@ import (
 //   				TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   			},
 //   		},
-//   		CustomFileSystems: []interface{}{
+//   		CustomFileSystems: &[]interface{}{
 //   			&CustomFileSystemProperty{
 //   				EfsFileSystem: &EFSFileSystemProperty{
 //   					FileSystemId: jsii.String("fileSystemId"),
@@ -55,7 +55,7 @@ import (
 //   					IdleTimeoutInMinutes: jsii.Number(123),
 //   				},
 //   			},
-//   			CodeRepositories: []interface{}{
+//   			CodeRepositories: &[]interface{}{
 //   				&CodeRepositoryProperty{
 //   					RepositoryUrl: jsii.String("repositoryUrl"),
 //   				},
@@ -76,12 +76,12 @@ import (
 //   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   				TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   			},
-//   			LifecycleConfigArns: []*string{
+//   			LifecycleConfigArns: &[]*string{
 //   				jsii.String("lifecycleConfigArns"),
 //   			},
 //   		},
 //   		KernelGatewayAppSettings: &KernelGatewayAppSettingsProperty{
-//   			CustomImages: []interface{}{
+//   			CustomImages: &[]interface{}{
 //   				&CustomImageProperty{
 //   					AppImageConfigName: jsii.String("appImageConfigName"),
 //   					ImageName: jsii.String("imageName"),
@@ -97,7 +97,7 @@ import (
 //   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   				TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   			},
-//   			LifecycleConfigArns: []*string{
+//   			LifecycleConfigArns: &[]*string{
 //   				jsii.String("lifecycleConfigArns"),
 //   			},
 //   		},
@@ -112,7 +112,7 @@ import (
 //   	SpaceSharingSettings: &SpaceSharingSettingsProperty{
 //   		SharingType: jsii.String("sharingType"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

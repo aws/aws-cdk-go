@@ -30,11 +30,11 @@ package awslakeformation
 //   		},
 //   		TableWithColumnsResource: &TableWithColumnsResourceProperty{
 //   			CatalogId: jsii.String("catalogId"),
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("columnNames"),
 //   			},
 //   			ColumnWildcard: &ColumnWildcardProperty{
-//   				ExcludedColumnNames: []*string{
+//   				ExcludedColumnNames: &[]*string{
 //   					jsii.String("excludedColumnNames"),
 //   				},
 //   			},
@@ -44,10 +44,10 @@ package awslakeformation
 //   	},
 //
 //   	// the properties below are optional
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
-//   	PermissionsWithGrantOption: []*string{
+//   	PermissionsWithGrantOption: &[]*string{
 //   		jsii.String("permissionsWithGrantOption"),
 //   	},
 //   }

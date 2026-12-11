@@ -26,21 +26,21 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Channels: []*string{
+//   	Channels: &[]*string{
 //   		jsii.String("channels"),
 //   	},
 //   	ContentType: jsii.String("contentType"),
 //   	Description: jsii.String("description"),
 //   	GroupingConfiguration: &GroupingConfigurationProperty{
 //   		Criteria: jsii.String("criteria"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	IsActive: jsii.Boolean(false),
 //   	Language: jsii.String("language"),
 //   	ShortcutKey: jsii.String("shortcutKey"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

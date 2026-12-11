@@ -18,7 +18,7 @@ package awsquicksight
 //   			TopicIdentifier: jsii.String("topicIdentifier"),
 //   		},
 //   		Limit: jsii.Number(123),
-//   		SortByMetrics: []interface{}{
+//   		SortByMetrics: &[]interface{}{
 //   			&ColumnSortProperty{
 //   				AggregationFunction: &AggregationFunctionProperty{
 //   					AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
@@ -50,7 +50,7 @@ package awsquicksight
 //   			TopicIdentifier: jsii.String("topicIdentifier"),
 //   		},
 //   		Limit: jsii.Number(123),
-//   		SortByMetrics: []interface{}{
+//   		SortByMetrics: &[]interface{}{
 //   			&ColumnSortProperty{
 //   				AggregationFunction: &AggregationFunctionProperty{
 //   					AttributeAggregationFunction: &AttributeAggregationFunctionProperty{

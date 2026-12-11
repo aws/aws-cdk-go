@@ -45,10 +45,10 @@ package awsmwaaserverless
 //   	},
 //   	Name: jsii.String("name"),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

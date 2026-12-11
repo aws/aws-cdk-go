@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrafficDistributionGroup.
-// Experimental.
 type ITrafficDistributionGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrafficDistributionGroup resource.
-	// Experimental.
 	TrafficDistributionGroupRef() *TrafficDistributionGroupReference
 }
 

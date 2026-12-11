@@ -10,13 +10,13 @@ package awscdk
 //
 //   cfnAutoScalingInstanceRefreshPreferences := &CfnAutoScalingInstanceRefreshPreferences{
 //   	AlarmSpecification: &CfnAutoScalingInstanceRefreshAlarmSpecification{
-//   		Alarms: []*string{
+//   		Alarms: &[]*string{
 //   			jsii.String("alarms"),
 //   		},
 //   	},
 //   	BakeTime: jsii.Number(123),
 //   	CheckpointDelay: jsii.Number(123),
-//   	CheckpointPercentages: []*f64{
+//   	CheckpointPercentages: &[]*f64{
 //   		jsii.Number(123),
 //   	},
 //   	InstanceWarmup: jsii.Number(123),

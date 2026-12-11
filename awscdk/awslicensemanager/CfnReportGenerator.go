@@ -20,10 +20,10 @@ import (
 //
 //   cfnReportGenerator := awscdk.Aws_licensemanager.NewCfnReportGenerator(this, jsii.String("MyCfnReportGenerator"), &CfnReportGeneratorProps{
 //   	ReportContext: &ReportContextProperty{
-//   		LicenseAssetGroupArns: []*string{
+//   		LicenseAssetGroupArns: &[]*string{
 //   			jsii.String("licenseAssetGroupArns"),
 //   		},
-//   		LicenseConfigurationArns: []*string{
+//   		LicenseConfigurationArns: &[]*string{
 //   			jsii.String("licenseConfigurationArns"),
 //   		},
 //   		ReportEndDate: jsii.String("reportEndDate"),
@@ -34,13 +34,13 @@ import (
 //   		Value: jsii.Number(123),
 //   	},
 //   	ReportGeneratorName: jsii.String("reportGeneratorName"),
-//   	ReportType: []*string{
+//   	ReportType: &[]*string{
 //   		jsii.String("reportType"),
 //   	},
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

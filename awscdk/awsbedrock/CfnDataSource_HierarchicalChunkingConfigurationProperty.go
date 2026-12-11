@@ -13,7 +13,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   hierarchicalChunkingConfigurationProperty := &HierarchicalChunkingConfigurationProperty{
-//   	LevelConfigurations: []interface{}{
+//   	LevelConfigurations: &[]interface{}{
 //   		&HierarchicalChunkingLevelConfigurationProperty{
 //   			MaxTokens: jsii.Number(123),
 //   		},

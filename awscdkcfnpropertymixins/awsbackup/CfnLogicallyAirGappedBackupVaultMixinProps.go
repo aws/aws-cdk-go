@@ -21,7 +21,7 @@ package awsbackup
 //   	MinRetentionDays: jsii.Number(123),
 //   	MpaApprovalTeamArn: jsii.String("mpaApprovalTeamArn"),
 //   	Notifications: &NotificationObjectTypeProperty{
-//   		BackupVaultEvents: []*string{
+//   		BackupVaultEvents: &[]*string{
 //   			jsii.String("backupVaultEvents"),
 //   		},
 //   		SnsTopicArn: jsii.String("snsTopicArn"),

@@ -11,22 +11,22 @@ package awsquicksight
 //   dashboardVersionProperty := &DashboardVersionProperty{
 //   	Arn: jsii.String("arn"),
 //   	CreatedTime: jsii.String("createdTime"),
-//   	DataSetArns: []*string{
+//   	DataSetArns: &[]*string{
 //   		jsii.String("dataSetArns"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	Errors: []interface{}{
+//   	Errors: &[]interface{}{
 //   		&DashboardErrorProperty{
 //   			Message: jsii.String("message"),
 //   			Type: jsii.String("type"),
-//   			ViolatedEntities: []interface{}{
+//   			ViolatedEntities: &[]interface{}{
 //   				&EntityProperty{
 //   					Path: jsii.String("path"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Sheets: []interface{}{
+//   	Sheets: &[]interface{}{
 //   		&SheetProperty{
 //   			Name: jsii.String("name"),
 //   			SheetId: jsii.String("sheetId"),

@@ -9,10 +9,10 @@ package previewawsappmeshevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   userIdentity := &UserIdentity{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	InvokedBy: []*string{
+//   	InvokedBy: &[]*string{
 //   		jsii.String("invokedBy"),
 //   	},
 //   }

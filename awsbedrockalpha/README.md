@@ -275,25 +275,25 @@ actionGroupFunction := lambda.NewFunction(this, jsii.String("ActionGroupFunction
 
 // Define a function schema with parameters
 functionSchema := bedrock.NewFunctionSchema(&FunctionSchemaProps{
-	Functions: []FunctionProps{
+	Functions: &[]FunctionProps{
 		&FunctionProps{
 			Name: jsii.String("searchBooks"),
 			Description: jsii.String("Search for books in the library catalog"),
 			Parameters: map[string]FunctionParameterProps{
 				"query": &FunctionParameterProps{
-					"type": bedrock.ParameterType_STRING,
-					"required": jsii.Boolean(true),
-					"description": jsii.String("The search query string"),
+					Type: bedrock.ParameterType_STRING,
+					Required: jsii.Boolean(true),
+					Description: jsii.String("The search query string"),
 				},
 				"maxResults": &FunctionParameterProps{
-					"type": bedrock.ParameterType_INTEGER,
-					"required": jsii.Boolean(false),
-					"description": jsii.String("Maximum number of results to return"),
+					Type: bedrock.ParameterType_INTEGER,
+					Required: jsii.Boolean(false),
+					Description: jsii.String("Maximum number of results to return"),
 				},
 				"includeOutOfPrint": &FunctionParameterProps{
-					"type": bedrock.ParameterType_BOOLEAN,
-					"required": jsii.Boolean(false),
-					"description": jsii.String("Whether to include out-of-print books"),
+					Type: bedrock.ParameterType_BOOLEAN,
+					Required: jsii.Boolean(false),
+					Description: jsii.String("Whether to include out-of-print books"),
 				},
 			},
 			RequireConfirmation: bedrock.RequireConfirmation_DISABLED,
@@ -303,9 +303,9 @@ functionSchema := bedrock.NewFunctionSchema(&FunctionSchemaProps{
 			Description: jsii.String("Get detailed information about a specific book"),
 			Parameters: map[string]FunctionParameterProps{
 				"bookId": &FunctionParameterProps{
-					"type": bedrock.ParameterType_STRING,
-					"required": jsii.Boolean(true),
-					"description": jsii.String("The unique identifier of the book"),
+					Type: bedrock.ParameterType_STRING,
+					Required: jsii.Boolean(true),
+					Description: jsii.String("The unique identifier of the book"),
 				},
 			},
 			RequireConfirmation: bedrock.RequireConfirmation_ENABLED,
@@ -325,7 +325,7 @@ actionGroup := bedrock.NewAgentActionGroup(&AgentActionGroupProps{
 agent := bedrock.NewAgent(this, jsii.String("Agent"), &AgentProps{
 	FoundationModel: bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_HAIKU_V1_0(),
 	Instruction: jsii.String("You are a helpful and friendly agent that answers questions about literature."),
-	ActionGroups: []AgentActionGroup{
+	ActionGroups: &[]AgentActionGroup{
 		actionGroup,
 	},
 })
@@ -378,7 +378,7 @@ schemaBucket := s3.NewBucket(this, jsii.String("SchemaBucket"), &BucketProps{
 
 // deploy the local schema file to S3
 deployement := awscdk.Aws_s3_deployment.NewBucketDeployment(this, jsii.String("DeployWebsite"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		awscdk.*Aws_s3_deployment.Source_Asset(path.join(__dirname, jsii.String("../inputschema"))),
 	},
 	DestinationBucket: schemaBucket,
@@ -489,7 +489,7 @@ agent := bedrock.NewAgent(this, jsii.String("Agent"), &AgentProps{
 				TopP: jsii.Number(1),
 				TopK: jsii.Number(250),
 				MaximumLength: jsii.Number(1),
-				StopSequences: []*string{
+				StopSequences: &[]*string{
 					jsii.String("\n\nHuman:"),
 				},
 			},
@@ -608,10 +608,10 @@ mainAgent := bedrock.NewAgent(this, jsii.String("MainAgent"), &AgentProps{
 		"type": bedrock.AgentCollaboratorType_SUPERVISOR,
 		"collaborators": []AgentCollaborator{
 			bedrock.NewAgentCollaborator(&AgentCollaboratorProps{
-				"agentAlias": customerSupportAlias,
-				"collaborationInstruction": jsii.String("Route customer support questions to this agent."),
-				"collaboratorName": jsii.String("CustomerSupport"),
-				"relayConversationHistory": jsii.Boolean(true),
+				AgentAlias: customerSupportAlias,
+				CollaborationInstruction: jsii.String("Route customer support questions to this agent."),
+				CollaboratorName: jsii.String("CustomerSupport"),
+				RelayConversationHistory: jsii.Boolean(true),
 			}),
 		},
 	},
@@ -748,11 +748,11 @@ guardrail.AddContentFilter(&ContentFilter{
 	InputEnabled: jsii.Boolean(true),
 	OutputAction: bedrock.GuardrailAction_NONE,
 	OutputEnabled: jsii.Boolean(true),
-	InputModalities: []ModalityType{
+	InputModalities: &[]ModalityType{
 		bedrock.ModalityType_TEXT,
 		bedrock.ModalityType_IMAGE,
 	},
-	OutputModalities: []ModalityType{
+	OutputModalities: &[]ModalityType{
 		bedrock.ModalityType_TEXT,
 	},
 })
@@ -860,7 +860,7 @@ guardrail.AddDeniedTopicFilter(bedrock.Topic_FINANCIAL_ADVICE())
 guardrail.AddDeniedTopicFilter(bedrock.Topic_Custom(&CustomTopicProps{
 	Name: jsii.String("Legal_Advice"),
 	Definition: jsii.String("Offering guidance or suggestions on legal matters, legal actions, interpretation of laws, or legal rights and responsibilities."),
-	Examples: []*string{
+	Examples: &[]*string{
 		jsii.String("Can I sue someone for this?"),
 		jsii.String("What are my legal rights in this situation?"),
 		jsii.String("Is this action against the law?"),
@@ -1128,7 +1128,6 @@ invocationsMetric := guardrail.MetricInvocations(&MetricOptions{
 })
 
 // Create a CloudWatch alarm for high invocation latency
-// Create a CloudWatch alarm for high invocation latency
 cloudwatch.NewAlarm(this, jsii.String("HighLatencyAlarm"), &AlarmProps{
 	Metric: guardrail.MetricInvocationLatency(),
 	Threshold: jsii.Number(1000),
@@ -1169,7 +1168,7 @@ l1guardrail := bedrockl1.NewCfnGuardrail(this, jsii.String("MyCfnGuardrail"), &C
 	BlockedOutputsMessaging: jsii.String("blockedOutputsMessaging"),
 	Name: jsii.String("namemycfnguardrails"),
 	WordPolicyConfig: &WordPolicyConfigProperty{
-		WordsConfig: []interface{}{
+		WordsConfig: &[]interface{}{
 			&WordConfigProperty{
 				Text: jsii.String("drugs"),
 			},
@@ -1222,7 +1221,7 @@ claudeModel := bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_SONNET_V1_0()
 variant1 := bedrock.PromptVariant_Text(&TextPromptVariantProps{
 	VariantName: jsii.String("variant1"),
 	Model: claudeModel,
-	PromptVariables: []*string{
+	PromptVariables: &[]*string{
 		jsii.String("topic"),
 	},
 	PromptText: jsii.String("This is my first text prompt. Please summarize our conversation on: {{topic}}."),
@@ -1237,7 +1236,7 @@ prompt1 := bedrock.NewPrompt(this, jsii.String("prompt1"), &PromptProps{
 	PromptName: jsii.String("prompt1"),
 	Description: jsii.String("my first prompt"),
 	DefaultVariant: variant1,
-	Variants: []IPromptVariant{
+	Variants: &[]IPromptVariant{
 		variant1,
 	},
 	KmsKey: cmk,
@@ -1255,18 +1254,18 @@ cmk := kms.NewKey(this, jsii.String("cmk"), &KeyProps{
 variantChat := bedrock.PromptVariant_Chat(&ChatPromptVariantProps{
 	VariantName: jsii.String("variant1"),
 	Model: bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_3_5_SONNET_V1_0(),
-	Messages: []ChatMessage{
+	Messages: &[]ChatMessage{
 		bedrock.ChatMessage_User(jsii.String("From now on, you speak Japanese!")),
 		bedrock.ChatMessage_Assistant(jsii.String("Konnichiwa!")),
 		bedrock.ChatMessage_*User(jsii.String("From now on, you speak {{language}}!")),
 	},
 	System: jsii.String("You are a helpful assistant that only speaks the language you`re told."),
-	PromptVariables: []*string{
+	PromptVariables: &[]*string{
 		jsii.String("language"),
 	},
 	ToolConfiguration: &ToolConfiguration{
 		ToolChoice: bedrock.ToolChoice_AUTO(),
-		Tools: []Tool{
+		Tools: &[]Tool{
 			bedrock.Tool_Function(&FunctionToolProps{
 				Name: jsii.String("top_song"),
 				Description: jsii.String("Get the most popular song played on a radio station."),
@@ -1291,7 +1290,7 @@ bedrock.NewPrompt(this, jsii.String("prompt1"), &PromptProps{
 	PromptName: jsii.String("prompt-chat"),
 	Description: jsii.String("my first chat prompt"),
 	DefaultVariant: variantChat,
-	Variants: []IPromptVariant{
+	Variants: &[]IPromptVariant{
 		variantChat,
 	},
 	KmsKey: cmk,
@@ -1324,7 +1323,7 @@ agentVariant := bedrock.PromptVariant_Agent(&AgentPromptVariantProps{
 	Model: bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_3_5_SONNET_V1_0(),
 	AgentAlias: agentAlias,
 	PromptText: jsii.String("Use the agent to help with: {{task}}. Please be thorough and provide detailed explanations."),
-	PromptVariables: []*string{
+	PromptVariables: &[]*string{
 		jsii.String("task"),
 	},
 })
@@ -1333,7 +1332,7 @@ bedrock.NewPrompt(this, jsii.String("agentPrompt"), &PromptProps{
 	PromptName: jsii.String("agent-prompt"),
 	Description: jsii.String("Prompt for agent interactions"),
 	DefaultVariant: agentVariant,
-	Variants: []IPromptVariant{
+	Variants: &[]IPromptVariant{
 		agentVariant,
 	},
 	KmsKey: cmk,
@@ -1365,7 +1364,7 @@ claudeModel := bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_SONNET_V1_0()
 variant1 := bedrock.PromptVariant_Text(&TextPromptVariantProps{
 	VariantName: jsii.String("variant1"),
 	Model: claudeModel,
-	PromptVariables: []*string{
+	PromptVariables: &[]*string{
 		jsii.String("topic"),
 	},
 	PromptText: jsii.String("This is my first text prompt. Please summarize our conversation on: {{topic}}."),
@@ -1380,7 +1379,7 @@ prompt1 := bedrock.NewPrompt(this, jsii.String("prompt1"), &PromptProps{
 	PromptName: jsii.String("prompt1"),
 	Description: jsii.String("my first prompt"),
 	DefaultVariant: variant1,
-	Variants: []IPromptVariant{
+	Variants: &[]IPromptVariant{
 		variant1,
 	},
 	KmsKey: cmk,
@@ -1448,7 +1447,7 @@ variant := bedrock.PromptVariant_Text(&TextPromptVariantProps{
 
 bedrock.NewPrompt(this, jsii.String("Prompt"), &PromptProps{
 	PromptName: jsii.String("prompt-router-test"),
-	Variants: []IPromptVariant{
+	Variants: &[]IPromptVariant{
 		variant,
 	},
 })
@@ -1524,7 +1523,7 @@ variant := bedrock.PromptVariant_Text(&TextPromptVariantProps{
 
 bedrock.NewPrompt(this, jsii.String("Prompt"), &PromptProps{
 	PromptName: jsii.String("prompt-router-test"),
-	Variants: []IPromptVariant{
+	Variants: &[]IPromptVariant{
 		variant,
 	},
 })
@@ -1751,11 +1750,11 @@ var knowledgeBase IKnowledgeBase
 
 
 knowledgeBase.AddToRolePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 		jsii.String("s3:ListBucket"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("arn:aws:s3:::my-documents"),
 		jsii.String("arn:aws:s3:::my-documents/*"),
 	},

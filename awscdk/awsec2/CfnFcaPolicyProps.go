@@ -17,16 +17,16 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	InstanceFcaPolicyDocument: &InstanceFcaPolicyDocumentProperty{
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		ReportingGranularity: []*string{
+//   		ReportingGranularity: &[]*string{
 //   			jsii.String("reportingGranularity"),
 //   		},
 //
 //   		// the properties below are optional
 //   		CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   			Prefixes: []interface{}{
+//   			Prefixes: &[]interface{}{
 //   				&CidrMappingProperty{
 //   					CidrLabel: jsii.String("cidrLabel"),
 //   					CidrRange: jsii.String("cidrRange"),
@@ -36,16 +36,16 @@ import (
 //   		},
 //   	},
 //   	NatFcaPolicyDocument: &NatFcaPolicyDocumentProperty{
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		ReportingGranularity: []*string{
+//   		ReportingGranularity: &[]*string{
 //   			jsii.String("reportingGranularity"),
 //   		},
 //
 //   		// the properties below are optional
 //   		CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   			Prefixes: []interface{}{
+//   			Prefixes: &[]interface{}{
 //   				&CidrMappingProperty{
 //   					CidrLabel: jsii.String("cidrLabel"),
 //   					CidrRange: jsii.String("cidrRange"),
@@ -55,16 +55,16 @@ import (
 //   		},
 //   	},
 //   	PcxFcaPolicyDocument: &PcxFcaPolicyDocumentProperty{
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		ReportingGranularity: []*string{
+//   		ReportingGranularity: &[]*string{
 //   			jsii.String("reportingGranularity"),
 //   		},
 //
 //   		// the properties below are optional
 //   		CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   			Prefixes: []interface{}{
+//   			Prefixes: &[]interface{}{
 //   				&CidrMappingProperty{
 //   					CidrLabel: jsii.String("cidrLabel"),
 //   					CidrRange: jsii.String("cidrRange"),
@@ -74,7 +74,7 @@ import (
 //   		},
 //   	},
 //   	ShowBackEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -41,7 +41,7 @@ package awscognito
 //   		Timezone: providerAttribute,
 //   		Website: providerAttribute,
 //   	},
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   }

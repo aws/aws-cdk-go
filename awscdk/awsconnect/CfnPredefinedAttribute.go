@@ -27,11 +27,11 @@ import (
 //   		EnableValueValidationOnAssociation: jsii.Boolean(false),
 //   		IsReadOnly: jsii.Boolean(false),
 //   	},
-//   	Purposes: []*string{
+//   	Purposes: &[]*string{
 //   		jsii.String("purposes"),
 //   	},
 //   	Values: &ValuesProperty{
-//   		StringList: []*string{
+//   		StringList: &[]*string{
 //   			jsii.String("stringList"),
 //   		},
 //   	},

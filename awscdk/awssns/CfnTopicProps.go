@@ -18,7 +18,7 @@ import (
 //   	ArchivePolicy: archivePolicy,
 //   	ContentBasedDeduplication: jsii.Boolean(false),
 //   	DataProtectionPolicy: dataProtectionPolicy,
-//   	DeliveryStatusLogging: []interface{}{
+//   	DeliveryStatusLogging: &[]interface{}{
 //   		&LoggingConfigProperty{
 //   			Protocol: jsii.String("protocol"),
 //
@@ -34,13 +34,13 @@ import (
 //   	KmsMasterKeyId: jsii.String("kmsMasterKeyId"),
 //   	MaximumMessageSize: jsii.Number(123),
 //   	SignatureVersion: jsii.String("signatureVersion"),
-//   	Subscription: []interface{}{
+//   	Subscription: &[]interface{}{
 //   		&SubscriptionProperty{
 //   			Endpoint: jsii.String("endpoint"),
 //   			Protocol: jsii.String("protocol"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

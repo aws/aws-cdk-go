@@ -9,7 +9,7 @@ package awsredshift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   vpcEndpointProperty := &VpcEndpointProperty{
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		&NetworkInterfaceProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			NetworkInterfaceId: jsii.String("networkInterfaceId"),

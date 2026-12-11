@@ -26,10 +26,10 @@ import (
 //
 //   cfnTrafficMirrorFilterPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnTrafficMirrorFilterPropsMixin(&CfnTrafficMirrorFilterMixinProps{
 //   	Description: jsii.String("description"),
-//   	NetworkServices: []*string{
+//   	NetworkServices: &[]*string{
 //   		jsii.String("networkServices"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

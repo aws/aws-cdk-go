@@ -21,7 +21,7 @@ import (
 //   	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 //   	Cpu: jsii.Number(128),
 //   	MemoryLimitMiB: jsii.Number(256),
-//   	CredentialSpecs: []CredentialSpec{
+//   	CredentialSpecs: &[]CredentialSpec{
 //   		ecs.DomainlessCredentialSpec_FromS3Bucket(bucket, jsii.String("credSpec")),
 //   	},
 //   })

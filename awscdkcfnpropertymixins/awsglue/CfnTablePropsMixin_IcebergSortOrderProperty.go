@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   icebergSortOrderProperty := &IcebergSortOrderProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&IcebergSortFieldProperty{
 //   			Direction: jsii.String("direction"),
 //   			NullOrder: jsii.String("nullOrder"),

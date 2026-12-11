@@ -29,11 +29,11 @@ import (
 //   cfnRegexPatternSetPropsMixin := awscdkcfnpropertymixins.Aws_wafv2.NewCfnRegexPatternSetPropsMixin(&CfnRegexPatternSetMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	RegularExpressionList: []*string{
+//   	RegularExpressionList: &[]*string{
 //   		jsii.String("regularExpressionList"),
 //   	},
 //   	Scope: jsii.String("scope"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

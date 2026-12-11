@@ -28,7 +28,7 @@ import (
 //
 //   cfnCoreDefinitionVersionPropsMixin := awscdkcfnpropertymixins.Aws_greengrass.NewCfnCoreDefinitionVersionPropsMixin(&CfnCoreDefinitionVersionMixinProps{
 //   	CoreDefinitionId: jsii.String("coreDefinitionId"),
-//   	Cores: []interface{}{
+//   	Cores: &[]interface{}{
 //   		&CoreProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			Id: jsii.String("id"),

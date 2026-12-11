@@ -21,7 +21,7 @@ package awssmsvoice
 //   		DeliveryStreamArn: jsii.String("deliveryStreamArn"),
 //   		IamRoleArn: jsii.String("iamRoleArn"),
 //   	},
-//   	MatchingEventTypes: []*string{
+//   	MatchingEventTypes: &[]*string{
 //   		jsii.String("matchingEventTypes"),
 //   	},
 //   	SnsDestination: &SnsDestinationProperty{

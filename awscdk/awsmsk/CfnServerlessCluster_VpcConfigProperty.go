@@ -7,12 +7,12 @@ package awsmsk
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcConfigProperty := &VpcConfigProperty{
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //
 //   	// the properties below are optional
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   }

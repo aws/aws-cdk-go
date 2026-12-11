@@ -13,32 +13,32 @@ import (
 //
 //   cfnOnlineEvaluationConfigMixinProps := &CfnOnlineEvaluationConfigMixinProps{
 //   	ClusteringConfig: &ClusteringConfigProperty{
-//   		Frequencies: []*string{
+//   		Frequencies: &[]*string{
 //   			jsii.String("frequencies"),
 //   		},
 //   	},
 //   	DataSourceConfig: &DataSourceConfigProperty{
 //   		CloudWatchLogs: &CloudWatchLogsInputConfigProperty{
-//   			LogGroupNamePrefixes: []*string{
+//   			LogGroupNamePrefixes: &[]*string{
 //   				jsii.String("logGroupNamePrefixes"),
 //   			},
-//   			LogGroupNames: []*string{
+//   			LogGroupNames: &[]*string{
 //   				jsii.String("logGroupNames"),
 //   			},
-//   			ServiceNames: []*string{
+//   			ServiceNames: &[]*string{
 //   				jsii.String("serviceNames"),
 //   			},
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
 //   	EvaluationExecutionRoleArn: jsii.String("evaluationExecutionRoleArn"),
-//   	Evaluators: []interface{}{
+//   	Evaluators: &[]interface{}{
 //   		&EvaluatorReferenceProperty{
 //   			EvaluatorId: jsii.String("evaluatorId"),
 //   		},
 //   	},
 //   	ExecutionStatus: jsii.String("executionStatus"),
-//   	Insights: []interface{}{
+//   	Insights: &[]interface{}{
 //   		&InsightProperty{
 //   			InsightId: jsii.String("insightId"),
 //   		},
@@ -52,7 +52,7 @@ import (
 //   		},
 //   	},
 //   	Rule: &RuleProperty{
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				Key: jsii.String("key"),
 //   				Operator: jsii.String("operator"),
@@ -70,7 +70,7 @@ import (
 //   			SessionTimeoutMinutes: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

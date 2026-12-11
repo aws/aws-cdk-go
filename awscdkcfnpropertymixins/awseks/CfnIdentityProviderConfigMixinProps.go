@@ -19,7 +19,7 @@ import (
 //   		GroupsClaim: jsii.String("groupsClaim"),
 //   		GroupsPrefix: jsii.String("groupsPrefix"),
 //   		IssuerUrl: jsii.String("issuerUrl"),
-//   		RequiredClaims: []interface{}{
+//   		RequiredClaims: &[]interface{}{
 //   			&RequiredClaimProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -28,7 +28,7 @@ import (
 //   		UsernameClaim: jsii.String("usernameClaim"),
 //   		UsernamePrefix: jsii.String("usernamePrefix"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

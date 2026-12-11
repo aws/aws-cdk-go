@@ -12,7 +12,7 @@ package awslightsail
 //
 //   queryStringObjectProperty := &QueryStringObjectProperty{
 //   	Option: jsii.Boolean(false),
-//   	QueryStringsAllowList: []*string{
+//   	QueryStringsAllowList: &[]*string{
 //   		jsii.String("queryStringsAllowList"),
 //   	},
 //   }

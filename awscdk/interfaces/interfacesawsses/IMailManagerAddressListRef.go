@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MailManagerAddressList.
-// Experimental.
 type IMailManagerAddressListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MailManagerAddressList resource.
-	// Experimental.
 	MailManagerAddressListRef() *MailManagerAddressListReference
 }
 

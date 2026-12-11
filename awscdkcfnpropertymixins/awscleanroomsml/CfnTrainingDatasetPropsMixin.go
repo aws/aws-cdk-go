@@ -26,13 +26,13 @@ import (
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TrainingData: []interface{}{
+//   	TrainingData: &[]interface{}{
 //   		&DatasetProperty{
 //   			InputConfig: &DatasetInputConfigProperty{
 //   				DataSource: &DataSourceProperty{
@@ -42,10 +42,10 @@ import (
 //   						TableName: jsii.String("tableName"),
 //   					},
 //   				},
-//   				Schema: []interface{}{
+//   				Schema: &[]interface{}{
 //   					&ColumnSchemaProperty{
 //   						ColumnName: jsii.String("columnName"),
-//   						ColumnTypes: []*string{
+//   						ColumnTypes: &[]*string{
 //   							jsii.String("columnTypes"),
 //   						},
 //   					},

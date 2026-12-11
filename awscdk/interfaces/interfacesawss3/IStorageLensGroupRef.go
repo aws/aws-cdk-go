@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StorageLensGroup.
-// Experimental.
 type IStorageLensGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StorageLensGroup resource.
-	// Experimental.
 	StorageLensGroupRef() *StorageLensGroupReference
 }
 

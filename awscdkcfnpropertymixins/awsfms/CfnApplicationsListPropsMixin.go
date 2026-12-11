@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnApplicationsListPropsMixin := awscdkcfnpropertymixins.Aws_fms.NewCfnApplicationsListPropsMixin(&CfnApplicationsListMixinProps{
-//   	AppsList: []interface{}{
+//   	AppsList: &[]interface{}{
 //   		&AppProperty{
 //   			AppName: jsii.String("appName"),
 //   			Port: jsii.Number(123),
@@ -29,7 +29,7 @@ import (
 //   		},
 //   	},
 //   	ListName: jsii.String("listName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

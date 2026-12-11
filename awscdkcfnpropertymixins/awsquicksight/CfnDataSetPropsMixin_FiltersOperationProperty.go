@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   filtersOperationProperty := &FiltersOperationProperty{
 //   	Alias: jsii.String("alias"),
-//   	FilterOperations: []interface{}{
+//   	FilterOperations: &[]interface{}{
 //   		&FilterOperationProperty{
 //   			ConditionExpression: jsii.String("conditionExpression"),
 //   			DateFilterCondition: &DataSetDateFilterConditionProperty{
@@ -62,7 +62,7 @@ package awsquicksight
 //   				ListFilterCondition: &DataSetStringListFilterConditionProperty{
 //   					Operator: jsii.String("operator"),
 //   					Values: &DataSetStringListFilterValueProperty{
-//   						StaticValues: []*string{
+//   						StaticValues: &[]*string{
 //   							jsii.String("staticValues"),
 //   						},
 //   					},
@@ -71,7 +71,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

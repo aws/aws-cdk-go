@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserSettings.
-// Experimental.
 type IUserSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserSettings resource.
-	// Experimental.
 	UserSettingsRef() *UserSettingsReference
 }
 

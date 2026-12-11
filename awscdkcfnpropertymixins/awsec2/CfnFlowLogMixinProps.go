@@ -24,15 +24,15 @@ import (
 //   	MaxAggregationInterval: jsii.Number(123),
 //   	ResourceId: jsii.String("resourceId"),
 //   	ResourceType: jsii.String("resourceType"),
-//   	TagFieldSpecifications: []interface{}{
+//   	TagFieldSpecifications: &[]interface{}{
 //   		&TagFieldSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			TagKeys: []*string{
+//   			TagKeys: &[]*string{
 //   				jsii.String("tagKeys"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

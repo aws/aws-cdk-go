@@ -11,14 +11,14 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   hlsGroupSettingsProperty := &HlsGroupSettingsProperty{
-//   	AdMarkers: []*string{
+//   	AdMarkers: &[]*string{
 //   		jsii.String("adMarkers"),
 //   	},
 //   	BaseUrlContent: jsii.String("baseUrlContent"),
 //   	BaseUrlContent1: jsii.String("baseUrlContent1"),
 //   	BaseUrlManifest: jsii.String("baseUrlManifest"),
 //   	BaseUrlManifest1: jsii.String("baseUrlManifest1"),
-//   	CaptionLanguageMappings: []interface{}{
+//   	CaptionLanguageMappings: &[]interface{}{
 //   		&CaptionLanguageMappingProperty{
 //   			CaptionChannel: jsii.Number(123),
 //   			LanguageCode: jsii.String("languageCode"),

@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   accessControlList := &AccessControlList{
-//   	AllowsPublicReadAccess: []*string{
+//   	AllowsPublicReadAccess: &[]*string{
 //   		jsii.String("allowsPublicReadAccess"),
 //   	},
-//   	AllowsPublicWriteAccess: []*string{
+//   	AllowsPublicWriteAccess: &[]*string{
 //   		jsii.String("allowsPublicWriteAccess"),
 //   	},
 //   }

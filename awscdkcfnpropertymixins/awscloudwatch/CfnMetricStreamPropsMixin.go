@@ -35,18 +35,18 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnMetricStreamPropsMixin := awscdkcfnpropertymixins.Aws_cloudwatch.NewCfnMetricStreamPropsMixin(&CfnMetricStreamMixinProps{
-//   	ExcludeFilters: []interface{}{
+//   	ExcludeFilters: &[]interface{}{
 //   		&MetricStreamFilterProperty{
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   			Namespace: jsii.String("namespace"),
 //   		},
 //   	},
 //   	FirehoseArn: jsii.String("firehoseArn"),
-//   	IncludeFilters: []interface{}{
+//   	IncludeFilters: &[]interface{}{
 //   		&MetricStreamFilterProperty{
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   			Namespace: jsii.String("namespace"),
@@ -56,12 +56,12 @@ import (
 //   	Name: jsii.String("name"),
 //   	OutputFormat: jsii.String("outputFormat"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	StatisticsConfigurations: []interface{}{
+//   	StatisticsConfigurations: &[]interface{}{
 //   		&MetricStreamStatisticsConfigurationProperty{
-//   			AdditionalStatistics: []*string{
+//   			AdditionalStatistics: &[]*string{
 //   				jsii.String("additionalStatistics"),
 //   			},
-//   			IncludeMetrics: []interface{}{
+//   			IncludeMetrics: &[]interface{}{
 //   				&MetricStreamStatisticsMetricProperty{
 //   					MetricName: jsii.String("metricName"),
 //   					Namespace: jsii.String("namespace"),
@@ -69,7 +69,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

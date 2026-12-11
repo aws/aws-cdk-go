@@ -26,7 +26,7 @@ import (
 //   	HostKeyBody: jsii.String("hostKeyBody"),
 //   	KmsKey: jsii.String("kmsKey"),
 //   	StorageType: jsii.String("storageType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

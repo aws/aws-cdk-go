@@ -9,7 +9,7 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   endpointsProperty := &EndpointsProperty{
-//   	KafkaBootstrapServers: []*string{
+//   	KafkaBootstrapServers: &[]*string{
 //   		jsii.String("kafkaBootstrapServers"),
 //   	},
 //   }

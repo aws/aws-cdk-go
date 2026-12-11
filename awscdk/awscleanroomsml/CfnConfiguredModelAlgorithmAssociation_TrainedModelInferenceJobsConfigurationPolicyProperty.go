@@ -7,22 +7,22 @@ package awscleanroomsml
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   trainedModelInferenceJobsConfigurationPolicyProperty := &TrainedModelInferenceJobsConfigurationPolicyProperty{
-//   	ContainerLogs: []interface{}{
+//   	ContainerLogs: &[]interface{}{
 //   		&LogsConfigurationPolicyProperty{
-//   			AllowedAccountIds: []*string{
+//   			AllowedAccountIds: &[]*string{
 //   				jsii.String("allowedAccountIds"),
 //   			},
 //
 //   			// the properties below are optional
 //   			FilterPattern: jsii.String("filterPattern"),
 //   			LogRedactionConfiguration: &LogRedactionConfigurationProperty{
-//   				EntitiesToRedact: []*string{
+//   				EntitiesToRedact: &[]*string{
 //   					jsii.String("entitiesToRedact"),
 //   				},
 //
 //   				// the properties below are optional
 //   				CustomEntityConfig: &CustomEntityConfigProperty{
-//   					CustomDataIdentifiers: []*string{
+//   					CustomDataIdentifiers: &[]*string{
 //   						jsii.String("customDataIdentifiers"),
 //   					},
 //   				},

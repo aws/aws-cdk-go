@@ -9,7 +9,7 @@ package previewawsbatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   host := &Host{
-//   	SourcePath: []*string{
+//   	SourcePath: &[]*string{
 //   		jsii.String("sourcePath"),
 //   	},
 //   }

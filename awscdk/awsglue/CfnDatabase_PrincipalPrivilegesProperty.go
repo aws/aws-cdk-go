@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   principalPrivilegesProperty := &PrincipalPrivilegesProperty{
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
 //   	Principal: &DataLakePrincipalProperty{

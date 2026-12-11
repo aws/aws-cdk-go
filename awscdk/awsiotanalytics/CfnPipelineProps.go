@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnPipelineProps := &CfnPipelineProps{
-//   	PipelineActivities: []interface{}{
+//   	PipelineActivities: &[]interface{}{
 //   		&ActivityProperty{
 //   			AddAttributes: &AddAttributesProperty{
 //   				Attributes: map[string]*string{
@@ -76,7 +76,7 @@ import (
 //   				Next: jsii.String("next"),
 //   			},
 //   			RemoveAttributes: &RemoveAttributesProperty{
-//   				Attributes: []*string{
+//   				Attributes: &[]*string{
 //   					jsii.String("attributes"),
 //   				},
 //   				Name: jsii.String("name"),
@@ -85,7 +85,7 @@ import (
 //   				Next: jsii.String("next"),
 //   			},
 //   			SelectAttributes: &SelectAttributesProperty{
-//   				Attributes: []*string{
+//   				Attributes: &[]*string{
 //   					jsii.String("attributes"),
 //   				},
 //   				Name: jsii.String("name"),
@@ -98,7 +98,7 @@ import (
 //
 //   	// the properties below are optional
 //   	PipelineName: jsii.String("pipelineName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

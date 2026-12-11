@@ -10,7 +10,7 @@ package awsodb
 //
 //   stsAccessProperty := &StsAccessProperty{
 //   	DomainName: jsii.String("domainName"),
-//   	Ipv4Addresses: []*string{
+//   	Ipv4Addresses: &[]*string{
 //   		jsii.String("ipv4Addresses"),
 //   	},
 //   	Status: jsii.String("status"),

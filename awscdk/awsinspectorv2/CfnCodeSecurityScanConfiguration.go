@@ -20,13 +20,13 @@ import (
 //
 //   cfnCodeSecurityScanConfiguration := awscdk.Aws_inspectorv2.NewCfnCodeSecurityScanConfiguration(this, jsii.String("MyCfnCodeSecurityScanConfiguration"), &CfnCodeSecurityScanConfigurationProps{
 //   	Configuration: &CodeSecurityScanConfigurationProperty{
-//   		RuleSetCategories: []*string{
+//   		RuleSetCategories: &[]*string{
 //   			jsii.String("ruleSetCategories"),
 //   		},
 //
 //   		// the properties below are optional
 //   		ContinuousIntegrationScanConfiguration: &ContinuousIntegrationScanConfigurationProperty{
-//   			SupportedEvents: []*string{
+//   			SupportedEvents: &[]*string{
 //   				jsii.String("supportedEvents"),
 //   			},
 //   		},

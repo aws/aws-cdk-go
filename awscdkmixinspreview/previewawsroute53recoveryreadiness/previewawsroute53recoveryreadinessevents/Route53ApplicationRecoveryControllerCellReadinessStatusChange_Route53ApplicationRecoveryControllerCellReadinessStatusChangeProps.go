@@ -12,27 +12,27 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   route53ApplicationRecoveryControllerCellReadinessStatusChangeProps := &Route53ApplicationRecoveryControllerCellReadinessStatusChangeProps{
-//   	CellName: []*string{
+//   	CellName: &[]*string{
 //   		jsii.String("cellName"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	NewState: &State{
-//   		ReadinessStatus: []*string{
+//   		ReadinessStatus: &[]*string{
 //   			jsii.String("readinessStatus"),
 //   		},
 //   	},
 //   	PreviousState: &State{
-//   		ReadinessStatus: []*string{
+//   		ReadinessStatus: &[]*string{
 //   			jsii.String("readinessStatus"),
 //   		},
 //   	},

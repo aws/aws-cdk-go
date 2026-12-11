@@ -50,7 +50,7 @@ import (
 //   		SendingEnabled: jsii.Boolean(false),
 //   	},
 //   	SuppressionOptions: &SuppressionOptionsProperty{
-//   		SuppressedReasons: []*string{
+//   		SuppressedReasons: &[]*string{
 //   			jsii.String("suppressedReasons"),
 //   		},
 //   		ValidationOptions: &ValidationOptionsProperty{
@@ -64,7 +64,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

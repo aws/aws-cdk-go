@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourceDataSync.
-// Experimental.
 type IResourceDataSyncRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourceDataSync resource.
-	// Experimental.
 	ResourceDataSyncRef() *ResourceDataSyncReference
 }
 

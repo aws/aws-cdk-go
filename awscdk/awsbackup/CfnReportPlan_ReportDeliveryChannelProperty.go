@@ -12,7 +12,7 @@ package awsbackup
 //   	S3BucketName: jsii.String("s3BucketName"),
 //
 //   	// the properties below are optional
-//   	Formats: []*string{
+//   	Formats: &[]*string{
 //   		jsii.String("formats"),
 //   	},
 //   	S3KeyPrefix: jsii.String("s3KeyPrefix"),

@@ -45,7 +45,7 @@ import (
 //   	}),
 //   	InitOptions: &ApplyCloudFormationInitOptions{
 //   		// Optional, which configsets to activate (['default'] by default)
-//   		ConfigSets: []*string{
+//   		ConfigSets: &[]*string{
 //   			jsii.String("default"),
 //   		},
 //

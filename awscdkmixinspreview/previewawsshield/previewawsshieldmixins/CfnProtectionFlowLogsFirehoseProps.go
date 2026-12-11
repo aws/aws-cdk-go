@@ -8,7 +8,7 @@ package previewawsshieldmixins
 //
 //   cfnProtectionFlowLogsFirehoseProps := &CfnProtectionFlowLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnProtectionFlowLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnProtectionFlowLogsRecordFields{
+//   	RecordFields: &[]CfnProtectionFlowLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnProtectionFlowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

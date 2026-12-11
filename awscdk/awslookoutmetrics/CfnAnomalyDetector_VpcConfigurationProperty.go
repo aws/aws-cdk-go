@@ -9,10 +9,10 @@ package awslookoutmetrics
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcConfigurationProperty := &VpcConfigurationProperty{
-//   	SecurityGroupIdList: []*string{
+//   	SecurityGroupIdList: &[]*string{
 //   		jsii.String("securityGroupIdList"),
 //   	},
-//   	SubnetIdList: []*string{
+//   	SubnetIdList: &[]*string{
 //   		jsii.String("subnetIdList"),
 //   	},
 //   }

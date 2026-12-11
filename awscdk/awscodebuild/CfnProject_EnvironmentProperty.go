@@ -19,11 +19,11 @@ package awscodebuild
 //   		ComputeType: jsii.String("computeType"),
 //
 //   		// the properties below are optional
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   	},
-//   	EnvironmentVariables: []interface{}{
+//   	EnvironmentVariables: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

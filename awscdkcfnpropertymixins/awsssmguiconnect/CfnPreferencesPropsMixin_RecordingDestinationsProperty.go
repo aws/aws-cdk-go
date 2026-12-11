@@ -9,7 +9,7 @@ package awsssmguiconnect
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   recordingDestinationsProperty := &RecordingDestinationsProperty{
-//   	S3Buckets: []interface{}{
+//   	S3Buckets: &[]interface{}{
 //   		&S3BucketProperty{
 //   			BucketName: jsii.String("bucketName"),
 //   			BucketOwner: jsii.String("bucketOwner"),

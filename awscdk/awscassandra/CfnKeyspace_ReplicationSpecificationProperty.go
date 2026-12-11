@@ -15,7 +15,7 @@ package awscassandra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   replicationSpecificationProperty := &ReplicationSpecificationProperty{
-//   	RegionList: []*string{
+//   	RegionList: &[]*string{
 //   		jsii.String("regionList"),
 //   	},
 //   	ReplicationStrategy: jsii.String("replicationStrategy"),

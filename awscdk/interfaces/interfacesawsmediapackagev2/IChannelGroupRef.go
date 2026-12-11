@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ChannelGroup.
-// Experimental.
 type IChannelGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ChannelGroup resource.
-	// Experimental.
 	ChannelGroupRef() *ChannelGroupReference
 }
 

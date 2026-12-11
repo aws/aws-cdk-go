@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrafficMirrorFilter.
-// Experimental.
 type ITrafficMirrorFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrafficMirrorFilter resource.
-	// Experimental.
 	TrafficMirrorFilterRef() *TrafficMirrorFilterReference
 }
 

@@ -26,16 +26,16 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	FeaturedDocuments: []interface{}{
+//   	FeaturedDocuments: &[]interface{}{
 //   		&FeaturedDocumentProperty{
 //   			Id: jsii.String("id"),
 //   		},
 //   	},
-//   	QueryTexts: []*string{
+//   	QueryTexts: &[]*string{
 //   		jsii.String("queryTexts"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

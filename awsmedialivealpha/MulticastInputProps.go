@@ -13,7 +13,7 @@ package awsmedialivealpha
 //   var multicastProtocol MulticastProtocol
 //
 //   multicastInputProps := &MulticastInputProps{
-//   	Sources: []MulticastInputSource{
+//   	Sources: &[]MulticastInputSource{
 //   		&MulticastInputSource{
 //   			Address: jsii.String("address"),
 //   			Port: jsii.Number(123),

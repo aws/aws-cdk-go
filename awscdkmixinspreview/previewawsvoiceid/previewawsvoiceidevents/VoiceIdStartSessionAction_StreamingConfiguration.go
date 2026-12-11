@@ -9,7 +9,7 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   streamingConfiguration := &StreamingConfiguration{
-//   	AuthenticationMinimumSpeechInSeconds: []*string{
+//   	AuthenticationMinimumSpeechInSeconds: &[]*string{
 //   		jsii.String("authenticationMinimumSpeechInSeconds"),
 //   	},
 //   }

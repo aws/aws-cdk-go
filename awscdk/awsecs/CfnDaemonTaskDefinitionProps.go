@@ -12,32 +12,32 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDaemonTaskDefinitionProps := &CfnDaemonTaskDefinitionProps{
-//   	ContainerDefinitions: []interface{}{
+//   	ContainerDefinitions: &[]interface{}{
 //   		&DaemonContainerDefinitionProperty{
 //   			Image: jsii.String("image"),
 //   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
 //   			Cpu: jsii.Number(123),
-//   			DependsOn: []interface{}{
+//   			DependsOn: &[]interface{}{
 //   				&ContainerDependencyProperty{
 //   					Condition: jsii.String("condition"),
 //   					ContainerName: jsii.String("containerName"),
 //   				},
 //   			},
-//   			EntryPoint: []*string{
+//   			EntryPoint: &[]*string{
 //   				jsii.String("entryPoint"),
 //   			},
-//   			Environment: []interface{}{
+//   			Environment: &[]interface{}{
 //   				&KeyValuePairProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			EnvironmentFiles: []interface{}{
+//   			EnvironmentFiles: &[]interface{}{
 //   				&EnvironmentFileProperty{
 //   					Type: jsii.String("type"),
 //   					Value: jsii.String("value"),
@@ -51,7 +51,7 @@ import (
 //   				Type: jsii.String("type"),
 //   			},
 //   			HealthCheck: &HealthCheckProperty{
-//   				Command: []*string{
+//   				Command: &[]*string{
 //   					jsii.String("command"),
 //   				},
 //   				Interval: jsii.Number(123),
@@ -62,30 +62,30 @@ import (
 //   			Interactive: jsii.Boolean(false),
 //   			LinuxParameters: &LinuxParametersProperty{
 //   				Capabilities: &KernelCapabilitiesProperty{
-//   					Add: []*string{
+//   					Add: &[]*string{
 //   						jsii.String("add"),
 //   					},
-//   					Drop: []*string{
+//   					Drop: &[]*string{
 //   						jsii.String("drop"),
 //   					},
 //   				},
-//   				Devices: []interface{}{
+//   				Devices: &[]interface{}{
 //   					&DeviceProperty{
 //   						ContainerPath: jsii.String("containerPath"),
 //   						HostPath: jsii.String("hostPath"),
-//   						Permissions: []*string{
+//   						Permissions: &[]*string{
 //   							jsii.String("permissions"),
 //   						},
 //   					},
 //   				},
 //   				InitProcessEnabled: jsii.Boolean(false),
-//   				Tmpfs: []interface{}{
+//   				Tmpfs: &[]interface{}{
 //   					&TmpfsProperty{
 //   						Size: jsii.Number(123),
 //
 //   						// the properties below are optional
 //   						ContainerPath: jsii.String("containerPath"),
-//   						MountOptions: []*string{
+//   						MountOptions: &[]*string{
 //   							jsii.String("mountOptions"),
 //   						},
 //   					},
@@ -98,7 +98,7 @@ import (
 //   				Options: map[string]*string{
 //   					"optionsKey": jsii.String("options"),
 //   				},
-//   				SecretOptions: []interface{}{
+//   				SecretOptions: &[]interface{}{
 //   					&SecretProperty{
 //   						Name: jsii.String("name"),
 //   						ValueFrom: jsii.String("valueFrom"),
@@ -107,7 +107,7 @@ import (
 //   			},
 //   			Memory: jsii.Number(123),
 //   			MemoryReservation: jsii.Number(123),
-//   			MountPoints: []interface{}{
+//   			MountPoints: &[]interface{}{
 //   				&MountPointProperty{
 //   					ContainerPath: jsii.String("containerPath"),
 //   					ReadOnly: jsii.Boolean(false),
@@ -122,12 +122,12 @@ import (
 //   			},
 //   			RestartPolicy: &RestartPolicyProperty{
 //   				Enabled: jsii.Boolean(false),
-//   				IgnoredExitCodes: []interface{}{
+//   				IgnoredExitCodes: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   				RestartAttemptPeriod: jsii.Number(123),
 //   			},
-//   			Secrets: []interface{}{
+//   			Secrets: &[]interface{}{
 //   				&SecretProperty{
 //   					Name: jsii.String("name"),
 //   					ValueFrom: jsii.String("valueFrom"),
@@ -135,13 +135,13 @@ import (
 //   			},
 //   			StartTimeout: jsii.Number(123),
 //   			StopTimeout: jsii.Number(123),
-//   			SystemControls: []interface{}{
+//   			SystemControls: &[]interface{}{
 //   				&SystemControlProperty{
 //   					Namespace: jsii.String("namespace"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			Ulimits: []interface{}{
+//   			Ulimits: &[]interface{}{
 //   				&UlimitProperty{
 //   					HardLimit: jsii.Number(123),
 //   					Name: jsii.String("name"),
@@ -158,14 +158,14 @@ import (
 //   	IpcMode: jsii.String("ipcMode"),
 //   	Memory: jsii.String("memory"),
 //   	PidMode: jsii.String("pidMode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TaskRoleArn: jsii.String("taskRoleArn"),
-//   	Volumes: []interface{}{
+//   	Volumes: &[]interface{}{
 //   		&VolumeProperty{
 //   			Host: &HostVolumePropertiesProperty{
 //   				SourcePath: jsii.String("sourcePath"),

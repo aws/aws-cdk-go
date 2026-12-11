@@ -31,12 +31,12 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDatasetGroupPropsMixin := awscdkcfnpropertymixins.Aws_forecast.NewCfnDatasetGroupPropsMixin(&CfnDatasetGroupMixinProps{
-//   	DatasetArns: []*string{
+//   	DatasetArns: &[]*string{
 //   		jsii.String("datasetArns"),
 //   	},
 //   	DatasetGroupName: jsii.String("datasetGroupName"),
 //   	Domain: jsii.String("domain"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

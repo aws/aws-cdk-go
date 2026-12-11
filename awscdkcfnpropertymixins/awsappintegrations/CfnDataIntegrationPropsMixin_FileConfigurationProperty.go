@@ -12,7 +12,7 @@ package awsappintegrations
 //
 //   fileConfigurationProperty := &FileConfigurationProperty{
 //   	Filters: filters,
-//   	Folders: []*string{
+//   	Folders: &[]*string{
 //   		jsii.String("folders"),
 //   	},
 //   }

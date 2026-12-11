@@ -11,7 +11,7 @@ package awss3objectlambda
 //   var contentTransformation interface{}
 //
 //   transformationConfigurationProperty := &TransformationConfigurationProperty{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ContentTransformation: contentTransformation,

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CloudAutonomousVmCluster.
-// Experimental.
 type ICloudAutonomousVmClusterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CloudAutonomousVmCluster resource.
-	// Experimental.
 	CloudAutonomousVmClusterRef() *CloudAutonomousVmClusterReference
 }
 

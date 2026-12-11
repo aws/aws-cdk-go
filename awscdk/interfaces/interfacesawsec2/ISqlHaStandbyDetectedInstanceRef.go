@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SqlHaStandbyDetectedInstance.
-// Experimental.
 type ISqlHaStandbyDetectedInstanceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SqlHaStandbyDetectedInstance resource.
-	// Experimental.
 	SqlHaStandbyDetectedInstanceRef() *SqlHaStandbyDetectedInstanceReference
 }
 

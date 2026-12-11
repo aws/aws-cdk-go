@@ -12,6 +12,7 @@ package awsroute53
 //
 //   hostedZoneConfigProperty := &HostedZoneConfigProperty{
 //   	Comment: jsii.String("comment"),
+//   	HostedZoneTier: jsii.String("hostedZoneTier"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html
@@ -21,5 +22,8 @@ type CfnHostedZonePropsMixin_HostedZoneConfigProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html#cfn-route53-hostedzone-hostedzoneconfig-comment
 	//
 	Comment *string `field:"optional" json:"comment" yaml:"comment"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html#cfn-route53-hostedzone-hostedzoneconfig-hostedzonetier
+	//
+	HostedZoneTier *string `field:"optional" json:"hostedZoneTier" yaml:"hostedZoneTier"`
 }
 

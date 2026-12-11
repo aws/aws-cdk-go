@@ -9,7 +9,7 @@ package previewawsroute53recoveryreadinessevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   state := &State{
-//   	ReadinessStatus: []*string{
+//   	ReadinessStatus: &[]*string{
 //   		jsii.String("readinessStatus"),
 //   	},
 //   }

@@ -12,109 +12,109 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cloudWatchAlarmStateChangeProps := &CloudWatchAlarmStateChangeProps{
-//   	AlarmName: []*string{
+//   	AlarmName: &[]*string{
 //   		jsii.String("alarmName"),
 //   	},
 //   	Configuration: &Configuration{
-//   		ActionsSuppressor: []*string{
+//   		ActionsSuppressor: &[]*string{
 //   			jsii.String("actionsSuppressor"),
 //   		},
-//   		ActionsSuppressorExtensionPeriod: []*string{
+//   		ActionsSuppressorExtensionPeriod: &[]*string{
 //   			jsii.String("actionsSuppressorExtensionPeriod"),
 //   		},
-//   		ActionsSuppressorWaitPeriod: []*string{
+//   		ActionsSuppressorWaitPeriod: &[]*string{
 //   			jsii.String("actionsSuppressorWaitPeriod"),
 //   		},
-//   		AlarmRule: []*string{
+//   		AlarmRule: &[]*string{
 //   			jsii.String("alarmRule"),
 //   		},
-//   		Description: []*string{
+//   		Description: &[]*string{
 //   			jsii.String("description"),
 //   		},
-//   		Metrics: []ConfigurationItem{
+//   		Metrics: &[]ConfigurationItem{
 //   			&ConfigurationItem{
-//   				Id: []*string{
+//   				Id: &[]*string{
 //   					jsii.String("id"),
 //   				},
 //   				MetricStat: &MetricStat{
 //   					Metric: &Metric{
-//   						Dimensions: []*string{
+//   						Dimensions: &[]*string{
 //   							jsii.String("dimensions"),
 //   						},
-//   						Name: []*string{
+//   						Name: &[]*string{
 //   							jsii.String("name"),
 //   						},
-//   						Namespace: []*string{
+//   						Namespace: &[]*string{
 //   							jsii.String("namespace"),
 //   						},
 //   					},
-//   					Period: []*string{
+//   					Period: &[]*string{
 //   						jsii.String("period"),
 //   					},
-//   					Stat: []*string{
+//   					Stat: &[]*string{
 //   						jsii.String("stat"),
 //   					},
 //   				},
-//   				ReturnData: []*string{
+//   				ReturnData: &[]*string{
 //   					jsii.String("returnData"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	PreviousState: &State{
-//   		ActionsSuppressedBy: []*string{
+//   		ActionsSuppressedBy: &[]*string{
 //   			jsii.String("actionsSuppressedBy"),
 //   		},
-//   		ActionsSuppressedReason: []*string{
+//   		ActionsSuppressedReason: &[]*string{
 //   			jsii.String("actionsSuppressedReason"),
 //   		},
-//   		EvaluationState: []*string{
+//   		EvaluationState: &[]*string{
 //   			jsii.String("evaluationState"),
 //   		},
-//   		Reason: []*string{
+//   		Reason: &[]*string{
 //   			jsii.String("reason"),
 //   		},
-//   		ReasonData: []*string{
+//   		ReasonData: &[]*string{
 //   			jsii.String("reasonData"),
 //   		},
-//   		Timestamp: []*string{
+//   		Timestamp: &[]*string{
 //   			jsii.String("timestamp"),
 //   		},
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},
 //   	State: &State{
-//   		ActionsSuppressedBy: []*string{
+//   		ActionsSuppressedBy: &[]*string{
 //   			jsii.String("actionsSuppressedBy"),
 //   		},
-//   		ActionsSuppressedReason: []*string{
+//   		ActionsSuppressedReason: &[]*string{
 //   			jsii.String("actionsSuppressedReason"),
 //   		},
-//   		EvaluationState: []*string{
+//   		EvaluationState: &[]*string{
 //   			jsii.String("evaluationState"),
 //   		},
-//   		Reason: []*string{
+//   		Reason: &[]*string{
 //   			jsii.String("reason"),
 //   		},
-//   		ReasonData: []*string{
+//   		ReasonData: &[]*string{
 //   			jsii.String("reasonData"),
 //   		},
-//   		Timestamp: []*string{
+//   		Timestamp: &[]*string{
 //   			jsii.String("timestamp"),
 //   		},
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},

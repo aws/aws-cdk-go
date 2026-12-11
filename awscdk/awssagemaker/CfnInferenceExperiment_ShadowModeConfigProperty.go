@@ -11,7 +11,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   shadowModeConfigProperty := &ShadowModeConfigProperty{
-//   	ShadowModelVariants: []interface{}{
+//   	ShadowModelVariants: &[]interface{}{
 //   		&ShadowModelVariantConfigProperty{
 //   			SamplingPercentage: jsii.Number(123),
 //   			ShadowModelVariantName: jsii.String("shadowModelVariantName"),

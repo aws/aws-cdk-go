@@ -12,10 +12,10 @@ package awscdk
 //
 //   cfnCodeDeployBlueGreenApplication := &CfnCodeDeployBlueGreenApplication{
 //   	EcsAttributes: &CfnCodeDeployBlueGreenEcsAttributes{
-//   		TaskDefinitions: []*string{
+//   		TaskDefinitions: &[]*string{
 //   			jsii.String("taskDefinitions"),
 //   		},
-//   		TaskSets: []*string{
+//   		TaskSets: &[]*string{
 //   			jsii.String("taskSets"),
 //   		},
 //   		TrafficRouting: &CfnTrafficRouting{
@@ -23,7 +23,7 @@ package awscdk
 //   				LogicalId: jsii.String("logicalId"),
 //   				Type: jsii.String("type"),
 //   			},
-//   			TargetGroups: []*string{
+//   			TargetGroups: &[]*string{
 //   				jsii.String("targetGroups"),
 //   			},
 //   			TestTrafficRoute: &CfnTrafficRoute{

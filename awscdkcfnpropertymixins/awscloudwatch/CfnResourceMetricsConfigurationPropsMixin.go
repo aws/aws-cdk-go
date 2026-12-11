@@ -23,9 +23,9 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnResourceMetricsConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_cloudwatch.NewCfnResourceMetricsConfigurationPropsMixin(&CfnResourceMetricsConfigurationMixinProps{
-//   	MetricSelections: []interface{}{
+//   	MetricSelections: &[]interface{}{
 //   		&ResourceMetricSelectionProperty{
-//   			IncludeMetrics: []*string{
+//   			IncludeMetrics: &[]*string{
 //   				jsii.String("includeMetrics"),
 //   			},
 //   		},

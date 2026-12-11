@@ -16,12 +16,12 @@ bucket := s3.NewBucket(this, jsii.String("Bucket"))
 topic := sns.NewTopic(this, jsii.String("Topic"))
 
 ses.NewReceiptRuleSet(this, jsii.String("RuleSet"), &ReceiptRuleSetProps{
-	Rules: []ReceiptRuleOptions{
+	Rules: &[]ReceiptRuleOptions{
 		&ReceiptRuleOptions{
-			Recipients: []*string{
+			Recipients: &[]*string{
 				jsii.String("hello@aws.com"),
 			},
-			Actions: []IReceiptRuleAction{
+			Actions: &[]IReceiptRuleAction{
 				actions.NewAddHeader(&AddHeaderProps{
 					Name: jsii.String("X-Special-Header"),
 					Value: jsii.String("aws"),
@@ -34,10 +34,10 @@ ses.NewReceiptRuleSet(this, jsii.String("RuleSet"), &ReceiptRuleSetProps{
 			},
 		},
 		&ReceiptRuleOptions{
-			Recipients: []*string{
+			Recipients: &[]*string{
 				jsii.String("aws.com"),
 			},
-			Actions: []IReceiptRuleAction{
+			Actions: &[]IReceiptRuleAction{
 				actions.NewSns(&SnsProps{
 					Topic: *Topic,
 				}),
@@ -53,7 +53,7 @@ Alternatively, rules can be added to a rule set:
 ruleSet := ses.NewReceiptRuleSet(this, jsii.String("RuleSet"))
 
 awsRule := ruleSet.addRule(jsii.String("Aws"), &ReceiptRuleOptions{
-	Recipients: []*string{
+	Recipients: &[]*string{
 		jsii.String("aws.com"),
 	},
 })
@@ -100,7 +100,7 @@ An allow list filter is also available:
 
 ```go
 ses.NewAllowListReceiptFilter(this, jsii.String("AllowList"), &AllowListReceiptFilterProps{
-	Ips: []*string{
+	Ips: &[]*string{
 		jsii.String("10.0.0.0/16"),
 		jsii.String("1.2.3.4/16"),
 	},
@@ -250,18 +250,15 @@ You can also override account level settings with configuration set-level suppre
 
 ```go
 // Only bounces will be suppressed.
-// Only bounces will be suppressed.
 ses.NewConfigurationSet(this, jsii.String("ConfigurationSet"), &ConfigurationSetProps{
 	SuppressionReasons: ses.SuppressionReasons_BOUNCES_ONLY,
 })
 
 // Only complaints will be suppressed.
-// Only complaints will be suppressed.
 ses.NewConfigurationSet(this, jsii.String("ConfigurationSet"), &ConfigurationSetProps{
 	SuppressionReasons: ses.SuppressionReasons_COMPLAINTS_ONLY,
 })
 
-// Both bounces and complaints will be suppressed.
 // Both bounces and complaints will be suppressed.
 ses.NewConfigurationSet(this, jsii.String("ConfigurationSet"), &ConfigurationSetProps{
 	SuppressionReasons: ses.SuppressionReasons_BOUNCES_AND_COMPLAINTS,
@@ -289,7 +286,6 @@ ses.NewConfigurationSet(this, jsii.String("ConfigurationSet"), &ConfigurationSet
 Use `disableAutoValidation` to turn the feature on or off for this configuration set, regardless of the account-level setting:
 
 ```go
-// Explicitly disable Auto Validation for this configuration set.
 // Explicitly disable Auto Validation for this configuration set.
 ses.NewConfigurationSet(this, jsii.String("NoAutoValidation"), &ConfigurationSetProps{
 	DisableAutoValidation: jsii.Boolean(true),
@@ -393,7 +389,6 @@ delivery success rate and reputation.
 Use the `VdmAttributes` construct to configure the Virtual Deliverability Manager for your account:
 
 ```go
-// Enables engagement tracking and optimized shared delivery by default
 // Enables engagement tracking and optimized shared delivery by default
 ses.NewVdmAttributes(this, jsii.String("Vdm"))
 ```

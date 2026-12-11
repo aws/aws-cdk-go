@@ -24,14 +24,14 @@ import (
 //
 //   	// the properties below are optional
 //   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VocabularyFilterFileUri: jsii.String("vocabularyFilterFileUri"),
-//   	Words: []*string{
+//   	Words: &[]*string{
 //   		jsii.String("words"),
 //   	},
 //   })

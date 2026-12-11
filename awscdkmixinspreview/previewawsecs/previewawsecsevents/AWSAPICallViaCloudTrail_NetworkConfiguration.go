@@ -10,10 +10,10 @@ package previewawsecsevents
 //
 //   networkConfiguration := &NetworkConfiguration{
 //   	AwsvpcConfiguration: &AwsvpcConfiguration{
-//   		AssignPublicIp: []*string{
+//   		AssignPublicIp: &[]*string{
 //   			jsii.String("assignPublicIp"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

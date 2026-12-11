@@ -19,11 +19,11 @@ package awselasticloadbalancingv2
 //   	LoadBalancer: applicationLoadBalancer,
 //
 //   	// the properties below are optional
-//   	Certificates: []IListenerCertificate{
+//   	Certificates: &[]IListenerCertificate{
 //   		listenerCertificate,
 //   	},
 //   	DefaultAction: listenerAction,
-//   	DefaultTargetGroups: []IApplicationTargetGroup{
+//   	DefaultTargetGroups: &[]IApplicationTargetGroup{
 //   		applicationTargetGroup,
 //   	},
 //   	MutualAuthentication: &MutualAuthentication{

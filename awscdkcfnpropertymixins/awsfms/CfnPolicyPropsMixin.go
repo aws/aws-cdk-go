@@ -62,18 +62,18 @@ import (
 //   	PolicyName: jsii.String("policyName"),
 //   	RemediationEnabled: jsii.Boolean(false),
 //   	ResourcesCleanUp: jsii.Boolean(false),
-//   	ResourceSetIds: []*string{
+//   	ResourceSetIds: &[]*string{
 //   		jsii.String("resourceSetIds"),
 //   	},
 //   	ResourceTagLogicalOperator: jsii.String("resourceTagLogicalOperator"),
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	ResourceType: jsii.String("resourceType"),
-//   	ResourceTypeList: []*string{
+//   	ResourceTypeList: &[]*string{
 //   		jsii.String("resourceTypeList"),
 //   	},
 //   	SecurityServicePolicyData: &SecurityServicePolicyDataProperty{
@@ -81,7 +81,7 @@ import (
 //   		PolicyOption: &PolicyOptionProperty{
 //   			NetworkAclCommonPolicy: &NetworkAclCommonPolicyProperty{
 //   				NetworkAclEntrySet: &NetworkAclEntrySetProperty{
-//   					FirstEntries: []interface{}{
+//   					FirstEntries: &[]interface{}{
 //   						&NetworkAclEntryProperty{
 //   							CidrBlock: jsii.String("cidrBlock"),
 //   							Egress: jsii.Boolean(false),
@@ -100,7 +100,7 @@ import (
 //   					},
 //   					ForceRemediateForFirstEntries: jsii.Boolean(false),
 //   					ForceRemediateForLastEntries: jsii.Boolean(false),
-//   					LastEntries: []interface{}{
+//   					LastEntries: &[]interface{}{
 //   						&NetworkAclEntryProperty{
 //   							CidrBlock: jsii.String("cidrBlock"),
 //   							Egress: jsii.Boolean(false),
@@ -128,7 +128,7 @@ import (
 //   		},
 //   		Type: jsii.String("type"),
 //   	},
-//   	Tags: []PolicyTagProperty{
+//   	Tags: &[]PolicyTagProperty{
 //   		&PolicyTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

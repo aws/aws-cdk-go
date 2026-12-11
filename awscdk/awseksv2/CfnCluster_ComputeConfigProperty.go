@@ -12,7 +12,7 @@ package awseksv2
 //
 //   computeConfigProperty := &ComputeConfigProperty{
 //   	Enabled: jsii.Boolean(false),
-//   	NodePools: []*string{
+//   	NodePools: &[]*string{
 //   		jsii.String("nodePools"),
 //   	},
 //   	NodeRoleArn: jsii.String("nodeRoleArn"),

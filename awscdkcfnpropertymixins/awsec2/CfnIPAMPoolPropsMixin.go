@@ -27,7 +27,7 @@ import (
 //   	AllocationDefaultNetmaskLength: jsii.Number(123),
 //   	AllocationMaxNetmaskLength: jsii.Number(123),
 //   	AllocationMinNetmaskLength: jsii.Number(123),
-//   	AllocationResourceTags: []interface{}{
+//   	AllocationResourceTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -38,7 +38,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	IpamScopeId: jsii.String("ipamScopeId"),
 //   	Locale: jsii.String("locale"),
-//   	ProvisionedCidrs: []interface{}{
+//   	ProvisionedCidrs: &[]interface{}{
 //   		&ProvisionedCidrProperty{
 //   			Cidr: jsii.String("cidr"),
 //   		},
@@ -52,7 +52,7 @@ import (
 //   		ResourceRegion: jsii.String("resourceRegion"),
 //   		ResourceType: jsii.String("resourceType"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,7 +9,7 @@ package awsverifiedpermissions
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cognitoUserPoolConfigurationProperty := &CognitoUserPoolConfigurationProperty{
-//   	ClientIds: []*string{
+//   	ClientIds: &[]*string{
 //   		jsii.String("clientIds"),
 //   	},
 //   	GroupConfiguration: &CognitoGroupConfigurationProperty{

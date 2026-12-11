@@ -19,12 +19,12 @@ import (
 //   	Prefix: jsii.String("prefix"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	SynchronizationConfiguration: &SynchronizationConfigurationProperty{
-//   		ExpirationDataRules: []interface{}{
+//   		ExpirationDataRules: &[]interface{}{
 //   			&ExpirationDataRuleProperty{
 //   				DaysAfterLastAccess: jsii.Number(123),
 //   			},
 //   		},
-//   		ImportDataRules: []interface{}{
+//   		ImportDataRules: &[]interface{}{
 //   			&ImportDataRuleProperty{
 //   				Prefix: jsii.String("prefix"),
 //   				SizeLessThan: jsii.Number(123),
@@ -33,7 +33,7 @@ import (
 //   		},
 //   		LatestVersionNumber: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

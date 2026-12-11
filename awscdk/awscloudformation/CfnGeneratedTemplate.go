@@ -22,6 +22,7 @@ import (
 //   	GeneratedTemplateName: jsii.String("generatedTemplateName"),
 //
 //   	// the properties below are optional
+//   	StackId: jsii.String("stackId"),
 //   	TemplateConfiguration: &TemplateConfigurationProperty{
 //   		DeletionPolicy: jsii.String("deletionPolicy"),
 //   		UpdateReplacePolicy: jsii.String("updateReplacePolicy"),
@@ -83,6 +84,9 @@ type CfnGeneratedTemplate interface {
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
 	Stack() awscdk.Stack
+	// The Amazon Resource Name (ARN) of the stack to use as the base stack for the generated template.
+	StackId() *string
+	SetStackId(val *string)
 	// The configuration details of the generated template.
 	TemplateConfiguration() interface{}
 	SetTemplateConfiguration(val interface{})
@@ -449,6 +453,16 @@ func (j *jsiiProxy_CfnGeneratedTemplate) Stack() awscdk.Stack {
 	return returns
 }
 
+func (j *jsiiProxy_CfnGeneratedTemplate) StackId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"stackId",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnGeneratedTemplate) TemplateConfiguration() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -516,6 +530,14 @@ func (j *jsiiProxy_CfnGeneratedTemplate)SetGeneratedTemplateName(val *string) {
 	_jsii_.Set(
 		j,
 		"generatedTemplateName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnGeneratedTemplate)SetStackId(val *string) {
+	_jsii_.Set(
+		j,
+		"stackId",
 		val,
 	)
 }

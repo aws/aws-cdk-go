@@ -14,12 +14,12 @@ package awsapplicationinsights
 //   	ComponentName: jsii.String("componentName"),
 //   	CustomComponentConfiguration: &ComponentConfigurationProperty{
 //   		ConfigurationDetails: &ConfigurationDetailsProperty{
-//   			AlarmMetrics: []interface{}{
+//   			AlarmMetrics: &[]interface{}{
 //   				&AlarmMetricProperty{
 //   					AlarmMetricName: jsii.String("alarmMetricName"),
 //   				},
 //   			},
-//   			Alarms: []interface{}{
+//   			Alarms: &[]interface{}{
 //   				&AlarmProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   					Severity: jsii.String("severity"),
@@ -40,7 +40,7 @@ package awsapplicationinsights
 //   				Jmxurl: jsii.String("jmxurl"),
 //   				PrometheusPort: jsii.String("prometheusPort"),
 //   			},
-//   			Logs: []interface{}{
+//   			Logs: &[]interface{}{
 //   				&LogProperty{
 //   					Encoding: jsii.String("encoding"),
 //   					LogGroupName: jsii.String("logGroupName"),
@@ -50,15 +50,15 @@ package awsapplicationinsights
 //   				},
 //   			},
 //   			NetWeaverPrometheusExporter: &NetWeaverPrometheusExporterProperty{
-//   				InstanceNumbers: []*string{
+//   				InstanceNumbers: &[]*string{
 //   					jsii.String("instanceNumbers"),
 //   				},
 //   				PrometheusPort: jsii.String("prometheusPort"),
 //   				Sapsid: jsii.String("sapsid"),
 //   			},
-//   			Processes: []interface{}{
+//   			Processes: &[]interface{}{
 //   				&ProcessProperty{
-//   					AlarmMetrics: []interface{}{
+//   					AlarmMetrics: &[]interface{}{
 //   						&AlarmMetricProperty{
 //   							AlarmMetricName: jsii.String("alarmMetricName"),
 //   						},
@@ -70,9 +70,9 @@ package awsapplicationinsights
 //   				PrometheusPort: jsii.String("prometheusPort"),
 //   				SqlSecretName: jsii.String("sqlSecretName"),
 //   			},
-//   			WindowsEvents: []interface{}{
+//   			WindowsEvents: &[]interface{}{
 //   				&WindowsEventProperty{
-//   					EventLevels: []*string{
+//   					EventLevels: &[]*string{
 //   						jsii.String("eventLevels"),
 //   					},
 //   					EventName: jsii.String("eventName"),
@@ -81,15 +81,15 @@ package awsapplicationinsights
 //   				},
 //   			},
 //   		},
-//   		SubComponentTypeConfigurations: []interface{}{
+//   		SubComponentTypeConfigurations: &[]interface{}{
 //   			&SubComponentTypeConfigurationProperty{
 //   				SubComponentConfigurationDetails: &SubComponentConfigurationDetailsProperty{
-//   					AlarmMetrics: []interface{}{
+//   					AlarmMetrics: &[]interface{}{
 //   						&AlarmMetricProperty{
 //   							AlarmMetricName: jsii.String("alarmMetricName"),
 //   						},
 //   					},
-//   					Logs: []interface{}{
+//   					Logs: &[]interface{}{
 //   						&LogProperty{
 //   							Encoding: jsii.String("encoding"),
 //   							LogGroupName: jsii.String("logGroupName"),
@@ -98,9 +98,9 @@ package awsapplicationinsights
 //   							PatternSet: jsii.String("patternSet"),
 //   						},
 //   					},
-//   					Processes: []interface{}{
+//   					Processes: &[]interface{}{
 //   						&ProcessProperty{
-//   							AlarmMetrics: []interface{}{
+//   							AlarmMetrics: &[]interface{}{
 //   								&AlarmMetricProperty{
 //   									AlarmMetricName: jsii.String("alarmMetricName"),
 //   								},
@@ -108,9 +108,9 @@ package awsapplicationinsights
 //   							ProcessName: jsii.String("processName"),
 //   						},
 //   					},
-//   					WindowsEvents: []interface{}{
+//   					WindowsEvents: &[]interface{}{
 //   						&WindowsEventProperty{
-//   							EventLevels: []*string{
+//   							EventLevels: &[]*string{
 //   								jsii.String("eventLevels"),
 //   							},
 //   							EventName: jsii.String("eventName"),
@@ -125,12 +125,12 @@ package awsapplicationinsights
 //   	},
 //   	DefaultOverwriteComponentConfiguration: &ComponentConfigurationProperty{
 //   		ConfigurationDetails: &ConfigurationDetailsProperty{
-//   			AlarmMetrics: []interface{}{
+//   			AlarmMetrics: &[]interface{}{
 //   				&AlarmMetricProperty{
 //   					AlarmMetricName: jsii.String("alarmMetricName"),
 //   				},
 //   			},
-//   			Alarms: []interface{}{
+//   			Alarms: &[]interface{}{
 //   				&AlarmProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   					Severity: jsii.String("severity"),
@@ -151,7 +151,7 @@ package awsapplicationinsights
 //   				Jmxurl: jsii.String("jmxurl"),
 //   				PrometheusPort: jsii.String("prometheusPort"),
 //   			},
-//   			Logs: []interface{}{
+//   			Logs: &[]interface{}{
 //   				&LogProperty{
 //   					Encoding: jsii.String("encoding"),
 //   					LogGroupName: jsii.String("logGroupName"),
@@ -161,15 +161,15 @@ package awsapplicationinsights
 //   				},
 //   			},
 //   			NetWeaverPrometheusExporter: &NetWeaverPrometheusExporterProperty{
-//   				InstanceNumbers: []*string{
+//   				InstanceNumbers: &[]*string{
 //   					jsii.String("instanceNumbers"),
 //   				},
 //   				PrometheusPort: jsii.String("prometheusPort"),
 //   				Sapsid: jsii.String("sapsid"),
 //   			},
-//   			Processes: []interface{}{
+//   			Processes: &[]interface{}{
 //   				&ProcessProperty{
-//   					AlarmMetrics: []interface{}{
+//   					AlarmMetrics: &[]interface{}{
 //   						&AlarmMetricProperty{
 //   							AlarmMetricName: jsii.String("alarmMetricName"),
 //   						},
@@ -181,9 +181,9 @@ package awsapplicationinsights
 //   				PrometheusPort: jsii.String("prometheusPort"),
 //   				SqlSecretName: jsii.String("sqlSecretName"),
 //   			},
-//   			WindowsEvents: []interface{}{
+//   			WindowsEvents: &[]interface{}{
 //   				&WindowsEventProperty{
-//   					EventLevels: []*string{
+//   					EventLevels: &[]*string{
 //   						jsii.String("eventLevels"),
 //   					},
 //   					EventName: jsii.String("eventName"),
@@ -192,15 +192,15 @@ package awsapplicationinsights
 //   				},
 //   			},
 //   		},
-//   		SubComponentTypeConfigurations: []interface{}{
+//   		SubComponentTypeConfigurations: &[]interface{}{
 //   			&SubComponentTypeConfigurationProperty{
 //   				SubComponentConfigurationDetails: &SubComponentConfigurationDetailsProperty{
-//   					AlarmMetrics: []interface{}{
+//   					AlarmMetrics: &[]interface{}{
 //   						&AlarmMetricProperty{
 //   							AlarmMetricName: jsii.String("alarmMetricName"),
 //   						},
 //   					},
-//   					Logs: []interface{}{
+//   					Logs: &[]interface{}{
 //   						&LogProperty{
 //   							Encoding: jsii.String("encoding"),
 //   							LogGroupName: jsii.String("logGroupName"),
@@ -209,9 +209,9 @@ package awsapplicationinsights
 //   							PatternSet: jsii.String("patternSet"),
 //   						},
 //   					},
-//   					Processes: []interface{}{
+//   					Processes: &[]interface{}{
 //   						&ProcessProperty{
-//   							AlarmMetrics: []interface{}{
+//   							AlarmMetrics: &[]interface{}{
 //   								&AlarmMetricProperty{
 //   									AlarmMetricName: jsii.String("alarmMetricName"),
 //   								},
@@ -219,9 +219,9 @@ package awsapplicationinsights
 //   							ProcessName: jsii.String("processName"),
 //   						},
 //   					},
-//   					WindowsEvents: []interface{}{
+//   					WindowsEvents: &[]interface{}{
 //   						&WindowsEventProperty{
-//   							EventLevels: []*string{
+//   							EventLevels: &[]*string{
 //   								jsii.String("eventLevels"),
 //   							},
 //   							EventName: jsii.String("eventName"),

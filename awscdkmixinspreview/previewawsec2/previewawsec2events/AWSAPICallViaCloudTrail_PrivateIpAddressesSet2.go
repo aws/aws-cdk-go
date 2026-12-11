@@ -9,12 +9,12 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   privateIpAddressesSet2 := &PrivateIpAddressesSet2{
-//   	Item: []PrivateIpAddressesSet1Item{
+//   	Item: &[]PrivateIpAddressesSet1Item{
 //   		&PrivateIpAddressesSet1Item{
-//   			Primary: []*string{
+//   			Primary: &[]*string{
 //   				jsii.String("primary"),
 //   			},
-//   			PrivateIpAddress: []*string{
+//   			PrivateIpAddress: &[]*string{
 //   				jsii.String("privateIpAddress"),
 //   			},
 //   		},

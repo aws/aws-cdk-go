@@ -9,6 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   vpcOriginConfigProperty := &VpcOriginConfigProperty{
+//   	OriginHttpVersion: jsii.String("originHttpVersion"),
 //   	OriginKeepaliveTimeout: jsii.Number(123),
 //   	OriginReadTimeout: jsii.Number(123),
 //   	OwnerAccountId: jsii.String("ownerAccountId"),
@@ -18,6 +19,9 @@ package awscloudfront
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cloudfront-distribution-vpcoriginconfig.html
 //
 type CfnDistributionPropsMixin_VpcOriginConfigProperty struct {
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cloudfront-distribution-vpcoriginconfig.html#cfn-cloudfront-distribution-vpcoriginconfig-originhttpversion
+	//
+	OriginHttpVersion *string `field:"optional" json:"originHttpVersion" yaml:"originHttpVersion"`
 	// Specifies how long, in seconds, CloudFront persists its connection to the origin.
 	//
 	// The minimum timeout is 1 second, the maximum is 120 seconds, and the default (if you don't specify otherwise) is 5 seconds.

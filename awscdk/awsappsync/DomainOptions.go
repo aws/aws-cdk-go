@@ -38,7 +38,6 @@ import (
 //   })
 //
 //   // create a cname to the appsync domain. will map to something like xxxx.cloudfront.net
-//   // create a cname to the appsync domain. will map to something like xxxx.cloudfront.net
 //   route53.NewCnameRecord(this, jsii.String("CnameApiRecord"), &CnameRecordProps{
 //   	RecordName: jsii.String("api"),
 //   	Zone: Zone,

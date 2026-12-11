@@ -9,10 +9,10 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem1 := &RequestParametersItem1{
-//   	Commit: []*string{
+//   	Commit: &[]*string{
 //   		jsii.String("commit"),
 //   	},
-//   	Ref: []*string{
+//   	Ref: &[]*string{
 //   		jsii.String("ref"),
 //   	},
 //   }

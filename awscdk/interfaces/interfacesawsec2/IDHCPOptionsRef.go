@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DHCPOptions.
-// Experimental.
 type IDHCPOptionsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DHCPOptions resource.
-	// Experimental.
 	DhcpOptionsRef() *DHCPOptionsReference
 }
 

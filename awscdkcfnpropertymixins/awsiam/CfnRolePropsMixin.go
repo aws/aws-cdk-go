@@ -27,20 +27,20 @@ import (
 //   cfnRolePropsMixin := awscdkcfnpropertymixins.Aws_iam.NewCfnRolePropsMixin(&CfnRoleMixinProps{
 //   	AssumeRolePolicyDocument: assumeRolePolicyDocument,
 //   	Description: jsii.String("description"),
-//   	ManagedPolicyArns: []interface{}{
+//   	ManagedPolicyArns: &[]interface{}{
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	MaxSessionDuration: jsii.Number(123),
 //   	Path: jsii.String("path"),
 //   	PermissionsBoundary: jsii.String("permissionsBoundary"),
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&PolicyProperty{
 //   			PolicyDocument: policyDocument,
 //   			PolicyName: jsii.String("policyName"),
 //   		},
 //   	},
 //   	RoleName: jsii.String("roleName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,19 +9,19 @@ package previewawsautoscalingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   instancesDistribution := &InstancesDistribution{
-//   	OnDemandAllocationStrategy: []*string{
+//   	OnDemandAllocationStrategy: &[]*string{
 //   		jsii.String("onDemandAllocationStrategy"),
 //   	},
-//   	OnDemandBaseCapacity: []*string{
+//   	OnDemandBaseCapacity: &[]*string{
 //   		jsii.String("onDemandBaseCapacity"),
 //   	},
-//   	OnDemandPercentageAboveBaseCapacity: []*string{
+//   	OnDemandPercentageAboveBaseCapacity: &[]*string{
 //   		jsii.String("onDemandPercentageAboveBaseCapacity"),
 //   	},
-//   	SpotAllocationStrategy: []*string{
+//   	SpotAllocationStrategy: &[]*string{
 //   		jsii.String("spotAllocationStrategy"),
 //   	},
-//   	SpotInstancePools: []*string{
+//   	SpotInstancePools: &[]*string{
 //   		jsii.String("spotInstancePools"),
 //   	},
 //   }

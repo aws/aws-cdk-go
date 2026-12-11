@@ -9,7 +9,7 @@ package awswafregional
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnGeoMatchSetMixinProps := &CfnGeoMatchSetMixinProps{
-//   	GeoMatchConstraints: []interface{}{
+//   	GeoMatchConstraints: &[]interface{}{
 //   		&GeoMatchConstraintProperty{
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),

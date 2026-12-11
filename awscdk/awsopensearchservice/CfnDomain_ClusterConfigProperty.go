@@ -20,7 +20,7 @@ package awsopensearchservice
 //   	InstanceCount: jsii.Number(123),
 //   	InstanceType: jsii.String("instanceType"),
 //   	MultiAzWithStandbyEnabled: jsii.Boolean(false),
-//   	NodeOptions: []interface{}{
+//   	NodeOptions: &[]interface{}{
 //   		&NodeOptionProperty{
 //   			NodeConfig: &NodeConfigProperty{
 //   				Count: jsii.Number(123),

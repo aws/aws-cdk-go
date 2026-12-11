@@ -46,9 +46,9 @@ package awscustomerprofiles
 //   			DatetimeTypeFieldName: jsii.String("datetimeTypeFieldName"),
 //   		},
 //   	},
-//   	Tasks: []interface{}{
+//   	Tasks: &[]interface{}{
 //   		&TaskProperty{
-//   			SourceFields: []*string{
+//   			SourceFields: &[]*string{
 //   				jsii.String("sourceFields"),
 //   			},
 //   			TaskType: jsii.String("taskType"),
@@ -62,7 +62,7 @@ package awscustomerprofiles
 //   				Zendesk: jsii.String("zendesk"),
 //   			},
 //   			DestinationField: jsii.String("destinationField"),
-//   			TaskProperties: []interface{}{
+//   			TaskProperties: &[]interface{}{
 //   				&TaskPropertiesMapProperty{
 //   					OperatorPropertyKey: jsii.String("operatorPropertyKey"),
 //   					Property: jsii.String("property"),

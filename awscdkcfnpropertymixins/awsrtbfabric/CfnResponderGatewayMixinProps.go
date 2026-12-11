@@ -17,13 +17,13 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //   	GatewayType: jsii.String("gatewayType"),
 //   	ListenerConfig: &ListenerConfigProperty{
-//   		Protocols: []*string{
+//   		Protocols: &[]*string{
 //   			jsii.String("protocols"),
 //   		},
 //   	},
 //   	ManagedEndpointConfiguration: &ManagedEndpointConfigurationProperty{
 //   		AutoScalingGroupsConfiguration: &AutoScalingGroupsConfigurationProperty{
-//   			AutoScalingGroupNameList: []*string{
+//   			AutoScalingGroupNameList: &[]*string{
 //   				jsii.String("autoScalingGroupNameList"),
 //   			},
 //   			HealthCheckConfig: &HealthCheckConfigProperty{
@@ -49,20 +49,20 @@ import (
 //   	},
 //   	Port: jsii.Number(123),
 //   	Protocol: jsii.String("protocol"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TrustStoreConfiguration: &TrustStoreConfigurationProperty{
-//   		CertificateAuthorityCertificates: []*string{
+//   		CertificateAuthorityCertificates: &[]*string{
 //   			jsii.String("certificateAuthorityCertificates"),
 //   		},
 //   	},

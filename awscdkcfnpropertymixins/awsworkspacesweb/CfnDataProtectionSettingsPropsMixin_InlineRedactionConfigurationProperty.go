@@ -10,13 +10,13 @@ package awsworkspacesweb
 //
 //   inlineRedactionConfigurationProperty := &InlineRedactionConfigurationProperty{
 //   	GlobalConfidenceLevel: jsii.Number(123),
-//   	GlobalEnforcedUrls: []*string{
+//   	GlobalEnforcedUrls: &[]*string{
 //   		jsii.String("globalEnforcedUrls"),
 //   	},
-//   	GlobalExemptUrls: []*string{
+//   	GlobalExemptUrls: &[]*string{
 //   		jsii.String("globalExemptUrls"),
 //   	},
-//   	InlineRedactionPatterns: []interface{}{
+//   	InlineRedactionPatterns: &[]interface{}{
 //   		&InlineRedactionPatternProperty{
 //   			BuiltInPatternId: jsii.String("builtInPatternId"),
 //   			ConfidenceLevel: jsii.Number(123),
@@ -26,10 +26,10 @@ package awsworkspacesweb
 //   				PatternName: jsii.String("patternName"),
 //   				PatternRegex: jsii.String("patternRegex"),
 //   			},
-//   			EnforcedUrls: []*string{
+//   			EnforcedUrls: &[]*string{
 //   				jsii.String("enforcedUrls"),
 //   			},
-//   			ExemptUrls: []*string{
+//   			ExemptUrls: &[]*string{
 //   				jsii.String("exemptUrls"),
 //   			},
 //   			RedactionPlaceHolder: &RedactionPlaceHolderProperty{

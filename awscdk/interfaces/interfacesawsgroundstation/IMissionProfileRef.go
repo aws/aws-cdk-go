@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MissionProfile.
-// Experimental.
 type IMissionProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MissionProfile resource.
-	// Experimental.
 	MissionProfileRef() *MissionProfileReference
 }
 

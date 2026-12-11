@@ -9,13 +9,13 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   iotSiteWiseActionProperty := &IotSiteWiseActionProperty{
-//   	PutAssetPropertyValueEntries: []interface{}{
+//   	PutAssetPropertyValueEntries: &[]interface{}{
 //   		&PutAssetPropertyValueEntryProperty{
 //   			AssetId: jsii.String("assetId"),
 //   			EntryId: jsii.String("entryId"),
 //   			PropertyAlias: jsii.String("propertyAlias"),
 //   			PropertyId: jsii.String("propertyId"),
-//   			PropertyValues: []interface{}{
+//   			PropertyValues: &[]interface{}{
 //   				&AssetPropertyValueProperty{
 //   					Quality: jsii.String("quality"),
 //   					Timestamp: &AssetPropertyTimestampProperty{

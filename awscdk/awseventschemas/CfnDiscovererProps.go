@@ -14,7 +14,7 @@ package awseventschemas
 //   	// the properties below are optional
 //   	CrossAccount: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

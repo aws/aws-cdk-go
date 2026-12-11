@@ -15,14 +15,14 @@ package awsapplicationautoscaling
 //
 //   	// the properties below are optional
 //   	CustomizedCapacityMetricSpecification: &PredictiveScalingCustomizedCapacityMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&PredictiveScalingMetricDataQueryProperty{
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				Label: jsii.String("label"),
 //   				MetricStat: &PredictiveScalingMetricStatProperty{
 //   					Metric: &PredictiveScalingMetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&PredictiveScalingMetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -39,14 +39,14 @@ package awsapplicationautoscaling
 //   		},
 //   	},
 //   	CustomizedLoadMetricSpecification: &PredictiveScalingCustomizedLoadMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&PredictiveScalingMetricDataQueryProperty{
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				Label: jsii.String("label"),
 //   				MetricStat: &PredictiveScalingMetricStatProperty{
 //   					Metric: &PredictiveScalingMetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&PredictiveScalingMetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -63,14 +63,14 @@ package awsapplicationautoscaling
 //   		},
 //   	},
 //   	CustomizedScalingMetricSpecification: &PredictiveScalingCustomizedScalingMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&PredictiveScalingMetricDataQueryProperty{
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				Label: jsii.String("label"),
 //   				MetricStat: &PredictiveScalingMetricStatProperty{
 //   					Metric: &PredictiveScalingMetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&PredictiveScalingMetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),

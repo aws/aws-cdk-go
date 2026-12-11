@@ -108,6 +108,10 @@ func (j *jsiiProxy_CfnEndpointConfig) validateSetAsyncInferenceConfigParameters(
 	return nil
 }
 
+func (j *jsiiProxy_CfnEndpointConfig) validateSetCrossRegionTrafficConfigParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnEndpointConfig) validateSetDataCaptureConfigParameters(val interface{}) error {
 	return nil
 }

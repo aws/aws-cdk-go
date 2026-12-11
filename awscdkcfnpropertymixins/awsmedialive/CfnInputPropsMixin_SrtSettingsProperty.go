@@ -9,7 +9,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   srtSettingsProperty := &SrtSettingsProperty{
-//   	SrtCallerSources: []interface{}{
+//   	SrtCallerSources: &[]interface{}{
 //   		&SrtCallerSourceProperty{
 //   			Decryption: &SrtCallerDecryptionProperty{
 //   				Algorithm: jsii.String("algorithm"),

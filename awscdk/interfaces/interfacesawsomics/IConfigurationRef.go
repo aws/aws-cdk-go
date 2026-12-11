@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Configuration.
-// Experimental.
 type IConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Configuration resource.
-	// Experimental.
 	ConfigurationRef() *ConfigurationReference
 }
 

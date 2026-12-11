@@ -17,7 +17,7 @@ import (
 //   	// Choose which availability zones to place the VPC endpoint in, based on
 //   	// available AZs
 //   	Subnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("us-east-1a"),
 //   			jsii.String("us-east-1c"),
 //   		},

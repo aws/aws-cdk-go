@@ -25,7 +25,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	GlueVersion: jsii.String("glueVersion"),
 //   	InputRecordTables: &InputRecordTablesProperty{
-//   		GlueTables: []interface{}{
+//   		GlueTables: &[]interface{}{
 //   			&GlueTablesProperty{
 //   				CatalogId: jsii.String("catalogId"),
 //   				ConnectionName: jsii.String("connectionName"),

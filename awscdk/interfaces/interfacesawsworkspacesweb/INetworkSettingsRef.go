@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkSettings.
-// Experimental.
 type INetworkSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkSettings resource.
-	// Experimental.
 	NetworkSettingsRef() *NetworkSettingsReference
 }
 

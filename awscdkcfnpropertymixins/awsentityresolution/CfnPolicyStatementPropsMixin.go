@@ -23,13 +23,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnPolicyStatementPropsMixin := awscdkcfnpropertymixins.Aws_entityresolution.NewCfnPolicyStatementPropsMixin(&CfnPolicyStatementMixinProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
 //   	Arn: jsii.String("arn"),
 //   	Condition: jsii.String("condition"),
 //   	Effect: jsii.String("effect"),
-//   	Principal: []*string{
+//   	Principal: &[]*string{
 //   		jsii.String("principal"),
 //   	},
 //   	StatementId: jsii.String("statementId"),

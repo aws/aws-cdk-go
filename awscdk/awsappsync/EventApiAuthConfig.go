@@ -15,16 +15,16 @@ package awsappsync
 //   	ApiName: jsii.String("Api"),
 //   	OwnerContact: jsii.String("OwnerContact"),
 //   	AuthorizationConfig: &EventApiAuthConfig{
-//   		AuthProviders: []AppSyncAuthProvider{
+//   		AuthProviders: &[]AppSyncAuthProvider{
 //   			apiKeyProvider,
 //   		},
-//   		ConnectionAuthModeTypes: []AppSyncAuthorizationType{
+//   		ConnectionAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
-//   		DefaultPublishAuthModeTypes: []AppSyncAuthorizationType{
+//   		DefaultPublishAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
-//   		DefaultSubscribeAuthModeTypes: []AppSyncAuthorizationType{
+//   		DefaultSubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
 //   	},

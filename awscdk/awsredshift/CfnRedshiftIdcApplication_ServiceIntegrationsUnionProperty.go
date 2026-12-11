@@ -9,21 +9,21 @@ package awsredshift
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   serviceIntegrationsUnionProperty := &ServiceIntegrationsUnionProperty{
-//   	LakeFormation: []interface{}{
+//   	LakeFormation: &[]interface{}{
 //   		&LakeFormationScopeUnionProperty{
 //   			LakeFormationQuery: &LakeFormationQueryProperty{
 //   				Authorization: jsii.String("authorization"),
 //   			},
 //   		},
 //   	},
-//   	Redshift: []interface{}{
+//   	Redshift: &[]interface{}{
 //   		&RedshiftScopeUnionProperty{
 //   			Connect: &ConnectProperty{
 //   				Authorization: jsii.String("authorization"),
 //   			},
 //   		},
 //   	},
-//   	S3AccessGrants: []interface{}{
+//   	S3AccessGrants: &[]interface{}{
 //   		&S3AccessGrantsScopeUnionProperty{
 //   			ReadWriteAccess: &ReadWriteAccessProperty{
 //   				Authorization: jsii.String("authorization"),

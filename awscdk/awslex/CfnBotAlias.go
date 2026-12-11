@@ -29,7 +29,7 @@ import (
 //   	BotId: jsii.String("botId"),
 //
 //   	// the properties below are optional
-//   	BotAliasLocaleSettings: []interface{}{
+//   	BotAliasLocaleSettings: &[]interface{}{
 //   		&BotAliasLocaleSettingsItemProperty{
 //   			BotAliasLocaleSetting: &BotAliasLocaleSettingsProperty{
 //   				Enabled: jsii.Boolean(false),
@@ -45,7 +45,7 @@ import (
 //   			LocaleId: jsii.String("localeId"),
 //   		},
 //   	},
-//   	BotAliasTags: []CfnTag{
+//   	BotAliasTags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -53,7 +53,7 @@ import (
 //   	},
 //   	BotVersion: jsii.String("botVersion"),
 //   	ConversationLogSettings: &ConversationLogSettingsProperty{
-//   		AudioLogSettings: []interface{}{
+//   		AudioLogSettings: &[]interface{}{
 //   			&AudioLogSettingProperty{
 //   				Destination: &AudioLogDestinationProperty{
 //   					S3Bucket: &S3BucketLogDestinationProperty{
@@ -67,7 +67,7 @@ import (
 //   				Enabled: jsii.Boolean(false),
 //   			},
 //   		},
-//   		TextLogSettings: []interface{}{
+//   		TextLogSettings: &[]interface{}{
 //   			&TextLogSettingProperty{
 //   				Destination: &TextLogDestinationProperty{
 //   					CloudWatch: &CloudWatchLogGroupLogDestinationProperty{

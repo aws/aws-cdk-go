@@ -27,11 +27,11 @@ import (
 //   })
 //
 //   pipeline.AddStage(stage, &AddStageOpts{
-//   	Post: []Step{
+//   	Post: &[]Step{
 //   		pipelines.NewShellStep(jsii.String("Approve"), &ShellStepProps{
 //   			// Use the contents of the 'integ' directory from the synth step as the input
 //   			Input: synth.AddOutputDirectory(jsii.String("integ")),
-//   			Commands: []*string{
+//   			Commands: &[]*string{
 //   				jsii.String("cd integ && ./run.sh"),
 //   			},
 //   		}),

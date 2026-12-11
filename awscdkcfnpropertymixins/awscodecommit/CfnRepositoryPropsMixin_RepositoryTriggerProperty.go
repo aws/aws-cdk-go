@@ -11,12 +11,12 @@ package awscodecommit
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   repositoryTriggerProperty := &RepositoryTriggerProperty{
-//   	Branches: []*string{
+//   	Branches: &[]*string{
 //   		jsii.String("branches"),
 //   	},
 //   	CustomData: jsii.String("customData"),
 //   	DestinationArn: jsii.String("destinationArn"),
-//   	Events: []*string{
+//   	Events: &[]*string{
 //   		jsii.String("events"),
 //   	},
 //   	Name: jsii.String("name"),

@@ -134,7 +134,7 @@ package awsquicksight
 //   	DefaultCellWidth: jsii.String("defaultCellWidth"),
 //   	MetricPlacement: jsii.String("metricPlacement"),
 //   	RowAlternateColorOptions: &RowAlternateColorOptionsProperty{
-//   		RowAlternateColors: []*string{
+//   		RowAlternateColors: &[]*string{
 //   			jsii.String("rowAlternateColors"),
 //   		},
 //   		Status: jsii.String("status"),

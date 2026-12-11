@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OdbNetwork.
-// Experimental.
 type IOdbNetworkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OdbNetwork resource.
-	// Experimental.
 	OdbNetworkRef() *OdbNetworkReference
 }
 

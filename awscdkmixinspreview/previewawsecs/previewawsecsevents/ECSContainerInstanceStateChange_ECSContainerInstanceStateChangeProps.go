@@ -12,141 +12,141 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eCSContainerInstanceStateChangeProps := &ECSContainerInstanceStateChangeProps{
-//   	AccountType: []*string{
+//   	AccountType: &[]*string{
 //   		jsii.String("accountType"),
 //   	},
-//   	AgentConnected: []*string{
+//   	AgentConnected: &[]*string{
 //   		jsii.String("agentConnected"),
 //   	},
-//   	AgentUpdateStatus: []*string{
+//   	AgentUpdateStatus: &[]*string{
 //   		jsii.String("agentUpdateStatus"),
 //   	},
-//   	Attachments: []AttachmentDetails{
+//   	Attachments: &[]AttachmentDetails{
 //   		&AttachmentDetails{
-//   			Details: []DetailsItems{
+//   			Details: &[]DetailsItems{
 //   				&DetailsItems{
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},
 //   			},
-//   			Id: []*string{
+//   			Id: &[]*string{
 //   				jsii.String("id"),
 //   			},
-//   			Status: []*string{
+//   			Status: &[]*string{
 //   				jsii.String("status"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
 //   	},
-//   	Attributes: []AttributesDetails{
+//   	Attributes: &[]AttributesDetails{
 //   		&AttributesDetails{
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	ClusterArn: []*string{
+//   	ClusterArn: &[]*string{
 //   		jsii.String("clusterArn"),
 //   	},
-//   	ContainerInstanceArn: []*string{
+//   	ContainerInstanceArn: &[]*string{
 //   		jsii.String("containerInstanceArn"),
 //   	},
-//   	Ec2InstanceId: []*string{
+//   	Ec2InstanceId: &[]*string{
 //   		jsii.String("ec2InstanceId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	PendingTasksCount: []*string{
+//   	PendingTasksCount: &[]*string{
 //   		jsii.String("pendingTasksCount"),
 //   	},
-//   	RegisteredAt: []*string{
+//   	RegisteredAt: &[]*string{
 //   		jsii.String("registeredAt"),
 //   	},
-//   	RegisteredResources: []ResourceDetails{
+//   	RegisteredResources: &[]ResourceDetails{
 //   		&ResourceDetails{
-//   			DoubleValue: []*string{
+//   			DoubleValue: &[]*string{
 //   				jsii.String("doubleValue"),
 //   			},
-//   			IntegerValue: []*string{
+//   			IntegerValue: &[]*string{
 //   				jsii.String("integerValue"),
 //   			},
-//   			LongValue: []*string{
+//   			LongValue: &[]*string{
 //   				jsii.String("longValue"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			StringSetValue: []*string{
+//   			StringSetValue: &[]*string{
 //   				jsii.String("stringSetValue"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
 //   	},
-//   	RemainingResources: []ResourceDetails{
+//   	RemainingResources: &[]ResourceDetails{
 //   		&ResourceDetails{
-//   			DoubleValue: []*string{
+//   			DoubleValue: &[]*string{
 //   				jsii.String("doubleValue"),
 //   			},
-//   			IntegerValue: []*string{
+//   			IntegerValue: &[]*string{
 //   				jsii.String("integerValue"),
 //   			},
-//   			LongValue: []*string{
+//   			LongValue: &[]*string{
 //   				jsii.String("longValue"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			StringSetValue: []*string{
+//   			StringSetValue: &[]*string{
 //   				jsii.String("stringSetValue"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
 //   	},
-//   	RunningTasksCount: []*string{
+//   	RunningTasksCount: &[]*string{
 //   		jsii.String("runningTasksCount"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	StatusReason: []*string{
+//   	StatusReason: &[]*string{
 //   		jsii.String("statusReason"),
 //   	},
-//   	UpdatedAt: []*string{
+//   	UpdatedAt: &[]*string{
 //   		jsii.String("updatedAt"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   	VersionInfo: &VersionInfo{
-//   		AgentHash: []*string{
+//   		AgentHash: &[]*string{
 //   			jsii.String("agentHash"),
 //   		},
-//   		AgentVersion: []*string{
+//   		AgentVersion: &[]*string{
 //   			jsii.String("agentVersion"),
 //   		},
-//   		DockerVersion: []*string{
+//   		DockerVersion: &[]*string{
 //   			jsii.String("dockerVersion"),
 //   		},
 //   	},

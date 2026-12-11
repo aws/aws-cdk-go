@@ -23,7 +23,7 @@ import (
 //   cfnCodeSecurityScanConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_inspectorv2.NewCfnCodeSecurityScanConfigurationPropsMixin(&CfnCodeSecurityScanConfigurationMixinProps{
 //   	Configuration: &CodeSecurityScanConfigurationProperty{
 //   		ContinuousIntegrationScanConfiguration: &ContinuousIntegrationScanConfigurationProperty{
-//   			SupportedEvents: []*string{
+//   			SupportedEvents: &[]*string{
 //   				jsii.String("supportedEvents"),
 //   			},
 //   		},
@@ -31,7 +31,7 @@ import (
 //   			Frequency: jsii.String("frequency"),
 //   			FrequencyExpression: jsii.String("frequencyExpression"),
 //   		},
-//   		RuleSetCategories: []*string{
+//   		RuleSetCategories: &[]*string{
 //   			jsii.String("ruleSetCategories"),
 //   		},
 //   	},

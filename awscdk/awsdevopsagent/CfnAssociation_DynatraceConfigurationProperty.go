@@ -15,7 +15,7 @@ package awsdevopsagent
 //
 //   	// the properties below are optional
 //   	EnableWebhookUpdates: jsii.Boolean(false),
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
 //   }

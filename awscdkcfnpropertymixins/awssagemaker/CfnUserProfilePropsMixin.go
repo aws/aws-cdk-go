@@ -28,7 +28,7 @@ import (
 //   	DomainId: jsii.String("domainId"),
 //   	SingleSignOnUserIdentifier: jsii.String("singleSignOnUserIdentifier"),
 //   	SingleSignOnUserValue: jsii.String("singleSignOnUserValue"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -47,7 +47,7 @@ import (
 //   				},
 //   			},
 //   			BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
-//   			CustomImages: []interface{}{
+//   			CustomImages: &[]interface{}{
 //   				&CustomImageProperty{
 //   					AppImageConfigName: jsii.String("appImageConfigName"),
 //   					ImageName: jsii.String("imageName"),
@@ -61,11 +61,11 @@ import (
 //   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   				TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   			},
-//   			LifecycleConfigArns: []*string{
+//   			LifecycleConfigArns: &[]*string{
 //   				jsii.String("lifecycleConfigArns"),
 //   			},
 //   		},
-//   		CustomFileSystemConfigs: []interface{}{
+//   		CustomFileSystemConfigs: &[]interface{}{
 //   			&CustomFileSystemConfigProperty{
 //   				EfsFileSystemConfig: &EFSFileSystemConfigProperty{
 //   					FileSystemId: jsii.String("fileSystemId"),
@@ -97,12 +97,12 @@ import (
 //   				},
 //   			},
 //   			BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
-//   			CodeRepositories: []interface{}{
+//   			CodeRepositories: &[]interface{}{
 //   				&CodeRepositoryProperty{
 //   					RepositoryUrl: jsii.String("repositoryUrl"),
 //   				},
 //   			},
-//   			CustomImages: []interface{}{
+//   			CustomImages: &[]interface{}{
 //   				&CustomImageProperty{
 //   					AppImageConfigName: jsii.String("appImageConfigName"),
 //   					ImageName: jsii.String("imageName"),
@@ -117,14 +117,14 @@ import (
 //   				TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   			},
 //   			EmrSettings: &EmrSettingsProperty{
-//   				AssumableRoleArns: []*string{
+//   				AssumableRoleArns: &[]*string{
 //   					jsii.String("assumableRoleArns"),
 //   				},
-//   				ExecutionRoleArns: []*string{
+//   				ExecutionRoleArns: &[]*string{
 //   					jsii.String("executionRoleArns"),
 //   				},
 //   			},
-//   			LifecycleConfigArns: []*string{
+//   			LifecycleConfigArns: &[]*string{
 //   				jsii.String("lifecycleConfigArns"),
 //   			},
 //   		},
@@ -136,12 +136,12 @@ import (
 //   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   				TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   			},
-//   			LifecycleConfigArns: []*string{
+//   			LifecycleConfigArns: &[]*string{
 //   				jsii.String("lifecycleConfigArns"),
 //   			},
 //   		},
 //   		KernelGatewayAppSettings: &KernelGatewayAppSettingsProperty{
-//   			CustomImages: []interface{}{
+//   			CustomImages: &[]interface{}{
 //   				&CustomImageProperty{
 //   					AppImageConfigName: jsii.String("appImageConfigName"),
 //   					ImageName: jsii.String("imageName"),
@@ -155,7 +155,7 @@ import (
 //   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   				TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   			},
-//   			LifecycleConfigArns: []*string{
+//   			LifecycleConfigArns: &[]*string{
 //   				jsii.String("lifecycleConfigArns"),
 //   			},
 //   		},
@@ -163,7 +163,7 @@ import (
 //   			AccessStatus: jsii.String("accessStatus"),
 //   			UserGroup: jsii.String("userGroup"),
 //   		},
-//   		SecurityGroups: []interface{}{
+//   		SecurityGroups: &[]interface{}{
 //   			jsii.String("securityGroups"),
 //   		},
 //   		SharingSettings: &SharingSettingsProperty{
@@ -179,19 +179,19 @@ import (
 //   		},
 //   		StudioWebPortal: jsii.String("studioWebPortal"),
 //   		StudioWebPortalSettings: &StudioWebPortalSettingsProperty{
-//   			HiddenAppTypes: []*string{
+//   			HiddenAppTypes: &[]*string{
 //   				jsii.String("hiddenAppTypes"),
 //   			},
-//   			HiddenInstanceTypes: []*string{
+//   			HiddenInstanceTypes: &[]*string{
 //   				jsii.String("hiddenInstanceTypes"),
 //   			},
-//   			HiddenMlTools: []*string{
+//   			HiddenMlTools: &[]*string{
 //   				jsii.String("hiddenMlTools"),
 //   			},
-//   			HiddenSageMakerImageVersionAliases: []interface{}{
+//   			HiddenSageMakerImageVersionAliases: &[]interface{}{
 //   				&HiddenSageMakerImageProperty{
 //   					SageMakerImageName: jsii.String("sageMakerImageName"),
-//   					VersionAliases: []*string{
+//   					VersionAliases: &[]*string{
 //   						jsii.String("versionAliases"),
 //   					},
 //   				},

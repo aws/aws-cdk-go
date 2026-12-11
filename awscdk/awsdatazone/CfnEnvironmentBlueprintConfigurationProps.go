@@ -10,7 +10,7 @@ package awsdatazone
 //
 //   cfnEnvironmentBlueprintConfigurationProps := &CfnEnvironmentBlueprintConfigurationProps{
 //   	DomainIdentifier: jsii.String("domainIdentifier"),
-//   	EnabledRegions: []*string{
+//   	EnabledRegions: &[]*string{
 //   		jsii.String("enabledRegions"),
 //   	},
 //   	EnvironmentBlueprintIdentifier: jsii.String("environmentBlueprintIdentifier"),
@@ -21,10 +21,10 @@ package awsdatazone
 //   		"globalParametersKey": jsii.String("globalParameters"),
 //   	},
 //   	ManageAccessRoleArn: jsii.String("manageAccessRoleArn"),
-//   	ProvisioningConfigurations: []interface{}{
+//   	ProvisioningConfigurations: &[]interface{}{
 //   		&ProvisioningConfigurationProperty{
 //   			LakeFormationConfiguration: &LakeFormationConfigurationProperty{
-//   				LocationRegistrationExcludeS3Locations: []*string{
+//   				LocationRegistrationExcludeS3Locations: &[]*string{
 //   					jsii.String("locationRegistrationExcludeS3Locations"),
 //   				},
 //   				LocationRegistrationRole: jsii.String("locationRegistrationRole"),
@@ -32,7 +32,7 @@ package awsdatazone
 //   		},
 //   	},
 //   	ProvisioningRoleArn: jsii.String("provisioningRoleArn"),
-//   	RegionalParameters: []interface{}{
+//   	RegionalParameters: &[]interface{}{
 //   		&RegionalParameterProperty{
 //   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),

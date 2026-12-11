@@ -50,7 +50,7 @@ import (
 //   			},
 //   		},
 //   		Source: &CentralizationRuleSourceProperty{
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
 //
@@ -71,7 +71,7 @@ import (
 //   	RuleName: jsii.String("ruleName"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

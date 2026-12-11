@@ -13,7 +13,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   copyValueProperty := &CopyValueProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&CopyValueEntryProperty{
 //   			OverwriteIfExists: jsii.Boolean(false),
 //   			Source: jsii.String("source"),

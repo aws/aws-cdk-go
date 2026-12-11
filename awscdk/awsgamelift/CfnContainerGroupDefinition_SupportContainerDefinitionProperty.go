@@ -21,13 +21,13 @@ package awsgamelift
 //   	ImageUri: jsii.String("imageUri"),
 //
 //   	// the properties below are optional
-//   	DependsOn: []interface{}{
+//   	DependsOn: &[]interface{}{
 //   		&ContainerDependencyProperty{
 //   			Condition: jsii.String("condition"),
 //   			ContainerName: jsii.String("containerName"),
 //   		},
 //   	},
-//   	EnvironmentOverride: []interface{}{
+//   	EnvironmentOverride: &[]interface{}{
 //   		&ContainerEnvironmentProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -35,7 +35,7 @@ package awsgamelift
 //   	},
 //   	Essential: jsii.Boolean(false),
 //   	HealthCheck: &ContainerHealthCheckProperty{
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
 //
@@ -46,12 +46,12 @@ package awsgamelift
 //   		Timeout: jsii.Number(123),
 //   	},
 //   	LinuxCapabilities: &LinuxCapabilitiesProperty{
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},
 //   	MemoryHardLimitMebibytes: jsii.Number(123),
-//   	MountPoints: []interface{}{
+//   	MountPoints: &[]interface{}{
 //   		&ContainerMountPointProperty{
 //   			InstancePath: jsii.String("instancePath"),
 //
@@ -61,7 +61,7 @@ package awsgamelift
 //   		},
 //   	},
 //   	PortConfiguration: &PortConfigurationProperty{
-//   		ContainerPortRanges: []interface{}{
+//   		ContainerPortRanges: &[]interface{}{
 //   			&ContainerPortRangeProperty{
 //   				FromPort: jsii.Number(123),
 //   				Protocol: jsii.String("protocol"),

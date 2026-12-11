@@ -22,19 +22,19 @@ import (
 //   var parameters interface{}
 //
 //   cfnDataLakeSettingsPropsMixin := awscdkcfnpropertymixins.Aws_lakeformation.NewCfnDataLakeSettingsPropsMixin(&CfnDataLakeSettingsMixinProps{
-//   	Admins: []interface{}{
+//   	Admins: &[]interface{}{
 //   		&DataLakePrincipalProperty{
 //   			DataLakePrincipalIdentifier: jsii.String("dataLakePrincipalIdentifier"),
 //   		},
 //   	},
 //   	AllowExternalDataFiltering: jsii.Boolean(false),
 //   	AllowFullTableExternalDataAccess: jsii.Boolean(false),
-//   	AuthorizedSessionTagValueList: []*string{
+//   	AuthorizedSessionTagValueList: &[]*string{
 //   		jsii.String("authorizedSessionTagValueList"),
 //   	},
-//   	CreateDatabaseDefaultPermissions: []interface{}{
+//   	CreateDatabaseDefaultPermissions: &[]interface{}{
 //   		&PrincipalPermissionsProperty{
-//   			Permissions: []*string{
+//   			Permissions: &[]*string{
 //   				jsii.String("permissions"),
 //   			},
 //   			Principal: &DataLakePrincipalProperty{
@@ -42,9 +42,9 @@ import (
 //   			},
 //   		},
 //   	},
-//   	CreateTableDefaultPermissions: []interface{}{
+//   	CreateTableDefaultPermissions: &[]interface{}{
 //   		&PrincipalPermissionsProperty{
-//   			Permissions: []*string{
+//   			Permissions: &[]*string{
 //   				jsii.String("permissions"),
 //   			},
 //   			Principal: &DataLakePrincipalProperty{
@@ -52,19 +52,19 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ExternalDataFilteringAllowList: []interface{}{
+//   	ExternalDataFilteringAllowList: &[]interface{}{
 //   		&DataLakePrincipalProperty{
 //   			DataLakePrincipalIdentifier: jsii.String("dataLakePrincipalIdentifier"),
 //   		},
 //   	},
 //   	MutationType: jsii.String("mutationType"),
 //   	Parameters: parameters,
-//   	ReadOnlyAdmins: []interface{}{
+//   	ReadOnlyAdmins: &[]interface{}{
 //   		&DataLakePrincipalProperty{
 //   			DataLakePrincipalIdentifier: jsii.String("dataLakePrincipalIdentifier"),
 //   		},
 //   	},
-//   	TrustedResourceOwners: []*string{
+//   	TrustedResourceOwners: &[]*string{
 //   		jsii.String("trustedResourceOwners"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

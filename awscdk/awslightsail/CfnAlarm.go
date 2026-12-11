@@ -27,12 +27,12 @@ import (
 //   	Threshold: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	ContactProtocols: []*string{
+//   	ContactProtocols: &[]*string{
 //   		jsii.String("contactProtocols"),
 //   	},
 //   	DatapointsToAlarm: jsii.Number(123),
 //   	NotificationEnabled: jsii.Boolean(false),
-//   	NotificationTriggers: []*string{
+//   	NotificationTriggers: &[]*string{
 //   		jsii.String("notificationTriggers"),
 //   	},
 //   	TreatMissingData: jsii.String("treatMissingData"),

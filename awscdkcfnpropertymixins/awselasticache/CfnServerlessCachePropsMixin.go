@@ -48,18 +48,18 @@ import (
 //   		Address: jsii.String("address"),
 //   		Port: jsii.String("port"),
 //   	},
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	ServerlessCacheName: jsii.String("serverlessCacheName"),
-//   	SnapshotArnsToRestore: []*string{
+//   	SnapshotArnsToRestore: &[]*string{
 //   		jsii.String("snapshotArnsToRestore"),
 //   	},
 //   	SnapshotRetentionLimit: jsii.Number(123),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

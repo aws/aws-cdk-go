@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Catalog.
-// Experimental.
 type ICatalogRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Catalog resource.
-	// Experimental.
 	CatalogRef() *CatalogReference
 }
 

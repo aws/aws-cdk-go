@@ -24,7 +24,7 @@ import (
 //
 //
 //   deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployFiles"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Asset(path.join(__dirname, jsii.String("source-files"))),
 //   	},
 //   	DestinationBucket: DestinationBucket,
@@ -32,12 +32,12 @@ import (
 //
 //   deployment.HandlerRole.AddToPolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("kms:Decrypt"),
 //   		jsii.String("kms:DescribeKey"),
 //   	},
 //   	Effect: iam.Effect_ALLOW,
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("<encryption key ARN>"),
 //   	},
 //   }))
@@ -94,7 +94,7 @@ func Source_Asset(path *string, options *awss3assets.AssetOptions) ISource {
 //   	EncryptionKey: kms.Key_FromKeyArn(this, jsii.String("SourceBucketEncryptionKey"), jsii.String("arn:aws:kms:us-east-1:123456789012:key/<key-id>")),
 //   })
 //   deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployFiles"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Bucket(sourceBucket, jsii.String("source.zip")),
 //   	},
 //   	DestinationBucket: DestinationBucket,

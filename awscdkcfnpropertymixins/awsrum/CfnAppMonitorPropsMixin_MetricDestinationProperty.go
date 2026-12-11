@@ -16,7 +16,7 @@ package awsrum
 //   	Destination: jsii.String("destination"),
 //   	DestinationArn: jsii.String("destinationArn"),
 //   	IamRoleArn: jsii.String("iamRoleArn"),
-//   	MetricDefinitions: []interface{}{
+//   	MetricDefinitions: &[]interface{}{
 //   		&MetricDefinitionProperty{
 //   			DimensionKeys: map[string]*string{
 //   				"dimensionKeysKey": jsii.String("dimensionKeys"),

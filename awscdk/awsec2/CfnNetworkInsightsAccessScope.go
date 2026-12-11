@@ -23,81 +23,81 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnNetworkInsightsAccessScope := awscdk.Aws_ec2.NewCfnNetworkInsightsAccessScope(this, jsii.String("MyCfnNetworkInsightsAccessScope"), &CfnNetworkInsightsAccessScopeProps{
-//   	ExcludePaths: []interface{}{
+//   	ExcludePaths: &[]interface{}{
 //   		&AccessScopePathRequestProperty{
 //   			Destination: &PathStatementRequestProperty{
 //   				PacketHeaderStatement: &PacketHeaderStatementRequestProperty{
-//   					DestinationAddresses: []*string{
+//   					DestinationAddresses: &[]*string{
 //   						jsii.String("destinationAddresses"),
 //   					},
-//   					DestinationPorts: []*string{
+//   					DestinationPorts: &[]*string{
 //   						jsii.String("destinationPorts"),
 //   					},
-//   					DestinationPrefixLists: []*string{
+//   					DestinationPrefixLists: &[]*string{
 //   						jsii.String("destinationPrefixLists"),
 //   					},
-//   					Protocols: []*string{
+//   					Protocols: &[]*string{
 //   						jsii.String("protocols"),
 //   					},
-//   					SourceAddresses: []*string{
+//   					SourceAddresses: &[]*string{
 //   						jsii.String("sourceAddresses"),
 //   					},
-//   					SourcePorts: []*string{
+//   					SourcePorts: &[]*string{
 //   						jsii.String("sourcePorts"),
 //   					},
-//   					SourcePrefixLists: []*string{
+//   					SourcePrefixLists: &[]*string{
 //   						jsii.String("sourcePrefixLists"),
 //   					},
 //   				},
 //   				ResourceStatement: &ResourceStatementRequestProperty{
-//   					Resources: []*string{
+//   					Resources: &[]*string{
 //   						jsii.String("resources"),
 //   					},
-//   					ResourceTypes: []*string{
+//   					ResourceTypes: &[]*string{
 //   						jsii.String("resourceTypes"),
 //   					},
 //   				},
 //   			},
 //   			Source: &PathStatementRequestProperty{
 //   				PacketHeaderStatement: &PacketHeaderStatementRequestProperty{
-//   					DestinationAddresses: []*string{
+//   					DestinationAddresses: &[]*string{
 //   						jsii.String("destinationAddresses"),
 //   					},
-//   					DestinationPorts: []*string{
+//   					DestinationPorts: &[]*string{
 //   						jsii.String("destinationPorts"),
 //   					},
-//   					DestinationPrefixLists: []*string{
+//   					DestinationPrefixLists: &[]*string{
 //   						jsii.String("destinationPrefixLists"),
 //   					},
-//   					Protocols: []*string{
+//   					Protocols: &[]*string{
 //   						jsii.String("protocols"),
 //   					},
-//   					SourceAddresses: []*string{
+//   					SourceAddresses: &[]*string{
 //   						jsii.String("sourceAddresses"),
 //   					},
-//   					SourcePorts: []*string{
+//   					SourcePorts: &[]*string{
 //   						jsii.String("sourcePorts"),
 //   					},
-//   					SourcePrefixLists: []*string{
+//   					SourcePrefixLists: &[]*string{
 //   						jsii.String("sourcePrefixLists"),
 //   					},
 //   				},
 //   				ResourceStatement: &ResourceStatementRequestProperty{
-//   					Resources: []*string{
+//   					Resources: &[]*string{
 //   						jsii.String("resources"),
 //   					},
-//   					ResourceTypes: []*string{
+//   					ResourceTypes: &[]*string{
 //   						jsii.String("resourceTypes"),
 //   					},
 //   				},
 //   			},
-//   			ThroughResources: []interface{}{
+//   			ThroughResources: &[]interface{}{
 //   				&ThroughResourcesStatementRequestProperty{
 //   					ResourceStatement: &ResourceStatementRequestProperty{
-//   						Resources: []*string{
+//   						Resources: &[]*string{
 //   							jsii.String("resources"),
 //   						},
-//   						ResourceTypes: []*string{
+//   						ResourceTypes: &[]*string{
 //   							jsii.String("resourceTypes"),
 //   						},
 //   					},
@@ -105,81 +105,81 @@ import (
 //   			},
 //   		},
 //   	},
-//   	MatchPaths: []interface{}{
+//   	MatchPaths: &[]interface{}{
 //   		&AccessScopePathRequestProperty{
 //   			Destination: &PathStatementRequestProperty{
 //   				PacketHeaderStatement: &PacketHeaderStatementRequestProperty{
-//   					DestinationAddresses: []*string{
+//   					DestinationAddresses: &[]*string{
 //   						jsii.String("destinationAddresses"),
 //   					},
-//   					DestinationPorts: []*string{
+//   					DestinationPorts: &[]*string{
 //   						jsii.String("destinationPorts"),
 //   					},
-//   					DestinationPrefixLists: []*string{
+//   					DestinationPrefixLists: &[]*string{
 //   						jsii.String("destinationPrefixLists"),
 //   					},
-//   					Protocols: []*string{
+//   					Protocols: &[]*string{
 //   						jsii.String("protocols"),
 //   					},
-//   					SourceAddresses: []*string{
+//   					SourceAddresses: &[]*string{
 //   						jsii.String("sourceAddresses"),
 //   					},
-//   					SourcePorts: []*string{
+//   					SourcePorts: &[]*string{
 //   						jsii.String("sourcePorts"),
 //   					},
-//   					SourcePrefixLists: []*string{
+//   					SourcePrefixLists: &[]*string{
 //   						jsii.String("sourcePrefixLists"),
 //   					},
 //   				},
 //   				ResourceStatement: &ResourceStatementRequestProperty{
-//   					Resources: []*string{
+//   					Resources: &[]*string{
 //   						jsii.String("resources"),
 //   					},
-//   					ResourceTypes: []*string{
+//   					ResourceTypes: &[]*string{
 //   						jsii.String("resourceTypes"),
 //   					},
 //   				},
 //   			},
 //   			Source: &PathStatementRequestProperty{
 //   				PacketHeaderStatement: &PacketHeaderStatementRequestProperty{
-//   					DestinationAddresses: []*string{
+//   					DestinationAddresses: &[]*string{
 //   						jsii.String("destinationAddresses"),
 //   					},
-//   					DestinationPorts: []*string{
+//   					DestinationPorts: &[]*string{
 //   						jsii.String("destinationPorts"),
 //   					},
-//   					DestinationPrefixLists: []*string{
+//   					DestinationPrefixLists: &[]*string{
 //   						jsii.String("destinationPrefixLists"),
 //   					},
-//   					Protocols: []*string{
+//   					Protocols: &[]*string{
 //   						jsii.String("protocols"),
 //   					},
-//   					SourceAddresses: []*string{
+//   					SourceAddresses: &[]*string{
 //   						jsii.String("sourceAddresses"),
 //   					},
-//   					SourcePorts: []*string{
+//   					SourcePorts: &[]*string{
 //   						jsii.String("sourcePorts"),
 //   					},
-//   					SourcePrefixLists: []*string{
+//   					SourcePrefixLists: &[]*string{
 //   						jsii.String("sourcePrefixLists"),
 //   					},
 //   				},
 //   				ResourceStatement: &ResourceStatementRequestProperty{
-//   					Resources: []*string{
+//   					Resources: &[]*string{
 //   						jsii.String("resources"),
 //   					},
-//   					ResourceTypes: []*string{
+//   					ResourceTypes: &[]*string{
 //   						jsii.String("resourceTypes"),
 //   					},
 //   				},
 //   			},
-//   			ThroughResources: []interface{}{
+//   			ThroughResources: &[]interface{}{
 //   				&ThroughResourcesStatementRequestProperty{
 //   					ResourceStatement: &ResourceStatementRequestProperty{
-//   						Resources: []*string{
+//   						Resources: &[]*string{
 //   							jsii.String("resources"),
 //   						},
-//   						ResourceTypes: []*string{
+//   						ResourceTypes: &[]*string{
 //   							jsii.String("resourceTypes"),
 //   						},
 //   					},
@@ -187,7 +187,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

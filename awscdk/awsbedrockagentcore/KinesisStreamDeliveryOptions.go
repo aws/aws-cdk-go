@@ -8,9 +8,9 @@ package awsbedrockagentcore
 //
 //   memory := agentcore.NewMemory(this, jsii.String("MemoryWithStreamDelivery"), &MemoryProps{
 //   	MemoryName: jsii.String("memory_with_stream"),
-//   	StreamDeliveryResources: []StreamDeliveryResource{
+//   	StreamDeliveryResources: &[]StreamDeliveryResource{
 //   		agentcore.StreamDeliveryResource_Kinesis(stream, &KinesisStreamDeliveryOptions{
-//   			ContentConfigurations: []StreamDeliveryContentConfiguration{
+//   			ContentConfigurations: &[]StreamDeliveryContentConfiguration{
 //   				&StreamDeliveryContentConfiguration{
 //   					Type: agentcore.StreamDeliveryContentType_MEMORY_RECORDS,
 //   					// Streams complete memory record bodies, which may include sensitive data

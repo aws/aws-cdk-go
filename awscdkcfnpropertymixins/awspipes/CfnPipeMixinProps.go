@@ -17,7 +17,7 @@ package awspipes
 //   			HeaderParameters: map[string]*string{
 //   				"headerParametersKey": jsii.String("headerParameters"),
 //   			},
-//   			PathParameterValues: []*string{
+//   			PathParameterValues: &[]*string{
 //   				jsii.String("pathParameterValues"),
 //   			},
 //   			QueryStringParameters: map[string]*string{
@@ -34,7 +34,7 @@ package awspipes
 //   		FirehoseLogDestination: &FirehoseLogDestinationProperty{
 //   			DeliveryStreamArn: jsii.String("deliveryStreamArn"),
 //   		},
-//   		IncludeExecutionData: []*string{
+//   		IncludeExecutionData: &[]*string{
 //   			jsii.String("includeExecutionData"),
 //   		},
 //   		Level: jsii.String("level"),
@@ -70,7 +70,7 @@ package awspipes
 //   			StartingPosition: jsii.String("startingPosition"),
 //   		},
 //   		FilterCriteria: &FilterCriteriaProperty{
-//   			Filters: []interface{}{
+//   			Filters: &[]interface{}{
 //   				&FilterProperty{
 //   					Pattern: jsii.String("pattern"),
 //   				},
@@ -110,7 +110,7 @@ package awspipes
 //   			VirtualHost: jsii.String("virtualHost"),
 //   		},
 //   		SelfManagedKafkaParameters: &PipeSourceSelfManagedKafkaParametersProperty{
-//   			AdditionalBootstrapServers: []*string{
+//   			AdditionalBootstrapServers: &[]*string{
 //   				jsii.String("additionalBootstrapServers"),
 //   			},
 //   			BatchSize: jsii.Number(123),
@@ -126,10 +126,10 @@ package awspipes
 //   			StartingPosition: jsii.String("startingPosition"),
 //   			TopicName: jsii.String("topicName"),
 //   			Vpc: &SelfManagedKafkaAccessConfigurationVpcProperty{
-//   				SecurityGroup: []*string{
+//   				SecurityGroup: &[]*string{
 //   					jsii.String("securityGroup"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
@@ -149,24 +149,24 @@ package awspipes
 //   				Size: jsii.Number(123),
 //   			},
 //   			ContainerOverrides: &BatchContainerOverridesProperty{
-//   				Command: []*string{
+//   				Command: &[]*string{
 //   					jsii.String("command"),
 //   				},
-//   				Environment: []interface{}{
+//   				Environment: &[]interface{}{
 //   					&BatchEnvironmentVariableProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
 //   				InstanceType: jsii.String("instanceType"),
-//   				ResourceRequirements: []interface{}{
+//   				ResourceRequirements: &[]interface{}{
 //   					&BatchResourceRequirementProperty{
 //   						Type: jsii.String("type"),
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
 //   			},
-//   			DependsOn: []interface{}{
+//   			DependsOn: &[]interface{}{
 //   				&BatchJobDependencyProperty{
 //   					JobId: jsii.String("jobId"),
 //   					Type: jsii.String("type"),
@@ -186,7 +186,7 @@ package awspipes
 //   			Timestamp: jsii.String("timestamp"),
 //   		},
 //   		EcsTaskParameters: &PipeTargetEcsTaskParametersProperty{
-//   			CapacityProviderStrategy: []interface{}{
+//   			CapacityProviderStrategy: &[]interface{}{
 //   				&CapacityProviderStrategyItemProperty{
 //   					Base: jsii.Number(123),
 //   					CapacityProvider: jsii.String("capacityProvider"),
@@ -200,28 +200,28 @@ package awspipes
 //   			NetworkConfiguration: &NetworkConfigurationProperty{
 //   				AwsvpcConfiguration: &AwsVpcConfigurationProperty{
 //   					AssignPublicIp: jsii.String("assignPublicIp"),
-//   					SecurityGroups: []*string{
+//   					SecurityGroups: &[]*string{
 //   						jsii.String("securityGroups"),
 //   					},
-//   					Subnets: []*string{
+//   					Subnets: &[]*string{
 //   						jsii.String("subnets"),
 //   					},
 //   				},
 //   			},
 //   			Overrides: &EcsTaskOverrideProperty{
-//   				ContainerOverrides: []interface{}{
+//   				ContainerOverrides: &[]interface{}{
 //   					&EcsContainerOverrideProperty{
-//   						Command: []*string{
+//   						Command: &[]*string{
 //   							jsii.String("command"),
 //   						},
 //   						Cpu: jsii.Number(123),
-//   						Environment: []interface{}{
+//   						Environment: &[]interface{}{
 //   							&EcsEnvironmentVariableProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
 //   							},
 //   						},
-//   						EnvironmentFiles: []interface{}{
+//   						EnvironmentFiles: &[]interface{}{
 //   							&EcsEnvironmentFileProperty{
 //   								Type: jsii.String("type"),
 //   								Value: jsii.String("value"),
@@ -230,7 +230,7 @@ package awspipes
 //   						Memory: jsii.Number(123),
 //   						MemoryReservation: jsii.Number(123),
 //   						Name: jsii.String("name"),
-//   						ResourceRequirements: []interface{}{
+//   						ResourceRequirements: &[]interface{}{
 //   							&EcsResourceRequirementProperty{
 //   								Type: jsii.String("type"),
 //   								Value: jsii.String("value"),
@@ -243,7 +243,7 @@ package awspipes
 //   					SizeInGiB: jsii.Number(123),
 //   				},
 //   				ExecutionRoleArn: jsii.String("executionRoleArn"),
-//   				InferenceAcceleratorOverrides: []interface{}{
+//   				InferenceAcceleratorOverrides: &[]interface{}{
 //   					&EcsInferenceAcceleratorOverrideProperty{
 //   						DeviceName: jsii.String("deviceName"),
 //   						DeviceType: jsii.String("deviceType"),
@@ -252,13 +252,13 @@ package awspipes
 //   				Memory: jsii.String("memory"),
 //   				TaskRoleArn: jsii.String("taskRoleArn"),
 //   			},
-//   			PlacementConstraints: []interface{}{
+//   			PlacementConstraints: &[]interface{}{
 //   				&PlacementConstraintProperty{
 //   					Expression: jsii.String("expression"),
 //   					Type: jsii.String("type"),
 //   				},
 //   			},
-//   			PlacementStrategy: []interface{}{
+//   			PlacementStrategy: &[]interface{}{
 //   				&PlacementStrategyProperty{
 //   					Field: jsii.String("field"),
 //   					Type: jsii.String("type"),
@@ -267,7 +267,7 @@ package awspipes
 //   			PlatformVersion: jsii.String("platformVersion"),
 //   			PropagateTags: jsii.String("propagateTags"),
 //   			ReferenceId: jsii.String("referenceId"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -279,7 +279,7 @@ package awspipes
 //   		EventBridgeEventBusParameters: &PipeTargetEventBridgeEventBusParametersProperty{
 //   			DetailType: jsii.String("detailType"),
 //   			EndpointId: jsii.String("endpointId"),
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				jsii.String("resources"),
 //   			},
 //   			Source: jsii.String("source"),
@@ -289,7 +289,7 @@ package awspipes
 //   			HeaderParameters: map[string]*string{
 //   				"headerParametersKey": jsii.String("headerParameters"),
 //   			},
-//   			PathParameterValues: []*string{
+//   			PathParameterValues: &[]*string{
 //   				jsii.String("pathParameterValues"),
 //   			},
 //   			QueryStringParameters: map[string]*string{
@@ -307,14 +307,14 @@ package awspipes
 //   			Database: jsii.String("database"),
 //   			DbUser: jsii.String("dbUser"),
 //   			SecretManagerArn: jsii.String("secretManagerArn"),
-//   			Sqls: []*string{
+//   			Sqls: &[]*string{
 //   				jsii.String("sqls"),
 //   			},
 //   			StatementName: jsii.String("statementName"),
 //   			WithEvent: jsii.Boolean(false),
 //   		},
 //   		SageMakerPipelineParameters: &PipeTargetSageMakerPipelineParametersProperty{
-//   			PipelineParameterList: []interface{}{
+//   			PipelineParameterList: &[]interface{}{
 //   				&SageMakerPipelineParameterProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -329,7 +329,7 @@ package awspipes
 //   			InvocationType: jsii.String("invocationType"),
 //   		},
 //   		TimestreamParameters: &PipeTargetTimestreamParametersProperty{
-//   			DimensionMappings: []interface{}{
+//   			DimensionMappings: &[]interface{}{
 //   				&DimensionMappingProperty{
 //   					DimensionName: jsii.String("dimensionName"),
 //   					DimensionValue: jsii.String("dimensionValue"),
@@ -337,9 +337,9 @@ package awspipes
 //   				},
 //   			},
 //   			EpochTimeUnit: jsii.String("epochTimeUnit"),
-//   			MultiMeasureMappings: []interface{}{
+//   			MultiMeasureMappings: &[]interface{}{
 //   				&MultiMeasureMappingProperty{
-//   					MultiMeasureAttributeMappings: []interface{}{
+//   					MultiMeasureAttributeMappings: &[]interface{}{
 //   						&MultiMeasureAttributeMappingProperty{
 //   							MeasureValue: jsii.String("measureValue"),
 //   							MeasureValueType: jsii.String("measureValueType"),
@@ -349,7 +349,7 @@ package awspipes
 //   					MultiMeasureName: jsii.String("multiMeasureName"),
 //   				},
 //   			},
-//   			SingleMeasureMappings: []interface{}{
+//   			SingleMeasureMappings: &[]interface{}{
 //   				&SingleMeasureMappingProperty{
 //   					MeasureName: jsii.String("measureName"),
 //   					MeasureValue: jsii.String("measureValue"),

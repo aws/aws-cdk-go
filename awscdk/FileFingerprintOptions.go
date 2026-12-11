@@ -9,7 +9,7 @@ package awscdk
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fileFingerprintOptions := &FileFingerprintOptions{
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
 //   	ExtraHash: jsii.String("extraHash"),

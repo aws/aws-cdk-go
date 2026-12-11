@@ -13,11 +13,11 @@ package awsmedialive
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	CloudWatchAlarmTemplateGroupIdentifiers: []*string{
+//   	CloudWatchAlarmTemplateGroupIdentifiers: &[]*string{
 //   		jsii.String("cloudWatchAlarmTemplateGroupIdentifiers"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	EventBridgeRuleTemplateGroupIdentifiers: []*string{
+//   	EventBridgeRuleTemplateGroupIdentifiers: &[]*string{
 //   		jsii.String("eventBridgeRuleTemplateGroupIdentifiers"),
 //   	},
 //   	ForceRediscovery: jsii.Boolean(false),

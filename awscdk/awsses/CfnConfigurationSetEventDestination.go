@@ -25,13 +25,13 @@ import (
 //   cfnConfigurationSetEventDestination := awscdk.Aws_ses.NewCfnConfigurationSetEventDestination(this, jsii.String("MyCfnConfigurationSetEventDestination"), &CfnConfigurationSetEventDestinationProps{
 //   	ConfigurationSetName: jsii.String("configurationSetName"),
 //   	EventDestination: &EventDestinationProperty{
-//   		MatchingEventTypes: []*string{
+//   		MatchingEventTypes: &[]*string{
 //   			jsii.String("matchingEventTypes"),
 //   		},
 //
 //   		// the properties below are optional
 //   		CloudWatchDestination: &CloudWatchDestinationProperty{
-//   			DimensionConfigurations: []interface{}{
+//   			DimensionConfigurations: &[]interface{}{
 //   				&DimensionConfigurationProperty{
 //   					DefaultDimensionValue: jsii.String("defaultDimensionValue"),
 //   					DimensionName: jsii.String("dimensionName"),

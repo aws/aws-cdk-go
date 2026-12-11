@@ -37,7 +37,7 @@ package awsbedrockagentcore
 //   	GatewayTargetName: jsii.String("advanced-target"),
 //   	TargetConfiguration: customConfig,
 //   	 // Manually created configuration
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		agentcore.GatewayCredentialProvider_FromIamRole(),
 //   	},
 //   })

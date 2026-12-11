@@ -8,7 +8,7 @@ package awsquicksight
 //
 //   sheetLayoutGroupProperty := &SheetLayoutGroupProperty{
 //   	Id: jsii.String("id"),
-//   	Members: []interface{}{
+//   	Members: &[]interface{}{
 //   		&SheetLayoutGroupMemberProperty{
 //   			Id: jsii.String("id"),
 //   			Type: jsii.String("type"),

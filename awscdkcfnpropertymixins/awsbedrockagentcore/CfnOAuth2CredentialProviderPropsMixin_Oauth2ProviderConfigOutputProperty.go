@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   oauth2ProviderConfigOutputProperty := &Oauth2ProviderConfigOutputProperty{
-//   	CertificateConfigurations: []interface{}{
+//   	CertificateConfigurations: &[]interface{}{
 //   		&CertificateConfigurationProperty{
 //   			S3: &S3CertificateConfigurationProperty{
 //   				BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
@@ -26,7 +26,7 @@ package awsbedrockagentcore
 //   		AuthorizationServerMetadata: &Oauth2AuthorizationServerMetadataProperty{
 //   			AuthorizationEndpoint: jsii.String("authorizationEndpoint"),
 //   			Issuer: jsii.String("issuer"),
-//   			ResponseTypes: []*string{
+//   			ResponseTypes: &[]*string{
 //   				jsii.String("responseTypes"),
 //   			},
 //   			TokenEndpoint: jsii.String("tokenEndpoint"),
@@ -37,7 +37,7 @@ package awsbedrockagentcore
 //   		GrantType: jsii.String("grantType"),
 //   		TokenExchangeGrantTypeConfig: &TokenExchangeGrantTypeConfigProperty{
 //   			ActorTokenContent: jsii.String("actorTokenContent"),
-//   			ActorTokenScopes: []*string{
+//   			ActorTokenScopes: &[]*string{
 //   				jsii.String("actorTokenScopes"),
 //   			},
 //   		},
@@ -46,10 +46,10 @@ package awsbedrockagentcore
 //   		ManagedVpcResource: &ManagedVpcResourceProperty{
 //   			EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   			RoutingDomain: jsii.String("routingDomain"),
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   			Tags: map[string]*string{
@@ -61,17 +61,17 @@ package awsbedrockagentcore
 //   			ResourceConfigurationIdentifier: jsii.String("resourceConfigurationIdentifier"),
 //   		},
 //   	},
-//   	PrivateEndpointOverrides: []interface{}{
+//   	PrivateEndpointOverrides: &[]interface{}{
 //   		&PrivateEndpointOverrideProperty{
 //   			Domain: jsii.String("domain"),
 //   			PrivateEndpoint: &PrivateEndpointProperty{
 //   				ManagedVpcResource: &ManagedVpcResourceProperty{
 //   					EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   					RoutingDomain: jsii.String("routingDomain"),
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
-//   					SubnetIds: []*string{
+//   					SubnetIds: &[]*string{
 //   						jsii.String("subnetIds"),
 //   					},
 //   					Tags: map[string]*string{

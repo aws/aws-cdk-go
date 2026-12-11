@@ -18,7 +18,7 @@ import (
 //   var vpc Vpc
 //
 //   transitGatewayVpcAttachmentProps := &TransitGatewayVpcAttachmentProps{
-//   	Subnets: []ISubnet{
+//   	Subnets: &[]ISubnet{
 //   		subnet,
 //   	},
 //   	TransitGateway: transitGateway,

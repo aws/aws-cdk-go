@@ -9,7 +9,7 @@ package previewawshealthlakeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   inputDataConfig := &InputDataConfig{
-//   	S3Uri: []*string{
+//   	S3Uri: &[]*string{
 //   		jsii.String("s3Uri"),
 //   	},
 //   }

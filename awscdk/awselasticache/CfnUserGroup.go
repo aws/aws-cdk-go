@@ -21,12 +21,12 @@ import (
 //   cfnUserGroup := awscdk.Aws_elasticache.NewCfnUserGroup(this, jsii.String("MyCfnUserGroup"), &CfnUserGroupProps{
 //   	Engine: jsii.String("engine"),
 //   	UserGroupId: jsii.String("userGroupId"),
-//   	UserIds: []*string{
+//   	UserIds: &[]*string{
 //   		jsii.String("userIds"),
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

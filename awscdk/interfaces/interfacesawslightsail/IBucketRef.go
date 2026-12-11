@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Bucket.
-// Experimental.
 type IBucketRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Bucket resource.
-	// Experimental.
 	BucketRef() *BucketReference
 }
 

@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ruleProperty := &RuleProperty{
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&FilterProperty{
 //   			Key: jsii.String("key"),
 //   			Operator: jsii.String("operator"),

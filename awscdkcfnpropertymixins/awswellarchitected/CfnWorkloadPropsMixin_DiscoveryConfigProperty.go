@@ -10,7 +10,7 @@ package awswellarchitected
 //
 //   discoveryConfigProperty := &DiscoveryConfigProperty{
 //   	TrustedAdvisorIntegrationStatus: jsii.String("trustedAdvisorIntegrationStatus"),
-//   	WorkloadResourceDefinition: []*string{
+//   	WorkloadResourceDefinition: &[]*string{
 //   		jsii.String("workloadResourceDefinition"),
 //   	},
 //   }

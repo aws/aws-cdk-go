@@ -19,7 +19,7 @@ import (
 //
 //
 //   alarmMuteRule := cloudwatch.NewAlarmMuteRule(this, jsii.String("AlarmMuteRule"), &AlarmMuteRuleProps{
-//   	Alarms: []IAlarmRef{
+//   	Alarms: &[]IAlarmRef{
 //   		alarm1,
 //   	},
 //   	// Defines the mute period begins at 0:00 everyday in UTC

@@ -12,7 +12,7 @@ package awsses
 //
 //   eventDestinationProperty := &EventDestinationProperty{
 //   	CloudWatchDestination: &CloudWatchDestinationProperty{
-//   		DimensionConfigurations: []interface{}{
+//   		DimensionConfigurations: &[]interface{}{
 //   			&DimensionConfigurationProperty{
 //   				DefaultDimensionValue: jsii.String("defaultDimensionValue"),
 //   				DimensionName: jsii.String("dimensionName"),
@@ -28,7 +28,7 @@ package awsses
 //   		DeliveryStreamArn: jsii.String("deliveryStreamArn"),
 //   		IamRoleArn: jsii.String("iamRoleArn"),
 //   	},
-//   	MatchingEventTypes: []*string{
+//   	MatchingEventTypes: &[]*string{
 //   		jsii.String("matchingEventTypes"),
 //   	},
 //   	Name: jsii.String("name"),

@@ -21,7 +21,7 @@ package awsbedrockagentcorealpha
 //   		Properties: map[string]SchemaDefinition{
 //   			"propertiesKey": schemaDefinition_,
 //   		},
-//   		Required: []*string{
+//   		Required: &[]*string{
 //   			jsii.String("required"),
 //   		},
 //   	},
@@ -37,7 +37,7 @@ package awsbedrockagentcorealpha
 //   		Properties: map[string]SchemaDefinition{
 //   			"propertiesKey": schemaDefinition_,
 //   		},
-//   		Required: []*string{
+//   		Required: &[]*string{
 //   			jsii.String("required"),
 //   		},
 //   	},

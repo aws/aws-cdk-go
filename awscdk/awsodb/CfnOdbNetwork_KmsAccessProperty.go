@@ -10,7 +10,7 @@ package awsodb
 //
 //   kmsAccessProperty := &KmsAccessProperty{
 //   	DomainName: jsii.String("domainName"),
-//   	Ipv4Addresses: []*string{
+//   	Ipv4Addresses: &[]*string{
 //   		jsii.String("ipv4Addresses"),
 //   	},
 //   	KmsPolicyDocument: jsii.String("kmsPolicyDocument"),

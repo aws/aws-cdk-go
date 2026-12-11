@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBSecurityGroupIngress.
-// Experimental.
 type IDBSecurityGroupIngressRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBSecurityGroupIngress resource.
-	// Experimental.
 	DbSecurityGroupIngressRef() *DBSecurityGroupIngressReference
 }
 

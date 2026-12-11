@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPNConcentrator.
-// Experimental.
 type IVPNConcentratorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPNConcentrator resource.
-	// Experimental.
 	VpnConcentratorRef() *VPNConcentratorReference
 }
 

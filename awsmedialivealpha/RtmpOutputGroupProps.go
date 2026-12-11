@@ -13,14 +13,14 @@ import (
 //
 //   medialive.OutputGroupConfiguration_Rtmp(&RtmpOutputGroupProps{
 //   	Name: jsii.String("social"),
-//   	Outputs: []RtmpOutputDefinition{
+//   	Outputs: &[]RtmpOutputDefinition{
 //   		&RtmpOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},
 //   			OutputName: jsii.String("live"),
-//   			Destinations: []RtmpDestination{
+//   			Destinations: &[]RtmpDestination{
 //   				medialive.RtmpDestination_Url(jsii.String("rtmp://rtmp.example.com/live"), jsii.String("your-stream-key")),
 //   			},
 //   		},

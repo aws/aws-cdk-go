@@ -9,7 +9,7 @@ package awsiotfleetwise
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   attributeProperty := &AttributeProperty{
-//   	AllowedValues: []*string{
+//   	AllowedValues: &[]*string{
 //   		jsii.String("allowedValues"),
 //   	},
 //   	AssignedValue: jsii.String("assignedValue"),

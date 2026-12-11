@@ -8,7 +8,7 @@ package awseks
 //
 //   adminUser := iam.NewUser(this, jsii.String("Admin"))
 //   cluster.awsAuth.AddUserMapping(adminUser, &AwsAuthMapping{
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("system:masters"),
 //   	},
 //   })

@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLocationSMB := awscdk.Aws_datasync.NewCfnLocationSMB(this, jsii.String("MyCfnLocationSMB"), &CfnLocationSMBProps{
-//   	AgentArns: []*string{
+//   	AgentArns: &[]*string{
 //   		jsii.String("agentArns"),
 //   	},
 //
@@ -33,7 +33,7 @@ import (
 //   		SecretAccessRoleArn: jsii.String("secretAccessRoleArn"),
 //   		SecretArn: jsii.String("secretArn"),
 //   	},
-//   	DnsIpAddresses: []*string{
+//   	DnsIpAddresses: &[]*string{
 //   		jsii.String("dnsIpAddresses"),
 //   	},
 //   	Domain: jsii.String("domain"),
@@ -46,7 +46,7 @@ import (
 //   	Password: jsii.String("password"),
 //   	ServerHostname: jsii.String("serverHostname"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

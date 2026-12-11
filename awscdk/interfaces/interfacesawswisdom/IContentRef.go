@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Content.
-// Experimental.
 type IContentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Content resource.
-	// Experimental.
 	ContentRef() *ContentReference
 }
 

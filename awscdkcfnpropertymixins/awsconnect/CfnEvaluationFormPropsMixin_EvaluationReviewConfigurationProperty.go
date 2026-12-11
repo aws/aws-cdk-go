@@ -10,7 +10,7 @@ package awsconnect
 //
 //   evaluationReviewConfigurationProperty := &EvaluationReviewConfigurationProperty{
 //   	EligibilityDays: jsii.Number(123),
-//   	ReviewNotificationRecipients: []interface{}{
+//   	ReviewNotificationRecipients: &[]interface{}{
 //   		&EvaluationReviewNotificationRecipientProperty{
 //   			Type: jsii.String("type"),
 //   			Value: &EvaluationReviewNotificationRecipientValueProperty{

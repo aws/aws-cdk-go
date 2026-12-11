@@ -22,7 +22,7 @@ import (
 //
 //   cfnAgentOrganizationalProfile := awscdk.Aws_wellarchitected.NewCfnAgentOrganizationalProfile(this, jsii.String("MyCfnAgentOrganizationalProfile"), &CfnAgentOrganizationalProfileProps{
 //   	Name: jsii.String("name"),
-//   	Pillars: []*string{
+//   	Pillars: &[]*string{
 //   		jsii.String("pillars"),
 //   	},
 //
@@ -31,7 +31,7 @@ import (
 //   	DeletionProtection: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -18,7 +18,7 @@ import (
 //   	CodePipeline: codePipeline,
 //   	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 //   		Input: pipelines.CodePipelineFileSet_FromArtifact(sourceArtifact),
-//   		Commands: []*string{
+//   		Commands: &[]*string{
 //   			jsii.String("npm ci"),
 //   			jsii.String("npm run build"),
 //   			jsii.String("npx cdk synth"),

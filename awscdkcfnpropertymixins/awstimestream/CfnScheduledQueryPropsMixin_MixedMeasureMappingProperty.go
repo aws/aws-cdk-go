@@ -11,7 +11,7 @@ package awstimestream
 //   mixedMeasureMappingProperty := &MixedMeasureMappingProperty{
 //   	MeasureName: jsii.String("measureName"),
 //   	MeasureValueType: jsii.String("measureValueType"),
-//   	MultiMeasureAttributeMappings: []interface{}{
+//   	MultiMeasureAttributeMappings: &[]interface{}{
 //   		&MultiMeasureAttributeMappingProperty{
 //   			MeasureValueType: jsii.String("measureValueType"),
 //   			SourceColumn: jsii.String("sourceColumn"),

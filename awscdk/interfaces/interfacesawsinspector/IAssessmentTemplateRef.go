@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AssessmentTemplate.
-// Experimental.
 type IAssessmentTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AssessmentTemplate resource.
-	// Experimental.
 	AssessmentTemplateRef() *AssessmentTemplateReference
 }
 

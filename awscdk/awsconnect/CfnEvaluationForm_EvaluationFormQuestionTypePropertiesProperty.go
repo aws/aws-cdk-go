@@ -12,7 +12,7 @@ package awsconnect
 //
 //   evaluationFormQuestionTypePropertiesProperty := &EvaluationFormQuestionTypePropertiesProperty{
 //   	MultiSelect: &EvaluationFormMultiSelectQuestionPropertiesProperty{
-//   		Options: []interface{}{
+//   		Options: &[]interface{}{
 //   			&EvaluationFormMultiSelectQuestionOptionProperty{
 //   				RefId: jsii.String("refId"),
 //   				Text: jsii.String("text"),
@@ -37,15 +37,15 @@ package awsconnect
 //   			AnswerSource: &EvaluationFormQuestionAutomationAnswerSourceProperty{
 //   				SourceType: jsii.String("sourceType"),
 //   			},
-//   			DefaultOptionRefIds: []*string{
+//   			DefaultOptionRefIds: &[]*string{
 //   				jsii.String("defaultOptionRefIds"),
 //   			},
-//   			Options: []interface{}{
+//   			Options: &[]interface{}{
 //   				&EvaluationFormMultiSelectQuestionAutomationOptionProperty{
 //   					RuleCategory: &MultiSelectQuestionRuleCategoryAutomationProperty{
 //   						Category: jsii.String("category"),
 //   						Condition: jsii.String("condition"),
-//   						OptionRefIds: []*string{
+//   						OptionRefIds: &[]*string{
 //   							jsii.String("optionRefIds"),
 //   						},
 //   					},
@@ -67,7 +67,7 @@ package awsconnect
 //   				Label: jsii.String("label"),
 //   			},
 //   		},
-//   		Options: []interface{}{
+//   		Options: &[]interface{}{
 //   			&EvaluationFormNumericQuestionOptionProperty{
 //   				MaxValue: jsii.Number(123),
 //   				MinValue: jsii.Number(123),
@@ -88,7 +88,7 @@ package awsconnect
 //   		},
 //   	},
 //   	SingleSelect: &EvaluationFormSingleSelectQuestionPropertiesProperty{
-//   		Options: []interface{}{
+//   		Options: &[]interface{}{
 //   			&EvaluationFormSingleSelectQuestionOptionProperty{
 //   				RefId: jsii.String("refId"),
 //   				Text: jsii.String("text"),
@@ -114,7 +114,7 @@ package awsconnect
 //   				SourceType: jsii.String("sourceType"),
 //   			},
 //   			DefaultOptionRefId: jsii.String("defaultOptionRefId"),
-//   			Options: []interface{}{
+//   			Options: &[]interface{}{
 //   				&EvaluationFormSingleSelectQuestionAutomationOptionProperty{
 //   					RuleCategory: &SingleSelectQuestionRuleCategoryAutomationProperty{
 //   						Category: jsii.String("category"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResolverEndpoint.
-// Experimental.
 type IResolverEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResolverEndpoint resource.
-	// Experimental.
 	ResolverEndpointRef() *ResolverEndpointReference
 }
 

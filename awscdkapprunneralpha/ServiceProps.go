@@ -22,10 +22,10 @@ import (
 //
 //   service.AddToRolePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Effect: iam.Effect_ALLOW,
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("s3:GetObject"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("*"),
 //   	},
 //   }))

@@ -9,7 +9,7 @@ import (
 //
 // Example:
 //   fieldIndexPolicy := logs.NewFieldIndexPolicy(&FieldIndexPolicyProps{
-//   	Fields: []*string{
+//   	Fields: &[]*string{
 //   		jsii.String("Operation"),
 //   		jsii.String("RequestId"),
 //   	},
@@ -17,7 +17,7 @@ import (
 //
 //   logs.NewLogGroup(this, jsii.String("LogGroup"), &LogGroupProps{
 //   	LogGroupName: jsii.String("cdkIntegLogGroup"),
-//   	FieldIndexPolicies: []FieldIndexPolicy{
+//   	FieldIndexPolicies: &[]FieldIndexPolicy{
 //   		fieldIndexPolicy,
 //   	},
 //   })

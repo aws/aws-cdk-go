@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FirewallDomainList.
-// Experimental.
 type IFirewallDomainListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FirewallDomainList resource.
-	// Experimental.
 	FirewallDomainListRef() *FirewallDomainListReference
 }
 

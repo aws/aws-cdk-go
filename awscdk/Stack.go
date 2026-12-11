@@ -31,7 +31,7 @@ import (
 //   		CompressionType: dynamodb.InputCompressionType_GZIP,
 //   		InputFormat: dynamodb.InputFormat_Csv(&CsvOptions{
 //   			Delimiter: jsii.String(","),
-//   			HeaderList: []*string{
+//   			HeaderList: &[]*string{
 //   				jsii.String("id"),
 //   				jsii.String("name"),
 //   			},
@@ -162,6 +162,8 @@ type Stack interface {
 	// Tags to be applied to the stack.
 	Tags() TagManager
 	// The name of the CloudFormation template file emitted to the output directory during synthesis.
+	//
+	// This file name is relative to the containing Stage's output directory.
 	//
 	// Example value: `MyStack.template.json`
 	TemplateFile() *string
@@ -379,7 +381,15 @@ type Stack interface {
 	// the key should be supplied.
 	ReportMissingContextKey(report *cloudassemblyschema.MissingContext)
 	// Resolve a tokenized value in the context of the current stack.
-	Resolve(obj interface{}) interface{}
+	//
+	// `scope` will be passed as the resolution context for the token,
+	// and should preferably be set. It will be set to the Stack
+	// if not given.
+	//
+	// References will resolve to their in-scope values. If the input contains
+	// cross-stack references, the output may not be valid deployable
+	// CloudFormation.
+	Resolve(obj interface{}, scope constructs.IConstruct) interface{}
 	// Splits the provided ARN into its components.
 	//
 	// Works both if 'arn' is a string like 'arn:aws:s3:::bucket',
@@ -995,7 +1005,7 @@ func (s *jsiiProxy_Stack) ReportMissingContextKey(report *cloudassemblyschema.Mi
 	)
 }
 
-func (s *jsiiProxy_Stack) Resolve(obj interface{}) interface{} {
+func (s *jsiiProxy_Stack) Resolve(obj interface{}, scope constructs.IConstruct) interface{} {
 	if err := s.validateResolveParameters(obj); err != nil {
 		panic(err)
 	}
@@ -1004,7 +1014,7 @@ func (s *jsiiProxy_Stack) Resolve(obj interface{}) interface{} {
 	_jsii_.Invoke(
 		s,
 		"resolve",
-		[]interface{}{obj},
+		[]interface{}{obj, scope},
 		&returns,
 	)
 

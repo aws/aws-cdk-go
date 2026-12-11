@@ -10,13 +10,13 @@ package awscdk
 //
 //   policyValidationPluginReport := &PolicyValidationPluginReport{
 //   	Success: jsii.Boolean(false),
-//   	Violations: []PolicyViolation{
+//   	Violations: &[]PolicyViolation{
 //   		&PolicyViolation{
 //   			Description: jsii.String("description"),
 //   			RuleName: jsii.String("ruleName"),
-//   			ViolatingResources: []PolicyViolatingResource{
+//   			ViolatingResources: &[]PolicyViolatingResource{
 //   				&PolicyViolatingResource{
-//   					Locations: []*string{
+//   					Locations: &[]*string{
 //   						jsii.String("locations"),
 //   					},
 //

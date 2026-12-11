@@ -14,7 +14,7 @@ import (
 //   customSemanticStrategy := agentcore.MemoryStrategy_UsingSemantic(&ManagedStrategyProps{
 //   	StrategyName: jsii.String("customSemanticStrategy"),
 //   	Description: jsii.String("Custom semantic memory strategy"),
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("/custom/strategies/{memoryStrategyId}/actors/{actorId}"),
 //   	},
 //   	CustomConsolidation: &OverrideConfig{
@@ -32,7 +32,7 @@ import (
 //   	MemoryName: jsii.String("my-custom-memory"),
 //   	Description: jsii.String("Memory with custom strategy"),
 //   	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-//   	MemoryStrategies: []IMemoryStrategy{
+//   	MemoryStrategies: &[]IMemoryStrategy{
 //   		customSemanticStrategy,
 //   	},
 //   })

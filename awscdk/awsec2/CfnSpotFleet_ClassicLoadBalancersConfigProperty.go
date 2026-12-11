@@ -11,7 +11,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   classicLoadBalancersConfigProperty := &ClassicLoadBalancersConfigProperty{
-//   	ClassicLoadBalancers: []interface{}{
+//   	ClassicLoadBalancers: &[]interface{}{
 //   		&ClassicLoadBalancerProperty{
 //   			Name: jsii.String("name"),
 //   		},

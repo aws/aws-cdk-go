@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   messageProperty := &MessageProperty{
-//   	Content: []interface{}{
+//   	Content: &[]interface{}{
 //   		&ContentBlockProperty{
 //   			CachePoint: &CachePointBlockProperty{
 //   				Type: jsii.String("type"),

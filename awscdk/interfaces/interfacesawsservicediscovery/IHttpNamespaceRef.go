@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HttpNamespace.
-// Experimental.
 type IHttpNamespaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HttpNamespace resource.
-	// Experimental.
 	HttpNamespaceRef() *HttpNamespaceReference
 }
 

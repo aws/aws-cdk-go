@@ -10,7 +10,7 @@ package awsapplicationsignals
 //
 //   sliMetricProperty := &SliMetricProperty{
 //   	CompositeSliConfig: &CompositeSliConfigProperty{
-//   		CompositeSliComponents: []interface{}{
+//   		CompositeSliComponents: &[]interface{}{
 //   			&CompositeSliComponentProperty{
 //   				OperationName: jsii.String("operationName"),
 //   			},
@@ -29,14 +29,14 @@ package awsapplicationsignals
 //   	KeyAttributes: map[string]*string{
 //   		"keyAttributesKey": jsii.String("keyAttributes"),
 //   	},
-//   	MetricDataQueries: []interface{}{
+//   	MetricDataQueries: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			Expression: jsii.String("expression"),
 //   			Id: jsii.String("id"),
 //   			MetricStat: &MetricStatProperty{
 //   				Metric: &MetricProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

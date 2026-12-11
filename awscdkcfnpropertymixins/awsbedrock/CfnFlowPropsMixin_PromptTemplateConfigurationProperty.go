@@ -12,7 +12,7 @@ package awsbedrock
 //
 //   promptTemplateConfigurationProperty := &PromptTemplateConfigurationProperty{
 //   	Text: &TextPromptTemplateConfigurationProperty{
-//   		InputVariables: []interface{}{
+//   		InputVariables: &[]interface{}{
 //   			&PromptInputVariableProperty{
 //   				Name: jsii.String("name"),
 //   			},

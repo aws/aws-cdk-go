@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ChannelNamespace.
-// Experimental.
 type IChannelNamespaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ChannelNamespace resource.
-	// Experimental.
 	ChannelNamespaceRef() *ChannelNamespaceReference
 }
 

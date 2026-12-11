@@ -15,10 +15,10 @@ package awsbillingconductor
 //   	MatchOption: jsii.String("matchOption"),
 //
 //   	// the properties below are optional
-//   	AttributeValues: []*string{
+//   	AttributeValues: &[]*string{
 //   		jsii.String("attributeValues"),
 //   	},
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

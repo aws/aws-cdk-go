@@ -21,10 +21,10 @@ import (
 //
 //
 //   realTimeConfig := cloudfront.NewRealtimeLogConfig(this, jsii.String("realtimeLog"), &RealtimeLogConfigProps{
-//   	EndPoints: []Endpoint{
+//   	EndPoints: &[]Endpoint{
 //   		cloudfront.Endpoint_FromKinesisStream(stream),
 //   	},
-//   	Fields: []*string{
+//   	Fields: &[]*string{
 //   		jsii.String("timestamp"),
 //   		jsii.String("c-ip"),
 //   		jsii.String("time-to-first-byte"),

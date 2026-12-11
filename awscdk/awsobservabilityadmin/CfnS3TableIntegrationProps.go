@@ -21,7 +21,7 @@ import (
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	LogSources: []interface{}{
+//   	LogSources: &[]interface{}{
 //   		&LogSourceProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
@@ -30,7 +30,7 @@ import (
 //   			Identifier: jsii.String("identifier"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

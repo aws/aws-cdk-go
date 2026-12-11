@@ -16,10 +16,10 @@ import (
 //
 //   removeTag := cdk.NewRemoveTag(jsii.String("key"), &TagProps{
 //   	ApplyToLaunchedInstances: jsii.Boolean(false),
-//   	ExcludeResourceTypes: []*string{
+//   	ExcludeResourceTypes: &[]*string{
 //   		jsii.String("excludeResourceTypes"),
 //   	},
-//   	IncludeResourceTypes: []*string{
+//   	IncludeResourceTypes: &[]*string{
 //   		jsii.String("includeResourceTypes"),
 //   	},
 //   	Priority: jsii.Number(123),

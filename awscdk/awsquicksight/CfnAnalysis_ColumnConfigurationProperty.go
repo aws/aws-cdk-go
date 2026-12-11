@@ -19,7 +19,7 @@ package awsquicksight
 //
 //   	// the properties below are optional
 //   	ColorsConfiguration: &ColorsConfigurationProperty{
-//   		CustomColors: []interface{}{
+//   		CustomColors: &[]interface{}{
 //   			&CustomColorProperty{
 //   				Color: jsii.String("color"),
 //
@@ -30,7 +30,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	DecalSettingsConfiguration: &DecalSettingsConfigurationProperty{
-//   		CustomDecalSettings: []interface{}{
+//   		CustomDecalSettings: &[]interface{}{
 //   			&DecalSettingsProperty{
 //   				DecalColor: jsii.String("decalColor"),
 //   				DecalPatternType: jsii.String("decalPatternType"),

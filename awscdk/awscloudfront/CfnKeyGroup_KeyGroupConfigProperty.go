@@ -11,7 +11,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   keyGroupConfigProperty := &KeyGroupConfigProperty{
-//   	Items: []*string{
+//   	Items: &[]*string{
 //   		jsii.String("items"),
 //   	},
 //   	Name: jsii.String("name"),

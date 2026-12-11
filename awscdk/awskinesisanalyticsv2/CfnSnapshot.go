@@ -49,7 +49,7 @@ import (
 //   		KeyId: jsii.String("keyId"),
 //   	},
 //   	SnapshotFormat: jsii.String("snapshotFormat"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

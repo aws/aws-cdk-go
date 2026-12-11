@@ -14,10 +14,10 @@ package awsnetworkfirewall
 //
 //   rulesSourceListProperty := &RulesSourceListProperty{
 //   	GeneratedRulesType: jsii.String("generatedRulesType"),
-//   	Targets: []*string{
+//   	Targets: &[]*string{
 //   		jsii.String("targets"),
 //   	},
-//   	TargetTypes: []*string{
+//   	TargetTypes: &[]*string{
 //   		jsii.String("targetTypes"),
 //   	},
 //   }

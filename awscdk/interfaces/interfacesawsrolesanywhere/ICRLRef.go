@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CRL.
-// Experimental.
 type ICRLRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CRL resource.
-	// Experimental.
 	CrlRef() *CRLReference
 }
 

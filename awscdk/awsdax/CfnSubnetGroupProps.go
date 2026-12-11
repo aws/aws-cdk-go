@@ -9,7 +9,7 @@ package awsdax
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSubnetGroupProps := &CfnSubnetGroupProps{
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //

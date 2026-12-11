@@ -11,13 +11,13 @@ package awstransfer
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   endpointDetailsProperty := &EndpointDetailsProperty{
-//   	AddressAllocationIds: []*string{
+//   	AddressAllocationIds: &[]*string{
 //   		jsii.String("addressAllocationIds"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcEndpointId: jsii.String("vpcEndpointId"),

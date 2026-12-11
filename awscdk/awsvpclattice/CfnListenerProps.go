@@ -17,7 +17,7 @@ import (
 //   			StatusCode: jsii.Number(123),
 //   		},
 //   		Forward: &ForwardProperty{
-//   			TargetGroups: []interface{}{
+//   			TargetGroups: &[]interface{}{
 //   				&WeightedTargetGroupProperty{
 //   					TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
 //
@@ -33,7 +33,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	Port: jsii.Number(123),
 //   	ServiceIdentifier: jsii.String("serviceIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,7 +9,7 @@ package awsdatasync
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   onPremConfigProperty := &OnPremConfigProperty{
-//   	AgentArns: []interface{}{
+//   	AgentArns: &[]interface{}{
 //   		jsii.String("agentArns"),
 //   	},
 //   }

@@ -13,26 +13,26 @@ import (
 //
 //   limitBreachProps := &LimitBreachProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExceededBy: []*string{
+//   	ExceededBy: &[]*string{
 //   		jsii.String("exceededBy"),
 //   	},
-//   	Limit: []*string{
+//   	Limit: &[]*string{
 //   		jsii.String("limit"),
 //   	},
-//   	LimitUnit: []*string{
+//   	LimitUnit: &[]*string{
 //   		jsii.String("limitUnit"),
 //   	},
-//   	LimitValue: []*string{
+//   	LimitValue: &[]*string{
 //   		jsii.String("limitValue"),
 //   	},
 //   }

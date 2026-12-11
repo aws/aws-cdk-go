@@ -24,7 +24,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   srvRecord := awscdk.Aws_route53.NewSrvRecord(this, jsii.String("MySrvRecord"), &SrvRecordProps{
-//   	Values: []SrvRecordValue{
+//   	Values: &[]SrvRecordValue{
 //   		&SrvRecordValue{
 //   			HostName: jsii.String("hostName"),
 //   			Port: jsii.Number(123),

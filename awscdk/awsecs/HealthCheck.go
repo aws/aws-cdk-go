@@ -16,7 +16,7 @@ import (
 //   	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
 //   	MinHealthyPercent: jsii.Number(100),
 //   	HealthCheck: &HealthCheck{
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("CMD-SHELL"),
 //   			jsii.String("curl -f http://localhost/ || exit 1"),
 //   		},

@@ -10,7 +10,7 @@ package awslogs
 //
 //   processorProperty := &ProcessorProperty{
 //   	AddKeys: &AddKeysProperty{
-//   		Entries: []interface{}{
+//   		Entries: &[]interface{}{
 //   			&AddKeyEntryProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -21,7 +21,7 @@ package awslogs
 //   		},
 //   	},
 //   	CopyValue: &CopyValueProperty{
-//   		Entries: []interface{}{
+//   		Entries: &[]interface{}{
 //   			&CopyValueEntryProperty{
 //   				Source: jsii.String("source"),
 //   				Target: jsii.String("target"),
@@ -32,7 +32,7 @@ package awslogs
 //   		},
 //   	},
 //   	Csv: &CsvProperty{
-//   		Columns: []*string{
+//   		Columns: &[]*string{
 //   			jsii.String("columns"),
 //   		},
 //   		Delimiter: jsii.String("delimiter"),
@@ -40,7 +40,7 @@ package awslogs
 //   		Source: jsii.String("source"),
 //   	},
 //   	DateTimeConverter: &DateTimeConverterProperty{
-//   		MatchPatterns: []*string{
+//   		MatchPatterns: &[]*string{
 //   			jsii.String("matchPatterns"),
 //   		},
 //   		Source: jsii.String("source"),
@@ -53,7 +53,7 @@ package awslogs
 //   		TargetTimezone: jsii.String("targetTimezone"),
 //   	},
 //   	DeleteKeys: &DeleteKeysProperty{
-//   		WithKeys: []*string{
+//   		WithKeys: &[]*string{
 //   			jsii.String("withKeys"),
 //   		},
 //   	},
@@ -74,12 +74,12 @@ package awslogs
 //   		ValueKey: jsii.String("valueKey"),
 //   	},
 //   	LowerCaseString: &LowerCaseStringProperty{
-//   		WithKeys: []*string{
+//   		WithKeys: &[]*string{
 //   			jsii.String("withKeys"),
 //   		},
 //   	},
 //   	MoveKeys: &MoveKeysProperty{
-//   		Entries: []interface{}{
+//   		Entries: &[]interface{}{
 //   			&MoveKeyEntryProperty{
 //   				Source: jsii.String("source"),
 //   				Target: jsii.String("target"),
@@ -126,7 +126,7 @@ package awslogs
 //   		Source: jsii.String("source"),
 //   	},
 //   	RenameKeys: &RenameKeysProperty{
-//   		Entries: []interface{}{
+//   		Entries: &[]interface{}{
 //   			&RenameKeyEntryProperty{
 //   				Key: jsii.String("key"),
 //   				RenameTo: jsii.String("renameTo"),
@@ -137,7 +137,7 @@ package awslogs
 //   		},
 //   	},
 //   	SplitString: &SplitStringProperty{
-//   		Entries: []interface{}{
+//   		Entries: &[]interface{}{
 //   			&SplitStringEntryProperty{
 //   				Delimiter: jsii.String("delimiter"),
 //   				Source: jsii.String("source"),
@@ -145,7 +145,7 @@ package awslogs
 //   		},
 //   	},
 //   	SubstituteString: &SubstituteStringProperty{
-//   		Entries: []interface{}{
+//   		Entries: &[]interface{}{
 //   			&SubstituteStringEntryProperty{
 //   				From: jsii.String("from"),
 //   				Source: jsii.String("source"),
@@ -154,12 +154,12 @@ package awslogs
 //   		},
 //   	},
 //   	TrimString: &TrimStringProperty{
-//   		WithKeys: []*string{
+//   		WithKeys: &[]*string{
 //   			jsii.String("withKeys"),
 //   		},
 //   	},
 //   	TypeConverter: &TypeConverterProperty{
-//   		Entries: []interface{}{
+//   		Entries: &[]interface{}{
 //   			&TypeConverterEntryProperty{
 //   				Key: jsii.String("key"),
 //   				Type: jsii.String("type"),
@@ -167,7 +167,7 @@ package awslogs
 //   		},
 //   	},
 //   	UpperCaseString: &UpperCaseStringProperty{
-//   		WithKeys: []*string{
+//   		WithKeys: &[]*string{
 //   			jsii.String("withKeys"),
 //   		},
 //   	},

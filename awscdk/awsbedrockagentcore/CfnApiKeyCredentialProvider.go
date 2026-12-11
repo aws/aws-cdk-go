@@ -28,7 +28,7 @@ import (
 //   		SecretId: jsii.String("secretId"),
 //   	},
 //   	ApiKeySecretSource: jsii.String("apiKeySecretSource"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

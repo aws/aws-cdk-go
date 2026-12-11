@@ -9,7 +9,7 @@ package awseksv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ackProperty := &AckProperty{
-//   	DisabledServices: []*string{
+//   	DisabledServices: &[]*string{
 //   		jsii.String("disabledServices"),
 //   	},
 //   	EnableCrossNamespace: jsii.Boolean(false),

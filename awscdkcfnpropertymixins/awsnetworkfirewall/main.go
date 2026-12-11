@@ -140,6 +140,10 @@ func init() {
 		reflect.TypeOf((*CfnFirewallPropsMixin_ListenerPropertyProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_networkfirewall.CfnFirewallPropsMixin.NatGatewayCreateMappingProperty",
+		reflect.TypeOf((*CfnFirewallPropsMixin_NatGatewayCreateMappingProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_networkfirewall.CfnFirewallPropsMixin.NatGatewayMappingProperty",
 		reflect.TypeOf((*CfnFirewallPropsMixin_NatGatewayMappingProperty)(nil)).Elem(),
 	)
@@ -210,6 +214,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_networkfirewall.CfnRuleGroupPropsMixin.AddressProperty",
 		reflect.TypeOf((*CfnRuleGroupPropsMixin_AddressProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_networkfirewall.CfnRuleGroupPropsMixin.ContextSetProperty",
+		reflect.TypeOf((*CfnRuleGroupPropsMixin_ContextSetProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_networkfirewall.CfnRuleGroupPropsMixin.CustomActionProperty",

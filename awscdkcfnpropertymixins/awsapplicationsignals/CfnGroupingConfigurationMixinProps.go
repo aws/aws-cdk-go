@@ -9,11 +9,11 @@ package awsapplicationsignals
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnGroupingConfigurationMixinProps := &CfnGroupingConfigurationMixinProps{
-//   	GroupingAttributeDefinitions: []interface{}{
+//   	GroupingAttributeDefinitions: &[]interface{}{
 //   		&GroupingAttributeDefinitionProperty{
 //   			DefaultGroupingValue: jsii.String("defaultGroupingValue"),
 //   			GroupingName: jsii.String("groupingName"),
-//   			GroupingSourceKeys: []*string{
+//   			GroupingSourceKeys: &[]*string{
 //   				jsii.String("groupingSourceKeys"),
 //   			},
 //   		},

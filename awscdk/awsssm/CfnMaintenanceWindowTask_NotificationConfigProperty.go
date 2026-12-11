@@ -14,7 +14,7 @@ package awsssm
 //   	NotificationArn: jsii.String("notificationArn"),
 //
 //   	// the properties below are optional
-//   	NotificationEvents: []*string{
+//   	NotificationEvents: &[]*string{
 //   		jsii.String("notificationEvents"),
 //   	},
 //   	NotificationType: jsii.String("notificationType"),

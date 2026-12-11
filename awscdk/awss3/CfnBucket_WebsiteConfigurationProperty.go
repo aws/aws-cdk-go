@@ -17,7 +17,7 @@ package awss3
 //   		// the properties below are optional
 //   		Protocol: jsii.String("protocol"),
 //   	},
-//   	RoutingRules: []interface{}{
+//   	RoutingRules: &[]interface{}{
 //   		&RoutingRuleProperty{
 //   			RedirectRule: &RedirectRuleProperty{
 //   				HostName: jsii.String("hostName"),

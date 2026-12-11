@@ -19,21 +19,21 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnApprovalPolicy := awscdk.Aws_quicksight.NewCfnApprovalPolicy(this, jsii.String("MyCfnApprovalPolicy"), &CfnApprovalPolicyProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ApplicableTo: &ApplicableToProperty{
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		GroupArns: []*string{
+//   		GroupArns: &[]*string{
 //   			jsii.String("groupArns"),
 //   		},
 //   	},
-//   	ApprovalGroups: []*string{
+//   	ApprovalGroups: &[]*string{
 //   		jsii.String("approvalGroups"),
 //   	},
-//   	AssetTypes: []*string{
+//   	AssetTypes: &[]*string{
 //   		jsii.String("assetTypes"),
 //   	},
 //   	Name: jsii.String("name"),

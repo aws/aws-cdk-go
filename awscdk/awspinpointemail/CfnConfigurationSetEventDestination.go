@@ -28,13 +28,13 @@ import (
 //
 //   	// the properties below are optional
 //   	EventDestination: &EventDestinationProperty{
-//   		MatchingEventTypes: []*string{
+//   		MatchingEventTypes: &[]*string{
 //   			jsii.String("matchingEventTypes"),
 //   		},
 //
 //   		// the properties below are optional
 //   		CloudWatchDestination: &CloudWatchDestinationProperty{
-//   			DimensionConfigurations: []interface{}{
+//   			DimensionConfigurations: &[]interface{}{
 //   				&DimensionConfigurationProperty{
 //   					DefaultDimensionValue: jsii.String("defaultDimensionValue"),
 //   					DimensionName: jsii.String("dimensionName"),

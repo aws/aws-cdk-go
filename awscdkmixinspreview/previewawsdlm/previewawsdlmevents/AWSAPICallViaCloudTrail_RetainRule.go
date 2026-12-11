@@ -9,7 +9,7 @@ package previewawsdlmevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   retainRule := &RetainRule{
-//   	Count: []*string{
+//   	Count: &[]*string{
 //   		jsii.String("count"),
 //   	},
 //   }

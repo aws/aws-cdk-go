@@ -14,7 +14,7 @@ package awsnetworkfirewall
 //   	ClusterArn: jsii.String("clusterArn"),
 //
 //   	// the properties below are optional
-//   	AttributeFilters: []interface{}{
+//   	AttributeFilters: &[]interface{}{
 //   		&ContainerAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

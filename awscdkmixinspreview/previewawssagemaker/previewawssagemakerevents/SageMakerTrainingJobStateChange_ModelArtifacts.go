@@ -9,7 +9,7 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   modelArtifacts := &ModelArtifacts{
-//   	S3ModelArtifacts: []*string{
+//   	S3ModelArtifacts: &[]*string{
 //   		jsii.String("s3ModelArtifacts"),
 //   	},
 //   }

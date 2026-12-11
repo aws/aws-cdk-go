@@ -25,7 +25,7 @@ import (
 //   		"additionalParametersKey": jsii.String("additionalParameters"),
 //   	},
 //   	AwsJobAbortConfig: &AwsJobAbortConfigProperty{
-//   		AbortCriteriaList: []interface{}{
+//   		AbortCriteriaList: &[]interface{}{
 //   			&AwsJobAbortCriteriaProperty{
 //   				Action: jsii.String("action"),
 //   				FailureType: jsii.String("failureType"),
@@ -52,7 +52,7 @@ import (
 //   		InProgressTimeoutInMinutes: jsii.Number(123),
 //   	},
 //   	Description: jsii.String("description"),
-//   	Files: []interface{}{
+//   	Files: &[]interface{}{
 //   		&OTAUpdateFileProperty{
 //   			Attributes: map[string]*string{
 //   				"attributesKey": jsii.String("attributes"),
@@ -102,17 +102,17 @@ import (
 //   		},
 //   	},
 //   	OtaUpdateId: jsii.String("otaUpdateId"),
-//   	Protocols: []*string{
+//   	Protocols: &[]*string{
 //   		jsii.String("protocols"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Targets: []*string{
+//   	Targets: &[]*string{
 //   		jsii.String("targets"),
 //   	},
 //   	TargetSelection: jsii.String("targetSelection"),

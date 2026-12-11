@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StreamKey.
-// Experimental.
 type IStreamKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StreamKey resource.
-	// Experimental.
 	StreamKeyRef() *StreamKeyReference
 }
 

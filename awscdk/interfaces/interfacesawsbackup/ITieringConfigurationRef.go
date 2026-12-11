@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TieringConfiguration.
-// Experimental.
 type ITieringConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TieringConfiguration resource.
-	// Experimental.
 	TieringConfigurationRef() *TieringConfigurationReference
 }
 

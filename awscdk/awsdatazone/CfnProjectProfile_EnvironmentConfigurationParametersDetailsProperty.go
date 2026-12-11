@@ -9,14 +9,14 @@ package awsdatazone
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   environmentConfigurationParametersDetailsProperty := &EnvironmentConfigurationParametersDetailsProperty{
-//   	ParameterOverrides: []interface{}{
+//   	ParameterOverrides: &[]interface{}{
 //   		&EnvironmentConfigurationParameterProperty{
 //   			IsEditable: jsii.Boolean(false),
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	ResolvedParameters: []interface{}{
+//   	ResolvedParameters: &[]interface{}{
 //   		&EnvironmentConfigurationParameterProperty{
 //   			IsEditable: jsii.Boolean(false),
 //   			Name: jsii.String("name"),

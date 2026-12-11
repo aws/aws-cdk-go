@@ -15,7 +15,7 @@ package awscloudfront
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	Name: jsii.String("name"),
 //   	OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
-//   	OriginSslProtocols: []*string{
+//   	OriginSslProtocols: &[]*string{
 //   		jsii.String("originSslProtocols"),
 //   	},
 //   }

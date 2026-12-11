@@ -13,10 +13,10 @@ package awscomprehend
 //   		S3Uri: jsii.String("s3Uri"),
 //   		TestS3Uri: jsii.String("testS3Uri"),
 //   	},
-//   	AugmentedManifests: []interface{}{
+//   	AugmentedManifests: &[]interface{}{
 //   		&AugmentedManifestsListItemProperty{
 //   			AnnotationDataS3Uri: jsii.String("annotationDataS3Uri"),
-//   			AttributeNames: []*string{
+//   			AttributeNames: &[]*string{
 //   				jsii.String("attributeNames"),
 //   			},
 //   			DocumentType: jsii.String("documentType"),
@@ -34,7 +34,7 @@ package awscomprehend
 //   	EntityList: &EntityRecognizerEntityListProperty{
 //   		S3Uri: jsii.String("s3Uri"),
 //   	},
-//   	EntityTypes: []interface{}{
+//   	EntityTypes: &[]interface{}{
 //   		&EntityTypesListItemProperty{
 //   			Type: jsii.String("type"),
 //   		},

@@ -12,10 +12,10 @@ package awssagemaker
 //
 //   dataStorageConfigProperty := &DataStorageConfigProperty{
 //   	ContentType: &CaptureContentTypeHeaderProperty{
-//   		CsvContentTypes: []*string{
+//   		CsvContentTypes: &[]*string{
 //   			jsii.String("csvContentTypes"),
 //   		},
-//   		JsonContentTypes: []*string{
+//   		JsonContentTypes: &[]*string{
 //   			jsii.String("jsonContentTypes"),
 //   		},
 //   	},

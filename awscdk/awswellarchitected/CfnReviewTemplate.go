@@ -20,14 +20,14 @@ import (
 //
 //   cfnReviewTemplate := awscdk.Aws_wellarchitected.NewCfnReviewTemplate(this, jsii.String("MyCfnReviewTemplate"), &CfnReviewTemplateProps{
 //   	Description: jsii.String("description"),
-//   	Lenses: []*string{
+//   	Lenses: &[]*string{
 //   		jsii.String("lenses"),
 //   	},
 //   	TemplateName: jsii.String("templateName"),
 //
 //   	// the properties below are optional
 //   	Notes: jsii.String("notes"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

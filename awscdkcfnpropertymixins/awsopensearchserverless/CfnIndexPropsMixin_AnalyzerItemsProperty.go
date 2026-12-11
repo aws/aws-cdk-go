@@ -7,10 +7,10 @@ package awsopensearchserverless
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   analyzerItemsProperty := &AnalyzerItemsProperty{
-//   	CharFilter: []*string{
+//   	CharFilter: &[]*string{
 //   		jsii.String("charFilter"),
 //   	},
-//   	Filter: []*string{
+//   	Filter: &[]*string{
 //   		jsii.String("filter"),
 //   	},
 //   	Tokenizer: jsii.String("tokenizer"),

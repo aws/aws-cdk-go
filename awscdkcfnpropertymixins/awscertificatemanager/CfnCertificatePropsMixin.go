@@ -30,8 +30,9 @@ import (
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),
 //   	CertificateExport: jsii.String("certificateExport"),
 //   	CertificateTransparencyLoggingPreference: jsii.String("certificateTransparencyLoggingPreference"),
+//   	CertificateUsage: jsii.String("certificateUsage"),
 //   	DomainName: jsii.String("domainName"),
-//   	DomainValidationOptions: []interface{}{
+//   	DomainValidationOptions: &[]interface{}{
 //   		&DomainValidationOptionProperty{
 //   			DomainName: jsii.String("domainName"),
 //   			HostedZoneId: jsii.String("hostedZoneId"),
@@ -39,10 +40,11 @@ import (
 //   		},
 //   	},
 //   	KeyAlgorithm: jsii.String("keyAlgorithm"),
-//   	SubjectAlternativeNames: []*string{
+//   	RootHierarchyType: jsii.String("rootHierarchyType"),
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("subjectAlternativeNames"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

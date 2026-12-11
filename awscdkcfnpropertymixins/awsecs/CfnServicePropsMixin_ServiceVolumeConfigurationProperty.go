@@ -19,11 +19,11 @@ package awsecs
 //   		RoleArn: jsii.String("roleArn"),
 //   		SizeInGiB: jsii.Number(123),
 //   		SnapshotId: jsii.String("snapshotId"),
-//   		TagSpecifications: []interface{}{
+//   		TagSpecifications: &[]interface{}{
 //   			&EBSTagSpecificationProperty{
 //   				PropagateTags: jsii.String("propagateTags"),
 //   				ResourceType: jsii.String("resourceType"),
-//   				Tags: []CfnTag{
+//   				Tags: &[]CfnTag{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),

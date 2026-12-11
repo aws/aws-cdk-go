@@ -12,7 +12,7 @@ package awsevidently
 //
 //   onlineAbConfigObjectProperty := &OnlineAbConfigObjectProperty{
 //   	ControlTreatmentName: jsii.String("controlTreatmentName"),
-//   	TreatmentWeights: []interface{}{
+//   	TreatmentWeights: &[]interface{}{
 //   		&TreatmentToWeightProperty{
 //   			SplitWeight: jsii.Number(123),
 //   			Treatment: jsii.String("treatment"),

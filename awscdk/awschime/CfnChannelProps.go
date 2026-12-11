@@ -27,16 +27,16 @@ import (
 //   		ExpirationCriterion: jsii.String("expirationCriterion"),
 //   		ExpirationDays: jsii.Number(123),
 //   	},
-//   	MemberArns: []*string{
+//   	MemberArns: &[]*string{
 //   		jsii.String("memberArns"),
 //   	},
 //   	Metadata: jsii.String("metadata"),
 //   	Mode: jsii.String("mode"),
-//   	ModeratorArns: []*string{
+//   	ModeratorArns: &[]*string{
 //   		jsii.String("moderatorArns"),
 //   	},
 //   	Privacy: jsii.String("privacy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

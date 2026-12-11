@@ -14,12 +14,12 @@ import (
 //   cfnDetectorModelMixinProps := &CfnDetectorModelMixinProps{
 //   	DetectorModelDefinition: &DetectorModelDefinitionProperty{
 //   		InitialStateName: jsii.String("initialStateName"),
-//   		States: []interface{}{
+//   		States: &[]interface{}{
 //   			&StateProperty{
 //   				OnEnter: &OnEnterProperty{
-//   					Events: []interface{}{
+//   					Events: &[]interface{}{
 //   						&EventProperty{
-//   							Actions: []interface{}{
+//   							Actions: &[]interface{}{
 //   								&ActionProperty{
 //   									ClearTimer: &ClearTimerProperty{
 //   										TimerName: jsii.String("timerName"),
@@ -129,9 +129,9 @@ import (
 //   					},
 //   				},
 //   				OnExit: &OnExitProperty{
-//   					Events: []interface{}{
+//   					Events: &[]interface{}{
 //   						&EventProperty{
-//   							Actions: []interface{}{
+//   							Actions: &[]interface{}{
 //   								&ActionProperty{
 //   									ClearTimer: &ClearTimerProperty{
 //   										TimerName: jsii.String("timerName"),
@@ -241,9 +241,9 @@ import (
 //   					},
 //   				},
 //   				OnInput: &OnInputProperty{
-//   					Events: []interface{}{
+//   					Events: &[]interface{}{
 //   						&EventProperty{
-//   							Actions: []interface{}{
+//   							Actions: &[]interface{}{
 //   								&ActionProperty{
 //   									ClearTimer: &ClearTimerProperty{
 //   										TimerName: jsii.String("timerName"),
@@ -351,9 +351,9 @@ import (
 //   							EventName: jsii.String("eventName"),
 //   						},
 //   					},
-//   					TransitionEvents: []interface{}{
+//   					TransitionEvents: &[]interface{}{
 //   						&TransitionEventProperty{
-//   							Actions: []interface{}{
+//   							Actions: &[]interface{}{
 //   								&ActionProperty{
 //   									ClearTimer: &ClearTimerProperty{
 //   										TimerName: jsii.String("timerName"),
@@ -472,7 +472,7 @@ import (
 //   	EvaluationMethod: jsii.String("evaluationMethod"),
 //   	Key: jsii.String("key"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

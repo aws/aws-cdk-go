@@ -14,7 +14,7 @@ import (
 //   cfnSdiSourceMixinProps := &CfnSdiSourceMixinProps{
 //   	Mode: jsii.String("mode"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

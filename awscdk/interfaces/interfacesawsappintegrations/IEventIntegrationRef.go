@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventIntegration.
-// Experimental.
 type IEventIntegrationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventIntegration resource.
-	// Experimental.
 	EventIntegrationRef() *EventIntegrationReference
 }
 

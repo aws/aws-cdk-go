@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AgentProfilePolicy.
-// Experimental.
 type IAgentProfilePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AgentProfilePolicy resource.
-	// Experimental.
 	AgentProfilePolicyRef() *AgentProfilePolicyReference
 }
 

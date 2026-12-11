@@ -25,7 +25,7 @@ import (
 //   })
 //   attachment := transitGateway.attachVpc(jsii.String("VpcAttachment"), &AttachVpcOptions{
 //   	Vpc: myVpc,
-//   	Subnets: []ISubnet{
+//   	Subnets: &[]ISubnet{
 //   		subnet,
 //   	},
 //   })

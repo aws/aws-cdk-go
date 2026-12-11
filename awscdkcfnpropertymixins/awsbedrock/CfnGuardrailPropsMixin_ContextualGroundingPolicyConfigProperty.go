@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   contextualGroundingPolicyConfigProperty := &ContextualGroundingPolicyConfigProperty{
-//   	FiltersConfig: []interface{}{
+//   	FiltersConfig: &[]interface{}{
 //   		&ContextualGroundingFilterConfigProperty{
 //   			Action: jsii.String("action"),
 //   			Enabled: jsii.Boolean(false),

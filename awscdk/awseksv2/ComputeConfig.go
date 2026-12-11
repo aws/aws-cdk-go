@@ -13,7 +13,7 @@ import (
 //   	Version: eks.KubernetesVersion_V1_37(),
 //   	DefaultCapacityType: eks.DefaultCapacityType_AUTOMODE,
 //   	Compute: &ComputeConfig{
-//   		NodePools: []*string{
+//   		NodePools: &[]*string{
 //   			jsii.String("system"),
 //   			jsii.String("general-purpose"),
 //   		},

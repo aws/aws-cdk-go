@@ -9,7 +9,7 @@ package awsssmquicksetup
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnConfigurationManagerProps := &CfnConfigurationManagerProps{
-//   	ConfigurationDefinitions: []interface{}{
+//   	ConfigurationDefinitions: &[]interface{}{
 //   		&ConfigurationDefinitionProperty{
 //   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),

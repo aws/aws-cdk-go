@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SimpleTable.
-// Experimental.
 type ISimpleTableRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SimpleTable resource.
-	// Experimental.
 	SimpleTableRef() *SimpleTableReference
 }
 

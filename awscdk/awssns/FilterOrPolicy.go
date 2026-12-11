@@ -21,7 +21,7 @@ import (
 //   	FilterPolicyWithMessageBody: map[string]FilterOrPolicy{
 //   		"background": sns.FilterOrPolicy_policy(map[string]FilterOrPolicy{
 //   			"color": sns.FilterOrPolicy_filter(sns.SubscriptionFilter_stringFilter(&StringConditions{
-//   				"allowlist": []*string{
+//   				Allowlist: &[]*string{
 //   					jsii.String("red"),
 //   					jsii.String("orange"),
 //   				},

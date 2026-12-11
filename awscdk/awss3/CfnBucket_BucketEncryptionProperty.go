@@ -11,10 +11,10 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   bucketEncryptionProperty := &BucketEncryptionProperty{
-//   	ServerSideEncryptionConfiguration: []interface{}{
+//   	ServerSideEncryptionConfiguration: &[]interface{}{
 //   		&ServerSideEncryptionRuleProperty{
 //   			BlockedEncryptionTypes: &BlockedEncryptionTypesProperty{
-//   				EncryptionType: []*string{
+//   				EncryptionType: &[]*string{
 //   					jsii.String("encryptionType"),
 //   				},
 //   			},

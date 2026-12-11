@@ -11,10 +11,10 @@ package awsroute53
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   healthCheckSourceConfigProperty := &HealthCheckSourceConfigProperty{
-//   	SubnetConfigurationList: []interface{}{
+//   	SubnetConfigurationList: &[]interface{}{
 //   		&SubnetConfigurationProperty{
 //   			AvailabilityZoneId: jsii.String("availabilityZoneId"),
-//   			SecurityGroupIdList: []*string{
+//   			SecurityGroupIdList: &[]*string{
 //   				jsii.String("securityGroupIdList"),
 //   			},
 //   			SubnetId: jsii.String("subnetId"),

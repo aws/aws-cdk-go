@@ -9,10 +9,10 @@ package previewawsdlmevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   policyDetailsItem1 := &PolicyDetailsItem1{
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

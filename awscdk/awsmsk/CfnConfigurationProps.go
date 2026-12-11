@@ -14,7 +14,7 @@ package awsmsk
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	KafkaVersionsList: []*string{
+//   	KafkaVersionsList: &[]*string{
 //   		jsii.String("kafkaVersionsList"),
 //   	},
 //   	LatestRevision: &LatestRevisionProperty{

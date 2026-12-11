@@ -20,7 +20,7 @@ import (
 //
 //   cfnUserToGroupAddition := awscdk.Aws_iam.NewCfnUserToGroupAddition(this, jsii.String("MyCfnUserToGroupAddition"), &CfnUserToGroupAdditionProps{
 //   	GroupName: jsii.String("groupName"),
-//   	Users: []*string{
+//   	Users: &[]*string{
 //   		jsii.String("users"),
 //   	},
 //   })

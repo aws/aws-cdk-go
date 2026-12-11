@@ -15,7 +15,7 @@ import (
 //   	CertificateArn: jsii.String("certificateArn"),
 //   	Description: jsii.String("description"),
 //   	DomainName: jsii.String("domainName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

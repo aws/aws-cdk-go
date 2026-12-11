@@ -20,7 +20,6 @@ import (
 //   sharedMesh := appmesh.Mesh_FromMeshArn(this, jsii.String("imported-mesh"), arn)
 //
 //   // This VirtualNode resource can communicate with the resources in the mesh from different AWS IAM account ID.
-//   // This VirtualNode resource can communicate with the resources in the mesh from different AWS IAM account ID.
 //   appmesh.NewVirtualNode(this, jsii.String("test-node"), &VirtualNodeProps{
 //   	Mesh: sharedMesh,
 //   })

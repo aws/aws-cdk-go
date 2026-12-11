@@ -22,33 +22,33 @@ package awscloudformation
 //   	StackFilters: &StackFiltersProperty{
 //   		FilteringCriteria: jsii.String("filteringCriteria"),
 //   		StackNames: &StackNamesProperty{
-//   			Exclude: []*string{
+//   			Exclude: &[]*string{
 //   				jsii.String("exclude"),
 //   			},
-//   			Include: []*string{
+//   			Include: &[]*string{
 //   				jsii.String("include"),
 //   			},
 //   		},
 //   		StackRoles: &StackRolesProperty{
-//   			Exclude: []*string{
+//   			Exclude: &[]*string{
 //   				jsii.String("exclude"),
 //   			},
-//   			Include: []*string{
+//   			Include: &[]*string{
 //   				jsii.String("include"),
 //   			},
 //   		},
 //   	},
 //   	TargetFilters: &TargetFiltersProperty{
-//   		Actions: []*string{
+//   		Actions: &[]*string{
 //   			jsii.String("actions"),
 //   		},
-//   		InvocationPoints: []*string{
+//   		InvocationPoints: &[]*string{
 //   			jsii.String("invocationPoints"),
 //   		},
-//   		TargetNames: []*string{
+//   		TargetNames: &[]*string{
 //   			jsii.String("targetNames"),
 //   		},
-//   		Targets: []interface{}{
+//   		Targets: &[]interface{}{
 //   			&HookTargetProperty{
 //   				Action: jsii.String("action"),
 //   				InvocationPoint: jsii.String("invocationPoint"),
@@ -56,7 +56,7 @@ package awscloudformation
 //   			},
 //   		},
 //   	},
-//   	TargetOperations: []*string{
+//   	TargetOperations: &[]*string{
 //   		jsii.String("targetOperations"),
 //   	},
 //   }

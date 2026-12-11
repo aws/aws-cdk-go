@@ -12,7 +12,7 @@ package awsec2
 //
 //   clientVpnEndpointAttributes := &ClientVpnEndpointAttributes{
 //   	EndpointId: jsii.String("endpointId"),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

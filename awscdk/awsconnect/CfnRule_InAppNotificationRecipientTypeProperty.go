@@ -7,7 +7,7 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   inAppNotificationRecipientTypeProperty := &InAppNotificationRecipientTypeProperty{
-//   	UserArns: []*string{
+//   	UserArns: &[]*string{
 //   		jsii.String("userArns"),
 //   	},
 //   	UserTags: map[string]*string{

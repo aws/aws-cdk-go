@@ -13,7 +13,7 @@ package awswafregional
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Predicates: []interface{}{
+//   	Predicates: &[]interface{}{
 //   		&PredicateProperty{
 //   			DataId: jsii.String("dataId"),
 //   			Negated: jsii.Boolean(false),

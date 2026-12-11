@@ -12,74 +12,74 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   aWSServiceEventViaCloudTrailProps := &AWSServiceEventViaCloudTrailProps{
-//   	AwsRegion: []*string{
+//   	AwsRegion: &[]*string{
 //   		jsii.String("awsRegion"),
 //   	},
-//   	EventId: []*string{
+//   	EventId: &[]*string{
 //   		jsii.String("eventId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventName: []*string{
+//   	EventName: &[]*string{
 //   		jsii.String("eventName"),
 //   	},
-//   	EventSource: []*string{
+//   	EventSource: &[]*string{
 //   		jsii.String("eventSource"),
 //   	},
-//   	EventTime: []*string{
+//   	EventTime: &[]*string{
 //   		jsii.String("eventTime"),
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	EventVersion: []*string{
+//   	EventVersion: &[]*string{
 //   		jsii.String("eventVersion"),
 //   	},
-//   	ReadOnly: []*string{
+//   	ReadOnly: &[]*string{
 //   		jsii.String("readOnly"),
 //   	},
 //   	ServiceEventDetails: &ServiceEventDetails{
 //   		CreateAccountStatus: &CreateAccountStatus{
-//   			AccountId: []*string{
+//   			AccountId: &[]*string{
 //   				jsii.String("accountId"),
 //   			},
-//   			AccountName: []*string{
+//   			AccountName: &[]*string{
 //   				jsii.String("accountName"),
 //   			},
-//   			CompletedTimestamp: []*string{
+//   			CompletedTimestamp: &[]*string{
 //   				jsii.String("completedTimestamp"),
 //   			},
-//   			Id: []*string{
+//   			Id: &[]*string{
 //   				jsii.String("id"),
 //   			},
-//   			RequestedTimestamp: []*string{
+//   			RequestedTimestamp: &[]*string{
 //   				jsii.String("requestedTimestamp"),
 //   			},
-//   			State: []*string{
+//   			State: &[]*string{
 //   				jsii.String("state"),
 //   			},
 //   		},
 //   	},
-//   	SourceIpAddress: []*string{
+//   	SourceIpAddress: &[]*string{
 //   		jsii.String("sourceIpAddress"),
 //   	},
-//   	UserAgent: []*string{
+//   	UserAgent: &[]*string{
 //   		jsii.String("userAgent"),
 //   	},
 //   	UserIdentity: &UserIdentity{
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		InvokedBy: []*string{
+//   		InvokedBy: &[]*string{
 //   			jsii.String("invokedBy"),
 //   		},
 //   	},

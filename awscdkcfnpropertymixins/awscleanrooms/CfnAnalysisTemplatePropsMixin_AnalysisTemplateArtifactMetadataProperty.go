@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   analysisTemplateArtifactMetadataProperty := &AnalysisTemplateArtifactMetadataProperty{
-//   	AdditionalArtifactHashes: []interface{}{
+//   	AdditionalArtifactHashes: &[]interface{}{
 //   		&HashProperty{
 //   			Sha256: jsii.String("sha256"),
 //   		},

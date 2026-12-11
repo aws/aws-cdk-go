@@ -11,13 +11,13 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eventDestinationProperty := &EventDestinationProperty{
-//   	MatchingEventTypes: []*string{
+//   	MatchingEventTypes: &[]*string{
 //   		jsii.String("matchingEventTypes"),
 //   	},
 //
 //   	// the properties below are optional
 //   	CloudWatchDestination: &CloudWatchDestinationProperty{
-//   		DimensionConfigurations: []interface{}{
+//   		DimensionConfigurations: &[]interface{}{
 //   			&DimensionConfigurationProperty{
 //   				DefaultDimensionValue: jsii.String("defaultDimensionValue"),
 //   				DimensionName: jsii.String("dimensionName"),

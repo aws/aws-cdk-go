@@ -9,73 +9,73 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkInterface := &NetworkInterface{
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
 //   	GroupSet: &GroupSet2{
-//   		Items: []GroupSet2Item{
+//   		Items: &[]GroupSet2Item{
 //   			&GroupSet2Item{
-//   				GroupId: []*string{
+//   				GroupId: &[]*string{
 //   					jsii.String("groupId"),
 //   				},
-//   				GroupName: []*string{
+//   				GroupName: &[]*string{
 //   					jsii.String("groupName"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	InterfaceType: []*string{
+//   	InterfaceType: &[]*string{
 //   		jsii.String("interfaceType"),
 //   	},
-//   	Ipv6AddressesSet: []*string{
+//   	Ipv6AddressesSet: &[]*string{
 //   		jsii.String("ipv6AddressesSet"),
 //   	},
-//   	MacAddress: []*string{
+//   	MacAddress: &[]*string{
 //   		jsii.String("macAddress"),
 //   	},
-//   	NetworkInterfaceId: []*string{
+//   	NetworkInterfaceId: &[]*string{
 //   		jsii.String("networkInterfaceId"),
 //   	},
-//   	OwnerId: []*string{
+//   	OwnerId: &[]*string{
 //   		jsii.String("ownerId"),
 //   	},
-//   	PrivateIpAddress: []*string{
+//   	PrivateIpAddress: &[]*string{
 //   		jsii.String("privateIpAddress"),
 //   	},
 //   	PrivateIpAddressesSet: &PrivateIpAddressesSet1{
-//   		Item: []PrivateIpAddressesSet1Item{
+//   		Item: &[]PrivateIpAddressesSet1Item{
 //   			&PrivateIpAddressesSet1Item{
-//   				Primary: []*string{
+//   				Primary: &[]*string{
 //   					jsii.String("primary"),
 //   				},
-//   				PrivateIpAddress: []*string{
+//   				PrivateIpAddress: &[]*string{
 //   					jsii.String("privateIpAddress"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	RequesterId: []*string{
+//   	RequesterId: &[]*string{
 //   		jsii.String("requesterId"),
 //   	},
-//   	RequesterManaged: []*string{
+//   	RequesterManaged: &[]*string{
 //   		jsii.String("requesterManaged"),
 //   	},
-//   	SourceDestCheck: []*string{
+//   	SourceDestCheck: &[]*string{
 //   		jsii.String("sourceDestCheck"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	SubnetId: []*string{
+//   	SubnetId: &[]*string{
 //   		jsii.String("subnetId"),
 //   	},
-//   	TagSet: []*string{
+//   	TagSet: &[]*string{
 //   		jsii.String("tagSet"),
 //   	},
-//   	VpcId: []*string{
+//   	VpcId: &[]*string{
 //   		jsii.String("vpcId"),
 //   	},
 //   }

@@ -25,7 +25,7 @@ import (
 //
 //   cfnSuiteDefinitionPropsMixin := awscdkcfnpropertymixins.Aws_iotcoredeviceadvisor.NewCfnSuiteDefinitionPropsMixin(&CfnSuiteDefinitionMixinProps{
 //   	SuiteDefinitionConfiguration: suiteDefinitionConfiguration,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

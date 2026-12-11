@@ -24,7 +24,7 @@ import (
 //   var templateSsmDocumentDetails interface{}
 //
 //   cfnConformancePackPropsMixin := awscdkcfnpropertymixins.Aws_config.NewCfnConformancePackPropsMixin(&CfnConformancePackMixinProps{
-//   	ConformancePackInputParameters: []interface{}{
+//   	ConformancePackInputParameters: &[]interface{}{
 //   		&ConformancePackInputParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),
@@ -40,7 +40,7 @@ import (
 //   	Source: &SourceProperty{
 //   		SourceIdentifier: jsii.String("sourceIdentifier"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

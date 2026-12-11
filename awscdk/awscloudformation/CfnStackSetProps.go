@@ -20,14 +20,14 @@ import (
 //   	// the properties below are optional
 //   	AdministrationRoleArn: jsii.String("administrationRoleArn"),
 //   	AutoDeployment: &AutoDeploymentProperty{
-//   		DependsOn: []*string{
+//   		DependsOn: &[]*string{
 //   			jsii.String("dependsOn"),
 //   		},
 //   		Enabled: jsii.Boolean(false),
 //   		RetainStacksOnAccountRemoval: jsii.Boolean(false),
 //   	},
 //   	CallAs: jsii.String("callAs"),
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	Description: jsii.String("description"),
@@ -40,34 +40,34 @@ import (
 //   		MaxConcurrentCount: jsii.Number(123),
 //   		MaxConcurrentPercentage: jsii.Number(123),
 //   		RegionConcurrencyType: jsii.String("regionConcurrencyType"),
-//   		RegionOrder: []*string{
+//   		RegionOrder: &[]*string{
 //   			jsii.String("regionOrder"),
 //   		},
 //   	},
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ParameterProperty{
 //   			ParameterKey: jsii.String("parameterKey"),
 //   			ParameterValue: jsii.String("parameterValue"),
 //   		},
 //   	},
-//   	StackInstancesGroup: []interface{}{
+//   	StackInstancesGroup: &[]interface{}{
 //   		&StackInstancesProperty{
 //   			DeploymentTargets: &DeploymentTargetsProperty{
 //   				AccountFilterType: jsii.String("accountFilterType"),
-//   				Accounts: []*string{
+//   				Accounts: &[]*string{
 //   					jsii.String("accounts"),
 //   				},
 //   				AccountsUrl: jsii.String("accountsUrl"),
-//   				OrganizationalUnitIds: []*string{
+//   				OrganizationalUnitIds: &[]*string{
 //   					jsii.String("organizationalUnitIds"),
 //   				},
 //   			},
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
 //
 //   			// the properties below are optional
-//   			ParameterOverrides: []interface{}{
+//   			ParameterOverrides: &[]interface{}{
 //   				&ParameterProperty{
 //   					ParameterKey: jsii.String("parameterKey"),
 //   					ParameterValue: jsii.String("parameterValue"),
@@ -75,7 +75,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

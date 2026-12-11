@@ -9,12 +9,12 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   relatedAnomalySourceDetail := &RelatedAnomalySourceDetail{
-//   	CloudWatchMetrics: []CloudWatchDimension{
+//   	CloudWatchMetrics: &[]CloudWatchDimension{
 //   		&CloudWatchDimension{
-//   			MetricName: []*string{
+//   			MetricName: &[]*string{
 //   				jsii.String("metricName"),
 //   			},
-//   			Namespace: []*string{
+//   			Namespace: &[]*string{
 //   				jsii.String("namespace"),
 //   			},
 //   		},

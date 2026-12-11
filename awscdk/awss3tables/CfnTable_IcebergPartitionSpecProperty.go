@@ -9,7 +9,7 @@ package awss3tables
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   icebergPartitionSpecProperty := &IcebergPartitionSpecProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&IcebergPartitionFieldProperty{
 //   			Name: jsii.String("name"),
 //   			SourceId: jsii.Number(123),

@@ -13,7 +13,7 @@ package awss3
 //   intelligentTieringConfigurationProperty := &IntelligentTieringConfigurationProperty{
 //   	Id: jsii.String("id"),
 //   	Status: jsii.String("status"),
-//   	Tierings: []interface{}{
+//   	Tierings: &[]interface{}{
 //   		&TieringProperty{
 //   			AccessTier: jsii.String("accessTier"),
 //   			Days: jsii.Number(123),
@@ -22,7 +22,7 @@ package awss3
 //
 //   	// the properties below are optional
 //   	Prefix: jsii.String("prefix"),
-//   	TagFilters: []interface{}{
+//   	TagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

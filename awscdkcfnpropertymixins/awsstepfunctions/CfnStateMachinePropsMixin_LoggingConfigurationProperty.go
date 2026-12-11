@@ -13,7 +13,7 @@ package awsstepfunctions
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   loggingConfigurationProperty := &LoggingConfigurationProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&LogDestinationProperty{
 //   			CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
 //   				LogGroupArn: jsii.String("logGroupArn"),

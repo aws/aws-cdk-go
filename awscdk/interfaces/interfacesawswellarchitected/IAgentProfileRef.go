@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AgentProfile.
-// Experimental.
 type IAgentProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AgentProfile resource.
-	// Experimental.
 	AgentProfileRef() *AgentProfileReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ActionTarget.
-// Experimental.
 type IActionTargetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ActionTarget resource.
-	// Experimental.
 	ActionTargetRef() *ActionTargetReference
 }
 

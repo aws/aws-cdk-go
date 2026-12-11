@@ -9,7 +9,7 @@ package awscognito
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pushSyncProperty := &PushSyncProperty{
-//   	ApplicationArns: []*string{
+//   	ApplicationArns: &[]*string{
 //   		jsii.String("applicationArns"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),

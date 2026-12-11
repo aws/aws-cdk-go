@@ -13,7 +13,7 @@ package awslex
 //   	SlotTypeName: jsii.String("slotTypeName"),
 //   	ValueElicitationSetting: &SubSlotValueElicitationSettingProperty{
 //   		DefaultValueSpecification: &SlotDefaultValueSpecificationProperty{
-//   			DefaultValueList: []interface{}{
+//   			DefaultValueList: &[]interface{}{
 //   				&SlotDefaultValueProperty{
 //   					DefaultValue: jsii.String("defaultValue"),
 //   				},
@@ -22,14 +22,14 @@ package awslex
 //   		PromptSpecification: &PromptSpecificationProperty{
 //   			AllowInterrupt: jsii.Boolean(false),
 //   			MaxRetries: jsii.Number(123),
-//   			MessageGroupsList: []interface{}{
+//   			MessageGroupsList: &[]interface{}{
 //   				&MessageGroupProperty{
 //   					Message: &MessageProperty{
 //   						CustomPayload: &CustomPayloadProperty{
 //   							Value: jsii.String("value"),
 //   						},
 //   						ImageResponseCard: &ImageResponseCardProperty{
-//   							Buttons: []interface{}{
+//   							Buttons: &[]interface{}{
 //   								&ButtonProperty{
 //   									Text: jsii.String("text"),
 //   									Value: jsii.String("value"),
@@ -46,13 +46,13 @@ package awslex
 //   							Value: jsii.String("value"),
 //   						},
 //   					},
-//   					Variations: []interface{}{
+//   					Variations: &[]interface{}{
 //   						&MessageProperty{
 //   							CustomPayload: &CustomPayloadProperty{
 //   								Value: jsii.String("value"),
 //   							},
 //   							ImageResponseCard: &ImageResponseCardProperty{
-//   								Buttons: []interface{}{
+//   								Buttons: &[]interface{}{
 //   									&ButtonProperty{
 //   										Text: jsii.String("text"),
 //   										Value: jsii.String("value"),
@@ -75,31 +75,31 @@ package awslex
 //   			MessageSelectionStrategy: jsii.String("messageSelectionStrategy"),
 //   			PromptAttemptsSpecification: map[string]interface{}{
 //   				"promptAttemptsSpecificationKey": &PromptAttemptSpecificationProperty{
-//   					"allowedInputTypes": &AllowedInputTypesProperty{
-//   						"allowAudioInput": jsii.Boolean(false),
-//   						"allowDtmfInput": jsii.Boolean(false),
+//   					AllowedInputTypes: &AllowedInputTypesProperty{
+//   						AllowAudioInput: jsii.Boolean(false),
+//   						AllowDtmfInput: jsii.Boolean(false),
 //   					},
-//   					"allowInterrupt": jsii.Boolean(false),
-//   					"audioAndDtmfInputSpecification": &AudioAndDTMFInputSpecificationProperty{
-//   						"audioSpecification": &AudioSpecificationProperty{
-//   							"endTimeoutMs": jsii.Number(123),
-//   							"maxLengthMs": jsii.Number(123),
+//   					AllowInterrupt: jsii.Boolean(false),
+//   					AudioAndDtmfInputSpecification: &AudioAndDTMFInputSpecificationProperty{
+//   						AudioSpecification: &AudioSpecificationProperty{
+//   							EndTimeoutMs: jsii.Number(123),
+//   							MaxLengthMs: jsii.Number(123),
 //   						},
-//   						"dtmfSpecification": &DTMFSpecificationProperty{
-//   							"deletionCharacter": jsii.String("deletionCharacter"),
-//   							"endCharacter": jsii.String("endCharacter"),
-//   							"endTimeoutMs": jsii.Number(123),
-//   							"maxLength": jsii.Number(123),
+//   						DtmfSpecification: &DTMFSpecificationProperty{
+//   							DeletionCharacter: jsii.String("deletionCharacter"),
+//   							EndCharacter: jsii.String("endCharacter"),
+//   							EndTimeoutMs: jsii.Number(123),
+//   							MaxLength: jsii.Number(123),
 //   						},
-//   						"startTimeoutMs": jsii.Number(123),
+//   						StartTimeoutMs: jsii.Number(123),
 //   					},
-//   					"textInputSpecification": &TextInputSpecificationProperty{
-//   						"startTimeoutMs": jsii.Number(123),
+//   					TextInputSpecification: &TextInputSpecificationProperty{
+//   						StartTimeoutMs: jsii.Number(123),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		SampleUtterances: []interface{}{
+//   		SampleUtterances: &[]interface{}{
 //   			&SampleUtteranceProperty{
 //   				Utterance: jsii.String("utterance"),
 //   			},
@@ -107,14 +107,14 @@ package awslex
 //   		WaitAndContinueSpecification: &WaitAndContinueSpecificationProperty{
 //   			ContinueResponse: &ResponseSpecificationProperty{
 //   				AllowInterrupt: jsii.Boolean(false),
-//   				MessageGroupsList: []interface{}{
+//   				MessageGroupsList: &[]interface{}{
 //   					&MessageGroupProperty{
 //   						Message: &MessageProperty{
 //   							CustomPayload: &CustomPayloadProperty{
 //   								Value: jsii.String("value"),
 //   							},
 //   							ImageResponseCard: &ImageResponseCardProperty{
-//   								Buttons: []interface{}{
+//   								Buttons: &[]interface{}{
 //   									&ButtonProperty{
 //   										Text: jsii.String("text"),
 //   										Value: jsii.String("value"),
@@ -131,13 +131,13 @@ package awslex
 //   								Value: jsii.String("value"),
 //   							},
 //   						},
-//   						Variations: []interface{}{
+//   						Variations: &[]interface{}{
 //   							&MessageProperty{
 //   								CustomPayload: &CustomPayloadProperty{
 //   									Value: jsii.String("value"),
 //   								},
 //   								ImageResponseCard: &ImageResponseCardProperty{
-//   									Buttons: []interface{}{
+//   									Buttons: &[]interface{}{
 //   										&ButtonProperty{
 //   											Text: jsii.String("text"),
 //   											Value: jsii.String("value"),
@@ -162,14 +162,14 @@ package awslex
 //   			StillWaitingResponse: &StillWaitingResponseSpecificationProperty{
 //   				AllowInterrupt: jsii.Boolean(false),
 //   				FrequencyInSeconds: jsii.Number(123),
-//   				MessageGroupsList: []interface{}{
+//   				MessageGroupsList: &[]interface{}{
 //   					&MessageGroupProperty{
 //   						Message: &MessageProperty{
 //   							CustomPayload: &CustomPayloadProperty{
 //   								Value: jsii.String("value"),
 //   							},
 //   							ImageResponseCard: &ImageResponseCardProperty{
-//   								Buttons: []interface{}{
+//   								Buttons: &[]interface{}{
 //   									&ButtonProperty{
 //   										Text: jsii.String("text"),
 //   										Value: jsii.String("value"),
@@ -186,13 +186,13 @@ package awslex
 //   								Value: jsii.String("value"),
 //   							},
 //   						},
-//   						Variations: []interface{}{
+//   						Variations: &[]interface{}{
 //   							&MessageProperty{
 //   								CustomPayload: &CustomPayloadProperty{
 //   									Value: jsii.String("value"),
 //   								},
 //   								ImageResponseCard: &ImageResponseCardProperty{
-//   									Buttons: []interface{}{
+//   									Buttons: &[]interface{}{
 //   										&ButtonProperty{
 //   											Text: jsii.String("text"),
 //   											Value: jsii.String("value"),
@@ -216,14 +216,14 @@ package awslex
 //   			},
 //   			WaitingResponse: &ResponseSpecificationProperty{
 //   				AllowInterrupt: jsii.Boolean(false),
-//   				MessageGroupsList: []interface{}{
+//   				MessageGroupsList: &[]interface{}{
 //   					&MessageGroupProperty{
 //   						Message: &MessageProperty{
 //   							CustomPayload: &CustomPayloadProperty{
 //   								Value: jsii.String("value"),
 //   							},
 //   							ImageResponseCard: &ImageResponseCardProperty{
-//   								Buttons: []interface{}{
+//   								Buttons: &[]interface{}{
 //   									&ButtonProperty{
 //   										Text: jsii.String("text"),
 //   										Value: jsii.String("value"),
@@ -240,13 +240,13 @@ package awslex
 //   								Value: jsii.String("value"),
 //   							},
 //   						},
-//   						Variations: []interface{}{
+//   						Variations: &[]interface{}{
 //   							&MessageProperty{
 //   								CustomPayload: &CustomPayloadProperty{
 //   									Value: jsii.String("value"),
 //   								},
 //   								ImageResponseCard: &ImageResponseCardProperty{
-//   									Buttons: []interface{}{
+//   									Buttons: &[]interface{}{
 //   										&ButtonProperty{
 //   											Text: jsii.String("text"),
 //   											Value: jsii.String("value"),

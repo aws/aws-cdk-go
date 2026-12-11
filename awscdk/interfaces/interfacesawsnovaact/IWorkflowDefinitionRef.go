@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkflowDefinition.
-// Experimental.
 type IWorkflowDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkflowDefinition resource.
-	// Experimental.
 	WorkflowDefinitionRef() *WorkflowDefinitionReference
 }
 

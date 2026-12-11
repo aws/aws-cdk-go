@@ -9,7 +9,7 @@ package awssso
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   accessControlAttributeValueProperty := &AccessControlAttributeValueProperty{
-//   	Source: []*string{
+//   	Source: &[]*string{
 //   		jsii.String("source"),
 //   	},
 //   }

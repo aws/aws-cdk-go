@@ -12,17 +12,17 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnGrantMixinProps := &CfnGrantMixinProps{
-//   	AllowedOperations: []*string{
+//   	AllowedOperations: &[]*string{
 //   		jsii.String("allowedOperations"),
 //   	},
 //   	GrantName: jsii.String("grantName"),
 //   	HomeRegion: jsii.String("homeRegion"),
 //   	LicenseArn: jsii.String("licenseArn"),
-//   	Principals: []*string{
+//   	Principals: &[]*string{
 //   		jsii.String("principals"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

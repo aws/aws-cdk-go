@@ -14,7 +14,7 @@ import (
 //   cfnSecurityGroupMixinProps := &CfnSecurityGroupMixinProps{
 //   	GroupDescription: jsii.String("groupDescription"),
 //   	GroupName: jsii.String("groupName"),
-//   	SecurityGroupEgress: []interface{}{
+//   	SecurityGroupEgress: &[]interface{}{
 //   		&EgressProperty{
 //   			CidrIp: jsii.String("cidrIp"),
 //   			CidrIpv6: jsii.String("cidrIpv6"),
@@ -26,7 +26,7 @@ import (
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
-//   	SecurityGroupIngress: []interface{}{
+//   	SecurityGroupIngress: &[]interface{}{
 //   		&IngressProperty{
 //   			CidrIp: jsii.String("cidrIp"),
 //   			CidrIpv6: jsii.String("cidrIpv6"),
@@ -40,7 +40,7 @@ import (
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

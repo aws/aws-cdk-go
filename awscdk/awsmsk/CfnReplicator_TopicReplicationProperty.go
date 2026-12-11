@@ -9,7 +9,7 @@ package awsmsk
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   topicReplicationProperty := &TopicReplicationProperty{
-//   	TopicsToReplicate: []*string{
+//   	TopicsToReplicate: &[]*string{
 //   		jsii.String("topicsToReplicate"),
 //   	},
 //
@@ -23,7 +23,7 @@ package awsmsk
 //   	TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
 //   		Type: jsii.String("type"),
 //   	},
-//   	TopicsToExclude: []*string{
+//   	TopicsToExclude: &[]*string{
 //   		jsii.String("topicsToExclude"),
 //   	},
 //   }

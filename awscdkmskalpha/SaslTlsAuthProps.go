@@ -21,7 +21,7 @@ import (
 //   	},
 //   	ClientAuthentication: msk.ClientAuthentication_SaslTls(&SaslTlsAuthProps{
 //   		Iam: jsii.Boolean(true),
-//   		CertificateAuthorities: []ICertificateAuthority{
+//   		CertificateAuthorities: &[]ICertificateAuthority{
 //   			acmpca.CertificateAuthority_FromCertificateAuthorityArn(this, jsii.String("CertificateAuthority"), jsii.String("arn:aws:acm-pca:us-west-2:1234567890:certificate-authority/11111111-1111-1111-1111-111111111111")),
 //   		},
 //   	}),

@@ -13,23 +13,23 @@ import (
 //
 //   codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 //   	PipelineType: codepipeline.PipelineType_V2,
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		&StageProps{
 //   			StageName: jsii.String("Source"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				sourceAction,
 //   			},
 //   		},
 //   		&StageProps{
 //   			StageName: jsii.String("Build"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				buildAction,
 //   			},
 //   			// BeforeEntry condition - checks before entering the stage
 //   			BeforeEntry: &Conditions{
-//   				Conditions: []Condition{
+//   				Conditions: &[]Condition{
 //   					&Condition{
-//   						Rules: []Rule{
+//   						Rules: &[]Rule{
 //   							codepipeline.NewRule(&RuleProps{
 //   								Name: jsii.String("LambdaCheck"),
 //   								Provider: jsii.String("LambdaInvoke"),
@@ -45,10 +45,10 @@ import (
 //   			},
 //   			// OnSuccess condition - checks after successful stage completion
 //   			OnSuccess: &Conditions{
-//   				Conditions: []Condition{
+//   				Conditions: &[]Condition{
 //   					&Condition{
 //   						Result: codepipeline.Result_FAIL,
-//   						Rules: []Rule{
+//   						Rules: &[]Rule{
 //   							codepipeline.NewRule(&RuleProps{
 //   								Name: jsii.String("CloudWatchCheck"),
 //   								Provider: jsii.String("LambdaInvoke"),
@@ -66,10 +66,10 @@ import (
 //   			},
 //   			// OnFailure condition - handles stage failure
 //   			OnFailure: &FailureConditions{
-//   				Conditions: []Condition{
+//   				Conditions: &[]Condition{
 //   					&Condition{
 //   						Result: codepipeline.Result_ROLLBACK,
-//   						Rules: []Rule{
+//   						Rules: &[]Rule{
 //   							codepipeline.NewRule(&RuleProps{
 //   								Name: jsii.String("RollBackOnFailure"),
 //   								Provider: jsii.String("LambdaInvoke"),

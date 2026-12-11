@@ -12,7 +12,7 @@ package awsquicksight
 //
 //   filterCrossSheetControlProperty := &FilterCrossSheetControlProperty{
 //   	CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   		SourceControls: []interface{}{
+//   		SourceControls: &[]interface{}{
 //   			&CascadingControlSourceProperty{
 //   				ColumnToMatch: &ColumnIdentifierProperty{
 //   					ColumnName: jsii.String("columnName"),

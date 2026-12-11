@@ -17,7 +17,7 @@ package awsautoscaling
 //
 //   	// ...
 //
-//   	TerminationPolicies: []TerminationPolicy{
+//   	TerminationPolicies: &[]TerminationPolicy{
 //   		autoscaling.TerminationPolicy_CUSTOM_LAMBDA_FUNCTION,
 //   		autoscaling.TerminationPolicy_OLDEST_INSTANCE,
 //   		autoscaling.TerminationPolicy_DEFAULT,

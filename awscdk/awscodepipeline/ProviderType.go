@@ -10,32 +10,32 @@ package awscodepipeline
 //
 //   codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 //   	PipelineType: codepipeline.PipelineType_V2,
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		&StageProps{
 //   			StageName: jsii.String("Source"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				sourceAction,
 //   			},
 //   		},
 //   		&StageProps{
 //   			StageName: jsii.String("Build"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				buildAction,
 //   			},
 //   		},
 //   	},
-//   	Triggers: []TriggerProps{
+//   	Triggers: &[]TriggerProps{
 //   		&TriggerProps{
 //   			ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 //   			GitConfiguration: &GitConfiguration{
 //   				SourceAction: *SourceAction,
-//   				PushFilter: []GitPushFilter{
+//   				PushFilter: &[]GitPushFilter{
 //   					&GitPushFilter{
-//   						TagsExcludes: []*string{
+//   						TagsExcludes: &[]*string{
 //   							jsii.String("exclude1"),
 //   							jsii.String("exclude2"),
 //   						},
-//   						TagsIncludes: []*string{
+//   						TagsIncludes: &[]*string{
 //   							jsii.String("include*"),
 //   						},
 //   					},

@@ -15,7 +15,7 @@ package awsconnectcampaignsv2
 //   	},
 //
 //   	// the properties below are optional
-//   	AgentActions: []*string{
+//   	AgentActions: &[]*string{
 //   		jsii.String("agentActions"),
 //   	},
 //   }

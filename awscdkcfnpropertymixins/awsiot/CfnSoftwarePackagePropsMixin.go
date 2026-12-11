@@ -25,7 +25,7 @@ import (
 //   cfnSoftwarePackagePropsMixin := awscdkcfnpropertymixins.Aws_iot.NewCfnSoftwarePackagePropsMixin(&CfnSoftwarePackageMixinProps{
 //   	Description: jsii.String("description"),
 //   	PackageName: jsii.String("packageName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

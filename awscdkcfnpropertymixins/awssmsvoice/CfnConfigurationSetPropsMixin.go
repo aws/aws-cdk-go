@@ -29,7 +29,7 @@ import (
 //   cfnConfigurationSetPropsMixin := awscdkcfnpropertymixins.Aws_smsvoice.NewCfnConfigurationSetPropsMixin(&CfnConfigurationSetMixinProps{
 //   	ConfigurationSetName: jsii.String("configurationSetName"),
 //   	DefaultSenderId: jsii.String("defaultSenderId"),
-//   	EventDestinations: []interface{}{
+//   	EventDestinations: &[]interface{}{
 //   		&EventDestinationProperty{
 //   			CloudWatchLogsDestination: &CloudWatchLogsDestinationProperty{
 //   				IamRoleArn: jsii.String("iamRoleArn"),
@@ -41,7 +41,7 @@ import (
 //   				DeliveryStreamArn: jsii.String("deliveryStreamArn"),
 //   				IamRoleArn: jsii.String("iamRoleArn"),
 //   			},
-//   			MatchingEventTypes: []*string{
+//   			MatchingEventTypes: &[]*string{
 //   				jsii.String("matchingEventTypes"),
 //   			},
 //   			SnsDestination: &SnsDestinationProperty{
@@ -51,7 +51,7 @@ import (
 //   	},
 //   	MessageFeedbackEnabled: jsii.Boolean(false),
 //   	ProtectConfigurationId: jsii.String("protectConfigurationId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

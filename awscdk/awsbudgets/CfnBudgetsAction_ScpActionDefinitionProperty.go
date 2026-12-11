@@ -10,7 +10,7 @@ package awsbudgets
 //
 //   scpActionDefinitionProperty := &ScpActionDefinitionProperty{
 //   	PolicyId: jsii.String("policyId"),
-//   	TargetIds: []*string{
+//   	TargetIds: &[]*string{
 //   		jsii.String("targetIds"),
 //   	},
 //   }

@@ -27,11 +27,11 @@ import (
 //   	},
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Name: jsii.String("name"),
-//   	Purposes: []*string{
+//   	Purposes: &[]*string{
 //   		jsii.String("purposes"),
 //   	},
 //   	Values: &ValuesProperty{
-//   		StringList: []*string{
+//   		StringList: &[]*string{
 //   			jsii.String("stringList"),
 //   		},
 //   	},

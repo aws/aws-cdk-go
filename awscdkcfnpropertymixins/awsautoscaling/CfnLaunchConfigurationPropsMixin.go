@@ -28,7 +28,7 @@ import (
 //
 //   cfnLaunchConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_autoscaling.NewCfnLaunchConfigurationPropsMixin(&CfnLaunchConfigurationMixinProps{
 //   	AssociatePublicIpAddress: jsii.Boolean(false),
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &BlockDeviceProperty{
@@ -45,7 +45,7 @@ import (
 //   		},
 //   	},
 //   	ClassicLinkVpcId: jsii.String("classicLinkVpcId"),
-//   	ClassicLinkVpcSecurityGroups: []*string{
+//   	ClassicLinkVpcSecurityGroups: &[]*string{
 //   		jsii.String("classicLinkVpcSecurityGroups"),
 //   	},
 //   	EbsOptimized: jsii.Boolean(false),
@@ -64,7 +64,7 @@ import (
 //   	},
 //   	PlacementTenancy: jsii.String("placementTenancy"),
 //   	RamDiskId: jsii.String("ramDiskId"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	SpotPrice: jsii.String("spotPrice"),

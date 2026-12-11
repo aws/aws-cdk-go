@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   connectionsListProperty := &ConnectionsListProperty{
-//   	Connections: []*string{
+//   	Connections: &[]*string{
 //   		jsii.String("connections"),
 //   	},
 //   }

@@ -30,22 +30,33 @@ import (
 //   			AdvertisedScopeMapping: map[string]*string{
 //   				"advertisedScopeMappingKey": jsii.String("advertisedScopeMapping"),
 //   			},
-//   			AllowedAudience: []*string{
+//   			AllowedAudience: &[]*string{
 //   				jsii.String("allowedAudience"),
 //   			},
-//   			AllowedClients: []*string{
+//   			AllowedClients: &[]*string{
 //   				jsii.String("allowedClients"),
 //   			},
-//   			AllowedScopes: []*string{
+//   			AllowedScopes: &[]*string{
 //   				jsii.String("allowedScopes"),
 //   			},
-//   			CustomClaims: []interface{}{
+//   			CertificateConfigurations: &[]interface{}{
+//   				&CertificateConfigurationProperty{
+//   					S3: &S3CertificateConfigurationProperty{
+//   						BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
+//   						Uri: jsii.String("uri"),
+//   					},
+//   					SecretsManager: &SecretsManagerCertificateConfigurationProperty{
+//   						SecretArn: jsii.String("secretArn"),
+//   					},
+//   				},
+//   			},
+//   			CustomClaims: &[]interface{}{
 //   				&CustomClaimValidationTypeProperty{
 //   					AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
 //   						ClaimMatchOperator: jsii.String("claimMatchOperator"),
 //   						ClaimMatchValue: &ClaimMatchValueTypeProperty{
 //   							MatchValueString: jsii.String("matchValueString"),
-//   							MatchValueStringList: []*string{
+//   							MatchValueStringList: &[]*string{
 //   								jsii.String("matchValueStringList"),
 //   							},
 //   						},
@@ -59,10 +70,10 @@ import (
 //   				ManagedVpcResource: &ManagedVpcResourceProperty{
 //   					EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   					RoutingDomain: jsii.String("routingDomain"),
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
-//   					SubnetIds: []*string{
+//   					SubnetIds: &[]*string{
 //   						jsii.String("subnetIds"),
 //   					},
 //   					Tags: map[string]*string{
@@ -79,31 +90,35 @@ import (
 //   	AuthorizerType: jsii.String("authorizerType"),
 //   	Description: jsii.String("description"),
 //   	DomainOverride: &DomainOverrideProperty{
-//   		AlternateDomains: []*string{
+//   		AlternateDomains: &[]*string{
 //   			jsii.String("alternateDomains"),
 //   		},
 //   		DefaultDomain: jsii.String("defaultDomain"),
 //   	},
 //   	ExceptionLevel: jsii.String("exceptionLevel"),
-//   	InterceptorConfigurations: []interface{}{
+//   	InterceptorConfigurations: &[]interface{}{
 //   		&GatewayInterceptorConfigurationProperty{
 //   			InputConfiguration: &InterceptorInputConfigurationProperty{
 //   				PassRequestHeaders: jsii.Boolean(false),
 //   				PayloadFilter: &InterceptorPayloadFilterProperty{
-//   					Exclude: []interface{}{
+//   					Exclude: &[]interface{}{
 //   						&InterceptorPayloadExclusionSelectorProperty{
 //   							Field: jsii.String("field"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			InterceptionPoints: []*string{
+//   			InterceptionPoints: &[]*string{
 //   				jsii.String("interceptionPoints"),
 //   			},
 //   			Interceptor: &InterceptorConfigurationProperty{
 //   				Lambda: &LambdaInterceptorConfigurationProperty{
 //   					Arn: jsii.String("arn"),
 //   				},
+//   			},
+//   			ResponseInterceptionMode: jsii.String("responseInterceptionMode"),
+//   			ResponseStreamingConfiguration: &ResponseStreamingConfigurationProperty{
+//   				MaxEventsPerInvocation: jsii.Number(123),
 //   			},
 //   		},
 //   	},
@@ -124,7 +139,7 @@ import (
 //   			StreamingConfiguration: &StreamingConfigurationProperty{
 //   				EnableResponseStreaming: jsii.Boolean(false),
 //   			},
-//   			SupportedVersions: []*string{
+//   			SupportedVersions: &[]*string{
 //   				jsii.String("supportedVersions"),
 //   			},
 //   		},

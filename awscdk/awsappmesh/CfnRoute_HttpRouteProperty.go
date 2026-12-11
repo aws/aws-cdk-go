@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   httpRouteProperty := &HttpRouteProperty{
 //   	Action: &HttpRouteActionProperty{
-//   		WeightedTargets: []interface{}{
+//   		WeightedTargets: &[]interface{}{
 //   			&WeightedTargetProperty{
 //   				VirtualNode: jsii.String("virtualNode"),
 //   				Weight: jsii.Number(123),
@@ -21,7 +21,7 @@ package awsappmesh
 //   		},
 //   	},
 //   	Match: &HttpRouteMatchProperty{
-//   		Headers: []interface{}{
+//   		Headers: &[]interface{}{
 //   			&HttpRouteHeaderProperty{
 //   				Name: jsii.String("name"),
 //
@@ -46,7 +46,7 @@ package awsappmesh
 //   		},
 //   		Port: jsii.Number(123),
 //   		Prefix: jsii.String("prefix"),
-//   		QueryParameters: []interface{}{
+//   		QueryParameters: &[]interface{}{
 //   			&QueryParameterProperty{
 //   				Name: jsii.String("name"),
 //
@@ -68,10 +68,10 @@ package awsappmesh
 //   		},
 //
 //   		// the properties below are optional
-//   		HttpRetryEvents: []*string{
+//   		HttpRetryEvents: &[]*string{
 //   			jsii.String("httpRetryEvents"),
 //   		},
-//   		TcpRetryEvents: []*string{
+//   		TcpRetryEvents: &[]*string{
 //   			jsii.String("tcpRetryEvents"),
 //   		},
 //   	},

@@ -11,13 +11,13 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   andProperty := &AndProperty{
-//   	MatchAnyPrefix: []*string{
+//   	MatchAnyPrefix: &[]*string{
 //   		jsii.String("matchAnyPrefix"),
 //   	},
-//   	MatchAnySuffix: []*string{
+//   	MatchAnySuffix: &[]*string{
 //   		jsii.String("matchAnySuffix"),
 //   	},
-//   	MatchAnyTag: []interface{}{
+//   	MatchAnyTag: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

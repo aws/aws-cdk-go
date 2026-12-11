@@ -19,10 +19,10 @@ package awslambda
 //   	},
 //
 //   	// the properties below are optional
-//   	CompatibleArchitectures: []*string{
+//   	CompatibleArchitectures: &[]*string{
 //   		jsii.String("compatibleArchitectures"),
 //   	},
-//   	CompatibleRuntimes: []*string{
+//   	CompatibleRuntimes: &[]*string{
 //   		jsii.String("compatibleRuntimes"),
 //   	},
 //   	Description: jsii.String("description"),

@@ -11,21 +11,21 @@ package awscloudformation
 //   stackInstancesProperty := &StackInstancesProperty{
 //   	DeploymentTargets: &DeploymentTargetsProperty{
 //   		AccountFilterType: jsii.String("accountFilterType"),
-//   		Accounts: []*string{
+//   		Accounts: &[]*string{
 //   			jsii.String("accounts"),
 //   		},
 //   		AccountsUrl: jsii.String("accountsUrl"),
-//   		OrganizationalUnitIds: []*string{
+//   		OrganizationalUnitIds: &[]*string{
 //   			jsii.String("organizationalUnitIds"),
 //   		},
 //   	},
-//   	ParameterOverrides: []interface{}{
+//   	ParameterOverrides: &[]interface{}{
 //   		&ParameterProperty{
 //   			ParameterKey: jsii.String("parameterKey"),
 //   			ParameterValue: jsii.String("parameterValue"),
 //   		},
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   }

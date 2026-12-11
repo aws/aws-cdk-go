@@ -27,7 +27,7 @@ package awsapigateway
 //
 //   authorizer := awscdk.NewRequestAuthorizer(stack, jsii.String("MyAuthorizer"), &RequestAuthorizerProps{
 //   	Handler: authorizerFn,
-//   	IdentitySources: []*string{
+//   	IdentitySources: &[]*string{
 //   		awscdk.IdentitySource_Header(jsii.String("Authorization")),
 //   		awscdk.IdentitySource_QueryString(jsii.String("allow")),
 //   	},
@@ -35,14 +35,14 @@ package awsapigateway
 //
 //   secondAuthorizer := awscdk.NewRequestAuthorizer(stack, jsii.String("MySecondAuthorizer"), &RequestAuthorizerProps{
 //   	Handler: authorizerFn,
-//   	IdentitySources: []*string{
+//   	IdentitySources: &[]*string{
 //   		awscdk.IdentitySource_*Header(jsii.String("Authorization")),
 //   		awscdk.IdentitySource_*QueryString(jsii.String("allow")),
 //   	},
 //   })
 //
 //   restapi.Root.AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&IntegrationOptions{
-//   	IntegrationResponses: []IntegrationResponse{
+//   	IntegrationResponses: &[]IntegrationResponse{
 //   		&IntegrationResponse{
 //   			StatusCode: jsii.String("200"),
 //   		},
@@ -52,7 +52,7 @@ package awsapigateway
 //   		"application/json": jsii.String("{ \"statusCode\": 200 }"),
 //   	},
 //   }), &MethodOptions{
-//   	MethodResponses: []MethodResponse{
+//   	MethodResponses: &[]MethodResponse{
 //   		&MethodResponse{
 //   			StatusCode: jsii.String("200"),
 //   		},
@@ -61,7 +61,7 @@ package awsapigateway
 //   })
 //
 //   restapi.Root.ResourceForPath(jsii.String("auth")).AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&IntegrationOptions{
-//   	IntegrationResponses: []IntegrationResponse{
+//   	IntegrationResponses: &[]IntegrationResponse{
 //   		&IntegrationResponse{
 //   			StatusCode: jsii.String("200"),
 //   		},
@@ -71,13 +71,15 @@ package awsapigateway
 //   		"application/json": jsii.String("{ \"statusCode\": 200 }"),
 //   	},
 //   }), &MethodOptions{
-//   	MethodResponses: []MethodResponse{
+//   	MethodResponses: &[]MethodResponse{
 //   		&MethodResponse{
 //   			StatusCode: jsii.String("200"),
 //   		},
 //   	},
 //   	Authorizer: secondAuthorizer,
 //   })
+//
+//   app.Synth()
 //
 type PassthroughBehavior string
 

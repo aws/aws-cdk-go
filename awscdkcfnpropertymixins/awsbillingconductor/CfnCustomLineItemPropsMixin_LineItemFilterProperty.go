@@ -12,11 +12,11 @@ package awsbillingconductor
 //
 //   lineItemFilterProperty := &LineItemFilterProperty{
 //   	Attribute: jsii.String("attribute"),
-//   	AttributeValues: []*string{
+//   	AttributeValues: &[]*string{
 //   		jsii.String("attributeValues"),
 //   	},
 //   	MatchOption: jsii.String("matchOption"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

@@ -24,7 +24,7 @@ import (
 //   	}),
 //   	ServerlessV2MinCapacity: jsii.Number(6.5),
 //   	ServerlessV2MaxCapacity: jsii.Number(64),
-//   	Readers: []IClusterInstance{
+//   	Readers: &[]IClusterInstance{
 //   		rds.ClusterInstance_ServerlessV2(jsii.String("reader1"), &ServerlessV2ClusterInstanceProps{
 //   			ScaleWithWriter: jsii.Boolean(true),
 //   		}),

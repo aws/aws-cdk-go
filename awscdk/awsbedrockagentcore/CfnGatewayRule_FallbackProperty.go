@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fallbackProperty := &FallbackProperty{
-//   	TargetFallback: []interface{}{
+//   	TargetFallback: &[]interface{}{
 //   		&FallbackTargetProperty{
 //   			TargetName: jsii.String("targetName"),
 //
@@ -15,10 +15,10 @@ package awsbedrockagentcore
 //   			FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   			Model: jsii.String("model"),
 //   			TriggerOn: &FallbackTriggersProperty{
-//   				Errors: []*string{
+//   				Errors: &[]*string{
 //   					jsii.String("errors"),
 //   				},
-//   				StatusCodes: []*string{
+//   				StatusCodes: &[]*string{
 //   					jsii.String("statusCodes"),
 //   				},
 //   			},
@@ -31,10 +31,10 @@ package awsbedrockagentcore
 //   	},
 //   	FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   	TriggerOn: &FallbackTriggersProperty{
-//   		Errors: []*string{
+//   		Errors: &[]*string{
 //   			jsii.String("errors"),
 //   		},
-//   		StatusCodes: []*string{
+//   		StatusCodes: &[]*string{
 //   			jsii.String("statusCodes"),
 //   		},
 //   	},

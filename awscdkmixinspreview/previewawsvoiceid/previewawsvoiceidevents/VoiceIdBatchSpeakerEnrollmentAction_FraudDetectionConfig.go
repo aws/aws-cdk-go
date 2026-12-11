@@ -9,13 +9,13 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   fraudDetectionConfig := &FraudDetectionConfig{
-//   	FraudDetectionAction: []*string{
+//   	FraudDetectionAction: &[]*string{
 //   		jsii.String("fraudDetectionAction"),
 //   	},
-//   	FraudDetectionThreshold: []*string{
+//   	FraudDetectionThreshold: &[]*string{
 //   		jsii.String("fraudDetectionThreshold"),
 //   	},
-//   	WatchlistIds: []*string{
+//   	WatchlistIds: &[]*string{
 //   		jsii.String("watchlistIds"),
 //   	},
 //   }

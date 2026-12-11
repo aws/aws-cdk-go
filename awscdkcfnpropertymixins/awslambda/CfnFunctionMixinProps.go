@@ -15,7 +15,7 @@ import (
 //   	AcceleratorConfig: &AcceleratorConfigProperty{
 //   		AcceleratorMemorySize: jsii.Number(123),
 //   	},
-//   	Architectures: []*string{
+//   	Architectures: &[]*string{
 //   		jsii.String("architectures"),
 //   	},
 //   	CapacityProviderConfig: &CapacityProviderConfigProperty{
@@ -52,7 +52,7 @@ import (
 //   	EphemeralStorage: &EphemeralStorageProperty{
 //   		Size: jsii.Number(123),
 //   	},
-//   	FileSystemConfigs: []interface{}{
+//   	FileSystemConfigs: &[]interface{}{
 //   		&FileSystemConfigProperty{
 //   			Arn: jsii.String("arn"),
 //   			LocalMountPath: jsii.String("localMountPath"),
@@ -68,16 +68,16 @@ import (
 //   	},
 //   	Handler: jsii.String("handler"),
 //   	ImageConfig: &ImageConfigProperty{
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
-//   		EntryPoint: []*string{
+//   		EntryPoint: &[]*string{
 //   			jsii.String("entryPoint"),
 //   		},
 //   		WorkingDirectory: jsii.String("workingDirectory"),
 //   	},
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	Layers: []interface{}{
+//   	Layers: &[]interface{}{
 //   		jsii.String("layers"),
 //   	},
 //   	LoggingConfig: &LoggingConfigProperty{
@@ -104,7 +104,7 @@ import (
 //   	SnapStart: &SnapStartProperty{
 //   		ApplyOn: jsii.String("applyOn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -119,10 +119,10 @@ import (
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
 //   		Ipv6AllowedForDualStack: jsii.Boolean(false),
-//   		SecurityGroupIds: []interface{}{
+//   		SecurityGroupIds: &[]interface{}{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []interface{}{
+//   		SubnetIds: &[]interface{}{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

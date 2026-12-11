@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataIntegrationFlow.
-// Experimental.
 type IDataIntegrationFlowRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataIntegrationFlow resource.
-	// Experimental.
 	DataIntegrationFlowRef() *DataIntegrationFlowReference
 }
 

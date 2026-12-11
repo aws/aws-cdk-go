@@ -20,7 +20,7 @@ import (
 //   	// the properties below are optional
 //   	DisableSessionTags: jsii.Boolean(false),
 //   	Policy: jsii.String("policy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

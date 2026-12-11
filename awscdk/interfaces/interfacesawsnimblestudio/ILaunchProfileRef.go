@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LaunchProfile.
-// Experimental.
 type ILaunchProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LaunchProfile resource.
-	// Experimental.
 	LaunchProfileRef() *LaunchProfileReference
 }
 

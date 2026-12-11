@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Tenant.
-// Experimental.
 type ITenantRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Tenant resource.
-	// Experimental.
 	TenantRef() *TenantReference
 }
 

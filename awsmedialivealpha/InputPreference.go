@@ -18,14 +18,14 @@ import (
 //
 //
 //   medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-//   	Inputs: []InputAttachment{
+//   	Inputs: &[]InputAttachment{
 //   		&InputAttachment{
 //   			Input: primaryInput,
 //   			AutomaticInputFailover: &AutomaticInputFailover{
 //   				SecondaryInput: *SecondaryInput,
 //   				InputPreference: medialive.InputPreference_PRIMARY_INPUT_PREFERRED(),
 //   				ErrorClearTime: awscdk.Duration_Seconds(jsii.Number(3)),
-//   				FailoverConditions: []FailoverCondition{
+//   				FailoverConditions: &[]FailoverCondition{
 //   					medialive.FailoverCondition_InputLoss(&InputLossFailoverProps{
 //   						Threshold: awscdk.Duration_Millis(jsii.Number(1500)),
 //   					}),
@@ -45,15 +45,15 @@ import (
 //   			Input: secondaryInput,
 //   		},
 //   	},
-//   	OutputGroups: []OutputGroupConfiguration{
+//   	OutputGroups: &[]OutputGroupConfiguration{
 //   		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   			Name: jsii.String("hls"),
-//   			Destinations: []OutputDestination{
+//   			Destinations: &[]OutputDestination{
 //   				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 //   			},
-//   			Outputs: []HlsOutputDefinition{
+//   			Outputs: &[]HlsOutputDefinition{
 //   				&HlsOutputDefinition{
-//   					Encodes: []EncodeConfiguration{
+//   					Encodes: &[]EncodeConfiguration{
 //   						video,
 //   						audio,
 //   					},

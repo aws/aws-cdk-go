@@ -8,7 +8,7 @@ package previewawsgameliftmixins
 //
 //   cfnGameSessionQueueQueuePlacementLogsLogGroupProps := &CfnGameSessionQueueQueuePlacementLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnGameSessionQueueQueuePlacementLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnGameSessionQueueQueuePlacementLogsRecordFields{
+//   	RecordFields: &[]CfnGameSessionQueueQueuePlacementLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnGameSessionQueueQueuePlacementLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

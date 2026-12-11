@@ -11,11 +11,11 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   responseInspectionHeaderProperty := &ResponseInspectionHeaderProperty{
-//   	FailureValues: []*string{
+//   	FailureValues: &[]*string{
 //   		jsii.String("failureValues"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	SuccessValues: []*string{
+//   	SuccessValues: &[]*string{
 //   		jsii.String("successValues"),
 //   	},
 //   }

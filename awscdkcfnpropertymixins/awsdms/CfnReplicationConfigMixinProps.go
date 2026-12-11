@@ -25,7 +25,7 @@ import (
 //   		MultiAz: jsii.Boolean(false),
 //   		PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
 //   		ReplicationSubnetGroupId: jsii.String("replicationSubnetGroupId"),
-//   		VpcSecurityGroupIds: []*string{
+//   		VpcSecurityGroupIds: &[]*string{
 //   			jsii.String("vpcSecurityGroupIds"),
 //   		},
 //   	},
@@ -36,7 +36,7 @@ import (
 //   	SourceEndpointArn: jsii.String("sourceEndpointArn"),
 //   	SupplementalSettings: supplementalSettings,
 //   	TableMappings: tableMappings,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnResourceGroupPropsMixin := awscdkcfnpropertymixins.Aws_inspector.NewCfnResourceGroupPropsMixin(&CfnResourceGroupMixinProps{
-//   	ResourceGroupTags: []interface{}{
+//   	ResourceGroupTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

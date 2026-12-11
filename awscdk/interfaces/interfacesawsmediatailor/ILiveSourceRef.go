@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LiveSource.
-// Experimental.
 type ILiveSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LiveSource resource.
-	// Experimental.
 	LiveSourceRef() *LiveSourceReference
 }
 

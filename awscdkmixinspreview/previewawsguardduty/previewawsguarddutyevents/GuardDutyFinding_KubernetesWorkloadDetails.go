@@ -9,34 +9,34 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   kubernetesWorkloadDetails := &KubernetesWorkloadDetails{
-//   	Containers: []KubernetesWorkloadDetailsItem{
+//   	Containers: &[]KubernetesWorkloadDetailsItem{
 //   		&KubernetesWorkloadDetailsItem{
-//   			Image: []*string{
+//   			Image: &[]*string{
 //   				jsii.String("image"),
 //   			},
-//   			ImagePrefix: []*string{
+//   			ImagePrefix: &[]*string{
 //   				jsii.String("imagePrefix"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
 //   			SecurityContext: &SecurityContext{
-//   				Privileged: []*string{
+//   				Privileged: &[]*string{
 //   					jsii.String("privileged"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	Namespace: []*string{
+//   	Namespace: &[]*string{
 //   		jsii.String("namespace"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
-//   	Uid: []*string{
+//   	Uid: &[]*string{
 //   		jsii.String("uid"),
 //   	},
 //   }

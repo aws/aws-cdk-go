@@ -30,10 +30,10 @@ import (
 //
 //   cfnCellPropsMixin := awscdkcfnpropertymixins.Aws_route53recoveryreadiness.NewCfnCellPropsMixin(&CfnCellMixinProps{
 //   	CellName: jsii.String("cellName"),
-//   	Cells: []*string{
+//   	Cells: &[]*string{
 //   		jsii.String("cells"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

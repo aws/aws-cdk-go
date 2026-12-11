@@ -12,13 +12,13 @@ import (
 //
 //
 //   cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyCfWebDistribution"), &CloudFrontWebDistributionProps{
-//   	OriginConfigs: []SourceConfiguration{
+//   	OriginConfigs: &[]SourceConfiguration{
 //   		&SourceConfiguration{
 //   			S3OriginSource: &S3OriginConfig{
 //   				S3BucketSource: sourceBucket,
 //   				OriginAccessIdentity: oai,
 //   			},
-//   			Behaviors: []Behavior{
+//   			Behaviors: &[]Behavior{
 //   				&Behavior{
 //   					IsDefaultBehavior: jsii.Boolean(true),
 //   				},
@@ -28,7 +28,7 @@ import (
 //   			CustomOriginSource: &CustomOriginConfig{
 //   				DomainName: jsii.String("MYALIAS"),
 //   			},
-//   			Behaviors: []Behavior{
+//   			Behaviors: &[]Behavior{
 //   				&Behavior{
 //   					PathPattern: jsii.String("/somewhere"),
 //   				},

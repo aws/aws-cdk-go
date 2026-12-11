@@ -26,7 +26,7 @@ package awsdatabrew
 //   		},
 //   		Filter: &FilterExpressionProperty{
 //   			Expression: jsii.String("expression"),
-//   			ValuesMap: []interface{}{
+//   			ValuesMap: &[]interface{}{
 //   				&FilterValueProperty{
 //   					Value: jsii.String("value"),
 //   					ValueReference: jsii.String("valueReference"),

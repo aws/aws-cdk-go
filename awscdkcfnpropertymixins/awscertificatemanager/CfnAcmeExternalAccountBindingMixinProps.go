@@ -15,7 +15,7 @@ package awscertificatemanager
 //   		Value: jsii.Number(123),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

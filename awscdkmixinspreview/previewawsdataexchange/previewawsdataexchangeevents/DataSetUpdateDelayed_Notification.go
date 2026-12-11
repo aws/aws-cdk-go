@@ -9,51 +9,51 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   notification := &Notification{
-//   	Comment: []*string{
+//   	Comment: &[]*string{
 //   		jsii.String("comment"),
 //   	},
 //   	Scope: &Scope{
-//   		LakeFormationTagPolicies: []LakeFormationTagPolicyDetails{
+//   		LakeFormationTagPolicies: &[]LakeFormationTagPolicyDetails{
 //   			&LakeFormationTagPolicyDetails{
-//   				Database: []*string{
+//   				Database: &[]*string{
 //   					jsii.String("database"),
 //   				},
-//   				Table: []*string{
+//   				Table: &[]*string{
 //   					jsii.String("table"),
 //   				},
 //   			},
 //   		},
-//   		RedshiftDataShares: []RedshiftDataShareDetails{
+//   		RedshiftDataShares: &[]RedshiftDataShareDetails{
 //   			&RedshiftDataShareDetails{
-//   				Arn: []*string{
+//   				Arn: &[]*string{
 //   					jsii.String("arn"),
 //   				},
-//   				Database: []*string{
+//   				Database: &[]*string{
 //   					jsii.String("database"),
 //   				},
-//   				Function: []*string{
+//   				Function: &[]*string{
 //   					jsii.String("function"),
 //   				},
-//   				Table: []*string{
+//   				Table: &[]*string{
 //   					jsii.String("table"),
 //   				},
-//   				View: []*string{
+//   				View: &[]*string{
 //   					jsii.String("view"),
 //   				},
 //   			},
 //   		},
-//   		S3DataAccesses: []S3DataAccessDetails{
+//   		S3DataAccesses: &[]S3DataAccessDetails{
 //   			&S3DataAccessDetails{
-//   				KeyPrefixes: []*string{
+//   				KeyPrefixes: &[]*string{
 //   					jsii.String("keyPrefixes"),
 //   				},
-//   				Keys: []*string{
+//   				Keys: &[]*string{
 //   					jsii.String("keys"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

@@ -10,7 +10,7 @@ package awsapplicationautoscaling
 //
 //   predictiveScalingMetricStatProperty := &PredictiveScalingMetricStatProperty{
 //   	Metric: &PredictiveScalingMetricProperty{
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&PredictiveScalingMetricDimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

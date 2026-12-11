@@ -9,15 +9,15 @@ package previewawstranscribeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   analyticsJobDetails := &AnalyticsJobDetails{
-//   	Skipped: []CallAnalyticsSkippedFeature{
+//   	Skipped: &[]CallAnalyticsSkippedFeature{
 //   		&CallAnalyticsSkippedFeature{
-//   			Feature: []*string{
+//   			Feature: &[]*string{
 //   				jsii.String("feature"),
 //   			},
-//   			Message: []*string{
+//   			Message: &[]*string{
 //   				jsii.String("message"),
 //   			},
-//   			ReasonCode: []*string{
+//   			ReasonCode: &[]*string{
 //   				jsii.String("reasonCode"),
 //   			},
 //   		},

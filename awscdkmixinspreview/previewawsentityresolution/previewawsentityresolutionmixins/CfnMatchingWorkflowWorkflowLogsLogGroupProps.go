@@ -8,7 +8,7 @@ package previewawsentityresolutionmixins
 //
 //   cfnMatchingWorkflowWorkflowLogsLogGroupProps := &CfnMatchingWorkflowWorkflowLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnMatchingWorkflowWorkflowLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnMatchingWorkflowWorkflowLogsRecordFields{
+//   	RecordFields: &[]CfnMatchingWorkflowWorkflowLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnMatchingWorkflowWorkflowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

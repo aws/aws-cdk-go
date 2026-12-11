@@ -9,10 +9,10 @@ package previewawswellarchitectedevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElements := &ResponseElements{
-//   	LensArn: []*string{
+//   	LensArn: &[]*string{
 //   		jsii.String("lensArn"),
 //   	},
-//   	LensVersion: []*string{
+//   	LensVersion: &[]*string{
 //   		jsii.String("lensVersion"),
 //   	},
 //   }

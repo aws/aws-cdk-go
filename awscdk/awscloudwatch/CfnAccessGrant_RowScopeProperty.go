@@ -13,7 +13,7 @@ package awscloudwatch
 //   rowScopeProperty := &RowScopeProperty{
 //   	Field: jsii.String("field"),
 //   	Operator: jsii.String("operator"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

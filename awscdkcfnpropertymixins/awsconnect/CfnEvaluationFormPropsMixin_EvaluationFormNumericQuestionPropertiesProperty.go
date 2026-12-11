@@ -19,7 +19,7 @@ package awsconnect
 //   	},
 //   	MaxValue: jsii.Number(123),
 //   	MinValue: jsii.Number(123),
-//   	Options: []interface{}{
+//   	Options: &[]interface{}{
 //   		&EvaluationFormNumericQuestionOptionProperty{
 //   			AutomaticFail: jsii.Boolean(false),
 //   			AutomaticFailConfiguration: &AutomaticFailConfigurationProperty{

@@ -9,7 +9,7 @@ package awscodedeploy
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ec2DeploymentOptionsProperty := &Ec2DeploymentOptionsProperty{
-//   	AutoScalingGroupProcessesToSuspend: []*string{
+//   	AutoScalingGroupProcessesToSuspend: &[]*string{
 //   		jsii.String("autoScalingGroupProcessesToSuspend"),
 //   	},
 //   }

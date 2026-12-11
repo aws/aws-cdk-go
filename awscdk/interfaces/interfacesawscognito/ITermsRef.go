@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Terms.
-// Experimental.
 type ITermsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Terms resource.
-	// Experimental.
 	TermsRef() *TermsReference
 }
 

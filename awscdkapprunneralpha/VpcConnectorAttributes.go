@@ -15,7 +15,7 @@ import (
 //   var securityGroup SecurityGroup
 //
 //   vpcConnectorAttributes := &VpcConnectorAttributes{
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	VpcConnectorArn: jsii.String("vpcConnectorArn"),

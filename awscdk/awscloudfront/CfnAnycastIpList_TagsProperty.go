@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   tagsProperty := &TagsProperty{
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

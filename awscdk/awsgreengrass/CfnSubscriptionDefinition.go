@@ -33,7 +33,7 @@ import (
 //
 //   	// the properties below are optional
 //   	InitialVersion: &SubscriptionDefinitionVersionProperty{
-//   		Subscriptions: []interface{}{
+//   		Subscriptions: &[]interface{}{
 //   			&SubscriptionProperty{
 //   				Id: jsii.String("id"),
 //   				Source: jsii.String("source"),

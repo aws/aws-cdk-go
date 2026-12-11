@@ -12,7 +12,7 @@ package awswaf
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	IpSetDescriptors: []interface{}{
+//   	IpSetDescriptors: &[]interface{}{
 //   		map[string]*string{
 //   			"type": jsii.String("type"),
 //   			"value": jsii.String("value"),

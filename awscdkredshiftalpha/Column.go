@@ -8,12 +8,15 @@ package awscdkredshiftalpha
 //   // The values are placeholders you should change.
 //   import redshift_alpha "github.com/aws/aws-cdk-go/awscdkredshiftalpha"
 //
+//   var columnDefault ColumnDefault
+//
 //   column := &Column{
 //   	DataType: jsii.String("dataType"),
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
 //   	Comment: jsii.String("comment"),
+//   	DefaultValue: columnDefault,
 //   	DistKey: jsii.Boolean(false),
 //   	Encoding: redshift_alpha.ColumnEncoding_AUTO,
 //   	Id: jsii.String("id"),
@@ -22,7 +25,7 @@ package awscdkredshiftalpha
 //
 // Experimental.
 type Column struct {
-	// The data type of the column.
+	// The data type of the column, with optional keyword attributes, such as `varchar(20) NOT NULL`.
 	// Experimental.
 	DataType *string `field:"required" json:"dataType" yaml:"dataType"`
 	// The name of the column.
@@ -35,6 +38,11 @@ type Column struct {
 	//
 	// Experimental.
 	Comment *string `field:"optional" json:"comment" yaml:"comment"`
+	// The default for the column.
+	// Default: - no default.
+	//
+	// Experimental.
+	DefaultValue ColumnDefault `field:"optional" json:"defaultValue" yaml:"defaultValue"`
 	// Boolean value that indicates whether the column is to be configured as DISTKEY.
 	// Default: - column is not DISTKEY.
 	//

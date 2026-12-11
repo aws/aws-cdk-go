@@ -11,7 +11,7 @@ package awsbackup
 //   var indexActionResourceType IndexActionResourceType
 //
 //   backupPlanIndexActionProps := &BackupPlanIndexActionProps{
-//   	ResourceTypes: []IndexActionResourceType{
+//   	ResourceTypes: &[]IndexActionResourceType{
 //   		indexActionResourceType,
 //   	},
 //   }

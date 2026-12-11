@@ -21,11 +21,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnGateway := awscdk.Aws_mediaconnect.NewCfnGateway(this, jsii.String("MyCfnGateway"), &CfnGatewayProps{
-//   	EgressCidrBlocks: []*string{
+//   	EgressCidrBlocks: &[]*string{
 //   		jsii.String("egressCidrBlocks"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Networks: []interface{}{
+//   	Networks: &[]interface{}{
 //   		&GatewayNetworkProperty{
 //   			CidrBlock: jsii.String("cidrBlock"),
 //   			Name: jsii.String("name"),

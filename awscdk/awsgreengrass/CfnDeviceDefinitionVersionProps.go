@@ -10,7 +10,7 @@ package awsgreengrass
 //
 //   cfnDeviceDefinitionVersionProps := &CfnDeviceDefinitionVersionProps{
 //   	DeviceDefinitionId: jsii.String("deviceDefinitionId"),
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&DeviceProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			Id: jsii.String("id"),

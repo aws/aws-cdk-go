@@ -12,11 +12,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLocationHDFSProps := &CfnLocationHDFSProps{
-//   	AgentArns: []*string{
+//   	AgentArns: &[]*string{
 //   		jsii.String("agentArns"),
 //   	},
 //   	AuthenticationType: jsii.String("authenticationType"),
-//   	NameNodes: []interface{}{
+//   	NameNodes: &[]interface{}{
 //   		&NameNodeProperty{
 //   			Hostname: jsii.String("hostname"),
 //   			Port: jsii.Number(123),
@@ -44,7 +44,7 @@ import (
 //   	ReplicationFactor: jsii.Number(123),
 //   	SimpleUser: jsii.String("simpleUser"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

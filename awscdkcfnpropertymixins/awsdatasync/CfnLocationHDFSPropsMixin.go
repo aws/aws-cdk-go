@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLocationHDFSPropsMixin := awscdkcfnpropertymixins.Aws_datasync.NewCfnLocationHDFSPropsMixin(&CfnLocationHDFSMixinProps{
-//   	AgentArns: []*string{
+//   	AgentArns: &[]*string{
 //   		jsii.String("agentArns"),
 //   	},
 //   	AuthenticationType: jsii.String("authenticationType"),
@@ -38,7 +38,7 @@ import (
 //   	KerberosKrb5Conf: jsii.String("kerberosKrb5Conf"),
 //   	KerberosPrincipal: jsii.String("kerberosPrincipal"),
 //   	KmsKeyProviderUri: jsii.String("kmsKeyProviderUri"),
-//   	NameNodes: []interface{}{
+//   	NameNodes: &[]interface{}{
 //   		&NameNodeProperty{
 //   			Hostname: jsii.String("hostname"),
 //   			Port: jsii.Number(123),
@@ -51,7 +51,7 @@ import (
 //   	ReplicationFactor: jsii.Number(123),
 //   	SimpleUser: jsii.String("simpleUser"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -7,7 +7,7 @@ package awseks
 //   var cluster Cluster
 //
 //   cluster.AddNodegroupCapacity(jsii.String("extra-ng-spot"), &NodegroupOptions{
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		ec2.NewInstanceType(jsii.String("c5.large")),
 //   		ec2.NewInstanceType(jsii.String("c5a.large")),
 //   		ec2.NewInstanceType(jsii.String("c5d.large")),

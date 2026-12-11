@@ -29,10 +29,10 @@ import (
 //   	AccessString: jsii.String("accessString"),
 //   	AuthenticationMode: authenticationMode,
 //   	NoPasswordRequired: jsii.Boolean(false),
-//   	Passwords: []*string{
+//   	Passwords: &[]*string{
 //   		jsii.String("passwords"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

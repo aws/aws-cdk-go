@@ -59,7 +59,7 @@ import (
 //   	DefaultRoute: &DefaultRouteInputProperty{
 //   		ActivationState: jsii.String("activationState"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -71,7 +71,7 @@ import (
 //   		// the properties below are optional
 //   		AppendSourcePath: jsii.Boolean(false),
 //   		IncludeChildPaths: jsii.Boolean(false),
-//   		Methods: []*string{
+//   		Methods: &[]*string{
 //   			jsii.String("methods"),
 //   		},
 //   		SourcePath: jsii.String("sourcePath"),

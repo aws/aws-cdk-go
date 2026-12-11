@@ -13,7 +13,7 @@ import (
 //
 //
 //   awsmedialivealpha.InputConfiguration_MediaConnect(&MediaConnectInputProps{
-//   	Flows: []IFlowRef{
+//   	Flows: &[]IFlowRef{
 //   		flow,
 //   	},
 //   	Role: Role,

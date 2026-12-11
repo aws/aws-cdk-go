@@ -21,12 +21,12 @@ import (
 //
 //   	// the properties below are optional
 //   	ConfigurationOverrides: &ConfigurationOverridesProperty{
-//   		ApplicationConfiguration: []interface{}{
+//   		ApplicationConfiguration: &[]interface{}{
 //   			&EMREKSConfigurationProperty{
 //   				Classification: jsii.String("classification"),
 //
 //   				// the properties below are optional
-//   				Configurations: []interface{}{
+//   				Configurations: &[]interface{}{
 //   					eMREKSConfigurationProperty_,
 //   				},
 //   				Properties: map[string]*string{
@@ -53,7 +53,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	SessionIdleTimeoutInMinutes: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

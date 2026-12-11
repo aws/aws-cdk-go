@@ -8,7 +8,7 @@ package previewawsec2mixins
 //
 //   cfnInstanceConsoleLogsFirehoseProps := &CfnInstanceConsoleLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnInstanceConsoleLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnInstanceConsoleLogsRecordFields{
+//   	RecordFields: &[]CfnInstanceConsoleLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnInstanceConsoleLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

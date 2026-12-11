@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DecoderManifest.
-// Experimental.
 type IDecoderManifestRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DecoderManifest resource.
-	// Experimental.
 	DecoderManifestRef() *DecoderManifestReference
 }
 

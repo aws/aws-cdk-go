@@ -15,7 +15,7 @@ import (
 //   var dependable IDependable
 //
 //   destinationConfig := &DestinationConfig{
-//   	Dependables: []IDependable{
+//   	Dependables: &[]IDependable{
 //   		dependable,
 //   	},
 //   	ExtendedS3DestinationConfiguration: &ExtendedS3DestinationConfigurationProperty{
@@ -39,7 +39,7 @@ import (
 //   			InputFormatConfiguration: &InputFormatConfigurationProperty{
 //   				Deserializer: &DeserializerProperty{
 //   					HiveJsonSerDe: &HiveJsonSerDeProperty{
-//   						TimestampFormats: []*string{
+//   						TimestampFormats: &[]*string{
 //   							jsii.String("timestampFormats"),
 //   						},
 //   					},
@@ -56,7 +56,7 @@ import (
 //   				Serializer: &SerializerProperty{
 //   					OrcSerDe: &OrcSerDeProperty{
 //   						BlockSizeBytes: jsii.Number(123),
-//   						BloomFilterColumns: []*string{
+//   						BloomFilterColumns: &[]*string{
 //   							jsii.String("bloomFilterColumns"),
 //   						},
 //   						BloomFilterFalsePositiveProbability: jsii.Number(123),
@@ -104,12 +104,12 @@ import (
 //   		Prefix: jsii.String("prefix"),
 //   		ProcessingConfiguration: &ProcessingConfigurationProperty{
 //   			Enabled: jsii.Boolean(false),
-//   			Processors: []interface{}{
+//   			Processors: &[]interface{}{
 //   				&ProcessorProperty{
 //   					Type: jsii.String("type"),
 //
 //   					// the properties below are optional
-//   					Parameters: []interface{}{
+//   					Parameters: &[]interface{}{
 //   						&ProcessorParameterProperty{
 //   							ParameterName: jsii.String("parameterName"),
 //   							ParameterValue: jsii.String("parameterValue"),
@@ -189,12 +189,12 @@ import (
 //   		},
 //   		ProcessingConfiguration: &ProcessingConfigurationProperty{
 //   			Enabled: jsii.Boolean(false),
-//   			Processors: []interface{}{
+//   			Processors: &[]interface{}{
 //   				&ProcessorProperty{
 //   					Type: jsii.String("type"),
 //
 //   					// the properties below are optional
-//   					Parameters: []interface{}{
+//   					Parameters: &[]interface{}{
 //   						&ProcessorParameterProperty{
 //   							ParameterName: jsii.String("parameterName"),
 //   							ParameterValue: jsii.String("parameterValue"),
@@ -204,7 +204,7 @@ import (
 //   			},
 //   		},
 //   		RequestConfiguration: &HttpEndpointRequestConfigurationProperty{
-//   			CommonAttributes: []interface{}{
+//   			CommonAttributes: &[]interface{}{
 //   				&HttpEndpointCommonAttributeProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					AttributeValue: jsii.String("attributeValue"),

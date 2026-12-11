@@ -26,13 +26,13 @@ import (
 //   	CustomEndpointType: jsii.String("customEndpointType"),
 //   	DbClusterEndpointIdentifier: jsii.String("dbClusterEndpointIdentifier"),
 //   	DbClusterIdentifier: jsii.String("dbClusterIdentifier"),
-//   	ExcludedMembers: []*string{
+//   	ExcludedMembers: &[]*string{
 //   		jsii.String("excludedMembers"),
 //   	},
-//   	StaticMembers: []*string{
+//   	StaticMembers: &[]*string{
 //   		jsii.String("staticMembers"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

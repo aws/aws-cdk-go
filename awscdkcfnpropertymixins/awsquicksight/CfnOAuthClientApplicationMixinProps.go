@@ -24,7 +24,7 @@ import (
 //   	OAuthClientAuthenticationType: jsii.String("oAuthClientAuthenticationType"),
 //   	OAuthScopes: jsii.String("oAuthScopes"),
 //   	OAuthTokenEndpointUrl: jsii.String("oAuthTokenEndpointUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

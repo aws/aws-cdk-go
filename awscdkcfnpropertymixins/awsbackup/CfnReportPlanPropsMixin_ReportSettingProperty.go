@@ -9,16 +9,16 @@ package awsbackup
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   reportSettingProperty := &ReportSettingProperty{
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("accounts"),
 //   	},
-//   	FrameworkArns: []*string{
+//   	FrameworkArns: &[]*string{
 //   		jsii.String("frameworkArns"),
 //   	},
-//   	OrganizationUnits: []*string{
+//   	OrganizationUnits: &[]*string{
 //   		jsii.String("organizationUnits"),
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	ReportTemplate: jsii.String("reportTemplate"),

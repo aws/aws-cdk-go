@@ -28,7 +28,7 @@ package awsconfig
 //   recordingGroupProperty := &RecordingGroupProperty{
 //   	AllSupported: jsii.Boolean(false),
 //   	ExclusionByResourceTypes: &ExclusionByResourceTypesProperty{
-//   		ResourceTypes: []*string{
+//   		ResourceTypes: &[]*string{
 //   			jsii.String("resourceTypes"),
 //   		},
 //   	},
@@ -36,7 +36,7 @@ package awsconfig
 //   	RecordingStrategy: &RecordingStrategyProperty{
 //   		UseOnly: jsii.String("useOnly"),
 //   	},
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   }

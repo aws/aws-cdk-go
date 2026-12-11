@@ -24,7 +24,7 @@ import (
 //   		// the properties below are optional
 //   		DefaultSubscriptionType: jsii.String("defaultSubscriptionType"),
 //   	},
-//   	ClientIdsForOidc: []*string{
+//   	ClientIdsForOidc: &[]*string{
 //   		jsii.String("clientIdsForOidc"),
 //   	},
 //   	Description: jsii.String("description"),
@@ -44,7 +44,7 @@ import (
 //   		ClientNamespace: jsii.String("clientNamespace"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

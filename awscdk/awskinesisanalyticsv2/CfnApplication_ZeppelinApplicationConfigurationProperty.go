@@ -14,7 +14,7 @@ package awskinesisanalyticsv2
 //   			DatabaseArn: jsii.String("databaseArn"),
 //   		},
 //   	},
-//   	CustomArtifactsConfiguration: []interface{}{
+//   	CustomArtifactsConfiguration: &[]interface{}{
 //   		&CustomArtifactConfigurationProperty{
 //   			ArtifactType: jsii.String("artifactType"),
 //

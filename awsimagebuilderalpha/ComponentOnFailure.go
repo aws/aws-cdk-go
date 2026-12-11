@@ -8,10 +8,10 @@ package awsimagebuilderalpha
 //   	Platform: imagebuilder.Platform_LINUX,
 //   	Data: imagebuilder.ComponentData_FromComponentDocumentJsonObject(&ComponentDocument{
 //   		SchemaVersion: imagebuilder.ComponentSchemaVersion_V1_0,
-//   		Phases: []ComponentDocumentPhase{
+//   		Phases: &[]ComponentDocumentPhase{
 //   			&ComponentDocumentPhase{
 //   				Name: imagebuilder.ComponentPhaseName_BUILD,
-//   				Steps: []ComponentDocumentStep{
+//   				Steps: &[]ComponentDocumentStep{
 //   					&ComponentDocumentStep{
 //   						Name: jsii.String("install-with-timeout"),
 //   						Action: imagebuilder.ComponentAction_EXECUTE_BASH,

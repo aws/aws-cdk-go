@@ -11,11 +11,11 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   dataColorPaletteProperty := &DataColorPaletteProperty{
-//   	Colors: []*string{
+//   	Colors: &[]*string{
 //   		jsii.String("colors"),
 //   	},
 //   	EmptyFillColor: jsii.String("emptyFillColor"),
-//   	MinMaxGradient: []*string{
+//   	MinMaxGradient: &[]*string{
 //   		jsii.String("minMaxGradient"),
 //   	},
 //   }

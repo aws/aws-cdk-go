@@ -11,7 +11,7 @@ package awssam
 //   	DomainName: jsii.String("domainName"),
 //
 //   	// the properties below are optional
-//   	BasePath: []*string{
+//   	BasePath: &[]*string{
 //   		jsii.String("basePath"),
 //   	},
 //   	EndpointConfiguration: jsii.String("endpointConfiguration"),

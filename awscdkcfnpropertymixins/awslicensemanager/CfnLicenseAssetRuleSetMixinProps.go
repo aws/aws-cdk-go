@@ -14,16 +14,16 @@ import (
 //   cfnLicenseAssetRuleSetMixinProps := &CfnLicenseAssetRuleSetMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&LicenseAssetRuleProperty{
 //   			RuleStatement: &RuleStatementProperty{
 //   				InstanceRuleStatement: &InstanceRuleStatementProperty{
 //   					AndRuleStatement: &AndRuleStatementProperty{
-//   						MatchingRuleStatements: []interface{}{
+//   						MatchingRuleStatements: &[]interface{}{
 //   							&MatchingRuleStatementProperty{
 //   								Constraint: jsii.String("constraint"),
 //   								KeyToMatch: jsii.String("keyToMatch"),
-//   								ValueToMatch: []*string{
+//   								ValueToMatch: &[]*string{
 //   									jsii.String("valueToMatch"),
 //   								},
 //   							},
@@ -32,16 +32,16 @@ import (
 //   					MatchingRuleStatement: &MatchingRuleStatementProperty{
 //   						Constraint: jsii.String("constraint"),
 //   						KeyToMatch: jsii.String("keyToMatch"),
-//   						ValueToMatch: []*string{
+//   						ValueToMatch: &[]*string{
 //   							jsii.String("valueToMatch"),
 //   						},
 //   					},
 //   					OrRuleStatement: &OrRuleStatementProperty{
-//   						MatchingRuleStatements: []interface{}{
+//   						MatchingRuleStatements: &[]interface{}{
 //   							&MatchingRuleStatementProperty{
 //   								Constraint: jsii.String("constraint"),
 //   								KeyToMatch: jsii.String("keyToMatch"),
-//   								ValueToMatch: []*string{
+//   								ValueToMatch: &[]*string{
 //   									jsii.String("valueToMatch"),
 //   								},
 //   							},
@@ -50,11 +50,11 @@ import (
 //   				},
 //   				LicenseConfigurationRuleStatement: &LicenseConfigurationRuleStatementProperty{
 //   					AndRuleStatement: &AndRuleStatementProperty{
-//   						MatchingRuleStatements: []interface{}{
+//   						MatchingRuleStatements: &[]interface{}{
 //   							&MatchingRuleStatementProperty{
 //   								Constraint: jsii.String("constraint"),
 //   								KeyToMatch: jsii.String("keyToMatch"),
-//   								ValueToMatch: []*string{
+//   								ValueToMatch: &[]*string{
 //   									jsii.String("valueToMatch"),
 //   								},
 //   							},
@@ -63,16 +63,16 @@ import (
 //   					MatchingRuleStatement: &MatchingRuleStatementProperty{
 //   						Constraint: jsii.String("constraint"),
 //   						KeyToMatch: jsii.String("keyToMatch"),
-//   						ValueToMatch: []*string{
+//   						ValueToMatch: &[]*string{
 //   							jsii.String("valueToMatch"),
 //   						},
 //   					},
 //   					OrRuleStatement: &OrRuleStatementProperty{
-//   						MatchingRuleStatements: []interface{}{
+//   						MatchingRuleStatements: &[]interface{}{
 //   							&MatchingRuleStatementProperty{
 //   								Constraint: jsii.String("constraint"),
 //   								KeyToMatch: jsii.String("keyToMatch"),
-//   								ValueToMatch: []*string{
+//   								ValueToMatch: &[]*string{
 //   									jsii.String("valueToMatch"),
 //   								},
 //   							},
@@ -81,11 +81,11 @@ import (
 //   				},
 //   				LicenseRuleStatement: &LicenseRuleStatementProperty{
 //   					AndRuleStatement: &AndRuleStatementProperty{
-//   						MatchingRuleStatements: []interface{}{
+//   						MatchingRuleStatements: &[]interface{}{
 //   							&MatchingRuleStatementProperty{
 //   								Constraint: jsii.String("constraint"),
 //   								KeyToMatch: jsii.String("keyToMatch"),
-//   								ValueToMatch: []*string{
+//   								ValueToMatch: &[]*string{
 //   									jsii.String("valueToMatch"),
 //   								},
 //   							},
@@ -94,16 +94,16 @@ import (
 //   					MatchingRuleStatement: &MatchingRuleStatementProperty{
 //   						Constraint: jsii.String("constraint"),
 //   						KeyToMatch: jsii.String("keyToMatch"),
-//   						ValueToMatch: []*string{
+//   						ValueToMatch: &[]*string{
 //   							jsii.String("valueToMatch"),
 //   						},
 //   					},
 //   					OrRuleStatement: &OrRuleStatementProperty{
-//   						MatchingRuleStatements: []interface{}{
+//   						MatchingRuleStatements: &[]interface{}{
 //   							&MatchingRuleStatementProperty{
 //   								Constraint: jsii.String("constraint"),
 //   								KeyToMatch: jsii.String("keyToMatch"),
-//   								ValueToMatch: []*string{
+//   								ValueToMatch: &[]*string{
 //   									jsii.String("valueToMatch"),
 //   								},
 //   							},
@@ -113,7 +113,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,19 +12,19 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnWorkspaceMixinProps := &CfnWorkspaceMixinProps{
-//   	Associations: []*string{
+//   	Associations: &[]*string{
 //   		jsii.String("associations"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	Media: []interface{}{
+//   	Media: &[]interface{}{
 //   		&MediaItemProperty{
 //   			Source: jsii.String("source"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Pages: []interface{}{
+//   	Pages: &[]interface{}{
 //   		&WorkspacePageProperty{
 //   			InputData: jsii.String("inputData"),
 //   			Page: jsii.String("page"),
@@ -32,7 +32,7 @@ import (
 //   			Slug: jsii.String("slug"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

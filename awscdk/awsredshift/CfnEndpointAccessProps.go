@@ -12,7 +12,7 @@ package awsredshift
 //   	ClusterIdentifier: jsii.String("clusterIdentifier"),
 //   	EndpointName: jsii.String("endpointName"),
 //   	SubnetGroupName: jsii.String("subnetGroupName"),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //

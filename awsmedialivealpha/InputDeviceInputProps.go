@@ -9,7 +9,7 @@ package awsmedialivealpha
 //   import medialive_alpha "github.com/aws/aws-cdk-go/awsmedialivealpha"
 //
 //   inputDeviceInputProps := &InputDeviceInputProps{
-//   	DeviceIds: []*string{
+//   	DeviceIds: &[]*string{
 //   		jsii.String("deviceIds"),
 //   	},
 //   }

@@ -5,7 +5,6 @@ package awscodepipeline
 //
 // Example:
 //   // Make a custom CodePipeline Action
-//   // Make a custom CodePipeline Action
 //   codepipeline.NewCustomActionRegistration(this, jsii.String("GenericGitSourceProviderResource"), &CustomActionRegistrationProps{
 //   	Category: codepipeline.ActionCategory_SOURCE,
 //   	ArtifactBounds: &ActionArtifactBounds{
@@ -18,7 +17,7 @@ package awscodepipeline
 //   	Version: jsii.String("1"),
 //   	EntityUrl: jsii.String("https://docs.aws.amazon.com/codepipeline/latest/userguide/actions-create-custom-action.html"),
 //   	ExecutionUrl: jsii.String("https://docs.aws.amazon.com/codepipeline/latest/userguide/actions-create-custom-action.html"),
-//   	ActionProperties: []CustomActionProperty{
+//   	ActionProperties: &[]CustomActionProperty{
 //   		&CustomActionProperty{
 //   			Name: jsii.String("Branch"),
 //   			Required: jsii.Boolean(true),

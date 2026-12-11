@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnFirewallRuleGroup := awscdk.Aws_route53resolver.NewCfnFirewallRuleGroup(this, jsii.String("MyCfnFirewallRuleGroup"), &CfnFirewallRuleGroupProps{
-//   	FirewallRules: []interface{}{
+//   	FirewallRules: &[]interface{}{
 //   		&FirewallRuleProperty{
 //   			Action: jsii.String("action"),
 //   			Priority: jsii.Number(123),
@@ -36,6 +36,13 @@ import (
 //   			FirewallDomainListId: jsii.String("firewallDomainListId"),
 //   			FirewallDomainRedirectionAction: jsii.String("firewallDomainRedirectionAction"),
 //   			FirewallRuleType: &FirewallRuleTypeProperty{
+//   				AutoAllowlist: &AutoAllowlistConfigProperty{
+//   					InitialDataTimeframeHours: jsii.Number(123),
+//
+//   					// the properties below are optional
+//   					AutoAllowlistFirewallDomainListId: jsii.String("autoAllowlistFirewallDomainListId"),
+//   					ImportFromFirewallDomainListId: jsii.String("importFromFirewallDomainListId"),
+//   				},
 //   				FirewallAdvancedContentCategory: &FirewallAdvancedContentCategoryConfigProperty{
 //   					Category: jsii.String("category"),
 //   				},
@@ -52,7 +59,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

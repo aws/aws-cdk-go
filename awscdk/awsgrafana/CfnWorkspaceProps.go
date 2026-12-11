@@ -10,31 +10,31 @@ package awsgrafana
 //
 //   cfnWorkspaceProps := &CfnWorkspaceProps{
 //   	AccountAccessType: jsii.String("accountAccessType"),
-//   	AuthenticationProviders: []*string{
+//   	AuthenticationProviders: &[]*string{
 //   		jsii.String("authenticationProviders"),
 //   	},
 //   	PermissionType: jsii.String("permissionType"),
 //
 //   	// the properties below are optional
 //   	ClientToken: jsii.String("clientToken"),
-//   	DataSources: []*string{
+//   	DataSources: &[]*string{
 //   		jsii.String("dataSources"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	GrafanaVersion: jsii.String("grafanaVersion"),
 //   	Name: jsii.String("name"),
 //   	NetworkAccessControl: &NetworkAccessControlProperty{
-//   		PrefixListIds: []*string{
+//   		PrefixListIds: &[]*string{
 //   			jsii.String("prefixListIds"),
 //   		},
-//   		VpceIds: []*string{
+//   		VpceIds: &[]*string{
 //   			jsii.String("vpceIds"),
 //   		},
 //   	},
-//   	NotificationDestinations: []*string{
+//   	NotificationDestinations: &[]*string{
 //   		jsii.String("notificationDestinations"),
 //   	},
-//   	OrganizationalUnits: []*string{
+//   	OrganizationalUnits: &[]*string{
 //   		jsii.String("organizationalUnits"),
 //   	},
 //   	OrganizationRoleName: jsii.String("organizationRoleName"),
@@ -47,7 +47,7 @@ package awsgrafana
 //   		},
 //
 //   		// the properties below are optional
-//   		AllowedOrganizations: []*string{
+//   		AllowedOrganizations: &[]*string{
 //   			jsii.String("allowedOrganizations"),
 //   		},
 //   		AssertionAttributes: &AssertionAttributesProperty{
@@ -60,26 +60,26 @@ package awsgrafana
 //   		},
 //   		LoginValidityDuration: jsii.Number(123),
 //   		RoleValues: &RoleValuesProperty{
-//   			Admin: []*string{
+//   			Admin: &[]*string{
 //   				jsii.String("admin"),
 //   			},
-//   			Editor: []*string{
+//   			Editor: &[]*string{
 //   				jsii.String("editor"),
 //   			},
 //   		},
 //   	},
 //   	StackSetName: jsii.String("stackSetName"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfiguration: &VpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

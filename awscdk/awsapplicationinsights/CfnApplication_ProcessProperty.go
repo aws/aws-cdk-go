@@ -9,7 +9,7 @@ package awsapplicationinsights
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   processProperty := &ProcessProperty{
-//   	AlarmMetrics: []interface{}{
+//   	AlarmMetrics: &[]interface{}{
 //   		&AlarmMetricProperty{
 //   			AlarmMetricName: jsii.String("alarmMetricName"),
 //   		},

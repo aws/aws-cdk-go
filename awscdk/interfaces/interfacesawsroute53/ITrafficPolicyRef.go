@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrafficPolicy.
-// Experimental.
 type ITrafficPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrafficPolicy resource.
-	// Experimental.
 	TrafficPolicyRef() *TrafficPolicyReference
 }
 

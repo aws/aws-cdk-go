@@ -11,35 +11,43 @@ import (
 // A PolicyDocument is a collection of statements.
 //
 // Example:
-//   import "github.com/aws/aws-cdk-go/awscdk"
-//
-//
-//   myFileSystemPolicy := iam.NewPolicyDocument(&PolicyDocumentProps{
-//   	Statements: []PolicyStatement{
+//   // Default key policy: arbitrary identities in the account can USE the key but not MANAGE it
+//   myCustomPolicy := iam.NewPolicyDocument(&PolicyDocumentProps{
+//   	Statements: &[]PolicyStatement{
 //   		iam.NewPolicyStatement(&PolicyStatementProps{
-//   			Actions: []*string{
-//   				jsii.String("elasticfilesystem:ClientWrite"),
-//   				jsii.String("elasticfilesystem:ClientMount"),
+//   			Actions: &[]*string{
+//   				jsii.String("kms:Create*"),
+//   				jsii.String("kms:Describe*"),
+//   				jsii.String("kms:Enable*"),
+//   				jsii.String("kms:List*"),
+//   				jsii.String("kms:Put*"),
 //   			},
-//   			Principals: []IPrincipal{
+//   			Principals: &[]IPrincipal{
 //   				iam.NewAccountRootPrincipal(),
 //   			},
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				jsii.String("*"),
-//   			},
-//   			Conditions: map[string]interface{}{
-//   				"Bool": map[string]*string{
-//   					"elasticfilesystem:AccessedViaMountTarget": jsii.String("true"),
-//   				},
 //   			},
 //   		}),
 //   	},
 //   })
 //
-//   fileSystem := efs.NewFileSystem(this, jsii.String("MyEfsFileSystem"), &FileSystemProps{
-//   	Vpc: ec2.NewVpc(this, jsii.String("VPC")),
-//   	FileSystemPolicy: myFileSystemPolicy,
+//   // Explicit single admin role that can manage the key (delete, rotate, etc)
+//   myTrustedAdminRole := iam.Role_FromRoleArn(this, jsii.String("TrustedRole"), jsii.String("arn:aws:iam:...."))
+//
+//   key := kms.NewKey(this, jsii.String("MyKey"), &KeyProps{
+//   	// This fully replaces the default key policy
+//   	Policy: myCustomPolicy,
+//
+//   	// Then add a single trusted admin to the key
+//   	Admins: &[]IPrincipal{
+//   		myTrustedAdminRole,
+//   	},
 //   })
+//
+//   // Or use the 'grants' API
+//   secondKey := kms.NewKey(this, jsii.String("MyKey2"))
+//   secondKey.grants.Admin(myTrustedAdminRole)
 //
 type PolicyDocument interface {
 	awscdk.IResolvable

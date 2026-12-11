@@ -9,7 +9,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   muteTargetsProperty := &MuteTargetsProperty{
-//   	AlarmNames: []*string{
+//   	AlarmNames: &[]*string{
 //   		jsii.String("alarmNames"),
 //   	},
 //   }

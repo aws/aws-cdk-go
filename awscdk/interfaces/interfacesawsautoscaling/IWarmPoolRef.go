@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WarmPool.
-// Experimental.
 type IWarmPoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WarmPool resource.
-	// Experimental.
 	WarmPoolRef() *WarmPoolReference
 }
 

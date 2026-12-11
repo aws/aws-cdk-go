@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContextStore.
-// Experimental.
 type IContextStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContextStore resource.
-	// Experimental.
 	ContextStoreRef() *ContextStoreReference
 }
 

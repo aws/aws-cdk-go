@@ -12,63 +12,63 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   codeCommitRepositoryStateChangeProps := &CodeCommitRepositoryStateChangeProps{
-//   	BaseCommitId: []*string{
+//   	BaseCommitId: &[]*string{
 //   		jsii.String("baseCommitId"),
 //   	},
-//   	CallerUserArn: []*string{
+//   	CallerUserArn: &[]*string{
 //   		jsii.String("callerUserArn"),
 //   	},
-//   	CommitId: []*string{
+//   	CommitId: &[]*string{
 //   		jsii.String("commitId"),
 //   	},
-//   	ConflictDetailLevel: []*string{
+//   	ConflictDetailLevel: &[]*string{
 //   		jsii.String("conflictDetailLevel"),
 //   	},
-//   	ConflictDetailsLevel: []*string{
+//   	ConflictDetailsLevel: &[]*string{
 //   		jsii.String("conflictDetailsLevel"),
 //   	},
-//   	ConflictResolutionStrategy: []*string{
+//   	ConflictResolutionStrategy: &[]*string{
 //   		jsii.String("conflictResolutionStrategy"),
 //   	},
-//   	DestinationCommitId: []*string{
+//   	DestinationCommitId: &[]*string{
 //   		jsii.String("destinationCommitId"),
 //   	},
-//   	Event: []*string{
+//   	Event: &[]*string{
 //   		jsii.String("event"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	MergeOption: []*string{
+//   	MergeOption: &[]*string{
 //   		jsii.String("mergeOption"),
 //   	},
-//   	OldCommitId: []*string{
+//   	OldCommitId: &[]*string{
 //   		jsii.String("oldCommitId"),
 //   	},
-//   	ReferenceFullName: []*string{
+//   	ReferenceFullName: &[]*string{
 //   		jsii.String("referenceFullName"),
 //   	},
-//   	ReferenceName: []*string{
+//   	ReferenceName: &[]*string{
 //   		jsii.String("referenceName"),
 //   	},
-//   	ReferenceType: []*string{
+//   	ReferenceType: &[]*string{
 //   		jsii.String("referenceType"),
 //   	},
-//   	RepositoryId: []*string{
+//   	RepositoryId: &[]*string{
 //   		jsii.String("repositoryId"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	SourceCommitId: []*string{
+//   	SourceCommitId: &[]*string{
 //   		jsii.String("sourceCommitId"),
 //   	},
 //   }

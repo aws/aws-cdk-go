@@ -12,7 +12,7 @@ package awsresourcegroups
 //
 //   configurationParameterProperty := &ConfigurationParameterProperty{
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

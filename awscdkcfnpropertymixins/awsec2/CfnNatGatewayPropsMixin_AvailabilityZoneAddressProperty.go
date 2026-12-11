@@ -13,7 +13,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   availabilityZoneAddressProperty := &AvailabilityZoneAddressProperty{
-//   	AllocationIds: []*string{
+//   	AllocationIds: &[]*string{
 //   		jsii.String("allocationIds"),
 //   	},
 //   	AvailabilityZone: jsii.String("availabilityZone"),

@@ -18,7 +18,7 @@ import (
 //   	Spec: &RouteSpecProperty{
 //   		GrpcRoute: &GrpcRouteProperty{
 //   			Action: &GrpcRouteActionProperty{
-//   				WeightedTargets: []interface{}{
+//   				WeightedTargets: &[]interface{}{
 //   					&WeightedTargetProperty{
 //   						Port: jsii.Number(123),
 //   						VirtualNode: jsii.String("virtualNode"),
@@ -27,7 +27,7 @@ import (
 //   				},
 //   			},
 //   			Match: &GrpcRouteMatchProperty{
-//   				Metadata: []interface{}{
+//   				Metadata: &[]interface{}{
 //   					&GrpcRouteMetadataProperty{
 //   						Invert: jsii.Boolean(false),
 //   						Match: &GrpcRouteMetadataMatchMethodProperty{
@@ -48,10 +48,10 @@ import (
 //   				ServiceName: jsii.String("serviceName"),
 //   			},
 //   			RetryPolicy: &GrpcRetryPolicyProperty{
-//   				GrpcRetryEvents: []*string{
+//   				GrpcRetryEvents: &[]*string{
 //   					jsii.String("grpcRetryEvents"),
 //   				},
-//   				HttpRetryEvents: []*string{
+//   				HttpRetryEvents: &[]*string{
 //   					jsii.String("httpRetryEvents"),
 //   				},
 //   				MaxRetries: jsii.Number(123),
@@ -59,7 +59,7 @@ import (
 //   					Unit: jsii.String("unit"),
 //   					Value: jsii.Number(123),
 //   				},
-//   				TcpRetryEvents: []*string{
+//   				TcpRetryEvents: &[]*string{
 //   					jsii.String("tcpRetryEvents"),
 //   				},
 //   			},
@@ -76,7 +76,7 @@ import (
 //   		},
 //   		Http2Route: &HttpRouteProperty{
 //   			Action: &HttpRouteActionProperty{
-//   				WeightedTargets: []interface{}{
+//   				WeightedTargets: &[]interface{}{
 //   					&WeightedTargetProperty{
 //   						Port: jsii.Number(123),
 //   						VirtualNode: jsii.String("virtualNode"),
@@ -85,7 +85,7 @@ import (
 //   				},
 //   			},
 //   			Match: &HttpRouteMatchProperty{
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&HttpRouteHeaderProperty{
 //   						Invert: jsii.Boolean(false),
 //   						Match: &HeaderMatchMethodProperty{
@@ -108,7 +108,7 @@ import (
 //   				},
 //   				Port: jsii.Number(123),
 //   				Prefix: jsii.String("prefix"),
-//   				QueryParameters: []interface{}{
+//   				QueryParameters: &[]interface{}{
 //   					&QueryParameterProperty{
 //   						Match: &HttpQueryParameterMatchProperty{
 //   							Exact: jsii.String("exact"),
@@ -119,7 +119,7 @@ import (
 //   				Scheme: jsii.String("scheme"),
 //   			},
 //   			RetryPolicy: &HttpRetryPolicyProperty{
-//   				HttpRetryEvents: []*string{
+//   				HttpRetryEvents: &[]*string{
 //   					jsii.String("httpRetryEvents"),
 //   				},
 //   				MaxRetries: jsii.Number(123),
@@ -127,7 +127,7 @@ import (
 //   					Unit: jsii.String("unit"),
 //   					Value: jsii.Number(123),
 //   				},
-//   				TcpRetryEvents: []*string{
+//   				TcpRetryEvents: &[]*string{
 //   					jsii.String("tcpRetryEvents"),
 //   				},
 //   			},
@@ -144,7 +144,7 @@ import (
 //   		},
 //   		HttpRoute: &HttpRouteProperty{
 //   			Action: &HttpRouteActionProperty{
-//   				WeightedTargets: []interface{}{
+//   				WeightedTargets: &[]interface{}{
 //   					&WeightedTargetProperty{
 //   						Port: jsii.Number(123),
 //   						VirtualNode: jsii.String("virtualNode"),
@@ -153,7 +153,7 @@ import (
 //   				},
 //   			},
 //   			Match: &HttpRouteMatchProperty{
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&HttpRouteHeaderProperty{
 //   						Invert: jsii.Boolean(false),
 //   						Match: &HeaderMatchMethodProperty{
@@ -176,7 +176,7 @@ import (
 //   				},
 //   				Port: jsii.Number(123),
 //   				Prefix: jsii.String("prefix"),
-//   				QueryParameters: []interface{}{
+//   				QueryParameters: &[]interface{}{
 //   					&QueryParameterProperty{
 //   						Match: &HttpQueryParameterMatchProperty{
 //   							Exact: jsii.String("exact"),
@@ -187,7 +187,7 @@ import (
 //   				Scheme: jsii.String("scheme"),
 //   			},
 //   			RetryPolicy: &HttpRetryPolicyProperty{
-//   				HttpRetryEvents: []*string{
+//   				HttpRetryEvents: &[]*string{
 //   					jsii.String("httpRetryEvents"),
 //   				},
 //   				MaxRetries: jsii.Number(123),
@@ -195,7 +195,7 @@ import (
 //   					Unit: jsii.String("unit"),
 //   					Value: jsii.Number(123),
 //   				},
-//   				TcpRetryEvents: []*string{
+//   				TcpRetryEvents: &[]*string{
 //   					jsii.String("tcpRetryEvents"),
 //   				},
 //   			},
@@ -213,7 +213,7 @@ import (
 //   		Priority: jsii.Number(123),
 //   		TcpRoute: &TcpRouteProperty{
 //   			Action: &TcpRouteActionProperty{
-//   				WeightedTargets: []interface{}{
+//   				WeightedTargets: &[]interface{}{
 //   					&WeightedTargetProperty{
 //   						Port: jsii.Number(123),
 //   						VirtualNode: jsii.String("virtualNode"),
@@ -232,7 +232,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

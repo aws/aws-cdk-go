@@ -18,7 +18,7 @@ package awsses
 //   				ResultField: jsii.String("resultField"),
 //   			},
 //   			IsInAddressList: &IngressIsInAddressListProperty{
-//   				AddressLists: []*string{
+//   				AddressLists: &[]*string{
 //   					jsii.String("addressLists"),
 //   				},
 //   				Attribute: jsii.String("attribute"),
@@ -31,7 +31,7 @@ package awsses
 //   			Attribute: jsii.String("attribute"),
 //   		},
 //   		Operator: jsii.String("operator"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
@@ -40,7 +40,7 @@ package awsses
 //   			Attribute: jsii.String("attribute"),
 //   		},
 //   		Operator: jsii.String("operator"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
@@ -53,7 +53,7 @@ package awsses
 //   			Attribute: jsii.String("attribute"),
 //   		},
 //   		Operator: jsii.String("operator"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

@@ -13,7 +13,7 @@ package awscdk
 //   	StackName: jsii.String("stackName"),
 //
 //   	// the properties below are optional
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	ChangeSetType: jsii.String("changeSetType"),
@@ -21,12 +21,12 @@ package awscdk
 //   	Description: jsii.String("description"),
 //   	ImportExistingResources: jsii.Boolean(false),
 //   	IncludeNestedStacks: jsii.Boolean(false),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	OnStackFailure: jsii.String("onStackFailure"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

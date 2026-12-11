@@ -20,11 +20,11 @@ import (
 //   bucket := s3.Bucket_FromBucketName(this, jsii.String("Bucket"), jsii.String("amzn-s3-demo-bucket"))
 //
 //   fn.AddEventSource(awscdk.NewS3EventSourceV2(bucket, &S3EventSourceProps{
-//   	Events: []EventType{
+//   	Events: &[]EventType{
 //   		s3.EventType_OBJECT_CREATED,
 //   		s3.EventType_OBJECT_REMOVED,
 //   	},
-//   	Filters: []NotificationKeyFilter{
+//   	Filters: &[]NotificationKeyFilter{
 //   		&NotificationKeyFilter{
 //   			Prefix: jsii.String("subdir/"),
 //   		},

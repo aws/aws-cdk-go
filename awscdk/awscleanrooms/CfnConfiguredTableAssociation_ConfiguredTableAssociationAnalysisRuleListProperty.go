@@ -9,10 +9,10 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   configuredTableAssociationAnalysisRuleListProperty := &ConfiguredTableAssociationAnalysisRuleListProperty{
-//   	AllowedAdditionalAnalyses: []*string{
+//   	AllowedAdditionalAnalyses: &[]*string{
 //   		jsii.String("allowedAdditionalAnalyses"),
 //   	},
-//   	AllowedResultReceivers: []*string{
+//   	AllowedResultReceivers: &[]*string{
 //   		jsii.String("allowedResultReceivers"),
 //   	},
 //   }

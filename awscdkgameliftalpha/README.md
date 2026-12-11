@@ -63,7 +63,7 @@ var ruleSet MatchmakingRuleSet
 
 gamelift.NewQueuedMatchmakingConfiguration(this, jsii.String("QueuedMatchmakingConfiguration"), &QueuedMatchmakingConfigurationProps{
 	MatchmakingConfigurationName: jsii.String("test-queued-config-name"),
-	GameSessionQueues: []IGameSessionQueue{
+	GameSessionQueues: &[]IGameSessionQueue{
 		queue,
 	},
 	RuleSet: ruleSet,
@@ -136,7 +136,7 @@ ruleEvaluationRatio := cloudwatch.NewMathExpression(&MathExpressionProps{
 	Expression: jsii.String("1 - (ruleEvaluationsPassed / ruleEvaluationsFailed)"),
 	UsingMetrics: map[string]IMetric{
 		"ruleEvaluationsPassed": matchmakingRuleSet.metricRuleEvaluationsPassed(&MetricOptions{
-			"statistic": cloudwatch.Statistic_SUM,
+			Statistic: cloudwatch.Statistic_SUM,
 		}),
 		"ruleEvaluationsFailed": matchmakingRuleSet.metric(jsii.String("ruleEvaluationsFailed")),
 	},
@@ -239,7 +239,7 @@ gamelift.NewBuildFleet(this, jsii.String("Game server fleet"), &BuildFleetProps{
 	Content: gamelift.Build_FromAsset(this, jsii.String("Build"), path.join(__dirname, jsii.String("CustomerGameServer"))),
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C4, ec2.InstanceSize_LARGE),
 	RuntimeConfiguration: &RuntimeConfiguration{
-		ServerProcesses: []ServerProcess{
+		ServerProcesses: &[]ServerProcess{
 			&ServerProcess{
 				LaunchPath: jsii.String("test-launch-path"),
 			},
@@ -272,7 +272,7 @@ fleet := gamelift.NewBuildFleet(this, jsii.String("Game server fleet"), &BuildFl
 	Content: build,
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C4, ec2.InstanceSize_LARGE),
 	RuntimeConfiguration: &RuntimeConfiguration{
-		ServerProcesses: []ServerProcess{
+		ServerProcesses: &[]ServerProcess{
 			&ServerProcess{
 				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 				Parameters: jsii.String("-logFile /local/game/logs/myserver1935.log -port 1935"),
@@ -303,7 +303,7 @@ gamelift.NewBuildFleet(this, jsii.String("Game server fleet"), &BuildFleetProps{
 	Content: build,
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 	RuntimeConfiguration: &RuntimeConfiguration{
-		ServerProcesses: []ServerProcess{
+		ServerProcesses: &[]ServerProcess{
 			&ServerProcess{
 				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 			},
@@ -327,7 +327,7 @@ gamelift.NewBuildFleet(this, jsii.String("Game server fleet"), &BuildFleetProps{
 	Content: build,
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C4, ec2.InstanceSize_LARGE),
 	RuntimeConfiguration: &RuntimeConfiguration{
-		ServerProcesses: []ServerProcess{
+		ServerProcesses: &[]ServerProcess{
 			&ServerProcess{
 				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 			},
@@ -356,13 +356,13 @@ fleet := gamelift.NewBuildFleet(this, jsii.String("Game server fleet"), &BuildFl
 	Content: build,
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C4, ec2.InstanceSize_LARGE),
 	RuntimeConfiguration: &RuntimeConfiguration{
-		ServerProcesses: []ServerProcess{
+		ServerProcesses: &[]ServerProcess{
 			&ServerProcess{
 				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 			},
 		},
 	},
-	IngressRules: []IngressRule{
+	IngressRules: &[]IngressRule{
 		&IngressRule{
 			Source: gamelift.Peer_AnyIpv4(),
 			Port: gamelift.Port_TcpRange(jsii.Number(100), jsii.Number(200)),
@@ -392,13 +392,13 @@ fleet := gamelift.NewBuildFleet(this, jsii.String("Game server fleet"), &BuildFl
 	Content: build,
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C4, ec2.InstanceSize_LARGE),
 	RuntimeConfiguration: &RuntimeConfiguration{
-		ServerProcesses: []ServerProcess{
+		ServerProcesses: &[]ServerProcess{
 			&ServerProcess{
 				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 			},
 		},
 	},
-	Locations: []Location{
+	Locations: &[]Location{
 		&Location{
 			Region: jsii.String("eu-west-1"),
 			Capacity: &LocationCapacity{
@@ -443,7 +443,7 @@ fleet := gamelift.NewBuildFleet(this, jsii.String("Game server fleet"), &BuildFl
 	Content: build,
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 	RuntimeConfiguration: &RuntimeConfiguration{
-		ServerProcesses: []ServerProcess{
+		ServerProcesses: &[]ServerProcess{
 			&ServerProcess{
 				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 			},
@@ -471,7 +471,6 @@ var fleet BuildFleet
 // Add an alias to an existing fleet using a dedicated fleet method
 liveAlias := fleet.AddAlias(jsii.String("live"))
 
-// You can also create a standalone alias
 // You can also create a standalone alias
 gamelift.NewAlias(this, jsii.String("TerminalAlias"), &AliasProps{
 	AliasName: jsii.String("terminal-alias"),
@@ -513,7 +512,7 @@ instancesUsedRatio := cloudwatch.NewMathExpression(&MathExpressionProps{
 	Expression: jsii.String("1 - (activeInstances / idleInstances)"),
 	UsingMetrics: map[string]IMetric{
 		"activeInstances": fleet.metric(jsii.String("ActiveInstances"), &MetricOptions{
-			"statistic": cloudwatch.Statistic_SUM,
+			Statistic: cloudwatch.Statistic_SUM,
 		}),
 		"idleInstances": fleet.metricIdleInstances(),
 	},
@@ -548,7 +547,7 @@ var alias Alias
 
 queue := gamelift.NewGameSessionQueue(this, jsii.String("GameSessionQueue"), &GameSessionQueueProps{
 	GameSessionQueueName: jsii.String("my-queue-name"),
-	Destinations: []IGameSessionQueueDestination{
+	Destinations: &[]IGameSessionQueueDestination{
 		fleet,
 	},
 })
@@ -565,26 +564,26 @@ var topic Topic
 gamelift.NewGameSessionQueue(this, jsii.String("MyGameSessionQueue"), &GameSessionQueueProps{
 	GameSessionQueueName: jsii.String("test-gameSessionQueue"),
 	CustomEventData: jsii.String("test-event-data"),
-	AllowedLocations: []*string{
+	AllowedLocations: &[]*string{
 		jsii.String("eu-west-1"),
 		jsii.String("eu-west-2"),
 	},
-	Destinations: []IGameSessionQueueDestination{
+	Destinations: &[]IGameSessionQueueDestination{
 		fleet,
 	},
 	NotificationTarget: topic,
-	PlayerLatencyPolicies: []PlayerLatencyPolicy{
+	PlayerLatencyPolicies: &[]PlayerLatencyPolicy{
 		&PlayerLatencyPolicy{
 			MaximumIndividualPlayerLatency: awscdk.Duration_Millis(jsii.Number(100)),
 			PolicyDuration: awscdk.Duration_Seconds(jsii.Number(300)),
 		},
 	},
 	PriorityConfiguration: &PriorityConfiguration{
-		LocationOrder: []*string{
+		LocationOrder: &[]*string{
 			jsii.String("eu-west-1"),
 			jsii.String("eu-west-2"),
 		},
-		PriorityOrder: []PriorityType{
+		PriorityOrder: &[]PriorityType{
 			gamelift.PriorityType_LATENCY,
 			gamelift.PriorityType_COST,
 			gamelift.PriorityType_DESTINATION,
@@ -629,7 +628,7 @@ var vpc IVpc
 
 gamelift.NewGameServerGroup(this, jsii.String("Game server group"), &GameServerGroupProps{
 	GameServerGroupName: jsii.String("sample-gameservergroup-name"),
-	InstanceDefinitions: []InstanceDefinition{
+	InstanceDefinitions: &[]InstanceDefinition{
 		&InstanceDefinition{
 			InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 		},
@@ -658,7 +657,7 @@ var vpc IVpc
 
 gamelift.NewGameServerGroup(this, jsii.String("Game server group"), &GameServerGroupProps{
 	GameServerGroupName: jsii.String("sample-gameservergroup-name"),
-	InstanceDefinitions: []InstanceDefinition{
+	InstanceDefinitions: &[]InstanceDefinition{
 		&InstanceDefinition{
 			InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 		},
@@ -697,7 +696,7 @@ role.AddManagedPolicy(iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("Ga
 
 gamelift.NewGameServerGroup(this, jsii.String("Game server group"), &GameServerGroupProps{
 	GameServerGroupName: jsii.String("sample-gameservergroup-name"),
-	InstanceDefinitions: []InstanceDefinition{
+	InstanceDefinitions: &[]InstanceDefinition{
 		&InstanceDefinition{
 			InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 		},
@@ -731,7 +730,7 @@ var vpc IVpc
 
 gamelift.NewGameServerGroup(this, jsii.String("GameServerGroup"), &GameServerGroupProps{
 	GameServerGroupName: jsii.String("sample-gameservergroup-name"),
-	InstanceDefinitions: []InstanceDefinition{
+	InstanceDefinitions: &[]InstanceDefinition{
 		&InstanceDefinition{
 			InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 		},
@@ -767,7 +766,6 @@ matchmaking configuration.
 ```go
 var gameServerGroup IGameServerGroup
 
-// Alarm that triggers when the percent of utilized game servers exceed 90%
 // Alarm that triggers when the percent of utilized game servers exceed 90%
 cloudwatch.NewAlarm(this, jsii.String("Alarm"), &AlarmProps{
 	Metric: gameServerGroup.Metric(jsii.String("UtilizedGameServers")),

@@ -13,7 +13,7 @@ import (
 //
 //
 //   sg := medialive.NewInputSecurityGroup(stack, jsii.String("SrtSg"), &InputSecurityGroupProps{
-//   	AllowlistRules: []*string{
+//   	AllowlistRules: &[]*string{
 //   		jsii.String("203.0.113.0/24"),
 //   	},
 //   })
@@ -21,7 +21,7 @@ import (
 //   medialive.NewInput(stack, jsii.String("SrtListenerInput"), &InputProps{
 //   	InputName: jsii.String("srt-listener"),
 //   	Input: medialive.InputConfiguration_SrtListener(&SrtListenerInputProps{
-//   		InputSecurityGroups: []IInputSecurityGroupRef{
+//   		InputSecurityGroups: &[]IInputSecurityGroupRef{
 //   			sg,
 //   		},
 //   		MinimumLatency: awscdk.Duration_Millis(jsii.Number(500)),

@@ -12,7 +12,7 @@ package awsquicksight
 //   	Content: &BodySectionContentProperty{
 //   		Layout: &SectionLayoutConfigurationProperty{
 //   			FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   				Elements: []interface{}{
+//   				Elements: &[]interface{}{
 //   					&FreeFormLayoutElementProperty{
 //   						ElementId: jsii.String("elementId"),
 //   						ElementType: jsii.String("elementType"),
@@ -33,7 +33,7 @@ package awsquicksight
 //   						LoadingAnimation: &LoadingAnimationProperty{
 //   							Visibility: jsii.String("visibility"),
 //   						},
-//   						RenderingRules: []interface{}{
+//   						RenderingRules: &[]interface{}{
 //   							&SheetElementRenderingRuleProperty{
 //   								ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
 //   									Visibility: jsii.String("visibility"),
@@ -60,7 +60,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	RepeatConfiguration: &BodySectionRepeatConfigurationProperty{
-//   		DimensionConfigurations: []interface{}{
+//   		DimensionConfigurations: &[]interface{}{
 //   			&BodySectionRepeatDimensionConfigurationProperty{
 //   				DynamicCategoryDimensionConfiguration: &BodySectionDynamicCategoryDimensionConfigurationProperty{
 //   					Column: &ColumnIdentifierProperty{
@@ -73,7 +73,7 @@ package awsquicksight
 //
 //   					// the properties below are optional
 //   					Limit: jsii.Number(123),
-//   					SortByMetrics: []interface{}{
+//   					SortByMetrics: &[]interface{}{
 //   						&ColumnSortProperty{
 //   							Direction: jsii.String("direction"),
 //   							SortBy: &ColumnIdentifierProperty{
@@ -113,7 +113,7 @@ package awsquicksight
 //
 //   					// the properties below are optional
 //   					Limit: jsii.Number(123),
-//   					SortByMetrics: []interface{}{
+//   					SortByMetrics: &[]interface{}{
 //   						&ColumnSortProperty{
 //   							Direction: jsii.String("direction"),
 //   							SortBy: &ColumnIdentifierProperty{
@@ -144,7 +144,7 @@ package awsquicksight
 //   				},
 //   			},
 //   		},
-//   		NonRepeatingVisuals: []*string{
+//   		NonRepeatingVisuals: &[]*string{
 //   			jsii.String("nonRepeatingVisuals"),
 //   		},
 //   		PageBreakConfiguration: &BodySectionRepeatPageBreakConfigurationProperty{

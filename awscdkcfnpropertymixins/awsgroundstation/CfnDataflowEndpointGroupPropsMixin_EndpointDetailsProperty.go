@@ -41,10 +41,10 @@ package awsgroundstation
 //   	},
 //   	SecurityDetails: &SecurityDetailsProperty{
 //   		RoleArn: jsii.String("roleArn"),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

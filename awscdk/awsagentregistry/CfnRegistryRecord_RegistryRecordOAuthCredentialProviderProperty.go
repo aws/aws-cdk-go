@@ -16,7 +16,7 @@ package awsagentregistry
 //   		"customParametersKey": jsii.String("customParameters"),
 //   	},
 //   	GrantType: jsii.String("grantType"),
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   }

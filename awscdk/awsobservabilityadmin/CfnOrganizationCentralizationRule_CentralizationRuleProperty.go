@@ -46,7 +46,7 @@ package awsobservabilityadmin
 //   		},
 //   	},
 //   	Source: &CentralizationRuleSourceProperty{
-//   		Regions: []*string{
+//   		Regions: &[]*string{
 //   			jsii.String("regions"),
 //   		},
 //

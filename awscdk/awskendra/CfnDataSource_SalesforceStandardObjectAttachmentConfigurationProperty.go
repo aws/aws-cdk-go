@@ -10,7 +10,7 @@ package awskendra
 //
 //   salesforceStandardObjectAttachmentConfigurationProperty := &SalesforceStandardObjectAttachmentConfigurationProperty{
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),

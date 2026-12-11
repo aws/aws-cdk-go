@@ -22,16 +22,16 @@ package awsworkspacesweb
 //   	},
 //   	LocalizedStrings: map[string]interface{}{
 //   		"localizedStringsKey": &LocalizedBrandingStringsProperty{
-//   			"browserTabTitle": jsii.String("browserTabTitle"),
-//   			"welcomeText": jsii.String("welcomeText"),
+//   			BrowserTabTitle: jsii.String("browserTabTitle"),
+//   			WelcomeText: jsii.String("welcomeText"),
 //
 //   			// the properties below are optional
-//   			"contactButtonText": jsii.String("contactButtonText"),
-//   			"contactLink": jsii.String("contactLink"),
-//   			"loadingText": jsii.String("loadingText"),
-//   			"loginButtonText": jsii.String("loginButtonText"),
-//   			"loginDescription": jsii.String("loginDescription"),
-//   			"loginTitle": jsii.String("loginTitle"),
+//   			ContactButtonText: jsii.String("contactButtonText"),
+//   			ContactLink: jsii.String("contactLink"),
+//   			LoadingText: jsii.String("loadingText"),
+//   			LoginButtonText: jsii.String("loginButtonText"),
+//   			LoginDescription: jsii.String("loginDescription"),
+//   			LoginTitle: jsii.String("loginTitle"),
 //   		},
 //   	},
 //   	Logo: jsii.String("logo"),

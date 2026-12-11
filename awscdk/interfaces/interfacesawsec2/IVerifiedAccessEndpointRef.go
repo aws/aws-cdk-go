@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VerifiedAccessEndpoint.
-// Experimental.
 type IVerifiedAccessEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VerifiedAccessEndpoint resource.
-	// Experimental.
 	VerifiedAccessEndpointRef() *VerifiedAccessEndpointReference
 }
 

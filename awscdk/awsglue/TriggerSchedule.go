@@ -23,7 +23,7 @@ import (
 //   workflow := glue.NewWorkflow(stack, jsii.String("Workflow"))
 //
 //   workflow.AddScheduledTrigger(jsii.String("WeeklyTrigger"), &ScheduledTriggerOptions{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		glue.Action_Job(job),
 //   	},
 //   	Schedule: glue.TriggerSchedule_Weekly(),

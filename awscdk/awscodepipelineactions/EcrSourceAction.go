@@ -31,7 +31,7 @@ import (
 //   })
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Source"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		sourceAction,
 //   	},
 //   })

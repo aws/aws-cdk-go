@@ -10,26 +10,26 @@ package awscleanrooms
 //
 //   configuredTableAssociationAnalysisRulePolicyV1Property := &ConfiguredTableAssociationAnalysisRulePolicyV1Property{
 //   	Aggregation: &ConfiguredTableAssociationAnalysisRuleAggregationProperty{
-//   		AllowedAdditionalAnalyses: []*string{
+//   		AllowedAdditionalAnalyses: &[]*string{
 //   			jsii.String("allowedAdditionalAnalyses"),
 //   		},
-//   		AllowedResultReceivers: []*string{
+//   		AllowedResultReceivers: &[]*string{
 //   			jsii.String("allowedResultReceivers"),
 //   		},
 //   	},
 //   	Custom: &ConfiguredTableAssociationAnalysisRuleCustomProperty{
-//   		AllowedAdditionalAnalyses: []*string{
+//   		AllowedAdditionalAnalyses: &[]*string{
 //   			jsii.String("allowedAdditionalAnalyses"),
 //   		},
-//   		AllowedResultReceivers: []*string{
+//   		AllowedResultReceivers: &[]*string{
 //   			jsii.String("allowedResultReceivers"),
 //   		},
 //   	},
 //   	List: &ConfiguredTableAssociationAnalysisRuleListProperty{
-//   		AllowedAdditionalAnalyses: []*string{
+//   		AllowedAdditionalAnalyses: &[]*string{
 //   			jsii.String("allowedAdditionalAnalyses"),
 //   		},
-//   		AllowedResultReceivers: []*string{
+//   		AllowedResultReceivers: &[]*string{
 //   			jsii.String("allowedResultReceivers"),
 //   		},
 //   	},

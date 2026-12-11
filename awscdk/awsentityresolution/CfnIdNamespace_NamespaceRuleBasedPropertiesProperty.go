@@ -12,15 +12,15 @@ package awsentityresolution
 //
 //   namespaceRuleBasedPropertiesProperty := &NamespaceRuleBasedPropertiesProperty{
 //   	AttributeMatchingModel: jsii.String("attributeMatchingModel"),
-//   	RecordMatchingModels: []*string{
+//   	RecordMatchingModels: &[]*string{
 //   		jsii.String("recordMatchingModels"),
 //   	},
-//   	RuleDefinitionTypes: []*string{
+//   	RuleDefinitionTypes: &[]*string{
 //   		jsii.String("ruleDefinitionTypes"),
 //   	},
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
-//   			MatchingKeys: []*string{
+//   			MatchingKeys: &[]*string{
 //   				jsii.String("matchingKeys"),
 //   			},
 //   			RuleName: jsii.String("ruleName"),

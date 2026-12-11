@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConnectionGroup.
-// Experimental.
 type IConnectionGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConnectionGroup resource.
-	// Experimental.
 	ConnectionGroupRef() *ConnectionGroupReference
 }
 

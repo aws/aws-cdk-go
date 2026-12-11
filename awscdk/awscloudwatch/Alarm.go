@@ -13,29 +13,26 @@ import (
 // An alarm on a CloudWatch metric.
 //
 // Example:
-//   var logGroup LogGroup
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   mf := logs.NewMetricFilter(this, jsii.String("MetricFilter"), &MetricFilterProps{
-//   	LogGroup: LogGroup,
-//   	MetricNamespace: jsii.String("MyApp"),
-//   	MetricName: jsii.String("Latency"),
-//   	FilterPattern: logs.FilterPattern_Exists(jsii.String("$.latency")),
-//   	MetricValue: jsii.String("$.latency"),
-//   	Dimensions: map[string]*string{
-//   		"ErrorCode": jsii.String("$.errorCode"),
+//   var deliveryStream DeliveryStream
+//
+//
+//   // Alarm that triggers when the per-second average of incoming bytes exceeds 90% of the current service limit
+//   incomingBytesPercentOfLimit := cloudwatch.NewMathExpression(&MathExpressionProps{
+//   	Expression: jsii.String("incomingBytes / 300 / bytePerSecLimit"),
+//   	UsingMetrics: map[string]IMetric{
+//   		"incomingBytes": deliveryStream.metricIncomingBytes(&MetricOptions{
+//   			Statistic: cloudwatch.Statistic_SUM,
+//   		}),
+//   		"bytePerSecLimit": deliveryStream.metric(jsii.String("BytesPerSecondLimit")),
 //   	},
-//   	Unit: cloudwatch.Unit_MILLISECONDS,
 //   })
 //
-//   //expose a metric from the metric filter
-//   metric := mf.Metric()
-//
-//   //you can use the metric to create a new alarm
-//   //you can use the metric to create a new alarm
-//   cloudwatch.NewAlarm(this, jsii.String("alarm from metric filter"), &AlarmProps{
-//   	Metric: Metric,
-//   	Threshold: jsii.Number(100),
-//   	EvaluationPeriods: jsii.Number(2),
+//   cloudwatch.NewAlarm(this, jsii.String("Alarm"), &AlarmProps{
+//   	Metric: incomingBytesPercentOfLimit,
+//   	Threshold: jsii.Number(0.9),
+//   	EvaluationPeriods: jsii.Number(3),
 //   })
 //
 type Alarm interface {

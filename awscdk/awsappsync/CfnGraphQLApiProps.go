@@ -16,7 +16,7 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	AdditionalAuthenticationProviders: []interface{}{
+//   	AdditionalAuthenticationProviders: &[]interface{}{
 //   		&AdditionalAuthenticationProviderProperty{
 //   			AuthenticationType: jsii.String("authenticationType"),
 //
@@ -71,7 +71,7 @@ import (
 //   	OwnerContact: jsii.String("ownerContact"),
 //   	QueryDepthLimit: jsii.Number(123),
 //   	ResolverCountLimit: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

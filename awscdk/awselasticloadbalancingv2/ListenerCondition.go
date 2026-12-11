@@ -14,7 +14,7 @@ import (
 //
 //   listener.AddTargets(jsii.String("Example.Com Fleet"), &AddApplicationTargetsProps{
 //   	Priority: jsii.Number(10),
-//   	Conditions: []ListenerCondition{
+//   	Conditions: &[]ListenerCondition{
 //   		elbv2.ListenerCondition_HostHeaders([]*string{
 //   			jsii.String("example.com"),
 //   		}),
@@ -24,7 +24,7 @@ import (
 //   		}),
 //   	},
 //   	Port: jsii.Number(8080),
-//   	Targets: []IApplicationLoadBalancerTarget{
+//   	Targets: &[]IApplicationLoadBalancerTarget{
 //   		asg,
 //   	},
 //   })

@@ -28,7 +28,7 @@ import (
 //
 //   cfnFunctionDefinitionVersion := awscdk.Aws_greengrass.NewCfnFunctionDefinitionVersion(this, jsii.String("MyCfnFunctionDefinitionVersion"), &CfnFunctionDefinitionVersionProps{
 //   	FunctionDefinitionId: jsii.String("functionDefinitionId"),
-//   	Functions: []interface{}{
+//   	Functions: &[]interface{}{
 //   		&FunctionProperty{
 //   			FunctionArn: jsii.String("functionArn"),
 //   			FunctionConfiguration: &FunctionConfigurationProperty{
@@ -42,7 +42,7 @@ import (
 //   							Uid: jsii.Number(123),
 //   						},
 //   					},
-//   					ResourceAccessPolicies: []interface{}{
+//   					ResourceAccessPolicies: &[]interface{}{
 //   						&ResourceAccessPolicyProperty{
 //   							ResourceId: jsii.String("resourceId"),
 //

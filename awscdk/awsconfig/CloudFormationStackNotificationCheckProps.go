@@ -12,9 +12,8 @@ import (
 //   topic2 := sns.NewTopic(this, jsii.String("AllowedTopic2"))
 //
 //   // non-compliant if CloudFormation stack does not send notifications to 'topic1' or 'topic2'
-//   // non-compliant if CloudFormation stack does not send notifications to 'topic1' or 'topic2'
 //   config.NewCloudFormationStackNotificationCheck(this, jsii.String("NotificationCheck"), &CloudFormationStackNotificationCheckProps{
-//   	Topics: []ITopic{
+//   	Topics: &[]ITopic{
 //   		topic1,
 //   		topic2,
 //   	},

@@ -10,10 +10,10 @@ package awstransfer
 //
 //   sftpConfigProperty := &SftpConfigProperty{
 //   	MaxConcurrentConnections: jsii.Number(123),
-//   	OrderedUserSecretVersionStages: []*string{
+//   	OrderedUserSecretVersionStages: &[]*string{
 //   		jsii.String("orderedUserSecretVersionStages"),
 //   	},
-//   	TrustedHostKeys: []*string{
+//   	TrustedHostKeys: &[]*string{
 //   		jsii.String("trustedHostKeys"),
 //   	},
 //   	UserSecretId: jsii.String("userSecretId"),

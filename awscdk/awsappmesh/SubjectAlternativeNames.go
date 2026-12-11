@@ -16,7 +16,7 @@ import (
 //   node1 := appmesh.NewVirtualNode(this, jsii.String("node1"), &VirtualNodeProps{
 //   	Mesh: Mesh,
 //   	ServiceDiscovery: appmesh.ServiceDiscovery_Dns(jsii.String("node")),
-//   	Listeners: []VirtualNodeListener{
+//   	Listeners: &[]VirtualNodeListener{
 //   		appmesh.VirtualNodeListener_Grpc(&GrpcVirtualNodeListenerOptions{
 //   			Port: jsii.Number(80),
 //   			Tls: &ListenerTlsOptions{
@@ -37,7 +37,7 @@ import (
 //   	ServiceDiscovery: appmesh.ServiceDiscovery_*Dns(jsii.String("node2")),
 //   	BackendDefaults: &BackendDefaults{
 //   		TlsClientPolicy: &TlsClientPolicy{
-//   			Ports: []*f64{
+//   			Ports: &[]*f64{
 //   				jsii.Number(8080),
 //   				jsii.Number(8081),
 //   			},

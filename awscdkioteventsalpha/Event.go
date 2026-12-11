@@ -15,7 +15,7 @@ package awscdkioteventsalpha
 //   	EventName: jsii.String("eventName"),
 //
 //   	// the properties below are optional
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		action,
 //   	},
 //   	Condition: expression,

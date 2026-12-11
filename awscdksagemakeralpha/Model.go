@@ -22,7 +22,7 @@ import (
 //
 //
 //   model := sagemaker.NewModel(this, jsii.String("ContainerModel"), &ModelProps{
-//   	Containers: []ContainerDefinition{
+//   	Containers: &[]ContainerDefinition{
 //   		&ContainerDefinition{
 //   			Image: *Image,
 //   			ModelData: *ModelData,

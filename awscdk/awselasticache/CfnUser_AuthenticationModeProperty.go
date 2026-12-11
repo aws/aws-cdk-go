@@ -12,7 +12,7 @@ package awselasticache
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	Passwords: []*string{
+//   	Passwords: &[]*string{
 //   		jsii.String("passwords"),
 //   	},
 //   }

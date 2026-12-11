@@ -13,64 +13,64 @@ import (
 //
 //   cloudFormationHookInvocationProgressProps := &CloudFormationHookInvocationProgressProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	HookDetail: &HookDetail{
-//   		Description: []*string{
+//   		Description: &[]*string{
 //   			jsii.String("description"),
 //   		},
-//   		DocumentationUrl: []*string{
+//   		DocumentationUrl: &[]*string{
 //   			jsii.String("documentationUrl"),
 //   		},
-//   		FailureMode: []*string{
+//   		FailureMode: &[]*string{
 //   			jsii.String("failureMode"),
 //   		},
-//   		HookTypeArn: []*string{
+//   		HookTypeArn: &[]*string{
 //   			jsii.String("hookTypeArn"),
 //   		},
-//   		HookTypeName: []*string{
+//   		HookTypeName: &[]*string{
 //   			jsii.String("hookTypeName"),
 //   		},
-//   		HookVersion: []*string{
+//   		HookVersion: &[]*string{
 //   			jsii.String("hookVersion"),
 //   		},
-//   		SourceUrl: []*string{
+//   		SourceUrl: &[]*string{
 //   			jsii.String("sourceUrl"),
 //   		},
 //   	},
 //   	Result: &Result{
-//   		Data: []*string{
+//   		Data: &[]*string{
 //   			jsii.String("data"),
 //   		},
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	StatusReason: []*string{
+//   	StatusReason: &[]*string{
 //   		jsii.String("statusReason"),
 //   	},
 //   	TargetDetail: &TargetDetail{
-//   		TargetAction: []*string{
+//   		TargetAction: &[]*string{
 //   			jsii.String("targetAction"),
 //   		},
-//   		TargetId: []*string{
+//   		TargetId: &[]*string{
 //   			jsii.String("targetId"),
 //   		},
-//   		TargetInvocationPoint: []*string{
+//   		TargetInvocationPoint: &[]*string{
 //   			jsii.String("targetInvocationPoint"),
 //   		},
-//   		TargetName: []*string{
+//   		TargetName: &[]*string{
 //   			jsii.String("targetName"),
 //   		},
-//   		TargetType: []*string{
+//   		TargetType: &[]*string{
 //   			jsii.String("targetType"),
 //   		},
 //   	},

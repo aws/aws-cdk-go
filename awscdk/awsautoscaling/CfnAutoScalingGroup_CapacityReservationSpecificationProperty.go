@@ -15,10 +15,10 @@ package awsautoscaling
 //
 //   	// the properties below are optional
 //   	CapacityReservationTarget: &CapacityReservationTargetProperty{
-//   		CapacityReservationIds: []*string{
+//   		CapacityReservationIds: &[]*string{
 //   			jsii.String("capacityReservationIds"),
 //   		},
-//   		CapacityReservationResourceGroupArns: []*string{
+//   		CapacityReservationResourceGroupArns: &[]*string{
 //   			jsii.String("capacityReservationResourceGroupArns"),
 //   		},
 //   	},

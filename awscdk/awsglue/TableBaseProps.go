@@ -13,7 +13,7 @@ package awsglue
 //   var type Type
 //
 //   tableBaseProps := &TableBaseProps{
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("name"),
 //   			Type: type,
@@ -33,9 +33,9 @@ package awsglue
 //   	Parameters: map[string]*string{
 //   		"parametersKey": jsii.String("parameters"),
 //   	},
-//   	PartitionIndexes: []PartitionIndex{
+//   	PartitionIndexes: &[]PartitionIndex{
 //   		&PartitionIndex{
-//   			KeyNames: []*string{
+//   			KeyNames: &[]*string{
 //   				jsii.String("keyNames"),
 //   			},
 //
@@ -43,7 +43,7 @@ package awsglue
 //   			IndexName: jsii.String("indexName"),
 //   		},
 //   	},
-//   	PartitionKeys: []Column{
+//   	PartitionKeys: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("name"),
 //   			Type: type,
@@ -55,7 +55,7 @@ package awsglue
 //   	PartitionProjection: map[string]PartitionProjectionConfiguration{
 //   		"partitionProjectionKey": partitionProjectionConfiguration,
 //   	},
-//   	StorageParameters: []StorageParameter{
+//   	StorageParameters: &[]StorageParameter{
 //   		storageParameter,
 //   	},
 //   	StoredAsSubDirectories: jsii.Boolean(false),
@@ -138,7 +138,7 @@ type TableBaseProps struct {
 	//   var glueDatabase IDatabase
 	//
 	//   table := glue.NewS3Table(this, jsii.String("Table"), &S3TableProps{
-	//   	StorageParameters: []StorageParameter{
+	//   	StorageParameters: &[]StorageParameter{
 	//   		glue.StorageParameter_SkipHeaderLineCount(jsii.Number(1)),
 	//   		glue.StorageParameter_CompressionType(glue.CompressionType_GZIP),
 	//   		glue.StorageParameter_Custom(jsii.String("foo"), jsii.String("bar")),
@@ -147,7 +147,7 @@ type TableBaseProps struct {
 	//   	},
 	//   	// ...
 	//   	Database: glueDatabase,
-	//   	Columns: []Column{
+	//   	Columns: &[]Column{
 	//   		&Column{
 	//   			Name: jsii.String("col1"),
 	//   			Type: glue.Schema_STRING(),

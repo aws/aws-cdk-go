@@ -33,14 +33,14 @@ import (
 //   			RoleArn: jsii.String("roleArn"),
 //   		},
 //   	},
-//   	LogGroupIdentifiers: []*string{
+//   	LogGroupIdentifiers: &[]*string{
 //   		jsii.String("logGroupIdentifiers"),
 //   	},
 //   	ScheduleEndTime: jsii.Number(123),
 //   	ScheduleStartTime: jsii.Number(123),
 //   	StartTimeOffset: jsii.Number(123),
 //   	State: jsii.String("state"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

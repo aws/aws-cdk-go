@@ -11,7 +11,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   createColumnsOperationProperty := &CreateColumnsOperationProperty{
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&CalculatedColumnProperty{
 //   			ColumnId: jsii.String("columnId"),
 //   			ColumnName: jsii.String("columnName"),
@@ -25,7 +25,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

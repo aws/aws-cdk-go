@@ -17,11 +17,11 @@ package awsecs
 //   		LogGroup: jsii.String("logGroup"),
 //   		LogStreamPrefix: jsii.String("logStreamPrefix"),
 //   	},
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	ContainerPort: jsii.Number(123),
-//   	Environment: []interface{}{
+//   	Environment: &[]interface{}{
 //   		&KeyValuePairProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -31,7 +31,7 @@ package awsecs
 //   	RepositoryCredentials: &ExpressGatewayRepositoryCredentialsProperty{
 //   		CredentialsParameter: jsii.String("credentialsParameter"),
 //   	},
-//   	Secrets: []interface{}{
+//   	Secrets: &[]interface{}{
 //   		&SecretProperty{
 //   			Name: jsii.String("name"),
 //   			ValueFrom: jsii.String("valueFrom"),

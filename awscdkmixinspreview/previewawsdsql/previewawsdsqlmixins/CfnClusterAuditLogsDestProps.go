@@ -7,7 +7,7 @@ package previewawsdsqlmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnClusterAuditLogsDestProps := &CfnClusterAuditLogsDestProps{
-//   	RecordFields: []CfnClusterAuditLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAuditLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnClusterAuditLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awsconnectcampaignsv2
 //   communicationTimeConfigProperty := &CommunicationTimeConfigProperty{
 //   	LocalTimeZoneConfig: &LocalTimeZoneConfigProperty{
 //   		DefaultTimeZone: jsii.String("defaultTimeZone"),
-//   		LocalTimeZoneDetection: []*string{
+//   		LocalTimeZoneDetection: &[]*string{
 //   			jsii.String("localTimeZoneDetection"),
 //   		},
 //   		LocalTimeZoneDetectionScope: jsii.String("localTimeZoneDetectionScope"),
@@ -20,10 +20,10 @@ package awsconnectcampaignsv2
 //   	// the properties below are optional
 //   	Email: &TimeWindowProperty{
 //   		OpenHours: &OpenHoursProperty{
-//   			DailyHours: []interface{}{
+//   			DailyHours: &[]interface{}{
 //   				&DailyHourProperty{
 //   					Key: jsii.String("key"),
-//   					Value: []interface{}{
+//   					Value: &[]interface{}{
 //   						&TimeRangeProperty{
 //   							EndTime: jsii.String("endTime"),
 //   							StartTime: jsii.String("startTime"),
@@ -35,7 +35,7 @@ package awsconnectcampaignsv2
 //
 //   		// the properties below are optional
 //   		RestrictedPeriods: &RestrictedPeriodsProperty{
-//   			RestrictedPeriodList: []interface{}{
+//   			RestrictedPeriodList: &[]interface{}{
 //   				&RestrictedPeriodProperty{
 //   					EndDate: jsii.String("endDate"),
 //   					StartDate: jsii.String("startDate"),
@@ -48,10 +48,10 @@ package awsconnectcampaignsv2
 //   	},
 //   	Sms: &TimeWindowProperty{
 //   		OpenHours: &OpenHoursProperty{
-//   			DailyHours: []interface{}{
+//   			DailyHours: &[]interface{}{
 //   				&DailyHourProperty{
 //   					Key: jsii.String("key"),
-//   					Value: []interface{}{
+//   					Value: &[]interface{}{
 //   						&TimeRangeProperty{
 //   							EndTime: jsii.String("endTime"),
 //   							StartTime: jsii.String("startTime"),
@@ -63,7 +63,7 @@ package awsconnectcampaignsv2
 //
 //   		// the properties below are optional
 //   		RestrictedPeriods: &RestrictedPeriodsProperty{
-//   			RestrictedPeriodList: []interface{}{
+//   			RestrictedPeriodList: &[]interface{}{
 //   				&RestrictedPeriodProperty{
 //   					EndDate: jsii.String("endDate"),
 //   					StartDate: jsii.String("startDate"),
@@ -76,10 +76,10 @@ package awsconnectcampaignsv2
 //   	},
 //   	Telephony: &TimeWindowProperty{
 //   		OpenHours: &OpenHoursProperty{
-//   			DailyHours: []interface{}{
+//   			DailyHours: &[]interface{}{
 //   				&DailyHourProperty{
 //   					Key: jsii.String("key"),
-//   					Value: []interface{}{
+//   					Value: &[]interface{}{
 //   						&TimeRangeProperty{
 //   							EndTime: jsii.String("endTime"),
 //   							StartTime: jsii.String("startTime"),
@@ -91,7 +91,7 @@ package awsconnectcampaignsv2
 //
 //   		// the properties below are optional
 //   		RestrictedPeriods: &RestrictedPeriodsProperty{
-//   			RestrictedPeriodList: []interface{}{
+//   			RestrictedPeriodList: &[]interface{}{
 //   				&RestrictedPeriodProperty{
 //   					EndDate: jsii.String("endDate"),
 //   					StartDate: jsii.String("startDate"),
@@ -104,10 +104,10 @@ package awsconnectcampaignsv2
 //   	},
 //   	WhatsApp: &TimeWindowProperty{
 //   		OpenHours: &OpenHoursProperty{
-//   			DailyHours: []interface{}{
+//   			DailyHours: &[]interface{}{
 //   				&DailyHourProperty{
 //   					Key: jsii.String("key"),
-//   					Value: []interface{}{
+//   					Value: &[]interface{}{
 //   						&TimeRangeProperty{
 //   							EndTime: jsii.String("endTime"),
 //   							StartTime: jsii.String("startTime"),
@@ -119,7 +119,7 @@ package awsconnectcampaignsv2
 //
 //   		// the properties below are optional
 //   		RestrictedPeriods: &RestrictedPeriodsProperty{
-//   			RestrictedPeriodList: []interface{}{
+//   			RestrictedPeriodList: &[]interface{}{
 //   				&RestrictedPeriodProperty{
 //   					EndDate: jsii.String("endDate"),
 //   					StartDate: jsii.String("startDate"),

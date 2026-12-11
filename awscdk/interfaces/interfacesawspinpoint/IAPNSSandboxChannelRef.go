@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a APNSSandboxChannel.
-// Experimental.
 type IAPNSSandboxChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a APNSSandboxChannel resource.
-	// Experimental.
 	ApnsSandboxChannelRef() *APNSSandboxChannelReference
 }
 

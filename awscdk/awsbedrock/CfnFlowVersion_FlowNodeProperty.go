@@ -27,7 +27,7 @@ package awsbedrock
 //   		},
 //   		Collector: collector,
 //   		Condition: &ConditionFlowNodeConfigurationProperty{
-//   			Conditions: []interface{}{
+//   			Conditions: &[]interface{}{
 //   				&FlowConditionProperty{
 //   					Name: jsii.String("name"),
 //
@@ -53,7 +53,7 @@ package awsbedrock
 //   			InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   				Text: &PromptModelInferenceConfigurationProperty{
 //   					MaxTokens: jsii.Number(123),
-//   					StopSequences: []*string{
+//   					StopSequences: &[]*string{
 //   						jsii.String("stopSequences"),
 //   					},
 //   					Temperature: jsii.Number(123),
@@ -67,7 +67,7 @@ package awsbedrock
 //   				InferenceConfig: &PromptInferenceConfigurationProperty{
 //   					Text: &PromptModelInferenceConfigurationProperty{
 //   						MaxTokens: jsii.Number(123),
-//   						StopSequences: []*string{
+//   						StopSequences: &[]*string{
 //   							jsii.String("stopSequences"),
 //   						},
 //   						Temperature: jsii.Number(123),
@@ -102,12 +102,12 @@ package awsbedrock
 //
 //   						// the properties below are optional
 //   						SelectiveModeConfiguration: &RerankingMetadataSelectiveModeConfigurationProperty{
-//   							FieldsToExclude: []interface{}{
+//   							FieldsToExclude: &[]interface{}{
 //   								&FieldForRerankingProperty{
 //   									FieldName: jsii.String("fieldName"),
 //   								},
 //   							},
-//   							FieldsToInclude: []interface{}{
+//   							FieldsToInclude: &[]interface{}{
 //   								&FieldForRerankingProperty{
 //   									FieldName: jsii.String("fieldName"),
 //   								},
@@ -127,7 +127,7 @@ package awsbedrock
 //   		},
 //   		Loop: &LoopFlowNodeConfigurationProperty{
 //   			Definition: &FlowDefinitionProperty{
-//   				Connections: []interface{}{
+//   				Connections: &[]interface{}{
 //   					&FlowConnectionProperty{
 //   						Name: jsii.String("name"),
 //   						Source: jsii.String("source"),
@@ -146,7 +146,7 @@ package awsbedrock
 //   						},
 //   					},
 //   				},
-//   				Nodes: []interface{}{
+//   				Nodes: &[]interface{}{
 //   					flowNodeProperty_,
 //   				},
 //   			},
@@ -173,7 +173,7 @@ package awsbedrock
 //   							Text: jsii.String("text"),
 //
 //   							// the properties below are optional
-//   							InputVariables: []interface{}{
+//   							InputVariables: &[]interface{}{
 //   								&PromptInputVariableProperty{
 //   									Name: jsii.String("name"),
 //   								},
@@ -186,7 +186,7 @@ package awsbedrock
 //   					InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   						Text: &PromptModelInferenceConfigurationProperty{
 //   							MaxTokens: jsii.Number(123),
-//   							StopSequences: []*string{
+//   							StopSequences: &[]*string{
 //   								jsii.String("stopSequences"),
 //   							},
 //   							Temperature: jsii.Number(123),
@@ -220,14 +220,14 @@ package awsbedrock
 //   			},
 //   		},
 //   	},
-//   	Inputs: []interface{}{
+//   	Inputs: &[]interface{}{
 //   		&FlowNodeInputProperty{
 //   			Expression: jsii.String("expression"),
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&FlowNodeOutputProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),

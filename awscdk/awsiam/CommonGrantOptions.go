@@ -12,11 +12,11 @@ package awsiam
 //   var grantable IGrantable
 //
 //   commonGrantOptions := &CommonGrantOptions{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	Grantee: grantable,
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //

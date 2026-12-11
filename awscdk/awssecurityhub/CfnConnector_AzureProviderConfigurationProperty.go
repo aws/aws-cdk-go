@@ -10,14 +10,14 @@ package awssecurityhub
 //
 //   azureProviderConfigurationProperty := &AzureProviderConfigurationProperty{
 //   	AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   	AzureRegions: []*string{
+//   	AzureRegions: &[]*string{
 //   		jsii.String("azureRegions"),
 //   	},
 //   	ScopeConfiguration: &AzureScopeConfigurationProperty{
 //   		ScopeType: jsii.String("scopeType"),
 //
 //   		// the properties below are optional
-//   		ScopeValues: []*string{
+//   		ScopeValues: &[]*string{
 //   			jsii.String("scopeValues"),
 //   		},
 //   	},

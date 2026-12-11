@@ -10,7 +10,7 @@ package awsodb
 //
 //   s3AccessProperty := &S3AccessProperty{
 //   	DomainName: jsii.String("domainName"),
-//   	Ipv4Addresses: []*string{
+//   	Ipv4Addresses: &[]*string{
 //   		jsii.String("ipv4Addresses"),
 //   	},
 //   	S3PolicyDocument: jsii.String("s3PolicyDocument"),

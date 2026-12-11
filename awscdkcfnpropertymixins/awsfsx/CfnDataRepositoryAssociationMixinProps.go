@@ -19,17 +19,17 @@ import (
 //   	ImportedFileChunkSize: jsii.Number(123),
 //   	S3: &S3Property{
 //   		AutoExportPolicy: &AutoExportPolicyProperty{
-//   			Events: []*string{
+//   			Events: &[]*string{
 //   				jsii.String("events"),
 //   			},
 //   		},
 //   		AutoImportPolicy: &AutoImportPolicyProperty{
-//   			Events: []*string{
+//   			Events: &[]*string{
 //   				jsii.String("events"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

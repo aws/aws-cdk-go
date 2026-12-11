@@ -16,7 +16,7 @@ package awssecurityagent
 //   	},
 //   	ServiceManaged: &ServiceManagedProperty{
 //   		HostAddress: jsii.String("hostAddress"),
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),
@@ -25,10 +25,10 @@ package awssecurityagent
 //   		DnsResolution: jsii.String("dnsResolution"),
 //   		IpAddressType: jsii.String("ipAddressType"),
 //   		Ipv4AddressesPerEni: jsii.Number(123),
-//   		PortRanges: []*string{
+//   		PortRanges: &[]*string{
 //   			jsii.String("portRanges"),
 //   		},
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   	},

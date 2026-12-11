@@ -17,12 +17,12 @@ import (
 //   topic := sns.NewTopic(this, jsii.String("Topic"))
 //
 //   ses.NewReceiptRuleSet(this, jsii.String("RuleSet"), &ReceiptRuleSetProps{
-//   	Rules: []ReceiptRuleOptions{
+//   	Rules: &[]ReceiptRuleOptions{
 //   		&ReceiptRuleOptions{
-//   			Recipients: []*string{
+//   			Recipients: &[]*string{
 //   				jsii.String("hello@aws.com"),
 //   			},
-//   			Actions: []IReceiptRuleAction{
+//   			Actions: &[]IReceiptRuleAction{
 //   				actions.NewAddHeader(&AddHeaderProps{
 //   					Name: jsii.String("X-Special-Header"),
 //   					Value: jsii.String("aws"),
@@ -35,10 +35,10 @@ import (
 //   			},
 //   		},
 //   		&ReceiptRuleOptions{
-//   			Recipients: []*string{
+//   			Recipients: &[]*string{
 //   				jsii.String("aws.com"),
 //   			},
-//   			Actions: []IReceiptRuleAction{
+//   			Actions: &[]IReceiptRuleAction{
 //   				actions.NewSns(&SnsProps{
 //   					Topic: *Topic,
 //   				}),

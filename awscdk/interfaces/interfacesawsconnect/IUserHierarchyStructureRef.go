@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserHierarchyStructure.
-// Experimental.
 type IUserHierarchyStructureRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserHierarchyStructure resource.
-	// Experimental.
 	UserHierarchyStructureRef() *UserHierarchyStructureReference
 }
 

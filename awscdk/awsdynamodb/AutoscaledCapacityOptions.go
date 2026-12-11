@@ -25,7 +25,7 @@ package awsdynamodb
 //   			MaxCapacity: jsii.Number(15),
 //   		}),
 //   	}),
-//   	Replicas: []ReplicaTableProps{
+//   	Replicas: &[]ReplicaTableProps{
 //   		&ReplicaTableProps{
 //   			Region: jsii.String("us-east-1"),
 //   		},

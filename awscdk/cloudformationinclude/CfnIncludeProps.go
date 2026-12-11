@@ -8,7 +8,7 @@ package cloudformationinclude
 //   	TemplateFile: jsii.String("path/to/my-parent-template.json"),
 //   	LoadNestedStacks: map[string]CfnIncludeProps{
 //   		"ChildStack": &CfnIncludeProps{
-//   			"templateFile": jsii.String("path/to/my-nested-template.json"),
+//   			TemplateFile: jsii.String("path/to/my-nested-template.json"),
 //   		},
 //   	},
 //   })

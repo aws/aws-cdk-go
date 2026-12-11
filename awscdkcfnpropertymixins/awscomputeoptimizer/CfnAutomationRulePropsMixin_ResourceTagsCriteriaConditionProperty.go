@@ -9,7 +9,7 @@ package awscomputeoptimizer
 //   resourceTagsCriteriaConditionProperty := &ResourceTagsCriteriaConditionProperty{
 //   	Comparison: jsii.String("comparison"),
 //   	Key: jsii.String("key"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

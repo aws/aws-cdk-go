@@ -11,7 +11,7 @@ package awsbedrock
 //   s3DataSourceConfigurationProperty := &S3DataSourceConfigurationProperty{
 //   	BucketArn: jsii.String("bucketArn"),
 //   	BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
-//   	InclusionPrefixes: []*string{
+//   	InclusionPrefixes: &[]*string{
 //   		jsii.String("inclusionPrefixes"),
 //   	},
 //   }

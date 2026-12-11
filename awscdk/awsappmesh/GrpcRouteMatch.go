@@ -12,7 +12,7 @@ package awsappmesh
 //
 //   router.addRoute(jsii.String("route-grpc-retry"), &RouteBaseProps{
 //   	RouteSpec: appmesh.RouteSpec_Grpc(&GrpcRouteSpecOptions{
-//   		WeightedTargets: []WeightedTarget{
+//   		WeightedTargets: &[]WeightedTarget{
 //   			&WeightedTarget{
 //   				VirtualNode: node,
 //   			},
@@ -21,7 +21,7 @@ package awsappmesh
 //   			// When method name is specified, service name must be also specified.
 //   			MethodName: jsii.String("methodname"),
 //   			ServiceName: jsii.String("servicename"),
-//   			Metadata: []HeaderMatch{
+//   			Metadata: &[]HeaderMatch{
 //   				appmesh.HeaderMatch_ValueStartsWith(jsii.String("Content-Type"), jsii.String("application/")),
 //   				appmesh.HeaderMatch_ValueDoesNotStartWith(jsii.String("Content-Type"), jsii.String("text/")),
 //   			},

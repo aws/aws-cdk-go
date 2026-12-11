@@ -37,20 +37,20 @@ import (
 //   		},
 //   		Route53ResolvedIpValidation: &Route53ResolvedIPValidationProperty{
 //   			Action: jsii.String("action"),
-//   			BypassDestinationValidationIpRanges: []interface{}{
+//   			BypassDestinationValidationIpRanges: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
 //   			DnsExpiryExceptionPolicy: jsii.String("dnsExpiryExceptionPolicy"),
 //   			DnsFirewallRuleGroupId: jsii.String("dnsFirewallRuleGroupId"),
-//   			SourceIpRanges: []interface{}{
+//   			SourceIpRanges: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
 //   		},
-//   		StatefulDefaultActions: []*string{
+//   		StatefulDefaultActions: &[]*string{
 //   			jsii.String("statefulDefaultActions"),
 //   		},
 //   		StatefulEngineOptions: &StatefulEngineOptionsProperty{
@@ -60,7 +60,7 @@ import (
 //   			RuleOrder: jsii.String("ruleOrder"),
 //   			StreamExceptionPolicy: jsii.String("streamExceptionPolicy"),
 //   		},
-//   		StatefulRuleGroupReferences: []interface{}{
+//   		StatefulRuleGroupReferences: &[]interface{}{
 //   			&StatefulRuleGroupReferenceProperty{
 //   				DeepThreatInspection: jsii.Boolean(false),
 //   				Override: &StatefulRuleGroupOverrideProperty{
@@ -70,11 +70,11 @@ import (
 //   				ResourceArn: jsii.String("resourceArn"),
 //   			},
 //   		},
-//   		StatelessCustomActions: []interface{}{
+//   		StatelessCustomActions: &[]interface{}{
 //   			&CustomActionProperty{
 //   				ActionDefinition: &ActionDefinitionProperty{
 //   					PublishMetricAction: &PublishMetricActionProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&DimensionProperty{
 //   								Value: jsii.String("value"),
 //   							},
@@ -84,13 +84,13 @@ import (
 //   				ActionName: jsii.String("actionName"),
 //   			},
 //   		},
-//   		StatelessDefaultActions: []*string{
+//   		StatelessDefaultActions: &[]*string{
 //   			jsii.String("statelessDefaultActions"),
 //   		},
-//   		StatelessFragmentDefaultActions: []*string{
+//   		StatelessFragmentDefaultActions: &[]*string{
 //   			jsii.String("statelessFragmentDefaultActions"),
 //   		},
-//   		StatelessRuleGroupReferences: []interface{}{
+//   		StatelessRuleGroupReferences: &[]interface{}{
 //   			&StatelessRuleGroupReferenceProperty{
 //   				Priority: jsii.Number(123),
 //   				ResourceArn: jsii.String("resourceArn"),
@@ -99,7 +99,7 @@ import (
 //   		TlsInspectionConfigurationArn: jsii.String("tlsInspectionConfigurationArn"),
 //   	},
 //   	FirewallPolicyName: jsii.String("firewallPolicyName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

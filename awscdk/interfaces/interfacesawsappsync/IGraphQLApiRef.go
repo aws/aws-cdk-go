@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GraphQLApi.
-// Experimental.
 type IGraphQLApiRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GraphQLApi resource.
-	// Experimental.
 	GraphQlApiRef() *GraphQLApiReference
 }
 

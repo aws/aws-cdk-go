@@ -198,7 +198,7 @@ You can enable enhanced shard-level metrics for your Kinesis stream to get detai
 
 ```go
 stream := kinesis.NewStream(this, jsii.String("MyStream"), &StreamProps{
-	ShardLevelMetrics: []ShardLevelMetrics{
+	ShardLevelMetrics: &[]ShardLevelMetrics{
 		kinesis.ShardLevelMetrics_ALL,
 	},
 })
@@ -208,7 +208,7 @@ You can also specify individual metrics that you want to monitor:
 
 ```go
 stream := kinesis.NewStream(this, jsii.String("MyStream"), &StreamProps{
-	ShardLevelMetrics: []ShardLevelMetrics{
+	ShardLevelMetrics: &[]ShardLevelMetrics{
 		kinesis.ShardLevelMetrics_INCOMING_BYTES,
 		kinesis.ShardLevelMetrics_INCOMING_RECORDS,
 		kinesis.ShardLevelMetrics_ITERATOR_AGE_MILLISECONDS,
@@ -298,26 +298,26 @@ streamConsumer := kinesis.NewStreamConsumer(this, jsii.String("MyStreamConsumer"
 
 // create a stream resource policy via addToResourcePolicy method
 stream.addToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Resources: []*string{
+	Resources: &[]*string{
 		stream.streamArn,
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("kinesis:GetRecords"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAnyPrincipal(),
 	},
 }))
 
 // create a stream consumer resource policy via addToResourcePolicy method
 streamConsumer.addToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Resources: []*string{
+	Resources: &[]*string{
 		stream.streamArn,
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("kinesis:DescribeStreamConsumer"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAnyPrincipal(),
 	},
 }))
@@ -337,15 +337,15 @@ streamConsumer := kinesis.NewStreamConsumer(this, jsii.String("MyStreamConsumer"
 // create a custom policy document
 policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 	AssignSids: jsii.Boolean(true),
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("kinesis:GetRecords"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				stream.streamArn,
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAnyPrincipal(),
 			},
 		}),
@@ -353,13 +353,11 @@ policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 })
 
 // create a stream resource policy manually
-// create a stream resource policy manually
 kinesis.NewResourcePolicy(this, jsii.String("ResourcePolicy"), &ResourcePolicyProps{
 	Stream: Stream,
 	PolicyDocument: PolicyDocument,
 })
 
-// create a stream consumer resource policy manually
 // create a stream consumer resource policy manually
 kinesis.NewResourcePolicy(this, jsii.String("ResourcePolicy"), &ResourcePolicyProps{
 	StreamConsumer: StreamConsumer,

@@ -12,7 +12,7 @@ package awskinesisfirehose
 //
 //   deserializerProperty := &DeserializerProperty{
 //   	HiveJsonSerDe: &HiveJsonSerDeProperty{
-//   		TimestampFormats: []*string{
+//   		TimestampFormats: &[]*string{
 //   			jsii.String("timestampFormats"),
 //   		},
 //   	},

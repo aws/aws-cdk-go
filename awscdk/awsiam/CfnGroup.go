@@ -24,11 +24,11 @@ import (
 //
 //   cfnGroup := awscdk.Aws_iam.NewCfnGroup(this, jsii.String("MyCfnGroup"), &CfnGroupProps{
 //   	GroupName: jsii.String("groupName"),
-//   	ManagedPolicyArns: []interface{}{
+//   	ManagedPolicyArns: &[]interface{}{
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	Path: jsii.String("path"),
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&PolicyProperty{
 //   			PolicyDocument: policyDocument,
 //   			PolicyName: jsii.String("policyName"),

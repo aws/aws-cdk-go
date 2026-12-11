@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   idpConfigProperty := &IdpConfigProperty{
 //   	Audience: jsii.String("audience"),
 //   	CredentialProviderArn: jsii.String("credentialProviderArn"),
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   }

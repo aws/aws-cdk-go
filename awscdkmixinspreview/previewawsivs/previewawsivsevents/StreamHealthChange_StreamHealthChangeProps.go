@@ -12,24 +12,24 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   streamHealthChangeProps := &StreamHealthChangeProps{
-//   	ChannelName: []*string{
+//   	ChannelName: &[]*string{
 //   		jsii.String("channelName"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventName: []*string{
+//   	EventName: &[]*string{
 //   		jsii.String("eventName"),
 //   	},
-//   	StreamId: []*string{
+//   	StreamId: &[]*string{
 //   		jsii.String("streamId"),
 //   	},
 //   }

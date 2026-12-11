@@ -29,7 +29,7 @@ import (
 //   	IntegrationType: jsii.String("integrationType"),
 //   	ResourceConfig: &ResourceConfigProperty{
 //   		OpenSearchResourceConfig: &OpenSearchResourceConfigProperty{
-//   			DashboardViewerPrincipals: []*string{
+//   			DashboardViewerPrincipals: &[]*string{
 //   				jsii.String("dashboardViewerPrincipals"),
 //   			},
 //   			DataSourceRoleArn: jsii.String("dataSourceRoleArn"),

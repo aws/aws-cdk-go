@@ -16,13 +16,13 @@ package awsmediapackage
 //   				PresetSpeke20Video: jsii.String("presetSpeke20Video"),
 //   			},
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),
 //   		},
 //   	},
-//   	MssManifests: []interface{}{
+//   	MssManifests: &[]interface{}{
 //   		&MssManifestProperty{
 //   			ManifestName: jsii.String("manifestName"),
 //   			StreamSelection: &StreamSelectionProperty{

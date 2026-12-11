@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocationHDFS.
-// Experimental.
 type ILocationHDFSRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocationHDFS resource.
-	// Experimental.
 	LocationHdfsRef() *LocationHDFSReference
 }
 

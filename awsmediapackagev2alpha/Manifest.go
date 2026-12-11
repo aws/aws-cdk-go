@@ -19,7 +19,7 @@ import (
 //   	ManifestName: jsii.String("manifestName"),
 //
 //   	// the properties below are optional
-//   	BaseUrls: []DashBaseUrlProperty{
+//   	BaseUrls: &[]DashBaseUrlProperty{
 //   		&DashBaseUrlProperty{
 //   			Url: jsii.String("url"),
 //
@@ -32,7 +32,7 @@ import (
 //   	Compactness: mediapackagev2_alpha.DashManifestCompactness_STANDARD,
 //   	DrmSignalling: mediapackagev2_alpha.DrmSignalling_INDIVIDUAL,
 //   	DvbSettings: &DashDvbSettings{
-//   		ErrorMetrics: []DashDvbMetricsReporting{
+//   		ErrorMetrics: &[]DashDvbMetricsReporting{
 //   			&DashDvbMetricsReporting{
 //   				ReportingUrl: jsii.String("reportingUrl"),
 //
@@ -48,11 +48,11 @@ import (
 //   	},
 //   	FilterConfiguration: &FilterConfiguration{
 //   		ClipStartTime: NewDate(),
-//   		DrmSettings: []eXCLUDE_SESSION_KEYS{
+//   		DrmSettings: &[]eXCLUDE_SESSION_KEYS{
 //   			mediapackagev2_alpha.DrmSettingsKey_*eXCLUDE_SESSION_KEYS,
 //   		},
 //   		End: NewDate(),
-//   		ManifestFilter: []ManifestFilter{
+//   		ManifestFilter: &[]ManifestFilter{
 //   			manifestFilter,
 //   		},
 //   		Start: NewDate(),
@@ -61,10 +61,10 @@ import (
 //   	ManifestWindow: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	MinBufferTime: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	MinUpdatePeriod: cdk.Duration_*Minutes(jsii.Number(30)),
-//   	PeriodTriggers: []DashPeriodTriggers{
+//   	PeriodTriggers: &[]DashPeriodTriggers{
 //   		mediapackagev2_alpha.DashPeriodTriggers_AVAILS,
 //   	},
-//   	Profiles: []*string{
+//   	Profiles: &[]*string{
 //   		jsii.String("profiles"),
 //   	},
 //   	ProgramInformation: &DashProgramInformation{

@@ -22,7 +22,7 @@ package awswafv2
 //   	},
 //   	RequestBody: map[string]interface{}{
 //   		"requestBodyKey": &RequestBodyAssociatedResourceTypeConfigProperty{
-//   			"defaultSizeInspectionLimit": jsii.String("defaultSizeInspectionLimit"),
+//   			DefaultSizeInspectionLimit: jsii.String("defaultSizeInspectionLimit"),
 //   		},
 //   	},
 //   }

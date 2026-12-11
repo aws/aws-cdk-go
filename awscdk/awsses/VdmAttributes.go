@@ -15,7 +15,6 @@ import (
 //
 // Example:
 //   // Enables engagement tracking and optimized shared delivery by default
-//   // Enables engagement tracking and optimized shared delivery by default
 //   ses.NewVdmAttributes(this, jsii.String("Vdm"))
 //
 type VdmAttributes interface {

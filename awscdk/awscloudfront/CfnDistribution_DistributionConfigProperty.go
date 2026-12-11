@@ -7,7 +7,7 @@ package awscloudfront
 //   // Create the simple Origin
 //   myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 //   s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-//   	OriginAccessLevels: []AccessLevel{
+//   	OriginAccessLevels: &[]AccessLevel{
 //   		cloudfront.AccessLevel_READ,
 //   		cloudfront.AccessLevel_LIST,
 //   	},
@@ -28,7 +28,7 @@ package awscloudfront
 //   	TargetOriginId: myBucket.bucketArn,
 //   	ViewerProtocolPolicy: jsii.String("allow-all"),
 //   	Compress: jsii.Boolean(false),
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("GET"),
 //   		jsii.String("HEAD"),
 //   	},
@@ -40,7 +40,7 @@ package awscloudfront
 //   	Enabled: jsii.Boolean(true),
 //   	// the properties below are optional
 //   	ConnectionMode: jsii.String("tenant-only"),
-//   	Origins: []interface{}{
+//   	Origins: &[]interface{}{
 //   		&OriginProperty{
 //   			Id: myBucket.bucketArn,
 //   			DomainName: myBucket.BucketDomainName,
@@ -50,7 +50,7 @@ package awscloudfront
 //   		},
 //   	},
 //   	TenantConfig: &TenantConfigProperty{
-//   		ParameterDefinitions: []interface{}{
+//   		ParameterDefinitions: &[]interface{}{
 //   			&ParameterDefinitionProperty{
 //   				Definition: &DefinitionProperty{
 //   					StringSchema: &StringSchemaProperty{
@@ -77,7 +77,6 @@ package awscloudfront
 //   })
 //
 //   // Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
-//   // Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
 //   awscdk.NewCfnOutput(this, jsii.String("RoutingEndpoint"), &CfnOutputProps{
 //   	Value: connectionGroup.attrRoutingEndpoint,
 //   	Description: jsii.String("CloudFront Routing Endpoint to be added to my hosted zone CNAME records"),
@@ -88,7 +87,7 @@ package awscloudfront
 //   	DistributionId: myMultiTenantDistribution.DistributionId,
 //   	ConnectionGroupId: connectionGroup.attrId,
 //   	Name: jsii.String("self-hosted-tenant"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("self-hosted-tenant.my.domain.com"),
 //   	},
 //   	Enabled: jsii.Boolean(true),

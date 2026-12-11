@@ -9,7 +9,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   columnConfigurationProperty := &ColumnConfigurationProperty{
-//   	ChangeDetectingColumns: []*string{
+//   	ChangeDetectingColumns: &[]*string{
 //   		jsii.String("changeDetectingColumns"),
 //   	},
 //   	DocumentDataColumnName: jsii.String("documentDataColumnName"),
@@ -17,7 +17,7 @@ package awskendra
 //
 //   	// the properties below are optional
 //   	DocumentTitleColumnName: jsii.String("documentTitleColumnName"),
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),

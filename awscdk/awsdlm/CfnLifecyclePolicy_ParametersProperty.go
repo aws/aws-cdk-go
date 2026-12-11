@@ -14,7 +14,7 @@ package awsdlm
 //
 //   parametersProperty := &ParametersProperty{
 //   	ExcludeBootVolume: jsii.Boolean(false),
-//   	ExcludeDataVolumeTags: []interface{}{
+//   	ExcludeDataVolumeTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

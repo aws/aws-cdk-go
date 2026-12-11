@@ -27,7 +27,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnStandardPropsMixin := awscdkcfnpropertymixins.Aws_securityhub.NewCfnStandardPropsMixin(&CfnStandardMixinProps{
-//   	DisabledStandardsControls: []interface{}{
+//   	DisabledStandardsControls: &[]interface{}{
 //   		&StandardsControlProperty{
 //   			Reason: jsii.String("reason"),
 //   			StandardsControlArn: jsii.String("standardsControlArn"),

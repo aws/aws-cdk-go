@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Lens.
-// Experimental.
 type ILensRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Lens resource.
-	// Experimental.
 	LensRef() *LensReference
 }
 

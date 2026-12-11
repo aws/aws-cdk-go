@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ComputeQuota.
-// Experimental.
 type IComputeQuotaRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ComputeQuota resource.
-	// Experimental.
 	ComputeQuotaRef() *ComputeQuotaReference
 }
 

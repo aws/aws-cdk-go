@@ -9,7 +9,7 @@ package awscloudformation
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnChangeSetMixinProps := &CfnChangeSetMixinProps{
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	ChangeSetName: jsii.String("changeSetName"),
@@ -18,13 +18,13 @@ package awscloudformation
 //   	Description: jsii.String("description"),
 //   	ImportExistingResources: jsii.Boolean(false),
 //   	IncludeNestedStacks: jsii.Boolean(false),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	OnStackFailure: jsii.String("onStackFailure"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	StackName: jsii.String("stackName"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

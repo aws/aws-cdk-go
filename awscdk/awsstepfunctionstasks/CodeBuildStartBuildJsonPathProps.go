@@ -38,10 +38,10 @@ import (
 //   	},
 //   	EnvironmentVariablesOverride: map[string]BuildEnvironmentVariable{
 //   		"environmentVariablesOverrideKey": &BuildEnvironmentVariable{
-//   			"value": value,
+//   			Value: value,
 //
 //   			// the properties below are optional
-//   			"type": awscdk.aws_codebuild.BuildEnvironmentVariableType_PLAINTEXT,
+//   			Type: awscdk.Aws_codebuild.BuildEnvironmentVariableType_PLAINTEXT,
 //   		},
 //   	},
 //   	Heartbeat: cdk.Duration_Minutes(jsii.Number(30)),

@@ -18,7 +18,7 @@ package awssecuritylake
 //   	Expiration: &ExpirationProperty{
 //   		Days: jsii.Number(123),
 //   	},
-//   	Transitions: []interface{}{
+//   	Transitions: &[]interface{}{
 //   		&TransitionsProperty{
 //   			Days: jsii.Number(123),
 //   			StorageClass: jsii.String("storageClass"),

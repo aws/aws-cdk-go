@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScalableTarget.
-// Experimental.
 type IScalableTargetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScalableTarget resource.
-	// Experimental.
 	ScalableTargetRef() *ScalableTargetReference
 }
 

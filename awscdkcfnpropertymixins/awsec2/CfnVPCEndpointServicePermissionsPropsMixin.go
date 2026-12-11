@@ -23,11 +23,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVPCEndpointServicePermissionsPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnVPCEndpointServicePermissionsPropsMixin(&CfnVPCEndpointServicePermissionsMixinProps{
-//   	AllowedPrincipals: []*string{
+//   	AllowedPrincipals: &[]*string{
 //   		jsii.String("allowedPrincipals"),
 //   	},
 //   	ServiceId: jsii.String("serviceId"),
-//   	TransitGatewayAttachmentAllowedPrincipals: []*string{
+//   	TransitGatewayAttachmentAllowedPrincipals: &[]*string{
 //   		jsii.String("transitGatewayAttachmentAllowedPrincipals"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

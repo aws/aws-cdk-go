@@ -28,7 +28,7 @@ import (
 //   	MeshName: jsii.String("meshName"),
 //   	MeshOwner: jsii.String("meshOwner"),
 //   	Spec: &VirtualRouterSpecProperty{
-//   		Listeners: []interface{}{
+//   		Listeners: &[]interface{}{
 //   			&VirtualRouterListenerProperty{
 //   				PortMapping: &PortMappingProperty{
 //   					Port: jsii.Number(123),
@@ -37,7 +37,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

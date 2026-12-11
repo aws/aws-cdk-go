@@ -35,7 +35,7 @@ import (
 //   	AssociatePublicIpAddress: jsii.Boolean(false),
 //   	AutoScalingGroupName: jsii.String("autoScalingGroupName"),
 //   	AzCapacityDistributionStrategy: awscdk.Aws_autoscaling.CapacityDistributionStrategy_BALANCED_ONLY,
-//   	BlockDevices: []BlockDevice{
+//   	BlockDevices: &[]BlockDevice{
 //   		&BlockDevice{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Volume: blockDeviceVolume,
@@ -46,7 +46,7 @@ import (
 //   	DefaultInstanceWarmup: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	DeletionProtection: awscdk.*Aws_autoscaling.DeletionProtection_NONE,
 //   	DesiredCapacity: jsii.Number(123),
-//   	GroupMetrics: []GroupMetrics{
+//   	GroupMetrics: &[]GroupMetrics{
 //   		groupMetrics,
 //   	},
 //   	HealthCheck: healthCheck,
@@ -64,7 +64,7 @@ import (
 //   	MaxInstanceLifetime: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	MinCapacity: jsii.Number(123),
 //   	NewInstancesProtectedFromScaleIn: jsii.Boolean(false),
-//   	Notifications: []NotificationConfiguration{
+//   	Notifications: &[]NotificationConfiguration{
 //   		&NotificationConfiguration{
 //   			Topic: topic,
 //
@@ -75,21 +75,21 @@ import (
 //   	Signals: signals,
 //   	SpotPrice: jsii.String("spotPrice"),
 //   	SsmSessionPermissions: jsii.Boolean(false),
-//   	TerminationPolicies: []TerminationPolicy{
+//   	TerminationPolicies: &[]TerminationPolicy{
 //   		awscdk.*Aws_autoscaling.TerminationPolicy_ALLOCATION_STRATEGY,
 //   	},
 //   	TerminationPolicyCustomLambdaFunctionArn: jsii.String("terminationPolicyCustomLambdaFunctionArn"),
 //   	UpdatePolicy: updatePolicy,
 //   	VpcSubnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

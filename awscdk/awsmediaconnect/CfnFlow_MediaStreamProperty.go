@@ -34,7 +34,7 @@ import (
 //   	ClockRate: jsii.Number(123),
 //   	Description: jsii.String("description"),
 //   	Fmt: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

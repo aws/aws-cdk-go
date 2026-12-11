@@ -23,7 +23,7 @@ import (
 //   cfnFeature := awscdk.Aws_evidently.NewCfnFeature(this, jsii.String("MyCfnFeature"), &CfnFeatureProps{
 //   	Name: jsii.String("name"),
 //   	Project: jsii.String("project"),
-//   	Variations: []interface{}{
+//   	Variations: &[]interface{}{
 //   		&VariationObjectProperty{
 //   			VariationName: jsii.String("variationName"),
 //
@@ -38,14 +38,14 @@ import (
 //   	// the properties below are optional
 //   	DefaultVariation: jsii.String("defaultVariation"),
 //   	Description: jsii.String("description"),
-//   	EntityOverrides: []interface{}{
+//   	EntityOverrides: &[]interface{}{
 //   		&EntityOverrideProperty{
 //   			EntityId: jsii.String("entityId"),
 //   			Variation: jsii.String("variation"),
 //   		},
 //   	},
 //   	EvaluationStrategy: jsii.String("evaluationStrategy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

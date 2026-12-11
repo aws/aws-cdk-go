@@ -9,16 +9,16 @@ package awsdatazone
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSubscriptionTargetProps := &CfnSubscriptionTargetProps{
-//   	ApplicableAssetTypes: []*string{
+//   	ApplicableAssetTypes: &[]*string{
 //   		jsii.String("applicableAssetTypes"),
 //   	},
-//   	AuthorizedPrincipals: []*string{
+//   	AuthorizedPrincipals: &[]*string{
 //   		jsii.String("authorizedPrincipals"),
 //   	},
 //   	DomainIdentifier: jsii.String("domainIdentifier"),
 //   	EnvironmentIdentifier: jsii.String("environmentIdentifier"),
 //   	Name: jsii.String("name"),
-//   	SubscriptionTargetConfig: []interface{}{
+//   	SubscriptionTargetConfig: &[]interface{}{
 //   		&SubscriptionTargetFormProperty{
 //   			Content: jsii.String("content"),
 //   			FormName: jsii.String("formName"),

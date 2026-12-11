@@ -13,7 +13,7 @@ package awsquicksight
 //   		PageNumber: jsii.Number(123),
 //   		PageSize: jsii.Number(123),
 //   	},
-//   	RowSort: []interface{}{
+//   	RowSort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				Direction: jsii.String("direction"),

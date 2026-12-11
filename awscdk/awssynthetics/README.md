@@ -189,7 +189,7 @@ canary := synthetics.NewCanary(this, jsii.String("MyCanary"), &CanaryProps{
 		Handler: jsii.String("index.handler"),
 	}),
 	Runtime: synthetics.Runtime_SYNTHETICS_NODEJS_PUPPETEER_9_1(),
-	BrowserConfigs: []BrowserType{
+	BrowserConfigs: &[]BrowserType{
 		synthetics.BrowserType_CHROME,
 		synthetics.BrowserType_FIREFOX,
 	},
@@ -245,7 +245,6 @@ Using the `Code` class static initializers:
 // To supply the code from a S3 bucket:
 import s3 "github.com/aws/aws-cdk-go/awscdk"
 // To supply the code inline:
-// To supply the code inline:
 synthetics.NewCanary(this, jsii.String("Inline Canary"), &CanaryProps{
 	Test: synthetics.Test_Custom(&CustomTestOptions{
 		Code: synthetics.Code_FromInline(jsii.String("/* Synthetics handler code */")),
@@ -254,7 +253,6 @@ synthetics.NewCanary(this, jsii.String("Inline Canary"), &CanaryProps{
 	Runtime: synthetics.Runtime_SYNTHETICS_NODEJS_PUPPETEER_6_2(),
 })
 
-// To supply the code from your local filesystem:
 // To supply the code from your local filesystem:
 synthetics.NewCanary(this, jsii.String("Asset Canary"), &CanaryProps{
 	Test: synthetics.Test_*Custom(&CustomTestOptions{
@@ -414,7 +412,7 @@ canary := synthetics.NewCanary(this, jsii.String("MyCanary"), &CanaryProps{
 		Handler: jsii.String("index.handler"),
 	}),
 	Runtime: synthetics.Runtime_SYNTHETICS_NODEJS_PUPPETEER_6_2(),
-	ArtifactsBucketLifecycleRules: []LifecycleRule{
+	ArtifactsBucketLifecycleRules: &[]LifecycleRule{
 		&LifecycleRule{
 			Expiration: awscdk.Duration_Days(jsii.Number(30)),
 		},
@@ -441,7 +439,7 @@ canary := synthetics.NewCanary(this, jsii.String("MyCanary"), &CanaryProps{
 		Handler: jsii.String("index.handler"),
 	}),
 	Runtime: synthetics.Runtime_SYNTHETICS_NODEJS_PUPPETEER_7_0(),
-	ArtifactsBucketLifecycleRules: []LifecycleRule{
+	ArtifactsBucketLifecycleRules: &[]LifecycleRule{
 		&LifecycleRule{
 			Expiration: awscdk.Duration_Days(jsii.Number(30)),
 		},
@@ -489,7 +487,7 @@ canary := synthetics.NewCanary(this, jsii.String("MyCanary"), &CanaryProps{
 		Handler: jsii.String("index.handler"),
 	}),
 	Runtime: synthetics.Runtime_SYNTHETICS_NODEJS_PUPPETEER_7_0(),
-	ResourcesToReplicateTags: []lAMBDA_FUNCTION{
+	ResourcesToReplicateTags: &[]lAMBDA_FUNCTION{
 		synthetics.ResourceToReplicateTags_*lAMBDA_FUNCTION,
 	},
 })
@@ -515,7 +513,7 @@ var canary2 ICanary
 
 group := synthetics.NewGroup(this, jsii.String("MyCanaryGroup"), &GroupProps{
 	GroupName: jsii.String("production-canaries"),
-	Canaries: []ICanary{
+	Canaries: &[]ICanary{
 		canary1,
 		canary2,
 	},

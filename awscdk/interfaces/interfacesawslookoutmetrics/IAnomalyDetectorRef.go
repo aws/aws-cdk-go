@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AnomalyDetector.
-// Experimental.
 type IAnomalyDetectorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AnomalyDetector resource.
-	// Experimental.
 	AnomalyDetectorRef() *AnomalyDetectorReference
 }
 

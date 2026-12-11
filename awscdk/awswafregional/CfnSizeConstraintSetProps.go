@@ -12,7 +12,7 @@ package awswafregional
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	SizeConstraints: []interface{}{
+//   	SizeConstraints: &[]interface{}{
 //   		&SizeConstraintProperty{
 //   			ComparisonOperator: jsii.String("comparisonOperator"),
 //   			FieldToMatch: &FieldToMatchProperty{

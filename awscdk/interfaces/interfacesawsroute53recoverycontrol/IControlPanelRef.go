@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ControlPanel.
-// Experimental.
 type IControlPanelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ControlPanel resource.
-	// Experimental.
 	ControlPanelRef() *ControlPanelReference
 }
 

@@ -17,7 +17,7 @@ import (
 //   efaInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 //   	VpcInterfaceName: jsii.String("efa-interface"),
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	Subnet: subnet,
@@ -37,10 +37,10 @@ import (
 //   flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyCdiFlow"), &FlowProps{
 //   	FlowSize: awsmediaconnectalpha.FlowSize_LARGE_4X(),
 //   	 // Required for CDI and JPEG XS
-//   	VpcInterfaces: []VpcInterfaceConfig{
+//   	VpcInterfaces: &[]VpcInterfaceConfig{
 //   		efaInterface,
 //   	},
-//   	MediaStreams: []MediaStream{
+//   	MediaStreams: &[]MediaStream{
 //   		videoStream,
 //   	},
 //   	Source: awsmediaconnectalpha.SourceConfiguration_Cdi(&SourceCdi{
@@ -48,7 +48,7 @@ import (
 //   		VpcInterface: efaInterface,
 //   		Port: jsii.Number(5000),
 //   		MaxSyncBuffer: jsii.Number(100),
-//   		MediaStreamSourceConfigurations: []MediaStreamSourceConfigurationCdi{
+//   		MediaStreamSourceConfigurations: &[]MediaStreamSourceConfigurationCdi{
 //   			&MediaStreamSourceConfigurationCdi{
 //   				Encoding: awsmediaconnectalpha.Encoding_RAW(),
 //   				MediaStream: videoStream,

@@ -28,7 +28,7 @@ import (
 //   cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 //   	DefaultBehavior: &BehaviorOptions{
 //   		Origin: origins.NewS3Origin(myBucket),
-//   		EdgeLambdas: []EdgeLambda{
+//   		EdgeLambdas: &[]EdgeLambda{
 //   			&EdgeLambda{
 //   				FunctionVersion: myFunc.currentVersion,
 //   				EventType: cloudfront.LambdaEdgeEventType_VIEWER_REQUEST,

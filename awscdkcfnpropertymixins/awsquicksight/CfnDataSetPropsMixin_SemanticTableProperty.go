@@ -24,7 +24,7 @@ package awsquicksight
 //   		TagConfiguration: &RowLevelPermissionTagConfigurationProperty{
 //   			Status: jsii.String("status"),
 //   			TagRuleConfigurations: tagRuleConfigurations,
-//   			TagRules: []interface{}{
+//   			TagRules: &[]interface{}{
 //   				&RowLevelPermissionTagRuleProperty{
 //   					ColumnName: jsii.String("columnName"),
 //   					MatchAllValue: jsii.String("matchAllValue"),
@@ -35,12 +35,12 @@ package awsquicksight
 //   		},
 //   	},
 //   	SemanticMetadata: &TableSemanticMetadataProperty{
-//   		ColumnMetadata: []interface{}{
+//   		ColumnMetadata: &[]interface{}{
 //   			&SharedColumnSemanticMetadataProperty{
-//   				ColumnNames: []*string{
+//   				ColumnNames: &[]*string{
 //   					jsii.String("columnNames"),
 //   				},
-//   				ColumnProperties: []interface{}{
+//   				ColumnProperties: &[]interface{}{
 //   					&ColumnSemanticPropertyProperty{
 //   						AdditionalNotes: &AdditionalNotesProperty{
 //   							Text: jsii.String("text"),

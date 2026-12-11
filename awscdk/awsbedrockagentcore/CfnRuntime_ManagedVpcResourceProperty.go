@@ -10,14 +10,14 @@ package awsbedrockagentcore
 //
 //   managedVpcResourceProperty := &ManagedVpcResourceProperty{
 //   	EndpointIpAddressType: jsii.String("endpointIpAddressType"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcIdentifier: jsii.String("vpcIdentifier"),
 //
 //   	// the properties below are optional
 //   	RoutingDomain: jsii.String("routingDomain"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	Tags: map[string]*string{

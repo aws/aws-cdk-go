@@ -16,7 +16,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
 //   	ProviderName: jsii.String("providerName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

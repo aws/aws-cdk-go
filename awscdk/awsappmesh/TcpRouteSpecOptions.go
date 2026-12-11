@@ -12,7 +12,7 @@ package awsappmesh
 //   var virtualNode VirtualNode
 //
 //   tcpRouteSpecOptions := &TcpRouteSpecOptions{
-//   	WeightedTargets: []WeightedTarget{
+//   	WeightedTargets: &[]WeightedTarget{
 //   		&WeightedTarget{
 //   			VirtualNode: virtualNode,
 //

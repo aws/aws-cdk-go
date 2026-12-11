@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrustStoreRevocation.
-// Experimental.
 type ITrustStoreRevocationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrustStoreRevocation resource.
-	// Experimental.
 	TrustStoreRevocationRef() *TrustStoreRevocationReference
 }
 

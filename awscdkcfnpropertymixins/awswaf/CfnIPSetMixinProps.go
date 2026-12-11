@@ -9,7 +9,7 @@ package awswaf
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnIPSetMixinProps := &CfnIPSetMixinProps{
-//   	IpSetDescriptors: []interface{}{
+//   	IpSetDescriptors: &[]interface{}{
 //   		map[string]*string{
 //   			"type": jsii.String("type"),
 //   			"value": jsii.String("value"),

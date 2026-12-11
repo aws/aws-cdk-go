@@ -30,27 +30,27 @@ import (
 //   		AllRegions: jsii.Boolean(false),
 //   		DestinationConfiguration: &TelemetryDestinationConfigurationProperty{
 //   			CloudtrailParameters: &CloudtrailParametersProperty{
-//   				AdvancedEventSelectors: []interface{}{
+//   				AdvancedEventSelectors: &[]interface{}{
 //   					&AdvancedEventSelectorProperty{
-//   						FieldSelectors: []interface{}{
+//   						FieldSelectors: &[]interface{}{
 //   							&AdvancedFieldSelectorProperty{
-//   								EndsWith: []*string{
+//   								EndsWith: &[]*string{
 //   									jsii.String("endsWith"),
 //   								},
-//   								EqualTo: []*string{
+//   								EqualTo: &[]*string{
 //   									jsii.String("equalTo"),
 //   								},
 //   								Field: jsii.String("field"),
-//   								NotEndsWith: []*string{
+//   								NotEndsWith: &[]*string{
 //   									jsii.String("notEndsWith"),
 //   								},
-//   								NotEquals: []*string{
+//   								NotEquals: &[]*string{
 //   									jsii.String("notEquals"),
 //   								},
-//   								NotStartsWith: []*string{
+//   								NotStartsWith: &[]*string{
 //   									jsii.String("notStartsWith"),
 //   								},
-//   								StartsWith: []*string{
+//   								StartsWith: &[]*string{
 //   									jsii.String("startsWith"),
 //   								},
 //   							},
@@ -69,7 +69,7 @@ import (
 //   			},
 //   			KmsKeyArn: jsii.String("kmsKeyArn"),
 //   			LogDeliveryParameters: &LogDeliveryParametersProperty{
-//   				LogTypes: []*string{
+//   				LogTypes: &[]*string{
 //   					jsii.String("logTypes"),
 //   				},
 //   			},
@@ -85,10 +85,10 @@ import (
 //   			WafLoggingParameters: &WAFLoggingParametersProperty{
 //   				LoggingFilter: &LoggingFilterProperty{
 //   					DefaultBehavior: jsii.String("defaultBehavior"),
-//   					Filters: []interface{}{
+//   					Filters: &[]interface{}{
 //   						&FilterProperty{
 //   							Behavior: jsii.String("behavior"),
-//   							Conditions: []interface{}{
+//   							Conditions: &[]interface{}{
 //   								&ConditionProperty{
 //   									ActionCondition: &ActionConditionProperty{
 //   										Action: jsii.String("action"),
@@ -103,7 +103,7 @@ import (
 //   					},
 //   				},
 //   				LogType: jsii.String("logType"),
-//   				RedactedFields: []interface{}{
+//   				RedactedFields: &[]interface{}{
 //   					&FieldToMatchProperty{
 //   						Method: jsii.String("method"),
 //   						QueryString: jsii.String("queryString"),
@@ -115,19 +115,19 @@ import (
 //   				},
 //   			},
 //   		},
-//   		Regions: []*string{
+//   		Regions: &[]*string{
 //   			jsii.String("regions"),
 //   		},
 //   		Scope: jsii.String("scope"),
 //   		SelectionCriteria: jsii.String("selectionCriteria"),
-//   		TelemetrySourceTypes: []*string{
+//   		TelemetrySourceTypes: &[]*string{
 //   			jsii.String("telemetrySourceTypes"),
 //   		},
 //   	},
 //   	RuleName: jsii.String("ruleName"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

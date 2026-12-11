@@ -24,7 +24,7 @@ import (
 //   	EnforceSecurityGroupInboundRulesOnPrivateLinkTraffic: jsii.String("enforceSecurityGroupInboundRulesOnPrivateLinkTraffic"),
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	Ipv4IpamPoolId: jsii.String("ipv4IpamPoolId"),
-//   	LoadBalancerAttributes: []interface{}{
+//   	LoadBalancerAttributes: &[]interface{}{
 //   		&LoadBalancerAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -35,10 +35,10 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	Scheme: jsii.String("scheme"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
-//   	SubnetMappings: []interface{}{
+//   	SubnetMappings: &[]interface{}{
 //   		&SubnetMappingProperty{
 //   			SubnetId: jsii.String("subnetId"),
 //
@@ -49,10 +49,10 @@ import (
 //   			SourceNatIpv6Prefix: jsii.String("sourceNatIpv6Prefix"),
 //   		},
 //   	},
-//   	Subnets: []interface{}{
+//   	Subnets: &[]interface{}{
 //   		jsii.String("subnets"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   contentPolicyConfigProperty := &ContentPolicyConfigProperty{
-//   	FiltersConfig: []interface{}{
+//   	FiltersConfig: &[]interface{}{
 //   		&ContentFilterConfigProperty{
 //   			InputStrength: jsii.String("inputStrength"),
 //   			OutputStrength: jsii.String("outputStrength"),
@@ -18,12 +18,12 @@ package awsbedrock
 //   			// the properties below are optional
 //   			InputAction: jsii.String("inputAction"),
 //   			InputEnabled: jsii.Boolean(false),
-//   			InputModalities: []*string{
+//   			InputModalities: &[]*string{
 //   				jsii.String("inputModalities"),
 //   			},
 //   			OutputAction: jsii.String("outputAction"),
 //   			OutputEnabled: jsii.Boolean(false),
-//   			OutputModalities: []*string{
+//   			OutputModalities: &[]*string{
 //   				jsii.String("outputModalities"),
 //   			},
 //   		},

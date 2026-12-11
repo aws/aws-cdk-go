@@ -19,10 +19,10 @@ package awscustomerprofiles
 //   		Zendesk: jsii.String("zendesk"),
 //   	},
 //   	DestinationField: jsii.String("destinationField"),
-//   	SourceFields: []*string{
+//   	SourceFields: &[]*string{
 //   		jsii.String("sourceFields"),
 //   	},
-//   	TaskProperties: []interface{}{
+//   	TaskProperties: &[]interface{}{
 //   		&TaskPropertiesMapProperty{
 //   			OperatorPropertyKey: jsii.String("operatorPropertyKey"),
 //   			Property: jsii.String("property"),

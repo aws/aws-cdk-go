@@ -23,7 +23,7 @@ import (
 //   cfnDBSnapshotPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDBSnapshotPropsMixin(&CfnDBSnapshotMixinProps{
 //   	DbInstanceIdentifier: jsii.String("dbInstanceIdentifier"),
 //   	DbSnapshotIdentifier: jsii.String("dbSnapshotIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

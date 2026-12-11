@@ -24,10 +24,10 @@ import (
 //   var tableWildcard interface{}
 //
 //   cfnPrincipalPermissions := awscdk.Aws_lakeformation.NewCfnPrincipalPermissions(this, jsii.String("MyCfnPrincipalPermissions"), &CfnPrincipalPermissionsProps{
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
-//   	PermissionsWithGrantOption: []*string{
+//   	PermissionsWithGrantOption: &[]*string{
 //   		jsii.String("permissionsWithGrantOption"),
 //   	},
 //   	Principal: &DataLakePrincipalProperty{
@@ -52,16 +52,16 @@ import (
 //   		LfTag: &LFTagKeyResourceProperty{
 //   			CatalogId: jsii.String("catalogId"),
 //   			TagKey: jsii.String("tagKey"),
-//   			TagValues: []*string{
+//   			TagValues: &[]*string{
 //   				jsii.String("tagValues"),
 //   			},
 //   		},
 //   		LfTagPolicy: &LFTagPolicyResourceProperty{
 //   			CatalogId: jsii.String("catalogId"),
-//   			Expression: []interface{}{
+//   			Expression: &[]interface{}{
 //   				&LFTagProperty{
 //   					TagKey: jsii.String("tagKey"),
-//   					TagValues: []*string{
+//   					TagValues: &[]*string{
 //   						jsii.String("tagValues"),
 //   					},
 //   				},
@@ -82,11 +82,11 @@ import (
 //   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("columnNames"),
 //   			},
 //   			ColumnWildcard: &ColumnWildcardProperty{
-//   				ExcludedColumnNames: []*string{
+//   				ExcludedColumnNames: &[]*string{
 //   					jsii.String("excludedColumnNames"),
 //   				},
 //   			},

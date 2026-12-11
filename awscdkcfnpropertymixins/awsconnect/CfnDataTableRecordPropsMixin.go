@@ -23,13 +23,13 @@ import (
 //   cfnDataTableRecordPropsMixin := awscdkcfnpropertymixins.Aws_connect.NewCfnDataTableRecordPropsMixin(&CfnDataTableRecordMixinProps{
 //   	DataTableArn: jsii.String("dataTableArn"),
 //   	DataTableRecord: &DataTableRecordProperty{
-//   		PrimaryValues: []interface{}{
+//   		PrimaryValues: &[]interface{}{
 //   			&ValueProperty{
 //   				AttributeId: jsii.String("attributeId"),
 //   				AttributeValue: jsii.String("attributeValue"),
 //   			},
 //   		},
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			&ValueProperty{
 //   				AttributeId: jsii.String("attributeId"),
 //   				AttributeValue: jsii.String("attributeValue"),

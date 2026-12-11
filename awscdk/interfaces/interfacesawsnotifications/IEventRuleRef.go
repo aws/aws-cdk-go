@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventRule.
-// Experimental.
 type IEventRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventRule resource.
-	// Experimental.
 	EventRuleRef() *EventRuleReference
 }
 

@@ -10,7 +10,7 @@ package awsdevopsagent
 //
 //   pagerDutyConfigurationProperty := &PagerDutyConfigurationProperty{
 //   	CustomerEmail: jsii.String("customerEmail"),
-//   	Services: []*string{
+//   	Services: &[]*string{
 //   		jsii.String("services"),
 //   	},
 //

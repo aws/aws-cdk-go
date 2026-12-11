@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   kPIConditionalFormattingProperty := &KPIConditionalFormattingProperty{
-//   	ConditionalFormattingOptions: []interface{}{
+//   	ConditionalFormattingOptions: &[]interface{}{
 //   		&KPIConditionalFormattingOptionProperty{
 //   			ActualValue: &KPIActualValueConditionalFormattingProperty{
 //   				Icon: &ConditionalFormattingIconProperty{
@@ -36,7 +36,7 @@ package awsquicksight
 //   				TextColor: &ConditionalFormattingColorProperty{
 //   					Gradient: &ConditionalFormattingGradientColorProperty{
 //   						Color: &GradientColorProperty{
-//   							Stops: []interface{}{
+//   							Stops: &[]interface{}{
 //   								&GradientStopProperty{
 //   									GradientOffset: jsii.Number(123),
 //
@@ -81,7 +81,7 @@ package awsquicksight
 //   				TextColor: &ConditionalFormattingColorProperty{
 //   					Gradient: &ConditionalFormattingGradientColorProperty{
 //   						Color: &GradientColorProperty{
-//   							Stops: []interface{}{
+//   							Stops: &[]interface{}{
 //   								&GradientStopProperty{
 //   									GradientOffset: jsii.Number(123),
 //
@@ -126,7 +126,7 @@ package awsquicksight
 //   				TextColor: &ConditionalFormattingColorProperty{
 //   					Gradient: &ConditionalFormattingGradientColorProperty{
 //   						Color: &GradientColorProperty{
-//   							Stops: []interface{}{
+//   							Stops: &[]interface{}{
 //   								&GradientStopProperty{
 //   									GradientOffset: jsii.Number(123),
 //
@@ -150,7 +150,7 @@ package awsquicksight
 //   				ForegroundColor: &ConditionalFormattingColorProperty{
 //   					Gradient: &ConditionalFormattingGradientColorProperty{
 //   						Color: &GradientColorProperty{
-//   							Stops: []interface{}{
+//   							Stops: &[]interface{}{
 //   								&GradientStopProperty{
 //   									GradientOffset: jsii.Number(123),
 //

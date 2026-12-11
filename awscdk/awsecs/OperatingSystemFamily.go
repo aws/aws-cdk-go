@@ -22,7 +22,7 @@ import (
 //   	Logging: ecs.LogDriver_AwsLogs(&AwsLogDriverProps{
 //   		StreamPrefix: jsii.String("win-iis-on-fargate"),
 //   	}),
-//   	PortMappings: []PortMapping{
+//   	PortMappings: &[]PortMapping{
 //   		&PortMapping{
 //   			ContainerPort: jsii.Number(80),
 //   		},

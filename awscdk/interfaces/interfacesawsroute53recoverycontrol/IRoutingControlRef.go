@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RoutingControl.
-// Experimental.
 type IRoutingControlRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RoutingControl resource.
-	// Experimental.
 	RoutingControlRef() *RoutingControlReference
 }
 

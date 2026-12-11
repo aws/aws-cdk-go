@@ -16,6 +16,9 @@ package awsdatazone
 //   		UserIdentifier: jsii.String("userIdentifier"),
 //   	},
 //   	ProjectIdentifier: jsii.String("projectIdentifier"),
+//
+//   	// the properties below are optional
+//   	UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-datazone-projectmembership.html
@@ -37,5 +40,8 @@ type CfnProjectMembershipProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-datazone-projectmembership.html#cfn-datazone-projectmembership-projectidentifier
 	//
 	ProjectIdentifier *string `field:"required" json:"projectIdentifier" yaml:"projectIdentifier"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-datazone-projectmembership.html#cfn-datazone-projectmembership-usercreateddesignationid
+	//
+	UserCreatedDesignationId *string `field:"optional" json:"userCreatedDesignationId" yaml:"userCreatedDesignationId"`
 }
 

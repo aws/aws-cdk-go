@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocalGatewayRouteTableVPCAssociation.
-// Experimental.
 type ILocalGatewayRouteTableVPCAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocalGatewayRouteTableVPCAssociation resource.
-	// Experimental.
 	LocalGatewayRouteTableVpcAssociationRef() *LocalGatewayRouteTableVPCAssociationReference
 }
 

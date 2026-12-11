@@ -43,7 +43,7 @@ import (
 //   		EnableLogging: jsii.Boolean(false),
 //   		Cpu: jsii.Number(128),
 //   		MemoryLimitMiB: jsii.Number(64),
-//   		PortMappings: []PortMapping{
+//   		PortMappings: &[]PortMapping{
 //   			&PortMapping{
 //   				ContainerPort: jsii.Number(4316),
 //   				HostPort: jsii.Number(4316),
@@ -55,7 +55,6 @@ import (
 //   		},
 //   	})
 //
-//   	// Create the CloudWatch Agent daemon service
 //   	// Create the CloudWatch Agent daemon service
 //   	ecs.NewEc2Service(this, jsii.String("CloudWatchAgentDaemon"), &Ec2ServiceProps{
 //   		Cluster: Cluster,
@@ -74,7 +73,6 @@ import (
 //   		MemoryLimitMiB: jsii.Number(512),
 //   	})
 //
-//   	// No CloudWatch Agent side car is needed as application container communicates to CloudWatch Agent daemon through host network
 //   	// No CloudWatch Agent side car is needed as application container communicates to CloudWatch Agent daemon through host network
 //   	appsignals.NewApplicationSignalsIntegration(this, jsii.String("ApplicationSignalsIntegration"), &ApplicationSignalsIntegrationProps{
 //   		TaskDefinition: sampleAppTaskDefinition,

@@ -27,10 +27,10 @@ package awswafv2
 //   		Cookies: &CookiesProperty{
 //   			MatchPattern: &CookieMatchPatternProperty{
 //   				All: all,
-//   				ExcludedCookies: []*string{
+//   				ExcludedCookies: &[]*string{
 //   					jsii.String("excludedCookies"),
 //   				},
-//   				IncludedCookies: []*string{
+//   				IncludedCookies: &[]*string{
 //   					jsii.String("includedCookies"),
 //   				},
 //   			},
@@ -43,10 +43,10 @@ package awswafv2
 //   		Headers: &HeadersProperty{
 //   			MatchPattern: &HeaderMatchPatternProperty{
 //   				All: all,
-//   				ExcludedHeaders: []*string{
+//   				ExcludedHeaders: &[]*string{
 //   					jsii.String("excludedHeaders"),
 //   				},
-//   				IncludedHeaders: []*string{
+//   				IncludedHeaders: &[]*string{
 //   					jsii.String("includedHeaders"),
 //   				},
 //   			},
@@ -62,7 +62,7 @@ package awswafv2
 //   		JsonBody: &JsonBodyProperty{
 //   			MatchPattern: &JsonMatchPatternProperty{
 //   				All: all,
-//   				IncludedPaths: []*string{
+//   				IncludedPaths: &[]*string{
 //   					jsii.String("includedPaths"),
 //   				},
 //   			},
@@ -82,7 +82,7 @@ package awswafv2
 //   		UriPath: uriPath,
 //   	},
 //   	PositionalConstraint: jsii.String("positionalConstraint"),
-//   	TextTransformations: []interface{}{
+//   	TextTransformations: &[]interface{}{
 //   		&TextTransformationProperty{
 //   			Priority: jsii.Number(123),
 //   			Type: jsii.String("type"),
@@ -90,7 +90,7 @@ package awswafv2
 //   	},
 //
 //   	// the properties below are optional
-//   	PreParseTextTransformations: []interface{}{
+//   	PreParseTextTransformations: &[]interface{}{
 //   		&PreParseTextTransformationProperty{
 //   			Priority: jsii.Number(123),
 //   			Type: jsii.String("type"),

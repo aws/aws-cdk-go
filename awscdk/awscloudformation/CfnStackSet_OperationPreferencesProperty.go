@@ -17,7 +17,7 @@ package awscloudformation
 //   	MaxConcurrentCount: jsii.Number(123),
 //   	MaxConcurrentPercentage: jsii.Number(123),
 //   	RegionConcurrencyType: jsii.String("regionConcurrencyType"),
-//   	RegionOrder: []*string{
+//   	RegionOrder: &[]*string{
 //   		jsii.String("regionOrder"),
 //   	},
 //   }

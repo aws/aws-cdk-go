@@ -13,14 +13,14 @@ import (
 //
 //   cfnWorkspaceMixinProps := &CfnWorkspaceMixinProps{
 //   	DataResidency: &DataResidencyProperty{
-//   		AllowedInferenceGeos: []*string{
+//   		AllowedInferenceGeos: &[]*string{
 //   			jsii.String("allowedInferenceGeos"),
 //   		},
 //   		DefaultInferenceGeo: jsii.String("defaultInferenceGeo"),
 //   		WorkspaceGeo: jsii.String("workspaceGeo"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

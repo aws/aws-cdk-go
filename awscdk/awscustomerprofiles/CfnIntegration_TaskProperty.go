@@ -11,7 +11,7 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   taskProperty := &TaskProperty{
-//   	SourceFields: []*string{
+//   	SourceFields: &[]*string{
 //   		jsii.String("sourceFields"),
 //   	},
 //   	TaskType: jsii.String("taskType"),
@@ -25,7 +25,7 @@ package awscustomerprofiles
 //   		Zendesk: jsii.String("zendesk"),
 //   	},
 //   	DestinationField: jsii.String("destinationField"),
-//   	TaskProperties: []interface{}{
+//   	TaskProperties: &[]interface{}{
 //   		&TaskPropertiesMapProperty{
 //   			OperatorPropertyKey: jsii.String("operatorPropertyKey"),
 //   			Property: jsii.String("property"),

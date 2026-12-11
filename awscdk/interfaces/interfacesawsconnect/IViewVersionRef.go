@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ViewVersion.
-// Experimental.
 type IViewVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ViewVersion resource.
-	// Experimental.
 	ViewVersionRef() *ViewVersionReference
 }
 

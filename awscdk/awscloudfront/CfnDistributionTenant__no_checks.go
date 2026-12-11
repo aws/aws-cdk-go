@@ -112,6 +112,10 @@ func (j *jsiiProxy_CfnDistributionTenant) validateSetDistributionIdParameters(va
 	return nil
 }
 
+func (j *jsiiProxy_CfnDistributionTenant) validateSetDomainMappingsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnDistributionTenant) validateSetDomainsParameters(val *[]*string) error {
 	return nil
 }

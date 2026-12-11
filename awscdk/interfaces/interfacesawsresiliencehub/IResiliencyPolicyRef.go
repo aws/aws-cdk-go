@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResiliencyPolicy.
-// Experimental.
 type IResiliencyPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResiliencyPolicy resource.
-	// Experimental.
 	ResiliencyPolicyRef() *ResiliencyPolicyReference
 }
 

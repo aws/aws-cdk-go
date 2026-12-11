@@ -25,10 +25,10 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //
 //   	// the properties below are optional
-//   	SubjectAlternativeNames: []*string{
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("subjectAlternativeNames"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

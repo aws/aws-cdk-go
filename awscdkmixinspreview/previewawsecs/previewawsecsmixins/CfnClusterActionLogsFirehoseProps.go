@@ -8,7 +8,7 @@ package previewawsecsmixins
 //
 //   cfnClusterActionLogsFirehoseProps := &CfnClusterActionLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterActionLogsOutputFormat.Firehose_JSON,
-//   	RecordFields: []CfnClusterActionLogsRecordFields{
+//   	RecordFields: &[]CfnClusterActionLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterActionLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -19,8 +19,8 @@ package awscustomerprofiles
 //   		SourceName: jsii.String("sourceName"),
 //   	},
 //   	Consolidation: &ConsolidationProperty{
-//   		MatchingAttributesList: []interface{}{
-//   			[]*string{
+//   		MatchingAttributesList: &[]interface{}{
+//   			&[]*string{
 //   				jsii.String("matchingAttributesList"),
 //   			},
 //   		},

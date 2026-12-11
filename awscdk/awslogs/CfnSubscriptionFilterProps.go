@@ -16,7 +16,7 @@ package awslogs
 //   	// the properties below are optional
 //   	ApplyOnTransformedLogs: jsii.Boolean(false),
 //   	Distribution: jsii.String("distribution"),
-//   	EmitSystemFields: []*string{
+//   	EmitSystemFields: &[]*string{
 //   		jsii.String("emitSystemFields"),
 //   	},
 //   	FieldSelectionCriteria: jsii.String("fieldSelectionCriteria"),

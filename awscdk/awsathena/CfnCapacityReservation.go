@@ -24,15 +24,15 @@ import (
 //
 //   	// the properties below are optional
 //   	CapacityAssignmentConfiguration: &CapacityAssignmentConfigurationProperty{
-//   		CapacityAssignments: []interface{}{
+//   		CapacityAssignments: &[]interface{}{
 //   			&CapacityAssignmentProperty{
-//   				WorkgroupNames: []*string{
+//   				WorkgroupNames: &[]*string{
 //   					jsii.String("workgroupNames"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

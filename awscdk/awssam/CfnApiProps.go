@@ -28,7 +28,7 @@ package awssam
 //   		Authorizers: authorizers,
 //   		DefaultAuthorizer: jsii.String("defaultAuthorizer"),
 //   	},
-//   	BinaryMediaTypes: []*string{
+//   	BinaryMediaTypes: &[]*string{
 //   		jsii.String("binaryMediaTypes"),
 //   	},
 //   	CacheClusterEnabled: jsii.Boolean(false),
@@ -51,7 +51,7 @@ package awssam
 //   		DomainName: jsii.String("domainName"),
 //
 //   		// the properties below are optional
-//   		BasePath: []*string{
+//   		BasePath: &[]*string{
 //   			jsii.String("basePath"),
 //   		},
 //   		EndpointConfiguration: jsii.String("endpointConfiguration"),
@@ -71,7 +71,7 @@ package awssam
 //   	},
 //   	EndpointConfiguration: jsii.String("endpointConfiguration"),
 //   	GatewayResponses: gatewayResponses,
-//   	MethodSettings: []interface{}{
+//   	MethodSettings: &[]interface{}{
 //   		methodSettings,
 //   	},
 //   	MinimumCompressionSize: jsii.Number(123),

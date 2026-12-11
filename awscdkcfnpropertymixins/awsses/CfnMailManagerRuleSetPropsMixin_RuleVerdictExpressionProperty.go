@@ -17,7 +17,7 @@ package awsses
 //   		Attribute: jsii.String("attribute"),
 //   	},
 //   	Operator: jsii.String("operator"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

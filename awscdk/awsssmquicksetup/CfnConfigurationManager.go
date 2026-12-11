@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnConfigurationManager := awscdk.Aws_ssmquicksetup.NewCfnConfigurationManager(this, jsii.String("MyCfnConfigurationManager"), &CfnConfigurationManagerProps{
-//   	ConfigurationDefinitions: []interface{}{
+//   	ConfigurationDefinitions: &[]interface{}{
 //   		&ConfigurationDefinitionProperty{
 //   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),

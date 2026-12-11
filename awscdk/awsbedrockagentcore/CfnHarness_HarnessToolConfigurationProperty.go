@@ -26,7 +26,7 @@ package awsbedrockagentcore
 //   			None: none,
 //   			Oauth: &OAuthCredentialProviderProperty{
 //   				ProviderArn: jsii.String("providerArn"),
-//   				Scopes: []*string{
+//   				Scopes: &[]*string{
 //   					jsii.String("scopes"),
 //   				},
 //

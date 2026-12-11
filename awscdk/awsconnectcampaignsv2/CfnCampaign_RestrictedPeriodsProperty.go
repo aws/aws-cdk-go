@@ -9,7 +9,7 @@ package awsconnectcampaignsv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   restrictedPeriodsProperty := &RestrictedPeriodsProperty{
-//   	RestrictedPeriodList: []interface{}{
+//   	RestrictedPeriodList: &[]interface{}{
 //   		&RestrictedPeriodProperty{
 //   			EndDate: jsii.String("endDate"),
 //   			StartDate: jsii.String("startDate"),

@@ -25,7 +25,7 @@ import (
 //   cfnSubscriptionPropsMixin := awscdkcfnpropertymixins.Aws_pricingplanmanager.NewCfnSubscriptionPropsMixin(&CfnSubscriptionMixinProps{
 //   	PlanFamily: jsii.String("planFamily"),
 //   	PlanTier: jsii.String("planTier"),
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //   	UsageLevel: jsii.String("usageLevel"),

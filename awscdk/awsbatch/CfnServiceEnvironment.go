@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnServiceEnvironment := awscdk.Aws_batch.NewCfnServiceEnvironment(this, jsii.String("MyCfnServiceEnvironment"), &CfnServiceEnvironmentProps{
-//   	CapacityLimits: []interface{}{
+//   	CapacityLimits: &[]interface{}{
 //   		&CapacityLimitProperty{
 //   			CapacityUnit: jsii.String("capacityUnit"),
 //   			MaxCapacity: jsii.Number(123),

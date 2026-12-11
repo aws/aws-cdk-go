@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPAMScope.
-// Experimental.
 type IIPAMScopeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPAMScope resource.
-	// Experimental.
 	IpamScopeRef() *IPAMScopeReference
 }
 

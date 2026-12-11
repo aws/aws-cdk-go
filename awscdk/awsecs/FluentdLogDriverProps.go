@@ -19,11 +19,11 @@ import (
 //   	Async: jsii.Boolean(false),
 //   	AsyncConnect: jsii.Boolean(false),
 //   	BufferLimit: jsii.Number(123),
-//   	Env: []*string{
+//   	Env: &[]*string{
 //   		jsii.String("env"),
 //   	},
 //   	EnvRegex: jsii.String("envRegex"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	MaxRetries: jsii.Number(123),

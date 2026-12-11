@@ -14,7 +14,7 @@ package awssagemaker
 //   clusterInstanceGroupProperty := &ClusterInstanceGroupProperty{
 //   	AutoPatchConfig: &AutoPatchConfigProperty{
 //   		DeploymentConfig: &DeploymentConfigProperty{
-//   			AutoRollbackConfiguration: []interface{}{
+//   			AutoRollbackConfiguration: &[]interface{}{
 //   				&AlarmDetailsProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   				},
@@ -47,11 +47,11 @@ package awssagemaker
 //   	InstanceCount: jsii.Number(123),
 //   	InstanceGroupName: jsii.String("instanceGroupName"),
 //   	InstanceRequirements: &InstanceRequirementsProperty{
-//   		InstanceTypes: []*string{
+//   		InstanceTypes: &[]*string{
 //   			jsii.String("instanceTypes"),
 //   		},
 //   	},
-//   	InstanceStorageConfigs: []interface{}{
+//   	InstanceStorageConfigs: &[]interface{}{
 //   		&ClusterInstanceStorageConfigProperty{
 //   			EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
 //   				RootVolume: jsii.Boolean(false),
@@ -74,7 +74,7 @@ package awssagemaker
 //   		Labels: map[string]*string{
 //   			"labelsKey": jsii.String("labels"),
 //   		},
-//   		Taints: []interface{}{
+//   		Taints: &[]interface{}{
 //   			&ClusterKubernetesTaintProperty{
 //   				Effect: jsii.String("effect"),
 //   				Key: jsii.String("key"),
@@ -91,20 +91,20 @@ package awssagemaker
 //   	NetworkInterface: &ClusterNetworkInterfaceProperty{
 //   		InterfaceType: jsii.String("interfaceType"),
 //   	},
-//   	OnStartDeepHealthChecks: []*string{
+//   	OnStartDeepHealthChecks: &[]*string{
 //   		jsii.String("onStartDeepHealthChecks"),
 //   	},
 //   	OverrideVpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
 //   	ScheduledUpdateConfig: &ScheduledUpdateConfigProperty{
 //   		DeploymentConfig: &DeploymentConfigProperty{
-//   			AutoRollbackConfiguration: []interface{}{
+//   			AutoRollbackConfiguration: &[]interface{}{
 //   				&AlarmDetailsProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   				},
@@ -125,7 +125,7 @@ package awssagemaker
 //   	},
 //   	SlurmConfig: &ClusterSlurmConfigProperty{
 //   		NodeType: jsii.String("nodeType"),
-//   		PartitionNames: []*string{
+//   		PartitionNames: &[]*string{
 //   			jsii.String("partitionNames"),
 //   		},
 //   	},

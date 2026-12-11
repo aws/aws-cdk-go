@@ -13,7 +13,7 @@ package awsglue
 //   	DatabaseName: jsii.String("databaseName"),
 //   	DlqEventQueueArn: jsii.String("dlqEventQueueArn"),
 //   	EventQueueArn: jsii.String("eventQueueArn"),
-//   	Tables: []*string{
+//   	Tables: &[]*string{
 //   		jsii.String("tables"),
 //   	},
 //   }

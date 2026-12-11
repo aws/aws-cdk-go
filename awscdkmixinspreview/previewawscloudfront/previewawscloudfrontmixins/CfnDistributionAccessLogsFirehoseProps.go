@@ -8,7 +8,7 @@ package previewawscloudfrontmixins
 //
 //   cfnDistributionAccessLogsFirehoseProps := &CfnDistributionAccessLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnDistributionAccessLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnDistributionAccessLogsRecordFields{
+//   	RecordFields: &[]CfnDistributionAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnDistributionAccessLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

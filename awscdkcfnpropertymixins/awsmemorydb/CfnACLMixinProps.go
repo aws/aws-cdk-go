@@ -13,13 +13,13 @@ import (
 //
 //   cfnACLMixinProps := &CfnACLMixinProps{
 //   	AclName: jsii.String("aclName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	UserNames: []*string{
+//   	UserNames: &[]*string{
 //   		jsii.String("userNames"),
 //   	},
 //   }

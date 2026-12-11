@@ -12,15 +12,15 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnConfigurationAggregatorProps := &CfnConfigurationAggregatorProps{
-//   	AccountAggregationSources: []interface{}{
+//   	AccountAggregationSources: &[]interface{}{
 //   		&AccountAggregationSourceProperty{
-//   			AccountIds: []*string{
+//   			AccountIds: &[]*string{
 //   				jsii.String("accountIds"),
 //   			},
 //
 //   			// the properties below are optional
 //   			AllAwsRegions: jsii.Boolean(false),
-//   			AwsRegions: []*string{
+//   			AwsRegions: &[]*string{
 //   				jsii.String("awsRegions"),
 //   			},
 //   		},
@@ -31,11 +31,11 @@ import (
 //
 //   		// the properties below are optional
 //   		AllAwsRegions: jsii.Boolean(false),
-//   		AwsRegions: []*string{
+//   		AwsRegions: &[]*string{
 //   			jsii.String("awsRegions"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

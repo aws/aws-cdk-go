@@ -9,22 +9,22 @@ package previewawsecsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   resourceDetails := &ResourceDetails{
-//   	DoubleValue: []*string{
+//   	DoubleValue: &[]*string{
 //   		jsii.String("doubleValue"),
 //   	},
-//   	IntegerValue: []*string{
+//   	IntegerValue: &[]*string{
 //   		jsii.String("integerValue"),
 //   	},
-//   	LongValue: []*string{
+//   	LongValue: &[]*string{
 //   		jsii.String("longValue"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	StringSetValue: []*string{
+//   	StringSetValue: &[]*string{
 //   		jsii.String("stringSetValue"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

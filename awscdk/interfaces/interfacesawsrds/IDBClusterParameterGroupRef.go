@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBClusterParameterGroup.
-// Experimental.
 type IDBClusterParameterGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBClusterParameterGroup resource.
-	// Experimental.
 	DbClusterParameterGroupRef() *DBClusterParameterGroupReference
 }
 

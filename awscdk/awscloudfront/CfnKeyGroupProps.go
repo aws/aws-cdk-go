@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   cfnKeyGroupProps := &CfnKeyGroupProps{
 //   	KeyGroupConfig: &KeyGroupConfigProperty{
-//   		Items: []*string{
+//   		Items: &[]*string{
 //   			jsii.String("items"),
 //   		},
 //   		Name: jsii.String("name"),

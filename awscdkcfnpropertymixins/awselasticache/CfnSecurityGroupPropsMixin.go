@@ -26,7 +26,7 @@ import (
 //
 //   cfnSecurityGroupPropsMixin := awscdkcfnpropertymixins.Aws_elasticache.NewCfnSecurityGroupPropsMixin(&CfnSecurityGroupMixinProps{
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

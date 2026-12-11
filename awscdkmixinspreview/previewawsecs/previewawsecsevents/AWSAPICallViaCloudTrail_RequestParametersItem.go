@@ -9,10 +9,10 @@ package previewawsecsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem := &RequestParametersItem{
-//   	Expression: []*string{
+//   	Expression: &[]*string{
 //   		jsii.String("expression"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

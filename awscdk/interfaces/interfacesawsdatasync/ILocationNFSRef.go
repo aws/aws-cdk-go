@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocationNFS.
-// Experimental.
 type ILocationNFSRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocationNFS resource.
-	// Experimental.
 	LocationNfsRef() *LocationNFSReference
 }
 

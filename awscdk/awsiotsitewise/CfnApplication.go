@@ -25,7 +25,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	IdcInstanceArn: jsii.String("idcInstanceArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

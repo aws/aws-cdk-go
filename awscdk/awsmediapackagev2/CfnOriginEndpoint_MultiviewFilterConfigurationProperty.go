@@ -12,7 +12,7 @@ package awsmediapackagev2
 //
 //   multiviewFilterConfigurationProperty := &MultiviewFilterConfigurationProperty{
 //   	Layout: jsii.String("layout"),
-//   	Sources: []*string{
+//   	Sources: &[]*string{
 //   		jsii.String("sources"),
 //   	},
 //   }

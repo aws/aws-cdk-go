@@ -17,10 +17,10 @@ import (
 //   shrinkPolicyProperty := &ShrinkPolicyProperty{
 //   	DecommissionTimeout: cdk.Duration_Minutes(jsii.Number(30)),
 //   	InstanceResizePolicy: &InstanceResizePolicyProperty{
-//   		InstancesToProtect: []*string{
+//   		InstancesToProtect: &[]*string{
 //   			jsii.String("instancesToProtect"),
 //   		},
-//   		InstancesToTerminate: []*string{
+//   		InstancesToTerminate: &[]*string{
 //   			jsii.String("instancesToTerminate"),
 //   		},
 //   		InstanceTerminationTimeout: cdk.Duration_*Minutes(jsii.Number(30)),

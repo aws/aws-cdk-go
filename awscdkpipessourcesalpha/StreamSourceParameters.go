@@ -13,11 +13,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   var queue Queue
+//   var topic Topic
 //
 //   streamSourceParameters := &StreamSourceParameters{
 //   	BatchSize: jsii.Number(123),
-//   	DeadLetterTarget: queue,
+//   	DeadLetterTarget: topic,
 //   	MaximumBatchingWindow: cdk.Duration_Minutes(jsii.Number(30)),
 //   	MaximumRecordAge: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	MaximumRetryAttempts: jsii.Number(123),

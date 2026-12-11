@@ -14,7 +14,7 @@ import (
 //   cfnLocationEFSMixinProps := &CfnLocationEFSMixinProps{
 //   	AccessPointArn: jsii.String("accessPointArn"),
 //   	Ec2Config: &Ec2ConfigProperty{
-//   		SecurityGroupArns: []*string{
+//   		SecurityGroupArns: &[]*string{
 //   			jsii.String("securityGroupArns"),
 //   		},
 //   		SubnetArn: jsii.String("subnetArn"),
@@ -23,7 +23,7 @@ import (
 //   	FileSystemAccessRoleArn: jsii.String("fileSystemAccessRoleArn"),
 //   	InTransitEncryption: jsii.String("inTransitEncryption"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

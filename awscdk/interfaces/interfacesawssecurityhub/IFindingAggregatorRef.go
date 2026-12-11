@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FindingAggregator.
-// Experimental.
 type IFindingAggregatorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FindingAggregator resource.
-	// Experimental.
 	FindingAggregatorRef() *FindingAggregatorReference
 }
 

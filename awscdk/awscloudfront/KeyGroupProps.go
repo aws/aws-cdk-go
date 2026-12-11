@@ -17,7 +17,7 @@ import (
 //   })
 //
 //   keyGroup := cloudfront.NewKeyGroup(this, jsii.String("MyKeyGroup"), &KeyGroupProps{
-//   	Items: []IPublicKeyRef{
+//   	Items: &[]IPublicKeyRef{
 //   		pubKey,
 //   	},
 //   })
@@ -25,7 +25,7 @@ import (
 //   cloudfront.NewDistribution(this, jsii.String("Dist"), &DistributionProps{
 //   	DefaultBehavior: &BehaviorOptions{
 //   		Origin: origins.NewHttpOrigin(jsii.String("www.example.com")),
-//   		TrustedKeyGroups: []IKeyGroupRef{
+//   		TrustedKeyGroups: &[]IKeyGroupRef{
 //   			keyGroup,
 //   		},
 //   	},

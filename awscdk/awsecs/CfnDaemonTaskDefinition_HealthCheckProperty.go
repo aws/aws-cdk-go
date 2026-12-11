@@ -63,7 +63,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   healthCheckProperty := &HealthCheckProperty{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	Interval: jsii.Number(123),

@@ -12,36 +12,36 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   athenaQueryStateChangeProps := &AthenaQueryStateChangeProps{
-//   	CurrentState: []*string{
+//   	CurrentState: &[]*string{
 //   		jsii.String("currentState"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	PreviousState: []*string{
+//   	PreviousState: &[]*string{
 //   		jsii.String("previousState"),
 //   	},
-//   	QueryExecutionId: []*string{
+//   	QueryExecutionId: &[]*string{
 //   		jsii.String("queryExecutionId"),
 //   	},
-//   	SequenceNumber: []*string{
+//   	SequenceNumber: &[]*string{
 //   		jsii.String("sequenceNumber"),
 //   	},
-//   	StatementType: []*string{
+//   	StatementType: &[]*string{
 //   		jsii.String("statementType"),
 //   	},
-//   	VersionId: []*string{
+//   	VersionId: &[]*string{
 //   		jsii.String("versionId"),
 //   	},
-//   	WorkgroupName: []*string{
+//   	WorkgroupName: &[]*string{
 //   		jsii.String("workgroupName"),
 //   	},
 //   }

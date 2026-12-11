@@ -32,18 +32,18 @@ import (
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	Name: jsii.String("name"),
 //   	PolicyDefinition: &PolicyDefinitionProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&PolicyDefinitionRuleProperty{
 //   				AlternateExpression: jsii.String("alternateExpression"),
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   			},
 //   		},
-//   		Types: []interface{}{
+//   		Types: &[]interface{}{
 //   			&PolicyDefinitionTypeProperty{
 //   				Description: jsii.String("description"),
 //   				Name: jsii.String("name"),
-//   				Values: []interface{}{
+//   				Values: &[]interface{}{
 //   					&PolicyDefinitionTypeValueProperty{
 //   						Description: jsii.String("description"),
 //   						Value: jsii.String("value"),
@@ -51,7 +51,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		Variables: []interface{}{
+//   		Variables: &[]interface{}{
 //   			&PolicyDefinitionVariableProperty{
 //   				Description: jsii.String("description"),
 //   				Name: jsii.String("name"),
@@ -60,7 +60,7 @@ import (
 //   		},
 //   		Version: jsii.String("version"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

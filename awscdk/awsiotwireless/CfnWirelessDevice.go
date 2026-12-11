@@ -45,7 +45,7 @@ import (
 //   		DevEui: jsii.String("devEui"),
 //   		DeviceProfileId: jsii.String("deviceProfileId"),
 //   		FPorts: &FPortsProperty{
-//   			Applications: []interface{}{
+//   			Applications: &[]interface{}{
 //   				&ApplicationProperty{
 //   					DestinationName: jsii.String("destinationName"),
 //   					FPort: jsii.Number(123),
@@ -66,7 +66,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	Positioning: jsii.String("positioning"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

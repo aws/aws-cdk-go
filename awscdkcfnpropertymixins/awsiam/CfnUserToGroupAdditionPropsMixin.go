@@ -22,7 +22,7 @@ import (
 //
 //   cfnUserToGroupAdditionPropsMixin := awscdkcfnpropertymixins.Aws_iam.NewCfnUserToGroupAdditionPropsMixin(&CfnUserToGroupAdditionMixinProps{
 //   	GroupName: jsii.String("groupName"),
-//   	Users: []*string{
+//   	Users: &[]*string{
 //   		jsii.String("users"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

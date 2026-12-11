@@ -9,11 +9,11 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   originGroupsProperty := &OriginGroupsProperty{
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		&OriginGroupProperty{
 //   			FailoverCriteria: &OriginGroupFailoverCriteriaProperty{
 //   				StatusCodes: &StatusCodesProperty{
-//   					Items: []interface{}{
+//   					Items: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   					Quantity: jsii.Number(123),
@@ -21,7 +21,7 @@ package awscloudfront
 //   			},
 //   			Id: jsii.String("id"),
 //   			Members: &OriginGroupMembersProperty{
-//   				Items: []interface{}{
+//   				Items: &[]interface{}{
 //   					&OriginGroupMemberProperty{
 //   						OriginId: jsii.String("originId"),
 //   					},

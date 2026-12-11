@@ -17,7 +17,7 @@ package awscdk
 //   	MinInstancesInService: jsii.Number(123),
 //   	MinSuccessfulInstancesPercent: jsii.Number(123),
 //   	PauseTime: jsii.String("pauseTime"),
-//   	SuspendProcesses: []*string{
+//   	SuspendProcesses: &[]*string{
 //   		jsii.String("suspendProcesses"),
 //   	},
 //   	WaitOnResourceSignals: jsii.Boolean(false),

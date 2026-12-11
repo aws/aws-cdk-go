@@ -20,11 +20,21 @@ import (
 //   	PeerOwnerId: jsii.String("peerOwnerId"),
 //   	PeerRegion: jsii.String("peerRegion"),
 //   	PeerRoleArn: jsii.String("peerRoleArn"),
-//   	Tags: []CfnTag{
+//   	PeerVpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
+//   	},
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
+//   	},
+//   	VpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
 //   	},
 //   }
 //
@@ -65,9 +75,15 @@ type CfnVPCPeeringConnectionProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-peerrolearn
 	//
 	PeerRoleArn *string `field:"optional" json:"peerRoleArn" yaml:"peerRoleArn"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-peervpcpeeringconnectionoptions
+	//
+	PeerVpcPeeringConnectionOptions interface{} `field:"optional" json:"peerVpcPeeringConnectionOptions" yaml:"peerVpcPeeringConnectionOptions"`
 	// Any tags assigned to the resource.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-vpcpeeringconnectionoptions
+	//
+	VpcPeeringConnectionOptions interface{} `field:"optional" json:"vpcPeeringConnectionOptions" yaml:"vpcPeeringConnectionOptions"`
 }
 

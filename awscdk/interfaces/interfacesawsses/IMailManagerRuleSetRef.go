@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MailManagerRuleSet.
-// Experimental.
 type IMailManagerRuleSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MailManagerRuleSet resource.
-	// Experimental.
 	MailManagerRuleSetRef() *MailManagerRuleSetReference
 }
 

@@ -22,7 +22,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	DocumentEnrichmentConfiguration: &DocumentEnrichmentConfigurationProperty{
-//   		InlineConfigurations: []interface{}{
+//   		InlineConfigurations: &[]interface{}{
 //   			&InlineDocumentEnrichmentConfigurationProperty{
 //   				Condition: &DocumentAttributeConditionProperty{
 //   					Key: jsii.String("key"),
@@ -32,7 +32,7 @@ import (
 //   					Value: &DocumentAttributeValueProperty{
 //   						DateValue: jsii.String("dateValue"),
 //   						LongValue: jsii.Number(123),
-//   						StringListValue: []*string{
+//   						StringListValue: &[]*string{
 //   							jsii.String("stringListValue"),
 //   						},
 //   						StringValue: jsii.String("stringValue"),
@@ -47,7 +47,7 @@ import (
 //   					Value: &DocumentAttributeValueProperty{
 //   						DateValue: jsii.String("dateValue"),
 //   						LongValue: jsii.Number(123),
-//   						StringListValue: []*string{
+//   						StringListValue: &[]*string{
 //   							jsii.String("stringListValue"),
 //   						},
 //   						StringValue: jsii.String("stringValue"),
@@ -64,7 +64,7 @@ import (
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -83,7 +83,7 @@ import (
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -107,17 +107,17 @@ import (
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
 //   	SyncSchedule: jsii.String("syncSchedule"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

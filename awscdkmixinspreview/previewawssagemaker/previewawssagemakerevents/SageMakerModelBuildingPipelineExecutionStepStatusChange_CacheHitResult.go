@@ -9,7 +9,7 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cacheHitResult := &CacheHitResult{
-//   	SourcePipelineExecutionArn: []*string{
+//   	SourcePipelineExecutionArn: &[]*string{
 //   		jsii.String("sourcePipelineExecutionArn"),
 //   	},
 //   }

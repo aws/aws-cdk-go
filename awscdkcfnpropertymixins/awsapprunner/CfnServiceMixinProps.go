@@ -56,13 +56,13 @@ import (
 //   					BuildCommand: jsii.String("buildCommand"),
 //   					Port: jsii.String("port"),
 //   					Runtime: jsii.String("runtime"),
-//   					RuntimeEnvironmentSecrets: []interface{}{
+//   					RuntimeEnvironmentSecrets: &[]interface{}{
 //   						&KeyValuePairProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
 //   						},
 //   					},
-//   					RuntimeEnvironmentVariables: []interface{}{
+//   					RuntimeEnvironmentVariables: &[]interface{}{
 //   						&KeyValuePairProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
@@ -82,13 +82,13 @@ import (
 //   		ImageRepository: &ImageRepositoryProperty{
 //   			ImageConfiguration: &ImageConfigurationProperty{
 //   				Port: jsii.String("port"),
-//   				RuntimeEnvironmentSecrets: []interface{}{
+//   				RuntimeEnvironmentSecrets: &[]interface{}{
 //   					&KeyValuePairProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				RuntimeEnvironmentVariables: []interface{}{
+//   				RuntimeEnvironmentVariables: &[]interface{}{
 //   					&KeyValuePairProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
@@ -100,7 +100,7 @@ import (
 //   			ImageRepositoryType: jsii.String("imageRepositoryType"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

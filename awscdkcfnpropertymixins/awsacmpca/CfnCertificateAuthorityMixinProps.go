@@ -24,13 +24,13 @@ import (
 //   			KeyEncipherment: jsii.Boolean(false),
 //   			NonRepudiation: jsii.Boolean(false),
 //   		},
-//   		SubjectInformationAccess: []interface{}{
+//   		SubjectInformationAccess: &[]interface{}{
 //   			&AccessDescriptionProperty{
 //   				AccessLocation: &GeneralNameProperty{
 //   					DirectoryName: &SubjectProperty{
 //   						CommonName: jsii.String("commonName"),
 //   						Country: jsii.String("country"),
-//   						CustomAttributes: []interface{}{
+//   						CustomAttributes: &[]interface{}{
 //   							&CustomAttributeProperty{
 //   								ObjectIdentifier: jsii.String("objectIdentifier"),
 //   								Value: jsii.String("value"),
@@ -94,7 +94,7 @@ import (
 //   	Subject: &SubjectProperty{
 //   		CommonName: jsii.String("commonName"),
 //   		Country: jsii.String("country"),
-//   		CustomAttributes: []interface{}{
+//   		CustomAttributes: &[]interface{}{
 //   			&CustomAttributeProperty{
 //   				ObjectIdentifier: jsii.String("objectIdentifier"),
 //   				Value: jsii.String("value"),
@@ -113,7 +113,7 @@ import (
 //   		Surname: jsii.String("surname"),
 //   		Title: jsii.String("title"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

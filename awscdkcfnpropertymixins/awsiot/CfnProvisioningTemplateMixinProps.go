@@ -19,7 +19,7 @@ import (
 //   		TargetArn: jsii.String("targetArn"),
 //   	},
 //   	ProvisioningRoleArn: jsii.String("provisioningRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

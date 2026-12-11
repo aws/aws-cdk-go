@@ -27,7 +27,7 @@ import (
 //
 //   cfnRulePropsMixin := awscdkcfnpropertymixins.Aws_rbin.NewCfnRulePropsMixin(&CfnRuleMixinProps{
 //   	Description: jsii.String("description"),
-//   	ExcludeResourceTags: []interface{}{
+//   	ExcludeResourceTags: &[]interface{}{
 //   		&ResourceTagProperty{
 //   			ResourceTagKey: jsii.String("resourceTagKey"),
 //   			ResourceTagValue: jsii.String("resourceTagValue"),
@@ -37,7 +37,7 @@ import (
 //   		UnlockDelayUnit: jsii.String("unlockDelayUnit"),
 //   		UnlockDelayValue: jsii.Number(123),
 //   	},
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&ResourceTagProperty{
 //   			ResourceTagKey: jsii.String("resourceTagKey"),
 //   			ResourceTagValue: jsii.String("resourceTagValue"),
@@ -49,7 +49,7 @@ import (
 //   		RetentionPeriodValue: jsii.Number(123),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

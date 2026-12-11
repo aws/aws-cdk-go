@@ -19,7 +19,7 @@ package awstranslate
 //   		Format: jsii.String("format"),
 //   		S3Uri: jsii.String("s3Uri"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -21,7 +21,7 @@ import (
 //   	Port: jsii.Number(80),
 //   })
 //   listener.AddTargets(jsii.String("Targets"), &AddApplicationTargetsProps{
-//   	Targets: []IApplicationLoadBalancerTarget{
+//   	Targets: &[]IApplicationLoadBalancerTarget{
 //   		targets.NewLambdaTarget(lambdaFunction),
 //   	},
 //

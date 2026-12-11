@@ -27,7 +27,7 @@ import (
 //   	ClusterName: jsii.String("clusterName"),
 //   	Configuration: &CapabilityConfigurationProperty{
 //   		Ack: &AckProperty{
-//   			DisabledServices: []*string{
+//   			DisabledServices: &[]*string{
 //   				jsii.String("disabledServices"),
 //   			},
 //   			EnableCrossNamespace: jsii.Boolean(false),
@@ -41,13 +41,13 @@ import (
 //   			EndpointPrefix: jsii.String("endpointPrefix"),
 //   			Namespace: jsii.String("namespace"),
 //   			NetworkAccess: &NetworkAccessProperty{
-//   				VpceIds: []*string{
+//   				VpceIds: &[]*string{
 //   					jsii.String("vpceIds"),
 //   				},
 //   			},
-//   			RbacRoleMappings: []interface{}{
+//   			RbacRoleMappings: &[]interface{}{
 //   				&ArgoCdRoleMappingProperty{
-//   					Identities: []interface{}{
+//   					Identities: &[]interface{}{
 //   						&SsoIdentityProperty{
 //   							Id: jsii.String("id"),
 //   							Type: jsii.String("type"),
@@ -61,7 +61,7 @@ import (
 //   	},
 //   	DeletePropagationPolicy: jsii.String("deletePropagationPolicy"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

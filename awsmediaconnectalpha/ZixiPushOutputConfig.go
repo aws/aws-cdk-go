@@ -25,7 +25,7 @@ import (
 //   	StreamId: jsii.String("streamId"),
 //
 //   	// the properties below are optional
-//   	CidrAllowList: []*string{
+//   	CidrAllowList: &[]*string{
 //   		jsii.String("cidrAllowList"),
 //   	},
 //   	Encryption: &StaticKeyEncryption{

@@ -23,7 +23,7 @@ package awsquicksight
 //
 //   		// the properties below are optional
 //   		Values: &DataSetStringListFilterValueProperty{
-//   			StaticValues: []*string{
+//   			StaticValues: &[]*string{
 //   				jsii.String("staticValues"),
 //   			},
 //   		},

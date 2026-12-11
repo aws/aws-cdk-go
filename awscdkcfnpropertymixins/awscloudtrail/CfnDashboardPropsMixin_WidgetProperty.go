@@ -9,7 +9,7 @@ package awscloudtrail
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   widgetProperty := &WidgetProperty{
-//   	QueryParameters: []*string{
+//   	QueryParameters: &[]*string{
 //   		jsii.String("queryParameters"),
 //   	},
 //   	QueryStatement: jsii.String("queryStatement"),

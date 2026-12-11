@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AggregatorV2.
-// Experimental.
 type IAggregatorV2Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AggregatorV2 resource.
-	// Experimental.
 	AggregatorV2Ref() *AggregatorV2Reference
 }
 

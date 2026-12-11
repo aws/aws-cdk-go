@@ -12,29 +12,29 @@ package previewawsbatchevents
 //
 //   batchJobStateChangeItem := &BatchJobStateChangeItem{
 //   	Container: &Container1{
-//   		ContainerInstanceArn: []*string{
+//   		ContainerInstanceArn: &[]*string{
 //   			jsii.String("containerInstanceArn"),
 //   		},
-//   		ExitCode: []*string{
+//   		ExitCode: &[]*string{
 //   			jsii.String("exitCode"),
 //   		},
-//   		LogStreamName: []*string{
+//   		LogStreamName: &[]*string{
 //   			jsii.String("logStreamName"),
 //   		},
-//   		NetworkInterfaces: []interface{}{
+//   		NetworkInterfaces: &[]interface{}{
 //   			networkInterfaces,
 //   		},
-//   		TaskArn: []*string{
+//   		TaskArn: &[]*string{
 //   			jsii.String("taskArn"),
 //   		},
 //   	},
-//   	StartedAt: []*string{
+//   	StartedAt: &[]*string{
 //   		jsii.String("startedAt"),
 //   	},
-//   	StatusReason: []*string{
+//   	StatusReason: &[]*string{
 //   		jsii.String("statusReason"),
 //   	},
-//   	StoppedAt: []*string{
+//   	StoppedAt: &[]*string{
 //   		jsii.String("stoppedAt"),
 //   	},
 //   }

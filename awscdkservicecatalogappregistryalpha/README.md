@@ -69,7 +69,7 @@ and want to associate all stacks in the `App` scope to `MyAssociatedApplication`
 ```go
 app := awscdk.NewApp()
 associatedApp := appreg.NewApplicationAssociator(app, jsii.String("AssociatedApplication"), &ApplicationAssociatorProps{
-	Applications: []TargetApplication{
+	Applications: &[]TargetApplication{
 		appreg.TargetApplication_CreateApplicationStack(&CreateTargetApplicationOptions{
 			ApplicationName: jsii.String("MyAssociatedApplication"),
 			// 'Application containing stacks deployed via CDK.' is the default
@@ -94,7 +94,7 @@ If you want to remove the output, then use as shown in the example below:
 ```go
 app := awscdk.NewApp()
 associatedApp := appreg.NewApplicationAssociator(app, jsii.String("AssociatedApplication"), &ApplicationAssociatorProps{
-	Applications: []TargetApplication{
+	Applications: &[]TargetApplication{
 		appreg.TargetApplication_CreateApplicationStack(&CreateTargetApplicationOptions{
 			ApplicationName: jsii.String("MyAssociatedApplication"),
 			// 'Application containing stacks deployed via CDK.' is the default
@@ -120,7 +120,7 @@ and want to associate all stacks in the `App` scope to your imported application
 ```go
 app := awscdk.NewApp()
 associatedApp := appreg.NewApplicationAssociator(app, jsii.String("AssociatedApplication"), &ApplicationAssociatorProps{
-	Applications: []TargetApplication{
+	Applications: &[]TargetApplication{
 		appreg.TargetApplication_ExistingApplicationFromArn(&ExistingTargetApplicationOptions{
 			ApplicationArnValue: jsii.String("arn:aws:servicecatalog:us-east-1:123456789012:/applications/applicationId"),
 			StackName: jsii.String("MyAssociatedApplicationStack"),
@@ -140,7 +140,7 @@ import cdk "github.com/aws/aws-cdk-go/awscdk"
 app := awscdk.NewApp()
 
 associatedApp := appreg.NewApplicationAssociator(app, jsii.String("AssociatedApplication"), &ApplicationAssociatorProps{
-	Applications: []TargetApplication{
+	Applications: &[]TargetApplication{
 		appreg.TargetApplication_CreateApplicationStack(&CreateTargetApplicationOptions{
 			ApplicationName: jsii.String("MyAssociatedApplication"),
 			// 'Application containing stacks deployed via CDK.' is the default
@@ -199,7 +199,7 @@ type applicationPipelineStackProps struct {
 
 app := awscdk.NewApp()
 associatedApp := appreg.NewApplicationAssociator(app, jsii.String("AssociatedApplication"), &ApplicationAssociatorProps{
-	Applications: []TargetApplication{
+	Applications: &[]TargetApplication{
 		appreg.TargetApplication_CreateApplicationStack(&CreateTargetApplicationOptions{
 			ApplicationName: jsii.String("MyPipelineAssociatedApplication"),
 			StackName: jsii.String("MyPipelineAssociatedApplicationStack"),
@@ -232,7 +232,7 @@ as shown in the example below:
 ```go
 app := awscdk.NewApp()
 associatedApp := appreg.NewApplicationAssociator(app, jsii.String("AssociatedApplication"), &ApplicationAssociatorProps{
-	Applications: []TargetApplication{
+	Applications: &[]TargetApplication{
 		appreg.TargetApplication_CreateApplicationStack(&CreateTargetApplicationOptions{
 			AssociateCrossAccountStacks: jsii.Boolean(true),
 			ApplicationName: jsii.String("MyAssociatedApplication"),
@@ -345,16 +345,16 @@ var myUser IUser
 
 application.shareApplication(jsii.String("MyShareId"), &ShareOptions{
 	Name: jsii.String("MyShare"),
-	Accounts: []*string{
+	Accounts: &[]*string{
 		jsii.String("123456789012"),
 	},
-	OrganizationArns: []*string{
+	OrganizationArns: &[]*string{
 		jsii.String("arn:aws:organizations::123456789012:organization/o-my-org-id"),
 	},
-	Roles: []IRole{
+	Roles: &[]IRole{
 		myRole,
 	},
-	Users: []IUser{
+	Users: &[]IUser{
 		myUser,
 	},
 })
@@ -368,7 +368,7 @@ var application Application
 
 application.shareApplication(jsii.String("MyShareId"), &ShareOptions{
 	Name: jsii.String("MyShare"),
-	Accounts: []*string{
+	Accounts: &[]*string{
 		jsii.String("123456789012"),
 		jsii.String("234567890123"),
 	},
@@ -386,16 +386,16 @@ var myUser IUser
 
 attributeGroup.shareAttributeGroup(jsii.String("MyShareId"), &ShareOptions{
 	Name: jsii.String("MyShare"),
-	Accounts: []*string{
+	Accounts: &[]*string{
 		jsii.String("123456789012"),
 	},
-	OrganizationArns: []*string{
+	OrganizationArns: &[]*string{
 		jsii.String("arn:aws:organizations::123456789012:organization/o-my-org-id"),
 	},
-	Roles: []IRole{
+	Roles: &[]IRole{
 		myRole,
 	},
-	Users: []IUser{
+	Users: &[]IUser{
 		myUser,
 	},
 })
@@ -409,7 +409,7 @@ var attributeGroup AttributeGroup
 
 attributeGroup.shareAttributeGroup(jsii.String("MyShareId"), &ShareOptions{
 	Name: jsii.String("MyShare"),
-	Accounts: []*string{
+	Accounts: &[]*string{
 		jsii.String("123456789012"),
 		jsii.String("234567890123"),
 	},

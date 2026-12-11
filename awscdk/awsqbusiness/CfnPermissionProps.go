@@ -9,7 +9,7 @@ package awsqbusiness
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnPermissionProps := &CfnPermissionProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ApplicationId: jsii.String("applicationId"),
@@ -17,11 +17,11 @@ package awsqbusiness
 //   	StatementId: jsii.String("statementId"),
 //
 //   	// the properties below are optional
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			ConditionKey: jsii.String("conditionKey"),
 //   			ConditionOperator: jsii.String("conditionOperator"),
-//   			ConditionValues: []*string{
+//   			ConditionValues: &[]*string{
 //   				jsii.String("conditionValues"),
 //   			},
 //   		},

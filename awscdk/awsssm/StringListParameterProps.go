@@ -18,7 +18,7 @@ package awsssm
 //   listParameter := ssm.NewStringListParameter(this, jsii.String("StringListParameter"), &StringListParameterProps{
 //   	// description: 'Some user-friendly description',
 //   	// name: 'ParameterName',
-//   	StringListValue: []*string{
+//   	StringListValue: &[]*string{
 //   		jsii.String("Initial parameter value A"),
 //   		jsii.String("Initial parameter value B"),
 //   	},

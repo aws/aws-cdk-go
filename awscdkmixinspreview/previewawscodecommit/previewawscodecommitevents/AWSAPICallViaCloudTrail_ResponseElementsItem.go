@@ -9,13 +9,13 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElementsItem := &ResponseElementsItem{
-//   	AbsolutePath: []*string{
+//   	AbsolutePath: &[]*string{
 //   		jsii.String("absolutePath"),
 //   	},
-//   	BlobId: []*string{
+//   	BlobId: &[]*string{
 //   		jsii.String("blobId"),
 //   	},
-//   	FileMode: []*string{
+//   	FileMode: &[]*string{
 //   		jsii.String("fileMode"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SnapshotBlockPublicAccess.
-// Experimental.
 type ISnapshotBlockPublicAccessRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SnapshotBlockPublicAccess resource.
-	// Experimental.
 	SnapshotBlockPublicAccessRef() *SnapshotBlockPublicAccessReference
 }
 

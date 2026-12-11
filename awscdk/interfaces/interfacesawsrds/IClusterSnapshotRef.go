@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClusterSnapshot.
-// Experimental.
 type IClusterSnapshotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClusterSnapshot resource.
-	// Experimental.
 	ClusterSnapshotRef() *ClusterSnapshotReference
 }
 

@@ -13,11 +13,11 @@ package awsglue
 //   var skewedColumnValueLocationMaps interface{}
 //
 //   skewedInfoProperty := &SkewedInfoProperty{
-//   	SkewedColumnNames: []*string{
+//   	SkewedColumnNames: &[]*string{
 //   		jsii.String("skewedColumnNames"),
 //   	},
 //   	SkewedColumnValueLocationMaps: skewedColumnValueLocationMaps,
-//   	SkewedColumnValues: []*string{
+//   	SkewedColumnValues: &[]*string{
 //   		jsii.String("skewedColumnValues"),
 //   	},
 //   }

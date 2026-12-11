@@ -11,7 +11,7 @@ package awstimestream
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   multiMeasureMappingsProperty := &MultiMeasureMappingsProperty{
-//   	MultiMeasureAttributeMappings: []interface{}{
+//   	MultiMeasureAttributeMappings: &[]interface{}{
 //   		&MultiMeasureAttributeMappingProperty{
 //   			MeasureValueType: jsii.String("measureValueType"),
 //   			SourceColumn: jsii.String("sourceColumn"),

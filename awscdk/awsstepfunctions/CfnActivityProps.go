@@ -19,7 +19,7 @@ package awsstepfunctions
 //   		KmsDataKeyReusePeriodSeconds: jsii.Number(123),
 //   		KmsKeyId: jsii.String("kmsKeyId"),
 //   	},
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,7 +11,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   gridLayoutConfigurationProperty := &GridLayoutConfigurationProperty{
-//   	Elements: []interface{}{
+//   	Elements: &[]interface{}{
 //   		&GridLayoutElementProperty{
 //   			ColumnSpan: jsii.Number(123),
 //   			ElementId: jsii.String("elementId"),

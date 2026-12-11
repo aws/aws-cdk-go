@@ -9,7 +9,7 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   addThingsToThingGroupParamsProperty := &AddThingsToThingGroupParamsProperty{
-//   	ThingGroupNames: []*string{
+//   	ThingGroupNames: &[]*string{
 //   		jsii.String("thingGroupNames"),
 //   	},
 //

@@ -9,9 +9,9 @@ package awsodb
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   managedServicesProperty := &ManagedServicesProperty{
-//   	CrossRegionS3RestoreSourcesAccess: []interface{}{
+//   	CrossRegionS3RestoreSourcesAccess: &[]interface{}{
 //   		&CrossRegionS3RestoreSourcesAccessProperty{
-//   			Ipv4Addresses: []*string{
+//   			Ipv4Addresses: &[]*string{
 //   				jsii.String("ipv4Addresses"),
 //   			},
 //   			Region: jsii.String("region"),
@@ -20,25 +20,25 @@ package awsodb
 //   	},
 //   	KmsAccess: &KmsAccessProperty{
 //   		DomainName: jsii.String("domainName"),
-//   		Ipv4Addresses: []*string{
+//   		Ipv4Addresses: &[]*string{
 //   			jsii.String("ipv4Addresses"),
 //   		},
 //   		KmsPolicyDocument: jsii.String("kmsPolicyDocument"),
 //   		Status: jsii.String("status"),
 //   	},
 //   	ManagedS3BackupAccess: &ManagedS3BackupAccessProperty{
-//   		Ipv4Addresses: []*string{
+//   		Ipv4Addresses: &[]*string{
 //   			jsii.String("ipv4Addresses"),
 //   		},
 //   		Status: jsii.String("status"),
 //   	},
-//   	ManagedServicesIpv4Cidrs: []*string{
+//   	ManagedServicesIpv4Cidrs: &[]*string{
 //   		jsii.String("managedServicesIpv4Cidrs"),
 //   	},
 //   	ResourceGatewayArn: jsii.String("resourceGatewayArn"),
 //   	S3Access: &S3AccessProperty{
 //   		DomainName: jsii.String("domainName"),
-//   		Ipv4Addresses: []*string{
+//   		Ipv4Addresses: &[]*string{
 //   			jsii.String("ipv4Addresses"),
 //   		},
 //   		S3PolicyDocument: jsii.String("s3PolicyDocument"),
@@ -51,7 +51,7 @@ package awsodb
 //   	},
 //   	StsAccess: &StsAccessProperty{
 //   		DomainName: jsii.String("domainName"),
-//   		Ipv4Addresses: []*string{
+//   		Ipv4Addresses: &[]*string{
 //   			jsii.String("ipv4Addresses"),
 //   		},
 //   		Status: jsii.String("status"),

@@ -15,7 +15,7 @@ package awsiotsitewise
 //   	TaskExecutionRole: jsii.String("taskExecutionRole"),
 //
 //   	// the properties below are optional
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	EnvironmentVariables: map[string]*string{
@@ -25,7 +25,7 @@ package awsiotsitewise
 //   		StorageClass: jsii.String("storageClass"),
 //   		StorageSizeInGiB: jsii.Number(123),
 //   	},
-//   	Mounts: []interface{}{
+//   	Mounts: &[]interface{}{
 //   		&MountProperty{
 //   			Name: jsii.String("name"),
 //   			RelativePath: jsii.String("relativePath"),

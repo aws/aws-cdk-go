@@ -12,17 +12,17 @@ package awsglue
 //   var skewedColumnValueLocationMaps interface{}
 //
 //   partitionInputProperty := &PartitionInputProperty{
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //
 //   	// the properties below are optional
 //   	Parameters: parameters,
 //   	StorageDescriptor: &StorageDescriptorProperty{
-//   		BucketColumns: []*string{
+//   		BucketColumns: &[]*string{
 //   			jsii.String("bucketColumns"),
 //   		},
-//   		Columns: []interface{}{
+//   		Columns: &[]interface{}{
 //   			&ColumnProperty{
 //   				Name: jsii.String("name"),
 //
@@ -52,15 +52,15 @@ package awsglue
 //   			SerializationLibrary: jsii.String("serializationLibrary"),
 //   		},
 //   		SkewedInfo: &SkewedInfoProperty{
-//   			SkewedColumnNames: []*string{
+//   			SkewedColumnNames: &[]*string{
 //   				jsii.String("skewedColumnNames"),
 //   			},
 //   			SkewedColumnValueLocationMaps: skewedColumnValueLocationMaps,
-//   			SkewedColumnValues: []*string{
+//   			SkewedColumnValues: &[]*string{
 //   				jsii.String("skewedColumnValues"),
 //   			},
 //   		},
-//   		SortColumns: []interface{}{
+//   		SortColumns: &[]interface{}{
 //   			&OrderProperty{
 //   				Column: jsii.String("column"),
 //

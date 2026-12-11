@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MaintenanceWindow.
-// Experimental.
 type IMaintenanceWindowRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MaintenanceWindow resource.
-	// Experimental.
 	MaintenanceWindowRef() *MaintenanceWindowReference
 }
 

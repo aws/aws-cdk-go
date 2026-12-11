@@ -14,7 +14,7 @@ package awsbedrock
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	RoutingConfiguration: []interface{}{
+//   	RoutingConfiguration: &[]interface{}{
 //   		&AgentAliasRoutingConfigurationListItemProperty{
 //   			AgentVersion: jsii.String("agentVersion"),
 //   		},

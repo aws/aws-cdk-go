@@ -25,7 +25,7 @@ package awsautoscaling
 //
 //   	// the properties below are optional
 //   	CustomizedCapacityMetricSpecification: &PredictiveScalingCustomizedCapacityMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				Id: jsii.String("id"),
 //
@@ -38,7 +38,7 @@ package awsautoscaling
 //   						Namespace: jsii.String("namespace"),
 //
 //   						// the properties below are optional
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -55,7 +55,7 @@ package awsautoscaling
 //   		},
 //   	},
 //   	CustomizedLoadMetricSpecification: &PredictiveScalingCustomizedLoadMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				Id: jsii.String("id"),
 //
@@ -68,7 +68,7 @@ package awsautoscaling
 //   						Namespace: jsii.String("namespace"),
 //
 //   						// the properties below are optional
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -85,7 +85,7 @@ package awsautoscaling
 //   		},
 //   	},
 //   	CustomizedScalingMetricSpecification: &PredictiveScalingCustomizedScalingMetricProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				Id: jsii.String("id"),
 //
@@ -98,7 +98,7 @@ package awsautoscaling
 //   						Namespace: jsii.String("namespace"),
 //
 //   						// the properties below are optional
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),

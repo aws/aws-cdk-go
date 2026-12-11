@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   computeQuotaConfigProperty := &ComputeQuotaConfigProperty{
-//   	ComputeQuotaResources: []interface{}{
+//   	ComputeQuotaResources: &[]interface{}{
 //   		&ComputeQuotaResourceConfigProperty{
 //   			AcceleratorPartition: &AcceleratorPartitionConfigProperty{
 //   				Count: jsii.Number(123),
@@ -24,7 +24,7 @@ package awssagemaker
 //   	},
 //   	PreemptTeamTasks: jsii.String("preemptTeamTasks"),
 //   	ResourceSharingConfig: &ResourceSharingConfigProperty{
-//   		AbsoluteBorrowLimits: []interface{}{
+//   		AbsoluteBorrowLimits: &[]interface{}{
 //   			&ComputeQuotaResourceConfigProperty{
 //   				AcceleratorPartition: &AcceleratorPartitionConfigProperty{
 //   					Count: jsii.Number(123),

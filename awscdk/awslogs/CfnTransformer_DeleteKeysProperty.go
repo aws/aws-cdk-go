@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   deleteKeysProperty := &DeleteKeysProperty{
-//   	WithKeys: []*string{
+//   	WithKeys: &[]*string{
 //   		jsii.String("withKeys"),
 //   	},
 //   }

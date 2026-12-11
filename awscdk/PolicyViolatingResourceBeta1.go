@@ -9,7 +9,7 @@ package awscdk
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
 //   policyViolatingResourceBeta1 := &PolicyViolatingResourceBeta1{
-//   	Locations: []*string{
+//   	Locations: &[]*string{
 //   		jsii.String("locations"),
 //   	},
 //   	ResourceLogicalId: jsii.String("resourceLogicalId"),

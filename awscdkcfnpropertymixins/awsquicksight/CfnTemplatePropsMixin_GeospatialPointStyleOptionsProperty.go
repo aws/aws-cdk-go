@@ -18,7 +18,7 @@ package awsquicksight
 //   	},
 //   	HeatmapConfiguration: &GeospatialHeatmapConfigurationProperty{
 //   		HeatmapColor: &GeospatialHeatmapColorScaleProperty{
-//   			Colors: []interface{}{
+//   			Colors: &[]interface{}{
 //   				&GeospatialHeatmapDataColorProperty{
 //   					Color: jsii.String("color"),
 //   				},

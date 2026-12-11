@@ -18,7 +18,7 @@ import (
 //   	ApplicationArn: jsii.String("applicationArn"),
 //
 //   	// the properties below are optional
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

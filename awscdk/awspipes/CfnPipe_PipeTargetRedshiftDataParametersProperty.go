@@ -10,7 +10,7 @@ package awspipes
 //
 //   pipeTargetRedshiftDataParametersProperty := &PipeTargetRedshiftDataParametersProperty{
 //   	Database: jsii.String("database"),
-//   	Sqls: []*string{
+//   	Sqls: &[]*string{
 //   		jsii.String("sqls"),
 //   	},
 //

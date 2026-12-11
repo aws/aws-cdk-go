@@ -21,12 +21,12 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnSignalMapPropsMixin := awscdkcfnpropertymixins.Aws_medialive.NewCfnSignalMapPropsMixin(&CfnSignalMapMixinProps{
-//   	CloudWatchAlarmTemplateGroupIdentifiers: []*string{
+//   	CloudWatchAlarmTemplateGroupIdentifiers: &[]*string{
 //   		jsii.String("cloudWatchAlarmTemplateGroupIdentifiers"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	DiscoveryEntryPointArn: jsii.String("discoveryEntryPointArn"),
-//   	EventBridgeRuleTemplateGroupIdentifiers: []*string{
+//   	EventBridgeRuleTemplateGroupIdentifiers: &[]*string{
 //   		jsii.String("eventBridgeRuleTemplateGroupIdentifiers"),
 //   	},
 //   	ForceRediscovery: jsii.Boolean(false),

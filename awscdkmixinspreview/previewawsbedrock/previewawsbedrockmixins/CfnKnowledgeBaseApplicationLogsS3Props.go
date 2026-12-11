@@ -15,7 +15,7 @@ import (
 //   cfnKnowledgeBaseApplicationLogsS3Props := &CfnKnowledgeBaseApplicationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnKnowledgeBaseApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnKnowledgeBaseApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnKnowledgeBaseApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnKnowledgeBaseApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

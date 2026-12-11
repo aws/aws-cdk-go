@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserProfile.
-// Experimental.
 type IUserProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserProfile resource.
-	// Experimental.
 	UserProfileRef() *UserProfileReference
 }
 

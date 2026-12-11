@@ -30,7 +30,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnIPSetPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnIPSetPropsMixin(&CfnIPSetMixinProps{
-//   	IpSetDescriptors: []interface{}{
+//   	IpSetDescriptors: &[]interface{}{
 //   		map[string]*string{
 //   			"type": jsii.String("type"),
 //   			"value": jsii.String("value"),

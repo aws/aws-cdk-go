@@ -24,7 +24,7 @@ import (
 //
 //   cfnFlowPropsMixin := awscdkcfnpropertymixins.Aws_appflow.NewCfnFlowPropsMixin(&CfnFlowMixinProps{
 //   	Description: jsii.String("description"),
-//   	DestinationFlowConfigList: []interface{}{
+//   	DestinationFlowConfigList: &[]interface{}{
 //   		&DestinationFlowConfigProperty{
 //   			ApiVersion: jsii.String("apiVersion"),
 //   			ConnectorProfileName: jsii.String("connectorProfileName"),
@@ -40,7 +40,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					WriteOperationType: jsii.String("writeOperationType"),
@@ -84,7 +84,7 @@ import (
 //   						},
 //   						FileType: jsii.String("fileType"),
 //   						PrefixConfig: &PrefixConfigProperty{
-//   							PathPrefixHierarchy: []*string{
+//   							PathPrefixHierarchy: &[]*string{
 //   								jsii.String("pathPrefixHierarchy"),
 //   							},
 //   							PrefixFormat: jsii.String("prefixFormat"),
@@ -100,7 +100,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					Object: jsii.String("object"),
@@ -112,7 +112,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					ObjectPath: jsii.String("objectPath"),
@@ -142,7 +142,7 @@ import (
 //   						},
 //   						FileType: jsii.String("fileType"),
 //   						PrefixConfig: &PrefixConfigProperty{
-//   							PathPrefixHierarchy: []*string{
+//   							PathPrefixHierarchy: &[]*string{
 //   								jsii.String("pathPrefixHierarchy"),
 //   							},
 //   							PrefixFormat: jsii.String("prefixFormat"),
@@ -156,7 +156,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					Object: jsii.String("object"),
@@ -260,13 +260,13 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tasks: []interface{}{
+//   	Tasks: &[]interface{}{
 //   		&TaskProperty{
 //   			ConnectorOperator: &ConnectorOperatorProperty{
 //   				Amplitude: jsii.String("amplitude"),
@@ -288,10 +288,10 @@ import (
 //   				Zendesk: jsii.String("zendesk"),
 //   			},
 //   			DestinationField: jsii.String("destinationField"),
-//   			SourceFields: []*string{
+//   			SourceFields: &[]*string{
 //   				jsii.String("sourceFields"),
 //   			},
-//   			TaskProperties: []interface{}{
+//   			TaskProperties: &[]interface{}{
 //   				&TaskPropertiesObjectProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

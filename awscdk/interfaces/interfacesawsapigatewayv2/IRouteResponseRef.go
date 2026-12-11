@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RouteResponse.
-// Experimental.
 type IRouteResponseRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RouteResponse resource.
-	// Experimental.
 	RouteResponseRef() *RouteResponseReference
 }
 

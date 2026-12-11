@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   router.addRoute(jsii.String("route-http"), &RouteBaseProps{
 //   	RouteSpec: appmesh.RouteSpec_Http(&HttpRouteSpecOptions{
-//   		WeightedTargets: []WeightedTarget{
+//   		WeightedTargets: &[]WeightedTarget{
 //   			&WeightedTarget{
 //   				VirtualNode: node,
 //   				Weight: jsii.Number(50),

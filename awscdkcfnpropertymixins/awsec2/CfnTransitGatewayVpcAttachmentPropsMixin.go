@@ -22,17 +22,17 @@ import (
 //   var options interface{}
 //
 //   cfnTransitGatewayVpcAttachmentPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnTransitGatewayVpcAttachmentPropsMixin(&CfnTransitGatewayVpcAttachmentMixinProps{
-//   	AddSubnetIds: []*string{
+//   	AddSubnetIds: &[]*string{
 //   		jsii.String("addSubnetIds"),
 //   	},
 //   	Options: options,
-//   	RemoveSubnetIds: []*string{
+//   	RemoveSubnetIds: &[]*string{
 //   		jsii.String("removeSubnetIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

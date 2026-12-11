@@ -8,17 +8,17 @@ package awssagemaker
 //
 //   channelSpecificationProperty := &ChannelSpecificationProperty{
 //   	Name: jsii.String("name"),
-//   	SupportedContentTypes: []*string{
+//   	SupportedContentTypes: &[]*string{
 //   		jsii.String("supportedContentTypes"),
 //   	},
-//   	SupportedInputModes: []*string{
+//   	SupportedInputModes: &[]*string{
 //   		jsii.String("supportedInputModes"),
 //   	},
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	IsRequired: jsii.Boolean(false),
-//   	SupportedCompressionTypes: []*string{
+//   	SupportedCompressionTypes: &[]*string{
 //   		jsii.String("supportedCompressionTypes"),
 //   	},
 //   }

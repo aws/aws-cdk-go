@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRealtimeLogConfig := awscdk.Aws_cloudfront.NewCfnRealtimeLogConfig(this, jsii.String("MyCfnRealtimeLogConfig"), &CfnRealtimeLogConfigProps{
-//   	EndPoints: []interface{}{
+//   	EndPoints: &[]interface{}{
 //   		&EndPointProperty{
 //   			KinesisStreamConfig: &KinesisStreamConfigProperty{
 //   				RoleArn: jsii.String("roleArn"),
@@ -28,7 +28,7 @@ import (
 //   			StreamType: jsii.String("streamType"),
 //   		},
 //   	},
-//   	Fields: []*string{
+//   	Fields: &[]*string{
 //   		jsii.String("fields"),
 //   	},
 //   	Name: jsii.String("name"),

@@ -15,7 +15,7 @@ import (
 //   cfnMailManagerRuleSetApplicationLogsS3Props := &CfnMailManagerRuleSetApplicationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerRuleSetApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnMailManagerRuleSetApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnMailManagerRuleSetApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnMailManagerRuleSetApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

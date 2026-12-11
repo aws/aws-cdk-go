@@ -10,10 +10,10 @@ package awscodebuild
 //
 //   proxyConfigurationProperty := &ProxyConfigurationProperty{
 //   	DefaultBehavior: jsii.String("defaultBehavior"),
-//   	OrderedProxyRules: []interface{}{
+//   	OrderedProxyRules: &[]interface{}{
 //   		&FleetProxyRuleProperty{
 //   			Effect: jsii.String("effect"),
-//   			Entities: []*string{
+//   			Entities: &[]*string{
 //   				jsii.String("entities"),
 //   			},
 //   			Type: jsii.String("type"),

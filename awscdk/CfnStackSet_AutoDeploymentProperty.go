@@ -11,7 +11,7 @@ package awscdk
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
 //   autoDeploymentProperty := &AutoDeploymentProperty{
-//   	DependsOn: []*string{
+//   	DependsOn: &[]*string{
 //   		jsii.String("dependsOn"),
 //   	},
 //   	Enabled: jsii.Boolean(false),

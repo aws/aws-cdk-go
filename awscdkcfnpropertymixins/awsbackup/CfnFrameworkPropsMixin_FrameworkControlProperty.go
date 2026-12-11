@@ -13,7 +13,7 @@ package awsbackup
 //   var controlScope interface{}
 //
 //   frameworkControlProperty := &FrameworkControlProperty{
-//   	ControlInputParameters: []interface{}{
+//   	ControlInputParameters: &[]interface{}{
 //   		&ControlInputParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),

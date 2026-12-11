@@ -9,16 +9,16 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElements := &ResponseElements{
-//   	EndpointConfigArn: []*string{
+//   	EndpointConfigArn: &[]*string{
 //   		jsii.String("endpointConfigArn"),
 //   	},
-//   	ModelArn: []*string{
+//   	ModelArn: &[]*string{
 //   		jsii.String("modelArn"),
 //   	},
-//   	TrainingJobArn: []*string{
+//   	TrainingJobArn: &[]*string{
 //   		jsii.String("trainingJobArn"),
 //   	},
-//   	TransformJobArn: []*string{
+//   	TransformJobArn: &[]*string{
 //   		jsii.String("transformJobArn"),
 //   	},
 //   }

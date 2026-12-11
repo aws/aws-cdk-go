@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ACL.
-// Experimental.
 type IACLRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ACL resource.
-	// Experimental.
 	AclRef() *ACLReference
 }
 

@@ -12,51 +12,51 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   chimeVoiceConnectorStreamingStatusProps := &ChimeVoiceConnectorStreamingStatusProps{
-//   	CallId: []*string{
+//   	CallId: &[]*string{
 //   		jsii.String("callId"),
 //   	},
-//   	Direction: []*string{
+//   	Direction: &[]*string{
 //   		jsii.String("direction"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	InviteHeaders: map[string]*string{
 //   		"inviteHeadersKey": jsii.String("inviteHeaders"),
 //   	},
-//   	MediaType: []*string{
+//   	MediaType: &[]*string{
 //   		jsii.String("mediaType"),
 //   	},
-//   	SiprecMetadata: []*string{
+//   	SiprecMetadata: &[]*string{
 //   		jsii.String("siprecMetadata"),
 //   	},
-//   	StartFragmentNumber: []*string{
+//   	StartFragmentNumber: &[]*string{
 //   		jsii.String("startFragmentNumber"),
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	StreamArn: []*string{
+//   	StreamArn: &[]*string{
 //   		jsii.String("streamArn"),
 //   	},
-//   	StreamingStatus: []*string{
+//   	StreamingStatus: &[]*string{
 //   		jsii.String("streamingStatus"),
 //   	},
-//   	TransactionId: []*string{
+//   	TransactionId: &[]*string{
 //   		jsii.String("transactionId"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
-//   	VoiceConnectorId: []*string{
+//   	VoiceConnectorId: &[]*string{
 //   		jsii.String("voiceConnectorId"),
 //   	},
 //   }

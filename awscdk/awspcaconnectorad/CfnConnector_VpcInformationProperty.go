@@ -9,7 +9,7 @@ package awspcaconnectorad
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcInformationProperty := &VpcInformationProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //

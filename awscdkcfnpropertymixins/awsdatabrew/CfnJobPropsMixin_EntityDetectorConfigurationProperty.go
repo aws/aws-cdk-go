@@ -12,11 +12,11 @@ package awsdatabrew
 //
 //   entityDetectorConfigurationProperty := &EntityDetectorConfigurationProperty{
 //   	AllowedStatistics: &AllowedStatisticsProperty{
-//   		Statistics: []*string{
+//   		Statistics: &[]*string{
 //   			jsii.String("statistics"),
 //   		},
 //   	},
-//   	EntityTypes: []*string{
+//   	EntityTypes: &[]*string{
 //   		jsii.String("entityTypes"),
 //   	},
 //   }

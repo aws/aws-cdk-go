@@ -10,7 +10,7 @@ package awsapigatewayv2authorizers
 //
 //   webSocketLambdaAuthorizerProps := &WebSocketLambdaAuthorizerProps{
 //   	AuthorizerName: jsii.String("authorizerName"),
-//   	IdentitySource: []*string{
+//   	IdentitySource: &[]*string{
 //   		jsii.String("identitySource"),
 //   	},
 //   }

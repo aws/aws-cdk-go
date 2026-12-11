@@ -14,8 +14,8 @@ import (
 //   	MethodOptions: map[string]MethodDeploymentOptions{
 //   		"/*/*": &MethodDeploymentOptions{
 //   			 // This special path applies to all resource paths and all HTTP methods
-//   			"throttlingRateLimit": jsii.Number(100),
-//   			"throttlingBurstLimit": jsii.Number(200),
+//   			ThrottlingRateLimit: jsii.Number(100),
+//   			ThrottlingBurstLimit: jsii.Number(200),
 //   		},
 //   	},
 //   })

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NotebookInstance.
-// Experimental.
 type INotebookInstanceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NotebookInstance resource.
-	// Experimental.
 	NotebookInstanceRef() *NotebookInstanceReference
 }
 

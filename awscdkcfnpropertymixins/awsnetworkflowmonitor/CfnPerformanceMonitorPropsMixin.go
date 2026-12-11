@@ -23,13 +23,13 @@ import (
 //   cfnPerformanceMonitorPropsMixin := awscdkcfnpropertymixins.Aws_networkflowmonitor.NewCfnPerformanceMonitorPropsMixin(&CfnPerformanceMonitorMixinProps{
 //   	MonitorName: jsii.String("monitorName"),
 //   	ScopeArn: jsii.String("scopeArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&PerformanceMonitorTargetProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),

@@ -11,13 +11,13 @@ package awsquicksight
 //   dashboardSourceEntityProperty := &DashboardSourceEntityProperty{
 //   	SourceTemplate: &DashboardSourceTemplateProperty{
 //   		Arn: jsii.String("arn"),
-//   		DataSetReferences: []interface{}{
+//   		DataSetReferences: &[]interface{}{
 //   			&DataSetReferenceProperty{
 //   				DataSetArn: jsii.String("dataSetArn"),
 //   				DataSetPlaceholder: jsii.String("dataSetPlaceholder"),
 //   			},
 //   		},
-//   		TopicReferences: []interface{}{
+//   		TopicReferences: &[]interface{}{
 //   			&TopicReferenceProperty{
 //   				TopicArn: jsii.String("topicArn"),
 //   				TopicPlaceholder: jsii.String("topicPlaceholder"),

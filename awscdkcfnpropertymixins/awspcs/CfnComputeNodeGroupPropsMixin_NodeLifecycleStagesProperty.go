@@ -9,9 +9,9 @@ package awspcs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   nodeLifecycleStagesProperty := &NodeLifecycleStagesProperty{
-//   	NodeBootstrapped: []interface{}{
+//   	NodeBootstrapped: &[]interface{}{
 //   		&NodeLifecycleScriptProperty{
-//   			Arguments: []*string{
+//   			Arguments: &[]*string{
 //   				jsii.String("arguments"),
 //   			},
 //   			ExecutionPolicy: jsii.String("executionPolicy"),
@@ -24,9 +24,9 @@ package awspcs
 //   			},
 //   		},
 //   	},
-//   	NodeReady: []interface{}{
+//   	NodeReady: &[]interface{}{
 //   		&NodeLifecycleScriptProperty{
-//   			Arguments: []*string{
+//   			Arguments: &[]*string{
 //   				jsii.String("arguments"),
 //   			},
 //   			ExecutionPolicy: jsii.String("executionPolicy"),

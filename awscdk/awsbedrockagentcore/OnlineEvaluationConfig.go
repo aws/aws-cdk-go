@@ -20,15 +20,15 @@ import (
 //   // Basic usage with built-in evaluators
 //   evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("MyEvaluation"), &OnlineEvaluationConfigProps{
 //   	OnlineEvaluationConfigName: jsii.String("my_evaluation"),
-//   	Evaluators: []EvaluatorSelector{
+//   	Evaluators: &[]EvaluatorSelector{
 //   		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 //   		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_CORRECTNESS()),
 //   	},
 //   	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-//   		LogGroupNames: []*string{
+//   		LogGroupNames: &[]*string{
 //   			jsii.String("/aws/bedrock-agentcore/my-agent"),
 //   		},
-//   		ServiceNames: []*string{
+//   		ServiceNames: &[]*string{
 //   			jsii.String("my-agent.default"),
 //   		},
 //   	}),

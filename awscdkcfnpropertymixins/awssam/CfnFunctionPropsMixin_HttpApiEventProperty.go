@@ -9,7 +9,7 @@ package awssam
 //   httpApiEventProperty := &HttpApiEventProperty{
 //   	ApiId: jsii.String("apiId"),
 //   	Auth: &HttpApiFunctionAuthProperty{
-//   		AuthorizationScopes: []*string{
+//   		AuthorizationScopes: &[]*string{
 //   			jsii.String("authorizationScopes"),
 //   		},
 //   		Authorizer: jsii.String("authorizer"),

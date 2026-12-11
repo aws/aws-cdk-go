@@ -21,7 +21,7 @@ package awscloudfront
 //   		CookieBehavior: jsii.String("cookieBehavior"),
 //
 //   		// the properties below are optional
-//   		Cookies: []*string{
+//   		Cookies: &[]*string{
 //   			jsii.String("cookies"),
 //   		},
 //   	},
@@ -29,7 +29,7 @@ package awscloudfront
 //   		HeaderBehavior: jsii.String("headerBehavior"),
 //
 //   		// the properties below are optional
-//   		Headers: []*string{
+//   		Headers: &[]*string{
 //   			jsii.String("headers"),
 //   		},
 //   	},
@@ -38,7 +38,7 @@ package awscloudfront
 //   		QueryStringBehavior: jsii.String("queryStringBehavior"),
 //
 //   		// the properties below are optional
-//   		QueryStrings: []*string{
+//   		QueryStrings: &[]*string{
 //   			jsii.String("queryStrings"),
 //   		},
 //   	},

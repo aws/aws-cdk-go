@@ -35,7 +35,7 @@ import (
 //   	Model: jsii.String("model"),
 //   	SerialNumber: jsii.String("serialNumber"),
 //   	SiteId: jsii.String("siteId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

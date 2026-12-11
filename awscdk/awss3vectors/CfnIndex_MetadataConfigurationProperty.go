@@ -11,8 +11,16 @@ package awss3vectors
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   metadataConfigurationProperty := &MetadataConfigurationProperty{
-//   	NonFilterableMetadataKeys: []*string{
+//   	NonFilterableMetadataKeys: &[]*string{
 //   		jsii.String("nonFilterableMetadataKeys"),
+//   	},
+//   	TextSearchConfigurations: &[]interface{}{
+//   		&TextSearchConfigurationProperty{
+//   			MetadataKey: jsii.String("metadataKey"),
+//
+//   			// the properties below are optional
+//   			Language: jsii.String("language"),
+//   		},
 //   	},
 //   }
 //
@@ -27,5 +35,8 @@ type CfnIndex_MetadataConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3vectors-index-metadataconfiguration.html#cfn-s3vectors-index-metadataconfiguration-nonfilterablemetadatakeys
 	//
 	NonFilterableMetadataKeys *[]*string `field:"optional" json:"nonFilterableMetadataKeys" yaml:"nonFilterableMetadataKeys"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3vectors-index-metadataconfiguration.html#cfn-s3vectors-index-metadataconfiguration-textsearchconfigurations
+	//
+	TextSearchConfigurations interface{} `field:"optional" json:"textSearchConfigurations" yaml:"textSearchConfigurations"`
 }
 

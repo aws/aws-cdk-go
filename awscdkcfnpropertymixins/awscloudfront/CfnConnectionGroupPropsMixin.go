@@ -27,11 +27,14 @@ import (
 //   	Enabled: jsii.Boolean(false),
 //   	Ipv6Enabled: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
+//   	},
+//   	ViewerFallback: &ViewerFallbackProperty{
+//   		DistributionId: jsii.String("distributionId"),
 //   	},
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,

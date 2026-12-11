@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Vocabulary.
-// Experimental.
 type IVocabularyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Vocabulary resource.
-	// Experimental.
 	VocabularyRef() *VocabularyReference
 }
 

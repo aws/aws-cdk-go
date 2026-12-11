@@ -40,19 +40,19 @@ package awsemr
 //   executionRole.AssumeRolePolicy.AddStatements(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Effect: iam.Effect_ALLOW,
-//   	Principals: []IPrincipal{
+//   	Principals: &[]IPrincipal{
 //   		task.clusterRole,
 //   	},
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("sts:SetSourceIdentity"),
 //   	},
 //   }),
 //   iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Effect: iam.Effect_ALLOW,
-//   	Principals: []IPrincipal{
+//   	Principals: &[]IPrincipal{
 //   		task.clusterRole,
 //   	},
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("sts:TagSession"),
 //   	},
 //   	Conditions: map[string]interface{}{

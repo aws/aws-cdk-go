@@ -21,7 +21,7 @@ import (
 //   cfnLens := awscdk.Aws_wellarchitected.NewCfnLens(this, jsii.String("MyCfnLens"), &CfnLensProps{
 //   	JsonString: jsii.String("jsonString"),
 //   	LensVersion: jsii.String("lensVersion"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

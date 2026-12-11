@@ -10,18 +10,18 @@ package awsappmesh
 //
 //   router.addRoute(jsii.String("route-http2-retry"), &RouteBaseProps{
 //   	RouteSpec: appmesh.RouteSpec_Http2(&HttpRouteSpecOptions{
-//   		WeightedTargets: []WeightedTarget{
+//   		WeightedTargets: &[]WeightedTarget{
 //   			&WeightedTarget{
 //   				VirtualNode: node,
 //   			},
 //   		},
 //   		RetryPolicy: &HttpRetryPolicy{
 //   			// Retry if the connection failed
-//   			TcpRetryEvents: []cONNECTION_ERROR{
+//   			TcpRetryEvents: &[]cONNECTION_ERROR{
 //   				appmesh.TcpRetryEvent_*cONNECTION_ERROR,
 //   			},
 //   			// Retry if HTTP responds with a gateway error (502, 503, 504)
-//   			HttpRetryEvents: []HttpRetryEvent{
+//   			HttpRetryEvents: &[]HttpRetryEvent{
 //   				appmesh.HttpRetryEvent_GATEWAY_ERROR,
 //   			},
 //   			// Retry five times

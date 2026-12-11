@@ -14,7 +14,7 @@ package awsautoscaling
 //
 //   baselinePerformanceFactorsRequestProperty := &BaselinePerformanceFactorsRequestProperty{
 //   	Cpu: &CpuPerformanceFactorRequestProperty{
-//   		References: []interface{}{
+//   		References: &[]interface{}{
 //   			&PerformanceFactorReferenceRequestProperty{
 //   				InstanceFamily: jsii.String("instanceFamily"),
 //   			},

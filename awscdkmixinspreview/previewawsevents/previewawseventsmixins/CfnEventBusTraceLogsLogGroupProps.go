@@ -8,7 +8,7 @@ package previewawseventsmixins
 //
 //   cfnEventBusTraceLogsLogGroupProps := &CfnEventBusTraceLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnEventBusTraceLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnEventBusTraceLogsRecordFields{
+//   	RecordFields: &[]CfnEventBusTraceLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnEventBusTraceLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

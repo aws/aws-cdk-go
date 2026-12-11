@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomVerificationEmailTemplate.
-// Experimental.
 type ICustomVerificationEmailTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomVerificationEmailTemplate resource.
-	// Experimental.
 	CustomVerificationEmailTemplateRef() *CustomVerificationEmailTemplateReference
 }
 

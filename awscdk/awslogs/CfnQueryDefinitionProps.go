@@ -13,10 +13,10 @@ package awslogs
 //   	QueryString: jsii.String("queryString"),
 //
 //   	// the properties below are optional
-//   	LogGroupNames: []interface{}{
+//   	LogGroupNames: &[]interface{}{
 //   		jsii.String("logGroupNames"),
 //   	},
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&QueryParameterProperty{
 //   			Name: jsii.String("name"),
 //

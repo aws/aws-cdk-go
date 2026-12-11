@@ -14,7 +14,7 @@ import (
 //   topicRule.AddAction(
 //   actions.NewHttpsAction(jsii.String("https://example.com/endpoint"), &HttpsActionProps{
 //   	ConfirmationUrl: jsii.String("https://example.com"),
-//   	Headers: []HttpActionHeader{
+//   	Headers: &[]HttpActionHeader{
 //   		&HttpActionHeader{
 //   			Key: jsii.String("key0"),
 //   			Value: jsii.String("value0"),

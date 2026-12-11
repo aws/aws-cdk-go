@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   icebergPartitionSpecProperty := &IcebergPartitionSpecProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&IcebergPartitionFieldProperty{
 //   			FieldId: jsii.Number(123),
 //   			Name: jsii.String("name"),

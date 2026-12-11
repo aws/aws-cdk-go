@@ -15,15 +15,15 @@ package awscloudtrail
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   eventSelectorProperty := &EventSelectorProperty{
-//   	DataResources: []interface{}{
+//   	DataResources: &[]interface{}{
 //   		&DataResourceProperty{
 //   			Type: jsii.String("type"),
-//   			Values: []interface{}{
+//   			Values: &[]interface{}{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
-//   	ExcludeManagementEventSources: []*string{
+//   	ExcludeManagementEventSources: &[]*string{
 //   		jsii.String("excludeManagementEventSources"),
 //   	},
 //   	IncludeManagementEvents: jsii.Boolean(false),

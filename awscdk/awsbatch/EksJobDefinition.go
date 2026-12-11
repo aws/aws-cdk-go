@@ -17,7 +17,7 @@ import (
 //   jobDefn := batch.NewEksJobDefinition(this, jsii.String("eksf2"), &EksJobDefinitionProps{
 //   	Container: batch.NewEksContainerDefinition(this, jsii.String("container"), &EksContainerDefinitionProps{
 //   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-//   		Volumes: []EksVolume{
+//   		Volumes: &[]EksVolume{
 //   			batch.EksVolume_EmptyDir(&EmptyDirVolumeOptions{
 //   				Name: jsii.String("myEmptyDirVolume"),
 //   				MountPath: jsii.String("/mount/path"),

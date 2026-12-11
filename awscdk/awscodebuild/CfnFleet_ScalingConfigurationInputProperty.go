@@ -11,7 +11,7 @@ package awscodebuild
 //   scalingConfigurationInputProperty := &ScalingConfigurationInputProperty{
 //   	MaxCapacity: jsii.Number(123),
 //   	ScalingType: jsii.String("scalingType"),
-//   	TargetTrackingScalingConfigs: []interface{}{
+//   	TargetTrackingScalingConfigs: &[]interface{}{
 //   		&TargetTrackingScalingConfigurationProperty{
 //   			MetricType: jsii.String("metricType"),
 //   			TargetValue: jsii.Number(123),

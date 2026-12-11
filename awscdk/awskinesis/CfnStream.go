@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnStream := awscdk.Aws_kinesis.NewCfnStream(this, jsii.String("MyCfnStream"), &CfnStreamProps{
-//   	DesiredShardLevelMetrics: []*string{
+//   	DesiredShardLevelMetrics: &[]*string{
 //   		jsii.String("desiredShardLevelMetrics"),
 //   	},
 //   	MaxRecordSizeInKiB: jsii.Number(123),
@@ -36,7 +36,7 @@ import (
 //   	StreamModeDetails: &StreamModeDetailsProperty{
 //   		StreamMode: jsii.String("streamMode"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

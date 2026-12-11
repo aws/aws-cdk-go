@@ -9,7 +9,7 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   abortConfigProperty := &AbortConfigProperty{
-//   	CriteriaList: []interface{}{
+//   	CriteriaList: &[]interface{}{
 //   		&AbortCriteriaProperty{
 //   			Action: jsii.String("action"),
 //   			FailureType: jsii.String("failureType"),

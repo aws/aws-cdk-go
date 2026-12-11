@@ -39,14 +39,14 @@ package awsmediaconnect
 //   	},
 //   	SourceNetworkingConfiguration: &StandardSourceEndpointNetworkingConfigurationProperty{
 //   		Public: &PublicSourceEndpointNetworkingConfigurationProperty{
-//   			SourceAllowRules: []interface{}{
+//   			SourceAllowRules: &[]interface{}{
 //   				&PublicSourceEndpointNetworkingConfigurationAllowRuleProperty{
 //   					Cidr: jsii.String("cidr"),
 //   				},
 //   			},
 //   		},
 //   		Vpc: &VpcSourceEndpointNetworkingConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
 //   			SubnetId: jsii.String("subnetId"),

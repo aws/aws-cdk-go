@@ -13,7 +13,7 @@ package awsdevopsagent
 //   cfnAssetMixinProps := &CfnAssetMixinProps{
 //   	AgentSpaceId: jsii.String("agentSpaceId"),
 //   	AssetType: jsii.String("assetType"),
-//   	Files: []interface{}{
+//   	Files: &[]interface{}{
 //   		&AssetFileProperty{
 //   			ContentBytes: jsii.String("contentBytes"),
 //   			ContentText: jsii.String("contentText"),

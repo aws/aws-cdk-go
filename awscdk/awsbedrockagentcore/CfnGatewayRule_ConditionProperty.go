@@ -8,7 +8,7 @@ package awsbedrockagentcore
 //
 //   conditionProperty := &ConditionProperty{
 //   	MatchModels: &MatchModelsProperty{
-//   		AnyOf: []interface{}{
+//   		AnyOf: &[]interface{}{
 //   			&MatchModelEntryProperty{
 //   				Value: jsii.String("value"),
 //
@@ -18,12 +18,12 @@ package awsbedrockagentcore
 //   		},
 //   	},
 //   	MatchPaths: &MatchPathsProperty{
-//   		AnyOf: []*string{
+//   		AnyOf: &[]*string{
 //   			jsii.String("anyOf"),
 //   		},
 //   	},
 //   	MatchPrincipals: &MatchPrincipalsProperty{
-//   		AnyOf: []interface{}{
+//   		AnyOf: &[]interface{}{
 //   			&MatchPrincipalEntryProperty{
 //   				IamPrincipal: &IamPrincipalProperty{
 //   					Arn: jsii.String("arn"),

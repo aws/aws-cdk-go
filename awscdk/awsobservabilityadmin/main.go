@@ -643,4 +643,73 @@ func init() {
 		"aws-cdk-lib.aws_observabilityadmin.CfnTelemetryRuleProps",
 		reflect.TypeOf((*CfnTelemetryRuleProps)(nil)).Elem(),
 	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_observabilityadmin.DatasetIntegration",
+		reflect.TypeOf((*DatasetIntegration)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addToRolePolicy", GoMethod: "AddToRolePolicy"},
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "datasetIntegrationArn", GoGetter: "DatasetIntegrationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "datasetIntegrationCreatedAt", GoGetter: "DatasetIntegrationCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "datasetIntegrationRef", GoGetter: "DatasetIntegrationRef"},
+			_jsii_.MemberProperty{JsiiProperty: "datasetIntegrationUpdatedAt", GoGetter: "DatasetIntegrationUpdatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceArnAttribute", GoMethod: "GetResourceArnAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceNameAttribute", GoMethod: "GetResourceNameAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "grantPrincipal", GoGetter: "GrantPrincipal"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "physicalName", GoGetter: "PhysicalName"},
+			_jsii_.MemberProperty{JsiiProperty: "role", GoGetter: "Role"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_DatasetIntegration{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkResource)
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_IDatasetIntegration)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_observabilityadmin.DatasetIntegrationAttributes",
+		reflect.TypeOf((*DatasetIntegrationAttributes)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_observabilityadmin.DatasetIntegrationProps",
+		reflect.TypeOf((*DatasetIntegrationProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterInterface(
+		"aws-cdk-lib.aws_observabilityadmin.IDatasetIntegration",
+		reflect.TypeOf((*IDatasetIntegration)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addToRolePolicy", GoMethod: "AddToRolePolicy"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "datasetIntegrationArn", GoGetter: "DatasetIntegrationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "datasetIntegrationRef", GoGetter: "DatasetIntegrationRef"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "grantPrincipal", GoGetter: "GrantPrincipal"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "role", GoGetter: "Role"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IDatasetIntegration{}
+			_jsii_.InitJsiiProxy(&j.Type__interfacesawsobservabilityadminIDatasetIntegrationRef)
+			_jsii_.InitJsiiProxy(&j.Type__awsiamIGrantable)
+			_jsii_.InitJsiiProxy(&j.Type__awscdkIResource)
+			return &j
+		},
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_observabilityadmin.LogGroupSelection",
+		reflect.TypeOf((*LogGroupSelection)(nil)).Elem(),
+		nil, // no members
+		func() interface{} {
+			return &jsiiProxy_LogGroupSelection{}
+		},
+	)
 }

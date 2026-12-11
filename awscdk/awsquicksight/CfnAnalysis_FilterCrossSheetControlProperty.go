@@ -16,7 +16,7 @@ package awsquicksight
 //
 //   	// the properties below are optional
 //   	CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   		SourceControls: []interface{}{
+//   		SourceControls: &[]interface{}{
 //   			&CascadingControlSourceProperty{
 //   				ColumnToMatch: &ColumnIdentifierProperty{
 //   					ColumnName: jsii.String("columnName"),

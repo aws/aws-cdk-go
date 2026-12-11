@@ -9,10 +9,10 @@ package previewawsecrevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   awsapiCallViaCloudTrailItem := &AwsapiCallViaCloudTrailItem{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
 //   }

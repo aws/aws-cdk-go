@@ -24,13 +24,13 @@ import (
 //   			DnsResolution: jsii.String("dnsResolution"),
 //   			IpAddressType: jsii.String("ipAddressType"),
 //   			Ipv4AddressesPerEni: jsii.Number(123),
-//   			PortRanges: []*string{
+//   			PortRanges: &[]*string{
 //   				jsii.String("portRanges"),
 //   			},
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},
@@ -39,7 +39,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Certificate: jsii.String("certificate"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

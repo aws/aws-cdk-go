@@ -26,7 +26,7 @@ import (
 //   	ComputeType: jsii.String("computeType"),
 //   	Description: jsii.String("description"),
 //   	DesiredEc2Instances: jsii.Number(123),
-//   	Ec2InboundPermissions: []interface{}{
+//   	Ec2InboundPermissions: &[]interface{}{
 //   		&IpPermissionProperty{
 //   			FromPort: jsii.Number(123),
 //   			IpRange: jsii.String("ipRange"),
@@ -38,7 +38,7 @@ import (
 //   	FleetType: jsii.String("fleetType"),
 //   	InstanceRoleArn: jsii.String("instanceRoleArn"),
 //   	InstanceRoleCredentialsProvider: jsii.String("instanceRoleCredentialsProvider"),
-//   	Locations: []interface{}{
+//   	Locations: &[]interface{}{
 //   		&LocationConfigurationProperty{
 //   			Location: jsii.String("location"),
 //
@@ -59,11 +59,11 @@ import (
 //   			PlayerGatewayStatus: jsii.String("playerGatewayStatus"),
 //   		},
 //   	},
-//   	LogPaths: []*string{
+//   	LogPaths: &[]*string{
 //   		jsii.String("logPaths"),
 //   	},
 //   	MaxSize: jsii.Number(123),
-//   	MetricGroups: []*string{
+//   	MetricGroups: &[]*string{
 //   		jsii.String("metricGroups"),
 //   	},
 //   	MinSize: jsii.Number(123),
@@ -81,7 +81,7 @@ import (
 //   	RuntimeConfiguration: &RuntimeConfigurationProperty{
 //   		GameSessionActivationTimeoutSeconds: jsii.Number(123),
 //   		MaxConcurrentGameSessionActivations: jsii.Number(123),
-//   		ServerProcesses: []interface{}{
+//   		ServerProcesses: &[]interface{}{
 //   			&ServerProcessProperty{
 //   				ConcurrentExecutions: jsii.Number(123),
 //   				LaunchPath: jsii.String("launchPath"),
@@ -91,7 +91,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ScalingPolicies: []interface{}{
+//   	ScalingPolicies: &[]interface{}{
 //   		&ScalingPolicyProperty{
 //   			Name: jsii.String("name"),
 //
@@ -114,7 +114,7 @@ import (
 //   	ScriptId: jsii.String("scriptId"),
 //   	ServerLaunchParameters: jsii.String("serverLaunchParameters"),
 //   	ServerLaunchPath: jsii.String("serverLaunchPath"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

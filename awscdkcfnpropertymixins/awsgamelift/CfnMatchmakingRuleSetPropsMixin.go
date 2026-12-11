@@ -35,7 +35,7 @@ import (
 //   cfnMatchmakingRuleSetPropsMixin := awscdkcfnpropertymixins.Aws_gamelift.NewCfnMatchmakingRuleSetPropsMixin(&CfnMatchmakingRuleSetMixinProps{
 //   	Name: jsii.String("name"),
 //   	RuleSetBody: jsii.String("ruleSetBody"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

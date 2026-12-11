@@ -21,10 +21,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTransitGatewayMeteringPolicyPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnTransitGatewayMeteringPolicyPropsMixin(&CfnTransitGatewayMeteringPolicyMixinProps{
-//   	MiddleboxAttachmentIds: []*string{
+//   	MiddleboxAttachmentIds: &[]*string{
 //   		jsii.String("middleboxAttachmentIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

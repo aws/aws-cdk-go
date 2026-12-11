@@ -12,12 +12,12 @@ import (
 //   var sourceBucket Bucket
 //
 //   cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyDistribution"), &CloudFrontWebDistributionProps{
-//   	OriginConfigs: []SourceConfiguration{
+//   	OriginConfigs: &[]SourceConfiguration{
 //   		&SourceConfiguration{
 //   			S3OriginSource: &S3OriginConfig{
 //   				S3BucketSource: sourceBucket,
 //   			},
-//   			Behaviors: []Behavior{
+//   			Behaviors: &[]Behavior{
 //   				&Behavior{
 //   					IsDefaultBehavior: jsii.Boolean(true),
 //   				},

@@ -9,10 +9,10 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkInterface := &NetworkInterface{
-//   	EniId: []*string{
+//   	EniId: &[]*string{
 //   		jsii.String("eniId"),
 //   	},
-//   	SubnetId: []*string{
+//   	SubnetId: &[]*string{
 //   		jsii.String("subnetId"),
 //   	},
 //   }

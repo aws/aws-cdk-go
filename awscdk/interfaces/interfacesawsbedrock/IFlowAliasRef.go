@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowAlias.
-// Experimental.
 type IFlowAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowAlias resource.
-	// Experimental.
 	FlowAliasRef() *FlowAliasReference
 }
 

@@ -16,7 +16,7 @@ package awsbedrockagentcore
 //   	Properties: map[string]interface{}{
 //   		"propertiesKey": schemaDefinitionProperty_,
 //   	},
-//   	Required: []*string{
+//   	Required: &[]*string{
 //   		jsii.String("required"),
 //   	},
 //   	Type: jsii.String("type"),

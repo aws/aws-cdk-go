@@ -36,7 +36,7 @@ import (
 //   vpc := ec2.Vpc_FromVpcAttributes(this, jsii.String("L2Vpc"), &VpcAttributes{
 //   	VpcId: cfnVpc.ref,
 //   	AvailabilityZones: core.Fn_GetAzs(),
-//   	PrivateSubnetIds: []*string{
+//   	PrivateSubnetIds: &[]*string{
 //   		privateCfnSubnet1.ref,
 //   		privateCfnSubnet2.ref,
 //   	},

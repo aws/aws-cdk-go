@@ -9,7 +9,7 @@ package previewawscloudformationevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   result := &Result{
-//   	Data: []*string{
+//   	Data: &[]*string{
 //   		jsii.String("data"),
 //   	},
 //   }

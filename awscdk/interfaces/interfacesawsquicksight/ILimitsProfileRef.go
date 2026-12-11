@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LimitsProfile.
-// Experimental.
 type ILimitsProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LimitsProfile resource.
-	// Experimental.
 	LimitsProfileRef() *LimitsProfileReference
 }
 

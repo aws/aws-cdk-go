@@ -10,13 +10,13 @@ package awscleanroomsml
 //   	ImageUri: jsii.String("imageUri"),
 //
 //   	// the properties below are optional
-//   	Arguments: []*string{
+//   	Arguments: &[]*string{
 //   		jsii.String("arguments"),
 //   	},
-//   	Entrypoint: []*string{
+//   	Entrypoint: &[]*string{
 //   		jsii.String("entrypoint"),
 //   	},
-//   	MetricDefinitions: []interface{}{
+//   	MetricDefinitions: &[]interface{}{
 //   		&MetricDefinitionProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),

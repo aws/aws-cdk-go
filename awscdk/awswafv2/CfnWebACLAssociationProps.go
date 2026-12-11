@@ -9,7 +9,6 @@ package awswafv2
 //
 //
 //   // Associate waf with Event API
-//   // Associate waf with Event API
 //   wafv2.NewCfnWebACLAssociation(this, jsii.String("WafAssociation"), &CfnWebACLAssociationProps{
 //   	ResourceArn: api.ApiArn,
 //   	WebAclArn: webAcl.attrArn,

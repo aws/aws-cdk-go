@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SizeConstraintSet.
-// Experimental.
 type ISizeConstraintSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SizeConstraintSet resource.
-	// Experimental.
 	SizeConstraintSetRef() *SizeConstraintSetReference
 }
 

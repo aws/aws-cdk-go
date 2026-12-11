@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRoutingRule := awscdk.Aws_apigatewayv2.NewCfnRoutingRule(this, jsii.String("MyCfnRoutingRule"), &CfnRoutingRuleProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			InvokeApi: &ActionInvokeApiProperty{
 //   				ApiId: jsii.String("apiId"),
@@ -32,15 +32,15 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			MatchBasePaths: &MatchBasePathsProperty{
-//   				AnyOf: []*string{
+//   				AnyOf: &[]*string{
 //   					jsii.String("anyOf"),
 //   				},
 //   			},
 //   			MatchHeaders: &MatchHeadersProperty{
-//   				AnyOf: []interface{}{
+//   				AnyOf: &[]interface{}{
 //   					&MatchHeaderValueProperty{
 //   						Header: jsii.String("header"),
 //   						ValueGlob: jsii.String("valueGlob"),

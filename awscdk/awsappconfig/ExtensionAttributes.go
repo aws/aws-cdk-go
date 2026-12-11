@@ -15,7 +15,7 @@ package awsappconfig
 //   	ExtensionVersionNumber: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		action,
 //   	},
 //   	Description: jsii.String("description"),

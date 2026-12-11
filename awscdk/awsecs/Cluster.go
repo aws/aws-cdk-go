@@ -51,7 +51,7 @@ import (
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	MinHealthyPercent: jsii.Number(100),
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: capacityProvider.CapacityProviderName,
 //   			Weight: jsii.Number(1),

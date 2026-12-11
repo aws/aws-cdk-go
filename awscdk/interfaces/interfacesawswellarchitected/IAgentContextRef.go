@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AgentContext.
-// Experimental.
 type IAgentContextRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AgentContext resource.
-	// Experimental.
 	AgentContextRef() *AgentContextReference
 }
 

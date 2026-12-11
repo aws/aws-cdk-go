@@ -8,7 +8,7 @@ package previewawsqbusinessmixins
 //
 //   cfnApplicationSyncJobLogsFirehoseProps := &CfnApplicationSyncJobLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnApplicationSyncJobLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnApplicationSyncJobLogsRecordFields{
+//   	RecordFields: &[]CfnApplicationSyncJobLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnApplicationSyncJobLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

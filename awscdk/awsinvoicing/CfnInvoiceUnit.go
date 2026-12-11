@@ -24,14 +24,14 @@ import (
 //   	InvoiceReceiver: jsii.String("invoiceReceiver"),
 //   	Name: jsii.String("name"),
 //   	Rule: &RuleProperty{
-//   		LinkedAccounts: []*string{
+//   		LinkedAccounts: &[]*string{
 //   			jsii.String("linkedAccounts"),
 //   		},
 //   	},
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	ResourceTags: []ResourceTagProperty{
+//   	ResourceTags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

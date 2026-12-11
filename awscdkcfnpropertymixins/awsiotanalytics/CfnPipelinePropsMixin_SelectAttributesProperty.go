@@ -9,7 +9,7 @@ package awsiotanalytics
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   selectAttributesProperty := &SelectAttributesProperty{
-//   	Attributes: []*string{
+//   	Attributes: &[]*string{
 //   		jsii.String("attributes"),
 //   	},
 //   	Name: jsii.String("name"),

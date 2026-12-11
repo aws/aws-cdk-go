@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomPlugin.
-// Experimental.
 type ICustomPluginRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomPlugin resource.
-	// Experimental.
 	CustomPluginRef() *CustomPluginReference
 }
 

@@ -15,7 +15,7 @@ import (
 //   var instanceType InstanceType
 //
 //   containerOverrides := &ContainerOverrides{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	Environment: map[string]*string{

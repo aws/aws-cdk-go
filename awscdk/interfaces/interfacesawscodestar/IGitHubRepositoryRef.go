@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GitHubRepository.
-// Experimental.
 type IGitHubRepositoryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GitHubRepository resource.
-	// Experimental.
 	GitHubRepositoryRef() *GitHubRepositoryReference
 }
 

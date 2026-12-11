@@ -52,7 +52,7 @@ package awselasticloadbalancingv2
 //   		MessageBody: jsii.String("messageBody"),
 //   	},
 //   	ForwardConfig: &ForwardConfigProperty{
-//   		TargetGroups: []interface{}{
+//   		TargetGroups: &[]interface{}{
 //   			&TargetGroupTupleProperty{
 //   				TargetGroupArn: jsii.String("targetGroupArn"),
 //   				Weight: jsii.Number(123),
@@ -68,11 +68,11 @@ package awselasticloadbalancingv2
 //   		JwksEndpoint: jsii.String("jwksEndpoint"),
 //
 //   		// the properties below are optional
-//   		AdditionalClaims: []interface{}{
+//   		AdditionalClaims: &[]interface{}{
 //   			&JwtValidationActionAdditionalClaimProperty{
 //   				Format: jsii.String("format"),
 //   				Name: jsii.String("name"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

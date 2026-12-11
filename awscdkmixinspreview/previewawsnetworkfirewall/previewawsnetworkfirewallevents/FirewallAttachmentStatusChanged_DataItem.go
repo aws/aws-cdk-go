@@ -9,16 +9,16 @@ package previewawsnetworkfirewallevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   dataItem := &DataItem{
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
-//   	CurrentAttachmentStatus: []*string{
+//   	CurrentAttachmentStatus: &[]*string{
 //   		jsii.String("currentAttachmentStatus"),
 //   	},
-//   	EndpointId: []*string{
+//   	EndpointId: &[]*string{
 //   		jsii.String("endpointId"),
 //   	},
-//   	PreviousAttachmentStatus: []*string{
+//   	PreviousAttachmentStatus: &[]*string{
 //   		jsii.String("previousAttachmentStatus"),
 //   	},
 //   }

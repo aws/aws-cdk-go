@@ -13,7 +13,7 @@ package awsgreengrass
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   subscriptionDefinitionVersionProperty := &SubscriptionDefinitionVersionProperty{
-//   	Subscriptions: []interface{}{
+//   	Subscriptions: &[]interface{}{
 //   		&SubscriptionProperty{
 //   			Id: jsii.String("id"),
 //   			Source: jsii.String("source"),

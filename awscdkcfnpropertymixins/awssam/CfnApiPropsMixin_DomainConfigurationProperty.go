@@ -7,7 +7,7 @@ package awssam
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   domainConfigurationProperty := &DomainConfigurationProperty{
-//   	BasePath: []*string{
+//   	BasePath: &[]*string{
 //   		jsii.String("basePath"),
 //   	},
 //   	CertificateArn: jsii.String("certificateArn"),

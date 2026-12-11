@@ -28,12 +28,12 @@ import (
 //   })
 //
 //   mastersRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("eks:AccessKubernetesApi"),
 //   		jsii.String("eks:Describe*"),
 //   		jsii.String("eks:List*"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		cluster.clusterArn,
 //   	},
 //   }))

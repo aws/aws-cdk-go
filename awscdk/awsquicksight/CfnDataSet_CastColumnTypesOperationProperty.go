@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   castColumnTypesOperationProperty := &CastColumnTypesOperationProperty{
 //   	Alias: jsii.String("alias"),
-//   	CastColumnTypeOperations: []interface{}{
+//   	CastColumnTypeOperations: &[]interface{}{
 //   		&CastColumnTypeOperationProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			NewColumnType: jsii.String("newColumnType"),
@@ -24,7 +24,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

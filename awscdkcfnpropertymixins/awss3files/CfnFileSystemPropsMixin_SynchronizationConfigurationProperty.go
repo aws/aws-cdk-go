@@ -7,12 +7,12 @@ package awss3files
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   synchronizationConfigurationProperty := &SynchronizationConfigurationProperty{
-//   	ExpirationDataRules: []interface{}{
+//   	ExpirationDataRules: &[]interface{}{
 //   		&ExpirationDataRuleProperty{
 //   			DaysAfterLastAccess: jsii.Number(123),
 //   		},
 //   	},
-//   	ImportDataRules: []interface{}{
+//   	ImportDataRules: &[]interface{}{
 //   		&ImportDataRuleProperty{
 //   			Prefix: jsii.String("prefix"),
 //   			SizeLessThan: jsii.Number(123),

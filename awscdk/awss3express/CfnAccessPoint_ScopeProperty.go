@@ -11,10 +11,10 @@ package awss3express
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   scopeProperty := &ScopeProperty{
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
-//   	Prefixes: []*string{
+//   	Prefixes: &[]*string{
 //   		jsii.String("prefixes"),
 //   	},
 //   }

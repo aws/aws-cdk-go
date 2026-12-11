@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   annotationImportJobStatusChangeProps := &AnnotationImportJobStatusChangeProps{
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	JobId: []*string{
+//   	JobId: &[]*string{
 //   		jsii.String("jobId"),
 //   	},
-//   	OmicsVersion: []*string{
+//   	OmicsVersion: &[]*string{
 //   		jsii.String("omicsVersion"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
-//   	StoreId: []*string{
+//   	StoreId: &[]*string{
 //   		jsii.String("storeId"),
 //   	},
-//   	StoreName: []*string{
+//   	StoreName: &[]*string{
 //   		jsii.String("storeName"),
 //   	},
 //   }

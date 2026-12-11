@@ -10,10 +10,10 @@ package awsappstream
 //
 //   contentRedirectionProperty := &ContentRedirectionProperty{
 //   	HostToClient: &UrlRedirectionConfigProperty{
-//   		AllowedUrls: []*string{
+//   		AllowedUrls: &[]*string{
 //   			jsii.String("allowedUrls"),
 //   		},
-//   		DeniedUrls: []*string{
+//   		DeniedUrls: &[]*string{
 //   			jsii.String("deniedUrls"),
 //   		},
 //   		Enabled: jsii.Boolean(false),

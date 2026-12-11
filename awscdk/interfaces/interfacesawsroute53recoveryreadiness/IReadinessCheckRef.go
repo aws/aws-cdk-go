@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReadinessCheck.
-// Experimental.
 type IReadinessCheckRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReadinessCheck resource.
-	// Experimental.
 	ReadinessCheckRef() *ReadinessCheckReference
 }
 

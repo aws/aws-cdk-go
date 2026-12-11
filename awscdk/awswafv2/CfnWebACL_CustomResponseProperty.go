@@ -17,7 +17,7 @@ package awswafv2
 //
 //   	// the properties below are optional
 //   	CustomResponseBodyKey: jsii.String("customResponseBodyKey"),
-//   	ResponseHeaders: []interface{}{
+//   	ResponseHeaders: &[]interface{}{
 //   		&CustomHTTPHeaderProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

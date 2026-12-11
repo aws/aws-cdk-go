@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnGraphQLApiPropsMixin := awscdkcfnpropertymixins.Aws_appsync.NewCfnGraphQLApiPropsMixin(&CfnGraphQLApiMixinProps{
-//   	AdditionalAuthenticationProviders: []interface{}{
+//   	AdditionalAuthenticationProviders: &[]interface{}{
 //   		&AdditionalAuthenticationProviderProperty{
 //   			AuthenticationType: jsii.String("authenticationType"),
 //   			LambdaAuthorizerConfig: &LambdaAuthorizerConfigProperty{
@@ -76,7 +76,7 @@ import (
 //   	OwnerContact: jsii.String("ownerContact"),
 //   	QueryDepthLimit: jsii.Number(123),
 //   	ResolverCountLimit: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -19,6 +19,11 @@ package awsroute53resolver
 //   	FirewallDomainListId: jsii.String("firewallDomainListId"),
 //   	FirewallDomainRedirectionAction: jsii.String("firewallDomainRedirectionAction"),
 //   	FirewallRuleType: &FirewallRuleTypeProperty{
+//   		AutoAllowlist: &AutoAllowlistConfigProperty{
+//   			AutoAllowlistFirewallDomainListId: jsii.String("autoAllowlistFirewallDomainListId"),
+//   			ImportFromFirewallDomainListId: jsii.String("importFromFirewallDomainListId"),
+//   			InitialDataTimeframeHours: jsii.Number(123),
+//   		},
 //   		FirewallAdvancedContentCategory: &FirewallAdvancedContentCategoryConfigProperty{
 //   			Category: jsii.String("category"),
 //   		},

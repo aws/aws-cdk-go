@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Flywheel.
-// Experimental.
 type IFlywheelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Flywheel resource.
-	// Experimental.
 	FlywheelRef() *FlywheelReference
 }
 

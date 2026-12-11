@@ -9,7 +9,7 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   systemAttributes := &SystemAttributes{
-//   	AwsConnectOriginalContactArn: []*string{
+//   	AwsConnectOriginalContactArn: &[]*string{
 //   		jsii.String("awsConnectOriginalContactArn"),
 //   	},
 //   }

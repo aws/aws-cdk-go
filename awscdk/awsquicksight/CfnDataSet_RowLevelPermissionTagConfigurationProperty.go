@@ -11,7 +11,7 @@ package awsquicksight
 //   var tagRuleConfigurations interface{}
 //
 //   rowLevelPermissionTagConfigurationProperty := &RowLevelPermissionTagConfigurationProperty{
-//   	TagRules: []interface{}{
+//   	TagRules: &[]interface{}{
 //   		&RowLevelPermissionTagRuleProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			TagKey: jsii.String("tagKey"),

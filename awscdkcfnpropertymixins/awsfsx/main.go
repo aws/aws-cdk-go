@@ -28,6 +28,30 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnClusterPeerMixinProps",
+		reflect.TypeOf((*CfnClusterPeerMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnClusterPeerPropsMixin",
+		reflect.TypeOf((*CfnClusterPeerPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnClusterPeerPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnClusterPeerPropsMixin.AuthenticationStatusProperty",
+		reflect.TypeOf((*CfnClusterPeerPropsMixin_AuthenticationStatusProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnDataRepositoryAssociationMixinProps",
 		reflect.TypeOf((*CfnDataRepositoryAssociationMixinProps)(nil)).Elem(),
 	)
@@ -240,8 +264,88 @@ func init() {
 		reflect.TypeOf((*CfnS3AccessPointAttachmentPropsMixin_S3AccessPointVpcConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapmirrorPolicyMixinProps",
+		reflect.TypeOf((*CfnSnapmirrorPolicyMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapmirrorPolicyPropsMixin",
+		reflect.TypeOf((*CfnSnapmirrorPolicyPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnSnapmirrorPolicyPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapmirrorPolicyPropsMixin.RetentionRuleProperty",
+		reflect.TypeOf((*CfnSnapmirrorPolicyPropsMixin_RetentionRuleProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapmirrorRelationshipMixinProps",
+		reflect.TypeOf((*CfnSnapmirrorRelationshipMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapmirrorRelationshipPropsMixin",
+		reflect.TypeOf((*CfnSnapmirrorRelationshipPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnSnapmirrorRelationshipPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapmirrorRelationshipPropsMixin.DestinationProperty",
+		reflect.TypeOf((*CfnSnapmirrorRelationshipPropsMixin_DestinationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapmirrorRelationshipPropsMixin.SourceProperty",
+		reflect.TypeOf((*CfnSnapmirrorRelationshipPropsMixin_SourceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapshotMixinProps",
 		reflect.TypeOf((*CfnSnapshotMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapshotPolicyMixinProps",
+		reflect.TypeOf((*CfnSnapshotPolicyMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapshotPolicyPropsMixin",
+		reflect.TypeOf((*CfnSnapshotPolicyPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnSnapshotPolicyPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapshotPolicyPropsMixin.SnapshotPolicyRetentionPeriodProperty",
+		reflect.TypeOf((*CfnSnapshotPolicyPropsMixin_SnapshotPolicyRetentionPeriodProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapshotPolicyPropsMixin.SnapshotPolicyScheduleProperty",
+		reflect.TypeOf((*CfnSnapshotPolicyPropsMixin_SnapshotPolicyScheduleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterClass(
 		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnSnapshotPropsMixin",
@@ -262,6 +366,26 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnStorageVirtualMachineMixinProps",
 		reflect.TypeOf((*CfnStorageVirtualMachineMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnStorageVirtualMachinePeerMixinProps",
+		reflect.TypeOf((*CfnStorageVirtualMachinePeerMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnStorageVirtualMachinePeerPropsMixin",
+		reflect.TypeOf((*CfnStorageVirtualMachinePeerPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnStorageVirtualMachinePeerPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
 	)
 	_jsii_.RegisterClass(
 		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnStorageVirtualMachinePropsMixin",
@@ -318,6 +442,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnVolumePropsMixin.ClientConfigurationsProperty",
 		reflect.TypeOf((*CfnVolumePropsMixin_ClientConfigurationsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnVolumePropsMixin.CloneConfigurationProperty",
+		reflect.TypeOf((*CfnVolumePropsMixin_CloneConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_fsx.CfnVolumePropsMixin.NfsExportsProperty",

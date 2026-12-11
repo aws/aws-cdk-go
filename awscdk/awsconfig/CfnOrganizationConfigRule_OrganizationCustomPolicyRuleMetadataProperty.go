@@ -15,17 +15,17 @@ package awsconfig
 //   	Runtime: jsii.String("runtime"),
 //
 //   	// the properties below are optional
-//   	DebugLogDeliveryAccounts: []*string{
+//   	DebugLogDeliveryAccounts: &[]*string{
 //   		jsii.String("debugLogDeliveryAccounts"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	InputParameters: jsii.String("inputParameters"),
 //   	MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
-//   	OrganizationConfigRuleTriggerTypes: []*string{
+//   	OrganizationConfigRuleTriggerTypes: &[]*string{
 //   		jsii.String("organizationConfigRuleTriggerTypes"),
 //   	},
 //   	ResourceIdScope: jsii.String("resourceIdScope"),
-//   	ResourceTypesScope: []*string{
+//   	ResourceTypesScope: &[]*string{
 //   		jsii.String("resourceTypesScope"),
 //   	},
 //   	TagKeyScope: jsii.String("tagKeyScope"),

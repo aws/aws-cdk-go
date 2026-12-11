@@ -15,7 +15,7 @@ package awsiottwinmaker
 //   			Arn: jsii.String("arn"),
 //   		},
 //   	},
-//   	RequiredProperties: []*string{
+//   	RequiredProperties: &[]*string{
 //   		jsii.String("requiredProperties"),
 //   	},
 //   	Scope: jsii.String("scope"),

@@ -3283,6 +3283,10 @@ func init() {
 			return &j
 		},
 	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ec2.CfnVPCPeeringConnectionPropsMixin.VpcPeeringConnectionOptionsProperty",
+		reflect.TypeOf((*CfnVPCPeeringConnectionPropsMixin_VpcPeeringConnectionOptionsProperty)(nil)).Elem(),
+	)
 	_jsii_.RegisterClass(
 		"@aws-cdk/cfn-property-mixins.aws_ec2.CfnVPCPropsMixin",
 		reflect.TypeOf((*CfnVPCPropsMixin)(nil)).Elem(),

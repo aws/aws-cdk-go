@@ -14,6 +14,20 @@ package awsagentregistry
 //   	Source: &SkillMdSourceProperty{
 //   		FromUrl: &SkillMdSourceFromUrlProperty{
 //   			Url: jsii.String("url"),
+//
+//   			// the properties below are optional
+//   			CredentialProviderConfigurations: &[]interface{}{
+//   				&SkillSourceCredentialProviderConfigurationProperty{
+//   					CredentialProvider: &SkillSourceCredentialProviderUnionProperty{
+//   						IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
+//   							Region: jsii.String("region"),
+//   							RoleArn: jsii.String("roleArn"),
+//   							Service: jsii.String("service"),
+//   						},
+//   					},
+//   					CredentialProviderType: jsii.String("credentialProviderType"),
+//   				},
+//   			},
 //   		},
 //   	},
 //   }
@@ -29,9 +43,7 @@ type CfnRegistryRecord_AgentSkillsMdDescriptorProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-agentregistry-registryrecord-agentskillsmddescriptor.html#cfn-agentregistry-registryrecord-agentskillsmddescriptor-dataschemaversion
 	//
 	DataSchemaVersion *string `field:"optional" json:"dataSchemaVersion" yaml:"dataSchemaVersion"`
-	// Source configuration for a SkillMd document.
-	//
-	// Unlike MCP/A2A sources, SkillMd does not support credential providers.
+	// The source that the registry synchronizes agent skills content from: a SKILL.md document in SkillMd.Source, or a skill package in SkillPackage.Source.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-agentregistry-registryrecord-agentskillsmddescriptor.html#cfn-agentregistry-registryrecord-agentskillsmddescriptor-source
 	//
 	Source interface{} `field:"optional" json:"source" yaml:"source"`

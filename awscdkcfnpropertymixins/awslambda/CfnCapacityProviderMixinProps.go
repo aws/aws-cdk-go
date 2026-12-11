@@ -16,7 +16,7 @@ import (
 //   	CapacityProviderScalingConfig: &CapacityProviderScalingConfigProperty{
 //   		MaxVCpuCount: jsii.Number(123),
 //   		ScalingMode: jsii.String("scalingMode"),
-//   		ScalingPolicies: []interface{}{
+//   		ScalingPolicies: &[]interface{}{
 //   			&TargetTrackingScalingPolicyProperty{
 //   				PredefinedMetricType: jsii.String("predefinedMetricType"),
 //   				TargetValue: jsii.Number(123),
@@ -24,13 +24,13 @@ import (
 //   		},
 //   	},
 //   	InstanceRequirements: &InstanceRequirementsProperty{
-//   		AllowedInstanceTypes: []*string{
+//   		AllowedInstanceTypes: &[]*string{
 //   			jsii.String("allowedInstanceTypes"),
 //   		},
-//   		Architectures: []*string{
+//   		Architectures: &[]*string{
 //   			jsii.String("architectures"),
 //   		},
-//   		ExcludedInstanceTypes: []*string{
+//   		ExcludedInstanceTypes: &[]*string{
 //   			jsii.String("excludedInstanceTypes"),
 //   		},
 //   	},
@@ -39,7 +39,7 @@ import (
 //   		CapacityProviderOperatorRoleArn: jsii.String("capacityProviderOperatorRoleArn"),
 //   	},
 //   	PropagateTags: &PropagateTagsConfigProperty{
-//   		ExplicitTags: []interface{}{
+//   		ExplicitTags: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -47,7 +47,7 @@ import (
 //   		},
 //   		Mode: jsii.String("mode"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -60,10 +60,10 @@ import (
 //   		},
 //   	},
 //   	VpcConfig: &CapacityProviderVpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

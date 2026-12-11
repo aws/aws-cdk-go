@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLocationFSxONTAP := awscdk.Aws_datasync.NewCfnLocationFSxONTAP(this, jsii.String("MyCfnLocationFSxONTAP"), &CfnLocationFSxONTAPProps{
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
 //   	StorageVirtualMachineArn: jsii.String("storageVirtualMachineArn"),
@@ -56,7 +56,7 @@ import (
 //   		},
 //   	},
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

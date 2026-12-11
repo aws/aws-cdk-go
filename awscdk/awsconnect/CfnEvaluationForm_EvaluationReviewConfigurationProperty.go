@@ -9,7 +9,7 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   evaluationReviewConfigurationProperty := &EvaluationReviewConfigurationProperty{
-//   	ReviewNotificationRecipients: []interface{}{
+//   	ReviewNotificationRecipients: &[]interface{}{
 //   		&EvaluationReviewNotificationRecipientProperty{
 //   			Type: jsii.String("type"),
 //   			Value: &EvaluationReviewNotificationRecipientValueProperty{

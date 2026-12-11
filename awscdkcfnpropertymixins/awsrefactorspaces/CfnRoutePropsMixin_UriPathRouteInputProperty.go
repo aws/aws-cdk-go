@@ -12,7 +12,7 @@ package awsrefactorspaces
 //   	ActivationState: jsii.String("activationState"),
 //   	AppendSourcePath: jsii.Boolean(false),
 //   	IncludeChildPaths: jsii.Boolean(false),
-//   	Methods: []*string{
+//   	Methods: &[]*string{
 //   		jsii.String("methods"),
 //   	},
 //   	SourcePath: jsii.String("sourcePath"),

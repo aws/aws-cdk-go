@@ -10,7 +10,7 @@ package awsiotwireless
 //
 //   sidewalkProperty := &SidewalkProperty{
 //   	DeviceCreationFile: jsii.String("deviceCreationFile"),
-//   	DeviceCreationFileList: []*string{
+//   	DeviceCreationFileList: &[]*string{
 //   		jsii.String("deviceCreationFileList"),
 //   	},
 //   	Role: jsii.String("role"),

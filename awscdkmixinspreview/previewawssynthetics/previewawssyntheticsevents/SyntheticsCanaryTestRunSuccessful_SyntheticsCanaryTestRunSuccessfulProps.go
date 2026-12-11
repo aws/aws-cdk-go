@@ -12,47 +12,47 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   syntheticsCanaryTestRunSuccessfulProps := &SyntheticsCanaryTestRunSuccessfulProps{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	ArtifactLocation: []*string{
+//   	ArtifactLocation: &[]*string{
 //   		jsii.String("artifactLocation"),
 //   	},
-//   	CanaryId: []*string{
+//   	CanaryId: &[]*string{
 //   		jsii.String("canaryId"),
 //   	},
-//   	CanaryName: []*string{
+//   	CanaryName: &[]*string{
 //   		jsii.String("canaryName"),
 //   	},
-//   	CanaryRunId: []*string{
+//   	CanaryRunId: &[]*string{
 //   		jsii.String("canaryRunId"),
 //   	},
 //   	CanaryRunTimeline: &CanaryRunTimeline{
-//   		Completed: []*string{
+//   		Completed: &[]*string{
 //   			jsii.String("completed"),
 //   		},
-//   		Started: []*string{
+//   		Started: &[]*string{
 //   			jsii.String("started"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	StateReason: []*string{
+//   	StateReason: &[]*string{
 //   		jsii.String("stateReason"),
 //   	},
-//   	TestRunStatus: []*string{
+//   	TestRunStatus: &[]*string{
 //   		jsii.String("testRunStatus"),
 //   	},
 //   }

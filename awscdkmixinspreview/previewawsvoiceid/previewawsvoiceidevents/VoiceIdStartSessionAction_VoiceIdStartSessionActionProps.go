@@ -12,98 +12,98 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   voiceIdStartSessionActionProps := &VoiceIdStartSessionActionProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
-//   	DomainId: []*string{
+//   	DomainId: &[]*string{
 //   		jsii.String("domainId"),
 //   	},
 //   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: []*string{
+//   		ErrorCode: &[]*string{
 //   			jsii.String("errorCode"),
 //   		},
-//   		ErrorMessage: []*string{
+//   		ErrorMessage: &[]*string{
 //   			jsii.String("errorMessage"),
 //   		},
-//   		ErrorType: []*string{
+//   		ErrorType: &[]*string{
 //   			jsii.String("errorType"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	Session: &Session{
 //   		AuthenticationAudioProgress: &AuthenticationAudioProgress{
-//   			AudioAggregationEndedAt: []*string{
+//   			AudioAggregationEndedAt: &[]*string{
 //   				jsii.String("audioAggregationEndedAt"),
 //   			},
-//   			AudioAggregationStartedAt: []*string{
+//   			AudioAggregationStartedAt: &[]*string{
 //   				jsii.String("audioAggregationStartedAt"),
 //   			},
 //   		},
 //   		AuthenticationConfiguration: &AuthenticationConfiguration{
-//   			AcceptanceThreshold: []*string{
+//   			AcceptanceThreshold: &[]*string{
 //   				jsii.String("acceptanceThreshold"),
 //   			},
 //   		},
 //   		EnrollmentAudioProgress: &EnrollmentAudioProgress{
-//   			AudioAggregationEndedAt: []*string{
+//   			AudioAggregationEndedAt: &[]*string{
 //   				jsii.String("audioAggregationEndedAt"),
 //   			},
-//   			AudioAggregationStartedAt: []*string{
+//   			AudioAggregationStartedAt: &[]*string{
 //   				jsii.String("audioAggregationStartedAt"),
 //   			},
-//   			AudioAggregationStatus: []*string{
+//   			AudioAggregationStatus: &[]*string{
 //   				jsii.String("audioAggregationStatus"),
 //   			},
 //   		},
 //   		FraudDetectionAudioProgress: &AuthenticationAudioProgress{
-//   			AudioAggregationEndedAt: []*string{
+//   			AudioAggregationEndedAt: &[]*string{
 //   				jsii.String("audioAggregationEndedAt"),
 //   			},
-//   			AudioAggregationStartedAt: []*string{
+//   			AudioAggregationStartedAt: &[]*string{
 //   				jsii.String("audioAggregationStartedAt"),
 //   			},
 //   		},
 //   		FraudDetectionConfiguration: &FraudDetectionConfiguration{
-//   			RiskThreshold: []*string{
+//   			RiskThreshold: &[]*string{
 //   				jsii.String("riskThreshold"),
 //   			},
-//   			WatchlistId: []*string{
+//   			WatchlistId: &[]*string{
 //   				jsii.String("watchlistId"),
 //   			},
 //   		},
-//   		GeneratedSpeakerId: []*string{
+//   		GeneratedSpeakerId: &[]*string{
 //   			jsii.String("generatedSpeakerId"),
 //   		},
-//   		SessionId: []*string{
+//   		SessionId: &[]*string{
 //   			jsii.String("sessionId"),
 //   		},
-//   		SessionName: []*string{
+//   		SessionName: &[]*string{
 //   			jsii.String("sessionName"),
 //   		},
 //   		StreamingConfiguration: &StreamingConfiguration{
-//   			AuthenticationMinimumSpeechInSeconds: []*string{
+//   			AuthenticationMinimumSpeechInSeconds: &[]*string{
 //   				jsii.String("authenticationMinimumSpeechInSeconds"),
 //   			},
 //   		},
 //   	},
-//   	SourceId: []*string{
+//   	SourceId: &[]*string{
 //   		jsii.String("sourceId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   	SystemAttributes: &SystemAttributes{
-//   		AwsConnectOriginalContactArn: []*string{
+//   		AwsConnectOriginalContactArn: &[]*string{
 //   			jsii.String("awsConnectOriginalContactArn"),
 //   		},
 //   	},

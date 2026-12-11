@@ -16,7 +16,7 @@ import (
 //   	ActionParams: &ActionParamsProperty{
 //   		AddThingsToThingGroupParams: &AddThingsToThingGroupParamsProperty{
 //   			OverrideDynamicGroups: jsii.Boolean(false),
-//   			ThingGroupNames: []*string{
+//   			ThingGroupNames: &[]*string{
 //   				jsii.String("thingGroupNames"),
 //   			},
 //   		},
@@ -38,7 +38,7 @@ import (
 //   		},
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

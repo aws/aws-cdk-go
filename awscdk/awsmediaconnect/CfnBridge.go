@@ -23,7 +23,7 @@ import (
 //   cfnBridge := awscdk.Aws_mediaconnect.NewCfnBridge(this, jsii.String("MyCfnBridge"), &CfnBridgeProps{
 //   	Name: jsii.String("name"),
 //   	PlacementArn: jsii.String("placementArn"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&BridgeSourceProperty{
 //   			FlowSource: &BridgeFlowSourceProperty{
 //   				FlowArn: jsii.String("flowArn"),
@@ -57,7 +57,7 @@ import (
 //   		MaxBitrate: jsii.Number(123),
 //   		MaxOutputs: jsii.Number(123),
 //   	},
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&BridgeOutputProperty{
 //   			NetworkOutput: &BridgeNetworkOutputProperty{
 //   				IpAddress: jsii.String("ipAddress"),

@@ -10,7 +10,7 @@ package awsarcregionswitch
 //
 //   triggerProperty := &TriggerProperty{
 //   	Action: jsii.String("action"),
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&TriggerConditionProperty{
 //   			AssociatedAlarmName: jsii.String("associatedAlarmName"),
 //   			Condition: jsii.String("condition"),

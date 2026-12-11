@@ -9,10 +9,10 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pivotTableFieldOptionsProperty := &PivotTableFieldOptionsProperty{
-//   	CollapseStateOptions: []interface{}{
+//   	CollapseStateOptions: &[]interface{}{
 //   		&PivotTableFieldCollapseStateOptionProperty{
 //   			Target: &PivotTableFieldCollapseStateTargetProperty{
-//   				FieldDataPathValues: []interface{}{
+//   				FieldDataPathValues: &[]interface{}{
 //   					&DataPathValueProperty{
 //   						DataPathType: &DataPathTypeProperty{
 //   							PivotTableDataPathType: jsii.String("pivotTableDataPathType"),
@@ -28,9 +28,9 @@ package awsquicksight
 //   			State: jsii.String("state"),
 //   		},
 //   	},
-//   	DataPathOptions: []interface{}{
+//   	DataPathOptions: &[]interface{}{
 //   		&PivotTableDataPathOptionProperty{
-//   			DataPathList: []interface{}{
+//   			DataPathList: &[]interface{}{
 //   				&DataPathValueProperty{
 //   					DataPathType: &DataPathTypeProperty{
 //   						PivotTableDataPathType: jsii.String("pivotTableDataPathType"),
@@ -44,7 +44,7 @@ package awsquicksight
 //   			Width: jsii.String("width"),
 //   		},
 //   	},
-//   	SelectedFieldOptions: []interface{}{
+//   	SelectedFieldOptions: &[]interface{}{
 //   		&PivotTableFieldOptionProperty{
 //   			FieldId: jsii.String("fieldId"),
 //

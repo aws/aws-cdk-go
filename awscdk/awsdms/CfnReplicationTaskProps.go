@@ -25,7 +25,7 @@ import (
 //   	ReplicationTaskIdentifier: jsii.String("replicationTaskIdentifier"),
 //   	ReplicationTaskSettings: jsii.String("replicationTaskSettings"),
 //   	ResourceIdentifier: jsii.String("resourceIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

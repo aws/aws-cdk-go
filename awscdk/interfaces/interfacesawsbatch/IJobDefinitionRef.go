@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a JobDefinition.
-// Experimental.
 type IJobDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a JobDefinition resource.
-	// Experimental.
 	JobDefinitionRef() *JobDefinitionReference
 }
 

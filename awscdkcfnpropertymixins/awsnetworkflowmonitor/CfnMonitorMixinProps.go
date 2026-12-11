@@ -12,21 +12,21 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnMonitorMixinProps := &CfnMonitorMixinProps{
-//   	LocalResources: []interface{}{
+//   	LocalResources: &[]interface{}{
 //   		&MonitorLocalResourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	MonitorName: jsii.String("monitorName"),
-//   	RemoteResources: []interface{}{
+//   	RemoteResources: &[]interface{}{
 //   		&MonitorRemoteResourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	ScopeArn: jsii.String("scopeArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

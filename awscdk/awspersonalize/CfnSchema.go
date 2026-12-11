@@ -34,7 +34,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Domain: jsii.String("domain"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

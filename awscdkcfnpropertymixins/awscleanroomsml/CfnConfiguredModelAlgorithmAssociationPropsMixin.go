@@ -28,7 +28,7 @@ import (
 //   	PrivacyConfiguration: &PrivacyConfigurationProperty{
 //   		Policies: &PrivacyConfigurationPoliciesProperty{
 //   			TrainedModelExports: &TrainedModelExportsConfigurationPolicyProperty{
-//   				FilesToExport: []*string{
+//   				FilesToExport: &[]*string{
 //   					jsii.String("filesToExport"),
 //   				},
 //   				MaxSize: &TrainedModelExportsMaxSizeProperty{
@@ -37,19 +37,19 @@ import (
 //   				},
 //   			},
 //   			TrainedModelInferenceJobs: &TrainedModelInferenceJobsConfigurationPolicyProperty{
-//   				ContainerLogs: []interface{}{
+//   				ContainerLogs: &[]interface{}{
 //   					&LogsConfigurationPolicyProperty{
-//   						AllowedAccountIds: []*string{
+//   						AllowedAccountIds: &[]*string{
 //   							jsii.String("allowedAccountIds"),
 //   						},
 //   						FilterPattern: jsii.String("filterPattern"),
 //   						LogRedactionConfiguration: &LogRedactionConfigurationProperty{
 //   							CustomEntityConfig: &CustomEntityConfigProperty{
-//   								CustomDataIdentifiers: []*string{
+//   								CustomDataIdentifiers: &[]*string{
 //   									jsii.String("customDataIdentifiers"),
 //   								},
 //   							},
-//   							EntitiesToRedact: []*string{
+//   							EntitiesToRedact: &[]*string{
 //   								jsii.String("entitiesToRedact"),
 //   							},
 //   						},
@@ -62,19 +62,19 @@ import (
 //   				},
 //   			},
 //   			TrainedModels: &TrainedModelsConfigurationPolicyProperty{
-//   				ContainerLogs: []interface{}{
+//   				ContainerLogs: &[]interface{}{
 //   					&LogsConfigurationPolicyProperty{
-//   						AllowedAccountIds: []*string{
+//   						AllowedAccountIds: &[]*string{
 //   							jsii.String("allowedAccountIds"),
 //   						},
 //   						FilterPattern: jsii.String("filterPattern"),
 //   						LogRedactionConfiguration: &LogRedactionConfigurationProperty{
 //   							CustomEntityConfig: &CustomEntityConfigProperty{
-//   								CustomDataIdentifiers: []*string{
+//   								CustomDataIdentifiers: &[]*string{
 //   									jsii.String("customDataIdentifiers"),
 //   								},
 //   							},
-//   							EntitiesToRedact: []*string{
+//   							EntitiesToRedact: &[]*string{
 //   								jsii.String("entitiesToRedact"),
 //   							},
 //   						},
@@ -91,7 +91,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

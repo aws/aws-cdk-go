@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   columnConfigurationProperty := &ColumnConfigurationProperty{
 //   	ColorsConfiguration: &ColorsConfigurationProperty{
-//   		CustomColors: []interface{}{
+//   		CustomColors: &[]interface{}{
 //   			&CustomColorProperty{
 //   				Color: jsii.String("color"),
 //   				FieldValue: jsii.String("fieldValue"),
@@ -24,7 +24,7 @@ package awsquicksight
 //   		TopicIdentifier: jsii.String("topicIdentifier"),
 //   	},
 //   	DecalSettingsConfiguration: &DecalSettingsConfigurationProperty{
-//   		CustomDecalSettings: []interface{}{
+//   		CustomDecalSettings: &[]interface{}{
 //   			&DecalSettingsProperty{
 //   				DecalColor: jsii.String("decalColor"),
 //   				DecalPatternType: jsii.String("decalPatternType"),

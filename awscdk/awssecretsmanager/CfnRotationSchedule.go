@@ -37,7 +37,7 @@ import (
 //   	SecretId: jsii.String("secretId"),
 //
 //   	// the properties below are optional
-//   	ExternalSecretRotationMetadata: []interface{}{
+//   	ExternalSecretRotationMetadata: &[]interface{}{
 //   		&ExternalSecretRotationMetadataItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

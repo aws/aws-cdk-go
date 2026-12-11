@@ -29,7 +29,7 @@ import (
 //   // add source and build stages to the pipeline as usual...
 //   deployStage := pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Deploy"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		codepipeline_actions.NewEcsDeployAction(&EcsDeployActionProps{
 //   			ActionName: jsii.String("DeployAction"),
 //   			Service: service,
@@ -201,7 +201,7 @@ type BaseService interface {
 	//
 	//   listener.AddTargets(jsii.String("ECS"), &AddApplicationTargetsProps{
 	//   	Port: jsii.Number(80),
-	//   	Targets: []IApplicationLoadBalancerTarget{
+	//   	Targets: &[]IApplicationLoadBalancerTarget{
 	//   		service.LoadBalancerTarget(&LoadBalancerTargetOptions{
 	//   			ContainerName: jsii.String("MyContainer"),
 	//   			ContainerPort: jsii.Number(1234),

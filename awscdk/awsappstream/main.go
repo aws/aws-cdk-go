@@ -592,6 +592,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "addPropertyDeletionOverride", GoMethod: "AddPropertyDeletionOverride"},
 			_jsii_.MemberMethod{JsiiMethod: "addPropertyOverride", GoMethod: "AddPropertyOverride"},
 			_jsii_.MemberMethod{JsiiMethod: "addResourceDependency", GoMethod: "AddResourceDependency"},
+			_jsii_.MemberProperty{JsiiProperty: "agentAccessConfig", GoGetter: "AgentAccessConfig"},
 			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "appstreamAgentVersion", GoGetter: "AppstreamAgentVersion"},
@@ -652,6 +653,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_appstream.CfnImageBuilder.AccessEndpointProperty",
 		reflect.TypeOf((*CfnImageBuilder_AccessEndpointProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_appstream.CfnImageBuilder.AgentAccessConfigProperty",
+		reflect.TypeOf((*CfnImageBuilder_AgentAccessConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_appstream.CfnImageBuilder.AgentAccessSettingProperty",
+		reflect.TypeOf((*CfnImageBuilder_AgentAccessSettingProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_appstream.CfnImageBuilder.DomainJoinInfoProperty",

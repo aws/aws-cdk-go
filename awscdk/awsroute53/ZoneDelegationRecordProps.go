@@ -18,7 +18,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   zoneDelegationRecordProps := &ZoneDelegationRecordProps{
-//   	NameServers: []*string{
+//   	NameServers: &[]*string{
 //   		jsii.String("nameServers"),
 //   	},
 //   	Zone: hostedZone,

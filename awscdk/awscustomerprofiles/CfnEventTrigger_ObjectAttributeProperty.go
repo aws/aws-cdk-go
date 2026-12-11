@@ -10,7 +10,7 @@ package awscustomerprofiles
 //
 //   objectAttributeProperty := &ObjectAttributeProperty{
 //   	ComparisonOperator: jsii.String("comparisonOperator"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //

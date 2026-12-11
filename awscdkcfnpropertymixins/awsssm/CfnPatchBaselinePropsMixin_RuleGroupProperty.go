@@ -11,17 +11,17 @@ package awsssm
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ruleGroupProperty := &RuleGroupProperty{
-//   	PatchRules: []interface{}{
+//   	PatchRules: &[]interface{}{
 //   		&RuleProperty{
 //   			ApproveAfterDays: jsii.Number(123),
 //   			ApproveUntilDate: jsii.String("approveUntilDate"),
 //   			ComplianceLevel: jsii.String("complianceLevel"),
 //   			EnableNonSecurity: jsii.Boolean(false),
 //   			PatchFilterGroup: &PatchFilterGroupProperty{
-//   				PatchFilters: []interface{}{
+//   				PatchFilters: &[]interface{}{
 //   					&PatchFilterProperty{
 //   						Key: jsii.String("key"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},

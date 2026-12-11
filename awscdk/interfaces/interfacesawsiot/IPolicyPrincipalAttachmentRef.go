@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PolicyPrincipalAttachment.
-// Experimental.
 type IPolicyPrincipalAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PolicyPrincipalAttachment resource.
-	// Experimental.
 	PolicyPrincipalAttachmentRef() *PolicyPrincipalAttachmentReference
 }
 

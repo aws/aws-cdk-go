@@ -23,7 +23,7 @@ import (
 //   	KmsKey: kmsKey,
 //   	SourceEventBus: eventBus,
 //   	EventPattern: &EventPattern{
-//   		Source: []*string{
+//   		Source: &[]*string{
 //   			jsii.String("aws.ec2"),
 //   		},
 //   	},

@@ -21,32 +21,38 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnWorkloadPropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnWorkloadPropsMixin(&CfnWorkloadMixinProps{
-//   	AccountIds: []*string{
+//   	AccountIds: &[]*string{
 //   		jsii.String("accountIds"),
 //   	},
 //   	ArchitecturalDesign: jsii.String("architecturalDesign"),
-//   	AwsRegions: []*string{
+//   	AwsRegions: &[]*string{
 //   		jsii.String("awsRegions"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	DiscoveryConfig: &DiscoveryConfigProperty{
 //   		TrustedAdvisorIntegrationStatus: jsii.String("trustedAdvisorIntegrationStatus"),
-//   		WorkloadResourceDefinition: []*string{
+//   		WorkloadResourceDefinition: &[]*string{
 //   			jsii.String("workloadResourceDefinition"),
 //   		},
 //   	},
 //   	Environment: jsii.String("environment"),
 //   	Industry: jsii.String("industry"),
 //   	IndustryType: jsii.String("industryType"),
-//   	Lenses: []*string{
+//   	Lenses: &[]*string{
 //   		jsii.String("lenses"),
 //   	},
-//   	NonAwsRegions: []*string{
+//   	NonAwsRegions: &[]*string{
 //   		jsii.String("nonAwsRegions"),
 //   	},
 //   	Notes: jsii.String("notes"),
+//   	PillarPriorities: &[]*string{
+//   		jsii.String("pillarPriorities"),
+//   	},
+//   	ProfileArns: &[]*string{
+//   		jsii.String("profileArns"),
+//   	},
 //   	ReviewOwner: jsii.String("reviewOwner"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

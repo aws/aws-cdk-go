@@ -9,13 +9,13 @@ package awsimagebuilder
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnContainerRecipeMixinProps := &CfnContainerRecipeMixinProps{
-//   	Components: []interface{}{
+//   	Components: &[]interface{}{
 //   		&ComponentConfigurationProperty{
 //   			ComponentArn: jsii.String("componentArn"),
-//   			Parameters: []interface{}{
+//   			Parameters: &[]interface{}{
 //   				&ComponentParameterProperty{
 //   					Name: jsii.String("name"),
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},
@@ -28,7 +28,7 @@ package awsimagebuilder
 //   	DockerfileTemplateUri: jsii.String("dockerfileTemplateUri"),
 //   	ImageOsVersionOverride: jsii.String("imageOsVersionOverride"),
 //   	InstanceConfiguration: &InstanceConfigurationProperty{
-//   		BlockDeviceMappings: []interface{}{
+//   		BlockDeviceMappings: &[]interface{}{
 //   			&InstanceBlockDeviceMappingProperty{
 //   				DeviceName: jsii.String("deviceName"),
 //   				Ebs: &EbsInstanceBlockDeviceSpecificationProperty{

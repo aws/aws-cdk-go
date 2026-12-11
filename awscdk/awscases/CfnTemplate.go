@@ -36,12 +36,12 @@ import (
 //   	LayoutConfiguration: &LayoutConfigurationProperty{
 //   		DefaultLayout: jsii.String("defaultLayout"),
 //   	},
-//   	RequiredFields: []interface{}{
+//   	RequiredFields: &[]interface{}{
 //   		&RequiredFieldProperty{
 //   			FieldId: jsii.String("fieldId"),
 //   		},
 //   	},
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&TemplateRuleProperty{
 //   			CaseRuleId: jsii.String("caseRuleId"),
 //
@@ -50,7 +50,7 @@ import (
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

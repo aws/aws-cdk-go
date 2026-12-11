@@ -14,7 +14,7 @@ package awsfis
 //   cfnExperimentTemplateProps := &CfnExperimentTemplateProps{
 //   	Description: jsii.String("description"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	StopConditions: []interface{}{
+//   	StopConditions: &[]interface{}{
 //   		&ExperimentTemplateStopConditionProperty{
 //   			Source: jsii.String("source"),
 //
@@ -24,25 +24,25 @@ package awsfis
 //   	},
 //   	Targets: map[string]interface{}{
 //   		"targetsKey": &ExperimentTemplateTargetProperty{
-//   			"resourceType": jsii.String("resourceType"),
-//   			"selectionMode": jsii.String("selectionMode"),
+//   			ResourceType: jsii.String("resourceType"),
+//   			SelectionMode: jsii.String("selectionMode"),
 //
 //   			// the properties below are optional
-//   			"filters": []interface{}{
+//   			Filters: &[]interface{}{
 //   				&ExperimentTemplateTargetFilterProperty{
-//   					"path": jsii.String("path"),
-//   					"values": []*string{
+//   					Path: jsii.String("path"),
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
 //   			},
-//   			"parameters": map[string]*string{
+//   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),
 //   			},
-//   			"resourceArns": []*string{
+//   			ResourceArns: &[]*string{
 //   				jsii.String("resourceArns"),
 //   			},
-//   			"resourceTags": map[string]*string{
+//   			ResourceTags: map[string]*string{
 //   				"resourceTagsKey": jsii.String("resourceTags"),
 //   			},
 //   		},
@@ -51,17 +51,17 @@ package awsfis
 //   	// the properties below are optional
 //   	Actions: map[string]interface{}{
 //   		"actionsKey": &ExperimentTemplateActionProperty{
-//   			"actionId": jsii.String("actionId"),
+//   			ActionId: jsii.String("actionId"),
 //
 //   			// the properties below are optional
-//   			"description": jsii.String("description"),
-//   			"parameters": map[string]*string{
+//   			Description: jsii.String("description"),
+//   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),
 //   			},
-//   			"startAfter": []*string{
+//   			StartAfter: &[]*string{
 //   				jsii.String("startAfter"),
 //   			},
-//   			"targets": map[string]*string{
+//   			Targets: map[string]*string{
 //   				"targetsKey": jsii.String("targets"),
 //   			},
 //   		},
@@ -82,7 +82,7 @@ package awsfis
 //
 //   		// the properties below are optional
 //   		DataSources: &DataSourcesProperty{
-//   			CloudWatchDashboards: []interface{}{
+//   			CloudWatchDashboards: &[]interface{}{
 //   				&CloudWatchDashboardProperty{
 //   					DashboardIdentifier: jsii.String("dashboardIdentifier"),
 //   				},

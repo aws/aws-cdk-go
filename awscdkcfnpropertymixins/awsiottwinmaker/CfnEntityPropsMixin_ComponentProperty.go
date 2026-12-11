@@ -20,28 +20,28 @@ package awsiottwinmaker
 //   	Description: jsii.String("description"),
 //   	Properties: map[string]interface{}{
 //   		"propertiesKey": &PropertyProperty{
-//   			"definition": definition,
-//   			"value": &DataValueProperty{
-//   				"booleanValue": jsii.Boolean(false),
-//   				"doubleValue": jsii.Number(123),
-//   				"expression": jsii.String("expression"),
-//   				"integerValue": jsii.Number(123),
-//   				"listValue": []interface{}{
+//   			Definition: definition,
+//   			Value: &DataValueProperty{
+//   				BooleanValue: jsii.Boolean(false),
+//   				DoubleValue: jsii.Number(123),
+//   				Expression: jsii.String("expression"),
+//   				IntegerValue: jsii.Number(123),
+//   				ListValue: &[]interface{}{
 //   					dataValueProperty_,
 //   				},
-//   				"longValue": jsii.Number(123),
-//   				"mapValue": map[string]interface{}{
+//   				LongValue: jsii.Number(123),
+//   				MapValue: map[string]interface{}{
 //   					"mapValueKey": dataValueProperty_,
 //   				},
-//   				"relationshipValue": relationshipValue,
-//   				"stringValue": jsii.String("stringValue"),
+//   				RelationshipValue: relationshipValue,
+//   				StringValue: jsii.String("stringValue"),
 //   			},
 //   		},
 //   	},
 //   	PropertyGroups: map[string]interface{}{
 //   		"propertyGroupsKey": &PropertyGroupProperty{
-//   			"groupType": jsii.String("groupType"),
-//   			"propertyNames": []*string{
+//   			GroupType: jsii.String("groupType"),
+//   			PropertyNames: &[]*string{
 //   				jsii.String("propertyNames"),
 //   			},
 //   		},

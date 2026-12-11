@@ -23,13 +23,13 @@ package awsimagebuilder
 //   	ImageRecipeArn: jsii.String("imageRecipeArn"),
 //   	ImageScanningConfiguration: &ImageScanningConfigurationProperty{
 //   		EcrConfiguration: &EcrConfigurationProperty{
-//   			ContainerTags: []*string{
+//   			ContainerTags: &[]*string{
 //   				jsii.String("containerTags"),
 //   			},
 //   			RepositoryName: jsii.String("repositoryName"),
 //   		},
 //   		ImageScanningEnabled: jsii.Boolean(false),
-//   		ImageScanningTypes: []*string{
+//   		ImageScanningTypes: &[]*string{
 //   			jsii.String("imageScanningTypes"),
 //   		},
 //   		ScanResultCondition: &ScanResultConditionProperty{
@@ -50,14 +50,14 @@ package awsimagebuilder
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	Workflows: []interface{}{
+//   	Workflows: &[]interface{}{
 //   		&WorkflowConfigurationProperty{
 //   			OnFailure: jsii.String("onFailure"),
 //   			ParallelGroup: jsii.String("parallelGroup"),
-//   			Parameters: []interface{}{
+//   			Parameters: &[]interface{}{
 //   				&WorkflowParameterProperty{
 //   					Name: jsii.String("name"),
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},

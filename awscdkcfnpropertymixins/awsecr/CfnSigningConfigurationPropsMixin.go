@@ -21,9 +21,9 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnSigningConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_ecr.NewCfnSigningConfigurationPropsMixin(&CfnSigningConfigurationMixinProps{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
-//   			RepositoryFilters: []interface{}{
+//   			RepositoryFilters: &[]interface{}{
 //   				&RepositoryFilterProperty{
 //   					Filter: jsii.String("filter"),
 //   					FilterType: jsii.String("filterType"),

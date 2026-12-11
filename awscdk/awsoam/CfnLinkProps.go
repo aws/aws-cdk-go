@@ -9,7 +9,7 @@ package awsoam
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLinkProps := &CfnLinkProps{
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   	SinkIdentifier: jsii.String("sinkIdentifier"),

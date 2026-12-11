@@ -9,7 +9,7 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   clientSideActionProperty := &ClientSideActionProperty{
-//   	ExemptUriRegularExpressions: []interface{}{
+//   	ExemptUriRegularExpressions: &[]interface{}{
 //   		&RegexProperty{
 //   			RegexString: jsii.String("regexString"),
 //   		},

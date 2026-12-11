@@ -72,6 +72,18 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_apigateway.CfnAuthorizerPropsMixin.JwtAdditionalClaimProperty",
+		reflect.TypeOf((*CfnAuthorizerPropsMixin_JwtAdditionalClaimProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_apigateway.CfnAuthorizerPropsMixin.JwtConfigurationProperty",
+		reflect.TypeOf((*CfnAuthorizerPropsMixin_JwtConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_apigateway.CfnAuthorizerPropsMixin.JwtIssuerProperty",
+		reflect.TypeOf((*CfnAuthorizerPropsMixin_JwtIssuerProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_apigateway.CfnBasePathMappingMixinProps",
 		reflect.TypeOf((*CfnBasePathMappingMixinProps)(nil)).Elem(),
 	)

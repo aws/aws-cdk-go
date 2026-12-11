@@ -10,7 +10,7 @@ package awswellarchitected
 //
 //   profileQuestionUpdateProperty := &ProfileQuestionUpdateProperty{
 //   	QuestionId: jsii.String("questionId"),
-//   	SelectedChoiceIds: []*string{
+//   	SelectedChoiceIds: &[]*string{
 //   		jsii.String("selectedChoiceIds"),
 //   	},
 //   }

@@ -7,7 +7,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   decalSettingsConfigurationProperty := &DecalSettingsConfigurationProperty{
-//   	CustomDecalSettings: []interface{}{
+//   	CustomDecalSettings: &[]interface{}{
 //   		&DecalSettingsProperty{
 //   			DecalColor: jsii.String("decalColor"),
 //   			DecalPatternType: jsii.String("decalPatternType"),

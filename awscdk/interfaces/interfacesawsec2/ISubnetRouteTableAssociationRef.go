@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SubnetRouteTableAssociation.
-// Experimental.
 type ISubnetRouteTableAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SubnetRouteTableAssociation resource.
-	// Experimental.
 	SubnetRouteTableAssociationRef() *SubnetRouteTableAssociationReference
 }
 

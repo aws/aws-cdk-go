@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdentityCenterConfiguration.
-// Experimental.
 type IIdentityCenterConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdentityCenterConfiguration resource.
-	// Experimental.
 	IdentityCenterConfigurationRef() *IdentityCenterConfigurationReference
 }
 

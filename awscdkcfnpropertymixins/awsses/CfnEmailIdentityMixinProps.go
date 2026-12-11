@@ -31,7 +31,7 @@ import (
 //   		BehaviorOnMxFailure: jsii.String("behaviorOnMxFailure"),
 //   		MailFromDomain: jsii.String("mailFromDomain"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

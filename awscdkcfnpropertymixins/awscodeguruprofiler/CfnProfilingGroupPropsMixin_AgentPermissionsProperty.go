@@ -9,7 +9,7 @@ package awscodeguruprofiler
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   agentPermissionsProperty := &AgentPermissionsProperty{
-//   	Principals: []interface{}{
+//   	Principals: &[]interface{}{
 //   		jsii.String("principals"),
 //   	},
 //   }

@@ -12,22 +12,22 @@ package awscloudtrail
 //   	Field: jsii.String("field"),
 //
 //   	// the properties below are optional
-//   	EndsWith: []*string{
+//   	EndsWith: &[]*string{
 //   		jsii.String("endsWith"),
 //   	},
-//   	EqualTo: []*string{
+//   	EqualTo: &[]*string{
 //   		jsii.String("equalTo"),
 //   	},
-//   	NotEndsWith: []*string{
+//   	NotEndsWith: &[]*string{
 //   		jsii.String("notEndsWith"),
 //   	},
-//   	NotEquals: []*string{
+//   	NotEquals: &[]*string{
 //   		jsii.String("notEquals"),
 //   	},
-//   	NotStartsWith: []*string{
+//   	NotStartsWith: &[]*string{
 //   		jsii.String("notStartsWith"),
 //   	},
-//   	StartsWith: []*string{
+//   	StartsWith: &[]*string{
 //   		jsii.String("startsWith"),
 //   	},
 //   }

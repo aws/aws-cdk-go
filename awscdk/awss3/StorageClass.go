@@ -9,7 +9,7 @@ import (
 //
 // Example:
 //   bucket := s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
-//   	LifecycleRules: []LifecycleRule{
+//   	LifecycleRules: &[]LifecycleRule{
 //   		&LifecycleRule{
 //   			AbortIncompleteMultipartUploadAfter: awscdk.Duration_Minutes(jsii.Number(30)),
 //   			Enabled: jsii.Boolean(false),
@@ -21,7 +21,7 @@ import (
 //
 //   			// the properties below are optional
 //   			NoncurrentVersionsToRetain: jsii.Number(123),
-//   			NoncurrentVersionTransitions: []NoncurrentVersionTransition{
+//   			NoncurrentVersionTransitions: &[]NoncurrentVersionTransition{
 //   				&NoncurrentVersionTransition{
 //   					StorageClass: s3.StorageClass_GLACIER(),
 //   					TransitionAfter: awscdk.Duration_*Days(jsii.Number(30)),
@@ -33,7 +33,7 @@ import (
 //   			ObjectSizeGreaterThan: jsii.Number(500),
 //   			Prefix: jsii.String("prefix"),
 //   			ObjectSizeLessThan: jsii.Number(10000),
-//   			Transitions: []Transition{
+//   			Transitions: &[]Transition{
 //   				&Transition{
 //   					StorageClass: s3.StorageClass_GLACIER(),
 //

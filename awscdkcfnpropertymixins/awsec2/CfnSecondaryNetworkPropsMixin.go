@@ -25,7 +25,7 @@ import (
 //   cfnSecondaryNetworkPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnSecondaryNetworkPropsMixin(&CfnSecondaryNetworkMixinProps{
 //   	Ipv4CidrBlock: jsii.String("ipv4CidrBlock"),
 //   	NetworkType: jsii.String("networkType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -14,7 +14,7 @@ package awseks
 //
 //   loggingProperty := &LoggingProperty{
 //   	ClusterLogging: &ClusterLoggingProperty{
-//   		EnabledTypes: []interface{}{
+//   		EnabledTypes: &[]interface{}{
 //   			&LoggingTypeConfigProperty{
 //   				Type: jsii.String("type"),
 //   			},

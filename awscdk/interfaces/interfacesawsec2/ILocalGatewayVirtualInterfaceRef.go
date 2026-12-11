@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocalGatewayVirtualInterface.
-// Experimental.
 type ILocalGatewayVirtualInterfaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocalGatewayVirtualInterface resource.
-	// Experimental.
 	LocalGatewayVirtualInterfaceRef() *LocalGatewayVirtualInterfaceReference
 }
 

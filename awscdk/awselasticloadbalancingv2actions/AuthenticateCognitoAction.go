@@ -36,10 +36,10 @@ import (
 //   		Flows: &OAuthFlows{
 //   			AuthorizationCodeGrant: jsii.Boolean(true),
 //   		},
-//   		Scopes: []OAuthScope{
+//   		Scopes: &[]OAuthScope{
 //   			awscdk.*Aws_cognito.OAuthScope_EMAIL(),
 //   		},
-//   		CallbackUrls: []*string{
+//   		CallbackUrls: &[]*string{
 //   			fmt.Sprintf("https://%v/oauth2/idpresponse", lb.LoadBalancerDnsName),
 //   		},
 //   	},
@@ -59,7 +59,7 @@ import (
 //
 //   lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProps{
 //   	Port: jsii.Number(443),
-//   	Certificates: []IListenerCertificate{
+//   	Certificates: &[]IListenerCertificate{
 //   		certificate,
 //   	},
 //   	DefaultAction: actions.NewAuthenticateCognitoAction(&AuthenticateCognitoActionProps{

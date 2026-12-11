@@ -13,7 +13,7 @@ import (
 //
 //   cfnThingTypeMixinProps := &CfnThingTypeMixinProps{
 //   	DeprecateThingType: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -22,7 +22,7 @@ import (
 //   	ThingTypeName: jsii.String("thingTypeName"),
 //   	ThingTypeProperties: &ThingTypePropertiesProperty{
 //   		Mqtt5Configuration: &Mqtt5ConfigurationProperty{
-//   			PropagatingAttributes: []interface{}{
+//   			PropagatingAttributes: &[]interface{}{
 //   				&PropagatingAttributeProperty{
 //   					ConnectionAttribute: jsii.String("connectionAttribute"),
 //   					ThingAttribute: jsii.String("thingAttribute"),
@@ -30,7 +30,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		SearchableAttributes: []*string{
+//   		SearchableAttributes: &[]*string{
 //   			jsii.String("searchableAttributes"),
 //   		},
 //   		ThingTypeDescription: jsii.String("thingTypeDescription"),

@@ -29,10 +29,10 @@ import (
 //   	EndpointDetails: &EndpointDetailsProperty{
 //   		Vpc: &VpcProperty{
 //   			IpAddressType: jsii.String("ipAddressType"),
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   			VpcId: jsii.String("vpcId"),
@@ -43,7 +43,7 @@ import (
 //   		InstanceArn: jsii.String("instanceArn"),
 //   		Role: jsii.String("role"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

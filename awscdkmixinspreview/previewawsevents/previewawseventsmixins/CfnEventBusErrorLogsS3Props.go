@@ -15,7 +15,7 @@ import (
 //   cfnEventBusErrorLogsS3Props := &CfnEventBusErrorLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnEventBusErrorLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnEventBusErrorLogsRecordFields{
+//   	RecordFields: &[]CfnEventBusErrorLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnEventBusErrorLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -29,7 +29,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AttributeMapping: attributeMapping,
-//   	IdpIdentifiers: []*string{
+//   	IdpIdentifiers: &[]*string{
 //   		jsii.String("idpIdentifiers"),
 //   	},
 //   })

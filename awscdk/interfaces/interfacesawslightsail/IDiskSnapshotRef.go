@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DiskSnapshot.
-// Experimental.
 type IDiskSnapshotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DiskSnapshot resource.
-	// Experimental.
 	DiskSnapshotRef() *DiskSnapshotReference
 }
 

@@ -9,7 +9,7 @@ package awsapplicationinsights
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   netWeaverPrometheusExporterProperty := &NetWeaverPrometheusExporterProperty{
-//   	InstanceNumbers: []*string{
+//   	InstanceNumbers: &[]*string{
 //   		jsii.String("instanceNumbers"),
 //   	},
 //   	Sapsid: jsii.String("sapsid"),

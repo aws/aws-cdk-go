@@ -11,7 +11,7 @@ package awsquicksight
 //   pivotTableFieldCollapseStateOptionProperty := &PivotTableFieldCollapseStateOptionProperty{
 //   	State: jsii.String("state"),
 //   	Target: &PivotTableFieldCollapseStateTargetProperty{
-//   		FieldDataPathValues: []interface{}{
+//   		FieldDataPathValues: &[]interface{}{
 //   			&DataPathValueProperty{
 //   				DataPathType: &DataPathTypeProperty{
 //   					PivotTableDataPathType: jsii.String("pivotTableDataPathType"),

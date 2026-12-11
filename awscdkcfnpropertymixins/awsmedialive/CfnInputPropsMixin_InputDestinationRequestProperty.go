@@ -12,7 +12,7 @@ package awsmedialive
 //
 //   inputDestinationRequestProperty := &InputDestinationRequestProperty{
 //   	Network: jsii.String("network"),
-//   	NetworkRoutes: []interface{}{
+//   	NetworkRoutes: &[]interface{}{
 //   		&InputRequestDestinationRouteProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			Gateway: jsii.String("gateway"),

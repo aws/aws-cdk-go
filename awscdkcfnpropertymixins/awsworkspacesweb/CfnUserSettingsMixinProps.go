@@ -25,14 +25,14 @@ import (
 //   		},
 //   		LocalizedStrings: map[string]interface{}{
 //   			"localizedStringsKey": &LocalizedBrandingStringsProperty{
-//   				"browserTabTitle": jsii.String("browserTabTitle"),
-//   				"contactButtonText": jsii.String("contactButtonText"),
-//   				"contactLink": jsii.String("contactLink"),
-//   				"loadingText": jsii.String("loadingText"),
-//   				"loginButtonText": jsii.String("loginButtonText"),
-//   				"loginDescription": jsii.String("loginDescription"),
-//   				"loginTitle": jsii.String("loginTitle"),
-//   				"welcomeText": jsii.String("welcomeText"),
+//   				BrowserTabTitle: jsii.String("browserTabTitle"),
+//   				ContactButtonText: jsii.String("contactButtonText"),
+//   				ContactLink: jsii.String("contactLink"),
+//   				LoadingText: jsii.String("loadingText"),
+//   				LoginButtonText: jsii.String("loginButtonText"),
+//   				LoginDescription: jsii.String("loginDescription"),
+//   				LoginTitle: jsii.String("loginTitle"),
+//   				WelcomeText: jsii.String("welcomeText"),
 //   			},
 //   		},
 //   		Logo: jsii.String("logo"),
@@ -50,14 +50,14 @@ import (
 //   		},
 //   	},
 //   	CookieSynchronizationConfiguration: &CookieSynchronizationConfigurationProperty{
-//   		Allowlist: []interface{}{
+//   		Allowlist: &[]interface{}{
 //   			&CookieSpecificationProperty{
 //   				Domain: jsii.String("domain"),
 //   				Name: jsii.String("name"),
 //   				Path: jsii.String("path"),
 //   			},
 //   		},
-//   		Blocklist: []interface{}{
+//   		Blocklist: &[]interface{}{
 //   			&CookieSpecificationProperty{
 //   				Domain: jsii.String("domain"),
 //   				Name: jsii.String("name"),
@@ -73,14 +73,14 @@ import (
 //   	IdleDisconnectTimeoutInMinutes: jsii.Number(123),
 //   	PasteAllowed: jsii.String("pasteAllowed"),
 //   	PrintAllowed: jsii.String("printAllowed"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	ToolbarConfiguration: &ToolbarConfigurationProperty{
-//   		HiddenToolbarItems: []*string{
+//   		HiddenToolbarItems: &[]*string{
 //   			jsii.String("hiddenToolbarItems"),
 //   		},
 //   		MaxDisplayResolution: jsii.String("maxDisplayResolution"),

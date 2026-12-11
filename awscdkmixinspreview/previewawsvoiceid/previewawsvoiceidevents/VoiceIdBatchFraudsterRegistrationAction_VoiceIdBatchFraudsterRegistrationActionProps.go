@@ -12,70 +12,70 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   voiceIdBatchFraudsterRegistrationActionProps := &VoiceIdBatchFraudsterRegistrationActionProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
-//   	BatchJobId: []*string{
+//   	BatchJobId: &[]*string{
 //   		jsii.String("batchJobId"),
 //   	},
 //   	Data: &Data{
-//   		DataAccessRoleArn: []*string{
+//   		DataAccessRoleArn: &[]*string{
 //   			jsii.String("dataAccessRoleArn"),
 //   		},
 //   		InputDataConfig: &InputDataConfig{
-//   			S3Uri: []*string{
+//   			S3Uri: &[]*string{
 //   				jsii.String("s3Uri"),
 //   			},
 //   		},
 //   		OutputDataConfig: &OutputDataConfig{
-//   			KmsKeyId: []*string{
+//   			KmsKeyId: &[]*string{
 //   				jsii.String("kmsKeyId"),
 //   			},
-//   			S3Uri: []*string{
+//   			S3Uri: &[]*string{
 //   				jsii.String("s3Uri"),
 //   			},
 //   		},
 //   		RegistrationConfig: &RegistrationConfig{
-//   			DuplicateRegistrationAction: []*string{
+//   			DuplicateRegistrationAction: &[]*string{
 //   				jsii.String("duplicateRegistrationAction"),
 //   			},
-//   			FraudsterSimilarityThreshold: []*string{
+//   			FraudsterSimilarityThreshold: &[]*string{
 //   				jsii.String("fraudsterSimilarityThreshold"),
 //   			},
-//   			WatchlistIds: []*string{
+//   			WatchlistIds: &[]*string{
 //   				jsii.String("watchlistIds"),
 //   			},
 //   		},
 //   	},
-//   	DomainId: []*string{
+//   	DomainId: &[]*string{
 //   		jsii.String("domainId"),
 //   	},
 //   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: []*string{
+//   		ErrorCode: &[]*string{
 //   			jsii.String("errorCode"),
 //   		},
-//   		ErrorMessage: []*string{
+//   		ErrorMessage: &[]*string{
 //   			jsii.String("errorMessage"),
 //   		},
-//   		ErrorType: []*string{
+//   		ErrorType: &[]*string{
 //   			jsii.String("errorType"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	SourceId: []*string{
+//   	SourceId: &[]*string{
 //   		jsii.String("sourceId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

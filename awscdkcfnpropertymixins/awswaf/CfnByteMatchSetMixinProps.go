@@ -9,7 +9,7 @@ package awswaf
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnByteMatchSetMixinProps := &CfnByteMatchSetMixinProps{
-//   	ByteMatchTuples: []interface{}{
+//   	ByteMatchTuples: &[]interface{}{
 //   		&ByteMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Data: jsii.String("data"),

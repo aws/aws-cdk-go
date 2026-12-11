@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WebFunctionEndpoint.
-// Experimental.
 type IWebFunctionEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WebFunctionEndpoint resource.
-	// Experimental.
 	WebFunctionEndpointRef() *WebFunctionEndpointReference
 }
 

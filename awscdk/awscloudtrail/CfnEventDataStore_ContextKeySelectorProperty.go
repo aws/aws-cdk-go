@@ -9,7 +9,7 @@ package awscloudtrail
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   contextKeySelectorProperty := &ContextKeySelectorProperty{
-//   	EqualTo: []*string{
+//   	EqualTo: &[]*string{
 //   		jsii.String("equalTo"),
 //   	},
 //   	Type: jsii.String("type"),

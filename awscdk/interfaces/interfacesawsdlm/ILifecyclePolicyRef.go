@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LifecyclePolicy.
-// Experimental.
 type ILifecyclePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LifecyclePolicy resource.
-	// Experimental.
 	LifecyclePolicyRef() *LifecyclePolicyReference
 }
 

@@ -13,7 +13,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   projectNotifyOnOptions := &ProjectNotifyOnOptions{
-//   	Events: []ProjectNotificationEvents{
+//   	Events: &[]ProjectNotificationEvents{
 //   		awscdk.Aws_codebuild.ProjectNotificationEvents_BUILD_FAILED,
 //   	},
 //

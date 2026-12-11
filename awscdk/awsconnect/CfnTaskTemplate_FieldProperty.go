@@ -16,7 +16,7 @@ package awsconnect
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	SingleSelectOptions: []*string{
+//   	SingleSelectOptions: &[]*string{
 //   		jsii.String("singleSelectOptions"),
 //   	},
 //   }

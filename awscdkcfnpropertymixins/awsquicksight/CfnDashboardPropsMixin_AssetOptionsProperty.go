@@ -14,7 +14,7 @@ package awsquicksight
 //   			Trigger: jsii.String("trigger"),
 //   		},
 //   	},
-//   	ExcludedDataSetArns: []*string{
+//   	ExcludedDataSetArns: &[]*string{
 //   		jsii.String("excludedDataSetArns"),
 //   	},
 //   	QBusinessInsightsStatus: jsii.String("qBusinessInsightsStatus"),

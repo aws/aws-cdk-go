@@ -9,13 +9,13 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cloudWatchLogsInputConfigProperty := &CloudWatchLogsInputConfigProperty{
-//   	LogGroupNamePrefixes: []*string{
+//   	LogGroupNamePrefixes: &[]*string{
 //   		jsii.String("logGroupNamePrefixes"),
 //   	},
-//   	LogGroupNames: []*string{
+//   	LogGroupNames: &[]*string{
 //   		jsii.String("logGroupNames"),
 //   	},
-//   	ServiceNames: []*string{
+//   	ServiceNames: &[]*string{
 //   		jsii.String("serviceNames"),
 //   	},
 //   }

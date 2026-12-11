@@ -12,11 +12,11 @@ package awsmediapackagev2alpha
 //   awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 //   	Channel: Channel,
 //   	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   			FilterConfiguration: &FilterConfiguration{
-//   				ManifestFilter: []ManifestFilter{
+//   				ManifestFilter: &[]ManifestFilter{
 //   					awsmediapackagev2alpha.ManifestFilter_BitrateRange(awsmediapackagev2alpha.BitrateFilterKey_VIDEO_BITRATE, awscdk.Bitrate_Mbps(jsii.Number(1)), awscdk.Bitrate_*Mbps(jsii.Number(5))),
 //   					awsmediapackagev2alpha.ManifestFilter_NumericRange(awsmediapackagev2alpha.NumericFilterKey_VIDEO_HEIGHT, jsii.Number(720), jsii.Number(1080)),
 //   					awsmediapackagev2alpha.ManifestFilter_VideoCodecList([]VideoCodec{

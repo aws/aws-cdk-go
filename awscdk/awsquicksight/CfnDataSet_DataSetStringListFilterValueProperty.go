@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataSetStringListFilterValueProperty := &DataSetStringListFilterValueProperty{
-//   	StaticValues: []*string{
+//   	StaticValues: &[]*string{
 //   		jsii.String("staticValues"),
 //   	},
 //   }

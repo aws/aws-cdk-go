@@ -9,7 +9,7 @@ package awslex
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   slotDefaultValueSpecificationProperty := &SlotDefaultValueSpecificationProperty{
-//   	DefaultValueList: []interface{}{
+//   	DefaultValueList: &[]interface{}{
 //   		&SlotDefaultValueProperty{
 //   			DefaultValue: jsii.String("defaultValue"),
 //   		},

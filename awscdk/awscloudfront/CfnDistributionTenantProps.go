@@ -10,7 +10,7 @@ import (
 //   // Create the simple Origin
 //   myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 //   s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-//   	OriginAccessLevels: []AccessLevel{
+//   	OriginAccessLevels: &[]AccessLevel{
 //   		cloudfront.AccessLevel_READ,
 //   		cloudfront.AccessLevel_LIST,
 //   	},
@@ -31,7 +31,7 @@ import (
 //   	TargetOriginId: myBucket.bucketArn,
 //   	ViewerProtocolPolicy: jsii.String("allow-all"),
 //   	Compress: jsii.Boolean(false),
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("GET"),
 //   		jsii.String("HEAD"),
 //   	},
@@ -43,7 +43,7 @@ import (
 //   	Enabled: jsii.Boolean(true),
 //   	// the properties below are optional
 //   	ConnectionMode: jsii.String("tenant-only"),
-//   	Origins: []interface{}{
+//   	Origins: &[]interface{}{
 //   		&OriginProperty{
 //   			Id: myBucket.bucketArn,
 //   			DomainName: myBucket.BucketDomainName,
@@ -53,7 +53,7 @@ import (
 //   		},
 //   	},
 //   	TenantConfig: &TenantConfigProperty{
-//   		ParameterDefinitions: []interface{}{
+//   		ParameterDefinitions: &[]interface{}{
 //   			&ParameterDefinitionProperty{
 //   				Definition: &DefinitionProperty{
 //   					StringSchema: &StringSchemaProperty{
@@ -80,7 +80,6 @@ import (
 //   })
 //
 //   // Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
-//   // Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
 //   awscdk.NewCfnOutput(this, jsii.String("RoutingEndpoint"), &CfnOutputProps{
 //   	Value: connectionGroup.attrRoutingEndpoint,
 //   	Description: jsii.String("CloudFront Routing Endpoint to be added to my hosted zone CNAME records"),
@@ -91,7 +90,7 @@ import (
 //   	DistributionId: myMultiTenantDistribution.DistributionId,
 //   	ConnectionGroupId: connectionGroup.attrId,
 //   	Name: jsii.String("self-hosted-tenant"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("self-hosted-tenant.my.domain.com"),
 //   	},
 //   	Enabled: jsii.Boolean(true),
@@ -128,6 +127,9 @@ type CfnDistributionTenantProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-customizations
 	//
 	Customizations interface{} `field:"optional" json:"customizations" yaml:"customizations"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-domainmappings
+	//
+	DomainMappings interface{} `field:"optional" json:"domainMappings" yaml:"domainMappings"`
 	// Indicates whether the distribution tenant is in an enabled state.
 	//
 	// If disabled, the distribution tenant won't serve traffic.
@@ -138,6 +140,9 @@ type CfnDistributionTenantProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-managedcertificaterequest
 	//
 	ManagedCertificateRequest interface{} `field:"optional" json:"managedCertificateRequest" yaml:"managedCertificateRequest"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-ondomaintakeover
+	//
+	OnDomainTakeover *string `field:"optional" json:"onDomainTakeover" yaml:"onDomainTakeover"`
 	// A list of parameter values to add to the resource.
 	//
 	// A parameter is specified as a key-value pair. A valid parameter value must exist for any parameter that is marked as required in the multi-tenant distribution.

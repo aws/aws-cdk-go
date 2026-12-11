@@ -9,7 +9,7 @@ package awsmsk
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   tlsProperty := &TlsProperty{
-//   	CertificateAuthorityArnList: []interface{}{
+//   	CertificateAuthorityArnList: &[]interface{}{
 //   		jsii.String("certificateAuthorityArnList"),
 //   	},
 //   	Enabled: jsii.Boolean(false),

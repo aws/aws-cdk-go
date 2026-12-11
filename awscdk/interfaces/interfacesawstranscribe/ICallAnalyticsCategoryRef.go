@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CallAnalyticsCategory.
-// Experimental.
 type ICallAnalyticsCategoryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CallAnalyticsCategory resource.
-	// Experimental.
 	CallAnalyticsCategoryRef() *CallAnalyticsCategoryReference
 }
 

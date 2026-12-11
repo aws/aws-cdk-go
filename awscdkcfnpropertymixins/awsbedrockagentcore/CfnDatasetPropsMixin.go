@@ -28,7 +28,7 @@ import (
 //   	SchemaType: jsii.String("schemaType"),
 //   	Source: &DataSourceTypeProperty{
 //   		InlineExamples: &InlineExamplesSourceProperty{
-//   			Examples: []interface{}{
+//   			Examples: &[]interface{}{
 //   				examples,
 //   			},
 //   		},
@@ -36,7 +36,7 @@ import (
 //   			S3Uri: jsii.String("s3Uri"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

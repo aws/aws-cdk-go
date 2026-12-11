@@ -9,7 +9,7 @@ package awsapplicationinsights
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   netWeaverPrometheusExporterProperty := &NetWeaverPrometheusExporterProperty{
-//   	InstanceNumbers: []*string{
+//   	InstanceNumbers: &[]*string{
 //   		jsii.String("instanceNumbers"),
 //   	},
 //   	PrometheusPort: jsii.String("prometheusPort"),

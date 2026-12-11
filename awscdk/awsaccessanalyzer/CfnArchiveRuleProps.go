@@ -12,14 +12,14 @@ package awsaccessanalyzer
 //   	AnalyzerName: jsii.String("analyzerName"),
 //   	Filter: map[string]interface{}{
 //   		"filterKey": &FilterItemsProperty{
-//   			"contains": []*string{
+//   			Contains: &[]*string{
 //   				jsii.String("contains"),
 //   			},
-//   			"eq": []*string{
+//   			Eq: &[]*string{
 //   				jsii.String("eq"),
 //   			},
-//   			"exists": jsii.Boolean(false),
-//   			"neq": []*string{
+//   			Exists: jsii.Boolean(false),
+//   			Neq: &[]*string{
 //   				jsii.String("neq"),
 //   			},
 //   		},

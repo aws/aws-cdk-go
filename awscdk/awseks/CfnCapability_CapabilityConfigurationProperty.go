@@ -12,7 +12,7 @@ package awseks
 //
 //   capabilityConfigurationProperty := &CapabilityConfigurationProperty{
 //   	Ack: &AckProperty{
-//   		DisabledServices: []*string{
+//   		DisabledServices: &[]*string{
 //   			jsii.String("disabledServices"),
 //   		},
 //   		EnableCrossNamespace: jsii.Boolean(false),
@@ -30,13 +30,13 @@ package awseks
 //   		EndpointPrefix: jsii.String("endpointPrefix"),
 //   		Namespace: jsii.String("namespace"),
 //   		NetworkAccess: &NetworkAccessProperty{
-//   			VpceIds: []*string{
+//   			VpceIds: &[]*string{
 //   				jsii.String("vpceIds"),
 //   			},
 //   		},
-//   		RbacRoleMappings: []interface{}{
+//   		RbacRoleMappings: &[]interface{}{
 //   			&ArgoCdRoleMappingProperty{
-//   				Identities: []interface{}{
+//   				Identities: &[]interface{}{
 //   					&SsoIdentityProperty{
 //   						Id: jsii.String("id"),
 //   						Type: jsii.String("type"),

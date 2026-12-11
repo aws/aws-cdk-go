@@ -24,7 +24,7 @@ import (
 //
 //   cfnUserPoolIdentityProviderPropsMixin := awscdkcfnpropertymixins.Aws_cognito.NewCfnUserPoolIdentityProviderPropsMixin(&CfnUserPoolIdentityProviderMixinProps{
 //   	AttributeMapping: attributeMapping,
-//   	IdpIdentifiers: []*string{
+//   	IdpIdentifiers: &[]*string{
 //   		jsii.String("idpIdentifiers"),
 //   	},
 //   	ProviderDetails: providerDetails,

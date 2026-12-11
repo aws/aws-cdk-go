@@ -14,7 +14,7 @@ package awswisdom
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	Examples: []*string{
+//   	Examples: &[]*string{
 //   		jsii.String("examples"),
 //   	},
 //   }

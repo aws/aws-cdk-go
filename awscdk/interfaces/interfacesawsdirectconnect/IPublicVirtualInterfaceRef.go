@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PublicVirtualInterface.
-// Experimental.
 type IPublicVirtualInterfaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PublicVirtualInterface resource.
-	// Experimental.
 	PublicVirtualInterfaceRef() *PublicVirtualInterfaceReference
 }
 

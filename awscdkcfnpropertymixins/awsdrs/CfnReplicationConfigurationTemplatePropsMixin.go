@@ -30,7 +30,7 @@ import (
 //   	EbsEncryption: jsii.String("ebsEncryption"),
 //   	EbsEncryptionKeyArn: jsii.String("ebsEncryptionKeyArn"),
 //   	InternetProtocol: jsii.String("internetProtocol"),
-//   	PitPolicy: []interface{}{
+//   	PitPolicy: &[]interface{}{
 //   		&PITPolicyRuleProperty{
 //   			Enabled: jsii.Boolean(false),
 //   			Interval: jsii.Number(123),
@@ -40,14 +40,14 @@ import (
 //   		},
 //   	},
 //   	ReplicationServerInstanceType: jsii.String("replicationServerInstanceType"),
-//   	ReplicationServersSecurityGroupsIDs: []*string{
+//   	ReplicationServersSecurityGroupsIDs: &[]*string{
 //   		jsii.String("replicationServersSecurityGroupsIDs"),
 //   	},
 //   	StagingAreaSubnetId: jsii.String("stagingAreaSubnetId"),
 //   	StagingAreaTags: map[string]*string{
 //   		"stagingAreaTagsKey": jsii.String("stagingAreaTags"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

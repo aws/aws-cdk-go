@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Recipe.
-// Experimental.
 type IRecipeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Recipe resource.
-	// Experimental.
 	RecipeRef() *RecipeReference
 }
 

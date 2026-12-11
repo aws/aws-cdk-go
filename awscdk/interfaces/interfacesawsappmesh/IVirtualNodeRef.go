@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VirtualNode.
-// Experimental.
 type IVirtualNodeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VirtualNode resource.
-	// Experimental.
 	VirtualNodeRef() *VirtualNodeReference
 }
 

@@ -26,36 +26,36 @@ import (
 //   	CustomInstructions: &CustomInstructionsProperty{
 //   		CustomInstructionsString: jsii.String("customInstructionsString"),
 //   	},
-//   	DataSets: []interface{}{
+//   	DataSets: &[]interface{}{
 //   		&DatasetMetadataProperty{
 //   			DatasetArn: jsii.String("datasetArn"),
 //
 //   			// the properties below are optional
-//   			CalculatedFields: []interface{}{
+//   			CalculatedFields: &[]interface{}{
 //   				&TopicCalculatedFieldProperty{
 //   					CalculatedFieldName: jsii.String("calculatedFieldName"),
 //   					Expression: jsii.String("expression"),
 //
 //   					// the properties below are optional
 //   					Aggregation: jsii.String("aggregation"),
-//   					AllowedAggregations: []*string{
+//   					AllowedAggregations: &[]*string{
 //   						jsii.String("allowedAggregations"),
 //   					},
 //   					CalculatedFieldDescription: jsii.String("calculatedFieldDescription"),
-//   					CalculatedFieldSynonyms: []*string{
+//   					CalculatedFieldSynonyms: &[]*string{
 //   						jsii.String("calculatedFieldSynonyms"),
 //   					},
-//   					CellValueSynonyms: []interface{}{
+//   					CellValueSynonyms: &[]interface{}{
 //   						&CellValueSynonymProperty{
 //   							CellValue: jsii.String("cellValue"),
-//   							Synonyms: []*string{
+//   							Synonyms: &[]*string{
 //   								jsii.String("synonyms"),
 //   							},
 //   						},
 //   					},
 //   					ColumnDataRole: jsii.String("columnDataRole"),
 //   					ComparativeOrder: &ComparativeOrderProperty{
-//   						SpecifedOrder: []*string{
+//   						SpecifedOrder: &[]*string{
 //   							jsii.String("specifedOrder"),
 //   						},
 //   						TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),
@@ -85,17 +85,17 @@ import (
 //   					IsIncludedInTopic: jsii.Boolean(false),
 //   					NeverAggregateInFilter: jsii.Boolean(false),
 //   					NonAdditive: jsii.Boolean(false),
-//   					NotAllowedAggregations: []*string{
+//   					NotAllowedAggregations: &[]*string{
 //   						jsii.String("notAllowedAggregations"),
 //   					},
 //   					SemanticType: &SemanticTypeProperty{
 //   						FalseyCellValue: jsii.String("falseyCellValue"),
-//   						FalseyCellValueSynonyms: []*string{
+//   						FalseyCellValueSynonyms: &[]*string{
 //   							jsii.String("falseyCellValueSynonyms"),
 //   						},
 //   						SubTypeName: jsii.String("subTypeName"),
 //   						TruthyCellValue: jsii.String("truthyCellValue"),
-//   						TruthyCellValueSynonyms: []*string{
+//   						TruthyCellValueSynonyms: &[]*string{
 //   							jsii.String("truthyCellValueSynonyms"),
 //   						},
 //   						TypeName: jsii.String("typeName"),
@@ -106,19 +106,19 @@ import (
 //   					TimeGranularity: jsii.String("timeGranularity"),
 //   				},
 //   			},
-//   			Columns: []interface{}{
+//   			Columns: &[]interface{}{
 //   				&TopicColumnProperty{
 //   					ColumnName: jsii.String("columnName"),
 //
 //   					// the properties below are optional
 //   					Aggregation: jsii.String("aggregation"),
-//   					AllowedAggregations: []*string{
+//   					AllowedAggregations: &[]*string{
 //   						jsii.String("allowedAggregations"),
 //   					},
-//   					CellValueSynonyms: []interface{}{
+//   					CellValueSynonyms: &[]interface{}{
 //   						&CellValueSynonymProperty{
 //   							CellValue: jsii.String("cellValue"),
-//   							Synonyms: []*string{
+//   							Synonyms: &[]*string{
 //   								jsii.String("synonyms"),
 //   							},
 //   						},
@@ -126,11 +126,11 @@ import (
 //   					ColumnDataRole: jsii.String("columnDataRole"),
 //   					ColumnDescription: jsii.String("columnDescription"),
 //   					ColumnFriendlyName: jsii.String("columnFriendlyName"),
-//   					ColumnSynonyms: []*string{
+//   					ColumnSynonyms: &[]*string{
 //   						jsii.String("columnSynonyms"),
 //   					},
 //   					ComparativeOrder: &ComparativeOrderProperty{
-//   						SpecifedOrder: []*string{
+//   						SpecifedOrder: &[]*string{
 //   							jsii.String("specifedOrder"),
 //   						},
 //   						TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),
@@ -160,17 +160,17 @@ import (
 //   					IsIncludedInTopic: jsii.Boolean(false),
 //   					NeverAggregateInFilter: jsii.Boolean(false),
 //   					NonAdditive: jsii.Boolean(false),
-//   					NotAllowedAggregations: []*string{
+//   					NotAllowedAggregations: &[]*string{
 //   						jsii.String("notAllowedAggregations"),
 //   					},
 //   					SemanticType: &SemanticTypeProperty{
 //   						FalseyCellValue: jsii.String("falseyCellValue"),
-//   						FalseyCellValueSynonyms: []*string{
+//   						FalseyCellValueSynonyms: &[]*string{
 //   							jsii.String("falseyCellValueSynonyms"),
 //   						},
 //   						SubTypeName: jsii.String("subTypeName"),
 //   						TruthyCellValue: jsii.String("truthyCellValue"),
-//   						TruthyCellValueSynonyms: []*string{
+//   						TruthyCellValueSynonyms: &[]*string{
 //   							jsii.String("truthyCellValueSynonyms"),
 //   						},
 //   						TypeName: jsii.String("typeName"),
@@ -187,7 +187,7 @@ import (
 //   			},
 //   			DatasetDescription: jsii.String("datasetDescription"),
 //   			DatasetName: jsii.String("datasetName"),
-//   			Filters: []interface{}{
+//   			Filters: &[]interface{}{
 //   				&TopicFilterProperty{
 //   					FilterName: jsii.String("filterName"),
 //   					OperandFieldName: jsii.String("operandFieldName"),
@@ -198,7 +198,7 @@ import (
 //   						CategoryFilterType: jsii.String("categoryFilterType"),
 //   						Constant: &TopicCategoryFilterConstantProperty{
 //   							CollectiveConstant: &CollectiveConstantProperty{
-//   								ValueList: []*string{
+//   								ValueList: &[]*string{
 //   									jsii.String("valueList"),
 //   								},
 //   							},
@@ -219,7 +219,7 @@ import (
 //   					},
 //   					FilterClass: jsii.String("filterClass"),
 //   					FilterDescription: jsii.String("filterDescription"),
-//   					FilterSynonyms: []*string{
+//   					FilterSynonyms: &[]*string{
 //   						jsii.String("filterSynonyms"),
 //   					},
 //   					FilterType: jsii.String("filterType"),
@@ -251,12 +251,12 @@ import (
 //   					},
 //   				},
 //   			},
-//   			NamedEntities: []interface{}{
+//   			NamedEntities: &[]interface{}{
 //   				&TopicNamedEntityProperty{
 //   					EntityName: jsii.String("entityName"),
 //
 //   					// the properties below are optional
-//   					Definition: []interface{}{
+//   					Definition: &[]interface{}{
 //   						&NamedEntityDefinitionProperty{
 //   							FieldName: jsii.String("fieldName"),
 //   							Metric: &NamedEntityDefinitionMetricProperty{
@@ -271,7 +271,7 @@ import (
 //   						},
 //   					},
 //   					EntityDescription: jsii.String("entityDescription"),
-//   					EntitySynonyms: []*string{
+//   					EntitySynonyms: &[]*string{
 //   						jsii.String("entitySynonyms"),
 //   					},
 //   					SemanticEntityType: &SemanticEntityTypeProperty{
@@ -286,11 +286,11 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	FolderArns: []*string{
+//   	FolderArns: &[]*string{
 //   		jsii.String("folderArns"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

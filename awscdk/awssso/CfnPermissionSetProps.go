@@ -18,7 +18,7 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	CustomerManagedPolicyReferences: []interface{}{
+//   	CustomerManagedPolicyReferences: &[]interface{}{
 //   		&CustomerManagedPolicyReferenceProperty{
 //   			Name: jsii.String("name"),
 //
@@ -28,7 +28,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	InlinePolicy: inlinePolicy,
-//   	ManagedPolicies: []*string{
+//   	ManagedPolicies: &[]*string{
 //   		jsii.String("managedPolicies"),
 //   	},
 //   	PermissionsBoundary: &PermissionsBoundaryProperty{
@@ -42,7 +42,7 @@ import (
 //   	},
 //   	RelayStateType: jsii.String("relayStateType"),
 //   	SessionDuration: jsii.String("sessionDuration"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

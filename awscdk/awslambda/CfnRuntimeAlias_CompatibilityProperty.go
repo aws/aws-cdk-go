@@ -9,10 +9,10 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   compatibilityProperty := &CompatibilityProperty{
-//   	Architectures: []*string{
+//   	Architectures: &[]*string{
 //   		jsii.String("architectures"),
 //   	},
-//   	IntegrationModels: []*string{
+//   	IntegrationModels: &[]*string{
 //   		jsii.String("integrationModels"),
 //   	},
 //   	ManagedInstances: jsii.String("managedInstances"),

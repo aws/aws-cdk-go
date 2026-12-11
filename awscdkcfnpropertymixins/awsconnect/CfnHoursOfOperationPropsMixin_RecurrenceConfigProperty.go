@@ -10,13 +10,13 @@ package awsconnect
 //
 //   recurrenceConfigProperty := &RecurrenceConfigProperty{
 //   	RecurrencePattern: &RecurrencePatternProperty{
-//   		ByMonth: []interface{}{
+//   		ByMonth: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		ByMonthDay: []interface{}{
+//   		ByMonthDay: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		ByWeekdayOccurrence: []interface{}{
+//   		ByWeekdayOccurrence: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		Frequency: jsii.String("frequency"),

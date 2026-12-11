@@ -9,7 +9,7 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   localIpDetails := &LocalIpDetails{
-//   	IpAddressV4: []*string{
+//   	IpAddressV4: &[]*string{
 //   		jsii.String("ipAddressV4"),
 //   	},
 //   }

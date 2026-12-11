@@ -24,14 +24,14 @@ import (
 //   cfnAccessPointPropsMixin := awscdkcfnpropertymixins.Aws_s3objectlambda.NewCfnAccessPointPropsMixin(&CfnAccessPointMixinProps{
 //   	Name: jsii.String("name"),
 //   	ObjectLambdaConfiguration: &ObjectLambdaConfigurationProperty{
-//   		AllowedFeatures: []*string{
+//   		AllowedFeatures: &[]*string{
 //   			jsii.String("allowedFeatures"),
 //   		},
 //   		CloudWatchMetricsEnabled: jsii.Boolean(false),
 //   		SupportingAccessPoint: jsii.String("supportingAccessPoint"),
-//   		TransformationConfigurations: []interface{}{
+//   		TransformationConfigurations: &[]interface{}{
 //   			&TransformationConfigurationProperty{
-//   				Actions: []*string{
+//   				Actions: &[]*string{
 //   					jsii.String("actions"),
 //   				},
 //   				ContentTransformation: contentTransformation,

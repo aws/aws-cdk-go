@@ -9,6 +9,18 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   paymentProviderConfigurationInputProperty := &PaymentProviderConfigurationInputProperty{
+//   	AmazonPayConfiguration: &AmazonPayConfigurationInputProperty{
+//   		AmazonPayRegion: jsii.String("amazonPayRegion"),
+//   		AuthorizationToken: jsii.String("authorizationToken"),
+//   		AuthorizationTokenConfig: &SecretReferenceProperty{
+//   			JsonKey: jsii.String("jsonKey"),
+//   			SecretId: jsii.String("secretId"),
+//   		},
+//   		AuthorizationTokenSource: jsii.String("authorizationTokenSource"),
+//   		Environment: jsii.String("environment"),
+//   		MerchantId: jsii.String("merchantId"),
+//   		StoreId: jsii.String("storeId"),
+//   	},
 //   	CoinbaseCdpConfiguration: &CoinbaseCdpConfigurationInputProperty{
 //   		ApiKeyId: jsii.String("apiKeyId"),
 //   		ApiKeySecret: jsii.String("apiKeySecret"),
@@ -23,6 +35,25 @@ package awsbedrockagentcore
 //   			SecretId: jsii.String("secretId"),
 //   		},
 //   		WalletSecretSource: jsii.String("walletSecretSource"),
+//   	},
+//   	PayPalConfiguration: &PayPalConfigurationInputProperty{
+//   		ClientId: jsii.String("clientId"),
+//   		ClientSecret: jsii.String("clientSecret"),
+//   		ClientSecretConfig: &SecretReferenceProperty{
+//   			JsonKey: jsii.String("jsonKey"),
+//   			SecretId: jsii.String("secretId"),
+//   		},
+//   		ClientSecretSource: jsii.String("clientSecretSource"),
+//   		Environment: jsii.String("environment"),
+//   	},
+//   	StripeConfiguration: &StripeConfigurationInputProperty{
+//   		PublishableKey: jsii.String("publishableKey"),
+//   		RestrictedKey: jsii.String("restrictedKey"),
+//   		RestrictedKeyConfig: &SecretReferenceProperty{
+//   			JsonKey: jsii.String("jsonKey"),
+//   			SecretId: jsii.String("secretId"),
+//   		},
+//   		RestrictedKeySource: jsii.String("restrictedKeySource"),
 //   	},
 //   	StripePrivyConfiguration: &StripePrivyConfigurationInputProperty{
 //   		AppId: jsii.String("appId"),
@@ -45,10 +76,22 @@ package awsbedrockagentcore
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput.html
 //
 type CfnPaymentCredentialProviderPropsMixin_PaymentProviderConfigurationInputProperty struct {
+	// Amazon Pay configuration with merchant identifiers and a delegated authorization token.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput.html#cfn-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput-amazonpayconfiguration
+	//
+	AmazonPayConfiguration interface{} `field:"optional" json:"amazonPayConfiguration" yaml:"amazonPayConfiguration"`
 	// Coinbase CDP configuration with API credentials.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput.html#cfn-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput-coinbasecdpconfiguration
 	//
 	CoinbaseCdpConfiguration interface{} `field:"optional" json:"coinbaseCdpConfiguration" yaml:"coinbaseCdpConfiguration"`
+	// PayPal configuration with REST app credentials.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput.html#cfn-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput-paypalconfiguration
+	//
+	PayPalConfiguration interface{} `field:"optional" json:"payPalConfiguration" yaml:"payPalConfiguration"`
+	// Stripe configuration with a restricted key, supplied inline (MANAGED) or as a Secrets Manager reference (EXTERNAL).
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput.html#cfn-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput-stripeconfiguration
+	//
+	StripeConfiguration interface{} `field:"optional" json:"stripeConfiguration" yaml:"stripeConfiguration"`
 	// Stripe Privy configuration with credentials.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput.html#cfn-bedrockagentcore-paymentcredentialprovider-paymentproviderconfigurationinput-stripeprivyconfiguration
 	//

@@ -28,30 +28,30 @@ import (
 //   	Mappings: &MappingsProperty{
 //   		Properties: map[string]interface{}{
 //   			"propertiesKey": &PropertyMappingProperty{
-//   				"type": jsii.String("type"),
+//   				Type: jsii.String("type"),
 //
 //   				// the properties below are optional
-//   				"analyzer": jsii.String("analyzer"),
-//   				"compressionLevel": jsii.String("compressionLevel"),
-//   				"dataType": jsii.String("dataType"),
-//   				"dimension": jsii.Number(123),
-//   				"index": jsii.Boolean(false),
-//   				"method": &MethodProperty{
-//   					"name": jsii.String("name"),
+//   				Analyzer: jsii.String("analyzer"),
+//   				CompressionLevel: jsii.String("compressionLevel"),
+//   				DataType: jsii.String("dataType"),
+//   				Dimension: jsii.Number(123),
+//   				Index: jsii.Boolean(false),
+//   				Method: &MethodProperty{
+//   					Name: jsii.String("name"),
 //
 //   					// the properties below are optional
-//   					"engine": jsii.String("engine"),
-//   					"parameters": &ParametersProperty{
-//   						"efConstruction": jsii.Number(123),
-//   						"m": jsii.Number(123),
+//   					Engine: jsii.String("engine"),
+//   					Parameters: &ParametersProperty{
+//   						EfConstruction: jsii.Number(123),
+//   						M: jsii.Number(123),
 //   					},
-//   					"spaceType": jsii.String("spaceType"),
+//   					SpaceType: jsii.String("spaceType"),
 //   				},
-//   				"properties": map[string]interface{}{
+//   				Properties: map[string]interface{}{
 //   					"propertiesKey": propertyMappingProperty_,
 //   				},
-//   				"spaceType": jsii.String("spaceType"),
-//   				"value": jsii.String("value"),
+//   				SpaceType: jsii.String("spaceType"),
+//   				Value: jsii.String("value"),
 //   			},
 //   		},
 //   	},
@@ -59,14 +59,14 @@ import (
 //   		Analysis: &AnalysisProperty{
 //   			Analyzer: map[string]interface{}{
 //   				"analyzerKey": &AnalyzerItemsProperty{
-//   					"charFilter": []*string{
+//   					CharFilter: &[]*string{
 //   						jsii.String("charFilter"),
 //   					},
-//   					"filter": []*string{
+//   					Filter: &[]*string{
 //   						jsii.String("filter"),
 //   					},
-//   					"tokenizer": jsii.String("tokenizer"),
-//   					"type": jsii.String("type"),
+//   					Tokenizer: jsii.String("tokenizer"),
+//   					Type: jsii.String("type"),
 //   				},
 //   			},
 //   		},

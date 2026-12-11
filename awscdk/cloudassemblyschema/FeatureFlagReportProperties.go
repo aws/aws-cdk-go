@@ -19,13 +19,13 @@ package cloudassemblyschema
 //   featureFlagReportProperties := &FeatureFlagReportProperties{
 //   	Flags: map[string]FeatureFlag{
 //   		"flagsKey": &FeatureFlag{
-//   			"explanation": jsii.String("explanation"),
-//   			"recommendedValue": recommendedValue,
-//   			"unconfiguredBehavesLike": &UnconfiguredBehavesLike{
-//   				"v1": v1,
-//   				"v2": v2,
+//   			Explanation: jsii.String("explanation"),
+//   			RecommendedValue: recommendedValue,
+//   			UnconfiguredBehavesLike: &UnconfiguredBehavesLike{
+//   				V1: v1,
+//   				V2: v2,
 //   			},
-//   			"userValue": userValue,
+//   			UserValue: userValue,
 //   		},
 //   	},
 //   	Module: jsii.String("module"),

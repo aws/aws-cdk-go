@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MountTarget.
-// Experimental.
 type IMountTargetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MountTarget resource.
-	// Experimental.
 	MountTargetRef() *MountTargetReference
 }
 

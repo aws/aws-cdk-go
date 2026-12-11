@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PolicyGrant.
-// Experimental.
 type IPolicyGrantRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PolicyGrant resource.
-	// Experimental.
 	PolicyGrantRef() *PolicyGrantReference
 }
 

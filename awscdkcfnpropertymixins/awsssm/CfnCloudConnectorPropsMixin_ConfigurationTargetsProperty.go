@@ -11,7 +11,7 @@ package awsssm
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   configurationTargetsProperty := &ConfigurationTargetsProperty{
-//   	Subscriptions: []interface{}{
+//   	Subscriptions: &[]interface{}{
 //   		&AzureSubscriptionProperty{
 //   			DisplayName: jsii.String("displayName"),
 //   			Id: jsii.String("id"),

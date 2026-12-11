@@ -27,7 +27,7 @@ import (
 //   var schemaDefinitionProperty_ SchemaDefinitionProperty
 //
 //   cfnGatewayTargetPropsMixin := awscdkcfnpropertymixins.Aws_bedrockagentcore.NewCfnGatewayTargetPropsMixin(&CfnGatewayTargetMixinProps{
-//   	CertificateConfigurations: []interface{}{
+//   	CertificateConfigurations: &[]interface{}{
 //   		&CertificateConfigurationProperty{
 //   			S3: &S3CertificateConfigurationProperty{
 //   				BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
@@ -38,7 +38,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	CredentialProviderConfigurations: []interface{}{
+//   	CredentialProviderConfigurations: &[]interface{}{
 //   		&CredentialProviderConfigurationProperty{
 //   			CredentialProvider: &CredentialProviderProperty{
 //   				ApiKeyCredentialProvider: &ApiKeyCredentialProviderProperty{
@@ -58,7 +58,7 @@ import (
 //   					DefaultReturnUrl: jsii.String("defaultReturnUrl"),
 //   					GrantType: jsii.String("grantType"),
 //   					ProviderArn: jsii.String("providerArn"),
-//   					Scopes: []*string{
+//   					Scopes: &[]*string{
 //   						jsii.String("scopes"),
 //   					},
 //   				},
@@ -69,13 +69,13 @@ import (
 //   	Description: jsii.String("description"),
 //   	GatewayIdentifier: jsii.String("gatewayIdentifier"),
 //   	MetadataConfiguration: &MetadataConfigurationProperty{
-//   		AllowedQueryParameters: []*string{
+//   		AllowedQueryParameters: &[]*string{
 //   			jsii.String("allowedQueryParameters"),
 //   		},
-//   		AllowedRequestHeaders: []*string{
+//   		AllowedRequestHeaders: &[]*string{
 //   			jsii.String("allowedRequestHeaders"),
 //   		},
-//   		AllowedResponseHeaders: []*string{
+//   		AllowedResponseHeaders: &[]*string{
 //   			jsii.String("allowedResponseHeaders"),
 //   		},
 //   	},
@@ -84,10 +84,10 @@ import (
 //   		ManagedVpcResource: &ManagedVpcResourceProperty{
 //   			EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   			RoutingDomain: jsii.String("routingDomain"),
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   			Tags: map[string]*string{
@@ -154,9 +154,9 @@ import (
 //   						Strip: jsii.Boolean(false),
 //   					},
 //   				},
-//   				Operations: []interface{}{
+//   				Operations: &[]interface{}{
 //   					&InferenceOperationConfigurationProperty{
-//   						Models: []interface{}{
+//   						Models: &[]interface{}{
 //   							&ModelEntryProperty{
 //   								Model: jsii.String("model"),
 //   							},
@@ -170,15 +170,15 @@ import (
 //   		Mcp: &McpTargetConfigurationProperty{
 //   			ApiGateway: &ApiGatewayTargetConfigurationProperty{
 //   				ApiGatewayToolConfiguration: &ApiGatewayToolConfigurationProperty{
-//   					ToolFilters: []interface{}{
+//   					ToolFilters: &[]interface{}{
 //   						&ApiGatewayToolFilterProperty{
 //   							FilterPath: jsii.String("filterPath"),
-//   							Methods: []*string{
+//   							Methods: &[]*string{
 //   								jsii.String("methods"),
 //   							},
 //   						},
 //   					},
-//   					ToolOverrides: []interface{}{
+//   					ToolOverrides: &[]interface{}{
 //   						&ApiGatewayToolOverrideProperty{
 //   							Description: jsii.String("description"),
 //   							Method: jsii.String("method"),
@@ -191,11 +191,11 @@ import (
 //   				Stage: jsii.String("stage"),
 //   			},
 //   			Connector: &ConnectorTargetConfigurationProperty{
-//   				Configurations: []interface{}{
+//   				Configurations: &[]interface{}{
 //   					&ConnectorConfigurationProperty{
 //   						Description: jsii.String("description"),
 //   						Name: jsii.String("name"),
-//   						ParameterOverrides: []interface{}{
+//   						ParameterOverrides: &[]interface{}{
 //   							&ConnectorParameterOverrideProperty{
 //   								Description: jsii.String("description"),
 //   								Path: jsii.String("path"),
@@ -205,7 +205,7 @@ import (
 //   						ParameterValues: parameterValues,
 //   					},
 //   				},
-//   				Enabled: []*string{
+//   				Enabled: &[]*string{
 //   					jsii.String("enabled"),
 //   				},
 //   				Source: &ConnectorSourceProperty{
@@ -215,7 +215,7 @@ import (
 //   			Lambda: &McpLambdaTargetConfigurationProperty{
 //   				LambdaArn: jsii.String("lambdaArn"),
 //   				ToolSchema: &ToolSchemaProperty{
-//   					InlinePayload: []interface{}{
+//   					InlinePayload: &[]interface{}{
 //   						&ToolDefinitionProperty{
 //   							Description: jsii.String("description"),
 //   							InputSchema: &SchemaDefinitionProperty{
@@ -224,7 +224,7 @@ import (
 //   								Properties: map[string]interface{}{
 //   									"propertiesKey": schemaDefinitionProperty_,
 //   								},
-//   								Required: []*string{
+//   								Required: &[]*string{
 //   									jsii.String("required"),
 //   								},
 //   								Type: jsii.String("type"),
@@ -236,7 +236,7 @@ import (
 //   								Properties: map[string]interface{}{
 //   									"propertiesKey": schemaDefinitionProperty_,
 //   								},
-//   								Required: []*string{
+//   								Required: &[]*string{
 //   									jsii.String("required"),
 //   								},
 //   								Type: jsii.String("type"),

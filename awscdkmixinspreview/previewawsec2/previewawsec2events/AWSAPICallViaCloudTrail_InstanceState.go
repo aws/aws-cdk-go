@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   instanceState := &InstanceState{
-//   	Code: []*string{
+//   	Code: &[]*string{
 //   		jsii.String("code"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

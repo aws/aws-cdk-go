@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SMBFileShare.
-// Experimental.
 type ISMBFileShareRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SMBFileShare resource.
-	// Experimental.
 	SmbFileShareRef() *SMBFileShareReference
 }
 

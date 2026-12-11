@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   stringValidationProperty := &StringValidationProperty{
-//   	AllowedValues: []*string{
+//   	AllowedValues: &[]*string{
 //   		jsii.String("allowedValues"),
 //   	},
 //   }

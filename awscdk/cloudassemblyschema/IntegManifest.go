@@ -11,128 +11,128 @@ package cloudassemblyschema
 //   integManifest := &IntegManifest{
 //   	TestCases: map[string]TestCase{
 //   		"testCasesKey": &TestCase{
-//   			"stacks": []*string{
+//   			Stacks: &[]*string{
 //   				jsii.String("stacks"),
 //   			},
 //
 //   			// the properties below are optional
-//   			"allowDeleteFailures": jsii.Boolean(false),
-//   			"allowDestroy": []*string{
+//   			AllowDeleteFailures: jsii.Boolean(false),
+//   			AllowDestroy: &[]*string{
 //   				jsii.String("allowDestroy"),
 //   			},
-//   			"assertionStack": jsii.String("assertionStack"),
-//   			"assertionStackName": jsii.String("assertionStackName"),
-//   			"cdkCommandOptions": &CdkCommands{
-//   				"deploy": &DeployCommand{
-//   					"args": &DeployOptions{
-//   						"all": jsii.Boolean(false),
-//   						"app": jsii.String("app"),
-//   						"assetMetadata": jsii.Boolean(false),
-//   						"caBundlePath": jsii.String("caBundlePath"),
-//   						"changeSetName": jsii.String("changeSetName"),
-//   						"ci": jsii.Boolean(false),
-//   						"color": jsii.Boolean(false),
-//   						"concurrency": jsii.Number(123),
-//   						"context": map[string]*string{
+//   			AssertionStack: jsii.String("assertionStack"),
+//   			AssertionStackName: jsii.String("assertionStackName"),
+//   			CdkCommandOptions: &CdkCommands{
+//   				Deploy: &DeployCommand{
+//   					Args: &DeployOptions{
+//   						All: jsii.Boolean(false),
+//   						App: jsii.String("app"),
+//   						AssetMetadata: jsii.Boolean(false),
+//   						CaBundlePath: jsii.String("caBundlePath"),
+//   						ChangeSetName: jsii.String("changeSetName"),
+//   						Ci: jsii.Boolean(false),
+//   						Color: jsii.Boolean(false),
+//   						Concurrency: jsii.Number(123),
+//   						Context: map[string]*string{
 //   							"contextKey": jsii.String("context"),
 //   						},
-//   						"debug": jsii.Boolean(false),
-//   						"ec2Creds": jsii.Boolean(false),
-//   						"exclusively": jsii.Boolean(false),
-//   						"execute": jsii.Boolean(false),
-//   						"force": jsii.Boolean(false),
-//   						"ignoreErrors": jsii.Boolean(false),
-//   						"json": jsii.Boolean(false),
-//   						"lookups": jsii.Boolean(false),
-//   						"notices": jsii.Boolean(false),
-//   						"notificationArns": []*string{
+//   						Debug: jsii.Boolean(false),
+//   						Ec2Creds: jsii.Boolean(false),
+//   						Exclusively: jsii.Boolean(false),
+//   						Execute: jsii.Boolean(false),
+//   						Force: jsii.Boolean(false),
+//   						IgnoreErrors: jsii.Boolean(false),
+//   						Json: jsii.Boolean(false),
+//   						Lookups: jsii.Boolean(false),
+//   						Notices: jsii.Boolean(false),
+//   						NotificationArns: &[]*string{
 //   							jsii.String("notificationArns"),
 //   						},
-//   						"output": jsii.String("output"),
-//   						"outputsFile": jsii.String("outputsFile"),
-//   						"parameters": map[string]*string{
+//   						Output: jsii.String("output"),
+//   						OutputsFile: jsii.String("outputsFile"),
+//   						Parameters: map[string]*string{
 //   							"parametersKey": jsii.String("parameters"),
 //   						},
-//   						"pathMetadata": jsii.Boolean(false),
-//   						"profile": jsii.String("profile"),
-//   						"proxy": jsii.String("proxy"),
-//   						"requireApproval": awscdk.cloud_assembly_schema.RequireApproval_NEVER,
-//   						"reuseAssets": []*string{
+//   						PathMetadata: jsii.Boolean(false),
+//   						Profile: jsii.String("profile"),
+//   						Proxy: jsii.String("proxy"),
+//   						RequireApproval: awscdk.Cloud_assembly_schema.RequireApproval_NEVER,
+//   						ReuseAssets: &[]*string{
 //   							jsii.String("reuseAssets"),
 //   						},
-//   						"roleArn": jsii.String("roleArn"),
-//   						"rollback": jsii.Boolean(false),
-//   						"stacks": []*string{
+//   						RoleArn: jsii.String("roleArn"),
+//   						Rollback: jsii.Boolean(false),
+//   						Stacks: &[]*string{
 //   							jsii.String("stacks"),
 //   						},
-//   						"staging": jsii.Boolean(false),
-//   						"strict": jsii.Boolean(false),
-//   						"toolkitStackName": jsii.String("toolkitStackName"),
-//   						"trace": jsii.Boolean(false),
-//   						"usePreviousParameters": jsii.Boolean(false),
-//   						"verbose": jsii.Boolean(false),
-//   						"versionReporting": jsii.Boolean(false),
+//   						Staging: jsii.Boolean(false),
+//   						Strict: jsii.Boolean(false),
+//   						ToolkitStackName: jsii.String("toolkitStackName"),
+//   						Trace: jsii.Boolean(false),
+//   						UsePreviousParameters: jsii.Boolean(false),
+//   						Verbose: jsii.Boolean(false),
+//   						VersionReporting: jsii.Boolean(false),
 //   					},
-//   					"enabled": jsii.Boolean(false),
-//   					"expectedMessage": jsii.String("expectedMessage"),
-//   					"expectError": jsii.Boolean(false),
+//   					Enabled: jsii.Boolean(false),
+//   					ExpectedMessage: jsii.String("expectedMessage"),
+//   					ExpectError: jsii.Boolean(false),
 //   				},
-//   				"destroy": &DestroyCommand{
-//   					"args": &DestroyOptions{
-//   						"all": jsii.Boolean(false),
-//   						"app": jsii.String("app"),
-//   						"assetMetadata": jsii.Boolean(false),
-//   						"caBundlePath": jsii.String("caBundlePath"),
-//   						"color": jsii.Boolean(false),
-//   						"context": map[string]*string{
+//   				Destroy: &DestroyCommand{
+//   					Args: &DestroyOptions{
+//   						All: jsii.Boolean(false),
+//   						App: jsii.String("app"),
+//   						AssetMetadata: jsii.Boolean(false),
+//   						CaBundlePath: jsii.String("caBundlePath"),
+//   						Color: jsii.Boolean(false),
+//   						Context: map[string]*string{
 //   							"contextKey": jsii.String("context"),
 //   						},
-//   						"debug": jsii.Boolean(false),
-//   						"ec2Creds": jsii.Boolean(false),
-//   						"exclusively": jsii.Boolean(false),
-//   						"force": jsii.Boolean(false),
-//   						"ignoreErrors": jsii.Boolean(false),
-//   						"json": jsii.Boolean(false),
-//   						"lookups": jsii.Boolean(false),
-//   						"notices": jsii.Boolean(false),
-//   						"output": jsii.String("output"),
-//   						"pathMetadata": jsii.Boolean(false),
-//   						"profile": jsii.String("profile"),
-//   						"proxy": jsii.String("proxy"),
-//   						"roleArn": jsii.String("roleArn"),
-//   						"stacks": []*string{
+//   						Debug: jsii.Boolean(false),
+//   						Ec2Creds: jsii.Boolean(false),
+//   						Exclusively: jsii.Boolean(false),
+//   						Force: jsii.Boolean(false),
+//   						IgnoreErrors: jsii.Boolean(false),
+//   						Json: jsii.Boolean(false),
+//   						Lookups: jsii.Boolean(false),
+//   						Notices: jsii.Boolean(false),
+//   						Output: jsii.String("output"),
+//   						PathMetadata: jsii.Boolean(false),
+//   						Profile: jsii.String("profile"),
+//   						Proxy: jsii.String("proxy"),
+//   						RoleArn: jsii.String("roleArn"),
+//   						Stacks: &[]*string{
 //   							jsii.String("stacks"),
 //   						},
-//   						"staging": jsii.Boolean(false),
-//   						"strict": jsii.Boolean(false),
-//   						"trace": jsii.Boolean(false),
-//   						"verbose": jsii.Boolean(false),
-//   						"versionReporting": jsii.Boolean(false),
+//   						Staging: jsii.Boolean(false),
+//   						Strict: jsii.Boolean(false),
+//   						Trace: jsii.Boolean(false),
+//   						Verbose: jsii.Boolean(false),
+//   						VersionReporting: jsii.Boolean(false),
 //   					},
-//   					"enabled": jsii.Boolean(false),
-//   					"expectedMessage": jsii.String("expectedMessage"),
-//   					"expectError": jsii.Boolean(false),
+//   					Enabled: jsii.Boolean(false),
+//   					ExpectedMessage: jsii.String("expectedMessage"),
+//   					ExpectError: jsii.Boolean(false),
 //   				},
 //   			},
-//   			"diffAssets": jsii.Boolean(false),
-//   			"hooks": &Hooks{
-//   				"postDeploy": []*string{
+//   			DiffAssets: jsii.Boolean(false),
+//   			Hooks: &Hooks{
+//   				PostDeploy: &[]*string{
 //   					jsii.String("postDeploy"),
 //   				},
-//   				"postDestroy": []*string{
+//   				PostDestroy: &[]*string{
 //   					jsii.String("postDestroy"),
 //   				},
-//   				"preDeploy": []*string{
+//   				PreDeploy: &[]*string{
 //   					jsii.String("preDeploy"),
 //   				},
-//   				"preDestroy": []*string{
+//   				PreDestroy: &[]*string{
 //   					jsii.String("preDestroy"),
 //   				},
 //   			},
-//   			"regions": []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
-//   			"stackUpdateWorkflow": jsii.Boolean(false),
+//   			StackUpdateWorkflow: jsii.Boolean(false),
 //   		},
 //   	},
 //   	Version: jsii.String("version"),

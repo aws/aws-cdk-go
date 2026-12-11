@@ -25,12 +25,12 @@ import (
 //   var controlScope interface{}
 //
 //   cfnFramework := awscdk.Aws_backup.NewCfnFramework(this, jsii.String("MyCfnFramework"), &CfnFrameworkProps{
-//   	FrameworkControls: []interface{}{
+//   	FrameworkControls: &[]interface{}{
 //   		&FrameworkControlProperty{
 //   			ControlName: jsii.String("controlName"),
 //
 //   			// the properties below are optional
-//   			ControlInputParameters: []interface{}{
+//   			ControlInputParameters: &[]interface{}{
 //   				&ControlInputParameterProperty{
 //   					ParameterName: jsii.String("parameterName"),
 //   					ParameterValue: jsii.String("parameterValue"),
@@ -43,7 +43,7 @@ import (
 //   	// the properties below are optional
 //   	FrameworkDescription: jsii.String("frameworkDescription"),
 //   	FrameworkName: jsii.String("frameworkName"),
-//   	FrameworkTags: []CfnTag{
+//   	FrameworkTags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LogStream.
-// Experimental.
 type ILogStreamRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LogStream resource.
-	// Experimental.
 	LogStreamRef() *LogStreamReference
 }
 

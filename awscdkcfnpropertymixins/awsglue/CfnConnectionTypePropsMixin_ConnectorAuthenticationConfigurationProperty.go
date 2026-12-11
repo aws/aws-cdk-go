@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   connectorAuthenticationConfigurationProperty := &ConnectorAuthenticationConfigurationProperty{
-//   	AuthenticationTypes: []*string{
+//   	AuthenticationTypes: &[]*string{
 //   		jsii.String("authenticationTypes"),
 //   	},
 //   	BasicAuthenticationProperties: &BasicAuthenticationPropertiesProperty{
@@ -29,7 +29,7 @@ package awsglue
 //   		},
 //   	},
 //   	CustomAuthenticationProperties: &CustomAuthenticationPropertiesProperty{
-//   		AuthenticationParameters: []interface{}{
+//   		AuthenticationParameters: &[]interface{}{
 //   			&SecretConnectorPropertyProperty{
 //   				KeyOverride: jsii.String("keyOverride"),
 //   				Name: jsii.String("name"),
@@ -42,7 +42,7 @@ package awsglue
 //   	OAuth2Properties: &ConnectorOAuth2PropertiesProperty{
 //   		AuthorizationCodeProperties: &ConnectorAuthorizationCodePropertiesProperty{
 //   			AuthorizationCode: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -53,7 +53,7 @@ package awsglue
 //   				Required: jsii.Boolean(false),
 //   			},
 //   			AuthorizationCodeUrl: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -79,7 +79,7 @@ package awsglue
 //   			},
 //   			ContentType: jsii.String("contentType"),
 //   			Prompt: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -90,7 +90,7 @@ package awsglue
 //   				Required: jsii.Boolean(false),
 //   			},
 //   			RedirectUri: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -102,7 +102,7 @@ package awsglue
 //   			},
 //   			RequestMethod: jsii.String("requestMethod"),
 //   			Scope: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -113,7 +113,7 @@ package awsglue
 //   				Required: jsii.Boolean(false),
 //   			},
 //   			TokenUrl: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -123,9 +123,9 @@ package awsglue
 //   				PropertyType: jsii.String("propertyType"),
 //   				Required: jsii.Boolean(false),
 //   			},
-//   			TokenUrlParameters: []interface{}{
+//   			TokenUrlParameters: &[]interface{}{
 //   				&ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -155,7 +155,7 @@ package awsglue
 //   			ContentType: jsii.String("contentType"),
 //   			RequestMethod: jsii.String("requestMethod"),
 //   			Scope: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -166,7 +166,7 @@ package awsglue
 //   				Required: jsii.Boolean(false),
 //   			},
 //   			TokenUrl: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -176,9 +176,9 @@ package awsglue
 //   				PropertyType: jsii.String("propertyType"),
 //   				Required: jsii.Boolean(false),
 //   			},
-//   			TokenUrlParameters: []interface{}{
+//   			TokenUrlParameters: &[]interface{}{
 //   				&ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),
@@ -201,7 +201,7 @@ package awsglue
 //   			},
 //   			RequestMethod: jsii.String("requestMethod"),
 //   			TokenUrl: &ConnectorPropertyProperty{
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),
@@ -211,9 +211,9 @@ package awsglue
 //   				PropertyType: jsii.String("propertyType"),
 //   				Required: jsii.Boolean(false),
 //   			},
-//   			TokenUrlParameters: []interface{}{
+//   			TokenUrlParameters: &[]interface{}{
 //   				&ConnectorPropertyProperty{
-//   					AllowedValues: []*string{
+//   					AllowedValues: &[]*string{
 //   						jsii.String("allowedValues"),
 //   					},
 //   					DefaultValue: jsii.String("defaultValue"),

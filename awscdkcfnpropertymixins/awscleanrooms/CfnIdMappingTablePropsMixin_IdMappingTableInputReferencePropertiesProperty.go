@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   idMappingTableInputReferencePropertiesProperty := &IdMappingTableInputReferencePropertiesProperty{
-//   	IdMappingTableInputSource: []interface{}{
+//   	IdMappingTableInputSource: &[]interface{}{
 //   		&IdMappingTableInputSourceProperty{
 //   			IdNamespaceAssociationId: jsii.String("idNamespaceAssociationId"),
 //   			Type: jsii.String("type"),

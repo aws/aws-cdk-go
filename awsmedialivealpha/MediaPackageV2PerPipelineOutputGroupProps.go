@@ -16,11 +16,11 @@ import (
 //
 //   medialive.OutputGroupConfiguration_MediaPackageV2PerPipeline(&MediaPackageV2PerPipelineOutputGroupProps{
 //   	Name: jsii.String("emp"),
-//   	Destinations: []MediaPackageV2Destination{
+//   	Destinations: &[]MediaPackageV2Destination{
 //   		medialive.MediaPackageV2Destination_Channel(primary, medialive.MediaPackageV2EndpointId_ENDPOINT_2()),
 //   		medialive.MediaPackageV2Destination_*Channel(primary, medialive.MediaPackageV2EndpointId_ENDPOINT_1()),
 //   	},
-//   	Outputs: []MediaPackageV2OutputDefinition{
+//   	Outputs: &[]MediaPackageV2OutputDefinition{
 //   		&MediaPackageV2OutputDefinition{
 //   			Encode: hdVideo,
 //   			OutputName: jsii.String("hd"),

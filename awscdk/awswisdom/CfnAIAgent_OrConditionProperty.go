@@ -9,7 +9,7 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   orConditionProperty := &OrConditionProperty{
-//   	AndConditions: []interface{}{
+//   	AndConditions: &[]interface{}{
 //   		&TagConditionProperty{
 //   			Key: jsii.String("key"),
 //

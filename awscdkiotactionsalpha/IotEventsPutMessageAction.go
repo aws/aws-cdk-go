@@ -19,14 +19,14 @@ import (
 //
 //
 //   input := iotevents.NewInput(this, jsii.String("MyInput"), &InputProps{
-//   	AttributeJsonPaths: []*string{
+//   	AttributeJsonPaths: &[]*string{
 //   		jsii.String("payload.temperature"),
 //   		jsii.String("payload.transactionId"),
 //   	},
 //   })
 //   topicRule := iot.NewTopicRule(this, jsii.String("TopicRule"), &TopicRuleProps{
 //   	Sql: iot.IotSql_FromStringAsVer20160323(jsii.String("SELECT * FROM 'device/+/data'")),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		actions.NewIotEventsPutMessageAction(input, &IotEventsPutMessageActionProps{
 //   			BatchMode: jsii.Boolean(true),
 //   			 // optional property, default is 'false'

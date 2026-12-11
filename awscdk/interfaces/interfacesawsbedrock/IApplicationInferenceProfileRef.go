@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationInferenceProfile.
-// Experimental.
 type IApplicationInferenceProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationInferenceProfile resource.
-	// Experimental.
 	ApplicationInferenceProfileRef() *ApplicationInferenceProfileReference
 }
 

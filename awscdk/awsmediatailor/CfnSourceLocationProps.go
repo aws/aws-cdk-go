@@ -29,13 +29,13 @@ import (
 //   	DefaultSegmentDeliveryConfiguration: &DefaultSegmentDeliveryConfigurationProperty{
 //   		BaseUrl: jsii.String("baseUrl"),
 //   	},
-//   	SegmentDeliveryConfigurations: []interface{}{
+//   	SegmentDeliveryConfigurations: &[]interface{}{
 //   		&SegmentDeliveryConfigurationProperty{
 //   			BaseUrl: jsii.String("baseUrl"),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

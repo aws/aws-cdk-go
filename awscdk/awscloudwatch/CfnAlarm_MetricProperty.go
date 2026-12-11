@@ -11,7 +11,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   metricProperty := &MetricProperty{
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&DimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   lowerCaseStringProperty := &LowerCaseStringProperty{
-//   	WithKeys: []*string{
+//   	WithKeys: &[]*string{
 //   		jsii.String("withKeys"),
 //   	},
 //   }

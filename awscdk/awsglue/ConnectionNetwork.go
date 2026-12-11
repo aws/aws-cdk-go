@@ -20,7 +20,7 @@ import (
 //
 //   glue.NewConnection(this, jsii.String("MyConnection"), &ConnectionProps{
 //   	Type: glue.ConnectionType_NETWORK(),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	// vpcSubnets is optional - defaults to private subnets

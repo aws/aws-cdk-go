@@ -28,7 +28,7 @@ import (
 //
 //   	// the properties below are optional
 //   	CdnAuthConfiguration: &CdnAuthConfigurationProperty{
-//   		CdnIdentifierSecretArns: []*string{
+//   		CdnIdentifierSecretArns: &[]*string{
 //   			jsii.String("cdnIdentifierSecretArns"),
 //   		},
 //   		SecretsRoleArn: jsii.String("secretsRoleArn"),

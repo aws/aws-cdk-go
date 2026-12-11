@@ -11,7 +11,7 @@ package awslogs
 //   cfnMetricFilterProps := &CfnMetricFilterProps{
 //   	FilterPattern: jsii.String("filterPattern"),
 //   	LogGroupName: jsii.String("logGroupName"),
-//   	MetricTransformations: []interface{}{
+//   	MetricTransformations: &[]interface{}{
 //   		&MetricTransformationProperty{
 //   			MetricName: jsii.String("metricName"),
 //   			MetricNamespace: jsii.String("metricNamespace"),
@@ -19,7 +19,7 @@ package awslogs
 //
 //   			// the properties below are optional
 //   			DefaultValue: jsii.Number(123),
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&DimensionProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -31,7 +31,7 @@ package awslogs
 //
 //   	// the properties below are optional
 //   	ApplyOnTransformedLogs: jsii.Boolean(false),
-//   	EmitSystemFieldDimensions: []*string{
+//   	EmitSystemFieldDimensions: &[]*string{
 //   		jsii.String("emitSystemFieldDimensions"),
 //   	},
 //   	FieldSelectionCriteria: jsii.String("fieldSelectionCriteria"),

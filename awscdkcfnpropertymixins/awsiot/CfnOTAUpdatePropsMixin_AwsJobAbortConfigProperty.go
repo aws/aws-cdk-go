@@ -7,7 +7,7 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   awsJobAbortConfigProperty := &AwsJobAbortConfigProperty{
-//   	AbortCriteriaList: []interface{}{
+//   	AbortCriteriaList: &[]interface{}{
 //   		&AwsJobAbortCriteriaProperty{
 //   			Action: jsii.String("action"),
 //   			FailureType: jsii.String("failureType"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PlaybackRestrictionPolicy.
-// Experimental.
 type IPlaybackRestrictionPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PlaybackRestrictionPolicy resource.
-	// Experimental.
 	PlaybackRestrictionPolicyRef() *PlaybackRestrictionPolicyReference
 }
 

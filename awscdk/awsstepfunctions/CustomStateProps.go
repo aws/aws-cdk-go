@@ -44,7 +44,7 @@ package awsstepfunctions
 //
 //   // retry the task if something goes wrong
 //   custom.AddRetry(&RetryProps{
-//   	Errors: []*string{
+//   	Errors: &[]*string{
 //   		sfn.Errors_ALL(),
 //   	},
 //   	Interval: awscdk.Duration_Seconds(jsii.Number(10)),

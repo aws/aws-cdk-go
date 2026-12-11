@@ -19,7 +19,7 @@ package awsglue
 //   	},
 //   	RequestMethod: jsii.String("requestMethod"),
 //   	TokenUrl: &ConnectorPropertyProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),
@@ -29,9 +29,9 @@ package awsglue
 //   		PropertyType: jsii.String("propertyType"),
 //   		Required: jsii.Boolean(false),
 //   	},
-//   	TokenUrlParameters: []interface{}{
+//   	TokenUrlParameters: &[]interface{}{
 //   		&ConnectorPropertyProperty{
-//   			AllowedValues: []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
 //   			DefaultValue: jsii.String("defaultValue"),

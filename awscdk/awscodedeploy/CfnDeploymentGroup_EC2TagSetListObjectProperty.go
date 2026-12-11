@@ -15,7 +15,7 @@ package awscodedeploy
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eC2TagSetListObjectProperty := &EC2TagSetListObjectProperty{
-//   	Ec2TagGroup: []interface{}{
+//   	Ec2TagGroup: &[]interface{}{
 //   		&EC2TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Type: jsii.String("type"),

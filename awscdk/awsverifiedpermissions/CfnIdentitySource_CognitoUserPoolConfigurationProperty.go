@@ -12,7 +12,7 @@ package awsverifiedpermissions
 //   	UserPoolArn: jsii.String("userPoolArn"),
 //
 //   	// the properties below are optional
-//   	ClientIds: []*string{
+//   	ClientIds: &[]*string{
 //   		jsii.String("clientIds"),
 //   	},
 //   	GroupConfiguration: &CognitoGroupConfigurationProperty{

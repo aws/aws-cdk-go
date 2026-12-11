@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IpamInternetRegistryAssociation.
-// Experimental.
 type IIpamInternetRegistryAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IpamInternetRegistryAssociation resource.
-	// Experimental.
 	IpamInternetRegistryAssociationRef() *IpamInternetRegistryAssociationReference
 }
 

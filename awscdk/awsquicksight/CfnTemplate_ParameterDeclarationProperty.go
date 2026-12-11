@@ -49,11 +49,11 @@ package awsquicksight
 //   				// the properties below are optional
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   			},
-//   			StaticValues: []*string{
+//   			StaticValues: &[]*string{
 //   				jsii.String("staticValues"),
 //   			},
 //   		},
-//   		MappedDataSetParameters: []interface{}{
+//   		MappedDataSetParameters: &[]interface{}{
 //   			&MappedDataSetParameterProperty{
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   				DataSetParameterName: jsii.String("dataSetParameterName"),
@@ -96,11 +96,11 @@ package awsquicksight
 //   					TopicIdentifier: jsii.String("topicIdentifier"),
 //   				},
 //   			},
-//   			StaticValues: []interface{}{
+//   			StaticValues: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   		},
-//   		MappedDataSetParameters: []interface{}{
+//   		MappedDataSetParameters: &[]interface{}{
 //   			&MappedDataSetParameterProperty{
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   				DataSetParameterName: jsii.String("dataSetParameterName"),
@@ -142,11 +142,11 @@ package awsquicksight
 //   					TopicIdentifier: jsii.String("topicIdentifier"),
 //   				},
 //   			},
-//   			StaticValues: []interface{}{
+//   			StaticValues: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   		},
-//   		MappedDataSetParameters: []interface{}{
+//   		MappedDataSetParameters: &[]interface{}{
 //   			&MappedDataSetParameterProperty{
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   				DataSetParameterName: jsii.String("dataSetParameterName"),
@@ -188,11 +188,11 @@ package awsquicksight
 //   					TopicIdentifier: jsii.String("topicIdentifier"),
 //   				},
 //   			},
-//   			StaticValues: []*string{
+//   			StaticValues: &[]*string{
 //   				jsii.String("staticValues"),
 //   			},
 //   		},
-//   		MappedDataSetParameters: []interface{}{
+//   		MappedDataSetParameters: &[]interface{}{
 //   			&MappedDataSetParameterProperty{
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   				DataSetParameterName: jsii.String("dataSetParameterName"),

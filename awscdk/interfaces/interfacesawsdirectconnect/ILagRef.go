@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Lag.
-// Experimental.
 type ILagRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Lag resource.
-	// Experimental.
 	LagRef() *LagReference
 }
 

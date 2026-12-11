@@ -11,7 +11,7 @@ package awsbcm
 //   displayConfigProperty := &DisplayConfigProperty{
 //   	Graph: map[string]interface{}{
 //   		"graphKey": &GraphDisplayConfigProperty{
-//   			"visualType": jsii.String("visualType"),
+//   			VisualType: jsii.String("visualType"),
 //   		},
 //   	},
 //   	Table: table,

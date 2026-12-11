@@ -13,7 +13,7 @@ package awsemr
 //   scalingTriggerProperty := &ScalingTriggerProperty{
 //   	CloudWatchAlarmDefinition: &CloudWatchAlarmDefinitionProperty{
 //   		ComparisonOperator: jsii.String("comparisonOperator"),
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&MetricDimensionProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

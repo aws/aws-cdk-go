@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   moveKeysProperty := &MoveKeysProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&MoveKeyEntryProperty{
 //   			Source: jsii.String("source"),
 //   			Target: jsii.String("target"),

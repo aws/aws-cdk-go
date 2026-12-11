@@ -17,7 +17,7 @@ import (
 //   	MinInstancesInService: jsii.Number(123),
 //   	MinSuccessPercentage: jsii.Number(123),
 //   	PauseTime: cdk.Duration_Minutes(jsii.Number(30)),
-//   	SuspendProcesses: []ScalingProcess{
+//   	SuspendProcesses: &[]ScalingProcess{
 //   		awscdk.Aws_autoscaling.ScalingProcess_LAUNCH,
 //   	},
 //   	WaitOnResourceSignals: jsii.Boolean(false),

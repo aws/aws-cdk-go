@@ -14,19 +14,19 @@ package awsbedrockagentcore
 //   	},
 //
 //   	// the properties below are optional
-//   	Connections: []interface{}{
+//   	Connections: &[]interface{}{
 //   		&RateConfigProperty{
 //   			Period: jsii.String("period"),
 //   			Rate: jsii.Number(123),
 //   		},
 //   	},
-//   	Requests: []interface{}{
+//   	Requests: &[]interface{}{
 //   		&RateConfigProperty{
 //   			Period: jsii.String("period"),
 //   			Rate: jsii.Number(123),
 //   		},
 //   	},
-//   	Tokens: []interface{}{
+//   	Tokens: &[]interface{}{
 //   		&RateConfigProperty{
 //   			Period: jsii.String("period"),
 //   			Rate: jsii.Number(123),

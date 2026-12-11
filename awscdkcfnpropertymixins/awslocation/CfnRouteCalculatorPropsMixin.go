@@ -29,7 +29,7 @@ import (
 //   	DataSource: jsii.String("dataSource"),
 //   	Description: jsii.String("description"),
 //   	PricingPlan: jsii.String("pricingPlan"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

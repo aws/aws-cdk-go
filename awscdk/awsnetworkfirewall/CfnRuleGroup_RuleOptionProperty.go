@@ -12,7 +12,7 @@ package awsnetworkfirewall
 //   	Keyword: jsii.String("keyword"),
 //
 //   	// the properties below are optional
-//   	Settings: []*string{
+//   	Settings: &[]*string{
 //   		jsii.String("settings"),
 //   	},
 //   }

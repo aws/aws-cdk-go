@@ -11,7 +11,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   daemonAlarmConfigurationProperty := &DaemonAlarmConfigurationProperty{
-//   	AlarmNames: []*string{
+//   	AlarmNames: &[]*string{
 //   		jsii.String("alarmNames"),
 //   	},
 //   	Enable: jsii.Boolean(false),

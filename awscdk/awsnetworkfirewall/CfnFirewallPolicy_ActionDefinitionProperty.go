@@ -10,7 +10,7 @@ package awsnetworkfirewall
 //
 //   actionDefinitionProperty := &ActionDefinitionProperty{
 //   	PublishMetricAction: &PublishMetricActionProperty{
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&DimensionProperty{
 //   				Value: jsii.String("value"),
 //   			},

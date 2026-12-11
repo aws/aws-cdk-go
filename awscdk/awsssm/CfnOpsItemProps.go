@@ -20,7 +20,7 @@ import (
 //   	Category: jsii.String("category"),
 //   	Priority: jsii.Number(123),
 //   	Severity: jsii.String("severity"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

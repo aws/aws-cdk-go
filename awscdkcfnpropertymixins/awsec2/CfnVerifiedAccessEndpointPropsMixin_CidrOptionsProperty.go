@@ -10,14 +10,14 @@ package awsec2
 //
 //   cidrOptionsProperty := &CidrOptionsProperty{
 //   	Cidr: jsii.String("cidr"),
-//   	PortRanges: []interface{}{
+//   	PortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
 //   	Protocol: jsii.String("protocol"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

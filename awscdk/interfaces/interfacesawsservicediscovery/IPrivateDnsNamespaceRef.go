@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrivateDnsNamespace.
-// Experimental.
 type IPrivateDnsNamespaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrivateDnsNamespace resource.
-	// Experimental.
 	PrivateDnsNamespaceRef() *PrivateDnsNamespaceReference
 }
 

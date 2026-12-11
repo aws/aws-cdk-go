@@ -17,12 +17,11 @@ package awsmediaconnectalpha
 //
 //
 //   // NDI requires LARGE, an encoding profile, and at least one discovery server
-//   // NDI requires LARGE, an encoding profile, and at least one discovery server
 //   awsmediaconnectalpha.NewFlow(stack, jsii.String("NdiFlow"), &FlowProps{
 //   	FlowSize: awsmediaconnectalpha.FlowSize_LARGE(),
 //   	NdiConfig: &NdiConfig{
 //   		NdiState: awsmediaconnectalpha.State_ENABLED,
-//   		NdiDiscoveryServers: []NdiDiscoveryServerConfig{
+//   		NdiDiscoveryServers: &[]NdiDiscoveryServerConfig{
 //   			&NdiDiscoveryServerConfig{
 //   				DiscoveryServerAddress: jsii.String("10.0.0.10"),
 //   				VpcInterface: ndiVpcInterface,
@@ -38,13 +37,12 @@ package awsmediaconnectalpha
 //   })
 //
 //   // CDI and JPEG XS require LARGE_4X
-//   // CDI and JPEG XS require LARGE_4X
 //   awsmediaconnectalpha.NewFlow(stack, jsii.String("CdiFlow"), &FlowProps{
 //   	FlowSize: awsmediaconnectalpha.FlowSize_LARGE_4X(),
-//   	VpcInterfaces: []VpcInterfaceConfig{
+//   	VpcInterfaces: &[]VpcInterfaceConfig{
 //   		efaInterface,
 //   	},
-//   	MediaStreams: []MediaStream{
+//   	MediaStreams: &[]MediaStream{
 //   		videoStream,
 //   	},
 //   	Source: awsmediaconnectalpha.SourceConfiguration_Cdi(&SourceCdi{
@@ -52,7 +50,7 @@ package awsmediaconnectalpha
 //   		VpcInterface: efaInterface,
 //   		Port: jsii.Number(5000),
 //   		MaxSyncBuffer: jsii.Number(100),
-//   		MediaStreamSourceConfigurations: []MediaStreamSourceConfigurationCdi{
+//   		MediaStreamSourceConfigurations: &[]MediaStreamSourceConfigurationCdi{
 //   			&MediaStreamSourceConfigurationCdi{
 //   				Encoding: awsmediaconnectalpha.Encoding_RAW(),
 //   				MediaStream: videoStream,

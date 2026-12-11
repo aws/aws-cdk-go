@@ -13,7 +13,7 @@ import (
 //
 //   cfnEventTypeMixinProps := &CfnEventTypeMixinProps{
 //   	Description: jsii.String("description"),
-//   	EntityTypes: []interface{}{
+//   	EntityTypes: &[]interface{}{
 //   		&EntityTypeProperty{
 //   			Arn: jsii.String("arn"),
 //   			CreatedTime: jsii.String("createdTime"),
@@ -21,7 +21,7 @@ import (
 //   			Inline: jsii.Boolean(false),
 //   			LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   			Name: jsii.String("name"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -29,7 +29,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	EventVariables: []interface{}{
+//   	EventVariables: &[]interface{}{
 //   		&EventVariableProperty{
 //   			Arn: jsii.String("arn"),
 //   			CreatedTime: jsii.String("createdTime"),
@@ -40,7 +40,7 @@ import (
 //   			Inline: jsii.Boolean(false),
 //   			LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   			Name: jsii.String("name"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -49,7 +49,7 @@ import (
 //   			VariableType: jsii.String("variableType"),
 //   		},
 //   	},
-//   	Labels: []interface{}{
+//   	Labels: &[]interface{}{
 //   		&LabelProperty{
 //   			Arn: jsii.String("arn"),
 //   			CreatedTime: jsii.String("createdTime"),
@@ -57,7 +57,7 @@ import (
 //   			Inline: jsii.Boolean(false),
 //   			LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   			Name: jsii.String("name"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -66,7 +66,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -8,7 +8,7 @@ package awssam
 //
 //   s3NotificationFilterProperty := &S3NotificationFilterProperty{
 //   	S3Key: &S3KeyFilterProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&S3KeyFilterRuleProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

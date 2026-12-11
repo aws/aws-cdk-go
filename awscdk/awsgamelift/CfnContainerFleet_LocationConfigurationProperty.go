@@ -26,7 +26,7 @@ package awsgamelift
 //   		MinSize: jsii.Number(123),
 //   	},
 //   	PlayerGatewayStatus: jsii.String("playerGatewayStatus"),
-//   	StoppedActions: []*string{
+//   	StoppedActions: &[]*string{
 //   		jsii.String("stoppedActions"),
 //   	},
 //   }

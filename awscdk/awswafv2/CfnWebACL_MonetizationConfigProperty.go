@@ -9,13 +9,13 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   monetizationConfigProperty := &MonetizationConfigProperty{
-//   	ConnectedAccountConfigs: []interface{}{
+//   	ConnectedAccountConfigs: &[]interface{}{
 //   		&ConnectedAccountConfigProperty{
 //   			ConnectedAccountArn: jsii.String("connectedAccountArn"),
-//   			PaymentNetworks: []interface{}{
+//   			PaymentNetworks: &[]interface{}{
 //   				&ConnectedAccountChainConfigProperty{
 //   					Chain: jsii.String("chain"),
-//   					Prices: []interface{}{
+//   					Prices: &[]interface{}{
 //   						&ConnectedAccountPriceProperty{
 //   							Amount: jsii.String("amount"),
 //   							Currency: jsii.String("currency"),
@@ -26,10 +26,10 @@ package awswafv2
 //   		},
 //   	},
 //   	CryptoConfig: &CryptoConfigProperty{
-//   		PaymentNetworks: []interface{}{
+//   		PaymentNetworks: &[]interface{}{
 //   			&PaymentNetworkProperty{
 //   				Chain: jsii.String("chain"),
-//   				Prices: []interface{}{
+//   				Prices: &[]interface{}{
 //   					&PriceProperty{
 //   						Amount: jsii.String("amount"),
 //   						Currency: jsii.String("currency"),

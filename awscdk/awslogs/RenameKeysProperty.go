@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   renameKeysProperty := &RenameKeysProperty{
-//   	Entries: []RenameKeyEntryProperty{
+//   	Entries: &[]RenameKeyEntryProperty{
 //   		&RenameKeyEntryProperty{
 //   			Key: jsii.String("key"),
 //   			RenameTo: jsii.String("renameTo"),

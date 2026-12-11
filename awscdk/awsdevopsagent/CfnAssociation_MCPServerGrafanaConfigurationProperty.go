@@ -12,11 +12,11 @@ package awsdevopsagent
 //   	Endpoint: jsii.String("endpoint"),
 //
 //   	// the properties below are optional
-//   	EnabledElevatedTools: []*string{
+//   	EnabledElevatedTools: &[]*string{
 //   		jsii.String("enabledElevatedTools"),
 //   	},
 //   	EnableWebhookUpdates: jsii.Boolean(false),
-//   	Tools: []*string{
+//   	Tools: &[]*string{
 //   		jsii.String("tools"),
 //   	},
 //   }

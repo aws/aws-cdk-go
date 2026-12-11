@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   placement := &Placement{
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
-//   	Tenancy: []*string{
+//   	Tenancy: &[]*string{
 //   		jsii.String("tenancy"),
 //   	},
 //   }

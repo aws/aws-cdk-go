@@ -10,7 +10,7 @@ package awsfis
 //
 //   experimentTemplateExperimentReportConfigurationProperty := &ExperimentTemplateExperimentReportConfigurationProperty{
 //   	DataSources: &DataSourcesProperty{
-//   		CloudWatchDashboards: []interface{}{
+//   		CloudWatchDashboards: &[]interface{}{
 //   			&CloudWatchDashboardProperty{
 //   				DashboardIdentifier: jsii.String("dashboardIdentifier"),
 //   			},

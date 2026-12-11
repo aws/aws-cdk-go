@@ -13,7 +13,7 @@ import (
 //
 //   cfnNotifyConfigurationProps := &CfnNotifyConfigurationProps{
 //   	DisplayName: jsii.String("displayName"),
-//   	EnabledChannels: []*string{
+//   	EnabledChannels: &[]*string{
 //   		jsii.String("enabledChannels"),
 //   	},
 //   	UseCase: jsii.String("useCase"),
@@ -21,11 +21,11 @@ import (
 //   	// the properties below are optional
 //   	DefaultTemplateId: jsii.String("defaultTemplateId"),
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
-//   	EnabledCountries: []*string{
+//   	EnabledCountries: &[]*string{
 //   		jsii.String("enabledCountries"),
 //   	},
 //   	PoolId: jsii.String("poolId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

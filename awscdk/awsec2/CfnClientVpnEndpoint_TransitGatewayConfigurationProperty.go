@@ -10,10 +10,10 @@ package awsec2
 //   	TransitGatewayId: jsii.String("transitGatewayId"),
 //
 //   	// the properties below are optional
-//   	AvailabilityZoneIds: []*string{
+//   	AvailabilityZoneIds: &[]*string{
 //   		jsii.String("availabilityZoneIds"),
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   }

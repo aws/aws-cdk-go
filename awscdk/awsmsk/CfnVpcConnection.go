@@ -20,10 +20,10 @@ import (
 //
 //   cfnVpcConnection := awscdk.Aws_msk.NewCfnVpcConnection(this, jsii.String("MyCfnVpcConnection"), &CfnVpcConnectionProps{
 //   	Authentication: jsii.String("authentication"),
-//   	ClientSubnets: []*string{
+//   	ClientSubnets: &[]*string{
 //   		jsii.String("clientSubnets"),
 //   	},
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	TargetClusterArn: jsii.String("targetClusterArn"),

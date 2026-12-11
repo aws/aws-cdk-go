@@ -9,7 +9,7 @@ package awsefs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   replicationConfigurationProperty := &ReplicationConfigurationProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&ReplicationDestinationProperty{
 //   			AvailabilityZoneName: jsii.String("availabilityZoneName"),
 //   			FileSystemId: jsii.String("fileSystemId"),

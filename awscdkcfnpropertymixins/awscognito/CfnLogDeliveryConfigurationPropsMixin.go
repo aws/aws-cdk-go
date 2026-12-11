@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLogDeliveryConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_cognito.NewCfnLogDeliveryConfigurationPropsMixin(&CfnLogDeliveryConfigurationMixinProps{
-//   	LogConfigurations: []interface{}{
+//   	LogConfigurations: &[]interface{}{
 //   		&LogConfigurationProperty{
 //   			CloudWatchLogsConfiguration: &CloudWatchLogsConfigurationProperty{
 //   				LogGroupArn: jsii.String("logGroupArn"),

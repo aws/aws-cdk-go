@@ -18,13 +18,13 @@ package awseks
 //   	ControlPlaneEgressMode: jsii.String("controlPlaneEgressMode"),
 //   	EndpointPrivateAccess: jsii.Boolean(false),
 //   	EndpointPublicAccess: jsii.Boolean(false),
-//   	PublicAccessCidrs: []*string{
+//   	PublicAccessCidrs: &[]*string{
 //   		jsii.String("publicAccessCidrs"),
 //   	},
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

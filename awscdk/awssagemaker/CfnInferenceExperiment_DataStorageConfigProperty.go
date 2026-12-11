@@ -15,10 +15,10 @@ package awssagemaker
 //
 //   	// the properties below are optional
 //   	ContentType: &CaptureContentTypeHeaderProperty{
-//   		CsvContentTypes: []*string{
+//   		CsvContentTypes: &[]*string{
 //   			jsii.String("csvContentTypes"),
 //   		},
-//   		JsonContentTypes: []*string{
+//   		JsonContentTypes: &[]*string{
 //   			jsii.String("jsonContentTypes"),
 //   		},
 //   	},

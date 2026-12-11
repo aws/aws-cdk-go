@@ -32,12 +32,12 @@ import (
 //   	// the properties below are optional
 //   	ApiPassthrough: &ApiPassthroughProperty{
 //   		Extensions: &ExtensionsProperty{
-//   			CertificatePolicies: []interface{}{
+//   			CertificatePolicies: &[]interface{}{
 //   				&PolicyInformationProperty{
 //   					CertPolicyId: jsii.String("certPolicyId"),
 //
 //   					// the properties below are optional
-//   					PolicyQualifiers: []interface{}{
+//   					PolicyQualifiers: &[]interface{}{
 //   						&PolicyQualifierInfoProperty{
 //   							PolicyQualifierId: jsii.String("policyQualifierId"),
 //   							Qualifier: &QualifierProperty{
@@ -47,7 +47,7 @@ import (
 //   					},
 //   				},
 //   			},
-//   			CustomExtensions: []interface{}{
+//   			CustomExtensions: &[]interface{}{
 //   				&CustomExtensionProperty{
 //   					ObjectIdentifier: jsii.String("objectIdentifier"),
 //   					Value: jsii.String("value"),
@@ -56,7 +56,7 @@ import (
 //   					Critical: jsii.Boolean(false),
 //   				},
 //   			},
-//   			ExtendedKeyUsage: []interface{}{
+//   			ExtendedKeyUsage: &[]interface{}{
 //   				&ExtendedKeyUsageProperty{
 //   					ExtendedKeyUsageObjectIdentifier: jsii.String("extendedKeyUsageObjectIdentifier"),
 //   					ExtendedKeyUsageType: jsii.String("extendedKeyUsageType"),
@@ -73,12 +73,12 @@ import (
 //   				KeyEncipherment: jsii.Boolean(false),
 //   				NonRepudiation: jsii.Boolean(false),
 //   			},
-//   			SubjectAlternativeNames: []interface{}{
+//   			SubjectAlternativeNames: &[]interface{}{
 //   				&GeneralNameProperty{
 //   					DirectoryName: &SubjectProperty{
 //   						CommonName: jsii.String("commonName"),
 //   						Country: jsii.String("country"),
-//   						CustomAttributes: []interface{}{
+//   						CustomAttributes: &[]interface{}{
 //   							&CustomAttributeProperty{
 //   								ObjectIdentifier: jsii.String("objectIdentifier"),
 //   								Value: jsii.String("value"),
@@ -116,7 +116,7 @@ import (
 //   		Subject: &SubjectProperty{
 //   			CommonName: jsii.String("commonName"),
 //   			Country: jsii.String("country"),
-//   			CustomAttributes: []interface{}{
+//   			CustomAttributes: &[]interface{}{
 //   				&CustomAttributeProperty{
 //   					ObjectIdentifier: jsii.String("objectIdentifier"),
 //   					Value: jsii.String("value"),

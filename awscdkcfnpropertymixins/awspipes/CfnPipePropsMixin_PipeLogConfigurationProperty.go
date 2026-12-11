@@ -15,7 +15,7 @@ package awspipes
 //   	FirehoseLogDestination: &FirehoseLogDestinationProperty{
 //   		DeliveryStreamArn: jsii.String("deliveryStreamArn"),
 //   	},
-//   	IncludeExecutionData: []*string{
+//   	IncludeExecutionData: &[]*string{
 //   		jsii.String("includeExecutionData"),
 //   	},
 //   	Level: jsii.String("level"),

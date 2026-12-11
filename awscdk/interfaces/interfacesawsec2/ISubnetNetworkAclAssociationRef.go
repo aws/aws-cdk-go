@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SubnetNetworkAclAssociation.
-// Experimental.
 type ISubnetNetworkAclAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SubnetNetworkAclAssociation resource.
-	// Experimental.
 	SubnetNetworkAclAssociationRef() *SubnetNetworkAclAssociationReference
 }
 

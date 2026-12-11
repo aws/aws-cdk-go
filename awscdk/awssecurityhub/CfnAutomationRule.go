@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAutomationRule := awscdk.Aws_securityhub.NewCfnAutomationRule(this, jsii.String("MyCfnAutomationRule"), &CfnAutomationRuleProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&AutomationRulesActionProperty{
 //   			FindingFieldsUpdate: &AutomationRulesFindingFieldsUpdateProperty{
 //   				Confidence: jsii.Number(123),
@@ -30,7 +30,7 @@ import (
 //   					Text: jsii.String("text"),
 //   					UpdatedBy: jsii.String("updatedBy"),
 //   				},
-//   				RelatedFindings: []interface{}{
+//   				RelatedFindings: &[]interface{}{
 //   					&RelatedFindingProperty{
 //   						Id: jsii.String("id"),
 //   						ProductArn: jsii.String("productArn"),
@@ -41,7 +41,7 @@ import (
 //   					Normalized: jsii.Number(123),
 //   					Product: jsii.Number(123),
 //   				},
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   				UserDefinedFields: map[string]*string{
@@ -56,44 +56,44 @@ import (
 //   		},
 //   	},
 //   	Criteria: &AutomationRulesFindingFiltersProperty{
-//   		AwsAccountId: []interface{}{
+//   		AwsAccountId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		CompanyName: []interface{}{
+//   		CompanyName: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ComplianceAssociatedStandardsId: []interface{}{
+//   		ComplianceAssociatedStandardsId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ComplianceSecurityControlId: []interface{}{
+//   		ComplianceSecurityControlId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ComplianceStatus: []interface{}{
+//   		ComplianceStatus: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Confidence: []interface{}{
+//   		Confidence: &[]interface{}{
 //   			&NumberFilterProperty{
 //   				Eq: jsii.Number(123),
 //   				Gte: jsii.Number(123),
 //   				Lte: jsii.Number(123),
 //   			},
 //   		},
-//   		CreatedAt: []interface{}{
+//   		CreatedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				DateRange: &DateRangeProperty{
 //   					Unit: jsii.String("unit"),
@@ -103,20 +103,20 @@ import (
 //   				Start: jsii.String("start"),
 //   			},
 //   		},
-//   		Criticality: []interface{}{
+//   		Criticality: &[]interface{}{
 //   			&NumberFilterProperty{
 //   				Eq: jsii.Number(123),
 //   				Gte: jsii.Number(123),
 //   				Lte: jsii.Number(123),
 //   			},
 //   		},
-//   		Description: []interface{}{
+//   		Description: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		FirstObservedAt: []interface{}{
+//   		FirstObservedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				DateRange: &DateRangeProperty{
 //   					Unit: jsii.String("unit"),
@@ -126,19 +126,19 @@ import (
 //   				Start: jsii.String("start"),
 //   			},
 //   		},
-//   		GeneratorId: []interface{}{
+//   		GeneratorId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Id: []interface{}{
+//   		Id: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		LastObservedAt: []interface{}{
+//   		LastObservedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				DateRange: &DateRangeProperty{
 //   					Unit: jsii.String("unit"),
@@ -148,13 +148,13 @@ import (
 //   				Start: jsii.String("start"),
 //   			},
 //   		},
-//   		NoteText: []interface{}{
+//   		NoteText: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		NoteUpdatedAt: []interface{}{
+//   		NoteUpdatedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				DateRange: &DateRangeProperty{
 //   					Unit: jsii.String("unit"),
@@ -164,105 +164,105 @@ import (
 //   				Start: jsii.String("start"),
 //   			},
 //   		},
-//   		NoteUpdatedBy: []interface{}{
+//   		NoteUpdatedBy: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ProductArn: []interface{}{
+//   		ProductArn: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ProductName: []interface{}{
+//   		ProductName: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		RecordState: []interface{}{
+//   		RecordState: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		RelatedFindingsId: []interface{}{
+//   		RelatedFindingsId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		RelatedFindingsProductArn: []interface{}{
+//   		RelatedFindingsProductArn: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceDetailsOther: []interface{}{
+//   		ResourceDetailsOther: &[]interface{}{
 //   			&MapFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceId: []interface{}{
+//   		ResourceId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourcePartition: []interface{}{
+//   		ResourcePartition: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceRegion: []interface{}{
+//   		ResourceRegion: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceTags: []interface{}{
+//   		ResourceTags: &[]interface{}{
 //   			&MapFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceType: []interface{}{
+//   		ResourceType: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		SeverityLabel: []interface{}{
+//   		SeverityLabel: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		SourceUrl: []interface{}{
+//   		SourceUrl: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Title: []interface{}{
+//   		Title: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Type: []interface{}{
+//   		Type: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		UpdatedAt: []interface{}{
+//   		UpdatedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				DateRange: &DateRangeProperty{
 //   					Unit: jsii.String("unit"),
@@ -272,20 +272,20 @@ import (
 //   				Start: jsii.String("start"),
 //   			},
 //   		},
-//   		UserDefinedFields: []interface{}{
+//   		UserDefinedFields: &[]interface{}{
 //   			&MapFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		VerificationState: []interface{}{
+//   		VerificationState: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		WorkflowStatus: []interface{}{
+//   		WorkflowStatus: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),

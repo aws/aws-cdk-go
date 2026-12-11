@@ -41,7 +41,7 @@ import (
 //   	KeyAlgorithm: keyAlgorithm,
 //   	Region: jsii.String("region"),
 //   	Route53Endpoint: jsii.String("route53Endpoint"),
-//   	SubjectAlternativeNames: []*string{
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("subjectAlternativeNames"),
 //   	},
 //   	TransparencyLoggingEnabled: jsii.Boolean(false),

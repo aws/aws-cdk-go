@@ -10,7 +10,7 @@ package awsbedrock
 //
 //   agentAliasHistoryEventProperty := &AgentAliasHistoryEventProperty{
 //   	EndDate: jsii.String("endDate"),
-//   	RoutingConfiguration: []interface{}{
+//   	RoutingConfiguration: &[]interface{}{
 //   		&AgentAliasRoutingConfigurationListItemProperty{
 //   			AgentVersion: jsii.String("agentVersion"),
 //   		},

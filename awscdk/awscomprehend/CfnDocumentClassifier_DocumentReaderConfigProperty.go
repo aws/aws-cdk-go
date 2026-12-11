@@ -23,7 +23,7 @@ package awscomprehend
 //
 //   	// the properties below are optional
 //   	DocumentReadMode: jsii.String("documentReadMode"),
-//   	FeatureTypes: []*string{
+//   	FeatureTypes: &[]*string{
 //   		jsii.String("featureTypes"),
 //   	},
 //   }

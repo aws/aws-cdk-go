@@ -16,10 +16,10 @@ import (
 //   		ImageUri: jsii.String("imageUri"),
 //
 //   		// the properties below are optional
-//   		Cmd: []*string{
+//   		Cmd: &[]*string{
 //   			jsii.String("cmd"),
 //   		},
-//   		Entrypoint: []*string{
+//   		Entrypoint: &[]*string{
 //   			jsii.String("entrypoint"),
 //   		},
 //   		WorkingDirectory: jsii.String("workingDirectory"),

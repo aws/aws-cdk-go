@@ -27,7 +27,7 @@ import (
 //   	IpamId: jsii.String("ipamId"),
 //   	OrganizationHandle: jsii.String("organizationHandle"),
 //   	Rir: jsii.String("rir"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

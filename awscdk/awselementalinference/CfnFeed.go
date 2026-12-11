@@ -20,7 +20,7 @@ import (
 //
 //   cfnFeed := awscdk.Aws_elementalinference.NewCfnFeed(this, jsii.String("MyCfnFeed"), &CfnFeedProps{
 //   	Name: jsii.String("name"),
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&GetOutputProperty{
 //   			Name: jsii.String("name"),
 //   			OutputConfig: &OutputConfigProperty{
@@ -31,10 +31,10 @@ import (
 //   					},
 //   				},
 //   				Cropping: &CroppingConfigProperty{
-//   					TemplateGroups: []interface{}{
+//   					TemplateGroups: &[]interface{}{
 //   						&TemplateGroupProperty{
 //   							Name: jsii.String("name"),
-//   							TemplateUris: []*string{
+//   							TemplateUris: &[]*string{
 //   								jsii.String("templateUris"),
 //   							},
 //   						},

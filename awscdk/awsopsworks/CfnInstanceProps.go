@@ -10,7 +10,7 @@ package awsopsworks
 //
 //   cfnInstanceProps := &CfnInstanceProps{
 //   	InstanceType: jsii.String("instanceType"),
-//   	LayerIds: []*string{
+//   	LayerIds: &[]*string{
 //   		jsii.String("layerIds"),
 //   	},
 //   	StackId: jsii.String("stackId"),
@@ -21,7 +21,7 @@ package awsopsworks
 //   	Architecture: jsii.String("architecture"),
 //   	AutoScalingType: jsii.String("autoScalingType"),
 //   	AvailabilityZone: jsii.String("availabilityZone"),
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EbsBlockDeviceProperty{
@@ -36,7 +36,7 @@ package awsopsworks
 //   		},
 //   	},
 //   	EbsOptimized: jsii.Boolean(false),
-//   	ElasticIps: []*string{
+//   	ElasticIps: &[]*string{
 //   		jsii.String("elasticIps"),
 //   	},
 //   	Hostname: jsii.String("hostname"),
@@ -70,7 +70,7 @@ package awsopsworks
 //   		},
 //   	},
 //   	VirtualizationType: jsii.String("virtualizationType"),
-//   	Volumes: []*string{
+//   	Volumes: &[]*string{
 //   		jsii.String("volumes"),
 //   	},
 //   }

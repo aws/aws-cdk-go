@@ -18,7 +18,7 @@ import (
 //   })
 //
 //   userGroup := elasticache.NewUserGroup(this, jsii.String("UserGroup"), &UserGroupProps{
-//   	Users: []IUser{
+//   	Users: &[]IUser{
 //   		newDefaultUser,
 //   	},
 //   })

@@ -11,7 +11,7 @@ package cloudassemblyschema
 //   	RuleName: jsii.String("no-public-access"),
 //   	Description: jsii.String("S3 bucket should not allow public access"),
 //   	Severity: jsii.String("error"),
-//   	ViolatingConstructs: []ViolatingConstructJson{
+//   	ViolatingConstructs: &[]ViolatingConstructJson{
 //   		&ViolatingConstructJson{
 //   			ConstructPath: jsii.String("MyStack/MyBucket"),
 //   		},

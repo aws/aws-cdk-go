@@ -11,7 +11,7 @@ package awseksv2
 //   })
 //
 //   cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		ec2.NewInstanceType(jsii.String("m5.large")),
 //   	},
 //   	MinSize: jsii.Number(4),

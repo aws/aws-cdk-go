@@ -63,10 +63,10 @@ import (
 //   s3deploy.NewBucketDeployment(this, jsii.String("DeployWithSecurityGroup"), &BucketDeploymentProps{
 //   	DestinationBucket: bucket,
 //   	Vpc: vpc,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Asset(jsii.String("./website")),
 //   	},
 //   })

@@ -12,7 +12,7 @@ package awspipes
 //   	Database: jsii.String("database"),
 //   	DbUser: jsii.String("dbUser"),
 //   	SecretManagerArn: jsii.String("secretManagerArn"),
-//   	Sqls: []*string{
+//   	Sqls: &[]*string{
 //   		jsii.String("sqls"),
 //   	},
 //   	StatementName: jsii.String("statementName"),

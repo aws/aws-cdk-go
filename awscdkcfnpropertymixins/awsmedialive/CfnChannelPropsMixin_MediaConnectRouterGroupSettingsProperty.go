@@ -7,7 +7,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   mediaConnectRouterGroupSettingsProperty := &MediaConnectRouterGroupSettingsProperty{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   }

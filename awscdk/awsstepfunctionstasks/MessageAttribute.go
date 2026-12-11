@@ -13,18 +13,18 @@ package awsstepfunctionstasks
 //   	Message: sfn.TaskInput_FromDataAt(jsii.String("$.state.message")),
 //   	MessageAttributes: map[string]MessageAttribute{
 //   		"place": &MessageAttribute{
-//   			"value": sfn.JsonPath_stringAt(jsii.String("$.place")),
+//   			Value: sfn.JsonPath_StringAt(jsii.String("$.place")),
 //   		},
 //   		"pic": &MessageAttribute{
 //   			// BINARY must be explicitly set
-//   			"dataType": tasks.MessageAttributeDataType_BINARY,
-//   			"value": sfn.JsonPath_stringAt(jsii.String("$.pic")),
+//   			DataType: tasks.MessageAttributeDataType_BINARY,
+//   			Value: sfn.JsonPath_*StringAt(jsii.String("$.pic")),
 //   		},
 //   		"people": &MessageAttribute{
-//   			"value": jsii.Number(4),
+//   			Value: jsii.Number(4),
 //   		},
 //   		"handles": &MessageAttribute{
-//   			"value": []interface{}{
+//   			Value: &[]interface{}{
 //   				jsii.String("@kslater"),
 //   				jsii.String("@jjf"),
 //   				nil,
@@ -40,7 +40,7 @@ package awsstepfunctionstasks
 //   	Topic: Topic,
 //   	Message: sfn.TaskInput_FromObject(map[string]interface{}{
 //   		"field1": jsii.String("somedata"),
-//   		"field2": sfn.JsonPath_stringAt(jsii.String("$.field2")),
+//   		"field2": sfn.JsonPath_*StringAt(jsii.String("$.field2")),
 //   	}),
 //   })
 //

@@ -24,22 +24,22 @@ package awslambda
 //
 //   // S3 permissions: read/write access to the bucket and objects
 //   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("s3:ListBucket*"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		bucket.bucketArn,
 //   	},
 //   }))
 //   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("s3:AbortMultipartUpload"),
 //   		jsii.String("s3:DeleteObject"),
 //   		jsii.String("s3:GetObject*"),
 //   		jsii.String("s3:List*"),
 //   		jsii.String("s3:PutObject*"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		bucket.ArnForObjects(jsii.String("*")),
 //   	},
 //   }))
@@ -47,7 +47,7 @@ package awslambda
 //   // EventBridge permissions: S3 Files creates rules prefixed "DO-NOT-DELETE-S3-Files"
 //   // to detect S3 object changes and trigger data synchronization.
 //   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("events:DeleteRule"),
 //   		jsii.String("events:DisableRule"),
 //   		jsii.String("events:EnableRule"),
@@ -55,7 +55,7 @@ package awslambda
 //   		jsii.String("events:PutTargets"),
 //   		jsii.String("events:RemoveTargets"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		fmt.Sprintf("arn:%v:events:*:*:rule/DO-NOT-DELETE-S3-Files*", cdk.Aws_PARTITION()),
 //   	},
 //   	Conditions: map[string]interface{}{
@@ -65,13 +65,13 @@ package awslambda
 //   	},
 //   }))
 //   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("events:DescribeRule"),
 //   		jsii.String("events:ListRuleNamesByTarget"),
 //   		jsii.String("events:ListRules"),
 //   		jsii.String("events:ListTargetsByRule"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		fmt.Sprintf("arn:%v:events:*:*:rule/*", cdk.Aws_PARTITION()),
 //   	},
 //   }))

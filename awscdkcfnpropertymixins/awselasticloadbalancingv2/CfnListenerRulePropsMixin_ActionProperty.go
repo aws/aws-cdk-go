@@ -43,7 +43,7 @@ package awselasticloadbalancingv2
 //   		StatusCode: jsii.String("statusCode"),
 //   	},
 //   	ForwardConfig: &ForwardConfigProperty{
-//   		TargetGroups: []interface{}{
+//   		TargetGroups: &[]interface{}{
 //   			&TargetGroupTupleProperty{
 //   				TargetGroupArn: jsii.String("targetGroupArn"),
 //   				Weight: jsii.Number(123),
@@ -55,11 +55,11 @@ package awselasticloadbalancingv2
 //   		},
 //   	},
 //   	JwtValidationConfig: &JwtValidationConfigProperty{
-//   		AdditionalClaims: []interface{}{
+//   		AdditionalClaims: &[]interface{}{
 //   			&JwtValidationActionAdditionalClaimProperty{
 //   				Format: jsii.String("format"),
 //   				Name: jsii.String("name"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

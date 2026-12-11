@@ -9,7 +9,7 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   allowedPublishersProperty := &AllowedPublishersProperty{
-//   	SigningProfileVersionArns: []interface{}{
+//   	SigningProfileVersionArns: &[]interface{}{
 //   		jsii.String("signingProfileVersionArns"),
 //   	},
 //   }

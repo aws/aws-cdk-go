@@ -9,7 +9,7 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   capacityReservationSpecification := &CapacityReservationSpecification{
-//   	CapacityReservationPreference: []*string{
+//   	CapacityReservationPreference: &[]*string{
 //   		jsii.String("capacityReservationPreference"),
 //   	},
 //   }

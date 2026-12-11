@@ -22,7 +22,7 @@ import (
 //
 //   appconfig.NewHostedConfiguration(this, jsii.String("MyHostedConfig"), &HostedConfigurationProps{
 //   	Application: app,
-//   	DeployTo: []IEnvironment{
+//   	DeployTo: &[]IEnvironment{
 //   		env,
 //   	},
 //   	Content: appconfig.ConfigurationContent_FromInlineText(jsii.String("This is my configuration content.")),

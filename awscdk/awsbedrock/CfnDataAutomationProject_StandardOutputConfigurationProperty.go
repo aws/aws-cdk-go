@@ -25,7 +25,7 @@ package awsbedrock
 //   						},
 //   					},
 //   				},
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -34,7 +34,7 @@ package awsbedrock
 //   			State: jsii.String("state"),
 //
 //   			// the properties below are optional
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},
@@ -45,7 +45,7 @@ package awsbedrock
 //   				State: jsii.String("state"),
 //   			},
 //   			Granularity: &DocumentExtractionGranularityProperty{
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -58,7 +58,7 @@ package awsbedrock
 //   				State: jsii.String("state"),
 //   			},
 //   			TextFormat: &DocumentOutputTextFormatProperty{
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -73,7 +73,7 @@ package awsbedrock
 //   				State: jsii.String("state"),
 //
 //   				// the properties below are optional
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -82,7 +82,7 @@ package awsbedrock
 //   			State: jsii.String("state"),
 //
 //   			// the properties below are optional
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},
@@ -96,7 +96,7 @@ package awsbedrock
 //   				State: jsii.String("state"),
 //
 //   				// the properties below are optional
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -105,7 +105,7 @@ package awsbedrock
 //   			State: jsii.String("state"),
 //
 //   			// the properties below are optional
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},

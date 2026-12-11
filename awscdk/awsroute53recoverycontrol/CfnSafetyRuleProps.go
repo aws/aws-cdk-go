@@ -22,21 +22,21 @@ import (
 //
 //   	// the properties below are optional
 //   	AssertionRule: &AssertionRuleProperty{
-//   		AssertedControls: []*string{
+//   		AssertedControls: &[]*string{
 //   			jsii.String("assertedControls"),
 //   		},
 //   		WaitPeriodMs: jsii.Number(123),
 //   	},
 //   	GatingRule: &GatingRuleProperty{
-//   		GatingControls: []*string{
+//   		GatingControls: &[]*string{
 //   			jsii.String("gatingControls"),
 //   		},
-//   		TargetControls: []*string{
+//   		TargetControls: &[]*string{
 //   			jsii.String("targetControls"),
 //   		},
 //   		WaitPeriodMs: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

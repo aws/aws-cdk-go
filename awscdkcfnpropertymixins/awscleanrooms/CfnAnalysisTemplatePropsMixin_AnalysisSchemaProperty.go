@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   analysisSchemaProperty := &AnalysisSchemaProperty{
-//   	ReferencedTables: []*string{
+//   	ReferencedTables: &[]*string{
 //   		jsii.String("referencedTables"),
 //   	},
 //   }

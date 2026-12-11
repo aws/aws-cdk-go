@@ -14,7 +14,7 @@ package awsaps
 //   			LogGroupArn: jsii.String("logGroupArn"),
 //   		},
 //   	},
-//   	ScraperComponents: []interface{}{
+//   	ScraperComponents: &[]interface{}{
 //   		&ScraperComponentProperty{
 //   			Config: &ComponentConfigProperty{
 //   				Options: map[string]*string{

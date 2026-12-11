@@ -9,7 +9,7 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   aliasRoutingConfigurationProperty := &AliasRoutingConfigurationProperty{
-//   	AdditionalVersionWeights: []interface{}{
+//   	AdditionalVersionWeights: &[]interface{}{
 //   		&VersionWeightProperty{
 //   			FunctionVersion: jsii.String("functionVersion"),
 //   			FunctionWeight: jsii.Number(123),

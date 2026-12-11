@@ -9,9 +9,9 @@ package awsaps
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   workspaceConfigurationProperty := &WorkspaceConfigurationProperty{
-//   	LimitsPerLabelSets: []interface{}{
+//   	LimitsPerLabelSets: &[]interface{}{
 //   		&LimitsPerLabelSetProperty{
-//   			LabelSet: []interface{}{
+//   			LabelSet: &[]interface{}{
 //   				&LabelProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Workforce.
-// Experimental.
 type IWorkforceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Workforce resource.
-	// Experimental.
 	WorkforceRef() *WorkforceReference
 }
 

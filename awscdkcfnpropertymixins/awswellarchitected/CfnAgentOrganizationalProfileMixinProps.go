@@ -17,10 +17,10 @@ import (
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
 //   	Name: jsii.String("name"),
-//   	Pillars: []*string{
+//   	Pillars: &[]*string{
 //   		jsii.String("pillars"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

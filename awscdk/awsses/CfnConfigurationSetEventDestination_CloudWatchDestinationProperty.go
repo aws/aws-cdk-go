@@ -11,7 +11,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cloudWatchDestinationProperty := &CloudWatchDestinationProperty{
-//   	DimensionConfigurations: []interface{}{
+//   	DimensionConfigurations: &[]interface{}{
 //   		&DimensionConfigurationProperty{
 //   			DefaultDimensionValue: jsii.String("defaultDimensionValue"),
 //   			DimensionName: jsii.String("dimensionName"),

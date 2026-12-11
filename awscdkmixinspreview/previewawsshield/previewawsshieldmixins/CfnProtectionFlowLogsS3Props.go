@@ -15,7 +15,7 @@ import (
 //   cfnProtectionFlowLogsS3Props := &CfnProtectionFlowLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnProtectionFlowLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnProtectionFlowLogsRecordFields{
+//   	RecordFields: &[]CfnProtectionFlowLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnProtectionFlowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

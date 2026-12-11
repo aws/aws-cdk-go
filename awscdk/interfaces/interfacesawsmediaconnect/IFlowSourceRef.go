@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowSource.
-// Experimental.
 type IFlowSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowSource resource.
-	// Experimental.
 	FlowSourceRef() *FlowSourceReference
 }
 

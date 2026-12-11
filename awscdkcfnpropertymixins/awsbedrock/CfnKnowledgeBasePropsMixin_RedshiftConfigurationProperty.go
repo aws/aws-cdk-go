@@ -32,15 +32,15 @@ package awsbedrock
 //   	QueryGenerationConfiguration: &QueryGenerationConfigurationProperty{
 //   		ExecutionTimeoutSeconds: jsii.Number(123),
 //   		GenerationContext: &QueryGenerationContextProperty{
-//   			CuratedQueries: []interface{}{
+//   			CuratedQueries: &[]interface{}{
 //   				&CuratedQueryProperty{
 //   					NaturalLanguage: jsii.String("naturalLanguage"),
 //   					Sql: jsii.String("sql"),
 //   				},
 //   			},
-//   			Tables: []interface{}{
+//   			Tables: &[]interface{}{
 //   				&QueryGenerationTableProperty{
-//   					Columns: []interface{}{
+//   					Columns: &[]interface{}{
 //   						&QueryGenerationColumnProperty{
 //   							Description: jsii.String("description"),
 //   							Inclusion: jsii.String("inclusion"),
@@ -54,10 +54,10 @@ package awsbedrock
 //   			},
 //   		},
 //   	},
-//   	StorageConfigurations: []interface{}{
+//   	StorageConfigurations: &[]interface{}{
 //   		&RedshiftQueryEngineStorageConfigurationProperty{
 //   			AwsDataCatalogConfiguration: &RedshiftQueryEngineAwsDataCatalogStorageConfigurationProperty{
-//   				TableNames: []*string{
+//   				TableNames: &[]*string{
 //   					jsii.String("tableNames"),
 //   				},
 //   			},

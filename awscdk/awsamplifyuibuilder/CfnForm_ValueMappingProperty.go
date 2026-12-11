@@ -20,7 +20,7 @@ package awsamplifyuibuilder
 //   			// the properties below are optional
 //   			Field: jsii.String("field"),
 //   		},
-//   		Concat: []interface{}{
+//   		Concat: &[]interface{}{
 //   			formInputValuePropertyProperty_,
 //   		},
 //   		Value: jsii.String("value"),
@@ -34,7 +34,7 @@ package awsamplifyuibuilder
 //   			// the properties below are optional
 //   			Field: jsii.String("field"),
 //   		},
-//   		Concat: []interface{}{
+//   		Concat: &[]interface{}{
 //   			formInputValuePropertyProperty_,
 //   		},
 //   		Value: jsii.String("value"),

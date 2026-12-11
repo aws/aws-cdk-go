@@ -90,10 +90,10 @@ eventRule := cloudtrail.Trail_OnEvent(this, jsii.String("MyCloudWatchEvent"), &O
 })
 
 eventRule.AddEventPattern(&EventPattern{
-	Account: []*string{
+	Account: &[]*string{
 		jsii.String("123456789012"),
 	},
-	Source: []*string{
+	Source: &[]*string{
 		jsii.String("aws.s3"),
 	},
 })
@@ -204,7 +204,7 @@ Insights selector values can be `ApiCallRateInsight`, `ApiErrorRateInsight`, or 
 
 ```go
 cloudtrail.NewTrail(this, jsii.String("Insights"), &TrailProps{
-	InsightTypes: []InsightType{
+	InsightTypes: &[]InsightType{
 		cloudtrail.InsightType_API_CALL_RATE(),
 		cloudtrail.InsightType_API_ERROR_RATE(),
 	},

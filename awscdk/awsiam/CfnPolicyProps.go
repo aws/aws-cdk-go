@@ -15,13 +15,13 @@ package awsiam
 //   	PolicyName: jsii.String("policyName"),
 //
 //   	// the properties below are optional
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
-//   	Roles: []*string{
+//   	Roles: &[]*string{
 //   		jsii.String("roles"),
 //   	},
-//   	Users: []*string{
+//   	Users: &[]*string{
 //   		jsii.String("users"),
 //   	},
 //   }

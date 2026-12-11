@@ -9,34 +9,34 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   parametersProperty := &ParametersProperty{
-//   	DateTimeParameters: []interface{}{
+//   	DateTimeParameters: &[]interface{}{
 //   		&DateTimeParameterProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
-//   	DecimalParameters: []interface{}{
+//   	DecimalParameters: &[]interface{}{
 //   		&DecimalParameterProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []interface{}{
+//   			Values: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   		},
 //   	},
-//   	IntegerParameters: []interface{}{
+//   	IntegerParameters: &[]interface{}{
 //   		&IntegerParameterProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []interface{}{
+//   			Values: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   		},
 //   	},
-//   	StringParameters: []interface{}{
+//   	StringParameters: &[]interface{}{
 //   		&StringParameterProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

@@ -28,18 +28,17 @@ package awsbedrockagentcorealpha
 //   })
 //
 //   // Use the custom evaluator in an online evaluation configuration
-//   // Use the custom evaluator in an online evaluation configuration
 //   agentcore.NewOnlineEvaluationConfig(this, jsii.String("MyEvaluation"), &OnlineEvaluationConfigProps{
 //   	OnlineEvaluationConfigName: jsii.String("my_evaluation"),
-//   	Evaluators: []EvaluatorReference{
+//   	Evaluators: &[]EvaluatorReference{
 //   		agentcore.EvaluatorReference_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 //   		agentcore.EvaluatorReference_Custom(evaluator),
 //   	},
 //   	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-//   		LogGroupNames: []*string{
+//   		LogGroupNames: &[]*string{
 //   			jsii.String("/aws/bedrock-agentcore/my-agent"),
 //   		},
-//   		ServiceNames: []*string{
+//   		ServiceNames: &[]*string{
 //   			jsii.String("my-agent.default"),
 //   		},
 //   	}),

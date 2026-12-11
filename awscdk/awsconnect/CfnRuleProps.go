@@ -17,10 +17,10 @@ import (
 //
 //   cfnRuleProps := &CfnRuleProps{
 //   	Actions: &ActionsProperty{
-//   		AssignContactCategoryActions: []interface{}{
+//   		AssignContactCategoryActions: &[]interface{}{
 //   			assignContactCategoryActions,
 //   		},
-//   		AssignSlaActions: []interface{}{
+//   		AssignSlaActions: &[]interface{}{
 //   			&AssignSlaActionProperty{
 //   				CaseSlaConfiguration: &CaseSlaConfigurationProperty{
 //   					Name: jsii.String("name"),
@@ -29,7 +29,7 @@ import (
 //
 //   					// the properties below are optional
 //   					FieldId: jsii.String("fieldId"),
-//   					TargetFieldValues: []interface{}{
+//   					TargetFieldValues: &[]interface{}{
 //   						&SlaTargetFieldValueProperty{
 //   							StringValue: jsii.String("stringValue"),
 //   						},
@@ -38,9 +38,9 @@ import (
 //   				SlaAssignmentType: jsii.String("slaAssignmentType"),
 //   			},
 //   		},
-//   		CreateCaseActions: []interface{}{
+//   		CreateCaseActions: &[]interface{}{
 //   			&CreateCaseActionProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&FieldProperty{
 //   						Id: jsii.String("id"),
 //   						Value: &FieldValueProperty{
@@ -54,15 +54,15 @@ import (
 //   				TemplateId: jsii.String("templateId"),
 //   			},
 //   		},
-//   		EndAssociatedTasksActions: []interface{}{
+//   		EndAssociatedTasksActions: &[]interface{}{
 //   			endAssociatedTasksActions,
 //   		},
-//   		EventBridgeActions: []interface{}{
+//   		EventBridgeActions: &[]interface{}{
 //   			&EventBridgeActionProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		SendInAppNotificationActions: []interface{}{
+//   		SendInAppNotificationActions: &[]interface{}{
 //   			&SendInAppNotificationActionProperty{
 //   				Content: &NotificationContentProperty{
 //   					DeDe: jsii.String("deDe"),
@@ -78,7 +78,7 @@ import (
 //   					ZhTw: jsii.String("zhTw"),
 //   				},
 //   				Recipient: &InAppNotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -88,7 +88,7 @@ import (
 //
 //   				// the properties below are optional
 //   				Exclusion: &InAppNotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -98,13 +98,13 @@ import (
 //   				Priority: jsii.String("priority"),
 //   			},
 //   		},
-//   		SendNotificationActions: []interface{}{
+//   		SendNotificationActions: &[]interface{}{
 //   			&SendNotificationActionProperty{
 //   				Content: jsii.String("content"),
 //   				ContentType: jsii.String("contentType"),
 //   				DeliveryMethod: jsii.String("deliveryMethod"),
 //   				Recipient: &NotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -114,7 +114,7 @@ import (
 //
 //   				// the properties below are optional
 //   				Exclusion: &NotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -124,12 +124,12 @@ import (
 //   				Subject: jsii.String("subject"),
 //   			},
 //   		},
-//   		SubmitAutoEvaluationActions: []interface{}{
+//   		SubmitAutoEvaluationActions: &[]interface{}{
 //   			&SubmitAutoEvaluationActionProperty{
 //   				EvaluationFormArn: jsii.String("evaluationFormArn"),
 //   			},
 //   		},
-//   		TaskActions: []interface{}{
+//   		TaskActions: &[]interface{}{
 //   			&TaskActionProperty{
 //   				ContactFlowArn: jsii.String("contactFlowArn"),
 //   				Name: jsii.String("name"),
@@ -138,15 +138,15 @@ import (
 //   				Description: jsii.String("description"),
 //   				References: map[string]interface{}{
 //   					"referencesKey": &ReferenceProperty{
-//   						"type": jsii.String("type"),
-//   						"value": jsii.String("value"),
+//   						Type: jsii.String("type"),
+//   						Value: jsii.String("value"),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		UpdateCaseActions: []interface{}{
+//   		UpdateCaseActions: &[]interface{}{
 //   			&UpdateCaseActionProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&FieldProperty{
 //   						Id: jsii.String("id"),
 //   						Value: &FieldValueProperty{
@@ -172,7 +172,18 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	PreEvaluationFilters: &PreEvaluationFiltersProperty{
+//   		AndConditions: &[]interface{}{
+//   			&PreEvaluationFilterProperty{
+//   				FilterKey: jsii.String("filterKey"),
+//   				FilterType: jsii.String("filterType"),
+//   				FilterValue: jsii.String("filterValue"),
+//   				Operator: jsii.String("operator"),
+//   				ResourceType: jsii.String("resourceType"),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -209,6 +220,9 @@ type CfnRuleProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connect-rule.html#cfn-connect-rule-triggereventsource
 	//
 	TriggerEventSource interface{} `field:"required" json:"triggerEventSource" yaml:"triggerEventSource"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connect-rule.html#cfn-connect-rule-preevaluationfilters
+	//
+	PreEvaluationFilters interface{} `field:"optional" json:"preEvaluationFilters" yaml:"preEvaluationFilters"`
 	// The tags used to organize, track, or control access for this resource.
 	//
 	// For example, { "tags": {"key1":"value1", "key2":"value2"} }.

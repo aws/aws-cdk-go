@@ -13,14 +13,14 @@ import (
 //
 //   cfnDataSourceMixinProps := &CfnDataSourceMixinProps{
 //   	CustomDocumentEnrichmentConfiguration: &CustomDocumentEnrichmentConfigurationProperty{
-//   		InlineConfigurations: []interface{}{
+//   		InlineConfigurations: &[]interface{}{
 //   			&InlineCustomDocumentEnrichmentConfigurationProperty{
 //   				Condition: &DocumentAttributeConditionProperty{
 //   					ConditionDocumentAttributeKey: jsii.String("conditionDocumentAttributeKey"),
 //   					ConditionOnValue: &DocumentAttributeValueProperty{
 //   						DateValue: jsii.String("dateValue"),
 //   						LongValue: jsii.Number(123),
-//   						StringListValue: []*string{
+//   						StringListValue: &[]*string{
 //   							jsii.String("stringListValue"),
 //   						},
 //   						StringValue: jsii.String("stringValue"),
@@ -33,7 +33,7 @@ import (
 //   					TargetDocumentAttributeValue: &DocumentAttributeValueProperty{
 //   						DateValue: jsii.String("dateValue"),
 //   						LongValue: jsii.Number(123),
-//   						StringListValue: []*string{
+//   						StringListValue: &[]*string{
 //   							jsii.String("stringListValue"),
 //   						},
 //   						StringValue: jsii.String("stringValue"),
@@ -48,7 +48,7 @@ import (
 //   				ConditionOnValue: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -64,7 +64,7 @@ import (
 //   				ConditionOnValue: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -79,7 +79,7 @@ import (
 //   	DataSourceConfiguration: &DataSourceConfigurationProperty{
 //   		ConfluenceConfiguration: &ConfluenceConfigurationProperty{
 //   			AttachmentConfiguration: &ConfluenceAttachmentConfigurationProperty{
-//   				AttachmentFieldMappings: []interface{}{
+//   				AttachmentFieldMappings: &[]interface{}{
 //   					&ConfluenceAttachmentToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -89,7 +89,7 @@ import (
 //   				CrawlAttachments: jsii.Boolean(false),
 //   			},
 //   			BlogConfiguration: &ConfluenceBlogConfigurationProperty{
-//   				BlogFieldMappings: []interface{}{
+//   				BlogFieldMappings: &[]interface{}{
 //   					&ConfluenceBlogToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -97,14 +97,14 @@ import (
 //   					},
 //   				},
 //   			},
-//   			ExclusionPatterns: []*string{
+//   			ExclusionPatterns: &[]*string{
 //   				jsii.String("exclusionPatterns"),
 //   			},
-//   			InclusionPatterns: []*string{
+//   			InclusionPatterns: &[]*string{
 //   				jsii.String("inclusionPatterns"),
 //   			},
 //   			PageConfiguration: &ConfluencePageConfigurationProperty{
-//   				PageFieldMappings: []interface{}{
+//   				PageFieldMappings: &[]interface{}{
 //   					&ConfluencePageToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -117,13 +117,13 @@ import (
 //   			SpaceConfiguration: &ConfluenceSpaceConfigurationProperty{
 //   				CrawlArchivedSpaces: jsii.Boolean(false),
 //   				CrawlPersonalSpaces: jsii.Boolean(false),
-//   				ExcludeSpaces: []*string{
+//   				ExcludeSpaces: &[]*string{
 //   					jsii.String("excludeSpaces"),
 //   				},
-//   				IncludeSpaces: []*string{
+//   				IncludeSpaces: &[]*string{
 //   					jsii.String("includeSpaces"),
 //   				},
-//   				SpaceFieldMappings: []interface{}{
+//   				SpaceFieldMappings: &[]interface{}{
 //   					&ConfluenceSpaceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -133,10 +133,10 @@ import (
 //   			},
 //   			Version: jsii.String("version"),
 //   			VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //   			},
@@ -146,13 +146,13 @@ import (
 //   				AllowedGroupsColumnName: jsii.String("allowedGroupsColumnName"),
 //   			},
 //   			ColumnConfiguration: &ColumnConfigurationProperty{
-//   				ChangeDetectingColumns: []*string{
+//   				ChangeDetectingColumns: &[]*string{
 //   					jsii.String("changeDetectingColumns"),
 //   				},
 //   				DocumentDataColumnName: jsii.String("documentDataColumnName"),
 //   				DocumentIdColumnName: jsii.String("documentIdColumnName"),
 //   				DocumentTitleColumnName: jsii.String("documentTitleColumnName"),
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -172,56 +172,56 @@ import (
 //   				QueryIdentifiersEnclosingOption: jsii.String("queryIdentifiersEnclosingOption"),
 //   			},
 //   			VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //   			},
 //   		},
 //   		GoogleDriveConfiguration: &GoogleDriveConfigurationProperty{
-//   			ExcludeMimeTypes: []*string{
+//   			ExcludeMimeTypes: &[]*string{
 //   				jsii.String("excludeMimeTypes"),
 //   			},
-//   			ExcludeSharedDrives: []*string{
+//   			ExcludeSharedDrives: &[]*string{
 //   				jsii.String("excludeSharedDrives"),
 //   			},
-//   			ExcludeUserAccounts: []*string{
+//   			ExcludeUserAccounts: &[]*string{
 //   				jsii.String("excludeUserAccounts"),
 //   			},
-//   			ExclusionPatterns: []*string{
+//   			ExclusionPatterns: &[]*string{
 //   				jsii.String("exclusionPatterns"),
 //   			},
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
 //   				},
 //   			},
-//   			InclusionPatterns: []*string{
+//   			InclusionPatterns: &[]*string{
 //   				jsii.String("inclusionPatterns"),
 //   			},
 //   			SecretArn: jsii.String("secretArn"),
 //   		},
 //   		OneDriveConfiguration: &OneDriveConfigurationProperty{
 //   			DisableLocalGroups: jsii.Boolean(false),
-//   			ExclusionPatterns: []*string{
+//   			ExclusionPatterns: &[]*string{
 //   				jsii.String("exclusionPatterns"),
 //   			},
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
 //   				},
 //   			},
-//   			InclusionPatterns: []*string{
+//   			InclusionPatterns: &[]*string{
 //   				jsii.String("inclusionPatterns"),
 //   			},
 //   			OneDriveUsers: &OneDriveUsersProperty{
-//   				OneDriveUserList: []*string{
+//   				OneDriveUserList: &[]*string{
 //   					jsii.String("oneDriveUserList"),
 //   				},
 //   				OneDriveUserS3Path: &S3PathProperty{
@@ -240,13 +240,13 @@ import (
 //   			DocumentsMetadataConfiguration: &DocumentsMetadataConfigurationProperty{
 //   				S3Prefix: jsii.String("s3Prefix"),
 //   			},
-//   			ExclusionPatterns: []*string{
+//   			ExclusionPatterns: &[]*string{
 //   				jsii.String("exclusionPatterns"),
 //   			},
-//   			InclusionPatterns: []*string{
+//   			InclusionPatterns: &[]*string{
 //   				jsii.String("inclusionPatterns"),
 //   			},
-//   			InclusionPrefixes: []*string{
+//   			InclusionPrefixes: &[]*string{
 //   				jsii.String("inclusionPrefixes"),
 //   			},
 //   		},
@@ -254,30 +254,30 @@ import (
 //   			ChatterFeedConfiguration: &SalesforceChatterFeedConfigurationProperty{
 //   				DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   				DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
 //   						IndexFieldName: jsii.String("indexFieldName"),
 //   					},
 //   				},
-//   				IncludeFilterTypes: []*string{
+//   				IncludeFilterTypes: &[]*string{
 //   					jsii.String("includeFilterTypes"),
 //   				},
 //   			},
 //   			CrawlAttachments: jsii.Boolean(false),
-//   			ExcludeAttachmentFilePatterns: []*string{
+//   			ExcludeAttachmentFilePatterns: &[]*string{
 //   				jsii.String("excludeAttachmentFilePatterns"),
 //   			},
-//   			IncludeAttachmentFilePatterns: []*string{
+//   			IncludeAttachmentFilePatterns: &[]*string{
 //   				jsii.String("includeAttachmentFilePatterns"),
 //   			},
 //   			KnowledgeArticleConfiguration: &SalesforceKnowledgeArticleConfigurationProperty{
-//   				CustomKnowledgeArticleTypeConfigurations: []interface{}{
+//   				CustomKnowledgeArticleTypeConfigurations: &[]interface{}{
 //   					&SalesforceCustomKnowledgeArticleTypeConfigurationProperty{
 //   						DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   						DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   						FieldMappings: []interface{}{
+//   						FieldMappings: &[]interface{}{
 //   							&DataSourceToIndexFieldMappingProperty{
 //   								DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   								DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -287,13 +287,13 @@ import (
 //   						Name: jsii.String("name"),
 //   					},
 //   				},
-//   				IncludedStates: []*string{
+//   				IncludedStates: &[]*string{
 //   					jsii.String("includedStates"),
 //   				},
 //   				StandardKnowledgeArticleTypeConfiguration: &SalesforceStandardKnowledgeArticleTypeConfigurationProperty{
 //   					DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   					DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   					FieldMappings: []interface{}{
+//   					FieldMappings: &[]interface{}{
 //   						&DataSourceToIndexFieldMappingProperty{
 //   							DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   							DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -306,7 +306,7 @@ import (
 //   			ServerUrl: jsii.String("serverUrl"),
 //   			StandardObjectAttachmentConfiguration: &SalesforceStandardObjectAttachmentConfigurationProperty{
 //   				DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -314,11 +314,11 @@ import (
 //   					},
 //   				},
 //   			},
-//   			StandardObjectConfigurations: []interface{}{
+//   			StandardObjectConfigurations: &[]interface{}{
 //   				&SalesforceStandardObjectConfigurationProperty{
 //   					DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   					DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   					FieldMappings: []interface{}{
+//   					FieldMappings: &[]interface{}{
 //   						&DataSourceToIndexFieldMappingProperty{
 //   							DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   							DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -336,10 +336,10 @@ import (
 //   				CrawlAttachments: jsii.Boolean(false),
 //   				DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   				DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   				ExcludeAttachmentFilePatterns: []*string{
+//   				ExcludeAttachmentFilePatterns: &[]*string{
 //   					jsii.String("excludeAttachmentFilePatterns"),
 //   				},
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -347,7 +347,7 @@ import (
 //   					},
 //   				},
 //   				FilterQuery: jsii.String("filterQuery"),
-//   				IncludeAttachmentFilePatterns: []*string{
+//   				IncludeAttachmentFilePatterns: &[]*string{
 //   					jsii.String("includeAttachmentFilePatterns"),
 //   				},
 //   			},
@@ -356,17 +356,17 @@ import (
 //   				CrawlAttachments: jsii.Boolean(false),
 //   				DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   				DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   				ExcludeAttachmentFilePatterns: []*string{
+//   				ExcludeAttachmentFilePatterns: &[]*string{
 //   					jsii.String("excludeAttachmentFilePatterns"),
 //   				},
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						DateFieldFormat: jsii.String("dateFieldFormat"),
 //   						IndexFieldName: jsii.String("indexFieldName"),
 //   					},
 //   				},
-//   				IncludeAttachmentFilePatterns: []*string{
+//   				IncludeAttachmentFilePatterns: &[]*string{
 //   					jsii.String("includeAttachmentFilePatterns"),
 //   				},
 //   			},
@@ -376,17 +376,17 @@ import (
 //   			CrawlAttachments: jsii.Boolean(false),
 //   			DisableLocalGroups: jsii.Boolean(false),
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			ExclusionPatterns: []*string{
+//   			ExclusionPatterns: &[]*string{
 //   				jsii.String("exclusionPatterns"),
 //   			},
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
 //   				},
 //   			},
-//   			InclusionPatterns: []*string{
+//   			InclusionPatterns: &[]*string{
 //   				jsii.String("inclusionPatterns"),
 //   			},
 //   			SecretArn: jsii.String("secretArn"),
@@ -395,15 +395,15 @@ import (
 //   				Bucket: jsii.String("bucket"),
 //   				Key: jsii.String("key"),
 //   			},
-//   			Urls: []*string{
+//   			Urls: &[]*string{
 //   				jsii.String("urls"),
 //   			},
 //   			UseChangeLog: jsii.Boolean(false),
 //   			VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //   			},
@@ -413,7 +413,7 @@ import (
 //   		},
 //   		WebCrawlerConfiguration: &WebCrawlerConfigurationProperty{
 //   			AuthenticationConfiguration: &WebCrawlerAuthenticationConfigurationProperty{
-//   				BasicAuthentication: []interface{}{
+//   				BasicAuthentication: &[]interface{}{
 //   					&WebCrawlerBasicAuthenticationProperty{
 //   						Credentials: jsii.String("credentials"),
 //   						Host: jsii.String("host"),
@@ -430,21 +430,21 @@ import (
 //   				Host: jsii.String("host"),
 //   				Port: jsii.Number(123),
 //   			},
-//   			UrlExclusionPatterns: []*string{
+//   			UrlExclusionPatterns: &[]*string{
 //   				jsii.String("urlExclusionPatterns"),
 //   			},
-//   			UrlInclusionPatterns: []*string{
+//   			UrlInclusionPatterns: &[]*string{
 //   				jsii.String("urlInclusionPatterns"),
 //   			},
 //   			Urls: &WebCrawlerUrlsProperty{
 //   				SeedUrlConfiguration: &WebCrawlerSeedUrlConfigurationProperty{
-//   					SeedUrls: []*string{
+//   					SeedUrls: &[]*string{
 //   						jsii.String("seedUrls"),
 //   					},
 //   					WebCrawlerMode: jsii.String("webCrawlerMode"),
 //   				},
 //   				SiteMapsConfiguration: &WebCrawlerSiteMapsConfigurationProperty{
-//   					SiteMaps: []*string{
+//   					SiteMaps: &[]*string{
 //   						jsii.String("siteMaps"),
 //   					},
 //   				},
@@ -452,17 +452,17 @@ import (
 //   		},
 //   		WorkDocsConfiguration: &WorkDocsConfigurationProperty{
 //   			CrawlComments: jsii.Boolean(false),
-//   			ExclusionPatterns: []*string{
+//   			ExclusionPatterns: &[]*string{
 //   				jsii.String("exclusionPatterns"),
 //   			},
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
 //   				},
 //   			},
-//   			InclusionPatterns: []*string{
+//   			InclusionPatterns: &[]*string{
 //   				jsii.String("inclusionPatterns"),
 //   			},
 //   			OrganizationId: jsii.String("organizationId"),
@@ -475,7 +475,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	Schedule: jsii.String("schedule"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

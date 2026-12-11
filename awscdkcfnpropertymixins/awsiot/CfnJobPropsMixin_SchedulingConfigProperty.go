@@ -11,7 +11,7 @@ package awsiot
 //   schedulingConfigProperty := &SchedulingConfigProperty{
 //   	EndBehavior: jsii.String("endBehavior"),
 //   	EndTime: jsii.String("endTime"),
-//   	MaintenanceWindows: []interface{}{
+//   	MaintenanceWindows: &[]interface{}{
 //   		&MaintenanceWindowProperty{
 //   			DurationInMinutes: jsii.Number(123),
 //   			StartTime: jsii.String("startTime"),

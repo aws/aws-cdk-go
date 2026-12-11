@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnIPAMProps := &CfnIPAMProps{
-//   	DefaultResourceDiscoveryOrganizationalUnitExclusions: []interface{}{
+//   	DefaultResourceDiscoveryOrganizationalUnitExclusions: &[]interface{}{
 //   		&IpamOrganizationalUnitExclusionProperty{
 //   			OrganizationsEntityPath: jsii.String("organizationsEntityPath"),
 //   		},
@@ -20,12 +20,12 @@ import (
 //   	Description: jsii.String("description"),
 //   	EnablePrivateGua: jsii.Boolean(false),
 //   	MeteredAccount: jsii.String("meteredAccount"),
-//   	OperatingRegions: []interface{}{
+//   	OperatingRegions: &[]interface{}{
 //   		&IpamOperatingRegionProperty{
 //   			RegionName: jsii.String("regionName"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

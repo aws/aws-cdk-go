@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Disk.
-// Experimental.
 type IDiskRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Disk resource.
-	// Experimental.
 	DiskRef() *DiskReference
 }
 

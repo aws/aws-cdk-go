@@ -28,7 +28,7 @@ import (
 //   	IdentityCenterRegion: jsii.String("identityCenterRegion"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	Subdomain: jsii.String("subdomain"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

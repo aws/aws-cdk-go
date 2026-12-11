@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Portfolio.
-// Experimental.
 type IPortfolioRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Portfolio resource.
-	// Experimental.
 	PortfolioRef() *PortfolioReference
 }
 

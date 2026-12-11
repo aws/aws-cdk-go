@@ -23,7 +23,7 @@ import (
 //   	Listener: listenerRef,
 //
 //   	// the properties below are optional
-//   	Certificates: []IListenerCertificate{
+//   	Certificates: &[]IListenerCertificate{
 //   		listenerCertificate,
 //   	},
 //   })

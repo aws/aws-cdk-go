@@ -23,10 +23,10 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cacheBehaviorProperty := &CacheBehaviorProperty{
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("allowedMethods"),
 //   	},
-//   	CachedMethods: []*string{
+//   	CachedMethods: &[]*string{
 //   		jsii.String("cachedMethods"),
 //   	},
 //   	CachePolicyId: jsii.String("cachePolicyId"),
@@ -36,19 +36,19 @@ package awscloudfront
 //   	ForwardedValues: &ForwardedValuesProperty{
 //   		Cookies: &CookiesProperty{
 //   			Forward: jsii.String("forward"),
-//   			WhitelistedNames: []*string{
+//   			WhitelistedNames: &[]*string{
 //   				jsii.String("whitelistedNames"),
 //   			},
 //   		},
-//   		Headers: []*string{
+//   		Headers: &[]*string{
 //   			jsii.String("headers"),
 //   		},
 //   		QueryString: jsii.Boolean(false),
-//   		QueryStringCacheKeys: []*string{
+//   		QueryStringCacheKeys: &[]*string{
 //   			jsii.String("queryStringCacheKeys"),
 //   		},
 //   	},
-//   	FunctionAssociations: []interface{}{
+//   	FunctionAssociations: &[]interface{}{
 //   		&FunctionAssociationProperty{
 //   			EventType: jsii.String("eventType"),
 //   			FunctionArn: jsii.String("functionArn"),
@@ -57,7 +57,7 @@ package awscloudfront
 //   	GrpcConfig: &GrpcConfigProperty{
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	LambdaFunctionAssociations: []interface{}{
+//   	LambdaFunctionAssociations: &[]interface{}{
 //   		&LambdaFunctionAssociationProperty{
 //   			EventType: jsii.String("eventType"),
 //   			IncludeBody: jsii.Boolean(false),
@@ -72,10 +72,10 @@ package awscloudfront
 //   	ResponseHeadersPolicyId: jsii.String("responseHeadersPolicyId"),
 //   	SmoothStreaming: jsii.Boolean(false),
 //   	TargetOriginId: jsii.String("targetOriginId"),
-//   	TrustedKeyGroups: []interface{}{
+//   	TrustedKeyGroups: &[]interface{}{
 //   		jsii.String("trustedKeyGroups"),
 //   	},
-//   	TrustedSigners: []*string{
+//   	TrustedSigners: &[]*string{
 //   		jsii.String("trustedSigners"),
 //   	},
 //   	ViewerProtocolPolicy: jsii.String("viewerProtocolPolicy"),

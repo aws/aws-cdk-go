@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CisScanConfiguration.
-// Experimental.
 type ICisScanConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CisScanConfiguration resource.
-	// Experimental.
 	CisScanConfigurationRef() *CisScanConfigurationReference
 }
 

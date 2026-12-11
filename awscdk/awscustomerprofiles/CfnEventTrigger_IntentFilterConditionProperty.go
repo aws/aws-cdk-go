@@ -14,7 +14,7 @@ package awscustomerprofiles
 //   		IntentDomain: jsii.String("intentDomain"),
 //   		Type: jsii.String("type"),
 //   	},
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

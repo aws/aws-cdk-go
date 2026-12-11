@@ -15,22 +15,22 @@ import (
 //   	AwsAccountId: jsii.String("awsAccountId"),
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
 //   		},
 //   	},
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&SpaceResourceProperty{
 //   			ResourceArn: jsii.String("resourceArn"),
 //   			ResourceType: jsii.String("resourceType"),
 //   		},
 //   	},
 //   	SpaceId: jsii.String("spaceId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

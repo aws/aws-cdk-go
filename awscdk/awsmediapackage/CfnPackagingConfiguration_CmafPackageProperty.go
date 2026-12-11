@@ -9,7 +9,7 @@ package awsmediapackage
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cmafPackageProperty := &CmafPackageProperty{
-//   	HlsManifests: []interface{}{
+//   	HlsManifests: &[]interface{}{
 //   		&HlsManifestProperty{
 //   			AdMarkers: jsii.String("adMarkers"),
 //   			IncludeIframeOnlyStream: jsii.Boolean(false),
@@ -28,7 +28,7 @@ package awsmediapackage
 //   	Encryption: &CmafEncryptionProperty{
 //   		SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),

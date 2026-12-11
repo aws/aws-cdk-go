@@ -44,14 +44,14 @@ import (
 //   	LocationUri: jsii.String("locationUri"),
 //   	Name: jsii.String("name"),
 //   	RetrievalRoleArn: jsii.String("retrievalRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Type: jsii.String("type"),
-//   	Validators: []interface{}{
+//   	Validators: &[]interface{}{
 //   		&ValidatorsProperty{
 //   			Content: jsii.String("content"),
 //   			Type: jsii.String("type"),

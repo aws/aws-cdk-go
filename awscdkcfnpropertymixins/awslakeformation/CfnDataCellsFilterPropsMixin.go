@@ -24,11 +24,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDataCellsFilterPropsMixin := awscdkcfnpropertymixins.Aws_lakeformation.NewCfnDataCellsFilterPropsMixin(&CfnDataCellsFilterMixinProps{
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
 //   	ColumnWildcard: &ColumnWildcardProperty{
-//   		ExcludedColumnNames: []*string{
+//   		ExcludedColumnNames: &[]*string{
 //   			jsii.String("excludedColumnNames"),
 //   		},
 //   	},

@@ -9,10 +9,10 @@ package awsemrcontainers
 //   var eMREKSConfigurationProperty_ EMREKSConfigurationProperty
 //
 //   configurationOverridesProperty := &ConfigurationOverridesProperty{
-//   	ApplicationConfiguration: []interface{}{
+//   	ApplicationConfiguration: &[]interface{}{
 //   		&EMREKSConfigurationProperty{
 //   			Classification: jsii.String("classification"),
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				eMREKSConfigurationProperty_,
 //   			},
 //   			Properties: map[string]*string{

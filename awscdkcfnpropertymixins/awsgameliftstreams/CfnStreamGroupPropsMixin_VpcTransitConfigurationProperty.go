@@ -7,7 +7,7 @@ package awsgameliftstreams
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   vpcTransitConfigurationProperty := &VpcTransitConfigurationProperty{
-//   	Ipv4CidrBlocks: []*string{
+//   	Ipv4CidrBlocks: &[]*string{
 //   		jsii.String("ipv4CidrBlocks"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),

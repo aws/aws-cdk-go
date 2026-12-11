@@ -14,19 +14,19 @@ import (
 //   cfnClusterMixinProps := &CfnClusterMixinProps{
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
 //   	KmsEncryptionKey: jsii.String("kmsEncryptionKey"),
-//   	MetricGroups: []interface{}{
+//   	MetricGroups: &[]interface{}{
 //   		&MetricGroupProperty{
 //   			MetricGroup: jsii.String("metricGroup"),
 //   		},
 //   	},
 //   	MultiRegionProperties: &MultiRegionPropertiesProperty{
-//   		Clusters: []*string{
+//   		Clusters: &[]*string{
 //   			jsii.String("clusters"),
 //   		},
 //   		WitnessRegion: jsii.String("witnessRegion"),
 //   	},
 //   	PolicyDocument: jsii.String("policyDocument"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

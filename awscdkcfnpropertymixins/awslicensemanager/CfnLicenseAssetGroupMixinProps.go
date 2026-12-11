@@ -12,23 +12,23 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnLicenseAssetGroupMixinProps := &CfnLicenseAssetGroupMixinProps{
-//   	AssociatedLicenseAssetRulesetArns: []*string{
+//   	AssociatedLicenseAssetRulesetArns: &[]*string{
 //   		jsii.String("associatedLicenseAssetRulesetArns"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	LicenseAssetGroupConfigurations: []interface{}{
+//   	LicenseAssetGroupConfigurations: &[]interface{}{
 //   		&LicenseAssetGroupConfigurationProperty{
 //   			UsageDimension: jsii.String("usageDimension"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Properties: []interface{}{
+//   	Properties: &[]interface{}{
 //   		&LicenseAssetGroupPropertyProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

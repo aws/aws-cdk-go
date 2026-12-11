@@ -9,7 +9,7 @@ package awsfsx
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   aggregateConfigurationProperty := &AggregateConfigurationProperty{
-//   	Aggregates: []*string{
+//   	Aggregates: &[]*string{
 //   		jsii.String("aggregates"),
 //   	},
 //   	ConstituentsPerAggregate: jsii.Number(123),

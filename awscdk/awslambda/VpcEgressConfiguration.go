@@ -25,7 +25,7 @@ import (
 //   		VpcSubnets: &SubnetSelection{
 //   			SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 //   		},
-//   		SecurityGroups: []ISecurityGroupRef{
+//   		SecurityGroups: &[]ISecurityGroupRef{
 //   			securityGroup,
 //   		},
 //   	}),

@@ -32,7 +32,7 @@ package awsquicksight
 //   				NullOption: jsii.String("nullOption"),
 //
 //   				// the properties below are optional
-//   				CategoryValues: []*string{
+//   				CategoryValues: &[]*string{
 //   					jsii.String("categoryValues"),
 //   				},
 //   				SelectAllOptions: jsii.String("selectAllOptions"),
@@ -41,7 +41,7 @@ package awsquicksight
 //   				MatchOperator: jsii.String("matchOperator"),
 //
 //   				// the properties below are optional
-//   				CategoryValues: []*string{
+//   				CategoryValues: &[]*string{
 //   					jsii.String("categoryValues"),
 //   				},
 //   				NullOption: jsii.String("nullOption"),
@@ -111,7 +111,7 @@ package awsquicksight
 //   						},
 //   					},
 //   					SelectableValues: &FilterSelectableValuesProperty{
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -148,7 +148,7 @@ package awsquicksight
 //   						},
 //   					},
 //   					SelectableValues: &FilterSelectableValuesProperty{
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},

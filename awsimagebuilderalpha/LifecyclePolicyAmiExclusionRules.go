@@ -9,7 +9,7 @@ import (
 // Example:
 //   excludeAmisPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("ExcludeAmisPolicy"), &LifecyclePolicyProps{
 //   	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-//   	Details: []LifecyclePolicyDetail{
+//   	Details: &[]LifecyclePolicyDetail{
 //   		&LifecyclePolicyDetail{
 //   			Action: &LifecyclePolicyAction{
 //   				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -25,12 +25,12 @@ import (
 //   					 // Exclude public AMIs
 //   					LastLaunched: awscdk.Duration_*Days(jsii.Number(7)),
 //   					 // Exclude AMIs launched in last 7 days
-//   					Regions: []*string{
+//   					Regions: &[]*string{
 //   						jsii.String("us-west-2"),
 //   						jsii.String("eu-west-1"),
 //   					},
 //   					 // Exclude AMIs in specific regions
-//   					SharedAccounts: []*string{
+//   					SharedAccounts: &[]*string{
 //   						jsii.String("123456789012"),
 //   					},
 //   					 // Exclude AMIs shared with specific accounts

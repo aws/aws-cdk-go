@@ -13,10 +13,10 @@ package awsbedrockagentcore
 //
 //   	// the properties below are optional
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SourceLocation.
-// Experimental.
 type ISourceLocationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SourceLocation resource.
-	// Experimental.
 	SourceLocationRef() *SourceLocationReference
 }
 

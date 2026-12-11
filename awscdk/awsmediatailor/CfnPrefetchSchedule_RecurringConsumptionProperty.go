@@ -7,7 +7,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   recurringConsumptionProperty := &RecurringConsumptionProperty{
-//   	AvailMatchingCriteria: []interface{}{
+//   	AvailMatchingCriteria: &[]interface{}{
 //   		&AvailMatchingCriteriaProperty{
 //   			DynamicVariable: jsii.String("dynamicVariable"),
 //   			Operator: jsii.String("operator"),

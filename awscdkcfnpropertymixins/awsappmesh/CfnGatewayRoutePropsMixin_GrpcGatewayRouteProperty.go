@@ -27,7 +27,7 @@ package awsappmesh
 //   			Exact: jsii.String("exact"),
 //   			Suffix: jsii.String("suffix"),
 //   		},
-//   		Metadata: []interface{}{
+//   		Metadata: &[]interface{}{
 //   			&GrpcGatewayRouteMetadataProperty{
 //   				Invert: jsii.Boolean(false),
 //   				Match: &GatewayRouteMetadataMatchProperty{

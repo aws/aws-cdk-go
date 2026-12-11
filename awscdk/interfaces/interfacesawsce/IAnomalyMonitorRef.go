@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AnomalyMonitor.
-// Experimental.
 type IAnomalyMonitorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AnomalyMonitor resource.
-	// Experimental.
 	AnomalyMonitorRef() *AnomalyMonitorReference
 }
 

@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnClientVpnEndpoint := awscdk.Aws_ec2.NewCfnClientVpnEndpoint(this, jsii.String("MyCfnClientVpnEndpoint"), &CfnClientVpnEndpointProps{
-//   	AuthenticationOptions: []interface{}{
+//   	AuthenticationOptions: &[]interface{}{
 //   		&ClientAuthenticationRequestProperty{
 //   			Type: jsii.String("type"),
 //
@@ -77,7 +77,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	DevicePostureOptions: &DevicePostureOptionsProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		TrustProviders: []interface{}{
+//   		TrustProviders: &[]interface{}{
 //   			&DevicePostureTrustProviderProperty{
 //   				TenantId: jsii.String("tenantId"),
 //   				TrustProviderType: jsii.String("trustProviderType"),
@@ -88,20 +88,20 @@ import (
 //   		},
 //   	},
 //   	DisconnectOnSessionTimeout: jsii.Boolean(false),
-//   	DnsServers: []*string{
+//   	DnsServers: &[]*string{
 //   		jsii.String("dnsServers"),
 //   	},
 //   	EndpointIpAddressType: jsii.String("endpointIpAddressType"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SelfServicePortal: jsii.String("selfServicePortal"),
 //   	SessionTimeoutHours: jsii.Number(123),
 //   	SplitTunnel: jsii.Boolean(false),
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&TagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -114,10 +114,10 @@ import (
 //   		TransitGatewayId: jsii.String("transitGatewayId"),
 //
 //   		// the properties below are optional
-//   		AvailabilityZoneIds: []*string{
+//   		AvailabilityZoneIds: &[]*string{
 //   			jsii.String("availabilityZoneIds"),
 //   		},
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   	},

@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cpuOptions := &CpuOptions{
-//   	CoreCount: []*string{
+//   	CoreCount: &[]*string{
 //   		jsii.String("coreCount"),
 //   	},
-//   	ThreadsPerCore: []*string{
+//   	ThreadsPerCore: &[]*string{
 //   		jsii.String("threadsPerCore"),
 //   	},
 //   }

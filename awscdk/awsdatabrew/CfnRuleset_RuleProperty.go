@@ -13,14 +13,14 @@ package awsdatabrew
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	ColumnSelectors: []interface{}{
+//   	ColumnSelectors: &[]interface{}{
 //   		&ColumnSelectorProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),
 //   		},
 //   	},
 //   	Disabled: jsii.Boolean(false),
-//   	SubstitutionMap: []interface{}{
+//   	SubstitutionMap: &[]interface{}{
 //   		&SubstitutionValueProperty{
 //   			Value: jsii.String("value"),
 //   			ValueReference: jsii.String("valueReference"),

@@ -13,14 +13,14 @@ package awskendra
 //   salesforceChatterFeedConfigurationProperty := &SalesforceChatterFeedConfigurationProperty{
 //   	DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
 //   		},
 //   	},
-//   	IncludeFilterTypes: []*string{
+//   	IncludeFilterTypes: &[]*string{
 //   		jsii.String("includeFilterTypes"),
 //   	},
 //   }

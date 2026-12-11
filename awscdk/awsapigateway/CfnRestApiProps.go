@@ -16,7 +16,7 @@ import (
 //
 //   cfnRestApiProps := &CfnRestApiProps{
 //   	ApiKeySourceType: jsii.String("apiKeySourceType"),
-//   	BinaryMediaTypes: []*string{
+//   	BinaryMediaTypes: &[]*string{
 //   		jsii.String("binaryMediaTypes"),
 //   	},
 //   	Body: body,
@@ -32,10 +32,10 @@ import (
 //   	EndpointAccessMode: jsii.String("endpointAccessMode"),
 //   	EndpointConfiguration: &EndpointConfigurationProperty{
 //   		IpAddressType: jsii.String("ipAddressType"),
-//   		Types: []*string{
+//   		Types: &[]*string{
 //   			jsii.String("types"),
 //   		},
-//   		VpcEndpointIds: []*string{
+//   		VpcEndpointIds: &[]*string{
 //   			jsii.String("vpcEndpointIds"),
 //   		},
 //   	},
@@ -48,7 +48,7 @@ import (
 //   	},
 //   	Policy: policy,
 //   	SecurityPolicy: jsii.String("securityPolicy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

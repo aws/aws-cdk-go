@@ -26,7 +26,7 @@ import (
 //   	VpcSubnets: &SubnetSelection{
 //   		SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
 //   	},
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		ec2.NewSecurityGroup(this, jsii.String("NLB-SG"), &SecurityGroupProps{
 //   			Vpc: *Vpc,
 //   		}),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WirelessGateway.
-// Experimental.
 type IWirelessGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WirelessGateway resource.
-	// Experimental.
 	WirelessGatewayRef() *WirelessGatewayReference
 }
 

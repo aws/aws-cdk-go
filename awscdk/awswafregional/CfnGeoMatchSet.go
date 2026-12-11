@@ -29,7 +29,7 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	GeoMatchConstraints: []interface{}{
+//   	GeoMatchConstraints: &[]interface{}{
 //   		&GeoMatchConstraintProperty{
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),

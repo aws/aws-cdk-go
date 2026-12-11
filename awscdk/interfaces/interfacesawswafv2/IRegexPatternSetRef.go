@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RegexPatternSet.
-// Experimental.
 type IRegexPatternSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RegexPatternSet resource.
-	// Experimental.
 	RegexPatternSetRef() *RegexPatternSetReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AnalysisTemplate.
-// Experimental.
 type IAnalysisTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AnalysisTemplate resource.
-	// Experimental.
 	AnalysisTemplateRef() *AnalysisTemplateReference
 }
 

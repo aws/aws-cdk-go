@@ -17,7 +17,7 @@ import (
 //
 //   	// the properties below are optional
 //   	CmafPackage: &CmafPackageProperty{
-//   		HlsManifests: []interface{}{
+//   		HlsManifests: &[]interface{}{
 //   			&HlsManifestProperty{
 //   				AdMarkers: jsii.String("adMarkers"),
 //   				IncludeIframeOnlyStream: jsii.Boolean(false),
@@ -36,7 +36,7 @@ import (
 //   		Encryption: &CmafEncryptionProperty{
 //   			SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -52,7 +52,7 @@ import (
 //   		SegmentDurationSeconds: jsii.Number(123),
 //   	},
 //   	DashPackage: &DashPackageProperty{
-//   		DashManifests: []interface{}{
+//   		DashManifests: &[]interface{}{
 //   			&DashManifestProperty{
 //   				ManifestLayout: jsii.String("manifestLayout"),
 //   				ManifestName: jsii.String("manifestName"),
@@ -71,7 +71,7 @@ import (
 //   		Encryption: &DashEncryptionProperty{
 //   			SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -85,14 +85,14 @@ import (
 //   		},
 //   		IncludeEncoderConfigurationInSegments: jsii.Boolean(false),
 //   		IncludeIframeOnlyStream: jsii.Boolean(false),
-//   		PeriodTriggers: []*string{
+//   		PeriodTriggers: &[]*string{
 //   			jsii.String("periodTriggers"),
 //   		},
 //   		SegmentDurationSeconds: jsii.Number(123),
 //   		SegmentTemplateFormat: jsii.String("segmentTemplateFormat"),
 //   	},
 //   	HlsPackage: &HlsPackageProperty{
-//   		HlsManifests: []interface{}{
+//   		HlsManifests: &[]interface{}{
 //   			&HlsManifestProperty{
 //   				AdMarkers: jsii.String("adMarkers"),
 //   				IncludeIframeOnlyStream: jsii.Boolean(false),
@@ -111,7 +111,7 @@ import (
 //   		Encryption: &HlsEncryptionProperty{
 //   			SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -132,7 +132,7 @@ import (
 //   		UseAudioRenditionGroup: jsii.Boolean(false),
 //   	},
 //   	MssPackage: &MssPackageProperty{
-//   		MssManifests: []interface{}{
+//   		MssManifests: &[]interface{}{
 //   			&MssManifestProperty{
 //   				ManifestName: jsii.String("manifestName"),
 //   				StreamSelection: &StreamSelectionProperty{
@@ -147,7 +147,7 @@ import (
 //   		Encryption: &MssEncryptionProperty{
 //   			SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -161,7 +161,7 @@ import (
 //   		},
 //   		SegmentDurationSeconds: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -21,15 +21,15 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnServicePropsMixin := awscdkcfnpropertymixins.Aws_resiliencehubv2.NewCfnServicePropsMixin(&CfnServiceMixinProps{
-//   	Assertions: []interface{}{
+//   	Assertions: &[]interface{}{
 //   		&AssertionDefinitionProperty{
 //   			Text: jsii.String("text"),
 //   		},
 //   	},
-//   	AssociatedSystems: []interface{}{
+//   	AssociatedSystems: &[]interface{}{
 //   		&AssociatedSystemProperty{
 //   			SystemArn: jsii.String("systemArn"),
-//   			UserJourneyIds: []*string{
+//   			UserJourneyIds: &[]*string{
 //   				jsii.String("userJourneyIds"),
 //   			},
 //   		},
@@ -39,7 +39,7 @@ import (
 //   	DevOpsAgentConfiguration: &DevOpsAgentConfigurationProperty{
 //   		AgentSpaceArn: jsii.String("agentSpaceArn"),
 //   	},
-//   	InputSources: []interface{}{
+//   	InputSources: &[]interface{}{
 //   		&InputSourceDefinitionProperty{
 //   			ResourceConfiguration: &ResourceConfigurationProperty{
 //   				CfnStackArn: jsii.String("cfnStackArn"),
@@ -47,11 +47,11 @@ import (
 //   				Eks: &EksSourceProperty{
 //   					ClusterArn: jsii.String("clusterArn"),
 //   					LabelSelector: &EksLabelSelectorProperty{
-//   						MatchExpressions: []interface{}{
+//   						MatchExpressions: &[]interface{}{
 //   							&EksLabelSelectorRequirementProperty{
 //   								Key: jsii.String("key"),
 //   								Operator: jsii.String("operator"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
@@ -60,14 +60,14 @@ import (
 //   							"matchLabelsKey": jsii.String("matchLabels"),
 //   						},
 //   					},
-//   					Namespaces: []*string{
+//   					Namespaces: &[]*string{
 //   						jsii.String("namespaces"),
 //   					},
 //   				},
-//   				ResourceTags: []interface{}{
+//   				ResourceTags: &[]interface{}{
 //   					&ResourceTagProperty{
 //   						Key: jsii.String("key"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -79,7 +79,7 @@ import (
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	Name: jsii.String("name"),
 //   	PermissionModel: &PermissionModelProperty{
-//   		CrossAccountRoleArns: []interface{}{
+//   		CrossAccountRoleArns: &[]interface{}{
 //   			&CrossAccountRoleConfigurationProperty{
 //   				CrossAccountRoleArn: jsii.String("crossAccountRoleArn"),
 //   				ExternalId: jsii.String("externalId"),
@@ -88,11 +88,11 @@ import (
 //   		InvokerRoleName: jsii.String("invokerRoleName"),
 //   	},
 //   	PolicyArn: jsii.String("policyArn"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	ReportConfiguration: &ServiceReportConfigurationProperty{
-//   		ReportOutput: []interface{}{
+//   		ReportOutput: &[]interface{}{
 //   			&ReportOutputConfigurationProperty{
 //   				S3: &S3ReportOutputConfigurationProperty{
 //   					BucketOwner: jsii.String("bucketOwner"),
@@ -101,7 +101,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

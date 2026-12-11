@@ -27,10 +27,10 @@ import (
 //   cfnReplicationSubnetGroupPropsMixin := awscdkcfnpropertymixins.Aws_dms.NewCfnReplicationSubnetGroupPropsMixin(&CfnReplicationSubnetGroupMixinProps{
 //   	ReplicationSubnetGroupDescription: jsii.String("replicationSubnetGroupDescription"),
 //   	ReplicationSubnetGroupIdentifier: jsii.String("replicationSubnetGroupIdentifier"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnAgentMixinProps := &CfnAgentMixinProps{
-//   	ActionConnectors: []*string{
+//   	ActionConnectors: &[]*string{
 //   		jsii.String("actionConnectors"),
 //   	},
 //   	AgentId: jsii.String("agentId"),
@@ -32,13 +32,13 @@ package awsquicksight
 //   	Description: jsii.String("description"),
 //   	IconId: jsii.String("iconId"),
 //   	Name: jsii.String("name"),
-//   	Spaces: []*string{
+//   	Spaces: &[]*string{
 //   		jsii.String("spaces"),
 //   	},
-//   	StarterPrompts: []*string{
+//   	StarterPrompts: &[]*string{
 //   		jsii.String("starterPrompts"),
 //   	},
-//   	Tags: []AgentTagProperty{
+//   	Tags: &[]AgentTagProperty{
 //   		&AgentTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,7 +13,7 @@ import (
 //
 //   cfnWorkspaceInstanceMixinProps := &CfnWorkspaceInstanceMixinProps{
 //   	ManagedInstance: &ManagedInstanceProperty{
-//   		BlockDeviceMappings: []interface{}{
+//   		BlockDeviceMappings: &[]interface{}{
 //   			&BlockDeviceMappingProperty{
 //   				DeviceName: jsii.String("deviceName"),
 //   				Ebs: &EbsBlockDeviceProperty{
@@ -59,7 +59,7 @@ import (
 //   		InstanceType: jsii.String("instanceType"),
 //   		Ipv6AddressCount: jsii.Number(123),
 //   		KeyName: jsii.String("keyName"),
-//   		LicenseSpecifications: []interface{}{
+//   		LicenseSpecifications: &[]interface{}{
 //   			&LicenseConfigurationRequestProperty{
 //   				LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   			},
@@ -77,11 +77,11 @@ import (
 //   		Monitoring: &RunInstancesMonitoringEnabledProperty{
 //   			Enabled: jsii.Boolean(false),
 //   		},
-//   		NetworkInterfaces: []interface{}{
+//   		NetworkInterfaces: &[]interface{}{
 //   			&InstanceNetworkInterfaceSpecificationProperty{
 //   				Description: jsii.String("description"),
 //   				DeviceIndex: jsii.Number(123),
-//   				Groups: []*string{
+//   				Groups: &[]*string{
 //   					jsii.String("groups"),
 //   				},
 //   				SubnetId: jsii.String("subnetId"),
@@ -103,10 +103,10 @@ import (
 //   			HostnameType: jsii.String("hostnameType"),
 //   		},
 //   		SubnetId: jsii.String("subnetId"),
-//   		TagSpecifications: []interface{}{
+//   		TagSpecifications: &[]interface{}{
 //   			&TagSpecificationProperty{
 //   				ResourceType: jsii.String("resourceType"),
-//   				Tags: []CfnTag{
+//   				Tags: &[]CfnTag{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -116,7 +116,7 @@ import (
 //   		},
 //   		UserData: jsii.String("userData"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,52 +11,52 @@ package awscodepipeline
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   gitConfigurationProperty := &GitConfigurationProperty{
-//   	PullRequest: []interface{}{
+//   	PullRequest: &[]interface{}{
 //   		&GitPullRequestFilterProperty{
 //   			Branches: &GitBranchFilterCriteriaProperty{
-//   				Excludes: []*string{
+//   				Excludes: &[]*string{
 //   					jsii.String("excludes"),
 //   				},
-//   				Includes: []*string{
+//   				Includes: &[]*string{
 //   					jsii.String("includes"),
 //   				},
 //   			},
-//   			Events: []*string{
+//   			Events: &[]*string{
 //   				jsii.String("events"),
 //   			},
 //   			FilePaths: &GitFilePathFilterCriteriaProperty{
-//   				Excludes: []*string{
+//   				Excludes: &[]*string{
 //   					jsii.String("excludes"),
 //   				},
-//   				Includes: []*string{
+//   				Includes: &[]*string{
 //   					jsii.String("includes"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Push: []interface{}{
+//   	Push: &[]interface{}{
 //   		&GitPushFilterProperty{
 //   			Branches: &GitBranchFilterCriteriaProperty{
-//   				Excludes: []*string{
+//   				Excludes: &[]*string{
 //   					jsii.String("excludes"),
 //   				},
-//   				Includes: []*string{
+//   				Includes: &[]*string{
 //   					jsii.String("includes"),
 //   				},
 //   			},
 //   			FilePaths: &GitFilePathFilterCriteriaProperty{
-//   				Excludes: []*string{
+//   				Excludes: &[]*string{
 //   					jsii.String("excludes"),
 //   				},
-//   				Includes: []*string{
+//   				Includes: &[]*string{
 //   					jsii.String("includes"),
 //   				},
 //   			},
 //   			Tags: &GitTagFilterCriteriaProperty{
-//   				Excludes: []*string{
+//   				Excludes: &[]*string{
 //   					jsii.String("excludes"),
 //   				},
-//   				Includes: []*string{
+//   				Includes: &[]*string{
 //   					jsii.String("includes"),
 //   				},
 //   			},

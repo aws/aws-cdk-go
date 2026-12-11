@@ -16,14 +16,14 @@ import (
 //   	IncrementalRunConfig: &IncrementalRunConfigProperty{
 //   		IncrementalRunType: jsii.String("incrementalRunType"),
 //   	},
-//   	InputSourceConfig: []interface{}{
+//   	InputSourceConfig: &[]interface{}{
 //   		&InputSourceProperty{
 //   			ApplyNormalization: jsii.Boolean(false),
 //   			InputSourceArn: jsii.String("inputSourceArn"),
 //   			SchemaArn: jsii.String("schemaArn"),
 //   		},
 //   	},
-//   	OutputSourceConfig: []interface{}{
+//   	OutputSourceConfig: &[]interface{}{
 //   		&OutputSourceProperty{
 //   			ApplyNormalization: jsii.Boolean(false),
 //   			CustomerProfilesIntegrationConfig: &CustomerProfilesIntegrationConfigProperty{
@@ -31,7 +31,7 @@ import (
 //   				ObjectTypeArn: jsii.String("objectTypeArn"),
 //   			},
 //   			KmsArn: jsii.String("kmsArn"),
-//   			Output: []interface{}{
+//   			Output: &[]interface{}{
 //   				&OutputAttributeProperty{
 //   					Hashed: jsii.Boolean(false),
 //   					Name: jsii.String("name"),
@@ -55,9 +55,9 @@ import (
 //   		RuleBasedProperties: &RuleBasedPropertiesProperty{
 //   			AttributeMatchingModel: jsii.String("attributeMatchingModel"),
 //   			MatchPurpose: jsii.String("matchPurpose"),
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&RuleProperty{
-//   					MatchingKeys: []*string{
+//   					MatchingKeys: &[]*string{
 //   						jsii.String("matchingKeys"),
 //   					},
 //   					RuleName: jsii.String("ruleName"),
@@ -68,7 +68,7 @@ import (
 //   			MatchingConfig: &MatchingConfigProperty{
 //   				EnableTransitiveMatching: jsii.Boolean(false),
 //   			},
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&RuleConditionProperty{
 //   					Condition: jsii.String("condition"),
 //   					RuleName: jsii.String("ruleName"),
@@ -77,7 +77,7 @@ import (
 //   		},
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

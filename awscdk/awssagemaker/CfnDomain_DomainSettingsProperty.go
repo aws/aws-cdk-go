@@ -13,7 +13,7 @@ package awssagemaker
 //   domainSettingsProperty := &DomainSettingsProperty{
 //   	DockerSettings: &DockerSettingsProperty{
 //   		EnableDockerAccess: jsii.String("enableDockerAccess"),
-//   		VpcOnlyTrustedAccounts: []*string{
+//   		VpcOnlyTrustedAccounts: &[]*string{
 //   			jsii.String("vpcOnlyTrustedAccounts"),
 //   		},
 //   	},
@@ -33,7 +33,7 @@ package awssagemaker
 //   		RStudioConnectUrl: jsii.String("rStudioConnectUrl"),
 //   		RStudioPackageManagerUrl: jsii.String("rStudioPackageManagerUrl"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	UnifiedStudioSettings: &UnifiedStudioSettingsProperty{

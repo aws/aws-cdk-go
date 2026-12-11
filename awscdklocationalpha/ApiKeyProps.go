@@ -9,13 +9,13 @@ import (
 // Example:
 //   location.NewApiKey(this, jsii.String("APIKeyAny"), &ApiKeyProps{
 //   	// specify allowed actions
-//   	AllowMapsActions: []AllowMapsAction{
+//   	AllowMapsActions: &[]AllowMapsAction{
 //   		location.AllowMapsAction_GET_STATIC_MAP,
 //   	},
-//   	AllowPlacesActions: []AllowPlacesAction{
+//   	AllowPlacesActions: &[]AllowPlacesAction{
 //   		location.AllowPlacesAction_GET_PLACE,
 //   	},
-//   	AllowRoutesActions: []AllowRoutesAction{
+//   	AllowRoutesActions: &[]AllowRoutesAction{
 //   		location.AllowRoutesAction_CALCULATE_ISOLINES,
 //   	},
 //   })

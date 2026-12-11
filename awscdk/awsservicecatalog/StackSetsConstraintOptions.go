@@ -16,12 +16,12 @@ import (
 //   })
 //
 //   portfolio.deployWithStackSets(product, &StackSetsConstraintOptions{
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("012345678901"),
 //   		jsii.String("012345678902"),
 //   		jsii.String("012345678903"),
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("us-west-1"),
 //   		jsii.String("us-east-1"),
 //   		jsii.String("us-west-2"),

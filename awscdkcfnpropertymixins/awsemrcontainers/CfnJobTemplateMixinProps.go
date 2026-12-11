@@ -16,10 +16,10 @@ import (
 //   cfnJobTemplateMixinProps := &CfnJobTemplateMixinProps{
 //   	JobTemplateData: &JobTemplateDataProperty{
 //   		ConfigurationOverrides: &ParametricConfigurationOverridesProperty{
-//   			ApplicationConfiguration: []interface{}{
+//   			ApplicationConfiguration: &[]interface{}{
 //   				&ConfigurationProperty{
 //   					Classification: jsii.String("classification"),
-//   					Configurations: []interface{}{
+//   					Configurations: &[]interface{}{
 //   						configurationProperty_,
 //   					},
 //   					Properties: map[string]*string{
@@ -46,7 +46,7 @@ import (
 //   			},
 //   			SparkSubmitJobDriver: &SparkSubmitJobDriverProperty{
 //   				EntryPoint: jsii.String("entryPoint"),
-//   				EntryPointArguments: []*string{
+//   				EntryPointArguments: &[]*string{
 //   					jsii.String("entryPointArguments"),
 //   				},
 //   				SparkSubmitParameters: jsii.String("sparkSubmitParameters"),
@@ -57,14 +57,14 @@ import (
 //   		},
 //   		ParameterConfiguration: map[string]interface{}{
 //   			"parameterConfigurationKey": &TemplateParameterConfigurationProperty{
-//   				"defaultValue": jsii.String("defaultValue"),
-//   				"type": jsii.String("type"),
+//   				DefaultValue: jsii.String("defaultValue"),
+//   				Type: jsii.String("type"),
 //   			},
 //   		},
 //   		ReleaseLabel: jsii.String("releaseLabel"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

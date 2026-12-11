@@ -11,7 +11,7 @@ package awselasticloadbalancingv2
 //   jwtValidationActionAdditionalClaimProperty := &JwtValidationActionAdditionalClaimProperty{
 //   	Format: jsii.String("format"),
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

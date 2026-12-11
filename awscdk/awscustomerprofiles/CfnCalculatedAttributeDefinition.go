@@ -20,7 +20,7 @@ import (
 //
 //   cfnCalculatedAttributeDefinition := awscdk.Aws_customerprofiles.NewCfnCalculatedAttributeDefinition(this, jsii.String("MyCfnCalculatedAttributeDefinition"), &CfnCalculatedAttributeDefinitionProps{
 //   	AttributeDetails: &AttributeDetailsProperty{
-//   		Attributes: []interface{}{
+//   		Attributes: &[]interface{}{
 //   			&AttributeItemProperty{
 //   				Name: jsii.String("name"),
 //   			},
@@ -52,14 +52,14 @@ import (
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
 //   	Filter: &FilterProperty{
-//   		Groups: []interface{}{
+//   		Groups: &[]interface{}{
 //   			&FilterGroupProperty{
-//   				Dimensions: []interface{}{
+//   				Dimensions: &[]interface{}{
 //   					&FilterDimensionProperty{
 //   						Attributes: map[string]interface{}{
 //   							"attributesKey": &FilterAttributeDimensionProperty{
-//   								"dimensionType": jsii.String("dimensionType"),
-//   								"values": []*string{
+//   								DimensionType: jsii.String("dimensionType"),
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
@@ -71,7 +71,7 @@ import (
 //   		},
 //   		Include: jsii.String("include"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

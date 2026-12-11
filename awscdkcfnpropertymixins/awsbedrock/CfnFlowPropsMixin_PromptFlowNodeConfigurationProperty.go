@@ -20,7 +20,7 @@ package awsbedrock
 //   			InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   				Text: &PromptModelInferenceConfigurationProperty{
 //   					MaxTokens: jsii.Number(123),
-//   					StopSequences: []*string{
+//   					StopSequences: &[]*string{
 //   						jsii.String("stopSequences"),
 //   					},
 //   					Temperature: jsii.Number(123),
@@ -30,7 +30,7 @@ package awsbedrock
 //   			ModelId: jsii.String("modelId"),
 //   			TemplateConfiguration: &PromptTemplateConfigurationProperty{
 //   				Text: &TextPromptTemplateConfigurationProperty{
-//   					InputVariables: []interface{}{
+//   					InputVariables: &[]interface{}{
 //   						&PromptInputVariableProperty{
 //   							Name: jsii.String("name"),
 //   						},

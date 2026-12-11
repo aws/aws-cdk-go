@@ -11,7 +11,7 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   containerMonitoringConfigurationProperty := &ContainerMonitoringConfigurationProperty{
-//   	AttributeFilters: []interface{}{
+//   	AttributeFilters: &[]interface{}{
 //   		&ContainerAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

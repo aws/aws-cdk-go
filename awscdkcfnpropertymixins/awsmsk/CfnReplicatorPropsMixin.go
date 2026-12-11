@@ -22,7 +22,7 @@ import (
 //
 //   cfnReplicatorPropsMixin := awscdkcfnpropertymixins.Aws_msk.NewCfnReplicatorPropsMixin(&CfnReplicatorMixinProps{
 //   	Description: jsii.String("description"),
-//   	KafkaClusters: []interface{}{
+//   	KafkaClusters: &[]interface{}{
 //   		&KafkaClusterProperty{
 //   			AmazonMskCluster: &AmazonMskClusterProperty{
 //   				MskClusterArn: jsii.String("mskClusterArn"),
@@ -64,10 +64,10 @@ import (
 //   				RootCaCertificate: jsii.String("rootCaCertificate"),
 //   			},
 //   			VpcConfig: &KafkaClusterClientVpcConfigProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //   			},
@@ -90,14 +90,14 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ReplicationInfoList: []interface{}{
+//   	ReplicationInfoList: &[]interface{}{
 //   		&ReplicationInfoProperty{
 //   			ConsumerGroupReplication: &ConsumerGroupReplicationProperty{
 //   				ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
-//   				ConsumerGroupsToExclude: []*string{
+//   				ConsumerGroupsToExclude: &[]*string{
 //   					jsii.String("consumerGroupsToExclude"),
 //   				},
-//   				ConsumerGroupsToReplicate: []*string{
+//   				ConsumerGroupsToReplicate: &[]*string{
 //   					jsii.String("consumerGroupsToReplicate"),
 //   				},
 //   				DetectAndCopyNewConsumerGroups: jsii.Boolean(false),
@@ -118,10 +118,10 @@ import (
 //   				TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
 //   					Type: jsii.String("type"),
 //   				},
-//   				TopicsToExclude: []*string{
+//   				TopicsToExclude: &[]*string{
 //   					jsii.String("topicsToExclude"),
 //   				},
-//   				TopicsToReplicate: []*string{
+//   				TopicsToReplicate: &[]*string{
 //   					jsii.String("topicsToReplicate"),
 //   				},
 //   			},
@@ -129,7 +129,7 @@ import (
 //   	},
 //   	ReplicatorName: jsii.String("replicatorName"),
 //   	ServiceExecutionRoleArn: jsii.String("serviceExecutionRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

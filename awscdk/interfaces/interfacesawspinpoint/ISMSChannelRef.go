@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SMSChannel.
-// Experimental.
 type ISMSChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SMSChannel resource.
-	// Experimental.
 	SmsChannelRef() *SMSChannelReference
 }
 

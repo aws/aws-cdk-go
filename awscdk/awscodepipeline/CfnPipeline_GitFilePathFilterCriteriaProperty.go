@@ -9,10 +9,10 @@ package awscodepipeline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   gitFilePathFilterCriteriaProperty := &GitFilePathFilterCriteriaProperty{
-//   	Excludes: []*string{
+//   	Excludes: &[]*string{
 //   		jsii.String("excludes"),
 //   	},
-//   	Includes: []*string{
+//   	Includes: &[]*string{
 //   		jsii.String("includes"),
 //   	},
 //   }

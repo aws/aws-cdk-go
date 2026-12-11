@@ -11,7 +11,7 @@ package awsmediapackage
 //   hlsManifestProperty := &HlsManifestProperty{
 //   	AdMarkers: jsii.String("adMarkers"),
 //   	AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   	AdTriggers: []*string{
+//   	AdTriggers: &[]*string{
 //   		jsii.String("adTriggers"),
 //   	},
 //   	Id: jsii.String("id"),

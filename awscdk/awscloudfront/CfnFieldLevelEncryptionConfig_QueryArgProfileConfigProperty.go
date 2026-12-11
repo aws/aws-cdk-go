@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   queryArgProfileConfigProperty := &QueryArgProfileConfigProperty{
 //   	ForwardWhenQueryArgProfileIsUnknown: jsii.Boolean(false),
-//   	QueryArgProfiles: []interface{}{
+//   	QueryArgProfiles: &[]interface{}{
 //   		&QueryArgProfileProperty{
 //   			ProfileId: jsii.String("profileId"),
 //   			QueryArg: jsii.String("queryArg"),

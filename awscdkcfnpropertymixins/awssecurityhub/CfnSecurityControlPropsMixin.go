@@ -28,23 +28,23 @@ import (
 //   	LastUpdateReason: jsii.String("lastUpdateReason"),
 //   	Parameters: map[string]interface{}{
 //   		"parametersKey": &ParameterConfigurationProperty{
-//   			"value": &ParameterValueProperty{
-//   				"boolean": jsii.Boolean(false),
-//   				"double": jsii.Number(123),
-//   				"enum": jsii.String("enum"),
-//   				"enumList": []*string{
+//   			Value: &ParameterValueProperty{
+//   				Boolean: jsii.Boolean(false),
+//   				Double: jsii.Number(123),
+//   				Enum: jsii.String("enum"),
+//   				EnumList: &[]*string{
 //   					jsii.String("enumList"),
 //   				},
-//   				"integer": jsii.Number(123),
-//   				"integerList": []interface{}{
+//   				Integer: jsii.Number(123),
+//   				IntegerList: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
-//   				"string": jsii.String("string"),
-//   				"stringList": []*string{
+//   				String: jsii.String("string"),
+//   				StringList: &[]*string{
 //   					jsii.String("stringList"),
 //   				},
 //   			},
-//   			"valueType": jsii.String("valueType"),
+//   			ValueType: jsii.String("valueType"),
 //   		},
 //   	},
 //   	SecurityControlArn: jsii.String("securityControlArn"),

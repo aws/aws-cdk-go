@@ -15,7 +15,7 @@ package awsgreengrass
 //   var parameters interface{}
 //
 //   connectorDefinitionVersionProperty := &ConnectorDefinitionVersionProperty{
-//   	Connectors: []interface{}{
+//   	Connectors: &[]interface{}{
 //   		&ConnectorProperty{
 //   			ConnectorArn: jsii.String("connectorArn"),
 //   			Id: jsii.String("id"),

@@ -17,7 +17,7 @@ package awsentityresolution
 //   		ObjectTypeArn: jsii.String("objectTypeArn"),
 //   	},
 //   	KmsArn: jsii.String("kmsArn"),
-//   	Output: []interface{}{
+//   	Output: &[]interface{}{
 //   		&OutputAttributeProperty{
 //   			Hashed: jsii.Boolean(false),
 //   			Name: jsii.String("name"),

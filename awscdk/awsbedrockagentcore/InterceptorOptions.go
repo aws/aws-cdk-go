@@ -38,7 +38,7 @@ package awsbedrockagentcore
 //   // Create gateway with interceptors
 //   gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 //   	GatewayName: jsii.String("my-gateway"),
-//   	InterceptorConfigurations: []IInterceptor{
+//   	InterceptorConfigurations: &[]IInterceptor{
 //   		agentcore.LambdaInterceptor_ForRequest(requestInterceptorFn, &InterceptorOptions{
 //   			PassRequestHeaders: jsii.Boolean(true),
 //   		}),

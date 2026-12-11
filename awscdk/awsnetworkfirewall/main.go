@@ -106,6 +106,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "cfnPropertyNames", GoGetter: "CfnPropertyNames"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnResourceType", GoGetter: "CfnResourceType"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "deleteAssociatedNatGateways", GoGetter: "DeleteAssociatedNatGateways"},
 			_jsii_.MemberProperty{JsiiProperty: "deleteProtection", GoGetter: "DeleteProtection"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
 			_jsii_.MemberProperty{JsiiProperty: "enabledAnalysisTypes", GoGetter: "EnabledAnalysisTypes"},
@@ -118,6 +119,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "getMetadata", GoMethod: "GetMetadata"},
 			_jsii_.MemberMethod{JsiiMethod: "inspect", GoMethod: "Inspect"},
 			_jsii_.MemberProperty{JsiiProperty: "logicalId", GoGetter: "LogicalId"},
+			_jsii_.MemberProperty{JsiiProperty: "natGatewayCreateMappings", GoGetter: "NatGatewayCreateMappings"},
 			_jsii_.MemberProperty{JsiiProperty: "natGatewayMappings", GoGetter: "NatGatewayMappings"},
 			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
 			_jsii_.MemberProperty{JsiiProperty: "noSourcePreservation", GoGetter: "NoSourcePreservation"},
@@ -137,6 +139,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "tagsRaw", GoGetter: "TagsRaw"},
 			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
 			_jsii_.MemberProperty{JsiiProperty: "transitGatewayId", GoGetter: "TransitGatewayId"},
+			_jsii_.MemberProperty{JsiiProperty: "transparentFilteringNatScope", GoGetter: "TransparentFilteringNatScope"},
 			_jsii_.MemberProperty{JsiiProperty: "updatedProperites", GoGetter: "UpdatedProperites"},
 			_jsii_.MemberProperty{JsiiProperty: "updatedProperties", GoGetter: "UpdatedProperties"},
 			_jsii_.MemberMethod{JsiiMethod: "validateProperties", GoMethod: "ValidateProperties"},
@@ -160,6 +163,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_networkfirewall.CfnFirewall.ListenerPropertyProperty",
 		reflect.TypeOf((*CfnFirewall_ListenerPropertyProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_networkfirewall.CfnFirewall.NatGatewayCreateMappingProperty",
+		reflect.TypeOf((*CfnFirewall_NatGatewayCreateMappingProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_networkfirewall.CfnFirewall.NatGatewayMappingProperty",
@@ -433,6 +440,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_networkfirewall.CfnRuleGroup.AddressProperty",
 		reflect.TypeOf((*CfnRuleGroup_AddressProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_networkfirewall.CfnRuleGroup.ContextSetProperty",
+		reflect.TypeOf((*CfnRuleGroup_ContextSetProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_networkfirewall.CfnRuleGroup.CustomActionProperty",

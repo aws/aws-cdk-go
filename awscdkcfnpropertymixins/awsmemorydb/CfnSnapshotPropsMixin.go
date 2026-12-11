@@ -26,7 +26,7 @@ import (
 //   	ClusterName: jsii.String("clusterName"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	SnapshotName: jsii.String("snapshotName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

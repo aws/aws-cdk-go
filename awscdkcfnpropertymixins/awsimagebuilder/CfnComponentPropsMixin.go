@@ -32,7 +32,7 @@ import (
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	Name: jsii.String("name"),
 //   	Platform: jsii.String("platform"),
-//   	SupportedOsVersions: []*string{
+//   	SupportedOsVersions: &[]*string{
 //   		jsii.String("supportedOsVersions"),
 //   	},
 //   	Tags: map[string]*string{

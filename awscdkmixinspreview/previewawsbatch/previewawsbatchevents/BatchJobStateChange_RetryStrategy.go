@@ -9,7 +9,7 @@ package previewawsbatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   retryStrategy := &RetryStrategy{
-//   	Attempts: []*string{
+//   	Attempts: &[]*string{
 //   		jsii.String("attempts"),
 //   	},
 //   }

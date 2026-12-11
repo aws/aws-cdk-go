@@ -14,10 +14,10 @@ import (
 //   cfnRulesetMixinProps := &CfnRulesetMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			CheckExpression: jsii.String("checkExpression"),
-//   			ColumnSelectors: []interface{}{
+//   			ColumnSelectors: &[]interface{}{
 //   				&ColumnSelectorProperty{
 //   					Name: jsii.String("name"),
 //   					Regex: jsii.String("regex"),
@@ -25,7 +25,7 @@ import (
 //   			},
 //   			Disabled: jsii.Boolean(false),
 //   			Name: jsii.String("name"),
-//   			SubstitutionMap: []interface{}{
+//   			SubstitutionMap: &[]interface{}{
 //   				&SubstitutionValueProperty{
 //   					Value: jsii.String("value"),
 //   					ValueReference: jsii.String("valueReference"),
@@ -38,7 +38,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

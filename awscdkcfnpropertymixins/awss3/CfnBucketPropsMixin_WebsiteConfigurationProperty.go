@@ -15,7 +15,7 @@ package awss3
 //   		HostName: jsii.String("hostName"),
 //   		Protocol: jsii.String("protocol"),
 //   	},
-//   	RoutingRules: []interface{}{
+//   	RoutingRules: &[]interface{}{
 //   		&RoutingRuleProperty{
 //   			RedirectRule: &RedirectRuleProperty{
 //   				HostName: jsii.String("hostName"),

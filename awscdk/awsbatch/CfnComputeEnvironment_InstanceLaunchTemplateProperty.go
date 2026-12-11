@@ -9,10 +9,10 @@ package awsbatch
 //   instanceLaunchTemplateProperty := &InstanceLaunchTemplateProperty{
 //   	Ec2InstanceProfileArn: jsii.String("ec2InstanceProfileArn"),
 //   	NetworkConfiguration: &ManagedInstancesNetworkConfigurationProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
@@ -26,7 +26,7 @@ package awsbatch
 //   	FipsEnabled: jsii.Boolean(false),
 //   	InstanceMetadataTagsPropagation: jsii.Boolean(false),
 //   	InstanceRequirements: &InstanceRequirementsProperty{
-//   		AllowedInstanceTypes: []*string{
+//   		AllowedInstanceTypes: &[]*string{
 //   			jsii.String("allowedInstanceTypes"),
 //   		},
 //   	},

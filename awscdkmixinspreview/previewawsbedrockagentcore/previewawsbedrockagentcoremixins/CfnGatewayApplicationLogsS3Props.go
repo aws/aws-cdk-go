@@ -15,7 +15,7 @@ import (
 //   cfnGatewayApplicationLogsS3Props := &CfnGatewayApplicationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnGatewayApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnGatewayApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnGatewayApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnGatewayApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

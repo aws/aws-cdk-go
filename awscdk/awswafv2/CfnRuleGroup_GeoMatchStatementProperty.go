@@ -22,7 +22,7 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   geoMatchStatementProperty := &GeoMatchStatementProperty{
-//   	CountryCodes: []*string{
+//   	CountryCodes: &[]*string{
 //   		jsii.String("countryCodes"),
 //   	},
 //   	ForwardedIpConfig: &ForwardedIPConfigurationProperty{

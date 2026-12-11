@@ -29,7 +29,7 @@ import (
 //   		Size: jsii.Number(123),
 //   		Type: jsii.String("type"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -18,7 +18,7 @@ import (
 //   	LambdaExclusionInput: jsii.String("lambdaExclusionInput"),
 //   	Mode: jsii.String("mode"),
 //   	NatGatewayExclusionInput: jsii.String("natGatewayExclusionInput"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

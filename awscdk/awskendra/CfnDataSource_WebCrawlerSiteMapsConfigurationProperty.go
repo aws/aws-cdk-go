@@ -11,7 +11,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   webCrawlerSiteMapsConfigurationProperty := &WebCrawlerSiteMapsConfigurationProperty{
-//   	SiteMaps: []*string{
+//   	SiteMaps: &[]*string{
 //   		jsii.String("siteMaps"),
 //   	},
 //   }

@@ -18,17 +18,17 @@ package awsbackup
 //
 //   		// the properties below are optional
 //   		Conditions: conditions,
-//   		ListOfTags: []interface{}{
+//   		ListOfTags: &[]interface{}{
 //   			&ConditionResourceTypeProperty{
 //   				ConditionKey: jsii.String("conditionKey"),
 //   				ConditionType: jsii.String("conditionType"),
 //   				ConditionValue: jsii.String("conditionValue"),
 //   			},
 //   		},
-//   		NotResources: []*string{
+//   		NotResources: &[]*string{
 //   			jsii.String("notResources"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
 //   	},

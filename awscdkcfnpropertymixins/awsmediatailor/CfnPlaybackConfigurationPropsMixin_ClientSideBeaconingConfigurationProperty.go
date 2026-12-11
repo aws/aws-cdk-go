@@ -11,7 +11,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   clientSideBeaconingConfigurationProperty := &ClientSideBeaconingConfigurationProperty{
-//   	AdditionalEventTypes: []*string{
+//   	AdditionalEventTypes: &[]*string{
 //   		jsii.String("additionalEventTypes"),
 //   	},
 //   	ReportingMode: jsii.String("reportingMode"),

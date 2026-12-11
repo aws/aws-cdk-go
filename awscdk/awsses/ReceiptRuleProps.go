@@ -20,13 +20,13 @@ import (
 //   	RuleSet: receiptRuleSetRef,
 //
 //   	// the properties below are optional
-//   	Actions: []IReceiptRuleAction{
+//   	Actions: &[]IReceiptRuleAction{
 //   		receiptRuleAction,
 //   	},
 //   	After: receiptRuleRef,
 //   	Enabled: jsii.Boolean(false),
 //   	ReceiptRuleName: jsii.String("receiptRuleName"),
-//   	Recipients: []*string{
+//   	Recipients: &[]*string{
 //   		jsii.String("recipients"),
 //   	},
 //   	ScanEnabled: jsii.Boolean(false),

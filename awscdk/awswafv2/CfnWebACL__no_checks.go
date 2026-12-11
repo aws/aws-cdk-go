@@ -104,6 +104,10 @@ func validateCfnWebACL_IsConstructParameters(x interface{}) error {
 	return nil
 }
 
+func (j *jsiiProxy_CfnWebACL) validateSetAnalyticsConfigParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnWebACL) validateSetApplicationConfigParameters(val interface{}) error {
 	return nil
 }

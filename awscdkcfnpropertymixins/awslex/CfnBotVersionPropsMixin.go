@@ -26,7 +26,7 @@ import (
 //
 //   cfnBotVersionPropsMixin := awscdkcfnpropertymixins.Aws_lex.NewCfnBotVersionPropsMixin(&CfnBotVersionMixinProps{
 //   	BotId: jsii.String("botId"),
-//   	BotVersionLocaleSpecification: []interface{}{
+//   	BotVersionLocaleSpecification: &[]interface{}{
 //   		&BotVersionLocaleSpecificationProperty{
 //   			BotVersionLocaleDetails: &BotVersionLocaleDetailsProperty{
 //   				SourceBotVersion: jsii.String("sourceBotVersion"),

@@ -13,7 +13,7 @@ import (
 //
 //   cfnRegistrationMixinProps := &CfnRegistrationMixinProps{
 //   	RegistrationType: jsii.String("registrationType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

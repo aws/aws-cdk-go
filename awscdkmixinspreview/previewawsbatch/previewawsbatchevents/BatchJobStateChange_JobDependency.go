@@ -9,10 +9,10 @@ package previewawsbatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   jobDependency := &JobDependency{
-//   	JobId: []*string{
+//   	JobId: &[]*string{
 //   		jsii.String("jobId"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

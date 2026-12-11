@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnMonitorProps := &CfnMonitorProps{
-//   	LocalResources: []interface{}{
+//   	LocalResources: &[]interface{}{
 //   		&MonitorLocalResourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
@@ -21,14 +21,14 @@ import (
 //   	MonitorName: jsii.String("monitorName"),
 //
 //   	// the properties below are optional
-//   	RemoteResources: []interface{}{
+//   	RemoteResources: &[]interface{}{
 //   		&MonitorRemoteResourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	ScopeArn: jsii.String("scopeArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

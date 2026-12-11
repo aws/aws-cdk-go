@@ -23,7 +23,7 @@ import (
 //   cfnTrainingDataset := awscdk.Aws_cleanroomsml.NewCfnTrainingDataset(this, jsii.String("MyCfnTrainingDataset"), &CfnTrainingDatasetProps{
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	TrainingData: []interface{}{
+//   	TrainingData: &[]interface{}{
 //   		&DatasetProperty{
 //   			InputConfig: &DatasetInputConfigProperty{
 //   				DataSource: &DataSourceProperty{
@@ -35,10 +35,10 @@ import (
 //   						CatalogId: jsii.String("catalogId"),
 //   					},
 //   				},
-//   				Schema: []interface{}{
+//   				Schema: &[]interface{}{
 //   					&ColumnSchemaProperty{
 //   						ColumnName: jsii.String("columnName"),
-//   						ColumnTypes: []*string{
+//   						ColumnTypes: &[]*string{
 //   							jsii.String("columnTypes"),
 //   						},
 //   					},
@@ -50,7 +50,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

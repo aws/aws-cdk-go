@@ -9,7 +9,7 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   segmentSortProperty := &SegmentSortProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&SortAttributeProperty{
 //   			DataType: jsii.String("dataType"),
 //   			Name: jsii.String("name"),

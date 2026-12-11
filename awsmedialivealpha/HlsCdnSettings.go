@@ -16,12 +16,12 @@ import (
 //   // HLS to S3
 //   medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   	Name: jsii.String("hls_s3"),
-//   	Destinations: []OutputDestination{
+//   	Destinations: &[]OutputDestination{
 //   		medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 //   	},
-//   	Outputs: []HlsOutputDefinition{
+//   	Outputs: &[]HlsOutputDefinition{
 //   		&HlsOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},
@@ -33,13 +33,13 @@ import (
 //   // HLS to an HTTPS CDN origin.
 //   medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   	Name: jsii.String("hls-http"),
-//   	Destinations: []OutputDestination{
+//   	Destinations: &[]OutputDestination{
 //   		medialive.OutputDestination_Url(jsii.String("https://203.0.113.10/ingest/stream")),
 //   	},
 //   	HlsCdnSettings: medialive.HlsCdnSettings_BasicPut(),
-//   	Outputs: []HlsOutputDefinition{
+//   	Outputs: &[]HlsOutputDefinition{
 //   		&HlsOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},

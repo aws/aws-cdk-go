@@ -10,13 +10,13 @@ package previewawsiotanalyticsevents
 //
 //   channelStorage := &ChannelStorage{
 //   	CustomerManagedS3: &CustomerManagedS3{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		KeyPrefix: []*string{
+//   		KeyPrefix: &[]*string{
 //   			jsii.String("keyPrefix"),
 //   		},
-//   		RoleArn: []*string{
+//   		RoleArn: &[]*string{
 //   			jsii.String("roleArn"),
 //   		},
 //   	},

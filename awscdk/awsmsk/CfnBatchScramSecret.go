@@ -22,7 +22,7 @@ import (
 //   	ClusterArn: jsii.String("clusterArn"),
 //
 //   	// the properties below are optional
-//   	SecretArnList: []*string{
+//   	SecretArnList: &[]*string{
 //   		jsii.String("secretArnList"),
 //   	},
 //   })

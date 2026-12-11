@@ -11,10 +11,10 @@ package awscdk
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
 //   stackRolesProperty := &StackRolesProperty{
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
-//   	Include: []*string{
+//   	Include: &[]*string{
 //   		jsii.String("include"),
 //   	},
 //   }

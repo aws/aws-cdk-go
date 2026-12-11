@@ -11,7 +11,7 @@ package awsmediapackagev2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   dashDvbSettingsProperty := &DashDvbSettingsProperty{
-//   	ErrorMetrics: []interface{}{
+//   	ErrorMetrics: &[]interface{}{
 //   		&DashDvbMetricsReportingProperty{
 //   			Probability: jsii.Number(123),
 //   			ReportingUrl: jsii.String("reportingUrl"),

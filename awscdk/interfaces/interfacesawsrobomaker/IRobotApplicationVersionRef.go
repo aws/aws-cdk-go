@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RobotApplicationVersion.
-// Experimental.
 type IRobotApplicationVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RobotApplicationVersion resource.
-	// Experimental.
 	RobotApplicationVersionRef() *RobotApplicationVersionReference
 }
 

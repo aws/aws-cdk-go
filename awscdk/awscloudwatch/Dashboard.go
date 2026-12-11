@@ -18,7 +18,7 @@ import (
 //
 //   dashboard := cw.NewDashboard(this, jsii.String("Dash"), &DashboardProps{
 //   	DefaultInterval: awscdk.Duration_Days(jsii.Number(7)),
-//   	Variables: []IVariable{
+//   	Variables: &[]IVariable{
 //   		cw.NewDashboardVariable(&DashboardVariableOptions{
 //   			Id: jsii.String("region2"),
 //   			Type: cw.VariableType_PATTERN,

@@ -9,12 +9,12 @@ package awsapplicationinsights
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   configurationDetailsProperty := &ConfigurationDetailsProperty{
-//   	AlarmMetrics: []interface{}{
+//   	AlarmMetrics: &[]interface{}{
 //   		&AlarmMetricProperty{
 //   			AlarmMetricName: jsii.String("alarmMetricName"),
 //   		},
 //   	},
-//   	Alarms: []interface{}{
+//   	Alarms: &[]interface{}{
 //   		&AlarmProperty{
 //   			AlarmName: jsii.String("alarmName"),
 //
@@ -39,7 +39,7 @@ package awsapplicationinsights
 //   		Jmxurl: jsii.String("jmxurl"),
 //   		PrometheusPort: jsii.String("prometheusPort"),
 //   	},
-//   	Logs: []interface{}{
+//   	Logs: &[]interface{}{
 //   		&LogProperty{
 //   			LogType: jsii.String("logType"),
 //
@@ -51,7 +51,7 @@ package awsapplicationinsights
 //   		},
 //   	},
 //   	NetWeaverPrometheusExporter: &NetWeaverPrometheusExporterProperty{
-//   		InstanceNumbers: []*string{
+//   		InstanceNumbers: &[]*string{
 //   			jsii.String("instanceNumbers"),
 //   		},
 //   		Sapsid: jsii.String("sapsid"),
@@ -59,9 +59,9 @@ package awsapplicationinsights
 //   		// the properties below are optional
 //   		PrometheusPort: jsii.String("prometheusPort"),
 //   	},
-//   	Processes: []interface{}{
+//   	Processes: &[]interface{}{
 //   		&ProcessProperty{
-//   			AlarmMetrics: []interface{}{
+//   			AlarmMetrics: &[]interface{}{
 //   				&AlarmMetricProperty{
 //   					AlarmMetricName: jsii.String("alarmMetricName"),
 //   				},
@@ -73,9 +73,9 @@ package awsapplicationinsights
 //   		PrometheusPort: jsii.String("prometheusPort"),
 //   		SqlSecretName: jsii.String("sqlSecretName"),
 //   	},
-//   	WindowsEvents: []interface{}{
+//   	WindowsEvents: &[]interface{}{
 //   		&WindowsEventProperty{
-//   			EventLevels: []*string{
+//   			EventLevels: &[]*string{
 //   				jsii.String("eventLevels"),
 //   			},
 //   			EventName: jsii.String("eventName"),

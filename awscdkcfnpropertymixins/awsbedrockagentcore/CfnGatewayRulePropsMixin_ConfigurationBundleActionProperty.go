@@ -12,7 +12,7 @@ package awsbedrockagentcore
 //   		BundleVersion: jsii.String("bundleVersion"),
 //   	},
 //   	WeightedOverride: &WeightedOverrideProperty{
-//   		TrafficSplit: []interface{}{
+//   		TrafficSplit: &[]interface{}{
 //   			&TrafficSplitEntryProperty{
 //   				ConfigurationBundle: &ConfigurationBundleReferenceProperty{
 //   					BundleArn: jsii.String("bundleArn"),

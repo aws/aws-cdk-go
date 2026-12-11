@@ -25,7 +25,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVPCEndpointConnectionNotificationPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnVPCEndpointConnectionNotificationPropsMixin(&CfnVPCEndpointConnectionNotificationMixinProps{
-//   	ConnectionEvents: []*string{
+//   	ConnectionEvents: &[]*string{
 //   		jsii.String("connectionEvents"),
 //   	},
 //   	ConnectionNotificationArn: jsii.String("connectionNotificationArn"),

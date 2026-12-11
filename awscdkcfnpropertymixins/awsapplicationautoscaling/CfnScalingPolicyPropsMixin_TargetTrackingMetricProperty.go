@@ -11,7 +11,7 @@ package awsapplicationautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   targetTrackingMetricProperty := &TargetTrackingMetricProperty{
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&TargetTrackingMetricDimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

@@ -10,45 +10,45 @@ package previewawsguarddutyevents
 //
 //   kubernetesDetails := &KubernetesDetails{
 //   	KubernetesUserDetails: &KubernetesUserDetails{
-//   		Groups: []*string{
+//   		Groups: &[]*string{
 //   			jsii.String("groups"),
 //   		},
-//   		Uid: []*string{
+//   		Uid: &[]*string{
 //   			jsii.String("uid"),
 //   		},
-//   		Username: []*string{
+//   		Username: &[]*string{
 //   			jsii.String("username"),
 //   		},
 //   	},
 //   	KubernetesWorkloadDetails: &KubernetesWorkloadDetails{
-//   		Containers: []KubernetesWorkloadDetailsItem{
+//   		Containers: &[]KubernetesWorkloadDetailsItem{
 //   			&KubernetesWorkloadDetailsItem{
-//   				Image: []*string{
+//   				Image: &[]*string{
 //   					jsii.String("image"),
 //   				},
-//   				ImagePrefix: []*string{
+//   				ImagePrefix: &[]*string{
 //   					jsii.String("imagePrefix"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
 //   				SecurityContext: &SecurityContext{
-//   					Privileged: []*string{
+//   					Privileged: &[]*string{
 //   						jsii.String("privileged"),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		Namespace: []*string{
+//   		Namespace: &[]*string{
 //   			jsii.String("namespace"),
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
-//   		Uid: []*string{
+//   		Uid: &[]*string{
 //   			jsii.String("uid"),
 //   		},
 //   	},

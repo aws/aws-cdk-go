@@ -7,7 +7,7 @@ package previewawsbedrockagentcoremixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnRuntimeTracesDestProps := &CfnRuntimeTracesDestProps{
-//   	RecordFields: []CfnRuntimeTracesRecordFields{
+//   	RecordFields: &[]CfnRuntimeTracesRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnRuntimeTracesRecordFields_TIMESTAMP,
 //   	},
 //   }

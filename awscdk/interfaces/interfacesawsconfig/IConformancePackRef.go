@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConformancePack.
-// Experimental.
 type IConformancePackRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConformancePack resource.
-	// Experimental.
 	ConformancePackRef() *ConformancePackReference
 }
 

@@ -11,22 +11,22 @@ package awsglue
 //   profileConfigurationProperty := &ProfileConfigurationProperty{
 //   	JobConfiguration: map[string]interface{}{
 //   		"jobConfigurationKey": &ConfigurationObjectProperty{
-//   			"allowedValues": []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
-//   			"defaultValue": jsii.String("defaultValue"),
-//   			"maxValue": jsii.String("maxValue"),
-//   			"minValue": jsii.String("minValue"),
+//   			DefaultValue: jsii.String("defaultValue"),
+//   			MaxValue: jsii.String("maxValue"),
+//   			MinValue: jsii.String("minValue"),
 //   		},
 //   	},
 //   	SessionConfiguration: map[string]interface{}{
 //   		"sessionConfigurationKey": &ConfigurationObjectProperty{
-//   			"allowedValues": []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
-//   			"defaultValue": jsii.String("defaultValue"),
-//   			"maxValue": jsii.String("maxValue"),
-//   			"minValue": jsii.String("minValue"),
+//   			DefaultValue: jsii.String("defaultValue"),
+//   			MaxValue: jsii.String("maxValue"),
+//   			MinValue: jsii.String("minValue"),
 //   		},
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awsscheduler
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   sageMakerPipelineParametersProperty := &SageMakerPipelineParametersProperty{
-//   	PipelineParameterList: []interface{}{
+//   	PipelineParameterList: &[]interface{}{
 //   		&SageMakerPipelineParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

@@ -26,37 +26,37 @@ import (
 //
 //   emrCreateClusterJsonPathProps := &EmrCreateClusterJsonPathProps{
 //   	Instances: &InstancesConfigProperty{
-//   		AdditionalMasterSecurityGroups: []*string{
+//   		AdditionalMasterSecurityGroups: &[]*string{
 //   			jsii.String("additionalMasterSecurityGroups"),
 //   		},
-//   		AdditionalSlaveSecurityGroups: []*string{
+//   		AdditionalSlaveSecurityGroups: &[]*string{
 //   			jsii.String("additionalSlaveSecurityGroups"),
 //   		},
 //   		Ec2KeyName: jsii.String("ec2KeyName"),
 //   		Ec2SubnetId: jsii.String("ec2SubnetId"),
-//   		Ec2SubnetIds: []*string{
+//   		Ec2SubnetIds: &[]*string{
 //   			jsii.String("ec2SubnetIds"),
 //   		},
 //   		EmrManagedMasterSecurityGroup: jsii.String("emrManagedMasterSecurityGroup"),
 //   		EmrManagedSlaveSecurityGroup: jsii.String("emrManagedSlaveSecurityGroup"),
 //   		HadoopVersion: jsii.String("hadoopVersion"),
 //   		InstanceCount: jsii.Number(123),
-//   		InstanceFleets: []InstanceFleetConfigProperty{
+//   		InstanceFleets: &[]InstanceFleetConfigProperty{
 //   			&InstanceFleetConfigProperty{
 //   				InstanceFleetType: awscdk.Aws_stepfunctions_tasks.EmrCreateCluster.InstanceRoleType_MASTER,
 //
 //   				// the properties below are optional
-//   				InstanceTypeConfigs: []InstanceTypeConfigProperty{
+//   				InstanceTypeConfigs: &[]InstanceTypeConfigProperty{
 //   					&InstanceTypeConfigProperty{
 //   						InstanceType: jsii.String("instanceType"),
 //
 //   						// the properties below are optional
 //   						BidPrice: jsii.String("bidPrice"),
 //   						BidPriceAsPercentageOfOnDemandPrice: jsii.Number(123),
-//   						Configurations: []ConfigurationProperty{
+//   						Configurations: &[]ConfigurationProperty{
 //   							&ConfigurationProperty{
 //   								Classification: jsii.String("classification"),
-//   								Configurations: []ConfigurationProperty{
+//   								Configurations: &[]ConfigurationProperty{
 //   									configurationProperty_,
 //   								},
 //   								Properties: map[string]*string{
@@ -65,7 +65,7 @@ import (
 //   							},
 //   						},
 //   						EbsConfiguration: &EbsConfigurationProperty{
-//   							EbsBlockDeviceConfigs: []EbsBlockDeviceConfigProperty{
+//   							EbsBlockDeviceConfigs: &[]EbsBlockDeviceConfigProperty{
 //   								&EbsBlockDeviceConfigProperty{
 //   									VolumeSpecification: &VolumeSpecificationProperty{
 //   										VolumeSize: size,
@@ -104,7 +104,7 @@ import (
 //   				TargetSpotCapacity: jsii.Number(123),
 //   			},
 //   		},
-//   		InstanceGroups: []InstanceGroupConfigProperty{
+//   		InstanceGroups: &[]InstanceGroupConfigProperty{
 //   			&InstanceGroupConfigProperty{
 //   				InstanceCount: jsii.Number(123),
 //   				InstanceRole: awscdk.*Aws_stepfunctions_tasks.EmrCreateCluster.InstanceRoleType_MASTER,
@@ -116,7 +116,7 @@ import (
 //   						MaxCapacity: jsii.Number(123),
 //   						MinCapacity: jsii.Number(123),
 //   					},
-//   					Rules: []ScalingRuleProperty{
+//   					Rules: &[]ScalingRuleProperty{
 //   						&ScalingRuleProperty{
 //   							Action: &ScalingActionProperty{
 //   								SimpleScalingPolicyConfiguration: &SimpleScalingPolicyConfigurationProperty{
@@ -138,7 +138,7 @@ import (
 //   									Period: cdk.Duration_*Minutes(jsii.Number(30)),
 //
 //   									// the properties below are optional
-//   									Dimensions: []MetricDimensionProperty{
+//   									Dimensions: &[]MetricDimensionProperty{
 //   										&MetricDimensionProperty{
 //   											Key: jsii.String("key"),
 //   											Value: jsii.String("value"),
@@ -158,10 +158,10 @@ import (
 //   					},
 //   				},
 //   				BidPrice: jsii.String("bidPrice"),
-//   				Configurations: []ConfigurationProperty{
+//   				Configurations: &[]ConfigurationProperty{
 //   					&ConfigurationProperty{
 //   						Classification: jsii.String("classification"),
-//   						Configurations: []ConfigurationProperty{
+//   						Configurations: &[]ConfigurationProperty{
 //   							configurationProperty_,
 //   						},
 //   						Properties: map[string]*string{
@@ -170,7 +170,7 @@ import (
 //   					},
 //   				},
 //   				EbsConfiguration: &EbsConfigurationProperty{
-//   					EbsBlockDeviceConfigs: []EbsBlockDeviceConfigProperty{
+//   					EbsBlockDeviceConfigs: &[]EbsBlockDeviceConfigProperty{
 //   						&EbsBlockDeviceConfigProperty{
 //   							VolumeSpecification: &VolumeSpecificationProperty{
 //   								VolumeSize: size,
@@ -193,7 +193,7 @@ import (
 //   		MasterInstanceType: jsii.String("masterInstanceType"),
 //   		Placement: &PlacementTypeProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
-//   			AvailabilityZones: []*string{
+//   			AvailabilityZones: &[]*string{
 //   				jsii.String("availabilityZones"),
 //   			},
 //   		},
@@ -205,7 +205,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AdditionalInfo: jsii.String("additionalInfo"),
-//   	Applications: []ApplicationConfigProperty{
+//   	Applications: &[]ApplicationConfigProperty{
 //   		&ApplicationConfigProperty{
 //   			Name: jsii.String("name"),
 //
@@ -213,7 +213,7 @@ import (
 //   			AdditionalInfo: map[string]*string{
 //   				"additionalInfoKey": jsii.String("additionalInfo"),
 //   			},
-//   			Args: []*string{
+//   			Args: &[]*string{
 //   				jsii.String("args"),
 //   			},
 //   			Version: jsii.String("version"),
@@ -224,14 +224,14 @@ import (
 //   	},
 //   	AutoScalingRole: role,
 //   	AutoTerminationPolicyIdleTimeout: cdk.Duration_*Minutes(jsii.Number(30)),
-//   	BootstrapActions: []BootstrapActionConfigProperty{
+//   	BootstrapActions: &[]BootstrapActionConfigProperty{
 //   		&BootstrapActionConfigProperty{
 //   			Name: jsii.String("name"),
 //   			ScriptBootstrapAction: &ScriptBootstrapActionConfigProperty{
 //   				Path: jsii.String("path"),
 //
 //   				// the properties below are optional
-//   				Args: []*string{
+//   				Args: &[]*string{
 //   					jsii.String("args"),
 //   				},
 //   			},
@@ -239,10 +239,10 @@ import (
 //   	},
 //   	ClusterRole: role,
 //   	Comment: jsii.String("comment"),
-//   	Configurations: []ConfigurationProperty{
+//   	Configurations: &[]ConfigurationProperty{
 //   		&ConfigurationProperty{
 //   			Classification: jsii.String("classification"),
-//   			Configurations: []ConfigurationProperty{
+//   			Configurations: &[]ConfigurationProperty{
 //   				configurationProperty_,
 //   			},
 //   			Properties: map[string]*string{

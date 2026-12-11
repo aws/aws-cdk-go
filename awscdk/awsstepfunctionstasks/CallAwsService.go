@@ -23,7 +23,7 @@ import (
 //   		"Bucket": myBucket.bucketName,
 //   		"Key": sfn.JsonPath_stringAt(jsii.String("$.key")),
 //   	},
-//   	IamResources: []*string{
+//   	IamResources: &[]*string{
 //   		myBucket.ArnForObjects(jsii.String("*")),
 //   	},
 //   })

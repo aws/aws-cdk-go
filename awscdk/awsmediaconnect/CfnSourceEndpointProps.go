@@ -50,14 +50,14 @@ import (
 //   			},
 //   			SourceNetworkingConfiguration: &StandardSourceEndpointNetworkingConfigurationProperty{
 //   				Public: &PublicSourceEndpointNetworkingConfigurationProperty{
-//   					SourceAllowRules: []interface{}{
+//   					SourceAllowRules: &[]interface{}{
 //   						&PublicSourceEndpointNetworkingConfigurationAllowRuleProperty{
 //   							Cidr: jsii.String("cidr"),
 //   						},
 //   					},
 //   				},
 //   				Vpc: &VpcSourceEndpointNetworkingConfigurationProperty{
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
 //   					SubnetId: jsii.String("subnetId"),
@@ -73,7 +73,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	RegionName: jsii.String("regionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,7 +10,7 @@ package awssagemaker
 //
 //   clusterSlurmConfigProperty := &ClusterSlurmConfigProperty{
 //   	NodeType: jsii.String("nodeType"),
-//   	PartitionNames: []*string{
+//   	PartitionNames: &[]*string{
 //   		jsii.String("partitionNames"),
 //   	},
 //   }

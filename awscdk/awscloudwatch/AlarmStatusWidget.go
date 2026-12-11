@@ -14,7 +14,7 @@ import (
 //
 //   dashboard.AddWidgets(
 //   cloudwatch.NewAlarmStatusWidget(&AlarmStatusWidgetProps{
-//   	Alarms: []IAlarmRef{
+//   	Alarms: &[]IAlarmRef{
 //   		errorAlarm,
 //   	},
 //   }))

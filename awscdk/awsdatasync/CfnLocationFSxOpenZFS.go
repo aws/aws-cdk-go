@@ -26,14 +26,14 @@ import (
 //   			},
 //   		},
 //   	},
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
 //
 //   	// the properties below are optional
 //   	FsxFilesystemArn: jsii.String("fsxFilesystemArn"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

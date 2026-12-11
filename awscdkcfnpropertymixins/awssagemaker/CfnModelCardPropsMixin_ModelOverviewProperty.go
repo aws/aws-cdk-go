@@ -11,11 +11,11 @@ package awssagemaker
 //   modelOverviewProperty := &ModelOverviewProperty{
 //   	AlgorithmType: jsii.String("algorithmType"),
 //   	InferenceEnvironment: &InferenceEnvironmentProperty{
-//   		ContainerImage: []*string{
+//   		ContainerImage: &[]*string{
 //   			jsii.String("containerImage"),
 //   		},
 //   	},
-//   	ModelArtifact: []*string{
+//   	ModelArtifact: &[]*string{
 //   		jsii.String("modelArtifact"),
 //   	},
 //   	ModelCreator: jsii.String("modelCreator"),

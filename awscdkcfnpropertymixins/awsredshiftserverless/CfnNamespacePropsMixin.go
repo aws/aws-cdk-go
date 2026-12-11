@@ -29,25 +29,25 @@ import (
 //   	DefaultIamRoleArn: jsii.String("defaultIamRoleArn"),
 //   	FinalSnapshotName: jsii.String("finalSnapshotName"),
 //   	FinalSnapshotRetentionPeriod: jsii.Number(123),
-//   	IamRoles: []interface{}{
+//   	IamRoles: &[]interface{}{
 //   		jsii.String("iamRoles"),
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LogExports: []*string{
+//   	LogExports: &[]*string{
 //   		jsii.String("logExports"),
 //   	},
 //   	ManageAdminPassword: jsii.Boolean(false),
 //   	NamespaceName: jsii.String("namespaceName"),
 //   	NamespaceResourcePolicy: namespaceResourcePolicy,
 //   	RedshiftIdcApplicationArn: jsii.String("redshiftIdcApplicationArn"),
-//   	SnapshotCopyConfigurations: []interface{}{
+//   	SnapshotCopyConfigurations: &[]interface{}{
 //   		&SnapshotCopyConfigurationProperty{
 //   			DestinationKmsKeyId: jsii.String("destinationKmsKeyId"),
 //   			DestinationRegion: jsii.String("destinationRegion"),
 //   			SnapshotRetentionPeriod: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

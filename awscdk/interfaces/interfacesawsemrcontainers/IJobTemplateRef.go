@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a JobTemplate.
-// Experimental.
 type IJobTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a JobTemplate resource.
-	// Experimental.
 	JobTemplateRef() *JobTemplateReference
 }
 

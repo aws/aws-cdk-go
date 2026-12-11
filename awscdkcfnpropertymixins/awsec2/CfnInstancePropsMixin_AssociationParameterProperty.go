@@ -12,7 +12,7 @@ package awsec2
 //
 //   associationParameterProperty := &AssociationParameterProperty{
 //   	Key: jsii.String("key"),
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

@@ -76,10 +76,10 @@ table.GrantReadData(identityPool.UnauthenticatedRole)
 // Or add policy statements straight to the role
 identityPool.AuthenticatedRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("dynamodb:UpdateItem"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		table.tableArn,
 	},
 }))
@@ -122,7 +122,7 @@ userPool := cognito.NewUserPool(this, jsii.String("Pool"))
 awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 	IdentityPoolName: jsii.String("myidentitypool"),
 	AuthenticationProviders: &IdentityPoolAuthenticationProviders{
-		UserPools: []IUserPoolAuthenticationProvider{
+		UserPools: &[]IUserPoolAuthenticationProvider{
 			awscdk.NewUserPoolAuthenticationProvider(&UserPoolAuthenticationProviderProps{
 				UserPool: *UserPool,
 			}),
@@ -216,10 +216,10 @@ var samlProvider SamlProvider
 awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 	IdentityPoolName: jsii.String("myidentitypool"),
 	AuthenticationProviders: &IdentityPoolAuthenticationProviders{
-		OpenIdConnectProviders: []IOIDCProviderRef{
+		OpenIdConnectProviders: &[]IOIDCProviderRef{
 			openIdConnectProvider,
 		},
-		SamlProviders: []ISAMLProviderRef{
+		SamlProviders: &[]ISAMLProviderRef{
 			samlProvider,
 		},
 	},
@@ -244,7 +244,7 @@ awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 		Google: &IdentityPoolGoogleLoginProvider{
 			ClientId: jsii.String("12345678012.apps.googleusercontent.com"),
 		},
-		OpenIdConnectProviders: []IOIDCProviderRef{
+		OpenIdConnectProviders: &[]IOIDCProviderRef{
 			openIdConnectProvider,
 		},
 		CustomProvider: jsii.String("my-custom-provider.example.com"),
@@ -269,7 +269,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 	IdentityPoolName: jsii.String("myidentitypool"),
-	RoleMappings: []IdentityPoolRoleMapping{
+	RoleMappings: &[]IdentityPoolRoleMapping{
 		&IdentityPoolRoleMapping{
 			ProviderUrl: awscdk.IdentityPoolProviderUrl_AMAZON(),
 			UseToken: jsii.Boolean(true),
@@ -289,10 +289,10 @@ var nonAdminRole Role
 awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 	IdentityPoolName: jsii.String("myidentitypool"),
 	// Assign specific roles to users based on whether or not the custom admin claim is passed from the identity provider
-	RoleMappings: []IdentityPoolRoleMapping{
+	RoleMappings: &[]IdentityPoolRoleMapping{
 		&IdentityPoolRoleMapping{
 			ProviderUrl: awscdk.IdentityPoolProviderUrl_AMAZON(),
-			Rules: []RoleMappingRule{
+			Rules: &[]RoleMappingRule{
 				&RoleMappingRule{
 					Claim: jsii.String("custom:admin"),
 					ClaimValue: jsii.String("admin"),
@@ -321,7 +321,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 	IdentityPoolName: jsii.String("myidentitypool"),
-	RoleMappings: []IdentityPoolRoleMapping{
+	RoleMappings: &[]IdentityPoolRoleMapping{
 		&IdentityPoolRoleMapping{
 			ProviderUrl: awscdk.IdentityPoolProviderUrl_FACEBOOK(),
 			UseToken: jsii.Boolean(true),
@@ -338,7 +338,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 	IdentityPoolName: jsii.String("myidentitypool"),
-	RoleMappings: []IdentityPoolRoleMapping{
+	RoleMappings: &[]IdentityPoolRoleMapping{
 		&IdentityPoolRoleMapping{
 			ProviderUrl: awscdk.IdentityPoolProviderUrl_Custom(jsii.String("my-custom-provider.com")),
 			UseToken: jsii.Boolean(true),
@@ -360,7 +360,7 @@ var userPoolClient UserPoolClient
 
 awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 	IdentityPoolName: jsii.String("myidentitypool"),
-	RoleMappings: []IdentityPoolRoleMapping{
+	RoleMappings: &[]IdentityPoolRoleMapping{
 		&IdentityPoolRoleMapping{
 			MappingKey: jsii.String("cognito"),
 			ProviderUrl: awscdk.IdentityPoolProviderUrl_UserPool(userPool, userPoolClient),

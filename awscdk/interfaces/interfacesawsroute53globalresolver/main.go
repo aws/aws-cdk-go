@@ -16,6 +16,10 @@ func init() {
 		reflect.TypeOf((*AccessTokenReference)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.interfaces.aws_route53globalresolver.CoreNetworkEndpointReference",
+		reflect.TypeOf((*CoreNetworkEndpointReference)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.interfaces.aws_route53globalresolver.DnsViewReference",
 		reflect.TypeOf((*DnsViewReference)(nil)).Elem(),
 	)
@@ -62,6 +66,22 @@ func init() {
 		},
 		func() interface{} {
 			j := jsiiProxy_IAccessTokenRef{}
+			_jsii_.InitJsiiProxy(&j.Type__constructsIConstruct)
+			_jsii_.InitJsiiProxy(&j.Type__interfacesIEnvironmentAware)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
+		"aws-cdk-lib.interfaces.aws_route53globalresolver.ICoreNetworkEndpointRef",
+		reflect.TypeOf((*ICoreNetworkEndpointRef)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "coreNetworkEndpointRef", GoGetter: "CoreNetworkEndpointRef"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_ICoreNetworkEndpointRef{}
 			_jsii_.InitJsiiProxy(&j.Type__constructsIConstruct)
 			_jsii_.InitJsiiProxy(&j.Type__interfacesIEnvironmentAware)
 			return &j

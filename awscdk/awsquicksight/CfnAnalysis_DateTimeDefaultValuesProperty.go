@@ -40,7 +40,7 @@ package awsquicksight
 //   		// the properties below are optional
 //   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   	},
-//   	StaticValues: []*string{
+//   	StaticValues: &[]*string{
 //   		jsii.String("staticValues"),
 //   	},
 //   }

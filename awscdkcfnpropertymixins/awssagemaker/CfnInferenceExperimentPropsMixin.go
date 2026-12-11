@@ -29,10 +29,10 @@ import (
 //   cfnInferenceExperimentPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnInferenceExperimentPropsMixin(&CfnInferenceExperimentMixinProps{
 //   	DataStorageConfig: &DataStorageConfigProperty{
 //   		ContentType: &CaptureContentTypeHeaderProperty{
-//   			CsvContentTypes: []*string{
+//   			CsvContentTypes: &[]*string{
 //   				jsii.String("csvContentTypes"),
 //   			},
-//   			JsonContentTypes: []*string{
+//   			JsonContentTypes: &[]*string{
 //   				jsii.String("jsonContentTypes"),
 //   			},
 //   		},
@@ -43,7 +43,7 @@ import (
 //   	DesiredState: jsii.String("desiredState"),
 //   	EndpointName: jsii.String("endpointName"),
 //   	KmsKey: jsii.String("kmsKey"),
-//   	ModelVariants: []interface{}{
+//   	ModelVariants: &[]interface{}{
 //   		&ModelVariantConfigProperty{
 //   			InfrastructureConfig: &ModelInfrastructureConfigProperty{
 //   				InfrastructureType: jsii.String("infrastructureType"),
@@ -63,7 +63,7 @@ import (
 //   		StartTime: jsii.String("startTime"),
 //   	},
 //   	ShadowModeConfig: &ShadowModeConfigProperty{
-//   		ShadowModelVariants: []interface{}{
+//   		ShadowModelVariants: &[]interface{}{
 //   			&ShadowModelVariantConfigProperty{
 //   				SamplingPercentage: jsii.Number(123),
 //   				ShadowModelVariantName: jsii.String("shadowModelVariantName"),
@@ -72,7 +72,7 @@ import (
 //   		SourceModelVariantName: jsii.String("sourceModelVariantName"),
 //   	},
 //   	StatusReason: jsii.String("statusReason"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

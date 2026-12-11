@@ -22,13 +22,13 @@ package awsbedrock
 //   contentFilterConfigProperty := &ContentFilterConfigProperty{
 //   	InputAction: jsii.String("inputAction"),
 //   	InputEnabled: jsii.Boolean(false),
-//   	InputModalities: []*string{
+//   	InputModalities: &[]*string{
 //   		jsii.String("inputModalities"),
 //   	},
 //   	InputStrength: jsii.String("inputStrength"),
 //   	OutputAction: jsii.String("outputAction"),
 //   	OutputEnabled: jsii.Boolean(false),
-//   	OutputModalities: []*string{
+//   	OutputModalities: &[]*string{
 //   		jsii.String("outputModalities"),
 //   	},
 //   	OutputStrength: jsii.String("outputStrength"),

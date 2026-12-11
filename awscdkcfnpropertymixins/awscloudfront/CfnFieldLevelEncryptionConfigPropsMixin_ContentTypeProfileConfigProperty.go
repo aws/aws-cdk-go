@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   contentTypeProfileConfigProperty := &ContentTypeProfileConfigProperty{
-//   	ContentTypeProfiles: []interface{}{
+//   	ContentTypeProfiles: &[]interface{}{
 //   		&ContentTypeProfileProperty{
 //   			ContentType: jsii.String("contentType"),
 //   			Format: jsii.String("format"),

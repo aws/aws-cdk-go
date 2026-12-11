@@ -22,11 +22,11 @@ package awscodestarnotifications
 //
 //   rule := notifications.NewNotificationRule(this, jsii.String("NotificationRule"), &NotificationRuleProps{
 //   	Source: project,
-//   	Events: []*string{
+//   	Events: &[]*string{
 //   		jsii.String("codebuild-project-build-state-succeeded"),
 //   		jsii.String("codebuild-project-build-state-failed"),
 //   	},
-//   	Targets: []INotificationRuleTarget{
+//   	Targets: &[]INotificationRuleTarget{
 //   		topic,
 //   	},
 //   	NotificationRuleName: jsii.String("MyNotificationRuleName"),

@@ -23,7 +23,7 @@ import (
 //   cfnLaunchNotificationConstraintPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnLaunchNotificationConstraintPropsMixin(&CfnLaunchNotificationConstraintMixinProps{
 //   	AcceptLanguage: jsii.String("acceptLanguage"),
 //   	Description: jsii.String("description"),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	PortfolioId: jsii.String("portfolioId"),

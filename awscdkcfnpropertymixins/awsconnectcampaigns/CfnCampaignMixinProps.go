@@ -36,7 +36,7 @@ import (
 //   		ConnectQueueArn: jsii.String("connectQueueArn"),
 //   		ConnectSourcePhoneNumber: jsii.String("connectSourcePhoneNumber"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

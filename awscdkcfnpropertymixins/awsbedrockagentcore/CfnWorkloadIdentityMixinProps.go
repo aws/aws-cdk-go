@@ -12,11 +12,11 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnWorkloadIdentityMixinProps := &CfnWorkloadIdentityMixinProps{
-//   	AllowedResourceOauth2ReturnUrls: []*string{
+//   	AllowedResourceOauth2ReturnUrls: &[]*string{
 //   		jsii.String("allowedResourceOauth2ReturnUrls"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

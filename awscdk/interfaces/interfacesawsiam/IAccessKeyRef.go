@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessKey.
-// Experimental.
 type IAccessKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessKey resource.
-	// Experimental.
 	AccessKeyRef() *AccessKeyReference
 }
 

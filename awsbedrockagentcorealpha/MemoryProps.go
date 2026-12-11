@@ -26,7 +26,7 @@ import (
 //   	ExpirationDuration: cdk.Duration_Minutes(jsii.Number(30)),
 //   	KmsKey: key,
 //   	MemoryName: jsii.String("memoryName"),
-//   	MemoryStrategies: []IMemoryStrategy{
+//   	MemoryStrategies: &[]IMemoryStrategy{
 //   		memoryStrategy,
 //   	},
 //   	Tags: map[string]*string{
@@ -46,7 +46,7 @@ type MemoryProps struct {
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	ExecutionRole awsiam.IRole `field:"optional" json:"executionRole" yaml:"executionRole"`
-	// Short-term memory expiration in days (between 7 and 365).
+	// Short-term memory expiration in days (between 3 and 365).
 	//
 	// Sets the short-term (raw event) memory retention.
 	// Events older than the specified duration will expire and no longer be stored.

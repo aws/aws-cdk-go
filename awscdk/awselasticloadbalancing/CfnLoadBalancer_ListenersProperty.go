@@ -17,7 +17,7 @@ package awselasticloadbalancing
 //
 //   	// the properties below are optional
 //   	InstanceProtocol: jsii.String("instanceProtocol"),
-//   	PolicyNames: []*string{
+//   	PolicyNames: &[]*string{
 //   		jsii.String("policyNames"),
 //   	},
 //   	SslCertificateId: jsii.String("sslCertificateId"),

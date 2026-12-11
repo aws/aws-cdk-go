@@ -17,7 +17,7 @@ import (
 //   	ProviderConfiguration: &ProviderConfigurationProperty{
 //   		Azure: &AzureProviderConfigurationProperty{
 //   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   			AzureRegions: []*string{
+//   			AzureRegions: &[]*string{
 //   				jsii.String("azureRegions"),
 //   			},
 //   			ScopeConfiguration: &AzureScopeConfigurationMapProperty{
@@ -25,7 +25,7 @@ import (
 //   					ScopeType: jsii.String("scopeType"),
 //
 //   					// the properties below are optional
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -35,7 +35,7 @@ import (
 //   					ScopeType: jsii.String("scopeType"),
 //
 //   					// the properties below are optional
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -45,7 +45,48 @@ import (
 //   					ScopeType: jsii.String("scopeType"),
 //
 //   					// the properties below are optional
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   			},
+//
+//   			// the properties below are optional
+//   			AutoInstallVmScanner: jsii.Boolean(false),
+//   		},
+//   		Gcp: &GcpProviderConfigurationProperty{
+//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   			GcpRegions: &[]*string{
+//   				jsii.String("gcpRegions"),
+//   			},
+//   			ScopeConfiguration: &GcpScopeConfigurationMapProperty{
+//   				ContainerImageScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//
+//   					// the properties below are optional
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   				ServerlessScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//
+//   					// the properties below are optional
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   				VmScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//
+//   					// the properties below are optional
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -60,7 +101,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -78,6 +119,9 @@ type CfnConnectorProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-inspectorv2-connector.html#cfn-inspectorv2-connector-provider
 	//
 	Provider *string `field:"required" json:"provider" yaml:"provider"`
+	// Provider-specific configuration.
+	//
+	// Exactly one of Azure or Gcp must be set, matching the top-level Provider field.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-inspectorv2-connector.html#cfn-inspectorv2-connector-providerconfiguration
 	//
 	ProviderConfiguration interface{} `field:"required" json:"providerConfiguration" yaml:"providerConfiguration"`

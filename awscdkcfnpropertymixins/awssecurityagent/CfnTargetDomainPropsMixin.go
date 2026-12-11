@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTargetDomainPropsMixin := awscdkcfnpropertymixins.Aws_securityagent.NewCfnTargetDomainPropsMixin(&CfnTargetDomainMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

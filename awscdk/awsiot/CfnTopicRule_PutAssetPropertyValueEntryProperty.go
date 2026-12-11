@@ -9,7 +9,7 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   putAssetPropertyValueEntryProperty := &PutAssetPropertyValueEntryProperty{
-//   	PropertyValues: []interface{}{
+//   	PropertyValues: &[]interface{}{
 //   		&AssetPropertyValueProperty{
 //   			Timestamp: &AssetPropertyTimestampProperty{
 //   				TimeInSeconds: jsii.String("timeInSeconds"),

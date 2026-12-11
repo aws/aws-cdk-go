@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Program.
-// Experimental.
 type IProgramRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Program resource.
-	// Experimental.
 	ProgramRef() *ProgramReference
 }
 

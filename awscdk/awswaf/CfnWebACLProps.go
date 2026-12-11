@@ -16,7 +16,7 @@ package awswaf
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ActivatedRuleProperty{
 //   			Priority: jsii.Number(123),
 //   			RuleId: jsii.String("ruleId"),

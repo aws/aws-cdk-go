@@ -10,7 +10,7 @@ package awsconnect
 //
 //   scoringStrategyProperty := &ScoringStrategyProperty{
 //   	Mode: jsii.String("mode"),
-//   	ScoreThresholds: []interface{}{
+//   	ScoreThresholds: &[]interface{}{
 //   		&EvaluationFormScoreThresholdProperty{
 //   			MaxScorePercentage: jsii.Number(123),
 //   			MinScorePercentage: jsii.Number(123),

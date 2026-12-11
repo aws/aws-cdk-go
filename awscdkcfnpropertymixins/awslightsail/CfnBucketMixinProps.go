@@ -19,13 +19,13 @@ import (
 //   	BucketName: jsii.String("bucketName"),
 //   	BundleId: jsii.String("bundleId"),
 //   	ObjectVersioning: jsii.Boolean(false),
-//   	ReadOnlyAccessAccounts: []*string{
+//   	ReadOnlyAccessAccounts: &[]*string{
 //   		jsii.String("readOnlyAccessAccounts"),
 //   	},
-//   	ResourcesReceivingAccess: []*string{
+//   	ResourcesReceivingAccess: &[]*string{
 //   		jsii.String("resourcesReceivingAccess"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

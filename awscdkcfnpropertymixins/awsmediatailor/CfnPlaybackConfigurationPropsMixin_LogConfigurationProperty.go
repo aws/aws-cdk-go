@@ -10,18 +10,18 @@ package awsmediatailor
 //
 //   logConfigurationProperty := &LogConfigurationProperty{
 //   	AdsInteractionLog: &AdsInteractionLogProperty{
-//   		ExcludeEventTypes: []*string{
+//   		ExcludeEventTypes: &[]*string{
 //   			jsii.String("excludeEventTypes"),
 //   		},
-//   		PublishOptInEventTypes: []*string{
+//   		PublishOptInEventTypes: &[]*string{
 //   			jsii.String("publishOptInEventTypes"),
 //   		},
 //   	},
-//   	EnabledLoggingStrategies: []*string{
+//   	EnabledLoggingStrategies: &[]*string{
 //   		jsii.String("enabledLoggingStrategies"),
 //   	},
 //   	ManifestServiceInteractionLog: &ManifestServiceInteractionLogProperty{
-//   		ExcludeEventTypes: []*string{
+//   		ExcludeEventTypes: &[]*string{
 //   			jsii.String("excludeEventTypes"),
 //   		},
 //   	},

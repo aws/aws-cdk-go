@@ -11,19 +11,19 @@ package awsdatabrew
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   profileConfigurationProperty := &ProfileConfigurationProperty{
-//   	ColumnStatisticsConfigurations: []interface{}{
+//   	ColumnStatisticsConfigurations: &[]interface{}{
 //   		&ColumnStatisticsConfigurationProperty{
-//   			Selectors: []interface{}{
+//   			Selectors: &[]interface{}{
 //   				&ColumnSelectorProperty{
 //   					Name: jsii.String("name"),
 //   					Regex: jsii.String("regex"),
 //   				},
 //   			},
 //   			Statistics: &StatisticsConfigurationProperty{
-//   				IncludedStatistics: []*string{
+//   				IncludedStatistics: &[]*string{
 //   					jsii.String("includedStatistics"),
 //   				},
-//   				Overrides: []interface{}{
+//   				Overrides: &[]interface{}{
 //   					&StatisticOverrideProperty{
 //   						Parameters: map[string]*string{
 //   							"parametersKey": jsii.String("parameters"),
@@ -35,10 +35,10 @@ package awsdatabrew
 //   		},
 //   	},
 //   	DatasetStatisticsConfiguration: &StatisticsConfigurationProperty{
-//   		IncludedStatistics: []*string{
+//   		IncludedStatistics: &[]*string{
 //   			jsii.String("includedStatistics"),
 //   		},
-//   		Overrides: []interface{}{
+//   		Overrides: &[]interface{}{
 //   			&StatisticOverrideProperty{
 //   				Parameters: map[string]*string{
 //   					"parametersKey": jsii.String("parameters"),
@@ -49,15 +49,15 @@ package awsdatabrew
 //   	},
 //   	EntityDetectorConfiguration: &EntityDetectorConfigurationProperty{
 //   		AllowedStatistics: &AllowedStatisticsProperty{
-//   			Statistics: []*string{
+//   			Statistics: &[]*string{
 //   				jsii.String("statistics"),
 //   			},
 //   		},
-//   		EntityTypes: []*string{
+//   		EntityTypes: &[]*string{
 //   			jsii.String("entityTypes"),
 //   		},
 //   	},
-//   	ProfileColumns: []interface{}{
+//   	ProfileColumns: &[]interface{}{
 //   		&ColumnSelectorProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),

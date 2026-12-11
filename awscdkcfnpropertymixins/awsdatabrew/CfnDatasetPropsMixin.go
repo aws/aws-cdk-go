@@ -29,10 +29,10 @@ import (
 //   		},
 //   		Excel: &ExcelOptionsProperty{
 //   			HeaderRow: jsii.Boolean(false),
-//   			SheetIndexes: []interface{}{
+//   			SheetIndexes: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
-//   			SheetNames: []*string{
+//   			SheetNames: &[]*string{
 //   				jsii.String("sheetNames"),
 //   			},
 //   		},
@@ -79,14 +79,14 @@ import (
 //   		},
 //   		LastModifiedDateCondition: &FilterExpressionProperty{
 //   			Expression: jsii.String("expression"),
-//   			ValuesMap: []interface{}{
+//   			ValuesMap: &[]interface{}{
 //   				&FilterValueProperty{
 //   					Value: jsii.String("value"),
 //   					ValueReference: jsii.String("valueReference"),
 //   				},
 //   			},
 //   		},
-//   		Parameters: []interface{}{
+//   		Parameters: &[]interface{}{
 //   			&PathParameterProperty{
 //   				DatasetParameter: &DatasetParameterProperty{
 //   					CreateColumn: jsii.Boolean(false),
@@ -97,7 +97,7 @@ import (
 //   					},
 //   					Filter: &FilterExpressionProperty{
 //   						Expression: jsii.String("expression"),
-//   						ValuesMap: []interface{}{
+//   						ValuesMap: &[]interface{}{
 //   							&FilterValueProperty{
 //   								Value: jsii.String("value"),
 //   								ValueReference: jsii.String("valueReference"),
@@ -112,7 +112,7 @@ import (
 //   		},
 //   	},
 //   	Source: jsii.String("source"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

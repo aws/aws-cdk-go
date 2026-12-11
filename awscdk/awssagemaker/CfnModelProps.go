@@ -14,7 +14,7 @@ import (
 //   var environment interface{}
 //
 //   cfnModelProps := &CfnModelProps{
-//   	Containers: []interface{}{
+//   	Containers: &[]interface{}{
 //   		&ContainerDefinitionProperty{
 //   			ContainerHostname: jsii.String("containerHostname"),
 //   			Environment: environment,
@@ -92,17 +92,17 @@ import (
 //   			ModelCacheSetting: jsii.String("modelCacheSetting"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

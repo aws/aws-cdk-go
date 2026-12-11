@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   computeQuotaConfigProperty := &ComputeQuotaConfigProperty{
-//   	ComputeQuotaResources: []interface{}{
+//   	ComputeQuotaResources: &[]interface{}{
 //   		&ComputeQuotaResourceConfigProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //
@@ -29,7 +29,7 @@ package awssagemaker
 //   		Strategy: jsii.String("strategy"),
 //
 //   		// the properties below are optional
-//   		AbsoluteBorrowLimits: []interface{}{
+//   		AbsoluteBorrowLimits: &[]interface{}{
 //   			&ComputeQuotaResourceConfigProperty{
 //   				InstanceType: jsii.String("instanceType"),
 //

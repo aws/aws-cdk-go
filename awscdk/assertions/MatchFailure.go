@@ -13,7 +13,7 @@ package assertions
 //   matchFailure := &MatchFailure{
 //   	Matcher: matcher,
 //   	Message: jsii.String("message"),
-//   	Path: []*string{
+//   	Path: &[]*string{
 //   		jsii.String("path"),
 //   	},
 //

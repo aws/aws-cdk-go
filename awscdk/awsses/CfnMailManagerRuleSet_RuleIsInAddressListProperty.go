@@ -9,7 +9,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ruleIsInAddressListProperty := &RuleIsInAddressListProperty{
-//   	AddressLists: []*string{
+//   	AddressLists: &[]*string{
 //   		jsii.String("addressLists"),
 //   	},
 //   	Attribute: jsii.String("attribute"),

@@ -13,15 +13,15 @@ package awsappconfig
 //   treatmentProperty := &TreatmentProperty{
 //   	AttributeValues: map[string]interface{}{
 //   		"attributeValuesKey": &AttributeValueProperty{
-//   			"booleanValue": jsii.Boolean(false),
-//   			"numberArray": []interface{}{
+//   			BooleanValue: jsii.Boolean(false),
+//   			NumberArray: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
-//   			"numberValue": jsii.Number(123),
-//   			"stringArray": []*string{
+//   			NumberValue: jsii.Number(123),
+//   			StringArray: &[]*string{
 //   				jsii.String("stringArray"),
 //   			},
-//   			"stringValue": jsii.String("stringValue"),
+//   			StringValue: jsii.String("stringValue"),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),

@@ -13,7 +13,7 @@ package cloudassemblyschema
 //   	TemplatePath: jsii.String("templatePath"),
 //
 //   	// the properties below are optional
-//   	PropertyPaths: []*string{
+//   	PropertyPaths: &[]*string{
 //   		jsii.String("propertyPaths"),
 //   	},
 //   }

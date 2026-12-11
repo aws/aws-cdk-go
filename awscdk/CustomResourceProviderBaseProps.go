@@ -21,7 +21,7 @@ package awscdk
 //   		"environmentKey": jsii.String("environment"),
 //   	},
 //   	MemorySize: size,
-//   	PolicyStatements: []interface{}{
+//   	PolicyStatements: &[]interface{}{
 //   		policyStatements,
 //   	},
 //   	Timeout: cdk.Duration_Minutes(jsii.Number(30)),

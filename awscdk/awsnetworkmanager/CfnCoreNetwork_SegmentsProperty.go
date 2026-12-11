@@ -7,10 +7,10 @@ package awsnetworkmanager
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   segmentsProperty := &SegmentsProperty{
-//   	SendTo: []*string{
+//   	SendTo: &[]*string{
 //   		jsii.String("sendTo"),
 //   	},
-//   	SendVia: []*string{
+//   	SendVia: &[]*string{
 //   		jsii.String("sendVia"),
 //   	},
 //   }

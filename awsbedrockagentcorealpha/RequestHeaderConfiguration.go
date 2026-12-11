@@ -9,7 +9,7 @@ package awsbedrockagentcorealpha
 //   import bedrock_agentcore_alpha "github.com/aws/aws-cdk-go/awsbedrockagentcorealpha"
 //
 //   requestHeaderConfiguration := &RequestHeaderConfiguration{
-//   	AllowlistedHeaders: []*string{
+//   	AllowlistedHeaders: &[]*string{
 //   		jsii.String("allowlistedHeaders"),
 //   	},
 //   }

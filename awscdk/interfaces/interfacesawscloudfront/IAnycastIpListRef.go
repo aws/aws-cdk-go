@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AnycastIpList.
-// Experimental.
 type IAnycastIpListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AnycastIpList resource.
-	// Experimental.
 	AnycastIpListRef() *AnycastIpListReference
 }
 

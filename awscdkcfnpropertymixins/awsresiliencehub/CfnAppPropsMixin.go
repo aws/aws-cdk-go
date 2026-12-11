@@ -28,7 +28,7 @@ import (
 //   	AppAssessmentSchedule: jsii.String("appAssessmentSchedule"),
 //   	AppTemplateBody: jsii.String("appTemplateBody"),
 //   	Description: jsii.String("description"),
-//   	EventSubscriptions: []interface{}{
+//   	EventSubscriptions: &[]interface{}{
 //   		&EventSubscriptionProperty{
 //   			EventType: jsii.String("eventType"),
 //   			Name: jsii.String("name"),
@@ -37,14 +37,14 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	PermissionModel: &PermissionModelProperty{
-//   		CrossAccountRoleArns: []*string{
+//   		CrossAccountRoleArns: &[]*string{
 //   			jsii.String("crossAccountRoleArns"),
 //   		},
 //   		InvokerRoleName: jsii.String("invokerRoleName"),
 //   		Type: jsii.String("type"),
 //   	},
 //   	ResiliencyPolicyArn: jsii.String("resiliencyPolicyArn"),
-//   	ResourceMappings: []interface{}{
+//   	ResourceMappings: &[]interface{}{
 //   		&ResourceMappingProperty{
 //   			EksSourceName: jsii.String("eksSourceName"),
 //   			LogicalStackName: jsii.String("logicalStackName"),

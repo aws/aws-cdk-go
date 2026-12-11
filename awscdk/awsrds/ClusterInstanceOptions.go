@@ -123,7 +123,7 @@ type ClusterInstanceOptions struct {
 	//   		InstanceType: instanceProps.instanceType,
 	//   		IsFromLegacyInstanceProps: instanceProps.isFromLegacyInstanceProps,
 	//   	}),
-	//   	Readers: []IClusterInstance{
+	//   	Readers: &[]IClusterInstance{
 	//   		rds.ClusterInstance_*Provisioned(jsii.String("Instance2"), &ProvisionedClusterInstanceProps{
 	//   			InstanceType: instanceProps.instanceType,
 	//   			IsFromLegacyInstanceProps: instanceProps.isFromLegacyInstanceProps,

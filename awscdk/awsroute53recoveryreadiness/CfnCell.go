@@ -28,10 +28,10 @@ import (
 //
 //   cfnCell := awscdk.Aws_route53recoveryreadiness.NewCfnCell(this, jsii.String("MyCfnCell"), &CfnCellProps{
 //   	CellName: jsii.String("cellName"),
-//   	Cells: []*string{
+//   	Cells: &[]*string{
 //   		jsii.String("cells"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -540,44 +540,6 @@ func CfnCell_ArnForCell(resource interfacesawsroute53recoveryreadiness.ICellRef)
 		"aws-cdk-lib.aws_route53recoveryreadiness.CfnCell",
 		"arnForCell",
 		[]interface{}{resource},
-		&returns,
-	)
-
-	return returns
-}
-
-// Creates a new ICellRef from an ARN.
-func CfnCell_FromCellArn(scope constructs.Construct, id *string, arn *string) interfacesawsroute53recoveryreadiness.ICellRef {
-	_init_.Initialize()
-
-	if err := validateCfnCell_FromCellArnParameters(scope, id, arn); err != nil {
-		panic(err)
-	}
-	var returns interfacesawsroute53recoveryreadiness.ICellRef
-
-	_jsii_.StaticInvoke(
-		"aws-cdk-lib.aws_route53recoveryreadiness.CfnCell",
-		"fromCellArn",
-		[]interface{}{scope, id, arn},
-		&returns,
-	)
-
-	return returns
-}
-
-// Creates a new ICellRef from a cellName.
-func CfnCell_FromCellName(scope constructs.Construct, id *string, cellName *string) interfacesawsroute53recoveryreadiness.ICellRef {
-	_init_.Initialize()
-
-	if err := validateCfnCell_FromCellNameParameters(scope, id, cellName); err != nil {
-		panic(err)
-	}
-	var returns interfacesawsroute53recoveryreadiness.ICellRef
-
-	_jsii_.StaticInvoke(
-		"aws-cdk-lib.aws_route53recoveryreadiness.CfnCell",
-		"fromCellName",
-		[]interface{}{scope, id, cellName},
 		&returns,
 	)
 

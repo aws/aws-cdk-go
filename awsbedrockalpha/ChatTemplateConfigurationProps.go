@@ -13,18 +13,18 @@ package awsbedrockalpha
 //   var toolChoice ToolChoice
 //
 //   chatTemplateConfigurationProps := &ChatTemplateConfigurationProps{
-//   	Messages: []ChatMessage{
+//   	Messages: &[]ChatMessage{
 //   		chatMessage,
 //   	},
 //
 //   	// the properties below are optional
-//   	InputVariables: []*string{
+//   	InputVariables: &[]*string{
 //   		jsii.String("inputVariables"),
 //   	},
 //   	System: jsii.String("system"),
 //   	ToolConfiguration: &ToolConfiguration{
 //   		ToolChoice: toolChoice,
-//   		Tools: []Tool{
+//   		Tools: &[]Tool{
 //   			tool,
 //   		},
 //   	},

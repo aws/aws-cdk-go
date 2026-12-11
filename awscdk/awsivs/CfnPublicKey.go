@@ -23,7 +23,7 @@ import (
 //   cfnPublicKey := awscdk.Aws_ivs.NewCfnPublicKey(this, jsii.String("MyCfnPublicKey"), &CfnPublicKeyProps{
 //   	Name: jsii.String("name"),
 //   	PublicKeyMaterial: jsii.String("publicKeyMaterial"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

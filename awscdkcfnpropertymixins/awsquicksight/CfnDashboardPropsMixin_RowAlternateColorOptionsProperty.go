@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   rowAlternateColorOptionsProperty := &RowAlternateColorOptionsProperty{
-//   	RowAlternateColors: []*string{
+//   	RowAlternateColors: &[]*string{
 //   		jsii.String("rowAlternateColors"),
 //   	},
 //   	Status: jsii.String("status"),

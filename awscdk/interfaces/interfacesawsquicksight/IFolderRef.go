@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Folder.
-// Experimental.
 type IFolderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Folder resource.
-	// Experimental.
 	FolderRef() *FolderReference
 }
 

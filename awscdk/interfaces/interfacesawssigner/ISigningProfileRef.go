@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SigningProfile.
-// Experimental.
 type ISigningProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SigningProfile resource.
-	// Experimental.
 	SigningProfileRef() *SigningProfileReference
 }
 

@@ -13,20 +13,20 @@ package awsmgn
 //   	Deployment: jsii.String("deployment"),
 //   	S3LogBucket: jsii.String("s3LogBucket"),
 //   	S3OutputKeyPrefix: jsii.String("s3OutputKeyPrefix"),
-//   	SsmDocuments: []interface{}{
+//   	SsmDocuments: &[]interface{}{
 //   		&SsmDocumentProperty{
 //   			ActionName: jsii.String("actionName"),
 //   			ExternalParameters: map[string]interface{}{
 //   				"externalParametersKey": &SsmExternalParameterProperty{
-//   					"dynamicPath": jsii.String("dynamicPath"),
+//   					DynamicPath: jsii.String("dynamicPath"),
 //   				},
 //   			},
 //   			MustSucceedForCutover: jsii.Boolean(false),
 //   			Parameters: map[string]interface{}{
 //   				"parametersKey": []interface{}{
 //   					&SsmParameterStoreParameterProperty{
-//   						"parameterName": jsii.String("parameterName"),
-//   						"parameterType": jsii.String("parameterType"),
+//   						ParameterName: jsii.String("parameterName"),
+//   						ParameterType: jsii.String("parameterType"),
 //   					},
 //   				},
 //   			},

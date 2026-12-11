@@ -9,11 +9,11 @@ package awsbatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   linuxParametersProperty := &LinuxParametersProperty{
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&DeviceProperty{
 //   			ContainerPath: jsii.String("containerPath"),
 //   			HostPath: jsii.String("hostPath"),
-//   			Permissions: []*string{
+//   			Permissions: &[]*string{
 //   				jsii.String("permissions"),
 //   			},
 //   		},
@@ -22,10 +22,10 @@ package awsbatch
 //   	MaxSwap: jsii.Number(123),
 //   	SharedMemorySize: jsii.Number(123),
 //   	Swappiness: jsii.Number(123),
-//   	Tmpfs: []interface{}{
+//   	Tmpfs: &[]interface{}{
 //   		&TmpfsProperty{
 //   			ContainerPath: jsii.String("containerPath"),
-//   			MountOptions: []*string{
+//   			MountOptions: &[]*string{
 //   				jsii.String("mountOptions"),
 //   			},
 //   			Size: jsii.Number(123),

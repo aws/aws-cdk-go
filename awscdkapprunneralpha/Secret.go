@@ -32,10 +32,10 @@ import (
 //   				"SECRET": apprunner.Secret_fromSecretsManager(secret),
 //   				"PARAMETER": apprunner.Secret_fromSsmParameter(parameter),
 //   				"SECRET_ID": apprunner.Secret_fromSecretsManagerVersion(secret, &SecretVersionInfo{
-//   					"versionId": jsii.String("version-id"),
+//   					VersionId: jsii.String("version-id"),
 //   				}),
 //   				"SECRET_STAGE": apprunner.Secret_fromSecretsManagerVersion(secret, &SecretVersionInfo{
-//   					"versionStage": jsii.String("version-stage"),
+//   					VersionStage: jsii.String("version-stage"),
 //   				}),
 //   			},
 //   		},

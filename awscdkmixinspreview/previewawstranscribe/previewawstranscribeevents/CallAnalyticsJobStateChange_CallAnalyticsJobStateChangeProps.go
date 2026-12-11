@@ -13,35 +13,35 @@ import (
 //
 //   callAnalyticsJobStateChangeProps := &CallAnalyticsJobStateChangeProps{
 //   	AnalyticsJobDetails: &AnalyticsJobDetails{
-//   		Skipped: []CallAnalyticsSkippedFeature{
+//   		Skipped: &[]CallAnalyticsSkippedFeature{
 //   			&CallAnalyticsSkippedFeature{
-//   				Feature: []*string{
+//   				Feature: &[]*string{
 //   					jsii.String("feature"),
 //   				},
-//   				Message: []*string{
+//   				Message: &[]*string{
 //   					jsii.String("message"),
 //   				},
-//   				ReasonCode: []*string{
+//   				ReasonCode: &[]*string{
 //   					jsii.String("reasonCode"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	JobName: []*string{
+//   	JobName: &[]*string{
 //   		jsii.String("jobName"),
 //   	},
-//   	JobStatus: []*string{
+//   	JobStatus: &[]*string{
 //   		jsii.String("jobStatus"),
 //   	},
 //   }

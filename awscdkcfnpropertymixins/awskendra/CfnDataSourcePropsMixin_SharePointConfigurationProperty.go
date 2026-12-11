@@ -12,17 +12,17 @@ package awskendra
 //   	CrawlAttachments: jsii.Boolean(false),
 //   	DisableLocalGroups: jsii.Boolean(false),
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
 //   		},
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   	SecretArn: jsii.String("secretArn"),
@@ -31,15 +31,15 @@ package awskendra
 //   		Bucket: jsii.String("bucket"),
 //   		Key: jsii.String("key"),
 //   	},
-//   	Urls: []*string{
+//   	Urls: &[]*string{
 //   		jsii.String("urls"),
 //   	},
 //   	UseChangeLog: jsii.Boolean(false),
 //   	VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

@@ -49,12 +49,12 @@ import (
 //   			User: jsii.String("user"),
 //   		},
 //   	},
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
 //   	StorageVirtualMachineArn: jsii.String("storageVirtualMachineArn"),
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

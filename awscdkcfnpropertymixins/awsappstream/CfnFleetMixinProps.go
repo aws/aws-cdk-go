@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnFleetMixinProps := &CfnFleetMixinProps{
-//   	AttributesToDelete: []*string{
+//   	AttributesToDelete: &[]*string{
 //   		jsii.String("attributesToDelete"),
 //   	},
 //   	ComputeCapacity: &ComputeCapacityProperty{
@@ -47,20 +47,20 @@ import (
 //   		S3Key: jsii.String("s3Key"),
 //   	},
 //   	StreamView: jsii.String("streamView"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	UsbDeviceFilterStrings: []*string{
+//   	UsbDeviceFilterStrings: &[]*string{
 //   		jsii.String("usbDeviceFilterStrings"),
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

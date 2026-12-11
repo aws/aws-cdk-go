@@ -24,12 +24,12 @@ import (
 //   	ClientSideTimestampsEnabled: jsii.Boolean(false),
 //   	KeyspaceName: jsii.String("keyspaceName"),
 //   	ReplicationSpecification: &ReplicationSpecificationProperty{
-//   		RegionList: []*string{
+//   		RegionList: &[]*string{
 //   			jsii.String("regionList"),
 //   		},
 //   		ReplicationStrategy: jsii.String("replicationStrategy"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

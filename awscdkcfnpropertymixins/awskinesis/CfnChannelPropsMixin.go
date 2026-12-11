@@ -55,12 +55,12 @@ import (
 //   			ErrorOutputPrefix: jsii.String("errorOutputPrefix"),
 //   			ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
 //   		},
-//   		S3TablesConfigurationList: []interface{}{
+//   		S3TablesConfigurationList: &[]interface{}{
 //   			&S3TableConfigurationProperty{
 //   				CompressionType: jsii.String("compressionType"),
 //   				Namespace: jsii.String("namespace"),
 //   				PartitionSpec: &PartitionSpecProperty{
-//   					PartitionFields: []interface{}{
+//   					PartitionFields: &[]interface{}{
 //   						&PartitionFieldProperty{
 //   							SourceName: jsii.String("sourceName"),
 //   							Transform: jsii.String("transform"),
@@ -73,7 +73,7 @@ import (
 //   		},
 //   	},
 //   	ServiceExecutionRoleArn: jsii.String("serviceExecutionRoleArn"),
-//   	StreamConfigurationList: []interface{}{
+//   	StreamConfigurationList: &[]interface{}{
 //   		&StreamConfigurationProperty{
 //   			RecordConfiguration: &RecordConfigurationProperty{
 //   				GsrSchemaArn: jsii.String("gsrSchemaArn"),
@@ -82,7 +82,7 @@ import (
 //   			StreamArn: jsii.String("streamArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

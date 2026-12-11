@@ -11,9 +11,9 @@ package awscomprehend
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   documentClassifierInputDataConfigProperty := &DocumentClassifierInputDataConfigProperty{
-//   	AugmentedManifests: []interface{}{
+//   	AugmentedManifests: &[]interface{}{
 //   		&AugmentedManifestsListItemProperty{
-//   			AttributeNames: []*string{
+//   			AttributeNames: &[]*string{
 //   				jsii.String("attributeNames"),
 //   			},
 //   			S3Uri: jsii.String("s3Uri"),
@@ -24,7 +24,7 @@ package awscomprehend
 //   	DocumentReaderConfig: &DocumentReaderConfigProperty{
 //   		DocumentReadAction: jsii.String("documentReadAction"),
 //   		DocumentReadMode: jsii.String("documentReadMode"),
-//   		FeatureTypes: []*string{
+//   		FeatureTypes: &[]*string{
 //   			jsii.String("featureTypes"),
 //   		},
 //   	},

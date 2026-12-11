@@ -9,7 +9,7 @@ package awselasticache
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   authenticationModeProperty := &AuthenticationModeProperty{
-//   	Passwords: []*string{
+//   	Passwords: &[]*string{
 //   		jsii.String("passwords"),
 //   	},
 //   	Type: jsii.String("type"),

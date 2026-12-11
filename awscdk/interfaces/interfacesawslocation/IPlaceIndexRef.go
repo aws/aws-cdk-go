@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PlaceIndex.
-// Experimental.
 type IPlaceIndexRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PlaceIndex resource.
-	// Experimental.
 	PlaceIndexRef() *PlaceIndexReference
 }
 

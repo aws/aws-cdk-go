@@ -15,7 +15,7 @@ package awss3
 //   	// the properties below are optional
 //   	Filter: &NotificationFilterProperty{
 //   		S3Key: &S3KeyFilterProperty{
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&FilterRuleProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

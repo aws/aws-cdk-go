@@ -15,7 +15,7 @@ package awsbedrockagentcorealpha
 //
 //   apiGatewayToolFilter := &ApiGatewayToolFilter{
 //   	FilterPath: jsii.String("filterPath"),
-//   	Methods: []ApiGatewayHttpMethod{
+//   	Methods: &[]ApiGatewayHttpMethod{
 //   		bedrock_agentcore_alpha.ApiGatewayHttpMethod_GET,
 //   	},
 //   }

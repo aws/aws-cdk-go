@@ -11,7 +11,7 @@ package awsamazonmq
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ldapServerMetadataProperty := &LdapServerMetadataProperty{
-//   	Hosts: []*string{
+//   	Hosts: &[]*string{
 //   		jsii.String("hosts"),
 //   	},
 //   	RoleBase: jsii.String("roleBase"),

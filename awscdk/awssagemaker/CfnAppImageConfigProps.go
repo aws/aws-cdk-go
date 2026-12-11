@@ -17,13 +17,13 @@ import (
 //   	// the properties below are optional
 //   	CodeEditorAppImageConfig: &CodeEditorAppImageConfigProperty{
 //   		ContainerConfig: &ContainerConfigProperty{
-//   			ContainerArguments: []*string{
+//   			ContainerArguments: &[]*string{
 //   				jsii.String("containerArguments"),
 //   			},
-//   			ContainerEntrypoint: []*string{
+//   			ContainerEntrypoint: &[]*string{
 //   				jsii.String("containerEntrypoint"),
 //   			},
-//   			ContainerEnvironmentVariables: []interface{}{
+//   			ContainerEnvironmentVariables: &[]interface{}{
 //   				&CustomImageContainerEnvironmentVariableProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -33,13 +33,13 @@ import (
 //   	},
 //   	JupyterLabAppImageConfig: &JupyterLabAppImageConfigProperty{
 //   		ContainerConfig: &ContainerConfigProperty{
-//   			ContainerArguments: []*string{
+//   			ContainerArguments: &[]*string{
 //   				jsii.String("containerArguments"),
 //   			},
-//   			ContainerEntrypoint: []*string{
+//   			ContainerEntrypoint: &[]*string{
 //   				jsii.String("containerEntrypoint"),
 //   			},
-//   			ContainerEnvironmentVariables: []interface{}{
+//   			ContainerEnvironmentVariables: &[]interface{}{
 //   				&CustomImageContainerEnvironmentVariableProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -48,7 +48,7 @@ import (
 //   		},
 //   	},
 //   	KernelGatewayImageConfig: &KernelGatewayImageConfigProperty{
-//   		KernelSpecs: []interface{}{
+//   		KernelSpecs: &[]interface{}{
 //   			&KernelSpecProperty{
 //   				Name: jsii.String("name"),
 //
@@ -64,7 +64,7 @@ import (
 //   			MountPath: jsii.String("mountPath"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

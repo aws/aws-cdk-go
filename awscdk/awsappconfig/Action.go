@@ -14,9 +14,9 @@ import (
 //
 //
 //   appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		appconfig.NewAction(&ActionProps{
-//   			ActionPoints: []ActionPoint{
+//   			ActionPoints: &[]ActionPoint{
 //   				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 //   			},
 //   			EventDestination: appconfig.NewLambdaDestination(fn),

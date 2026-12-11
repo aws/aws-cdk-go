@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnDiskMixinProps := &CfnDiskMixinProps{
-//   	AddOns: []interface{}{
+//   	AddOns: &[]interface{}{
 //   		&AddOnProperty{
 //   			AddOnType: jsii.String("addOnType"),
 //   			AutoSnapshotAddOnRequest: &AutoSnapshotAddOnProperty{
@@ -28,7 +28,7 @@ import (
 //   		RegionName: jsii.String("regionName"),
 //   	},
 //   	SizeInGb: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

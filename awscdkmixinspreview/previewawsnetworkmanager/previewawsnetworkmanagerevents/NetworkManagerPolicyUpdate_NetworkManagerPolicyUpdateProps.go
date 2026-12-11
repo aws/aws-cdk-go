@@ -12,27 +12,27 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkManagerPolicyUpdateProps := &NetworkManagerPolicyUpdateProps{
-//   	ChangeDescription: []*string{
+//   	ChangeDescription: &[]*string{
 //   		jsii.String("changeDescription"),
 //   	},
-//   	ChangeType: []*string{
+//   	ChangeType: &[]*string{
 //   		jsii.String("changeType"),
 //   	},
-//   	CoreNetworkArn: []*string{
+//   	CoreNetworkArn: &[]*string{
 //   		jsii.String("coreNetworkArn"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	PolicyVersionId: []*string{
+//   	PolicyVersionId: &[]*string{
 //   		jsii.String("policyVersionId"),
 //   	},
 //   }

@@ -23,9 +23,9 @@ import (
 //   cfnAccessPoint := awscdk.Aws_s3objectlambda.NewCfnAccessPoint(this, jsii.String("MyCfnAccessPoint"), &CfnAccessPointProps{
 //   	ObjectLambdaConfiguration: &ObjectLambdaConfigurationProperty{
 //   		SupportingAccessPoint: jsii.String("supportingAccessPoint"),
-//   		TransformationConfigurations: []interface{}{
+//   		TransformationConfigurations: &[]interface{}{
 //   			&TransformationConfigurationProperty{
-//   				Actions: []*string{
+//   				Actions: &[]*string{
 //   					jsii.String("actions"),
 //   				},
 //   				ContentTransformation: contentTransformation,
@@ -33,7 +33,7 @@ import (
 //   		},
 //
 //   		// the properties below are optional
-//   		AllowedFeatures: []*string{
+//   		AllowedFeatures: &[]*string{
 //   			jsii.String("allowedFeatures"),
 //   		},
 //   		CloudWatchMetricsEnabled: jsii.Boolean(false),

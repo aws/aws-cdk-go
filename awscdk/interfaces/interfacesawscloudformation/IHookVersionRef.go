@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HookVersion.
-// Experimental.
 type IHookVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HookVersion resource.
-	// Experimental.
 	HookVersionRef() *HookVersionReference
 }
 

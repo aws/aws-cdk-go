@@ -9,10 +9,10 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   lakeFormationTagPolicyDetails := &LakeFormationTagPolicyDetails{
-//   	Database: []*string{
+//   	Database: &[]*string{
 //   		jsii.String("database"),
 //   	},
-//   	Table: []*string{
+//   	Table: &[]*string{
 //   		jsii.String("table"),
 //   	},
 //   }

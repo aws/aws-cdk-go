@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TableBucket.
-// Experimental.
 type ITableBucketRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TableBucket resource.
-	// Experimental.
 	TableBucketRef() *TableBucketReference
 }
 

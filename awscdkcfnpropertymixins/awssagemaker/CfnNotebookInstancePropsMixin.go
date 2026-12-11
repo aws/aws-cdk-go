@@ -23,10 +23,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnNotebookInstancePropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnNotebookInstancePropsMixin(&CfnNotebookInstanceMixinProps{
-//   	AcceleratorTypes: []*string{
+//   	AcceleratorTypes: &[]*string{
 //   		jsii.String("acceleratorTypes"),
 //   	},
-//   	AdditionalCodeRepositories: []*string{
+//   	AdditionalCodeRepositories: &[]*string{
 //   		jsii.String("additionalCodeRepositories"),
 //   	},
 //   	DefaultCodeRepository: jsii.String("defaultCodeRepository"),
@@ -41,11 +41,11 @@ import (
 //   	PlatformIdentifier: jsii.String("platformIdentifier"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	RootAccess: jsii.String("rootAccess"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

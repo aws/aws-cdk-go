@@ -18,7 +18,7 @@ import (
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	ServiceConnectConfiguration: &ServiceConnectProps{
-//   		Services: []ServiceConnectService{
+//   		Services: &[]ServiceConnectService{
 //   			&ServiceConnectService{
 //   				Tls: &ServiceConnectTlsConfiguration{
 //   					Role: *Role,

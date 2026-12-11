@@ -14,7 +14,7 @@ package awsmedialive
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	EventTargets: []interface{}{
+//   	EventTargets: &[]interface{}{
 //   		&EventBridgeRuleTemplateTargetProperty{
 //   			Arn: jsii.String("arn"),
 //   		},

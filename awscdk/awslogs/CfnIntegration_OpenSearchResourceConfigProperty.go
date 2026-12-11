@@ -9,7 +9,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   openSearchResourceConfigProperty := &OpenSearchResourceConfigProperty{
-//   	DashboardViewerPrincipals: []*string{
+//   	DashboardViewerPrincipals: &[]*string{
 //   		jsii.String("dashboardViewerPrincipals"),
 //   	},
 //   	DataSourceRoleArn: jsii.String("dataSourceRoleArn"),

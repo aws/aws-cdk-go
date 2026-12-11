@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   spotOptions2 := &SpotOptions2{
-//   	MaxPrice: []*string{
+//   	MaxPrice: &[]*string{
 //   		jsii.String("maxPrice"),
 //   	},
-//   	SpotInstanceType: []*string{
+//   	SpotInstanceType: &[]*string{
 //   		jsii.String("spotInstanceType"),
 //   	},
 //   }

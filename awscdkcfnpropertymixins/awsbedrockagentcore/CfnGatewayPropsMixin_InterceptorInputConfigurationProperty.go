@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   interceptorInputConfigurationProperty := &InterceptorInputConfigurationProperty{
 //   	PassRequestHeaders: jsii.Boolean(false),
 //   	PayloadFilter: &InterceptorPayloadFilterProperty{
-//   		Exclude: []interface{}{
+//   		Exclude: &[]interface{}{
 //   			&InterceptorPayloadExclusionSelectorProperty{
 //   				Field: jsii.String("field"),
 //   			},

@@ -19,19 +19,19 @@ package awsbedrockagentcore
 //   	ProtocolConfiguration: agentcore.NewMcpProtocolConfiguration(&McpConfiguration{
 //   		Instructions: jsii.String("Use this gateway to connect to external MCP tools"),
 //   		SearchType: agentcore.McpGatewaySearchType_SEMANTIC(),
-//   		SupportedVersions: []MCPProtocolVersion{
+//   		SupportedVersions: &[]MCPProtocolVersion{
 //   			agentcore.MCPProtocolVersion_MCP_2025_03_26(),
 //   		},
 //   	}),
 //   	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCustomJwt(&CustomJwtConfiguration{
 //   		DiscoveryUrl: jsii.String("https://auth.example.com/.well-known/openid-configuration"),
-//   		AllowedAudience: []*string{
+//   		AllowedAudience: &[]*string{
 //   			jsii.String("my-app"),
 //   		},
-//   		AllowedClients: []*string{
+//   		AllowedClients: &[]*string{
 //   			jsii.String("my-client-id"),
 //   		},
-//   		AllowedScopes: []*string{
+//   		AllowedScopes: &[]*string{
 //   			jsii.String("read"),
 //   			jsii.String("write"),
 //   		},

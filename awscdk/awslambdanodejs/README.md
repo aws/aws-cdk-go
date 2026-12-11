@@ -167,7 +167,7 @@ This can be configured by specifying `bundling.externalModules`:
 ```go
 nodejs.NewNodejsFunction(this, jsii.String("my-handler"), &NodejsFunctionProps{
 	Bundling: &BundlingOptions{
-		ExternalModules: []*string{
+		ExternalModules: &[]*string{
 			jsii.String("@aws-sdk/*"),
 			jsii.String("cool-module"),
 		},
@@ -195,7 +195,7 @@ when working with native dependencies or when `esbuild` fails to bundle a module
 ```go
 nodejs.NewNodejsFunction(this, jsii.String("my-handler"), &NodejsFunctionProps{
 	Bundling: &BundlingOptions{
-		NodeModules: []*string{
+		NodeModules: &[]*string{
 			jsii.String("native-module"),
 			jsii.String("other-module"),
 		},
@@ -256,12 +256,12 @@ nodejs.NewNodejsFunction(this, jsii.String("my-handler"), &NodejsFunctionProps{
 		 // do not escape non-ASCII characters, defaults to Charset.ASCII
 		Format: nodejs.OutputFormat_ESM,
 		 // ECMAScript module output format, defaults to OutputFormat.CJS (OutputFormat.ESM requires Node.js >= 14)
-		MainFields: []*string{
+		MainFields: &[]*string{
 			jsii.String("module"),
 			jsii.String("main"),
 		},
 		 // prefer ECMAScript versions of dependencies
-		Inject: []*string{
+		Inject: &[]*string{
 			jsii.String("./my-shim.js"),
 			jsii.String("./other-shim.js"),
 		},
@@ -443,10 +443,10 @@ nodejs.NewNodejsFunction(this, jsii.String("my-handler"), &NodejsFunctionProps{
 		Network: jsii.String("host"),
 		SecurityOpt: jsii.String("no-new-privileges"),
 		User: jsii.String("user:group"),
-		VolumesFrom: []*string{
+		VolumesFrom: &[]*string{
 			jsii.String("777f7dc92da7"),
 		},
-		Volumes: []DockerVolume{
+		Volumes: &[]DockerVolume{
 			&DockerVolume{
 				HostPath: jsii.String("/host-path"),
 				ContainerPath: jsii.String("/container-path"),

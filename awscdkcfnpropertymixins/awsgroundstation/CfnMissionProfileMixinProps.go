@@ -14,7 +14,7 @@ import (
 //   cfnMissionProfileMixinProps := &CfnMissionProfileMixinProps{
 //   	ContactPostPassDurationSeconds: jsii.Number(123),
 //   	ContactPrePassDurationSeconds: jsii.Number(123),
-//   	DataflowEdges: []interface{}{
+//   	DataflowEdges: &[]interface{}{
 //   		&DataflowEdgeProperty{
 //   			Destination: jsii.String("destination"),
 //   			Source: jsii.String("source"),
@@ -28,7 +28,7 @@ import (
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	},
 //   	StreamsKmsRole: jsii.String("streamsKmsRole"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

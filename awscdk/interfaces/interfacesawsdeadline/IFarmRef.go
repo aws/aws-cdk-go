@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Farm.
-// Experimental.
 type IFarmRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Farm resource.
-	// Experimental.
 	FarmRef() *FarmReference
 }
 

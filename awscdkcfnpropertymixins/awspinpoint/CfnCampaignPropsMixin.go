@@ -27,11 +27,11 @@ import (
 //   var tags interface{}
 //
 //   cfnCampaignPropsMixin := awscdkcfnpropertymixins.Aws_pinpoint.NewCfnCampaignPropsMixin(&CfnCampaignMixinProps{
-//   	AdditionalTreatments: []interface{}{
+//   	AdditionalTreatments: &[]interface{}{
 //   		&WriteTreatmentResourceProperty{
 //   			CustomDeliveryConfiguration: &CustomDeliveryConfigurationProperty{
 //   				DeliveryUri: jsii.String("deliveryUri"),
-//   				EndpointTypes: []*string{
+//   				EndpointTypes: &[]*string{
 //   					jsii.String("endpointTypes"),
 //   				},
 //   			},
@@ -116,7 +116,7 @@ import (
 //   					Url: jsii.String("url"),
 //   				},
 //   				InAppMessage: &CampaignInAppMessageProperty{
-//   					Content: []interface{}{
+//   					Content: &[]interface{}{
 //   						&InAppMessageContentProperty{
 //   							BackgroundColor: jsii.String("backgroundColor"),
 //   							BodyConfig: &InAppMessageBodyConfigProperty{
@@ -195,7 +195,7 @@ import (
 //   						Attributes: attributes,
 //   						EventType: &SetDimensionProperty{
 //   							DimensionType: jsii.String("dimensionType"),
-//   							Values: []*string{
+//   							Values: &[]*string{
 //   								jsii.String("values"),
 //   							},
 //   						},
@@ -243,7 +243,7 @@ import (
 //   	},
 //   	CustomDeliveryConfiguration: &CustomDeliveryConfigurationProperty{
 //   		DeliveryUri: jsii.String("deliveryUri"),
-//   		EndpointTypes: []*string{
+//   		EndpointTypes: &[]*string{
 //   			jsii.String("endpointTypes"),
 //   		},
 //   	},
@@ -338,7 +338,7 @@ import (
 //   			Url: jsii.String("url"),
 //   		},
 //   		InAppMessage: &CampaignInAppMessageProperty{
-//   			Content: []interface{}{
+//   			Content: &[]interface{}{
 //   				&InAppMessageContentProperty{
 //   					BackgroundColor: jsii.String("backgroundColor"),
 //   					BodyConfig: &InAppMessageBodyConfigProperty{
@@ -419,7 +419,7 @@ import (
 //   				Attributes: attributes,
 //   				EventType: &SetDimensionProperty{
 //   					DimensionType: jsii.String("dimensionType"),
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},

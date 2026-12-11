@@ -20,10 +20,10 @@ import (
 //
 //   cfnAccountCustomization := awscdk.Aws_uxc.NewCfnAccountCustomization(this, jsii.String("MyCfnAccountCustomization"), &CfnAccountCustomizationProps{
 //   	AccountColor: jsii.String("accountColor"),
-//   	VisibleRegions: []*string{
+//   	VisibleRegions: &[]*string{
 //   		jsii.String("visibleRegions"),
 //   	},
-//   	VisibleServices: []*string{
+//   	VisibleServices: &[]*string{
 //   		jsii.String("visibleServices"),
 //   	},
 //   })

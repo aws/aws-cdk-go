@@ -30,7 +30,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAgentPropsMixin := awscdkcfnpropertymixins.Aws_bedrock.NewCfnAgentPropsMixin(&CfnAgentMixinProps{
-//   	ActionGroups: []interface{}{
+//   	ActionGroups: &[]interface{}{
 //   		&AgentActionGroupProperty{
 //   			ActionGroupExecutor: &ActionGroupExecutorProperty{
 //   				CustomControl: jsii.String("customControl"),
@@ -47,15 +47,15 @@ import (
 //   			},
 //   			Description: jsii.String("description"),
 //   			FunctionSchema: &FunctionSchemaProperty{
-//   				Functions: []interface{}{
+//   				Functions: &[]interface{}{
 //   					&FunctionProperty{
 //   						Description: jsii.String("description"),
 //   						Name: jsii.String("name"),
 //   						Parameters: map[string]interface{}{
 //   							"parametersKey": &ParameterDetailProperty{
-//   								"description": jsii.String("description"),
-//   								"required": jsii.Boolean(false),
-//   								"type": jsii.String("type"),
+//   								Description: jsii.String("description"),
+//   								Required: jsii.Boolean(false),
+//   								Type: jsii.String("type"),
 //   							},
 //   						},
 //   						RequireConfirmation: jsii.String("requireConfirmation"),
@@ -67,7 +67,7 @@ import (
 //   		},
 //   	},
 //   	AgentCollaboration: jsii.String("agentCollaboration"),
-//   	AgentCollaborators: []interface{}{
+//   	AgentCollaborators: &[]interface{}{
 //   		&AgentCollaboratorProperty{
 //   			AgentDescriptor: &AgentDescriptorProperty{
 //   				AliasArn: jsii.String("aliasArn"),
@@ -94,7 +94,7 @@ import (
 //   	},
 //   	IdleSessionTtlInSeconds: jsii.Number(123),
 //   	Instruction: jsii.String("instruction"),
-//   	KnowledgeBases: []interface{}{
+//   	KnowledgeBases: &[]interface{}{
 //   		&AgentKnowledgeBaseProperty{
 //   			Description: jsii.String("description"),
 //   			KnowledgeBaseId: jsii.String("knowledgeBaseId"),
@@ -102,7 +102,7 @@ import (
 //   		},
 //   	},
 //   	MemoryConfiguration: &MemoryConfigurationProperty{
-//   		EnabledMemoryTypes: []*string{
+//   		EnabledMemoryTypes: &[]*string{
 //   			jsii.String("enabledMemoryTypes"),
 //   		},
 //   		SessionSummaryConfiguration: &SessionSummaryConfigurationProperty{
@@ -113,14 +113,14 @@ import (
 //   	OrchestrationType: jsii.String("orchestrationType"),
 //   	PromptOverrideConfiguration: &PromptOverrideConfigurationProperty{
 //   		OverrideLambda: jsii.String("overrideLambda"),
-//   		PromptConfigurations: []interface{}{
+//   		PromptConfigurations: &[]interface{}{
 //   			&PromptConfigurationProperty{
 //   				AdditionalModelRequestFields: additionalModelRequestFields,
 //   				BasePromptTemplate: jsii.String("basePromptTemplate"),
 //   				FoundationModel: jsii.String("foundationModel"),
 //   				InferenceConfiguration: &InferenceConfigurationProperty{
 //   					MaximumLength: jsii.Number(123),
-//   					StopSequences: []*string{
+//   					StopSequences: &[]*string{
 //   						jsii.String("stopSequences"),
 //   					},
 //   					Temperature: jsii.Number(123),

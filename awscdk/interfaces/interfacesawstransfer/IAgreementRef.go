@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Agreement.
-// Experimental.
 type IAgreementRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Agreement resource.
-	// Experimental.
 	AgreementRef() *AgreementReference
 }
 

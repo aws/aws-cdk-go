@@ -12,7 +12,7 @@ package awsses
 //
 //   ruleDmarcExpressionProperty := &RuleDmarcExpressionProperty{
 //   	Operator: jsii.String("operator"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

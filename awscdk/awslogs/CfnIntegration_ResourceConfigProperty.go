@@ -10,7 +10,7 @@ package awslogs
 //
 //   resourceConfigProperty := &ResourceConfigProperty{
 //   	OpenSearchResourceConfig: &OpenSearchResourceConfigProperty{
-//   		DashboardViewerPrincipals: []*string{
+//   		DashboardViewerPrincipals: &[]*string{
 //   			jsii.String("dashboardViewerPrincipals"),
 //   		},
 //   		DataSourceRoleArn: jsii.String("dataSourceRoleArn"),

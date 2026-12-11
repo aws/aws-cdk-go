@@ -19,7 +19,7 @@ package awsservicecatalog
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   provisioningPreferencesProperty := &ProvisioningPreferencesProperty{
-//   	StackSetAccounts: []*string{
+//   	StackSetAccounts: &[]*string{
 //   		jsii.String("stackSetAccounts"),
 //   	},
 //   	StackSetFailureToleranceCount: jsii.Number(123),
@@ -27,7 +27,7 @@ package awsservicecatalog
 //   	StackSetMaxConcurrencyCount: jsii.Number(123),
 //   	StackSetMaxConcurrencyPercentage: jsii.Number(123),
 //   	StackSetOperationType: jsii.String("stackSetOperationType"),
-//   	StackSetRegions: []*string{
+//   	StackSetRegions: &[]*string{
 //   		jsii.String("stackSetRegions"),
 //   	},
 //   }

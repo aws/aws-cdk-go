@@ -14,16 +14,16 @@ package awsbedrockagentcorealpha
 //   	DiscoveryUrl: jsii.String("discoveryUrl"),
 //
 //   	// the properties below are optional
-//   	AllowedAudience: []*string{
+//   	AllowedAudience: &[]*string{
 //   		jsii.String("allowedAudience"),
 //   	},
-//   	AllowedClients: []*string{
+//   	AllowedClients: &[]*string{
 //   		jsii.String("allowedClients"),
 //   	},
-//   	AllowedScopes: []*string{
+//   	AllowedScopes: &[]*string{
 //   		jsii.String("allowedScopes"),
 //   	},
-//   	CustomClaims: []GatewayCustomClaim{
+//   	CustomClaims: &[]GatewayCustomClaim{
 //   		gatewayCustomClaim,
 //   	},
 //   }

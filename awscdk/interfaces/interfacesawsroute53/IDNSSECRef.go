@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DNSSEC.
-// Experimental.
 type IDNSSECRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DNSSEC resource.
-	// Experimental.
 	DnssecRef() *DNSSECReference
 }
 

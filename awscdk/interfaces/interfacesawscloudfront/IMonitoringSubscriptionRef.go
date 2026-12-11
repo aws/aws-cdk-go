@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MonitoringSubscription.
-// Experimental.
 type IMonitoringSubscriptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MonitoringSubscription resource.
-	// Experimental.
 	MonitoringSubscriptionRef() *MonitoringSubscriptionReference
 }
 

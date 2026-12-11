@@ -10,17 +10,17 @@ package awsnimblestudio
 //
 //   cfnLaunchProfileMixinProps := &CfnLaunchProfileMixinProps{
 //   	Description: jsii.String("description"),
-//   	Ec2SubnetIds: []*string{
+//   	Ec2SubnetIds: &[]*string{
 //   		jsii.String("ec2SubnetIds"),
 //   	},
-//   	LaunchProfileProtocolVersions: []*string{
+//   	LaunchProfileProtocolVersions: &[]*string{
 //   		jsii.String("launchProfileProtocolVersions"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	StreamConfiguration: &StreamConfigurationProperty{
 //   		AutomaticTerminationMode: jsii.String("automaticTerminationMode"),
 //   		ClipboardMode: jsii.String("clipboardMode"),
-//   		Ec2InstanceTypes: []*string{
+//   		Ec2InstanceTypes: &[]*string{
 //   			jsii.String("ec2InstanceTypes"),
 //   		},
 //   		MaxSessionLengthInMinutes: jsii.Number(123),
@@ -31,7 +31,7 @@ package awsnimblestudio
 //   		},
 //   		SessionPersistenceMode: jsii.String("sessionPersistenceMode"),
 //   		SessionStorage: &StreamConfigurationSessionStorageProperty{
-//   			Mode: []*string{
+//   			Mode: &[]*string{
 //   				jsii.String("mode"),
 //   			},
 //   			Root: &StreamingSessionStorageRootProperty{
@@ -39,7 +39,7 @@ package awsnimblestudio
 //   				Windows: jsii.String("windows"),
 //   			},
 //   		},
-//   		StreamingImageIds: []*string{
+//   		StreamingImageIds: &[]*string{
 //   			jsii.String("streamingImageIds"),
 //   		},
 //   		VolumeConfiguration: &VolumeConfigurationProperty{
@@ -48,7 +48,7 @@ package awsnimblestudio
 //   			Throughput: jsii.Number(123),
 //   		},
 //   	},
-//   	StudioComponentIds: []*string{
+//   	StudioComponentIds: &[]*string{
 //   		jsii.String("studioComponentIds"),
 //   	},
 //   	StudioId: jsii.String("studioId"),

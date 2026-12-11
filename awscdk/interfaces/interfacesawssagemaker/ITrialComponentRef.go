@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrialComponent.
-// Experimental.
 type ITrialComponentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrialComponent resource.
-	// Experimental.
 	TrialComponentRef() *TrialComponentReference
 }
 

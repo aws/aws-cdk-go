@@ -9,7 +9,7 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   proxySettingsProperty := &ProxySettingsProperty{
-//   	ListenerProperties: []interface{}{
+//   	ListenerProperties: &[]interface{}{
 //   		&ListenerPropertyProperty{
 //   			Port: jsii.Number(123),
 //   			Type: jsii.String("type"),

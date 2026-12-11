@@ -28,10 +28,10 @@ import (
 //   		"type": bedrock.AgentCollaboratorType_SUPERVISOR,
 //   		"collaborators": []AgentCollaborator{
 //   			bedrock.NewAgentCollaborator(&AgentCollaboratorProps{
-//   				"agentAlias": customerSupportAlias,
-//   				"collaborationInstruction": jsii.String("Route customer support questions to this agent."),
-//   				"collaboratorName": jsii.String("CustomerSupport"),
-//   				"relayConversationHistory": jsii.Boolean(true),
+//   				AgentAlias: customerSupportAlias,
+//   				CollaborationInstruction: jsii.String("Route customer support questions to this agent."),
+//   				CollaboratorName: jsii.String("CustomerSupport"),
+//   				RelayConversationHistory: jsii.Boolean(true),
 //   			}),
 //   		},
 //   	},

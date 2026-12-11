@@ -12,48 +12,48 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sFTPConnectorRemoteMoveFailedProps := &SFTPConnectorRemoteMoveFailedProps{
-//   	ConnectorId: []*string{
+//   	ConnectorId: &[]*string{
 //   		jsii.String("connectorId"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FailureCode: []*string{
+//   	FailureCode: &[]*string{
 //   		jsii.String("failureCode"),
 //   	},
-//   	FailureMessage: []*string{
+//   	FailureMessage: &[]*string{
 //   		jsii.String("failureMessage"),
 //   	},
-//   	MoveId: []*string{
+//   	MoveId: &[]*string{
 //   		jsii.String("moveId"),
 //   	},
-//   	MoveSourcePath: []*string{
+//   	MoveSourcePath: &[]*string{
 //   		jsii.String("moveSourcePath"),
 //   	},
-//   	MoveTargetPath: []*string{
+//   	MoveTargetPath: &[]*string{
 //   		jsii.String("moveTargetPath"),
 //   	},
-//   	Operation: []*string{
+//   	Operation: &[]*string{
 //   		jsii.String("operation"),
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	Url: []*string{
+//   	Url: &[]*string{
 //   		jsii.String("url"),
 //   	},
 //   }

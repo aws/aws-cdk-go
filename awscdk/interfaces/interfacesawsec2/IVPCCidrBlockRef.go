@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCCidrBlock.
-// Experimental.
 type IVPCCidrBlockRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCCidrBlock resource.
-	// Experimental.
 	VpcCidrBlockRef() *VPCCidrBlockReference
 }
 

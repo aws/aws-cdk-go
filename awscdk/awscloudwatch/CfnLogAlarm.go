@@ -37,10 +37,10 @@ import (
 //   		ScheduledQueryRoleArn: jsii.String("scheduledQueryRoleArn"),
 //
 //   		// the properties below are optional
-//   		LogGroupIdentifiers: []*string{
+//   		LogGroupIdentifiers: &[]*string{
 //   			jsii.String("logGroupIdentifiers"),
 //   		},
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -55,10 +55,10 @@ import (
 //   			Enabled: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			ExcludedTagKeys: []*string{
+//   			ExcludedTagKeys: &[]*string{
 //   				jsii.String("excludedTagKeys"),
 //   			},
-//   			IncludedTagKeys: []*string{
+//   			IncludedTagKeys: &[]*string{
 //   				jsii.String("includedTagKeys"),
 //   			},
 //   		},
@@ -66,18 +66,18 @@ import (
 //   	ActionLogLineCount: jsii.Number(123),
 //   	ActionLogLineRoleArn: jsii.String("actionLogLineRoleArn"),
 //   	ActionsEnabled: jsii.Boolean(false),
-//   	AlarmActions: []*string{
+//   	AlarmActions: &[]*string{
 //   		jsii.String("alarmActions"),
 //   	},
 //   	AlarmDescription: jsii.String("alarmDescription"),
 //   	AlarmName: jsii.String("alarmName"),
-//   	InsufficientDataActions: []*string{
+//   	InsufficientDataActions: &[]*string{
 //   		jsii.String("insufficientDataActions"),
 //   	},
-//   	OkActions: []*string{
+//   	OkActions: &[]*string{
 //   		jsii.String("okActions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

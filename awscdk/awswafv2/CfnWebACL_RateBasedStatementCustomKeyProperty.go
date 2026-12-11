@@ -19,7 +19,7 @@ package awswafv2
 //   	Asn: asn,
 //   	Cookie: &RateLimitCookieProperty{
 //   		Name: jsii.String("name"),
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -29,7 +29,7 @@ package awswafv2
 //   	ForwardedIp: forwardedIp,
 //   	Header: &RateLimitHeaderProperty{
 //   		Name: jsii.String("name"),
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -49,7 +49,7 @@ package awswafv2
 //   	},
 //   	QueryArgument: &RateLimitQueryArgumentProperty{
 //   		Name: jsii.String("name"),
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -57,7 +57,7 @@ package awswafv2
 //   		},
 //   	},
 //   	QueryString: &RateLimitQueryStringProperty{
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -65,7 +65,7 @@ package awswafv2
 //   		},
 //   	},
 //   	UriPath: &RateLimitUriPathProperty{
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),

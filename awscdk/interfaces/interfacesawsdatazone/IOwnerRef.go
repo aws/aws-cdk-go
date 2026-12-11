@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Owner.
-// Experimental.
 type IOwnerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Owner resource.
-	// Experimental.
 	OwnerRef() *OwnerReference
 }
 

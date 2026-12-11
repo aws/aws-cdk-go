@@ -15,7 +15,7 @@ package awssagemaker
 //   		CognitoUserPool: jsii.String("cognitoUserPool"),
 //   	},
 //   	OidcMemberDefinition: &OidcMemberDefinitionProperty{
-//   		OidcGroups: []*string{
+//   		OidcGroups: &[]*string{
 //   			jsii.String("oidcGroups"),
 //   		},
 //   	},

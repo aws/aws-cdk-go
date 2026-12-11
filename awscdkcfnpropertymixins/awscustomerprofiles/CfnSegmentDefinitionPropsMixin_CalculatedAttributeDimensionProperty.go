@@ -17,7 +17,7 @@ package awscustomerprofiles
 //   		},
 //   	},
 //   	DimensionType: jsii.String("dimensionType"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

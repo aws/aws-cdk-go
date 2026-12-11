@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Resource.
-// Experimental.
 type IResourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Resource resource.
-	// Experimental.
 	ResourceRef() *ResourceReference
 }
 

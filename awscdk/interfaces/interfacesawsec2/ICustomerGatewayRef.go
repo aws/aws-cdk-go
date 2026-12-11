@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomerGateway.
-// Experimental.
 type ICustomerGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomerGateway resource.
-	// Experimental.
 	CustomerGatewayRef() *CustomerGatewayReference
 }
 

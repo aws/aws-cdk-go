@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Discoverer.
-// Experimental.
 type IDiscovererRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Discoverer resource.
-	// Experimental.
 	DiscovererRef() *DiscovererReference
 }
 

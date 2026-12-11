@@ -26,7 +26,7 @@ import (
 //   	ServerSideEncryptionConfiguration: &ServerSideEncryptionConfigurationProperty{
 //   		KmsKeyId: jsii.String("kmsKeyId"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

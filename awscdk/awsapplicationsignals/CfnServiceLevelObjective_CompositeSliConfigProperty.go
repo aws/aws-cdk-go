@@ -15,7 +15,7 @@ package awsapplicationsignals
 //   	},
 //
 //   	// the properties below are optional
-//   	CompositeSliComponents: []interface{}{
+//   	CompositeSliComponents: &[]interface{}{
 //   		&CompositeSliComponentProperty{
 //   			OperationName: jsii.String("operationName"),
 //   		},

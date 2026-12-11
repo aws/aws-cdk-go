@@ -20,7 +20,34 @@ package awsapigateway
 //   	AuthType: jsii.String("authType"),
 //   	IdentitySource: jsii.String("identitySource"),
 //   	IdentityValidationExpression: jsii.String("identityValidationExpression"),
-//   	ProviderArns: []interface{}{
+//   	JwtConfiguration: &JwtConfigurationProperty{
+//   		DefaultAlgorithms: &[]*string{
+//   			jsii.String("defaultAlgorithms"),
+//   		},
+//   		Issuers: &[]interface{}{
+//   			&JwtIssuerProperty{
+//   				Audiences: &[]*string{
+//   					jsii.String("audiences"),
+//   				},
+//   				Issuer: jsii.String("issuer"),
+//
+//   				// the properties below are optional
+//   				AdditionalClaims: &[]interface{}{
+//   					&JwtAdditionalClaimProperty{
+//   						ClaimName: jsii.String("claimName"),
+//   						Format: jsii.String("format"),
+//
+//   						// the properties below are optional
+//   						ExpectedValues: &[]*string{
+//   							jsii.String("expectedValues"),
+//   						},
+//   						Required: jsii.Boolean(false),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	ProviderArns: &[]interface{}{
 //   		jsii.String("providerArns"),
 //   	},
 //   }
@@ -76,6 +103,9 @@ type CfnAuthorizerProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-apigateway-authorizer.html#cfn-apigateway-authorizer-identityvalidationexpression
 	//
 	IdentityValidationExpression *string `field:"optional" json:"identityValidationExpression" yaml:"identityValidationExpression"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-apigateway-authorizer.html#cfn-apigateway-authorizer-jwtconfiguration
+	//
+	JwtConfiguration interface{} `field:"optional" json:"jwtConfiguration" yaml:"jwtConfiguration"`
 	// A list of the Amazon Cognito user pool ARNs for the `COGNITO_USER_POOLS` authorizer.
 	//
 	// Each element is of this format: `arn:aws:cognito-idp:{region}:{account_id}:userpool/{user_pool_id}` . For a `TOKEN` or `REQUEST` authorizer, this is not defined.

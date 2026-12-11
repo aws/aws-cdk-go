@@ -7,7 +7,7 @@ package awsapigateway
 //
 //   subtree := resource.AddResource(jsii.String("subtree"), &ResourceOptions{
 //   	DefaultCorsPreflightOptions: &CorsOptions{
-//   		AllowOrigins: []*string{
+//   		AllowOrigins: &[]*string{
 //   			jsii.String("https://amazon.com"),
 //   		},
 //   	},

@@ -10,40 +10,40 @@ package awsbcm
 //
 //   reservationUtilizationQueryProperty := &ReservationUtilizationQueryProperty{
 //   	Filter: &ExpressionProperty{
-//   		And: []interface{}{
+//   		And: &[]interface{}{
 //   			expressionProperty_,
 //   		},
 //   		CostCategories: &CostCategoryValuesProperty{
 //   			Key: jsii.String("key"),
-//   			MatchOptions: []*string{
+//   			MatchOptions: &[]*string{
 //   				jsii.String("matchOptions"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Dimensions: &DimensionValuesProperty{
 //   			Key: jsii.String("key"),
-//   			MatchOptions: []*string{
+//   			MatchOptions: &[]*string{
 //   				jsii.String("matchOptions"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Not: expressionProperty_,
 //   		Tags: &TagValuesProperty{
 //   			Key: jsii.String("key"),
-//   			MatchOptions: []*string{
+//   			MatchOptions: &[]*string{
 //   				jsii.String("matchOptions"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
 //   	Granularity: jsii.String("granularity"),
-//   	GroupBy: []interface{}{
+//   	GroupBy: &[]interface{}{
 //   		&GroupDefinitionProperty{
 //   			Key: jsii.String("key"),
 //   			Type: jsii.String("type"),

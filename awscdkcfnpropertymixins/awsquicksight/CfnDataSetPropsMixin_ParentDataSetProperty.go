@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   parentDataSetProperty := &ParentDataSetProperty{
 //   	DataSetArn: jsii.String("dataSetArn"),
-//   	InputColumns: []interface{}{
+//   	InputColumns: &[]interface{}{
 //   		&InputColumnProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),

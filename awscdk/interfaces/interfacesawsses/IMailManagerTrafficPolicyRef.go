@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MailManagerTrafficPolicy.
-// Experimental.
 type IMailManagerTrafficPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MailManagerTrafficPolicy resource.
-	// Experimental.
 	MailManagerTrafficPolicyRef() *MailManagerTrafficPolicyReference
 }
 

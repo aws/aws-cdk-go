@@ -21,14 +21,14 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTransitGatewayNetworkFunctionAttachmentPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnTransitGatewayNetworkFunctionAttachmentPropsMixin(&CfnTransitGatewayNetworkFunctionAttachmentMixinProps{
-//   	AvailabilityZoneIds: []*string{
+//   	AvailabilityZoneIds: &[]*string{
 //   		jsii.String("availabilityZoneIds"),
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	ServiceName: jsii.String("serviceName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,10 +9,10 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cloudWatchDimension := &CloudWatchDimension{
-//   	MetricName: []*string{
+//   	MetricName: &[]*string{
 //   		jsii.String("metricName"),
 //   	},
-//   	Namespace: []*string{
+//   	Namespace: &[]*string{
 //   		jsii.String("namespace"),
 //   	},
 //   }

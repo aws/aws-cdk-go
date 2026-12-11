@@ -21,7 +21,7 @@ import (
 //   })
 //
 //   cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		ec2.NewInstanceType(jsii.String("m5.large")),
 //   	},
 //   	MinSize: jsii.Number(4),
@@ -155,9 +155,10 @@ type ClusterProps struct {
 	// Default: - IpFamily.IP_V4
 	//
 	IpFamily IpFamily `field:"optional" json:"ipFamily" yaml:"ipFamily"`
-	// Environment variables for the kubectl execution.
+	// Environment variables for the kubectl execution. Only relevant for kubectl enabled clusters.
 	//
-	// Only relevant for kubectl enabled clusters.
+	// `AWS_URL_SUFFIX` is reserved: the kubectl provider always sets it to the stack's URL suffix
+	// and ignores any value given here.
 	// Default: - No environment variables.
 	//
 	KubectlEnvironment *map[string]*string `field:"optional" json:"kubectlEnvironment" yaml:"kubectlEnvironment"`

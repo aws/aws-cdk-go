@@ -19,11 +19,11 @@ import (
 //   var subnet Subnet
 //
 //   vpcInterfaceFromNetworkInterfacesProps := &VpcInterfaceFromNetworkInterfacesProps{
-//   	NetworkInterfaceIds: []*string{
+//   	NetworkInterfaceIds: &[]*string{
 //   		jsii.String("networkInterfaceIds"),
 //   	},
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	Subnet: subnet,

@@ -23,7 +23,7 @@ import (
 //   	RuntimeName: jsii.String("test_runtime"),
 //   	AgentRuntimeArtifact: agentRuntimeArtifact,
 //   	TracingEnabled: jsii.Boolean(true),
-//   	LoggingConfigs: []LoggingConfig{
+//   	LoggingConfigs: &[]LoggingConfig{
 //   		&LoggingConfig{
 //   			LogType: agentcore.LogType_APPLICATION_LOGS(),
 //   			Destination: agentcore.LoggingDestination_CloudWatchLogs(logGroup),

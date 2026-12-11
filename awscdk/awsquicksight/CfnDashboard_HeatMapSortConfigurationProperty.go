@@ -13,7 +13,7 @@ package awsquicksight
 //   		ItemsLimit: jsii.Number(123),
 //   		OtherCategories: jsii.String("otherCategories"),
 //   	},
-//   	HeatMapColumnSort: []interface{}{
+//   	HeatMapColumnSort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				Direction: jsii.String("direction"),
@@ -51,7 +51,7 @@ package awsquicksight
 //   		ItemsLimit: jsii.Number(123),
 //   		OtherCategories: jsii.String("otherCategories"),
 //   	},
-//   	HeatMapRowSort: []interface{}{
+//   	HeatMapRowSort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				Direction: jsii.String("direction"),

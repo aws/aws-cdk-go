@@ -14,7 +14,7 @@ package awsbedrock
 //   	AgentName: jsii.String("agentName"),
 //
 //   	// the properties below are optional
-//   	ActionGroups: []interface{}{
+//   	ActionGroups: &[]interface{}{
 //   		&AgentActionGroupProperty{
 //   			ActionGroupName: jsii.String("actionGroupName"),
 //
@@ -33,7 +33,7 @@ package awsbedrock
 //   			},
 //   			Description: jsii.String("description"),
 //   			FunctionSchema: &FunctionSchemaProperty{
-//   				Functions: []interface{}{
+//   				Functions: &[]interface{}{
 //   					&FunctionProperty{
 //   						Name: jsii.String("name"),
 //
@@ -41,11 +41,11 @@ package awsbedrock
 //   						Description: jsii.String("description"),
 //   						Parameters: map[string]interface{}{
 //   							"parametersKey": &ParameterDetailProperty{
-//   								"type": jsii.String("type"),
+//   								Type: jsii.String("type"),
 //
 //   								// the properties below are optional
-//   								"description": jsii.String("description"),
-//   								"required": jsii.Boolean(false),
+//   								Description: jsii.String("description"),
+//   								Required: jsii.Boolean(false),
 //   							},
 //   						},
 //   						RequireConfirmation: jsii.String("requireConfirmation"),
@@ -57,7 +57,7 @@ package awsbedrock
 //   		},
 //   	},
 //   	AgentCollaboration: jsii.String("agentCollaboration"),
-//   	AgentCollaborators: []interface{}{
+//   	AgentCollaborators: &[]interface{}{
 //   		&AgentCollaboratorProperty{
 //   			AgentDescriptor: &AgentDescriptorProperty{
 //   				AliasArn: jsii.String("aliasArn"),
@@ -85,7 +85,7 @@ package awsbedrock
 //   	},
 //   	IdleSessionTtlInSeconds: jsii.Number(123),
 //   	Instruction: jsii.String("instruction"),
-//   	KnowledgeBases: []interface{}{
+//   	KnowledgeBases: &[]interface{}{
 //   		&AgentKnowledgeBaseProperty{
 //   			Description: jsii.String("description"),
 //   			KnowledgeBaseId: jsii.String("knowledgeBaseId"),
@@ -95,7 +95,7 @@ package awsbedrock
 //   		},
 //   	},
 //   	MemoryConfiguration: &MemoryConfigurationProperty{
-//   		EnabledMemoryTypes: []*string{
+//   		EnabledMemoryTypes: &[]*string{
 //   			jsii.String("enabledMemoryTypes"),
 //   		},
 //   		SessionSummaryConfiguration: &SessionSummaryConfigurationProperty{
@@ -105,14 +105,14 @@ package awsbedrock
 //   	},
 //   	OrchestrationType: jsii.String("orchestrationType"),
 //   	PromptOverrideConfiguration: &PromptOverrideConfigurationProperty{
-//   		PromptConfigurations: []interface{}{
+//   		PromptConfigurations: &[]interface{}{
 //   			&PromptConfigurationProperty{
 //   				AdditionalModelRequestFields: additionalModelRequestFields,
 //   				BasePromptTemplate: jsii.String("basePromptTemplate"),
 //   				FoundationModel: jsii.String("foundationModel"),
 //   				InferenceConfiguration: &InferenceConfigurationProperty{
 //   					MaximumLength: jsii.Number(123),
-//   					StopSequences: []*string{
+//   					StopSequences: &[]*string{
 //   						jsii.String("stopSequences"),
 //   					},
 //   					Temperature: jsii.Number(123),

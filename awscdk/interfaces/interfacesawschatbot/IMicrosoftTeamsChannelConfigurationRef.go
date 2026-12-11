@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MicrosoftTeamsChannelConfiguration.
-// Experimental.
 type IMicrosoftTeamsChannelConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MicrosoftTeamsChannelConfiguration resource.
-	// Experimental.
 	MicrosoftTeamsChannelConfigurationRef() *MicrosoftTeamsChannelConfigurationReference
 }
 

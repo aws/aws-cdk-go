@@ -11,7 +11,7 @@ package awsecs
 //   gatewayElbNetworkConfigurationProperty := &GatewayElbNetworkConfigurationProperty{
 //   	InboundSecurityGroup: jsii.String("inboundSecurityGroup"),
 //   	IpAddressType: jsii.String("ipAddressType"),
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
 //   }

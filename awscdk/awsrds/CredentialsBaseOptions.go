@@ -22,7 +22,7 @@ import (
 //   		SecretName: jsii.String("my-cool-name"),
 //   		EncryptionKey: myKey,
 //   		ExcludeCharacters: jsii.String("!&*^#@()"),
-//   		ReplicaRegions: []ReplicaRegion{
+//   		ReplicaRegions: &[]ReplicaRegion{
 //   			&ReplicaRegion{
 //   				Region: jsii.String("eu-west-1"),
 //   			},

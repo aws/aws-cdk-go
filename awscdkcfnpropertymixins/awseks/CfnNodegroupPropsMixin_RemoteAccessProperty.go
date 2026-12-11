@@ -10,7 +10,7 @@ package awseks
 //
 //   remoteAccessProperty := &RemoteAccessProperty{
 //   	Ec2SshKey: jsii.String("ec2SshKey"),
-//   	SourceSecurityGroups: []*string{
+//   	SourceSecurityGroups: &[]*string{
 //   		jsii.String("sourceSecurityGroups"),
 //   	},
 //   }

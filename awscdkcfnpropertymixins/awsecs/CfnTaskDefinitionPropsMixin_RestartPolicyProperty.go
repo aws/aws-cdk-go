@@ -12,7 +12,7 @@ package awsecs
 //
 //   restartPolicyProperty := &RestartPolicyProperty{
 //   	Enabled: jsii.Boolean(false),
-//   	IgnoredExitCodes: []interface{}{
+//   	IgnoredExitCodes: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	RestartAttemptPeriod: jsii.Number(123),

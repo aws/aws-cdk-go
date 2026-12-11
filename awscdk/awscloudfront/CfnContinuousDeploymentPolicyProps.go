@@ -11,7 +11,7 @@ package awscloudfront
 //   cfnContinuousDeploymentPolicyProps := &CfnContinuousDeploymentPolicyProps{
 //   	ContinuousDeploymentPolicyConfig: &ContinuousDeploymentPolicyConfigProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		StagingDistributionDnsNames: []*string{
+//   		StagingDistributionDnsNames: &[]*string{
 //   			jsii.String("stagingDistributionDnsNames"),
 //   		},
 //

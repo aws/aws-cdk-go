@@ -24,7 +24,7 @@ import (
 //
 //   queue := gamelift.NewGameSessionQueue(this, jsii.String("GameSessionQueue"), &GameSessionQueueProps{
 //   	GameSessionQueueName: jsii.String("my-queue-name"),
-//   	Destinations: []IGameSessionQueueDestination{
+//   	Destinations: &[]IGameSessionQueueDestination{
 //   		fleet,
 //   	},
 //   })

@@ -9,11 +9,11 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnVPCEndpointServicePermissionsMixinProps := &CfnVPCEndpointServicePermissionsMixinProps{
-//   	AllowedPrincipals: []*string{
+//   	AllowedPrincipals: &[]*string{
 //   		jsii.String("allowedPrincipals"),
 //   	},
 //   	ServiceId: jsii.String("serviceId"),
-//   	TransitGatewayAttachmentAllowedPrincipals: []*string{
+//   	TransitGatewayAttachmentAllowedPrincipals: &[]*string{
 //   		jsii.String("transitGatewayAttachmentAllowedPrincipals"),
 //   	},
 //   }

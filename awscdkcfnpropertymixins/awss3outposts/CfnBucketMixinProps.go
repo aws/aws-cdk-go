@@ -16,7 +16,7 @@ import (
 //   cfnBucketMixinProps := &CfnBucketMixinProps{
 //   	BucketName: jsii.String("bucketName"),
 //   	LifecycleConfiguration: &LifecycleConfigurationProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RuleProperty{
 //   				AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
 //   					DaysAfterInitiation: jsii.Number(123),
@@ -30,7 +30,7 @@ import (
 //   		},
 //   	},
 //   	OutpostId: jsii.String("outpostId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

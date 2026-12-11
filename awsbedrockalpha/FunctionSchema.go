@@ -16,25 +16,25 @@ import (
 //
 //   // Define a function schema with parameters
 //   functionSchema := bedrock.NewFunctionSchema(&FunctionSchemaProps{
-//   	Functions: []FunctionProps{
+//   	Functions: &[]FunctionProps{
 //   		&FunctionProps{
 //   			Name: jsii.String("searchBooks"),
 //   			Description: jsii.String("Search for books in the library catalog"),
 //   			Parameters: map[string]FunctionParameterProps{
 //   				"query": &FunctionParameterProps{
-//   					"type": bedrock.ParameterType_STRING,
-//   					"required": jsii.Boolean(true),
-//   					"description": jsii.String("The search query string"),
+//   					Type: bedrock.ParameterType_STRING,
+//   					Required: jsii.Boolean(true),
+//   					Description: jsii.String("The search query string"),
 //   				},
 //   				"maxResults": &FunctionParameterProps{
-//   					"type": bedrock.ParameterType_INTEGER,
-//   					"required": jsii.Boolean(false),
-//   					"description": jsii.String("Maximum number of results to return"),
+//   					Type: bedrock.ParameterType_INTEGER,
+//   					Required: jsii.Boolean(false),
+//   					Description: jsii.String("Maximum number of results to return"),
 //   				},
 //   				"includeOutOfPrint": &FunctionParameterProps{
-//   					"type": bedrock.ParameterType_BOOLEAN,
-//   					"required": jsii.Boolean(false),
-//   					"description": jsii.String("Whether to include out-of-print books"),
+//   					Type: bedrock.ParameterType_BOOLEAN,
+//   					Required: jsii.Boolean(false),
+//   					Description: jsii.String("Whether to include out-of-print books"),
 //   				},
 //   			},
 //   			RequireConfirmation: bedrock.RequireConfirmation_DISABLED,
@@ -44,9 +44,9 @@ import (
 //   			Description: jsii.String("Get detailed information about a specific book"),
 //   			Parameters: map[string]FunctionParameterProps{
 //   				"bookId": &FunctionParameterProps{
-//   					"type": bedrock.ParameterType_STRING,
-//   					"required": jsii.Boolean(true),
-//   					"description": jsii.String("The unique identifier of the book"),
+//   					Type: bedrock.ParameterType_STRING,
+//   					Required: jsii.Boolean(true),
+//   					Description: jsii.String("The unique identifier of the book"),
 //   				},
 //   			},
 //   			RequireConfirmation: bedrock.RequireConfirmation_ENABLED,
@@ -66,7 +66,7 @@ import (
 //   agent := bedrock.NewAgent(this, jsii.String("Agent"), &AgentProps{
 //   	FoundationModel: bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_HAIKU_V1_0(),
 //   	Instruction: jsii.String("You are a helpful and friendly agent that answers questions about literature."),
-//   	ActionGroups: []AgentActionGroup{
+//   	ActionGroups: &[]AgentActionGroup{
 //   		actionGroup,
 //   	},
 //   })

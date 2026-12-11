@@ -9,24 +9,24 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ratingScaleProperty := &RatingScaleProperty{
-//   	Categorical: []interface{}{
+//   	Categorical: &[]interface{}{
 //   		&CategoricalScaleDefinitionProperty{
 //   			Definition: jsii.String("definition"),
 //   			Label: jsii.String("label"),
 //   		},
 //   	},
-//   	MultiDimensional: []interface{}{
+//   	MultiDimensional: &[]interface{}{
 //   		&EvaluationDimensionProperty{
 //   			DimensionInstruction: jsii.String("dimensionInstruction"),
 //   			DimensionName: jsii.String("dimensionName"),
 //   			DimensionRatingScale: &DimensionRatingScaleProperty{
-//   				Categorical: []interface{}{
+//   				Categorical: &[]interface{}{
 //   					&CategoricalScaleDefinitionProperty{
 //   						Definition: jsii.String("definition"),
 //   						Label: jsii.String("label"),
 //   					},
 //   				},
-//   				Numerical: []interface{}{
+//   				Numerical: &[]interface{}{
 //   					&NumericalScaleDefinitionProperty{
 //   						Definition: jsii.String("definition"),
 //   						Label: jsii.String("label"),
@@ -36,7 +36,7 @@ package awsbedrockagentcore
 //   			},
 //   		},
 //   	},
-//   	Numerical: []interface{}{
+//   	Numerical: &[]interface{}{
 //   		&NumericalScaleDefinitionProperty{
 //   			Definition: jsii.String("definition"),
 //   			Label: jsii.String("label"),

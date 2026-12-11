@@ -23,7 +23,7 @@ import (
 //   cfnCasePropsMixin := awscdkcfnpropertymixins.Aws_cases.NewCfnCasePropsMixin(&CfnCaseMixinProps{
 //   	CustomerId: jsii.String("customerId"),
 //   	DomainId: jsii.String("domainId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

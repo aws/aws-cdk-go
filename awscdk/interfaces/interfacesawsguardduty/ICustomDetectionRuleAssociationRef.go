@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomDetectionRuleAssociation.
-// Experimental.
 type ICustomDetectionRuleAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomDetectionRuleAssociation resource.
-	// Experimental.
 	CustomDetectionRuleAssociationRef() *CustomDetectionRuleAssociationReference
 }
 

@@ -21,17 +21,17 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnNetworkInsightsAnalysisPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnNetworkInsightsAnalysisPropsMixin(&CfnNetworkInsightsAnalysisMixinProps{
-//   	AdditionalAccounts: []*string{
+//   	AdditionalAccounts: &[]*string{
 //   		jsii.String("additionalAccounts"),
 //   	},
-//   	FilterInArns: []*string{
+//   	FilterInArns: &[]*string{
 //   		jsii.String("filterInArns"),
 //   	},
-//   	FilterOutArns: []*string{
+//   	FilterOutArns: &[]*string{
 //   		jsii.String("filterOutArns"),
 //   	},
 //   	NetworkInsightsPathId: jsii.String("networkInsightsPathId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

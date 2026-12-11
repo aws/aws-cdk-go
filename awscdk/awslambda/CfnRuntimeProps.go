@@ -23,7 +23,7 @@ import (
 //   		FunctionUpdateBlockDate: jsii.String("functionUpdateBlockDate"),
 //   		ReleaseState: jsii.String("releaseState"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

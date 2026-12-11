@@ -26,7 +26,7 @@ import (
 //   	SchedulerConfig: &SchedulerConfigProperty{
 //   		FairShare: jsii.String("fairShare"),
 //   		IdleResourceSharing: jsii.String("idleResourceSharing"),
-//   		PriorityClasses: []interface{}{
+//   		PriorityClasses: &[]interface{}{
 //   			&PriorityClassProperty{
 //   				Name: jsii.String("name"),
 //   				Weight: jsii.Number(123),
@@ -36,7 +36,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

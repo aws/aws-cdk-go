@@ -10,7 +10,7 @@ package awssagemaker
 //
 //   templateProviderDetailProperty := &TemplateProviderDetailProperty{
 //   	CfnTemplateProviderDetail: &CfnTemplateProviderDetailProperty{
-//   		Parameters: []interface{}{
+//   		Parameters: &[]interface{}{
 //   			&CfnStackParameterProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

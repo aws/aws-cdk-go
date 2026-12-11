@@ -18,7 +18,7 @@ package awsappsync
 //   		Ttl: jsii.Number(123),
 //
 //   		// the properties below are optional
-//   		CachingKeys: []*string{
+//   		CachingKeys: &[]*string{
 //   			jsii.String("cachingKeys"),
 //   		},
 //   	},
@@ -29,7 +29,7 @@ package awsappsync
 //   	MaxBatchSize: jsii.Number(123),
 //   	MetricsConfig: jsii.String("metricsConfig"),
 //   	PipelineConfig: &PipelineConfigProperty{
-//   		Functions: []*string{
+//   		Functions: &[]*string{
 //   			jsii.String("functions"),
 //   		},
 //   	},

@@ -29,7 +29,7 @@ package cloudassemblyschema
 //   	Json: jsii.Boolean(false),
 //   	Lookups: jsii.Boolean(false),
 //   	Notices: jsii.Boolean(false),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	Output: jsii.String("output"),
@@ -41,12 +41,12 @@ package cloudassemblyschema
 //   	Profile: jsii.String("profile"),
 //   	Proxy: jsii.String("proxy"),
 //   	RequireApproval: awscdk.Cloud_assembly_schema.RequireApproval_NEVER,
-//   	ReuseAssets: []*string{
+//   	ReuseAssets: &[]*string{
 //   		jsii.String("reuseAssets"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
 //   	Rollback: jsii.Boolean(false),
-//   	Stacks: []*string{
+//   	Stacks: &[]*string{
 //   		jsii.String("stacks"),
 //   	},
 //   	Staging: jsii.Boolean(false),

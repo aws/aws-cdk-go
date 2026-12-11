@@ -25,10 +25,10 @@ import (
 //   cfnDBSubnetGroupPropsMixin := awscdkcfnpropertymixins.Aws_docdb.NewCfnDBSubnetGroupPropsMixin(&CfnDBSubnetGroupMixinProps{
 //   	DbSubnetGroupDescription: jsii.String("dbSubnetGroupDescription"),
 //   	DbSubnetGroupName: jsii.String("dbSubnetGroupName"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -35,7 +35,7 @@ import (
 //   	})
 //
 //   	restapi.Root.AddMethod(jsii.String("ANY"), awscdk.NewMockIntegration(&IntegrationOptions{
-//   		IntegrationResponses: []IntegrationResponse{
+//   		IntegrationResponses: &[]IntegrationResponse{
 //   			&IntegrationResponse{
 //   				StatusCode: jsii.String("200"),
 //   			},
@@ -45,7 +45,7 @@ import (
 //   			"application/json": jsii.String("{ \"statusCode\": 200 }"),
 //   		},
 //   	}), &MethodOptions{
-//   		MethodResponses: []MethodResponse{
+//   		MethodResponses: &[]MethodResponse{
 //   			&MethodResponse{
 //   				StatusCode: jsii.String("200"),
 //   			},
@@ -134,7 +134,7 @@ type IntegrationOptions struct {
 	// via a quota increase request for your account.
 	// This increase might require a reduction in your account-level throttle quota limit.
 	//
-	// See {@link https://docs.aws.amazon.com/apigateway/latest/developerguide/limits.html Amazon API Gateway quotas} for more details.
+	// See {@link https://docs.aws.amazon.com/apigateway/latest/developerguide/limits.html | Amazon API Gateway quotas} for more details.
 	// Default: Duration.seconds(29)
 	//
 	Timeout awscdk.Duration `field:"optional" json:"timeout" yaml:"timeout"`

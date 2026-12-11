@@ -42,18 +42,18 @@ import (
 //   		InitQuery: jsii.String("initQuery"),
 //   		MaxConnectionsPercent: jsii.Number(123),
 //   		MaxIdleConnectionsPercent: jsii.Number(123),
-//   		SessionPinningFilters: []*string{
+//   		SessionPinningFilters: &[]*string{
 //   			jsii.String("sessionPinningFilters"),
 //   		},
 //   	},
-//   	DbClusterIdentifiers: []interface{}{
+//   	DbClusterIdentifiers: &[]interface{}{
 //   		jsii.String("dbClusterIdentifiers"),
 //   	},
-//   	DbInstanceIdentifiers: []*string{
+//   	DbInstanceIdentifiers: &[]*string{
 //   		jsii.String("dbInstanceIdentifiers"),
 //   	},
 //   	DbProxyName: jsii.String("dbProxyName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

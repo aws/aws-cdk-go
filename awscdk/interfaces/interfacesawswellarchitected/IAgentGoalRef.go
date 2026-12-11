@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AgentGoal.
-// Experimental.
 type IAgentGoalRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AgentGoal resource.
-	// Experimental.
 	AgentGoalRef() *AgentGoalReference
 }
 

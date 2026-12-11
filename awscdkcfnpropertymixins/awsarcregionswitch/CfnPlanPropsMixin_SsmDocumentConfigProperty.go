@@ -16,10 +16,10 @@ package awsarcregionswitch
 //   			jsii.String("parameters"),
 //   		},
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&SsmTargetProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

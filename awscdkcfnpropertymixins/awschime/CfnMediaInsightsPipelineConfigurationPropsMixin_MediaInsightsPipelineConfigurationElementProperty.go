@@ -8,7 +8,7 @@ package awschime
 //
 //   mediaInsightsPipelineConfigurationElementProperty := &MediaInsightsPipelineConfigurationElementProperty{
 //   	AmazonTranscribeCallAnalyticsProcessorConfiguration: &AmazonTranscribeCallAnalyticsProcessorConfigurationProperty{
-//   		CallAnalyticsStreamCategories: []*string{
+//   		CallAnalyticsStreamCategories: &[]*string{
 //   			jsii.String("callAnalyticsStreamCategories"),
 //   		},
 //   		ContentIdentificationType: jsii.String("contentIdentificationType"),

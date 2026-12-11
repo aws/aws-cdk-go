@@ -13,7 +13,7 @@ package awsresiliencehubv2
 //   eksLabelSelectorRequirementProperty := &EksLabelSelectorRequirementProperty{
 //   	Key: jsii.String("key"),
 //   	Operator: jsii.String("operator"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

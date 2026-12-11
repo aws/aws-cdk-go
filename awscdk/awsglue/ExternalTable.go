@@ -22,7 +22,7 @@ import (
 //   	 // A table in Redshift
 //   	// ...
 //   	Database: myDatabase,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			Type: glue.Schema_STRING(),

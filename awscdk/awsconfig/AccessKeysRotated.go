@@ -15,7 +15,6 @@ import (
 //
 // Example:
 //   // compliant if access keys have been rotated within the last 90 days
-//   // compliant if access keys have been rotated within the last 90 days
 //   config.NewAccessKeysRotated(this, jsii.String("AccessKeyRotated"))
 //
 // See: https://docs.aws.amazon.com/config/latest/developerguide/access-keys-rotated.html

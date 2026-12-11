@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AIAgentVersion.
-// Experimental.
 type IAIAgentVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AIAgentVersion resource.
-	// Experimental.
 	AiAgentVersionRef() *AIAgentVersionReference
 }
 

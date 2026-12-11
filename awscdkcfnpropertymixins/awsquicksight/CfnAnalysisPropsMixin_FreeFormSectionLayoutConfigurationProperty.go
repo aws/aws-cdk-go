@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   freeFormSectionLayoutConfigurationProperty := &FreeFormSectionLayoutConfigurationProperty{
-//   	Elements: []interface{}{
+//   	Elements: &[]interface{}{
 //   		&FreeFormLayoutElementProperty{
 //   			BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
 //   				Color: jsii.String("color"),
@@ -28,7 +28,7 @@ package awsquicksight
 //   				Visibility: jsii.String("visibility"),
 //   			},
 //   			Padding: jsii.String("padding"),
-//   			RenderingRules: []interface{}{
+//   			RenderingRules: &[]interface{}{
 //   				&SheetElementRenderingRuleProperty{
 //   					ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
 //   						Visibility: jsii.String("visibility"),

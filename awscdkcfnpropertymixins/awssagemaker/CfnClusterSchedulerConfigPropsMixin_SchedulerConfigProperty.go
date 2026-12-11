@@ -11,7 +11,7 @@ package awssagemaker
 //   schedulerConfigProperty := &SchedulerConfigProperty{
 //   	FairShare: jsii.String("fairShare"),
 //   	IdleResourceSharing: jsii.String("idleResourceSharing"),
-//   	PriorityClasses: []interface{}{
+//   	PriorityClasses: &[]interface{}{
 //   		&PriorityClassProperty{
 //   			Name: jsii.String("name"),
 //   			Weight: jsii.Number(123),

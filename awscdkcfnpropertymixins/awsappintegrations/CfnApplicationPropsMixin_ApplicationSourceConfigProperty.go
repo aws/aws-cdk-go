@@ -11,7 +11,7 @@ package awsappintegrations
 //   applicationSourceConfigProperty := &ApplicationSourceConfigProperty{
 //   	ExternalUrlConfig: &ExternalUrlConfigProperty{
 //   		AccessUrl: jsii.String("accessUrl"),
-//   		ApprovedOrigins: []*string{
+//   		ApprovedOrigins: &[]*string{
 //   			jsii.String("approvedOrigins"),
 //   		},
 //   	},

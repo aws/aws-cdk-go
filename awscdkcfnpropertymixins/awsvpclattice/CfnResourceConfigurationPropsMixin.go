@@ -28,7 +28,7 @@ import (
 //   	DomainVerificationId: jsii.String("domainVerificationId"),
 //   	GroupDomain: jsii.String("groupDomain"),
 //   	Name: jsii.String("name"),
-//   	PortRanges: []*string{
+//   	PortRanges: &[]*string{
 //   		jsii.String("portRanges"),
 //   	},
 //   	ProtocolType: jsii.String("protocolType"),
@@ -36,7 +36,7 @@ import (
 //   	ResourceConfigurationDefinition: &ResourceConfigurationDefinitionProperty{
 //   		ArnResource: jsii.String("arnResource"),
 //   		CidrResource: &CidrResourceProperty{
-//   			CidrRanges: []*string{
+//   			CidrRanges: &[]*string{
 //   				jsii.String("cidrRanges"),
 //   			},
 //   		},
@@ -49,7 +49,7 @@ import (
 //   	ResourceConfigurationGroupId: jsii.String("resourceConfigurationGroupId"),
 //   	ResourceConfigurationType: jsii.String("resourceConfigurationType"),
 //   	ResourceGatewayId: jsii.String("resourceGatewayId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

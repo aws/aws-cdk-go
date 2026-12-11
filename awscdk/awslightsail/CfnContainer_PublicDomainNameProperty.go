@@ -10,7 +10,7 @@ package awslightsail
 //
 //   publicDomainNameProperty := &PublicDomainNameProperty{
 //   	CertificateName: jsii.String("certificateName"),
-//   	DomainNames: []*string{
+//   	DomainNames: &[]*string{
 //   		jsii.String("domainNames"),
 //   	},
 //   }

@@ -14,7 +14,7 @@ import (
 //
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("DeployStackSets"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		// First, update the StackSet itself with the newest template
 //   		codepipeline_actions.NewCloudFormationDeployStackSetAction(&CloudFormationDeployStackSetActionProps{
 //   			ActionName: jsii.String("UpdateStackSet"),

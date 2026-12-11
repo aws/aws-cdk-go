@@ -14,7 +14,7 @@ package awscloudwatch
 //   	PrincipalType: jsii.String("principalType"),
 //
 //   	// the properties below are optional
-//   	PrincipalAttributes: []interface{}{
+//   	PrincipalAttributes: &[]interface{}{
 //   		&PrincipalAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,7 +13,7 @@ package awsquicksight
 //   dataSourceCredentialsProperty := &DataSourceCredentialsProperty{
 //   	CopySourceArn: jsii.String("copySourceArn"),
 //   	CredentialPair: &CredentialPairProperty{
-//   		AlternateDataSourceParameters: []interface{}{
+//   		AlternateDataSourceParameters: &[]interface{}{
 //   			&DataSourceParametersProperty{
 //   				AmazonElasticsearchParameters: &AmazonElasticsearchParametersProperty{
 //   					Domain: jsii.String("domain"),
@@ -89,7 +89,7 @@ package awsquicksight
 //   					Host: jsii.String("host"),
 //   					IamParameters: &RedshiftIAMParametersProperty{
 //   						AutoCreateDatabaseUser: jsii.Boolean(false),
-//   						DatabaseGroups: []*string{
+//   						DatabaseGroups: &[]*string{
 //   							jsii.String("databaseGroups"),
 //   						},
 //   						DatabaseUser: jsii.String("databaseUser"),

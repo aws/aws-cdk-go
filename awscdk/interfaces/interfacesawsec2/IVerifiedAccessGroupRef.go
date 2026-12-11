@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VerifiedAccessGroup.
-// Experimental.
 type IVerifiedAccessGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VerifiedAccessGroup resource.
-	// Experimental.
 	VerifiedAccessGroupRef() *VerifiedAccessGroupReference
 }
 

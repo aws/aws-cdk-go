@@ -10,7 +10,7 @@ package awsapplicationinsights
 //
 //   customComponentProperty := &CustomComponentProperty{
 //   	ComponentName: jsii.String("componentName"),
-//   	ResourceList: []*string{
+//   	ResourceList: &[]*string{
 //   		jsii.String("resourceList"),
 //   	},
 //   }

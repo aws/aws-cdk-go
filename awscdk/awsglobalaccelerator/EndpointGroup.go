@@ -25,7 +25,7 @@ import (
 //
 //
 //   endpointGroup := listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-//   	Endpoints: []IEndpoint{
+//   	Endpoints: &[]IEndpoint{
 //   		ga_endpoints.NewApplicationLoadBalancerEndpoint(alb, &ApplicationLoadBalancerEndpointOptions{
 //   			PreserveClientIp: jsii.Boolean(true),
 //   		}),

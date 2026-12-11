@@ -11,13 +11,13 @@ package awskendra
 //   confluenceSpaceConfigurationProperty := &ConfluenceSpaceConfigurationProperty{
 //   	CrawlArchivedSpaces: jsii.Boolean(false),
 //   	CrawlPersonalSpaces: jsii.Boolean(false),
-//   	ExcludeSpaces: []*string{
+//   	ExcludeSpaces: &[]*string{
 //   		jsii.String("excludeSpaces"),
 //   	},
-//   	IncludeSpaces: []*string{
+//   	IncludeSpaces: &[]*string{
 //   		jsii.String("includeSpaces"),
 //   	},
-//   	SpaceFieldMappings: []interface{}{
+//   	SpaceFieldMappings: &[]interface{}{
 //   		&ConfluenceSpaceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),

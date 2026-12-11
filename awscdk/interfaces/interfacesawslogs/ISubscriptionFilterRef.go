@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SubscriptionFilter.
-// Experimental.
 type ISubscriptionFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SubscriptionFilter resource.
-	// Experimental.
 	SubscriptionFilterRef() *SubscriptionFilterReference
 }
 

@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerModelBuildingPipelineExecutionStatusChangeProps := &SageMakerModelBuildingPipelineExecutionStatusChangeProps{
-//   	CurrentPipelineExecutionStatus: []*string{
+//   	CurrentPipelineExecutionStatus: &[]*string{
 //   		jsii.String("currentPipelineExecutionStatus"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExecutionEndTime: []*string{
+//   	ExecutionEndTime: &[]*string{
 //   		jsii.String("executionEndTime"),
 //   	},
-//   	ExecutionStartTime: []*string{
+//   	ExecutionStartTime: &[]*string{
 //   		jsii.String("executionStartTime"),
 //   	},
-//   	PipelineArn: []*string{
+//   	PipelineArn: &[]*string{
 //   		jsii.String("pipelineArn"),
 //   	},
-//   	PipelineExecutionArn: []*string{
+//   	PipelineExecutionArn: &[]*string{
 //   		jsii.String("pipelineExecutionArn"),
 //   	},
-//   	PipelineExecutionDescription: []*string{
+//   	PipelineExecutionDescription: &[]*string{
 //   		jsii.String("pipelineExecutionDescription"),
 //   	},
-//   	PipelineExecutionDisplayName: []*string{
+//   	PipelineExecutionDisplayName: &[]*string{
 //   		jsii.String("pipelineExecutionDisplayName"),
 //   	},
-//   	PreviousPipelineExecutionStatus: []*string{
+//   	PreviousPipelineExecutionStatus: &[]*string{
 //   		jsii.String("previousPipelineExecutionStatus"),
 //   	},
 //   }

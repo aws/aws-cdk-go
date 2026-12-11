@@ -11,7 +11,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   confluenceBlogConfigurationProperty := &ConfluenceBlogConfigurationProperty{
-//   	BlogFieldMappings: []interface{}{
+//   	BlogFieldMappings: &[]interface{}{
 //   		&ConfluenceBlogToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),

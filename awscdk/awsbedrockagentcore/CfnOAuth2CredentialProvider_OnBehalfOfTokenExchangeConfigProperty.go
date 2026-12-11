@@ -16,7 +16,7 @@ package awsbedrockagentcore
 //   		ActorTokenContent: jsii.String("actorTokenContent"),
 //
 //   		// the properties below are optional
-//   		ActorTokenScopes: []*string{
+//   		ActorTokenScopes: &[]*string{
 //   			jsii.String("actorTokenScopes"),
 //   		},
 //   	},

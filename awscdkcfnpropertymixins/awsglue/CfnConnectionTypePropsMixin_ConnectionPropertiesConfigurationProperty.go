@@ -9,9 +9,9 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   connectionPropertiesConfigurationProperty := &ConnectionPropertiesConfigurationProperty{
-//   	AdditionalRequestParameters: []interface{}{
+//   	AdditionalRequestParameters: &[]interface{}{
 //   		&ConnectorPropertyProperty{
-//   			AllowedValues: []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
 //   			DefaultValue: jsii.String("defaultValue"),
@@ -23,7 +23,7 @@ package awsglue
 //   		},
 //   	},
 //   	Url: &ConnectorPropertyProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),

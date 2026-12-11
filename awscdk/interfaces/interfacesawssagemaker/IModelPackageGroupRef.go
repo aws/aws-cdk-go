@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ModelPackageGroup.
-// Experimental.
 type IModelPackageGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ModelPackageGroup resource.
-	// Experimental.
 	ModelPackageGroupRef() *ModelPackageGroupReference
 }
 

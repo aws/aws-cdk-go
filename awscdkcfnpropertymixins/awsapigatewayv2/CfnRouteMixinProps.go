@@ -14,7 +14,7 @@ package awsapigatewayv2
 //   cfnRouteMixinProps := &CfnRouteMixinProps{
 //   	ApiId: jsii.String("apiId"),
 //   	ApiKeyRequired: jsii.Boolean(false),
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	AuthorizationType: jsii.String("authorizationType"),

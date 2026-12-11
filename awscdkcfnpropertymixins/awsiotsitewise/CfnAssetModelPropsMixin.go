@@ -29,10 +29,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAssetModelPropsMixin := awscdkcfnpropertymixins.Aws_iotsitewise.NewCfnAssetModelPropsMixin(&CfnAssetModelMixinProps{
-//   	AssetModelCompositeModels: []interface{}{
+//   	AssetModelCompositeModels: &[]interface{}{
 //   		&AssetModelCompositeModelProperty{
 //   			ComposedAssetModelId: jsii.String("composedAssetModelId"),
-//   			CompositeModelProperties: []interface{}{
+//   			CompositeModelProperties: &[]interface{}{
 //   				&AssetModelPropertyProperty{
 //   					DataType: jsii.String("dataType"),
 //   					DataTypeSpec: jsii.String("dataTypeSpec"),
@@ -46,7 +46,7 @@ import (
 //   						},
 //   						Metric: &MetricProperty{
 //   							Expression: jsii.String("expression"),
-//   							Variables: []interface{}{
+//   							Variables: &[]interface{}{
 //   								&ExpressionVariableProperty{
 //   									Name: jsii.String("name"),
 //   									Value: &VariableValueProperty{
@@ -56,7 +56,7 @@ import (
 //   										PropertyExternalId: jsii.String("propertyExternalId"),
 //   										PropertyId: jsii.String("propertyId"),
 //   										PropertyLogicalId: jsii.String("propertyLogicalId"),
-//   										PropertyPath: []interface{}{
+//   										PropertyPath: &[]interface{}{
 //   											&PropertyPathDefinitionProperty{
 //   												Name: jsii.String("name"),
 //   											},
@@ -73,7 +73,7 @@ import (
 //   						},
 //   						Transform: &TransformProperty{
 //   							Expression: jsii.String("expression"),
-//   							Variables: []interface{}{
+//   							Variables: &[]interface{}{
 //   								&ExpressionVariableProperty{
 //   									Name: jsii.String("name"),
 //   									Value: &VariableValueProperty{
@@ -83,7 +83,7 @@ import (
 //   										PropertyExternalId: jsii.String("propertyExternalId"),
 //   										PropertyId: jsii.String("propertyId"),
 //   										PropertyLogicalId: jsii.String("propertyLogicalId"),
-//   										PropertyPath: []interface{}{
+//   										PropertyPath: &[]interface{}{
 //   											&PropertyPathDefinitionProperty{
 //   												Name: jsii.String("name"),
 //   											},
@@ -102,7 +102,7 @@ import (
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),
 //   			ParentAssetModelCompositeModelExternalId: jsii.String("parentAssetModelCompositeModelExternalId"),
-//   			Path: []*string{
+//   			Path: &[]*string{
 //   				jsii.String("path"),
 //   			},
 //   			Type: jsii.String("type"),
@@ -110,7 +110,7 @@ import (
 //   	},
 //   	AssetModelDescription: jsii.String("assetModelDescription"),
 //   	AssetModelExternalId: jsii.String("assetModelExternalId"),
-//   	AssetModelHierarchies: []interface{}{
+//   	AssetModelHierarchies: &[]interface{}{
 //   		&AssetModelHierarchyProperty{
 //   			ChildAssetModelId: jsii.String("childAssetModelId"),
 //   			ExternalId: jsii.String("externalId"),
@@ -120,7 +120,7 @@ import (
 //   		},
 //   	},
 //   	AssetModelName: jsii.String("assetModelName"),
-//   	AssetModelProperties: []interface{}{
+//   	AssetModelProperties: &[]interface{}{
 //   		&AssetModelPropertyProperty{
 //   			DataType: jsii.String("dataType"),
 //   			DataTypeSpec: jsii.String("dataTypeSpec"),
@@ -134,7 +134,7 @@ import (
 //   				},
 //   				Metric: &MetricProperty{
 //   					Expression: jsii.String("expression"),
-//   					Variables: []interface{}{
+//   					Variables: &[]interface{}{
 //   						&ExpressionVariableProperty{
 //   							Name: jsii.String("name"),
 //   							Value: &VariableValueProperty{
@@ -144,7 +144,7 @@ import (
 //   								PropertyExternalId: jsii.String("propertyExternalId"),
 //   								PropertyId: jsii.String("propertyId"),
 //   								PropertyLogicalId: jsii.String("propertyLogicalId"),
-//   								PropertyPath: []interface{}{
+//   								PropertyPath: &[]interface{}{
 //   									&PropertyPathDefinitionProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -161,7 +161,7 @@ import (
 //   				},
 //   				Transform: &TransformProperty{
 //   					Expression: jsii.String("expression"),
-//   					Variables: []interface{}{
+//   					Variables: &[]interface{}{
 //   						&ExpressionVariableProperty{
 //   							Name: jsii.String("name"),
 //   							Value: &VariableValueProperty{
@@ -171,7 +171,7 @@ import (
 //   								PropertyExternalId: jsii.String("propertyExternalId"),
 //   								PropertyId: jsii.String("propertyId"),
 //   								PropertyLogicalId: jsii.String("propertyLogicalId"),
-//   								PropertyPath: []interface{}{
+//   								PropertyPath: &[]interface{}{
 //   									&PropertyPathDefinitionProperty{
 //   										Name: jsii.String("name"),
 //   									},
@@ -186,10 +186,10 @@ import (
 //   		},
 //   	},
 //   	AssetModelType: jsii.String("assetModelType"),
-//   	EnforcedAssetModelInterfaceRelationships: []interface{}{
+//   	EnforcedAssetModelInterfaceRelationships: &[]interface{}{
 //   		&EnforcedAssetModelInterfaceRelationshipProperty{
 //   			InterfaceAssetModelId: jsii.String("interfaceAssetModelId"),
-//   			PropertyMappings: []interface{}{
+//   			PropertyMappings: &[]interface{}{
 //   				&EnforcedAssetModelInterfacePropertyMappingProperty{
 //   					AssetModelPropertyExternalId: jsii.String("assetModelPropertyExternalId"),
 //   					AssetModelPropertyLogicalId: jsii.String("assetModelPropertyLogicalId"),
@@ -198,7 +198,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

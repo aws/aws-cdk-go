@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Tunnel.
-// Experimental.
 type ITunnelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Tunnel resource.
-	// Experimental.
 	TunnelRef() *TunnelReference
 }
 

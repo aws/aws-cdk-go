@@ -9,34 +9,34 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   analysisRuleAggregationProperty := &AnalysisRuleAggregationProperty{
-//   	AggregateColumns: []interface{}{
+//   	AggregateColumns: &[]interface{}{
 //   		&AggregateColumnProperty{
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("columnNames"),
 //   			},
 //   			Function: jsii.String("function"),
 //   		},
 //   	},
-//   	DimensionColumns: []*string{
+//   	DimensionColumns: &[]*string{
 //   		jsii.String("dimensionColumns"),
 //   	},
-//   	JoinColumns: []*string{
+//   	JoinColumns: &[]*string{
 //   		jsii.String("joinColumns"),
 //   	},
-//   	OutputConstraints: []interface{}{
+//   	OutputConstraints: &[]interface{}{
 //   		&AggregationConstraintProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			Minimum: jsii.Number(123),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	ScalarFunctions: []*string{
+//   	ScalarFunctions: &[]*string{
 //   		jsii.String("scalarFunctions"),
 //   	},
 //
 //   	// the properties below are optional
 //   	AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   	AllowedJoinOperators: []*string{
+//   	AllowedJoinOperators: &[]*string{
 //   		jsii.String("allowedJoinOperators"),
 //   	},
 //   	JoinRequired: jsii.String("joinRequired"),

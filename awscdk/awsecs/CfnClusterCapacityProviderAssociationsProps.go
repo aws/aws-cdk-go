@@ -10,7 +10,7 @@ package awsecs
 //
 //   cfnClusterCapacityProviderAssociationsProps := &CfnClusterCapacityProviderAssociationsProps{
 //   	Cluster: jsii.String("cluster"),
-//   	DefaultCapacityProviderStrategy: []interface{}{
+//   	DefaultCapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyProperty{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -21,7 +21,7 @@ package awsecs
 //   	},
 //
 //   	// the properties below are optional
-//   	CapacityProviders: []interface{}{
+//   	CapacityProviders: &[]interface{}{
 //   		jsii.String("capacityProviders"),
 //   	},
 //   }

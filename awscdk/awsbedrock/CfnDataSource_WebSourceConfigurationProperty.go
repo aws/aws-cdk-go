@@ -12,7 +12,7 @@ package awsbedrock
 //
 //   webSourceConfigurationProperty := &WebSourceConfigurationProperty{
 //   	UrlConfiguration: &UrlConfigurationProperty{
-//   		SeedUrls: []interface{}{
+//   		SeedUrls: &[]interface{}{
 //   			&SeedUrlProperty{
 //   				Url: jsii.String("url"),
 //   			},

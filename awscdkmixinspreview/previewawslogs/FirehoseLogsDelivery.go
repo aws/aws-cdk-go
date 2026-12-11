@@ -19,11 +19,11 @@ import (
 //   var deliveryStreamRef IDeliveryStreamRef
 //
 //   firehoseLogsDelivery := awscdkmixinspreview.Aws_logs.NewFirehoseLogsDelivery(deliveryStreamRef, &DeliveryProps{
-//   	MandatoryFields: []*string{
+//   	MandatoryFields: &[]*string{
 //   		jsii.String("mandatoryFields"),
 //   	},
 //   	OutputFormat: jsii.String("outputFormat"),
-//   	ProvidedFields: []*string{
+//   	ProvidedFields: &[]*string{
 //   		jsii.String("providedFields"),
 //   	},
 //   })

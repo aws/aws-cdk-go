@@ -11,7 +11,7 @@ package awsiot
 //   actionParamsProperty := &ActionParamsProperty{
 //   	AddThingsToThingGroupParams: &AddThingsToThingGroupParamsProperty{
 //   		OverrideDynamicGroups: jsii.Boolean(false),
-//   		ThingGroupNames: []*string{
+//   		ThingGroupNames: &[]*string{
 //   			jsii.String("thingGroupNames"),
 //   		},
 //   	},

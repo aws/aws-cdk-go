@@ -9,12 +9,12 @@ package awsdatazone
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   redshiftRunConfigurationInputProperty := &RedshiftRunConfigurationInputProperty{
-//   	RelationalFilterConfigurations: []interface{}{
+//   	RelationalFilterConfigurations: &[]interface{}{
 //   		&RelationalFilterConfigurationProperty{
 //   			DatabaseName: jsii.String("databaseName"),
 //
 //   			// the properties below are optional
-//   			FilterExpressions: []interface{}{
+//   			FilterExpressions: &[]interface{}{
 //   				&FilterExpressionProperty{
 //   					Expression: jsii.String("expression"),
 //   					Type: jsii.String("type"),

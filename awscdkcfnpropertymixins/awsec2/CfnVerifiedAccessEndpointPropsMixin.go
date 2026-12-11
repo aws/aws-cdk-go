@@ -27,14 +27,14 @@ import (
 //   	AttachmentType: jsii.String("attachmentType"),
 //   	CidrOptions: &CidrOptionsProperty{
 //   		Cidr: jsii.String("cidr"),
-//   		PortRanges: []interface{}{
+//   		PortRanges: &[]interface{}{
 //   			&PortRangeProperty{
 //   				FromPort: jsii.Number(123),
 //   				ToPort: jsii.Number(123),
 //   			},
 //   		},
 //   		Protocol: jsii.String("protocol"),
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
@@ -45,21 +45,21 @@ import (
 //   	LoadBalancerOptions: &LoadBalancerOptionsProperty{
 //   		LoadBalancerArn: jsii.String("loadBalancerArn"),
 //   		Port: jsii.Number(123),
-//   		PortRanges: []interface{}{
+//   		PortRanges: &[]interface{}{
 //   			&PortRangeProperty{
 //   				FromPort: jsii.Number(123),
 //   				ToPort: jsii.Number(123),
 //   			},
 //   		},
 //   		Protocol: jsii.String("protocol"),
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
 //   	NetworkInterfaceOptions: &NetworkInterfaceOptionsProperty{
 //   		NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   		Port: jsii.Number(123),
-//   		PortRanges: []interface{}{
+//   		PortRanges: &[]interface{}{
 //   			&PortRangeProperty{
 //   				FromPort: jsii.Number(123),
 //   				ToPort: jsii.Number(123),
@@ -76,18 +76,18 @@ import (
 //   		RdsDbInstanceArn: jsii.String("rdsDbInstanceArn"),
 //   		RdsDbProxyArn: jsii.String("rdsDbProxyArn"),
 //   		RdsEndpoint: jsii.String("rdsEndpoint"),
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SseSpecification: &SseSpecificationProperty{
 //   		CustomerManagedKeyEnabled: jsii.Boolean(false),
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

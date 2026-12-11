@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   moveKeysProperty := &MoveKeysProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&MoveKeyEntryProperty{
 //   			OverwriteIfExists: jsii.Boolean(false),
 //   			Source: jsii.String("source"),

@@ -12,7 +12,7 @@ package awssagemaker
 //   	CopyCount: jsii.Number(123),
 //   	CurrentCopyCount: jsii.Number(123),
 //   	DesiredCopyCount: jsii.Number(123),
-//   	PlacementStatus: []interface{}{
+//   	PlacementStatus: &[]interface{}{
 //   		&InferenceComponentPlacementStatusProperty{
 //   			CurrentCopyCount: jsii.Number(123),
 //   			InstanceType: jsii.String("instanceType"),

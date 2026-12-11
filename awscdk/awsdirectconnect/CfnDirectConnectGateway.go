@@ -23,7 +23,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AmazonSideAsn: jsii.String("amazonSideAsn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

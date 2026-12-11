@@ -11,7 +11,7 @@ package awsquicksight
 //   sheetControlLayoutProperty := &SheetControlLayoutProperty{
 //   	Configuration: &SheetControlLayoutConfigurationProperty{
 //   		GridLayout: &GridLayoutConfigurationProperty{
-//   			Elements: []interface{}{
+//   			Elements: &[]interface{}{
 //   				&GridLayoutElementProperty{
 //   					ColumnSpan: jsii.Number(123),
 //   					ElementId: jsii.String("elementId"),

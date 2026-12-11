@@ -22,7 +22,7 @@ import (
 //
 //   cfnKeyGroup := awscdk.Aws_cloudfront.NewCfnKeyGroup(this, jsii.String("MyCfnKeyGroup"), &CfnKeyGroupProps{
 //   	KeyGroupConfig: &KeyGroupConfigProperty{
-//   		Items: []*string{
+//   		Items: &[]*string{
 //   			jsii.String("items"),
 //   		},
 //   		Name: jsii.String("name"),

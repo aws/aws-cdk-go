@@ -17,7 +17,7 @@ import (
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	PricingPlan: jsii.String("pricingPlan"),
 //   	PricingPlanDataSource: jsii.String("pricingPlanDataSource"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

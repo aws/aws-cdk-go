@@ -12,7 +12,7 @@ package awscloudfront
 //   	Enabled: jsii.Boolean(false),
 //
 //   	// the properties below are optional
-//   	AwsAccountNumbers: []*string{
+//   	AwsAccountNumbers: &[]*string{
 //   		jsii.String("awsAccountNumbers"),
 //   	},
 //   }

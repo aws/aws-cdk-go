@@ -11,7 +11,7 @@ package awscloudwatch
 //   	// ...
 //
 //   	Summary: &TableSummaryProps{
-//   		Columns: []TableSummaryColumn{
+//   		Columns: &[]TableSummaryColumn{
 //   			cloudwatch.TableSummaryColumn_AVERAGE,
 //   		},
 //   		HideNonSummaryColumns: jsii.Boolean(true),

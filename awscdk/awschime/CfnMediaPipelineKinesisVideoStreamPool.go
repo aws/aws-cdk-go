@@ -28,7 +28,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

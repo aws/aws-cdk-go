@@ -31,7 +31,7 @@ import (
 //
 //   table := awscdk.NewS3Table(this, jsii.String("Table"), &S3TableProps{
 //   	Database: Database,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			Type: awscdk.Schema_STRING(),
@@ -46,7 +46,7 @@ import (
 //
 //   synthesizer := stack.Synthesizer.(DefaultStackSynthesizer)
 //   awscdk.NewCfnDataLakeSettings(this, jsii.String("DataLakeSettings"), &CfnDataLakeSettingsProps{
-//   	Admins: []interface{}{
+//   	Admins: &[]interface{}{
 //   		&DataLakePrincipalProperty{
 //   			DataLakePrincipalIdentifier: stack.FormatArn(&ArnComponents{
 //   				Service: jsii.String("iam"),
@@ -76,13 +76,13 @@ import (
 //   }
 //
 //   tagAssociation := awscdk.NewCfnTagAssociation(this, jsii.String("TagAssociation"), &CfnTagAssociationProps{
-//   	LfTags: []interface{}{
+//   	LfTags: &[]interface{}{
 //   		lfTagPairProperty,
 //   	},
 //   	Resource: &ResourceProperty{
 //   		TableWithColumns: &TableWithColumnsResourceProperty{
 //   			DatabaseName: database.databaseName,
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("col1"),
 //   				jsii.String("col2"),
 //   			},
@@ -110,7 +110,15 @@ type CfnDataLakeSettings interface {
 	// Specifies whether query engines and applications can get credentials without IAM session tags if the user has full table access.
 	AllowFullTableExternalDataAccess() interface{}
 	SetAllowFullTableExternalDataAccess(val interface{})
+	// The identifier for the Data Catalog.
+	//
+	// By default, the account ID.
+	AttrCatalogId() *string
 	AttrId() *string
+	// A unique ID to identify the settings managed by this stack.
+	//
+	// This will always equal `main` for a stack which can manage the boolean properties (i.e. all stacks with MutationType REPLACE and any stack with MutationType APPEND which sets boolean properties).
+	AttrUniqueId() *string
 	// Lake Formation relies on a privileged process secured by Amazon EMR or the third party integrator to tag the user's role while assuming it.
 	AuthorizedSessionTagValueList() *[]*string
 	SetAuthorizedSessionTagValueList(val *[]*string)
@@ -154,6 +162,7 @@ type CfnDataLakeSettings interface {
 	// A key-value map that provides an additional configuration on your data lake.
 	Parameters() interface{}
 	SetParameters(val interface{})
+	// A list of Lake Formation principals designated as read-only administrators.
 	ReadOnlyAdmins() interface{}
 	SetReadOnlyAdmins(val interface{})
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
@@ -381,11 +390,31 @@ func (j *jsiiProxy_CfnDataLakeSettings) AllowFullTableExternalDataAccess() inter
 	return returns
 }
 
+func (j *jsiiProxy_CfnDataLakeSettings) AttrCatalogId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrCatalogId",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnDataLakeSettings) AttrId() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"attrId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnDataLakeSettings) AttrUniqueId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrUniqueId",
 		&returns,
 	)
 	return returns

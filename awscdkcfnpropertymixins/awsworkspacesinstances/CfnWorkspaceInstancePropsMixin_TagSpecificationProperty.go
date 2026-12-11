@@ -11,7 +11,7 @@ import (
 //
 //   tagSpecificationProperty := &TagSpecificationProperty{
 //   	ResourceType: jsii.String("resourceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

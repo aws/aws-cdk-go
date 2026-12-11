@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   allocateCidrRequest := &AllocateCidrRequest{
-//   	RequestedSubnets: []RequestedSubnet{
+//   	RequestedSubnets: &[]RequestedSubnet{
 //   		&RequestedSubnet{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			Configuration: &SubnetConfiguration{

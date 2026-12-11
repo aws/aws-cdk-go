@@ -25,7 +25,7 @@ import (
 //   var tags interface{}
 //
 //   cfnTriggerPropsMixin := awscdkcfnpropertymixins.Aws_glue.NewCfnTriggerPropsMixin(&CfnTriggerMixinProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			Arguments: arguments_,
 //   			CrawlerName: jsii.String("crawlerName"),
@@ -44,7 +44,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	Predicate: &PredicateProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&ConditionProperty{
 //   				CrawlerName: jsii.String("crawlerName"),
 //   				CrawlState: jsii.String("crawlState"),

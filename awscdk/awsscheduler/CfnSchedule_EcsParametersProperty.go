@@ -14,7 +14,7 @@ package awsscheduler
 //   	TaskDefinitionArn: jsii.String("taskDefinitionArn"),
 //
 //   	// the properties below are optional
-//   	CapacityProviderStrategy: []interface{}{
+//   	CapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyItemProperty{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -29,24 +29,24 @@ package awsscheduler
 //   	LaunchType: jsii.String("launchType"),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		AwsvpcConfiguration: &AwsVpcConfigurationProperty{
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //
 //   			// the properties below are optional
 //   			AssignPublicIp: jsii.String("assignPublicIp"),
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
 //   		},
 //   	},
-//   	PlacementConstraints: []interface{}{
+//   	PlacementConstraints: &[]interface{}{
 //   		&PlacementConstraintProperty{
 //   			Expression: jsii.String("expression"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	PlacementStrategy: []interface{}{
+//   	PlacementStrategy: &[]interface{}{
 //   		&PlacementStrategyProperty{
 //   			Field: jsii.String("field"),
 //   			Type: jsii.String("type"),

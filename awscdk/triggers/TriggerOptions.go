@@ -15,10 +15,10 @@ import (
 //   var construct Construct
 //
 //   triggerOptions := &TriggerOptions{
-//   	ExecuteAfter: []Construct{
+//   	ExecuteAfter: &[]Construct{
 //   		construct,
 //   	},
-//   	ExecuteBefore: []Construct{
+//   	ExecuteBefore: &[]Construct{
 //   		construct,
 //   	},
 //   	ExecuteOnHandlerChange: jsii.Boolean(false),

@@ -12,10 +12,10 @@ package awsdatabrew
 //
 //   columnStatisticsConfigurationProperty := &ColumnStatisticsConfigurationProperty{
 //   	Statistics: &StatisticsConfigurationProperty{
-//   		IncludedStatistics: []*string{
+//   		IncludedStatistics: &[]*string{
 //   			jsii.String("includedStatistics"),
 //   		},
-//   		Overrides: []interface{}{
+//   		Overrides: &[]interface{}{
 //   			&StatisticOverrideProperty{
 //   				Parameters: map[string]*string{
 //   					"parametersKey": jsii.String("parameters"),
@@ -26,7 +26,7 @@ package awsdatabrew
 //   	},
 //
 //   	// the properties below are optional
-//   	Selectors: []interface{}{
+//   	Selectors: &[]interface{}{
 //   		&ColumnSelectorProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),

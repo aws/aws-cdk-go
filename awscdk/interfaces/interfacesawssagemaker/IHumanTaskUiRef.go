@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HumanTaskUi.
-// Experimental.
 type IHumanTaskUiRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HumanTaskUi resource.
-	// Experimental.
 	HumanTaskUiRef() *HumanTaskUiReference
 }
 

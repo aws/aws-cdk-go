@@ -12,7 +12,7 @@ package awsglue
 //   	ConnectionName: jsii.String("connectionName"),
 //   	DlqEventQueueArn: jsii.String("dlqEventQueueArn"),
 //   	EventQueueArn: jsii.String("eventQueueArn"),
-//   	Exclusions: []*string{
+//   	Exclusions: &[]*string{
 //   		jsii.String("exclusions"),
 //   	},
 //   	Path: jsii.String("path"),

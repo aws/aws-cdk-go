@@ -20,7 +20,7 @@ import (
 //   	// the properties below are optional
 //   	DbParameterGroupName: jsii.String("dbParameterGroupName"),
 //   	Parameters: parameters,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

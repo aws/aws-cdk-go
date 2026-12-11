@@ -11,7 +11,7 @@ package awsecr
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ruleProperty := &RuleProperty{
-//   	RepositoryFilters: []interface{}{
+//   	RepositoryFilters: &[]interface{}{
 //   		&RepositoryFilterProperty{
 //   			Filter: jsii.String("filter"),
 //   			FilterType: jsii.String("filterType"),

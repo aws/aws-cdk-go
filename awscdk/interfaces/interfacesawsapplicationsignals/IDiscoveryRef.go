@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Discovery.
-// Experimental.
 type IDiscoveryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Discovery resource.
-	// Experimental.
 	DiscoveryRef() *DiscoveryReference
 }
 

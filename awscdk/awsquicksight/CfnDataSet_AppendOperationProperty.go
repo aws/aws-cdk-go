@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   appendOperationProperty := &AppendOperationProperty{
 //   	Alias: jsii.String("alias"),
-//   	AppendedColumns: []interface{}{
+//   	AppendedColumns: &[]interface{}{
 //   		&AppendedColumnProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			NewColumnId: jsii.String("newColumnId"),
@@ -22,7 +22,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),
@@ -33,7 +33,7 @@ package awsquicksight
 //   		TransformOperationId: jsii.String("transformOperationId"),
 //
 //   		// the properties below are optional
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

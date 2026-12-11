@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPSet.
-// Experimental.
 type IIPSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPSet resource.
-	// Experimental.
 	IpSetRef() *IPSetReference
 }
 

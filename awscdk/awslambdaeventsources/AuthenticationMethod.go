@@ -13,7 +13,7 @@ package awslambdaeventsources
 //   var kafkaCredentials ISecret
 //
 //   myFunction.AddEventSource(awscdk.NewSelfManagedKafkaEventSource(&SelfManagedKafkaEventSourceProps{
-//   	BootstrapServers: []*string{
+//   	BootstrapServers: &[]*string{
 //   		jsii.String("kafka-broker1.example.com:9092"),
 //   		jsii.String("kafka-broker2.example.com:9092"),
 //   	},

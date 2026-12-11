@@ -14,7 +14,7 @@ package awsecs
 //   	ContainerName: jsii.String("containerName"),
 //
 //   	// the properties below are optional
-//   	ProxyConfigurationProperties: []interface{}{
+//   	ProxyConfigurationProperties: &[]interface{}{
 //   		&KeyValuePairProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

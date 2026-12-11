@@ -10,12 +10,12 @@ package awsapigatewayv2
 //
 //   cfnVpcLinkProps := &CfnVpcLinkProps{
 //   	Name: jsii.String("name"),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //
 //   	// the properties below are optional
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	Tags: map[string]*string{

@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eBSSnapshotNotificationProps := &EBSSnapshotNotificationProps{
-//   	Cause: []*string{
+//   	Cause: &[]*string{
 //   		jsii.String("cause"),
 //   	},
-//   	EndTime: []*string{
+//   	EndTime: &[]*string{
 //   		jsii.String("endTime"),
 //   	},
-//   	Event: []*string{
+//   	Event: &[]*string{
 //   		jsii.String("event"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
-//   	Result: []*string{
+//   	Result: &[]*string{
 //   		jsii.String("result"),
 //   	},
-//   	SnapshotId: []*string{
+//   	SnapshotId: &[]*string{
 //   		jsii.String("snapshotId"),
 //   	},
-//   	Source: []*string{
+//   	Source: &[]*string{
 //   		jsii.String("source"),
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
 //   }

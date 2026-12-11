@@ -12,7 +12,7 @@ package awsbedrock
 //
 //   redshiftQueryEngineStorageConfigurationProperty := &RedshiftQueryEngineStorageConfigurationProperty{
 //   	AwsDataCatalogConfiguration: &RedshiftQueryEngineAwsDataCatalogStorageConfigurationProperty{
-//   		TableNames: []*string{
+//   		TableNames: &[]*string{
 //   			jsii.String("tableNames"),
 //   		},
 //   	},

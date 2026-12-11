@@ -29,7 +29,7 @@ package awsdynamodb
 //   		}),
 //   	}),
 //   	// each global secondary index will inherit contributor insights as true
-//   	GlobalSecondaryIndexes: []GlobalSecondaryIndexPropsV2{
+//   	GlobalSecondaryIndexes: &[]GlobalSecondaryIndexPropsV2{
 //   		&GlobalSecondaryIndexPropsV2{
 //   			IndexName: jsii.String("gsi1"),
 //   			PartitionKey: &Attribute{
@@ -50,14 +50,14 @@ package awsdynamodb
 //   			}),
 //   		},
 //   	},
-//   	Replicas: []ReplicaTableProps{
+//   	Replicas: &[]ReplicaTableProps{
 //   		&ReplicaTableProps{
 //   			Region: jsii.String("us-east-1"),
 //   			GlobalSecondaryIndexOptions: map[string]ReplicaGlobalSecondaryIndexOptions{
 //   				"gsi1": &ReplicaGlobalSecondaryIndexOptions{
-//   					"readCapacity": dynamodb.Capacity_*Autoscaled(&AutoscaledCapacityOptions{
-//   						"minCapacity": jsii.Number(1),
-//   						"maxCapacity": jsii.Number(10),
+//   					ReadCapacity: dynamodb.Capacity_*Autoscaled(&AutoscaledCapacityOptions{
+//   						MinCapacity: jsii.Number(1),
+//   						MaxCapacity: jsii.Number(10),
 //   					}),
 //   				},
 //   			},
@@ -66,8 +66,8 @@ package awsdynamodb
 //   			Region: jsii.String("us-east-2"),
 //   			GlobalSecondaryIndexOptions: map[string]ReplicaGlobalSecondaryIndexOptions{
 //   				"gsi2": &ReplicaGlobalSecondaryIndexOptions{
-//   					"contributorInsightsSpecification": &ContributorInsightsSpecification{
-//   						"enabled": jsii.Boolean(false),
+//   					ContributorInsightsSpecification: &ContributorInsightsSpecification{
+//   						Enabled: jsii.Boolean(false),
 //   					},
 //   				},
 //   			},

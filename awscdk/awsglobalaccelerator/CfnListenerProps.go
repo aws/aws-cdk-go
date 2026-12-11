@@ -10,7 +10,7 @@ package awsglobalaccelerator
 //
 //   cfnListenerProps := &CfnListenerProps{
 //   	AcceleratorArn: jsii.String("acceleratorArn"),
-//   	PortRanges: []interface{}{
+//   	PortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),

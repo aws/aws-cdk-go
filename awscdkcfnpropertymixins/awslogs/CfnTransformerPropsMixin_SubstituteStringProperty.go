@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   substituteStringProperty := &SubstituteStringProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&SubstituteStringEntryProperty{
 //   			From: jsii.String("from"),
 //   			Source: jsii.String("source"),

@@ -12,60 +12,60 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eCSServiceActionProps := &ECSServiceActionProps{
-//   	CapacityProviderArns: []*string{
+//   	CapacityProviderArns: &[]*string{
 //   		jsii.String("capacityProviderArns"),
 //   	},
-//   	ClusterArn: []*string{
+//   	ClusterArn: &[]*string{
 //   		jsii.String("clusterArn"),
 //   	},
-//   	ContainerInstanceArns: []*string{
+//   	ContainerInstanceArns: &[]*string{
 //   		jsii.String("containerInstanceArns"),
 //   	},
-//   	ContainerPort: []*string{
+//   	ContainerPort: &[]*string{
 //   		jsii.String("containerPort"),
 //   	},
-//   	CreatedAt: []*string{
+//   	CreatedAt: &[]*string{
 //   		jsii.String("createdAt"),
 //   	},
-//   	DesiredCount: []*string{
+//   	DesiredCount: &[]*string{
 //   		jsii.String("desiredCount"),
 //   	},
-//   	Ec2InstanceIds: []*string{
+//   	Ec2InstanceIds: &[]*string{
 //   		jsii.String("ec2InstanceIds"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventName: []*string{
+//   	EventName: &[]*string{
 //   		jsii.String("eventName"),
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	Reason: []*string{
+//   	Reason: &[]*string{
 //   		jsii.String("reason"),
 //   	},
-//   	ServiceRegistryArns: []*string{
+//   	ServiceRegistryArns: &[]*string{
 //   		jsii.String("serviceRegistryArns"),
 //   	},
-//   	TargetGroupArns: []*string{
+//   	TargetGroupArns: &[]*string{
 //   		jsii.String("targetGroupArns"),
 //   	},
-//   	Targets: []*string{
+//   	Targets: &[]*string{
 //   		jsii.String("targets"),
 //   	},
-//   	TaskArns: []*string{
+//   	TaskArns: &[]*string{
 //   		jsii.String("taskArns"),
 //   	},
-//   	TaskSetArns: []*string{
+//   	TaskSetArns: &[]*string{
 //   		jsii.String("taskSetArns"),
 //   	},
 //   }

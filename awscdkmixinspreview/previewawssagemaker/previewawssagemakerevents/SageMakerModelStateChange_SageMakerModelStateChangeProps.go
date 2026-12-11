@@ -12,46 +12,46 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerModelStateChangeProps := &SageMakerModelStateChangeProps{
-//   	CreationTime: []*string{
+//   	CreationTime: &[]*string{
 //   		jsii.String("creationTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExecutionRoleArn: []*string{
+//   	ExecutionRoleArn: &[]*string{
 //   		jsii.String("executionRoleArn"),
 //   	},
-//   	ModelArn: []*string{
+//   	ModelArn: &[]*string{
 //   		jsii.String("modelArn"),
 //   	},
-//   	ModelName: []*string{
+//   	ModelName: &[]*string{
 //   		jsii.String("modelName"),
 //   	},
 //   	PrimaryContainer: &PrimaryContainer{
-//   		ContainerHostname: []*string{
+//   		ContainerHostname: &[]*string{
 //   			jsii.String("containerHostname"),
 //   		},
-//   		Image: []*string{
+//   		Image: &[]*string{
 //   			jsii.String("image"),
 //   		},
-//   		ModelDataUrl: []*string{
+//   		ModelDataUrl: &[]*string{
 //   			jsii.String("modelDataUrl"),
 //   		},
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

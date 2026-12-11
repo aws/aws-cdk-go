@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecurityGroupVpcAssociation.
-// Experimental.
 type ISecurityGroupVpcAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecurityGroupVpcAssociation resource.
-	// Experimental.
 	SecurityGroupVpcAssociationRef() *SecurityGroupVpcAssociationReference
 }
 

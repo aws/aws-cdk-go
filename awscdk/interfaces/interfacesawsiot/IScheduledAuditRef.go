@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScheduledAudit.
-// Experimental.
 type IScheduledAuditRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScheduledAudit resource.
-	// Experimental.
 	ScheduledAuditRef() *ScheduledAuditReference
 }
 

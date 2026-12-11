@@ -9,19 +9,19 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sessionIssuer := &SessionIssuer{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	PrincipalId: []*string{
+//   	PrincipalId: &[]*string{
 //   		jsii.String("principalId"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
-//   	UserName: []*string{
+//   	UserName: &[]*string{
 //   		jsii.String("userName"),
 //   	},
 //   }

@@ -7,7 +7,7 @@ package previewawsqbusinessmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnApplicationEventLogsDestProps := &CfnApplicationEventLogsDestProps{
-//   	RecordFields: []CfnApplicationEventLogsRecordFields{
+//   	RecordFields: &[]CfnApplicationEventLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnApplicationEventLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

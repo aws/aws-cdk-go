@@ -14,7 +14,7 @@ import (
 //   cfnTrustedTokenIssuerMixinProps := &CfnTrustedTokenIssuerMixinProps{
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

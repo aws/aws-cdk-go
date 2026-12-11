@@ -11,7 +11,7 @@ package awsssm
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   gcpConfigurationTargetsProperty := &GcpConfigurationTargetsProperty{
-//   	Projects: []interface{}{
+//   	Projects: &[]interface{}{
 //   		&GcpProjectProperty{
 //   			ProjectId: jsii.String("projectId"),
 //

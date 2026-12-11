@@ -8,7 +8,7 @@ package awsec2
 //
 //   multiAvailabilityZoneConfigurationProperty := &MultiAvailabilityZoneConfigurationProperty{
 //   	ConfigurationType: jsii.String("configurationType"),
-//   	StandbyAvailabilityZones: []interface{}{
+//   	StandbyAvailabilityZones: &[]interface{}{
 //   		&StandbyAvailabilityZoneProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			AvailabilityZoneId: jsii.String("availabilityZoneId"),

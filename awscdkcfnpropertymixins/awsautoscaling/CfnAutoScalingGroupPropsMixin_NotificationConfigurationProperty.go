@@ -13,7 +13,7 @@ package awsautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   notificationConfigurationProperty := &NotificationConfigurationProperty{
-//   	NotificationTypes: []*string{
+//   	NotificationTypes: &[]*string{
 //   		jsii.String("notificationTypes"),
 //   	},
 //   	TopicArn: jsii.String("topicArn"),

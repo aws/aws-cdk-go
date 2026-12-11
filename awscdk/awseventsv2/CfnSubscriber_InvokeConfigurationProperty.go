@@ -32,7 +32,7 @@ package awseventsv2
 //   			"headerParametersKey": jsii.String("headerParameters"),
 //   		},
 //   		InvocationTimeoutSeconds: jsii.String("invocationTimeoutSeconds"),
-//   		PathParameterValues: []*string{
+//   		PathParameterValues: &[]*string{
 //   			jsii.String("pathParameterValues"),
 //   		},
 //   		QueryStringParameters: map[string]*string{
@@ -50,14 +50,32 @@ package awseventsv2
 //   		Qualifier: jsii.String("qualifier"),
 //   		TenantId: jsii.String("tenantId"),
 //   	},
+//   	MskParameters: &MskParametersProperty{
+//   		Connectivity: jsii.String("connectivity"),
+//   		TopicName: jsii.String("topicName"),
+//
+//   		// the properties below are optional
+//   		Acks: jsii.String("acks"),
+//   		ClientId: jsii.String("clientId"),
+//   		Compression: jsii.String("compression"),
+//   		Headers: &[]interface{}{
+//   			&MskHeaderProperty{
+//   				Key: jsii.String("key"),
+//
+//   				// the properties below are optional
+//   				Value: jsii.String("value"),
+//   			},
+//   		},
+//   		PartitionKey: jsii.String("partitionKey"),
+//   	},
 //   	SnsParameters: &SnsParametersProperty{
 //   		MessageAttributes: map[string]interface{}{
 //   			"messageAttributesKey": &MessageAttributeValueProperty{
-//   				"dataType": jsii.String("dataType"),
+//   				DataType: jsii.String("dataType"),
 //
 //   				// the properties below are optional
-//   				"binaryValue": jsii.String("binaryValue"),
-//   				"stringValue": jsii.String("stringValue"),
+//   				BinaryValue: jsii.String("binaryValue"),
+//   				StringValue: jsii.String("stringValue"),
 //   			},
 //   		},
 //   		MessageDeduplicationId: jsii.String("messageDeduplicationId"),
@@ -69,22 +87,22 @@ package awseventsv2
 //   		DelaySeconds: jsii.String("delaySeconds"),
 //   		MessageAttributes: map[string]interface{}{
 //   			"messageAttributesKey": &MessageAttributeValueProperty{
-//   				"dataType": jsii.String("dataType"),
+//   				DataType: jsii.String("dataType"),
 //
 //   				// the properties below are optional
-//   				"binaryValue": jsii.String("binaryValue"),
-//   				"stringValue": jsii.String("stringValue"),
+//   				BinaryValue: jsii.String("binaryValue"),
+//   				StringValue: jsii.String("stringValue"),
 //   			},
 //   		},
 //   		MessageDeduplicationId: jsii.String("messageDeduplicationId"),
 //   		MessageGroupId: jsii.String("messageGroupId"),
 //   		MessageSystemAttributes: map[string]interface{}{
 //   			"messageSystemAttributesKey": &MessageAttributeValueProperty{
-//   				"dataType": jsii.String("dataType"),
+//   				DataType: jsii.String("dataType"),
 //
 //   				// the properties below are optional
-//   				"binaryValue": jsii.String("binaryValue"),
-//   				"stringValue": jsii.String("stringValue"),
+//   				BinaryValue: jsii.String("binaryValue"),
+//   				StringValue: jsii.String("stringValue"),
 //   			},
 //   		},
 //   	},
@@ -133,6 +151,10 @@ type CfnSubscriber_InvokeConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-eventsv2-subscriber-invokeconfiguration.html#cfn-eventsv2-subscriber-invokeconfiguration-lambdaparameters
 	//
 	LambdaParameters interface{} `field:"optional" json:"lambdaParameters" yaml:"lambdaParameters"`
+	// Parameters for producing events to an Amazon Managed Streaming for Apache Kafka (Amazon MSK) cluster, used when TargetArn is an Amazon MSK cluster ARN.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-eventsv2-subscriber-invokeconfiguration.html#cfn-eventsv2-subscriber-invokeconfiguration-mskparameters
+	//
+	MskParameters interface{} `field:"optional" json:"mskParameters" yaml:"mskParameters"`
 	// Parameters for publishing events to an Amazon SNS topic target.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-eventsv2-subscriber-invokeconfiguration.html#cfn-eventsv2-subscriber-invokeconfiguration-snsparameters
 	//

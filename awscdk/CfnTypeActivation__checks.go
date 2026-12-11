@@ -246,8 +246,6 @@ func (j *jsiiProxy_CfnTypeActivation) validateSetAutoUpdateParameters(val interf
 
 func (j *jsiiProxy_CfnTypeActivation) validateSetLoggingConfigParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnTypeActivation_LoggingConfigProperty:
 		val := val.(*CfnTypeActivation_LoggingConfigProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -259,9 +257,11 @@ func (j *jsiiProxy_CfnTypeActivation) validateSetLoggingConfigParameters(val int
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnTypeActivation_LoggingConfigProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnTypeActivation_LoggingConfigProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 

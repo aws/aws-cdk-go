@@ -26,7 +26,7 @@ import (
 //   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 //   	},
 //   	EnableExecuteCommand: jsii.Boolean(true),
-//   	LoadBalancers: []ApplicationLoadBalancerProps{
+//   	LoadBalancers: &[]ApplicationLoadBalancerProps{
 //   		&ApplicationLoadBalancerProps{
 //   			Name: jsii.String("lb"),
 //   			IdleTimeout: awscdk.Duration_Seconds(jsii.Number(400)),
@@ -34,7 +34,7 @@ import (
 //   			DomainZone: awscdk.NewPublicHostedZone(this, jsii.String("HostedZone"), &PublicHostedZoneProps{
 //   				ZoneName: jsii.String("example.com"),
 //   			}),
-//   			Listeners: []ApplicationListenerProps{
+//   			Listeners: &[]ApplicationListenerProps{
 //   				&ApplicationListenerProps{
 //   					Name: jsii.String("listener"),
 //   					Protocol: awscdk.ApplicationProtocol_HTTPS,
@@ -50,7 +50,7 @@ import (
 //   			DomainZone: awscdk.NewPublicHostedZone(this, jsii.String("HostedZone"), &PublicHostedZoneProps{
 //   				ZoneName: jsii.String("frontend.com"),
 //   			}),
-//   			Listeners: []ApplicationListenerProps{
+//   			Listeners: &[]ApplicationListenerProps{
 //   				&ApplicationListenerProps{
 //   					Name: jsii.String("listener2"),
 //   					Protocol: awscdk.ApplicationProtocol_HTTPS,
@@ -60,7 +60,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	TargetGroups: []ApplicationTargetProps{
+//   	TargetGroups: &[]ApplicationTargetProps{
 //   		&ApplicationTargetProps{
 //   			ContainerPort: jsii.Number(80),
 //   			Listener: jsii.String("listener"),

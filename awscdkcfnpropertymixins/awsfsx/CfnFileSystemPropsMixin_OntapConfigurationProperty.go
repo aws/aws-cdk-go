@@ -21,7 +21,7 @@ package awsfsx
 //   	FsxAdminPassword: jsii.String("fsxAdminPassword"),
 //   	HaPairs: jsii.Number(123),
 //   	PreferredSubnetId: jsii.String("preferredSubnetId"),
-//   	RouteTableIds: []*string{
+//   	RouteTableIds: &[]*string{
 //   		jsii.String("routeTableIds"),
 //   	},
 //   	ThroughputCapacity: jsii.Number(123),

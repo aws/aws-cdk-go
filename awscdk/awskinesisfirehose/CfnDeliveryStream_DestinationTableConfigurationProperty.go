@@ -16,14 +16,14 @@ package awskinesisfirehose
 //
 //   	// the properties below are optional
 //   	PartitionSpec: &PartitionSpecProperty{
-//   		Identity: []interface{}{
+//   		Identity: &[]interface{}{
 //   			&PartitionFieldProperty{
 //   				SourceName: jsii.String("sourceName"),
 //   			},
 //   		},
 //   	},
 //   	S3ErrorOutputPrefix: jsii.String("s3ErrorOutputPrefix"),
-//   	UniqueKeys: []*string{
+//   	UniqueKeys: &[]*string{
 //   		jsii.String("uniqueKeys"),
 //   	},
 //   }

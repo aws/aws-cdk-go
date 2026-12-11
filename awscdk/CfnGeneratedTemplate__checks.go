@@ -237,8 +237,6 @@ func (j *jsiiProxy_CfnGeneratedTemplate) validateSetGeneratedTemplateNameParamet
 
 func (j *jsiiProxy_CfnGeneratedTemplate) validateSetTemplateConfigurationParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnGeneratedTemplate_TemplateConfigurationProperty:
 		val := val.(*CfnGeneratedTemplate_TemplateConfigurationProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -250,9 +248,11 @@ func (j *jsiiProxy_CfnGeneratedTemplate) validateSetTemplateConfigurationParamet
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnGeneratedTemplate_TemplateConfigurationProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnGeneratedTemplate_TemplateConfigurationProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 

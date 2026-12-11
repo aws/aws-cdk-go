@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecretTargetAttachment.
-// Experimental.
 type ISecretTargetAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecretTargetAttachment resource.
-	// Experimental.
 	SecretTargetAttachmentRef() *SecretTargetAttachmentReference
 }
 

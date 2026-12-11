@@ -104,7 +104,7 @@ import (
 //   		}),
 //   		EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   			"REPOSITORY_URI": &BuildEnvironmentVariable{
-//   				"value": appEcrRepo.repositoryUri,
+//   				Value: appEcrRepo.repositoryUri,
 //   			},
 //   		},
 //   	})
@@ -150,10 +150,10 @@ import (
 //   		ArtifactBucket: s3.NewBucket(this, jsii.String("ArtifactBucket"), &BucketProps{
 //   			RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 //   		}),
-//   		Stages: []StageProps{
+//   		Stages: &[]StageProps{
 //   			&StageProps{
 //   				StageName: jsii.String("Source"),
-//   				Actions: []IAction{
+//   				Actions: &[]IAction{
 //   					// this is the Action that takes the source of your application code
 //   					codepipeline_actions.NewCodeCommitSourceAction(&CodeCommitSourceActionProps{
 //   						ActionName: jsii.String("AppCodeSource"),
@@ -175,13 +175,13 @@ import (
 //   			},
 //   			&StageProps{
 //   				StageName: jsii.String("Build"),
-//   				Actions: []IAction{
+//   				Actions: &[]IAction{
 //   					appCodeBuildAction,
 //   					codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 //   						ActionName: jsii.String("CdkCodeBuildAndSynth"),
 //   						Project: cdkCodeBuild,
 //   						Input: cdkCodeSourceOutput,
-//   						Outputs: []Artifact{
+//   						Outputs: &[]Artifact{
 //   							cdkCodeBuildOutput,
 //   						},
 //   					}),
@@ -189,7 +189,7 @@ import (
 //   			},
 //   			&StageProps{
 //   				StageName: jsii.String("Deploy"),
-//   				Actions: []IAction{
+//   				Actions: &[]IAction{
 //   					codepipeline_actions.NewCloudFormationCreateUpdateStackAction(&CloudFormationCreateUpdateStackActionProps{
 //   						ActionName: jsii.String("CFN_Deploy"),
 //   						StackName: jsii.String("SampleEcsStackDeployedFromCodePipeline"),
@@ -213,7 +213,6 @@ import (
 //
 //   // the CodePipeline Stack needs to be created first
 //   pipelineStack := NewPipelineStack(app, jsii.String("aws-cdk-pipeline-ecs-separate-sources"))
-//   // we supply the image to the ECS application Stack from the CodePipeline Stack
 //   // we supply the image to the ECS application Stack from the CodePipeline Stack
 //   NewEcsAppStack(app, jsii.String("EcsStackDeployedInPipeline"), &EcsAppStackProps{
 //   	image: pipelineStack.tagParameterContainerImage,

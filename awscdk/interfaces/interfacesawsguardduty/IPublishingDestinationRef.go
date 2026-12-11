@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PublishingDestination.
-// Experimental.
 type IPublishingDestinationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PublishingDestination resource.
-	// Experimental.
 	PublishingDestinationRef() *PublishingDestinationReference
 }
 

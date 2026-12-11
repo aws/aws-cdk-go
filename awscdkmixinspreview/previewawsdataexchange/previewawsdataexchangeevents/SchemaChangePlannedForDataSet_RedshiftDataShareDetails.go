@@ -9,22 +9,22 @@ package previewawsdataexchangeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   redshiftDataShareDetails := &RedshiftDataShareDetails{
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	Database: []*string{
+//   	Database: &[]*string{
 //   		jsii.String("database"),
 //   	},
-//   	Function: []*string{
+//   	Function: &[]*string{
 //   		jsii.String("function"),
 //   	},
-//   	Schema: []*string{
+//   	Schema: &[]*string{
 //   		jsii.String("schema"),
 //   	},
-//   	Table: []*string{
+//   	Table: &[]*string{
 //   		jsii.String("table"),
 //   	},
-//   	View: []*string{
+//   	View: &[]*string{
 //   		jsii.String("view"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataAutomationProject.
-// Experimental.
 type IDataAutomationProjectRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataAutomationProject resource.
-	// Experimental.
 	DataAutomationProjectRef() *DataAutomationProjectReference
 }
 

@@ -23,7 +23,7 @@ import (
 //   			Key: events.Match_Wildcard(jsii.String("uploads/*")),
 //   		},
 //   	}),
-//   	Targets: []IRuleTarget{
+//   	Targets: &[]IRuleTarget{
 //   		targets.NewLambdaFunction(fn),
 //   	},
 //   })
@@ -39,7 +39,7 @@ import (
 //   			Key: events.Match_*Wildcard(jsii.String("uploads/*")),
 //   		},
 //   	}),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			Arn: fn.functionArn,
 //   			Id: jsii.String("L1"),

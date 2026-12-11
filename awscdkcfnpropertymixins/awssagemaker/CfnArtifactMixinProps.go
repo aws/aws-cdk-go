@@ -24,7 +24,7 @@ import (
 //   		"propertiesKey": jsii.String("properties"),
 //   	},
 //   	Source: &ArtifactSourceProperty{
-//   		SourceTypes: []interface{}{
+//   		SourceTypes: &[]interface{}{
 //   			&ArtifactSourceTypeProperty{
 //   				SourceIdType: jsii.String("sourceIdType"),
 //   				Value: jsii.String("value"),
@@ -32,7 +32,7 @@ import (
 //   		},
 //   		SourceUri: jsii.String("sourceUri"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

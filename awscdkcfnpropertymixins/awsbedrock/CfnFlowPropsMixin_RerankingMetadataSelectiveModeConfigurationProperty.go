@@ -11,12 +11,12 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   rerankingMetadataSelectiveModeConfigurationProperty := &RerankingMetadataSelectiveModeConfigurationProperty{
-//   	FieldsToExclude: []interface{}{
+//   	FieldsToExclude: &[]interface{}{
 //   		&FieldForRerankingProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   		},
 //   	},
-//   	FieldsToInclude: []interface{}{
+//   	FieldsToInclude: &[]interface{}{
 //   		&FieldForRerankingProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   		},

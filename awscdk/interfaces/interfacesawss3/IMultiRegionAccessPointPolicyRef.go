@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MultiRegionAccessPointPolicy.
-// Experimental.
 type IMultiRegionAccessPointPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MultiRegionAccessPointPolicy resource.
-	// Experimental.
 	MultiRegionAccessPointPolicyRef() *MultiRegionAccessPointPolicyReference
 }
 

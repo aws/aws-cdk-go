@@ -27,7 +27,7 @@ import (
 //   	PeerAddress: jsii.String("peerAddress"),
 //   	PeerBgpAsn: jsii.Number(123),
 //   	PeerBgpAsnExtended: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

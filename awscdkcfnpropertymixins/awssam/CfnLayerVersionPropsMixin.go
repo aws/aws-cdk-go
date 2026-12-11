@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLayerVersionPropsMixin := awscdkcfnpropertymixins.Aws_sam.NewCfnLayerVersionPropsMixin(&CfnLayerVersionMixinProps{
-//   	CompatibleRuntimes: []*string{
+//   	CompatibleRuntimes: &[]*string{
 //   		jsii.String("compatibleRuntimes"),
 //   	},
 //   	ContentUri: jsii.String("contentUri"),

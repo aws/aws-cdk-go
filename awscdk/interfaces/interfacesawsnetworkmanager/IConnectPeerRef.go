@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConnectPeer.
-// Experimental.
 type IConnectPeerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConnectPeer resource.
-	// Experimental.
 	ConnectPeerRef() *ConnectPeerReference
 }
 

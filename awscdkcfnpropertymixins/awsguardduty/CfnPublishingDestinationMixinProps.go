@@ -15,7 +15,7 @@ package awsguardduty
 //   	},
 //   	DestinationType: jsii.String("destinationType"),
 //   	DetectorId: jsii.String("detectorId"),
-//   	Tags: []TagItemProperty{
+//   	Tags: &[]TagItemProperty{
 //   		&TagItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

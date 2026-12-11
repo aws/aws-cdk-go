@@ -17,7 +17,7 @@ import (
 //   	// the properties below are optional
 //   	DisplayName: jsii.String("displayName"),
 //   	MetricName: jsii.String("metricName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

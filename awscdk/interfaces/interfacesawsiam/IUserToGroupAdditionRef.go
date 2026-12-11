@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserToGroupAddition.
-// Experimental.
 type IUserToGroupAdditionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserToGroupAddition resource.
-	// Experimental.
 	UserToGroupAdditionRef() *UserToGroupAdditionReference
 }
 

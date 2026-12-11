@@ -11,13 +11,13 @@ package awsmedialivealpha
 //
 //
 //   medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-//   	Inputs: []InputAttachment{
+//   	Inputs: &[]InputAttachment{
 //   		&InputAttachment{
 //   			Input: *Input,
-//   			AudioSelectors: []AudioSelector{
+//   			AudioSelectors: &[]AudioSelector{
 //   				medialive.AudioSelector_ByLanguage(jsii.String("eng"), jsii.String("eng"), medialive.AudioLanguageSelectionPolicy_STRICT()),
 //   			},
-//   			CaptionSelectors: []CaptionSelector{
+//   			CaptionSelectors: &[]CaptionSelector{
 //   				medialive.CaptionSelector_Embedded(jsii.String("embedded")),
 //   			},
 //   			VideoSelector: &VideoSelectorSettings{
@@ -27,15 +27,15 @@ package awsmedialivealpha
 //   			},
 //   		},
 //   	},
-//   	OutputGroups: []OutputGroupConfiguration{
+//   	OutputGroups: &[]OutputGroupConfiguration{
 //   		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   			Name: jsii.String("hls"),
-//   			Destinations: []OutputDestination{
+//   			Destinations: &[]OutputDestination{
 //   				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 //   			},
-//   			Outputs: []HlsOutputDefinition{
+//   			Outputs: &[]HlsOutputDefinition{
 //   				&HlsOutputDefinition{
-//   					Encodes: []EncodeConfiguration{
+//   					Encodes: &[]EncodeConfiguration{
 //   						video,
 //   					},
 //   					OutputName: jsii.String("hls_out"),

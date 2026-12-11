@@ -9,12 +9,12 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   aIGuardrailWordPolicyConfigProperty := &AIGuardrailWordPolicyConfigProperty{
-//   	ManagedWordListsConfig: []interface{}{
+//   	ManagedWordListsConfig: &[]interface{}{
 //   		&GuardrailManagedWordsConfigProperty{
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	WordsConfig: []interface{}{
+//   	WordsConfig: &[]interface{}{
 //   		&GuardrailWordConfigProperty{
 //   			Text: jsii.String("text"),
 //   		},

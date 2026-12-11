@@ -30,7 +30,7 @@ import (
 //   		ResourceRegion: this.*Region,
 //   		ResourceType: jsii.String("vpc"),
 //   	},
-//   	ProvisionedCidrs: []interface{}{
+//   	ProvisionedCidrs: &[]interface{}{
 //   		&ProvisionedCidrProperty{
 //   			Cidr: vpc.VpcCidrBlock,
 //   		},

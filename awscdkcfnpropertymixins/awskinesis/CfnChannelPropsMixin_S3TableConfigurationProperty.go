@@ -12,7 +12,7 @@ package awskinesis
 //   	CompressionType: jsii.String("compressionType"),
 //   	Namespace: jsii.String("namespace"),
 //   	PartitionSpec: &PartitionSpecProperty{
-//   		PartitionFields: []interface{}{
+//   		PartitionFields: &[]interface{}{
 //   			&PartitionFieldProperty{
 //   				SourceName: jsii.String("sourceName"),
 //   				Transform: jsii.String("transform"),

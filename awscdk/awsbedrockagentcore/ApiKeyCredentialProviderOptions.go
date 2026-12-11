@@ -22,7 +22,7 @@ package awsbedrockagentcore
 //   	GatewayTargetName: jsii.String("my-api-target"),
 //   	Description: jsii.String("Target for external API integration"),
 //   	ApiSchema: s3mySchema,
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		agentcore.GatewayCredentialProvider_FromApiKeyIdentityArn(&ApiKeyCredentialProviderOptions{
 //   			ProviderArn: apiKeyProviderArn,
 //   			SecretArn: apiKeySecretArn,

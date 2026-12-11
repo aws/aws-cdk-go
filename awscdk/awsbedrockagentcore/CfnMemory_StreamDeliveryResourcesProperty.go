@@ -7,10 +7,10 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   streamDeliveryResourcesProperty := &StreamDeliveryResourcesProperty{
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&StreamDeliveryResourceProperty{
 //   			Kinesis: &KinesisResourceProperty{
-//   				ContentConfigurations: []interface{}{
+//   				ContentConfigurations: &[]interface{}{
 //   					&ContentConfigurationProperty{
 //   						Type: jsii.String("type"),
 //

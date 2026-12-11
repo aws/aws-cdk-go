@@ -9,16 +9,16 @@ package previewawswellarchitectedevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	ClientRequestToken: []*string{
+//   	ClientRequestToken: &[]*string{
 //   		jsii.String("clientRequestToken"),
 //   	},
-//   	IsMajorVersion: []*string{
+//   	IsMajorVersion: &[]*string{
 //   		jsii.String("isMajorVersion"),
 //   	},
-//   	LensAlias: []*string{
+//   	LensAlias: &[]*string{
 //   		jsii.String("lensAlias"),
 //   	},
-//   	LensVersion: []*string{
+//   	LensVersion: &[]*string{
 //   		jsii.String("lensVersion"),
 //   	},
 //   }

@@ -46,7 +46,7 @@ import (
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	Name: jsii.String("name"),
-//   	ReplicaRegions: []interface{}{
+//   	ReplicaRegions: &[]interface{}{
 //   		&ReplicaRegionProperty{
 //   			Region: jsii.String("region"),
 //
@@ -55,7 +55,7 @@ import (
 //   		},
 //   	},
 //   	SecretString: jsii.String("secretString"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

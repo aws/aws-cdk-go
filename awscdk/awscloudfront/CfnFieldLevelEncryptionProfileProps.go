@@ -11,9 +11,9 @@ package awscloudfront
 //   cfnFieldLevelEncryptionProfileProps := &CfnFieldLevelEncryptionProfileProps{
 //   	FieldLevelEncryptionProfileConfig: &FieldLevelEncryptionProfileConfigProperty{
 //   		CallerReference: jsii.String("callerReference"),
-//   		EncryptionEntities: []interface{}{
+//   		EncryptionEntities: &[]interface{}{
 //   			&EncryptionEntityProperty{
-//   				FieldPatterns: []*string{
+//   				FieldPatterns: &[]*string{
 //   					jsii.String("fieldPatterns"),
 //   				},
 //   				ProviderId: jsii.String("providerId"),

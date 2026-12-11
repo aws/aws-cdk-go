@@ -695,6 +695,10 @@ func init() {
 		reflect.TypeOf((*CfnCapacityProvider_ComputeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnCapacityProvider.CpuOptionsProperty",
+		reflect.TypeOf((*CfnCapacityProvider_CpuOptionsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnCapacityProvider.EbsVolumeConfigurationProperty",
 		reflect.TypeOf((*CfnCapacityProvider_EbsVolumeConfigurationProperty)(nil)).Elem(),
 	)
@@ -1285,6 +1289,10 @@ func init() {
 		reflect.TypeOf((*CfnGateway_AuthorizingClaimMatchValueTypeProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnGateway.CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnGateway_CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnGateway.ClaimMatchValueTypeProperty",
 		reflect.TypeOf((*CfnGateway_ClaimMatchValueTypeProperty)(nil)).Elem(),
 	)
@@ -1343,6 +1351,18 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnGateway.PrivateEndpointProperty",
 		reflect.TypeOf((*CfnGateway_PrivateEndpointProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnGateway.ResponseStreamingConfigurationProperty",
+		reflect.TypeOf((*CfnGateway_ResponseStreamingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnGateway.S3CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnGateway_S3CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnGateway.SecretsManagerCertificateConfigurationProperty",
+		reflect.TypeOf((*CfnGateway_SecretsManagerCertificateConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnGateway.SelfManagedLatticeResourceProperty",
@@ -2794,6 +2814,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "attrAuthorizationUrl", GoGetter: "AttrAuthorizationUrl"},
+			_jsii_.MemberProperty{JsiiProperty: "attrAwsBillingIamRoleArn", GoGetter: "AttrAwsBillingIamRoleArn"},
 			_jsii_.MemberProperty{JsiiProperty: "attrConnectorCreatedAt", GoGetter: "AttrConnectorCreatedAt"},
 			_jsii_.MemberProperty{JsiiProperty: "attrConnectorLastUpdatedAt", GoGetter: "AttrConnectorLastUpdatedAt"},
 			_jsii_.MemberProperty{JsiiProperty: "attrConnectorStatus", GoGetter: "AttrConnectorStatus"},
@@ -2914,12 +2935,28 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.AmazonPayConfigurationInputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProvider_AmazonPayConfigurationInputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.AmazonPayConfigurationOutputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProvider_AmazonPayConfigurationOutputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.CoinbaseCdpConfigurationInputProperty",
 		reflect.TypeOf((*CfnPaymentCredentialProvider_CoinbaseCdpConfigurationInputProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.CoinbaseCdpConfigurationOutputProperty",
 		reflect.TypeOf((*CfnPaymentCredentialProvider_CoinbaseCdpConfigurationOutputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.PayPalConfigurationInputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProvider_PayPalConfigurationInputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.PayPalConfigurationOutputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProvider_PayPalConfigurationOutputProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.PaymentProviderConfigurationInputProperty",
@@ -2936,6 +2973,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.SecretReferenceProperty",
 		reflect.TypeOf((*CfnPaymentCredentialProvider_SecretReferenceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.StripeConfigurationInputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProvider_StripeConfigurationInputProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.StripeConfigurationOutputProperty",
+		reflect.TypeOf((*CfnPaymentCredentialProvider_StripeConfigurationOutputProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnPaymentCredentialProvider.StripePrivyConfigurationInputProperty",
@@ -3424,6 +3469,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.RuntimeHooksConfigurationProperty",
 		reflect.TypeOf((*CfnRuntime_RuntimeHooksConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.S3BucketMountConfigurationProperty",
+		reflect.TypeOf((*CfnRuntime_S3BucketMountConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.S3FilesAccessPointConfigurationProperty",

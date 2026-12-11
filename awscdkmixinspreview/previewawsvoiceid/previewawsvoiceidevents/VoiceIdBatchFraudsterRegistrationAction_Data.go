@@ -9,30 +9,30 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   data := &Data{
-//   	DataAccessRoleArn: []*string{
+//   	DataAccessRoleArn: &[]*string{
 //   		jsii.String("dataAccessRoleArn"),
 //   	},
 //   	InputDataConfig: &InputDataConfig{
-//   		S3Uri: []*string{
+//   		S3Uri: &[]*string{
 //   			jsii.String("s3Uri"),
 //   		},
 //   	},
 //   	OutputDataConfig: &OutputDataConfig{
-//   		KmsKeyId: []*string{
+//   		KmsKeyId: &[]*string{
 //   			jsii.String("kmsKeyId"),
 //   		},
-//   		S3Uri: []*string{
+//   		S3Uri: &[]*string{
 //   			jsii.String("s3Uri"),
 //   		},
 //   	},
 //   	RegistrationConfig: &RegistrationConfig{
-//   		DuplicateRegistrationAction: []*string{
+//   		DuplicateRegistrationAction: &[]*string{
 //   			jsii.String("duplicateRegistrationAction"),
 //   		},
-//   		FraudsterSimilarityThreshold: []*string{
+//   		FraudsterSimilarityThreshold: &[]*string{
 //   			jsii.String("fraudsterSimilarityThreshold"),
 //   		},
-//   		WatchlistIds: []*string{
+//   		WatchlistIds: &[]*string{
 //   			jsii.String("watchlistIds"),
 //   		},
 //   	},

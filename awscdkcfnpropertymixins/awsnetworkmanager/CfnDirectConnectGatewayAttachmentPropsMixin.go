@@ -23,10 +23,10 @@ import (
 //   cfnDirectConnectGatewayAttachmentPropsMixin := awscdkcfnpropertymixins.Aws_networkmanager.NewCfnDirectConnectGatewayAttachmentPropsMixin(&CfnDirectConnectGatewayAttachmentMixinProps{
 //   	CoreNetworkId: jsii.String("coreNetworkId"),
 //   	DirectConnectGatewayArn: jsii.String("directConnectGatewayArn"),
-//   	EdgeLocations: []*string{
+//   	EdgeLocations: &[]*string{
 //   		jsii.String("edgeLocations"),
 //   	},
-//   	NatGatewayRules: []interface{}{
+//   	NatGatewayRules: &[]interface{}{
 //   		&NatRuleProperty{
 //   			MatchSourceCidr: jsii.String("matchSourceCidr"),
 //   			NatCidr: jsii.String("natCidr"),
@@ -36,7 +36,7 @@ import (
 //   	NatGatewaySupport: jsii.String("natGatewaySupport"),
 //   	NatSystemRouteSupport: jsii.Boolean(false),
 //   	RoutingPolicyLabel: jsii.String("routingPolicyLabel"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

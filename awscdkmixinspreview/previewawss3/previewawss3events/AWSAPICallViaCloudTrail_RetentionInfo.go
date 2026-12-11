@@ -9,13 +9,13 @@ package previewawss3events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   retentionInfo := &RetentionInfo{
-//   	LastModifiedTime: []*string{
+//   	LastModifiedTime: &[]*string{
 //   		jsii.String("lastModifiedTime"),
 //   	},
-//   	RetainUntilMode: []*string{
+//   	RetainUntilMode: &[]*string{
 //   		jsii.String("retainUntilMode"),
 //   	},
-//   	RetainUntilTime: []*string{
+//   	RetainUntilTime: &[]*string{
 //   		jsii.String("retainUntilTime"),
 //   	},
 //   }

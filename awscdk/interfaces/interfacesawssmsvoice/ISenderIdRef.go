@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SenderId.
-// Experimental.
 type ISenderIdRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SenderId resource.
-	// Experimental.
 	SenderIdRef() *SenderIdReference
 }
 

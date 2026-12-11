@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VirtualGateway.
-// Experimental.
 type IVirtualGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VirtualGateway resource.
-	// Experimental.
 	VirtualGatewayRef() *VirtualGatewayReference
 }
 

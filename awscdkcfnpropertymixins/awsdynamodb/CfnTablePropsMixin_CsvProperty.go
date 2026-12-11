@@ -12,7 +12,7 @@ package awsdynamodb
 //
 //   csvProperty := &CsvProperty{
 //   	Delimiter: jsii.String("delimiter"),
-//   	HeaderList: []*string{
+//   	HeaderList: &[]*string{
 //   		jsii.String("headerList"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCPeeringConnection.
-// Experimental.
 type IVPCPeeringConnectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCPeeringConnection resource.
-	// Experimental.
 	VpcPeeringConnectionRef() *VPCPeeringConnectionReference
 }
 

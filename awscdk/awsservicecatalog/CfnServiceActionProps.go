@@ -9,7 +9,7 @@ package awsservicecatalog
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnServiceActionProps := &CfnServiceActionProps{
-//   	Definition: []interface{}{
+//   	Definition: &[]interface{}{
 //   		&DefinitionParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

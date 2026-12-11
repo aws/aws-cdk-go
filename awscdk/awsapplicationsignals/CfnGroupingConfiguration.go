@@ -19,10 +19,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnGroupingConfiguration := awscdk.Aws_applicationsignals.NewCfnGroupingConfiguration(this, jsii.String("MyCfnGroupingConfiguration"), &CfnGroupingConfigurationProps{
-//   	GroupingAttributeDefinitions: []interface{}{
+//   	GroupingAttributeDefinitions: &[]interface{}{
 //   		&GroupingAttributeDefinitionProperty{
 //   			GroupingName: jsii.String("groupingName"),
-//   			GroupingSourceKeys: []*string{
+//   			GroupingSourceKeys: &[]*string{
 //   				jsii.String("groupingSourceKeys"),
 //   			},
 //

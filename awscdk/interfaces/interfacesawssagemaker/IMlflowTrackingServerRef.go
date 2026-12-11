@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MlflowTrackingServer.
-// Experimental.
 type IMlflowTrackingServerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MlflowTrackingServer resource.
-	// Experimental.
 	MlflowTrackingServerRef() *MlflowTrackingServerReference
 }
 

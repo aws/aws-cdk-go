@@ -25,8 +25,8 @@ package awsamplifyuibuilder
 //   			},
 //   			Bindings: map[string]interface{}{
 //   				"bindingsKey": &FormBindingElementProperty{
-//   					"element": jsii.String("element"),
-//   					"property": jsii.String("property"),
+//   					Element: jsii.String("element"),
+//   					Property: jsii.String("property"),
 //   				},
 //   			},
 //   			CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -36,7 +36,7 @@ package awsamplifyuibuilder
 //   				Field: jsii.String("field"),
 //   			},
 //   			ComponentName: jsii.String("componentName"),
-//   			Concat: []interface{}{
+//   			Concat: &[]interface{}{
 //   				componentPropertyProperty_,
 //   			},
 //   			Condition: &ComponentConditionPropertyProperty{
@@ -60,46 +60,46 @@ package awsamplifyuibuilder
 //   		},
 //   		Fields: map[string]interface{}{
 //   			"fieldsKey": &ComponentPropertyProperty{
-//   				"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   					"property": jsii.String("property"),
+//   				BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   					Property: jsii.String("property"),
 //
 //   					// the properties below are optional
-//   					"field": jsii.String("field"),
+//   					Field: jsii.String("field"),
 //   				},
-//   				"bindings": map[string]interface{}{
+//   				Bindings: map[string]interface{}{
 //   					"bindingsKey": &FormBindingElementProperty{
-//   						"element": jsii.String("element"),
-//   						"property": jsii.String("property"),
+//   						Element: jsii.String("element"),
+//   						Property: jsii.String("property"),
 //   					},
 //   				},
-//   				"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   					"property": jsii.String("property"),
+//   				CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   					Property: jsii.String("property"),
 //
 //   					// the properties below are optional
-//   					"field": jsii.String("field"),
+//   					Field: jsii.String("field"),
 //   				},
-//   				"componentName": jsii.String("componentName"),
-//   				"concat": []interface{}{
+//   				ComponentName: jsii.String("componentName"),
+//   				Concat: &[]interface{}{
 //   					componentPropertyProperty_,
 //   				},
-//   				"condition": &ComponentConditionPropertyProperty{
-//   					"else": componentPropertyProperty_,
-//   					"field": jsii.String("field"),
-//   					"operand": jsii.String("operand"),
-//   					"operandType": jsii.String("operandType"),
-//   					"operator": jsii.String("operator"),
-//   					"property": jsii.String("property"),
-//   					"then": componentPropertyProperty_,
+//   				Condition: &ComponentConditionPropertyProperty{
+//   					Else: componentPropertyProperty_,
+//   					Field: jsii.String("field"),
+//   					Operand: jsii.String("operand"),
+//   					OperandType: jsii.String("operandType"),
+//   					Operator: jsii.String("operator"),
+//   					Property: jsii.String("property"),
+//   					Then: componentPropertyProperty_,
 //   				},
-//   				"configured": jsii.Boolean(false),
-//   				"defaultValue": jsii.String("defaultValue"),
-//   				"event": jsii.String("event"),
-//   				"importedValue": jsii.String("importedValue"),
-//   				"model": jsii.String("model"),
-//   				"property": jsii.String("property"),
-//   				"type": jsii.String("type"),
-//   				"userAttribute": jsii.String("userAttribute"),
-//   				"value": jsii.String("value"),
+//   				Configured: jsii.Boolean(false),
+//   				DefaultValue: jsii.String("defaultValue"),
+//   				Event: jsii.String("event"),
+//   				ImportedValue: jsii.String("importedValue"),
+//   				Model: jsii.String("model"),
+//   				Property: jsii.String("property"),
+//   				Type: jsii.String("type"),
+//   				UserAttribute: jsii.String("userAttribute"),
+//   				Value: jsii.String("value"),
 //   			},
 //   		},
 //   		Global: &ComponentPropertyProperty{
@@ -111,8 +111,8 @@ package awsamplifyuibuilder
 //   			},
 //   			Bindings: map[string]interface{}{
 //   				"bindingsKey": &FormBindingElementProperty{
-//   					"element": jsii.String("element"),
-//   					"property": jsii.String("property"),
+//   					Element: jsii.String("element"),
+//   					Property: jsii.String("property"),
 //   				},
 //   			},
 //   			CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -122,7 +122,7 @@ package awsamplifyuibuilder
 //   				Field: jsii.String("field"),
 //   			},
 //   			ComponentName: jsii.String("componentName"),
-//   			Concat: []interface{}{
+//   			Concat: &[]interface{}{
 //   				componentPropertyProperty_,
 //   			},
 //   			Condition: &ComponentConditionPropertyProperty{
@@ -153,8 +153,8 @@ package awsamplifyuibuilder
 //   			},
 //   			Bindings: map[string]interface{}{
 //   				"bindingsKey": &FormBindingElementProperty{
-//   					"element": jsii.String("element"),
-//   					"property": jsii.String("property"),
+//   					Element: jsii.String("element"),
+//   					Property: jsii.String("property"),
 //   				},
 //   			},
 //   			CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -164,7 +164,7 @@ package awsamplifyuibuilder
 //   				Field: jsii.String("field"),
 //   			},
 //   			ComponentName: jsii.String("componentName"),
-//   			Concat: []interface{}{
+//   			Concat: &[]interface{}{
 //   				componentPropertyProperty_,
 //   			},
 //   			Condition: &ComponentConditionPropertyProperty{
@@ -199,8 +199,8 @@ package awsamplifyuibuilder
 //   				},
 //   				Bindings: map[string]interface{}{
 //   					"bindingsKey": &FormBindingElementProperty{
-//   						"element": jsii.String("element"),
-//   						"property": jsii.String("property"),
+//   						Element: jsii.String("element"),
+//   						Property: jsii.String("property"),
 //   					},
 //   				},
 //   				CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -210,7 +210,7 @@ package awsamplifyuibuilder
 //   					Field: jsii.String("field"),
 //   				},
 //   				ComponentName: jsii.String("componentName"),
-//   				Concat: []interface{}{
+//   				Concat: &[]interface{}{
 //   					componentPropertyProperty_,
 //   				},
 //   				Condition: &ComponentConditionPropertyProperty{
@@ -242,8 +242,8 @@ package awsamplifyuibuilder
 //   			},
 //   			Bindings: map[string]interface{}{
 //   				"bindingsKey": &FormBindingElementProperty{
-//   					"element": jsii.String("element"),
-//   					"property": jsii.String("property"),
+//   					Element: jsii.String("element"),
+//   					Property: jsii.String("property"),
 //   				},
 //   			},
 //   			CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -253,7 +253,7 @@ package awsamplifyuibuilder
 //   				Field: jsii.String("field"),
 //   			},
 //   			ComponentName: jsii.String("componentName"),
-//   			Concat: []interface{}{
+//   			Concat: &[]interface{}{
 //   				componentPropertyProperty_,
 //   			},
 //   			Condition: &ComponentConditionPropertyProperty{
@@ -284,8 +284,8 @@ package awsamplifyuibuilder
 //   			},
 //   			Bindings: map[string]interface{}{
 //   				"bindingsKey": &FormBindingElementProperty{
-//   					"element": jsii.String("element"),
-//   					"property": jsii.String("property"),
+//   					Element: jsii.String("element"),
+//   					Property: jsii.String("property"),
 //   				},
 //   			},
 //   			CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -295,7 +295,7 @@ package awsamplifyuibuilder
 //   				Field: jsii.String("field"),
 //   			},
 //   			ComponentName: jsii.String("componentName"),
-//   			Concat: []interface{}{
+//   			Concat: &[]interface{}{
 //   				componentPropertyProperty_,
 //   			},
 //   			Condition: &ComponentConditionPropertyProperty{
@@ -326,8 +326,8 @@ package awsamplifyuibuilder
 //   			},
 //   			Bindings: map[string]interface{}{
 //   				"bindingsKey": &FormBindingElementProperty{
-//   					"element": jsii.String("element"),
-//   					"property": jsii.String("property"),
+//   					Element: jsii.String("element"),
+//   					Property: jsii.String("property"),
 //   				},
 //   			},
 //   			CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
@@ -337,7 +337,7 @@ package awsamplifyuibuilder
 //   				Field: jsii.String("field"),
 //   			},
 //   			ComponentName: jsii.String("componentName"),
-//   			Concat: []interface{}{
+//   			Concat: &[]interface{}{
 //   				componentPropertyProperty_,
 //   			},
 //   			Condition: &ComponentConditionPropertyProperty{

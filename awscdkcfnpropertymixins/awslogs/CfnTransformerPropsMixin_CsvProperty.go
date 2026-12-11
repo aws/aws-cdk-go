@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   csvProperty := &CsvProperty{
-//   	Columns: []*string{
+//   	Columns: &[]*string{
 //   		jsii.String("columns"),
 //   	},
 //   	Delimiter: jsii.String("delimiter"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TargetDomain.
-// Experimental.
 type ITargetDomainRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TargetDomain resource.
-	// Experimental.
 	TargetDomainRef() *TargetDomainReference
 }
 

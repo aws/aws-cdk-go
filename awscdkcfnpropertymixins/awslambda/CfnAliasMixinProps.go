@@ -17,7 +17,7 @@ package awslambda
 //   		ProvisionedConcurrentExecutions: jsii.Number(123),
 //   	},
 //   	RoutingConfig: &AliasRoutingConfigurationProperty{
-//   		AdditionalVersionWeights: []interface{}{
+//   		AdditionalVersionWeights: &[]interface{}{
 //   			&VersionWeightProperty{
 //   				FunctionVersion: jsii.String("functionVersion"),
 //   				FunctionWeight: jsii.Number(123),

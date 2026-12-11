@@ -10,7 +10,7 @@ package awswafv2
 //
 //   matchPatternProperty := &MatchPatternProperty{
 //   	All: all,
-//   	IncludedPaths: []*string{
+//   	IncludedPaths: &[]*string{
 //   		jsii.String("includedPaths"),
 //   	},
 //   }

@@ -21,7 +21,7 @@ import (
 //
 //   userServer := pool.addResourceServer(jsii.String("ResourceServer"), &UserPoolResourceServerOptions{
 //   	Identifier: jsii.String("users"),
-//   	Scopes: []ResourceServerScope{
+//   	Scopes: &[]ResourceServerScope{
 //   		readOnlyScope,
 //   		fullAccessScope,
 //   	},
@@ -31,7 +31,7 @@ import (
 //   	// ...
 //   	OAuth: &OAuthSettings{
 //   		// ...
-//   		Scopes: []OAuthScope{
+//   		Scopes: &[]OAuthScope{
 //   			cognito.OAuthScope_ResourceServer(userServer, readOnlyScope),
 //   		},
 //   	},
@@ -41,7 +41,7 @@ import (
 //   	// ...
 //   	OAuth: &OAuthSettings{
 //   		// ...
-//   		Scopes: []OAuthScope{
+//   		Scopes: &[]OAuthScope{
 //   			cognito.OAuthScope_*ResourceServer(userServer, fullAccessScope),
 //   		},
 //   	},

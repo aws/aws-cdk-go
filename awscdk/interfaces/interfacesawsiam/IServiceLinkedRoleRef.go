@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceLinkedRole.
-// Experimental.
 type IServiceLinkedRoleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceLinkedRole resource.
-	// Experimental.
 	ServiceLinkedRoleRef() *ServiceLinkedRoleReference
 }
 

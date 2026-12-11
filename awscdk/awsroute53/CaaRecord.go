@@ -24,7 +24,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   caaRecord := awscdk.Aws_route53.NewCaaRecord(this, jsii.String("MyCaaRecord"), &CaaRecordProps{
-//   	Values: []CaaRecordValue{
+//   	Values: &[]CaaRecordValue{
 //   		&CaaRecordValue{
 //   			Flag: jsii.Number(123),
 //   			Tag: awscdk.*Aws_route53.CaaTag_ISSUE,

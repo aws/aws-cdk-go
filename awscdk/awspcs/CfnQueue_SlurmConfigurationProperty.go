@@ -9,7 +9,7 @@ package awspcs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   slurmConfigurationProperty := &SlurmConfigurationProperty{
-//   	SlurmCustomSettings: []interface{}{
+//   	SlurmCustomSettings: &[]interface{}{
 //   		&SlurmCustomSettingProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),

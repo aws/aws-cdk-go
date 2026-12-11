@@ -12,7 +12,7 @@ package awspinpointemail
 //
 //   eventDestinationProperty := &EventDestinationProperty{
 //   	CloudWatchDestination: &CloudWatchDestinationProperty{
-//   		DimensionConfigurations: []interface{}{
+//   		DimensionConfigurations: &[]interface{}{
 //   			&DimensionConfigurationProperty{
 //   				DefaultDimensionValue: jsii.String("defaultDimensionValue"),
 //   				DimensionName: jsii.String("dimensionName"),
@@ -25,7 +25,7 @@ package awspinpointemail
 //   		DeliveryStreamArn: jsii.String("deliveryStreamArn"),
 //   		IamRoleArn: jsii.String("iamRoleArn"),
 //   	},
-//   	MatchingEventTypes: []*string{
+//   	MatchingEventTypes: &[]*string{
 //   		jsii.String("matchingEventTypes"),
 //   	},
 //   	PinpointDestination: &PinpointDestinationProperty{

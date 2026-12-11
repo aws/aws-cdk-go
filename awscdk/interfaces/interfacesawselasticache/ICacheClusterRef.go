@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CacheCluster.
-// Experimental.
 type ICacheClusterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CacheCluster resource.
-	// Experimental.
 	CacheClusterRef() *CacheClusterReference
 }
 

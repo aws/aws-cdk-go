@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   comparativeOrderProperty := &ComparativeOrderProperty{
-//   	SpecifedOrder: []*string{
+//   	SpecifedOrder: &[]*string{
 //   		jsii.String("specifedOrder"),
 //   	},
 //   	TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),

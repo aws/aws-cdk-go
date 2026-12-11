@@ -7,7 +7,7 @@ package awss3outposts
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   filterAndOperatorProperty := &FilterAndOperatorProperty{
-//   	Tags: []FilterTagProperty{
+//   	Tags: &[]FilterTagProperty{
 //   		&FilterTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

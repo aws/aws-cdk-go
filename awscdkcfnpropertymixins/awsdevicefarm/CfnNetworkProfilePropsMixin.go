@@ -28,7 +28,7 @@ import (
 //   	DownlinkLossPercent: jsii.Number(123),
 //   	Name: jsii.String("name"),
 //   	ProjectArn: jsii.String("projectArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

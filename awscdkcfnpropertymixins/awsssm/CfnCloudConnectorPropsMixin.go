@@ -29,7 +29,7 @@ import (
 //   			ApplicationDisplayName: jsii.String("applicationDisplayName"),
 //   			ApplicationId: jsii.String("applicationId"),
 //   			Targets: &ConfigurationTargetsProperty{
-//   				Subscriptions: []interface{}{
+//   				Subscriptions: &[]interface{}{
 //   					&AzureSubscriptionProperty{
 //   						DisplayName: jsii.String("displayName"),
 //   						Id: jsii.String("id"),
@@ -43,7 +43,7 @@ import (
 //   			OrganizationId: jsii.String("organizationId"),
 //   			ServiceAccountEmail: jsii.String("serviceAccountEmail"),
 //   			Targets: &GcpConfigurationTargetsProperty{
-//   				Projects: []interface{}{
+//   				Projects: &[]interface{}{
 //   					&GcpProjectProperty{
 //   						ProjectDisplayName: jsii.String("projectDisplayName"),
 //   						ProjectId: jsii.String("projectId"),
@@ -56,7 +56,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

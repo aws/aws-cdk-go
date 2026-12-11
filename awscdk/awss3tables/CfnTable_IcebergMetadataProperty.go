@@ -12,7 +12,7 @@ package awss3tables
 //
 //   icebergMetadataProperty := &IcebergMetadataProperty{
 //   	IcebergPartitionSpec: &IcebergPartitionSpecProperty{
-//   		Fields: []interface{}{
+//   		Fields: &[]interface{}{
 //   			&IcebergPartitionFieldProperty{
 //   				Name: jsii.String("name"),
 //   				SourceId: jsii.Number(123),
@@ -27,7 +27,7 @@ package awss3tables
 //   		SpecId: jsii.Number(123),
 //   	},
 //   	IcebergSchema: &IcebergSchemaProperty{
-//   		SchemaFieldList: []interface{}{
+//   		SchemaFieldList: &[]interface{}{
 //   			&SchemaFieldProperty{
 //   				Name: jsii.String("name"),
 //   				Type: jsii.String("type"),
@@ -39,7 +39,7 @@ package awss3tables
 //   		},
 //   	},
 //   	IcebergSchemaV2: &IcebergSchemaV2Property{
-//   		SchemaV2FieldList: []interface{}{
+//   		SchemaV2FieldList: &[]interface{}{
 //   			&SchemaV2FieldProperty{
 //   				Id: jsii.Number(123),
 //   				Name: jsii.String("name"),
@@ -53,13 +53,13 @@ package awss3tables
 //   		SchemaV2FieldType: jsii.String("schemaV2FieldType"),
 //
 //   		// the properties below are optional
-//   		IdentifierFieldIds: []interface{}{
+//   		IdentifierFieldIds: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		SchemaId: jsii.Number(123),
 //   	},
 //   	IcebergSortOrder: &IcebergSortOrderProperty{
-//   		Fields: []interface{}{
+//   		Fields: &[]interface{}{
 //   			&IcebergSortFieldProperty{
 //   				Direction: jsii.String("direction"),
 //   				NullOrder: jsii.String("nullOrder"),

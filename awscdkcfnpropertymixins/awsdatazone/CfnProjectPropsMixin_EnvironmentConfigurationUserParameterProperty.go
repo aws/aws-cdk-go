@@ -11,7 +11,7 @@ package awsdatazone
 //   environmentConfigurationUserParameterProperty := &EnvironmentConfigurationUserParameterProperty{
 //   	EnvironmentConfigurationName: jsii.String("environmentConfigurationName"),
 //   	EnvironmentId: jsii.String("environmentId"),
-//   	EnvironmentParameters: []interface{}{
+//   	EnvironmentParameters: &[]interface{}{
 //   		&EnvironmentParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

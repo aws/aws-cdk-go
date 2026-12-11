@@ -14,14 +14,14 @@ package awsaccessanalyzer
 //   	Property: jsii.String("property"),
 //
 //   	// the properties below are optional
-//   	Contains: []*string{
+//   	Contains: &[]*string{
 //   		jsii.String("contains"),
 //   	},
-//   	Eq: []*string{
+//   	Eq: &[]*string{
 //   		jsii.String("eq"),
 //   	},
 //   	Exists: jsii.Boolean(false),
-//   	Neq: []*string{
+//   	Neq: &[]*string{
 //   		jsii.String("neq"),
 //   	},
 //   }

@@ -15,7 +15,7 @@ package awsdevopsagent
 //   	EnableWebhookUpdates: jsii.Boolean(false),
 //   	Endpoint: jsii.String("endpoint"),
 //   	Name: jsii.String("name"),
-//   	Tools: []*string{
+//   	Tools: &[]*string{
 //   		jsii.String("tools"),
 //   	},
 //   }

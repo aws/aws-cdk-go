@@ -19,11 +19,11 @@ package awsconfig
 //
 //   recordingModeProperty := &RecordingModeProperty{
 //   	RecordingFrequency: jsii.String("recordingFrequency"),
-//   	RecordingModeOverrides: []interface{}{
+//   	RecordingModeOverrides: &[]interface{}{
 //   		&RecordingModeOverrideProperty{
 //   			Description: jsii.String("description"),
 //   			RecordingFrequency: jsii.String("recordingFrequency"),
-//   			ResourceTypes: []*string{
+//   			ResourceTypes: &[]*string{
 //   				jsii.String("resourceTypes"),
 //   			},
 //   		},

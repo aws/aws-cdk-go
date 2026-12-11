@@ -9,14 +9,14 @@ package previewawscodepipelineevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   inputArtifacts := &InputArtifacts{
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   	S3Location: &S3Location{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		Key: []*string{
+//   		Key: &[]*string{
 //   			jsii.String("key"),
 //   		},
 //   	},

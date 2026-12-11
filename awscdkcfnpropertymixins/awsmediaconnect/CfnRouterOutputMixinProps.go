@@ -123,7 +123,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	RegionName: jsii.String("regionName"),
 //   	RoutingScope: jsii.String("routingScope"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

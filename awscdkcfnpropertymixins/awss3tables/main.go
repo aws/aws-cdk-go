@@ -28,6 +28,54 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensMixinProps",
+		reflect.TypeOf((*CfnStorageLensMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin",
+		reflect.TypeOf((*CfnStorageLensPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnStorageLensPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin.AwsOrgProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_AwsOrgProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin.CloudWatchMetricsProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_CloudWatchMetricsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin.DataExportProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_DataExportProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin.EncryptionConfigurationProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_EncryptionConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin.S3BucketDestinationProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_S3BucketDestinationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin.StorageLensScopeProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_StorageLensScopeProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnStorageLensPropsMixin.StorageLensTableDestinationProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_StorageLensTableDestinationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnTableBucketMixinProps",
 		reflect.TypeOf((*CfnTableBucketMixinProps)(nil)).Elem(),
 	)

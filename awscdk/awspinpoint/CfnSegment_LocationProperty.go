@@ -11,7 +11,7 @@ package awspinpoint
 //   locationProperty := &LocationProperty{
 //   	Country: &SetDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

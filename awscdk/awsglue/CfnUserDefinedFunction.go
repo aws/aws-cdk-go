@@ -23,12 +23,15 @@ import (
 //   	FunctionName: jsii.String("functionName"),
 //
 //   	// the properties below are optional
+//   	ArtifactLocation: jsii.String("artifactLocation"),
 //   	ClassName: jsii.String("className"),
 //   	FunctionType: jsii.String("functionType"),
+//   	GovernanceMode: jsii.String("governanceMode"),
 //   	OwnerName: jsii.String("ownerName"),
 //   	OwnerType: jsii.String("ownerType"),
-//   	ResourceUris: []interface{}{
+//   	ResourceUris: &[]interface{}{
 //   		&ResourceUriProperty{
+//   			LastModified: jsii.String("lastModified"),
 //   			ResourceType: jsii.String("resourceType"),
 //   			Uri: jsii.String("uri"),
 //   		},
@@ -41,6 +44,9 @@ type CfnUserDefinedFunction interface {
 	awscdk.CfnResource
 	awscdk.IInspectable
 	interfacesawsglue.IUserDefinedFunctionRef
+	// The registered Amazon S3 location that contains the function artifacts.
+	ArtifactLocation() *string
+	SetArtifactLocation(val *string)
 	// The Amazon Resource Name (ARN) of the user-defined function.
 	AttrArn() *string
 	// Options for this resource, such as condition, update policy etc.
@@ -66,6 +72,9 @@ type CfnUserDefinedFunction interface {
 	// The type of the function.
 	FunctionType() *string
 	SetFunctionType(val *string)
+	// How access to the function is governed.
+	GovernanceMode() *string
+	SetGovernanceMode(val *string)
 	// The logical ID for this CloudFormation stack element.
 	//
 	// The logical ID of the element
@@ -281,6 +290,16 @@ type jsiiProxy_CfnUserDefinedFunction struct {
 	internal.Type__interfacesawsglueIUserDefinedFunctionRef
 }
 
+func (j *jsiiProxy_CfnUserDefinedFunction) ArtifactLocation() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"artifactLocation",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnUserDefinedFunction) AttrArn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -386,6 +405,16 @@ func (j *jsiiProxy_CfnUserDefinedFunction) FunctionType() *string {
 	_jsii_.Get(
 		j,
 		"functionType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnUserDefinedFunction) GovernanceMode() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"governanceMode",
 		&returns,
 	)
 	return returns
@@ -521,6 +550,14 @@ func NewCfnUserDefinedFunction_Override(c CfnUserDefinedFunction, scope construc
 	)
 }
 
+func (j *jsiiProxy_CfnUserDefinedFunction)SetArtifactLocation(val *string) {
+	_jsii_.Set(
+		j,
+		"artifactLocation",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnUserDefinedFunction)SetClassName(val *string) {
 	_jsii_.Set(
 		j,
@@ -555,6 +592,14 @@ func (j *jsiiProxy_CfnUserDefinedFunction)SetFunctionType(val *string) {
 	_jsii_.Set(
 		j,
 		"functionType",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnUserDefinedFunction)SetGovernanceMode(val *string) {
+	_jsii_.Set(
+		j,
+		"governanceMode",
 		val,
 	)
 }

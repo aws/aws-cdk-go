@@ -11,107 +11,107 @@ package previewawsec2events
 //   var overrides interface{}
 //
 //   createFleetRequest := &CreateFleetRequest{
-//   	ClientToken: []*string{
+//   	ClientToken: &[]*string{
 //   		jsii.String("clientToken"),
 //   	},
 //   	ExistingInstances: &ExistingInstances{
-//   		AvailabilityZone: []*string{
+//   		AvailabilityZone: &[]*string{
 //   			jsii.String("availabilityZone"),
 //   		},
-//   		Count: []*string{
+//   		Count: &[]*string{
 //   			jsii.String("count"),
 //   		},
-//   		InstanceType: []*string{
+//   		InstanceType: &[]*string{
 //   			jsii.String("instanceType"),
 //   		},
-//   		MarketOption: []*string{
+//   		MarketOption: &[]*string{
 //   			jsii.String("marketOption"),
 //   		},
-//   		OperatingSystem: []*string{
+//   		OperatingSystem: &[]*string{
 //   			jsii.String("operatingSystem"),
 //   		},
-//   		Tag: []*string{
+//   		Tag: &[]*string{
 //   			jsii.String("tag"),
 //   		},
 //   	},
 //   	LaunchTemplateConfigs: &LaunchTemplateConfigs{
 //   		LaunchTemplateSpecification: &LaunchTemplateSpecification{
-//   			LaunchTemplateId: []*string{
+//   			LaunchTemplateId: &[]*string{
 //   				jsii.String("launchTemplateId"),
 //   			},
-//   			Version: []*string{
+//   			Version: &[]*string{
 //   				jsii.String("version"),
 //   			},
 //   		},
-//   		Overrides: []interface{}{
+//   		Overrides: &[]interface{}{
 //   			overrides,
 //   		},
-//   		Tag: []*string{
+//   		Tag: &[]*string{
 //   			jsii.String("tag"),
 //   		},
 //   	},
 //   	OnDemandOptions: &OnDemandOptions{
-//   		AllocationStrategy: []*string{
+//   		AllocationStrategy: &[]*string{
 //   			jsii.String("allocationStrategy"),
 //   		},
-//   		InstancePoolConstraintFilterDisabled: []*string{
+//   		InstancePoolConstraintFilterDisabled: &[]*string{
 //   			jsii.String("instancePoolConstraintFilterDisabled"),
 //   		},
-//   		MaxInstanceCount: []*string{
+//   		MaxInstanceCount: &[]*string{
 //   			jsii.String("maxInstanceCount"),
 //   		},
-//   		MaxTargetCapacity: []*string{
+//   		MaxTargetCapacity: &[]*string{
 //   			jsii.String("maxTargetCapacity"),
 //   		},
 //   	},
 //   	SpotOptions: &SpotOptions{
-//   		AllocationStrategy: []*string{
+//   		AllocationStrategy: &[]*string{
 //   			jsii.String("allocationStrategy"),
 //   		},
-//   		InstancePoolConstraintFilterDisabled: []*string{
+//   		InstancePoolConstraintFilterDisabled: &[]*string{
 //   			jsii.String("instancePoolConstraintFilterDisabled"),
 //   		},
-//   		InstancePoolsToUseCount: []*string{
+//   		InstancePoolsToUseCount: &[]*string{
 //   			jsii.String("instancePoolsToUseCount"),
 //   		},
-//   		MaxInstanceCount: []*string{
+//   		MaxInstanceCount: &[]*string{
 //   			jsii.String("maxInstanceCount"),
 //   		},
-//   		MaxTargetCapacity: []*string{
+//   		MaxTargetCapacity: &[]*string{
 //   			jsii.String("maxTargetCapacity"),
 //   		},
 //   	},
 //   	TagSpecification: &TagSpecification{
-//   		ResourceType: []*string{
+//   		ResourceType: &[]*string{
 //   			jsii.String("resourceType"),
 //   		},
 //   		Tag: &TagType{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Tag: []*string{
+//   			Tag: &[]*string{
 //   				jsii.String("tag"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
 //   	TargetCapacitySpecification: &TargetCapacitySpecification{
-//   		DefaultTargetCapacityType: []*string{
+//   		DefaultTargetCapacityType: &[]*string{
 //   			jsii.String("defaultTargetCapacityType"),
 //   		},
-//   		OnDemandTargetCapacity: []*string{
+//   		OnDemandTargetCapacity: &[]*string{
 //   			jsii.String("onDemandTargetCapacity"),
 //   		},
-//   		SpotTargetCapacity: []*string{
+//   		SpotTargetCapacity: &[]*string{
 //   			jsii.String("spotTargetCapacity"),
 //   		},
-//   		TotalTargetCapacity: []*string{
+//   		TotalTargetCapacity: &[]*string{
 //   			jsii.String("totalTargetCapacity"),
 //   		},
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

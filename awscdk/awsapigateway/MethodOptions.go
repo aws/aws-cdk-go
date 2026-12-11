@@ -11,13 +11,13 @@ package awsapigateway
 //   		Type: apigateway.JsonSchemaType_OBJECT,
 //   		Properties: map[string]JsonSchema{
 //   			"userId": &JsonSchema{
-//   				"type": apigateway.JsonSchemaType_STRING,
+//   				Type: apigateway.JsonSchemaType_STRING,
 //   			},
 //   			"name": &JsonSchema{
-//   				"type": apigateway.JsonSchemaType_STRING,
+//   				Type: apigateway.JsonSchemaType_STRING,
 //   			},
 //   		},
-//   		Required: []*string{
+//   		Required: &[]*string{
 //   			jsii.String("userId"),
 //   		},
 //   	},
@@ -89,13 +89,13 @@ type MethodOptions struct {
 	//   		Type: apigateway.JsonSchemaType_OBJECT,
 	//   		Properties: map[string]JsonSchema{
 	//   			"userId": &JsonSchema{
-	//   				"type": apigateway.JsonSchemaType_STRING,
+	//   				Type: apigateway.JsonSchemaType_STRING,
 	//   			},
 	//   			"name": &JsonSchema{
-	//   				"type": apigateway.JsonSchemaType_STRING,
+	//   				Type: apigateway.JsonSchemaType_STRING,
 	//   			},
 	//   		},
-	//   		Required: []*string{
+	//   		Required: &[]*string{
 	//   			jsii.String("userId"),
 	//   		},
 	//   	},

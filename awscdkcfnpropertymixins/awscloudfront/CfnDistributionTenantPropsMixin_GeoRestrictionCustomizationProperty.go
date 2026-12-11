@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   geoRestrictionCustomizationProperty := &GeoRestrictionCustomizationProperty{
-//   	Locations: []*string{
+//   	Locations: &[]*string{
 //   		jsii.String("locations"),
 //   	},
 //   	RestrictionType: jsii.String("restrictionType"),

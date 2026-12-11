@@ -9,7 +9,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   scopedActionsProperty := &ScopedActionsProperty{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ContextConditions: map[string][]*string{
@@ -17,24 +17,24 @@ package awscloudwatch
 //   			jsii.String("contextConditions"),
 //   		},
 //   	},
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceScopeProperty{
-//   			ResourceArns: []*string{
+//   			ResourceArns: &[]*string{
 //   				jsii.String("resourceArns"),
 //   			},
 //   			ResourceType: jsii.String("resourceType"),
-//   			RowScopeGroups: []interface{}{
-//   				[]interface{}{
+//   			RowScopeGroups: &[]interface{}{
+//   				&[]interface{}{
 //   					&RowScopeProperty{
 //   						Field: jsii.String("field"),
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			SignalTypes: []*string{
+//   			SignalTypes: &[]*string{
 //   				jsii.String("signalTypes"),
 //   			},
 //   			Tags: map[string]*string{

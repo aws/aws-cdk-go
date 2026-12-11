@@ -26,7 +26,7 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	MetricName: jsii.String("metricName"),
 //   	MetricType: jsii.String("metricType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

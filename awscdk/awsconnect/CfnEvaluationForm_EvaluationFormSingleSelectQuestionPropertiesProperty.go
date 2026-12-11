@@ -9,7 +9,7 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   evaluationFormSingleSelectQuestionPropertiesProperty := &EvaluationFormSingleSelectQuestionPropertiesProperty{
-//   	Options: []interface{}{
+//   	Options: &[]interface{}{
 //   		&EvaluationFormSingleSelectQuestionOptionProperty{
 //   			RefId: jsii.String("refId"),
 //   			Text: jsii.String("text"),
@@ -35,7 +35,7 @@ package awsconnect
 //   			SourceType: jsii.String("sourceType"),
 //   		},
 //   		DefaultOptionRefId: jsii.String("defaultOptionRefId"),
-//   		Options: []interface{}{
+//   		Options: &[]interface{}{
 //   			&EvaluationFormSingleSelectQuestionAutomationOptionProperty{
 //   				RuleCategory: &SingleSelectQuestionRuleCategoryAutomationProperty{
 //   					Category: jsii.String("category"),

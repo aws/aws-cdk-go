@@ -22,10 +22,10 @@ import (
 //   		Network: jsii.String("host"),
 //   		SecurityOpt: jsii.String("no-new-privileges"),
 //   		User: jsii.String("user:group"),
-//   		VolumesFrom: []*string{
+//   		VolumesFrom: &[]*string{
 //   			jsii.String("777f7dc92da7"),
 //   		},
-//   		Volumes: []DockerVolume{
+//   		Volumes: &[]DockerVolume{
 //   			&DockerVolume{
 //   				HostPath: jsii.String("/host-path"),
 //   				ContainerPath: jsii.String("/container-path"),

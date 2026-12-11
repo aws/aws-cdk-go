@@ -10,7 +10,7 @@ package awsefs
 //
 //   cfnMountTargetProps := &CfnMountTargetProps{
 //   	FileSystemId: jsii.String("fileSystemId"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),

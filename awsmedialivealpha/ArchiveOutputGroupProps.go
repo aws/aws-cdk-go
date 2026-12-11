@@ -14,13 +14,13 @@ import (
 //
 //   medialive.OutputGroupConfiguration_Archive(&ArchiveOutputGroupProps{
 //   	Name: jsii.String("archive"),
-//   	Destinations: []S3OutputDestination{
+//   	Destinations: &[]S3OutputDestination{
 //   		medialive.S3OutputDestination_ToBucket(bucket, jsii.String("archive/recording")),
 //   	},
 //   	RolloverInterval: awscdk.Duration_Seconds(jsii.Number(600)),
-//   	Outputs: []ArchiveOutputDefinition{
+//   	Outputs: &[]ArchiveOutputDefinition{
 //   		&ArchiveOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},

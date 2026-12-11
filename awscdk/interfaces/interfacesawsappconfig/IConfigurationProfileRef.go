@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfigurationProfile.
-// Experimental.
 type IConfigurationProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfigurationProfile resource.
-	// Experimental.
 	ConfigurationProfileRef() *ConfigurationProfileReference
 }
 

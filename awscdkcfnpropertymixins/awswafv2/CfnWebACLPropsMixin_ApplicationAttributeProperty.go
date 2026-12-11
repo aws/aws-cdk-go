@@ -12,7 +12,7 @@ package awswafv2
 //
 //   applicationAttributeProperty := &ApplicationAttributeProperty{
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

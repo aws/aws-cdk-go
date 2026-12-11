@@ -23,7 +23,7 @@ import (
 //   	StatusReason: &TelemetryPipelineStatusReasonProperty{
 //   		Description: jsii.String("description"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

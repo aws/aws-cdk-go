@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   opsWorksDeploymentStateChangeProps := &OpsWorksDeploymentStateChangeProps{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
-//   	DeploymentId: []*string{
+//   	DeploymentId: &[]*string{
 //   		jsii.String("deploymentId"),
 //   	},
-//   	Duration: []*string{
+//   	Duration: &[]*string{
 //   		jsii.String("duration"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InstanceIds: []*string{
+//   	InstanceIds: &[]*string{
 //   		jsii.String("instanceIds"),
 //   	},
-//   	StackId: []*string{
+//   	StackId: &[]*string{
 //   		jsii.String("stackId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

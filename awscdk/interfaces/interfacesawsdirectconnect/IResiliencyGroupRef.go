@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResiliencyGroup.
-// Experimental.
 type IResiliencyGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResiliencyGroup resource.
-	// Experimental.
 	ResiliencyGroupRef() *ResiliencyGroupReference
 }
 

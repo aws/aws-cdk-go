@@ -30,6 +30,12 @@ type CfnWebACLProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-webacl.html#cfn-wafv2-webacl-visibilityconfig
 	//
 	VisibilityConfig interface{} `field:"required" json:"visibilityConfig" yaml:"visibilityConfig"`
+	// Configures whether AWS WAF may store request logs for this web ACL outside its origin Region for analytics.
+	//
+	// Omit to use the default for the scope.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-webacl.html#cfn-wafv2-webacl-analyticsconfig
+	//
+	AnalyticsConfig interface{} `field:"optional" json:"analyticsConfig" yaml:"analyticsConfig"`
 	// Returns a list of `ApplicationAttribute` s.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-webacl.html#cfn-wafv2-webacl-applicationconfig
 	//

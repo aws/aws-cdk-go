@@ -41,16 +41,16 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnOIDCProviderPropsMixin := awscdkcfnpropertymixins.Aws_iam.NewCfnOIDCProviderPropsMixin(&CfnOIDCProviderMixinProps{
-//   	ClientIdList: []*string{
+//   	ClientIdList: &[]*string{
 //   		jsii.String("clientIdList"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	ThumbprintList: []*string{
+//   	ThumbprintList: &[]*string{
 //   		jsii.String("thumbprintList"),
 //   	},
 //   	Url: jsii.String("url"),

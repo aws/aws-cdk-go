@@ -16,7 +16,7 @@ package awsec2
 //   		Arn: jsii.String("arn"),
 //   		Id: jsii.String("id"),
 //   	},
-//   	LoadBalancers: []interface{}{
+//   	LoadBalancers: &[]interface{}{
 //   		&AnalysisComponentProperty{
 //   			Arn: jsii.String("arn"),
 //   			Id: jsii.String("id"),

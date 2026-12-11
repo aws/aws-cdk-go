@@ -26,7 +26,7 @@ import (
 //   	Definition: jsii.String("definition"),
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

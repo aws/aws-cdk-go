@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAdConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_ivs.NewCfnAdConfigurationPropsMixin(&CfnAdConfigurationMixinProps{
-//   	MediaTailorPlaybackConfigurations: []interface{}{
+//   	MediaTailorPlaybackConfigurations: &[]interface{}{
 //   		&MediaTailorPlaybackConfigurationProperty{
 //   			PlaybackConfigurationArn: jsii.String("playbackConfigurationArn"),
 //   		},
@@ -33,7 +33,7 @@ import (
 //   		DurationSeconds: jsii.Number(123),
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

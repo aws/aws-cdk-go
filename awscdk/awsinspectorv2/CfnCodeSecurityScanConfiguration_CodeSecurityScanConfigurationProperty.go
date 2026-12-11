@@ -9,13 +9,13 @@ package awsinspectorv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   codeSecurityScanConfigurationProperty := &CodeSecurityScanConfigurationProperty{
-//   	RuleSetCategories: []*string{
+//   	RuleSetCategories: &[]*string{
 //   		jsii.String("ruleSetCategories"),
 //   	},
 //
 //   	// the properties below are optional
 //   	ContinuousIntegrationScanConfiguration: &ContinuousIntegrationScanConfigurationProperty{
-//   		SupportedEvents: []*string{
+//   		SupportedEvents: &[]*string{
 //   			jsii.String("supportedEvents"),
 //   		},
 //   	},

@@ -16,10 +16,10 @@ package awseks
 //   var cluster Cluster
 //
 //   cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		ec2.NewInstanceType(jsii.String("m5.large")),
 //   	},
-//   	Taints: []TaintSpec{
+//   	Taints: &[]TaintSpec{
 //   		&TaintSpec{
 //   			Effect: eks.TaintEffect_NO_SCHEDULE,
 //   			Key: jsii.String("foo"),

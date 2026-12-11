@@ -9,7 +9,7 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   schemaRegistryConfigProperty := &SchemaRegistryConfigProperty{
-//   	AccessConfigs: []interface{}{
+//   	AccessConfigs: &[]interface{}{
 //   		&SchemaRegistryAccessConfigProperty{
 //   			Type: jsii.String("type"),
 //   			Uri: jsii.String("uri"),
@@ -17,7 +17,7 @@ package awslambda
 //   	},
 //   	EventRecordFormat: jsii.String("eventRecordFormat"),
 //   	SchemaRegistryUri: jsii.String("schemaRegistryUri"),
-//   	SchemaValidationConfigs: []interface{}{
+//   	SchemaValidationConfigs: &[]interface{}{
 //   		&SchemaValidationConfigProperty{
 //   			Attribute: jsii.String("attribute"),
 //   		},

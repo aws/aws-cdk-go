@@ -21,9 +21,9 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRegistryScanningConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_ecr.NewCfnRegistryScanningConfigurationPropsMixin(&CfnRegistryScanningConfigurationMixinProps{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ScanningRuleProperty{
-//   			RepositoryFilters: []interface{}{
+//   			RepositoryFilters: &[]interface{}{
 //   				&RepositoryFilterProperty{
 //   					Filter: jsii.String("filter"),
 //   					FilterType: jsii.String("filterType"),

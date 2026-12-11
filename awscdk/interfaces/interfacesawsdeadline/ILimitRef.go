@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Limit.
-// Experimental.
 type ILimitRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Limit resource.
-	// Experimental.
 	LimitRef() *LimitReference
 }
 

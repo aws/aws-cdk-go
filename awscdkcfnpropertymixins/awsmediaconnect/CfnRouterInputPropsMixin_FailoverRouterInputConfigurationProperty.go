@@ -13,7 +13,7 @@ package awsmediaconnect
 //   failoverRouterInputConfigurationProperty := &FailoverRouterInputConfigurationProperty{
 //   	NetworkInterfaceArn: jsii.String("networkInterfaceArn"),
 //   	PrimarySourceIndex: jsii.Number(123),
-//   	ProtocolConfigurations: []interface{}{
+//   	ProtocolConfigurations: &[]interface{}{
 //   		&FailoverRouterInputProtocolConfigurationProperty{
 //   			Rist: &RistRouterInputConfigurationProperty{
 //   				Port: jsii.Number(123),

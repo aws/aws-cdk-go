@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WALWorkspace.
-// Experimental.
 type IWALWorkspaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WALWorkspace resource.
-	// Experimental.
 	WalWorkspaceRef() *WALWorkspaceReference
 }
 

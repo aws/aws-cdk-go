@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnBudget := awscdk.Aws_deadline.NewCfnBudget(this, jsii.String("MyCfnBudget"), &CfnBudgetProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&BudgetActionToAddProperty{
 //   			ThresholdPercentage: jsii.Number(123),
 //   			Type: jsii.String("type"),
@@ -43,7 +43,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

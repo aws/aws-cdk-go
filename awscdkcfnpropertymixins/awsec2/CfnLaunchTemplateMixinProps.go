@@ -10,7 +10,7 @@ package awsec2
 //
 //   cfnLaunchTemplateMixinProps := &CfnLaunchTemplateMixinProps{
 //   	LaunchTemplateData: &LaunchTemplateDataProperty{
-//   		BlockDeviceMappings: []interface{}{
+//   		BlockDeviceMappings: &[]interface{}{
 //   			&BlockDeviceMappingProperty{
 //   				DeviceName: jsii.String("deviceName"),
 //   				Ebs: &EbsProperty{
@@ -48,12 +48,12 @@ package awsec2
 //   		DisableApiStop: jsii.Boolean(false),
 //   		DisableApiTermination: jsii.Boolean(false),
 //   		EbsOptimized: jsii.Boolean(false),
-//   		ElasticGpuSpecifications: []interface{}{
+//   		ElasticGpuSpecifications: &[]interface{}{
 //   			&ElasticGpuSpecificationProperty{
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		ElasticInferenceAccelerators: []interface{}{
+//   		ElasticInferenceAccelerators: &[]interface{}{
 //   			&LaunchTemplateElasticInferenceAcceleratorProperty{
 //   				Count: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -86,20 +86,20 @@ package awsec2
 //   				Max: jsii.Number(123),
 //   				Min: jsii.Number(123),
 //   			},
-//   			AcceleratorManufacturers: []*string{
+//   			AcceleratorManufacturers: &[]*string{
 //   				jsii.String("acceleratorManufacturers"),
 //   			},
-//   			AcceleratorNames: []*string{
+//   			AcceleratorNames: &[]*string{
 //   				jsii.String("acceleratorNames"),
 //   			},
 //   			AcceleratorTotalMemoryMiB: &AcceleratorTotalMemoryMiBProperty{
 //   				Max: jsii.Number(123),
 //   				Min: jsii.Number(123),
 //   			},
-//   			AcceleratorTypes: []*string{
+//   			AcceleratorTypes: &[]*string{
 //   				jsii.String("acceleratorTypes"),
 //   			},
-//   			AllowedInstanceTypes: []*string{
+//   			AllowedInstanceTypes: &[]*string{
 //   				jsii.String("allowedInstanceTypes"),
 //   			},
 //   			BareMetal: jsii.String("bareMetal"),
@@ -109,7 +109,7 @@ package awsec2
 //   			},
 //   			BaselinePerformanceFactors: &BaselinePerformanceFactorsProperty{
 //   				Cpu: &CpuProperty{
-//   					References: []interface{}{
+//   					References: &[]interface{}{
 //   						&ReferenceProperty{
 //   							InstanceFamily: jsii.String("instanceFamily"),
 //   						},
@@ -117,17 +117,17 @@ package awsec2
 //   				},
 //   			},
 //   			BurstablePerformance: jsii.String("burstablePerformance"),
-//   			CpuManufacturers: []*string{
+//   			CpuManufacturers: &[]*string{
 //   				jsii.String("cpuManufacturers"),
 //   			},
-//   			ExcludedInstanceTypes: []*string{
+//   			ExcludedInstanceTypes: &[]*string{
 //   				jsii.String("excludedInstanceTypes"),
 //   			},
-//   			InstanceGenerations: []*string{
+//   			InstanceGenerations: &[]*string{
 //   				jsii.String("instanceGenerations"),
 //   			},
 //   			LocalStorage: jsii.String("localStorage"),
-//   			LocalStorageTypes: []*string{
+//   			LocalStorageTypes: &[]*string{
 //   				jsii.String("localStorageTypes"),
 //   			},
 //   			MaxSpotPriceAsPercentageOfOptimalOnDemandPrice: jsii.Number(123),
@@ -162,7 +162,7 @@ package awsec2
 //   		InstanceType: jsii.String("instanceType"),
 //   		KernelId: jsii.String("kernelId"),
 //   		KeyName: jsii.String("keyName"),
-//   		LicenseSpecifications: []interface{}{
+//   		LicenseSpecifications: &[]interface{}{
 //   			&LicenseSpecificationProperty{
 //   				LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   			},
@@ -180,7 +180,7 @@ package awsec2
 //   		Monitoring: &MonitoringProperty{
 //   			Enabled: jsii.Boolean(false),
 //   		},
-//   		NetworkInterfaces: []interface{}{
+//   		NetworkInterfaces: &[]interface{}{
 //   			&NetworkInterfaceProperty{
 //   				AssociateCarrierIpAddress: jsii.Boolean(false),
 //   				AssociatePublicIpAddress: jsii.Boolean(false),
@@ -199,24 +199,24 @@ package awsec2
 //   						EnaSrdUdpEnabled: jsii.Boolean(false),
 //   					},
 //   				},
-//   				Groups: []interface{}{
+//   				Groups: &[]interface{}{
 //   					jsii.String("groups"),
 //   				},
 //   				InterfaceType: jsii.String("interfaceType"),
 //   				Ipv4PrefixCount: jsii.Number(123),
-//   				Ipv4Prefixes: []interface{}{
+//   				Ipv4Prefixes: &[]interface{}{
 //   					&Ipv4PrefixSpecificationProperty{
 //   						Ipv4Prefix: jsii.String("ipv4Prefix"),
 //   					},
 //   				},
 //   				Ipv6AddressCount: jsii.Number(123),
-//   				Ipv6Addresses: []interface{}{
+//   				Ipv6Addresses: &[]interface{}{
 //   					&Ipv6AddProperty{
 //   						Ipv6Address: jsii.String("ipv6Address"),
 //   					},
 //   				},
 //   				Ipv6PrefixCount: jsii.Number(123),
-//   				Ipv6Prefixes: []interface{}{
+//   				Ipv6Prefixes: &[]interface{}{
 //   					&Ipv6PrefixSpecificationProperty{
 //   						Ipv6Prefix: jsii.String("ipv6Prefix"),
 //   					},
@@ -225,7 +225,7 @@ package awsec2
 //   				NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   				PrimaryIpv6: jsii.Boolean(false),
 //   				PrivateIpAddress: jsii.String("privateIpAddress"),
-//   				PrivateIpAddresses: []interface{}{
+//   				PrivateIpAddresses: &[]interface{}{
 //   					&PrivateIpAddProperty{
 //   						Primary: jsii.Boolean(false),
 //   						PrivateIpAddress: jsii.String("privateIpAddress"),
@@ -255,16 +255,16 @@ package awsec2
 //   			HostnameType: jsii.String("hostnameType"),
 //   		},
 //   		RamDiskId: jsii.String("ramDiskId"),
-//   		SecurityGroupIds: []interface{}{
+//   		SecurityGroupIds: &[]interface{}{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		TagSpecifications: []interface{}{
+//   		TagSpecifications: &[]interface{}{
 //   			&TagSpecificationProperty{
 //   				ResourceType: jsii.String("resourceType"),
-//   				Tags: []CfnTag{
+//   				Tags: &[]CfnTag{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -275,10 +275,10 @@ package awsec2
 //   		UserData: jsii.String("userData"),
 //   	},
 //   	LaunchTemplateName: jsii.String("launchTemplateName"),
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&LaunchTemplateTagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

@@ -9,7 +9,7 @@ package awsapigateway
 //
 //   key := apigateway.NewRateLimitedApiKey(this, jsii.String("rate-limited-api-key"), &RateLimitedApiKeyProps{
 //   	CustomerId: jsii.String("hello-customer"),
-//   	ApiStages: []UsagePlanPerApiStage{
+//   	ApiStages: &[]UsagePlanPerApiStage{
 //   		&UsagePlanPerApiStage{
 //   			Stage: api.DeploymentStage,
 //   		},

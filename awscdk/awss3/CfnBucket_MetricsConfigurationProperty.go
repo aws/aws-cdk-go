@@ -16,7 +16,7 @@ package awss3
 //   	// the properties below are optional
 //   	AccessPointArn: jsii.String("accessPointArn"),
 //   	Prefix: jsii.String("prefix"),
-//   	TagFilters: []interface{}{
+//   	TagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

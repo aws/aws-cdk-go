@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPAMPool.
-// Experimental.
 type IIPAMPoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPAMPool resource.
-	// Experimental.
 	IpamPoolRef() *IPAMPoolReference
 }
 

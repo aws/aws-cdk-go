@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClusterSubnetGroup.
-// Experimental.
 type IClusterSubnetGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClusterSubnetGroup resource.
-	// Experimental.
 	ClusterSubnetGroupRef() *ClusterSubnetGroupReference
 }
 

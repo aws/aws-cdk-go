@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GlobalResolver.
-// Experimental.
 type IGlobalResolverRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GlobalResolver resource.
-	// Experimental.
 	GlobalResolverRef() *GlobalResolverReference
 }
 

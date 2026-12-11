@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainVerification.
-// Experimental.
 type IDomainVerificationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainVerification resource.
-	// Experimental.
 	DomainVerificationRef() *DomainVerificationReference
 }
 

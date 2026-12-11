@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReplicaKey.
-// Experimental.
 type IReplicaKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReplicaKey resource.
-	// Experimental.
 	ReplicaKeyRef() *ReplicaKeyReference
 }
 

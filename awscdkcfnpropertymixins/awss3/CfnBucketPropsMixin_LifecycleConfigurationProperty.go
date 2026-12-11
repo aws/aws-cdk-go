@@ -11,7 +11,7 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   lifecycleConfigurationProperty := &LifecycleConfigurationProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
 //   				DaysAfterInitiation: jsii.Number(123),
@@ -30,7 +30,7 @@ package awss3
 //   				StorageClass: jsii.String("storageClass"),
 //   				TransitionInDays: jsii.Number(123),
 //   			},
-//   			NoncurrentVersionTransitions: []interface{}{
+//   			NoncurrentVersionTransitions: &[]interface{}{
 //   				&NoncurrentVersionTransitionProperty{
 //   					NewerNoncurrentVersions: jsii.Number(123),
 //   					StorageClass: jsii.String("storageClass"),
@@ -41,7 +41,7 @@ package awss3
 //   			ObjectSizeLessThan: jsii.Number(123),
 //   			Prefix: jsii.String("prefix"),
 //   			Status: jsii.String("status"),
-//   			TagFilters: []interface{}{
+//   			TagFilters: &[]interface{}{
 //   				&TagFilterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -52,7 +52,7 @@ package awss3
 //   				TransitionDate: NewDate(),
 //   				TransitionInDays: jsii.Number(123),
 //   			},
-//   			Transitions: []interface{}{
+//   			Transitions: &[]interface{}{
 //   				&TransitionProperty{
 //   					StorageClass: jsii.String("storageClass"),
 //   					TransitionDate: NewDate(),

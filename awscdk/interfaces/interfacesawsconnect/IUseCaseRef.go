@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UseCase.
-// Experimental.
 type IUseCaseRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UseCase resource.
-	// Experimental.
 	UseCaseRef() *UseCaseReference
 }
 

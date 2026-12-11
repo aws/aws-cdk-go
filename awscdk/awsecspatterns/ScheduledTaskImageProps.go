@@ -18,7 +18,7 @@ import (
 //   	Image: containerImage,
 //
 //   	// the properties below are optional
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	ContainerName: jsii.String("containerName"),

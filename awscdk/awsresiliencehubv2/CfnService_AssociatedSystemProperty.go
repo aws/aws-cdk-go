@@ -10,7 +10,7 @@ package awsresiliencehubv2
 //   	SystemArn: jsii.String("systemArn"),
 //
 //   	// the properties below are optional
-//   	UserJourneyIds: []*string{
+//   	UserJourneyIds: &[]*string{
 //   		jsii.String("userJourneyIds"),
 //   	},
 //   }

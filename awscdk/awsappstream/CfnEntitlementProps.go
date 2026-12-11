@@ -10,7 +10,7 @@ package awsappstream
 //
 //   cfnEntitlementProps := &CfnEntitlementProps{
 //   	AppVisibility: jsii.String("appVisibility"),
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&AttributeProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

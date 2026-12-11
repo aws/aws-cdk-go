@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   kernelGatewayAppSettingsProperty := &KernelGatewayAppSettingsProperty{
-//   	CustomImages: []interface{}{
+//   	CustomImages: &[]interface{}{
 //   		&CustomImageProperty{
 //   			AppImageConfigName: jsii.String("appImageConfigName"),
 //   			ImageName: jsii.String("imageName"),
@@ -23,7 +23,7 @@ package awssagemaker
 //   		SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   		TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   	},
-//   	LifecycleConfigArns: []*string{
+//   	LifecycleConfigArns: &[]*string{
 //   		jsii.String("lifecycleConfigArns"),
 //   	},
 //   }

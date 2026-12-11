@@ -24,7 +24,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   zoneDelegationRecord := awscdk.Aws_route53.NewZoneDelegationRecord(this, jsii.String("MyZoneDelegationRecord"), &ZoneDelegationRecordProps{
-//   	NameServers: []*string{
+//   	NameServers: &[]*string{
 //   		jsii.String("nameServers"),
 //   	},
 //   	Zone: hostedZone,

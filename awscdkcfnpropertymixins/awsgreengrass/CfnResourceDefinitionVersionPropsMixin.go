@@ -28,7 +28,7 @@ import (
 //
 //   cfnResourceDefinitionVersionPropsMixin := awscdkcfnpropertymixins.Aws_greengrass.NewCfnResourceDefinitionVersionPropsMixin(&CfnResourceDefinitionVersionMixinProps{
 //   	ResourceDefinitionId: jsii.String("resourceDefinitionId"),
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceInstanceProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),
@@ -65,7 +65,7 @@ import (
 //   					SageMakerJobArn: jsii.String("sageMakerJobArn"),
 //   				},
 //   				SecretsManagerSecretResourceData: &SecretsManagerSecretResourceDataProperty{
-//   					AdditionalStagingLabelsToDownload: []*string{
+//   					AdditionalStagingLabelsToDownload: &[]*string{
 //   						jsii.String("additionalStagingLabelsToDownload"),
 //   					},
 //   					Arn: jsii.String("arn"),

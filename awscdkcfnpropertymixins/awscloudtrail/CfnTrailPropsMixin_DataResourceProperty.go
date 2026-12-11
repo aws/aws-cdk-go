@@ -33,7 +33,7 @@ package awscloudtrail
 //
 //   dataResourceProperty := &DataResourceProperty{
 //   	Type: jsii.String("type"),
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		jsii.String("values"),
 //   	},
 //   }

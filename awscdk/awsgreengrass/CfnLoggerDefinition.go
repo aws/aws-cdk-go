@@ -33,7 +33,7 @@ import (
 //
 //   	// the properties below are optional
 //   	InitialVersion: &LoggerDefinitionVersionProperty{
-//   		Loggers: []interface{}{
+//   		Loggers: &[]interface{}{
 //   			&LoggerProperty{
 //   				Component: jsii.String("component"),
 //   				Id: jsii.String("id"),

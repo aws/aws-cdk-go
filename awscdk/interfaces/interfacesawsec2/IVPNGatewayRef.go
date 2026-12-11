@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPNGateway.
-// Experimental.
 type IVPNGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPNGateway resource.
-	// Experimental.
 	VpnGatewayRef() *VPNGatewayReference
 }
 

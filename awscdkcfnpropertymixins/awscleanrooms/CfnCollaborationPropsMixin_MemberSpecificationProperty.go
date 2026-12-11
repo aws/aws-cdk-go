@@ -11,11 +11,11 @@ package awscleanrooms
 //   memberSpecificationProperty := &MemberSpecificationProperty{
 //   	AccountId: jsii.String("accountId"),
 //   	DisplayName: jsii.String("displayName"),
-//   	MemberAbilities: []*string{
+//   	MemberAbilities: &[]*string{
 //   		jsii.String("memberAbilities"),
 //   	},
 //   	MlMemberAbilities: &MLMemberAbilitiesProperty{
-//   		CustomMlMemberAbilities: []*string{
+//   		CustomMlMemberAbilities: &[]*string{
 //   			jsii.String("customMlMemberAbilities"),
 //   		},
 //   	},

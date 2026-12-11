@@ -9,11 +9,11 @@ package cloudassemblyschema
 //
 //   report := &PolicyValidationReportJson{
 //   	Version: jsii.String("1.0"),
-//   	PluginReports: []PluginReportJson{
+//   	PluginReports: &[]PluginReportJson{
 //   		&PluginReportJson{
 //   			PluginName: jsii.String("my-plugin"),
 //   			Conclusion: jsii.String("success"),
-//   			Violations: []PolicyViolationJson{
+//   			Violations: &[]PolicyViolationJson{
 //   			},
 //   		},
 //   	},

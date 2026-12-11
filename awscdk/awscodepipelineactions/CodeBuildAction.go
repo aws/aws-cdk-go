@@ -31,7 +31,7 @@ import (
 //   	}),
 //   	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   		"CLOUDFRONT_ID": &BuildEnvironmentVariable{
-//   			"value": distribution.distributionId,
+//   			Value: distribution.DistributionId,
 //   		},
 //   	},
 //   })
@@ -39,10 +39,10 @@ import (
 //   // Add Cloudfront invalidation permissions to the project
 //   distributionArn := fmt.Sprintf("arn:aws:cloudfront::%v:distribution/%v", this.Account, distribution.DistributionId)
 //   invalidateBuildProject.addToRolePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		distributionArn,
 //   	},
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("cloudfront:CreateInvalidation"),
 //   	},
 //   }))
@@ -51,10 +51,10 @@ import (
 //   deployBucket := s3.NewBucket(this, jsii.String("DeployBucket"))
 //   deployInput := codepipeline.NewArtifact()
 //   codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		&StageProps{
 //   			StageName: jsii.String("Deploy"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				codepipeline_actions.NewS3DeployAction(&S3DeployActionProps{
 //   					ActionName: jsii.String("S3Deploy"),
 //   					Bucket: deployBucket,

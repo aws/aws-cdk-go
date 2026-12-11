@@ -11,7 +11,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   metricMathAnomalyDetectorProperty := &MetricMathAnomalyDetectorProperty{
-//   	MetricDataQueries: []interface{}{
+//   	MetricDataQueries: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			Id: jsii.String("id"),
 //
@@ -25,7 +25,7 @@ package awscloudwatch
 //   					Namespace: jsii.String("namespace"),
 //
 //   					// the properties below are optional
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

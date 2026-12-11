@@ -10,11 +10,11 @@ package previewawsbatchevents
 //
 //   volumes := &Volumes{
 //   	Host: &Host{
-//   		SourcePath: []*string{
+//   		SourcePath: &[]*string{
 //   			jsii.String("sourcePath"),
 //   		},
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

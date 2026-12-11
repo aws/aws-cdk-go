@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ManagedNotificationAccountContactAssociation.
-// Experimental.
 type IManagedNotificationAccountContactAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ManagedNotificationAccountContactAssociation resource.
-	// Experimental.
 	ManagedNotificationAccountContactAssociationRef() *ManagedNotificationAccountContactAssociationReference
 }
 

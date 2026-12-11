@@ -9,22 +9,22 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   multiplexProgramPacketIdentifiersMapProperty := &MultiplexProgramPacketIdentifiersMapProperty{
-//   	AudioPids: []interface{}{
+//   	AudioPids: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	DvbSubPids: []interface{}{
+//   	DvbSubPids: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	DvbTeletextPid: jsii.Number(123),
 //   	EtvPlatformPid: jsii.Number(123),
 //   	EtvSignalPid: jsii.Number(123),
-//   	KlvDataPids: []interface{}{
+//   	KlvDataPids: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	PcrPid: jsii.Number(123),
 //   	PmtPid: jsii.Number(123),
 //   	PrivateMetadataPid: jsii.Number(123),
-//   	Scte27Pids: []interface{}{
+//   	Scte27Pids: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	Scte35Pid: jsii.Number(123),

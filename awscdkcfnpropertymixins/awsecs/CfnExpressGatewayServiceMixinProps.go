@@ -19,10 +19,10 @@ import (
 //   	InfrastructureRoleArn: jsii.String("infrastructureRoleArn"),
 //   	Memory: jsii.String("memory"),
 //   	NetworkConfiguration: &ExpressGatewayServiceNetworkConfigurationProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
@@ -31,11 +31,11 @@ import (
 //   			LogGroup: jsii.String("logGroup"),
 //   			LogStreamPrefix: jsii.String("logStreamPrefix"),
 //   		},
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
 //   		ContainerPort: jsii.Number(123),
-//   		Environment: []interface{}{
+//   		Environment: &[]interface{}{
 //   			&KeyValuePairProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -45,7 +45,7 @@ import (
 //   		RepositoryCredentials: &ExpressGatewayRepositoryCredentialsProperty{
 //   			CredentialsParameter: jsii.String("credentialsParameter"),
 //   		},
-//   		Secrets: []interface{}{
+//   		Secrets: &[]interface{}{
 //   			&SecretProperty{
 //   				Name: jsii.String("name"),
 //   				ValueFrom: jsii.String("valueFrom"),
@@ -59,7 +59,7 @@ import (
 //   		MinTaskCount: jsii.Number(123),
 //   	},
 //   	ServiceName: jsii.String("serviceName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

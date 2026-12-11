@@ -27,7 +27,7 @@ import (
 //   	MemorySizeInGBs: jsii.Number(123),
 //   	Ocid: jsii.String("ocid"),
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

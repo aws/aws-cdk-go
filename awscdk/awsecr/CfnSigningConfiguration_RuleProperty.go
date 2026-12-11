@@ -14,7 +14,7 @@ package awsecr
 //   	SigningProfileArn: jsii.String("signingProfileArn"),
 //
 //   	// the properties below are optional
-//   	RepositoryFilters: []interface{}{
+//   	RepositoryFilters: &[]interface{}{
 //   		&RepositoryFilterProperty{
 //   			Filter: jsii.String("filter"),
 //   			FilterType: jsii.String("filterType"),

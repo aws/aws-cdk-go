@@ -30,7 +30,7 @@ import (
 //   		CustomerManagedKeyEnabled: jsii.Boolean(false),
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

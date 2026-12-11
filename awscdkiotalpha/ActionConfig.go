@@ -89,7 +89,7 @@ import (
 //   			},
 //   			ConfirmationUrl: jsii.String("confirmationUrl"),
 //   			EnableBatching: jsii.Boolean(false),
-//   			Headers: []interface{}{
+//   			Headers: &[]interface{}{
 //   				&HttpActionHeaderProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -131,9 +131,9 @@ import (
 //   			MessageId: jsii.String("messageId"),
 //   		},
 //   		IotSiteWise: &IotSiteWiseActionProperty{
-//   			PutAssetPropertyValueEntries: []interface{}{
+//   			PutAssetPropertyValueEntries: &[]interface{}{
 //   				&PutAssetPropertyValueEntryProperty{
-//   					PropertyValues: []interface{}{
+//   					PropertyValues: &[]interface{}{
 //   						&AssetPropertyValueProperty{
 //   							Timestamp: &AssetPropertyTimestampProperty{
 //   								TimeInSeconds: jsii.String("timeInSeconds"),
@@ -170,7 +170,7 @@ import (
 //   			Topic: jsii.String("topic"),
 //
 //   			// the properties below are optional
-//   			Headers: []interface{}{
+//   			Headers: &[]interface{}{
 //   				&KafkaActionHeaderProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -222,7 +222,7 @@ import (
 //   				MessageExpiry: jsii.String("messageExpiry"),
 //   				PayloadFormatIndicator: jsii.String("payloadFormatIndicator"),
 //   				ResponseTopic: jsii.String("responseTopic"),
-//   				UserProperties: []interface{}{
+//   				UserProperties: &[]interface{}{
 //   					&UserPropertyProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -262,7 +262,7 @@ import (
 //   		},
 //   		Timestream: &TimestreamActionProperty{
 //   			DatabaseName: jsii.String("databaseName"),
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&TimestreamDimensionProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

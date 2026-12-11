@@ -9,42 +9,42 @@ package previewawsdlmevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   policyDetailsItem := &PolicyDetailsItem{
-//   	CopyTags: []*string{
+//   	CopyTags: &[]*string{
 //   		jsii.String("copyTags"),
 //   	},
 //   	CreateRule: &CreateRule{
-//   		Interval: []*string{
+//   		Interval: &[]*string{
 //   			jsii.String("interval"),
 //   		},
-//   		IntervalUnit: []*string{
+//   		IntervalUnit: &[]*string{
 //   			jsii.String("intervalUnit"),
 //   		},
-//   		Times: []*string{
+//   		Times: &[]*string{
 //   			jsii.String("times"),
 //   		},
 //   	},
 //   	FastRestoreRule: &FastRestoreRule{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
-//   		Count: []*string{
+//   		Count: &[]*string{
 //   			jsii.String("count"),
 //   		},
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   	RetainRule: &RetainRule{
-//   		Count: []*string{
+//   		Count: &[]*string{
 //   			jsii.String("count"),
 //   		},
 //   	},
-//   	TagsToAdd: []PolicyDetailsItemItem{
+//   	TagsToAdd: &[]PolicyDetailsItemItem{
 //   		&PolicyDetailsItemItem{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

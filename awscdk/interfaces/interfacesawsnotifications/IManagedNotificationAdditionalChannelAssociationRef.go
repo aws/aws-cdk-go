@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ManagedNotificationAdditionalChannelAssociation.
-// Experimental.
 type IManagedNotificationAdditionalChannelAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ManagedNotificationAdditionalChannelAssociation resource.
-	// Experimental.
 	ManagedNotificationAdditionalChannelAssociationRef() *ManagedNotificationAdditionalChannelAssociationReference
 }
 

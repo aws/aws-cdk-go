@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VariantStore.
-// Experimental.
 type IVariantStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VariantStore resource.
-	// Experimental.
 	VariantStoreRef() *VariantStoreReference
 }
 

@@ -10,7 +10,7 @@ package awsecs
 //
 //   container := taskDefinition.AddContainer(jsii.String("web"), &ContainerDefinitionOptions{
 //   	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-//   	PortMappings: []PortMapping{
+//   	PortMappings: &[]PortMapping{
 //   		&PortMapping{
 //   			ContainerPort: jsii.Number(80),
 //   			Protocol: ecs.Protocol_TCP,
@@ -24,7 +24,7 @@ package awsecs
 //   		Size: awscdk.Size_Gibibytes(jsii.Number(15)),
 //   		VolumeType: ec2.EbsDeviceVolumeType_GP3,
 //   		FileSystemType: ecs.FileSystemType_XFS,
-//   		TagSpecifications: []EBSTagSpecification{
+//   		TagSpecifications: &[]EBSTagSpecification{
 //   			&EBSTagSpecification{
 //   				Tags: map[string]*string{
 //   					"purpose": jsii.String("production"),

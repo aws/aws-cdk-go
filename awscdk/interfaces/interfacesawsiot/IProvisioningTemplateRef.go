@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProvisioningTemplate.
-// Experimental.
 type IProvisioningTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProvisioningTemplate resource.
-	// Experimental.
 	ProvisioningTemplateRef() *ProvisioningTemplateReference
 }
 

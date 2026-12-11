@@ -12,75 +12,75 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   devOpsGuruNewRecommendationCreatedProps := &DevOpsGuruNewRecommendationCreatedProps{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InsightDescription: []*string{
+//   	InsightDescription: &[]*string{
 //   		jsii.String("insightDescription"),
 //   	},
-//   	InsightId: []*string{
+//   	InsightId: &[]*string{
 //   		jsii.String("insightId"),
 //   	},
-//   	InsightName: []*string{
+//   	InsightName: &[]*string{
 //   		jsii.String("insightName"),
 //   	},
-//   	InsightType: []*string{
+//   	InsightType: &[]*string{
 //   		jsii.String("insightType"),
 //   	},
-//   	InsightUrl: []*string{
+//   	InsightUrl: &[]*string{
 //   		jsii.String("insightUrl"),
 //   	},
-//   	MessageType: []*string{
+//   	MessageType: &[]*string{
 //   		jsii.String("messageType"),
 //   	},
-//   	Recommendations: []Recommendation{
+//   	Recommendations: &[]Recommendation{
 //   		&Recommendation{
-//   			Description: []*string{
+//   			Description: &[]*string{
 //   				jsii.String("description"),
 //   			},
-//   			Link: []*string{
+//   			Link: &[]*string{
 //   				jsii.String("link"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Reason: []*string{
+//   			Reason: &[]*string{
 //   				jsii.String("reason"),
 //   			},
-//   			RelatedAnomalies: []RelatedAnomaly{
+//   			RelatedAnomalies: &[]RelatedAnomaly{
 //   				&RelatedAnomaly{
-//   					AssociatedResourceArns: []*string{
+//   					AssociatedResourceArns: &[]*string{
 //   						jsii.String("associatedResourceArns"),
 //   					},
-//   					Resources: []AnomalyResource{
+//   					Resources: &[]AnomalyResource{
 //   						&AnomalyResource{
-//   							Name: []*string{
+//   							Name: &[]*string{
 //   								jsii.String("name"),
 //   							},
-//   							Type: []*string{
+//   							Type: &[]*string{
 //   								jsii.String("type"),
 //   							},
 //   						},
 //   					},
-//   					SourceDetails: []RelatedAnomalySourceDetail{
+//   					SourceDetails: &[]RelatedAnomalySourceDetail{
 //   						&RelatedAnomalySourceDetail{
-//   							CloudWatchMetrics: []CloudWatchDimension{
+//   							CloudWatchMetrics: &[]CloudWatchDimension{
 //   								&CloudWatchDimension{
-//   									MetricName: []*string{
+//   									MetricName: &[]*string{
 //   										jsii.String("metricName"),
 //   									},
-//   									Namespace: []*string{
+//   									Namespace: &[]*string{
 //   										jsii.String("namespace"),
 //   									},
 //   								},
@@ -89,17 +89,17 @@ import (
 //   					},
 //   				},
 //   			},
-//   			RelatedEvents: []RelatedEvent{
+//   			RelatedEvents: &[]RelatedEvent{
 //   				&RelatedEvent{
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
-//   					Resources: []EventResource{
+//   					Resources: &[]EventResource{
 //   						&EventResource{
-//   							Name: []*string{
+//   							Name: &[]*string{
 //   								jsii.String("name"),
 //   							},
-//   							Type: []*string{
+//   							Type: &[]*string{
 //   								jsii.String("type"),
 //   							},
 //   						},
@@ -108,30 +108,30 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Region: []*string{
+//   	Region: &[]*string{
 //   		jsii.String("region"),
 //   	},
 //   	ResourceCollection: &ResourceCollection{
 //   		CloudFormation: &CloudFormation{
-//   			StackNames: []*string{
+//   			StackNames: &[]*string{
 //   				jsii.String("stackNames"),
 //   			},
 //   		},
-//   		Tags: []TagType{
+//   		Tags: &[]TagType{
 //   			&TagType{
-//   				AppBoundaryKey: []*string{
+//   				AppBoundaryKey: &[]*string{
 //   					jsii.String("appBoundaryKey"),
 //   				},
-//   				TagValues: []*string{
+//   				TagValues: &[]*string{
 //   					jsii.String("tagValues"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	StartTimeIso: []*string{
+//   	StartTimeIso: &[]*string{
 //   		jsii.String("startTimeIso"),
 //   	},
 //   }

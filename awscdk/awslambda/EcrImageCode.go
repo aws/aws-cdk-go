@@ -22,10 +22,10 @@ import (
 //   var repository Repository
 //
 //   ecrImageCode := awscdk.Aws_lambda.NewEcrImageCode(repository, &EcrImageCodeProps{
-//   	Cmd: []*string{
+//   	Cmd: &[]*string{
 //   		jsii.String("cmd"),
 //   	},
-//   	Entrypoint: []*string{
+//   	Entrypoint: &[]*string{
 //   		jsii.String("entrypoint"),
 //   	},
 //   	Tag: jsii.String("tag"),

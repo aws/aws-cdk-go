@@ -20,12 +20,12 @@ package awss3
 //   	EventBridgeConfiguration: &EventBridgeConfigurationProperty{
 //   		EventBridgeEnabled: jsii.Boolean(false),
 //   	},
-//   	LambdaConfigurations: []interface{}{
+//   	LambdaConfigurations: &[]interface{}{
 //   		&LambdaConfigurationProperty{
 //   			Event: jsii.String("event"),
 //   			Filter: &NotificationFilterProperty{
 //   				S3Key: &S3KeyFilterProperty{
-//   					Rules: []interface{}{
+//   					Rules: &[]interface{}{
 //   						&FilterRuleProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
@@ -36,12 +36,12 @@ package awss3
 //   			Function: jsii.String("function"),
 //   		},
 //   	},
-//   	QueueConfigurations: []interface{}{
+//   	QueueConfigurations: &[]interface{}{
 //   		&QueueConfigurationProperty{
 //   			Event: jsii.String("event"),
 //   			Filter: &NotificationFilterProperty{
 //   				S3Key: &S3KeyFilterProperty{
-//   					Rules: []interface{}{
+//   					Rules: &[]interface{}{
 //   						&FilterRuleProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
@@ -52,12 +52,12 @@ package awss3
 //   			Queue: jsii.String("queue"),
 //   		},
 //   	},
-//   	TopicConfigurations: []interface{}{
+//   	TopicConfigurations: &[]interface{}{
 //   		&TopicConfigurationProperty{
 //   			Event: jsii.String("event"),
 //   			Filter: &NotificationFilterProperty{
 //   				S3Key: &S3KeyFilterProperty{
-//   					Rules: []interface{}{
+//   					Rules: &[]interface{}{
 //   						&FilterRuleProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

@@ -24,7 +24,7 @@ import (
 //
 //   cfnInputSecurityGroup := awscdk.Aws_medialive.NewCfnInputSecurityGroup(this, jsii.String("MyCfnInputSecurityGroup"), &CfnInputSecurityGroupProps{
 //   	Tags: tags,
-//   	WhitelistRules: []interface{}{
+//   	WhitelistRules: &[]interface{}{
 //   		&InputWhitelistRuleCidrProperty{
 //   			Cidr: jsii.String("cidr"),
 //   		},

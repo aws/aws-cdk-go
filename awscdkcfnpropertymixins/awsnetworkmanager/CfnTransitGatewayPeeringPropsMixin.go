@@ -22,7 +22,7 @@ import (
 //
 //   cfnTransitGatewayPeeringPropsMixin := awscdkcfnpropertymixins.Aws_networkmanager.NewCfnTransitGatewayPeeringPropsMixin(&CfnTransitGatewayPeeringMixinProps{
 //   	CoreNetworkId: jsii.String("coreNetworkId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

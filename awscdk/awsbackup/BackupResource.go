@@ -41,7 +41,7 @@ import (
 //   myCoolConstruct := constructs.NewConstruct(this, jsii.String("MyCoolConstruct"))
 //
 //   plan.AddSelection(jsii.String("Selection"), &BackupSelectionOptions{
-//   	Resources: []BackupResource{
+//   	Resources: &[]BackupResource{
 //   		backup.BackupResource_FromDynamoDbTable(myTable),
 //   		backup.BackupResource_FromRdsDatabaseInstance(myDatabaseInstance),
 //   		backup.BackupResource_FromRdsDatabaseCluster(myDatabaseCluster),

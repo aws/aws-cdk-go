@@ -18,13 +18,13 @@ package awsappmesh
 //   	},
 //
 //   	// the properties below are optional
-//   	GrpcRetryEvents: []*string{
+//   	GrpcRetryEvents: &[]*string{
 //   		jsii.String("grpcRetryEvents"),
 //   	},
-//   	HttpRetryEvents: []*string{
+//   	HttpRetryEvents: &[]*string{
 //   		jsii.String("httpRetryEvents"),
 //   	},
-//   	TcpRetryEvents: []*string{
+//   	TcpRetryEvents: &[]*string{
 //   		jsii.String("tcpRetryEvents"),
 //   	},
 //   }

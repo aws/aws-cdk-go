@@ -10,10 +10,10 @@ package awsimagebuilder
 //
 //   componentConfigurationProperty := &ComponentConfigurationProperty{
 //   	ComponentArn: jsii.String("componentArn"),
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ComponentParameterProperty{
 //   			Name: jsii.String("name"),
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

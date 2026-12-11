@@ -16,7 +16,7 @@ package awsbedrock
 //   	Description: jsii.String("description"),
 //   	FlowArn: jsii.String("flowArn"),
 //   	Name: jsii.String("name"),
-//   	RoutingConfiguration: []interface{}{
+//   	RoutingConfiguration: &[]interface{}{
 //   		&FlowAliasRoutingConfigurationListItemProperty{
 //   			FlowVersion: jsii.String("flowVersion"),
 //   		},

@@ -12,7 +12,7 @@ package awsbedrockagentcore
 //   	CreatedAt: jsii.String("createdAt"),
 //   	Description: jsii.String("description"),
 //   	MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   		MetadataSchema: []interface{}{
+//   		MetadataSchema: &[]interface{}{
 //   			&MetadataSchemaEntryProperty{
 //   				ExtractionConfig: &ExtractionConfigProperty{
 //   					LlmExtractionConfig: &LlmExtractionConfigProperty{
@@ -24,13 +24,13 @@ package awsbedrockagentcore
 //   								MinValue: jsii.Number(123),
 //   							},
 //   							StringListValidation: &StringListValidationProperty{
-//   								AllowedValues: []*string{
+//   								AllowedValues: &[]*string{
 //   									jsii.String("allowedValues"),
 //   								},
 //   								MaxItems: jsii.Number(123),
 //   							},
 //   							StringValidation: &StringValidationProperty{
-//   								AllowedValues: []*string{
+//   								AllowedValues: &[]*string{
 //   									jsii.String("allowedValues"),
 //   								},
 //   							},
@@ -44,10 +44,10 @@ package awsbedrockagentcore
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("namespaces"),
 //   	},
-//   	NamespaceTemplates: []*string{
+//   	NamespaceTemplates: &[]*string{
 //   		jsii.String("namespaceTemplates"),
 //   	},
 //   	RecordExpiryDurationDays: jsii.Number(123),

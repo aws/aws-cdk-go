@@ -25,14 +25,14 @@ import (
 //   	Fields: map[string]interface{}{
 //   		"fieldsKey": []interface{}{
 //   			&RecommenderSchemaFieldProperty{
-//   				"contentType": jsii.String("contentType"),
-//   				"featureType": jsii.String("featureType"),
-//   				"targetFieldName": jsii.String("targetFieldName"),
+//   				ContentType: jsii.String("contentType"),
+//   				FeatureType: jsii.String("featureType"),
+//   				TargetFieldName: jsii.String("targetFieldName"),
 //   			},
 //   		},
 //   	},
 //   	RecommenderSchemaName: jsii.String("recommenderSchemaName"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

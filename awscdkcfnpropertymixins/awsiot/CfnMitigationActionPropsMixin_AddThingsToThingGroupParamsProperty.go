@@ -10,7 +10,7 @@ package awsiot
 //
 //   addThingsToThingGroupParamsProperty := &AddThingsToThingGroupParamsProperty{
 //   	OverrideDynamicGroups: jsii.Boolean(false),
-//   	ThingGroupNames: []*string{
+//   	ThingGroupNames: &[]*string{
 //   		jsii.String("thingGroupNames"),
 //   	},
 //   }

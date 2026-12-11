@@ -23,7 +23,7 @@ import (
 //   	Attributes: map[string]*string{
 //   		"attributesKey": jsii.String("attributes"),
 //   	},
-//   	StateTemplates: []interface{}{
+//   	StateTemplates: &[]interface{}{
 //   		&StateTemplateAssociationProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			StateTemplateUpdateStrategy: &StateTemplateUpdateStrategyProperty{
@@ -37,7 +37,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

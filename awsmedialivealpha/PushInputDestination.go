@@ -16,7 +16,7 @@ import (
 //
 //   pushInputDestination := &PushInputDestination{
 //   	Network: networkRef,
-//   	NetworkRoutes: []NetworkRoute{
+//   	NetworkRoutes: &[]NetworkRoute{
 //   		&NetworkRoute{
 //   			Cidr: jsii.String("cidr"),
 //   			Gateway: jsii.String("gateway"),

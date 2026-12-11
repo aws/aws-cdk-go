@@ -18,7 +18,7 @@ import (
 //   buildOutput := codepipeline.NewArtifact()
 //   deployStage := pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Deploy"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		codepipeline_actions.NewEcsDeployAction(&EcsDeployActionProps{
 //   			ActionName: jsii.String("DeployAction"),
 //   			Service: *Service,

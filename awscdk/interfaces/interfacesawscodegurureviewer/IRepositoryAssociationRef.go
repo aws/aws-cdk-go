@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RepositoryAssociation.
-// Experimental.
 type IRepositoryAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RepositoryAssociation resource.
-	// Experimental.
 	RepositoryAssociationRef() *RepositoryAssociationReference
 }
 

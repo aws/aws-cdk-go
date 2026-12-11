@@ -14,7 +14,7 @@ package awscloudwatch
 //   	Namespace: jsii.String("namespace"),
 //
 //   	// the properties below are optional
-//   	MetricNames: []*string{
+//   	MetricNames: &[]*string{
 //   		jsii.String("metricNames"),
 //   	},
 //   }

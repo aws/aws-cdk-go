@@ -15,7 +15,7 @@ package awslogs
 //
 //   	// the properties below are optional
 //   	DefaultValue: jsii.Number(123),
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&DimensionProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

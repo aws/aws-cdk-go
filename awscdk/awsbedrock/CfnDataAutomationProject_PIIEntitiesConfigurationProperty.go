@@ -11,7 +11,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pIIEntitiesConfigurationProperty := &PIIEntitiesConfigurationProperty{
-//   	PiiEntityTypes: []*string{
+//   	PiiEntityTypes: &[]*string{
 //   		jsii.String("piiEntityTypes"),
 //   	},
 //   	RedactionMaskMode: jsii.String("redactionMaskMode"),

@@ -8,14 +8,14 @@ package awsnetworkfirewall
 //
 //   route53ResolvedIPValidationProperty := &Route53ResolvedIPValidationProperty{
 //   	Action: jsii.String("action"),
-//   	BypassDestinationValidationIpRanges: []interface{}{
+//   	BypassDestinationValidationIpRanges: &[]interface{}{
 //   		&AddressProperty{
 //   			AddressDefinition: jsii.String("addressDefinition"),
 //   		},
 //   	},
 //   	DnsExpiryExceptionPolicy: jsii.String("dnsExpiryExceptionPolicy"),
 //   	DnsFirewallRuleGroupId: jsii.String("dnsFirewallRuleGroupId"),
-//   	SourceIpRanges: []interface{}{
+//   	SourceIpRanges: &[]interface{}{
 //   		&AddressProperty{
 //   			AddressDefinition: jsii.String("addressDefinition"),
 //   		},

@@ -23,10 +23,10 @@ import (
 //   var tags interface{}
 //
 //   cfnInput := awscdk.Aws_medialive.NewCfnInput(this, jsii.String("MyCfnInput"), &CfnInputProps{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&InputDestinationRequestProperty{
 //   			Network: jsii.String("network"),
-//   			NetworkRoutes: []interface{}{
+//   			NetworkRoutes: &[]interface{}{
 //   				&InputRequestDestinationRouteProperty{
 //   					Cidr: jsii.String("cidr"),
 //   					Gateway: jsii.String("gateway"),
@@ -36,22 +36,22 @@ import (
 //   			StreamName: jsii.String("streamName"),
 //   		},
 //   	},
-//   	InputDevices: []interface{}{
+//   	InputDevices: &[]interface{}{
 //   		&InputDeviceSettingsProperty{
 //   			Id: jsii.String("id"),
 //   		},
 //   	},
 //   	InputNetworkLocation: jsii.String("inputNetworkLocation"),
-//   	InputSecurityGroups: []*string{
+//   	InputSecurityGroups: &[]*string{
 //   		jsii.String("inputSecurityGroups"),
 //   	},
-//   	MediaConnectFlows: []interface{}{
+//   	MediaConnectFlows: &[]interface{}{
 //   		&MediaConnectFlowRequestProperty{
 //   			FlowArn: jsii.String("flowArn"),
 //   		},
 //   	},
 //   	MulticastSettings: &MulticastSettingsCreateRequestProperty{
-//   		Sources: []interface{}{
+//   		Sources: &[]interface{}{
 //   			&MulticastSourceCreateRequestProperty{
 //   				SourceIp: jsii.String("sourceIp"),
 //   				Url: jsii.String("url"),
@@ -61,7 +61,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	RouterSettings: &RouterSettingsProperty{
-//   		Destinations: []interface{}{
+//   		Destinations: &[]interface{}{
 //   			&RouterDestinationSettingsProperty{
 //   				AvailabilityZoneName: jsii.String("availabilityZoneName"),
 //
@@ -72,20 +72,20 @@ import (
 //   		EncryptionType: jsii.String("encryptionType"),
 //   		SecretArn: jsii.String("secretArn"),
 //   	},
-//   	SdiSources: []*string{
+//   	SdiSources: &[]*string{
 //   		jsii.String("sdiSources"),
 //   	},
 //   	Smpte2110ReceiverGroupSettings: &Smpte2110ReceiverGroupSettingsProperty{
-//   		Smpte2110ReceiverGroups: []interface{}{
+//   		Smpte2110ReceiverGroups: &[]interface{}{
 //   			&Smpte2110ReceiverGroupProperty{
 //   				SdpSettings: &Smpte2110ReceiverGroupSdpSettingsProperty{
-//   					AncillarySdps: []interface{}{
+//   					AncillarySdps: &[]interface{}{
 //   						&InputSdpLocationProperty{
 //   							MediaIndex: jsii.Number(123),
 //   							SdpUrl: jsii.String("sdpUrl"),
 //   						},
 //   					},
-//   					AudioSdps: []interface{}{
+//   					AudioSdps: &[]interface{}{
 //   						&InputSdpLocationProperty{
 //   							MediaIndex: jsii.Number(123),
 //   							SdpUrl: jsii.String("sdpUrl"),
@@ -99,7 +99,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&InputSourceRequestProperty{
 //   			PasswordParam: jsii.String("passwordParam"),
 //   			Url: jsii.String("url"),
@@ -107,7 +107,7 @@ import (
 //   		},
 //   	},
 //   	SrtSettings: &SrtSettingsRequestProperty{
-//   		SrtCallerSources: []interface{}{
+//   		SrtCallerSources: &[]interface{}{
 //   			&SrtCallerSourceRequestProperty{
 //   				Decryption: &SrtCallerDecryptionRequestProperty{
 //   					Algorithm: jsii.String("algorithm"),
@@ -131,10 +131,10 @@ import (
 //   	Tags: tags,
 //   	Type: jsii.String("type"),
 //   	Vpc: &InputVpcRequestProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

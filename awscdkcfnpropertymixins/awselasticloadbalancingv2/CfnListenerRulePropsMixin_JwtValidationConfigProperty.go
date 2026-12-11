@@ -7,11 +7,11 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   jwtValidationConfigProperty := &JwtValidationConfigProperty{
-//   	AdditionalClaims: []interface{}{
+//   	AdditionalClaims: &[]interface{}{
 //   		&JwtValidationActionAdditionalClaimProperty{
 //   			Format: jsii.String("format"),
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

@@ -17,7 +17,7 @@ package awssagemaker
 //   	IsTunable: jsii.Boolean(false),
 //   	Range: &ParameterRangeProperty{
 //   		CategoricalParameterRangeSpecification: &CategoricalParameterRangeSpecificationProperty{
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

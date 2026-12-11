@@ -17,7 +17,7 @@ import (
 //   	AssumedBy: iam.NewCompositePrincipal(
 //   	iam.NewServicePrincipal(jsii.String("rds.amazonaws.com")),
 //   	iam.NewServicePrincipal(jsii.String("directoryservice.rds.amazonaws.com"))),
-//   	ManagedPolicies: []IManagedPolicy{
+//   	ManagedPolicies: &[]IManagedPolicy{
 //   		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("service-role/AmazonRDSDirectoryServiceAccess")),
 //   	},
 //   })

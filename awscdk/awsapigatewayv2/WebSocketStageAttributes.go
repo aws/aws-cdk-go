@@ -15,7 +15,7 @@ package awsapigatewayv2
 //   apiKey := apigwv2.NewApiKey(this, jsii.String("MyApiKey"))
 //
 //   usagePlan := apigwv2.NewUsagePlan(this, jsii.String("MyUsagePlan"), &UsagePlanProps{
-//   	ApiStages: []UsagePlanPerApiStage{
+//   	ApiStages: &[]UsagePlanPerApiStage{
 //   		&UsagePlanPerApiStage{
 //   			Api: webSocketApi,
 //   			Stage: importedStage,

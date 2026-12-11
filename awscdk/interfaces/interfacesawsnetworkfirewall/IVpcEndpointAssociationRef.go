@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VpcEndpointAssociation.
-// Experimental.
 type IVpcEndpointAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VpcEndpointAssociation resource.
-	// Experimental.
 	VpcEndpointAssociationRef() *VpcEndpointAssociationReference
 }
 

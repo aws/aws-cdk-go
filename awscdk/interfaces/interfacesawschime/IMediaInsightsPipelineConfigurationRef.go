@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MediaInsightsPipelineConfiguration.
-// Experimental.
 type IMediaInsightsPipelineConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MediaInsightsPipelineConfiguration resource.
-	// Experimental.
 	MediaInsightsPipelineConfigurationRef() *MediaInsightsPipelineConfigurationReference
 }
 

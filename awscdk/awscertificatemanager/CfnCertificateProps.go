@@ -18,7 +18,8 @@ import (
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),
 //   	CertificateExport: jsii.String("certificateExport"),
 //   	CertificateTransparencyLoggingPreference: jsii.String("certificateTransparencyLoggingPreference"),
-//   	DomainValidationOptions: []interface{}{
+//   	CertificateUsage: jsii.String("certificateUsage"),
+//   	DomainValidationOptions: &[]interface{}{
 //   		&DomainValidationOptionProperty{
 //   			DomainName: jsii.String("domainName"),
 //   			HostedZoneId: jsii.String("hostedZoneId"),
@@ -26,10 +27,11 @@ import (
 //   		},
 //   	},
 //   	KeyAlgorithm: jsii.String("keyAlgorithm"),
-//   	SubjectAlternativeNames: []*string{
+//   	RootHierarchyType: jsii.String("rootHierarchyType"),
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("subjectAlternativeNames"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -71,6 +73,12 @@ type CfnCertificateProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-certificatetransparencyloggingpreference
 	//
 	CertificateTransparencyLoggingPreference *string `field:"optional" json:"certificateTransparencyLoggingPreference" yaml:"certificateTransparencyLoggingPreference"`
+	// The extended key usage of an Amazon N2 certificate.
+	//
+	// Valid only with RootHierarchyType. Defaults to CLIENT_AND_SERVER_AUTH. CLIENT_AUTH_ONLY requires N2_AMAZON_MANAGED.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-certificateusage
+	//
+	CertificateUsage *string `field:"optional" json:"certificateUsage" yaml:"certificateUsage"`
 	// Domain information that domain name registrars use to verify your identity.
 	//
 	// > In order for a AWS::CertificateManager::Certificate to be provisioned and validated in CloudFormation automatically, the `DomainName` property needs to be identical to one of the `DomainName` property supplied in DomainValidationOptions, if the ValidationMethod is **DNS**. Failing to keep them like-for-like will result in failure to create the domain validation records in Route53.
@@ -93,6 +101,12 @@ type CfnCertificateProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-keyalgorithm
 	//
 	KeyAlgorithm *string `field:"optional" json:"keyAlgorithm" yaml:"keyAlgorithm"`
+	// The Amazon N2 root hierarchy that issues the certificate.
+	//
+	// Omit for a public TLS certificate. Amazon N2 roots are not trusted by browsers.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-roothierarchytype
+	//
+	RootHierarchyType *string `field:"optional" json:"rootHierarchyType" yaml:"rootHierarchyType"`
 	// Additional FQDNs to be included in the Subject Alternative Name extension of the ACM certificate.
 	//
 	// For example, you can add www.example.net to a certificate for which the `DomainName` field is www.example.com if users can reach your site by using either name.

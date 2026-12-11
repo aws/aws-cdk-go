@@ -13,7 +13,7 @@ package awsbedrockagentcorealpha
 //
 //   managedStrategyProps := &ManagedStrategyProps{
 //   	Name: jsii.String("name"),
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("namespaces"),
 //   	},
 //
@@ -28,7 +28,7 @@ package awsbedrockagentcorealpha
 //   	},
 //   	Description: jsii.String("description"),
 //   	ReflectionConfiguration: &EpisodicReflectionConfiguration{
-//   		Namespaces: []*string{
+//   		Namespaces: &[]*string{
 //   			jsii.String("namespaces"),
 //   		},
 //   	},

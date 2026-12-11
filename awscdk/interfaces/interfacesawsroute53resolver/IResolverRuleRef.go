@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResolverRule.
-// Experimental.
 type IResolverRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResolverRule resource.
-	// Experimental.
 	ResolverRuleRef() *ResolverRuleReference
 }
 

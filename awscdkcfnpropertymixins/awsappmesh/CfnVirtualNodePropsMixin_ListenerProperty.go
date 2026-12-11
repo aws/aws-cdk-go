@@ -104,7 +104,7 @@ package awsappmesh
 //   		Validation: &ListenerTlsValidationContextProperty{
 //   			SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   				Match: &SubjectAlternativeNameMatchersProperty{
-//   					Exact: []*string{
+//   					Exact: &[]*string{
 //   						jsii.String("exact"),
 //   					},
 //   				},

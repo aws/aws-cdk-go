@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   parametersProperty := &ParametersProperty{
-//   	BudgetParameters: []interface{}{
+//   	BudgetParameters: &[]interface{}{
 //   		&BudgetParameterProperty{
 //   			Budget: jsii.Number(123),
 //   			Type: jsii.String("type"),

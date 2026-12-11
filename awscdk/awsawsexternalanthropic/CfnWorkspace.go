@@ -23,13 +23,13 @@ import (
 //
 //   	// the properties below are optional
 //   	DataResidency: &DataResidencyProperty{
-//   		AllowedInferenceGeos: []*string{
+//   		AllowedInferenceGeos: &[]*string{
 //   			jsii.String("allowedInferenceGeos"),
 //   		},
 //   		DefaultInferenceGeo: jsii.String("defaultInferenceGeo"),
 //   		WorkspaceGeo: jsii.String("workspaceGeo"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

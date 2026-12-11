@@ -10,7 +10,7 @@ package awscleanrooms
 //
 //   analysisSourceMetadataProperty := &AnalysisSourceMetadataProperty{
 //   	Artifacts: &AnalysisTemplateArtifactMetadataProperty{
-//   		AdditionalArtifactHashes: []interface{}{
+//   		AdditionalArtifactHashes: &[]interface{}{
 //   			&HashProperty{
 //   				Sha256: jsii.String("sha256"),
 //   			},

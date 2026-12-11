@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AssessmentFramework.
-// Experimental.
 type IAssessmentFrameworkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AssessmentFramework resource.
-	// Experimental.
 	AssessmentFrameworkRef() *AssessmentFrameworkReference
 }
 

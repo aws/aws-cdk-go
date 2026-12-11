@@ -14,7 +14,7 @@ package awswafv2
 //   	CustomResponse: &CustomResponseProperty{
 //   		CustomResponseBodyKey: jsii.String("customResponseBodyKey"),
 //   		ResponseCode: jsii.Number(123),
-//   		ResponseHeaders: []interface{}{
+//   		ResponseHeaders: &[]interface{}{
 //   			&CustomHTTPHeaderProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

@@ -17,18 +17,18 @@ import (
 //   			ReputationEntityPolicy: jsii.String("reputationEntityPolicy"),
 //   		},
 //   	},
-//   	ResourceAssociations: []interface{}{
+//   	ResourceAssociations: &[]interface{}{
 //   		&ResourceAssociationProperty{
 //   			ResourceArn: jsii.String("resourceArn"),
 //   		},
 //   	},
 //   	SuppressionAttributes: &TenantSuppressionAttributesProperty{
-//   		SuppressedReasons: []*string{
+//   		SuppressedReasons: &[]*string{
 //   			jsii.String("suppressedReasons"),
 //   		},
 //   		SuppressionScope: jsii.String("suppressionScope"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

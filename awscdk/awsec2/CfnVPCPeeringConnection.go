@@ -35,11 +35,21 @@ import (
 //   	PeerOwnerId: jsii.String("peerOwnerId"),
 //   	PeerRegion: jsii.String("peerRegion"),
 //   	PeerRoleArn: jsii.String("peerRoleArn"),
-//   	Tags: []CfnTag{
+//   	PeerVpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
+//   	},
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
+//   	},
+//   	VpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
 //   	},
 //   })
 //
@@ -55,6 +65,8 @@ type CfnVPCPeeringConnection interface {
 	SetAssumeRoleRegion(val *string)
 	// The ID of the peering connection.
 	AttrId() *string
+	// The multipath resilience status of the VPC peering connection: enabled when both the requester and accepter sides allow multipath resilience, pending when only one side allows it, and disabled when neither side allows it.
+	AttrMultipathResilienceStatus() *string
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -90,6 +102,8 @@ type CfnVPCPeeringConnection interface {
 	// The ID of the VPC with which you are creating the VPC peering connection.
 	PeerVpcId() *string
 	SetPeerVpcId(val *string)
+	PeerVpcPeeringConnectionOptions() interface{}
+	SetPeerVpcPeeringConnectionOptions(val interface{})
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
 	//
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
@@ -120,6 +134,8 @@ type CfnVPCPeeringConnection interface {
 	// The ID of the VPC.
 	VpcId() *string
 	SetVpcId(val *string)
+	VpcPeeringConnectionOptions() interface{}
+	SetVpcPeeringConnectionOptions(val interface{})
 	// A reference to a VPCPeeringConnection resource.
 	VpcPeeringConnectionRef() *interfacesawsec2.VPCPeeringConnectionReference
 	// Syntactic sugar for `addOverride(path, undefined)`.
@@ -313,6 +329,16 @@ func (j *jsiiProxy_CfnVPCPeeringConnection) AttrId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnVPCPeeringConnection) AttrMultipathResilienceStatus() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrMultipathResilienceStatus",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnVPCPeeringConnection) CfnOptions() awscdk.ICfnResourceOptions {
 	var returns awscdk.ICfnResourceOptions
 	_jsii_.Get(
@@ -433,6 +459,16 @@ func (j *jsiiProxy_CfnVPCPeeringConnection) PeerVpcId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnVPCPeeringConnection) PeerVpcPeeringConnectionOptions() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"peerVpcPeeringConnectionOptions",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnVPCPeeringConnection) Ref() *string {
 	var returns *string
 	_jsii_.Get(
@@ -498,6 +534,16 @@ func (j *jsiiProxy_CfnVPCPeeringConnection) VpcId() *string {
 	_jsii_.Get(
 		j,
 		"vpcId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVPCPeeringConnection) VpcPeeringConnectionOptions() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"vpcPeeringConnectionOptions",
 		&returns,
 	)
 	return returns
@@ -586,6 +632,17 @@ func (j *jsiiProxy_CfnVPCPeeringConnection)SetPeerVpcId(val *string) {
 	)
 }
 
+func (j *jsiiProxy_CfnVPCPeeringConnection)SetPeerVpcPeeringConnectionOptions(val interface{}) {
+	if err := j.validateSetPeerVpcPeeringConnectionOptionsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"peerVpcPeeringConnectionOptions",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnVPCPeeringConnection)SetTagsRaw(val *[]*awscdk.CfnTag) {
 	if err := j.validateSetTagsRawParameters(val); err != nil {
 		panic(err)
@@ -604,6 +661,17 @@ func (j *jsiiProxy_CfnVPCPeeringConnection)SetVpcId(val *string) {
 	_jsii_.Set(
 		j,
 		"vpcId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnVPCPeeringConnection)SetVpcPeeringConnectionOptions(val interface{}) {
+	if err := j.validateSetVpcPeeringConnectionOptionsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"vpcPeeringConnectionOptions",
 		val,
 	)
 }

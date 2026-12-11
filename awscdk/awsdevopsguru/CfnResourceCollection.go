@@ -23,14 +23,14 @@ import (
 //   cfnResourceCollection := awscdk.Aws_devopsguru.NewCfnResourceCollection(this, jsii.String("MyCfnResourceCollection"), &CfnResourceCollectionProps{
 //   	ResourceCollectionFilter: &ResourceCollectionFilterProperty{
 //   		CloudFormation: &CloudFormationCollectionFilterProperty{
-//   			StackNames: []*string{
+//   			StackNames: &[]*string{
 //   				jsii.String("stackNames"),
 //   			},
 //   		},
-//   		Tags: []TagCollectionProperty{
+//   		Tags: &[]TagCollectionProperty{
 //   			&TagCollectionProperty{
 //   				AppBoundaryKey: jsii.String("appBoundaryKey"),
-//   				TagValues: []*string{
+//   				TagValues: &[]*string{
 //   					jsii.String("tagValues"),
 //   				},
 //   			},

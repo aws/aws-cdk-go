@@ -10,27 +10,27 @@ package previewawsiotanalyticsevents
 //
 //   settings := &Settings{
 //   	Timeseries: &Timeseries{
-//   		DimensionAttributes: []TimeseriesItem{
+//   		DimensionAttributes: &[]TimeseriesItem{
 //   			&TimeseriesItem{
-//   				Attribute: []*string{
+//   				Attribute: &[]*string{
 //   					jsii.String("attribute"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
 //   			},
 //   		},
-//   		MeasureAttributes: []TimeseriesItem{
+//   		MeasureAttributes: &[]TimeseriesItem{
 //   			&TimeseriesItem{
-//   				Attribute: []*string{
+//   				Attribute: &[]*string{
 //   					jsii.String("attribute"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
 //   			},
 //   		},
-//   		TimestampAttribute: []*string{
+//   		TimestampAttribute: &[]*string{
 //   			jsii.String("timestampAttribute"),
 //   		},
 //   	},

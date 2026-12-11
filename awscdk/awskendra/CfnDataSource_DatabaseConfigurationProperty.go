@@ -10,7 +10,7 @@ package awskendra
 //
 //   databaseConfigurationProperty := &DatabaseConfigurationProperty{
 //   	ColumnConfiguration: &ColumnConfigurationProperty{
-//   		ChangeDetectingColumns: []*string{
+//   		ChangeDetectingColumns: &[]*string{
 //   			jsii.String("changeDetectingColumns"),
 //   		},
 //   		DocumentDataColumnName: jsii.String("documentDataColumnName"),
@@ -18,7 +18,7 @@ package awskendra
 //
 //   		// the properties below are optional
 //   		DocumentTitleColumnName: jsii.String("documentTitleColumnName"),
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -45,10 +45,10 @@ package awskendra
 //   		QueryIdentifiersEnclosingOption: jsii.String("queryIdentifiersEnclosingOption"),
 //   	},
 //   	VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

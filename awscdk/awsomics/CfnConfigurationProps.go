@@ -12,10 +12,10 @@ package awsomics
 //   	Name: jsii.String("name"),
 //   	RunConfigurations: &RunConfigurationsProperty{
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   			VpcOwnerAccountId: jsii.String("vpcOwnerAccountId"),

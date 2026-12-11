@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SubnetCidrReservation.
-// Experimental.
 type ISubnetCidrReservationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SubnetCidrReservation resource.
-	// Experimental.
 	SubnetCidrReservationRef() *SubnetCidrReservationReference
 }
 

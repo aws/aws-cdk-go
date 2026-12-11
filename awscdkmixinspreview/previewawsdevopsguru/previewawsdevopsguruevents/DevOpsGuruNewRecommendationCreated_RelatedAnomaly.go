@@ -9,27 +9,27 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   relatedAnomaly := &RelatedAnomaly{
-//   	AssociatedResourceArns: []*string{
+//   	AssociatedResourceArns: &[]*string{
 //   		jsii.String("associatedResourceArns"),
 //   	},
-//   	Resources: []AnomalyResource{
+//   	Resources: &[]AnomalyResource{
 //   		&AnomalyResource{
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
 //   	},
-//   	SourceDetails: []RelatedAnomalySourceDetail{
+//   	SourceDetails: &[]RelatedAnomalySourceDetail{
 //   		&RelatedAnomalySourceDetail{
-//   			CloudWatchMetrics: []CloudWatchDimension{
+//   			CloudWatchMetrics: &[]CloudWatchDimension{
 //   				&CloudWatchDimension{
-//   					MetricName: []*string{
+//   					MetricName: &[]*string{
 //   						jsii.String("metricName"),
 //   					},
-//   					Namespace: []*string{
+//   					Namespace: &[]*string{
 //   						jsii.String("namespace"),
 //   					},
 //   				},

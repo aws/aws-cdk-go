@@ -11,7 +11,7 @@ package awswafregional
 //   cfnRuleMixinProps := &CfnRuleMixinProps{
 //   	MetricName: jsii.String("metricName"),
 //   	Name: jsii.String("name"),
-//   	Predicates: []interface{}{
+//   	Predicates: &[]interface{}{
 //   		&PredicateProperty{
 //   			DataId: jsii.String("dataId"),
 //   			Negated: jsii.Boolean(false),

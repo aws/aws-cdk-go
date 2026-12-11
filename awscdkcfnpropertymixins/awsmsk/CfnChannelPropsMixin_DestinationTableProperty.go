@@ -13,7 +13,7 @@ package awsmsk
 //   	DestinationTableName: jsii.String("destinationTableName"),
 //   	PartitionSpec: &PartitionSpecProperty{
 //   		PartitionStrategy: jsii.String("partitionStrategy"),
-//   		SourceList: []interface{}{
+//   		SourceList: &[]interface{}{
 //   			&PartitionSourceProperty{
 //   				SourceName: jsii.String("sourceName"),
 //   			},

@@ -18,10 +18,10 @@ package awsmsk
 //   	TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
 //   		Type: jsii.String("type"),
 //   	},
-//   	TopicsToExclude: []*string{
+//   	TopicsToExclude: &[]*string{
 //   		jsii.String("topicsToExclude"),
 //   	},
-//   	TopicsToReplicate: []*string{
+//   	TopicsToReplicate: &[]*string{
 //   		jsii.String("topicsToReplicate"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   monitoringOutputConfigProperty := &MonitoringOutputConfigProperty{
-//   	MonitoringOutputs: []interface{}{
+//   	MonitoringOutputs: &[]interface{}{
 //   		&MonitoringOutputProperty{
 //   			S3Output: &S3OutputProperty{
 //   				LocalPath: jsii.String("localPath"),

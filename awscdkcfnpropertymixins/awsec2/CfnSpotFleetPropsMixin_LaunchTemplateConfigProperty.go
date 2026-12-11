@@ -14,7 +14,7 @@ package awsec2
 //   		LaunchTemplateName: jsii.String("launchTemplateName"),
 //   		Version: jsii.String("version"),
 //   	},
-//   	Overrides: []interface{}{
+//   	Overrides: &[]interface{}{
 //   		&LaunchTemplateOverridesProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			AvailabilityZoneId: jsii.String("availabilityZoneId"),
@@ -23,20 +23,20 @@ package awsec2
 //   					Max: jsii.Number(123),
 //   					Min: jsii.Number(123),
 //   				},
-//   				AcceleratorManufacturers: []*string{
+//   				AcceleratorManufacturers: &[]*string{
 //   					jsii.String("acceleratorManufacturers"),
 //   				},
-//   				AcceleratorNames: []*string{
+//   				AcceleratorNames: &[]*string{
 //   					jsii.String("acceleratorNames"),
 //   				},
 //   				AcceleratorTotalMemoryMiB: &AcceleratorTotalMemoryMiBRequestProperty{
 //   					Max: jsii.Number(123),
 //   					Min: jsii.Number(123),
 //   				},
-//   				AcceleratorTypes: []*string{
+//   				AcceleratorTypes: &[]*string{
 //   					jsii.String("acceleratorTypes"),
 //   				},
-//   				AllowedInstanceTypes: []*string{
+//   				AllowedInstanceTypes: &[]*string{
 //   					jsii.String("allowedInstanceTypes"),
 //   				},
 //   				BareMetal: jsii.String("bareMetal"),
@@ -46,7 +46,7 @@ package awsec2
 //   				},
 //   				BaselinePerformanceFactors: &BaselinePerformanceFactorsRequestProperty{
 //   					Cpu: &CpuPerformanceFactorRequestProperty{
-//   						References: []interface{}{
+//   						References: &[]interface{}{
 //   							&PerformanceFactorReferenceRequestProperty{
 //   								InstanceFamily: jsii.String("instanceFamily"),
 //   							},
@@ -54,17 +54,17 @@ package awsec2
 //   					},
 //   				},
 //   				BurstablePerformance: jsii.String("burstablePerformance"),
-//   				CpuManufacturers: []*string{
+//   				CpuManufacturers: &[]*string{
 //   					jsii.String("cpuManufacturers"),
 //   				},
-//   				ExcludedInstanceTypes: []*string{
+//   				ExcludedInstanceTypes: &[]*string{
 //   					jsii.String("excludedInstanceTypes"),
 //   				},
-//   				InstanceGenerations: []*string{
+//   				InstanceGenerations: &[]*string{
 //   					jsii.String("instanceGenerations"),
 //   				},
 //   				LocalStorage: jsii.String("localStorage"),
-//   				LocalStorageTypes: []*string{
+//   				LocalStorageTypes: &[]*string{
 //   					jsii.String("localStorageTypes"),
 //   				},
 //   				MaxSpotPriceAsPercentageOfOptimalOnDemandPrice: jsii.Number(123),

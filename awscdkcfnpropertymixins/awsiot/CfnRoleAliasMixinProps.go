@@ -15,7 +15,7 @@ import (
 //   	CredentialDurationSeconds: jsii.Number(123),
 //   	RoleAlias: jsii.String("roleAlias"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

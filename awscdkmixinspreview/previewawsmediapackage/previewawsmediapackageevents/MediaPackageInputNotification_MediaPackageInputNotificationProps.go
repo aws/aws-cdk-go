@@ -12,27 +12,27 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   mediaPackageInputNotificationProps := &MediaPackageInputNotificationProps{
-//   	Event: []*string{
+//   	Event: &[]*string{
 //   		jsii.String("event"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ManifestUrls: []*string{
+//   	ManifestUrls: &[]*string{
 //   		jsii.String("manifestUrls"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	PackagingConfigurationId: []*string{
+//   	PackagingConfigurationId: &[]*string{
 //   		jsii.String("packagingConfigurationId"),
 //   	},
 //   }

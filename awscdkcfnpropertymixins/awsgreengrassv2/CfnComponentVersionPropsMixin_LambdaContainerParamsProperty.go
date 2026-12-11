@@ -9,7 +9,7 @@ package awsgreengrassv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   lambdaContainerParamsProperty := &LambdaContainerParamsProperty{
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&LambdaDeviceMountProperty{
 //   			AddGroupOwner: jsii.Boolean(false),
 //   			Path: jsii.String("path"),
@@ -18,7 +18,7 @@ package awsgreengrassv2
 //   	},
 //   	MemorySizeInKb: jsii.Number(123),
 //   	MountRoSysfs: jsii.Boolean(false),
-//   	Volumes: []interface{}{
+//   	Volumes: &[]interface{}{
 //   		&LambdaVolumeMountProperty{
 //   			AddGroupOwner: jsii.Boolean(false),
 //   			DestinationPath: jsii.String("destinationPath"),

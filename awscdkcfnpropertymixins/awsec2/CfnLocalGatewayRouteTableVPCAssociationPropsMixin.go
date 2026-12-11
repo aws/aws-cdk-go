@@ -22,7 +22,7 @@ import (
 //
 //   cfnLocalGatewayRouteTableVPCAssociationPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnLocalGatewayRouteTableVPCAssociationPropsMixin(&CfnLocalGatewayRouteTableVPCAssociationMixinProps{
 //   	LocalGatewayRouteTableId: jsii.String("localGatewayRouteTableId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

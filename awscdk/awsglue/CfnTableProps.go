@@ -22,7 +22,7 @@ package awsglue
 //   			IcebergTableInput: &IcebergTableInputProperty{
 //   				Location: jsii.String("location"),
 //   				Schema: &IcebergSchemaProperty{
-//   					Fields: []interface{}{
+//   					Fields: &[]interface{}{
 //   						&IcebergStructFieldProperty{
 //   							Id: jsii.Number(123),
 //   							Name: jsii.String("name"),
@@ -35,7 +35,7 @@ package awsglue
 //   					},
 //
 //   					// the properties below are optional
-//   					IdentifierFieldIds: []interface{}{
+//   					IdentifierFieldIds: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   					SchemaId: jsii.Number(123),
@@ -44,7 +44,7 @@ package awsglue
 //
 //   				// the properties below are optional
 //   				PartitionSpec: &IcebergPartitionSpecProperty{
-//   					Fields: []interface{}{
+//   					Fields: &[]interface{}{
 //   						&IcebergPartitionFieldProperty{
 //   							Name: jsii.String("name"),
 //   							SourceId: jsii.Number(123),
@@ -62,7 +62,7 @@ package awsglue
 //   					"propertiesKey": jsii.String("properties"),
 //   				},
 //   				WriteOrder: &IcebergSortOrderProperty{
-//   					Fields: []interface{}{
+//   					Fields: &[]interface{}{
 //   						&IcebergSortFieldProperty{
 //   							Direction: jsii.String("direction"),
 //   							NullOrder: jsii.String("nullOrder"),
@@ -82,7 +82,7 @@ package awsglue
 //   		Name: jsii.String("name"),
 //   		Owner: jsii.String("owner"),
 //   		Parameters: parameters,
-//   		PartitionKeys: []interface{}{
+//   		PartitionKeys: &[]interface{}{
 //   			&ColumnProperty{
 //   				Name: jsii.String("name"),
 //
@@ -93,10 +93,10 @@ package awsglue
 //   		},
 //   		Retention: jsii.Number(123),
 //   		StorageDescriptor: &StorageDescriptorProperty{
-//   			BucketColumns: []*string{
+//   			BucketColumns: &[]*string{
 //   				jsii.String("bucketColumns"),
 //   			},
-//   			Columns: []interface{}{
+//   			Columns: &[]interface{}{
 //   				&ColumnProperty{
 //   					Name: jsii.String("name"),
 //
@@ -126,15 +126,15 @@ package awsglue
 //   				SerializationLibrary: jsii.String("serializationLibrary"),
 //   			},
 //   			SkewedInfo: &SkewedInfoProperty{
-//   				SkewedColumnNames: []*string{
+//   				SkewedColumnNames: &[]*string{
 //   					jsii.String("skewedColumnNames"),
 //   				},
 //   				SkewedColumnValueLocationMaps: skewedColumnValueLocationMaps,
-//   				SkewedColumnValues: []*string{
+//   				SkewedColumnValues: &[]*string{
 //   					jsii.String("skewedColumnValues"),
 //   				},
 //   			},
-//   			SortColumns: []interface{}{
+//   			SortColumns: &[]interface{}{
 //   				&OrderProperty{
 //   					Column: jsii.String("column"),
 //   					SortOrder: jsii.Number(123),
@@ -152,7 +152,7 @@ package awsglue
 //   		ViewDefinition: &ViewDefinitionProperty{
 //   			Definer: jsii.String("definer"),
 //   			IsProtected: jsii.Boolean(false),
-//   			Representations: []interface{}{
+//   			Representations: &[]interface{}{
 //   				&ViewRepresentationProperty{
 //   					Dialect: jsii.String("dialect"),
 //   					DialectVersion: jsii.String("dialectVersion"),
@@ -161,7 +161,7 @@ package awsglue
 //   					ViewOriginalText: jsii.String("viewOriginalText"),
 //   				},
 //   			},
-//   			SubObjects: []*string{
+//   			SubObjects: &[]*string{
 //   				jsii.String("subObjects"),
 //   			},
 //   		},

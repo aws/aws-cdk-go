@@ -24,7 +24,7 @@ import (
 //
 //   cfnQueuePolicy := awscdk.Aws_sqs.NewCfnQueuePolicy(this, jsii.String("MyCfnQueuePolicy"), &CfnQueuePolicyProps{
 //   	PolicyDocument: policyDocument,
-//   	Queues: []*string{
+//   	Queues: &[]*string{
 //   		jsii.String("queues"),
 //   	},
 //   })

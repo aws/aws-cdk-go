@@ -12,7 +12,7 @@ package awsquicksight
 //
 //   redshiftIAMParametersProperty := &RedshiftIAMParametersProperty{
 //   	AutoCreateDatabaseUser: jsii.Boolean(false),
-//   	DatabaseGroups: []*string{
+//   	DatabaseGroups: &[]*string{
 //   		jsii.String("databaseGroups"),
 //   	},
 //   	DatabaseUser: jsii.String("databaseUser"),

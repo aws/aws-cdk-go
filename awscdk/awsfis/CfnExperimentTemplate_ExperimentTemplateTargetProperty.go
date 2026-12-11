@@ -17,10 +17,10 @@ package awsfis
 //   	SelectionMode: jsii.String("selectionMode"),
 //
 //   	// the properties below are optional
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&ExperimentTemplateTargetFilterProperty{
 //   			Path: jsii.String("path"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -28,7 +28,7 @@ package awsfis
 //   	Parameters: map[string]*string{
 //   		"parametersKey": jsii.String("parameters"),
 //   	},
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //   	ResourceTags: map[string]*string{

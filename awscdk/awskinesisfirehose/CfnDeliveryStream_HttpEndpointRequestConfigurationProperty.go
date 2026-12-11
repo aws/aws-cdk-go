@@ -11,7 +11,7 @@ package awskinesisfirehose
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   httpEndpointRequestConfigurationProperty := &HttpEndpointRequestConfigurationProperty{
-//   	CommonAttributes: []interface{}{
+//   	CommonAttributes: &[]interface{}{
 //   		&HttpEndpointCommonAttributeProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			AttributeValue: jsii.String("attributeValue"),

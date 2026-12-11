@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ThingType.
-// Experimental.
 type IThingTypeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ThingType resource.
-	// Experimental.
 	ThingTypeRef() *ThingTypeReference
 }
 

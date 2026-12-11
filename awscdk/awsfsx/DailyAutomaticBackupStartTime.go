@@ -18,8 +18,8 @@ import (
 //   	"copyTagsToBackups": jsii.Boolean(true),
 //   	 // if true, tags are copied to backups
 //   	"dailyAutomaticBackupStartTime": fsx.NewDailyAutomaticBackupStartTime(&DailyAutomaticBackupStartTimeProps{
-//   		"hour": jsii.Number(11),
-//   		"minute": jsii.Number(30),
+//   		Hour: jsii.Number(11),
+//   		Minute: jsii.Number(30),
 //   	}),
 //   }
 //

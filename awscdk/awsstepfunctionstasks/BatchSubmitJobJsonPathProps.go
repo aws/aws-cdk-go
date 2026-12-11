@@ -36,7 +36,7 @@ import (
 //   	Attempts: jsii.Number(123),
 //   	Comment: jsii.String("comment"),
 //   	ContainerOverrides: &BatchContainerOverrides{
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
 //   		Environment: map[string]*string{
@@ -50,7 +50,7 @@ import (
 //   	Credentials: &Credentials{
 //   		Role: taskRole,
 //   	},
-//   	DependsOn: []BatchJobDependency{
+//   	DependsOn: &[]BatchJobDependency{
 //   		&BatchJobDependency{
 //   			JobId: jsii.String("jobId"),
 //   			Type: jsii.String("type"),

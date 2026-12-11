@@ -12,172 +12,172 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: []*string{
+//   	AwsRegion: &[]*string{
 //   		jsii.String("awsRegion"),
 //   	},
-//   	EventId: []*string{
+//   	EventId: &[]*string{
 //   		jsii.String("eventId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventName: []*string{
+//   	EventName: &[]*string{
 //   		jsii.String("eventName"),
 //   	},
-//   	EventSource: []*string{
+//   	EventSource: &[]*string{
 //   		jsii.String("eventSource"),
 //   	},
-//   	EventTime: []*string{
+//   	EventTime: &[]*string{
 //   		jsii.String("eventTime"),
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	EventVersion: []*string{
+//   	EventVersion: &[]*string{
 //   		jsii.String("eventVersion"),
 //   	},
-//   	ReadOnly: []*string{
+//   	ReadOnly: &[]*string{
 //   		jsii.String("readOnly"),
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
 //   	RequestParameters: &RequestParameters{
-//   		Description: []*string{
+//   		Description: &[]*string{
 //   			jsii.String("description"),
 //   		},
-//   		ExecutionRoleArn: []*string{
+//   		ExecutionRoleArn: &[]*string{
 //   			jsii.String("executionRoleArn"),
 //   		},
 //   		PolicyDetails: &PolicyDetails{
-//   			PolicyType: []*string{
+//   			PolicyType: &[]*string{
 //   				jsii.String("policyType"),
 //   			},
-//   			ResourceTypes: []*string{
+//   			ResourceTypes: &[]*string{
 //   				jsii.String("resourceTypes"),
 //   			},
-//   			Schedules: []PolicyDetailsItem{
+//   			Schedules: &[]PolicyDetailsItem{
 //   				&PolicyDetailsItem{
-//   					CopyTags: []*string{
+//   					CopyTags: &[]*string{
 //   						jsii.String("copyTags"),
 //   					},
 //   					CreateRule: &CreateRule{
-//   						Interval: []*string{
+//   						Interval: &[]*string{
 //   							jsii.String("interval"),
 //   						},
-//   						IntervalUnit: []*string{
+//   						IntervalUnit: &[]*string{
 //   							jsii.String("intervalUnit"),
 //   						},
-//   						Times: []*string{
+//   						Times: &[]*string{
 //   							jsii.String("times"),
 //   						},
 //   					},
 //   					FastRestoreRule: &FastRestoreRule{
-//   						AvailabilityZones: []*string{
+//   						AvailabilityZones: &[]*string{
 //   							jsii.String("availabilityZones"),
 //   						},
-//   						Count: []*string{
+//   						Count: &[]*string{
 //   							jsii.String("count"),
 //   						},
 //   					},
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
 //   					RetainRule: &RetainRule{
-//   						Count: []*string{
+//   						Count: &[]*string{
 //   							jsii.String("count"),
 //   						},
 //   					},
-//   					TagsToAdd: []PolicyDetailsItemItem{
+//   					TagsToAdd: &[]PolicyDetailsItemItem{
 //   						&PolicyDetailsItemItem{
-//   							Key: []*string{
+//   							Key: &[]*string{
 //   								jsii.String("key"),
 //   							},
-//   							Value: []*string{
+//   							Value: &[]*string{
 //   								jsii.String("value"),
 //   							},
 //   						},
 //   					},
 //   				},
 //   			},
-//   			TargetTags: []PolicyDetailsItem1{
+//   			TargetTags: &[]PolicyDetailsItem1{
 //   				&PolicyDetailsItem1{
-//   					Key: []*string{
+//   					Key: &[]*string{
 //   						jsii.String("key"),
 //   					},
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		PolicyId: []*string{
+//   		PolicyId: &[]*string{
 //   			jsii.String("policyId"),
 //   		},
-//   		State: []*string{
+//   		State: &[]*string{
 //   			jsii.String("state"),
 //   		},
 //   	},
 //   	ResponseElements: &ResponseElements{
-//   		PolicyId: []*string{
+//   		PolicyId: &[]*string{
 //   			jsii.String("policyId"),
 //   		},
 //   	},
-//   	SourceIpAddress: []*string{
+//   	SourceIpAddress: &[]*string{
 //   		jsii.String("sourceIpAddress"),
 //   	},
-//   	UserAgent: []*string{
+//   	UserAgent: &[]*string{
 //   		jsii.String("userAgent"),
 //   	},
 //   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: []*string{
+//   		AccessKeyId: &[]*string{
 //   			jsii.String("accessKeyId"),
 //   		},
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		PrincipalId: []*string{
+//   		PrincipalId: &[]*string{
 //   			jsii.String("principalId"),
 //   		},
 //   		SessionContext: &SessionContext{
 //   			Attributes: &Attributes{
-//   				CreationDate: []*string{
+//   				CreationDate: &[]*string{
 //   					jsii.String("creationDate"),
 //   				},
-//   				MfaAuthenticated: []*string{
+//   				MfaAuthenticated: &[]*string{
 //   					jsii.String("mfaAuthenticated"),
 //   				},
 //   			},
 //   			SessionIssuer: &SessionIssuer{
-//   				AccountId: []*string{
+//   				AccountId: &[]*string{
 //   					jsii.String("accountId"),
 //   				},
-//   				Arn: []*string{
+//   				Arn: &[]*string{
 //   					jsii.String("arn"),
 //   				},
-//   				PrincipalId: []*string{
+//   				PrincipalId: &[]*string{
 //   					jsii.String("principalId"),
 //   				},
-//   				Type: []*string{
+//   				Type: &[]*string{
 //   					jsii.String("type"),
 //   				},
-//   				UserName: []*string{
+//   				UserName: &[]*string{
 //   					jsii.String("userName"),
 //   				},
 //   			},
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},

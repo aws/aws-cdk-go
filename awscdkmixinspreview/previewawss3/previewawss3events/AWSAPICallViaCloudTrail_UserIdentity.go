@@ -9,49 +9,49 @@ package previewawss3events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   userIdentity := &UserIdentity{
-//   	AccessKeyId: []*string{
+//   	AccessKeyId: &[]*string{
 //   		jsii.String("accessKeyId"),
 //   	},
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	PrincipalId: []*string{
+//   	PrincipalId: &[]*string{
 //   		jsii.String("principalId"),
 //   	},
 //   	SessionContext: &SessionContext{
 //   		Attributes: &Attributes{
-//   			CreationDate: []*string{
+//   			CreationDate: &[]*string{
 //   				jsii.String("creationDate"),
 //   			},
-//   			MfaAuthenticated: []*string{
+//   			MfaAuthenticated: &[]*string{
 //   				jsii.String("mfaAuthenticated"),
 //   			},
 //   		},
 //   		SessionIssuer: &SessionIssuer{
-//   			AccountId: []*string{
+//   			AccountId: &[]*string{
 //   				jsii.String("accountId"),
 //   			},
-//   			Arn: []*string{
+//   			Arn: &[]*string{
 //   				jsii.String("arn"),
 //   			},
-//   			PrincipalId: []*string{
+//   			PrincipalId: &[]*string{
 //   				jsii.String("principalId"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
-//   			UserName: []*string{
+//   			UserName: &[]*string{
 //   				jsii.String("userName"),
 //   			},
 //   		},
-//   		WebIdFederationData: []*string{
+//   		WebIdFederationData: &[]*string{
 //   			jsii.String("webIdFederationData"),
 //   		},
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

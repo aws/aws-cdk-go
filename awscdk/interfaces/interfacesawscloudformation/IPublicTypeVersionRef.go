@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PublicTypeVersion.
-// Experimental.
 type IPublicTypeVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PublicTypeVersion resource.
-	// Experimental.
 	PublicTypeVersionRef() *PublicTypeVersionReference
 }
 

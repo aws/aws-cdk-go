@@ -12,7 +12,7 @@ package awslogs
 //
 //   dateTimeConverterProperty := &DateTimeConverterProperty{
 //   	Locale: jsii.String("locale"),
-//   	MatchPatterns: []*string{
+//   	MatchPatterns: &[]*string{
 //   		jsii.String("matchPatterns"),
 //   	},
 //   	Source: jsii.String("source"),

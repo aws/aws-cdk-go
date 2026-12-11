@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Replicator.
-// Experimental.
 type IReplicatorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Replicator resource.
-	// Experimental.
 	ReplicatorRef() *ReplicatorReference
 }
 

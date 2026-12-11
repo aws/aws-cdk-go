@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Cluster.
-// Experimental.
 type IClusterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Cluster resource.
-	// Experimental.
 	ClusterRef() *ClusterReference
 }
 

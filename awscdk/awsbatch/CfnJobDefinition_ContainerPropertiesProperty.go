@@ -16,11 +16,11 @@ package awsbatch
 //   	Image: jsii.String("image"),
 //
 //   	// the properties below are optional
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	EnableExecuteCommand: jsii.Boolean(false),
-//   	Environment: []interface{}{
+//   	Environment: &[]interface{}{
 //   		&EnvironmentProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -36,11 +36,11 @@ package awsbatch
 //   	InstanceType: jsii.String("instanceType"),
 //   	JobRoleArn: jsii.String("jobRoleArn"),
 //   	LinuxParameters: &LinuxParametersProperty{
-//   		Devices: []interface{}{
+//   		Devices: &[]interface{}{
 //   			&DeviceProperty{
 //   				ContainerPath: jsii.String("containerPath"),
 //   				HostPath: jsii.String("hostPath"),
-//   				Permissions: []*string{
+//   				Permissions: &[]*string{
 //   					jsii.String("permissions"),
 //   				},
 //   			},
@@ -49,13 +49,13 @@ package awsbatch
 //   		MaxSwap: jsii.Number(123),
 //   		SharedMemorySize: jsii.Number(123),
 //   		Swappiness: jsii.Number(123),
-//   		Tmpfs: []interface{}{
+//   		Tmpfs: &[]interface{}{
 //   			&TmpfsProperty{
 //   				ContainerPath: jsii.String("containerPath"),
 //   				Size: jsii.Number(123),
 //
 //   				// the properties below are optional
-//   				MountOptions: []*string{
+//   				MountOptions: &[]*string{
 //   					jsii.String("mountOptions"),
 //   				},
 //   			},
@@ -66,7 +66,7 @@ package awsbatch
 //
 //   		// the properties below are optional
 //   		Options: options,
-//   		SecretOptions: []interface{}{
+//   		SecretOptions: &[]interface{}{
 //   			&SecretProperty{
 //   				Name: jsii.String("name"),
 //   				ValueFrom: jsii.String("valueFrom"),
@@ -74,7 +74,7 @@ package awsbatch
 //   		},
 //   	},
 //   	Memory: jsii.Number(123),
-//   	MountPoints: []interface{}{
+//   	MountPoints: &[]interface{}{
 //   		&MountPointsProperty{
 //   			ContainerPath: jsii.String("containerPath"),
 //   			ReadOnly: jsii.Boolean(false),
@@ -89,7 +89,7 @@ package awsbatch
 //   	RepositoryCredentials: &RepositoryCredentialsProperty{
 //   		CredentialsParameter: jsii.String("credentialsParameter"),
 //   	},
-//   	ResourceRequirements: []interface{}{
+//   	ResourceRequirements: &[]interface{}{
 //   		&ResourceRequirementProperty{
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),
@@ -99,13 +99,13 @@ package awsbatch
 //   		CpuArchitecture: jsii.String("cpuArchitecture"),
 //   		OperatingSystemFamily: jsii.String("operatingSystemFamily"),
 //   	},
-//   	Secrets: []interface{}{
+//   	Secrets: &[]interface{}{
 //   		&SecretProperty{
 //   			Name: jsii.String("name"),
 //   			ValueFrom: jsii.String("valueFrom"),
 //   		},
 //   	},
-//   	Ulimits: []interface{}{
+//   	Ulimits: &[]interface{}{
 //   		&UlimitProperty{
 //   			HardLimit: jsii.Number(123),
 //   			Name: jsii.String("name"),
@@ -114,7 +114,7 @@ package awsbatch
 //   	},
 //   	User: jsii.String("user"),
 //   	Vcpus: jsii.Number(123),
-//   	Volumes: []interface{}{
+//   	Volumes: &[]interface{}{
 //   		&VolumesProperty{
 //   			EfsVolumeConfiguration: &EfsVolumeConfigurationProperty{
 //   				FileSystemId: jsii.String("fileSystemId"),

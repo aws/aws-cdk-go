@@ -27,10 +27,10 @@ package awsworkspacesweb
 //   		KeywordRegex: jsii.String("keywordRegex"),
 //   		PatternDescription: jsii.String("patternDescription"),
 //   	},
-//   	EnforcedUrls: []*string{
+//   	EnforcedUrls: &[]*string{
 //   		jsii.String("enforcedUrls"),
 //   	},
-//   	ExemptUrls: []*string{
+//   	ExemptUrls: &[]*string{
 //   		jsii.String("exemptUrls"),
 //   	},
 //   }

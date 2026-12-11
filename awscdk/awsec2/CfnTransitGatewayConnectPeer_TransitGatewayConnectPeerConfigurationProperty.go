@@ -9,13 +9,13 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   transitGatewayConnectPeerConfigurationProperty := &TransitGatewayConnectPeerConfigurationProperty{
-//   	InsideCidrBlocks: []*string{
+//   	InsideCidrBlocks: &[]*string{
 //   		jsii.String("insideCidrBlocks"),
 //   	},
 //   	PeerAddress: jsii.String("peerAddress"),
 //
 //   	// the properties below are optional
-//   	BgpConfigurations: []interface{}{
+//   	BgpConfigurations: &[]interface{}{
 //   		&TransitGatewayAttachmentBgpConfigurationProperty{
 //   			BgpStatus: jsii.String("bgpStatus"),
 //   			PeerAddress: jsii.String("peerAddress"),

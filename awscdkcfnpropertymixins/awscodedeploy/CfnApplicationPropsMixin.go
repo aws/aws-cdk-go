@@ -25,7 +25,7 @@ import (
 //   cfnApplicationPropsMixin := awscdkcfnpropertymixins.Aws_codedeploy.NewCfnApplicationPropsMixin(&CfnApplicationMixinProps{
 //   	ApplicationName: jsii.String("applicationName"),
 //   	ComputePlatform: jsii.String("computePlatform"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

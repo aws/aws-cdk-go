@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   originGroupMembersProperty := &OriginGroupMembersProperty{
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		&OriginGroupMemberProperty{
 //   			OriginId: jsii.String("originId"),
 //   		},

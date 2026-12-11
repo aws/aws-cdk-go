@@ -11,7 +11,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   rtmpGroupSettingsProperty := &RtmpGroupSettingsProperty{
-//   	AdMarkers: []*string{
+//   	AdMarkers: &[]*string{
 //   		jsii.String("adMarkers"),
 //   	},
 //   	AuthenticationScheme: jsii.String("authenticationScheme"),

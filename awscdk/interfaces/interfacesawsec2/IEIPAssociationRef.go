@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EIPAssociation.
-// Experimental.
 type IEIPAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EIPAssociation resource.
-	// Experimental.
 	EipAssociationRef() *EIPAssociationReference
 }
 

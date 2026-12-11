@@ -18,7 +18,7 @@ package awseksv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   remotePodNetworkProperty := &RemotePodNetworkProperty{
-//   	Cidrs: []*string{
+//   	Cidrs: &[]*string{
 //   		jsii.String("cidrs"),
 //   	},
 //   }

@@ -91,6 +91,7 @@ import (
 //   		ExecutionTimeout: cdk.Duration_*Minutes(jsii.Number(30)),
 //
 //   		// the properties below are optional
+//   		KmsKey: keyRef,
 //   		RetentionPeriod: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	},
 //   	Environment: map[string]*string{
@@ -98,17 +99,17 @@ import (
 //   	},
 //   	EnvironmentEncryption: keyRef,
 //   	EphemeralStorageSize: size,
-//   	Events: []IEventSource{
+//   	Events: &[]IEventSource{
 //   		eventSource,
 //   	},
 //   	Filesystem: fileSystem,
 //   	FunctionName: jsii.String("functionName"),
-//   	InitialPolicy: []PolicyStatement{
+//   	InitialPolicy: &[]PolicyStatement{
 //   		policyStatement,
 //   	},
 //   	InsightsVersion: lambdaInsightsVersion,
 //   	Ipv6AllowedForDualStack: jsii.Boolean(false),
-//   	Layers: []ILayerVersion{
+//   	Layers: &[]ILayerVersion{
 //   		layerVersion,
 //   	},
 //   	LogFormat: jsii.String("logFormat"),
@@ -133,7 +134,7 @@ import (
 //   	RetryAttempts: jsii.Number(123),
 //   	Role: role,
 //   	RuntimeManagementMode: runtimeManagementMode,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	SnapStart: snapStartConf,
@@ -144,15 +145,15 @@ import (
 //   	Tracing: awscdk.*Aws_lambda.Tracing_ACTIVE,
 //   	Vpc: vpc,
 //   	VpcSubnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

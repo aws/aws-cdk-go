@@ -24,7 +24,7 @@ import (
 //
 //   cfnWebFunctionPropsMixin := awscdkcfnpropertymixins.Aws_lambda.NewCfnWebFunctionPropsMixin(&CfnWebFunctionMixinProps{
 //   	FunctionName: jsii.String("functionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

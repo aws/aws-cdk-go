@@ -9,12 +9,24 @@ package awssecurityhub
 //   providerProperty := &ProviderProperty{
 //   	Azure: &AzureProviderConfigurationProperty{
 //   		AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   		AzureRegions: []*string{
+//   		AzureRegions: &[]*string{
 //   			jsii.String("azureRegions"),
 //   		},
 //   		ScopeConfiguration: &AzureScopeConfigurationProperty{
 //   			ScopeType: jsii.String("scopeType"),
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
+//   				jsii.String("scopeValues"),
+//   			},
+//   		},
+//   	},
+//   	Gcp: &GcpProviderConfigurationProperty{
+//   		AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   		GcpRegions: &[]*string{
+//   			jsii.String("gcpRegions"),
+//   		},
+//   		ScopeConfiguration: &GcpScopeConfigurationProperty{
+//   			ScopeType: jsii.String("scopeType"),
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   		},
@@ -28,5 +40,8 @@ type CfnConnectorPropsMixin_ProviderProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connector-provider.html#cfn-securityhub-connector-provider-azure
 	//
 	Azure interface{} `field:"optional" json:"azure" yaml:"azure"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connector-provider.html#cfn-securityhub-connector-provider-gcp
+	//
+	Gcp interface{} `field:"optional" json:"gcp" yaml:"gcp"`
 }
 

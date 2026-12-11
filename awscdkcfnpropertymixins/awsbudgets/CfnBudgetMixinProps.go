@@ -42,42 +42,42 @@ package awsbudgets
 //   			UseBlended: jsii.Boolean(false),
 //   		},
 //   		FilterExpression: &ExpressionProperty{
-//   			And: []interface{}{
+//   			And: &[]interface{}{
 //   				expressionProperty_,
 //   			},
 //   			CostCategories: &CostCategoryValuesProperty{
 //   				Key: jsii.String("key"),
-//   				MatchOptions: []*string{
+//   				MatchOptions: &[]*string{
 //   					jsii.String("matchOptions"),
 //   				},
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			Dimensions: &ExpressionDimensionValuesProperty{
 //   				Key: jsii.String("key"),
-//   				MatchOptions: []*string{
+//   				MatchOptions: &[]*string{
 //   					jsii.String("matchOptions"),
 //   				},
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			Not: expressionProperty_,
-//   			Or: []interface{}{
+//   			Or: &[]interface{}{
 //   				expressionProperty_,
 //   			},
 //   			Tags: &TagValuesProperty{
 //   				Key: jsii.String("key"),
-//   				MatchOptions: []*string{
+//   				MatchOptions: &[]*string{
 //   					jsii.String("matchOptions"),
 //   				},
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
-//   		Metrics: []*string{
+//   		Metrics: &[]*string{
 //   			jsii.String("metrics"),
 //   		},
 //   		PlannedBudgetLimits: plannedBudgetLimits,
@@ -87,7 +87,7 @@ package awsbudgets
 //   		},
 //   		TimeUnit: jsii.String("timeUnit"),
 //   	},
-//   	NotificationsWithSubscribers: []interface{}{
+//   	NotificationsWithSubscribers: &[]interface{}{
 //   		&NotificationWithSubscribersProperty{
 //   			Notification: &NotificationProperty{
 //   				ComparisonOperator: jsii.String("comparisonOperator"),
@@ -95,7 +95,7 @@ package awsbudgets
 //   				Threshold: jsii.Number(123),
 //   				ThresholdType: jsii.String("thresholdType"),
 //   			},
-//   			Subscribers: []interface{}{
+//   			Subscribers: &[]interface{}{
 //   				&SubscriberProperty{
 //   					Address: jsii.String("address"),
 //   					SubscriptionType: jsii.String("subscriptionType"),
@@ -103,7 +103,7 @@ package awsbudgets
 //   			},
 //   		},
 //   	},
-//   	ResourceTags: []ResourceTagProperty{
+//   	ResourceTags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

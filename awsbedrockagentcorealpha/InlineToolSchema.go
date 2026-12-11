@@ -32,7 +32,7 @@ import (
 //   			Properties: map[string]SchemaDefinition{
 //   				"propertiesKey": schemaDefinition_,
 //   			},
-//   			Required: []*string{
+//   			Required: &[]*string{
 //   				jsii.String("required"),
 //   			},
 //   		},
@@ -48,7 +48,7 @@ import (
 //   			Properties: map[string]SchemaDefinition{
 //   				"propertiesKey": schemaDefinition_,
 //   			},
-//   			Required: []*string{
+//   			Required: &[]*string{
 //   				jsii.String("required"),
 //   			},
 //   		},

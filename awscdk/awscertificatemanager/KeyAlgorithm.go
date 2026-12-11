@@ -16,7 +16,7 @@ import (
 //
 //   acm.NewPrivateCertificate(this, jsii.String("PrivateCertificate"), &PrivateCertificateProps{
 //   	DomainName: jsii.String("test.example.com"),
-//   	SubjectAlternativeNames: []*string{
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("cool.example.com"),
 //   		jsii.String("test.example.net"),
 //   	},

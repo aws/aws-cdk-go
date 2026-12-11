@@ -13,7 +13,7 @@ package awscloudfront
 //   		RestrictionType: jsii.String("restrictionType"),
 //
 //   		// the properties below are optional
-//   		Locations: []*string{
+//   		Locations: &[]*string{
 //   			jsii.String("locations"),
 //   		},
 //   	},

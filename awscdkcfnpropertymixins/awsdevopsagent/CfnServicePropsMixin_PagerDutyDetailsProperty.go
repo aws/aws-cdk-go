@@ -19,7 +19,7 @@ package awsdevopsagent
 //   			ExchangeParameters: exchangeParameters,
 //   		},
 //   	},
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   }

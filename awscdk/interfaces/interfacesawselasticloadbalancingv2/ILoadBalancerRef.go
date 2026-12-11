@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LoadBalancer.
-// Experimental.
 type ILoadBalancerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LoadBalancer resource.
-	// Experimental.
 	LoadBalancerRef() *LoadBalancerReference
 }
 

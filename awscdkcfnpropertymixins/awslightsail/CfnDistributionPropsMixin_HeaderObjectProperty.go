@@ -11,7 +11,7 @@ package awslightsail
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   headerObjectProperty := &HeaderObjectProperty{
-//   	HeadersAllowList: []*string{
+//   	HeadersAllowList: &[]*string{
 //   		jsii.String("headersAllowList"),
 //   	},
 //   	Option: jsii.String("option"),

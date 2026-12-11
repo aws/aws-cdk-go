@@ -11,7 +11,7 @@ package awsdatabrew
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   allowedStatisticsProperty := &AllowedStatisticsProperty{
-//   	Statistics: []*string{
+//   	Statistics: &[]*string{
 //   		jsii.String("statistics"),
 //   	},
 //   }

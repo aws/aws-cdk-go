@@ -35,7 +35,7 @@ import (
 //   	SidewalkUpdate: &SidewalkUpdateAccountProperty{
 //   		AppServerPrivateKey: jsii.String("appServerPrivateKey"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -36,10 +36,10 @@ import (
 //   	NumShards: jsii.Number(123),
 //   	ParameterGroupName: jsii.String("parameterGroupName"),
 //   	Port: jsii.Number(123),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SnapshotArns: []*string{
+//   	SnapshotArns: &[]*string{
 //   		jsii.String("snapshotArns"),
 //   	},
 //   	SnapshotName: jsii.String("snapshotName"),
@@ -48,7 +48,7 @@ import (
 //   	SnsTopicArn: jsii.String("snsTopicArn"),
 //   	SnsTopicStatus: jsii.String("snsTopicStatus"),
 //   	SubnetGroupName: jsii.String("subnetGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

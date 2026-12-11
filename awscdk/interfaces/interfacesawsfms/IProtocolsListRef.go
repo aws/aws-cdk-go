@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProtocolsList.
-// Experimental.
 type IProtocolsListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProtocolsList resource.
-	// Experimental.
 	ProtocolsListRef() *ProtocolsListReference
 }
 

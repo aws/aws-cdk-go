@@ -9,19 +9,19 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerEndpointConfigStateChangeItem := &SageMakerEndpointConfigStateChangeItem{
-//   	InitialInstanceCount: []*string{
+//   	InitialInstanceCount: &[]*string{
 //   		jsii.String("initialInstanceCount"),
 //   	},
-//   	InitialVariantWeight: []*string{
+//   	InitialVariantWeight: &[]*string{
 //   		jsii.String("initialVariantWeight"),
 //   	},
-//   	InstanceType: []*string{
+//   	InstanceType: &[]*string{
 //   		jsii.String("instanceType"),
 //   	},
-//   	ModelName: []*string{
+//   	ModelName: &[]*string{
 //   		jsii.String("modelName"),
 //   	},
-//   	VariantName: []*string{
+//   	VariantName: &[]*string{
 //   		jsii.String("variantName"),
 //   	},
 //   }

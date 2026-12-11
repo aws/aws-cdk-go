@@ -11,7 +11,7 @@ package awsimagebuilderalpha
 //   containerDistributionConfiguration.AddContainerDistributions(&ContainerDistribution{
 //   	ContainerRepository: ContainerRepository,
 //   	ContainerDescription: jsii.String("Test container image"),
-//   	ContainerTags: []*string{
+//   	ContainerTags: &[]*string{
 //   		jsii.String("latest"),
 //   		jsii.String("latest-1.0"),
 //   	},

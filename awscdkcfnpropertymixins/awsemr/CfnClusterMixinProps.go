@@ -16,12 +16,12 @@ import (
 //
 //   cfnClusterMixinProps := &CfnClusterMixinProps{
 //   	AdditionalInfo: additionalInfo,
-//   	Applications: []interface{}{
+//   	Applications: &[]interface{}{
 //   		&ApplicationProperty{
 //   			AdditionalInfo: map[string]*string{
 //   				"additionalInfoKey": jsii.String("additionalInfo"),
 //   			},
-//   			Args: []*string{
+//   			Args: &[]*string{
 //   				jsii.String("args"),
 //   			},
 //   			Name: jsii.String("name"),
@@ -32,24 +32,24 @@ import (
 //   	AutoTerminationPolicy: &AutoTerminationPolicyProperty{
 //   		IdleTimeout: jsii.Number(123),
 //   	},
-//   	BootstrapActions: []interface{}{
+//   	BootstrapActions: &[]interface{}{
 //   		&BootstrapActionConfigProperty{
 //   			Name: jsii.String("name"),
 //   			ScriptBootstrapAction: &ScriptBootstrapActionConfigProperty{
-//   				Args: []*string{
+//   				Args: &[]*string{
 //   					jsii.String("args"),
 //   				},
 //   				Path: jsii.String("path"),
 //   			},
 //   		},
 //   	},
-//   	Configurations: []interface{}{
+//   	Configurations: &[]interface{}{
 //   		&ConfigurationProperty{
 //   			Classification: jsii.String("classification"),
 //   			ConfigurationProperties: map[string]*string{
 //   				"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   			},
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				configurationProperty_,
 //   			},
 //   		},
@@ -59,31 +59,31 @@ import (
 //   	EbsRootVolumeSize: jsii.Number(123),
 //   	EbsRootVolumeThroughput: jsii.Number(123),
 //   	Instances: &JobFlowInstancesConfigProperty{
-//   		AdditionalMasterSecurityGroups: []*string{
+//   		AdditionalMasterSecurityGroups: &[]*string{
 //   			jsii.String("additionalMasterSecurityGroups"),
 //   		},
-//   		AdditionalSlaveSecurityGroups: []*string{
+//   		AdditionalSlaveSecurityGroups: &[]*string{
 //   			jsii.String("additionalSlaveSecurityGroups"),
 //   		},
 //   		CoreInstanceFleet: &InstanceFleetConfigProperty{
-//   			InstanceTypeConfigs: []interface{}{
+//   			InstanceTypeConfigs: &[]interface{}{
 //   				&InstanceTypeConfigProperty{
 //   					BidPrice: jsii.String("bidPrice"),
 //   					BidPriceAsPercentageOfOnDemandPrice: jsii.Number(123),
-//   					Configurations: []interface{}{
+//   					Configurations: &[]interface{}{
 //   						&ConfigurationProperty{
 //   							Classification: jsii.String("classification"),
 //   							ConfigurationProperties: map[string]*string{
 //   								"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   							},
-//   							Configurations: []interface{}{
+//   							Configurations: &[]interface{}{
 //   								configurationProperty_,
 //   							},
 //   						},
 //   					},
 //   					CustomAmiId: jsii.String("customAmiId"),
 //   					EbsConfiguration: &EbsConfigurationProperty{
-//   						EbsBlockDeviceConfigs: []interface{}{
+//   						EbsBlockDeviceConfigs: &[]interface{}{
 //   							&EbsBlockDeviceConfigProperty{
 //   								VolumeSpecification: &VolumeSpecificationProperty{
 //   									Iops: jsii.Number(123),
@@ -142,7 +142,7 @@ import (
 //   					MaxCapacity: jsii.Number(123),
 //   					MinCapacity: jsii.Number(123),
 //   				},
-//   				Rules: []interface{}{
+//   				Rules: &[]interface{}{
 //   					&ScalingRuleProperty{
 //   						Action: &ScalingActionProperty{
 //   							Market: jsii.String("market"),
@@ -157,7 +157,7 @@ import (
 //   						Trigger: &ScalingTriggerProperty{
 //   							CloudWatchAlarmDefinition: &CloudWatchAlarmDefinitionProperty{
 //   								ComparisonOperator: jsii.String("comparisonOperator"),
-//   								Dimensions: []interface{}{
+//   								Dimensions: &[]interface{}{
 //   									&MetricDimensionProperty{
 //   										Key: jsii.String("key"),
 //   										Value: jsii.String("value"),
@@ -176,20 +176,20 @@ import (
 //   				},
 //   			},
 //   			BidPrice: jsii.String("bidPrice"),
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				&ConfigurationProperty{
 //   					Classification: jsii.String("classification"),
 //   					ConfigurationProperties: map[string]*string{
 //   						"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   					},
-//   					Configurations: []interface{}{
+//   					Configurations: &[]interface{}{
 //   						configurationProperty_,
 //   					},
 //   				},
 //   			},
 //   			CustomAmiId: jsii.String("customAmiId"),
 //   			EbsConfiguration: &EbsConfigurationProperty{
-//   				EbsBlockDeviceConfigs: []interface{}{
+//   				EbsBlockDeviceConfigs: &[]interface{}{
 //   					&EbsBlockDeviceConfigProperty{
 //   						VolumeSpecification: &VolumeSpecificationProperty{
 //   							Iops: jsii.Number(123),
@@ -209,7 +209,7 @@ import (
 //   		},
 //   		Ec2KeyName: jsii.String("ec2KeyName"),
 //   		Ec2SubnetId: jsii.String("ec2SubnetId"),
-//   		Ec2SubnetIds: []*string{
+//   		Ec2SubnetIds: &[]*string{
 //   			jsii.String("ec2SubnetIds"),
 //   		},
 //   		EmrManagedMasterSecurityGroup: jsii.String("emrManagedMasterSecurityGroup"),
@@ -217,24 +217,24 @@ import (
 //   		HadoopVersion: jsii.String("hadoopVersion"),
 //   		KeepJobFlowAliveWhenNoSteps: jsii.Boolean(false),
 //   		MasterInstanceFleet: &InstanceFleetConfigProperty{
-//   			InstanceTypeConfigs: []interface{}{
+//   			InstanceTypeConfigs: &[]interface{}{
 //   				&InstanceTypeConfigProperty{
 //   					BidPrice: jsii.String("bidPrice"),
 //   					BidPriceAsPercentageOfOnDemandPrice: jsii.Number(123),
-//   					Configurations: []interface{}{
+//   					Configurations: &[]interface{}{
 //   						&ConfigurationProperty{
 //   							Classification: jsii.String("classification"),
 //   							ConfigurationProperties: map[string]*string{
 //   								"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   							},
-//   							Configurations: []interface{}{
+//   							Configurations: &[]interface{}{
 //   								configurationProperty_,
 //   							},
 //   						},
 //   					},
 //   					CustomAmiId: jsii.String("customAmiId"),
 //   					EbsConfiguration: &EbsConfigurationProperty{
-//   						EbsBlockDeviceConfigs: []interface{}{
+//   						EbsBlockDeviceConfigs: &[]interface{}{
 //   							&EbsBlockDeviceConfigProperty{
 //   								VolumeSpecification: &VolumeSpecificationProperty{
 //   									Iops: jsii.Number(123),
@@ -293,7 +293,7 @@ import (
 //   					MaxCapacity: jsii.Number(123),
 //   					MinCapacity: jsii.Number(123),
 //   				},
-//   				Rules: []interface{}{
+//   				Rules: &[]interface{}{
 //   					&ScalingRuleProperty{
 //   						Action: &ScalingActionProperty{
 //   							Market: jsii.String("market"),
@@ -308,7 +308,7 @@ import (
 //   						Trigger: &ScalingTriggerProperty{
 //   							CloudWatchAlarmDefinition: &CloudWatchAlarmDefinitionProperty{
 //   								ComparisonOperator: jsii.String("comparisonOperator"),
-//   								Dimensions: []interface{}{
+//   								Dimensions: &[]interface{}{
 //   									&MetricDimensionProperty{
 //   										Key: jsii.String("key"),
 //   										Value: jsii.String("value"),
@@ -327,20 +327,20 @@ import (
 //   				},
 //   			},
 //   			BidPrice: jsii.String("bidPrice"),
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				&ConfigurationProperty{
 //   					Classification: jsii.String("classification"),
 //   					ConfigurationProperties: map[string]*string{
 //   						"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   					},
-//   					Configurations: []interface{}{
+//   					Configurations: &[]interface{}{
 //   						configurationProperty_,
 //   					},
 //   				},
 //   			},
 //   			CustomAmiId: jsii.String("customAmiId"),
 //   			EbsConfiguration: &EbsConfigurationProperty{
-//   				EbsBlockDeviceConfigs: []interface{}{
+//   				EbsBlockDeviceConfigs: &[]interface{}{
 //   					&EbsBlockDeviceConfigProperty{
 //   						VolumeSpecification: &VolumeSpecificationProperty{
 //   							Iops: jsii.Number(123),
@@ -362,26 +362,26 @@ import (
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   		},
 //   		ServiceAccessSecurityGroup: jsii.String("serviceAccessSecurityGroup"),
-//   		TaskInstanceFleets: []interface{}{
+//   		TaskInstanceFleets: &[]interface{}{
 //   			&InstanceFleetConfigProperty{
-//   				InstanceTypeConfigs: []interface{}{
+//   				InstanceTypeConfigs: &[]interface{}{
 //   					&InstanceTypeConfigProperty{
 //   						BidPrice: jsii.String("bidPrice"),
 //   						BidPriceAsPercentageOfOnDemandPrice: jsii.Number(123),
-//   						Configurations: []interface{}{
+//   						Configurations: &[]interface{}{
 //   							&ConfigurationProperty{
 //   								Classification: jsii.String("classification"),
 //   								ConfigurationProperties: map[string]*string{
 //   									"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   								},
-//   								Configurations: []interface{}{
+//   								Configurations: &[]interface{}{
 //   									configurationProperty_,
 //   								},
 //   							},
 //   						},
 //   						CustomAmiId: jsii.String("customAmiId"),
 //   						EbsConfiguration: &EbsConfigurationProperty{
-//   							EbsBlockDeviceConfigs: []interface{}{
+//   							EbsBlockDeviceConfigs: &[]interface{}{
 //   								&EbsBlockDeviceConfigProperty{
 //   									VolumeSpecification: &VolumeSpecificationProperty{
 //   										Iops: jsii.Number(123),
@@ -435,14 +435,14 @@ import (
 //   				TargetSpotCapacity: jsii.Number(123),
 //   			},
 //   		},
-//   		TaskInstanceGroups: []interface{}{
+//   		TaskInstanceGroups: &[]interface{}{
 //   			&InstanceGroupConfigProperty{
 //   				AutoScalingPolicy: &AutoScalingPolicyProperty{
 //   					Constraints: &ScalingConstraintsProperty{
 //   						MaxCapacity: jsii.Number(123),
 //   						MinCapacity: jsii.Number(123),
 //   					},
-//   					Rules: []interface{}{
+//   					Rules: &[]interface{}{
 //   						&ScalingRuleProperty{
 //   							Action: &ScalingActionProperty{
 //   								Market: jsii.String("market"),
@@ -457,7 +457,7 @@ import (
 //   							Trigger: &ScalingTriggerProperty{
 //   								CloudWatchAlarmDefinition: &CloudWatchAlarmDefinitionProperty{
 //   									ComparisonOperator: jsii.String("comparisonOperator"),
-//   									Dimensions: []interface{}{
+//   									Dimensions: &[]interface{}{
 //   										&MetricDimensionProperty{
 //   											Key: jsii.String("key"),
 //   											Value: jsii.String("value"),
@@ -476,20 +476,20 @@ import (
 //   					},
 //   				},
 //   				BidPrice: jsii.String("bidPrice"),
-//   				Configurations: []interface{}{
+//   				Configurations: &[]interface{}{
 //   					&ConfigurationProperty{
 //   						Classification: jsii.String("classification"),
 //   						ConfigurationProperties: map[string]*string{
 //   							"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   						},
-//   						Configurations: []interface{}{
+//   						Configurations: &[]interface{}{
 //   							configurationProperty_,
 //   						},
 //   					},
 //   				},
 //   				CustomAmiId: jsii.String("customAmiId"),
 //   				EbsConfiguration: &EbsConfigurationProperty{
-//   					EbsBlockDeviceConfigs: []interface{}{
+//   					EbsBlockDeviceConfigs: &[]interface{}{
 //   						&EbsBlockDeviceConfigProperty{
 //   							VolumeSpecification: &VolumeSpecificationProperty{
 //   								Iops: jsii.Number(123),
@@ -547,7 +547,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	OsReleaseLabel: jsii.String("osReleaseLabel"),
-//   	PlacementGroupConfigs: []interface{}{
+//   	PlacementGroupConfigs: &[]interface{}{
 //   		&PlacementGroupConfigProperty{
 //   			InstanceRole: jsii.String("instanceRole"),
 //   			PlacementStrategy: jsii.String("placementStrategy"),
@@ -559,16 +559,16 @@ import (
 //   	ServiceRole: jsii.String("serviceRole"),
 //   	SessionEnabled: jsii.Boolean(false),
 //   	StepConcurrencyLevel: jsii.Number(123),
-//   	Steps: []interface{}{
+//   	Steps: &[]interface{}{
 //   		&StepConfigProperty{
 //   			ActionOnFailure: jsii.String("actionOnFailure"),
 //   			HadoopJarStep: &HadoopJarStepConfigProperty{
-//   				Args: []*string{
+//   				Args: &[]*string{
 //   					jsii.String("args"),
 //   				},
 //   				Jar: jsii.String("jar"),
 //   				MainClass: jsii.String("mainClass"),
-//   				StepProperties: []interface{}{
+//   				StepProperties: &[]interface{}{
 //   					&KeyValueProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -578,7 +578,7 @@ import (
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,14 +10,14 @@ package awslex
 //
 //   responseSpecificationProperty := &ResponseSpecificationProperty{
 //   	AllowInterrupt: jsii.Boolean(false),
-//   	MessageGroupsList: []interface{}{
+//   	MessageGroupsList: &[]interface{}{
 //   		&MessageGroupProperty{
 //   			Message: &MessageProperty{
 //   				CustomPayload: &CustomPayloadProperty{
 //   					Value: jsii.String("value"),
 //   				},
 //   				ImageResponseCard: &ImageResponseCardProperty{
-//   					Buttons: []interface{}{
+//   					Buttons: &[]interface{}{
 //   						&ButtonProperty{
 //   							Text: jsii.String("text"),
 //   							Value: jsii.String("value"),
@@ -34,13 +34,13 @@ package awslex
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			Variations: []interface{}{
+//   			Variations: &[]interface{}{
 //   				&MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
 //   						Value: jsii.String("value"),
 //   					},
 //   					ImageResponseCard: &ImageResponseCardProperty{
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),

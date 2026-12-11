@@ -9,268 +9,268 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   action := &Action{
-//   	ActionType: []*string{
+//   	ActionType: &[]*string{
 //   		jsii.String("actionType"),
 //   	},
 //   	AwsApiCallAction: &AwsApiCallAction1{
 //   		AffectedResources: &AffectedResources1{
-//   			AwsCloudTrailTrail: []*string{
+//   			AwsCloudTrailTrail: &[]*string{
 //   				jsii.String("awsCloudTrailTrail"),
 //   			},
-//   			AwsEc2Instance: []*string{
+//   			AwsEc2Instance: &[]*string{
 //   				jsii.String("awsEc2Instance"),
 //   			},
-//   			AwsS3Bucket: []*string{
+//   			AwsS3Bucket: &[]*string{
 //   				jsii.String("awsS3Bucket"),
 //   			},
 //   		},
-//   		Api: []*string{
+//   		Api: &[]*string{
 //   			jsii.String("api"),
 //   		},
-//   		CallerType: []*string{
+//   		CallerType: &[]*string{
 //   			jsii.String("callerType"),
 //   		},
-//   		ErrorCode: []*string{
+//   		ErrorCode: &[]*string{
 //   			jsii.String("errorCode"),
 //   		},
 //   		RemoteAccountDetails: &RemoteAccountDetails{
-//   			AccountId: []*string{
+//   			AccountId: &[]*string{
 //   				jsii.String("accountId"),
 //   			},
-//   			Affiliated: []*string{
+//   			Affiliated: &[]*string{
 //   				jsii.String("affiliated"),
 //   			},
 //   		},
 //   		RemoteIpDetails: &RemoteIpDetails1{
 //   			City: &City1{
-//   				CityName: []*string{
+//   				CityName: &[]*string{
 //   					jsii.String("cityName"),
 //   				},
 //   			},
 //   			Country: &Country1{
-//   				CountryName: []*string{
+//   				CountryName: &[]*string{
 //   					jsii.String("countryName"),
 //   				},
 //   			},
 //   			GeoLocation: &GeoLocation{
-//   				Lat: []*string{
+//   				Lat: &[]*string{
 //   					jsii.String("lat"),
 //   				},
-//   				Lon: []*string{
+//   				Lon: &[]*string{
 //   					jsii.String("lon"),
 //   				},
 //   			},
-//   			IpAddressV4: []*string{
+//   			IpAddressV4: &[]*string{
 //   				jsii.String("ipAddressV4"),
 //   			},
 //   			Organization: &Organization1{
-//   				Asn: []*string{
+//   				Asn: &[]*string{
 //   					jsii.String("asn"),
 //   				},
-//   				AsnOrg: []*string{
+//   				AsnOrg: &[]*string{
 //   					jsii.String("asnOrg"),
 //   				},
-//   				Isp: []*string{
+//   				Isp: &[]*string{
 //   					jsii.String("isp"),
 //   				},
-//   				Org: []*string{
+//   				Org: &[]*string{
 //   					jsii.String("org"),
 //   				},
 //   			},
 //   		},
-//   		ServiceName: []*string{
+//   		ServiceName: &[]*string{
 //   			jsii.String("serviceName"),
 //   		},
 //   	},
 //   	DnsRequestAction: &DnsRequestAction{
-//   		Blocked: []*string{
+//   		Blocked: &[]*string{
 //   			jsii.String("blocked"),
 //   		},
-//   		Domain: []*string{
+//   		Domain: &[]*string{
 //   			jsii.String("domain"),
 //   		},
-//   		Protocol: []*string{
+//   		Protocol: &[]*string{
 //   			jsii.String("protocol"),
 //   		},
 //   	},
 //   	KubernetesApiCallAction: &KubernetesApiCallAction{
-//   		Parameters: []*string{
+//   		Parameters: &[]*string{
 //   			jsii.String("parameters"),
 //   		},
 //   		RemoteIpDetails: &RemoteIpDetails2{
 //   			City: &City2{
-//   				CityName: []*string{
+//   				CityName: &[]*string{
 //   					jsii.String("cityName"),
 //   				},
 //   			},
 //   			Country: &Country2{
-//   				CountryName: []*string{
+//   				CountryName: &[]*string{
 //   					jsii.String("countryName"),
 //   				},
 //   			},
 //   			GeoLocation: &GeoLocation{
-//   				Lat: []*string{
+//   				Lat: &[]*string{
 //   					jsii.String("lat"),
 //   				},
-//   				Lon: []*string{
+//   				Lon: &[]*string{
 //   					jsii.String("lon"),
 //   				},
 //   			},
-//   			IpAddressV4: []*string{
+//   			IpAddressV4: &[]*string{
 //   				jsii.String("ipAddressV4"),
 //   			},
 //   			Organization: &Organization2{
-//   				Asn: []*string{
+//   				Asn: &[]*string{
 //   					jsii.String("asn"),
 //   				},
-//   				AsnOrg: []*string{
+//   				AsnOrg: &[]*string{
 //   					jsii.String("asnOrg"),
 //   				},
-//   				Isp: []*string{
+//   				Isp: &[]*string{
 //   					jsii.String("isp"),
 //   				},
-//   				Org: []*string{
+//   				Org: &[]*string{
 //   					jsii.String("org"),
 //   				},
 //   			},
 //   		},
-//   		RequestUri: []*string{
+//   		RequestUri: &[]*string{
 //   			jsii.String("requestUri"),
 //   		},
-//   		SourceIPs: []*string{
+//   		SourceIPs: &[]*string{
 //   			jsii.String("sourceIPs"),
 //   		},
-//   		StatusCode: []*string{
+//   		StatusCode: &[]*string{
 //   			jsii.String("statusCode"),
 //   		},
-//   		UserAgent: []*string{
+//   		UserAgent: &[]*string{
 //   			jsii.String("userAgent"),
 //   		},
-//   		Verb: []*string{
+//   		Verb: &[]*string{
 //   			jsii.String("verb"),
 //   		},
 //   	},
 //   	NetworkConnectionAction: &NetworkConnectionAction{
-//   		Blocked: []*string{
+//   		Blocked: &[]*string{
 //   			jsii.String("blocked"),
 //   		},
-//   		ConnectionDirection: []*string{
+//   		ConnectionDirection: &[]*string{
 //   			jsii.String("connectionDirection"),
 //   		},
 //   		LocalIpDetails: &LocalIpDetails{
-//   			IpAddressV4: []*string{
+//   			IpAddressV4: &[]*string{
 //   				jsii.String("ipAddressV4"),
 //   			},
 //   		},
 //   		LocalPortDetails: &LocalPortDetails{
-//   			Port: []*string{
+//   			Port: &[]*string{
 //   				jsii.String("port"),
 //   			},
-//   			PortName: []*string{
+//   			PortName: &[]*string{
 //   				jsii.String("portName"),
 //   			},
 //   		},
-//   		Protocol: []*string{
+//   		Protocol: &[]*string{
 //   			jsii.String("protocol"),
 //   		},
 //   		RemoteIpDetails: &RemoteIpDetails3{
 //   			City: &City3{
-//   				CityName: []*string{
+//   				CityName: &[]*string{
 //   					jsii.String("cityName"),
 //   				},
 //   			},
 //   			Country: &Country3{
-//   				CountryName: []*string{
+//   				CountryName: &[]*string{
 //   					jsii.String("countryName"),
 //   				},
 //   			},
 //   			GeoLocation: &GeoLocation{
-//   				Lat: []*string{
+//   				Lat: &[]*string{
 //   					jsii.String("lat"),
 //   				},
-//   				Lon: []*string{
+//   				Lon: &[]*string{
 //   					jsii.String("lon"),
 //   				},
 //   			},
-//   			IpAddressV4: []*string{
+//   			IpAddressV4: &[]*string{
 //   				jsii.String("ipAddressV4"),
 //   			},
 //   			Organization: &Organization3{
-//   				Asn: []*string{
+//   				Asn: &[]*string{
 //   					jsii.String("asn"),
 //   				},
-//   				AsnOrg: []*string{
+//   				AsnOrg: &[]*string{
 //   					jsii.String("asnOrg"),
 //   				},
-//   				Isp: []*string{
+//   				Isp: &[]*string{
 //   					jsii.String("isp"),
 //   				},
-//   				Org: []*string{
+//   				Org: &[]*string{
 //   					jsii.String("org"),
 //   				},
 //   			},
 //   		},
 //   		RemotePortDetails: &RemotePortDetails{
-//   			Port: []*string{
+//   			Port: &[]*string{
 //   				jsii.String("port"),
 //   			},
-//   			PortName: []*string{
+//   			PortName: &[]*string{
 //   				jsii.String("portName"),
 //   			},
 //   		},
 //   	},
 //   	PortProbeAction: &PortProbeAction{
-//   		Blocked: []*string{
+//   		Blocked: &[]*string{
 //   			jsii.String("blocked"),
 //   		},
-//   		PortProbeDetails: []PortProbeActionItem{
+//   		PortProbeDetails: &[]PortProbeActionItem{
 //   			&PortProbeActionItem{
 //   				LocalIpDetails: &LocalIpDetails1{
-//   					IpAddressV4: []*string{
+//   					IpAddressV4: &[]*string{
 //   						jsii.String("ipAddressV4"),
 //   					},
 //   				},
 //   				LocalPortDetails: &LocalPortDetails1{
-//   					Port: []*string{
+//   					Port: &[]*string{
 //   						jsii.String("port"),
 //   					},
-//   					PortName: []*string{
+//   					PortName: &[]*string{
 //   						jsii.String("portName"),
 //   					},
 //   				},
 //   				RemoteIpDetails: &RemoteIpDetails4{
 //   					City: &City4{
-//   						CityName: []*string{
+//   						CityName: &[]*string{
 //   							jsii.String("cityName"),
 //   						},
 //   					},
 //   					Country: &Country4{
-//   						CountryName: []*string{
+//   						CountryName: &[]*string{
 //   							jsii.String("countryName"),
 //   						},
 //   					},
 //   					GeoLocation: &GeoLocation1{
-//   						Lat: []*string{
+//   						Lat: &[]*string{
 //   							jsii.String("lat"),
 //   						},
-//   						Lon: []*string{
+//   						Lon: &[]*string{
 //   							jsii.String("lon"),
 //   						},
 //   					},
-//   					IpAddressV4: []*string{
+//   					IpAddressV4: &[]*string{
 //   						jsii.String("ipAddressV4"),
 //   					},
 //   					Organization: &Organization4{
-//   						Asn: []*string{
+//   						Asn: &[]*string{
 //   							jsii.String("asn"),
 //   						},
-//   						AsnOrg: []*string{
+//   						AsnOrg: &[]*string{
 //   							jsii.String("asnOrg"),
 //   						},
-//   						Isp: []*string{
+//   						Isp: &[]*string{
 //   							jsii.String("isp"),
 //   						},
-//   						Org: []*string{
+//   						Org: &[]*string{
 //   							jsii.String("org"),
 //   						},
 //   					},

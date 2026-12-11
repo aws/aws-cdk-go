@@ -26,7 +26,7 @@ import (
 //
 //   cfnApplicationPropsMixin := awscdkcfnpropertymixins.Aws_gameliftstreams.NewCfnApplicationPropsMixin(&CfnApplicationMixinProps{
 //   	ApplicationLogOutputUri: jsii.String("applicationLogOutputUri"),
-//   	ApplicationLogPaths: []*string{
+//   	ApplicationLogPaths: &[]*string{
 //   		jsii.String("applicationLogPaths"),
 //   	},
 //   	ApplicationSourceUri: jsii.String("applicationSourceUri"),

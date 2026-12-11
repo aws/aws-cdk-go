@@ -73,7 +73,7 @@ import (
 //   var policyDocument interface{}
 //
 //   cfnGlobalTable := awscdk.Aws_dynamodb.NewCfnGlobalTable(this, jsii.String("MyCfnGlobalTable"), &CfnGlobalTableProps{
-//   	Replicas: []interface{}{
+//   	Replicas: &[]interface{}{
 //   		&ReplicaSpecificationProperty{
 //   			Region: jsii.String("region"),
 //
@@ -86,7 +86,7 @@ import (
 //   			},
 //   			DeletionProtectionEnabled: jsii.Boolean(false),
 //   			DisassociationProtectionEnabled: jsii.Boolean(false),
-//   			GlobalSecondaryIndexes: []interface{}{
+//   			GlobalSecondaryIndexes: &[]interface{}{
 //   				&ReplicaGlobalSecondaryIndexSpecificationProperty{
 //   					IndexName: jsii.String("indexName"),
 //
@@ -156,7 +156,7 @@ import (
 //   				ResourcePolicy: &ResourcePolicyProperty{
 //   					PolicyDocument: policyDocument,
 //   				},
-//   				Tags: []CfnTag{
+//   				Tags: &[]CfnTag{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -170,7 +170,7 @@ import (
 //   				KmsMasterKeyId: jsii.String("kmsMasterKeyId"),
 //   			},
 //   			TableClass: jsii.String("tableClass"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -180,24 +180,24 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AttributeDefinitions: []interface{}{
+//   	AttributeDefinitions: &[]interface{}{
 //   		&AttributeDefinitionProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			AttributeType: jsii.String("attributeType"),
 //   		},
 //   	},
 //   	BillingMode: jsii.String("billingMode"),
-//   	GlobalSecondaryIndexes: []interface{}{
+//   	GlobalSecondaryIndexes: &[]interface{}{
 //   		&GlobalSecondaryIndexProperty{
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
 //   				},
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -237,28 +237,28 @@ import (
 //   		},
 //   	},
 //   	GlobalTableSourceArn: jsii.String("globalTableSourceArn"),
-//   	GlobalTableWitnesses: []interface{}{
+//   	GlobalTableWitnesses: &[]interface{}{
 //   		&GlobalTableWitnessProperty{
 //   			Region: jsii.String("region"),
 //   		},
 //   	},
-//   	KeySchema: []interface{}{
+//   	KeySchema: &[]interface{}{
 //   		&KeySchemaProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			KeyType: jsii.String("keyType"),
 //   		},
 //   	},
-//   	LocalSecondaryIndexes: []interface{}{
+//   	LocalSecondaryIndexes: &[]interface{}{
 //   		&LocalSecondaryIndexProperty{
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
 //   				},
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -289,13 +289,13 @@ import (
 //   		// the properties below are optional
 //   		AttributeName: jsii.String("attributeName"),
 //   	},
-//   	VectorIndexes: []interface{}{
+//   	VectorIndexes: &[]interface{}{
 //   		&VectorIndexProperty{
 //   			Dimensions: jsii.Number(123),
 //   			DistanceFunction: jsii.String("distanceFunction"),
 //   			IndexName: jsii.String("indexName"),
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -305,7 +305,7 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			SearchSchema: []interface{}{
+//   			SearchSchema: &[]interface{}{
 //   				&SearchSchemaElementProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					SearchSchemaElementType: jsii.String("searchSchemaElementType"),

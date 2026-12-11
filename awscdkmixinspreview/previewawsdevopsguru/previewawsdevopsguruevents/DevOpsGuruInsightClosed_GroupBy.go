@@ -9,10 +9,10 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   groupBy := &GroupBy{
-//   	Dimensions: []*string{
+//   	Dimensions: &[]*string{
 //   		jsii.String("dimensions"),
 //   	},
-//   	Group: []*string{
+//   	Group: &[]*string{
 //   		jsii.String("group"),
 //   	},
 //   }

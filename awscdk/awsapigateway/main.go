@@ -367,6 +367,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "identitySource", GoGetter: "IdentitySource"},
 			_jsii_.MemberProperty{JsiiProperty: "identityValidationExpression", GoGetter: "IdentityValidationExpression"},
 			_jsii_.MemberMethod{JsiiMethod: "inspect", GoMethod: "Inspect"},
+			_jsii_.MemberProperty{JsiiProperty: "jwtConfiguration", GoGetter: "JwtConfiguration"},
 			_jsii_.MemberProperty{JsiiProperty: "logicalId", GoGetter: "LogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
 			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
@@ -395,6 +396,18 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__interfacesawsapigatewayIAuthorizerRef)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_apigateway.CfnAuthorizer.JwtAdditionalClaimProperty",
+		reflect.TypeOf((*CfnAuthorizer_JwtAdditionalClaimProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_apigateway.CfnAuthorizer.JwtConfigurationProperty",
+		reflect.TypeOf((*CfnAuthorizer_JwtConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_apigateway.CfnAuthorizer.JwtIssuerProperty",
+		reflect.TypeOf((*CfnAuthorizer_JwtIssuerProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_apigateway.CfnAuthorizerProps",

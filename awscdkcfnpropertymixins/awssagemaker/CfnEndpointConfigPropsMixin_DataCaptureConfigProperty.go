@@ -10,14 +10,14 @@ package awssagemaker
 //
 //   dataCaptureConfigProperty := &DataCaptureConfigProperty{
 //   	CaptureContentTypeHeader: &CaptureContentTypeHeaderProperty{
-//   		CsvContentTypes: []*string{
+//   		CsvContentTypes: &[]*string{
 //   			jsii.String("csvContentTypes"),
 //   		},
-//   		JsonContentTypes: []*string{
+//   		JsonContentTypes: &[]*string{
 //   			jsii.String("jsonContentTypes"),
 //   		},
 //   	},
-//   	CaptureOptions: []interface{}{
+//   	CaptureOptions: &[]interface{}{
 //   		&CaptureOptionProperty{
 //   			CaptureMode: jsii.String("captureMode"),
 //   		},

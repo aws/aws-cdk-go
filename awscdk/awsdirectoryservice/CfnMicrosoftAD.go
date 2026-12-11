@@ -23,7 +23,7 @@ import (
 //   cfnMicrosoftAD := awscdk.Aws_directoryservice.NewCfnMicrosoftAD(this, jsii.String("MyCfnMicrosoftAD"), &CfnMicrosoftADProps{
 //   	Name: jsii.String("name"),
 //   	VpcSettings: &VpcSettingsProperty{
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

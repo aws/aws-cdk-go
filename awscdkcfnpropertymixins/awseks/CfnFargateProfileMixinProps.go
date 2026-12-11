@@ -15,9 +15,9 @@ import (
 //   	ClusterName: jsii.String("clusterName"),
 //   	FargateProfileName: jsii.String("fargateProfileName"),
 //   	PodExecutionRoleArn: jsii.String("podExecutionRoleArn"),
-//   	Selectors: []interface{}{
+//   	Selectors: &[]interface{}{
 //   		&SelectorProperty{
-//   			Labels: []interface{}{
+//   			Labels: &[]interface{}{
 //   				&LabelProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -26,10 +26,10 @@ import (
 //   			Namespace: jsii.String("namespace"),
 //   		},
 //   	},
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

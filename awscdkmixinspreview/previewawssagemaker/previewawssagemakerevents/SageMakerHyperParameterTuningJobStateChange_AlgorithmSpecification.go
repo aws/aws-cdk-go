@@ -9,20 +9,20 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   algorithmSpecification := &AlgorithmSpecification{
-//   	MetricDefinitions: []AlgorithmSpecificationItem{
+//   	MetricDefinitions: &[]AlgorithmSpecificationItem{
 //   		&AlgorithmSpecificationItem{
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Regex: []*string{
+//   			Regex: &[]*string{
 //   				jsii.String("regex"),
 //   			},
 //   		},
 //   	},
-//   	TrainingImage: []*string{
+//   	TrainingImage: &[]*string{
 //   		jsii.String("trainingImage"),
 //   	},
-//   	TrainingInputMode: []*string{
+//   	TrainingInputMode: &[]*string{
 //   		jsii.String("trainingInputMode"),
 //   	},
 //   }

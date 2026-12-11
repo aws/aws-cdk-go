@@ -25,14 +25,14 @@ import (
 //   		RestrictPublicBuckets: jsii.Boolean(false),
 //   	},
 //   	Scope: &ScopeProperty{
-//   		Permissions: []*string{
+//   		Permissions: &[]*string{
 //   			jsii.String("permissions"),
 //   		},
-//   		Prefixes: []*string{
+//   		Prefixes: &[]*string{
 //   			jsii.String("prefixes"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

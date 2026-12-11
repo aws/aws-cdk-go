@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   restrictionsProperty := &RestrictionsProperty{
 //   	GeoRestriction: &GeoRestrictionProperty{
-//   		Locations: []*string{
+//   		Locations: &[]*string{
 //   			jsii.String("locations"),
 //   		},
 //   		RestrictionType: jsii.String("restrictionType"),

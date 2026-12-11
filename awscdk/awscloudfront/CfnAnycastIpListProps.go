@@ -14,14 +14,14 @@ package awscloudfront
 //
 //   	// the properties below are optional
 //   	IpAddressType: jsii.String("ipAddressType"),
-//   	IpamCidrConfigs: []interface{}{
+//   	IpamCidrConfigs: &[]interface{}{
 //   		&IpamCidrConfigProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			IpamPoolArn: jsii.String("ipamPoolArn"),
 //   		},
 //   	},
 //   	Tags: &TagsProperty{
-//   		Items: []interface{}{
+//   		Items: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

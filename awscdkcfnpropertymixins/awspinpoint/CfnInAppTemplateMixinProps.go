@@ -12,7 +12,7 @@ package awspinpoint
 //   var tags interface{}
 //
 //   cfnInAppTemplateMixinProps := &CfnInAppTemplateMixinProps{
-//   	Content: []interface{}{
+//   	Content: &[]interface{}{
 //   		&InAppMessageContentProperty{
 //   			BackgroundColor: jsii.String("backgroundColor"),
 //   			BodyConfig: &BodyConfigProperty{

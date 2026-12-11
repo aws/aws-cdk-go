@@ -23,7 +23,7 @@ import (
 //   	Classic: jsii.Boolean(false),
 //   	ClusterIdentifier: jsii.String("clusterIdentifier"),
 //   	ClusterParameterGroupName: jsii.String("clusterParameterGroupName"),
-//   	ClusterSecurityGroups: []interface{}{
+//   	ClusterSecurityGroups: &[]interface{}{
 //   		jsii.String("clusterSecurityGroups"),
 //   	},
 //   	ClusterSubnetGroupName: jsii.String("clusterSubnetGroupName"),
@@ -44,14 +44,14 @@ import (
 //   	EnhancedVpcRouting: jsii.Boolean(false),
 //   	HsmClientCertificateIdentifier: jsii.String("hsmClientCertificateIdentifier"),
 //   	HsmConfigurationIdentifier: jsii.String("hsmConfigurationIdentifier"),
-//   	IamRoles: []interface{}{
+//   	IamRoles: &[]interface{}{
 //   		jsii.String("iamRoles"),
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	LoggingProperties: &LoggingPropertiesProperty{
 //   		BucketName: jsii.String("bucketName"),
 //   		LogDestinationType: jsii.String("logDestinationType"),
-//   		LogExports: []*string{
+//   		LogExports: &[]*string{
 //   			jsii.String("logExports"),
 //   		},
 //   		S3KeyPrefix: jsii.String("s3KeyPrefix"),
@@ -78,13 +78,13 @@ import (
 //   	SnapshotCopyManual: jsii.Boolean(false),
 //   	SnapshotCopyRetentionPeriod: jsii.Number(123),
 //   	SnapshotIdentifier: jsii.String("snapshotIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   }

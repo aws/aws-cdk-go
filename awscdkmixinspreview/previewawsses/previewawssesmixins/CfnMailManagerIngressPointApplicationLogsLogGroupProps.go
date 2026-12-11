@@ -8,7 +8,7 @@ package previewawssesmixins
 //
 //   cfnMailManagerIngressPointApplicationLogsLogGroupProps := &CfnMailManagerIngressPointApplicationLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerIngressPointApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnMailManagerIngressPointApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnMailManagerIngressPointApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnMailManagerIngressPointApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

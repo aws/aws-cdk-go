@@ -33,7 +33,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ApplicationLogOutputUri: jsii.String("applicationLogOutputUri"),
-//   	ApplicationLogPaths: []*string{
+//   	ApplicationLogPaths: &[]*string{
 //   		jsii.String("applicationLogPaths"),
 //   	},
 //   	Tags: map[string]*string{

@@ -9,16 +9,16 @@ package previewawscodepipelineevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   type := &Type{
-//   	Category: []*string{
+//   	Category: &[]*string{
 //   		jsii.String("category"),
 //   	},
-//   	Owner: []*string{
+//   	Owner: &[]*string{
 //   		jsii.String("owner"),
 //   	},
-//   	Provider: []*string{
+//   	Provider: &[]*string{
 //   		jsii.String("provider"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

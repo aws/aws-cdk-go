@@ -47,17 +47,17 @@ import (
 //   				"environmentKey": jsii.String("environment"),
 //   			},
 //   			MonitoringAppSpecification: &MonitoringAppSpecificationProperty{
-//   				ContainerArguments: []*string{
+//   				ContainerArguments: &[]*string{
 //   					jsii.String("containerArguments"),
 //   				},
-//   				ContainerEntrypoint: []*string{
+//   				ContainerEntrypoint: &[]*string{
 //   					jsii.String("containerEntrypoint"),
 //   				},
 //   				ImageUri: jsii.String("imageUri"),
 //   				PostAnalyticsProcessorSourceUri: jsii.String("postAnalyticsProcessorSourceUri"),
 //   				RecordPreprocessorSourceUri: jsii.String("recordPreprocessorSourceUri"),
 //   			},
-//   			MonitoringInputs: []interface{}{
+//   			MonitoringInputs: &[]interface{}{
 //   				&MonitoringInputProperty{
 //   					BatchTransformInput: &BatchTransformInputProperty{
 //   						DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
@@ -86,7 +86,7 @@ import (
 //   			},
 //   			MonitoringOutputConfig: &MonitoringOutputConfigProperty{
 //   				KmsKeyId: jsii.String("kmsKeyId"),
-//   				MonitoringOutputs: []interface{}{
+//   				MonitoringOutputs: &[]interface{}{
 //   					&MonitoringOutputProperty{
 //   						S3Output: &S3OutputProperty{
 //   							LocalPath: jsii.String("localPath"),
@@ -108,10 +108,10 @@ import (
 //   				EnableInterContainerTrafficEncryption: jsii.Boolean(false),
 //   				EnableNetworkIsolation: jsii.Boolean(false),
 //   				VpcConfig: &VpcConfigProperty{
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
-//   					Subnets: []*string{
+//   					Subnets: &[]*string{
 //   						jsii.String("subnets"),
 //   					},
 //   				},
@@ -131,7 +131,7 @@ import (
 //   	},
 //   	MonitoringScheduleName: jsii.String("monitoringScheduleName"),
 //   	MonitoringScheduleStatus: jsii.String("monitoringScheduleStatus"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

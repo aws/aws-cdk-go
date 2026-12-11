@@ -22,12 +22,12 @@ import (
 //   	Engine: rds.DatabaseInstanceEngine_OracleSe2(&OracleSe2InstanceEngineProps{
 //   		Version: rds.OracleEngineVersion_VER_19(),
 //   	}),
-//   	Configurations: []OptionConfiguration{
+//   	Configurations: &[]OptionConfiguration{
 //   		&OptionConfiguration{
 //   			Name: jsii.String("OEM"),
 //   			Port: jsii.Number(5500),
 //   			Vpc: *Vpc,
-//   			SecurityGroups: []ISecurityGroup{
+//   			SecurityGroups: &[]ISecurityGroup{
 //   				securityGroup,
 //   			},
 //   		},

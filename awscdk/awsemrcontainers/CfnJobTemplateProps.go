@@ -25,7 +25,7 @@ import (
 //   				EntryPoint: jsii.String("entryPoint"),
 //
 //   				// the properties below are optional
-//   				EntryPointArguments: []*string{
+//   				EntryPointArguments: &[]*string{
 //   					jsii.String("entryPointArguments"),
 //   				},
 //   				SparkSubmitParameters: jsii.String("sparkSubmitParameters"),
@@ -35,12 +35,12 @@ import (
 //
 //   		// the properties below are optional
 //   		ConfigurationOverrides: &ParametricConfigurationOverridesProperty{
-//   			ApplicationConfiguration: []interface{}{
+//   			ApplicationConfiguration: &[]interface{}{
 //   				&ConfigurationProperty{
 //   					Classification: jsii.String("classification"),
 //
 //   					// the properties below are optional
-//   					Configurations: []interface{}{
+//   					Configurations: &[]interface{}{
 //   						configurationProperty_,
 //   					},
 //   					Properties: map[string]*string{
@@ -64,15 +64,15 @@ import (
 //   		},
 //   		ParameterConfiguration: map[string]interface{}{
 //   			"parameterConfigurationKey": &TemplateParameterConfigurationProperty{
-//   				"defaultValue": jsii.String("defaultValue"),
-//   				"type": jsii.String("type"),
+//   				DefaultValue: jsii.String("defaultValue"),
+//   				Type: jsii.String("type"),
 //   			},
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

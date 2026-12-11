@@ -9,7 +9,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   detailsProperty := &DetailsProperty{
-//   	RouteDetails: []interface{}{
+//   	RouteDetails: &[]interface{}{
 //   		&RouteDetailsItemsProperty{
 //   			Region: jsii.String("region"),
 //   		},

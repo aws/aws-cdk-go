@@ -24,7 +24,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   mxRecord := awscdk.Aws_route53.NewMxRecord(this, jsii.String("MyMxRecord"), &MxRecordProps{
-//   	Values: []MxRecordValue{
+//   	Values: &[]MxRecordValue{
 //   		&MxRecordValue{
 //   			HostName: jsii.String("hostName"),
 //   			Priority: jsii.Number(123),

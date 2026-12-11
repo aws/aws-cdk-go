@@ -10,7 +10,7 @@ package awsiotanalytics
 //
 //   parquetConfigurationProperty := &ParquetConfigurationProperty{
 //   	SchemaDefinition: &SchemaDefinitionProperty{
-//   		Columns: []interface{}{
+//   		Columns: &[]interface{}{
 //   			&ColumnProperty{
 //   				Name: jsii.String("name"),
 //   				Type: jsii.String("type"),

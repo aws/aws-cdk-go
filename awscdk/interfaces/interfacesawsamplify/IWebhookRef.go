@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Webhook.
-// Experimental.
 type IWebhookRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Webhook resource.
-	// Experimental.
 	WebhookRef() *WebhookReference
 }
 

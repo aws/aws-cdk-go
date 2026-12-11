@@ -14,13 +14,13 @@ package awsbatch
 //   var requests interface{}
 //
 //   eksContainerProperty := &EksContainerProperty{
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
-//   	Env: []interface{}{
+//   	Env: &[]interface{}{
 //   		&EksContainerEnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -36,10 +36,10 @@ package awsbatch
 //   	SecurityContext: &SecurityContextProperty{
 //   		AllowPrivilegeEscalation: jsii.Boolean(false),
 //   		Capabilities: &EksContainerLinuxCapabilitiesProperty{
-//   			Add: []*string{
+//   			Add: &[]*string{
 //   				jsii.String("add"),
 //   			},
-//   			Drop: []*string{
+//   			Drop: &[]*string{
 //   				jsii.String("drop"),
 //   			},
 //   		},
@@ -53,7 +53,7 @@ package awsbatch
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	VolumeMounts: []interface{}{
+//   	VolumeMounts: &[]interface{}{
 //   		&EksContainerVolumeMountProperty{
 //   			MountPath: jsii.String("mountPath"),
 //   			Name: jsii.String("name"),

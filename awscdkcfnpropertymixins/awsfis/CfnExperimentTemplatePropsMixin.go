@@ -33,15 +33,15 @@ import (
 //   cfnExperimentTemplatePropsMixin := awscdkcfnpropertymixins.Aws_fis.NewCfnExperimentTemplatePropsMixin(&CfnExperimentTemplateMixinProps{
 //   	Actions: map[string]interface{}{
 //   		"actionsKey": &ExperimentTemplateActionProperty{
-//   			"actionId": jsii.String("actionId"),
-//   			"description": jsii.String("description"),
-//   			"parameters": map[string]*string{
+//   			ActionId: jsii.String("actionId"),
+//   			Description: jsii.String("description"),
+//   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),
 //   			},
-//   			"startAfter": []*string{
+//   			StartAfter: &[]*string{
 //   				jsii.String("startAfter"),
 //   			},
-//   			"targets": map[string]*string{
+//   			Targets: map[string]*string{
 //   				"targetsKey": jsii.String("targets"),
 //   			},
 //   		},
@@ -53,7 +53,7 @@ import (
 //   	},
 //   	ExperimentReportConfiguration: &ExperimentTemplateExperimentReportConfigurationProperty{
 //   		DataSources: &DataSourcesProperty{
-//   			CloudWatchDashboards: []interface{}{
+//   			CloudWatchDashboards: &[]interface{}{
 //   				&CloudWatchDashboardProperty{
 //   					DashboardIdentifier: jsii.String("dashboardIdentifier"),
 //   				},
@@ -74,7 +74,7 @@ import (
 //   		S3Configuration: s3Configuration,
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	StopConditions: []interface{}{
+//   	StopConditions: &[]interface{}{
 //   		&ExperimentTemplateStopConditionProperty{
 //   			Source: jsii.String("source"),
 //   			Value: jsii.String("value"),
@@ -85,25 +85,25 @@ import (
 //   	},
 //   	Targets: map[string]interface{}{
 //   		"targetsKey": &ExperimentTemplateTargetProperty{
-//   			"filters": []interface{}{
+//   			Filters: &[]interface{}{
 //   				&ExperimentTemplateTargetFilterProperty{
-//   					"path": jsii.String("path"),
-//   					"values": []*string{
+//   					Path: jsii.String("path"),
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
 //   			},
-//   			"parameters": map[string]*string{
+//   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),
 //   			},
-//   			"resourceArns": []*string{
+//   			ResourceArns: &[]*string{
 //   				jsii.String("resourceArns"),
 //   			},
-//   			"resourceTags": map[string]*string{
+//   			ResourceTags: map[string]*string{
 //   				"resourceTagsKey": jsii.String("resourceTags"),
 //   			},
-//   			"resourceType": jsii.String("resourceType"),
-//   			"selectionMode": jsii.String("selectionMode"),
+//   			ResourceType: jsii.String("resourceType"),
+//   			SelectionMode: jsii.String("selectionMode"),
 //   		},
 //   	},
 //   }, &CfnPropertyMixinOptions{

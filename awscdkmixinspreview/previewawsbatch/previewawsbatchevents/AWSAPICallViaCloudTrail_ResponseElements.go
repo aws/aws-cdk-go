@@ -9,10 +9,10 @@ package previewawsbatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElements := &ResponseElements{
-//   	JobId: []*string{
+//   	JobId: &[]*string{
 //   		jsii.String("jobId"),
 //   	},
-//   	JobName: []*string{
+//   	JobName: &[]*string{
 //   		jsii.String("jobName"),
 //   	},
 //   }

@@ -23,19 +23,19 @@ package awscloudwatch
 type CfnAlert_TargetProperty struct {
 	// The ARN of the target.
 	//
-	// For sns, the ARN of the Amazon SNS topic. For slack and pagerduty, the ARN of a CloudWatch Omni integration.
+	// For sns, the ARN of the Amazon SNS topic. For slack and pagerduty, the ARN of a CloudWatch Omni integration. For investigation, the ARN of an external agent integration in the same account and Region; the rule's StateValues must list one or more of WARNING, CRITICAL and NODATA.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cloudwatch-alert-target.html#cfn-cloudwatch-alert-target-arn
 	//
 	Arn *string `field:"required" json:"arn" yaml:"arn"`
 	// The target type.
 	//
-	// Valid values: sns, slack, pagerduty.
+	// Valid values: sns, slack, pagerduty, investigation.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cloudwatch-alert-target.html#cfn-cloudwatch-alert-target-type
 	//
 	Type *string `field:"required" json:"type" yaml:"type"`
 	// Settings specific to the target, as key-value pairs (up to 20).
 	//
-	// The keys depend on the integration type. Not used for sns targets.
+	// The keys depend on the integration type. Not used for sns and investigation targets.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cloudwatch-alert-target.html#cfn-cloudwatch-alert-target-metadata
 	//
 	Metadata interface{} `field:"optional" json:"metadata" yaml:"metadata"`

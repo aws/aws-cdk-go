@@ -12,13 +12,13 @@ package awsbedrockagentcore
 //   		MinValue: jsii.Number(123),
 //   	},
 //   	StringListValidation: &StringListValidationProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		MaxItems: jsii.Number(123),
 //   	},
 //   	StringValidation: &StringValidationProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   	},

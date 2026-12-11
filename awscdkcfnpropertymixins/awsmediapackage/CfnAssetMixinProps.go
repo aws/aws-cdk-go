@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnAssetMixinProps := &CfnAssetMixinProps{
-//   	EgressEndpoints: []interface{}{
+//   	EgressEndpoints: &[]interface{}{
 //   		&EgressEndpointProperty{
 //   			PackagingConfigurationId: jsii.String("packagingConfigurationId"),
 //   			Url: jsii.String("url"),
@@ -23,7 +23,7 @@ import (
 //   	ResourceId: jsii.String("resourceId"),
 //   	SourceArn: jsii.String("sourceArn"),
 //   	SourceRoleArn: jsii.String("sourceRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

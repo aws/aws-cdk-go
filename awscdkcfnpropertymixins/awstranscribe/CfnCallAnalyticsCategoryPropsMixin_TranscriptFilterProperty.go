@@ -21,7 +21,7 @@ package awstranscribe
 //   		Last: jsii.Number(123),
 //   		StartPercentage: jsii.Number(123),
 //   	},
-//   	Targets: []*string{
+//   	Targets: &[]*string{
 //   		jsii.String("targets"),
 //   	},
 //   	TranscriptFilterType: jsii.String("transcriptFilterType"),

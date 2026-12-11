@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Portal.
-// Experimental.
 type IPortalRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Portal resource.
-	// Experimental.
 	PortalRef() *PortalReference
 }
 

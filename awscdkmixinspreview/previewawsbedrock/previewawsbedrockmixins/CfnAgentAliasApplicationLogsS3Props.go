@@ -15,7 +15,7 @@ import (
 //   cfnAgentAliasApplicationLogsS3Props := &CfnAgentAliasApplicationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnAgentAliasApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnAgentAliasApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnAgentAliasApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnAgentAliasApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

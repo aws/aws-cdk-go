@@ -15,7 +15,7 @@ package awsresourceexplorer2
 //   	Filters: &FiltersProperty{
 //   		FilterString: jsii.String("filterString"),
 //   	},
-//   	IncludedProperties: []interface{}{
+//   	IncludedProperties: &[]interface{}{
 //   		&IncludedPropertyProperty{
 //   			Name: jsii.String("name"),
 //   		},

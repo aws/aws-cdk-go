@@ -10,13 +10,13 @@ package awsssmcontacts
 //
 //   cfnPlanMixinProps := &CfnPlanMixinProps{
 //   	ContactId: jsii.String("contactId"),
-//   	RotationIds: []*string{
+//   	RotationIds: &[]*string{
 //   		jsii.String("rotationIds"),
 //   	},
-//   	Stages: []interface{}{
+//   	Stages: &[]interface{}{
 //   		&StageProperty{
 //   			DurationInMinutes: jsii.Number(123),
-//   			Targets: []interface{}{
+//   			Targets: &[]interface{}{
 //   				&TargetsProperty{
 //   					ChannelTargetInfo: &ChannelTargetInfoProperty{
 //   						ChannelId: jsii.String("channelId"),

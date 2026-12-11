@@ -35,7 +35,7 @@ import (
 //   // target to the listener.
 //   listener.AddTargets(jsii.String("ApplicationFleet"), &AddApplicationTargetsProps{
 //   	Port: jsii.Number(8080),
-//   	Targets: []IApplicationLoadBalancerTarget{
+//   	Targets: &[]IApplicationLoadBalancerTarget{
 //   		asg,
 //   	},
 //   })

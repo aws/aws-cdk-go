@@ -25,7 +25,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	DomainIdentifier: jsii.String("domainIdentifier"),
 //   	DomainUnitIdentifier: jsii.String("domainUnitIdentifier"),
-//   	EnvironmentConfigurations: []interface{}{
+//   	EnvironmentConfigurations: &[]interface{}{
 //   		&EnvironmentConfigurationProperty{
 //   			AwsAccount: &AwsAccountProperty{
 //   				AwsAccountId: jsii.String("awsAccountId"),
@@ -34,14 +34,14 @@ import (
 //   				RegionName: jsii.String("regionName"),
 //   			},
 //   			ConfigurationParameters: &EnvironmentConfigurationParametersDetailsProperty{
-//   				ParameterOverrides: []interface{}{
+//   				ParameterOverrides: &[]interface{}{
 //   					&EnvironmentConfigurationParameterProperty{
 //   						IsEditable: jsii.Boolean(false),
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				ResolvedParameters: []interface{}{
+//   				ResolvedParameters: &[]interface{}{
 //   					&EnvironmentConfigurationParameterProperty{
 //   						IsEditable: jsii.Boolean(false),
 //   						Name: jsii.String("name"),
@@ -59,7 +59,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	ProjectResourceTags: []interface{}{
+//   	ProjectResourceTags: &[]interface{}{
 //   		&ResourceTagParameterProperty{
 //   			IsValueEditable: jsii.Boolean(false),
 //   			Key: jsii.String("key"),

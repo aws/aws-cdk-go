@@ -11,7 +11,7 @@ package awsiotfleetwise
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   signalFetchInformationProperty := &SignalFetchInformationProperty{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	FullyQualifiedName: jsii.String("fullyQualifiedName"),

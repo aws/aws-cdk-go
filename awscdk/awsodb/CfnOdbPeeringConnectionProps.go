@@ -12,16 +12,16 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnOdbPeeringConnectionProps := &CfnOdbPeeringConnectionProps{
-//   	AdditionalPeerNetworkCidrs: []*string{
+//   	AdditionalPeerNetworkCidrs: &[]*string{
 //   		jsii.String("additionalPeerNetworkCidrs"),
 //   	},
 //   	DisplayName: jsii.String("displayName"),
 //   	OdbNetworkId: jsii.String("odbNetworkId"),
 //   	PeerNetworkId: jsii.String("peerNetworkId"),
-//   	PeerNetworkRouteTableIds: []*string{
+//   	PeerNetworkRouteTableIds: &[]*string{
 //   		jsii.String("peerNetworkRouteTableIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

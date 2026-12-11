@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Feed.
-// Experimental.
 type IFeedRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Feed resource.
-	// Experimental.
 	FeedRef() *FeedReference
 }
 

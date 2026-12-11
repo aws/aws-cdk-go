@@ -16,7 +16,7 @@ package awsamplifyuibuilder
 //   	DefaultValue: jsii.String("defaultValue"),
 //   	DescriptiveText: jsii.String("descriptiveText"),
 //   	FileUploaderConfig: &FileUploaderFieldConfigProperty{
-//   		AcceptedFileTypes: []*string{
+//   		AcceptedFileTypes: &[]*string{
 //   			jsii.String("acceptedFileTypes"),
 //   		},
 //   		AccessLevel: jsii.String("accessLevel"),
@@ -38,20 +38,20 @@ package awsamplifyuibuilder
 //   	ValueMappings: &ValueMappingsProperty{
 //   		BindingProperties: map[string]interface{}{
 //   			"bindingPropertiesKey": &FormInputBindingPropertiesValueProperty{
-//   				"bindingProperties": &FormInputBindingPropertiesValuePropertiesProperty{
-//   					"model": jsii.String("model"),
+//   				BindingProperties: &FormInputBindingPropertiesValuePropertiesProperty{
+//   					Model: jsii.String("model"),
 //   				},
-//   				"type": jsii.String("type"),
+//   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		Values: []interface{}{
+//   		Values: &[]interface{}{
 //   			&ValueMappingProperty{
 //   				DisplayValue: &FormInputValuePropertyProperty{
 //   					BindingProperties: &FormInputValuePropertyBindingPropertiesProperty{
 //   						Field: jsii.String("field"),
 //   						Property: jsii.String("property"),
 //   					},
-//   					Concat: []interface{}{
+//   					Concat: &[]interface{}{
 //   						formInputValuePropertyProperty_,
 //   					},
 //   					Value: jsii.String("value"),
@@ -61,7 +61,7 @@ package awsamplifyuibuilder
 //   						Field: jsii.String("field"),
 //   						Property: jsii.String("property"),
 //   					},
-//   					Concat: []interface{}{
+//   					Concat: &[]interface{}{
 //   						formInputValuePropertyProperty_,
 //   					},
 //   					Value: jsii.String("value"),

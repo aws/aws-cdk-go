@@ -26,10 +26,10 @@ import (
 //
 //   	// the properties below are optional
 //   	Connections: connections,
-//   	Dependency: []IDependable{
+//   	Dependency: &[]IDependable{
 //   		dependable,
 //   	},
-//   	Policies: []PolicyStatement{
+//   	Policies: &[]PolicyStatement{
 //   		policyStatement,
 //   	},
 //   }

@@ -10,7 +10,7 @@ package awsdatabrew
 //
 //   ruleProperty := &RuleProperty{
 //   	CheckExpression: jsii.String("checkExpression"),
-//   	ColumnSelectors: []interface{}{
+//   	ColumnSelectors: &[]interface{}{
 //   		&ColumnSelectorProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),
@@ -18,7 +18,7 @@ package awsdatabrew
 //   	},
 //   	Disabled: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	SubstitutionMap: []interface{}{
+//   	SubstitutionMap: &[]interface{}{
 //   		&SubstitutionValueProperty{
 //   			Value: jsii.String("value"),
 //   			ValueReference: jsii.String("valueReference"),

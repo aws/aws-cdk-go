@@ -8,6 +8,22 @@ import (
 
 func init() {
 	_jsii_.RegisterInterface(
+		"aws-cdk-lib.interfaces.aws_ecr.IPublicPremiumRepositoryRef",
+		reflect.TypeOf((*IPublicPremiumRepositoryRef)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "publicPremiumRepositoryRef", GoGetter: "PublicPremiumRepositoryRef"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IPublicPremiumRepositoryRef{}
+			_jsii_.InitJsiiProxy(&j.Type__constructsIConstruct)
+			_jsii_.InitJsiiProxy(&j.Type__interfacesIEnvironmentAware)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
 		"aws-cdk-lib.interfaces.aws_ecr.IPublicRepositoryRef",
 		reflect.TypeOf((*IPublicRepositoryRef)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -150,6 +166,10 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__interfacesIEnvironmentAware)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.interfaces.aws_ecr.PublicPremiumRepositoryReference",
+		reflect.TypeOf((*PublicPremiumRepositoryReference)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.interfaces.aws_ecr.PublicRepositoryReference",

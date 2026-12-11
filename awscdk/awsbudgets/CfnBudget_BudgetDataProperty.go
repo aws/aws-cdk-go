@@ -52,42 +52,42 @@ package awsbudgets
 //   		UseBlended: jsii.Boolean(false),
 //   	},
 //   	FilterExpression: &ExpressionProperty{
-//   		And: []interface{}{
+//   		And: &[]interface{}{
 //   			expressionProperty_,
 //   		},
 //   		CostCategories: &CostCategoryValuesProperty{
 //   			Key: jsii.String("key"),
-//   			MatchOptions: []*string{
+//   			MatchOptions: &[]*string{
 //   				jsii.String("matchOptions"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Dimensions: &ExpressionDimensionValuesProperty{
 //   			Key: jsii.String("key"),
-//   			MatchOptions: []*string{
+//   			MatchOptions: &[]*string{
 //   				jsii.String("matchOptions"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Not: expressionProperty_,
-//   		Or: []interface{}{
+//   		Or: &[]interface{}{
 //   			expressionProperty_,
 //   		},
 //   		Tags: &TagValuesProperty{
 //   			Key: jsii.String("key"),
-//   			MatchOptions: []*string{
+//   			MatchOptions: &[]*string{
 //   				jsii.String("matchOptions"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
-//   	Metrics: []*string{
+//   	Metrics: &[]*string{
 //   		jsii.String("metrics"),
 //   	},
 //   	PlannedBudgetLimits: plannedBudgetLimits,

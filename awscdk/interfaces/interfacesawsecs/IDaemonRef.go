@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Daemon.
-// Experimental.
 type IDaemonRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Daemon resource.
-	// Experimental.
 	DaemonRef() *DaemonReference
 }
 

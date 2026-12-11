@@ -10,7 +10,7 @@ package awsmedialivealpha
 //
 //   clusterNetworkSettings := &ClusterNetworkSettings{
 //   	DefaultRoute: jsii.String("defaultRoute"),
-//   	InterfaceMappings: []InterfaceMapping{
+//   	InterfaceMappings: &[]InterfaceMapping{
 //   		&InterfaceMapping{
 //   			LogicalInterfaceName: jsii.String("logicalInterfaceName"),
 //   			NetworkId: jsii.String("networkId"),

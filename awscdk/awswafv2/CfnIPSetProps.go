@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnIPSetProps := &CfnIPSetProps{
-//   	Addresses: []*string{
+//   	Addresses: &[]*string{
 //   		jsii.String("addresses"),
 //   	},
 //   	IpAddressVersion: jsii.String("ipAddressVersion"),
@@ -21,7 +21,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

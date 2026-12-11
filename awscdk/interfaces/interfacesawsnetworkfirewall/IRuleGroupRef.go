@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RuleGroup.
-// Experimental.
 type IRuleGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RuleGroup resource.
-	// Experimental.
 	RuleGroupRef() *RuleGroupReference
 }
 

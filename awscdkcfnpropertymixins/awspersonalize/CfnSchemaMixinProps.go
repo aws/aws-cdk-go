@@ -15,7 +15,7 @@ import (
 //   	Domain: jsii.String("domain"),
 //   	Name: jsii.String("name"),
 //   	Schema: jsii.String("schema"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

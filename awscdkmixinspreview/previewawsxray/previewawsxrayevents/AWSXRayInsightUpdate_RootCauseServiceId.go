@@ -11,16 +11,16 @@ package previewawsxrayevents
 //   var names interface{}
 //
 //   rootCauseServiceId := &RootCauseServiceId{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	Names: []interface{}{
+//   	Names: &[]interface{}{
 //   		names,
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

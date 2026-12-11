@@ -10,7 +10,7 @@ package awsmsk
 //
 //   partitionSpecProperty := &PartitionSpecProperty{
 //   	PartitionStrategy: jsii.String("partitionStrategy"),
-//   	SourceList: []interface{}{
+//   	SourceList: &[]interface{}{
 //   		&PartitionSourceProperty{
 //   			SourceName: jsii.String("sourceName"),
 //   		},

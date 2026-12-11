@@ -19,16 +19,16 @@ import (
 //   		},
 //   	},
 //   	ArtifactS3Location: jsii.String("artifactS3Location"),
-//   	BrowserConfigs: []interface{}{
+//   	BrowserConfigs: &[]interface{}{
 //   		&BrowserConfigProperty{
 //   			BrowserType: jsii.String("browserType"),
 //   		},
 //   	},
 //   	Code: &CodeProperty{
-//   		BlueprintTypes: []*string{
+//   		BlueprintTypes: &[]*string{
 //   			jsii.String("blueprintTypes"),
 //   		},
-//   		Dependencies: []interface{}{
+//   		Dependencies: &[]interface{}{
 //   			&DependencyProperty{
 //   				Reference: jsii.String("reference"),
 //   				Type: jsii.String("type"),
@@ -48,7 +48,7 @@ import (
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	Name: jsii.String("name"),
 //   	ProvisionedResourceCleanup: jsii.String("provisionedResourceCleanup"),
-//   	Replicas: []interface{}{
+//   	Replicas: &[]interface{}{
 //   		&ReplicaProperty{
 //   			CanaryState: jsii.String("canaryState"),
 //   			KmsKeyArn: jsii.String("kmsKeyArn"),
@@ -57,10 +57,10 @@ import (
 //   			ReplicationStatus: &ReplicaReplicationStatusProperty{
 //   				State: jsii.String("state"),
 //   			},
-//   			ResourcesToReplicateTags: []*string{
+//   			ResourcesToReplicateTags: &[]*string{
 //   				jsii.String("resourcesToReplicateTags"),
 //   			},
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -68,17 +68,17 @@ import (
 //   			},
 //   			VpcConfig: &VPCConfigProperty{
 //   				Ipv6AllowedForDualStack: jsii.Boolean(false),
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []interface{}{
+//   				SubnetIds: &[]interface{}{
 //   					jsii.String("subnetIds"),
 //   				},
 //   				VpcId: jsii.String("vpcId"),
 //   			},
 //   		},
 //   	},
-//   	ResourcesToReplicateTags: []*string{
+//   	ResourcesToReplicateTags: &[]*string{
 //   		jsii.String("resourcesToReplicateTags"),
 //   	},
 //   	RunConfig: &RunConfigProperty{
@@ -100,7 +100,7 @@ import (
 //   	},
 //   	StartCanaryAfterCreation: jsii.Boolean(false),
 //   	SuccessRetentionPeriod: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -108,9 +108,9 @@ import (
 //   	},
 //   	VisualReference: &VisualReferenceProperty{
 //   		BaseCanaryRunId: jsii.String("baseCanaryRunId"),
-//   		BaseScreenshots: []interface{}{
+//   		BaseScreenshots: &[]interface{}{
 //   			&BaseScreenshotProperty{
-//   				IgnoreCoordinates: []*string{
+//   				IgnoreCoordinates: &[]*string{
 //   					jsii.String("ignoreCoordinates"),
 //   				},
 //   				ScreenshotName: jsii.String("screenshotName"),
@@ -118,12 +118,12 @@ import (
 //   		},
 //   		BrowserType: jsii.String("browserType"),
 //   	},
-//   	VisualReferences: []interface{}{
+//   	VisualReferences: &[]interface{}{
 //   		&VisualReferenceProperty{
 //   			BaseCanaryRunId: jsii.String("baseCanaryRunId"),
-//   			BaseScreenshots: []interface{}{
+//   			BaseScreenshots: &[]interface{}{
 //   				&BaseScreenshotProperty{
-//   					IgnoreCoordinates: []*string{
+//   					IgnoreCoordinates: &[]*string{
 //   						jsii.String("ignoreCoordinates"),
 //   					},
 //   					ScreenshotName: jsii.String("screenshotName"),
@@ -134,10 +134,10 @@ import (
 //   	},
 //   	VpcConfig: &VPCConfigProperty{
 //   		Ipv6AllowedForDualStack: jsii.Boolean(false),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []interface{}{
+//   		SubnetIds: &[]interface{}{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

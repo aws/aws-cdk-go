@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   addKeysProperty := &AddKeysProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&AddKeyEntryProperty{
 //   			Key: jsii.String("key"),
 //   			OverwriteIfExists: jsii.Boolean(false),

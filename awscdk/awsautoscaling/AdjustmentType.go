@@ -14,7 +14,7 @@ package awsautoscaling
 //
 //   autoScalingGroup.scaleOnMetric(jsii.String("ScaleToCPU"), &BasicStepScalingPolicyProps{
 //   	Metric: workerUtilizationMetric,
-//   	ScalingSteps: []ScalingInterval{
+//   	ScalingSteps: &[]ScalingInterval{
 //   		&ScalingInterval{
 //   			Upper: jsii.Number(10),
 //   			Change: -jsii.Number(1),

@@ -12,7 +12,7 @@ package awscdk
 //   					"ARG1": jsii.String("value1"),
 //   				},
 //   			}),
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("my"),
 //   				jsii.String("cool"),
 //   				jsii.String("command"),

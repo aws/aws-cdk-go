@@ -17,7 +17,7 @@ import (
 //   	Specifications: map[string]*string{
 //   		"specificationsKey": jsii.String("specifications"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

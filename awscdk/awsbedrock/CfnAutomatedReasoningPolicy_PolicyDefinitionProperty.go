@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   policyDefinitionProperty := &PolicyDefinitionProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&PolicyDefinitionRuleProperty{
 //   			Expression: jsii.String("expression"),
 //   			Id: jsii.String("id"),
@@ -18,10 +18,10 @@ package awsbedrock
 //   			AlternateExpression: jsii.String("alternateExpression"),
 //   		},
 //   	},
-//   	Types: []interface{}{
+//   	Types: &[]interface{}{
 //   		&PolicyDefinitionTypeProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []interface{}{
+//   			Values: &[]interface{}{
 //   				&PolicyDefinitionTypeValueProperty{
 //   					Value: jsii.String("value"),
 //
@@ -34,7 +34,7 @@ package awsbedrock
 //   			Description: jsii.String("description"),
 //   		},
 //   	},
-//   	Variables: []interface{}{
+//   	Variables: &[]interface{}{
 //   		&PolicyDefinitionVariableProperty{
 //   			Description: jsii.String("description"),
 //   			Name: jsii.String("name"),

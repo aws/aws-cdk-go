@@ -9,7 +9,7 @@ package awsredshift
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   authorizedTokenIssuerProperty := &AuthorizedTokenIssuerProperty{
-//   	AuthorizedAudiencesList: []*string{
+//   	AuthorizedAudiencesList: &[]*string{
 //   		jsii.String("authorizedAudiencesList"),
 //   	},
 //   	TrustedTokenIssuerArn: jsii.String("trustedTokenIssuerArn"),

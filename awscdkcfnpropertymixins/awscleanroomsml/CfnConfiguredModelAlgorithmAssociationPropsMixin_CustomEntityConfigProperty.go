@@ -7,7 +7,7 @@ package awscleanroomsml
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   customEntityConfigProperty := &CustomEntityConfigProperty{
-//   	CustomDataIdentifiers: []*string{
+//   	CustomDataIdentifiers: &[]*string{
 //   		jsii.String("customDataIdentifiers"),
 //   	},
 //   }

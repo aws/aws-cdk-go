@@ -9,12 +9,12 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   filterGroupProperty := &FilterGroupProperty{
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&FilterDimensionProperty{
 //   			Attributes: map[string]interface{}{
 //   				"attributesKey": &FilterAttributeDimensionProperty{
-//   					"dimensionType": jsii.String("dimensionType"),
-//   					"values": []*string{
+//   					DimensionType: jsii.String("dimensionType"),
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},

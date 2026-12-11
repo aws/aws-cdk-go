@@ -25,7 +25,7 @@ import (
 //   	AlgorithmName: jsii.String("algorithmName"),
 //   	CertifyForMarketplace: jsii.Boolean(false),
 //   	InferenceSpecification: &InferenceSpecificationProperty{
-//   		Containers: []interface{}{
+//   		Containers: &[]interface{}{
 //   			&ModelPackageContainerDefinitionProperty{
 //   				ContainerHostname: jsii.String("containerHostname"),
 //   				Environment: map[string]*string{
@@ -42,33 +42,33 @@ import (
 //   				NearestModelName: jsii.String("nearestModelName"),
 //   			},
 //   		},
-//   		SupportedContentTypes: []*string{
+//   		SupportedContentTypes: &[]*string{
 //   			jsii.String("supportedContentTypes"),
 //   		},
-//   		SupportedRealtimeInferenceInstanceTypes: []*string{
+//   		SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   			jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   		},
-//   		SupportedResponseMimeTypes: []*string{
+//   		SupportedResponseMimeTypes: &[]*string{
 //   			jsii.String("supportedResponseMimeTypes"),
 //   		},
-//   		SupportedTransformInstanceTypes: []*string{
+//   		SupportedTransformInstanceTypes: &[]*string{
 //   			jsii.String("supportedTransformInstanceTypes"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TrainingSpecification: &TrainingSpecificationProperty{
-//   		MetricDefinitions: []interface{}{
+//   		MetricDefinitions: &[]interface{}{
 //   			&MetricDefinitionProperty{
 //   				Name: jsii.String("name"),
 //   				Regex: jsii.String("regex"),
 //   			},
 //   		},
-//   		SupportedHyperParameters: []interface{}{
+//   		SupportedHyperParameters: &[]interface{}{
 //   			&HyperParameterSpecificationProperty{
 //   				DefaultValue: jsii.String("defaultValue"),
 //   				Description: jsii.String("description"),
@@ -77,7 +77,7 @@ import (
 //   				Name: jsii.String("name"),
 //   				Range: &ParameterRangeProperty{
 //   					CategoricalParameterRangeSpecification: &CategoricalParameterRangeSpecificationProperty{
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -93,28 +93,28 @@ import (
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		SupportedTrainingInstanceTypes: []*string{
+//   		SupportedTrainingInstanceTypes: &[]*string{
 //   			jsii.String("supportedTrainingInstanceTypes"),
 //   		},
-//   		SupportedTuningJobObjectiveMetrics: []interface{}{
+//   		SupportedTuningJobObjectiveMetrics: &[]interface{}{
 //   			&HyperParameterTuningJobObjectiveProperty{
 //   				MetricName: jsii.String("metricName"),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
 //   		SupportsDistributedTraining: jsii.Boolean(false),
-//   		TrainingChannels: []interface{}{
+//   		TrainingChannels: &[]interface{}{
 //   			&ChannelSpecificationProperty{
 //   				Description: jsii.String("description"),
 //   				IsRequired: jsii.Boolean(false),
 //   				Name: jsii.String("name"),
-//   				SupportedCompressionTypes: []*string{
+//   				SupportedCompressionTypes: &[]*string{
 //   					jsii.String("supportedCompressionTypes"),
 //   				},
-//   				SupportedContentTypes: []*string{
+//   				SupportedContentTypes: &[]*string{
 //   					jsii.String("supportedContentTypes"),
 //   				},
-//   				SupportedInputModes: []*string{
+//   				SupportedInputModes: &[]*string{
 //   					jsii.String("supportedInputModes"),
 //   				},
 //   			},

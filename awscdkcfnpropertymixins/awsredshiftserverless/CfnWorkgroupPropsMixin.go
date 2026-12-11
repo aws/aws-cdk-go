@@ -22,7 +22,7 @@ import (
 //
 //   cfnWorkgroupPropsMixin := awscdkcfnpropertymixins.Aws_redshiftserverless.NewCfnWorkgroupPropsMixin(&CfnWorkgroupMixinProps{
 //   	BaseCapacity: jsii.Number(123),
-//   	ConfigParameters: []interface{}{
+//   	ConfigParameters: &[]interface{}{
 //   		&ConfigParameterProperty{
 //   			ParameterKey: jsii.String("parameterKey"),
 //   			ParameterValue: jsii.String("parameterValue"),
@@ -38,16 +38,16 @@ import (
 //   	},
 //   	PubliclyAccessible: jsii.Boolean(false),
 //   	RecoveryPointId: jsii.String("recoveryPointId"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SnapshotArn: jsii.String("snapshotArn"),
 //   	SnapshotName: jsii.String("snapshotName"),
 //   	SnapshotOwnerAccount: jsii.String("snapshotOwnerAccount"),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -56,7 +56,7 @@ import (
 //   	TrackName: jsii.String("trackName"),
 //   	Workgroup: &WorkgroupProperty{
 //   		BaseCapacity: jsii.Number(123),
-//   		ConfigParameters: []interface{}{
+//   		ConfigParameters: &[]interface{}{
 //   			&ConfigParameterProperty{
 //   				ParameterKey: jsii.String("parameterKey"),
 //   				ParameterValue: jsii.String("parameterValue"),
@@ -66,9 +66,9 @@ import (
 //   		Endpoint: &EndpointProperty{
 //   			Address: jsii.String("address"),
 //   			Port: jsii.Number(123),
-//   			VpcEndpoints: []interface{}{
+//   			VpcEndpoints: &[]interface{}{
 //   				&VpcEndpointProperty{
-//   					NetworkInterfaces: []interface{}{
+//   					NetworkInterfaces: &[]interface{}{
 //   						&NetworkInterfaceProperty{
 //   							AvailabilityZone: jsii.String("availabilityZone"),
 //   							NetworkInterfaceId: jsii.String("networkInterfaceId"),
@@ -89,11 +89,11 @@ import (
 //   			Status: jsii.String("status"),
 //   		},
 //   		PubliclyAccessible: jsii.Boolean(false),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   		Status: jsii.String("status"),
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		TrackName: jsii.String("trackName"),

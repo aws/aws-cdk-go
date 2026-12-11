@@ -18,7 +18,7 @@ import (
 //   	DynamicPartitioning: &DynamicPartitioningProps{
 //   		Enabled: jsii.Boolean(true),
 //   	},
-//   	Processors: []IDataProcessor{
+//   	Processors: &[]IDataProcessor{
 //   		firehose.RecordDeAggregationProcessor_Json(),
 //   	},
 //   })

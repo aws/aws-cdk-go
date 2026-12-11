@@ -21,17 +21,17 @@ import (
 //   vpcInterfaceProperty := &VpcInterfaceProperty{
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
 //
 //   	// the properties below are optional
-//   	NetworkInterfaceIds: []*string{
+//   	NetworkInterfaceIds: &[]*string{
 //   		jsii.String("networkInterfaceIds"),
 //   	},
 //   	NetworkInterfaceType: jsii.String("networkInterfaceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

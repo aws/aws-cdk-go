@@ -14,7 +14,7 @@ package awscases
 //
 //   caseRuleDetailsProperty := &CaseRuleDetailsProperty{
 //   	Hidden: &HiddenCaseRuleProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&BooleanConditionProperty{
 //   				EqualTo: &BooleanOperandsProperty{
 //   					OperandOne: &OperandOneProperty{
@@ -45,7 +45,7 @@ package awscases
 //   		DefaultValue: jsii.Boolean(false),
 //   	},
 //   	Required: &RequiredCaseRuleProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&BooleanConditionProperty{
 //   				EqualTo: &BooleanOperandsProperty{
 //   					OperandOne: &OperandOneProperty{

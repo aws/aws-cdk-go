@@ -46,14 +46,14 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 issuer := "https://test.us.auth0.com"
 authorizer := awscdk.NewHttpJwtAuthorizer(jsii.String("DefaultAuthorizer"), issuer, &HttpJwtAuthorizerProps{
-	JwtAudience: []*string{
+	JwtAudience: &[]*string{
 		jsii.String("3131231"),
 	},
 })
 
 api := apigwv2.NewHttpApi(this, jsii.String("HttpApi"), &HttpApiProps{
 	DefaultAuthorizer: authorizer,
-	DefaultAuthorizationScopes: []*string{
+	DefaultAuthorizationScopes: &[]*string{
 		jsii.String("manage:books"),
 	},
 })
@@ -76,14 +76,14 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 issuer := "https://test.us.auth0.com"
 authorizer := awscdk.NewHttpJwtAuthorizer(jsii.String("DefaultAuthorizer"), issuer, &HttpJwtAuthorizerProps{
-	JwtAudience: []*string{
+	JwtAudience: &[]*string{
 		jsii.String("3131231"),
 	},
 })
 
 api := apigwv2.NewHttpApi(this, jsii.String("HttpApi"), &HttpApiProps{
 	DefaultAuthorizer: authorizer,
-	DefaultAuthorizationScopes: []*string{
+	DefaultAuthorizationScopes: &[]*string{
 		jsii.String("read:books"),
 	},
 })
@@ -91,7 +91,7 @@ api := apigwv2.NewHttpApi(this, jsii.String("HttpApi"), &HttpApiProps{
 api.AddRoutes(&AddRoutesOptions{
 	Integration: awscdk.NewHttpUrlIntegration(jsii.String("BooksIntegration"), jsii.String("https://get-books-proxy.example.com")),
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_GET,
 	},
 })
@@ -99,7 +99,7 @@ api.AddRoutes(&AddRoutesOptions{
 api.AddRoutes(&AddRoutesOptions{
 	Integration: awscdk.NewHttpUrlIntegration(jsii.String("BooksIdIntegration"), jsii.String("https://get-books-proxy.example.com")),
 	Path: jsii.String("/books/{id}"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_GET,
 	},
 })
@@ -107,10 +107,10 @@ api.AddRoutes(&AddRoutesOptions{
 api.AddRoutes(&AddRoutesOptions{
 	Integration: awscdk.NewHttpUrlIntegration(jsii.String("BooksIntegration"), jsii.String("https://get-books-proxy.example.com")),
 	Path: jsii.String("/books"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
-	AuthorizationScopes: []*string{
+	AuthorizationScopes: &[]*string{
 		jsii.String("write:books"),
 	},
 })
@@ -118,7 +118,7 @@ api.AddRoutes(&AddRoutesOptions{
 api.AddRoutes(&AddRoutesOptions{
 	Integration: awscdk.NewHttpUrlIntegration(jsii.String("LoginIntegration"), jsii.String("https://get-books-proxy.example.com")),
 	Path: jsii.String("/login"),
-	Methods: []HttpMethod{
+	Methods: &[]HttpMethod{
 		apigwv2.HttpMethod_POST,
 	},
 	Authorizer: apigwv2.NewHttpNoneAuthorizer(),
@@ -148,7 +148,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 issuer := "https://test.us.auth0.com"
 authorizer := awscdk.NewHttpJwtAuthorizer(jsii.String("BooksAuthorizer"), issuer, &HttpJwtAuthorizerProps{
-	JwtAudience: []*string{
+	JwtAudience: &[]*string{
 		jsii.String("3131231"),
 	},
 })
@@ -209,7 +209,7 @@ var role Role
 
 
 authorizer := awscdk.NewHttpLambdaAuthorizer(jsii.String("BooksAuthorizer"), authHandler, &HttpLambdaAuthorizerProps{
-	ResponseTypes: []HttpLambdaResponseType{
+	ResponseTypes: &[]HttpLambdaResponseType{
 		awscdk.HttpLambdaResponseType_SIMPLE,
 	},
 	 // Define if returns simple and/or iam response
@@ -310,13 +310,13 @@ webSocketArn := awscdk.stack_Of(this).FormatArn(&ArnComponents{
 
 // Grant access to the IAM user
 user.AttachInlinePolicy(iam.NewPolicy(this, jsii.String("AllowInvoke"), &PolicyProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("execute-api:Invoke"),
 			},
 			Effect: iam.Effect_ALLOW,
-			Resources: []*string{
+			Resources: &[]*string{
 				webSocketArn,
 			},
 		}),
@@ -363,7 +363,7 @@ var authHandler Function
 
 
 authorizer := awscdk.NewHttpLambdaAuthorizer(jsii.String("BooksAuthorizer"), authHandler, &HttpLambdaAuthorizerProps{
-	ResponseTypes: []HttpLambdaResponseType{
+	ResponseTypes: &[]HttpLambdaResponseType{
 		awscdk.HttpLambdaResponseType_SIMPLE,
 	},
 })
@@ -376,8 +376,6 @@ api.AddRoutes(&AddRoutesOptions{
 	Authorizer: Authorizer,
 })
 
-// You can only access authorizerId after it's been bound to a route
-// In this example we expect use CfnOutput
 // You can only access authorizerId after it's been bound to a route
 // In this example we expect use CfnOutput
 awscdk.NewCfnOutput(this, jsii.String("authorizerId"), &CfnOutputProps{

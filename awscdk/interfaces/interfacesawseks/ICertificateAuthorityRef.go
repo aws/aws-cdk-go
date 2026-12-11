@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CertificateAuthority.
-// Experimental.
 type ICertificateAuthorityRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CertificateAuthority resource.
-	// Experimental.
 	CertificateAuthorityRef() *CertificateAuthorityReference
 }
 

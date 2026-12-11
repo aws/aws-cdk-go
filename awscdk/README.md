@@ -350,7 +350,7 @@ cloudfront.NewDistribution(stack2, jsii.String("Distribution"), &DistributionPro
 	DefaultBehavior: &BehaviorOptions{
 		Origin: origins.NewHttpOrigin(jsii.String("example.com")),
 	},
-	DomainNames: []*string{
+	DomainNames: &[]*string{
 		jsii.String("dev.example.com"),
 	},
 	Certificate: cert,
@@ -451,7 +451,6 @@ bucket := s3.NewBucket(producer, jsii.String("SharedBucket"))
 awscdk.CrossStackReferences_Of(bucket).Produce(awscdk.ReferenceStrength_WEAK)
 
 // This reference will use Fn::GetStackOutput regardless of the global setting
-// This reference will use Fn::GetStackOutput regardless of the global setting
 awscdk.NewCfnOutput(consumer, jsii.String("BucketName"), &CfnOutputProps{
 	Value: bucket.bucketName,
 })
@@ -527,7 +526,6 @@ var bucket Bucket
 var consumer Stack
 
 
-// Previously: bucket.bucketArn was used directly
 // Previously: bucket.bucketArn was used directly
 awscdk.NewCfnOutput(consumer, jsii.String("BucketArn"), &CfnOutputProps{
 	Value: awscdk.*stack_ConsumeReference(bucket.bucketArn),
@@ -1439,7 +1437,7 @@ awscdk.RemovalPolicies_Of(*scope).RetainOnUpdateOrDelete()
 
 // Apply RETAIN policy only to specific resource types
 awscdk.RemovalPolicies_Of(parent).Retain(&RemovalPolicyProps{
-	ApplyToResourceTypes: []*string{
+	ApplyToResourceTypes: &[]*string{
 		jsii.String("AWS::DynamoDB::Table"),
 		bucket.CfnResourceType,
 		rds.CfnDBInstance_CFN_RESOURCE_TYPE_NAME(),
@@ -1448,7 +1446,7 @@ awscdk.RemovalPolicies_Of(parent).Retain(&RemovalPolicyProps{
 
 // Apply SNAPSHOT policy excluding specific resource types
 awscdk.RemovalPolicies_Of(*scope).Snapshot(&RemovalPolicyProps{
-	ExcludeResourceTypes: []*string{
+	ExcludeResourceTypes: &[]*string{
 		jsii.String("AWS::Test::Resource"),
 	},
 })
@@ -1590,7 +1588,7 @@ You can add one or more SNS Topic ARNs to any Stack:
 
 ```go
 stack := awscdk.Newstack(app, jsii.String("StackName"), &StackProps{
-	NotificationArns: []*string{
+	NotificationArns: &[]*string{
 		jsii.String("arn:aws:sns:us-east-1:123456789012:Topic"),
 	},
 })
@@ -1685,7 +1683,7 @@ var queue Queue
 
 awscdk.CfnResourceMetadataContext_Of(queue).Set(&CfnResourceMetadataContextProps{
 	Why: jsii.String("buffers order events for asynchronous processing"),
-	Must: []*string{
+	Must: &[]*string{
 		jsii.String("VisibilityTimeout must be at least six times the consumer timeout"),
 	},
 })
@@ -1841,7 +1839,7 @@ var myRules string
 app := awscdk.NewApp()
 
 awscdk.Validations_Of(app).AddPlugins(awscdk.NewCloudFormationValidatePlugin(&CloudFormationValidatePluginProps{
-	GuardRules: []ValidationRuleSource{
+	GuardRules: &[]ValidationRuleSource{
 		&ValidationRuleSource{
 			Name: jsii.String("My rules"),
 			Content: myRules,
@@ -1944,16 +1942,16 @@ func (this *myPlugin) validate(context IPolicyValidationContext) PolicyValidatio
 	// Using hard-coded values here for better clarity:
 	return &PolicyValidationPluginReport{
 		Success: jsii.Boolean(false),
-		Violations: []PolicyViolation{
+		Violations: &[]PolicyViolation{
 			&PolicyViolation{
 				RuleName: jsii.String("CKV_AWS_117"),
 				Description: jsii.String("Ensure that AWS Lambda function is configured inside a VPC"),
 				Fix: jsii.String("https://docs.bridgecrew.io/docs/ensure-that-aws-lambda-function-is-configured-inside-a-vpc-1"),
-				ViolatingResources: []PolicyViolatingResource{
+				ViolatingResources: &[]PolicyViolatingResource{
 					&PolicyViolatingResource{
 						ResourceLogicalId: jsii.String("MyFunction3BAA72D1"),
 						TemplatePath: jsii.String("/home/johndoe/myapp/cdk.out/MyService.template.json"),
-						Locations: []*string{
+						Locations: &[]*string{
 							jsii.String("Properties/VpcConfig"),
 						},
 					},
@@ -2086,15 +2084,11 @@ They are applied during or after construct construction using the `.with()` meth
 
 ```go
 // Apply mixins fluently with .with()
-// Apply mixins fluently with .with()
 s3.NewCfnBucket(scope, jsii.String("MyL1Bucket")).With(awscdk.NewBucketBlockPublicAccess()).With(awscdk.NewBucketAutoDeleteObjects())
 
 // Apply multiple mixins to the same construct
-// Apply multiple mixins to the same construct
 s3.NewCfnBucket(scope, jsii.String("MyL1Bucket")).With(awscdk.NewBucketBlockPublicAccess(), awscdk.NewBucketAutoDeleteObjects())
 
-// Mixins work with all types of constructs:
-// L1, L2 and even custom constructs
 // Mixins work with all types of constructs:
 // L1, L2 and even custom constructs
 s3.NewBucket(stack, jsii.String("MyL2Bucket")).With(awscdk.NewBucketBlockPublicAccess())
@@ -2204,7 +2198,6 @@ func (this *enableVersioning) applyTo(bucket IConstruct) {
 }
 
 // Usage
-// Usage
 s3.NewCfnBucket(scope, jsii.String("MyBucket")).With(newEnableVersioning())
 ```
 
@@ -2268,7 +2261,7 @@ func (this *myEncryptionAtRest) applyTo(target CfnBucket) CfnBucket {
 	})
 
 	*target.bucketEncryption = &BucketEncryptionProperty{
-		ServerSideEncryptionConfiguration: []interface{}{
+		ServerSideEncryptionConfiguration: &[]interface{}{
 			&ServerSideEncryptionRuleProperty{
 				BucketKeyEnabled: jsii.Boolean(true),
 				ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{
@@ -2504,7 +2497,7 @@ Here is an example of how builders can use the injector the org created.
 
 ```go
 stack := awscdk.NewStack(app, jsii.String("my-stack"), &StackProps{
-	PropertyInjectors: []IPropertyInjector{
+	PropertyInjectors: &[]IPropertyInjector{
 		newApiKeyPropsInjector(),
 	},
 })
@@ -2532,7 +2525,7 @@ If you specify two or more injectors for the same Constructs, the last one is in
 
 ```go
 stack := awscdk.NewStack(app, jsii.String("my-stack"), &StackProps{
-	PropertyInjectors: []IPropertyInjector{
+	PropertyInjectors: &[]IPropertyInjector{
 		newApiKeyPropsInjector(),
 		newAnotherApiKeyPropsInjector(),
 	},

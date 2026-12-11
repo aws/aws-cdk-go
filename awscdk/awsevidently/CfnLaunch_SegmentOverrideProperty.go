@@ -17,7 +17,7 @@ package awsevidently
 //   segmentOverrideProperty := &SegmentOverrideProperty{
 //   	EvaluationOrder: jsii.Number(123),
 //   	Segment: jsii.String("segment"),
-//   	Weights: []interface{}{
+//   	Weights: &[]interface{}{
 //   		&GroupToWeightProperty{
 //   			GroupName: jsii.String("groupName"),
 //   			SplitWeight: jsii.Number(123),

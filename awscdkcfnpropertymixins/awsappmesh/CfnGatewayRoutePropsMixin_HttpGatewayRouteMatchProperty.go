@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   httpGatewayRouteMatchProperty := &HttpGatewayRouteMatchProperty{
-//   	Headers: []interface{}{
+//   	Headers: &[]interface{}{
 //   		&HttpGatewayRouteHeaderProperty{
 //   			Invert: jsii.Boolean(false),
 //   			Match: &HttpGatewayRouteHeaderMatchProperty{
@@ -36,7 +36,7 @@ package awsappmesh
 //   	},
 //   	Port: jsii.Number(123),
 //   	Prefix: jsii.String("prefix"),
-//   	QueryParameters: []interface{}{
+//   	QueryParameters: &[]interface{}{
 //   		&QueryParameterProperty{
 //   			Match: &HttpQueryParameterMatchProperty{
 //   				Exact: jsii.String("exact"),

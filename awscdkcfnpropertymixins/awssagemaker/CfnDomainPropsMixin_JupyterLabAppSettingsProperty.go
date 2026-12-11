@@ -18,12 +18,12 @@ package awssagemaker
 //   		},
 //   	},
 //   	BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
-//   	CodeRepositories: []interface{}{
+//   	CodeRepositories: &[]interface{}{
 //   		&CodeRepositoryProperty{
 //   			RepositoryUrl: jsii.String("repositoryUrl"),
 //   		},
 //   	},
-//   	CustomImages: []interface{}{
+//   	CustomImages: &[]interface{}{
 //   		&CustomImageProperty{
 //   			AppImageConfigName: jsii.String("appImageConfigName"),
 //   			ImageName: jsii.String("imageName"),
@@ -37,7 +37,7 @@ package awssagemaker
 //   		SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
 //   		TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   	},
-//   	LifecycleConfigArns: []*string{
+//   	LifecycleConfigArns: &[]*string{
 //   		jsii.String("lifecycleConfigArns"),
 //   	},
 //   }

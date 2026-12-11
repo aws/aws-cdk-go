@@ -11,10 +11,10 @@ package awsobservabilityadmin
 //   wAFLoggingParametersProperty := &WAFLoggingParametersProperty{
 //   	LoggingFilter: &LoggingFilterProperty{
 //   		DefaultBehavior: jsii.String("defaultBehavior"),
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				Behavior: jsii.String("behavior"),
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&ConditionProperty{
 //   						ActionCondition: &ActionConditionProperty{
 //   							Action: jsii.String("action"),
@@ -29,7 +29,7 @@ package awsobservabilityadmin
 //   		},
 //   	},
 //   	LogType: jsii.String("logType"),
-//   	RedactedFields: []interface{}{
+//   	RedactedFields: &[]interface{}{
 //   		&FieldToMatchProperty{
 //   			Method: jsii.String("method"),
 //   			QueryString: jsii.String("queryString"),

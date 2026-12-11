@@ -23,7 +23,7 @@ import (
 //   cfnDiskSnapshotPropsMixin := awscdkcfnpropertymixins.Aws_lightsail.NewCfnDiskSnapshotPropsMixin(&CfnDiskSnapshotMixinProps{
 //   	DiskName: jsii.String("diskName"),
 //   	DiskSnapshotName: jsii.String("diskSnapshotName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

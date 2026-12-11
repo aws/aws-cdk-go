@@ -18,7 +18,6 @@ import (
 //   })
 //
 //   // use the output of fn as input
-//   // use the output of fn as input
 //   tasks.NewLambdaInvoke(this, jsii.String("Invoke with payload field in the state input"), &LambdaInvokeProps{
 //   	LambdaFunction: fn,
 //   	Payload: sfn.TaskInput_FromJsonPathAt(jsii.String("$.Payload")),

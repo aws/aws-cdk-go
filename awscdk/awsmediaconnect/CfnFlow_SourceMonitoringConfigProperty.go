@@ -9,7 +9,7 @@ package awsmediaconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   sourceMonitoringConfigProperty := &SourceMonitoringConfigProperty{
-//   	AudioMonitoringSettings: []interface{}{
+//   	AudioMonitoringSettings: &[]interface{}{
 //   		&AudioMonitoringSettingProperty{
 //   			SilentAudio: &SilentAudioProperty{
 //   				State: jsii.String("state"),
@@ -19,7 +19,7 @@ package awsmediaconnect
 //   	},
 //   	ContentQualityAnalysisState: jsii.String("contentQualityAnalysisState"),
 //   	ThumbnailState: jsii.String("thumbnailState"),
-//   	VideoMonitoringSettings: []interface{}{
+//   	VideoMonitoringSettings: &[]interface{}{
 //   		&VideoMonitoringSettingProperty{
 //   			BlackFrames: &BlackFramesProperty{
 //   				State: jsii.String("state"),

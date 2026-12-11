@@ -14,7 +14,7 @@ package awslogs
 //   	// the properties below are optional
 //   	DateTimeConverterOptions: &DateTimeConverterProperty{
 //   		Locale: jsii.String("locale"),
-//   		MatchPatterns: []*string{
+//   		MatchPatterns: &[]*string{
 //   			jsii.String("matchPatterns"),
 //   		},
 //   		Source: jsii.String("source"),
@@ -26,7 +26,7 @@ package awslogs
 //   		TargetTimezone: jsii.String("targetTimezone"),
 //   	},
 //   	TypeConverterOptions: &TypeConverterProperty{
-//   		Entries: []TypeConverterEntryProperty{
+//   		Entries: &[]TypeConverterEntryProperty{
 //   			&TypeConverterEntryProperty{
 //   				Key: jsii.String("key"),
 //   				Type: awscdk.*Aws_logs.TypeConverterType_BOOLEAN,

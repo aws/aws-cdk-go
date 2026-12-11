@@ -12,7 +12,7 @@ package awssagemaker
 //   	NodeType: jsii.String("nodeType"),
 //
 //   	// the properties below are optional
-//   	PartitionNames: []*string{
+//   	PartitionNames: &[]*string{
 //   		jsii.String("partitionNames"),
 //   	},
 //   }

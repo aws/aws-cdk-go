@@ -16,7 +16,7 @@ package awstransfer
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   protocolDetailsProperty := &ProtocolDetailsProperty{
-//   	As2Transports: []*string{
+//   	As2Transports: &[]*string{
 //   		jsii.String("as2Transports"),
 //   	},
 //   	PassiveIp: jsii.String("passiveIp"),
@@ -24,7 +24,7 @@ package awstransfer
 //   		SftpMode: jsii.String("sftpMode"),
 //   	},
 //   	SetStatOption: jsii.String("setStatOption"),
-//   	SftpPorts: []interface{}{
+//   	SftpPorts: &[]interface{}{
 //   		&SftpPortWithOptionsProperty{
 //   			SftpPort: jsii.Number(123),
 //

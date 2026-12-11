@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PlaybackKeyPair.
-// Experimental.
 type IPlaybackKeyPairRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PlaybackKeyPair resource.
-	// Experimental.
 	PlaybackKeyPairRef() *PlaybackKeyPairReference
 }
 

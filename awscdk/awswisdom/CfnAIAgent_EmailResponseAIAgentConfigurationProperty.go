@@ -9,12 +9,12 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   emailResponseAIAgentConfigurationProperty := &EmailResponseAIAgentConfigurationProperty{
-//   	AssociationConfigurations: []interface{}{
+//   	AssociationConfigurations: &[]interface{}{
 //   		&AssociationConfigurationProperty{
 //   			AssociationConfigurationData: &AssociationConfigurationDataProperty{
 //   				KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
 //   					ContentTagFilter: &TagFilterProperty{
-//   						AndConditions: []interface{}{
+//   						AndConditions: &[]interface{}{
 //   							&TagConditionProperty{
 //   								Key: jsii.String("key"),
 //
@@ -22,9 +22,9 @@ package awswisdom
 //   								Value: jsii.String("value"),
 //   							},
 //   						},
-//   						OrConditions: []interface{}{
+//   						OrConditions: &[]interface{}{
 //   							&OrConditionProperty{
-//   								AndConditions: []interface{}{
+//   								AndConditions: &[]interface{}{
 //   									&TagConditionProperty{
 //   										Key: jsii.String("key"),
 //

@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   transitGatewayConnectPeerConfigurationProperty := &TransitGatewayConnectPeerConfigurationProperty{
-//   	BgpConfigurations: []interface{}{
+//   	BgpConfigurations: &[]interface{}{
 //   		&TransitGatewayAttachmentBgpConfigurationProperty{
 //   			BgpStatus: jsii.String("bgpStatus"),
 //   			PeerAddress: jsii.String("peerAddress"),
@@ -18,7 +18,7 @@ package awsec2
 //   			TransitGatewayAsn: jsii.Number(123),
 //   		},
 //   	},
-//   	InsideCidrBlocks: []*string{
+//   	InsideCidrBlocks: &[]*string{
 //   		jsii.String("insideCidrBlocks"),
 //   	},
 //   	PeerAddress: jsii.String("peerAddress"),

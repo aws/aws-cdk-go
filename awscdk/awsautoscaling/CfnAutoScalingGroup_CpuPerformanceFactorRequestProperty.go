@@ -9,7 +9,7 @@ package awsautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cpuPerformanceFactorRequestProperty := &CpuPerformanceFactorRequestProperty{
-//   	References: []interface{}{
+//   	References: &[]interface{}{
 //   		&PerformanceFactorReferenceRequestProperty{
 //   			InstanceFamily: jsii.String("instanceFamily"),
 //   		},

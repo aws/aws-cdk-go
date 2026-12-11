@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScheduledReport.
-// Experimental.
 type IScheduledReportRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScheduledReport resource.
-	// Experimental.
 	ScheduledReportRef() *ScheduledReportReference
 }
 

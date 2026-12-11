@@ -9,41 +9,41 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   recommendation := &Recommendation{
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
-//   	Link: []*string{
+//   	Link: &[]*string{
 //   		jsii.String("link"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	Reason: []*string{
+//   	Reason: &[]*string{
 //   		jsii.String("reason"),
 //   	},
-//   	RelatedAnomalies: []RelatedAnomaly{
+//   	RelatedAnomalies: &[]RelatedAnomaly{
 //   		&RelatedAnomaly{
-//   			AssociatedResourceArns: []*string{
+//   			AssociatedResourceArns: &[]*string{
 //   				jsii.String("associatedResourceArns"),
 //   			},
-//   			Resources: []AnomalyResource{
+//   			Resources: &[]AnomalyResource{
 //   				&AnomalyResource{
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
-//   					Type: []*string{
+//   					Type: &[]*string{
 //   						jsii.String("type"),
 //   					},
 //   				},
 //   			},
-//   			SourceDetails: []RelatedAnomalySourceDetail{
+//   			SourceDetails: &[]RelatedAnomalySourceDetail{
 //   				&RelatedAnomalySourceDetail{
-//   					CloudWatchMetrics: []CloudWatchDimension{
+//   					CloudWatchMetrics: &[]CloudWatchDimension{
 //   						&CloudWatchDimension{
-//   							MetricName: []*string{
+//   							MetricName: &[]*string{
 //   								jsii.String("metricName"),
 //   							},
-//   							Namespace: []*string{
+//   							Namespace: &[]*string{
 //   								jsii.String("namespace"),
 //   							},
 //   						},
@@ -52,17 +52,17 @@ package previewawsdevopsguruevents
 //   			},
 //   		},
 //   	},
-//   	RelatedEvents: []RelatedEvent{
+//   	RelatedEvents: &[]RelatedEvent{
 //   		&RelatedEvent{
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Resources: []EventResource{
+//   			Resources: &[]EventResource{
 //   				&EventResource{
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
-//   					Type: []*string{
+//   					Type: &[]*string{
 //   						jsii.String("type"),
 //   					},
 //   				},

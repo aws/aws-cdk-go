@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDBClusterProps := &CfnDBClusterProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	BackupRetentionPeriod: jsii.Number(123),
@@ -21,7 +21,7 @@ import (
 //   	DbClusterParameterGroupName: jsii.String("dbClusterParameterGroupName"),
 //   	DbSubnetGroupName: jsii.String("dbSubnetGroupName"),
 //   	DeletionProtection: jsii.Boolean(false),
-//   	EnableCloudwatchLogsExports: []*string{
+//   	EnableCloudwatchLogsExports: &[]*string{
 //   		jsii.String("enableCloudwatchLogsExports"),
 //   	},
 //   	EngineVersion: jsii.String("engineVersion"),
@@ -46,14 +46,14 @@ import (
 //   	SourceDbClusterIdentifier: jsii.String("sourceDbClusterIdentifier"),
 //   	StorageEncrypted: jsii.Boolean(false),
 //   	StorageType: jsii.String("storageType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	UseLatestRestorableTime: jsii.Boolean(false),
-//   	VpcSecurityGroupIds: []*string{
+//   	VpcSecurityGroupIds: &[]*string{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   }

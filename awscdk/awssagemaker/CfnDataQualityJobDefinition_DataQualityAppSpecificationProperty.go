@@ -12,10 +12,10 @@ package awssagemaker
 //   	ImageUri: jsii.String("imageUri"),
 //
 //   	// the properties below are optional
-//   	ContainerArguments: []*string{
+//   	ContainerArguments: &[]*string{
 //   		jsii.String("containerArguments"),
 //   	},
-//   	ContainerEntrypoint: []*string{
+//   	ContainerEntrypoint: &[]*string{
 //   		jsii.String("containerEntrypoint"),
 //   	},
 //   	Environment: map[string]*string{

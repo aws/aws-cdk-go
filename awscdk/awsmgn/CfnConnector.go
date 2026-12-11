@@ -33,7 +33,7 @@ import (
 //   		CloudWatchLogGroupName: jsii.String("cloudWatchLogGroupName"),
 //   		OutputS3BucketName: jsii.String("outputS3BucketName"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

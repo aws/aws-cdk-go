@@ -17,18 +17,18 @@ import (
 //   	IdpConfig: &IdpConfigProperty{
 //   		Audience: jsii.String("audience"),
 //   		CredentialProviderArn: jsii.String("credentialProviderArn"),
-//   		Scopes: []*string{
+//   		Scopes: &[]*string{
 //   			jsii.String("scopes"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&ConsentPortalSourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

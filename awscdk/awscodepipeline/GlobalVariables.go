@@ -12,7 +12,6 @@ import (
 //
 // Example:
 //   // OtherAction is some action type that produces variables, like EcrSourceAction
-//   // OtherAction is some action type that produces variables, like EcrSourceAction
 //   newOtherAction(&otherActionProps{
 //   	// ...
 //   	config: codepipeline.GlobalVariables_ExecutionId(),

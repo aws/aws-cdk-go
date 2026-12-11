@@ -18,7 +18,7 @@ import (
 //   	},
 //   	PeerAddress: jsii.String("peerAddress"),
 //   	RouteServerEndpointId: jsii.String("routeServerEndpointId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

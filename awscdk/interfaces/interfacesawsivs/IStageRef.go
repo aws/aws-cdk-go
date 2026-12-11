@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Stage.
-// Experimental.
 type IStageRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Stage resource.
-	// Experimental.
 	StageRef() *StageReference
 }
 

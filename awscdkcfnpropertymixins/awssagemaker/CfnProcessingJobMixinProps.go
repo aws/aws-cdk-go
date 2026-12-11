@@ -13,10 +13,10 @@ import (
 //
 //   cfnProcessingJobMixinProps := &CfnProcessingJobMixinProps{
 //   	AppSpecification: &AppSpecificationProperty{
-//   		ContainerArguments: []*string{
+//   		ContainerArguments: &[]*string{
 //   			jsii.String("containerArguments"),
 //   		},
-//   		ContainerEntrypoint: []*string{
+//   		ContainerEntrypoint: &[]*string{
 //   			jsii.String("containerEntrypoint"),
 //   		},
 //   		ImageUri: jsii.String("imageUri"),
@@ -34,15 +34,15 @@ import (
 //   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
 //   		EnableNetworkIsolation: jsii.Boolean(false),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
 //   	},
-//   	ProcessingInputs: []interface{}{
+//   	ProcessingInputs: &[]interface{}{
 //   		&ProcessingInputsObjectProperty{
 //   			AppManaged: jsii.Boolean(false),
 //   			DatasetDefinition: &DatasetDefinitionProperty{
@@ -85,7 +85,7 @@ import (
 //   	ProcessingJobName: jsii.String("processingJobName"),
 //   	ProcessingOutputConfig: &ProcessingOutputConfigProperty{
 //   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		Outputs: []interface{}{
+//   		Outputs: &[]interface{}{
 //   			&ProcessingOutputsObjectProperty{
 //   				AppManaged: jsii.Boolean(false),
 //   				FeatureStoreOutput: &FeatureStoreOutputProperty{
@@ -112,7 +112,7 @@ import (
 //   	StoppingCondition: &StoppingConditionProperty{
 //   		MaxRuntimeInSeconds: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

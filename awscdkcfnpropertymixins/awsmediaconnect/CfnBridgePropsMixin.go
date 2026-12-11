@@ -31,7 +31,7 @@ import (
 //   		MaxOutputs: jsii.Number(123),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&BridgeOutputProperty{
 //   			NetworkOutput: &BridgeNetworkOutputProperty{
 //   				IpAddress: jsii.String("ipAddress"),
@@ -51,7 +51,7 @@ import (
 //   		},
 //   		State: jsii.String("state"),
 //   	},
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&BridgeSourceProperty{
 //   			FlowSource: &BridgeFlowSourceProperty{
 //   				FlowArn: jsii.String("flowArn"),

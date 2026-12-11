@@ -12,7 +12,7 @@ package awsquicksight
 //
 //   columnGroupProperty := &ColumnGroupProperty{
 //   	GeoSpatialColumnGroup: &GeoSpatialColumnGroupProperty{
-//   		Columns: []*string{
+//   		Columns: &[]*string{
 //   			jsii.String("columns"),
 //   		},
 //   		Name: jsii.String("name"),

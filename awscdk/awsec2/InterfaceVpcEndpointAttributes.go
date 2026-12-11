@@ -15,7 +15,7 @@ package awsec2
 //   	VpcEndpointId: jsii.String("vpcEndpointId"),
 //
 //   	// the properties below are optional
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

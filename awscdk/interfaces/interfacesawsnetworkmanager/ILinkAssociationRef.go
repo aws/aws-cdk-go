@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LinkAssociation.
-// Experimental.
 type ILinkAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LinkAssociation resource.
-	// Experimental.
 	LinkAssociationRef() *LinkAssociationReference
 }
 

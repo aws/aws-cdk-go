@@ -36,7 +36,7 @@ import (
 //   product := servicecatalog.NewCloudFormationProduct(this, jsii.String("Product"), &CloudFormationProductProps{
 //   	ProductName: jsii.String("My Product"),
 //   	Owner: jsii.String("Product Owner"),
-//   	ProductVersions: []CloudFormationProductVersion{
+//   	ProductVersions: &[]CloudFormationProductVersion{
 //   		&CloudFormationProductVersion{
 //   			ProductVersionName: jsii.String("v1"),
 //   			CloudFormationTemplate: servicecatalog.CloudFormationTemplate_FromProductStack(newLambdaProduct(this, jsii.String("LambdaFunctionProduct"), &ProductStackProps{

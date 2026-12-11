@@ -18,7 +18,7 @@ package awslex
 //   	},
 //   	Intent: &IntentOverrideProperty{
 //   		Name: jsii.String("name"),
-//   		Slots: []interface{}{
+//   		Slots: &[]interface{}{
 //   			&SlotValueOverrideMapProperty{
 //   				SlotName: jsii.String("slotName"),
 //   				SlotValueOverride: &SlotValueOverrideProperty{
@@ -26,14 +26,14 @@ package awslex
 //   					Value: &SlotValueProperty{
 //   						InterpretedValue: jsii.String("interpretedValue"),
 //   					},
-//   					Values: []interface{}{
+//   					Values: &[]interface{}{
 //   						slotValueOverrideProperty_,
 //   					},
 //   				},
 //   			},
 //   		},
 //   	},
-//   	SessionAttributes: []interface{}{
+//   	SessionAttributes: &[]interface{}{
 //   		&SessionAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

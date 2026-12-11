@@ -13,26 +13,26 @@ import (
 //
 //   fleetSizeRecommendationChangeProps := &FleetSizeRecommendationChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FarmId: []*string{
+//   	FarmId: &[]*string{
 //   		jsii.String("farmId"),
 //   	},
-//   	FleetId: []*string{
+//   	FleetId: &[]*string{
 //   		jsii.String("fleetId"),
 //   	},
-//   	NewFleetSize: []*string{
+//   	NewFleetSize: &[]*string{
 //   		jsii.String("newFleetSize"),
 //   	},
-//   	OldFleetSize: []*string{
+//   	OldFleetSize: &[]*string{
 //   		jsii.String("oldFleetSize"),
 //   	},
 //   }

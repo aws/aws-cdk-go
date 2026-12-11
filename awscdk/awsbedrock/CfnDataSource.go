@@ -56,15 +56,15 @@ import (
 //
 //   					// the properties below are optional
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
 //   								ObjectType: jsii.String("objectType"),
 //
 //   								// the properties below are optional
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   							},
@@ -110,7 +110,7 @@ import (
 //
 //   			// the properties below are optional
 //   			BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
-//   			InclusionPrefixes: []*string{
+//   			InclusionPrefixes: &[]*string{
 //   				jsii.String("inclusionPrefixes"),
 //   			},
 //   		},
@@ -128,15 +128,15 @@ import (
 //
 //   					// the properties below are optional
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
 //   								ObjectType: jsii.String("objectType"),
 //
 //   								// the properties below are optional
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   							},
@@ -151,7 +151,7 @@ import (
 //   				CredentialsSecretArn: jsii.String("credentialsSecretArn"),
 //   				Domain: jsii.String("domain"),
 //   				HostType: jsii.String("hostType"),
-//   				SiteUrls: []*string{
+//   				SiteUrls: &[]*string{
 //   					jsii.String("siteUrls"),
 //   				},
 //
@@ -166,15 +166,15 @@ import (
 //
 //   					// the properties below are optional
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
 //   								ObjectType: jsii.String("objectType"),
 //
 //   								// the properties below are optional
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   							},
@@ -186,7 +186,7 @@ import (
 //   		WebConfiguration: &WebDataSourceConfigurationProperty{
 //   			SourceConfiguration: &WebSourceConfigurationProperty{
 //   				UrlConfiguration: &UrlConfigurationProperty{
-//   					SeedUrls: []interface{}{
+//   					SeedUrls: &[]interface{}{
 //   						&SeedUrlProperty{
 //   							Url: jsii.String("url"),
 //   						},
@@ -200,10 +200,10 @@ import (
 //   					MaxPages: jsii.Number(123),
 //   					RateLimit: jsii.Number(123),
 //   				},
-//   				ExclusionFilters: []*string{
+//   				ExclusionFilters: &[]*string{
 //   					jsii.String("exclusionFilters"),
 //   				},
-//   				InclusionFilters: []*string{
+//   				InclusionFilters: &[]*string{
 //   					jsii.String("inclusionFilters"),
 //   				},
 //   				Scope: jsii.String("scope"),
@@ -231,7 +231,7 @@ import (
 //   				OverlapPercentage: jsii.Number(123),
 //   			},
 //   			HierarchicalChunkingConfiguration: &HierarchicalChunkingConfigurationProperty{
-//   				LevelConfigurations: []interface{}{
+//   				LevelConfigurations: &[]interface{}{
 //   					&HierarchicalChunkingLevelConfigurationProperty{
 //   						MaxTokens: jsii.Number(123),
 //   					},
@@ -261,7 +261,7 @@ import (
 //   					Uri: jsii.String("uri"),
 //   				},
 //   			},
-//   			Transformations: []interface{}{
+//   			Transformations: &[]interface{}{
 //   				&TransformationProperty{
 //   					StepToApply: jsii.String("stepToApply"),
 //   					TransformationFunction: &TransformationFunctionProperty{

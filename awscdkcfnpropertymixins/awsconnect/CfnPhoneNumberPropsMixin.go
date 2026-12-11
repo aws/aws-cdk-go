@@ -25,7 +25,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	Prefix: jsii.String("prefix"),
 //   	SourcePhoneNumberArn: jsii.String("sourcePhoneNumberArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

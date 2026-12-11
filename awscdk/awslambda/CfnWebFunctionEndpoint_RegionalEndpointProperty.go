@@ -11,7 +11,7 @@ package awslambda
 //   regionalEndpointProperty := &RegionalEndpointProperty{
 //   	AuthType: jsii.String("authType"),
 //   	DomainName: jsii.String("domainName"),
-//   	RevisionWeights: []interface{}{
+//   	RevisionWeights: &[]interface{}{
 //   		&RevisionWeightProperty{
 //   			RevisionId: jsii.String("revisionId"),
 //   			Weight: jsii.Number(123),

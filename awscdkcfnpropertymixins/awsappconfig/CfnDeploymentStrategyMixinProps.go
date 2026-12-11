@@ -19,7 +19,7 @@ import (
 //   	GrowthType: jsii.String("growthType"),
 //   	Name: jsii.String("name"),
 //   	ReplicateTo: jsii.String("replicateTo"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BucketPolicy.
-// Experimental.
 type IBucketPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BucketPolicy resource.
-	// Experimental.
 	BucketPolicyRef() *BucketPolicyReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ADMChannel.
-// Experimental.
 type IADMChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ADMChannel resource.
-	// Experimental.
 	AdmChannelRef() *ADMChannelReference
 }
 

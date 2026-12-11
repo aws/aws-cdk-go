@@ -34,7 +34,7 @@ import (
 //   		IdleRuntimeSessionTimeout: cdk.Duration_Minutes(jsii.Number(30)),
 //   		MaxLifetime: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	},
-//   	LoggingConfigs: []LoggingConfig{
+//   	LoggingConfigs: &[]LoggingConfig{
 //   		&LoggingConfig{
 //   			Destination: loggingDestination,
 //   			LogType: logType,
@@ -43,7 +43,7 @@ import (
 //   	NetworkConfiguration: runtimeNetworkConfiguration,
 //   	ProtocolConfiguration: bedrock_agentcore_alpha.ProtocolType_MCP,
 //   	RequestHeaderConfiguration: &RequestHeaderConfiguration{
-//   		AllowlistedHeaders: []*string{
+//   		AllowlistedHeaders: &[]*string{
 //   			jsii.String("allowlistedHeaders"),
 //   		},
 //   	},

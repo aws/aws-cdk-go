@@ -28,7 +28,7 @@ import (
 //
 //   sageMakerCreateEndpointConfigJsonataProps := &SageMakerCreateEndpointConfigJsonataProps{
 //   	EndpointConfigName: jsii.String("endpointConfigName"),
-//   	ProductionVariants: []ProductionVariant{
+//   	ProductionVariants: &[]ProductionVariant{
 //   		&ProductionVariant{
 //   			InstanceType: instanceType,
 //   			ModelName: jsii.String("modelName"),

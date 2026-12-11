@@ -24,7 +24,7 @@ import (
 //   var tags interface{}
 //
 //   cfnCustomEntityTypePropsMixin := awscdkcfnpropertymixins.Aws_glue.NewCfnCustomEntityTypePropsMixin(&CfnCustomEntityTypeMixinProps{
-//   	ContextWords: []*string{
+//   	ContextWords: &[]*string{
 //   		jsii.String("contextWords"),
 //   	},
 //   	Name: jsii.String("name"),

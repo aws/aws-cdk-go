@@ -13,7 +13,7 @@ package awsdevopsagent
 //   dynatraceConfigurationProperty := &DynatraceConfigurationProperty{
 //   	EnableWebhookUpdates: jsii.Boolean(false),
 //   	EnvId: jsii.String("envId"),
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
 //   }

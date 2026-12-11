@@ -14,26 +14,26 @@ import (
 //   cfnAPIKeyProps := &CfnAPIKeyProps{
 //   	KeyName: jsii.String("keyName"),
 //   	Restrictions: &ApiKeyRestrictionsProperty{
-//   		AllowActions: []*string{
+//   		AllowActions: &[]*string{
 //   			jsii.String("allowActions"),
 //   		},
-//   		AllowResources: []*string{
+//   		AllowResources: &[]*string{
 //   			jsii.String("allowResources"),
 //   		},
 //
 //   		// the properties below are optional
-//   		AllowAndroidApps: []interface{}{
+//   		AllowAndroidApps: &[]interface{}{
 //   			&AndroidAppProperty{
 //   				CertificateFingerprint: jsii.String("certificateFingerprint"),
 //   				Package: jsii.String("package"),
 //   			},
 //   		},
-//   		AllowAppleApps: []interface{}{
+//   		AllowAppleApps: &[]interface{}{
 //   			&AppleAppProperty{
 //   				BundleId: jsii.String("bundleId"),
 //   			},
 //   		},
-//   		AllowReferers: []*string{
+//   		AllowReferers: &[]*string{
 //   			jsii.String("allowReferers"),
 //   		},
 //   	},
@@ -44,7 +44,7 @@ import (
 //   	ForceDelete: jsii.Boolean(false),
 //   	ForceUpdate: jsii.Boolean(false),
 //   	NoExpiry: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataCellsFilter.
-// Experimental.
 type IDataCellsFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataCellsFilter resource.
-	// Experimental.
 	DataCellsFilterRef() *DataCellsFilterReference
 }
 

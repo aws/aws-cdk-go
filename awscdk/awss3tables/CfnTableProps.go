@@ -26,7 +26,7 @@ import (
 //   	},
 //   	IcebergMetadata: &IcebergMetadataProperty{
 //   		IcebergPartitionSpec: &IcebergPartitionSpecProperty{
-//   			Fields: []interface{}{
+//   			Fields: &[]interface{}{
 //   				&IcebergPartitionFieldProperty{
 //   					Name: jsii.String("name"),
 //   					SourceId: jsii.Number(123),
@@ -41,7 +41,7 @@ import (
 //   			SpecId: jsii.Number(123),
 //   		},
 //   		IcebergSchema: &IcebergSchemaProperty{
-//   			SchemaFieldList: []interface{}{
+//   			SchemaFieldList: &[]interface{}{
 //   				&SchemaFieldProperty{
 //   					Name: jsii.String("name"),
 //   					Type: jsii.String("type"),
@@ -53,7 +53,7 @@ import (
 //   			},
 //   		},
 //   		IcebergSchemaV2: &IcebergSchemaV2Property{
-//   			SchemaV2FieldList: []interface{}{
+//   			SchemaV2FieldList: &[]interface{}{
 //   				&SchemaV2FieldProperty{
 //   					Id: jsii.Number(123),
 //   					Name: jsii.String("name"),
@@ -67,13 +67,13 @@ import (
 //   			SchemaV2FieldType: jsii.String("schemaV2FieldType"),
 //
 //   			// the properties below are optional
-//   			IdentifierFieldIds: []interface{}{
+//   			IdentifierFieldIds: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
 //   			SchemaId: jsii.Number(123),
 //   		},
 //   		IcebergSortOrder: &IcebergSortOrderProperty{
-//   			Fields: []interface{}{
+//   			Fields: &[]interface{}{
 //   				&IcebergSortFieldProperty{
 //   					Direction: jsii.String("direction"),
 //   					NullOrder: jsii.String("nullOrder"),
@@ -97,7 +97,7 @@ import (
 //   	StorageClassConfiguration: &StorageClassConfigurationProperty{
 //   		StorageClass: jsii.String("storageClass"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -76,7 +76,7 @@ import (
 //   		},
 //   	},
 //   	ModelBiasJobOutputConfig: &MonitoringOutputConfigProperty{
-//   		MonitoringOutputs: []interface{}{
+//   		MonitoringOutputs: &[]interface{}{
 //   			&MonitoringOutputProperty{
 //   				S3Output: &S3OutputProperty{
 //   					LocalPath: jsii.String("localPath"),
@@ -106,10 +106,10 @@ import (
 //   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
 //   		EnableNetworkIsolation: jsii.Boolean(false),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
@@ -117,7 +117,7 @@ import (
 //   	StoppingCondition: &StoppingConditionProperty{
 //   		MaxRuntimeInSeconds: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

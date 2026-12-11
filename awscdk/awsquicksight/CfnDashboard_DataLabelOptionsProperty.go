@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   dataLabelOptionsProperty := &DataLabelOptionsProperty{
 //   	CategoryLabelVisibility: jsii.String("categoryLabelVisibility"),
-//   	DataLabelTypes: []interface{}{
+//   	DataLabelTypes: &[]interface{}{
 //   		&DataLabelTypeProperty{
 //   			DataPathLabelType: &DataPathLabelTypeProperty{
 //   				FieldId: jsii.String("fieldId"),

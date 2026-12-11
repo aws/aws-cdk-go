@@ -5,6 +5,7 @@ import (
 )
 type Type__awscdkCfnResource = awscdk.CfnResource
 type Type__awscdkIInspectable = awscdk.IInspectable
+type Type__interfacesawsredshiftserverlessIExpressConfigurationRef = interfacesawsredshiftserverless.IExpressConfigurationRef
 type Type__interfacesawsredshiftserverlessINamespaceRef = interfacesawsredshiftserverless.INamespaceRef
 type Type__awscdkITaggable = awscdk.ITaggable
 type Type__interfacesawsredshiftserverlessISnapshotRef = interfacesawsredshiftserverless.ISnapshotRef

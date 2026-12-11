@@ -17,7 +17,7 @@ package awswisdom
 //   			Content: jsii.String("content"),
 //   		},
 //   	},
-//   	Headers: []interface{}{
+//   	Headers: &[]interface{}{
 //   		&EmailMessageTemplateHeaderProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

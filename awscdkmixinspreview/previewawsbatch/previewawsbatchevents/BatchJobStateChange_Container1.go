@@ -11,19 +11,19 @@ package previewawsbatchevents
 //   var networkInterfaces interface{}
 //
 //   container1 := &Container1{
-//   	ContainerInstanceArn: []*string{
+//   	ContainerInstanceArn: &[]*string{
 //   		jsii.String("containerInstanceArn"),
 //   	},
-//   	ExitCode: []*string{
+//   	ExitCode: &[]*string{
 //   		jsii.String("exitCode"),
 //   	},
-//   	LogStreamName: []*string{
+//   	LogStreamName: &[]*string{
 //   		jsii.String("logStreamName"),
 //   	},
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		networkInterfaces,
 //   	},
-//   	TaskArn: []*string{
+//   	TaskArn: &[]*string{
 //   		jsii.String("taskArn"),
 //   	},
 //   }

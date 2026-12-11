@@ -11,7 +11,7 @@ package awsaiops
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   chatbotNotificationChannelProperty := &ChatbotNotificationChannelProperty{
-//   	ChatConfigurationArns: []*string{
+//   	ChatConfigurationArns: &[]*string{
 //   		jsii.String("chatConfigurationArns"),
 //   	},
 //   	SnsTopicArn: jsii.String("snsTopicArn"),

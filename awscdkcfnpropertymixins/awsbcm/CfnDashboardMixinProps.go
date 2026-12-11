@@ -18,20 +18,20 @@ import (
 //   cfnDashboardMixinProps := &CfnDashboardMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Widgets: []interface{}{
+//   	Widgets: &[]interface{}{
 //   		&WidgetProperty{
-//   			Configs: []interface{}{
+//   			Configs: &[]interface{}{
 //   				&WidgetConfigProperty{
 //   					DisplayConfig: &DisplayConfigProperty{
 //   						Graph: map[string]interface{}{
 //   							"graphKey": &GraphDisplayConfigProperty{
-//   								"visualType": jsii.String("visualType"),
+//   								VisualType: jsii.String("visualType"),
 //   							},
 //   						},
 //   						Table: table,
@@ -39,49 +39,49 @@ import (
 //   					QueryParameters: &QueryParametersProperty{
 //   						CostAndUsage: &CostAndUsageQueryProperty{
 //   							Filter: &CostAndUsageExpressionProperty{
-//   								And: []interface{}{
+//   								And: &[]interface{}{
 //   									costAndUsageExpressionProperty_,
 //   								},
 //   								CostCategories: &CostCategoryValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Dimensions: &DimensionValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Not: costAndUsageExpressionProperty_,
-//   								Or: []interface{}{
+//   								Or: &[]interface{}{
 //   									costAndUsageExpressionProperty_,
 //   								},
 //   								Tags: &TagValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   							},
 //   							Granularity: jsii.String("granularity"),
-//   							GroupBy: []interface{}{
+//   							GroupBy: &[]interface{}{
 //   								&GroupDefinitionProperty{
 //   									Key: jsii.String("key"),
 //   									Type: jsii.String("type"),
 //   								},
 //   							},
-//   							Metrics: []*string{
+//   							Metrics: &[]*string{
 //   								jsii.String("metrics"),
 //   							},
 //   							TimeRange: &DateTimeRangeProperty{
@@ -97,46 +97,46 @@ import (
 //   						},
 //   						ReservationCoverage: &ReservationCoverageQueryProperty{
 //   							Filter: &ExpressionProperty{
-//   								And: []interface{}{
+//   								And: &[]interface{}{
 //   									expressionProperty_,
 //   								},
 //   								CostCategories: &CostCategoryValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Dimensions: &DimensionValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Not: expressionProperty_,
 //   								Tags: &TagValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   							},
 //   							Granularity: jsii.String("granularity"),
-//   							GroupBy: []interface{}{
+//   							GroupBy: &[]interface{}{
 //   								&GroupDefinitionProperty{
 //   									Key: jsii.String("key"),
 //   									Type: jsii.String("type"),
 //   								},
 //   							},
-//   							Metrics: []*string{
+//   							Metrics: &[]*string{
 //   								jsii.String("metrics"),
 //   							},
 //   							TimeRange: &DateTimeRangeProperty{
@@ -152,40 +152,40 @@ import (
 //   						},
 //   						ReservationUtilization: &ReservationUtilizationQueryProperty{
 //   							Filter: &ExpressionProperty{
-//   								And: []interface{}{
+//   								And: &[]interface{}{
 //   									expressionProperty_,
 //   								},
 //   								CostCategories: &CostCategoryValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Dimensions: &DimensionValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Not: expressionProperty_,
 //   								Tags: &TagValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   							},
 //   							Granularity: jsii.String("granularity"),
-//   							GroupBy: []interface{}{
+//   							GroupBy: &[]interface{}{
 //   								&GroupDefinitionProperty{
 //   									Key: jsii.String("key"),
 //   									Type: jsii.String("type"),
@@ -204,46 +204,46 @@ import (
 //   						},
 //   						SavingsPlansCoverage: &SavingsPlansCoverageQueryProperty{
 //   							Filter: &ExpressionProperty{
-//   								And: []interface{}{
+//   								And: &[]interface{}{
 //   									expressionProperty_,
 //   								},
 //   								CostCategories: &CostCategoryValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Dimensions: &DimensionValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Not: expressionProperty_,
 //   								Tags: &TagValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   							},
 //   							Granularity: jsii.String("granularity"),
-//   							GroupBy: []interface{}{
+//   							GroupBy: &[]interface{}{
 //   								&GroupDefinitionProperty{
 //   									Key: jsii.String("key"),
 //   									Type: jsii.String("type"),
 //   								},
 //   							},
-//   							Metrics: []*string{
+//   							Metrics: &[]*string{
 //   								jsii.String("metrics"),
 //   							},
 //   							TimeRange: &DateTimeRangeProperty{
@@ -259,34 +259,34 @@ import (
 //   						},
 //   						SavingsPlansUtilization: &SavingsPlansUtilizationQueryProperty{
 //   							Filter: &ExpressionProperty{
-//   								And: []interface{}{
+//   								And: &[]interface{}{
 //   									expressionProperty_,
 //   								},
 //   								CostCategories: &CostCategoryValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Dimensions: &DimensionValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
 //   								Not: expressionProperty_,
 //   								Tags: &TagValuesProperty{
 //   									Key: jsii.String("key"),
-//   									MatchOptions: []*string{
+//   									MatchOptions: &[]*string{
 //   										jsii.String("matchOptions"),
 //   									},
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},

@@ -32,7 +32,7 @@ import (
 //   	MediaStreamId: jsii.Number(123),
 //   	MediaStreamName: jsii.String("mediaStreamName"),
 //   	MediaStreamType: jsii.String("mediaStreamType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LicenseServerEndpoint.
-// Experimental.
 type ILicenseServerEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LicenseServerEndpoint resource.
-	// Experimental.
 	LicenseServerEndpointRef() *LicenseServerEndpointReference
 }
 

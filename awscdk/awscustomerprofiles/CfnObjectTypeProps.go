@@ -20,7 +20,7 @@ import (
 //   	AllowProfileCreation: jsii.Boolean(false),
 //   	EncryptionKey: jsii.String("encryptionKey"),
 //   	ExpirationDays: jsii.Number(123),
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldMapProperty{
 //   			Name: jsii.String("name"),
 //   			ObjectTypeField: &ObjectTypeFieldProperty{
@@ -30,15 +30,15 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Keys: []interface{}{
+//   	Keys: &[]interface{}{
 //   		&KeyMapProperty{
 //   			Name: jsii.String("name"),
-//   			ObjectTypeKeyList: []interface{}{
+//   			ObjectTypeKeyList: &[]interface{}{
 //   				&ObjectTypeKeyProperty{
-//   					FieldNames: []*string{
+//   					FieldNames: &[]*string{
 //   						jsii.String("fieldNames"),
 //   					},
-//   					StandardIdentifiers: []*string{
+//   					StandardIdentifiers: &[]*string{
 //   						jsii.String("standardIdentifiers"),
 //   					},
 //   				},
@@ -48,7 +48,7 @@ import (
 //   	MaxProfileObjectCount: jsii.Number(123),
 //   	SourceLastUpdatedTimestampFormat: jsii.String("sourceLastUpdatedTimestampFormat"),
 //   	SourcePriority: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

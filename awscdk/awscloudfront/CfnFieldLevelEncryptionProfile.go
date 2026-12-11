@@ -23,9 +23,9 @@ import (
 //   cfnFieldLevelEncryptionProfile := awscdk.Aws_cloudfront.NewCfnFieldLevelEncryptionProfile(this, jsii.String("MyCfnFieldLevelEncryptionProfile"), &CfnFieldLevelEncryptionProfileProps{
 //   	FieldLevelEncryptionProfileConfig: &FieldLevelEncryptionProfileConfigProperty{
 //   		CallerReference: jsii.String("callerReference"),
-//   		EncryptionEntities: []interface{}{
+//   		EncryptionEntities: &[]interface{}{
 //   			&EncryptionEntityProperty{
-//   				FieldPatterns: []*string{
+//   				FieldPatterns: &[]*string{
 //   					jsii.String("fieldPatterns"),
 //   				},
 //   				ProviderId: jsii.String("providerId"),

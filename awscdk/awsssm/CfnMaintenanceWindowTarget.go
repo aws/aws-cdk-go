@@ -22,10 +22,10 @@ import (
 //
 //   cfnMaintenanceWindowTarget := awscdk.Aws_ssm.NewCfnMaintenanceWindowTarget(this, jsii.String("MyCfnMaintenanceWindowTarget"), &CfnMaintenanceWindowTargetProps{
 //   	ResourceType: jsii.String("resourceType"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetsProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

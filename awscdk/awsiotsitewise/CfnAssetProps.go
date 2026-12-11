@@ -18,7 +18,7 @@ import (
 //   	// the properties below are optional
 //   	AssetDescription: jsii.String("assetDescription"),
 //   	AssetExternalId: jsii.String("assetExternalId"),
-//   	AssetHierarchies: []interface{}{
+//   	AssetHierarchies: &[]interface{}{
 //   		&AssetHierarchyProperty{
 //   			ChildAssetId: jsii.String("childAssetId"),
 //
@@ -28,7 +28,7 @@ import (
 //   			LogicalId: jsii.String("logicalId"),
 //   		},
 //   	},
-//   	AssetProperties: []interface{}{
+//   	AssetProperties: &[]interface{}{
 //   		&AssetPropertyProperty{
 //   			Alias: jsii.String("alias"),
 //   			ExternalId: jsii.String("externalId"),
@@ -38,7 +38,7 @@ import (
 //   			Unit: jsii.String("unit"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServerlessCluster.
-// Experimental.
 type IServerlessClusterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServerlessCluster resource.
-	// Experimental.
 	ServerlessClusterRef() *ServerlessClusterReference
 }
 

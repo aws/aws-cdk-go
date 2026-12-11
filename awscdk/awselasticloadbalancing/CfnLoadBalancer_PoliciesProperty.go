@@ -13,17 +13,17 @@ package awselasticloadbalancing
 //   var attributes interface{}
 //
 //   policiesProperty := &PoliciesProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		attributes,
 //   	},
 //   	PolicyName: jsii.String("policyName"),
 //   	PolicyType: jsii.String("policyType"),
 //
 //   	// the properties below are optional
-//   	InstancePorts: []*string{
+//   	InstancePorts: &[]*string{
 //   		jsii.String("instancePorts"),
 //   	},
-//   	LoadBalancerPorts: []*string{
+//   	LoadBalancerPorts: &[]*string{
 //   		jsii.String("loadBalancerPorts"),
 //   	},
 //   }

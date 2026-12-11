@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnclaveCertificateIamRoleAssociation.
-// Experimental.
 type IEnclaveCertificateIamRoleAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnclaveCertificateIamRoleAssociation resource.
-	// Experimental.
 	EnclaveCertificateIamRoleAssociationRef() *EnclaveCertificateIamRoleAssociationReference
 }
 

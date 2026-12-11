@@ -20,13 +20,13 @@ import (
 //   					PresetSpeke20Video: jsii.String("presetSpeke20Video"),
 //   				},
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
 //   			},
 //   		},
-//   		HlsManifests: []interface{}{
+//   		HlsManifests: &[]interface{}{
 //   			&HlsManifestProperty{
 //   				AdMarkers: jsii.String("adMarkers"),
 //   				IncludeIframeOnlyStream: jsii.Boolean(false),
@@ -44,7 +44,7 @@ import (
 //   		SegmentDurationSeconds: jsii.Number(123),
 //   	},
 //   	DashPackage: &DashPackageProperty{
-//   		DashManifests: []interface{}{
+//   		DashManifests: &[]interface{}{
 //   			&DashManifestProperty{
 //   				ManifestLayout: jsii.String("manifestLayout"),
 //   				ManifestName: jsii.String("manifestName"),
@@ -65,7 +65,7 @@ import (
 //   					PresetSpeke20Video: jsii.String("presetSpeke20Video"),
 //   				},
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -73,7 +73,7 @@ import (
 //   		},
 //   		IncludeEncoderConfigurationInSegments: jsii.Boolean(false),
 //   		IncludeIframeOnlyStream: jsii.Boolean(false),
-//   		PeriodTriggers: []*string{
+//   		PeriodTriggers: &[]*string{
 //   			jsii.String("periodTriggers"),
 //   		},
 //   		SegmentDurationSeconds: jsii.Number(123),
@@ -89,13 +89,13 @@ import (
 //   					PresetSpeke20Video: jsii.String("presetSpeke20Video"),
 //   				},
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
 //   			},
 //   		},
-//   		HlsManifests: []interface{}{
+//   		HlsManifests: &[]interface{}{
 //   			&HlsManifestProperty{
 //   				AdMarkers: jsii.String("adMarkers"),
 //   				IncludeIframeOnlyStream: jsii.Boolean(false),
@@ -122,13 +122,13 @@ import (
 //   					PresetSpeke20Video: jsii.String("presetSpeke20Video"),
 //   				},
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
 //   			},
 //   		},
-//   		MssManifests: []interface{}{
+//   		MssManifests: &[]interface{}{
 //   			&MssManifestProperty{
 //   				ManifestName: jsii.String("manifestName"),
 //   				StreamSelection: &StreamSelectionProperty{
@@ -141,7 +141,7 @@ import (
 //   		SegmentDurationSeconds: jsii.Number(123),
 //   	},
 //   	PackagingGroupId: jsii.String("packagingGroupId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

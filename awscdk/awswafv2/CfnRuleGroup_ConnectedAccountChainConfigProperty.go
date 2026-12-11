@@ -12,7 +12,7 @@ package awswafv2
 //
 //   connectedAccountChainConfigProperty := &ConnectedAccountChainConfigProperty{
 //   	Chain: jsii.String("chain"),
-//   	Prices: []interface{}{
+//   	Prices: &[]interface{}{
 //   		&ConnectedAccountPriceProperty{
 //   			Amount: jsii.String("amount"),
 //   			Currency: jsii.String("currency"),

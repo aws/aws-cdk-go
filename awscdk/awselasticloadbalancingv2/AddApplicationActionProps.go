@@ -9,7 +9,7 @@ package awselasticloadbalancingv2
 //
 //   listener.AddAction(jsii.String("Fixed"), &AddApplicationActionProps{
 //   	Priority: jsii.Number(10),
-//   	Conditions: []ListenerCondition{
+//   	Conditions: &[]ListenerCondition{
 //   		elbv2.ListenerCondition_PathPatterns([]*string{
 //   			jsii.String("/ok"),
 //   		}),

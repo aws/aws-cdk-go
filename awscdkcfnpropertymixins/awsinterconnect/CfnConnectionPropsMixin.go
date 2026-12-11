@@ -35,7 +35,7 @@ import (
 //   		Identifier: jsii.String("identifier"),
 //   	},
 //   	RemoteOwnerAccount: jsii.String("remoteOwnerAccount"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

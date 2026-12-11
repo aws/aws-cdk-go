@@ -187,7 +187,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 asset := awscdk.NewDockerImageAsset(this, jsii.String("MyBuildImage"), &DockerImageAssetProps{
 	Directory: path.join(__dirname, jsii.String("my-image")),
-	Outputs: []*string{
+	Outputs: &[]*string{
 		jsii.String("type=local,dest=out"),
 	},
 })
@@ -201,7 +201,7 @@ import "github.com/aws/aws-cdk-go/awscdk"
 
 asset := awscdk.NewDockerImageAsset(this, jsii.String("MyBuildImage"), &DockerImageAssetProps{
 	Directory: path.join(__dirname, jsii.String("my-image")),
-	CacheFrom: []DockerCacheOption{
+	CacheFrom: &[]DockerCacheOption{
 		&DockerCacheOption{
 			Type: jsii.String("registry"),
 			Params: map[string]*string{

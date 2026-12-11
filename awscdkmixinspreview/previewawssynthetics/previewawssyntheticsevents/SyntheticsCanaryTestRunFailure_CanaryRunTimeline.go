@@ -9,10 +9,10 @@ package previewawssyntheticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   canaryRunTimeline := &CanaryRunTimeline{
-//   	Completed: []*string{
+//   	Completed: &[]*string{
 //   		jsii.String("completed"),
 //   	},
-//   	Started: []*string{
+//   	Started: &[]*string{
 //   		jsii.String("started"),
 //   	},
 //   }

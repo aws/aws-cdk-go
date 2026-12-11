@@ -26,7 +26,7 @@ import (
 //
 //   cfnCoreDefinitionVersion := awscdk.Aws_greengrass.NewCfnCoreDefinitionVersion(this, jsii.String("MyCfnCoreDefinitionVersion"), &CfnCoreDefinitionVersionProps{
 //   	CoreDefinitionId: jsii.String("coreDefinitionId"),
-//   	Cores: []interface{}{
+//   	Cores: &[]interface{}{
 //   		&CoreProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			Id: jsii.String("id"),

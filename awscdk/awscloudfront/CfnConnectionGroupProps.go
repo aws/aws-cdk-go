@@ -13,7 +13,7 @@ import (
 //   // Create the simple Origin
 //   myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 //   s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-//   	OriginAccessLevels: []AccessLevel{
+//   	OriginAccessLevels: &[]AccessLevel{
 //   		cloudfront.AccessLevel_READ,
 //   		cloudfront.AccessLevel_LIST,
 //   	},
@@ -34,7 +34,7 @@ import (
 //   	TargetOriginId: myBucket.bucketArn,
 //   	ViewerProtocolPolicy: jsii.String("allow-all"),
 //   	Compress: jsii.Boolean(false),
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("GET"),
 //   		jsii.String("HEAD"),
 //   	},
@@ -46,7 +46,7 @@ import (
 //   	Enabled: jsii.Boolean(true),
 //   	// the properties below are optional
 //   	ConnectionMode: jsii.String("tenant-only"),
-//   	Origins: []interface{}{
+//   	Origins: &[]interface{}{
 //   		&OriginProperty{
 //   			Id: myBucket.bucketArn,
 //   			DomainName: myBucket.BucketDomainName,
@@ -56,7 +56,7 @@ import (
 //   		},
 //   	},
 //   	TenantConfig: &TenantConfigProperty{
-//   		ParameterDefinitions: []interface{}{
+//   		ParameterDefinitions: &[]interface{}{
 //   			&ParameterDefinitionProperty{
 //   				Definition: &DefinitionProperty{
 //   					StringSchema: &StringSchemaProperty{
@@ -100,7 +100,7 @@ import (
 //   cloudfrontHostedTenant := cloudfront.NewCfnDistributionTenant(this, jsii.String("cf-hosted-tenant"), &CfnDistributionTenantProps{
 //   	DistributionId: myMultiTenantDistribution.DistributionId,
 //   	Name: jsii.String("cf-hosted-tenant"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("cf-hosted-tenant.my.domain.com"),
 //   	},
 //   	ConnectionGroupId: connectionGroup.attrId,
@@ -133,5 +133,8 @@ type CfnConnectionGroupProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-connectiongroup.html#cfn-cloudfront-connectiongroup-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-connectiongroup.html#cfn-cloudfront-connectiongroup-viewerfallback
+	//
+	ViewerFallback interface{} `field:"optional" json:"viewerFallback" yaml:"viewerFallback"`
 }
 

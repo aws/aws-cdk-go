@@ -9,7 +9,7 @@ package awsbatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnQuotaShareProps := &CfnQuotaShareProps{
-//   	CapacityLimits: []interface{}{
+//   	CapacityLimits: &[]interface{}{
 //   		&QuotaShareCapacityLimitProperty{
 //   			CapacityUnit: jsii.String("capacityUnit"),
 //   			MaxCapacity: jsii.Number(123),

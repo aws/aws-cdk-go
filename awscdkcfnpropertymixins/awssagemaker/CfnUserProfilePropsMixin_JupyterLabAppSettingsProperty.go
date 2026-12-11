@@ -18,12 +18,12 @@ package awssagemaker
 //   		},
 //   	},
 //   	BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
-//   	CodeRepositories: []interface{}{
+//   	CodeRepositories: &[]interface{}{
 //   		&CodeRepositoryProperty{
 //   			RepositoryUrl: jsii.String("repositoryUrl"),
 //   		},
 //   	},
-//   	CustomImages: []interface{}{
+//   	CustomImages: &[]interface{}{
 //   		&CustomImageProperty{
 //   			AppImageConfigName: jsii.String("appImageConfigName"),
 //   			ImageName: jsii.String("imageName"),
@@ -38,14 +38,14 @@ package awssagemaker
 //   		TrainingPlanArn: jsii.String("trainingPlanArn"),
 //   	},
 //   	EmrSettings: &EmrSettingsProperty{
-//   		AssumableRoleArns: []*string{
+//   		AssumableRoleArns: &[]*string{
 //   			jsii.String("assumableRoleArns"),
 //   		},
-//   		ExecutionRoleArns: []*string{
+//   		ExecutionRoleArns: &[]*string{
 //   			jsii.String("executionRoleArns"),
 //   		},
 //   	},
-//   	LifecycleConfigArns: []*string{
+//   	LifecycleConfigArns: &[]*string{
 //   		jsii.String("lifecycleConfigArns"),
 //   	},
 //   }

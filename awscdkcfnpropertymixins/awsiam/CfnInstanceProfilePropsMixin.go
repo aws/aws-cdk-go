@@ -25,7 +25,7 @@ import (
 //   cfnInstanceProfilePropsMixin := awscdkcfnpropertymixins.Aws_iam.NewCfnInstanceProfilePropsMixin(&CfnInstanceProfileMixinProps{
 //   	InstanceProfileName: jsii.String("instanceProfileName"),
 //   	Path: jsii.String("path"),
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		jsii.String("roles"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

@@ -14,7 +14,7 @@ import (
 //   var policyDocument interface{}
 //
 //   cfnTableProps := &CfnTableProps{
-//   	KeySchema: []interface{}{
+//   	KeySchema: &[]interface{}{
 //   		&KeySchemaProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			KeyType: jsii.String("keyType"),
@@ -22,7 +22,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AttributeDefinitions: []interface{}{
+//   	AttributeDefinitions: &[]interface{}{
 //   		&AttributeDefinitionProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			AttributeType: jsii.String("attributeType"),
@@ -36,17 +36,17 @@ import (
 //   		Mode: jsii.String("mode"),
 //   	},
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
-//   	GlobalSecondaryIndexes: []interface{}{
+//   	GlobalSecondaryIndexes: &[]interface{}{
 //   		&GlobalSecondaryIndexProperty{
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
 //   				},
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -88,7 +88,7 @@ import (
 //   		InputFormatOptions: &InputFormatOptionsProperty{
 //   			Csv: &CsvProperty{
 //   				Delimiter: jsii.String("delimiter"),
-//   				HeaderList: []*string{
+//   				HeaderList: &[]*string{
 //   					jsii.String("headerList"),
 //   				},
 //   			},
@@ -100,17 +100,17 @@ import (
 //   		// the properties below are optional
 //   		ApproximateCreationDateTimePrecision: jsii.String("approximateCreationDateTimePrecision"),
 //   	},
-//   	LocalSecondaryIndexes: []interface{}{
+//   	LocalSecondaryIndexes: &[]interface{}{
 //   		&LocalSecondaryIndexProperty{
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
 //   				},
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -146,7 +146,7 @@ import (
 //   		ResourcePolicy: &ResourcePolicyProperty{
 //   			PolicyDocument: policyDocument,
 //   		},
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -155,7 +155,7 @@ import (
 //   	},
 //   	TableClass: jsii.String("tableClass"),
 //   	TableName: jsii.String("tableName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -167,13 +167,13 @@ import (
 //   		// the properties below are optional
 //   		AttributeName: jsii.String("attributeName"),
 //   	},
-//   	VectorIndexes: []interface{}{
+//   	VectorIndexes: &[]interface{}{
 //   		&VectorIndexProperty{
 //   			Dimensions: jsii.Number(123),
 //   			DistanceFunction: jsii.String("distanceFunction"),
 //   			IndexName: jsii.String("indexName"),
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -183,7 +183,7 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			SearchSchema: []interface{}{
+//   			SearchSchema: &[]interface{}{
 //   				&SearchSchemaElementProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					SearchSchemaElementType: jsii.String("searchSchemaElementType"),
@@ -328,6 +328,11 @@ type CfnTableProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dynamodb-table.html#cfn-dynamodb-table-timetolivespecification
 	//
 	TimeToLiveSpecification interface{} `field:"optional" json:"timeToLiveSpecification" yaml:"timeToLiveSpecification"`
+	// The vector indexes to create on the table.
+	//
+	// Each vector index enables similarity search on a vector attribute.
+	//   Vector indexes are supported only on tables that use on-demand capacity mode. To use vector indexes, you must set ``BillingMode`` to ``PAY_PER_REQUEST``.
+	//  In a single stack operation, you can create or delete one index. This index can be a global secondary index or a vector index, but not one of each. To change more indexes, use a separate stack operation for each.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dynamodb-table.html#cfn-dynamodb-table-vectorindexes
 	//
 	VectorIndexes interface{} `field:"optional" json:"vectorIndexes" yaml:"vectorIndexes"`

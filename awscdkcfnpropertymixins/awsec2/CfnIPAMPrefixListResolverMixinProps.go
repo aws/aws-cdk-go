@@ -15,9 +15,9 @@ import (
 //   	AddressFamily: jsii.String("addressFamily"),
 //   	Description: jsii.String("description"),
 //   	IpamId: jsii.String("ipamId"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&IpamPrefixListResolverRuleProperty{
-//   			Conditions: []interface{}{
+//   			Conditions: &[]interface{}{
 //   				&IpamPrefixListResolverRuleConditionProperty{
 //   					Cidr: jsii.String("cidr"),
 //   					IpamPoolId: jsii.String("ipamPoolId"),
@@ -37,7 +37,7 @@ import (
 //   			StaticCidr: jsii.String("staticCidr"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

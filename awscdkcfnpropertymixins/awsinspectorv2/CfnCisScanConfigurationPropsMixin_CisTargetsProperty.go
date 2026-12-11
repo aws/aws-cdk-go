@@ -9,7 +9,7 @@ package awsinspectorv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cisTargetsProperty := &CisTargetsProperty{
-//   	AccountIds: []*string{
+//   	AccountIds: &[]*string{
 //   		jsii.String("accountIds"),
 //   	},
 //   	TargetResourceTags: map[string][]*string{

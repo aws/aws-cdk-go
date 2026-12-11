@@ -23,14 +23,14 @@ package awsmedialive
 //   		RolloverInterval: jsii.Number(123),
 //   	},
 //   	CmafIngestGroupSettings: &CmafIngestGroupSettingsProperty{
-//   		AdditionalDestinations: []interface{}{
+//   		AdditionalDestinations: &[]interface{}{
 //   			&AdditionalDestinationsProperty{
 //   				Destination: &OutputLocationRefProperty{
 //   					DestinationRefId: jsii.String("destinationRefId"),
 //   				},
 //   			},
 //   		},
-//   		CaptionLanguageMappings: []interface{}{
+//   		CaptionLanguageMappings: &[]interface{}{
 //   			&CmafIngestCaptionLanguageMappingProperty{
 //   				CaptionChannel: jsii.Number(123),
 //   				LanguageCode: jsii.String("languageCode"),
@@ -55,7 +55,7 @@ package awsmedialive
 //   		TimedMetadataPassthrough: jsii.String("timedMetadataPassthrough"),
 //   		WatermarkingSettings: &CmafIngestWatermarkingSettingsProperty{
 //   			CmafIngestAbWatermarkerIrdetoSettings: &CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty{
-//   				AdditionalDestinationsAlternateDestinations: []interface{}{
+//   				AdditionalDestinationsAlternateDestinations: &[]interface{}{
 //   					&OutputLocationRefProperty{
 //   						DestinationRefId: jsii.String("destinationRefId"),
 //   					},
@@ -87,14 +87,14 @@ package awsmedialive
 //   		},
 //   	},
 //   	HlsGroupSettings: &HlsGroupSettingsProperty{
-//   		AdMarkers: []*string{
+//   		AdMarkers: &[]*string{
 //   			jsii.String("adMarkers"),
 //   		},
 //   		BaseUrlContent: jsii.String("baseUrlContent"),
 //   		BaseUrlContent1: jsii.String("baseUrlContent1"),
 //   		BaseUrlManifest: jsii.String("baseUrlManifest"),
 //   		BaseUrlManifest1: jsii.String("baseUrlManifest1"),
-//   		CaptionLanguageMappings: []interface{}{
+//   		CaptionLanguageMappings: &[]interface{}{
 //   			&CaptionLanguageMappingProperty{
 //   				CaptionChannel: jsii.Number(123),
 //   				LanguageCode: jsii.String("languageCode"),
@@ -184,7 +184,7 @@ package awsmedialive
 //   		TsFileMode: jsii.String("tsFileMode"),
 //   	},
 //   	MediaConnectRouterGroupSettings: &MediaConnectRouterGroupSettingsProperty{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   	},
@@ -193,20 +193,21 @@ package awsmedialive
 //   			DestinationRefId: jsii.String("destinationRefId"),
 //   		},
 //   		MediapackageV2GroupSettings: &MediaPackageV2GroupSettingsProperty{
-//   			AdditionalDestinations: []interface{}{
+//   			AdditionalDestinations: &[]interface{}{
 //   				&AdditionalDestinationsProperty{
 //   					Destination: &OutputLocationRefProperty{
 //   						DestinationRefId: jsii.String("destinationRefId"),
 //   					},
 //   				},
 //   			},
-//   			CaptionLanguageMappings: []interface{}{
+//   			CaptionLanguageMappings: &[]interface{}{
 //   				&CaptionLanguageMappingProperty{
 //   					CaptionChannel: jsii.Number(123),
 //   					LanguageCode: jsii.String("languageCode"),
 //   					LanguageDescription: jsii.String("languageDescription"),
 //   				},
 //   			},
+//   			CaptionLanguageSetting: jsii.String("captionLanguageSetting"),
 //   			Id3Behavior: jsii.String("id3Behavior"),
 //   			KlvBehavior: jsii.String("klvBehavior"),
 //   			NielsenId3Behavior: jsii.String("nielsenId3Behavior"),
@@ -218,7 +219,7 @@ package awsmedialive
 //   			TimedMetadataPassthrough: jsii.String("timedMetadataPassthrough"),
 //   			WatermarkingSettings: &MediaPackageV2WatermarkingSettingsProperty{
 //   				MediaPackageV2AbWatermarkerIrdetoSettings: &CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty{
-//   					AdditionalDestinationsAlternateDestinations: []interface{}{
+//   					AdditionalDestinationsAlternateDestinations: &[]interface{}{
 //   						&OutputLocationRefProperty{
 //   							DestinationRefId: jsii.String("destinationRefId"),
 //   						},
@@ -266,7 +267,7 @@ package awsmedialive
 //   	MultiplexGroupSettings: &MultiplexGroupSettingsProperty{
 //   	},
 //   	RtmpGroupSettings: &RtmpGroupSettingsProperty{
-//   		AdMarkers: []*string{
+//   		AdMarkers: &[]*string{
 //   			jsii.String("adMarkers"),
 //   		},
 //   		AuthenticationScheme: jsii.String("authenticationScheme"),

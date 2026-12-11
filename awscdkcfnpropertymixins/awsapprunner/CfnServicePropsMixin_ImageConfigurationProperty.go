@@ -10,13 +10,13 @@ package awsapprunner
 //
 //   imageConfigurationProperty := &ImageConfigurationProperty{
 //   	Port: jsii.String("port"),
-//   	RuntimeEnvironmentSecrets: []interface{}{
+//   	RuntimeEnvironmentSecrets: &[]interface{}{
 //   		&KeyValuePairProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	RuntimeEnvironmentVariables: []interface{}{
+//   	RuntimeEnvironmentVariables: &[]interface{}{
 //   		&KeyValuePairProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

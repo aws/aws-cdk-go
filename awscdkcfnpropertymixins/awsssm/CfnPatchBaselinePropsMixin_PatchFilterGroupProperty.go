@@ -11,10 +11,10 @@ package awsssm
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   patchFilterGroupProperty := &PatchFilterGroupProperty{
-//   	PatchFilters: []interface{}{
+//   	PatchFilters: &[]interface{}{
 //   		&PatchFilterProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

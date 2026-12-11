@@ -9,10 +9,10 @@ package awsconnectcampaignsv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   openHoursProperty := &OpenHoursProperty{
-//   	DailyHours: []interface{}{
+//   	DailyHours: &[]interface{}{
 //   		&DailyHourProperty{
 //   			Key: jsii.String("key"),
-//   			Value: []interface{}{
+//   			Value: &[]interface{}{
 //   				&TimeRangeProperty{
 //   					EndTime: jsii.String("endTime"),
 //   					StartTime: jsii.String("startTime"),

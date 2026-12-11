@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CidrCollection.
-// Experimental.
 type ICidrCollectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CidrCollection resource.
-	// Experimental.
 	CidrCollectionRef() *CidrCollectionReference
 }
 

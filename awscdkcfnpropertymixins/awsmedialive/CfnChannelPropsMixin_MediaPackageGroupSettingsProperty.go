@@ -15,20 +15,21 @@ package awsmedialive
 //   		DestinationRefId: jsii.String("destinationRefId"),
 //   	},
 //   	MediapackageV2GroupSettings: &MediaPackageV2GroupSettingsProperty{
-//   		AdditionalDestinations: []interface{}{
+//   		AdditionalDestinations: &[]interface{}{
 //   			&AdditionalDestinationsProperty{
 //   				Destination: &OutputLocationRefProperty{
 //   					DestinationRefId: jsii.String("destinationRefId"),
 //   				},
 //   			},
 //   		},
-//   		CaptionLanguageMappings: []interface{}{
+//   		CaptionLanguageMappings: &[]interface{}{
 //   			&CaptionLanguageMappingProperty{
 //   				CaptionChannel: jsii.Number(123),
 //   				LanguageCode: jsii.String("languageCode"),
 //   				LanguageDescription: jsii.String("languageDescription"),
 //   			},
 //   		},
+//   		CaptionLanguageSetting: jsii.String("captionLanguageSetting"),
 //   		Id3Behavior: jsii.String("id3Behavior"),
 //   		KlvBehavior: jsii.String("klvBehavior"),
 //   		NielsenId3Behavior: jsii.String("nielsenId3Behavior"),
@@ -40,7 +41,7 @@ package awsmedialive
 //   		TimedMetadataPassthrough: jsii.String("timedMetadataPassthrough"),
 //   		WatermarkingSettings: &MediaPackageV2WatermarkingSettingsProperty{
 //   			MediaPackageV2AbWatermarkerIrdetoSettings: &CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty{
-//   				AdditionalDestinationsAlternateDestinations: []interface{}{
+//   				AdditionalDestinationsAlternateDestinations: &[]interface{}{
 //   					&OutputLocationRefProperty{
 //   						DestinationRefId: jsii.String("destinationRefId"),
 //   					},

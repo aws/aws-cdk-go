@@ -20,7 +20,7 @@ import (
 //   	AvailabilityZoneId: jsii.String("availabilityZoneId"),
 //   	Description: jsii.String("description"),
 //   	SupportedHardwareType: jsii.String("supportedHardwareType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

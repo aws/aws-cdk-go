@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   wordPolicyConfigProperty := &WordPolicyConfigProperty{
-//   	ManagedWordListsConfig: []interface{}{
+//   	ManagedWordListsConfig: &[]interface{}{
 //   		&ManagedWordsConfigProperty{
 //   			Type: jsii.String("type"),
 //
@@ -20,7 +20,7 @@ package awsbedrock
 //   			OutputEnabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	WordsConfig: []interface{}{
+//   	WordsConfig: &[]interface{}{
 //   		&WordConfigProperty{
 //   			Text: jsii.String("text"),
 //

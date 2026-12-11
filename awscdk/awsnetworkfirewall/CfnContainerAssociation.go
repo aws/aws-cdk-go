@@ -22,12 +22,12 @@ import (
 //
 //   cfnContainerAssociation := awscdk.Aws_networkfirewall.NewCfnContainerAssociation(this, jsii.String("MyCfnContainerAssociation"), &CfnContainerAssociationProps{
 //   	ContainerAssociationName: jsii.String("containerAssociationName"),
-//   	ContainerMonitoringConfigurations: []interface{}{
+//   	ContainerMonitoringConfigurations: &[]interface{}{
 //   		&ContainerMonitoringConfigurationProperty{
 //   			ClusterArn: jsii.String("clusterArn"),
 //
 //   			// the properties below are optional
-//   			AttributeFilters: []interface{}{
+//   			AttributeFilters: &[]interface{}{
 //   				&ContainerAttributeProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -39,7 +39,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

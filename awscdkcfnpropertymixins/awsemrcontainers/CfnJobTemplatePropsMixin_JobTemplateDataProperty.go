@@ -12,10 +12,10 @@ package awsemrcontainers
 //
 //   jobTemplateDataProperty := &JobTemplateDataProperty{
 //   	ConfigurationOverrides: &ParametricConfigurationOverridesProperty{
-//   		ApplicationConfiguration: []interface{}{
+//   		ApplicationConfiguration: &[]interface{}{
 //   			&ConfigurationProperty{
 //   				Classification: jsii.String("classification"),
-//   				Configurations: []interface{}{
+//   				Configurations: &[]interface{}{
 //   					configurationProperty_,
 //   				},
 //   				Properties: map[string]*string{
@@ -42,7 +42,7 @@ package awsemrcontainers
 //   		},
 //   		SparkSubmitJobDriver: &SparkSubmitJobDriverProperty{
 //   			EntryPoint: jsii.String("entryPoint"),
-//   			EntryPointArguments: []*string{
+//   			EntryPointArguments: &[]*string{
 //   				jsii.String("entryPointArguments"),
 //   			},
 //   			SparkSubmitParameters: jsii.String("sparkSubmitParameters"),
@@ -53,8 +53,8 @@ package awsemrcontainers
 //   	},
 //   	ParameterConfiguration: map[string]interface{}{
 //   		"parameterConfigurationKey": &TemplateParameterConfigurationProperty{
-//   			"defaultValue": jsii.String("defaultValue"),
-//   			"type": jsii.String("type"),
+//   			DefaultValue: jsii.String("defaultValue"),
+//   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	ReleaseLabel: jsii.String("releaseLabel"),

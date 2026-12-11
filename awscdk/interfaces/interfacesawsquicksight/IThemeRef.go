@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Theme.
-// Experimental.
 type IThemeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Theme resource.
-	// Experimental.
 	ThemeRef() *ThemeReference
 }
 

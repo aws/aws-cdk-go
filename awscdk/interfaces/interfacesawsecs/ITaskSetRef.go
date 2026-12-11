@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TaskSet.
-// Experimental.
 type ITaskSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TaskSet resource.
-	// Experimental.
 	TaskSetRef() *TaskSetReference
 }
 

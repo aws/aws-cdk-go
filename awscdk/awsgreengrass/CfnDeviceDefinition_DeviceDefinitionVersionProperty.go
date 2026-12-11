@@ -13,7 +13,7 @@ package awsgreengrass
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   deviceDefinitionVersionProperty := &DeviceDefinitionVersionProperty{
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&DeviceProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			Id: jsii.String("id"),

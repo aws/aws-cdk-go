@@ -24,9 +24,9 @@ import (
 //
 //   cfnReplicationConfiguration := awscdk.Aws_ecr.NewCfnReplicationConfiguration(this, jsii.String("MyCfnReplicationConfiguration"), &CfnReplicationConfigurationProps{
 //   	ReplicationConfiguration: &ReplicationConfigurationProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&ReplicationRuleProperty{
-//   				Destinations: []interface{}{
+//   				Destinations: &[]interface{}{
 //   					&ReplicationDestinationProperty{
 //   						Region: jsii.String("region"),
 //   						RegistryId: jsii.String("registryId"),
@@ -37,7 +37,7 @@ import (
 //   				DeleteReplication: &DeleteReplicationProperty{
 //   					Enabled: jsii.Boolean(false),
 //   				},
-//   				RepositoryFilters: []interface{}{
+//   				RepositoryFilters: &[]interface{}{
 //   					&RepositoryFilterProperty{
 //   						Filter: jsii.String("filter"),
 //   						FilterType: jsii.String("filterType"),

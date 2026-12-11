@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pivotConfigurationProperty := &PivotConfigurationProperty{
-//   	PivotedLabels: []interface{}{
+//   	PivotedLabels: &[]interface{}{
 //   		&PivotedLabelProperty{
 //   			LabelName: jsii.String("labelName"),
 //   			NewColumnId: jsii.String("newColumnId"),

@@ -10,14 +10,14 @@ package awsquicksight
 //
 //   renameColumnsOperationProperty := &RenameColumnsOperationProperty{
 //   	Alias: jsii.String("alias"),
-//   	RenameColumnOperations: []interface{}{
+//   	RenameColumnOperations: &[]interface{}{
 //   		&RenameColumnOperationProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			NewColumnName: jsii.String("newColumnName"),
 //   		},
 //   	},
 //   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

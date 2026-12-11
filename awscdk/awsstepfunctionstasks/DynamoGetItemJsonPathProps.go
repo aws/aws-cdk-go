@@ -47,7 +47,7 @@ import (
 //   	InputPath: jsii.String("inputPath"),
 //   	IntegrationPattern: awscdk.Aws_stepfunctions.IntegrationPattern_REQUEST_RESPONSE,
 //   	OutputPath: jsii.String("outputPath"),
-//   	ProjectionExpression: []DynamoProjectionExpression{
+//   	ProjectionExpression: &[]DynamoProjectionExpression{
 //   		dynamoProjectionExpression,
 //   	},
 //   	QueryLanguage: awscdk.*Aws_stepfunctions.QueryLanguage_JSON_PATH,

@@ -11,19 +11,19 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   studioWebPortalSettingsProperty := &StudioWebPortalSettingsProperty{
-//   	HiddenAppTypes: []*string{
+//   	HiddenAppTypes: &[]*string{
 //   		jsii.String("hiddenAppTypes"),
 //   	},
-//   	HiddenInstanceTypes: []*string{
+//   	HiddenInstanceTypes: &[]*string{
 //   		jsii.String("hiddenInstanceTypes"),
 //   	},
-//   	HiddenMlTools: []*string{
+//   	HiddenMlTools: &[]*string{
 //   		jsii.String("hiddenMlTools"),
 //   	},
-//   	HiddenSageMakerImageVersionAliases: []interface{}{
+//   	HiddenSageMakerImageVersionAliases: &[]interface{}{
 //   		&HiddenSageMakerImageProperty{
 //   			SageMakerImageName: jsii.String("sageMakerImageName"),
-//   			VersionAliases: []*string{
+//   			VersionAliases: &[]*string{
 //   				jsii.String("versionAliases"),
 //   			},
 //   		},

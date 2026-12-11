@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   joinOperandPropertiesProperty := &JoinOperandPropertiesProperty{
-//   	OutputColumnNameOverrides: []interface{}{
+//   	OutputColumnNameOverrides: &[]interface{}{
 //   		&OutputColumnNameOverrideProperty{
 //   			OutputColumnName: jsii.String("outputColumnName"),
 //

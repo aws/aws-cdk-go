@@ -9,7 +9,7 @@ package awsbedrockagentcorealpha
 //   import bedrock_agentcore_alpha "github.com/aws/aws-cdk-go/awsbedrockagentcorealpha"
 //
 //   episodicReflectionConfiguration := &EpisodicReflectionConfiguration{
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("namespaces"),
 //   	},
 //   }

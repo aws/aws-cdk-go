@@ -10,7 +10,7 @@ package awsbedrock
 //
 //   topicConfigProperty := &TopicConfigProperty{
 //   	Definition: jsii.String("definition"),
-//   	Examples: []*string{
+//   	Examples: &[]*string{
 //   		jsii.String("examples"),
 //   	},
 //   	InputAction: jsii.String("inputAction"),

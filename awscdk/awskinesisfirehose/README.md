@@ -210,7 +210,7 @@ Example creation of custom Hive JSON InputFormat:
 
 ```go
 inputFormat := firehose.NewHiveJsonInputFormat(&HiveJsonInputFormatProps{
-	TimestampParsers: []TimestampParser{
+	TimestampParsers: &[]TimestampParser{
 		firehose.TimestampParser_FromFormatString(jsii.String("yyyy-MM-dd")),
 		firehose.TimestampParser_EPOCH_MILLIS(),
 	},
@@ -245,7 +245,7 @@ outputFormat := firehose.NewOrcOutputFormat(&OrcOutputFormatProps{
 	FormatVersion: firehose.OrcFormatVersion_V0_11,
 	BlockSize: awscdk.Size_Mebibytes(jsii.Number(256)),
 	Compression: firehose.OrcCompression_NONE(),
-	BloomFilterColumns: []*string{
+	BloomFilterColumns: &[]*string{
 		jsii.String("columnA"),
 	},
 	BloomFilterFalsePositiveProbability: jsii.Number(0.1),
@@ -285,12 +285,10 @@ var key Key
 
 
 // SSE with an AWS-owned key
-// SSE with an AWS-owned key
 firehose.NewDeliveryStream(this, jsii.String("Delivery Stream with AWS Owned Key"), &DeliveryStreamProps{
 	Encryption: firehose.StreamEncryption_AwsOwnedKey(),
 	Destination: destination,
 })
-// SSE with an customer-managed key that is created automatically by the CDK
 // SSE with an customer-managed key that is created automatically by the CDK
 firehose.NewDeliveryStream(this, jsii.String("Delivery Stream with Customer Managed Key"), &DeliveryStreamProps{
 	Encryption: firehose.StreamEncryption_CustomerManagedKey(),
@@ -379,7 +377,7 @@ incomingBytesPercentOfLimit := cloudwatch.NewMathExpression(&MathExpressionProps
 	Expression: jsii.String("incomingBytes / 300 / bytePerSecLimit"),
 	UsingMetrics: map[string]IMetric{
 		"incomingBytes": deliveryStream.metricIncomingBytes(&MetricOptions{
-			"statistic": cloudwatch.Statistic_SUM,
+			Statistic: cloudwatch.Statistic_SUM,
 		}),
 		"bytePerSecLimit": deliveryStream.metric(jsii.String("BytesPerSecondLimit")),
 	},
@@ -496,26 +494,22 @@ var bucket Bucket
 var backupBucket Bucket
 
 firehose.NewDeliveryStream(this, jsii.String("Delivery Stream Backup All"), &DeliveryStreamProps{
-	Destination:
-	firehose.NewS3Bucket(bucket, &S3BucketProps{
+	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 		S3Backup: &DestinationS3BackupProps{
 			Mode: firehose.BackupMode_ALL,
 		},
 	}),
 })
 firehose.NewDeliveryStream(this, jsii.String("Delivery Stream Backup All Explicit Bucket"), &DeliveryStreamProps{
-	Destination:
-	firehose.NewS3Bucket(bucket, &S3BucketProps{
+	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 		S3Backup: &DestinationS3BackupProps{
 			Bucket: backupBucket,
 		},
 	}),
 })
 // Explicitly provide an S3 prefix under which all source records will be backed up.
-// Explicitly provide an S3 prefix under which all source records will be backed up.
 firehose.NewDeliveryStream(this, jsii.String("Delivery Stream Backup All Explicit Prefix"), &DeliveryStreamProps{
-	Destination:
-	firehose.NewS3Bucket(bucket, &S3BucketProps{
+	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 		S3Backup: &DestinationS3BackupProps{
 			Mode: firehose.BackupMode_ALL,
 			DataOutputPrefix: jsii.String("mybackup"),
@@ -574,7 +568,7 @@ lambdaProcessor := firehose.NewLambdaFunctionProcessor(lambdaFunction, &DataProc
 	Retries: jsii.Number(5),
 })
 s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		lambdaProcessor,
 	},
 })
@@ -636,7 +630,7 @@ backupKey := kms.NewKey(stack, jsii.String("BackupKey"), &KeyProps{
 deliveryStream := firehose.NewDeliveryStream(stack, jsii.String("DeliveryStream"), &DeliveryStreamProps{
 	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 		LoggingConfig: firehose.NewEnableLogging(logGroup),
-		Processors: []IDataProcessor{
+		Processors: &[]IDataProcessor{
 			processor,
 		},
 		Compression: firehose.Compression_GZIP(),
@@ -670,10 +664,10 @@ firehose.NewDeliveryStream(stack, jsii.String("ZeroBufferingDeliveryStream"), &D
 })
 
 testCase := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("integ-tests"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
-	Regions: []*string{
+	Regions: &[]*string{
 		jsii.String("us-east-1"),
 	},
 })
@@ -707,6 +701,8 @@ if s3ApiCall instanceof awscdkintegtestsalpha.AwsApiCall && s3ApiCall.WaiterProv
 		},
 	})
 }
+
+app.Synth()
 ```
 
 See: [Data Transformation](https://docs.aws.amazon.com/firehose/latest/dev/data-transformation.html)
@@ -721,7 +717,7 @@ For details, see [Use Amazon S3 bucket prefix to deliver data](https://docs.aws.
 var bucket Bucket
 
 s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		firehose.NewAppendDelimiterToRecordProcessor(),
 	},
 })
@@ -742,7 +738,7 @@ because decompressed log events record has no trailing newline.
 var bucket Bucket
 
 s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		firehose.NewDecompressionProcessor(),
 		firehose.NewAppendDelimiterToRecordProcessor(),
 	},
@@ -758,7 +754,7 @@ When you enable decompression, you have the option to also enable message extrac
 var bucket Bucket
 
 s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		firehose.NewDecompressionProcessor(),
 		firehose.NewCloudWatchLogProcessor(&CloudWatchLogProcessorOptions{
 			DataMessageExtraction: jsii.Boolean(true),
@@ -791,7 +787,7 @@ s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
 	DynamicPartitioning: &DynamicPartitioningProps{
 		Enabled: jsii.Boolean(true),
 	},
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		firehose.MetadataExtractionProcessor_Jq16(map[string]*string{
 			"customer_id": jsii.String(".customer_id"),
 			"device": jsii.String(".type.device"),
@@ -821,7 +817,7 @@ s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
 	DynamicPartitioning: &DynamicPartitioningProps{
 		Enabled: jsii.Boolean(true),
 	},
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		firehose.NewLambdaFunctionProcessor(lambdaFunction),
 	},
 	DataOutputPrefix: jsii.String("!{partitionKeyFromLambda:year}/!{partitionKeyFromLambda:device}/!{partitionKeyFromLambda:customer_id}/"),
@@ -844,7 +840,7 @@ s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
 	DynamicPartitioning: &DynamicPartitioningProps{
 		Enabled: jsii.Boolean(true),
 	},
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		firehose.RecordDeAggregationProcessor_Json(),
 	},
 })
@@ -859,7 +855,7 @@ s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
 	DynamicPartitioning: &DynamicPartitioningProps{
 		Enabled: jsii.Boolean(true),
 	},
-	Processors: []IDataProcessor{
+	Processors: &[]IDataProcessor{
 		firehose.RecordDeAggregationProcessor_Delimited(jsii.String("####")),
 	},
 })

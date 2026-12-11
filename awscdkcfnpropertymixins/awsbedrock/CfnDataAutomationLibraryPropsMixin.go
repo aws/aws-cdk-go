@@ -29,7 +29,7 @@ import (
 //   	},
 //   	LibraryDescription: jsii.String("libraryDescription"),
 //   	LibraryName: jsii.String("libraryName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

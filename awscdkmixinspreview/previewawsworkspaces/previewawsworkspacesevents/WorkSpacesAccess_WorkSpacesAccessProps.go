@@ -12,36 +12,36 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   workSpacesAccessProps := &WorkSpacesAccessProps{
-//   	ActionType: []*string{
+//   	ActionType: &[]*string{
 //   		jsii.String("actionType"),
 //   	},
-//   	ClientIpAddress: []*string{
+//   	ClientIpAddress: &[]*string{
 //   		jsii.String("clientIpAddress"),
 //   	},
-//   	ClientPlatform: []*string{
+//   	ClientPlatform: &[]*string{
 //   		jsii.String("clientPlatform"),
 //   	},
-//   	DirectoryId: []*string{
+//   	DirectoryId: &[]*string{
 //   		jsii.String("directoryId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	LoginTime: []*string{
+//   	LoginTime: &[]*string{
 //   		jsii.String("loginTime"),
 //   	},
-//   	WorkspaceId: []*string{
+//   	WorkspaceId: &[]*string{
 //   		jsii.String("workspaceId"),
 //   	},
-//   	WorkspacesClientProductName: []*string{
+//   	WorkspacesClientProductName: &[]*string{
 //   		jsii.String("workspacesClientProductName"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awsautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   applyCloudFormationInitOptions := &ApplyCloudFormationInitOptions{
-//   	ConfigSets: []*string{
+//   	ConfigSets: &[]*string{
 //   		jsii.String("configSets"),
 //   	},
 //   	EmbedFingerprint: jsii.Boolean(false),

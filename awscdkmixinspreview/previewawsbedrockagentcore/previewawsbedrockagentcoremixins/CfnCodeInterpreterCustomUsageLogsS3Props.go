@@ -15,7 +15,7 @@ import (
 //   cfnCodeInterpreterCustomUsageLogsS3Props := &CfnCodeInterpreterCustomUsageLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnCodeInterpreterCustomUsageLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnCodeInterpreterCustomUsageLogsRecordFields{
+//   	RecordFields: &[]CfnCodeInterpreterCustomUsageLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnCodeInterpreterCustomUsageLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

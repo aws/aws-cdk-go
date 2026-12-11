@@ -28,16 +28,16 @@ import (
 //
 //   cfnEventSubscriptionPropsMixin := awscdkcfnpropertymixins.Aws_neptune.NewCfnEventSubscriptionPropsMixin(&CfnEventSubscriptionMixinProps{
 //   	Enabled: jsii.Boolean(false),
-//   	EventCategories: []*string{
+//   	EventCategories: &[]*string{
 //   		jsii.String("eventCategories"),
 //   	},
 //   	SnsTopicArn: jsii.String("snsTopicArn"),
-//   	SourceIds: []*string{
+//   	SourceIds: &[]*string{
 //   		jsii.String("sourceIds"),
 //   	},
 //   	SourceType: jsii.String("sourceType"),
 //   	SubscriptionName: jsii.String("subscriptionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -15,7 +15,7 @@ package awseksv2
 //   	// the properties below are optional
 //   	GroupsClaim: jsii.String("groupsClaim"),
 //   	GroupsPrefix: jsii.String("groupsPrefix"),
-//   	RequiredClaims: []interface{}{
+//   	RequiredClaims: &[]interface{}{
 //   		&RequiredClaimProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,13 +11,13 @@ package awsinspector
 //   cfnAssessmentTemplateProps := &CfnAssessmentTemplateProps{
 //   	AssessmentTargetArn: jsii.String("assessmentTargetArn"),
 //   	DurationInSeconds: jsii.Number(123),
-//   	RulesPackageArns: []*string{
+//   	RulesPackageArns: &[]*string{
 //   		jsii.String("rulesPackageArns"),
 //   	},
 //
 //   	// the properties below are optional
 //   	AssessmentTemplateName: jsii.String("assessmentTemplateName"),
-//   	UserAttributesForFindings: []interface{}{
+//   	UserAttributesForFindings: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

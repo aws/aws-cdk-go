@@ -11,7 +11,7 @@ package awsglue
 //   var tags interface{}
 //
 //   cfnCustomEntityTypeMixinProps := &CfnCustomEntityTypeMixinProps{
-//   	ContextWords: []*string{
+//   	ContextWords: &[]*string{
 //   		jsii.String("contextWords"),
 //   	},
 //   	Name: jsii.String("name"),

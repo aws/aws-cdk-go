@@ -18,7 +18,7 @@ import (
 //   			Arn: jsii.String("arn"),
 //   		},
 //   		GeoRestrictions: &GeoRestrictionCustomizationProperty{
-//   			Locations: []*string{
+//   			Locations: &[]*string{
 //   				jsii.String("locations"),
 //   			},
 //   			RestrictionType: jsii.String("restrictionType"),
@@ -29,7 +29,13 @@ import (
 //   		},
 //   	},
 //   	DistributionId: jsii.String("distributionId"),
-//   	Domains: []*string{
+//   	DomainMappings: &[]interface{}{
+//   		&DomainMappingProperty{
+//   			Domain: jsii.String("domain"),
+//   			ServeOn: jsii.String("serveOn"),
+//   		},
+//   	},
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   	Enabled: jsii.Boolean(false),
@@ -39,13 +45,14 @@ import (
 //   		ValidationTokenHost: jsii.String("validationTokenHost"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Parameters: []interface{}{
+//   	OnDomainTakeover: jsii.String("onDomainTakeover"),
+//   	Parameters: &[]interface{}{
 //   		&ParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -72,6 +79,9 @@ type CfnDistributionTenantMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-distributionid
 	//
 	DistributionId *string `field:"optional" json:"distributionId" yaml:"distributionId"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-domainmappings
+	//
+	DomainMappings interface{} `field:"optional" json:"domainMappings" yaml:"domainMappings"`
 	// The domains associated with the distribution tenant.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-domains
 	//
@@ -90,6 +100,9 @@ type CfnDistributionTenantMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-name
 	//
 	Name *string `field:"optional" json:"name" yaml:"name"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-distributiontenant.html#cfn-cloudfront-distributiontenant-ondomaintakeover
+	//
+	OnDomainTakeover *string `field:"optional" json:"onDomainTakeover" yaml:"onDomainTakeover"`
 	// A list of parameter values to add to the resource.
 	//
 	// A parameter is specified as a key-value pair. A valid parameter value must exist for any parameter that is marked as required in the multi-tenant distribution.

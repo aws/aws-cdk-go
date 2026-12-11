@@ -21,7 +21,7 @@ import (
 //   cfnBillingGroup := awscdk.Aws_billingconductor.NewCfnBillingGroup(this, jsii.String("MyCfnBillingGroup"), &CfnBillingGroupProps{
 //   	AccountGrouping: &AccountGroupingProperty{
 //   		AutoAssociate: jsii.Boolean(false),
-//   		LinkedAccountIds: []*string{
+//   		LinkedAccountIds: &[]*string{
 //   			jsii.String("linkedAccountIds"),
 //   		},
 //   		ResponsibilityTransferArn: jsii.String("responsibilityTransferArn"),
@@ -34,7 +34,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	PrimaryAccountId: jsii.String("primaryAccountId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

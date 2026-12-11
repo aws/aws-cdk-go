@@ -14,7 +14,7 @@ package awsgameliftstreams
 //   		Id: jsii.String("id"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	LocationConfigurations: []interface{}{
+//   	LocationConfigurations: &[]interface{}{
 //   		&LocationConfigurationProperty{
 //   			AlwaysOnCapacity: jsii.Number(123),
 //   			LocationName: jsii.String("locationName"),
@@ -22,7 +22,7 @@ package awsgameliftstreams
 //   			OnDemandCapacity: jsii.Number(123),
 //   			TargetIdleCapacity: jsii.Number(123),
 //   			VpcTransitConfiguration: &VpcTransitConfigurationProperty{
-//   				Ipv4CidrBlocks: []*string{
+//   				Ipv4CidrBlocks: &[]*string{
 //   					jsii.String("ipv4CidrBlocks"),
 //   				},
 //   				VpcId: jsii.String("vpcId"),

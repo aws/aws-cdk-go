@@ -8,7 +8,7 @@ package previewawsmediapackagev2mixins
 //
 //   cfnChannelGroupIngressAccessLogsLogGroupProps := &CfnChannelGroupIngressAccessLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnChannelGroupIngressAccessLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnChannelGroupIngressAccessLogsRecordFields{
+//   	RecordFields: &[]CfnChannelGroupIngressAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnChannelGroupIngressAccessLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

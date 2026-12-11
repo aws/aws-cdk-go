@@ -14,13 +14,13 @@ import (
 //   cfnWorkspaceIpGroupMixinProps := &CfnWorkspaceIpGroupMixinProps{
 //   	GroupDesc: jsii.String("groupDesc"),
 //   	GroupName: jsii.String("groupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	UserRules: []interface{}{
+//   	UserRules: &[]interface{}{
 //   		&IpRuleItemProperty{
 //   			IpRule: jsii.String("ipRule"),
 //   			RuleDesc: jsii.String("ruleDesc"),

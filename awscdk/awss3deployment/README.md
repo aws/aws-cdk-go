@@ -13,7 +13,7 @@ websiteBucket := s3.NewBucket(this, jsii.String("WebsiteBucket"), &BucketProps{
 })
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployWebsite"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website-dist")),
 	},
 	DestinationBucket: websiteBucket,
@@ -45,7 +45,7 @@ var websiteBucket Bucket
 
 
 deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployWebsite"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(path.join(__dirname, jsii.String("my-website"))),
 	},
 	DestinationBucket: websiteBucket,
@@ -64,7 +64,7 @@ var websiteBucket IBucket
 
 
 deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployWebsite"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website-dist")),
 	},
 	DestinationBucket: websiteBucket,
@@ -98,7 +98,7 @@ var destinationBucket Bucket
 
 
 deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployFiles"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(path.join(__dirname, jsii.String("source-files"))),
 	},
 	DestinationBucket: DestinationBucket,
@@ -106,12 +106,12 @@ deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployFiles"), &Bu
 
 deployment.HandlerRole.AddToPolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("kms:Decrypt"),
 		jsii.String("kms:DescribeKey"),
 	},
 	Effect: iam.Effect_ALLOW,
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("<encryption key ARN>"),
 	},
 }))
@@ -175,7 +175,7 @@ bucket := s3.NewBucket(this, jsii.String("CodeBucket"), &BucketProps{
 })
 
 deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployCode"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("/path/to/handler.zip")),
 	},
 	DestinationBucket: bucket,
@@ -243,7 +243,7 @@ this behavior, in which case the files will not be deleted.
 var destinationBucket Bucket
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployMeWithoutDeletingFilesOnDestination"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(path.join(__dirname, jsii.String("my-website"))),
 	},
 	DestinationBucket: DestinationBucket,
@@ -260,15 +260,15 @@ based on file extensions:
 var destinationBucket Bucket
 
 s3deploy.NewBucketDeployment(this, jsii.String("BucketDeployment"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website"), &AssetOptions{
-			Exclude: []*string{
+			Exclude: &[]*string{
 				jsii.String("index.html"),
 			},
 		}),
 	},
 	DestinationBucket: DestinationBucket,
-	CacheControl: []CacheControl{
+	CacheControl: &[]CacheControl{
 		s3deploy.CacheControl_MaxAge(awscdk.Duration_Days(jsii.Number(365))),
 		s3deploy.CacheControl_Immutable(),
 	},
@@ -276,16 +276,16 @@ s3deploy.NewBucketDeployment(this, jsii.String("BucketDeployment"), &BucketDeplo
 })
 
 s3deploy.NewBucketDeployment(this, jsii.String("HTMLBucketDeployment"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_*Asset(jsii.String("./website"), &AssetOptions{
-			Exclude: []*string{
+			Exclude: &[]*string{
 				jsii.String("*"),
 				jsii.String("!index.html"),
 			},
 		}),
 	},
 	DestinationBucket: DestinationBucket,
-	CacheControl: []CacheControl{
+	CacheControl: &[]CacheControl{
 		s3deploy.CacheControl_*MaxAge(awscdk.Duration_Seconds(jsii.Number(0))),
 	},
 	Prune: jsii.Boolean(false),
@@ -300,9 +300,9 @@ There are two points at which filters are evaluated in a deployment: asset bundl
 var destinationBucket Bucket
 
 s3deploy.NewBucketDeployment(this, jsii.String("HTMLBucketDeployment"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website"), &AssetOptions{
-			Exclude: []*string{
+			Exclude: &[]*string{
 				jsii.String("*"),
 				jsii.String("!index.html"),
 			},
@@ -318,11 +318,11 @@ If you want to specify filters to be used in the deployment process, you can use
 var destinationBucket Bucket
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployButExcludeSpecificFiles"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(path.join(__dirname, jsii.String("my-website"))),
 	},
 	DestinationBucket: DestinationBucket,
-	Exclude: []*string{
+	Exclude: &[]*string{
 		jsii.String("*.txt"),
 	},
 })
@@ -363,7 +363,7 @@ websiteBucket := s3.NewBucket(this, jsii.String("WebsiteBucket"), &BucketProps{
 })
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployWebsite"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website-dist")),
 	},
 	DestinationBucket: websiteBucket,
@@ -380,7 +380,7 @@ s3deploy.NewBucketDeployment(this, jsii.String("DeployWebsite"), &BucketDeployme
 	ContentLanguage: jsii.String("en"),
 	StorageClass: s3deploy.StorageClass_INTELLIGENT_TIERING,
 	ServerSideEncryption: s3deploy.ServerSideEncryption_AES_256,
-	CacheControl: []CacheControl{
+	CacheControl: &[]CacheControl{
 		s3deploy.CacheControl_SetPublic(),
 		s3deploy.CacheControl_MaxAge(awscdk.Duration_Hours(jsii.Number(1))),
 	},
@@ -407,12 +407,12 @@ distribution := cloudfront.NewDistribution(this, jsii.String("Distribution"), &D
 })
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployWithInvalidation"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website-dist")),
 	},
 	DestinationBucket: bucket,
 	Distribution: Distribution,
-	DistributionPaths: []*string{
+	DistributionPaths: &[]*string{
 		jsii.String("/images/*.png"),
 	},
 })
@@ -428,12 +428,12 @@ var distribution IDistribution
 
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployWithInvalidation"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website-dist")),
 	},
 	DestinationBucket: bucket,
 	Distribution: Distribution,
-	DistributionPaths: []*string{
+	DistributionPaths: &[]*string{
 		jsii.String("/images/*.png"),
 	},
 	// Invalidate cache but don't wait or verify that invalidation has completed successfully.
@@ -453,7 +453,7 @@ var bucket IBucket
 
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployWithSignedPayloads"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website-dist")),
 	},
 	DestinationBucket: bucket,
@@ -497,7 +497,7 @@ var param StringParameter
 
 // Works even if the parameter value contains double quotes
 deployment := s3deploy.NewBucketDeployment(this, jsii.String("JsonDeployment"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_JsonData(jsii.String("config.json"), map[string]interface{}{
 			"api_endpoint": jsii.String("https://api.example.com"),
 			"secretValue": param.stringValue,
@@ -535,7 +535,7 @@ var vpc Vpc
 
 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployMeWithEfsStorage"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(path.join(__dirname, jsii.String("my-website"))),
 	},
 	DestinationBucket: DestinationBucket,
@@ -570,7 +570,7 @@ appConfig := map[string]interface{}{
 }
 
 s3deploy.NewBucketDeployment(this, jsii.String("BucketDeployment"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_JsonData(jsii.String("config.json"), appConfig),
 	},
 	DestinationBucket: DestinationBucket,
@@ -631,7 +631,7 @@ var destinationBucket Bucket
 
 
 myBucketDeployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployMeWithoutExtractingFilesOnDestination"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(path.join(__dirname, jsii.String("my-website"))),
 	},
 	DestinationBucket: DestinationBucket,
@@ -654,7 +654,7 @@ var destinationBucket Bucket
 
 
 myBucketDeployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployMeWithoutExtractingFilesOnDestination"), &BucketDeploymentProps{
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(path.join(__dirname, jsii.String("my-website"))),
 	},
 	DestinationBucket: DestinationBucket,
@@ -683,7 +683,7 @@ bucket := s3.NewBucket(this, jsii.String("MyBucket"))
 s3deploy.NewBucketDeployment(this, jsii.String("DeployToS3"), &BucketDeploymentProps{
 	DestinationBucket: bucket,
 	Vpc: vpc,
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website")),
 	},
 })
@@ -706,7 +706,7 @@ s3deploy.NewBucketDeployment(this, jsii.String("DeployToS3"), &BucketDeploymentP
 	VpcSubnets: &SubnetSelection{
 		SubnetType: ec2.SubnetType_PUBLIC,
 	},
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website")),
 	},
 })
@@ -734,10 +734,10 @@ securityGroup.AddEgressRule(ec2.Peer_AnyIpv4(), ec2.Port_Tcp(jsii.Number(443)), 
 s3deploy.NewBucketDeployment(this, jsii.String("DeployWithSecurityGroup"), &BucketDeploymentProps{
 	DestinationBucket: bucket,
 	Vpc: vpc,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
-	Sources: []ISource{
+	Sources: &[]ISource{
 		s3deploy.Source_Asset(jsii.String("./website")),
 	},
 })

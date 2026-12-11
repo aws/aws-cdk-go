@@ -13,13 +13,13 @@ import (
 //
 //   cfnDBSubnetGroupProps := &CfnDBSubnetGroupProps{
 //   	DbSubnetGroupDescription: jsii.String("dbSubnetGroupDescription"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //
 //   	// the properties below are optional
 //   	DbSubnetGroupName: jsii.String("dbSubnetGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

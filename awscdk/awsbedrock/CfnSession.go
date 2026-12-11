@@ -23,7 +23,7 @@ import (
 //   	SessionMetadata: map[string]*string{
 //   		"sessionMetadataKey": jsii.String("sessionMetadata"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

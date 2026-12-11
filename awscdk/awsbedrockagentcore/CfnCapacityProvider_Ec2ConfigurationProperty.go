@@ -12,7 +12,7 @@ package awsbedrockagentcore
 //   	LaunchTemplateSource: &LaunchTemplateSourceProperty{
 //   		LaunchParameters: &LaunchParametersProperty{
 //   			InstanceRequirements: &InstanceRequirementsProperty{
-//   				AllowedInstanceTypes: []*string{
+//   				AllowedInstanceTypes: &[]*string{
 //   					jsii.String("allowedInstanceTypes"),
 //   				},
 //   			},
@@ -26,7 +26,10 @@ package awsbedrockagentcore
 //   					CapacityReservationResourceGroupArn: jsii.String("capacityReservationResourceGroupArn"),
 //   				},
 //   			},
-//   			EphemeralVolumes: []interface{}{
+//   			CpuOptions: &CpuOptionsProperty{
+//   				NestedVirtualization: jsii.String("nestedVirtualization"),
+//   			},
+//   			EphemeralVolumes: &[]interface{}{
 //   				&EphemeralBlockDeviceMappingProperty{
 //   					DeviceName: jsii.String("deviceName"),
 //   					Ebs: &EphemeralEBSVolumeConfigurationProperty{
@@ -44,7 +47,7 @@ package awsbedrockagentcore
 //   				},
 //   			},
 //   			InstanceProfileArn: jsii.String("instanceProfileArn"),
-//   			LicenseSpecifications: []interface{}{
+//   			LicenseSpecifications: &[]interface{}{
 //   				&LicenseSpecificationProperty{
 //   					LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   				},
@@ -57,10 +60,10 @@ package awsbedrockagentcore
 //   		},
 //   	},
 //   	VpcConfiguration: &VpcConfigurationProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
@@ -78,7 +81,7 @@ package awsbedrockagentcore
 //   		Throughput: jsii.Number(123),
 //   		VolumeType: jsii.String("volumeType"),
 //   	},
-//   	Volumes: []interface{}{
+//   	Volumes: &[]interface{}{
 //   		&VolumeConfigurationProperty{
 //   			EbsConfiguration: &EbsVolumeConfigurationProperty{
 //   				Name: jsii.String("name"),

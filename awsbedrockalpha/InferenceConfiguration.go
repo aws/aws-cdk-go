@@ -17,7 +17,7 @@ package awsbedrockalpha
 //   				TopP: jsii.Number(1),
 //   				TopK: jsii.Number(250),
 //   				MaximumLength: jsii.Number(1),
-//   				StopSequences: []*string{
+//   				StopSequences: &[]*string{
 //   					jsii.String("\n\nHuman:"),
 //   				},
 //   			},

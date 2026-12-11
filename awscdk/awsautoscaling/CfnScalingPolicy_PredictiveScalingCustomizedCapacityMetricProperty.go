@@ -9,7 +9,7 @@ package awsautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   predictiveScalingCustomizedCapacityMetricProperty := &PredictiveScalingCustomizedCapacityMetricProperty{
-//   	MetricDataQueries: []interface{}{
+//   	MetricDataQueries: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			Id: jsii.String("id"),
 //
@@ -22,7 +22,7 @@ package awsautoscaling
 //   					Namespace: jsii.String("namespace"),
 //
 //   					// the properties below are optional
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&MetricDimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

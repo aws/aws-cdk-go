@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocalGatewayRouteTableVirtualInterfaceGroupAssociation.
-// Experimental.
 type ILocalGatewayRouteTableVirtualInterfaceGroupAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocalGatewayRouteTableVirtualInterfaceGroupAssociation resource.
-	// Experimental.
 	LocalGatewayRouteTableVirtualInterfaceGroupAssociationRef() *LocalGatewayRouteTableVirtualInterfaceGroupAssociationReference
 }
 

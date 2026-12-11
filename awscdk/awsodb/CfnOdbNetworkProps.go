@@ -16,7 +16,7 @@ import (
 //   	AvailabilityZoneId: jsii.String("availabilityZoneId"),
 //   	BackupSubnetCidr: jsii.String("backupSubnetCidr"),
 //   	ClientSubnetCidr: jsii.String("clientSubnetCidr"),
-//   	CrossRegionS3RestoreSources: []*string{
+//   	CrossRegionS3RestoreSources: &[]*string{
 //   		jsii.String("crossRegionS3RestoreSources"),
 //   	},
 //   	CustomDomainName: jsii.String("customDomainName"),
@@ -29,7 +29,7 @@ import (
 //   	S3PolicyDocument: jsii.String("s3PolicyDocument"),
 //   	StsAccess: jsii.String("stsAccess"),
 //   	StsPolicyDocument: jsii.String("stsPolicyDocument"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

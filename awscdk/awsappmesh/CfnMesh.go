@@ -32,7 +32,7 @@ import (
 //   			IpPreference: jsii.String("ipPreference"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

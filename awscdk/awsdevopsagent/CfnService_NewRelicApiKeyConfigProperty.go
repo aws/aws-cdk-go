@@ -14,13 +14,13 @@ package awsdevopsagent
 //   	Region: jsii.String("region"),
 //
 //   	// the properties below are optional
-//   	AlertPolicyIds: []*string{
+//   	AlertPolicyIds: &[]*string{
 //   		jsii.String("alertPolicyIds"),
 //   	},
-//   	ApplicationIds: []*string{
+//   	ApplicationIds: &[]*string{
 //   		jsii.String("applicationIds"),
 //   	},
-//   	EntityGuids: []*string{
+//   	EntityGuids: &[]*string{
 //   		jsii.String("entityGuids"),
 //   	},
 //   }

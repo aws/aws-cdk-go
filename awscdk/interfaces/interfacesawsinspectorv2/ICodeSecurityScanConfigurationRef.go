@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CodeSecurityScanConfiguration.
-// Experimental.
 type ICodeSecurityScanConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CodeSecurityScanConfiguration resource.
-	// Experimental.
 	CodeSecurityScanConfigurationRef() *CodeSecurityScanConfigurationReference
 }
 

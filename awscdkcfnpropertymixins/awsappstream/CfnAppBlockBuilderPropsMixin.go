@@ -21,13 +21,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAppBlockBuilderPropsMixin := awscdkcfnpropertymixins.Aws_appstream.NewCfnAppBlockBuilderPropsMixin(&CfnAppBlockBuilderMixinProps{
-//   	AccessEndpoints: []interface{}{
+//   	AccessEndpoints: &[]interface{}{
 //   		&AccessEndpointProperty{
 //   			EndpointType: jsii.String("endpointType"),
 //   			VpceId: jsii.String("vpceId"),
 //   		},
 //   	},
-//   	AppBlockArns: []*string{
+//   	AppBlockArns: &[]*string{
 //   		jsii.String("appBlockArns"),
 //   	},
 //   	Description: jsii.String("description"),
@@ -38,17 +38,17 @@ import (
 //   	InstanceType: jsii.String("instanceType"),
 //   	Name: jsii.String("name"),
 //   	Platform: jsii.String("platform"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

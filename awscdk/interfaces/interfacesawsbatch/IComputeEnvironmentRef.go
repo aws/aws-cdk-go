@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ComputeEnvironment.
-// Experimental.
 type IComputeEnvironmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ComputeEnvironment resource.
-	// Experimental.
 	ComputeEnvironmentRef() *ComputeEnvironmentReference
 }
 

@@ -20,7 +20,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Port: jsii.Number(123),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	Settings: map[string]*string{

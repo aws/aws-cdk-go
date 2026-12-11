@@ -23,14 +23,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnUsagePlan := awscdk.Aws_apigateway.NewCfnUsagePlan(this, jsii.String("MyCfnUsagePlan"), &CfnUsagePlanProps{
-//   	ApiStages: []interface{}{
+//   	ApiStages: &[]interface{}{
 //   		&ApiStageProperty{
 //   			ApiId: jsii.String("apiId"),
 //   			Stage: jsii.String("stage"),
 //   			Throttle: map[string]interface{}{
 //   				"throttleKey": &ThrottleSettingsProperty{
-//   					"burstLimit": jsii.Number(123),
-//   					"rateLimit": jsii.Number(123),
+//   					BurstLimit: jsii.Number(123),
+//   					RateLimit: jsii.Number(123),
 //   				},
 //   			},
 //   		},
@@ -41,7 +41,7 @@ import (
 //   		Offset: jsii.Number(123),
 //   		Period: jsii.String("period"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

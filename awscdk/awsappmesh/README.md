@@ -60,7 +60,7 @@ After you create a virtual router, you can create and associate routes to your v
 var mesh Mesh
 
 router := mesh.addVirtualRouter(jsii.String("router"), &VirtualRouterBaseProps{
-	Listeners: []VirtualRouterListener{
+	Listeners: &[]VirtualRouterListener{
 		appmesh.VirtualRouterListener_Http(jsii.Number(8080)),
 	},
 })
@@ -86,7 +86,7 @@ mesh := appmesh.NewMesh(infraStack, jsii.String("AppMesh"), &MeshProps{
 router := appmesh.NewVirtualRouter(appStack, jsii.String("router"), &VirtualRouterProps{
 	Mesh: Mesh,
 	 // notice that mesh is a required property when creating a router with the 'new' statement
-	Listeners: []VirtualRouterListener{
+	Listeners: &[]VirtualRouterListener{
 		appmesh.VirtualRouterListener_Http(jsii.Number(8081)),
 	},
 })
@@ -157,7 +157,7 @@ namespace := cloudmap.NewPrivateDnsNamespace(this, jsii.String("test-namespace")
 service := namespace.CreateService(jsii.String("Svc"))
 node := mesh.addVirtualNode(jsii.String("virtual-node"), &VirtualNodeBaseProps{
 	ServiceDiscovery: appmesh.ServiceDiscovery_CloudMap(service),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 			Port: jsii.Number(8081),
 			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{
@@ -185,7 +185,7 @@ var service Service
 node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 	Mesh: Mesh,
 	ServiceDiscovery: appmesh.ServiceDiscovery_CloudMap(service),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 			Port: jsii.Number(8080),
 			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{
@@ -222,7 +222,7 @@ var service Service
 node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 	Mesh: Mesh,
 	ServiceDiscovery: appmesh.ServiceDiscovery_CloudMap(service),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 			Port: jsii.Number(8080),
 			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{
@@ -269,7 +269,7 @@ var service Service
 node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 	Mesh: Mesh,
 	ServiceDiscovery: appmesh.ServiceDiscovery_CloudMap(service),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 			Port: jsii.Number(8080),
 			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{
@@ -338,7 +338,7 @@ var mesh Mesh
 node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 	Mesh: Mesh,
 	ServiceDiscovery: appmesh.ServiceDiscovery_Dns(jsii.String("node")),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Grpc(&GrpcVirtualNodeListenerOptions{
 			Port: jsii.Number(80),
 			Tls: &ListenerTlsOptions{
@@ -352,7 +352,7 @@ node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 // A Virtual Gateway with listener TLS from a customer provided file certificate
 gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatewayProps{
 	Mesh: Mesh,
-	Listeners: []VirtualGatewayListener{
+	Listeners: &[]VirtualGatewayListener{
 		appmesh.VirtualGatewayListener_Grpc(&GrpcGatewayListenerOptions{
 			Port: jsii.Number(8080),
 			Tls: &ListenerTlsOptions{
@@ -367,7 +367,7 @@ gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatew
 // A Virtual Gateway with listener TLS from a SDS provided certificate
 gateway2 := appmesh.NewVirtualGateway(this, jsii.String("gateway2"), &VirtualGatewayProps{
 	Mesh: Mesh,
-	Listeners: []VirtualGatewayListener{
+	Listeners: &[]VirtualGatewayListener{
 		appmesh.VirtualGatewayListener_Http2(&Http2GatewayListenerOptions{
 			Port: jsii.Number(8080),
 			Tls: &ListenerTlsOptions{
@@ -400,7 +400,7 @@ var mesh Mesh
 node1 := appmesh.NewVirtualNode(this, jsii.String("node1"), &VirtualNodeProps{
 	Mesh: Mesh,
 	ServiceDiscovery: appmesh.ServiceDiscovery_Dns(jsii.String("node")),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Grpc(&GrpcVirtualNodeListenerOptions{
 			Port: jsii.Number(80),
 			Tls: &ListenerTlsOptions{
@@ -421,7 +421,7 @@ node2 := appmesh.NewVirtualNode(this, jsii.String("node2"), &VirtualNodeProps{
 	ServiceDiscovery: appmesh.ServiceDiscovery_*Dns(jsii.String("node2")),
 	BackendDefaults: &BackendDefaults{
 		TlsClientPolicy: &TlsClientPolicy{
-			Ports: []*f64{
+			Ports: &[]*f64{
 				jsii.Number(8080),
 				jsii.Number(8081),
 			},
@@ -454,7 +454,7 @@ namespace := cloudmap.NewPrivateDnsNamespace(this, jsii.String("test-namespace")
 service := namespace.CreateService(jsii.String("Svc"))
 node := mesh.addVirtualNode(jsii.String("virtual-node"), &VirtualNodeBaseProps{
 	ServiceDiscovery: appmesh.ServiceDiscovery_CloudMap(service),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 			OutlierDetection: &OutlierDetection{
 				BaseEjectionDuration: awscdk.Duration_Seconds(jsii.Number(10)),
@@ -482,7 +482,7 @@ node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 	// whereas ENDPOINTS means that the DNS resolver is returning all the endpoints.
 	// By default, the response type is assumed to be LOAD_BALANCER
 	ServiceDiscovery: appmesh.ServiceDiscovery_Dns(jsii.String("node"), appmesh.DnsResponseType_ENDPOINTS),
-	Listeners: []VirtualNodeListener{
+	Listeners: &[]VirtualNodeListener{
 		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 			Port: jsii.Number(80),
 			ConnectionPool: &HttpConnectionPool{
@@ -496,7 +496,7 @@ node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 // A Virtual Gateway with a gRPC listener with a connection pool set
 gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatewayProps{
 	Mesh: Mesh,
-	Listeners: []VirtualGatewayListener{
+	Listeners: &[]VirtualGatewayListener{
 		appmesh.VirtualGatewayListener_Grpc(&GrpcGatewayListenerOptions{
 			Port: jsii.Number(8080),
 			ConnectionPool: &GrpcConnectionPool{
@@ -571,7 +571,7 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-http"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Http(&HttpRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 			},
@@ -593,7 +593,7 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-http2"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Http2(&HttpRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 			},
@@ -602,11 +602,11 @@ router.addRoute(jsii.String("route-http2"), &RouteBaseProps{
 			Path: appmesh.HttpRoutePathMatch_Exactly(jsii.String("/exact")),
 			Method: appmesh.HttpRouteMethod_POST,
 			Protocol: appmesh.HttpRouteProtocol_HTTPS,
-			Headers: []HeaderMatch{
+			Headers: &[]HeaderMatch{
 				appmesh.HeaderMatch_ValueIs(jsii.String("Content-Type"), jsii.String("application/json")),
 				appmesh.HeaderMatch_ValueIsNot(jsii.String("Content-Type"), jsii.String("application/json")),
 			},
-			QueryParameters: []QueryParameterMatch{
+			QueryParameters: &[]QueryParameterMatch{
 				appmesh.QueryParameterMatch_ValueIs(jsii.String("query-field"), jsii.String("value")),
 			},
 		},
@@ -623,7 +623,7 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-http"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Http(&HttpRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 				Weight: jsii.Number(50),
@@ -649,18 +649,18 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-http2-retry"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Http2(&HttpRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 			},
 		},
 		RetryPolicy: &HttpRetryPolicy{
 			// Retry if the connection failed
-			TcpRetryEvents: []cONNECTION_ERROR{
+			TcpRetryEvents: &[]cONNECTION_ERROR{
 				appmesh.TcpRetryEvent_*cONNECTION_ERROR,
 			},
 			// Retry if HTTP responds with a gateway error (502, 503, 504)
-			HttpRetryEvents: []HttpRetryEvent{
+			HttpRetryEvents: &[]HttpRetryEvent{
 				appmesh.HttpRetryEvent_GATEWAY_ERROR,
 			},
 			// Retry five times
@@ -681,7 +681,7 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-grpc-retry"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Grpc(&GrpcRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 			},
@@ -690,15 +690,15 @@ router.addRoute(jsii.String("route-grpc-retry"), &RouteBaseProps{
 			ServiceName: jsii.String("servicename"),
 		},
 		RetryPolicy: &GrpcRetryPolicy{
-			TcpRetryEvents: []cONNECTION_ERROR{
+			TcpRetryEvents: &[]cONNECTION_ERROR{
 				appmesh.TcpRetryEvent_*cONNECTION_ERROR,
 			},
-			HttpRetryEvents: []HttpRetryEvent{
+			HttpRetryEvents: &[]HttpRetryEvent{
 				appmesh.HttpRetryEvent_GATEWAY_ERROR,
 			},
 			// Retry if gRPC responds that the request was cancelled, a resource
 			// was exhausted, or if the service is unavailable
-			GrpcRetryEvents: []GrpcRetryEvent{
+			GrpcRetryEvents: &[]GrpcRetryEvent{
 				appmesh.GrpcRetryEvent_CANCELLED,
 				appmesh.GrpcRetryEvent_RESOURCE_EXHAUSTED,
 				appmesh.GrpcRetryEvent_UNAVAILABLE,
@@ -719,7 +719,7 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-grpc-retry"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Grpc(&GrpcRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 			},
@@ -728,7 +728,7 @@ router.addRoute(jsii.String("route-grpc-retry"), &RouteBaseProps{
 			// When method name is specified, service name must be also specified.
 			MethodName: jsii.String("methodname"),
 			ServiceName: jsii.String("servicename"),
-			Metadata: []HeaderMatch{
+			Metadata: &[]HeaderMatch{
 				appmesh.HeaderMatch_ValueStartsWith(jsii.String("Content-Type"), jsii.String("application/")),
 				appmesh.HeaderMatch_ValueDoesNotStartWith(jsii.String("Content-Type"), jsii.String("text/")),
 			},
@@ -746,7 +746,7 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-grpc-port"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Grpc(&GrpcRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 			},
@@ -767,7 +767,7 @@ var node VirtualNode
 
 router.addRoute(jsii.String("route-http"), &RouteBaseProps{
 	RouteSpec: appmesh.RouteSpec_Grpc(&GrpcRouteSpecOptions{
-		WeightedTargets: []WeightedTarget{
+		WeightedTargets: &[]WeightedTarget{
 			&WeightedTarget{
 				VirtualNode: node,
 			},
@@ -802,7 +802,7 @@ certificateAuthorityArn := "arn:aws:acm-pca:us-east-1:123456789012:certificate-a
 
 gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatewayProps{
 	Mesh: mesh,
-	Listeners: []VirtualGatewayListener{
+	Listeners: &[]VirtualGatewayListener{
 		appmesh.VirtualGatewayListener_Http(&HttpGatewayListenerOptions{
 			Port: jsii.Number(443),
 			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{
@@ -812,7 +812,7 @@ gateway := appmesh.NewVirtualGateway(this, jsii.String("gateway"), &VirtualGatew
 	},
 	BackendDefaults: &BackendDefaults{
 		TlsClientPolicy: &TlsClientPolicy{
-			Ports: []*f64{
+			Ports: &[]*f64{
 				jsii.Number(8080),
 				jsii.Number(8081),
 			},
@@ -837,7 +837,7 @@ var mesh Mesh
 gateway := mesh.addVirtualGateway(jsii.String("gateway"), &VirtualGatewayBaseProps{
 	AccessLog: appmesh.AccessLog_FromFilePath(jsii.String("/dev/stdout")),
 	VirtualGatewayName: jsii.String("virtualGateway"),
-	Listeners: []VirtualGatewayListener{
+	Listeners: &[]VirtualGatewayListener{
 		appmesh.VirtualGatewayListener_Http(&HttpGatewayListenerOptions{
 			Port: jsii.Number(443),
 			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{
@@ -1021,7 +1021,6 @@ A shared mesh allows resources created by different accounts to communicate with
 arn := "arn:aws:appmesh:us-east-1:123456789012:mesh/testMesh"
 sharedMesh := appmesh.Mesh_FromMeshArn(this, jsii.String("imported-mesh"), arn)
 
-// This VirtualNode resource can communicate with the resources in the mesh from different AWS IAM account ID.
 // This VirtualNode resource can communicate with the resources in the mesh from different AWS IAM account ID.
 appmesh.NewVirtualNode(this, jsii.String("test-node"), &VirtualNodeProps{
 	Mesh: sharedMesh,

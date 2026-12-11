@@ -7,7 +7,7 @@ package previewawseksmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnClusterAutoModeLoadBalancingLogsDestProps := &CfnClusterAutoModeLoadBalancingLogsDestProps{
-//   	RecordFields: []CfnClusterAutoModeLoadBalancingLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAutoModeLoadBalancingLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnClusterAutoModeLoadBalancingLogsRecordFields_LEVEL,
 //   	},
 //   }

@@ -22,7 +22,7 @@ import (
 //
 //   cfnBackupPropsMixin := awscdkcfnpropertymixins.Aws_fsx.NewCfnBackupPropsMixin(&CfnBackupMixinProps{
 //   	FileSystemId: jsii.String("fileSystemId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

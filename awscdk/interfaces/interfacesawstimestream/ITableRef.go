@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Table.
-// Experimental.
 type ITableRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Table resource.
-	// Experimental.
 	TableRef() *TableReference
 }
 

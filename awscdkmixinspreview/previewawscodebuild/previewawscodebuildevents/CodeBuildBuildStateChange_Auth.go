@@ -9,10 +9,10 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   auth := &Auth{
-//   	Resource: []*string{
+//   	Resource: &[]*string{
 //   		jsii.String("resource"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

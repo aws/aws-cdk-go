@@ -23,7 +23,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnMatchingWorkflow := awscdk.Aws_entityresolution.NewCfnMatchingWorkflow(this, jsii.String("MyCfnMatchingWorkflow"), &CfnMatchingWorkflowProps{
-//   	InputSourceConfig: []interface{}{
+//   	InputSourceConfig: &[]interface{}{
 //   		&InputSourceProperty{
 //   			InputSourceArn: jsii.String("inputSourceArn"),
 //   			SchemaArn: jsii.String("schemaArn"),
@@ -32,9 +32,9 @@ import (
 //   			ApplyNormalization: jsii.Boolean(false),
 //   		},
 //   	},
-//   	OutputSourceConfig: []interface{}{
+//   	OutputSourceConfig: &[]interface{}{
 //   		&OutputSourceProperty{
-//   			Output: []interface{}{
+//   			Output: &[]interface{}{
 //   				&OutputAttributeProperty{
 //   					Name: jsii.String("name"),
 //
@@ -69,9 +69,9 @@ import (
 //   		ResolutionType: jsii.String("resolutionType"),
 //   		RuleBasedProperties: &RuleBasedPropertiesProperty{
 //   			AttributeMatchingModel: jsii.String("attributeMatchingModel"),
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&RuleProperty{
-//   					MatchingKeys: []*string{
+//   					MatchingKeys: &[]*string{
 //   						jsii.String("matchingKeys"),
 //   					},
 //   					RuleName: jsii.String("ruleName"),
@@ -82,7 +82,7 @@ import (
 //   			MatchPurpose: jsii.String("matchPurpose"),
 //   		},
 //   		RuleConditionProperties: &RuleConditionPropertiesProperty{
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&RuleConditionProperty{
 //   					Condition: jsii.String("condition"),
 //   					RuleName: jsii.String("ruleName"),
@@ -103,7 +103,7 @@ import (
 //   	IncrementalRunConfig: &IncrementalRunConfigProperty{
 //   		IncrementalRunType: jsii.String("incrementalRunType"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

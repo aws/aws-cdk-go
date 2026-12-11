@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   originGroupFailoverCriteriaProperty := &OriginGroupFailoverCriteriaProperty{
 //   	StatusCodes: &StatusCodesProperty{
-//   		Items: []interface{}{
+//   		Items: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		Quantity: jsii.Number(123),

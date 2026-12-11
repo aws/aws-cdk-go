@@ -16,15 +16,15 @@ package awsdeadline
 //   	HostProperties: &HostPropertiesRequestProperty{
 //   		HostName: jsii.String("hostName"),
 //   		IpAddresses: &IpAddressesProperty{
-//   			IpV4Addresses: []*string{
+//   			IpV4Addresses: &[]*string{
 //   				jsii.String("ipV4Addresses"),
 //   			},
-//   			IpV6Addresses: []*string{
+//   			IpV6Addresses: &[]*string{
 //   				jsii.String("ipV6Addresses"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

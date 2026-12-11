@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScheduledQuery.
-// Experimental.
 type IScheduledQueryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScheduledQuery resource.
-	// Experimental.
 	ScheduledQueryRef() *ScheduledQueryReference
 }
 

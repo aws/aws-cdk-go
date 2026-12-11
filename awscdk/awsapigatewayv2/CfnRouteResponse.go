@@ -32,7 +32,7 @@ import (
 //   	ResponseModels: responseModels,
 //   	ResponseParameters: map[string]interface{}{
 //   		"responseParametersKey": &ParameterConstraintsProperty{
-//   			"required": jsii.Boolean(false),
+//   			Required: jsii.Boolean(false),
 //   		},
 //   	},
 //   })

@@ -9,32 +9,32 @@ package previewawstranscribeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	LanguageCode: []*string{
+//   	LanguageCode: &[]*string{
 //   		jsii.String("languageCode"),
 //   	},
 //   	Media: &Media{
-//   		MediaFileUri: []*string{
+//   		MediaFileUri: &[]*string{
 //   			jsii.String("mediaFileUri"),
 //   		},
 //   	},
-//   	MediaFormat: []*string{
+//   	MediaFormat: &[]*string{
 //   		jsii.String("mediaFormat"),
 //   	},
-//   	MediaSampleRateHertz: []*string{
+//   	MediaSampleRateHertz: &[]*string{
 //   		jsii.String("mediaSampleRateHertz"),
 //   	},
 //   	Settings: &Settings{
-//   		ChannelIdentification: []*string{
+//   		ChannelIdentification: &[]*string{
 //   			jsii.String("channelIdentification"),
 //   		},
-//   		VocabularyName: []*string{
+//   		VocabularyName: &[]*string{
 //   			jsii.String("vocabularyName"),
 //   		},
 //   	},
-//   	TranscriptionJobName: []*string{
+//   	TranscriptionJobName: &[]*string{
 //   		jsii.String("transcriptionJobName"),
 //   	},
-//   	VocabularyName: []*string{
+//   	VocabularyName: &[]*string{
 //   		jsii.String("vocabularyName"),
 //   	},
 //   }

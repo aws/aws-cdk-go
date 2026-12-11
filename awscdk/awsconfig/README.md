@@ -37,7 +37,6 @@ within the number of days specified.
 
 ```go
 // https://docs.aws.amazon.com/config/latest/developerguide/access-keys-rotated.html
-// https://docs.aws.amazon.com/config/latest/developerguide/access-keys-rotated.html
 config.NewManagedRule(this, jsii.String("AccessKeysRotated"), &ManagedRuleProps{
 	Identifier: config.ManagedRuleIdentifiers_ACCESS_KEYS_ROTATED(),
 	InputParameters: map[string]interface{}{
@@ -60,7 +59,6 @@ Checks whether your active access keys are rotated within the number of days spe
 
 ```go
 // compliant if access keys have been rotated within the last 90 days
-// compliant if access keys have been rotated within the last 90 days
 config.NewAccessKeysRotated(this, jsii.String("AccessKeyRotated"))
 ```
 
@@ -70,8 +68,6 @@ Checks whether your CloudFormation stack's actual configuration differs, or has 
 from its expected configuration.
 
 ```go
-// compliant if stack's status is 'IN_SYNC'
-// non-compliant if the stack's drift status is 'DRIFTED'
 // compliant if stack's status is 'IN_SYNC'
 // non-compliant if the stack's drift status is 'DRIFTED'
 config.NewCloudFormationStackDriftDetectionCheck(this, jsii.String("Drift"), &CloudFormationStackDriftDetectionCheckProps{
@@ -89,9 +85,8 @@ topic1 := sns.NewTopic(this, jsii.String("AllowedTopic1"))
 topic2 := sns.NewTopic(this, jsii.String("AllowedTopic2"))
 
 // non-compliant if CloudFormation stack does not send notifications to 'topic1' or 'topic2'
-// non-compliant if CloudFormation stack does not send notifications to 'topic1' or 'topic2'
 config.NewCloudFormationStackNotificationCheck(this, jsii.String("NotificationCheck"), &CloudFormationStackNotificationCheckProps{
-	Topics: []ITopic{
+	Topics: &[]ITopic{
 		topic1,
 		topic2,
 	},

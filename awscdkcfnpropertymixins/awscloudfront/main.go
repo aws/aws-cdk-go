@@ -156,6 +156,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudfront.CfnConnectionGroupPropsMixin.ViewerFallbackProperty",
+		reflect.TypeOf((*CfnConnectionGroupPropsMixin_ViewerFallbackProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cloudfront.CfnContinuousDeploymentPolicyMixinProps",
 		reflect.TypeOf((*CfnContinuousDeploymentPolicyMixinProps)(nil)).Elem(),
 	)
@@ -394,6 +398,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cloudfront.CfnDistributionTenantPropsMixin.CustomizationsProperty",
 		reflect.TypeOf((*CfnDistributionTenantPropsMixin_CustomizationsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cloudfront.CfnDistributionTenantPropsMixin.DomainMappingProperty",
+		reflect.TypeOf((*CfnDistributionTenantPropsMixin_DomainMappingProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cloudfront.CfnDistributionTenantPropsMixin.DomainResultProperty",

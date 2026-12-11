@@ -20,7 +20,7 @@ package awsbedrock
 //   		EmbeddingModelArn: jsii.String("embeddingModelArn"),
 //   		EmbeddingModelConfiguration: &EmbeddingModelConfigurationProperty{
 //   			BedrockEmbeddingModelConfiguration: &BedrockEmbeddingModelConfigurationProperty{
-//   				Audio: []interface{}{
+//   				Audio: &[]interface{}{
 //   					&AudioConfigurationProperty{
 //   						SegmentationConfiguration: &AudioSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -30,7 +30,7 @@ package awsbedrock
 //   				Dimensions: jsii.Number(123),
 //   				EmbeddingDataType: jsii.String("embeddingDataType"),
 //   				ModelConfiguration: modelConfiguration,
-//   				Video: []interface{}{
+//   				Video: &[]interface{}{
 //   					&VideoConfigurationProperty{
 //   						SegmentationConfiguration: &VideoSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -44,7 +44,7 @@ package awsbedrock
 //   			KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		},
 //   		SupplementalDataStorageConfiguration: &SupplementalDataStorageConfigurationProperty{
-//   			SupplementalDataStorageLocations: []interface{}{
+//   			SupplementalDataStorageLocations: &[]interface{}{
 //   				&SupplementalDataStorageLocationProperty{
 //   					S3Location: &S3LocationProperty{
 //   						Uri: jsii.String("uri"),
@@ -77,15 +77,15 @@ package awsbedrock
 //   			QueryGenerationConfiguration: &QueryGenerationConfigurationProperty{
 //   				ExecutionTimeoutSeconds: jsii.Number(123),
 //   				GenerationContext: &QueryGenerationContextProperty{
-//   					CuratedQueries: []interface{}{
+//   					CuratedQueries: &[]interface{}{
 //   						&CuratedQueryProperty{
 //   							NaturalLanguage: jsii.String("naturalLanguage"),
 //   							Sql: jsii.String("sql"),
 //   						},
 //   					},
-//   					Tables: []interface{}{
+//   					Tables: &[]interface{}{
 //   						&QueryGenerationTableProperty{
-//   							Columns: []interface{}{
+//   							Columns: &[]interface{}{
 //   								&QueryGenerationColumnProperty{
 //   									Description: jsii.String("description"),
 //   									Inclusion: jsii.String("inclusion"),
@@ -99,10 +99,10 @@ package awsbedrock
 //   					},
 //   				},
 //   			},
-//   			StorageConfigurations: []interface{}{
+//   			StorageConfigurations: &[]interface{}{
 //   				&RedshiftQueryEngineStorageConfigurationProperty{
 //   					AwsDataCatalogConfiguration: &RedshiftQueryEngineAwsDataCatalogStorageConfigurationProperty{
-//   						TableNames: []*string{
+//   						TableNames: &[]*string{
 //   							jsii.String("tableNames"),
 //   						},
 //   					},
@@ -120,7 +120,7 @@ package awsbedrock
 //   		EmbeddingModelArn: jsii.String("embeddingModelArn"),
 //   		EmbeddingModelConfiguration: &EmbeddingModelConfigurationProperty{
 //   			BedrockEmbeddingModelConfiguration: &BedrockEmbeddingModelConfigurationProperty{
-//   				Audio: []interface{}{
+//   				Audio: &[]interface{}{
 //   					&AudioConfigurationProperty{
 //   						SegmentationConfiguration: &AudioSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -130,7 +130,7 @@ package awsbedrock
 //   				Dimensions: jsii.Number(123),
 //   				EmbeddingDataType: jsii.String("embeddingDataType"),
 //   				ModelConfiguration: modelConfiguration,
-//   				Video: []interface{}{
+//   				Video: &[]interface{}{
 //   					&VideoConfigurationProperty{
 //   						SegmentationConfiguration: &VideoSegmentationConfigurationProperty{
 //   							FixedLengthDuration: jsii.Number(123),
@@ -140,7 +140,7 @@ package awsbedrock
 //   			},
 //   		},
 //   		SupplementalDataStorageConfiguration: &SupplementalDataStorageConfigurationProperty{
-//   			SupplementalDataStorageLocations: []interface{}{
+//   			SupplementalDataStorageLocations: &[]interface{}{
 //   				&SupplementalDataStorageLocationProperty{
 //   					S3Location: &S3LocationProperty{
 //   						Uri: jsii.String("uri"),

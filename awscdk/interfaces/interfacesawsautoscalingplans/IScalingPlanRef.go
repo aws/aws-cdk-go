@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScalingPlan.
-// Experimental.
 type IScalingPlanRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScalingPlan resource.
-	// Experimental.
 	ScalingPlanRef() *ScalingPlanReference
 }
 

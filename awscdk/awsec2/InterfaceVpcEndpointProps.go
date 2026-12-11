@@ -12,7 +12,7 @@ package awsec2
 //   	Service: ec2.NewInterfaceVpcEndpointService(jsii.String("com.amazonaws.vpce.us-east-1.vpce-svc-uuddlrlrbastrtsvc"), jsii.Number(443)),
 //   	Subnets: &SubnetSelection{
 //   		SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("us-east-1a"),
 //   			jsii.String("us-east-1c"),
 //   		},

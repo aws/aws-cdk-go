@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Workspace.
-// Experimental.
 type IWorkspaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Workspace resource.
-	// Experimental.
 	WorkspaceRef() *WorkspaceReference
 }
 

@@ -20,7 +20,7 @@ import (
 //
 //   cfnMetricAttribution := awscdk.Aws_personalize.NewCfnMetricAttribution(this, jsii.String("MyCfnMetricAttribution"), &CfnMetricAttributionProps{
 //   	DatasetGroupArn: jsii.String("datasetGroupArn"),
-//   	Metrics: []interface{}{
+//   	Metrics: &[]interface{}{
 //   		&MetricAttributeProperty{
 //   			EventType: jsii.String("eventType"),
 //   			Expression: jsii.String("expression"),

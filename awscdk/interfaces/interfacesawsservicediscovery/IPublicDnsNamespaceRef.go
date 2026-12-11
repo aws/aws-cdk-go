@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PublicDnsNamespace.
-// Experimental.
 type IPublicDnsNamespaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PublicDnsNamespace resource.
-	// Experimental.
 	PublicDnsNamespaceRef() *PublicDnsNamespaceReference
 }
 

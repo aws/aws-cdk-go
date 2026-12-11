@@ -42,7 +42,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	Enabled: jsii.Boolean(false),
 //   	PendingWindowInDays: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

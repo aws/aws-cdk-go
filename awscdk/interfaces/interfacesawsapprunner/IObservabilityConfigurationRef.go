@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ObservabilityConfiguration.
-// Experimental.
 type IObservabilityConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ObservabilityConfiguration resource.
-	// Experimental.
 	ObservabilityConfigurationRef() *ObservabilityConfigurationReference
 }
 

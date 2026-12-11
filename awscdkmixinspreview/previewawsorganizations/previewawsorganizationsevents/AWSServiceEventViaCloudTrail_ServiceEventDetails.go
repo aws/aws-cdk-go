@@ -10,22 +10,22 @@ package previewawsorganizationsevents
 //
 //   serviceEventDetails := &ServiceEventDetails{
 //   	CreateAccountStatus: &CreateAccountStatus{
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		AccountName: []*string{
+//   		AccountName: &[]*string{
 //   			jsii.String("accountName"),
 //   		},
-//   		CompletedTimestamp: []*string{
+//   		CompletedTimestamp: &[]*string{
 //   			jsii.String("completedTimestamp"),
 //   		},
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
-//   		RequestedTimestamp: []*string{
+//   		RequestedTimestamp: &[]*string{
 //   			jsii.String("requestedTimestamp"),
 //   		},
-//   		State: []*string{
+//   		State: &[]*string{
 //   			jsii.String("state"),
 //   		},
 //   	},

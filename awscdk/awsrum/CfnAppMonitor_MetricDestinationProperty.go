@@ -18,7 +18,7 @@ package awsrum
 //   	// the properties below are optional
 //   	DestinationArn: jsii.String("destinationArn"),
 //   	IamRoleArn: jsii.String("iamRoleArn"),
-//   	MetricDefinitions: []interface{}{
+//   	MetricDefinitions: &[]interface{}{
 //   		&MetricDefinitionProperty{
 //   			Name: jsii.String("name"),
 //

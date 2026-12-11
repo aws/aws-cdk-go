@@ -10,13 +10,13 @@ package awsimagebuilder
 //
 //   imageScanningConfigurationProperty := &ImageScanningConfigurationProperty{
 //   	EcrConfiguration: &EcrConfigurationProperty{
-//   		ContainerTags: []*string{
+//   		ContainerTags: &[]*string{
 //   			jsii.String("containerTags"),
 //   		},
 //   		RepositoryName: jsii.String("repositoryName"),
 //   	},
 //   	ImageScanningEnabled: jsii.Boolean(false),
-//   	ImageScanningTypes: []*string{
+//   	ImageScanningTypes: &[]*string{
 //   		jsii.String("imageScanningTypes"),
 //   	},
 //   	ScanResultCondition: &ScanResultConditionProperty{

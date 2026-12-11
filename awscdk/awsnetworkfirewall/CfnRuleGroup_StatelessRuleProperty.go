@@ -13,43 +13,43 @@ package awsnetworkfirewall
 //   statelessRuleProperty := &StatelessRuleProperty{
 //   	Priority: jsii.Number(123),
 //   	RuleDefinition: &RuleDefinitionProperty{
-//   		Actions: []*string{
+//   		Actions: &[]*string{
 //   			jsii.String("actions"),
 //   		},
 //   		MatchAttributes: &MatchAttributesProperty{
-//   			DestinationPorts: []interface{}{
+//   			DestinationPorts: &[]interface{}{
 //   				&PortRangeProperty{
 //   					FromPort: jsii.Number(123),
 //   					ToPort: jsii.Number(123),
 //   				},
 //   			},
-//   			Destinations: []interface{}{
+//   			Destinations: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
-//   			Protocols: []interface{}{
+//   			Protocols: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
-//   			SourcePorts: []interface{}{
+//   			SourcePorts: &[]interface{}{
 //   				&PortRangeProperty{
 //   					FromPort: jsii.Number(123),
 //   					ToPort: jsii.Number(123),
 //   				},
 //   			},
-//   			Sources: []interface{}{
+//   			Sources: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
-//   			TcpFlags: []interface{}{
+//   			TcpFlags: &[]interface{}{
 //   				&TCPFlagFieldProperty{
-//   					Flags: []*string{
+//   					Flags: &[]*string{
 //   						jsii.String("flags"),
 //   					},
 //
 //   					// the properties below are optional
-//   					Masks: []*string{
+//   					Masks: &[]*string{
 //   						jsii.String("masks"),
 //   					},
 //   				},

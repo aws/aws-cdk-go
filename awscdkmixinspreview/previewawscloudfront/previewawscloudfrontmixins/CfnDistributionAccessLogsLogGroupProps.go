@@ -8,7 +8,7 @@ package previewawscloudfrontmixins
 //
 //   cfnDistributionAccessLogsLogGroupProps := &CfnDistributionAccessLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnDistributionAccessLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnDistributionAccessLogsRecordFields{
+//   	RecordFields: &[]CfnDistributionAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnDistributionAccessLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

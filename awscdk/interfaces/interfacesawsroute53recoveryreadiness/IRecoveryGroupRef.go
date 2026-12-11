@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RecoveryGroup.
-// Experimental.
 type IRecoveryGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RecoveryGroup resource.
-	// Experimental.
 	RecoveryGroupRef() *RecoveryGroupReference
 }
 

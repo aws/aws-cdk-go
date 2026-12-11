@@ -7,7 +7,7 @@ package previewawseventsmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnEventBusErrorLogsDestProps := &CfnEventBusErrorLogsDestProps{
-//   	RecordFields: []CfnEventBusErrorLogsRecordFields{
+//   	RecordFields: &[]CfnEventBusErrorLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnEventBusErrorLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

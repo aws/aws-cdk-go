@@ -11,7 +11,7 @@ package awslicensemanager
 //   matchingRuleStatementProperty := &MatchingRuleStatementProperty{
 //   	Constraint: jsii.String("constraint"),
 //   	KeyToMatch: jsii.String("keyToMatch"),
-//   	ValueToMatch: []*string{
+//   	ValueToMatch: &[]*string{
 //   		jsii.String("valueToMatch"),
 //   	},
 //   }

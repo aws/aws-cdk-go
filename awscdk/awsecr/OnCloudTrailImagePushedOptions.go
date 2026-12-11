@@ -22,31 +22,31 @@ import (
 //   	CrossStackScope: construct,
 //   	Description: jsii.String("description"),
 //   	EventPattern: &EventPattern{
-//   		Account: []*string{
+//   		Account: &[]*string{
 //   			jsii.String("account"),
 //   		},
 //   		Detail: map[string]interface{}{
 //   			"detailKey": detail,
 //   		},
-//   		DetailType: []*string{
+//   		DetailType: &[]*string{
 //   			jsii.String("detailType"),
 //   		},
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Source: []*string{
+//   		Source: &[]*string{
 //   			jsii.String("source"),
 //   		},
-//   		Time: []*string{
+//   		Time: &[]*string{
 //   			jsii.String("time"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},

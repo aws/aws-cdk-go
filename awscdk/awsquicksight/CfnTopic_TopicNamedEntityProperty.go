@@ -12,7 +12,7 @@ package awsquicksight
 //   	EntityName: jsii.String("entityName"),
 //
 //   	// the properties below are optional
-//   	Definition: []interface{}{
+//   	Definition: &[]interface{}{
 //   		&NamedEntityDefinitionProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Metric: &NamedEntityDefinitionMetricProperty{
@@ -27,7 +27,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	EntityDescription: jsii.String("entityDescription"),
-//   	EntitySynonyms: []*string{
+//   	EntitySynonyms: &[]*string{
 //   		jsii.String("entitySynonyms"),
 //   	},
 //   	SemanticEntityType: &SemanticEntityTypeProperty{

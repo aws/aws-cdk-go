@@ -8,19 +8,19 @@ package awscodeartifact
 //
 //   restrictionsProperty := &RestrictionsProperty{
 //   	ExternalUpstream: &RestrictionTypeProperty{
-//   		Repositories: []*string{
+//   		Repositories: &[]*string{
 //   			jsii.String("repositories"),
 //   		},
 //   		RestrictionMode: jsii.String("restrictionMode"),
 //   	},
 //   	InternalUpstream: &RestrictionTypeProperty{
-//   		Repositories: []*string{
+//   		Repositories: &[]*string{
 //   			jsii.String("repositories"),
 //   		},
 //   		RestrictionMode: jsii.String("restrictionMode"),
 //   	},
 //   	Publish: &RestrictionTypeProperty{
-//   		Repositories: []*string{
+//   		Repositories: &[]*string{
 //   			jsii.String("repositories"),
 //   		},
 //   		RestrictionMode: jsii.String("restrictionMode"),

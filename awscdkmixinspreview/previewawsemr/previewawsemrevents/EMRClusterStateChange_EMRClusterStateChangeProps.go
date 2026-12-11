@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eMRClusterStateChangeProps := &EMRClusterStateChangeProps{
-//   	ClusterId: []*string{
+//   	ClusterId: &[]*string{
 //   		jsii.String("clusterId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	Severity: []*string{
+//   	Severity: &[]*string{
 //   		jsii.String("severity"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
-//   	StateChangeReason: []*string{
+//   	StateChangeReason: &[]*string{
 //   		jsii.String("stateChangeReason"),
 //   	},
 //   }

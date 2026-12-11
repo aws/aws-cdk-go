@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   inferenceEnvironmentProperty := &InferenceEnvironmentProperty{
-//   	ContainerImage: []*string{
+//   	ContainerImage: &[]*string{
 //   		jsii.String("containerImage"),
 //   	},
 //   }

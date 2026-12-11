@@ -6,7 +6,7 @@ package awsstepfunctionstasks
 // Example:
 //   tasks.NewEmrCreateCluster(this, jsii.String("OnDemandSpecification"), &EmrCreateClusterProps{
 //   	Instances: &InstancesConfigProperty{
-//   		InstanceFleets: []InstanceFleetConfigProperty{
+//   		InstanceFleets: &[]InstanceFleetConfigProperty{
 //   			&InstanceFleetConfigProperty{
 //   				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_MASTER,
 //   				LaunchSpecifications: &InstanceFleetProvisioningSpecificationsProperty{
@@ -23,7 +23,7 @@ package awsstepfunctionstasks
 //
 //   tasks.NewEmrCreateCluster(this, jsii.String("SpotSpecification"), &EmrCreateClusterProps{
 //   	Instances: &InstancesConfigProperty{
-//   		InstanceFleets: []InstanceFleetConfigProperty{
+//   		InstanceFleets: &[]InstanceFleetConfigProperty{
 //   			&InstanceFleetConfigProperty{
 //   				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_MASTER,
 //   				LaunchSpecifications: &InstanceFleetProvisioningSpecificationsProperty{

@@ -17,7 +17,7 @@ package awsbedrockagentcore
 //   		// the properties below are optional
 //   		Arn: jsii.String("arn"),
 //   	},
-//   	ParentVersionIds: []*string{
+//   	ParentVersionIds: &[]*string{
 //   		jsii.String("parentVersionIds"),
 //   	},
 //   }

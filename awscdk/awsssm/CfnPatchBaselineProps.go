@@ -16,17 +16,17 @@ import (
 //
 //   	// the properties below are optional
 //   	ApprovalRules: &RuleGroupProperty{
-//   		PatchRules: []interface{}{
+//   		PatchRules: &[]interface{}{
 //   			&RuleProperty{
 //   				ApproveAfterDays: jsii.Number(123),
 //   				ApproveUntilDate: jsii.String("approveUntilDate"),
 //   				ComplianceLevel: jsii.String("complianceLevel"),
 //   				EnableNonSecurity: jsii.Boolean(false),
 //   				PatchFilterGroup: &PatchFilterGroupProperty{
-//   					PatchFilters: []interface{}{
+//   					PatchFilters: &[]interface{}{
 //   						&PatchFilterProperty{
 //   							Key: jsii.String("key"),
-//   							Values: []*string{
+//   							Values: &[]*string{
 //   								jsii.String("values"),
 //   							},
 //   						},
@@ -35,7 +35,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ApprovedPatches: []*string{
+//   	ApprovedPatches: &[]*string{
 //   		jsii.String("approvedPatches"),
 //   	},
 //   	ApprovedPatchesComplianceLevel: jsii.String("approvedPatchesComplianceLevel"),
@@ -44,33 +44,33 @@ import (
 //   	DefaultBaseline: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	GlobalFilters: &PatchFilterGroupProperty{
-//   		PatchFilters: []interface{}{
+//   		PatchFilters: &[]interface{}{
 //   			&PatchFilterProperty{
 //   				Key: jsii.String("key"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	OperatingSystem: jsii.String("operatingSystem"),
-//   	PatchGroups: []*string{
+//   	PatchGroups: &[]*string{
 //   		jsii.String("patchGroups"),
 //   	},
-//   	RejectedPatches: []*string{
+//   	RejectedPatches: &[]*string{
 //   		jsii.String("rejectedPatches"),
 //   	},
 //   	RejectedPatchesAction: jsii.String("rejectedPatchesAction"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&PatchSourceProperty{
 //   			Configuration: jsii.String("configuration"),
 //   			Name: jsii.String("name"),
-//   			Products: []*string{
+//   			Products: &[]*string{
 //   				jsii.String("products"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

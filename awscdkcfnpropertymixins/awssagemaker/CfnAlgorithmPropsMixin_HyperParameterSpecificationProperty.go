@@ -14,7 +14,7 @@ package awssagemaker
 //   	Name: jsii.String("name"),
 //   	Range: &ParameterRangeProperty{
 //   		CategoricalParameterRangeSpecification: &CategoricalParameterRangeSpecificationProperty{
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

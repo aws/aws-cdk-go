@@ -10,7 +10,7 @@ package awsfsx
 //
 //   windowsConfigurationProperty := &WindowsConfigurationProperty{
 //   	ActiveDirectoryId: jsii.String("activeDirectoryId"),
-//   	Aliases: []*string{
+//   	Aliases: &[]*string{
 //   		jsii.String("aliases"),
 //   	},
 //   	AuditLogConfiguration: &AuditLogConfigurationProperty{
@@ -32,7 +32,7 @@ package awsfsx
 //   	},
 //   	PreferredSubnetId: jsii.String("preferredSubnetId"),
 //   	SelfManagedActiveDirectoryConfiguration: &SelfManagedActiveDirectoryConfigurationProperty{
-//   		DnsIps: []*string{
+//   		DnsIps: &[]*string{
 //   			jsii.String("dnsIps"),
 //   		},
 //   		DomainJoinServiceAccountSecret: jsii.String("domainJoinServiceAccountSecret"),

@@ -13,7 +13,7 @@ package awsiotsitewise
 //   	TaskName: jsii.String("taskName"),
 //
 //   	// the properties below are optional
-//   	DependsOn: []*string{
+//   	DependsOn: &[]*string{
 //   		jsii.String("dependsOn"),
 //   	},
 //   	EnvironmentVariables: map[string]*string{

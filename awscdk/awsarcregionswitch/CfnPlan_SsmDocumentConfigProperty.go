@@ -8,10 +8,10 @@ package awsarcregionswitch
 //
 //   ssmDocumentConfigProperty := &SsmDocumentConfigProperty{
 //   	DocumentArn: jsii.String("documentArn"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&SsmTargetProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

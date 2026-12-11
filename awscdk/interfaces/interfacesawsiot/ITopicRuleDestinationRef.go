@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TopicRuleDestination.
-// Experimental.
 type ITopicRuleDestinationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TopicRuleDestination resource.
-	// Experimental.
 	TopicRuleDestinationRef() *TopicRuleDestinationReference
 }
 

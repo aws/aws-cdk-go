@@ -13,7 +13,7 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   summaryConfigurationProperty := &SummaryConfigurationProperty{
-//   	RuleOptions: []*string{
+//   	RuleOptions: &[]*string{
 //   		jsii.String("ruleOptions"),
 //   	},
 //   }

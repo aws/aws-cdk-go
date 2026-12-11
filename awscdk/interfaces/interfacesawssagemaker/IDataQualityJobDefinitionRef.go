@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataQualityJobDefinition.
-// Experimental.
 type IDataQualityJobDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataQualityJobDefinition resource.
-	// Experimental.
 	DataQualityJobDefinitionRef() *DataQualityJobDefinitionReference
 }
 

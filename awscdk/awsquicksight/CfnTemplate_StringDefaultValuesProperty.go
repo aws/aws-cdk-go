@@ -34,7 +34,7 @@ package awsquicksight
 //   			TopicIdentifier: jsii.String("topicIdentifier"),
 //   		},
 //   	},
-//   	StaticValues: []*string{
+//   	StaticValues: &[]*string{
 //   		jsii.String("staticValues"),
 //   	},
 //   }

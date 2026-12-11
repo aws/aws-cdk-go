@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ParameterGroup.
-// Experimental.
 type IParameterGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ParameterGroup resource.
-	// Experimental.
 	ParameterGroupRef() *ParameterGroupReference
 }
 

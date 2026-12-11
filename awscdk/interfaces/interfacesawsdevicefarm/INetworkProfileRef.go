@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkProfile.
-// Experimental.
 type INetworkProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkProfile resource.
-	// Experimental.
 	NetworkProfileRef() *NetworkProfileReference
 }
 

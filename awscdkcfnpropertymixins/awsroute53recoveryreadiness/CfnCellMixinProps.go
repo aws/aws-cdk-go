@@ -13,10 +13,10 @@ import (
 //
 //   cfnCellMixinProps := &CfnCellMixinProps{
 //   	CellName: jsii.String("cellName"),
-//   	Cells: []*string{
+//   	Cells: &[]*string{
 //   		jsii.String("cells"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

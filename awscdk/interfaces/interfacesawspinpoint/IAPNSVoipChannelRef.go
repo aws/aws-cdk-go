@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a APNSVoipChannel.
-// Experimental.
 type IAPNSVoipChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a APNSVoipChannel resource.
-	// Experimental.
 	ApnsVoipChannelRef() *APNSVoipChannelReference
 }
 

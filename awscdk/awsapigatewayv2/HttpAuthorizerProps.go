@@ -19,7 +19,7 @@ import (
 //
 //   httpAuthorizerProps := &HttpAuthorizerProps{
 //   	HttpApi: httpApiRef,
-//   	IdentitySource: []*string{
+//   	IdentitySource: &[]*string{
 //   		jsii.String("identitySource"),
 //   	},
 //   	Type: awscdk.Aws_apigatewayv2.HttpAuthorizerType_IAM,
@@ -28,7 +28,7 @@ import (
 //   	AuthorizerName: jsii.String("authorizerName"),
 //   	AuthorizerUri: jsii.String("authorizerUri"),
 //   	EnableSimpleResponses: jsii.Boolean(false),
-//   	JwtAudience: []*string{
+//   	JwtAudience: &[]*string{
 //   		jsii.String("jwtAudience"),
 //   	},
 //   	JwtIssuer: jsii.String("jwtIssuer"),

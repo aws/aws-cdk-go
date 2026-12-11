@@ -25,7 +25,7 @@ import (
 //   	BisectBatchOnError: jsii.Boolean(false),
 //   	Enabled: jsii.Boolean(false),
 //   	FilterEncryption: key,
-//   	Filters: []map[string]interface{}{
+//   	Filters: &[]map[string]interface{}{
 //   		map[string]interface{}{
 //   			"filtersKey": filters,
 //   		},
@@ -33,7 +33,7 @@ import (
 //   	MaxBatchingWindow: cdk.Duration_Minutes(jsii.Number(30)),
 //   	MaxRecordAge: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	MetricsConfig: &MetricsConfig{
-//   		Metrics: []MetricType{
+//   		Metrics: &[]MetricType{
 //   			awscdk.Aws_lambda.MetricType_EVENT_COUNT,
 //   		},
 //   	},

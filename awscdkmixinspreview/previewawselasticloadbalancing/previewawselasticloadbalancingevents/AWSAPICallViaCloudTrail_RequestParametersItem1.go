@@ -9,7 +9,7 @@ package previewawselasticloadbalancingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem1 := &RequestParametersItem1{
-//   	Id: []*string{
+//   	Id: &[]*string{
 //   		jsii.String("id"),
 //   	},
 //   }

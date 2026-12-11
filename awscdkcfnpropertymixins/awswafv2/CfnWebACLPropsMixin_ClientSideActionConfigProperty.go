@@ -10,7 +10,7 @@ package awswafv2
 //
 //   clientSideActionConfigProperty := &ClientSideActionConfigProperty{
 //   	Challenge: &ClientSideActionProperty{
-//   		ExemptUriRegularExpressions: []interface{}{
+//   		ExemptUriRegularExpressions: &[]interface{}{
 //   			&RegexProperty{
 //   				RegexString: jsii.String("regexString"),
 //   			},

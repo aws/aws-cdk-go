@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PartnerAccount.
-// Experimental.
 type IPartnerAccountRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PartnerAccount resource.
-	// Experimental.
 	PartnerAccountRef() *PartnerAccountReference
 }
 

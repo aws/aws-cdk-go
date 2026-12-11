@@ -12,9 +12,9 @@ package awscloudfront
 //   	FieldLevelEncryptionProfileConfig: &FieldLevelEncryptionProfileConfigProperty{
 //   		CallerReference: jsii.String("callerReference"),
 //   		Comment: jsii.String("comment"),
-//   		EncryptionEntities: []interface{}{
+//   		EncryptionEntities: &[]interface{}{
 //   			&EncryptionEntityProperty{
-//   				FieldPatterns: []*string{
+//   				FieldPatterns: &[]*string{
 //   					jsii.String("fieldPatterns"),
 //   				},
 //   				ProviderId: jsii.String("providerId"),

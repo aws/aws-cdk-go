@@ -11,10 +11,10 @@ package awssynthetics
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vPCConfigProperty := &VPCConfigProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //

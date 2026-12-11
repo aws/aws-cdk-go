@@ -9,7 +9,7 @@ package awsfis
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   dataSourcesProperty := &DataSourcesProperty{
-//   	CloudWatchDashboards: []interface{}{
+//   	CloudWatchDashboards: &[]interface{}{
 //   		&CloudWatchDashboardProperty{
 //   			DashboardIdentifier: jsii.String("dashboardIdentifier"),
 //   		},

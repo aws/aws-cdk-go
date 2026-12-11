@@ -76,19 +76,17 @@ This is the recommended approach for new projects:
 vpc := ec2.NewVpc(this, jsii.String("Vpc"))
 
 // Use ARM64 instances (e.g., m6g, c6g, r6g, c7g families)
-// Use ARM64 instances (e.g., m6g, c6g, r6g, c7g families)
 batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("Arm64Ec2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
-	DefaultInstanceClasses: []DefaultInstanceClass{
+	DefaultInstanceClasses: &[]DefaultInstanceClass{
 		batch.DefaultInstanceClass_ARM64,
 	},
 })
 
 // Use x86_64 instances (e.g., m6i, c6i, r6i, c7i families)
-// Use x86_64 instances (e.g., m6i, c6i, r6i, c7i families)
 batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("X86_64Ec2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
-	DefaultInstanceClasses: []DefaultInstanceClass{
+	DefaultInstanceClasses: &[]DefaultInstanceClass{
 		batch.DefaultInstanceClass_X86_64,
 	},
 })
@@ -104,21 +102,19 @@ To use only specific instance types without any automatic defaults, set `useOpti
 vpc := ec2.NewVpc(this, jsii.String("Vpc"))
 
 // Use only R4 instance class (Batch chooses the size)
-// Use only R4 instance class (Batch chooses the size)
 batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("R4Ec2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
 	UseOptimalInstanceClasses: jsii.Boolean(false),
-	InstanceClasses: []InstanceClass{
+	InstanceClasses: &[]InstanceClass{
 		ec2.InstanceClass_R4,
 	},
 })
 
 // Use only a specific instance type
-// Use only a specific instance type
 batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("M5AdLargeEc2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
 	UseOptimalInstanceClasses: jsii.Boolean(false),
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.InstanceType_Of(ec2.InstanceClass_M5AD, ec2.InstanceSize_LARGE),
 	},
 })
@@ -138,7 +134,7 @@ var vpc IVpc
 
 computeEnv := batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("Ec2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.InstanceType_Of(ec2.InstanceClass_M5AD, ec2.InstanceSize_LARGE),
 	},
 })
@@ -170,7 +166,7 @@ var vpc IVpc
 
 batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("myEc2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
-	Images: []EcsMachineImage{
+	Images: &[]EcsMachineImage{
 		&EcsMachineImage{
 			ImageType: batch.EcsMachineImageType_ECS_AL2023,
 		},
@@ -186,7 +182,7 @@ var vpc IVpc
 
 batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("myGpuComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
-	Images: []EcsMachineImage{
+	Images: &[]EcsMachineImage{
 		&EcsMachineImage{
 			ImageType: batch.EcsMachineImageType_ECS_AL2023_NVIDIA,
 		},
@@ -240,7 +236,7 @@ var vpc IVpc
 
 computeEnv := batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("myEc2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
-	InstanceClasses: []InstanceClass{
+	InstanceClasses: &[]InstanceClass{
 		ec2.InstanceClass_M5,
 	},
 })
@@ -276,7 +272,7 @@ var vpc IVpc
 
 batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("myEc2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 	Vpc: Vpc,
-	InstanceClasses: []InstanceClass{
+	InstanceClasses: &[]InstanceClass{
 		ec2.InstanceClass_R4,
 	},
 	MinvCpus: jsii.Number(10),
@@ -334,7 +330,7 @@ specified state for longer than the specified time.
 
 ```go
 batch.NewJobQueue(this, jsii.String("JobQueue"), &JobQueueProps{
-	JobStateTimeLimitActions: []JobStateTimeLimitAction{
+	JobStateTimeLimitActions: &[]JobStateTimeLimitAction{
 		&JobStateTimeLimitAction{
 			Action: batch.JobStateTimeLimitActionsAction_CANCEL,
 			MaxTime: cdk.Duration_Minutes(jsii.Number(10)),
@@ -491,7 +487,7 @@ This example specifies a `computeReservation` of 75% that will behave as explain
 ```go
 batch.NewFairshareSchedulingPolicy(this, jsii.String("myFairsharePolicy"), &FairshareSchedulingPolicyProps{
 	ComputeReservation: jsii.Number(75),
-	Shares: []Share{
+	Shares: &[]Share{
 		&Share{
 			WeightFactor: jsii.Number(1),
 			ShareIdentifier: jsii.String("A"),
@@ -532,7 +528,7 @@ jobDefn := batch.NewEcsJobDefinition(this, jsii.String("JobDefn"), &EcsJobDefini
 		Cpu: jsii.Number(256),
 	}),
 	RetryAttempts: jsii.Number(5),
-	RetryStrategies: []RetryStrategy{
+	RetryStrategies: &[]RetryStrategy{
 		batch.RetryStrategy_Of(batch.Action_EXIT, batch.Reason_CANNOT_PULL_CONTAINER()),
 	},
 })
@@ -569,7 +565,7 @@ jobDefn := batch.NewEcsJobDefinition(this, jsii.String("JobDefn"), &EcsJobDefini
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("public.ecr.aws/amazonlinux/amazonlinux:latest")),
 		Memory: cdk.Size_Mebibytes(jsii.Number(2048)),
 		Cpu: jsii.Number(256),
-		Volumes: []EcsVolume{
+		Volumes: &[]EcsVolume{
 			batch.EcsVolume_Efs(&EfsVolumeOptions{
 				Name: jsii.String("myVolume"),
 				FileSystem: myFileSystem,
@@ -676,7 +672,7 @@ Batch also supports running workflows on EKS. The following example creates a `J
 jobDefn := batch.NewEksJobDefinition(this, jsii.String("eksf2"), &EksJobDefinitionProps{
 	Container: batch.NewEksContainerDefinition(this, jsii.String("container"), &EksContainerDefinitionProps{
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-		Volumes: []EksVolume{
+		Volumes: &[]EksVolume{
 			batch.EksVolume_EmptyDir(&EmptyDirVolumeOptions{
 				Name: jsii.String("myEmptyDirVolume"),
 				MountPath: jsii.String("/mount/path"),
@@ -729,7 +725,7 @@ In particular, the environment variable that tells the containers which one is t
 multiNodeJob := batch.NewMultiNodeJobDefinition(this, jsii.String("JobDefinition"), &MultiNodeJobDefinitionProps{
 	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_R4, ec2.InstanceSize_LARGE),
 	 // optional, omit to let Batch choose the type for you
-	Containers: []MultiNodeContainer{
+	Containers: &[]MultiNodeContainer{
 		&MultiNodeContainer{
 			Container: batch.NewEcsEc2ContainerDefinition(this, jsii.String("mainMPIContainer"), &EcsEc2ContainerDefinitionProps{
 				Image: ecs.ContainerImage_FromRegistry(jsii.String("yourregsitry.com/yourMPIImage:latest")),
@@ -775,7 +771,7 @@ batch.NewEcsJobDefinition(this, jsii.String("JobDefn"), &EcsJobDefinitionProps{
 		Image: ecs.ContainerImage_FromRegistry(jsii.String("public.ecr.aws/amazonlinux/amazonlinux:latest")),
 		Memory: cdk.Size_Mebibytes(jsii.Number(2048)),
 		Cpu: jsii.Number(256),
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("echo"),
 			jsii.String("Ref::echoParam"),
 		},
@@ -847,7 +843,7 @@ ecsJob := batch.NewEcsJobDefinition(this, jsii.String("JobDefn"), &EcsJobDefinit
 })
 
 queue := batch.NewJobQueue(this, jsii.String("JobQueue"), &JobQueueProps{
-	ComputeEnvironments: []OrderedComputeEnvironment{
+	ComputeEnvironments: &[]OrderedComputeEnvironment{
 		&OrderedComputeEnvironment{
 			ComputeEnvironment: batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("managedEc2CE"), &ManagedEc2EcsComputeEnvironmentProps{
 				Vpc: *Vpc,

@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVPNConcentratorPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnVPNConcentratorPropsMixin(&CfnVPNConcentratorMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

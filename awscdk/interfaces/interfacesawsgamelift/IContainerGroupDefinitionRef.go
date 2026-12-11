@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContainerGroupDefinition.
-// Experimental.
 type IContainerGroupDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContainerGroupDefinition resource.
-	// Experimental.
 	ContainerGroupDefinitionRef() *ContainerGroupDefinitionReference
 }
 

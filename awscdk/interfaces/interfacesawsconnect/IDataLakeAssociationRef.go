@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataLakeAssociation.
-// Experimental.
 type IDataLakeAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataLakeAssociation resource.
-	// Experimental.
 	DataLakeAssociationRef() *DataLakeAssociationReference
 }
 

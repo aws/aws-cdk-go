@@ -28,7 +28,7 @@ import (
 //   	AccessAssociationSource: jsii.String("accessAssociationSource"),
 //   	AccessAssociationSourceType: jsii.String("accessAssociationSourceType"),
 //   	DomainNameArn: jsii.String("domainNameArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

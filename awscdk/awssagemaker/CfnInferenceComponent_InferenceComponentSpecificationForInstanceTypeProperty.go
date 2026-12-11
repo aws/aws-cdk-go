@@ -23,7 +23,7 @@ package awssagemaker
 //   	Container: &InferenceComponentContainerSpecificationForInstanceTypeProperty{
 //   		ArtifactUrl: jsii.String("artifactUrl"),
 //   		ContainerMetricsConfig: &ContainerMetricsConfigProperty{
-//   			MetricsEndpoints: []interface{}{
+//   			MetricsEndpoints: &[]interface{}{
 //   				&MetricsEndpointProperty{
 //   					MetricsEndpointPath: jsii.String("metricsEndpointPath"),
 //

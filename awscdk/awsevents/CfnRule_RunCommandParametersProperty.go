@@ -9,10 +9,10 @@ package awsevents
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   runCommandParametersProperty := &RunCommandParametersProperty{
-//   	RunCommandTargets: []interface{}{
+//   	RunCommandTargets: &[]interface{}{
 //   		&RunCommandTargetProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

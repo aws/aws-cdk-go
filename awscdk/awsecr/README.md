@@ -148,10 +148,9 @@ Use `ImageTagMutabilityExclusionFilter.wildcard()` to create filters with wildca
 
 ```go
 // Make all tags immutable except for those starting with 'dev-' or 'test-'
-// Make all tags immutable except for those starting with 'dev-' or 'test-'
 ecr.NewRepository(this, jsii.String("Repo"), &RepositoryProps{
 	ImageTagMutability: ecr.TagMutability_IMMUTABLE_WITH_EXCLUSION,
-	ImageTagMutabilityExclusionFilters: []ImageTagMutabilityExclusionFilter{
+	ImageTagMutabilityExclusionFilters: &[]ImageTagMutabilityExclusionFilter{
 		ecr.ImageTagMutabilityExclusionFilter_Wildcard(jsii.String("dev-*")),
 		ecr.ImageTagMutabilityExclusionFilter_*Wildcard(jsii.String("test-*")),
 	},
@@ -160,10 +159,9 @@ ecr.NewRepository(this, jsii.String("Repo"), &RepositoryProps{
 
 ```go
 // Make all tags mutable except for production releases
-// Make all tags mutable except for production releases
 ecr.NewRepository(this, jsii.String("Repo"), &RepositoryProps{
 	ImageTagMutability: ecr.TagMutability_MUTABLE_WITH_EXCLUSION,
-	ImageTagMutabilityExclusionFilters: []ImageTagMutabilityExclusionFilter{
+	ImageTagMutabilityExclusionFilters: &[]ImageTagMutabilityExclusionFilter{
 		ecr.ImageTagMutabilityExclusionFilter_Wildcard(jsii.String("prod-*")),
 		ecr.ImageTagMutabilityExclusionFilter_*Wildcard(jsii.String("release-v*")),
 	},
@@ -215,7 +213,7 @@ is important here):
 var repository Repository
 
 repository.AddLifecycleRule(&LifecycleRule{
-	TagPrefixList: []*string{
+	TagPrefixList: &[]*string{
 		jsii.String("prod"),
 	},
 	MaxImageCount: jsii.Number(9999),
@@ -232,7 +230,7 @@ the wildcard filter.
 var repository Repository
 
 repository.AddLifecycleRule(&LifecycleRule{
-	TagPatternList: []*string{
+	TagPatternList: &[]*string{
 		jsii.String("prod*"),
 	},
 	MaxImageCount: jsii.Number(9999),
@@ -268,11 +266,11 @@ a `resources` section in the `PolicyStatement`.
 var repository Repository
 
 repository.AddToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("ecr:GetDownloadUrlForLayer"),
 	},
 	// resources: ['*'], // not currently allowed!
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAnyPrincipal(),
 	},
 }))

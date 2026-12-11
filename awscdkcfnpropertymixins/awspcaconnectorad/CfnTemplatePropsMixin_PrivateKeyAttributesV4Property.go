@@ -10,7 +10,7 @@ package awspcaconnectorad
 //
 //   privateKeyAttributesV4Property := &PrivateKeyAttributesV4Property{
 //   	Algorithm: jsii.String("algorithm"),
-//   	CryptoProviders: []*string{
+//   	CryptoProviders: &[]*string{
 //   		jsii.String("cryptoProviders"),
 //   	},
 //   	KeySpec: jsii.String("keySpec"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfigurationAggregator.
-// Experimental.
 type IConfigurationAggregatorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfigurationAggregator resource.
-	// Experimental.
 	ConfigurationAggregatorRef() *ConfigurationAggregatorReference
 }
 

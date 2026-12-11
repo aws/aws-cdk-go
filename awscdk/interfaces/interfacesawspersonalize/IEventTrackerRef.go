@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventTracker.
-// Experimental.
 type IEventTrackerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventTracker resource.
-	// Experimental.
 	EventTrackerRef() *EventTrackerReference
 }
 

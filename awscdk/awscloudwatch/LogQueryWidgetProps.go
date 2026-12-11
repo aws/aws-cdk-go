@@ -8,12 +8,12 @@ package awscloudwatch
 //
 //
 //   dashboard.AddWidgets(cloudwatch.NewLogQueryWidget(&LogQueryWidgetProps{
-//   	LogGroupNames: []*string{
+//   	LogGroupNames: &[]*string{
 //   		jsii.String("my-log-group"),
 //   	},
 //   	View: cloudwatch.LogQueryVisualizationType_TABLE,
 //   	// The lines will be automatically combined using '\n|'.
-//   	QueryLines: []*string{
+//   	QueryLines: &[]*string{
 //   		jsii.String("fields @message"),
 //   		jsii.String("filter @message like /Error/"),
 //   	},

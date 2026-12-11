@@ -13,7 +13,7 @@ package awswafv2
 //   defaultActionProperty := &DefaultActionProperty{
 //   	Allow: &AllowActionProperty{
 //   		CustomRequestHandling: &CustomRequestHandlingProperty{
-//   			InsertHeaders: []interface{}{
+//   			InsertHeaders: &[]interface{}{
 //   				&CustomHTTPHeaderProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -25,7 +25,7 @@ package awswafv2
 //   		CustomResponse: &CustomResponseProperty{
 //   			CustomResponseBodyKey: jsii.String("customResponseBodyKey"),
 //   			ResponseCode: jsii.Number(123),
-//   			ResponseHeaders: []interface{}{
+//   			ResponseHeaders: &[]interface{}{
 //   				&CustomHTTPHeaderProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

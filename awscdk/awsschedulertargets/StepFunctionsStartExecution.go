@@ -25,7 +25,7 @@ import (
 //   putParameterStep := tasks.NewCallAwsService(this, jsii.String("PutParameter"), &CallAwsServiceProps{
 //   	Service: jsii.String("ssm"),
 //   	Action: jsii.String("putParameter"),
-//   	IamResources: []*string{
+//   	IamResources: &[]*string{
 //   		jsii.String("*"),
 //   	},
 //   	Parameters: map[string]interface{}{

@@ -34,7 +34,7 @@ import (
 //   					Content: jsii.String("content"),
 //   				},
 //   			},
-//   			Headers: []interface{}{
+//   			Headers: &[]interface{}{
 //   				&EmailMessageTemplateHeaderProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -133,13 +133,13 @@ import (
 //   	Description: jsii.String("description"),
 //   	GroupingConfiguration: &GroupingConfigurationProperty{
 //   		Criteria: jsii.String("criteria"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	KnowledgeBaseArn: jsii.String("knowledgeBaseArn"),
 //   	Language: jsii.String("language"),
-//   	MessageTemplateAttachments: []interface{}{
+//   	MessageTemplateAttachments: &[]interface{}{
 //   		&MessageTemplateAttachmentProperty{
 //   			AttachmentId: jsii.String("attachmentId"),
 //   			AttachmentName: jsii.String("attachmentName"),
@@ -147,7 +147,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Campaign.
-// Experimental.
 type ICampaignRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Campaign resource.
-	// Experimental.
 	CampaignRef() *CampaignReference
 }
 

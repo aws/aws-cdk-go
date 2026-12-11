@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Association.
-// Experimental.
 type IAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Association resource.
-	// Experimental.
 	AssociationRef() *AssociationReference
 }
 

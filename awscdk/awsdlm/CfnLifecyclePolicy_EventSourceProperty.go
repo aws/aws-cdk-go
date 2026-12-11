@@ -14,7 +14,7 @@ package awsdlm
 //   	// the properties below are optional
 //   	Parameters: &EventParametersProperty{
 //   		EventType: jsii.String("eventType"),
-//   		SnapshotOwner: []*string{
+//   		SnapshotOwner: &[]*string{
 //   			jsii.String("snapshotOwner"),
 //   		},
 //

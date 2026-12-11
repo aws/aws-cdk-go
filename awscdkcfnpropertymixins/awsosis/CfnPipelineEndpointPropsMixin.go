@@ -23,10 +23,10 @@ import (
 //   cfnPipelineEndpointPropsMixin := awscdkcfnpropertymixins.Aws_osis.NewCfnPipelineEndpointPropsMixin(&CfnPipelineEndpointMixinProps{
 //   	PipelineArn: jsii.String("pipelineArn"),
 //   	VpcOptions: &VpcOptionsProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

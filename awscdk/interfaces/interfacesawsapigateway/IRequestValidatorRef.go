@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RequestValidator.
-// Experimental.
 type IRequestValidatorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RequestValidator resource.
-	// Experimental.
 	RequestValidatorRef() *RequestValidatorReference
 }
 

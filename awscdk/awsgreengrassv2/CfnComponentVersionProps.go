@@ -13,27 +13,27 @@ package awsgreengrassv2
 //   	LambdaFunction: &LambdaFunctionRecipeSourceProperty{
 //   		ComponentDependencies: map[string]interface{}{
 //   			"componentDependenciesKey": &ComponentDependencyRequirementProperty{
-//   				"dependencyType": jsii.String("dependencyType"),
-//   				"versionRequirement": jsii.String("versionRequirement"),
+//   				DependencyType: jsii.String("dependencyType"),
+//   				VersionRequirement: jsii.String("versionRequirement"),
 //   			},
 //   		},
 //   		ComponentLambdaParameters: &LambdaExecutionParametersProperty{
 //   			EnvironmentVariables: map[string]*string{
 //   				"environmentVariablesKey": jsii.String("environmentVariables"),
 //   			},
-//   			EventSources: []interface{}{
+//   			EventSources: &[]interface{}{
 //   				&LambdaEventSourceProperty{
 //   					Topic: jsii.String("topic"),
 //   					Type: jsii.String("type"),
 //   				},
 //   			},
-//   			ExecArgs: []*string{
+//   			ExecArgs: &[]*string{
 //   				jsii.String("execArgs"),
 //   			},
 //   			InputPayloadEncodingType: jsii.String("inputPayloadEncodingType"),
 //   			LinuxProcessParams: &LambdaLinuxProcessParamsProperty{
 //   				ContainerParams: &LambdaContainerParamsProperty{
-//   					Devices: []interface{}{
+//   					Devices: &[]interface{}{
 //   						&LambdaDeviceMountProperty{
 //   							AddGroupOwner: jsii.Boolean(false),
 //   							Path: jsii.String("path"),
@@ -42,7 +42,7 @@ package awsgreengrassv2
 //   					},
 //   					MemorySizeInKb: jsii.Number(123),
 //   					MountRoSysfs: jsii.Boolean(false),
-//   					Volumes: []interface{}{
+//   					Volumes: &[]interface{}{
 //   						&LambdaVolumeMountProperty{
 //   							AddGroupOwner: jsii.Boolean(false),
 //   							DestinationPath: jsii.String("destinationPath"),
@@ -61,7 +61,7 @@ package awsgreengrassv2
 //   			TimeoutInSeconds: jsii.Number(123),
 //   		},
 //   		ComponentName: jsii.String("componentName"),
-//   		ComponentPlatforms: []interface{}{
+//   		ComponentPlatforms: &[]interface{}{
 //   			&ComponentPlatformProperty{
 //   				Attributes: map[string]*string{
 //   					"attributesKey": jsii.String("attributes"),

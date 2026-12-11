@@ -20,7 +20,7 @@ import (
 //
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/start"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpStepFunctionsIntegration(jsii.String("StartExecutionIntegration"), &HttpStepFunctionsIntegrationProps{
@@ -31,7 +31,7 @@ import (
 //
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/start-sync"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpStepFunctionsIntegration(jsii.String("StartSyncExecutionIntegration"), &HttpStepFunctionsIntegrationProps{
@@ -42,7 +42,7 @@ import (
 //
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/stop"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpStepFunctionsIntegration(jsii.String("StopExecutionIntegration"), &HttpStepFunctionsIntegrationProps{

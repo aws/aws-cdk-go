@@ -28,7 +28,7 @@ import (
 //   	StandardsArn: jsii.String("standardsArn"),
 //
 //   	// the properties below are optional
-//   	DisabledStandardsControls: []interface{}{
+//   	DisabledStandardsControls: &[]interface{}{
 //   		&StandardsControlProperty{
 //   			StandardsControlArn: jsii.String("standardsControlArn"),
 //

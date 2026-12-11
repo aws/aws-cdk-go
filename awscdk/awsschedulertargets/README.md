@@ -79,7 +79,7 @@ payload := map[string]*string{
 putParameterStep := tasks.NewCallAwsService(this, jsii.String("PutParameter"), &CallAwsServiceProps{
 	Service: jsii.String("ssm"),
 	Action: jsii.String("putParameter"),
-	IamResources: []*string{
+	IamResources: &[]*string{
 		jsii.String("*"),
 	},
 	Parameters: map[string]interface{}{
@@ -308,7 +308,7 @@ var pipeline IPipeline
 awscdk.NewSchedule(this, jsii.String("Schedule"), &ScheduleProps{
 	Schedule: awscdk.ScheduleExpression_Rate(awscdk.Duration_Minutes(jsii.Number(60))),
 	Target: targets.NewSageMakerStartPipelineExecution(pipeline, &SageMakerStartPipelineExecutionProps{
-		PipelineParameterList: []SageMakerPipelineParameter{
+		PipelineParameterList: &[]SageMakerPipelineParameter{
 			&SageMakerPipelineParameter{
 				Name: jsii.String("parameter-name"),
 				Value: jsii.String("parameter-value"),
@@ -391,21 +391,21 @@ awscdk.NewSchedule(this, jsii.String("Schedule"), &ScheduleProps{
 	Target: targets.NewUniversal(&UniversalTargetProps{
 		Service: jsii.String("sqs"),
 		Action: jsii.String("sendMessage"),
-		PolicyStatements: []PolicyStatement{
+		PolicyStatements: &[]PolicyStatement{
 			iam.NewPolicyStatement(&PolicyStatementProps{
-				Actions: []*string{
+				Actions: &[]*string{
 					jsii.String("sqs:SendMessage"),
 				},
-				Resources: []*string{
+				Resources: &[]*string{
 					jsii.String("arn:aws:sqs:us-east-1:123456789012:my_queue"),
 				},
 			}),
 			iam.NewPolicyStatement(&PolicyStatementProps{
-				Actions: []*string{
+				Actions: &[]*string{
 					jsii.String("kms:Decrypt"),
 					jsii.String("kms:GenerateDataKey*"),
 				},
-				Resources: []*string{
+				Resources: &[]*string{
 					jsii.String("arn:aws:kms:us-east-1:123456789012:key/0987dcba-09fe-87dc-65ba-ab0987654321"),
 				},
 			}),

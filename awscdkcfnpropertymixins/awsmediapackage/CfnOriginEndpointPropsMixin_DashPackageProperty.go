@@ -10,7 +10,7 @@ package awsmediapackage
 //
 //   dashPackageProperty := &DashPackageProperty{
 //   	AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   	AdTriggers: []*string{
+//   	AdTriggers: &[]*string{
 //   		jsii.String("adTriggers"),
 //   	},
 //   	Encryption: &DashEncryptionProperty{
@@ -23,7 +23,7 @@ package awsmediapackage
 //   			},
 //   			ResourceId: jsii.String("resourceId"),
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),
@@ -34,7 +34,7 @@ package awsmediapackage
 //   	ManifestWindowSeconds: jsii.Number(123),
 //   	MinBufferTimeSeconds: jsii.Number(123),
 //   	MinUpdatePeriodSeconds: jsii.Number(123),
-//   	PeriodTriggers: []*string{
+//   	PeriodTriggers: &[]*string{
 //   		jsii.String("periodTriggers"),
 //   	},
 //   	Profile: jsii.String("profile"),

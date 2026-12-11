@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLoadBalancerTlsCertificatePropsMixin := awscdkcfnpropertymixins.Aws_lightsail.NewCfnLoadBalancerTlsCertificatePropsMixin(&CfnLoadBalancerTlsCertificateMixinProps{
-//   	CertificateAlternativeNames: []*string{
+//   	CertificateAlternativeNames: &[]*string{
 //   		jsii.String("certificateAlternativeNames"),
 //   	},
 //   	CertificateDomainName: jsii.String("certificateDomainName"),

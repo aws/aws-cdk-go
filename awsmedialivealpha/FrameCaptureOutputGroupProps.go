@@ -10,12 +10,12 @@ package awsmedialivealpha
 //
 //   medialive.OutputGroupConfiguration_FrameCapture(&FrameCaptureOutputGroupProps{
 //   	Name: jsii.String("thumbnails"),
-//   	Destinations: []S3OutputDestination{
+//   	Destinations: &[]S3OutputDestination{
 //   		medialive.S3OutputDestination_ToBucket(bucket, jsii.String("thumbnails/live")),
 //   	},
-//   	Outputs: []FrameCaptureOutputDefinition{
+//   	Outputs: &[]FrameCaptureOutputDefinition{
 //   		&FrameCaptureOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   			},
 //   			OutputName: jsii.String("thumb"),

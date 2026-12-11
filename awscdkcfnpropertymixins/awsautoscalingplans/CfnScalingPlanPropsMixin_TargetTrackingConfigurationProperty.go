@@ -10,7 +10,7 @@ package awsautoscalingplans
 //
 //   targetTrackingConfigurationProperty := &TargetTrackingConfigurationProperty{
 //   	CustomizedScalingMetricSpecification: &CustomizedScalingMetricSpecificationProperty{
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&MetricDimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

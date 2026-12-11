@@ -24,7 +24,7 @@ import (
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),
 //   	DirectoryId: jsii.String("directoryId"),
 //   	VpcInformation: &VpcInformationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //

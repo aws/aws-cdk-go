@@ -11,11 +11,11 @@ package awsnetworkmanager
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   coreNetworkSegmentProperty := &CoreNetworkSegmentProperty{
-//   	EdgeLocations: []*string{
+//   	EdgeLocations: &[]*string{
 //   		jsii.String("edgeLocations"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	SharedSegments: []*string{
+//   	SharedSegments: &[]*string{
 //   		jsii.String("sharedSegments"),
 //   	},
 //   }

@@ -8,7 +8,7 @@ package awsresiliencehubv2
 //
 //   associatedSystemProperty := &AssociatedSystemProperty{
 //   	SystemArn: jsii.String("systemArn"),
-//   	UserJourneyIds: []*string{
+//   	UserJourneyIds: &[]*string{
 //   		jsii.String("userJourneyIds"),
 //   	},
 //   }

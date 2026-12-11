@@ -9,11 +9,11 @@ package previewawslogs
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   deliveryProps := &DeliveryProps{
-//   	MandatoryFields: []*string{
+//   	MandatoryFields: &[]*string{
 //   		jsii.String("mandatoryFields"),
 //   	},
 //   	OutputFormat: jsii.String("outputFormat"),
-//   	ProvidedFields: []*string{
+//   	ProvidedFields: &[]*string{
 //   		jsii.String("providedFields"),
 //   	},
 //   }

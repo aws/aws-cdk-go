@@ -25,7 +25,7 @@ import (
 //   	DeleteMarkerReplication: jsii.Boolean(false),
 //   	Filter: &Filter{
 //   		Prefix: jsii.String("prefix"),
-//   		Tags: []Tag{
+//   		Tags: &[]Tag{
 //   			&Tag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

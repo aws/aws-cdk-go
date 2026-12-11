@@ -11,7 +11,7 @@ package awstimestream
 //   targetConfigurationProperty := &TargetConfigurationProperty{
 //   	TimestreamConfiguration: &TimestreamConfigurationProperty{
 //   		DatabaseName: jsii.String("databaseName"),
-//   		DimensionMappings: []interface{}{
+//   		DimensionMappings: &[]interface{}{
 //   			&DimensionMappingProperty{
 //   				DimensionValueType: jsii.String("dimensionValueType"),
 //   				Name: jsii.String("name"),
@@ -22,13 +22,13 @@ package awstimestream
 //
 //   		// the properties below are optional
 //   		MeasureNameColumn: jsii.String("measureNameColumn"),
-//   		MixedMeasureMappings: []interface{}{
+//   		MixedMeasureMappings: &[]interface{}{
 //   			&MixedMeasureMappingProperty{
 //   				MeasureValueType: jsii.String("measureValueType"),
 //
 //   				// the properties below are optional
 //   				MeasureName: jsii.String("measureName"),
-//   				MultiMeasureAttributeMappings: []interface{}{
+//   				MultiMeasureAttributeMappings: &[]interface{}{
 //   					&MultiMeasureAttributeMappingProperty{
 //   						MeasureValueType: jsii.String("measureValueType"),
 //   						SourceColumn: jsii.String("sourceColumn"),
@@ -42,7 +42,7 @@ package awstimestream
 //   			},
 //   		},
 //   		MultiMeasureMappings: &MultiMeasureMappingsProperty{
-//   			MultiMeasureAttributeMappings: []interface{}{
+//   			MultiMeasureAttributeMappings: &[]interface{}{
 //   				&MultiMeasureAttributeMappingProperty{
 //   					MeasureValueType: jsii.String("measureValueType"),
 //   					SourceColumn: jsii.String("sourceColumn"),

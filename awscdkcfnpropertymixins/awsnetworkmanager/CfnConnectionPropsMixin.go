@@ -29,7 +29,7 @@ import (
 //   	DeviceId: jsii.String("deviceId"),
 //   	GlobalNetworkId: jsii.String("globalNetworkId"),
 //   	LinkId: jsii.String("linkId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

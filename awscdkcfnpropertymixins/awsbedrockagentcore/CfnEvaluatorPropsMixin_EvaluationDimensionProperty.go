@@ -12,13 +12,13 @@ package awsbedrockagentcore
 //   	DimensionInstruction: jsii.String("dimensionInstruction"),
 //   	DimensionName: jsii.String("dimensionName"),
 //   	DimensionRatingScale: &DimensionRatingScaleProperty{
-//   		Categorical: []interface{}{
+//   		Categorical: &[]interface{}{
 //   			&CategoricalScaleDefinitionProperty{
 //   				Definition: jsii.String("definition"),
 //   				Label: jsii.String("label"),
 //   			},
 //   		},
-//   		Numerical: []interface{}{
+//   		Numerical: &[]interface{}{
 //   			&NumericalScaleDefinitionProperty{
 //   				Definition: jsii.String("definition"),
 //   				Label: jsii.String("label"),

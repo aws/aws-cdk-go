@@ -14,7 +14,7 @@ import (
 //   cfnContextStoreMixinProps := &CfnContextStoreMixinProps{
 //   	Description: jsii.String("description"),
 //   	GlobalNetworkId: jsii.String("globalNetworkId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,36 +12,36 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   importJobSubmittedProps := &ImportJobSubmittedProps{
-//   	DatastoreId: []*string{
+//   	DatastoreId: &[]*string{
 //   		jsii.String("datastoreId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ImagingVersion: []*string{
+//   	ImagingVersion: &[]*string{
 //   		jsii.String("imagingVersion"),
 //   	},
-//   	InputS3Uri: []*string{
+//   	InputS3Uri: &[]*string{
 //   		jsii.String("inputS3Uri"),
 //   	},
-//   	JobId: []*string{
+//   	JobId: &[]*string{
 //   		jsii.String("jobId"),
 //   	},
-//   	JobName: []*string{
+//   	JobName: &[]*string{
 //   		jsii.String("jobName"),
 //   	},
-//   	JobStatus: []*string{
+//   	JobStatus: &[]*string{
 //   		jsii.String("jobStatus"),
 //   	},
-//   	OutputS3Uri: []*string{
+//   	OutputS3Uri: &[]*string{
 //   		jsii.String("outputS3Uri"),
 //   	},
 //   }

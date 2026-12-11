@@ -23,13 +23,13 @@ import (
 //
 //   	// the properties below are optional
 //   	GroupDesc: jsii.String("groupDesc"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	UserRules: []interface{}{
+//   	UserRules: &[]interface{}{
 //   		&IpRuleItemProperty{
 //   			IpRule: jsii.String("ipRule"),
 //

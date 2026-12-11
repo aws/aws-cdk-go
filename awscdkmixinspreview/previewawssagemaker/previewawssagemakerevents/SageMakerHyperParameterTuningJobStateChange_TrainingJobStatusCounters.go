@@ -9,19 +9,19 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   trainingJobStatusCounters := &TrainingJobStatusCounters{
-//   	Completed: []*string{
+//   	Completed: &[]*string{
 //   		jsii.String("completed"),
 //   	},
-//   	InProgress: []*string{
+//   	InProgress: &[]*string{
 //   		jsii.String("inProgress"),
 //   	},
-//   	NonRetryableError: []*string{
+//   	NonRetryableError: &[]*string{
 //   		jsii.String("nonRetryableError"),
 //   	},
-//   	RetryableError: []*string{
+//   	RetryableError: &[]*string{
 //   		jsii.String("retryableError"),
 //   	},
-//   	Stopped: []*string{
+//   	Stopped: &[]*string{
 //   		jsii.String("stopped"),
 //   	},
 //   }

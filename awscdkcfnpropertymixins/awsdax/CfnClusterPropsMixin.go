@@ -24,7 +24,7 @@ import (
 //   var tags interface{}
 //
 //   cfnClusterPropsMixin := awscdkcfnpropertymixins.Aws_dax.NewCfnClusterPropsMixin(&CfnClusterMixinProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	ClusterEndpointEncryptionType: jsii.String("clusterEndpointEncryptionType"),
@@ -37,7 +37,7 @@ import (
 //   	ParameterGroupName: jsii.String("parameterGroupName"),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
 //   	ReplicationFactor: jsii.Number(123),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SseSpecification: &SSESpecificationProperty{

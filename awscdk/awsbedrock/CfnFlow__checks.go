@@ -284,9 +284,9 @@ func (j *jsiiProxy_CfnFlow) validateSetDefinitionSubstitutionsParameters(val int
 		val := val.(*map[string]interface{})
 		for idx_97dfc6, v := range *val {
 			switch v.(type) {
-			case *string:
+			case *bool:
 				// ok
-			case string:
+			case bool:
 				// ok
 			case *float64:
 				// ok
@@ -332,15 +332,15 @@ func (j *jsiiProxy_CfnFlow) validateSetDefinitionSubstitutionsParameters(val int
 				// ok
 			case uint64:
 				// ok
-			case *bool:
+			case *string:
 				// ok
-			case bool:
+			case string:
 				// ok
 			case awscdk.IResolvable:
 				// ok
 			default:
 				if !_jsii_.IsAnonymousProxy(v) {
-					return fmt.Errorf("parameter val[%#v] must be one of the allowed types: *string, *float64, *bool, awscdk.IResolvable; received %#v (a %T)", idx_97dfc6, v, v)
+					return fmt.Errorf("parameter val[%#v] must be one of the allowed types: *bool, *float64, *string, awscdk.IResolvable; received %#v (a %T)", idx_97dfc6, v, v)
 				}
 			}
 		}
@@ -349,9 +349,9 @@ func (j *jsiiProxy_CfnFlow) validateSetDefinitionSubstitutionsParameters(val int
 		val := &val_
 		for idx_97dfc6, v := range *val {
 			switch v.(type) {
-			case *string:
+			case *bool:
 				// ok
-			case string:
+			case bool:
 				// ok
 			case *float64:
 				// ok
@@ -397,15 +397,15 @@ func (j *jsiiProxy_CfnFlow) validateSetDefinitionSubstitutionsParameters(val int
 				// ok
 			case uint64:
 				// ok
-			case *bool:
+			case *string:
 				// ok
-			case bool:
+			case string:
 				// ok
 			case awscdk.IResolvable:
 				// ok
 			default:
 				if !_jsii_.IsAnonymousProxy(v) {
-					return fmt.Errorf("parameter val[%#v] must be one of the allowed types: *string, *float64, *bool, awscdk.IResolvable; received %#v (a %T)", idx_97dfc6, v, v)
+					return fmt.Errorf("parameter val[%#v] must be one of the allowed types: *bool, *float64, *string, awscdk.IResolvable; received %#v (a %T)", idx_97dfc6, v, v)
 				}
 			}
 		}

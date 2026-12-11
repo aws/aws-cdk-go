@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnRealtimeLogConfigMixinProps := &CfnRealtimeLogConfigMixinProps{
-//   	EndPoints: []interface{}{
+//   	EndPoints: &[]interface{}{
 //   		&EndPointProperty{
 //   			KinesisStreamConfig: &KinesisStreamConfigProperty{
 //   				RoleArn: jsii.String("roleArn"),
@@ -18,7 +18,7 @@ package awscloudfront
 //   			StreamType: jsii.String("streamType"),
 //   		},
 //   	},
-//   	Fields: []*string{
+//   	Fields: &[]*string{
 //   		jsii.String("fields"),
 //   	},
 //   	Name: jsii.String("name"),

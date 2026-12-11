@@ -34,7 +34,7 @@ import (
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	},
 //   	StandbyReplicas: jsii.String("standbyReplicas"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

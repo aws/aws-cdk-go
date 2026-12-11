@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   trustedSignersProperty := &TrustedSignersProperty{
-//   	AwsAccountNumbers: []*string{
+//   	AwsAccountNumbers: &[]*string{
 //   		jsii.String("awsAccountNumbers"),
 //   	},
 //   	Enabled: jsii.Boolean(false),

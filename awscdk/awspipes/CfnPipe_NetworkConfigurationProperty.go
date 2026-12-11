@@ -10,13 +10,13 @@ package awspipes
 //
 //   networkConfigurationProperty := &NetworkConfigurationProperty{
 //   	AwsvpcConfiguration: &AwsVpcConfigurationProperty{
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //
 //   		// the properties below are optional
 //   		AssignPublicIp: jsii.String("assignPublicIp"),
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
 //   	},

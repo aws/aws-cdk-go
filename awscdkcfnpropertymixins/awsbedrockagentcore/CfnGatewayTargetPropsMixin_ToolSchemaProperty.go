@@ -11,7 +11,7 @@ package awsbedrockagentcore
 //   var schemaDefinitionProperty_ SchemaDefinitionProperty
 //
 //   toolSchemaProperty := &ToolSchemaProperty{
-//   	InlinePayload: []interface{}{
+//   	InlinePayload: &[]interface{}{
 //   		&ToolDefinitionProperty{
 //   			Description: jsii.String("description"),
 //   			InputSchema: &SchemaDefinitionProperty{
@@ -20,7 +20,7 @@ package awsbedrockagentcore
 //   				Properties: map[string]interface{}{
 //   					"propertiesKey": schemaDefinitionProperty_,
 //   				},
-//   				Required: []*string{
+//   				Required: &[]*string{
 //   					jsii.String("required"),
 //   				},
 //   				Type: jsii.String("type"),
@@ -32,7 +32,7 @@ package awsbedrockagentcore
 //   				Properties: map[string]interface{}{
 //   					"propertiesKey": schemaDefinitionProperty_,
 //   				},
-//   				Required: []*string{
+//   				Required: &[]*string{
 //   					jsii.String("required"),
 //   				},
 //   				Type: jsii.String("type"),

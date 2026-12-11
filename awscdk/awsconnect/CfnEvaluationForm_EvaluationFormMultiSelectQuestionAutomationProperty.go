@@ -12,15 +12,15 @@ package awsconnect
 //   	AnswerSource: &EvaluationFormQuestionAutomationAnswerSourceProperty{
 //   		SourceType: jsii.String("sourceType"),
 //   	},
-//   	DefaultOptionRefIds: []*string{
+//   	DefaultOptionRefIds: &[]*string{
 //   		jsii.String("defaultOptionRefIds"),
 //   	},
-//   	Options: []interface{}{
+//   	Options: &[]interface{}{
 //   		&EvaluationFormMultiSelectQuestionAutomationOptionProperty{
 //   			RuleCategory: &MultiSelectQuestionRuleCategoryAutomationProperty{
 //   				Category: jsii.String("category"),
 //   				Condition: jsii.String("condition"),
-//   				OptionRefIds: []*string{
+//   				OptionRefIds: &[]*string{
 //   					jsii.String("optionRefIds"),
 //   				},
 //   			},

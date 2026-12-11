@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceFunction.
-// Experimental.
 type IServiceFunctionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceFunction resource.
-	// Experimental.
 	ServiceFunctionRef() *ServiceFunctionReference
 }
 

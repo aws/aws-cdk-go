@@ -22,7 +22,7 @@ import (
 //   	ActionName: jsii.String("CodeBuild"),
 //   	Project: Project,
 //   	Input: sourceOutput,
-//   	Outputs: []Artifact{
+//   	Outputs: &[]Artifact{
 //   		codepipeline.NewArtifact(),
 //   	},
 //   	 // optional
@@ -32,16 +32,16 @@ import (
 //   })
 //
 //   codepipeline.NewPipeline(this, jsii.String("MyPipeline"), &PipelineProps{
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		&StageProps{
 //   			StageName: jsii.String("Source"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				sourceAction,
 //   			},
 //   		},
 //   		&StageProps{
 //   			StageName: jsii.String("Build"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				buildAction,
 //   			},
 //   		},

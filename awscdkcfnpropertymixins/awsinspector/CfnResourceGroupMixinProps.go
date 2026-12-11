@@ -9,7 +9,7 @@ package awsinspector
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnResourceGroupMixinProps := &CfnResourceGroupMixinProps{
-//   	ResourceGroupTags: []interface{}{
+//   	ResourceGroupTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,7 +11,7 @@ package awsdatapipeline
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pipelineObjectProperty := &PipelineObjectProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldProperty{
 //   			Key: jsii.String("key"),
 //   			RefValue: jsii.String("refValue"),

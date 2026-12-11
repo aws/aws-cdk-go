@@ -10,7 +10,7 @@ package awsinspectorv2
 //
 //   codeSecurityScanConfigurationProperty := &CodeSecurityScanConfigurationProperty{
 //   	ContinuousIntegrationScanConfiguration: &ContinuousIntegrationScanConfigurationProperty{
-//   		SupportedEvents: []*string{
+//   		SupportedEvents: &[]*string{
 //   			jsii.String("supportedEvents"),
 //   		},
 //   	},
@@ -18,7 +18,7 @@ package awsinspectorv2
 //   		Frequency: jsii.String("frequency"),
 //   		FrequencyExpression: jsii.String("frequencyExpression"),
 //   	},
-//   	RuleSetCategories: []*string{
+//   	RuleSetCategories: &[]*string{
 //   		jsii.String("ruleSetCategories"),
 //   	},
 //   }

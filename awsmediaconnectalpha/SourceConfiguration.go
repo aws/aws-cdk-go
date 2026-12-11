@@ -17,7 +17,7 @@ import (
 //   vpcInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 //   	VpcInterfaceName: jsii.String("my-vpc-interface"),
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	Subnet: subnet,
@@ -31,7 +31,7 @@ import (
 //   		MaxLatency: awscdk.Duration_Millis(jsii.Number(2000)),
 //   		Network: awsmediaconnectalpha.NetworkConfiguration_Vpc(vpcInterface),
 //   	}),
-//   	VpcInterfaces: []VpcInterfaceConfig{
+//   	VpcInterfaces: &[]VpcInterfaceConfig{
 //   		vpcInterface,
 //   	},
 //   })

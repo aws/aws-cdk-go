@@ -29,23 +29,23 @@ import (
 //   	ActionConfiguration: &ActionConfigurationProperty{
 //   		AlarmTagsPropagation: &AlarmTagsPropagationProperty{
 //   			Enabled: jsii.Boolean(false),
-//   			ExcludedTagKeys: []*string{
+//   			ExcludedTagKeys: &[]*string{
 //   				jsii.String("excludedTagKeys"),
 //   			},
-//   			IncludedTagKeys: []*string{
+//   			IncludedTagKeys: &[]*string{
 //   				jsii.String("includedTagKeys"),
 //   			},
 //   		},
 //   	},
 //   	ActionsEnabled: jsii.Boolean(false),
-//   	AlarmActions: []interface{}{
+//   	AlarmActions: &[]interface{}{
 //   		jsii.String("alarmActions"),
 //   	},
 //   	AlarmDescription: jsii.String("alarmDescription"),
 //   	AlarmName: jsii.String("alarmName"),
 //   	ComparisonOperator: jsii.String("comparisonOperator"),
 //   	DatapointsToAlarm: jsii.Number(123),
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&DimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -68,11 +68,11 @@ import (
 //   		},
 //   	},
 //   	ExtendedStatistic: jsii.String("extendedStatistic"),
-//   	InsufficientDataActions: []interface{}{
+//   	InsufficientDataActions: &[]interface{}{
 //   		jsii.String("insufficientDataActions"),
 //   	},
 //   	MetricName: jsii.String("metricName"),
-//   	Metrics: []interface{}{
+//   	Metrics: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			Expression: jsii.String("expression"),
@@ -80,7 +80,7 @@ import (
 //   			Label: jsii.String("label"),
 //   			MetricStat: &MetricStatProperty{
 //   				Metric: &MetricProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
@@ -98,12 +98,12 @@ import (
 //   		},
 //   	},
 //   	Namespace: jsii.String("namespace"),
-//   	OkActions: []interface{}{
+//   	OkActions: &[]interface{}{
 //   		jsii.String("okActions"),
 //   	},
 //   	Period: jsii.Number(123),
 //   	Statistic: jsii.String("statistic"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

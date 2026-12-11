@@ -7,7 +7,7 @@ package awssam
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   loggingConfigurationProperty := &LoggingConfigurationProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&LogDestinationProperty{
 //   			CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
 //   				LogGroupArn: jsii.String("logGroupArn"),

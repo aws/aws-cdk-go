@@ -16,7 +16,7 @@ package awsbedrock
 //   	// the properties below are optional
 //   	EmbeddingModelConfiguration: &EmbeddingModelConfigurationProperty{
 //   		BedrockEmbeddingModelConfiguration: &BedrockEmbeddingModelConfigurationProperty{
-//   			Audio: []interface{}{
+//   			Audio: &[]interface{}{
 //   				&AudioConfigurationProperty{
 //   					SegmentationConfiguration: &AudioSegmentationConfigurationProperty{
 //   						FixedLengthDuration: jsii.Number(123),
@@ -26,7 +26,7 @@ package awsbedrock
 //   			Dimensions: jsii.Number(123),
 //   			EmbeddingDataType: jsii.String("embeddingDataType"),
 //   			ModelConfiguration: modelConfiguration,
-//   			Video: []interface{}{
+//   			Video: &[]interface{}{
 //   				&VideoConfigurationProperty{
 //   					SegmentationConfiguration: &VideoSegmentationConfigurationProperty{
 //   						FixedLengthDuration: jsii.Number(123),
@@ -36,7 +36,7 @@ package awsbedrock
 //   		},
 //   	},
 //   	SupplementalDataStorageConfiguration: &SupplementalDataStorageConfigurationProperty{
-//   		SupplementalDataStorageLocations: []interface{}{
+//   		SupplementalDataStorageLocations: &[]interface{}{
 //   			&SupplementalDataStorageLocationProperty{
 //   				SupplementalDataStorageLocationType: jsii.String("supplementalDataStorageLocationType"),
 //

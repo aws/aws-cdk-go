@@ -9,7 +9,7 @@ package awslakeformation
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   columnWildcardProperty := &ColumnWildcardProperty{
-//   	ExcludedColumnNames: []*string{
+//   	ExcludedColumnNames: &[]*string{
 //   		jsii.String("excludedColumnNames"),
 //   	},
 //   }

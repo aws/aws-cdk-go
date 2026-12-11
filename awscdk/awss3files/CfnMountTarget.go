@@ -26,7 +26,7 @@ import (
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	Ipv4Address: jsii.String("ipv4Address"),
 //   	Ipv6Address: jsii.String("ipv6Address"),
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   })

@@ -16,7 +16,7 @@ import (
 //   var version Version
 //
 //   aliasOptions := &AliasOptions{
-//   	AdditionalVersions: []VersionWeight{
+//   	AdditionalVersions: &[]VersionWeight{
 //   		&VersionWeight{
 //   			Version: version,
 //   			Weight: jsii.Number(123),

@@ -12,7 +12,7 @@ package awsglue
 //
 //   cfnMLTransformProps := &CfnMLTransformProps{
 //   	InputRecordTables: &InputRecordTablesProperty{
-//   		GlueTables: []interface{}{
+//   		GlueTables: &[]interface{}{
 //   			&GlueTablesProperty{
 //   				DatabaseName: jsii.String("databaseName"),
 //   				TableName: jsii.String("tableName"),

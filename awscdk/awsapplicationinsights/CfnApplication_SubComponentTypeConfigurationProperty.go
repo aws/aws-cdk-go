@@ -10,12 +10,12 @@ package awsapplicationinsights
 //
 //   subComponentTypeConfigurationProperty := &SubComponentTypeConfigurationProperty{
 //   	SubComponentConfigurationDetails: &SubComponentConfigurationDetailsProperty{
-//   		AlarmMetrics: []interface{}{
+//   		AlarmMetrics: &[]interface{}{
 //   			&AlarmMetricProperty{
 //   				AlarmMetricName: jsii.String("alarmMetricName"),
 //   			},
 //   		},
-//   		Logs: []interface{}{
+//   		Logs: &[]interface{}{
 //   			&LogProperty{
 //   				LogType: jsii.String("logType"),
 //
@@ -26,9 +26,9 @@ package awsapplicationinsights
 //   				PatternSet: jsii.String("patternSet"),
 //   			},
 //   		},
-//   		Processes: []interface{}{
+//   		Processes: &[]interface{}{
 //   			&ProcessProperty{
-//   				AlarmMetrics: []interface{}{
+//   				AlarmMetrics: &[]interface{}{
 //   					&AlarmMetricProperty{
 //   						AlarmMetricName: jsii.String("alarmMetricName"),
 //   					},
@@ -36,9 +36,9 @@ package awsapplicationinsights
 //   				ProcessName: jsii.String("processName"),
 //   			},
 //   		},
-//   		WindowsEvents: []interface{}{
+//   		WindowsEvents: &[]interface{}{
 //   			&WindowsEventProperty{
-//   				EventLevels: []*string{
+//   				EventLevels: &[]*string{
 //   					jsii.String("eventLevels"),
 //   				},
 //   				EventName: jsii.String("eventName"),

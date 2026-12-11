@@ -14,7 +14,7 @@ package awsdeadline
 //   	OsFamily: jsii.String("osFamily"),
 //
 //   	// the properties below are optional
-//   	FileSystemLocations: []interface{}{
+//   	FileSystemLocations: &[]interface{}{
 //   		&FileSystemLocationProperty{
 //   			Name: jsii.String("name"),
 //   			Path: jsii.String("path"),

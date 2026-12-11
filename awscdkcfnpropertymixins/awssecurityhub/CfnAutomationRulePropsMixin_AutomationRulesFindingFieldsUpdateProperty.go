@@ -15,7 +15,7 @@ package awssecurityhub
 //   		Text: jsii.String("text"),
 //   		UpdatedBy: jsii.String("updatedBy"),
 //   	},
-//   	RelatedFindings: []interface{}{
+//   	RelatedFindings: &[]interface{}{
 //   		&RelatedFindingProperty{
 //   			Id: jsii.String("id"),
 //   			ProductArn: jsii.String("productArn"),
@@ -26,7 +26,7 @@ package awssecurityhub
 //   		Normalized: jsii.Number(123),
 //   		Product: jsii.Number(123),
 //   	},
-//   	Types: []*string{
+//   	Types: &[]*string{
 //   		jsii.String("types"),
 //   	},
 //   	UserDefinedFields: map[string]*string{

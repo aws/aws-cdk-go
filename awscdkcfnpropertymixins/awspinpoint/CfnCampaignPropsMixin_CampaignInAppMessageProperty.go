@@ -11,7 +11,7 @@ package awspinpoint
 //   var customConfig interface{}
 //
 //   campaignInAppMessageProperty := &CampaignInAppMessageProperty{
-//   	Content: []interface{}{
+//   	Content: &[]interface{}{
 //   		&InAppMessageContentProperty{
 //   			BackgroundColor: jsii.String("backgroundColor"),
 //   			BodyConfig: &InAppMessageBodyConfigProperty{

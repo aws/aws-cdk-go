@@ -22,7 +22,7 @@ import (
 //
 //   cfnFileCachePropsMixin := awscdkcfnpropertymixins.Aws_fsx.NewCfnFileCachePropsMixin(&CfnFileCacheMixinProps{
 //   	CopyTagsToDataRepositoryAssociations: jsii.Boolean(false),
-//   	DataRepositoryAssociations: []interface{}{
+//   	DataRepositoryAssociations: &[]interface{}{
 //   		&DataRepositoryAssociationProperty{
 //   			DataRepositoryPath: jsii.String("dataRepositoryPath"),
 //   			FileCachePath: jsii.String("fileCachePath"),
@@ -44,14 +44,14 @@ import (
 //   		PerUnitStorageThroughput: jsii.Number(123),
 //   		WeeklyMaintenanceStartTime: jsii.String("weeklyMaintenanceStartTime"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	StorageCapacity: jsii.Number(123),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

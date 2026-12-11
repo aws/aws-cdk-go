@@ -9,7 +9,7 @@ package awsiotanalytics
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   datastorePartitionsProperty := &DatastorePartitionsProperty{
-//   	Partitions: []interface{}{
+//   	Partitions: &[]interface{}{
 //   		&DatastorePartitionProperty{
 //   			Partition: &PartitionProperty{
 //   				AttributeName: jsii.String("attributeName"),

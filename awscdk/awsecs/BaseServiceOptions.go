@@ -34,7 +34,7 @@ import (
 //   		StepBakeTime: cdk.Duration_*Minutes(jsii.Number(30)),
 //   		StepPercent: jsii.Number(123),
 //   	},
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -57,7 +57,7 @@ import (
 //   		Name: jsii.String("name"),
 //   	},
 //   	DeploymentAlarms: &DeploymentAlarmConfig{
-//   		AlarmNames: []*string{
+//   		AlarmNames: &[]*string{
 //   			jsii.String("alarmNames"),
 //   		},
 //
@@ -78,7 +78,7 @@ import (
 //   		Nonce: jsii.String("nonce"),
 //   	},
 //   	HealthCheckGracePeriod: cdk.Duration_*Minutes(jsii.Number(30)),
-//   	LifecycleHooks: []IDeploymentLifecycleHookTarget{
+//   	LifecycleHooks: &[]IDeploymentLifecycleHookTarget{
 //   		deploymentLifecycleHookTarget,
 //   	},
 //   	LinearConfiguration: &TrafficShiftConfig{
@@ -97,7 +97,7 @@ import (
 //   		},
 //   		LogDriver: logDriver,
 //   		Namespace: jsii.String("namespace"),
-//   		Services: []ServiceConnectService{
+//   		Services: &[]ServiceConnectService{
 //   			&ServiceConnectService{
 //   				PortMappingName: jsii.String("portMappingName"),
 //
@@ -118,7 +118,7 @@ import (
 //   	},
 //   	ServiceName: jsii.String("serviceName"),
 //   	TaskDefinitionRevision: taskDefinitionRevision,
-//   	VolumeConfigurations: []ServiceManagedVolume{
+//   	VolumeConfigurations: &[]ServiceManagedVolume{
 //   		serviceManagedVolume,
 //   	},
 //   }

@@ -14,7 +14,7 @@ package awsconnect
 //
 //   		// the properties below are optional
 //   		FieldId: jsii.String("fieldId"),
-//   		TargetFieldValues: []interface{}{
+//   		TargetFieldValues: &[]interface{}{
 //   			&SlaTargetFieldValueProperty{
 //   				StringValue: jsii.String("stringValue"),
 //   			},

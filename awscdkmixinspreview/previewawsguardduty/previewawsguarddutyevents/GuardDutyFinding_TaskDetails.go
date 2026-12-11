@@ -9,32 +9,32 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   taskDetails := &TaskDetails{
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	Containers: []TaskDetailsItem{
+//   	Containers: &[]TaskDetailsItem{
 //   		&TaskDetailsItem{
-//   			Image: []*string{
+//   			Image: &[]*string{
 //   				jsii.String("image"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
 //   		},
 //   	},
-//   	CreatedAt: []*string{
+//   	CreatedAt: &[]*string{
 //   		jsii.String("createdAt"),
 //   	},
-//   	DefinitionArn: []*string{
+//   	DefinitionArn: &[]*string{
 //   		jsii.String("definitionArn"),
 //   	},
-//   	StartedAt: []*string{
+//   	StartedAt: &[]*string{
 //   		jsii.String("startedAt"),
 //   	},
-//   	StartedBy: []*string{
+//   	StartedBy: &[]*string{
 //   		jsii.String("startedBy"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

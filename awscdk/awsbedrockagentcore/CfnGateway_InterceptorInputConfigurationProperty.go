@@ -11,7 +11,7 @@ package awsbedrockagentcore
 //
 //   	// the properties below are optional
 //   	PayloadFilter: &InterceptorPayloadFilterProperty{
-//   		Exclude: []interface{}{
+//   		Exclude: &[]interface{}{
 //   			&InterceptorPayloadExclusionSelectorProperty{
 //   				Field: jsii.String("field"),
 //   			},

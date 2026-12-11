@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pivotTableSortConfigurationProperty := &PivotTableSortConfigurationProperty{
-//   	FieldSortOptions: []interface{}{
+//   	FieldSortOptions: &[]interface{}{
 //   		&PivotFieldSortOptionsProperty{
 //   			FieldId: jsii.String("fieldId"),
 //   			SortBy: &PivotTableSortByProperty{
@@ -41,7 +41,7 @@ package awsquicksight
 //   				},
 //   				DataPath: &DataPathSortProperty{
 //   					Direction: jsii.String("direction"),
-//   					SortPaths: []interface{}{
+//   					SortPaths: &[]interface{}{
 //   						&DataPathValueProperty{
 //   							DataPathType: &DataPathTypeProperty{
 //   								PivotTableDataPathType: jsii.String("pivotTableDataPathType"),

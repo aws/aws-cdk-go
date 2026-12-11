@@ -16,11 +16,11 @@ import (
 //
 //   tableAttributes := &TableAttributes{
 //   	EncryptionKey: key,
-//   	GlobalIndexes: []*string{
+//   	GlobalIndexes: &[]*string{
 //   		jsii.String("globalIndexes"),
 //   	},
 //   	GrantIndexPermissions: jsii.Boolean(false),
-//   	LocalIndexes: []*string{
+//   	LocalIndexes: &[]*string{
 //   		jsii.String("localIndexes"),
 //   	},
 //   	TableArn: jsii.String("tableArn"),

@@ -9,7 +9,7 @@ package awslightsail
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnLoadBalancerTlsCertificateMixinProps := &CfnLoadBalancerTlsCertificateMixinProps{
-//   	CertificateAlternativeNames: []*string{
+//   	CertificateAlternativeNames: &[]*string{
 //   		jsii.String("certificateAlternativeNames"),
 //   	},
 //   	CertificateDomainName: jsii.String("certificateDomainName"),

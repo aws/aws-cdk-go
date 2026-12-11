@@ -16,7 +16,7 @@ package awsbatch
 //   	FipsEnabled: jsii.Boolean(false),
 //   	InstanceMetadataTagsPropagation: jsii.Boolean(false),
 //   	InstanceRequirements: &InstanceRequirementsProperty{
-//   		AllowedInstanceTypes: []*string{
+//   		AllowedInstanceTypes: &[]*string{
 //   			jsii.String("allowedInstanceTypes"),
 //   		},
 //   	},
@@ -25,10 +25,10 @@ package awsbatch
 //   	},
 //   	Monitoring: jsii.String("monitoring"),
 //   	NetworkConfiguration: &ManagedInstancesNetworkConfigurationProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

@@ -15,7 +15,7 @@ package awsgreengrass
 //
 //   	// the properties below are optional
 //   	InitialVersion: &DeviceDefinitionVersionProperty{
-//   		Devices: []interface{}{
+//   		Devices: &[]interface{}{
 //   			&DeviceProperty{
 //   				CertificateArn: jsii.String("certificateArn"),
 //   				Id: jsii.String("id"),

@@ -22,7 +22,7 @@ import (
 //
 //   cfnBatchScramSecretPropsMixin := awscdkcfnpropertymixins.Aws_msk.NewCfnBatchScramSecretPropsMixin(&CfnBatchScramSecretMixinProps{
 //   	ClusterArn: jsii.String("clusterArn"),
-//   	SecretArnList: []*string{
+//   	SecretArnList: &[]*string{
 //   		jsii.String("secretArnList"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

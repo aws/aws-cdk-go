@@ -12,7 +12,7 @@ package awsstepfunctionstasks
 //   var size Size
 //
 //   ebsConfigurationProperty := &EbsConfigurationProperty{
-//   	EbsBlockDeviceConfigs: []EbsBlockDeviceConfigProperty{
+//   	EbsBlockDeviceConfigs: &[]EbsBlockDeviceConfigProperty{
 //   		&EbsBlockDeviceConfigProperty{
 //   			VolumeSpecification: &VolumeSpecificationProperty{
 //   				VolumeSize: size,

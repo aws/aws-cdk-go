@@ -15,10 +15,10 @@ package awsbedrock
 //   		MaxPages: jsii.Number(123),
 //   		RateLimit: jsii.Number(123),
 //   	},
-//   	ExclusionFilters: []*string{
+//   	ExclusionFilters: &[]*string{
 //   		jsii.String("exclusionFilters"),
 //   	},
-//   	InclusionFilters: []*string{
+//   	InclusionFilters: &[]*string{
 //   		jsii.String("inclusionFilters"),
 //   	},
 //   	Scope: jsii.String("scope"),

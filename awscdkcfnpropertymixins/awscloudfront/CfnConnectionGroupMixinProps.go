@@ -16,11 +16,14 @@ import (
 //   	Enabled: jsii.Boolean(false),
 //   	Ipv6Enabled: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
+//   	},
+//   	ViewerFallback: &ViewerFallbackProperty{
+//   		DistributionId: jsii.String("distributionId"),
 //   	},
 //   }
 //
@@ -47,5 +50,8 @@ type CfnConnectionGroupMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-connectiongroup.html#cfn-cloudfront-connectiongroup-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudfront-connectiongroup.html#cfn-cloudfront-connectiongroup-viewerfallback
+	//
+	ViewerFallback interface{} `field:"optional" json:"viewerFallback" yaml:"viewerFallback"`
 }
 

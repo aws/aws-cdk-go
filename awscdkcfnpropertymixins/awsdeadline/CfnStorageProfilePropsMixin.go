@@ -23,7 +23,7 @@ import (
 //   cfnStorageProfilePropsMixin := awscdkcfnpropertymixins.Aws_deadline.NewCfnStorageProfilePropsMixin(&CfnStorageProfileMixinProps{
 //   	DisplayName: jsii.String("displayName"),
 //   	FarmId: jsii.String("farmId"),
-//   	FileSystemLocations: []interface{}{
+//   	FileSystemLocations: &[]interface{}{
 //   		&FileSystemLocationProperty{
 //   			Name: jsii.String("name"),
 //   			Path: jsii.String("path"),

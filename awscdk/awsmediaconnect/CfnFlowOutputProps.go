@@ -18,7 +18,7 @@ import (
 //   	FlowArn: jsii.String("flowArn"),
 //
 //   	// the properties below are optional
-//   	CidrAllowList: []*string{
+//   	CidrAllowList: &[]*string{
 //   		jsii.String("cidrAllowList"),
 //   	},
 //   	Description: jsii.String("description"),
@@ -32,13 +32,13 @@ import (
 //   		KeyType: jsii.String("keyType"),
 //   	},
 //   	MaxLatency: jsii.Number(123),
-//   	MediaStreamOutputConfigurations: []interface{}{
+//   	MediaStreamOutputConfigurations: &[]interface{}{
 //   		&MediaStreamOutputConfigurationProperty{
 //   			EncodingName: jsii.String("encodingName"),
 //   			MediaStreamName: jsii.String("mediaStreamName"),
 //
 //   			// the properties below are optional
-//   			DestinationConfigurations: []interface{}{
+//   			DestinationConfigurations: &[]interface{}{
 //   				&DestinationConfigurationProperty{
 //   					DestinationIp: jsii.String("destinationIp"),
 //   					DestinationPort: jsii.Number(123),
@@ -94,7 +94,7 @@ import (
 //   	},
 //   	SmoothingLatency: jsii.Number(123),
 //   	StreamId: jsii.String("streamId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

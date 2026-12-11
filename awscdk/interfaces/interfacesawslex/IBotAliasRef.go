@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BotAlias.
-// Experimental.
 type IBotAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BotAlias resource.
-	// Experimental.
 	BotAliasRef() *BotAliasReference
 }
 

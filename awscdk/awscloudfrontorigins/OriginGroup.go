@@ -22,7 +22,7 @@ import (
 //   			PrimaryOrigin: origins.S3BucketOrigin_WithOriginAccessControl(myBucket),
 //   			FallbackOrigin: origins.NewHttpOrigin(jsii.String("www.example.com")),
 //   			// optional, defaults to: 500, 502, 503 and 504
-//   			FallbackStatusCodes: []*f64{
+//   			FallbackStatusCodes: &[]*f64{
 //   				jsii.Number(404),
 //   			},
 //   		}),

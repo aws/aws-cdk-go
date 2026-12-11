@@ -39,20 +39,20 @@ import (
 //   	Port: jsii.Number(123),
 //   	Protocol: jsii.String("protocol"),
 //   	ProtocolVersion: jsii.String("protocolVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TargetControlPort: jsii.Number(123),
-//   	TargetGroupAttributes: []interface{}{
+//   	TargetGroupAttributes: &[]interface{}{
 //   		&TargetGroupAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetDescriptionProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			Id: jsii.String("id"),

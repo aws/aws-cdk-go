@@ -9,7 +9,7 @@ package awskinesisanalyticsv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   environmentPropertiesProperty := &EnvironmentPropertiesProperty{
-//   	PropertyGroups: []interface{}{
+//   	PropertyGroups: &[]interface{}{
 //   		&PropertyGroupProperty{
 //   			PropertyGroupId: jsii.String("propertyGroupId"),
 //   			PropertyMap: map[string]*string{

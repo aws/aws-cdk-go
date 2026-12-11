@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Directory.
-// Experimental.
 type IDirectoryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Directory resource.
-	// Experimental.
 	DirectoryRef() *DirectoryReference
 }
 

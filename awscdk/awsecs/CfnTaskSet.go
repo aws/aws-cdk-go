@@ -30,7 +30,7 @@ import (
 //   	TaskDefinition: jsii.String("taskDefinition"),
 //
 //   	// the properties below are optional
-//   	CapacityProviderStrategy: []interface{}{
+//   	CapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyItemProperty{
 //   			Base: jsii.Number(123),
 //   			CapacityProvider: jsii.String("capacityProvider"),
@@ -39,7 +39,7 @@ import (
 //   	},
 //   	ExternalId: jsii.String("externalId"),
 //   	LaunchType: jsii.String("launchType"),
-//   	LoadBalancers: []interface{}{
+//   	LoadBalancers: &[]interface{}{
 //   		&LoadBalancerProperty{
 //   			ContainerName: jsii.String("containerName"),
 //   			ContainerPort: jsii.Number(123),
@@ -48,13 +48,13 @@ import (
 //   	},
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		AwsVpcConfiguration: &AwsVpcConfigurationProperty{
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //
 //   			// the properties below are optional
 //   			AssignPublicIp: jsii.String("assignPublicIp"),
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
 //   		},
@@ -64,7 +64,7 @@ import (
 //   		Unit: jsii.String("unit"),
 //   		Value: jsii.Number(123),
 //   	},
-//   	ServiceRegistries: []interface{}{
+//   	ServiceRegistries: &[]interface{}{
 //   		&ServiceRegistryProperty{
 //   			ContainerName: jsii.String("containerName"),
 //   			ContainerPort: jsii.Number(123),
@@ -72,7 +72,7 @@ import (
 //   			RegistryArn: jsii.String("registryArn"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

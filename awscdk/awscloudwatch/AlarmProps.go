@@ -4,29 +4,26 @@ package awscloudwatch
 // Properties for Alarms.
 //
 // Example:
-//   var logGroup LogGroup
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   mf := logs.NewMetricFilter(this, jsii.String("MetricFilter"), &MetricFilterProps{
-//   	LogGroup: LogGroup,
-//   	MetricNamespace: jsii.String("MyApp"),
-//   	MetricName: jsii.String("Latency"),
-//   	FilterPattern: logs.FilterPattern_Exists(jsii.String("$.latency")),
-//   	MetricValue: jsii.String("$.latency"),
-//   	Dimensions: map[string]*string{
-//   		"ErrorCode": jsii.String("$.errorCode"),
+//   var deliveryStream DeliveryStream
+//
+//
+//   // Alarm that triggers when the per-second average of incoming bytes exceeds 90% of the current service limit
+//   incomingBytesPercentOfLimit := cloudwatch.NewMathExpression(&MathExpressionProps{
+//   	Expression: jsii.String("incomingBytes / 300 / bytePerSecLimit"),
+//   	UsingMetrics: map[string]IMetric{
+//   		"incomingBytes": deliveryStream.metricIncomingBytes(&MetricOptions{
+//   			Statistic: cloudwatch.Statistic_SUM,
+//   		}),
+//   		"bytePerSecLimit": deliveryStream.metric(jsii.String("BytesPerSecondLimit")),
 //   	},
-//   	Unit: cloudwatch.Unit_MILLISECONDS,
 //   })
 //
-//   //expose a metric from the metric filter
-//   metric := mf.Metric()
-//
-//   //you can use the metric to create a new alarm
-//   //you can use the metric to create a new alarm
-//   cloudwatch.NewAlarm(this, jsii.String("alarm from metric filter"), &AlarmProps{
-//   	Metric: Metric,
-//   	Threshold: jsii.Number(100),
-//   	EvaluationPeriods: jsii.Number(2),
+//   cloudwatch.NewAlarm(this, jsii.String("Alarm"), &AlarmProps{
+//   	Metric: incomingBytesPercentOfLimit,
+//   	Threshold: jsii.Number(0.9),
+//   	EvaluationPeriods: jsii.Number(3),
 //   })
 //
 type AlarmProps struct {
@@ -66,10 +63,29 @@ type AlarmProps struct {
 	// Default: - Not configured.
 	//
 	EvaluateLowSampleCountPercentile *string `field:"optional" json:"evaluateLowSampleCountPercentile" yaml:"evaluateLowSampleCountPercentile"`
+	// The evaluation window the alarm uses to select the range of metric data it evaluates.
+	//
+	// Use `EvaluationWindow.wallClockWindow()` to align the evaluated range to fixed clock
+	// boundaries that match the alarm's period, or `EvaluationWindow.slidingWindow()` for the
+	// default behavior of evaluating the most recent data points as they arrive.
+	// See: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation-window.html
+	//
+	// Default: - The alarm uses a sliding window.
+	//
+	EvaluationWindow EvaluationWindow `field:"optional" json:"evaluationWindow" yaml:"evaluationWindow"`
 	// Sets how this alarm is to handle missing data points.
 	// Default: TreatMissingData.Missing
 	//
 	TreatMissingData TreatMissingData `field:"optional" json:"treatMissingData" yaml:"treatMissingData"`
+	// The warm-up configuration for the alarm.
+	//
+	// A warm-up period keeps a newly created alarm in `INSUFFICIENT_DATA`, without performing alarm
+	// actions, until the period ends or enough metric data is available.
+	// See: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-warm-up.html
+	//
+	// Default: - No warm-up period.
+	//
+	WarmUpConfiguration *AlarmWarmUpConfiguration `field:"optional" json:"warmUpConfiguration" yaml:"warmUpConfiguration"`
 	// The metric to add the alarm on.
 	//
 	// Metric objects can be obtained from most resources, or you can construct

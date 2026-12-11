@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReportGenerator.
-// Experimental.
 type IReportGeneratorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReportGenerator resource.
-	// Experimental.
 	ReportGeneratorRef() *ReportGeneratorReference
 }
 

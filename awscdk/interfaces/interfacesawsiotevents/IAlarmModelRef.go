@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AlarmModel.
-// Experimental.
 type IAlarmModelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AlarmModel resource.
-	// Experimental.
 	AlarmModelRef() *AlarmModelReference
 }
 

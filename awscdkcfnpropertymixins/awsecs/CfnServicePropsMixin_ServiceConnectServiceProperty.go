@@ -11,7 +11,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   serviceConnectServiceProperty := &ServiceConnectServiceProperty{
-//   	ClientAliases: []interface{}{
+//   	ClientAliases: &[]interface{}{
 //   		&ServiceConnectClientAliasProperty{
 //   			DnsName: jsii.String("dnsName"),
 //   			Port: jsii.Number(123),

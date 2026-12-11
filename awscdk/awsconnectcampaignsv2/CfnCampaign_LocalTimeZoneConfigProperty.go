@@ -10,7 +10,7 @@ package awsconnectcampaignsv2
 //
 //   localTimeZoneConfigProperty := &LocalTimeZoneConfigProperty{
 //   	DefaultTimeZone: jsii.String("defaultTimeZone"),
-//   	LocalTimeZoneDetection: []*string{
+//   	LocalTimeZoneDetection: &[]*string{
 //   		jsii.String("localTimeZoneDetection"),
 //   	},
 //   	LocalTimeZoneDetectionScope: jsii.String("localTimeZoneDetectionScope"),

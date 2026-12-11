@@ -9,7 +9,7 @@ package awscases
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   fieldGroupProperty := &FieldGroupProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldItemProperty{
 //   			Id: jsii.String("id"),
 //   		},

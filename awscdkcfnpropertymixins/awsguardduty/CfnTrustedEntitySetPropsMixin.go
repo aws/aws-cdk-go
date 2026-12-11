@@ -31,7 +31,7 @@ import (
 //   	Format: jsii.String("format"),
 //   	Location: jsii.String("location"),
 //   	Name: jsii.String("name"),
-//   	Tags: []TagItemProperty{
+//   	Tags: &[]TagItemProperty{
 //   		&TagItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,7 +10,7 @@ package awsbedrockagentcore
 //   	AgentRuntimeArn: jsii.String("agentRuntimeArn"),
 //   	AgentRuntimeId: jsii.String("agentRuntimeId"),
 //   	AgentRuntimeName: jsii.String("agentRuntimeName"),
-//   	FilesystemConfigurations: []interface{}{
+//   	FilesystemConfigurations: &[]interface{}{
 //   		&FilesystemConfigurationProperty{
 //   			EfsAccessPoint: &EfsAccessPointConfigurationProperty{
 //   				AccessPointArn: jsii.String("accessPointArn"),
@@ -32,10 +32,10 @@ package awsbedrockagentcore
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		NetworkMode: jsii.String("networkMode"),
 //   		NetworkModeConfig: &VpcConfigProperty{
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},

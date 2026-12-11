@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnConnectionGroup) validateSetTagsParameters(val *[]*awscdk.
 	return nil
 }
 
+func (j *jsiiProxy_CfnConnectionGroup) validateSetViewerFallbackParameters(val interface{}) error {
+	return nil
+}
+
 func validateNewCfnConnectionGroupParameters(scope constructs.Construct, id *string, props *CfnConnectionGroupProps) error {
 	return nil
 }

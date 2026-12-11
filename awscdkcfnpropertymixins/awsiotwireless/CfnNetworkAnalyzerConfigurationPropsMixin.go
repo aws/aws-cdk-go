@@ -24,17 +24,17 @@ import (
 //   cfnNetworkAnalyzerConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_iotwireless.NewCfnNetworkAnalyzerConfigurationPropsMixin(&CfnNetworkAnalyzerConfigurationMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TraceContent: traceContent,
-//   	WirelessDevices: []*string{
+//   	WirelessDevices: &[]*string{
 //   		jsii.String("wirelessDevices"),
 //   	},
-//   	WirelessGateways: []*string{
+//   	WirelessGateways: &[]*string{
 //   		jsii.String("wirelessGateways"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

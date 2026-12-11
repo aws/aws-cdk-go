@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Instance.
-// Experimental.
 type IInstanceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Instance resource.
-	// Experimental.
 	InstanceRef() *InstanceReference
 }
 

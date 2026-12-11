@@ -17,7 +17,7 @@ import (
 //
 //   pipelines.NewCodeBuildStep(jsii.String("Synth"), &CodeBuildStepProps{
 //   	// ...standard ShellStep props...
-//   	Commands: []*string{
+//   	Commands: &[]*string{
 //   	},
 //   	Env: map[string]interface{}{
 //   	},
@@ -40,13 +40,13 @@ import (
 //   		Privileged: jsii.Boolean(true),
 //   		DockerServer: &DockerServerOptions{
 //   			ComputeType: codebuild.DockerServerComputeType_SMALL,
-//   			SecurityGroups: []ISecurityGroup{
+//   			SecurityGroups: &[]ISecurityGroup{
 //   				mySecurityGroup,
 //   			},
 //   		},
 //   	},
 //   	Timeout: awscdk.Duration_Minutes(jsii.Number(90)),
-//   	FileSystemLocations: []IFileSystemLocation{
+//   	FileSystemLocations: &[]IFileSystemLocation{
 //   		codebuild.FileSystemLocation_Efs(&EfsFileSystemLocationProps{
 //   			Identifier: jsii.String("myidentifier2"),
 //   			Location: jsii.String("myclodation.mydnsroot.com:/loc"),
@@ -60,7 +60,7 @@ import (
 //   	SubnetSelection: &SubnetSelection{
 //   		SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 //   	},
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		mySecurityGroup,
 //   	},
 //
@@ -68,7 +68,7 @@ import (
 //   	Cache: codebuild.Cache_Bucket(s3.NewBucket(this, jsii.String("Cache"))),
 //
 //   	// Additional policy statements for the execution role
-//   	RolePolicyStatements: []PolicyStatement{
+//   	RolePolicyStatements: &[]PolicyStatement{
 //   		iam.NewPolicyStatement(&PolicyStatementProps{
 //   		}),
 //   	},

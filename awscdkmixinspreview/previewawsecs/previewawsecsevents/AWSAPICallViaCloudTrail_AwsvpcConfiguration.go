@@ -9,10 +9,10 @@ package previewawsecsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   awsvpcConfiguration := &AwsvpcConfiguration{
-//   	AssignPublicIp: []*string{
+//   	AssignPublicIp: &[]*string{
 //   		jsii.String("assignPublicIp"),
 //   	},
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
 //   }

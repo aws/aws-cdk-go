@@ -7,7 +7,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   inferenceSpecificationProperty := &InferenceSpecificationProperty{
-//   	Containers: []interface{}{
+//   	Containers: &[]interface{}{
 //   		&ModelPackageContainerDefinitionProperty{
 //   			Image: jsii.String("image"),
 //
@@ -28,16 +28,16 @@ package awssagemaker
 //   	},
 //
 //   	// the properties below are optional
-//   	SupportedContentTypes: []*string{
+//   	SupportedContentTypes: &[]*string{
 //   		jsii.String("supportedContentTypes"),
 //   	},
-//   	SupportedRealtimeInferenceInstanceTypes: []*string{
+//   	SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   		jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   	},
-//   	SupportedResponseMimeTypes: []*string{
+//   	SupportedResponseMimeTypes: &[]*string{
 //   		jsii.String("supportedResponseMimeTypes"),
 //   	},
-//   	SupportedTransformInstanceTypes: []*string{
+//   	SupportedTransformInstanceTypes: &[]*string{
 //   		jsii.String("supportedTransformInstanceTypes"),
 //   	},
 //   }

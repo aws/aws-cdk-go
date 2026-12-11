@@ -12,138 +12,138 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: []*string{
+//   	AwsRegion: &[]*string{
 //   		jsii.String("awsRegion"),
 //   	},
-//   	EventId: []*string{
+//   	EventId: &[]*string{
 //   		jsii.String("eventId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventName: []*string{
+//   	EventName: &[]*string{
 //   		jsii.String("eventName"),
 //   	},
-//   	EventSource: []*string{
+//   	EventSource: &[]*string{
 //   		jsii.String("eventSource"),
 //   	},
-//   	EventTime: []*string{
+//   	EventTime: &[]*string{
 //   		jsii.String("eventTime"),
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	EventVersion: []*string{
+//   	EventVersion: &[]*string{
 //   		jsii.String("eventVersion"),
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
 //   	RequestParameters: &RequestParameters{
-//   		LanguageCode: []*string{
+//   		LanguageCode: &[]*string{
 //   			jsii.String("languageCode"),
 //   		},
 //   		Media: &Media{
-//   			MediaFileUri: []*string{
+//   			MediaFileUri: &[]*string{
 //   				jsii.String("mediaFileUri"),
 //   			},
 //   		},
-//   		MediaFormat: []*string{
+//   		MediaFormat: &[]*string{
 //   			jsii.String("mediaFormat"),
 //   		},
-//   		MediaSampleRateHertz: []*string{
+//   		MediaSampleRateHertz: &[]*string{
 //   			jsii.String("mediaSampleRateHertz"),
 //   		},
 //   		Settings: &Settings{
-//   			ChannelIdentification: []*string{
+//   			ChannelIdentification: &[]*string{
 //   				jsii.String("channelIdentification"),
 //   			},
-//   			VocabularyName: []*string{
+//   			VocabularyName: &[]*string{
 //   				jsii.String("vocabularyName"),
 //   			},
 //   		},
-//   		TranscriptionJobName: []*string{
+//   		TranscriptionJobName: &[]*string{
 //   			jsii.String("transcriptionJobName"),
 //   		},
-//   		VocabularyName: []*string{
+//   		VocabularyName: &[]*string{
 //   			jsii.String("vocabularyName"),
 //   		},
 //   	},
 //   	ResponseElements: &ResponseElements{
-//   		LanguageCode: []*string{
+//   		LanguageCode: &[]*string{
 //   			jsii.String("languageCode"),
 //   		},
 //   		TranscriptionJob: &TranscriptionJob{
-//   			CreationTime: []*string{
+//   			CreationTime: &[]*string{
 //   				jsii.String("creationTime"),
 //   			},
-//   			LanguageCode: []*string{
+//   			LanguageCode: &[]*string{
 //   				jsii.String("languageCode"),
 //   			},
 //   			Media: &Media1{
-//   				MediaFileUri: []*string{
+//   				MediaFileUri: &[]*string{
 //   					jsii.String("mediaFileUri"),
 //   				},
 //   			},
-//   			MediaFormat: []*string{
+//   			MediaFormat: &[]*string{
 //   				jsii.String("mediaFormat"),
 //   			},
-//   			MediaSampleRateHertz: []*string{
+//   			MediaSampleRateHertz: &[]*string{
 //   				jsii.String("mediaSampleRateHertz"),
 //   			},
 //   			Settings: &Settings1{
-//   				ChannelIdentification: []*string{
+//   				ChannelIdentification: &[]*string{
 //   					jsii.String("channelIdentification"),
 //   				},
-//   				VocabularyName: []*string{
+//   				VocabularyName: &[]*string{
 //   					jsii.String("vocabularyName"),
 //   				},
 //   			},
-//   			TranscriptionJobName: []*string{
+//   			TranscriptionJobName: &[]*string{
 //   				jsii.String("transcriptionJobName"),
 //   			},
-//   			TranscriptionJobStatus: []*string{
+//   			TranscriptionJobStatus: &[]*string{
 //   				jsii.String("transcriptionJobStatus"),
 //   			},
 //   		},
-//   		VocabularyName: []*string{
+//   		VocabularyName: &[]*string{
 //   			jsii.String("vocabularyName"),
 //   		},
-//   		VocabularyState: []*string{
+//   		VocabularyState: &[]*string{
 //   			jsii.String("vocabularyState"),
 //   		},
 //   	},
-//   	SourceIpAddress: []*string{
+//   	SourceIpAddress: &[]*string{
 //   		jsii.String("sourceIpAddress"),
 //   	},
-//   	UserAgent: []*string{
+//   	UserAgent: &[]*string{
 //   		jsii.String("userAgent"),
 //   	},
 //   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: []*string{
+//   		AccessKeyId: &[]*string{
 //   			jsii.String("accessKeyId"),
 //   		},
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		PrincipalId: []*string{
+//   		PrincipalId: &[]*string{
 //   			jsii.String("principalId"),
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
-//   		UserName: []*string{
+//   		UserName: &[]*string{
 //   			jsii.String("userName"),
 //   		},
 //   	},

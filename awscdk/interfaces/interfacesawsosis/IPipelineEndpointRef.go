@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PipelineEndpoint.
-// Experimental.
 type IPipelineEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PipelineEndpoint resource.
-	// Experimental.
 	PipelineEndpointRef() *PipelineEndpointReference
 }
 

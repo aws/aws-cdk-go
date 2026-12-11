@@ -10,7 +10,7 @@ package awsconnectcampaignsv2
 //
 //   communicationLimitsConfigProperty := &CommunicationLimitsConfigProperty{
 //   	AllChannelsSubtypes: &CommunicationLimitsProperty{
-//   		CommunicationLimitList: []interface{}{
+//   		CommunicationLimitList: &[]interface{}{
 //   			&CommunicationLimitProperty{
 //   				Frequency: jsii.Number(123),
 //   				MaxCountPerRecipient: jsii.Number(123),

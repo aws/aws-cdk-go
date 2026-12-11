@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkConnector.
-// Experimental.
 type INetworkConnectorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkConnector resource.
-	// Experimental.
 	NetworkConnectorRef() *NetworkConnectorReference
 }
 

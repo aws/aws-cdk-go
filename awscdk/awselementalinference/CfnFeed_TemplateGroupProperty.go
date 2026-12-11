@@ -8,7 +8,7 @@ package awselementalinference
 //
 //   templateGroupProperty := &TemplateGroupProperty{
 //   	Name: jsii.String("name"),
-//   	TemplateUris: []*string{
+//   	TemplateUris: &[]*string{
 //   		jsii.String("templateUris"),
 //   	},
 //   }

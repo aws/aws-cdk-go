@@ -9,7 +9,7 @@ package awsappsync
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cachingConfigProperty := &CachingConfigProperty{
-//   	CachingKeys: []*string{
+//   	CachingKeys: &[]*string{
 //   		jsii.String("cachingKeys"),
 //   	},
 //   	Ttl: jsii.Number(123),

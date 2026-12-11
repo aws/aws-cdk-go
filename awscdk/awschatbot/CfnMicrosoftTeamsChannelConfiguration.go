@@ -30,17 +30,17 @@ import (
 //   	TeamsTenantId: jsii.String("teamsTenantId"),
 //
 //   	// the properties below are optional
-//   	CustomizationResourceArns: []*string{
+//   	CustomizationResourceArns: &[]*string{
 //   		jsii.String("customizationResourceArns"),
 //   	},
-//   	GuardrailPolicies: []*string{
+//   	GuardrailPolicies: &[]*string{
 //   		jsii.String("guardrailPolicies"),
 //   	},
 //   	LoggingLevel: jsii.String("loggingLevel"),
-//   	SnsTopicArns: []*string{
+//   	SnsTopicArns: &[]*string{
 //   		jsii.String("snsTopicArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

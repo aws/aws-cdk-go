@@ -27,7 +27,7 @@ import (
 //   	FailureMode: jsii.String("failureMode"),
 //   	HookStatus: jsii.String("hookStatus"),
 //   	LambdaFunction: jsii.String("lambdaFunction"),
-//   	TargetOperations: []*string{
+//   	TargetOperations: &[]*string{
 //   		jsii.String("targetOperations"),
 //   	},
 //
@@ -42,24 +42,24 @@ import (
 //
 //   		// the properties below are optional
 //   		StackNames: &StackNamesProperty{
-//   			Exclude: []*string{
+//   			Exclude: &[]*string{
 //   				jsii.String("exclude"),
 //   			},
-//   			Include: []*string{
+//   			Include: &[]*string{
 //   				jsii.String("include"),
 //   			},
 //   		},
 //   		StackRoles: &StackRolesProperty{
-//   			Exclude: []*string{
+//   			Exclude: &[]*string{
 //   				jsii.String("exclude"),
 //   			},
-//   			Include: []*string{
+//   			Include: &[]*string{
 //   				jsii.String("include"),
 //   			},
 //   		},
 //   	},
 //   	TargetFilters: &TargetFiltersProperty{
-//   		Targets: []interface{}{
+//   		Targets: &[]interface{}{
 //   			&HookTargetProperty{
 //   				Action: jsii.String("action"),
 //   				InvocationPoint: jsii.String("invocationPoint"),
@@ -68,13 +68,13 @@ import (
 //   		},
 //
 //   		// the properties below are optional
-//   		Actions: []*string{
+//   		Actions: &[]*string{
 //   			jsii.String("actions"),
 //   		},
-//   		InvocationPoints: []*string{
+//   		InvocationPoints: &[]*string{
 //   			jsii.String("invocationPoints"),
 //   		},
-//   		TargetNames: []*string{
+//   		TargetNames: &[]*string{
 //   			jsii.String("targetNames"),
 //   		},
 //   	},

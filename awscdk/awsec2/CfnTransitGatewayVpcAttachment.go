@@ -21,21 +21,21 @@ import (
 //   var options interface{}
 //
 //   cfnTransitGatewayVpcAttachment := awscdk.Aws_ec2.NewCfnTransitGatewayVpcAttachment(this, jsii.String("MyCfnTransitGatewayVpcAttachment"), &CfnTransitGatewayVpcAttachmentProps{
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	TransitGatewayId: jsii.String("transitGatewayId"),
 //   	VpcId: jsii.String("vpcId"),
 //
 //   	// the properties below are optional
-//   	AddSubnetIds: []*string{
+//   	AddSubnetIds: &[]*string{
 //   		jsii.String("addSubnetIds"),
 //   	},
 //   	Options: options,
-//   	RemoveSubnetIds: []*string{
+//   	RemoveSubnetIds: &[]*string{
 //   		jsii.String("removeSubnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

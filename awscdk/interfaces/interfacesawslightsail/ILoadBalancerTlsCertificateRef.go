@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LoadBalancerTlsCertificate.
-// Experimental.
 type ILoadBalancerTlsCertificateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LoadBalancerTlsCertificate resource.
-	// Experimental.
 	LoadBalancerTlsCertificateRef() *LoadBalancerTlsCertificateReference
 }
 

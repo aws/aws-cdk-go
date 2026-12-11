@@ -31,12 +31,12 @@ import (
 //   	Name: jsii.String("name"),
 //   	RecordingReconnectWindowSeconds: jsii.Number(123),
 //   	RenditionConfiguration: &RenditionConfigurationProperty{
-//   		Renditions: []*string{
+//   		Renditions: &[]*string{
 //   			jsii.String("renditions"),
 //   		},
 //   		RenditionSelection: jsii.String("renditionSelection"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -45,7 +45,7 @@ import (
 //   	ThumbnailConfiguration: &ThumbnailConfigurationProperty{
 //   		RecordingMode: jsii.String("recordingMode"),
 //   		Resolution: jsii.String("resolution"),
-//   		Storage: []*string{
+//   		Storage: &[]*string{
 //   			jsii.String("storage"),
 //   		},
 //   		TargetIntervalSeconds: jsii.Number(123),

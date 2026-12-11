@@ -10,7 +10,7 @@ package awscodebuild
 //
 //   fleetProxyRuleProperty := &FleetProxyRuleProperty{
 //   	Effect: jsii.String("effect"),
-//   	Entities: []*string{
+//   	Entities: &[]*string{
 //   		jsii.String("entities"),
 //   	},
 //   	Type: jsii.String("type"),

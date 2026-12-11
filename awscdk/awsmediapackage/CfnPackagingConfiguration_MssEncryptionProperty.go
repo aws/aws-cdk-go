@@ -11,7 +11,7 @@ package awsmediapackage
 //   mssEncryptionProperty := &MssEncryptionProperty{
 //   	SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   		RoleArn: jsii.String("roleArn"),
-//   		SystemIds: []*string{
+//   		SystemIds: &[]*string{
 //   			jsii.String("systemIds"),
 //   		},
 //   		Url: jsii.String("url"),

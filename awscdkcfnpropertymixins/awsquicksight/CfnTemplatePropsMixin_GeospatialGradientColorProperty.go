@@ -16,7 +16,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	NullDataVisibility: jsii.String("nullDataVisibility"),
-//   	StepColors: []interface{}{
+//   	StepColors: &[]interface{}{
 //   		&GeospatialGradientStepColorProperty{
 //   			Color: jsii.String("color"),
 //   			DataValue: jsii.Number(123),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationFleetAssociation.
-// Experimental.
 type IApplicationFleetAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationFleetAssociation resource.
-	// Experimental.
 	ApplicationFleetAssociationRef() *ApplicationFleetAssociationReference
 }
 

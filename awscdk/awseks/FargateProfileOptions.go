@@ -12,7 +12,7 @@ import (
 //   var cluster Cluster
 //
 //   cluster.AddFargateProfile(jsii.String("MyProfile"), &FargateProfileOptions{
-//   	Selectors: []Selector{
+//   	Selectors: &[]Selector{
 //   		&Selector{
 //   			Namespace: jsii.String("default"),
 //   		},

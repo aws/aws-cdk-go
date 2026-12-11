@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   columnGroupSchemaProperty := &ColumnGroupSchemaProperty{
-//   	ColumnGroupColumnSchemaList: []interface{}{
+//   	ColumnGroupColumnSchemaList: &[]interface{}{
 //   		&ColumnGroupColumnSchemaProperty{
 //   			Name: jsii.String("name"),
 //   		},

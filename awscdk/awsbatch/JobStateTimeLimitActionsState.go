@@ -5,7 +5,7 @@ package awsbatch
 //
 // Example:
 //   batch.NewJobQueue(this, jsii.String("JobQueue"), &JobQueueProps{
-//   	JobStateTimeLimitActions: []JobStateTimeLimitAction{
+//   	JobStateTimeLimitActions: &[]JobStateTimeLimitAction{
 //   		&JobStateTimeLimitAction{
 //   			Action: batch.JobStateTimeLimitActionsAction_CANCEL,
 //   			MaxTime: cdk.Duration_Minutes(jsii.Number(10)),

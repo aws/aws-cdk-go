@@ -16,7 +16,7 @@ package awsdatazone
 //   	EnvironmentBlueprintIdentifier: jsii.String("environmentBlueprintIdentifier"),
 //   	Name: jsii.String("name"),
 //   	ProjectIdentifier: jsii.String("projectIdentifier"),
-//   	UserParameters: []interface{}{
+//   	UserParameters: &[]interface{}{
 //   		&EnvironmentParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

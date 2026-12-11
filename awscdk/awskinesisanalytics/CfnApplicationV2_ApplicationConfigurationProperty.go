@@ -39,7 +39,7 @@ package awskinesisanalytics
 //   		RollbackEnabled: jsii.Boolean(false),
 //   	},
 //   	EnvironmentProperties: &EnvironmentPropertiesProperty{
-//   		PropertyGroups: []interface{}{
+//   		PropertyGroups: &[]interface{}{
 //   			&PropertyGroupProperty{
 //   				PropertyGroupId: jsii.String("propertyGroupId"),
 //   				PropertyMap: map[string]*string{
@@ -74,10 +74,10 @@ package awskinesisanalytics
 //   		},
 //   	},
 //   	SqlApplicationConfiguration: &SqlApplicationConfigurationProperty{
-//   		Inputs: []interface{}{
+//   		Inputs: &[]interface{}{
 //   			&InputProperty{
 //   				InputSchema: &InputSchemaProperty{
-//   					RecordColumns: []interface{}{
+//   					RecordColumns: &[]interface{}{
 //   						&RecordColumnProperty{
 //   							Name: jsii.String("name"),
 //   							SqlType: jsii.String("sqlType"),
@@ -124,12 +124,12 @@ package awskinesisanalytics
 //   			},
 //   		},
 //   	},
-//   	VpcConfigurations: []interface{}{
+//   	VpcConfigurations: &[]interface{}{
 //   		&VpcConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},
@@ -140,7 +140,7 @@ package awskinesisanalytics
 //   				DatabaseArn: jsii.String("databaseArn"),
 //   			},
 //   		},
-//   		CustomArtifactsConfiguration: []interface{}{
+//   		CustomArtifactsConfiguration: &[]interface{}{
 //   			&CustomArtifactConfigurationProperty{
 //   				ArtifactType: jsii.String("artifactType"),
 //

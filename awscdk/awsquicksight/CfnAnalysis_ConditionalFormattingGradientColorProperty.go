@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   conditionalFormattingGradientColorProperty := &ConditionalFormattingGradientColorProperty{
 //   	Color: &GradientColorProperty{
-//   		Stops: []interface{}{
+//   		Stops: &[]interface{}{
 //   			&GradientStopProperty{
 //   				GradientOffset: jsii.Number(123),
 //

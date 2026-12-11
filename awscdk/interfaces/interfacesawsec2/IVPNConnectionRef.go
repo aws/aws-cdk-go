@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPNConnection.
-// Experimental.
 type IVPNConnectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPNConnection resource.
-	// Experimental.
 	VpnConnectionRef() *VPNConnectionReference
 }
 

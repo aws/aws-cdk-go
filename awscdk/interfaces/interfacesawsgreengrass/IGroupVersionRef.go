@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GroupVersion.
-// Experimental.
 type IGroupVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GroupVersion resource.
-	// Experimental.
 	GroupVersionRef() *GroupVersionReference
 }
 

@@ -11,10 +11,10 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ssmAssociationProperty := &SsmAssociationProperty{
-//   	AssociationParameters: []interface{}{
+//   	AssociationParameters: &[]interface{}{
 //   		&AssociationParameterProperty{
 //   			Key: jsii.String("key"),
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

@@ -31,16 +31,16 @@ import (
 //
 //   cfnCustomDataIdentifierPropsMixin := awscdkcfnpropertymixins.Aws_macie.NewCfnCustomDataIdentifierPropsMixin(&CfnCustomDataIdentifierMixinProps{
 //   	Description: jsii.String("description"),
-//   	IgnoreWords: []*string{
+//   	IgnoreWords: &[]*string{
 //   		jsii.String("ignoreWords"),
 //   	},
-//   	Keywords: []*string{
+//   	Keywords: &[]*string{
 //   		jsii.String("keywords"),
 //   	},
 //   	MaximumMatchDistance: jsii.Number(123),
 //   	Name: jsii.String("name"),
 //   	Regex: jsii.String("regex"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

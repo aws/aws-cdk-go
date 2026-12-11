@@ -7,7 +7,7 @@ package previewawsbedrockagentcoremixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnCodeInterpreterCustomUsageLogsDestProps := &CfnCodeInterpreterCustomUsageLogsDestProps{
-//   	RecordFields: []CfnCodeInterpreterCustomUsageLogsRecordFields{
+//   	RecordFields: &[]CfnCodeInterpreterCustomUsageLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnCodeInterpreterCustomUsageLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

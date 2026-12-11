@@ -9,7 +9,7 @@ import (
 // Example:
 //   // Redundant pipelines with explicit AZs
 //   awsmedialivealpha.InputConfiguration_MediaConnectRouter(&MediaConnectRouterInputProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   		jsii.String("us-east-1b"),
 //   	},

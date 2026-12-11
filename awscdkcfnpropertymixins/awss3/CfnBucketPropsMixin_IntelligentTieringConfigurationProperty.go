@@ -14,13 +14,13 @@ package awss3
 //   	Id: jsii.String("id"),
 //   	Prefix: jsii.String("prefix"),
 //   	Status: jsii.String("status"),
-//   	TagFilters: []interface{}{
+//   	TagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tierings: []interface{}{
+//   	Tierings: &[]interface{}{
 //   		&TieringProperty{
 //   			AccessTier: jsii.String("accessTier"),
 //   			Days: jsii.Number(123),

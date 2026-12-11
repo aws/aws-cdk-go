@@ -11,10 +11,10 @@ package pipelines
 //   var step Step
 //
 //   waveProps := &WaveProps{
-//   	Post: []Step{
+//   	Post: &[]Step{
 //   		step,
 //   	},
-//   	Pre: []Step{
+//   	Pre: &[]Step{
 //   		step,
 //   	},
 //   }

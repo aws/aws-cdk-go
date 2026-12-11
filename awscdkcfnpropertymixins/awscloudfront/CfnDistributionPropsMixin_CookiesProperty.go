@@ -18,7 +18,7 @@ package awscloudfront
 //
 //   cookiesProperty := &CookiesProperty{
 //   	Forward: jsii.String("forward"),
-//   	WhitelistedNames: []*string{
+//   	WhitelistedNames: &[]*string{
 //   		jsii.String("whitelistedNames"),
 //   	},
 //   }

@@ -19,7 +19,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	EnvironmentName: jsii.String("environmentName"),
 //   	OperationsRole: jsii.String("operationsRole"),
-//   	OptionSettings: []interface{}{
+//   	OptionSettings: &[]interface{}{
 //   		&OptionSettingProperty{
 //   			Namespace: jsii.String("namespace"),
 //   			OptionName: jsii.String("optionName"),
@@ -31,7 +31,7 @@ import (
 //   	},
 //   	PlatformArn: jsii.String("platformArn"),
 //   	SolutionStackName: jsii.String("solutionStackName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

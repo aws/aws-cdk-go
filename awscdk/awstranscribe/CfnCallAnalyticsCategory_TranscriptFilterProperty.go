@@ -7,7 +7,7 @@ package awstranscribe
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   transcriptFilterProperty := &TranscriptFilterProperty{
-//   	Targets: []*string{
+//   	Targets: &[]*string{
 //   		jsii.String("targets"),
 //   	},
 //   	TranscriptFilterType: jsii.String("transcriptFilterType"),

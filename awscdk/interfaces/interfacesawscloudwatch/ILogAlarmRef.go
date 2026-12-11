@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LogAlarm.
-// Experimental.
 type ILogAlarmRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LogAlarm resource.
-	// Experimental.
 	LogAlarmRef() *LogAlarmReference
 }
 

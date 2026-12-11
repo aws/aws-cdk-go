@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ChannelPolicy.
-// Experimental.
 type IChannelPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ChannelPolicy resource.
-	// Experimental.
 	ChannelPolicyRef() *ChannelPolicyReference
 }
 

@@ -9,13 +9,13 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   location := &Location{
-//   	FilePath: []*string{
+//   	FilePath: &[]*string{
 //   		jsii.String("filePath"),
 //   	},
-//   	FilePosition: []*string{
+//   	FilePosition: &[]*string{
 //   		jsii.String("filePosition"),
 //   	},
-//   	RelativeFileVersion: []*string{
+//   	RelativeFileVersion: &[]*string{
 //   		jsii.String("relativeFileVersion"),
 //   	},
 //   }

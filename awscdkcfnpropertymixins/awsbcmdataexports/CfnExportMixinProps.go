@@ -39,7 +39,7 @@ package awsbcmdataexports
 //   			Frequency: jsii.String("frequency"),
 //   		},
 //   	},
-//   	Tags: []ResourceTagProperty{
+//   	Tags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

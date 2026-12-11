@@ -7,7 +7,7 @@ package previewawseksmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnCapabilityEksCapabilityKroLogsDestProps := &CfnCapabilityEksCapabilityKroLogsDestProps{
-//   	RecordFields: []CfnCapabilityEksCapabilityKroLogsRecordFields{
+//   	RecordFields: &[]CfnCapabilityEksCapabilityKroLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityKroLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

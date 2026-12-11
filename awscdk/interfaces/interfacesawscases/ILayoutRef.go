@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Layout.
-// Experimental.
 type ILayoutRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Layout resource.
-	// Experimental.
 	LayoutRef() *LayoutReference
 }
 

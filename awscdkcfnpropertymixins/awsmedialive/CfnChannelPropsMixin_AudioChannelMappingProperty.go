@@ -11,7 +11,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   audioChannelMappingProperty := &AudioChannelMappingProperty{
-//   	InputChannelLevels: []interface{}{
+//   	InputChannelLevels: &[]interface{}{
 //   		&InputChannelLevelProperty{
 //   			Gain: jsii.Number(123),
 //   			InputChannel: jsii.Number(123),

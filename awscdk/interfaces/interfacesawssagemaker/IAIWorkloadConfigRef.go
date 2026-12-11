@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AIWorkloadConfig.
-// Experimental.
 type IAIWorkloadConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AIWorkloadConfig resource.
-	// Experimental.
 	AiWorkloadConfigRef() *AIWorkloadConfigReference
 }
 

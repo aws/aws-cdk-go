@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAgentGoal := awscdk.Aws_wellarchitected.NewCfnAgentGoal(this, jsii.String("MyCfnAgentGoal"), &CfnAgentGoalProps{
-//   	Pillars: []*string{
+//   	Pillars: &[]*string{
 //   		jsii.String("pillars"),
 //   	},
 //   	ProfileArn: jsii.String("profileArn"),

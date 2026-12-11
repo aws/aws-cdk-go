@@ -11,7 +11,7 @@ package awsgamelift
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   linuxCapabilitiesProperty := &LinuxCapabilitiesProperty{
-//   	Include: []*string{
+//   	Include: &[]*string{
 //   		jsii.String("include"),
 //   	},
 //   }

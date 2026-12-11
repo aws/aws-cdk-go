@@ -27,17 +27,17 @@ import (
 //
 //   cfnBackupPlanPropsMixin := awscdkcfnpropertymixins.Aws_backup.NewCfnBackupPlanPropsMixin(&CfnBackupPlanMixinProps{
 //   	BackupPlan: &BackupPlanResourceTypeProperty{
-//   		AdvancedBackupSettings: []interface{}{
+//   		AdvancedBackupSettings: &[]interface{}{
 //   			&AdvancedBackupSettingResourceTypeProperty{
 //   				BackupOptions: backupOptions,
 //   				ResourceType: jsii.String("resourceType"),
 //   			},
 //   		},
 //   		BackupPlanName: jsii.String("backupPlanName"),
-//   		BackupPlanRule: []interface{}{
+//   		BackupPlanRule: &[]interface{}{
 //   			&BackupRuleResourceTypeProperty{
 //   				CompletionWindowMinutes: jsii.Number(123),
-//   				CopyActions: []interface{}{
+//   				CopyActions: &[]interface{}{
 //   					&CopyActionResourceTypeProperty{
 //   						DestinationBackupVaultArn: jsii.String("destinationBackupVaultArn"),
 //   						Lifecycle: &LifecycleResourceTypeProperty{
@@ -48,9 +48,9 @@ import (
 //   					},
 //   				},
 //   				EnableContinuousBackup: jsii.Boolean(false),
-//   				IndexActions: []interface{}{
+//   				IndexActions: &[]interface{}{
 //   					&IndexActionsResourceTypeProperty{
-//   						ResourceTypes: []*string{
+//   						ResourceTypes: &[]*string{
 //   							jsii.String("resourceTypes"),
 //   						},
 //   					},
@@ -64,7 +64,7 @@ import (
 //   					"recoveryPointTagsKey": jsii.String("recoveryPointTags"),
 //   				},
 //   				RuleName: jsii.String("ruleName"),
-//   				ScanActions: []interface{}{
+//   				ScanActions: &[]interface{}{
 //   					&ScanActionResourceTypeProperty{
 //   						MalwareScanner: jsii.String("malwareScanner"),
 //   						ScanMode: jsii.String("scanMode"),
@@ -77,10 +77,10 @@ import (
 //   				TargetLogicallyAirGappedBackupVaultArn: jsii.String("targetLogicallyAirGappedBackupVaultArn"),
 //   			},
 //   		},
-//   		ScanSettings: []interface{}{
+//   		ScanSettings: &[]interface{}{
 //   			&ScanSettingResourceTypeProperty{
 //   				MalwareScanner: jsii.String("malwareScanner"),
-//   				ResourceTypes: []*string{
+//   				ResourceTypes: &[]*string{
 //   					jsii.String("resourceTypes"),
 //   				},
 //   				ScannerRoleArn: jsii.String("scannerRoleArn"),

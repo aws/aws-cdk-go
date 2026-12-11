@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PerfReports.
-// Experimental.
 type IPerfReportsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PerfReports resource.
-	// Experimental.
 	PerfReportsRef() *PerfReportsReference
 }
 

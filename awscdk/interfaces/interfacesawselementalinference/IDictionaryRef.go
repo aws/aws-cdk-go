@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Dictionary.
-// Experimental.
 type IDictionaryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Dictionary resource.
-	// Experimental.
 	DictionaryRef() *DictionaryReference
 }
 

@@ -9,7 +9,7 @@ package awsvpclattice
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   httpMatchProperty := &HttpMatchProperty{
-//   	HeaderMatches: []interface{}{
+//   	HeaderMatches: &[]interface{}{
 //   		&HeaderMatchProperty{
 //   			Match: &HeaderMatchTypeProperty{
 //   				Contains: jsii.String("contains"),

@@ -13,7 +13,7 @@ import (
 //
 //   network := medialive.NewNetwork(stack, jsii.String("Network"), &NetworkProps{
 //   	NetworkName: jsii.String("on-prem-network"),
-//   	IpPools: []*string{
+//   	IpPools: &[]*string{
 //   		jsii.String("192.168.1.0/24"),
 //   	},
 //   })
@@ -22,10 +22,10 @@ import (
 //   	InputName: jsii.String("on-prem-rtp"),
 //   	InputNetworkLocation: medialive.InputNetworkLocation_ON_PREMISES(),
 //   	Input: medialive.InputConfiguration_RtpPush(&PushInputProps{
-//   		Destinations: []PushInputDestination{
+//   		Destinations: &[]PushInputDestination{
 //   			&PushInputDestination{
 //   				Network: *Network,
-//   				NetworkRoutes: []NetworkRoute{
+//   				NetworkRoutes: &[]NetworkRoute{
 //   					&NetworkRoute{
 //   						Cidr: jsii.String("10.0.0.0/24"),
 //   						Gateway: jsii.String("10.0.0.1"),

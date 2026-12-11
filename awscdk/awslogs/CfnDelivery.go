@@ -30,12 +30,12 @@ import (
 //
 //   	// the properties below are optional
 //   	FieldDelimiter: jsii.String("fieldDelimiter"),
-//   	RecordFields: []*string{
+//   	RecordFields: &[]*string{
 //   		jsii.String("recordFields"),
 //   	},
 //   	S3EnableHiveCompatiblePath: jsii.Boolean(false),
 //   	S3SuffixPath: jsii.String("s3SuffixPath"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StreamingDistribution.
-// Experimental.
 type IStreamingDistributionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StreamingDistribution resource.
-	// Experimental.
 	StreamingDistributionRef() *StreamingDistributionReference
 }
 

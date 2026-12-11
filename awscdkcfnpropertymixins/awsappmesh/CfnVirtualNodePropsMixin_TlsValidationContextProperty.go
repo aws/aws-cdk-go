@@ -11,14 +11,14 @@ package awsappmesh
 //   tlsValidationContextProperty := &TlsValidationContextProperty{
 //   	SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   		Match: &SubjectAlternativeNameMatchersProperty{
-//   			Exact: []*string{
+//   			Exact: &[]*string{
 //   				jsii.String("exact"),
 //   			},
 //   		},
 //   	},
 //   	Trust: &TlsValidationContextTrustProperty{
 //   		Acm: &TlsValidationContextAcmTrustProperty{
-//   			CertificateAuthorityArns: []*string{
+//   			CertificateAuthorityArns: &[]*string{
 //   				jsii.String("certificateAuthorityArns"),
 //   			},
 //   		},

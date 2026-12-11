@@ -37,19 +37,19 @@ import (
 //   		Status: jsii.String("status"),
 //   		TimeOfDay: jsii.String("timeOfDay"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TerminationProtectionEnabled: jsii.Boolean(false),
-//   	Widgets: []interface{}{
+//   	Widgets: &[]interface{}{
 //   		&WidgetProperty{
 //   			QueryStatement: jsii.String("queryStatement"),
 //
 //   			// the properties below are optional
-//   			QueryParameters: []*string{
+//   			QueryParameters: &[]*string{
 //   				jsii.String("queryParameters"),
 //   			},
 //   			ViewProperties: map[string]*string{

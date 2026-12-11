@@ -13,13 +13,13 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   selectedSheetsFilterScopeConfigurationProperty := &SelectedSheetsFilterScopeConfigurationProperty{
-//   	SheetVisualScopingConfigurations: []interface{}{
+//   	SheetVisualScopingConfigurations: &[]interface{}{
 //   		&SheetVisualScopingConfigurationProperty{
 //   			Scope: jsii.String("scope"),
 //   			SheetId: jsii.String("sheetId"),
 //
 //   			// the properties below are optional
-//   			VisualIds: []*string{
+//   			VisualIds: &[]*string{
 //   				jsii.String("visualIds"),
 //   			},
 //   		},

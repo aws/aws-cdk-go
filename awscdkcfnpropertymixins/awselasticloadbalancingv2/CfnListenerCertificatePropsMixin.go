@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnListenerCertificatePropsMixin := awscdkcfnpropertymixins.Aws_elasticloadbalancingv2.NewCfnListenerCertificatePropsMixin(&CfnListenerCertificateMixinProps{
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   		},

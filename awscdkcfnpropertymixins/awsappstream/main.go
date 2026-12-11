@@ -244,6 +244,14 @@ func init() {
 		reflect.TypeOf((*CfnImageBuilderPropsMixin_AccessEndpointProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_appstream.CfnImageBuilderPropsMixin.AgentAccessConfigProperty",
+		reflect.TypeOf((*CfnImageBuilderPropsMixin_AgentAccessConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_appstream.CfnImageBuilderPropsMixin.AgentAccessSettingProperty",
+		reflect.TypeOf((*CfnImageBuilderPropsMixin_AgentAccessSettingProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_appstream.CfnImageBuilderPropsMixin.DomainJoinInfoProperty",
 		reflect.TypeOf((*CfnImageBuilderPropsMixin_DomainJoinInfoProperty)(nil)).Elem(),
 	)

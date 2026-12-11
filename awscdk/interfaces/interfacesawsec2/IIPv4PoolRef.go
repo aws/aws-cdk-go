@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPv4Pool.
-// Experimental.
 type IIPv4PoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPv4Pool resource.
-	// Experimental.
 	IPv4PoolRef() *IPv4PoolReference
 }
 

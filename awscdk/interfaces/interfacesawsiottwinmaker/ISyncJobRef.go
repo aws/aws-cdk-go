@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SyncJob.
-// Experimental.
 type ISyncJobRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SyncJob resource.
-	// Experimental.
 	SyncJobRef() *SyncJobReference
 }
 

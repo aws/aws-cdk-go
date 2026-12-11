@@ -8,13 +8,13 @@ package awschime
 //
 //   realTimeAlertConfigurationProperty := &RealTimeAlertConfigurationProperty{
 //   	Disabled: jsii.Boolean(false),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RealTimeAlertRuleProperty{
 //   			IssueDetectionConfiguration: &IssueDetectionConfigurationProperty{
 //   				RuleName: jsii.String("ruleName"),
 //   			},
 //   			KeywordMatchConfiguration: &KeywordMatchConfigurationProperty{
-//   				Keywords: []*string{
+//   				Keywords: &[]*string{
 //   					jsii.String("keywords"),
 //   				},
 //   				Negate: jsii.Boolean(false),

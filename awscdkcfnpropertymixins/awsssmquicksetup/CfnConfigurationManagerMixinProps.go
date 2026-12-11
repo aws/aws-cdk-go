@@ -9,7 +9,7 @@ package awsssmquicksetup
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnConfigurationManagerMixinProps := &CfnConfigurationManagerMixinProps{
-//   	ConfigurationDefinitions: []interface{}{
+//   	ConfigurationDefinitions: &[]interface{}{
 //   		&ConfigurationDefinitionProperty{
 //   			Id: jsii.String("id"),
 //   			LocalDeploymentAdministrationRoleArn: jsii.String("localDeploymentAdministrationRoleArn"),

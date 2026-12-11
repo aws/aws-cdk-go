@@ -13,7 +13,7 @@ package awsglue
 //   		IcebergTableInput: &IcebergTableInputProperty{
 //   			Location: jsii.String("location"),
 //   			PartitionSpec: &IcebergPartitionSpecProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&IcebergPartitionFieldProperty{
 //   						FieldId: jsii.Number(123),
 //   						Name: jsii.String("name"),
@@ -27,7 +27,7 @@ package awsglue
 //   				"propertiesKey": jsii.String("properties"),
 //   			},
 //   			Schema: &IcebergSchemaProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&IcebergStructFieldProperty{
 //   						Doc: jsii.String("doc"),
 //   						Id: jsii.Number(123),
@@ -36,14 +36,14 @@ package awsglue
 //   						Type: jsii.String("type"),
 //   					},
 //   				},
-//   				IdentifierFieldIds: []interface{}{
+//   				IdentifierFieldIds: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   				SchemaId: jsii.Number(123),
 //   				Type: jsii.String("type"),
 //   			},
 //   			WriteOrder: &IcebergSortOrderProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&IcebergSortFieldProperty{
 //   						Direction: jsii.String("direction"),
 //   						NullOrder: jsii.String("nullOrder"),

@@ -11,13 +11,13 @@ package awstransfer
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   workflowDetailsProperty := &WorkflowDetailsProperty{
-//   	OnPartialUpload: []interface{}{
+//   	OnPartialUpload: &[]interface{}{
 //   		&WorkflowDetailProperty{
 //   			ExecutionRole: jsii.String("executionRole"),
 //   			WorkflowId: jsii.String("workflowId"),
 //   		},
 //   	},
-//   	OnUpload: []interface{}{
+//   	OnUpload: &[]interface{}{
 //   		&WorkflowDetailProperty{
 //   			ExecutionRole: jsii.String("executionRole"),
 //   			WorkflowId: jsii.String("workflowId"),

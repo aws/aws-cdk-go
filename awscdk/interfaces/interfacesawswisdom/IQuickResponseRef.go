@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QuickResponse.
-// Experimental.
 type IQuickResponseRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QuickResponse resource.
-	// Experimental.
 	QuickResponseRef() *QuickResponseReference
 }
 

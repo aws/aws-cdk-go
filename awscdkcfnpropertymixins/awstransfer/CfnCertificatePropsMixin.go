@@ -42,7 +42,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	InactiveDate: jsii.String("inactiveDate"),
 //   	PrivateKey: jsii.String("privateKey"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

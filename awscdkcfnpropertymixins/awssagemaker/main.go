@@ -856,6 +856,10 @@ func init() {
 		reflect.TypeOf((*CfnEndpointConfigPropsMixin_CoreDumpConfigProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnEndpointConfigPropsMixin.CrossRegionTrafficConfigProperty",
+		reflect.TypeOf((*CfnEndpointConfigPropsMixin_CrossRegionTrafficConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnEndpointConfigPropsMixin.DataCaptureConfigProperty",
 		reflect.TypeOf((*CfnEndpointConfigPropsMixin_DataCaptureConfigProperty)(nil)).Elem(),
 	)
@@ -902,6 +906,26 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnEndpointMixinProps",
 		reflect.TypeOf((*CfnEndpointMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnEndpointPolicyMixinProps",
+		reflect.TypeOf((*CfnEndpointPolicyMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnEndpointPolicyPropsMixin",
+		reflect.TypeOf((*CfnEndpointPolicyPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnEndpointPolicyPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
 	)
 	_jsii_.RegisterClass(
 		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnEndpointPropsMixin",
@@ -1322,6 +1346,50 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceExperimentPropsMixin.ShadowModelVariantConfigProperty",
 		reflect.TypeOf((*CfnInferenceExperimentPropsMixin_ShadowModelVariantConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterMixinProps",
+		reflect.TypeOf((*CfnInferenceRouterMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterPropsMixin",
+		reflect.TypeOf((*CfnInferenceRouterPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnInferenceRouterPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterPropsMixin.AsyncInferenceClientConfigProperty",
+		reflect.TypeOf((*CfnInferenceRouterPropsMixin_AsyncInferenceClientConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterPropsMixin.AsyncInferenceConfigProperty",
+		reflect.TypeOf((*CfnInferenceRouterPropsMixin_AsyncInferenceConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterPropsMixin.AsyncInferenceNotificationConfigProperty",
+		reflect.TypeOf((*CfnInferenceRouterPropsMixin_AsyncInferenceNotificationConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterPropsMixin.AsyncInferenceOutputConfigProperty",
+		reflect.TypeOf((*CfnInferenceRouterPropsMixin_AsyncInferenceOutputConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterPropsMixin.DestinationProperty",
+		reflect.TypeOf((*CfnInferenceRouterPropsMixin_DestinationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnInferenceRouterPropsMixin.RoutingTargetProperty",
+		reflect.TypeOf((*CfnInferenceRouterPropsMixin_RoutingTargetProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnMlflowAppMixinProps",

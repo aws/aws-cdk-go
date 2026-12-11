@@ -24,7 +24,7 @@ import (
 //   })
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Deploy"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		deployAction,
 //   	},
 //   })

@@ -13,15 +13,15 @@ import (
 //   var destinationBucket Bucket
 //
 //   s3deploy.NewBucketDeployment(this, jsii.String("BucketDeployment"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Asset(jsii.String("./website"), &AssetOptions{
-//   			Exclude: []*string{
+//   			Exclude: &[]*string{
 //   				jsii.String("index.html"),
 //   			},
 //   		}),
 //   	},
 //   	DestinationBucket: DestinationBucket,
-//   	CacheControl: []CacheControl{
+//   	CacheControl: &[]CacheControl{
 //   		s3deploy.CacheControl_MaxAge(awscdk.Duration_Days(jsii.Number(365))),
 //   		s3deploy.CacheControl_Immutable(),
 //   	},
@@ -29,16 +29,16 @@ import (
 //   })
 //
 //   s3deploy.NewBucketDeployment(this, jsii.String("HTMLBucketDeployment"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_*Asset(jsii.String("./website"), &AssetOptions{
-//   			Exclude: []*string{
+//   			Exclude: &[]*string{
 //   				jsii.String("*"),
 //   				jsii.String("!index.html"),
 //   			},
 //   		}),
 //   	},
 //   	DestinationBucket: DestinationBucket,
-//   	CacheControl: []CacheControl{
+//   	CacheControl: &[]CacheControl{
 //   		s3deploy.CacheControl_*MaxAge(awscdk.Duration_Seconds(jsii.Number(0))),
 //   	},
 //   	Prune: jsii.Boolean(false),

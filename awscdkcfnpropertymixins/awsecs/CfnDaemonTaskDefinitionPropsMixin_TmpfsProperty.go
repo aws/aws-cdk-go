@@ -10,7 +10,7 @@ package awsecs
 //
 //   tmpfsProperty := &TmpfsProperty{
 //   	ContainerPath: jsii.String("containerPath"),
-//   	MountOptions: []*string{
+//   	MountOptions: &[]*string{
 //   		jsii.String("mountOptions"),
 //   	},
 //   	Size: jsii.Number(123),

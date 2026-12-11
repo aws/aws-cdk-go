@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HoursOfOperation.
-// Experimental.
 type IHoursOfOperationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HoursOfOperation resource.
-	// Experimental.
 	HoursOfOperationRef() *HoursOfOperationReference
 }
 

@@ -17,7 +17,7 @@ import (
 //   })
 //
 //   dashboard.AddWidgets(cloudwatch.NewGraphWidget(&GraphWidgetProps{
-//   	Left: []IMetric{
+//   	Left: &[]IMetric{
 //   		hiddenSearch,
 //   	},
 //   }))

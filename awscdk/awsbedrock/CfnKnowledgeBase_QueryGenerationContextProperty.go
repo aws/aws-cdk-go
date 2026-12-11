@@ -9,18 +9,18 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   queryGenerationContextProperty := &QueryGenerationContextProperty{
-//   	CuratedQueries: []interface{}{
+//   	CuratedQueries: &[]interface{}{
 //   		&CuratedQueryProperty{
 //   			NaturalLanguage: jsii.String("naturalLanguage"),
 //   			Sql: jsii.String("sql"),
 //   		},
 //   	},
-//   	Tables: []interface{}{
+//   	Tables: &[]interface{}{
 //   		&QueryGenerationTableProperty{
 //   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			Columns: []interface{}{
+//   			Columns: &[]interface{}{
 //   				&QueryGenerationColumnProperty{
 //   					Description: jsii.String("description"),
 //   					Inclusion: jsii.String("inclusion"),

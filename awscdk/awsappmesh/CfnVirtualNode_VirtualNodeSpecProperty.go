@@ -15,7 +15,7 @@ package awsappmesh
 //   				Validation: &TlsValidationContextProperty{
 //   					Trust: &TlsValidationContextTrustProperty{
 //   						Acm: &TlsValidationContextAcmTrustProperty{
-//   							CertificateAuthorityArns: []*string{
+//   							CertificateAuthorityArns: &[]*string{
 //   								jsii.String("certificateAuthorityArns"),
 //   							},
 //   						},
@@ -30,7 +30,7 @@ package awsappmesh
 //   					// the properties below are optional
 //   					SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   						Match: &SubjectAlternativeNameMatchersProperty{
-//   							Exact: []*string{
+//   							Exact: &[]*string{
 //   								jsii.String("exact"),
 //   							},
 //   						},
@@ -48,13 +48,13 @@ package awsappmesh
 //   					},
 //   				},
 //   				Enforce: jsii.Boolean(false),
-//   				Ports: []interface{}{
+//   				Ports: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Backends: []interface{}{
+//   	Backends: &[]interface{}{
 //   		&BackendProperty{
 //   			VirtualService: &VirtualServiceBackendProperty{
 //   				VirtualServiceName: jsii.String("virtualServiceName"),
@@ -65,7 +65,7 @@ package awsappmesh
 //   						Validation: &TlsValidationContextProperty{
 //   							Trust: &TlsValidationContextTrustProperty{
 //   								Acm: &TlsValidationContextAcmTrustProperty{
-//   									CertificateAuthorityArns: []*string{
+//   									CertificateAuthorityArns: &[]*string{
 //   										jsii.String("certificateAuthorityArns"),
 //   									},
 //   								},
@@ -80,7 +80,7 @@ package awsappmesh
 //   							// the properties below are optional
 //   							SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   								Match: &SubjectAlternativeNameMatchersProperty{
-//   									Exact: []*string{
+//   									Exact: &[]*string{
 //   										jsii.String("exact"),
 //   									},
 //   								},
@@ -98,7 +98,7 @@ package awsappmesh
 //   							},
 //   						},
 //   						Enforce: jsii.Boolean(false),
-//   						Ports: []interface{}{
+//   						Ports: &[]interface{}{
 //   							jsii.Number(123),
 //   						},
 //   					},
@@ -106,7 +106,7 @@ package awsappmesh
 //   			},
 //   		},
 //   	},
-//   	Listeners: []interface{}{
+//   	Listeners: &[]interface{}{
 //   		&ListenerProperty{
 //   			PortMapping: &PortMappingProperty{
 //   				Port: jsii.Number(123),
@@ -221,7 +221,7 @@ package awsappmesh
 //   					// the properties below are optional
 //   					SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   						Match: &SubjectAlternativeNameMatchersProperty{
-//   							Exact: []*string{
+//   							Exact: &[]*string{
 //   								jsii.String("exact"),
 //   							},
 //   						},
@@ -237,7 +237,7 @@ package awsappmesh
 //
 //   				// the properties below are optional
 //   				Format: &LoggingFormatProperty{
-//   					Json: []interface{}{
+//   					Json: &[]interface{}{
 //   						&JsonFormatRefProperty{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),
@@ -254,7 +254,7 @@ package awsappmesh
 //   			ServiceName: jsii.String("serviceName"),
 //
 //   			// the properties below are optional
-//   			Attributes: []interface{}{
+//   			Attributes: &[]interface{}{
 //   				&AwsCloudMapInstanceAttributeProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

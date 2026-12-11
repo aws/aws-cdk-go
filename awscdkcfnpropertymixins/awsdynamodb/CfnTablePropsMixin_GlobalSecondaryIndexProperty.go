@@ -14,7 +14,7 @@ package awsdynamodb
 //   		Mode: jsii.String("mode"),
 //   	},
 //   	IndexName: jsii.String("indexName"),
-//   	KeySchema: []interface{}{
+//   	KeySchema: &[]interface{}{
 //   		&KeySchemaProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			KeyType: jsii.String("keyType"),
@@ -25,7 +25,7 @@ package awsdynamodb
 //   		MaxWriteRequestUnits: jsii.Number(123),
 //   	},
 //   	Projection: &ProjectionProperty{
-//   		NonKeyAttributes: []*string{
+//   		NonKeyAttributes: &[]*string{
 //   			jsii.String("nonKeyAttributes"),
 //   		},
 //   		ProjectionType: jsii.String("projectionType"),

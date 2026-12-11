@@ -14,15 +14,15 @@ import (
 //
 //   medialive.OutputGroupConfiguration_Udp(&UdpOutputGroupProps{
 //   	Name: jsii.String("udp_out"),
-//   	Destinations: []UdpOutputDestination{
+//   	Destinations: &[]UdpOutputDestination{
 //   		medialive.UdpOutputDestination_Udp(&TransportOutputDestinationProps{
 //   			Address: jsii.String("203.0.113.5"),
 //   			Port: jsii.Number(5000),
 //   		}),
 //   	},
-//   	Outputs: []UdpOutputDefinition{
+//   	Outputs: &[]UdpOutputDefinition{
 //   		&UdpOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},

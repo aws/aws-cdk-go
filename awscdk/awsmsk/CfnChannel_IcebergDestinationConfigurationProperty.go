@@ -17,7 +17,7 @@ package awsmsk
 //   		// the properties below are optional
 //   		ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
 //   	},
-//   	DestinationTableList: []interface{}{
+//   	DestinationTableList: &[]interface{}{
 //   		&DestinationTableProperty{
 //   			DestinationDatabaseName: jsii.String("destinationDatabaseName"),
 //   			DestinationTableName: jsii.String("destinationTableName"),
@@ -27,7 +27,7 @@ package awsmsk
 //   				PartitionStrategy: jsii.String("partitionStrategy"),
 //
 //   				// the properties below are optional
-//   				SourceList: []interface{}{
+//   				SourceList: &[]interface{}{
 //   					&PartitionSourceProperty{
 //   						SourceName: jsii.String("sourceName"),
 //   					},

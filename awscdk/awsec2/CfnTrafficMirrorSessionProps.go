@@ -21,7 +21,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	OwnerId: jsii.String("ownerId"),
 //   	PacketLength: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

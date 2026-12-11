@@ -4,8 +4,8 @@ go 1.26
 
 require (
 	github.com/aws/jsii-runtime-go v1.143.0
-	github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2 v2.2.297
+	github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2 v2.2.298
 	github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2 v2.1.3
-	github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55 v55.6.0
+	github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55 v55.7.0
 	github.com/aws/constructs-go/constructs/v10 v10.8.1
 )

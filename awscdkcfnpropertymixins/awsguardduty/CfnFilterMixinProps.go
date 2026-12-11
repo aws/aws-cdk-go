@@ -20,10 +20,10 @@ import (
 //   	FindingCriteria: &FindingCriteriaProperty{
 //   		Criterion: criterion,
 //   		ItemType: &ConditionProperty{
-//   			Eq: []*string{
+//   			Eq: &[]*string{
 //   				jsii.String("eq"),
 //   			},
-//   			EqualTo: []*string{
+//   			EqualTo: &[]*string{
 //   				jsii.String("equalTo"),
 //   			},
 //   			GreaterThan: jsii.Number(123),
@@ -34,23 +34,23 @@ import (
 //   			LessThanOrEqual: jsii.Number(123),
 //   			Lt: jsii.Number(123),
 //   			Lte: jsii.Number(123),
-//   			Matches: []*string{
+//   			Matches: &[]*string{
 //   				jsii.String("matches"),
 //   			},
-//   			Neq: []*string{
+//   			Neq: &[]*string{
 //   				jsii.String("neq"),
 //   			},
-//   			NotEquals: []*string{
+//   			NotEquals: &[]*string{
 //   				jsii.String("notEquals"),
 //   			},
-//   			NotMatches: []*string{
+//   			NotMatches: &[]*string{
 //   				jsii.String("notMatches"),
 //   			},
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
 //   	Rank: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

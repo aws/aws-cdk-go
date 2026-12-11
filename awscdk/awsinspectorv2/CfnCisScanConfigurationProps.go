@@ -28,7 +28,7 @@ package awsinspectorv2
 //   		},
 //   		OneTime: oneTime,
 //   		Weekly: &WeeklyScheduleProperty{
-//   			Days: []*string{
+//   			Days: &[]*string{
 //   				jsii.String("days"),
 //   			},
 //   			StartTime: &TimeProperty{
@@ -39,7 +39,7 @@ package awsinspectorv2
 //   	},
 //   	SecurityLevel: jsii.String("securityLevel"),
 //   	Targets: &CisTargetsProperty{
-//   		AccountIds: []*string{
+//   		AccountIds: &[]*string{
 //   			jsii.String("accountIds"),
 //   		},
 //   		TargetResourceTags: map[string][]*string{

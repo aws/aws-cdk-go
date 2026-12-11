@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WaitConditionHandle.
-// Experimental.
 type IWaitConditionHandleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WaitConditionHandle resource.
-	// Experimental.
 	WaitConditionHandleRef() *WaitConditionHandleReference
 }
 

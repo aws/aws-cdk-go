@@ -38,7 +38,7 @@ import (
 //   	ResourcePolicy: policyDocument,
 //   	StreamResourcePolicy: policyDocument,
 //   	TableClass: awscdk.*Aws_dynamodb.TableClass_STANDARD,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

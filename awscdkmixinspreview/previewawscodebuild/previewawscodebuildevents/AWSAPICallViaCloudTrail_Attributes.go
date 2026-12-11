@@ -9,10 +9,10 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   attributes := &Attributes{
-//   	CreationDate: []*string{
+//   	CreationDate: &[]*string{
 //   		jsii.String("creationDate"),
 //   	},
-//   	MfaAuthenticated: []*string{
+//   	MfaAuthenticated: &[]*string{
 //   		jsii.String("mfaAuthenticated"),
 //   	},
 //   }

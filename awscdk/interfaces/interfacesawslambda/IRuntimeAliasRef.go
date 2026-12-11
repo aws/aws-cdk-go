@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RuntimeAlias.
-// Experimental.
 type IRuntimeAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RuntimeAlias resource.
-	// Experimental.
 	RuntimeAliasRef() *RuntimeAliasReference
 }
 

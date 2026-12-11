@@ -26,7 +26,7 @@ import (
 //
 //   backupSelection := awscdk.Aws_backup.NewBackupSelection(this, jsii.String("MyBackupSelection"), &BackupSelectionProps{
 //   	BackupPlan: backupPlanRef,
-//   	Resources: []BackupResource{
+//   	Resources: &[]BackupResource{
 //   		backupResource,
 //   	},
 //

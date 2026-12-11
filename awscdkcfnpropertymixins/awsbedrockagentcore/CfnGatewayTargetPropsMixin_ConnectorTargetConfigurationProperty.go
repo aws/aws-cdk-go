@@ -9,11 +9,11 @@ package awsbedrockagentcore
 //   var parameterValues interface{}
 //
 //   connectorTargetConfigurationProperty := &ConnectorTargetConfigurationProperty{
-//   	Configurations: []interface{}{
+//   	Configurations: &[]interface{}{
 //   		&ConnectorConfigurationProperty{
 //   			Description: jsii.String("description"),
 //   			Name: jsii.String("name"),
-//   			ParameterOverrides: []interface{}{
+//   			ParameterOverrides: &[]interface{}{
 //   				&ConnectorParameterOverrideProperty{
 //   					Description: jsii.String("description"),
 //   					Path: jsii.String("path"),
@@ -23,7 +23,7 @@ package awsbedrockagentcore
 //   			ParameterValues: parameterValues,
 //   		},
 //   	},
-//   	Enabled: []*string{
+//   	Enabled: &[]*string{
 //   		jsii.String("enabled"),
 //   	},
 //   	Source: &ConnectorSourceProperty{

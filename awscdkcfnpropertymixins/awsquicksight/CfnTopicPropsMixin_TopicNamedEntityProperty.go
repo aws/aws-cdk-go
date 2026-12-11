@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   topicNamedEntityProperty := &TopicNamedEntityProperty{
-//   	Definition: []interface{}{
+//   	Definition: &[]interface{}{
 //   		&NamedEntityDefinitionProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Metric: &NamedEntityDefinitionMetricProperty{
@@ -25,7 +25,7 @@ package awsquicksight
 //   	},
 //   	EntityDescription: jsii.String("entityDescription"),
 //   	EntityName: jsii.String("entityName"),
-//   	EntitySynonyms: []*string{
+//   	EntitySynonyms: &[]*string{
 //   		jsii.String("entitySynonyms"),
 //   	},
 //   	SemanticEntityType: &SemanticEntityTypeProperty{

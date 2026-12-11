@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MailManagerIngressPoint.
-// Experimental.
 type IMailManagerIngressPointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MailManagerIngressPoint resource.
-	// Experimental.
 	MailManagerIngressPointRef() *MailManagerIngressPointReference
 }
 

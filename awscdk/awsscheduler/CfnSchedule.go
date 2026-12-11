@@ -46,7 +46,7 @@ import (
 //   			TaskDefinitionArn: jsii.String("taskDefinitionArn"),
 //
 //   			// the properties below are optional
-//   			CapacityProviderStrategy: []interface{}{
+//   			CapacityProviderStrategy: &[]interface{}{
 //   				&CapacityProviderStrategyItemProperty{
 //   					CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -61,24 +61,24 @@ import (
 //   			LaunchType: jsii.String("launchType"),
 //   			NetworkConfiguration: &NetworkConfigurationProperty{
 //   				AwsvpcConfiguration: &AwsVpcConfigurationProperty{
-//   					Subnets: []*string{
+//   					Subnets: &[]*string{
 //   						jsii.String("subnets"),
 //   					},
 //
 //   					// the properties below are optional
 //   					AssignPublicIp: jsii.String("assignPublicIp"),
-//   					SecurityGroups: []*string{
+//   					SecurityGroups: &[]*string{
 //   						jsii.String("securityGroups"),
 //   					},
 //   				},
 //   			},
-//   			PlacementConstraints: []interface{}{
+//   			PlacementConstraints: &[]interface{}{
 //   				&PlacementConstraintProperty{
 //   					Expression: jsii.String("expression"),
 //   					Type: jsii.String("type"),
 //   				},
 //   			},
-//   			PlacementStrategy: []interface{}{
+//   			PlacementStrategy: &[]interface{}{
 //   				&PlacementStrategyProperty{
 //   					Field: jsii.String("field"),
 //   					Type: jsii.String("type"),
@@ -94,6 +94,15 @@ import (
 //   			DetailType: jsii.String("detailType"),
 //   			Source: jsii.String("source"),
 //   		},
+//   		EventBridgePutEventsV2Parameters: &EventBridgePutEventsV2ParametersProperty{
+//   			DetailType: jsii.String("detailType"),
+//   			Source: jsii.String("source"),
+//   		},
+//   		EventBridgePutRawEventsParameters: &EventBridgePutRawEventsParametersProperty{
+//   			Metadata: map[string]*string{
+//   				"metadataKey": jsii.String("metadata"),
+//   			},
+//   		},
 //   		Input: jsii.String("input"),
 //   		KinesisParameters: &KinesisParametersProperty{
 //   			PartitionKey: jsii.String("partitionKey"),
@@ -103,7 +112,7 @@ import (
 //   			MaximumRetryAttempts: jsii.Number(123),
 //   		},
 //   		SageMakerPipelineParameters: &SageMakerPipelineParametersProperty{
-//   			PipelineParameterList: []interface{}{
+//   			PipelineParameterList: &[]interface{}{
 //   				&SageMakerPipelineParameterProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

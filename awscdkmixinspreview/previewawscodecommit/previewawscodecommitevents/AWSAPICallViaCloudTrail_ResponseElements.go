@@ -11,221 +11,221 @@ package previewawscodecommitevents
 //   var approvalRules interface{}
 //
 //   responseElements := &ResponseElements{
-//   	AfterBlobId: []*string{
+//   	AfterBlobId: &[]*string{
 //   		jsii.String("afterBlobId"),
 //   	},
-//   	AfterCommitId: []*string{
+//   	AfterCommitId: &[]*string{
 //   		jsii.String("afterCommitId"),
 //   	},
-//   	BeforeBlobId: []*string{
+//   	BeforeBlobId: &[]*string{
 //   		jsii.String("beforeBlobId"),
 //   	},
-//   	BeforeCommitId: []*string{
+//   	BeforeCommitId: &[]*string{
 //   		jsii.String("beforeCommitId"),
 //   	},
-//   	BlobId: []*string{
+//   	BlobId: &[]*string{
 //   		jsii.String("blobId"),
 //   	},
 //   	Comment: &Comment{
-//   		AuthorArn: []*string{
+//   		AuthorArn: &[]*string{
 //   			jsii.String("authorArn"),
 //   		},
-//   		ClientRequestToken: []*string{
+//   		ClientRequestToken: &[]*string{
 //   			jsii.String("clientRequestToken"),
 //   		},
-//   		CommentId: []*string{
+//   		CommentId: &[]*string{
 //   			jsii.String("commentId"),
 //   		},
-//   		Content: []*string{
+//   		Content: &[]*string{
 //   			jsii.String("content"),
 //   		},
-//   		CreationDate: []*string{
+//   		CreationDate: &[]*string{
 //   			jsii.String("creationDate"),
 //   		},
-//   		Deleted: []*string{
+//   		Deleted: &[]*string{
 //   			jsii.String("deleted"),
 //   		},
-//   		InReplyTo: []*string{
+//   		InReplyTo: &[]*string{
 //   			jsii.String("inReplyTo"),
 //   		},
-//   		LastModifiedDate: []*string{
+//   		LastModifiedDate: &[]*string{
 //   			jsii.String("lastModifiedDate"),
 //   		},
 //   	},
-//   	CommitId: []*string{
+//   	CommitId: &[]*string{
 //   		jsii.String("commitId"),
 //   	},
 //   	DeletedBranch: &DeletedBranch{
-//   		BranchName: []*string{
+//   		BranchName: &[]*string{
 //   			jsii.String("branchName"),
 //   		},
-//   		CommitId: []*string{
+//   		CommitId: &[]*string{
 //   			jsii.String("commitId"),
 //   		},
 //   	},
-//   	FilePath: []*string{
+//   	FilePath: &[]*string{
 //   		jsii.String("filePath"),
 //   	},
-//   	FilesAdded: []ResponseElementsItem{
+//   	FilesAdded: &[]ResponseElementsItem{
 //   		&ResponseElementsItem{
-//   			AbsolutePath: []*string{
+//   			AbsolutePath: &[]*string{
 //   				jsii.String("absolutePath"),
 //   			},
-//   			BlobId: []*string{
+//   			BlobId: &[]*string{
 //   				jsii.String("blobId"),
 //   			},
-//   			FileMode: []*string{
+//   			FileMode: &[]*string{
 //   				jsii.String("fileMode"),
 //   			},
 //   		},
 //   	},
-//   	FilesDeleted: []ResponseElementsItem{
+//   	FilesDeleted: &[]ResponseElementsItem{
 //   		&ResponseElementsItem{
-//   			AbsolutePath: []*string{
+//   			AbsolutePath: &[]*string{
 //   				jsii.String("absolutePath"),
 //   			},
-//   			BlobId: []*string{
+//   			BlobId: &[]*string{
 //   				jsii.String("blobId"),
 //   			},
-//   			FileMode: []*string{
+//   			FileMode: &[]*string{
 //   				jsii.String("fileMode"),
 //   			},
 //   		},
 //   	},
-//   	FilesUpdated: []ResponseElementsItem{
+//   	FilesUpdated: &[]ResponseElementsItem{
 //   		&ResponseElementsItem{
-//   			AbsolutePath: []*string{
+//   			AbsolutePath: &[]*string{
 //   				jsii.String("absolutePath"),
 //   			},
-//   			BlobId: []*string{
+//   			BlobId: &[]*string{
 //   				jsii.String("blobId"),
 //   			},
-//   			FileMode: []*string{
+//   			FileMode: &[]*string{
 //   				jsii.String("fileMode"),
 //   			},
 //   		},
 //   	},
 //   	Location: &Location{
-//   		FilePath: []*string{
+//   		FilePath: &[]*string{
 //   			jsii.String("filePath"),
 //   		},
-//   		FilePosition: []*string{
+//   		FilePosition: &[]*string{
 //   			jsii.String("filePosition"),
 //   		},
-//   		RelativeFileVersion: []*string{
+//   		RelativeFileVersion: &[]*string{
 //   			jsii.String("relativeFileVersion"),
 //   		},
 //   	},
 //   	PullRequest: &PullRequest{
-//   		ApprovalRules: []interface{}{
+//   		ApprovalRules: &[]interface{}{
 //   			approvalRules,
 //   		},
-//   		AuthorArn: []*string{
+//   		AuthorArn: &[]*string{
 //   			jsii.String("authorArn"),
 //   		},
-//   		ClientRequestToken: []*string{
+//   		ClientRequestToken: &[]*string{
 //   			jsii.String("clientRequestToken"),
 //   		},
-//   		CreationDate: []*string{
+//   		CreationDate: &[]*string{
 //   			jsii.String("creationDate"),
 //   		},
-//   		Description: []*string{
+//   		Description: &[]*string{
 //   			jsii.String("description"),
 //   		},
-//   		LastActivityDate: []*string{
+//   		LastActivityDate: &[]*string{
 //   			jsii.String("lastActivityDate"),
 //   		},
-//   		PullRequestId: []*string{
+//   		PullRequestId: &[]*string{
 //   			jsii.String("pullRequestId"),
 //   		},
-//   		PullRequestStatus: []*string{
+//   		PullRequestStatus: &[]*string{
 //   			jsii.String("pullRequestStatus"),
 //   		},
-//   		PullRequestTargets: []PullRequestItem{
+//   		PullRequestTargets: &[]PullRequestItem{
 //   			&PullRequestItem{
-//   				DestinationCommit: []*string{
+//   				DestinationCommit: &[]*string{
 //   					jsii.String("destinationCommit"),
 //   				},
-//   				DestinationReference: []*string{
+//   				DestinationReference: &[]*string{
 //   					jsii.String("destinationReference"),
 //   				},
-//   				MergeBase: []*string{
+//   				MergeBase: &[]*string{
 //   					jsii.String("mergeBase"),
 //   				},
 //   				MergeMetadata: &MergeMetadata{
-//   					IsMerged: []*string{
+//   					IsMerged: &[]*string{
 //   						jsii.String("isMerged"),
 //   					},
-//   					MergeCommitId: []*string{
+//   					MergeCommitId: &[]*string{
 //   						jsii.String("mergeCommitId"),
 //   					},
-//   					MergedBy: []*string{
+//   					MergedBy: &[]*string{
 //   						jsii.String("mergedBy"),
 //   					},
-//   					MergeOption: []*string{
+//   					MergeOption: &[]*string{
 //   						jsii.String("mergeOption"),
 //   					},
 //   				},
-//   				RepositoryName: []*string{
+//   				RepositoryName: &[]*string{
 //   					jsii.String("repositoryName"),
 //   				},
-//   				SourceCommit: []*string{
+//   				SourceCommit: &[]*string{
 //   					jsii.String("sourceCommit"),
 //   				},
-//   				SourceReference: []*string{
+//   				SourceReference: &[]*string{
 //   					jsii.String("sourceReference"),
 //   				},
 //   			},
 //   		},
-//   		RevisionId: []*string{
+//   		RevisionId: &[]*string{
 //   			jsii.String("revisionId"),
 //   		},
-//   		Title: []*string{
+//   		Title: &[]*string{
 //   			jsii.String("title"),
 //   		},
 //   	},
-//   	PullRequestId: []*string{
+//   	PullRequestId: &[]*string{
 //   		jsii.String("pullRequestId"),
 //   	},
-//   	RepositoryId: []*string{
+//   	RepositoryId: &[]*string{
 //   		jsii.String("repositoryId"),
 //   	},
 //   	RepositoryMetadata: &RepositoryMetadata{
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		CloneUrlHttp: []*string{
+//   		CloneUrlHttp: &[]*string{
 //   			jsii.String("cloneUrlHttp"),
 //   		},
-//   		CloneUrlSsh: []*string{
+//   		CloneUrlSsh: &[]*string{
 //   			jsii.String("cloneUrlSsh"),
 //   		},
-//   		CreationDate: []*string{
+//   		CreationDate: &[]*string{
 //   			jsii.String("creationDate"),
 //   		},
-//   		LastModifiedDate: []*string{
+//   		LastModifiedDate: &[]*string{
 //   			jsii.String("lastModifiedDate"),
 //   		},
-//   		RepositoryDescription: []*string{
+//   		RepositoryDescription: &[]*string{
 //   			jsii.String("repositoryDescription"),
 //   		},
-//   		RepositoryId: []*string{
+//   		RepositoryId: &[]*string{
 //   			jsii.String("repositoryId"),
 //   		},
-//   		RepositoryName: []*string{
+//   		RepositoryName: &[]*string{
 //   			jsii.String("repositoryName"),
 //   		},
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	TreeId: []*string{
+//   	TreeId: &[]*string{
 //   		jsii.String("treeId"),
 //   	},
-//   	UploadId: []*string{
+//   	UploadId: &[]*string{
 //   		jsii.String("uploadId"),
 //   	},
 //   }

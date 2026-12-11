@@ -13,16 +13,16 @@ package awssagemaker
 //   		ImageUri: jsii.String("imageUri"),
 //
 //   		// the properties below are optional
-//   		ContainerArguments: []*string{
+//   		ContainerArguments: &[]*string{
 //   			jsii.String("containerArguments"),
 //   		},
-//   		ContainerEntrypoint: []*string{
+//   		ContainerEntrypoint: &[]*string{
 //   			jsii.String("containerEntrypoint"),
 //   		},
 //   		PostAnalyticsProcessorSourceUri: jsii.String("postAnalyticsProcessorSourceUri"),
 //   		RecordPreprocessorSourceUri: jsii.String("recordPreprocessorSourceUri"),
 //   	},
-//   	MonitoringInputs: []interface{}{
+//   	MonitoringInputs: &[]interface{}{
 //   		&MonitoringInputProperty{
 //   			BatchTransformInput: &BatchTransformInputProperty{
 //   				DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
@@ -54,7 +54,7 @@ package awssagemaker
 //   		},
 //   	},
 //   	MonitoringOutputConfig: &MonitoringOutputConfigProperty{
-//   		MonitoringOutputs: []interface{}{
+//   		MonitoringOutputs: &[]interface{}{
 //   			&MonitoringOutputProperty{
 //   				S3Output: &S3OutputProperty{
 //   					LocalPath: jsii.String("localPath"),
@@ -97,10 +97,10 @@ package awssagemaker
 //   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
 //   		EnableNetworkIsolation: jsii.Boolean(false),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},

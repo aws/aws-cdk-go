@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationEntitlementAssociation.
-// Experimental.
 type IApplicationEntitlementAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationEntitlementAssociation resource.
-	// Experimental.
 	ApplicationEntitlementAssociationRef() *ApplicationEntitlementAssociationReference
 }
 

@@ -25,7 +25,7 @@ import (
 //   cfnContinuousDeploymentPolicy := awscdk.Aws_cloudfront.NewCfnContinuousDeploymentPolicy(this, jsii.String("MyCfnContinuousDeploymentPolicy"), &CfnContinuousDeploymentPolicyProps{
 //   	ContinuousDeploymentPolicyConfig: &ContinuousDeploymentPolicyConfigProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		StagingDistributionDnsNames: []*string{
+//   		StagingDistributionDnsNames: &[]*string{
 //   			jsii.String("stagingDistributionDnsNames"),
 //   		},
 //

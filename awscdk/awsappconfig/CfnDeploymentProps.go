@@ -20,7 +20,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	DynamicExtensionParameters: []interface{}{
+//   	DynamicExtensionParameters: &[]interface{}{
 //   		&DynamicExtensionParametersProperty{
 //   			ExtensionReference: jsii.String("extensionReference"),
 //   			ParameterName: jsii.String("parameterName"),
@@ -28,7 +28,7 @@ import (
 //   		},
 //   	},
 //   	KmsKeyIdentifier: jsii.String("kmsKeyIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

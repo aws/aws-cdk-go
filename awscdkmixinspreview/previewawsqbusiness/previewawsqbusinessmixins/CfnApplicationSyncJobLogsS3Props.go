@@ -15,7 +15,7 @@ import (
 //   cfnApplicationSyncJobLogsS3Props := &CfnApplicationSyncJobLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnApplicationSyncJobLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnApplicationSyncJobLogsRecordFields{
+//   	RecordFields: &[]CfnApplicationSyncJobLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnApplicationSyncJobLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

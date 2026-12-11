@@ -19,19 +19,19 @@ import (
 //   	OriginConfiguration: &OriginConfigurationProperty{
 //   		Restrictions: &RestrictionsProperty{
 //   			ExternalUpstream: &RestrictionTypeProperty{
-//   				Repositories: []*string{
+//   				Repositories: &[]*string{
 //   					jsii.String("repositories"),
 //   				},
 //   				RestrictionMode: jsii.String("restrictionMode"),
 //   			},
 //   			InternalUpstream: &RestrictionTypeProperty{
-//   				Repositories: []*string{
+//   				Repositories: &[]*string{
 //   					jsii.String("repositories"),
 //   				},
 //   				RestrictionMode: jsii.String("restrictionMode"),
 //   			},
 //   			Publish: &RestrictionTypeProperty{
-//   				Repositories: []*string{
+//   				Repositories: &[]*string{
 //   					jsii.String("repositories"),
 //   				},
 //   				RestrictionMode: jsii.String("restrictionMode"),
@@ -39,7 +39,7 @@ import (
 //   		},
 //   	},
 //   	Pattern: jsii.String("pattern"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

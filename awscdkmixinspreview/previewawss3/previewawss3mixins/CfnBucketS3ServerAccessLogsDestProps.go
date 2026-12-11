@@ -7,7 +7,7 @@ package previewawss3mixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnBucketS3ServerAccessLogsDestProps := &CfnBucketS3ServerAccessLogsDestProps{
-//   	RecordFields: []CfnBucketS3ServerAccessLogsRecordFields{
+//   	RecordFields: &[]CfnBucketS3ServerAccessLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnBucketS3ServerAccessLogsRecordFields_SCHEMA_VERSION_ID,
 //   	},
 //   }

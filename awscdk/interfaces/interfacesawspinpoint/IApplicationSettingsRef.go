@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationSettings.
-// Experimental.
 type IApplicationSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationSettings resource.
-	// Experimental.
 	ApplicationSettingsRef() *ApplicationSettingsReference
 }
 

@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   domainOverrideProperty := &DomainOverrideProperty{
-//   	AlternateDomains: []*string{
+//   	AlternateDomains: &[]*string{
 //   		jsii.String("alternateDomains"),
 //   	},
 //   	DefaultDomain: jsii.String("defaultDomain"),

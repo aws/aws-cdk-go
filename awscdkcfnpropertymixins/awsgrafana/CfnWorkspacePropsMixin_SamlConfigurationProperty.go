@@ -9,7 +9,7 @@ package awsgrafana
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   samlConfigurationProperty := &SamlConfigurationProperty{
-//   	AllowedOrganizations: []*string{
+//   	AllowedOrganizations: &[]*string{
 //   		jsii.String("allowedOrganizations"),
 //   	},
 //   	AssertionAttributes: &AssertionAttributesProperty{
@@ -26,10 +26,10 @@ package awsgrafana
 //   	},
 //   	LoginValidityDuration: jsii.Number(123),
 //   	RoleValues: &RoleValuesProperty{
-//   		Admin: []*string{
+//   		Admin: &[]*string{
 //   			jsii.String("admin"),
 //   		},
-//   		Editor: []*string{
+//   		Editor: &[]*string{
 //   			jsii.String("editor"),
 //   		},
 //   	},

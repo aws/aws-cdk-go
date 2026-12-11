@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   grpcRouteMatchProperty := &GrpcRouteMatchProperty{
-//   	Metadata: []interface{}{
+//   	Metadata: &[]interface{}{
 //   		&GrpcRouteMetadataProperty{
 //   			Name: jsii.String("name"),
 //

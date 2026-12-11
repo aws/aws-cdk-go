@@ -25,7 +25,7 @@ import (
 //   cfnApp := awscdk.Aws_resiliencehub.NewCfnApp(this, jsii.String("MyCfnApp"), &CfnAppProps{
 //   	AppTemplateBody: jsii.String("appTemplateBody"),
 //   	Name: jsii.String("name"),
-//   	ResourceMappings: []interface{}{
+//   	ResourceMappings: &[]interface{}{
 //   		&ResourceMappingProperty{
 //   			MappingType: jsii.String("mappingType"),
 //   			PhysicalResourceId: &PhysicalResourceIdProperty{
@@ -48,7 +48,7 @@ import (
 //   	// the properties below are optional
 //   	AppAssessmentSchedule: jsii.String("appAssessmentSchedule"),
 //   	Description: jsii.String("description"),
-//   	EventSubscriptions: []interface{}{
+//   	EventSubscriptions: &[]interface{}{
 //   		&EventSubscriptionProperty{
 //   			EventType: jsii.String("eventType"),
 //   			Name: jsii.String("name"),
@@ -61,7 +61,7 @@ import (
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		CrossAccountRoleArns: []*string{
+//   		CrossAccountRoleArns: &[]*string{
 //   			jsii.String("crossAccountRoleArns"),
 //   		},
 //   		InvokerRoleName: jsii.String("invokerRoleName"),

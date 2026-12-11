@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SimpleAD.
-// Experimental.
 type ISimpleADRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SimpleAD resource.
-	// Experimental.
 	SimpleAdRef() *SimpleADReference
 }
 

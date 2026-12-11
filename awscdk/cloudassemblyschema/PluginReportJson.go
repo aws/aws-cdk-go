@@ -10,7 +10,7 @@ package cloudassemblyschema
 //   report := &PluginReportJson{
 //   	PluginName: jsii.String("my-plugin"),
 //   	Conclusion: jsii.String("success"),
-//   	Violations: []PolicyViolationJson{
+//   	Violations: &[]PolicyViolationJson{
 //   	},
 //   }
 //

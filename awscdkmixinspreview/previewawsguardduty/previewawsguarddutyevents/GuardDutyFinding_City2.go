@@ -9,7 +9,7 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   city2 := &City2{
-//   	CityName: []*string{
+//   	CityName: &[]*string{
 //   		jsii.String("cityName"),
 //   	},
 //   }

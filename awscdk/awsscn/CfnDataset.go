@@ -26,7 +26,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	PartitionSpec: &PartitionSpecProperty{
-//   		Fields: []interface{}{
+//   		Fields: &[]interface{}{
 //   			&DataLakeDatasetPartitionFieldProperty{
 //   				Name: jsii.String("name"),
 //   				Transform: &TransformProperty{
@@ -36,7 +36,7 @@ import (
 //   		},
 //   	},
 //   	Schema: &SchemaProperty{
-//   		Fields: []interface{}{
+//   		Fields: &[]interface{}{
 //   			&DataLakeDatasetSchemaFieldProperty{
 //   				IsRequired: jsii.Boolean(false),
 //   				Name: jsii.String("name"),
@@ -46,13 +46,13 @@ import (
 //   		Name: jsii.String("name"),
 //
 //   		// the properties below are optional
-//   		PrimaryKeys: []interface{}{
+//   		PrimaryKeys: &[]interface{}{
 //   			&DataLakeDatasetPrimaryKeyFieldProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

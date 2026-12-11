@@ -32,22 +32,22 @@ import (
 //   		CorsConfig: &CorsConfigProperty{
 //   			AccessControlAllowCredentials: jsii.Boolean(false),
 //   			AccessControlAllowHeaders: &AccessControlAllowHeadersProperty{
-//   				Items: []*string{
+//   				Items: &[]*string{
 //   					jsii.String("items"),
 //   				},
 //   			},
 //   			AccessControlAllowMethods: &AccessControlAllowMethodsProperty{
-//   				Items: []*string{
+//   				Items: &[]*string{
 //   					jsii.String("items"),
 //   				},
 //   			},
 //   			AccessControlAllowOrigins: &AccessControlAllowOriginsProperty{
-//   				Items: []*string{
+//   				Items: &[]*string{
 //   					jsii.String("items"),
 //   				},
 //   			},
 //   			AccessControlExposeHeaders: &AccessControlExposeHeadersProperty{
-//   				Items: []*string{
+//   				Items: &[]*string{
 //   					jsii.String("items"),
 //   				},
 //   			},
@@ -55,7 +55,7 @@ import (
 //   			OriginOverride: jsii.Boolean(false),
 //   		},
 //   		CustomHeadersConfig: &CustomHeadersConfigProperty{
-//   			Items: []interface{}{
+//   			Items: &[]interface{}{
 //   				&CustomHeaderProperty{
 //   					Header: jsii.String("header"),
 //   					Override: jsii.Boolean(false),
@@ -65,7 +65,7 @@ import (
 //   		},
 //   		Name: jsii.String("name"),
 //   		RemoveHeadersConfig: &RemoveHeadersConfigProperty{
-//   			Items: []interface{}{
+//   			Items: &[]interface{}{
 //   				&RemoveHeaderProperty{
 //   					Header: jsii.String("header"),
 //   				},

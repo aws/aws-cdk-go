@@ -13,7 +13,7 @@ package awscloudfront
 //   	Runtime: jsii.String("runtime"),
 //
 //   	// the properties below are optional
-//   	KeyValueStoreAssociations: []interface{}{
+//   	KeyValueStoreAssociations: &[]interface{}{
 //   		&KeyValueStoreAssociationProperty{
 //   			KeyValueStoreArn: jsii.String("keyValueStoreArn"),
 //   		},

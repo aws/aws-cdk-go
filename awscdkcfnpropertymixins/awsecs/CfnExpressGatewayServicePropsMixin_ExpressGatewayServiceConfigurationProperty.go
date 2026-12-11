@@ -13,7 +13,7 @@ package awsecs
 //   	CreatedAt: jsii.String("createdAt"),
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	HealthCheckPath: jsii.String("healthCheckPath"),
-//   	IngressPaths: []interface{}{
+//   	IngressPaths: &[]interface{}{
 //   		&IngressPathSummaryProperty{
 //   			AccessType: jsii.String("accessType"),
 //   			Endpoint: jsii.String("endpoint"),
@@ -21,10 +21,10 @@ package awsecs
 //   	},
 //   	Memory: jsii.String("memory"),
 //   	NetworkConfiguration: &ExpressGatewayServiceNetworkConfigurationProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
@@ -33,11 +33,11 @@ package awsecs
 //   			LogGroup: jsii.String("logGroup"),
 //   			LogStreamPrefix: jsii.String("logStreamPrefix"),
 //   		},
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
 //   		ContainerPort: jsii.Number(123),
-//   		Environment: []interface{}{
+//   		Environment: &[]interface{}{
 //   			&KeyValuePairProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -47,7 +47,7 @@ package awsecs
 //   		RepositoryCredentials: &ExpressGatewayRepositoryCredentialsProperty{
 //   			CredentialsParameter: jsii.String("credentialsParameter"),
 //   		},
-//   		Secrets: []interface{}{
+//   		Secrets: &[]interface{}{
 //   			&SecretProperty{
 //   				Name: jsii.String("name"),
 //   				ValueFrom: jsii.String("valueFrom"),

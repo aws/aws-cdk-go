@@ -26,7 +26,7 @@ import (
 //   var priorityFifo interface{}
 //
 //   cfnQueuePropsMixin := awscdkcfnpropertymixins.Aws_deadline.NewCfnQueuePropsMixin(&CfnQueueMixinProps{
-//   	AllowedStorageProfileIds: []*string{
+//   	AllowedStorageProfileIds: &[]*string{
 //   		jsii.String("allowedStorageProfileIds"),
 //   	},
 //   	DefaultBudgetAction: jsii.String("defaultBudgetAction"),
@@ -48,7 +48,7 @@ import (
 //   			User: jsii.String("user"),
 //   		},
 //   	},
-//   	RequiredFileSystemLocationNames: []*string{
+//   	RequiredFileSystemLocationNames: &[]*string{
 //   		jsii.String("requiredFileSystemLocationNames"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
@@ -71,7 +71,7 @@ import (
 //   			SubmissionTimeWeight: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

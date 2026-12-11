@@ -8,10 +8,10 @@ package awscloudwatch
 //
 //   alarmTagsPropagationProperty := &AlarmTagsPropagationProperty{
 //   	Enabled: jsii.Boolean(false),
-//   	ExcludedTagKeys: []*string{
+//   	ExcludedTagKeys: &[]*string{
 //   		jsii.String("excludedTagKeys"),
 //   	},
-//   	IncludedTagKeys: []*string{
+//   	IncludedTagKeys: &[]*string{
 //   		jsii.String("includedTagKeys"),
 //   	},
 //   }

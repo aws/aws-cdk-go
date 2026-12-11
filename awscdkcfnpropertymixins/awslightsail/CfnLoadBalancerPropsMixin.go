@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLoadBalancerPropsMixin := awscdkcfnpropertymixins.Aws_lightsail.NewCfnLoadBalancerPropsMixin(&CfnLoadBalancerMixinProps{
-//   	AttachedInstances: []*string{
+//   	AttachedInstances: &[]*string{
 //   		jsii.String("attachedInstances"),
 //   	},
 //   	HealthCheckPath: jsii.String("healthCheckPath"),
@@ -32,7 +32,7 @@ import (
 //   	LoadBalancerName: jsii.String("loadBalancerName"),
 //   	SessionStickinessEnabled: jsii.Boolean(false),
 //   	SessionStickinessLbCookieDurationSeconds: jsii.String("sessionStickinessLbCookieDurationSeconds"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

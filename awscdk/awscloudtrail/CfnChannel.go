@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnChannel := awscdk.Aws_cloudtrail.NewCfnChannel(this, jsii.String("MyCfnChannel"), &CfnChannelProps{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&DestinationProperty{
 //   			Location: jsii.String("location"),
 //   			Type: jsii.String("type"),
@@ -27,7 +27,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	Source: jsii.String("source"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

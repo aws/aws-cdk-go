@@ -28,7 +28,7 @@ import (
 //   	RegionLinkingMode: jsii.String("regionLinkingMode"),
 //
 //   	// the properties below are optional
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   })

@@ -13,14 +13,14 @@ package awsamplifyuibuilder
 //   var predicateProperty_ PredicateProperty
 //
 //   predicateProperty := &PredicateProperty{
-//   	And: []interface{}{
+//   	And: &[]interface{}{
 //   		predicateProperty_,
 //   	},
 //   	Field: jsii.String("field"),
 //   	Operand: jsii.String("operand"),
 //   	OperandType: jsii.String("operandType"),
 //   	Operator: jsii.String("operator"),
-//   	Or: []interface{}{
+//   	Or: &[]interface{}{
 //   		predicateProperty_,
 //   	},
 //   }

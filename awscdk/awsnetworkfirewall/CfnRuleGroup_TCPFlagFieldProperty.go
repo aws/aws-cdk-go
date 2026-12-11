@@ -13,12 +13,12 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   tCPFlagFieldProperty := &TCPFlagFieldProperty{
-//   	Flags: []*string{
+//   	Flags: &[]*string{
 //   		jsii.String("flags"),
 //   	},
 //
 //   	// the properties below are optional
-//   	Masks: []*string{
+//   	Masks: &[]*string{
 //   		jsii.String("masks"),
 //   	},
 //   }

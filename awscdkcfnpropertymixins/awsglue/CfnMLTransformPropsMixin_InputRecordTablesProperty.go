@@ -9,7 +9,7 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   inputRecordTablesProperty := &InputRecordTablesProperty{
-//   	GlueTables: []interface{}{
+//   	GlueTables: &[]interface{}{
 //   		&GlueTablesProperty{
 //   			CatalogId: jsii.String("catalogId"),
 //   			ConnectionName: jsii.String("connectionName"),

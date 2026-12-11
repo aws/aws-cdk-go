@@ -13,20 +13,20 @@ import (
 //
 //   translateParallelDataStateChangeProps := &TranslateParallelDataStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	JobId: []*string{
+//   	JobId: &[]*string{
 //   		jsii.String("jobId"),
 //   	},
-//   	JobStatus: []*string{
+//   	JobStatus: &[]*string{
 //   		jsii.String("jobStatus"),
 //   	},
 //   }

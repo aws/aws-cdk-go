@@ -15,7 +15,7 @@ package awspinpoint
 //   	TemplateName: jsii.String("templateName"),
 //
 //   	// the properties below are optional
-//   	Content: []interface{}{
+//   	Content: &[]interface{}{
 //   		&InAppMessageContentProperty{
 //   			BackgroundColor: jsii.String("backgroundColor"),
 //   			BodyConfig: &BodyConfigProperty{

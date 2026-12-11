@@ -277,8 +277,6 @@ func (j *jsiiProxy_CfnLambdaHook) validateSetLambdaFunctionParameters(val *strin
 
 func (j *jsiiProxy_CfnLambdaHook) validateSetLoggingConfigParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnLambdaHook_LoggingConfigProperty:
 		val := val.(*CfnLambdaHook_LoggingConfigProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -290,9 +288,11 @@ func (j *jsiiProxy_CfnLambdaHook) validateSetLoggingConfigParameters(val interfa
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnLambdaHook_LoggingConfigProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnLambdaHook_LoggingConfigProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 
@@ -301,8 +301,6 @@ func (j *jsiiProxy_CfnLambdaHook) validateSetLoggingConfigParameters(val interfa
 
 func (j *jsiiProxy_CfnLambdaHook) validateSetStackFiltersParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnLambdaHook_StackFiltersProperty:
 		val := val.(*CfnLambdaHook_StackFiltersProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -314,9 +312,11 @@ func (j *jsiiProxy_CfnLambdaHook) validateSetStackFiltersParameters(val interfac
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnLambdaHook_StackFiltersProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnLambdaHook_StackFiltersProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 
@@ -325,8 +325,6 @@ func (j *jsiiProxy_CfnLambdaHook) validateSetStackFiltersParameters(val interfac
 
 func (j *jsiiProxy_CfnLambdaHook) validateSetTargetFiltersParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnLambdaHook_TargetFiltersProperty:
 		val := val.(*CfnLambdaHook_TargetFiltersProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -338,9 +336,11 @@ func (j *jsiiProxy_CfnLambdaHook) validateSetTargetFiltersParameters(val interfa
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnLambdaHook_TargetFiltersProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnLambdaHook_TargetFiltersProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 

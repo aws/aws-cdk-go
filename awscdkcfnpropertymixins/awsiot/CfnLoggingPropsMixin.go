@@ -28,7 +28,7 @@ import (
 //   cfnLoggingPropsMixin := awscdkcfnpropertymixins.Aws_iot.NewCfnLoggingPropsMixin(&CfnLoggingMixinProps{
 //   	AccountId: jsii.String("accountId"),
 //   	DefaultLogLevel: jsii.String("defaultLogLevel"),
-//   	EventConfigurations: []interface{}{
+//   	EventConfigurations: &[]interface{}{
 //   		&EventConfigurationProperty{
 //   			EventType: jsii.String("eventType"),
 //   			LogDestination: jsii.String("logDestination"),

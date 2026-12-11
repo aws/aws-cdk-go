@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CoreDefinition.
-// Experimental.
 type ICoreDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CoreDefinition resource.
-	// Experimental.
 	CoreDefinitionRef() *CoreDefinitionReference
 }
 

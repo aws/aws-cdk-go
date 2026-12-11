@@ -18,7 +18,7 @@ package awsappmesh
 //   router := appmesh.NewVirtualRouter(appStack, jsii.String("router"), &VirtualRouterProps{
 //   	Mesh: Mesh,
 //   	 // notice that mesh is a required property when creating a router with the 'new' statement
-//   	Listeners: []VirtualRouterListener{
+//   	Listeners: &[]VirtualRouterListener{
 //   		appmesh.VirtualRouterListener_Http(jsii.Number(8081)),
 //   	},
 //   })

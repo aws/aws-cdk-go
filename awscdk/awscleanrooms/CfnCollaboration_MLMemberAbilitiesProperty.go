@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   mLMemberAbilitiesProperty := &MLMemberAbilitiesProperty{
-//   	CustomMlMemberAbilities: []*string{
+//   	CustomMlMemberAbilities: &[]*string{
 //   		jsii.String("customMlMemberAbilities"),
 //   	},
 //   }

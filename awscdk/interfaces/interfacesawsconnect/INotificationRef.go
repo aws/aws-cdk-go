@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Notification.
-// Experimental.
 type INotificationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Notification resource.
-	// Experimental.
 	NotificationRef() *NotificationReference
 }
 

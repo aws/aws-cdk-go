@@ -14,10 +14,10 @@ package awskendra
 //   	// the properties below are optional
 //   	CrawlAttachments: jsii.Boolean(false),
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	ExcludeAttachmentFilePatterns: []*string{
+//   	ExcludeAttachmentFilePatterns: &[]*string{
 //   		jsii.String("excludeAttachmentFilePatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
@@ -26,7 +26,7 @@ package awskendra
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   		},
 //   	},
-//   	IncludeAttachmentFilePatterns: []*string{
+//   	IncludeAttachmentFilePatterns: &[]*string{
 //   		jsii.String("includeAttachmentFilePatterns"),
 //   	},
 //   }

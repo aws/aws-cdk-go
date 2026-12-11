@@ -38,7 +38,7 @@ import (
 //   	RecordingGroup: &RecordingGroupProperty{
 //   		AllSupported: jsii.Boolean(false),
 //   		ExclusionByResourceTypes: &ExclusionByResourceTypesProperty{
-//   			ResourceTypes: []*string{
+//   			ResourceTypes: &[]*string{
 //   				jsii.String("resourceTypes"),
 //   			},
 //   		},
@@ -46,7 +46,7 @@ import (
 //   		RecordingStrategy: &RecordingStrategyProperty{
 //   			UseOnly: jsii.String("useOnly"),
 //   		},
-//   		ResourceTypes: []*string{
+//   		ResourceTypes: &[]*string{
 //   			jsii.String("resourceTypes"),
 //   		},
 //   	},
@@ -54,10 +54,10 @@ import (
 //   		RecordingFrequency: jsii.String("recordingFrequency"),
 //
 //   		// the properties below are optional
-//   		RecordingModeOverrides: []interface{}{
+//   		RecordingModeOverrides: &[]interface{}{
 //   			&RecordingModeOverrideProperty{
 //   				RecordingFrequency: jsii.String("recordingFrequency"),
-//   				ResourceTypes: []*string{
+//   				ResourceTypes: &[]*string{
 //   					jsii.String("resourceTypes"),
 //   				},
 //

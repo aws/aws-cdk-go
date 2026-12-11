@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Thesaurus.
-// Experimental.
 type IThesaurusRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Thesaurus resource.
-	// Experimental.
 	ThesaurusRef() *ThesaurusReference
 }
 

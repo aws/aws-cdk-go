@@ -12,7 +12,7 @@ package awsappsync
 //   	Ttl: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	CachingKeys: []*string{
+//   	CachingKeys: &[]*string{
 //   		jsii.String("cachingKeys"),
 //   	},
 //   }

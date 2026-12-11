@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AppBlock.
-// Experimental.
 type IAppBlockRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AppBlock resource.
-	// Experimental.
 	AppBlockRef() *AppBlockReference
 }
 

@@ -17,7 +17,7 @@ package awsiotsitewise
 //   		PropertyExternalId: jsii.String("propertyExternalId"),
 //   		PropertyId: jsii.String("propertyId"),
 //   		PropertyLogicalId: jsii.String("propertyLogicalId"),
-//   		PropertyPath: []interface{}{
+//   		PropertyPath: &[]interface{}{
 //   			&PropertyPathDefinitionProperty{
 //   				Name: jsii.String("name"),
 //   			},

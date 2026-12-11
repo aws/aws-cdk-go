@@ -9,7 +9,7 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   loggingOptions := &LoggingOptions{
-//   	Enabled: []*string{
+//   	Enabled: &[]*string{
 //   		jsii.String("enabled"),
 //   	},
 //   }

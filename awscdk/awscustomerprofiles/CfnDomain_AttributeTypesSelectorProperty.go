@@ -12,13 +12,13 @@ package awscustomerprofiles
 //   	AttributeMatchingModel: jsii.String("attributeMatchingModel"),
 //
 //   	// the properties below are optional
-//   	Address: []*string{
+//   	Address: &[]*string{
 //   		jsii.String("address"),
 //   	},
-//   	EmailAddress: []*string{
+//   	EmailAddress: &[]*string{
 //   		jsii.String("emailAddress"),
 //   	},
-//   	PhoneNumber: []*string{
+//   	PhoneNumber: &[]*string{
 //   		jsii.String("phoneNumber"),
 //   	},
 //   }

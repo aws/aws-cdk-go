@@ -11,7 +11,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   accessGrantPrincipalProperty := &AccessGrantPrincipalProperty{
-//   	PrincipalAttributes: []interface{}{
+//   	PrincipalAttributes: &[]interface{}{
 //   		&AccessGrantPrincipalAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,58 +12,58 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   transformationCompletedProps := &TransformationCompletedProps{
-//   	AckErrorCodeDetected: []*string{
+//   	AckErrorCodeDetected: &[]*string{
 //   		jsii.String("ackErrorCodeDetected"),
 //   	},
-//   	AckGenerationStatus: []*string{
+//   	AckGenerationStatus: &[]*string{
 //   		jsii.String("ackGenerationStatus"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	InputFileS3Attributes: &InputFileS3Attributes{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		ObjectKey: []*string{
+//   		ObjectKey: &[]*string{
 //   			jsii.String("objectKey"),
 //   		},
-//   		ObjectSizeBytes: []*string{
+//   		ObjectSizeBytes: &[]*string{
 //   			jsii.String("objectSizeBytes"),
 //   		},
 //   	},
 //   	OutputFileS3Attributes: &OutputFileS3Attributes{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		ObjectKey: []*string{
+//   		ObjectKey: &[]*string{
 //   			jsii.String("objectKey"),
 //   		},
-//   		ObjectSizeBytes: []*string{
+//   		ObjectSizeBytes: &[]*string{
 //   			jsii.String("objectSizeBytes"),
 //   		},
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	TradingPartnerId: []*string{
+//   	TradingPartnerId: &[]*string{
 //   		jsii.String("tradingPartnerId"),
 //   	},
-//   	X12TransactionSet: []*string{
+//   	X12TransactionSet: &[]*string{
 //   		jsii.String("x12TransactionSet"),
 //   	},
-//   	X12Version: []*string{
+//   	X12Version: &[]*string{
 //   		jsii.String("x12Version"),
 //   	},
 //   }

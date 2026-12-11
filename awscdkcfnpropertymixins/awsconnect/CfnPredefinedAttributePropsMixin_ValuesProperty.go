@@ -9,7 +9,7 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   valuesProperty := &ValuesProperty{
-//   	StringList: []*string{
+//   	StringList: &[]*string{
 //   		jsii.String("stringList"),
 //   	},
 //   }

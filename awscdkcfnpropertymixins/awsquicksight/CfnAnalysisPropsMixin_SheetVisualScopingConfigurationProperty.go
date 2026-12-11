@@ -11,7 +11,7 @@ package awsquicksight
 //   sheetVisualScopingConfigurationProperty := &SheetVisualScopingConfigurationProperty{
 //   	Scope: jsii.String("scope"),
 //   	SheetId: jsii.String("sheetId"),
-//   	VisualIds: []*string{
+//   	VisualIds: &[]*string{
 //   		jsii.String("visualIds"),
 //   	},
 //   }

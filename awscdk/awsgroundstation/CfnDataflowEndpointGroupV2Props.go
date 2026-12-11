@@ -14,7 +14,7 @@ import (
 //   cfnDataflowEndpointGroupV2Props := &CfnDataflowEndpointGroupV2Props{
 //   	ContactPostPassDurationSeconds: jsii.Number(123),
 //   	ContactPrePassDurationSeconds: jsii.Number(123),
-//   	Endpoints: []interface{}{
+//   	Endpoints: &[]interface{}{
 //   		&CreateEndpointDetailsProperty{
 //   			DownlinkAwsGroundStationAgentEndpoint: &DownlinkAwsGroundStationAgentEndpointProperty{
 //   				DataflowDetails: &DownlinkDataflowDetailsProperty{
@@ -74,7 +74,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

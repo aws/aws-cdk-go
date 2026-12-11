@@ -15,7 +15,7 @@ import (
 //   var policyStatement PolicyStatement
 //
 //   resourcePolicyProps := &ResourcePolicyProps{
-//   	PolicyStatements: []PolicyStatement{
+//   	PolicyStatements: &[]PolicyStatement{
 //   		policyStatement,
 //   	},
 //   	ResourcePolicyName: jsii.String("resourcePolicyName"),

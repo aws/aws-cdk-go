@@ -11,7 +11,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   multicastSettingsProperty := &MulticastSettingsProperty{
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&MulticastSourceProperty{
 //   			Url: jsii.String("url"),
 //

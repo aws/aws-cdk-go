@@ -568,6 +568,18 @@ func init() {
 		reflect.TypeOf((*CfnStorageLensPropsMixin_CloudWatchMetricsProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3.CfnStorageLensPropsMixin.CostAndUsageReportsPrefixLevelProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_CostAndUsageReportsPrefixLevelProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3.CfnStorageLensPropsMixin.CostAndUsageReportsPublishProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_CostAndUsageReportsPublishProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3.CfnStorageLensPropsMixin.CostAndUsageReportsSelectionCriteriaProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_CostAndUsageReportsSelectionCriteriaProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_s3.CfnStorageLensPropsMixin.DataExportProperty",
 		reflect.TypeOf((*CfnStorageLensPropsMixin_DataExportProperty)(nil)).Elem(),
 	)
@@ -578,6 +590,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_s3.CfnStorageLensPropsMixin.EncryptionProperty",
 		reflect.TypeOf((*CfnStorageLensPropsMixin_EncryptionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3.CfnStorageLensPropsMixin.IntAccessTiersProperty",
+		reflect.TypeOf((*CfnStorageLensPropsMixin_IntAccessTiersProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_s3.CfnStorageLensPropsMixin.PrefixLevelProperty",

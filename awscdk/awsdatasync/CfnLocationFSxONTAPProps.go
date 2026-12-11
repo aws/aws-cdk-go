@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLocationFSxONTAPProps := &CfnLocationFSxONTAPProps{
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
 //   	StorageVirtualMachineArn: jsii.String("storageVirtualMachineArn"),
@@ -47,7 +47,7 @@ import (
 //   		},
 //   	},
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

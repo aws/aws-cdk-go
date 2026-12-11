@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FileSystemPolicy.
-// Experimental.
 type IFileSystemPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FileSystemPolicy resource.
-	// Experimental.
 	FileSystemPolicyRef() *FileSystemPolicyReference
 }
 

@@ -20,10 +20,10 @@ import (
 //   var srtEncryptionType SrtEncryptionType
 //
 //   srtOutputDefinition := &SrtOutputDefinition{
-//   	Destinations: []SrtDestination{
+//   	Destinations: &[]SrtDestination{
 //   		srtDestination,
 //   	},
-//   	Encodes: []EncodeConfiguration{
+//   	Encodes: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	OutputName: jsii.String("outputName"),

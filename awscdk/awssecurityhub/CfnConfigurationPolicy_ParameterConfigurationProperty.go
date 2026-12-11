@@ -16,15 +16,15 @@ package awssecurityhub
 //   		Boolean: jsii.Boolean(false),
 //   		Double: jsii.Number(123),
 //   		Enum: jsii.String("enum"),
-//   		EnumList: []*string{
+//   		EnumList: &[]*string{
 //   			jsii.String("enumList"),
 //   		},
 //   		Integer: jsii.Number(123),
-//   		IntegerList: []interface{}{
+//   		IntegerList: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		String: jsii.String("string"),
-//   		StringList: []*string{
+//   		StringList: &[]*string{
 //   			jsii.String("stringList"),
 //   		},
 //   	},

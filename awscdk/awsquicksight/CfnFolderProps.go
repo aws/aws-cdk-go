@@ -17,16 +17,16 @@ import (
 //   	FolderType: jsii.String("folderType"),
 //   	Name: jsii.String("name"),
 //   	ParentFolderArn: jsii.String("parentFolderArn"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
 //   		},
 //   	},
 //   	SharingModel: jsii.String("sharingModel"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

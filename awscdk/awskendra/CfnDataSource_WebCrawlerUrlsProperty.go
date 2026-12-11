@@ -16,7 +16,7 @@ package awskendra
 //
 //   webCrawlerUrlsProperty := &WebCrawlerUrlsProperty{
 //   	SeedUrlConfiguration: &WebCrawlerSeedUrlConfigurationProperty{
-//   		SeedUrls: []*string{
+//   		SeedUrls: &[]*string{
 //   			jsii.String("seedUrls"),
 //   		},
 //
@@ -24,7 +24,7 @@ package awskendra
 //   		WebCrawlerMode: jsii.String("webCrawlerMode"),
 //   	},
 //   	SiteMapsConfiguration: &WebCrawlerSiteMapsConfigurationProperty{
-//   		SiteMaps: []*string{
+//   		SiteMaps: &[]*string{
 //   			jsii.String("siteMaps"),
 //   		},
 //   	},

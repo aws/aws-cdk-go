@@ -26,13 +26,13 @@ import (
 //   	TargetIdentifier: jsii.String("targetIdentifier"),
 //
 //   	// the properties below are optional
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: value,
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

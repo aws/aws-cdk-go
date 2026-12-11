@@ -24,14 +24,14 @@ import (
 //   var containerDistributionConfiguration interface{}
 //
 //   cfnDistributionConfiguration := awscdk.Aws_imagebuilder.NewCfnDistributionConfiguration(this, jsii.String("MyCfnDistributionConfiguration"), &CfnDistributionConfigurationProps{
-//   	Distributions: []interface{}{
+//   	Distributions: &[]interface{}{
 //   		&DistributionProperty{
 //   			Region: jsii.String("region"),
 //
 //   			// the properties below are optional
 //   			AmiDistributionConfiguration: amiDistributionConfiguration,
 //   			ContainerDistributionConfiguration: containerDistributionConfiguration,
-//   			FastLaunchConfigurations: []interface{}{
+//   			FastLaunchConfigurations: &[]interface{}{
 //   				&FastLaunchConfigurationProperty{
 //   					AccountId: jsii.String("accountId"),
 //   					Enabled: jsii.Boolean(false),
@@ -46,17 +46,17 @@ import (
 //   					},
 //   				},
 //   			},
-//   			LaunchTemplateConfigurations: []interface{}{
+//   			LaunchTemplateConfigurations: &[]interface{}{
 //   				&LaunchTemplateConfigurationProperty{
 //   					AccountId: jsii.String("accountId"),
 //   					LaunchTemplateId: jsii.String("launchTemplateId"),
 //   					SetDefaultVersion: jsii.Boolean(false),
 //   				},
 //   			},
-//   			LicenseConfigurationArns: []*string{
+//   			LicenseConfigurationArns: &[]*string{
 //   				jsii.String("licenseConfigurationArns"),
 //   			},
-//   			SsmParameterConfigurations: []interface{}{
+//   			SsmParameterConfigurations: &[]interface{}{
 //   				&SsmParameterConfigurationProperty{
 //   					ParameterName: jsii.String("parameterName"),
 //

@@ -26,7 +26,7 @@ import (
 //   cfnPolicyPropsMixin := awscdkcfnpropertymixins.Aws_iot.NewCfnPolicyPropsMixin(&CfnPolicyMixinProps{
 //   	PolicyDocument: policyDocument,
 //   	PolicyName: jsii.String("policyName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

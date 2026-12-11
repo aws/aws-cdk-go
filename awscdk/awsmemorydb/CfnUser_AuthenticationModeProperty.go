@@ -11,7 +11,7 @@ package awsmemorydb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   authenticationModeProperty := &AuthenticationModeProperty{
-//   	Passwords: []*string{
+//   	Passwords: &[]*string{
 //   		jsii.String("passwords"),
 //   	},
 //   	Type: jsii.String("type"),

@@ -9,7 +9,7 @@ package awss3tables
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   replicationRuleProperty := &ReplicationRuleProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&ReplicationDestinationProperty{
 //   			DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
 //   		},

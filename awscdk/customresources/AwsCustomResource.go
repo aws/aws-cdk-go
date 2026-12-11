@@ -23,7 +23,6 @@ import (
 //
 //   callRegion := "us-west-1" // sdk call to be made in specified region (optional)
 //
-//    // sdk call to be made in specified region (optional)
 //   cr.NewAwsCustomResource(this, jsii.String("CrossAccount"), &AwsCustomResourceProps{
 //   	OnCreate: &AwsSdkCall{
 //   		AssumedRoleArn: crossAccountRoleArn,

@@ -9,14 +9,14 @@ package awsauditmanager
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   scopeProperty := &ScopeProperty{
-//   	AwsAccounts: []interface{}{
+//   	AwsAccounts: &[]interface{}{
 //   		&AWSAccountProperty{
 //   			EmailAddress: jsii.String("emailAddress"),
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	AwsServices: []interface{}{
+//   	AwsServices: &[]interface{}{
 //   		&AWSServiceProperty{
 //   			ServiceName: jsii.String("serviceName"),
 //   		},

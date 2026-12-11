@@ -17,10 +17,10 @@ package awselementalinference
 //   			},
 //   		},
 //   		Cropping: &CroppingConfigProperty{
-//   			TemplateGroups: []interface{}{
+//   			TemplateGroups: &[]interface{}{
 //   				&TemplateGroupProperty{
 //   					Name: jsii.String("name"),
-//   					TemplateUris: []*string{
+//   					TemplateUris: &[]*string{
 //   						jsii.String("templateUris"),
 //   					},
 //   				},

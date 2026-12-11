@@ -29,7 +29,7 @@ package awsautoscaling
 //   	Vpc: Vpc,
 //   	MixedInstancesPolicy: &MixedInstancesPolicy{
 //   		LaunchTemplate: launchTemplate1,
-//   		LaunchTemplateOverrides: []LaunchTemplateOverrides{
+//   		LaunchTemplateOverrides: &[]LaunchTemplateOverrides{
 //   			&LaunchTemplateOverrides{
 //   				InstanceRequirements: &InstanceRequirementsProperty{
 //   					VCpuCount: &VCpuCountRequestProperty{
@@ -39,7 +39,7 @@ package awsautoscaling
 //   					MemoryMiB: &MemoryMiBRequestProperty{
 //   						Min: jsii.Number(16384),
 //   					},
-//   					CpuManufacturers: []*string{
+//   					CpuManufacturers: &[]*string{
 //   						jsii.String("intel"),
 //   					},
 //   				},

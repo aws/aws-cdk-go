@@ -11,7 +11,7 @@ package awss3express
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   lifecycleConfigurationProperty := &LifecycleConfigurationProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
 //   				DaysAfterInitiation: jsii.Number(123),

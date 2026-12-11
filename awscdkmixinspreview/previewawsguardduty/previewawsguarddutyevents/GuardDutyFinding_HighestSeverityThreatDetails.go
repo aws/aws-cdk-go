@@ -9,13 +9,13 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   highestSeverityThreatDetails := &HighestSeverityThreatDetails{
-//   	Count: []*string{
+//   	Count: &[]*string{
 //   		jsii.String("count"),
 //   	},
-//   	Severity: []*string{
+//   	Severity: &[]*string{
 //   		jsii.String("severity"),
 //   	},
-//   	ThreatName: []*string{
+//   	ThreatName: &[]*string{
 //   		jsii.String("threatName"),
 //   	},
 //   }

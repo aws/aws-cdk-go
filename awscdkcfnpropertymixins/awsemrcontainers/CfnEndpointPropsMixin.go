@@ -23,10 +23,10 @@ import (
 //
 //   cfnEndpointPropsMixin := awscdkcfnpropertymixins.Aws_emrcontainers.NewCfnEndpointPropsMixin(&CfnEndpointMixinProps{
 //   	ConfigurationOverrides: &ConfigurationOverridesProperty{
-//   		ApplicationConfiguration: []interface{}{
+//   		ApplicationConfiguration: &[]interface{}{
 //   			&EMREKSConfigurationProperty{
 //   				Classification: jsii.String("classification"),
-//   				Configurations: []interface{}{
+//   				Configurations: &[]interface{}{
 //   					eMREKSConfigurationProperty_,
 //   				},
 //   				Properties: map[string]*string{
@@ -53,7 +53,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	ReleaseLabel: jsii.String("releaseLabel"),
 //   	SessionIdleTimeoutInMinutes: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

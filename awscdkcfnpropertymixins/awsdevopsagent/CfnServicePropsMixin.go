@@ -31,7 +31,7 @@ import (
 //   			ClientId: jsii.String("clientId"),
 //   			TenantId: jsii.String("tenantId"),
 //   			WebIdentityRoleArn: jsii.String("webIdentityRoleArn"),
-//   			WebIdentityTokenAudiences: []*string{
+//   			WebIdentityTokenAudiences: &[]*string{
 //   				jsii.String("webIdentityTokenAudiences"),
 //   			},
 //   		},
@@ -83,7 +83,7 @@ import (
 //   					ClientSecret: jsii.String("clientSecret"),
 //   					ExchangeParameters: exchangeParameters,
 //   					ExchangeUrl: jsii.String("exchangeUrl"),
-//   					Scopes: []*string{
+//   					Scopes: &[]*string{
 //   						jsii.String("scopes"),
 //   					},
 //   				},
@@ -108,14 +108,14 @@ import (
 //   			AuthorizationConfig: &NewRelicAuthorizationConfigProperty{
 //   				ApiKey: &NewRelicApiKeyConfigProperty{
 //   					AccountId: jsii.String("accountId"),
-//   					AlertPolicyIds: []*string{
+//   					AlertPolicyIds: &[]*string{
 //   						jsii.String("alertPolicyIds"),
 //   					},
 //   					ApiKey: jsii.String("apiKey"),
-//   					ApplicationIds: []*string{
+//   					ApplicationIds: &[]*string{
 //   						jsii.String("applicationIds"),
 //   					},
-//   					EntityGuids: []*string{
+//   					EntityGuids: &[]*string{
 //   						jsii.String("entityGuids"),
 //   					},
 //   					Region: jsii.String("region"),
@@ -157,7 +157,7 @@ import (
 //   					ExchangeParameters: exchangeParameters,
 //   				},
 //   			},
-//   			Scopes: []*string{
+//   			Scopes: &[]*string{
 //   				jsii.String("scopes"),
 //   			},
 //   		},
@@ -174,7 +174,7 @@ import (
 //   		},
 //   	},
 //   	ServiceType: jsii.String("serviceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

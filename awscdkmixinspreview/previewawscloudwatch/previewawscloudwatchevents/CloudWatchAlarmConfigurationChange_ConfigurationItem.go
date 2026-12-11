@@ -9,29 +9,29 @@ package previewawscloudwatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   configurationItem := &ConfigurationItem{
-//   	Id: []*string{
+//   	Id: &[]*string{
 //   		jsii.String("id"),
 //   	},
 //   	MetricStat: &MetricStat{
 //   		Metric: &Metric{
-//   			Dimensions: []*string{
+//   			Dimensions: &[]*string{
 //   				jsii.String("dimensions"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Namespace: []*string{
+//   			Namespace: &[]*string{
 //   				jsii.String("namespace"),
 //   			},
 //   		},
-//   		Period: []*string{
+//   		Period: &[]*string{
 //   			jsii.String("period"),
 //   		},
-//   		Stat: []*string{
+//   		Stat: &[]*string{
 //   			jsii.String("stat"),
 //   		},
 //   	},
-//   	ReturnData: []*string{
+//   	ReturnData: &[]*string{
 //   		jsii.String("returnData"),
 //   	},
 //   }

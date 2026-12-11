@@ -11,13 +11,11 @@ package awsappconfig
 //
 //
 //   // Environment deletion protection check
-//   // Environment deletion protection check
 //   appconfig.NewEnvironment(this, jsii.String("MyEnvironment"), &EnvironmentProps{
 //   	Application: Application,
 //   	DeletionProtectionCheck: appconfig.DeletionProtectionCheck_APPLY,
 //   })
 //
-//   // configuration profile with deletion protection check
 //   // configuration profile with deletion protection check
 //   appconfig.NewHostedConfiguration(this, jsii.String("MyHostedConfigFromFile"), &HostedConfigurationProps{
 //   	Application: Application,

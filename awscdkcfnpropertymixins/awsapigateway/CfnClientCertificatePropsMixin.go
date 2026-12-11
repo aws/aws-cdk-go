@@ -22,7 +22,7 @@ import (
 //
 //   cfnClientCertificatePropsMixin := awscdkcfnpropertymixins.Aws_apigateway.NewCfnClientCertificatePropsMixin(&CfnClientCertificateMixinProps{
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

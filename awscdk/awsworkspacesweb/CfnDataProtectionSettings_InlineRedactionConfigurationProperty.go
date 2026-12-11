@@ -9,7 +9,7 @@ package awsworkspacesweb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   inlineRedactionConfigurationProperty := &InlineRedactionConfigurationProperty{
-//   	InlineRedactionPatterns: []interface{}{
+//   	InlineRedactionPatterns: &[]interface{}{
 //   		&InlineRedactionPatternProperty{
 //   			RedactionPlaceHolder: &RedactionPlaceHolderProperty{
 //   				RedactionPlaceHolderType: jsii.String("redactionPlaceHolderType"),
@@ -29,10 +29,10 @@ package awsworkspacesweb
 //   				KeywordRegex: jsii.String("keywordRegex"),
 //   				PatternDescription: jsii.String("patternDescription"),
 //   			},
-//   			EnforcedUrls: []*string{
+//   			EnforcedUrls: &[]*string{
 //   				jsii.String("enforcedUrls"),
 //   			},
-//   			ExemptUrls: []*string{
+//   			ExemptUrls: &[]*string{
 //   				jsii.String("exemptUrls"),
 //   			},
 //   		},
@@ -40,10 +40,10 @@ package awsworkspacesweb
 //
 //   	// the properties below are optional
 //   	GlobalConfidenceLevel: jsii.Number(123),
-//   	GlobalEnforcedUrls: []*string{
+//   	GlobalEnforcedUrls: &[]*string{
 //   		jsii.String("globalEnforcedUrls"),
 //   	},
-//   	GlobalExemptUrls: []*string{
+//   	GlobalExemptUrls: &[]*string{
 //   		jsii.String("globalExemptUrls"),
 //   	},
 //   }

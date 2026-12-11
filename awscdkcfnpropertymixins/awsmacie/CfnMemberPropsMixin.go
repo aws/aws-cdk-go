@@ -25,7 +25,7 @@ import (
 //   cfnMemberPropsMixin := awscdkcfnpropertymixins.Aws_macie.NewCfnMemberPropsMixin(&CfnMemberMixinProps{
 //   	AccountId: jsii.String("accountId"),
 //   	Email: jsii.String("email"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

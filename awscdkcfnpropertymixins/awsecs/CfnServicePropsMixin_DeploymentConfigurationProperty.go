@@ -12,7 +12,7 @@ package awsecs
 //
 //   deploymentConfigurationProperty := &DeploymentConfigurationProperty{
 //   	Alarms: &DeploymentAlarmsProperty{
-//   		AlarmNames: []interface{}{
+//   		AlarmNames: &[]interface{}{
 //   			jsii.String("alarmNames"),
 //   		},
 //   		Enable: jsii.Boolean(false),
@@ -37,11 +37,11 @@ package awsecs
 //   		HealthyPercent: jsii.Number(123),
 //   		SourceServiceRevisionCleanup: jsii.String("sourceServiceRevisionCleanup"),
 //   	},
-//   	LifecycleHooks: []interface{}{
+//   	LifecycleHooks: &[]interface{}{
 //   		&DeploymentLifecycleHookProperty{
 //   			HookDetails: hookDetails,
 //   			HookTargetArn: jsii.String("hookTargetArn"),
-//   			LifecycleStages: []*string{
+//   			LifecycleStages: &[]*string{
 //   				jsii.String("lifecycleStages"),
 //   			},
 //   			RoleArn: jsii.String("roleArn"),

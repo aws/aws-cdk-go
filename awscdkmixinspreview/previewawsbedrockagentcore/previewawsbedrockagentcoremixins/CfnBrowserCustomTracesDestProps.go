@@ -7,7 +7,7 @@ package previewawsbedrockagentcoremixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnBrowserCustomTracesDestProps := &CfnBrowserCustomTracesDestProps{
-//   	RecordFields: []CfnBrowserCustomTracesRecordFields{
+//   	RecordFields: &[]CfnBrowserCustomTracesRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnBrowserCustomTracesRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -24,7 +24,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	Name: jsii.String("name"),
-//   	SecurityRequirements: []interface{}{
+//   	SecurityRequirements: &[]interface{}{
 //   		&SecurityRequirementProperty{
 //   			Description: jsii.String("description"),
 //   			Domain: jsii.String("domain"),
@@ -34,7 +34,7 @@ import (
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

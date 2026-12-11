@@ -26,20 +26,20 @@ import (
 //
 //   cfnSlackChannelConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_chatbot.NewCfnSlackChannelConfigurationPropsMixin(&CfnSlackChannelConfigurationMixinProps{
 //   	ConfigurationName: jsii.String("configurationName"),
-//   	CustomizationResourceArns: []*string{
+//   	CustomizationResourceArns: &[]*string{
 //   		jsii.String("customizationResourceArns"),
 //   	},
-//   	GuardrailPolicies: []*string{
+//   	GuardrailPolicies: &[]*string{
 //   		jsii.String("guardrailPolicies"),
 //   	},
 //   	IamRoleArn: jsii.String("iamRoleArn"),
 //   	LoggingLevel: jsii.String("loggingLevel"),
 //   	SlackChannelId: jsii.String("slackChannelId"),
 //   	SlackWorkspaceId: jsii.String("slackWorkspaceId"),
-//   	SnsTopicArns: []interface{}{
+//   	SnsTopicArns: &[]interface{}{
 //   		jsii.String("snsTopicArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

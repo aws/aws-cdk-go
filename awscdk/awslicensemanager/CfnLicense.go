@@ -32,7 +32,7 @@ import (
 //   		},
 //   		RenewType: jsii.String("renewType"),
 //   	},
-//   	Entitlements: []interface{}{
+//   	Entitlements: &[]interface{}{
 //   		&EntitlementProperty{
 //   			Name: jsii.String("name"),
 //   			Unit: jsii.String("unit"),
@@ -60,14 +60,14 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	LicenseMetadata: []interface{}{
+//   	LicenseMetadata: &[]interface{}{
 //   		&MetadataProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

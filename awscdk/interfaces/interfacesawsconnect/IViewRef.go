@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a View.
-// Experimental.
 type IViewRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a View resource.
-	// Experimental.
 	ViewRef() *ViewReference
 }
 

@@ -9,10 +9,10 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   deletedBranch := &DeletedBranch{
-//   	BranchName: []*string{
+//   	BranchName: &[]*string{
 //   		jsii.String("branchName"),
 //   	},
-//   	CommitId: []*string{
+//   	CommitId: &[]*string{
 //   		jsii.String("commitId"),
 //   	},
 //   }

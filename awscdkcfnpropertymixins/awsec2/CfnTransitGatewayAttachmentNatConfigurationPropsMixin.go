@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTransitGatewayAttachmentNatConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnTransitGatewayAttachmentNatConfigurationPropsMixin(&CfnTransitGatewayAttachmentNatConfigurationMixinProps{
-//   	NatGatewayRules: []interface{}{
+//   	NatGatewayRules: &[]interface{}{
 //   		&NatRuleProperty{
 //   			MatchSourceCidr: jsii.String("matchSourceCidr"),
 //   			NatCidr: jsii.String("natCidr"),

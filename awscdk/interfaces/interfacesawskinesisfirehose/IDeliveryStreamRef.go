@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DeliveryStream.
-// Experimental.
 type IDeliveryStreamRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DeliveryStream resource.
-	// Experimental.
 	DeliveryStreamRef() *DeliveryStreamReference
 }
 

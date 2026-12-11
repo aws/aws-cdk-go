@@ -27,11 +27,11 @@ import (
 //   	HttpResponderAllowed: jsii.Boolean(false),
 //   	LinkAttributes: &LinkAttributesProperty{
 //   		CustomerProvidedId: jsii.String("customerProvidedId"),
-//   		ResponderErrorMasking: []interface{}{
+//   		ResponderErrorMasking: &[]interface{}{
 //   			&ResponderErrorMaskingForHttpCodeProperty{
 //   				Action: jsii.String("action"),
 //   				HttpCode: jsii.String("httpCode"),
-//   				LoggingTypes: []*string{
+//   				LoggingTypes: &[]*string{
 //   					jsii.String("loggingTypes"),
 //   				},
 //   				ResponseLoggingPercentage: jsii.Number(123),
@@ -46,9 +46,9 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ModuleConfigurationList: []interface{}{
+//   	ModuleConfigurationList: &[]interface{}{
 //   		&ModuleConfigurationProperty{
-//   			DependsOn: []*string{
+//   			DependsOn: &[]*string{
 //   				jsii.String("dependsOn"),
 //   			},
 //   			ModuleParameters: &ModuleParametersProperty{
@@ -67,12 +67,12 @@ import (
 //   							NoBidReasonCode: jsii.Number(123),
 //   						},
 //   					},
-//   					FilterConfiguration: []interface{}{
+//   					FilterConfiguration: &[]interface{}{
 //   						&FilterProperty{
-//   							Criteria: []interface{}{
+//   							Criteria: &[]interface{}{
 //   								&FilterCriterionProperty{
 //   									Path: jsii.String("path"),
-//   									Values: []*string{
+//   									Values: &[]*string{
 //   										jsii.String("values"),
 //   									},
 //   								},
@@ -88,7 +88,7 @@ import (
 //   		},
 //   	},
 //   	PeerGatewayId: jsii.String("peerGatewayId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

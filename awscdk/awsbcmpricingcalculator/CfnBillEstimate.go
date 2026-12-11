@@ -24,7 +24,7 @@ import (
 //   	// the properties below are optional
 //   	BillScenarioId: jsii.String("billScenarioId"),
 //   	ExpiresAt: jsii.String("expiresAt"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -22,7 +22,7 @@ import (
 //
 //   cfnIdentityCenterConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_glue.NewCfnIdentityCenterConfigurationPropsMixin(&CfnIdentityCenterConfigurationMixinProps{
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   	UserBackgroundSessionsEnabled: jsii.Boolean(false),

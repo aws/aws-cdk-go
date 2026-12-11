@@ -11,7 +11,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   metricStreamFilterProperty := &MetricStreamFilterProperty{
-//   	MetricNames: []*string{
+//   	MetricNames: &[]*string{
 //   		jsii.String("metricNames"),
 //   	},
 //   	Namespace: jsii.String("namespace"),

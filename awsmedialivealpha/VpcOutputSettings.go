@@ -20,15 +20,15 @@ import (
 //   var subnetRef ISubnetRef
 //
 //   vpcOutputSettings := &VpcOutputSettings{
-//   	Subnets: []ISubnetRef{
+//   	Subnets: &[]ISubnetRef{
 //   		subnetRef,
 //   	},
 //
 //   	// the properties below are optional
-//   	PublicAddressAllocationIds: []*string{
+//   	PublicAddressAllocationIds: &[]*string{
 //   		jsii.String("publicAddressAllocationIds"),
 //   	},
-//   	SecurityGroups: []ISecurityGroupRef{
+//   	SecurityGroups: &[]ISecurityGroupRef{
 //   		securityGroupRef,
 //   	},
 //   }

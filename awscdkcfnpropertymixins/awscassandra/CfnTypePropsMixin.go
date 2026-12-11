@@ -25,7 +25,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTypePropsMixin := awscdkcfnpropertymixins.Aws_cassandra.NewCfnTypePropsMixin(&CfnTypeMixinProps{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			FieldType: jsii.String("fieldType"),

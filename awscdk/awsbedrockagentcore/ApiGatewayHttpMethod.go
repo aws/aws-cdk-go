@@ -20,10 +20,10 @@ import (
 //   apiGatewayTarget := gateway.AddApiGatewayTarget(jsii.String("MyApiGatewayTarget"), &AddApiGatewayTargetOptions{
 //   	RestApi: api,
 //   	ApiGatewayToolConfiguration: &ApiGatewayToolConfiguration{
-//   		ToolFilters: []ApiGatewayToolFilter{
+//   		ToolFilters: &[]ApiGatewayToolFilter{
 //   			&ApiGatewayToolFilter{
 //   				FilterPath: jsii.String("/pets/*"),
-//   				Methods: []ApiGatewayHttpMethod{
+//   				Methods: &[]ApiGatewayHttpMethod{
 //   					agentcore.ApiGatewayHttpMethod_GET(),
 //   				},
 //   			},

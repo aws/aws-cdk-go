@@ -24,13 +24,13 @@ import (
 //   cfnEnabledBaselinePropsMixin := awscdkcfnpropertymixins.Aws_controltower.NewCfnEnabledBaselinePropsMixin(&CfnEnabledBaselineMixinProps{
 //   	BaselineIdentifier: jsii.String("baselineIdentifier"),
 //   	BaselineVersion: jsii.String("baselineVersion"),
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: value,
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

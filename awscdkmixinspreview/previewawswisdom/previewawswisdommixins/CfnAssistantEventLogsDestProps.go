@@ -7,7 +7,7 @@ package previewawswisdommixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnAssistantEventLogsDestProps := &CfnAssistantEventLogsDestProps{
-//   	RecordFields: []CfnAssistantEventLogsRecordFields{
+//   	RecordFields: &[]CfnAssistantEventLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnAssistantEventLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

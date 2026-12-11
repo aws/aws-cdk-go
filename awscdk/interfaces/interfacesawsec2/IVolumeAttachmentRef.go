@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VolumeAttachment.
-// Experimental.
 type IVolumeAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VolumeAttachment resource.
-	// Experimental.
 	VolumeAttachmentRef() *VolumeAttachmentReference
 }
 

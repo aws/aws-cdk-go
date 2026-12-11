@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnCarrierGatewayPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnCarrierGatewayPropsMixin(&CfnCarrierGatewayMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

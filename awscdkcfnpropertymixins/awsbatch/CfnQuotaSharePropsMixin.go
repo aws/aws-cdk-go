@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnQuotaSharePropsMixin := awscdkcfnpropertymixins.Aws_batch.NewCfnQuotaSharePropsMixin(&CfnQuotaShareMixinProps{
-//   	CapacityLimits: []interface{}{
+//   	CapacityLimits: &[]interface{}{
 //   		&QuotaShareCapacityLimitProperty{
 //   			CapacityUnit: jsii.String("capacityUnit"),
 //   			MaxCapacity: jsii.Number(123),

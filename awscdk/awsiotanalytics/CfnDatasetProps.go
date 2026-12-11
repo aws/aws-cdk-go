@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDatasetProps := &CfnDatasetProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			ActionName: jsii.String("actionName"),
 //
@@ -26,7 +26,7 @@ import (
 //   				},
 //
 //   				// the properties below are optional
-//   				Variables: []interface{}{
+//   				Variables: &[]interface{}{
 //   					&VariableProperty{
 //   						VariableName: jsii.String("variableName"),
 //
@@ -46,7 +46,7 @@ import (
 //   				SqlQuery: jsii.String("sqlQuery"),
 //
 //   				// the properties below are optional
-//   				Filters: []interface{}{
+//   				Filters: &[]interface{}{
 //   					&FilterProperty{
 //   						DeltaTime: &DeltaTimeProperty{
 //   							OffsetSeconds: jsii.Number(123),
@@ -59,7 +59,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	ContentDeliveryRules: []interface{}{
+//   	ContentDeliveryRules: &[]interface{}{
 //   		&DatasetContentDeliveryRuleProperty{
 //   			Destination: &DatasetContentDeliveryRuleDestinationProperty{
 //   				IotEventsDestinationConfiguration: &IotEventsDestinationConfigurationProperty{
@@ -84,7 +84,7 @@ import (
 //   		},
 //   	},
 //   	DatasetName: jsii.String("datasetName"),
-//   	LateDataRules: []interface{}{
+//   	LateDataRules: &[]interface{}{
 //   		&LateDataRuleProperty{
 //   			RuleConfiguration: &LateDataRuleConfigurationProperty{
 //   				DeltaTimeSessionWindowConfiguration: &DeltaTimeSessionWindowConfigurationProperty{
@@ -100,13 +100,13 @@ import (
 //   		NumberOfDays: jsii.Number(123),
 //   		Unlimited: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Triggers: []interface{}{
+//   	Triggers: &[]interface{}{
 //   		&TriggerProperty{
 //   			Schedule: &ScheduleProperty{
 //   				ScheduleExpression: jsii.String("scheduleExpression"),

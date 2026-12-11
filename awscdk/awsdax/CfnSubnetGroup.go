@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSubnetGroup := awscdk.Aws_dax.NewCfnSubnetGroup(this, jsii.String("MyCfnSubnetGroup"), &CfnSubnetGroupProps{
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //

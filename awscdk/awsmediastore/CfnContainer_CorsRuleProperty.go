@@ -11,16 +11,16 @@ package awsmediastore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   corsRuleProperty := &CorsRuleProperty{
-//   	AllowedHeaders: []*string{
+//   	AllowedHeaders: &[]*string{
 //   		jsii.String("allowedHeaders"),
 //   	},
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("allowedMethods"),
 //   	},
-//   	AllowedOrigins: []*string{
+//   	AllowedOrigins: &[]*string{
 //   		jsii.String("allowedOrigins"),
 //   	},
-//   	ExposeHeaders: []*string{
+//   	ExposeHeaders: &[]*string{
 //   		jsii.String("exposeHeaders"),
 //   	},
 //   	MaxAgeSeconds: jsii.Number(123),

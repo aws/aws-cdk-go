@@ -9,34 +9,34 @@ package awsbcm
 //   var expressionProperty_ ExpressionProperty
 //
 //   expressionProperty := &ExpressionProperty{
-//   	And: []interface{}{
+//   	And: &[]interface{}{
 //   		expressionProperty_,
 //   	},
 //   	CostCategories: &CostCategoryValuesProperty{
 //   		Key: jsii.String("key"),
-//   		MatchOptions: []*string{
+//   		MatchOptions: &[]*string{
 //   			jsii.String("matchOptions"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	Dimensions: &DimensionValuesProperty{
 //   		Key: jsii.String("key"),
-//   		MatchOptions: []*string{
+//   		MatchOptions: &[]*string{
 //   			jsii.String("matchOptions"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	Not: expressionProperty_,
 //   	Tags: &TagValuesProperty{
 //   		Key: jsii.String("key"),
-//   		MatchOptions: []*string{
+//   		MatchOptions: &[]*string{
 //   			jsii.String("matchOptions"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

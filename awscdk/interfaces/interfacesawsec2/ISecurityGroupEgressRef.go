@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecurityGroupEgress.
-// Experimental.
 type ISecurityGroupEgressRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecurityGroupEgress resource.
-	// Experimental.
 	SecurityGroupEgressRef() *SecurityGroupEgressReference
 }
 

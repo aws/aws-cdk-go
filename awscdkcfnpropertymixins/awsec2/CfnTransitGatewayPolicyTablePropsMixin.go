@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTransitGatewayPolicyTablePropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnTransitGatewayPolicyTablePropsMixin(&CfnTransitGatewayPolicyTableMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -7,7 +7,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   multicastSettingsCreateRequestProperty := &MulticastSettingsCreateRequestProperty{
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&MulticastSourceCreateRequestProperty{
 //   			SourceIp: jsii.String("sourceIp"),
 //   			Url: jsii.String("url"),

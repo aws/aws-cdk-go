@@ -21,7 +21,7 @@ import (
 //   cfnInstance := awscdk.Aws_scn.NewCfnInstance(this, jsii.String("MyCfnInstance"), &CfnInstanceProps{
 //   	InstanceDescription: jsii.String("instanceDescription"),
 //   	InstanceName: jsii.String("instanceName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

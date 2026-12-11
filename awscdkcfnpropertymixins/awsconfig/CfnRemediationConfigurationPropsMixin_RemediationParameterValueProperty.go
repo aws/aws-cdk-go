@@ -15,10 +15,10 @@ package awsconfig
 //   		Value: jsii.String("value"),
 //   	},
 //   	StaticValue: &StaticValueProperty{
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

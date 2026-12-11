@@ -12,7 +12,7 @@ package awslakeformation
 //
 //   tableWithColumnsResourceProperty := &TableWithColumnsResourceProperty{
 //   	CatalogId: jsii.String("catalogId"),
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
 //   	DatabaseName: jsii.String("databaseName"),

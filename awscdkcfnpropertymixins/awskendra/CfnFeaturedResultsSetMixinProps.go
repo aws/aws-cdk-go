@@ -13,18 +13,18 @@ import (
 //
 //   cfnFeaturedResultsSetMixinProps := &CfnFeaturedResultsSetMixinProps{
 //   	Description: jsii.String("description"),
-//   	FeaturedDocuments: []interface{}{
+//   	FeaturedDocuments: &[]interface{}{
 //   		&FeaturedDocumentProperty{
 //   			Id: jsii.String("id"),
 //   		},
 //   	},
 //   	FeaturedResultsSetName: jsii.String("featuredResultsSetName"),
 //   	IndexId: jsii.String("indexId"),
-//   	QueryTexts: []*string{
+//   	QueryTexts: &[]*string{
 //   		jsii.String("queryTexts"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

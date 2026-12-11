@@ -9,7 +9,7 @@ package awsdlm
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   actionProperty := &ActionProperty{
-//   	CrossRegionCopy: []interface{}{
+//   	CrossRegionCopy: &[]interface{}{
 //   		&CrossRegionCopyActionProperty{
 //   			EncryptionConfiguration: &EncryptionConfigurationProperty{
 //   				Encrypted: jsii.Boolean(false),

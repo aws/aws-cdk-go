@@ -30,7 +30,7 @@ import (
 //
 //   			// the properties below are optional
 //   			AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
-//   			Resources: []interface{}{
+//   			Resources: &[]interface{}{
 //   				&AWSResourceProperty{
 //   					ResourceArn: jsii.String("resourceArn"),
 //
@@ -39,7 +39,7 @@ import (
 //   					ResourceType: jsii.String("resourceType"),
 //   				},
 //   			},
-//   			Tags: []KeyValuePairProperty{
+//   			Tags: &[]KeyValuePairProperty{
 //   				&KeyValuePairProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -54,7 +54,7 @@ import (
 //
 //   			// the properties below are optional
 //   			EnableWebhookUpdates: jsii.Boolean(false),
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				jsii.String("resources"),
 //   			},
 //   		},
@@ -80,7 +80,7 @@ import (
 //   			ReleaseManagementAssociationId: jsii.String("releaseManagementAssociationId"),
 //   		},
 //   		McpServer: &MCPServerConfigurationProperty{
-//   			Tools: []*string{
+//   			Tools: &[]*string{
 //   				jsii.String("tools"),
 //   			},
 //
@@ -92,7 +92,7 @@ import (
 //   		},
 //   		McpServerDatadog: &MCPServerDatadogConfigurationProperty{
 //   			Description: jsii.String("description"),
-//   			EnabledElevatedTools: []*string{
+//   			EnabledElevatedTools: &[]*string{
 //   				jsii.String("enabledElevatedTools"),
 //   			},
 //   			EnableWebhookUpdates: jsii.Boolean(false),
@@ -103,11 +103,11 @@ import (
 //   			Endpoint: jsii.String("endpoint"),
 //
 //   			// the properties below are optional
-//   			EnabledElevatedTools: []*string{
+//   			EnabledElevatedTools: &[]*string{
 //   				jsii.String("enabledElevatedTools"),
 //   			},
 //   			EnableWebhookUpdates: jsii.Boolean(false),
-//   			Tools: []*string{
+//   			Tools: &[]*string{
 //   				jsii.String("tools"),
 //   			},
 //   		},
@@ -116,7 +116,7 @@ import (
 //   			Endpoint: jsii.String("endpoint"),
 //   		},
 //   		McpServerSigV4: &MCPServerSigV4ConfigurationProperty{
-//   			Tools: []*string{
+//   			Tools: &[]*string{
 //   				jsii.String("tools"),
 //   			},
 //   		},
@@ -128,7 +128,7 @@ import (
 //   		},
 //   		PagerDuty: &PagerDutyConfigurationProperty{
 //   			CustomerEmail: jsii.String("customerEmail"),
-//   			Services: []*string{
+//   			Services: &[]*string{
 //   				jsii.String("services"),
 //   			},
 //
@@ -175,7 +175,7 @@ import (
 //
 //   			// the properties below are optional
 //   			AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
-//   			Resources: []interface{}{
+//   			Resources: &[]interface{}{
 //   				&AWSResourceProperty{
 //   					ResourceArn: jsii.String("resourceArn"),
 //
@@ -184,7 +184,7 @@ import (
 //   					ResourceType: jsii.String("resourceType"),
 //   				},
 //   			},
-//   			Tags: []KeyValuePairProperty{
+//   			Tags: &[]KeyValuePairProperty{
 //   				&KeyValuePairProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -198,13 +198,13 @@ import (
 //   	Capabilities: &CapabilitiesProperty{
 //   		CodeChangeRiskAnalysis: &CapabilityConfigurationProperty{
 //   			Enabled: jsii.Boolean(false),
-//   			TriggerFilterGroups: []interface{}{
+//   			TriggerFilterGroups: &[]interface{}{
 //   				&TriggerFilterGroupProperty{
-//   					Events: []*string{
+//   					Events: &[]*string{
 //   						jsii.String("events"),
 //   					},
 //   					TargetBranches: &PatternFilterProperty{
-//   						Patterns: []*string{
+//   						Patterns: &[]*string{
 //   							jsii.String("patterns"),
 //   						},
 //   					},
@@ -215,7 +215,7 @@ import (
 //   			Enabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	LinkedAssociationIds: []*string{
+//   	LinkedAssociationIds: &[]*string{
 //   		jsii.String("linkedAssociationIds"),
 //   	},
 //   })

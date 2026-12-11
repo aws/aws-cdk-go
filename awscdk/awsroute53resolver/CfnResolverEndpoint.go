@@ -26,7 +26,7 @@ import (
 //
 //   cfnResolverEndpoint := awscdk.Aws_route53resolver.NewCfnResolverEndpoint(this, jsii.String("MyCfnResolverEndpoint"), &CfnResolverEndpointProps{
 //   	Direction: jsii.String("direction"),
-//   	IpAddresses: []interface{}{
+//   	IpAddresses: &[]interface{}{
 //   		&IpAddressRequestProperty{
 //   			SubnetId: jsii.String("subnetId"),
 //
@@ -35,7 +35,7 @@ import (
 //   			Ipv6: jsii.String("ipv6"),
 //   		},
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //
@@ -45,12 +45,12 @@ import (
 //   	Name: jsii.String("name"),
 //   	OutpostArn: jsii.String("outpostArn"),
 //   	PreferredInstanceType: jsii.String("preferredInstanceType"),
-//   	Protocols: []*string{
+//   	Protocols: &[]*string{
 //   		jsii.String("protocols"),
 //   	},
 //   	ResolverEndpointType: jsii.String("resolverEndpointType"),
 //   	RniEnhancedMetricsEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

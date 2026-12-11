@@ -21,13 +21,13 @@ import (
 //   cfnContactList := awscdk.Aws_ses.NewCfnContactList(this, jsii.String("MyCfnContactList"), &CfnContactListProps{
 //   	ContactListName: jsii.String("contactListName"),
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Topics: []interface{}{
+//   	Topics: &[]interface{}{
 //   		&TopicProperty{
 //   			DefaultSubscriptionStatus: jsii.String("defaultSubscriptionStatus"),
 //   			DisplayName: jsii.String("displayName"),

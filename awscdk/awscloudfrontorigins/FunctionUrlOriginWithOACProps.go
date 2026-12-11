@@ -24,7 +24,6 @@ import (
 //   })
 //
 //   // Set up Lambda Function URL with OAC in CloudFront Distribution
-//   // Set up Lambda Function URL with OAC in CloudFront Distribution
 //   cloudfront.NewDistribution(this, jsii.String("MyDistribution"), &DistributionProps{
 //   	DefaultBehavior: &BehaviorOptions{
 //   		Origin: origins.FunctionUrlOrigin_WithOriginAccessControl(fnUrl, &FunctionUrlOriginWithOACProps{

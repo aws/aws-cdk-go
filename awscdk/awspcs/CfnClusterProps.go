@@ -11,10 +11,10 @@ package awspcs
 //   cfnClusterProps := &CfnClusterProps{
 //   	Networking: &NetworkingProperty{
 //   		NetworkType: jsii.String("networkType"),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
@@ -37,7 +37,7 @@ package awspcs
 //   			SecretArn: jsii.String("secretArn"),
 //   			SecretVersion: jsii.String("secretVersion"),
 //   		},
-//   		CgroupCustomSettings: []interface{}{
+//   		CgroupCustomSettings: &[]interface{}{
 //   			&CgroupCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),
@@ -50,13 +50,13 @@ package awspcs
 //   			},
 //   		},
 //   		ScaleDownIdleTimeInSeconds: jsii.Number(123),
-//   		SlurmCustomSettings: []interface{}{
+//   		SlurmCustomSettings: &[]interface{}{
 //   			&SlurmCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),
 //   			},
 //   		},
-//   		SlurmdbdCustomSettings: []interface{}{
+//   		SlurmdbdCustomSettings: &[]interface{}{
 //   			&SlurmdbdCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),

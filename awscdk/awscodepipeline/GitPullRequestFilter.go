@@ -9,19 +9,19 @@ package awscodepipeline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   gitPullRequestFilter := &GitPullRequestFilter{
-//   	BranchesExcludes: []*string{
+//   	BranchesExcludes: &[]*string{
 //   		jsii.String("branchesExcludes"),
 //   	},
-//   	BranchesIncludes: []*string{
+//   	BranchesIncludes: &[]*string{
 //   		jsii.String("branchesIncludes"),
 //   	},
-//   	Events: []GitPullRequestEvent{
+//   	Events: &[]GitPullRequestEvent{
 //   		awscdk.Aws_codepipeline.GitPullRequestEvent_OPEN,
 //   	},
-//   	FilePathsExcludes: []*string{
+//   	FilePathsExcludes: &[]*string{
 //   		jsii.String("filePathsExcludes"),
 //   	},
-//   	FilePathsIncludes: []*string{
+//   	FilePathsIncludes: &[]*string{
 //   		jsii.String("filePathsIncludes"),
 //   	},
 //   }

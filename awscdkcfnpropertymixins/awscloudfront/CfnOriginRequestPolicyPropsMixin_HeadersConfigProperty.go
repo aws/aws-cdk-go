@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   headersConfigProperty := &HeadersConfigProperty{
 //   	HeaderBehavior: jsii.String("headerBehavior"),
-//   	Headers: []*string{
+//   	Headers: &[]*string{
 //   		jsii.String("headers"),
 //   	},
 //   }

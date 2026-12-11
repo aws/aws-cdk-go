@@ -7,15 +7,15 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   apiGatewayToolConfigurationProperty := &ApiGatewayToolConfigurationProperty{
-//   	ToolFilters: []interface{}{
+//   	ToolFilters: &[]interface{}{
 //   		&ApiGatewayToolFilterProperty{
 //   			FilterPath: jsii.String("filterPath"),
-//   			Methods: []*string{
+//   			Methods: &[]*string{
 //   				jsii.String("methods"),
 //   			},
 //   		},
 //   	},
-//   	ToolOverrides: []interface{}{
+//   	ToolOverrides: &[]interface{}{
 //   		&ApiGatewayToolOverrideProperty{
 //   			Description: jsii.String("description"),
 //   			Method: jsii.String("method"),

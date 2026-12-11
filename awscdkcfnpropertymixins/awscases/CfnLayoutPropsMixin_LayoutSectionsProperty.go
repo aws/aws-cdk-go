@@ -11,10 +11,10 @@ package awscases
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   layoutSectionsProperty := &LayoutSectionsProperty{
-//   	Sections: []interface{}{
+//   	Sections: &[]interface{}{
 //   		&SectionProperty{
 //   			FieldGroup: &FieldGroupProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&FieldItemProperty{
 //   						Id: jsii.String("id"),
 //   					},

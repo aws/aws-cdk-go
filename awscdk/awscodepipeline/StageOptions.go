@@ -2,24 +2,35 @@ package awscodepipeline
 
 
 // Example:
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   var pipeline Pipeline
 //
-//   pipeline := codepipeline.NewPipeline(this, jsii.String("MyPipeline"))
-//   startState := stepfunctions.NewPass(this, jsii.String("StartState"))
-//   simpleStateMachine := stepfunctions.NewStateMachine(this, jsii.String("SimpleStateMachine"), &StateMachineProps{
-//   	Definition: startState,
+//
+//   sourceOutput := codepipeline.NewArtifact()
+//   sourceAction := codepipeline_actions.NewCodeStarConnectionsSourceAction(&CodeStarConnectionsSourceActionProps{
+//   	ActionName: jsii.String("CodeStarConnectionsSourceAction"),
+//   	Output: sourceOutput,
+//   	ConnectionArn: jsii.String("your-connection-arn"),
+//   	Owner: jsii.String("your-owner"),
+//   	Repo: jsii.String("your-repo"),
 //   })
-//   stepFunctionAction := codepipeline_actions.NewStepFunctionInvokeAction(&StepFunctionsInvokeActionProps{
-//   	ActionName: jsii.String("Invoke"),
-//   	StateMachine: simpleStateMachine,
-//   	StateMachineInput: codepipeline_actions.StateMachineInput_Literal(map[string]*bool{
-//   		"IsHelloWorldExample": jsii.Boolean(true),
-//   	}),
+//
+//   scanOutput := codepipeline.NewArtifact()
+//   scanAction := codepipeline_actions.NewInspectorSourceCodeScanAction(&InspectorSourceCodeScanActionProps{
+//   	ActionName: jsii.String("InspectorSourceCodeScanAction"),
+//   	Input: sourceOutput,
+//   	Output: scanOutput,
+//   })
+//
+//   pipeline.AddStage(&StageOptions{
+//   	StageName: jsii.String("Source"),
+//   	Actions: &[]IAction{
+//   		sourceAction,
+//   	},
 //   })
 //   pipeline.AddStage(&StageOptions{
-//   	StageName: jsii.String("StepFunctions"),
-//   	Actions: []IAction{
-//   		stepFunctionAction,
+//   	StageName: jsii.String("Scan"),
+//   	Actions: &[]IAction{
+//   		scanAction,
 //   	},
 //   })
 //

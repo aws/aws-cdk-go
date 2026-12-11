@@ -14,7 +14,7 @@ import (
 //   node := appmesh.NewVirtualNode(this, jsii.String("node"), &VirtualNodeProps{
 //   	Mesh: Mesh,
 //   	ServiceDiscovery: appmesh.ServiceDiscovery_CloudMap(service),
-//   	Listeners: []VirtualNodeListener{
+//   	Listeners: &[]VirtualNodeListener{
 //   		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 //   			Port: jsii.Number(8080),
 //   			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{

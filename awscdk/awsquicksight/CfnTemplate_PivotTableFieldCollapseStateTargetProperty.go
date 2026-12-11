@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pivotTableFieldCollapseStateTargetProperty := &PivotTableFieldCollapseStateTargetProperty{
-//   	FieldDataPathValues: []interface{}{
+//   	FieldDataPathValues: &[]interface{}{
 //   		&DataPathValueProperty{
 //   			DataPathType: &DataPathTypeProperty{
 //   				PivotTableDataPathType: jsii.String("pivotTableDataPathType"),

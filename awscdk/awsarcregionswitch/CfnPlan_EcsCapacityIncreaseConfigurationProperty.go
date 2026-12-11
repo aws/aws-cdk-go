@@ -9,7 +9,7 @@ package awsarcregionswitch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ecsCapacityIncreaseConfigurationProperty := &EcsCapacityIncreaseConfigurationProperty{
-//   	Services: []interface{}{
+//   	Services: &[]interface{}{
 //   		&ServiceProperty{
 //   			ClusterArn: jsii.String("clusterArn"),
 //   			CrossAccountRole: jsii.String("crossAccountRole"),

@@ -27,7 +27,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	Permission: jsii.String("permission"),
 //   	Principal: &AccessGrantPrincipalProperty{
-//   		PrincipalAttributes: []interface{}{
+//   		PrincipalAttributes: &[]interface{}{
 //   			&AccessGrantPrincipalAttributeProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -36,9 +36,9 @@ import (
 //   		PrincipalId: jsii.String("principalId"),
 //   		PrincipalType: jsii.String("principalType"),
 //   	},
-//   	ScopedActions: []interface{}{
+//   	ScopedActions: &[]interface{}{
 //   		&ScopedActionsProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			ContextConditions: map[string][]*string{
@@ -46,24 +46,24 @@ import (
 //   					jsii.String("contextConditions"),
 //   				},
 //   			},
-//   			Resources: []interface{}{
+//   			Resources: &[]interface{}{
 //   				&ResourceScopeProperty{
-//   					ResourceArns: []*string{
+//   					ResourceArns: &[]*string{
 //   						jsii.String("resourceArns"),
 //   					},
 //   					ResourceType: jsii.String("resourceType"),
-//   					RowScopeGroups: []interface{}{
-//   						[]interface{}{
+//   					RowScopeGroups: &[]interface{}{
+//   						&[]interface{}{
 //   							&RowScopeProperty{
 //   								Field: jsii.String("field"),
 //   								Operator: jsii.String("operator"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
 //   						},
 //   					},
-//   					SignalTypes: []*string{
+//   					SignalTypes: &[]*string{
 //   						jsii.String("signalTypes"),
 //   					},
 //   					Tags: map[string]*string{
@@ -74,7 +74,7 @@ import (
 //   		},
 //   	},
 //   	SpaceId: jsii.String("spaceId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

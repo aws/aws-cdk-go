@@ -11,7 +11,7 @@ package awscleanrooms
 //   var idMappingWorkflowsSupported interface{}
 //
 //   idNamespaceAssociationInputReferencePropertiesProperty := &IdNamespaceAssociationInputReferencePropertiesProperty{
-//   	IdMappingWorkflowsSupported: []interface{}{
+//   	IdMappingWorkflowsSupported: &[]interface{}{
 //   		idMappingWorkflowsSupported,
 //   	},
 //   	IdNamespaceType: jsii.String("idNamespaceType"),

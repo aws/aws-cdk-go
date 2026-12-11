@@ -11,7 +11,7 @@ package awss3files
 //   	Uid: jsii.String("uid"),
 //
 //   	// the properties below are optional
-//   	SecondaryGids: []*string{
+//   	SecondaryGids: &[]*string{
 //   		jsii.String("secondaryGids"),
 //   	},
 //   }

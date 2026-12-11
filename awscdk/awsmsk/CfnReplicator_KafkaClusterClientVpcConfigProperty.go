@@ -9,12 +9,12 @@ package awsmsk
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   kafkaClusterClientVpcConfigProperty := &KafkaClusterClientVpcConfigProperty{
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //
 //   	// the properties below are optional
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   }

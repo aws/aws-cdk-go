@@ -26,7 +26,7 @@ import (
 //
 //   cfnSubscriptionDefinitionVersion := awscdk.Aws_greengrass.NewCfnSubscriptionDefinitionVersion(this, jsii.String("MyCfnSubscriptionDefinitionVersion"), &CfnSubscriptionDefinitionVersionProps{
 //   	SubscriptionDefinitionId: jsii.String("subscriptionDefinitionId"),
-//   	Subscriptions: []interface{}{
+//   	Subscriptions: &[]interface{}{
 //   		&SubscriptionProperty{
 //   			Id: jsii.String("id"),
 //   			Source: jsii.String("source"),

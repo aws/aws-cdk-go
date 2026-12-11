@@ -112,6 +112,10 @@ func (j *jsiiProxy_CfnFirewall) validateSetAvailabilityZoneMappingsParameters(va
 	return nil
 }
 
+func (j *jsiiProxy_CfnFirewall) validateSetDeleteAssociatedNatGatewaysParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnFirewall) validateSetDeleteProtectionParameters(val interface{}) error {
 	return nil
 }
@@ -125,6 +129,10 @@ func (j *jsiiProxy_CfnFirewall) validateSetFirewallPolicyArnParameters(val *stri
 }
 
 func (j *jsiiProxy_CfnFirewall) validateSetFirewallPolicyChangeProtectionParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_CfnFirewall) validateSetNatGatewayCreateMappingsParameters(val interface{}) error {
 	return nil
 }
 

@@ -33,10 +33,10 @@ import (
 //   	Domain: jsii.String("domain"),
 //
 //   	// the properties below are optional
-//   	DatasetArns: []*string{
+//   	DatasetArns: &[]*string{
 //   		jsii.String("datasetArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

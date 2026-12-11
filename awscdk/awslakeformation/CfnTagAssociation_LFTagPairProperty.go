@@ -21,7 +21,7 @@ package awslakeformation
 //
 //   table := awscdk.NewS3Table(this, jsii.String("Table"), &S3TableProps{
 //   	Database: Database,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			Type: awscdk.Schema_STRING(),
@@ -36,7 +36,7 @@ package awslakeformation
 //
 //   synthesizer := stack.Synthesizer.(DefaultStackSynthesizer)
 //   awscdk.NewCfnDataLakeSettings(this, jsii.String("DataLakeSettings"), &CfnDataLakeSettingsProps{
-//   	Admins: []interface{}{
+//   	Admins: &[]interface{}{
 //   		&DataLakePrincipalProperty{
 //   			DataLakePrincipalIdentifier: stack.FormatArn(&ArnComponents{
 //   				Service: jsii.String("iam"),
@@ -66,13 +66,13 @@ package awslakeformation
 //   }
 //
 //   tagAssociation := awscdk.NewCfnTagAssociation(this, jsii.String("TagAssociation"), &CfnTagAssociationProps{
-//   	LfTags: []interface{}{
+//   	LfTags: &[]interface{}{
 //   		lfTagPairProperty,
 //   	},
 //   	Resource: &ResourceProperty{
 //   		TableWithColumns: &TableWithColumnsResourceProperty{
 //   			DatabaseName: database.databaseName,
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("col1"),
 //   				jsii.String("col2"),
 //   			},

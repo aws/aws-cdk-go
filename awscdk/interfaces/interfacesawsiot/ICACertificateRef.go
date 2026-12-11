@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CACertificate.
-// Experimental.
 type ICACertificateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CACertificate resource.
-	// Experimental.
 	CaCertificateRef() *CACertificateReference
 }
 

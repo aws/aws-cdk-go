@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InferenceScheduler.
-// Experimental.
 type IInferenceSchedulerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InferenceScheduler resource.
-	// Experimental.
 	InferenceSchedulerRef() *InferenceSchedulerReference
 }
 

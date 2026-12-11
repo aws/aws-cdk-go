@@ -13,7 +13,7 @@ import (
 //
 //   cfnCloudFormationProvisionedProductMixinProps := &CfnCloudFormationProvisionedProductMixinProps{
 //   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	PathId: jsii.String("pathId"),
@@ -23,14 +23,14 @@ import (
 //   	ProvisionedProductName: jsii.String("provisionedProductName"),
 //   	ProvisioningArtifactId: jsii.String("provisioningArtifactId"),
 //   	ProvisioningArtifactName: jsii.String("provisioningArtifactName"),
-//   	ProvisioningParameters: []interface{}{
+//   	ProvisioningParameters: &[]interface{}{
 //   		&ProvisioningParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	ProvisioningPreferences: &ProvisioningPreferencesProperty{
-//   		StackSetAccounts: []*string{
+//   		StackSetAccounts: &[]*string{
 //   			jsii.String("stackSetAccounts"),
 //   		},
 //   		StackSetFailureToleranceCount: jsii.Number(123),
@@ -38,11 +38,11 @@ import (
 //   		StackSetMaxConcurrencyCount: jsii.Number(123),
 //   		StackSetMaxConcurrencyPercentage: jsii.Number(123),
 //   		StackSetOperationType: jsii.String("stackSetOperationType"),
-//   		StackSetRegions: []*string{
+//   		StackSetRegions: &[]*string{
 //   			jsii.String("stackSetRegions"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

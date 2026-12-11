@@ -29,12 +29,12 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnGroupPropsMixin := awscdkcfnpropertymixins.Aws_resourcegroups.NewCfnGroupPropsMixin(&CfnGroupMixinProps{
-//   	Configuration: []interface{}{
+//   	Configuration: &[]interface{}{
 //   		&ConfigurationItemProperty{
-//   			Parameters: []interface{}{
+//   			Parameters: &[]interface{}{
 //   				&ConfigurationParameterProperty{
 //   					Name: jsii.String("name"),
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
@@ -46,14 +46,14 @@ import (
 //   	Name: jsii.String("name"),
 //   	ResourceQuery: &ResourceQueryProperty{
 //   		Query: &QueryProperty{
-//   			ResourceTypeFilters: []*string{
+//   			ResourceTypeFilters: &[]*string{
 //   				jsii.String("resourceTypeFilters"),
 //   			},
 //   			StackIdentifier: jsii.String("stackIdentifier"),
-//   			TagFilters: []interface{}{
+//   			TagFilters: &[]interface{}{
 //   				&TagFilterProperty{
 //   					Key: jsii.String("key"),
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
@@ -61,10 +61,10 @@ import (
 //   		},
 //   		Type: jsii.String("type"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

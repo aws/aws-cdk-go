@@ -14,7 +14,7 @@ package awsses
 //   		ResultField: jsii.String("resultField"),
 //   	},
 //   	IsInAddressList: &IngressIsInAddressListProperty{
-//   		AddressLists: []*string{
+//   		AddressLists: &[]*string{
 //   			jsii.String("addressLists"),
 //   		},
 //   		Attribute: jsii.String("attribute"),

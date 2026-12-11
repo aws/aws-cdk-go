@@ -12,45 +12,45 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   codeCommitCommentOnPullRequestProps := &CodeCommitCommentOnPullRequestProps{
-//   	AfterCommitId: []*string{
+//   	AfterCommitId: &[]*string{
 //   		jsii.String("afterCommitId"),
 //   	},
-//   	BeforeCommitId: []*string{
+//   	BeforeCommitId: &[]*string{
 //   		jsii.String("beforeCommitId"),
 //   	},
-//   	CallerUserArn: []*string{
+//   	CallerUserArn: &[]*string{
 //   		jsii.String("callerUserArn"),
 //   	},
-//   	CommentId: []*string{
+//   	CommentId: &[]*string{
 //   		jsii.String("commentId"),
 //   	},
-//   	Event: []*string{
+//   	Event: &[]*string{
 //   		jsii.String("event"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InReplyTo: []*string{
+//   	InReplyTo: &[]*string{
 //   		jsii.String("inReplyTo"),
 //   	},
-//   	NotificationBody: []*string{
+//   	NotificationBody: &[]*string{
 //   		jsii.String("notificationBody"),
 //   	},
-//   	PullRequestId: []*string{
+//   	PullRequestId: &[]*string{
 //   		jsii.String("pullRequestId"),
 //   	},
-//   	RepositoryId: []*string{
+//   	RepositoryId: &[]*string{
 //   		jsii.String("repositoryId"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
 //   }

@@ -7,7 +7,7 @@ package previewawsshieldmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnProtectionFlowLogsDestProps := &CfnProtectionFlowLogsDestProps{
-//   	RecordFields: []CfnProtectionFlowLogsRecordFields{
+//   	RecordFields: &[]CfnProtectionFlowLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnProtectionFlowLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

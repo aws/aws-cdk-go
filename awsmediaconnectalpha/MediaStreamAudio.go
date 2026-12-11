@@ -34,7 +34,7 @@ package awsmediaconnectalpha
 //   // Add to flow
 //   flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyFlow"), &FlowProps{
 //   	Source: awsmediaconnectalpha.SourceConfiguration_Router(),
-//   	MediaStreams: []MediaStream{
+//   	MediaStreams: &[]MediaStream{
 //   		videoStream,
 //   		audioStream,
 //   	},

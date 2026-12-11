@@ -26,7 +26,7 @@ import (
 //   	Gateway: gateway,
 //   	 // Note: you need to pass the gateway reference
 //   	ApiSchema: opneapiSchema,
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		agentcore.GatewayCredentialProvider_FromApiKeyIdentityArn(&ApiKeyCredentialProviderOptions{
 //   			ProviderArn: apiKeyIdentityArn,
 //   			SecretArn: apiKeySecretArn,

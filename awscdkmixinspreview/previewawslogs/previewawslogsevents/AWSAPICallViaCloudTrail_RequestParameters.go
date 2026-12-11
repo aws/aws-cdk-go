@@ -9,10 +9,10 @@ package previewawslogsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	LogGroupName: []*string{
+//   	LogGroupName: &[]*string{
 //   		jsii.String("logGroupName"),
 //   	},
-//   	LogStreamName: []*string{
+//   	LogStreamName: &[]*string{
 //   		jsii.String("logStreamName"),
 //   	},
 //   }

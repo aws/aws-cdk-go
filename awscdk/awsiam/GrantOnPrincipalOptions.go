@@ -17,11 +17,11 @@ import (
 //   var grantable IGrantable
 //
 //   grantOnPrincipalOptions := &GrantOnPrincipalOptions{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	Grantee: grantable,
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //

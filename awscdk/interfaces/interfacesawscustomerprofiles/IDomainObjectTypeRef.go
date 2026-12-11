@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainObjectType.
-// Experimental.
 type IDomainObjectTypeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainObjectType resource.
-	// Experimental.
 	DomainObjectTypeRef() *DomainObjectTypeReference
 }
 

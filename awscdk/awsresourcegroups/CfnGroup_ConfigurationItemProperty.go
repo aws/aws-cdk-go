@@ -11,10 +11,10 @@ package awsresourcegroups
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   configurationItemProperty := &ConfigurationItemProperty{
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ConfigurationParameterProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

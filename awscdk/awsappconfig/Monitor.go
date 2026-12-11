@@ -18,7 +18,7 @@ import (
 //
 //   appconfig.NewEnvironment(this, jsii.String("MyEnvironment"), &EnvironmentProps{
 //   	Application: Application,
-//   	Monitors: []Monitor{
+//   	Monitors: &[]Monitor{
 //   		appconfig.Monitor_FromCloudWatchAlarm(alarm),
 //   		appconfig.Monitor_*FromCloudWatchAlarm(compositeAlarm),
 //   	},

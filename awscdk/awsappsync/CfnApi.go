@@ -23,7 +23,7 @@ import (
 //
 //   	// the properties below are optional
 //   	EventConfig: &EventConfigProperty{
-//   		AuthProviders: []interface{}{
+//   		AuthProviders: &[]interface{}{
 //   			&AuthProviderProperty{
 //   				AuthType: jsii.String("authType"),
 //
@@ -52,17 +52,17 @@ import (
 //   				},
 //   			},
 //   		},
-//   		ConnectionAuthModes: []interface{}{
+//   		ConnectionAuthModes: &[]interface{}{
 //   			&AuthModeProperty{
 //   				AuthType: jsii.String("authType"),
 //   			},
 //   		},
-//   		DefaultPublishAuthModes: []interface{}{
+//   		DefaultPublishAuthModes: &[]interface{}{
 //   			&AuthModeProperty{
 //   				AuthType: jsii.String("authType"),
 //   			},
 //   		},
-//   		DefaultSubscribeAuthModes: []interface{}{
+//   		DefaultSubscribeAuthModes: &[]interface{}{
 //   			&AuthModeProperty{
 //   				AuthType: jsii.String("authType"),
 //   			},
@@ -75,7 +75,7 @@ import (
 //   		},
 //   	},
 //   	OwnerContact: jsii.String("ownerContact"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

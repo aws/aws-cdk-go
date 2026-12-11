@@ -29,6 +29,7 @@ import (
 //   	UpstreamRegistry: jsii.String("upstreamRegistry"),
 //   	UpstreamRegistryUrl: jsii.String("upstreamRegistryUrl"),
 //   	UpstreamRepositoryPrefix: jsii.String("upstreamRepositoryPrefix"),
+//   	UpstreamRoleArn: jsii.String("upstreamRoleArn"),
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,
 //   })

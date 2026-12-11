@@ -13,7 +13,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   typeConverterProperty := &TypeConverterProperty{
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&TypeConverterEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Type: jsii.String("type"),

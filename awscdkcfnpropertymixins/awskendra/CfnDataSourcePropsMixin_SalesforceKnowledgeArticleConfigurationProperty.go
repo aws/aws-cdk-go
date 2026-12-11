@@ -11,11 +11,11 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   salesforceKnowledgeArticleConfigurationProperty := &SalesforceKnowledgeArticleConfigurationProperty{
-//   	CustomKnowledgeArticleTypeConfigurations: []interface{}{
+//   	CustomKnowledgeArticleTypeConfigurations: &[]interface{}{
 //   		&SalesforceCustomKnowledgeArticleTypeConfigurationProperty{
 //   			DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
@@ -25,13 +25,13 @@ package awskendra
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	IncludedStates: []*string{
+//   	IncludedStates: &[]*string{
 //   		jsii.String("includedStates"),
 //   	},
 //   	StandardKnowledgeArticleTypeConfiguration: &SalesforceStandardKnowledgeArticleTypeConfigurationProperty{
 //   		DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   		DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),

@@ -11,10 +11,10 @@ package awsbedrockagentcore
 //   	Model: jsii.String("model"),
 //   	TargetName: jsii.String("targetName"),
 //   	TriggerOn: &FallbackTriggersProperty{
-//   		Errors: []*string{
+//   		Errors: &[]*string{
 //   			jsii.String("errors"),
 //   		},
-//   		StatusCodes: []*string{
+//   		StatusCodes: &[]*string{
 //   			jsii.String("statusCodes"),
 //   		},
 //   	},

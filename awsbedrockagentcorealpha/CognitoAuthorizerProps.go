@@ -20,16 +20,16 @@ import (
 //   	UserPool: userPool,
 //
 //   	// the properties below are optional
-//   	AllowedAudiences: []*string{
+//   	AllowedAudiences: &[]*string{
 //   		jsii.String("allowedAudiences"),
 //   	},
-//   	AllowedClients: []IUserPoolClient{
+//   	AllowedClients: &[]IUserPoolClient{
 //   		userPoolClient,
 //   	},
-//   	AllowedScopes: []*string{
+//   	AllowedScopes: &[]*string{
 //   		jsii.String("allowedScopes"),
 //   	},
-//   	CustomClaims: []GatewayCustomClaim{
+//   	CustomClaims: &[]GatewayCustomClaim{
 //   		gatewayCustomClaim,
 //   	},
 //   }

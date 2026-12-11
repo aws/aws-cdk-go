@@ -29,11 +29,11 @@ import (
 //   	TableName: jsii.String("tableName"),
 //
 //   	// the properties below are optional
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
 //   	ColumnWildcard: &ColumnWildcardProperty{
-//   		ExcludedColumnNames: []*string{
+//   		ExcludedColumnNames: &[]*string{
 //   			jsii.String("excludedColumnNames"),
 //   		},
 //   	},

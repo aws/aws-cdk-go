@@ -24,17 +24,17 @@ import (
 //
 //   cfnNotebookInstanceLifecycleConfigPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnNotebookInstanceLifecycleConfigPropsMixin(&CfnNotebookInstanceLifecycleConfigMixinProps{
 //   	NotebookInstanceLifecycleConfigName: jsii.String("notebookInstanceLifecycleConfigName"),
-//   	OnCreate: []interface{}{
+//   	OnCreate: &[]interface{}{
 //   		&NotebookInstanceLifecycleHookProperty{
 //   			Content: jsii.String("content"),
 //   		},
 //   	},
-//   	OnStart: []interface{}{
+//   	OnStart: &[]interface{}{
 //   		&NotebookInstanceLifecycleHookProperty{
 //   			Content: jsii.String("content"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

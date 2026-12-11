@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SupportPermit.
-// Experimental.
 type ISupportPermitRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SupportPermit resource.
-	// Experimental.
 	SupportPermitRef() *SupportPermitReference
 }
 

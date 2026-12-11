@@ -27,7 +27,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	RecommenderConfig: &RecommenderConfigProperty{
 //   		EventsConfig: &EventsConfigProperty{
-//   			EventParametersList: []interface{}{
+//   			EventParametersList: &[]interface{}{
 //   				&EventParametersProperty{
 //   					EventType: jsii.String("eventType"),
 //
@@ -37,7 +37,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

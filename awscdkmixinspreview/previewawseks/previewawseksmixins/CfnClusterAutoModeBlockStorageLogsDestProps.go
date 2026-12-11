@@ -7,7 +7,7 @@ package previewawseksmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnClusterAutoModeBlockStorageLogsDestProps := &CfnClusterAutoModeBlockStorageLogsDestProps{
-//   	RecordFields: []CfnClusterAutoModeBlockStorageLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAutoModeBlockStorageLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnClusterAutoModeBlockStorageLogsRecordFields_LEVEL,
 //   	},
 //   }

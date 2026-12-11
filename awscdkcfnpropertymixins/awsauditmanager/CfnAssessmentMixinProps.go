@@ -21,7 +21,7 @@ import (
 //   		Id: jsii.String("id"),
 //   		Name: jsii.String("name"),
 //   	},
-//   	Delegations: []interface{}{
+//   	Delegations: &[]interface{}{
 //   		&DelegationProperty{
 //   			AssessmentId: jsii.String("assessmentId"),
 //   			AssessmentName: jsii.String("assessmentName"),
@@ -39,28 +39,28 @@ import (
 //   	Description: jsii.String("description"),
 //   	FrameworkId: jsii.String("frameworkId"),
 //   	Name: jsii.String("name"),
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		&RoleProperty{
 //   			RoleArn: jsii.String("roleArn"),
 //   			RoleType: jsii.String("roleType"),
 //   		},
 //   	},
 //   	Scope: &ScopeProperty{
-//   		AwsAccounts: []interface{}{
+//   		AwsAccounts: &[]interface{}{
 //   			&AWSAccountProperty{
 //   				EmailAddress: jsii.String("emailAddress"),
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		AwsServices: []interface{}{
+//   		AwsServices: &[]interface{}{
 //   			&AWSServiceProperty{
 //   				ServiceName: jsii.String("serviceName"),
 //   			},
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

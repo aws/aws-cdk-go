@@ -19,7 +19,7 @@ package awsimagebuilder
 //   distributionProperty := &DistributionProperty{
 //   	AmiDistributionConfiguration: amiDistributionConfiguration,
 //   	ContainerDistributionConfiguration: containerDistributionConfiguration,
-//   	FastLaunchConfigurations: []interface{}{
+//   	FastLaunchConfigurations: &[]interface{}{
 //   		&FastLaunchConfigurationProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			Enabled: jsii.Boolean(false),
@@ -34,18 +34,18 @@ package awsimagebuilder
 //   			},
 //   		},
 //   	},
-//   	LaunchTemplateConfigurations: []interface{}{
+//   	LaunchTemplateConfigurations: &[]interface{}{
 //   		&LaunchTemplateConfigurationProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			LaunchTemplateId: jsii.String("launchTemplateId"),
 //   			SetDefaultVersion: jsii.Boolean(false),
 //   		},
 //   	},
-//   	LicenseConfigurationArns: []*string{
+//   	LicenseConfigurationArns: &[]*string{
 //   		jsii.String("licenseConfigurationArns"),
 //   	},
 //   	Region: jsii.String("region"),
-//   	SsmParameterConfigurations: []interface{}{
+//   	SsmParameterConfigurations: &[]interface{}{
 //   		&SsmParameterConfigurationProperty{
 //   			AmiAccountId: jsii.String("amiAccountId"),
 //   			DataType: jsii.String("dataType"),

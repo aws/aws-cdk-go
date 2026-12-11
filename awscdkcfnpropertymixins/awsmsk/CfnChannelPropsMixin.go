@@ -39,13 +39,13 @@ import (
 //   			ErrorOutputPrefix: jsii.String("errorOutputPrefix"),
 //   			ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
 //   		},
-//   		DestinationTableList: []interface{}{
+//   		DestinationTableList: &[]interface{}{
 //   			&DestinationTableProperty{
 //   				DestinationDatabaseName: jsii.String("destinationDatabaseName"),
 //   				DestinationTableName: jsii.String("destinationTableName"),
 //   				PartitionSpec: &PartitionSpecProperty{
 //   					PartitionStrategy: jsii.String("partitionStrategy"),
-//   					SourceList: []interface{}{
+//   					SourceList: &[]interface{}{
 //   						&PartitionSourceProperty{
 //   							SourceName: jsii.String("sourceName"),
 //   						},
@@ -96,7 +96,7 @@ import (
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	TopicConfigurationList: []interface{}{
+//   	TopicConfigurationList: &[]interface{}{
 //   		&TopicConfigurationProperty{
 //   			RecordConverter: &RecordConverterProperty{
 //   				ValueConverter: jsii.String("valueConverter"),

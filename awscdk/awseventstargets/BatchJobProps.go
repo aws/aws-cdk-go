@@ -23,7 +23,7 @@ import (
 //
 //   jobQueue := batch.NewJobQueue(this, jsii.String("JobQueue"), &JobQueueProps{
 //   	Priority: jsii.Number(1),
-//   	ComputeEnvironments: []OrderedComputeEnvironment{
+//   	ComputeEnvironments: &[]OrderedComputeEnvironment{
 //   		&OrderedComputeEnvironment{
 //   			ComputeEnvironment: *ComputeEnvironment,
 //   			Order: jsii.Number(1),

@@ -24,7 +24,7 @@ import (
 //   	UserPoolId: jsii.String("userPoolId"),
 //
 //   	// the properties below are optional
-//   	LogConfigurations: []interface{}{
+//   	LogConfigurations: &[]interface{}{
 //   		&LogConfigurationProperty{
 //   			CloudWatchLogsConfiguration: &CloudWatchLogsConfigurationProperty{
 //   				LogGroupArn: jsii.String("logGroupArn"),

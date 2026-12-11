@@ -47,7 +47,7 @@ package awsgreengrass
 //   		SageMakerJobArn: jsii.String("sageMakerJobArn"),
 //   	},
 //   	SecretsManagerSecretResourceData: &SecretsManagerSecretResourceDataProperty{
-//   		AdditionalStagingLabelsToDownload: []*string{
+//   		AdditionalStagingLabelsToDownload: &[]*string{
 //   			jsii.String("additionalStagingLabelsToDownload"),
 //   		},
 //   		Arn: jsii.String("arn"),

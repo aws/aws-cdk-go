@@ -10,32 +10,32 @@ package previewawsguarddutyevents
 //
 //   bucketLevelPermissions := &BucketLevelPermissions{
 //   	AccessControlList: &AccessControlList{
-//   		AllowsPublicReadAccess: []*string{
+//   		AllowsPublicReadAccess: &[]*string{
 //   			jsii.String("allowsPublicReadAccess"),
 //   		},
-//   		AllowsPublicWriteAccess: []*string{
+//   		AllowsPublicWriteAccess: &[]*string{
 //   			jsii.String("allowsPublicWriteAccess"),
 //   		},
 //   	},
 //   	BlockPublicAccess: &BlockPublicAccess{
-//   		BlockPublicAcls: []*string{
+//   		BlockPublicAcls: &[]*string{
 //   			jsii.String("blockPublicAcls"),
 //   		},
-//   		BlockPublicPolicy: []*string{
+//   		BlockPublicPolicy: &[]*string{
 //   			jsii.String("blockPublicPolicy"),
 //   		},
-//   		IgnorePublicAcls: []*string{
+//   		IgnorePublicAcls: &[]*string{
 //   			jsii.String("ignorePublicAcls"),
 //   		},
-//   		RestrictPublicBuckets: []*string{
+//   		RestrictPublicBuckets: &[]*string{
 //   			jsii.String("restrictPublicBuckets"),
 //   		},
 //   	},
 //   	BucketPolicy: &AccessControlList{
-//   		AllowsPublicReadAccess: []*string{
+//   		AllowsPublicReadAccess: &[]*string{
 //   			jsii.String("allowsPublicReadAccess"),
 //   		},
-//   		AllowsPublicWriteAccess: []*string{
+//   		AllowsPublicWriteAccess: &[]*string{
 //   			jsii.String("allowsPublicWriteAccess"),
 //   		},
 //   	},

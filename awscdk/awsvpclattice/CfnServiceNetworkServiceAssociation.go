@@ -33,7 +33,7 @@ import (
 //   	},
 //   	ServiceIdentifier: jsii.String("serviceIdentifier"),
 //   	ServiceNetworkIdentifier: jsii.String("serviceNetworkIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

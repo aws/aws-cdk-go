@@ -22,7 +22,7 @@ import (
 //   	LoRaWan: &LoRaWANDeviceProfileProperty{
 //   		ClassBTimeout: jsii.Number(123),
 //   		ClassCTimeout: jsii.Number(123),
-//   		FactoryPresetFreqsList: []interface{}{
+//   		FactoryPresetFreqsList: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		MacVersion: jsii.String("macVersion"),
@@ -43,7 +43,7 @@ import (
 //   		SupportsJoin: jsii.Boolean(false),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

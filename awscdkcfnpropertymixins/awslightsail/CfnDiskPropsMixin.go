@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDiskPropsMixin := awscdkcfnpropertymixins.Aws_lightsail.NewCfnDiskPropsMixin(&CfnDiskMixinProps{
-//   	AddOns: []interface{}{
+//   	AddOns: &[]interface{}{
 //   		&AddOnProperty{
 //   			AddOnType: jsii.String("addOnType"),
 //   			AutoSnapshotAddOnRequest: &AutoSnapshotAddOnProperty{
@@ -37,7 +37,7 @@ import (
 //   		RegionName: jsii.String("regionName"),
 //   	},
 //   	SizeInGb: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

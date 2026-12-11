@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RuleGroupsNamespace.
-// Experimental.
 type IRuleGroupsNamespaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RuleGroupsNamespace resource.
-	// Experimental.
 	RuleGroupsNamespaceRef() *RuleGroupsNamespaceReference
 }
 

@@ -12,12 +12,12 @@ package awsbedrock
 //   	CrawlerConfiguration: &SharePointCrawlerConfigurationProperty{
 //   		FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   			PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   				Filters: []interface{}{
+//   				Filters: &[]interface{}{
 //   					&PatternObjectFilterProperty{
-//   						ExclusionFilters: []*string{
+//   						ExclusionFilters: &[]*string{
 //   							jsii.String("exclusionFilters"),
 //   						},
-//   						InclusionFilters: []*string{
+//   						InclusionFilters: &[]*string{
 //   							jsii.String("inclusionFilters"),
 //   						},
 //   						ObjectType: jsii.String("objectType"),
@@ -32,7 +32,7 @@ package awsbedrock
 //   		CredentialsSecretArn: jsii.String("credentialsSecretArn"),
 //   		Domain: jsii.String("domain"),
 //   		HostType: jsii.String("hostType"),
-//   		SiteUrls: []*string{
+//   		SiteUrls: &[]*string{
 //   			jsii.String("siteUrls"),
 //   		},
 //   		TenantId: jsii.String("tenantId"),

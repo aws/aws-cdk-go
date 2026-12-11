@@ -16,7 +16,7 @@ package awsdeadline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   acceleratorCapabilitiesProperty := &AcceleratorCapabilitiesProperty{
-//   	Selections: []interface{}{
+//   	Selections: &[]interface{}{
 //   		&AcceleratorSelectionProperty{
 //   			Name: jsii.String("name"),
 //

@@ -9,17 +9,17 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnOTelEnrichmentMixinProps := &CfnOTelEnrichmentMixinProps{
-//   	ExcludeFilters: []interface{}{
+//   	ExcludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   			Namespace: jsii.String("namespace"),
 //   		},
 //   	},
-//   	IncludeFilters: []interface{}{
+//   	IncludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   			Namespace: jsii.String("namespace"),

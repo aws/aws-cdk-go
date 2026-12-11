@@ -9,19 +9,19 @@ package awsarcregionswitch
 //   ssmSendCommandConfigurationProperty := &SsmSendCommandConfigurationProperty{
 //   	RegionDocuments: map[string]interface{}{
 //   		"regionDocumentsKey": &SsmDocumentConfigProperty{
-//   			"crossAccountRole": jsii.String("crossAccountRole"),
-//   			"documentArn": jsii.String("documentArn"),
-//   			"documentVersion": jsii.String("documentVersion"),
-//   			"externalId": jsii.String("externalId"),
-//   			"parameters": map[string][]*string{
+//   			CrossAccountRole: jsii.String("crossAccountRole"),
+//   			DocumentArn: jsii.String("documentArn"),
+//   			DocumentVersion: jsii.String("documentVersion"),
+//   			ExternalId: jsii.String("externalId"),
+//   			Parameters: map[string][]*string{
 //   				"parametersKey": []*string{
 //   					jsii.String("parameters"),
 //   				},
 //   			},
-//   			"targets": []interface{}{
+//   			Targets: &[]interface{}{
 //   				&SsmTargetProperty{
-//   					"key": jsii.String("key"),
-//   					"values": []*string{
+//   					Key: jsii.String("key"),
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},

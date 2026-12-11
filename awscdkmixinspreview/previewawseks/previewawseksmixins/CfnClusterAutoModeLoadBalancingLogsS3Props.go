@@ -15,7 +15,7 @@ import (
 //   cfnClusterAutoModeLoadBalancingLogsS3Props := &CfnClusterAutoModeLoadBalancingLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeLoadBalancingLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnClusterAutoModeLoadBalancingLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAutoModeLoadBalancingLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeLoadBalancingLogsRecordFields_LEVEL,
 //   	},
 //   }

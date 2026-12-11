@@ -24,16 +24,16 @@ import (
 //
 //   cfnEventSubscriptionPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnEventSubscriptionPropsMixin(&CfnEventSubscriptionMixinProps{
 //   	Enabled: jsii.Boolean(false),
-//   	EventCategories: []*string{
+//   	EventCategories: &[]*string{
 //   		jsii.String("eventCategories"),
 //   	},
 //   	SnsTopicArn: jsii.String("snsTopicArn"),
-//   	SourceIds: []interface{}{
+//   	SourceIds: &[]interface{}{
 //   		jsii.String("sourceIds"),
 //   	},
 //   	SourceType: jsii.String("sourceType"),
 //   	SubscriptionName: jsii.String("subscriptionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

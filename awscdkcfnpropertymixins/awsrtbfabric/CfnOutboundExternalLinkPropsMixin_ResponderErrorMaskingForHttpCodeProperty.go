@@ -9,7 +9,7 @@ package awsrtbfabric
 //   responderErrorMaskingForHttpCodeProperty := &ResponderErrorMaskingForHttpCodeProperty{
 //   	Action: jsii.String("action"),
 //   	HttpCode: jsii.String("httpCode"),
-//   	LoggingTypes: []*string{
+//   	LoggingTypes: &[]*string{
 //   		jsii.String("loggingTypes"),
 //   	},
 //   	ResponseLoggingPercentage: jsii.Number(123),

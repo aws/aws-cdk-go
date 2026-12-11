@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnQuickResponseMixinProps := &CfnQuickResponseMixinProps{
-//   	Channels: []*string{
+//   	Channels: &[]*string{
 //   		jsii.String("channels"),
 //   	},
 //   	Content: &QuickResponseContentProviderProperty{
@@ -22,7 +22,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	GroupingConfiguration: &GroupingConfigurationProperty{
 //   		Criteria: jsii.String("criteria"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
@@ -31,7 +31,7 @@ import (
 //   	Language: jsii.String("language"),
 //   	Name: jsii.String("name"),
 //   	ShortcutKey: jsii.String("shortcutKey"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

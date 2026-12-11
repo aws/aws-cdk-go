@@ -13,7 +13,7 @@ package awsbedrock
 //   		State: jsii.String("state"),
 //   	},
 //   	Granularity: &DocumentExtractionGranularityProperty{
-//   		Types: []*string{
+//   		Types: &[]*string{
 //   			jsii.String("types"),
 //   		},
 //   	},

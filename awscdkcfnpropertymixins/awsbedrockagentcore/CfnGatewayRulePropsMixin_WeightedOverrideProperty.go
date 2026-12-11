@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   weightedOverrideProperty := &WeightedOverrideProperty{
-//   	TrafficSplit: []interface{}{
+//   	TrafficSplit: &[]interface{}{
 //   		&TrafficSplitEntryProperty{
 //   			ConfigurationBundle: &ConfigurationBundleReferenceProperty{
 //   				BundleArn: jsii.String("bundleArn"),

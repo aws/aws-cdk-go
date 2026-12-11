@@ -19,14 +19,14 @@ import (
 //   	Password: jsii.String("password"),
 //   	ShortName: jsii.String("shortName"),
 //   	Size: jsii.String("size"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcSettings: &VpcSettingsProperty{
-//   		SubnetIds: []interface{}{
+//   		SubnetIds: &[]interface{}{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

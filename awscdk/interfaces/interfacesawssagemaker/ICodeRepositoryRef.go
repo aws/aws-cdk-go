@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CodeRepository.
-// Experimental.
 type ICodeRepositoryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CodeRepository resource.
-	// Experimental.
 	CodeRepositoryRef() *CodeRepositoryReference
 }
 

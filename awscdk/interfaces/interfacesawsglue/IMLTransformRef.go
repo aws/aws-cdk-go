@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MLTransform.
-// Experimental.
 type IMLTransformRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MLTransform resource.
-	// Experimental.
 	MlTransformRef() *MLTransformReference
 }
 

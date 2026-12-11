@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PolicyStoreAlias.
-// Experimental.
 type IPolicyStoreAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PolicyStoreAlias resource.
-	// Experimental.
 	PolicyStoreAliasRef() *PolicyStoreAliasReference
 }
 

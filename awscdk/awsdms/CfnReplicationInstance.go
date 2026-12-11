@@ -38,13 +38,13 @@ import (
 //   	ReplicationInstanceIdentifier: jsii.String("replicationInstanceIdentifier"),
 //   	ReplicationSubnetGroupIdentifier: jsii.String("replicationSubnetGroupIdentifier"),
 //   	ResourceIdentifier: jsii.String("resourceIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VpcSecurityGroupIds: []*string{
+//   	VpcSecurityGroupIds: &[]*string{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   })

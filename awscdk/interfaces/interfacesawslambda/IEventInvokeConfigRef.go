@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventInvokeConfig.
-// Experimental.
 type IEventInvokeConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventInvokeConfig resource.
-	// Experimental.
 	EventInvokeConfigRef() *EventInvokeConfigReference
 }
 

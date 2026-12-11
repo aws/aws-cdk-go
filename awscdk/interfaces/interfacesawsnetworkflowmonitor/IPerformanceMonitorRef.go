@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PerformanceMonitor.
-// Experimental.
 type IPerformanceMonitorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PerformanceMonitor resource.
-	// Experimental.
 	PerformanceMonitorRef() *PerformanceMonitorReference
 }
 

@@ -7,7 +7,7 @@ package awsapigatewayv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   responseParameterListProperty := &ResponseParameterListProperty{
-//   	ResponseParameters: []interface{}{
+//   	ResponseParameters: &[]interface{}{
 //   		&ResponseParameterProperty{
 //   			Destination: jsii.String("destination"),
 //   			Source: jsii.String("source"),

@@ -33,7 +33,7 @@ package awsconfig
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   exclusionByResourceTypesProperty := &ExclusionByResourceTypesProperty{
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   }

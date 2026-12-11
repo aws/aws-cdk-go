@@ -37,10 +37,10 @@ package awsdeadline
 //   		// the properties below are optional
 //   		Max: jsii.Number(123),
 //   	},
-//   	AcceleratorTypes: []*string{
+//   	AcceleratorTypes: &[]*string{
 //   		jsii.String("acceleratorTypes"),
 //   	},
-//   	CustomAmounts: []interface{}{
+//   	CustomAmounts: &[]interface{}{
 //   		&FleetAmountCapabilityProperty{
 //   			Min: jsii.Number(123),
 //   			Name: jsii.String("name"),
@@ -49,10 +49,10 @@ package awsdeadline
 //   			Max: jsii.Number(123),
 //   		},
 //   	},
-//   	CustomAttributes: []interface{}{
+//   	CustomAttributes: &[]interface{}{
 //   		&FleetAttributeCapabilityProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

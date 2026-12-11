@@ -29,7 +29,7 @@ import (
 //   var version Version
 //
 //   sourceConfiguration := &SourceConfiguration{
-//   	Behaviors: []Behavior{
+//   	Behaviors: &[]Behavior{
 //   		&Behavior{
 //   			AllowedMethods: awscdk.Aws_cloudfront.CloudFrontAllowedMethods_GET_HEAD,
 //   			CachedMethods: awscdk.*Aws_cloudfront.CloudFrontAllowedCachedMethods_GET_HEAD,
@@ -43,25 +43,25 @@ import (
 //   					Forward: jsii.String("forward"),
 //
 //   					// the properties below are optional
-//   					WhitelistedNames: []*string{
+//   					WhitelistedNames: &[]*string{
 //   						jsii.String("whitelistedNames"),
 //   					},
 //   				},
-//   				Headers: []*string{
+//   				Headers: &[]*string{
 //   					jsii.String("headers"),
 //   				},
-//   				QueryStringCacheKeys: []*string{
+//   				QueryStringCacheKeys: &[]*string{
 //   					jsii.String("queryStringCacheKeys"),
 //   				},
 //   			},
-//   			FunctionAssociations: []FunctionAssociation{
+//   			FunctionAssociations: &[]FunctionAssociation{
 //   				&FunctionAssociation{
 //   					EventType: awscdk.*Aws_cloudfront.FunctionEventType_VIEWER_REQUEST,
 //   					Function: functionRef,
 //   				},
 //   			},
 //   			IsDefaultBehavior: jsii.Boolean(false),
-//   			LambdaFunctionAssociations: []LambdaFunctionAssociation{
+//   			LambdaFunctionAssociations: &[]LambdaFunctionAssociation{
 //   				&LambdaFunctionAssociation{
 //   					EventType: awscdk.*Aws_cloudfront.LambdaEdgeEventType_ORIGIN_REQUEST,
 //   					LambdaFunction: version,
@@ -73,10 +73,10 @@ import (
 //   			MaxTtl: cdk.Duration_*Minutes(jsii.Number(30)),
 //   			MinTtl: cdk.Duration_*Minutes(jsii.Number(30)),
 //   			PathPattern: jsii.String("pathPattern"),
-//   			TrustedKeyGroups: []IKeyGroupRef{
+//   			TrustedKeyGroups: &[]IKeyGroupRef{
 //   				keyGroupRef,
 //   			},
-//   			TrustedSigners: []*string{
+//   			TrustedSigners: &[]*string{
 //   				jsii.String("trustedSigners"),
 //   			},
 //   			ViewerProtocolPolicy: awscdk.*Aws_cloudfront.ViewerProtocolPolicy_HTTPS_ONLY,
@@ -90,7 +90,7 @@ import (
 //   		DomainName: jsii.String("domainName"),
 //
 //   		// the properties below are optional
-//   		AllowedOriginSSLVersions: []OriginSslPolicy{
+//   		AllowedOriginSSLVersions: &[]OriginSslPolicy{
 //   			awscdk.*Aws_cloudfront.OriginSslPolicy_SSL_V3,
 //   		},
 //   		HttpPort: jsii.Number(123),
@@ -104,14 +104,14 @@ import (
 //   		OriginReadTimeout: cdk.Duration_*Minutes(jsii.Number(30)),
 //   		OriginShieldRegion: jsii.String("originShieldRegion"),
 //   	},
-//   	FailoverCriteriaStatusCodes: []FailoverStatusCode{
+//   	FailoverCriteriaStatusCodes: &[]FailoverStatusCode{
 //   		awscdk.*Aws_cloudfront.FailoverStatusCode_FORBIDDEN,
 //   	},
 //   	FailoverCustomOriginSource: &CustomOriginConfig{
 //   		DomainName: jsii.String("domainName"),
 //
 //   		// the properties below are optional
-//   		AllowedOriginSSLVersions: []OriginSslPolicy{
+//   		AllowedOriginSSLVersions: &[]OriginSslPolicy{
 //   			awscdk.*Aws_cloudfront.OriginSslPolicy_SSL_V3,
 //   		},
 //   		HttpPort: jsii.Number(123),

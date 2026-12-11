@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BaiduChannel.
-// Experimental.
 type IBaiduChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BaiduChannel resource.
-	// Experimental.
 	BaiduChannelRef() *BaiduChannelReference
 }
 

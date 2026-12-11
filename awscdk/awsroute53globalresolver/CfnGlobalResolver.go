@@ -20,7 +20,7 @@ import (
 //
 //   cfnGlobalResolver := awscdk.Aws_route53globalresolver.NewCfnGlobalResolver(this, jsii.String("MyCfnGlobalResolver"), &CfnGlobalResolverProps{
 //   	Name: jsii.String("name"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //
@@ -30,7 +30,7 @@ import (
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	ObservabilityRegion: jsii.String("observabilityRegion"),
 //   	PublicIpStatus: jsii.String("publicIpStatus"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

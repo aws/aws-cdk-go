@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfigurationSetEventDestination.
-// Experimental.
 type IConfigurationSetEventDestinationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfigurationSetEventDestination resource.
-	// Experimental.
 	ConfigurationSetEventDestinationRef() *ConfigurationSetEventDestinationReference
 }
 

@@ -11,7 +11,7 @@ package awslogs
 //   var processor IProcessor
 //
 //   transformerOptions := &TransformerOptions{
-//   	TransformerConfig: []IProcessor{
+//   	TransformerConfig: &[]IProcessor{
 //   		processor,
 //   	},
 //   	TransformerName: jsii.String("transformerName"),

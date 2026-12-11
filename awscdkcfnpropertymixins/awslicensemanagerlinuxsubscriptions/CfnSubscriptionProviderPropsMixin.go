@@ -25,7 +25,7 @@ import (
 //   cfnSubscriptionProviderPropsMixin := awscdkcfnpropertymixins.Aws_licensemanagerlinuxsubscriptions.NewCfnSubscriptionProviderPropsMixin(&CfnSubscriptionProviderMixinProps{
 //   	SecretArn: jsii.String("secretArn"),
 //   	SubscriptionProviderSource: jsii.String("subscriptionProviderSource"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

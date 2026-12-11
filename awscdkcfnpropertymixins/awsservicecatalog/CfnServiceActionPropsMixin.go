@@ -22,7 +22,7 @@ import (
 //
 //   cfnServiceActionPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnServiceActionPropsMixin(&CfnServiceActionMixinProps{
 //   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	Definition: []interface{}{
+//   	Definition: &[]interface{}{
 //   		&DefinitionParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

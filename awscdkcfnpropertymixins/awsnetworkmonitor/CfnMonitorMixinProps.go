@@ -14,7 +14,7 @@ import (
 //   cfnMonitorMixinProps := &CfnMonitorMixinProps{
 //   	AggregationPeriod: jsii.Number(123),
 //   	MonitorName: jsii.String("monitorName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

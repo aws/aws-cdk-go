@@ -12,10 +12,10 @@ package awsquicksight
 //   	HierarchyId: jsii.String("hierarchyId"),
 //
 //   	// the properties below are optional
-//   	DrillDownFilters: []interface{}{
+//   	DrillDownFilters: &[]interface{}{
 //   		&DrillDownFilterProperty{
 //   			CategoryFilter: &CategoryDrillDownFilterProperty{
-//   				CategoryValues: []*string{
+//   				CategoryValues: &[]*string{
 //   					jsii.String("categoryValues"),
 //   				},
 //   				Column: &ColumnIdentifierProperty{

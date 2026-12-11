@@ -10,20 +10,20 @@ package previewawscloudwatchevents
 //
 //   metricStat := &MetricStat{
 //   	Metric: &Metric{
-//   		Dimensions: []*string{
+//   		Dimensions: &[]*string{
 //   			jsii.String("dimensions"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		Namespace: []*string{
+//   		Namespace: &[]*string{
 //   			jsii.String("namespace"),
 //   		},
 //   	},
-//   	Period: []*string{
+//   	Period: &[]*string{
 //   		jsii.String("period"),
 //   	},
-//   	Stat: []*string{
+//   	Stat: &[]*string{
 //   		jsii.String("stat"),
 //   	},
 //   }

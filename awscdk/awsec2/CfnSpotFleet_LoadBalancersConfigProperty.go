@@ -10,14 +10,14 @@ package awsec2
 //
 //   loadBalancersConfigProperty := &LoadBalancersConfigProperty{
 //   	ClassicLoadBalancersConfig: &ClassicLoadBalancersConfigProperty{
-//   		ClassicLoadBalancers: []interface{}{
+//   		ClassicLoadBalancers: &[]interface{}{
 //   			&ClassicLoadBalancerProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
 //   	},
 //   	TargetGroupsConfig: &TargetGroupsConfigProperty{
-//   		TargetGroups: []interface{}{
+//   		TargetGroups: &[]interface{}{
 //   			&TargetGroupProperty{
 //   				Arn: jsii.String("arn"),
 //   			},

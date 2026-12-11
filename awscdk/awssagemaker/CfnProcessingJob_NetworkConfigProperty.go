@@ -12,10 +12,10 @@ package awssagemaker
 //   	EnableInterContainerTrafficEncryption: jsii.Boolean(false),
 //   	EnableNetworkIsolation: jsii.Boolean(false),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

@@ -30,7 +30,7 @@ import (
 //   	RouteKey: httpRouteKey,
 //
 //   	// the properties below are optional
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	Authorizer: httpRouteAuthorizer,

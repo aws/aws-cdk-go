@@ -11,7 +11,7 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   lifecycleConfigurationProperty := &LifecycleConfigurationProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			Status: jsii.String("status"),
 //
@@ -37,7 +37,7 @@ package awss3
 //   				// the properties below are optional
 //   				NewerNoncurrentVersions: jsii.Number(123),
 //   			},
-//   			NoncurrentVersionTransitions: []interface{}{
+//   			NoncurrentVersionTransitions: &[]interface{}{
 //   				&NoncurrentVersionTransitionProperty{
 //   					StorageClass: jsii.String("storageClass"),
 //   					TransitionInDays: jsii.Number(123),
@@ -49,7 +49,7 @@ package awss3
 //   			ObjectSizeGreaterThan: jsii.Number(123),
 //   			ObjectSizeLessThan: jsii.Number(123),
 //   			Prefix: jsii.String("prefix"),
-//   			TagFilters: []interface{}{
+//   			TagFilters: &[]interface{}{
 //   				&TagFilterProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -62,7 +62,7 @@ package awss3
 //   				TransitionDate: NewDate(),
 //   				TransitionInDays: jsii.Number(123),
 //   			},
-//   			Transitions: []interface{}{
+//   			Transitions: &[]interface{}{
 //   				&TransitionProperty{
 //   					StorageClass: jsii.String("storageClass"),
 //

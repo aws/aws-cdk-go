@@ -10,7 +10,7 @@ package awscloudtrail
 //
 //   aggregationConfigurationProperty := &AggregationConfigurationProperty{
 //   	EventCategory: jsii.String("eventCategory"),
-//   	Templates: []*string{
+//   	Templates: &[]*string{
 //   		jsii.String("templates"),
 //   	},
 //   }

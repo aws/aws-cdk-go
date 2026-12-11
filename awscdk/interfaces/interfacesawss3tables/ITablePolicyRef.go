@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TablePolicy.
-// Experimental.
 type ITablePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TablePolicy resource.
-	// Experimental.
 	TablePolicyRef() *TablePolicyReference
 }
 

@@ -32,25 +32,25 @@ import (
 //   			Forward: jsii.String("forward"),
 //
 //   			// the properties below are optional
-//   			WhitelistedNames: []*string{
+//   			WhitelistedNames: &[]*string{
 //   				jsii.String("whitelistedNames"),
 //   			},
 //   		},
-//   		Headers: []*string{
+//   		Headers: &[]*string{
 //   			jsii.String("headers"),
 //   		},
-//   		QueryStringCacheKeys: []*string{
+//   		QueryStringCacheKeys: &[]*string{
 //   			jsii.String("queryStringCacheKeys"),
 //   		},
 //   	},
-//   	FunctionAssociations: []FunctionAssociation{
+//   	FunctionAssociations: &[]FunctionAssociation{
 //   		&FunctionAssociation{
 //   			EventType: awscdk.*Aws_cloudfront.FunctionEventType_VIEWER_REQUEST,
 //   			Function: functionRef,
 //   		},
 //   	},
 //   	IsDefaultBehavior: jsii.Boolean(false),
-//   	LambdaFunctionAssociations: []LambdaFunctionAssociation{
+//   	LambdaFunctionAssociations: &[]LambdaFunctionAssociation{
 //   		&LambdaFunctionAssociation{
 //   			EventType: awscdk.*Aws_cloudfront.LambdaEdgeEventType_ORIGIN_REQUEST,
 //   			LambdaFunction: version,
@@ -62,10 +62,10 @@ import (
 //   	MaxTtl: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	MinTtl: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	PathPattern: jsii.String("pathPattern"),
-//   	TrustedKeyGroups: []IKeyGroupRef{
+//   	TrustedKeyGroups: &[]IKeyGroupRef{
 //   		keyGroupRef,
 //   	},
-//   	TrustedSigners: []*string{
+//   	TrustedSigners: &[]*string{
 //   		jsii.String("trustedSigners"),
 //   	},
 //   	ViewerProtocolPolicy: awscdk.*Aws_cloudfront.ViewerProtocolPolicy_HTTPS_ONLY,

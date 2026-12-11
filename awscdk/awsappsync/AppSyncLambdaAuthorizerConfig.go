@@ -35,18 +35,18 @@ import (
 //   	ApiName: jsii.String("api"),
 //   	AuthorizationConfig: &EventApiAuthConfig{
 //   		// set auth providers
-//   		AuthProviders: []AppSyncAuthProvider{
+//   		AuthProviders: &[]AppSyncAuthProvider{
 //   			iamProvider,
 //   			apiKeyProvider,
 //   			lambdaProvider,
 //   		},
-//   		ConnectionAuthModeTypes: []AppSyncAuthorizationType{
+//   		ConnectionAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_IAM,
 //   		},
-//   		DefaultPublishAuthModeTypes: []AppSyncAuthorizationType{
+//   		DefaultPublishAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
-//   		DefaultSubscribeAuthModeTypes: []AppSyncAuthorizationType{
+//   		DefaultSubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_LAMBDA,
 //   		},
 //   	},

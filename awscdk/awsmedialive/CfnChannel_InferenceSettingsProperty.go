@@ -7,13 +7,13 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   inferenceSettingsProperty := &InferenceSettingsProperty{
-//   	AudioFeedInputs: []interface{}{
+//   	AudioFeedInputs: &[]interface{}{
 //   		&AudioFeedInputProperty{
 //   			AudioSelectorName: jsii.String("audioSelectorName"),
 //   			FeedInput: jsii.String("feedInput"),
 //   		},
 //   	},
-//   	EnrichmentMethods: []*string{
+//   	EnrichmentMethods: &[]*string{
 //   		jsii.String("enrichmentMethods"),
 //   	},
 //   	FeedArn: jsii.String("feedArn"),

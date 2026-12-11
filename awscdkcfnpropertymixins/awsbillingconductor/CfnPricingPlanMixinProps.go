@@ -14,10 +14,10 @@ import (
 //   cfnPricingPlanMixinProps := &CfnPricingPlanMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	PricingRuleArns: []*string{
+//   	PricingRuleArns: &[]*string{
 //   		jsii.String("pricingRuleArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

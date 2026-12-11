@@ -15,14 +15,14 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	DataBundles: []*string{
+//   	DataBundles: &[]*string{
 //   		jsii.String("dataBundles"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	FederationMode: jsii.String("federationMode"),
 //   	FederationParameters: &FederationParametersProperty{
 //   		ApplicationCallBackUrl: jsii.String("applicationCallBackUrl"),
-//   		AttributeMap: []interface{}{
+//   		AttributeMap: &[]interface{}{
 //   			&AttributeMapItemsProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -39,7 +39,7 @@ import (
 //   		FirstName: jsii.String("firstName"),
 //   		LastName: jsii.String("lastName"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

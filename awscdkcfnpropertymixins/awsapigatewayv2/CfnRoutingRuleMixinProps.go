@@ -9,7 +9,7 @@ package awsapigatewayv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnRoutingRuleMixinProps := &CfnRoutingRuleMixinProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			InvokeApi: &ActionInvokeApiProperty{
 //   				ApiId: jsii.String("apiId"),
@@ -18,15 +18,15 @@ package awsapigatewayv2
 //   			},
 //   		},
 //   	},
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			MatchBasePaths: &MatchBasePathsProperty{
-//   				AnyOf: []*string{
+//   				AnyOf: &[]*string{
 //   					jsii.String("anyOf"),
 //   				},
 //   			},
 //   			MatchHeaders: &MatchHeadersProperty{
-//   				AnyOf: []interface{}{
+//   				AnyOf: &[]interface{}{
 //   					&MatchHeaderValueProperty{
 //   						Header: jsii.String("header"),
 //   						ValueGlob: jsii.String("valueGlob"),

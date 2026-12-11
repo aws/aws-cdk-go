@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HookTypeConfig.
-// Experimental.
 type IHookTypeConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HookTypeConfig resource.
-	// Experimental.
 	HookTypeConfigRef() *HookTypeConfigReference
 }
 

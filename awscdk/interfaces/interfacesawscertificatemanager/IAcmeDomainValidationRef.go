@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AcmeDomainValidation.
-// Experimental.
 type IAcmeDomainValidationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AcmeDomainValidation resource.
-	// Experimental.
 	AcmeDomainValidationRef() *AcmeDomainValidationReference
 }
 

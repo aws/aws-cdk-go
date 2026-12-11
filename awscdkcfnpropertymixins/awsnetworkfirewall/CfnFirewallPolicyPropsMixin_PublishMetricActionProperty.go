@@ -11,7 +11,7 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   publishMetricActionProperty := &PublishMetricActionProperty{
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&DimensionProperty{
 //   			Value: jsii.String("value"),
 //   		},

@@ -23,7 +23,7 @@ import (
 //   	MemoryLimitMiB: jsii.Number(512),
 //   	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
 //   	MinHealthyPercent: jsii.Number(100),
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: jsii.String("FARGATE_SPOT"),
 //   			Weight: jsii.Number(2),

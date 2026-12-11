@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CloudFormationProvisionedProduct.
-// Experimental.
 type ICloudFormationProvisionedProductRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CloudFormationProvisionedProduct resource.
-	// Experimental.
 	CloudFormationProvisionedProductRef() *CloudFormationProvisionedProductReference
 }
 

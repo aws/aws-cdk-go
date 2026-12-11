@@ -31,7 +31,8 @@ import (
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),
 //   	CertificateExport: jsii.String("certificateExport"),
 //   	CertificateTransparencyLoggingPreference: jsii.String("certificateTransparencyLoggingPreference"),
-//   	DomainValidationOptions: []interface{}{
+//   	CertificateUsage: jsii.String("certificateUsage"),
+//   	DomainValidationOptions: &[]interface{}{
 //   		&DomainValidationOptionProperty{
 //   			DomainName: jsii.String("domainName"),
 //   			HostedZoneId: jsii.String("hostedZoneId"),
@@ -39,10 +40,11 @@ import (
 //   		},
 //   	},
 //   	KeyAlgorithm: jsii.String("keyAlgorithm"),
-//   	SubjectAlternativeNames: []*string{
+//   	RootHierarchyType: jsii.String("rootHierarchyType"),
+//   	SubjectAlternativeNames: &[]*string{
 //   		jsii.String("subjectAlternativeNames"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -71,6 +73,9 @@ type CfnCertificate interface {
 	// You can opt out of certificate transparency logging by specifying the `DISABLED` option.
 	CertificateTransparencyLoggingPreference() *string
 	SetCertificateTransparencyLoggingPreference(val *string)
+	// The extended key usage of an Amazon N2 certificate.
+	CertificateUsage() *string
+	SetCertificateUsage(val *string)
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -108,6 +113,9 @@ type CfnCertificate interface {
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
 	// coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
 	Ref() *string
+	// The Amazon N2 root hierarchy that issues the certificate.
+	RootHierarchyType() *string
+	SetRootHierarchyType(val *string)
 	// The stack in which this element is defined.
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
@@ -357,6 +365,16 @@ func (j *jsiiProxy_CfnCertificate) CertificateTransparencyLoggingPreference() *s
 	return returns
 }
 
+func (j *jsiiProxy_CfnCertificate) CertificateUsage() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"certificateUsage",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnCertificate) CfnOptions() awscdk.ICfnResourceOptions {
 	var returns awscdk.ICfnResourceOptions
 	_jsii_.Get(
@@ -472,6 +490,16 @@ func (j *jsiiProxy_CfnCertificate) Ref() *string {
 	_jsii_.Get(
 		j,
 		"ref",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnCertificate) RootHierarchyType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"rootHierarchyType",
 		&returns,
 	)
 	return returns
@@ -601,6 +629,14 @@ func (j *jsiiProxy_CfnCertificate)SetCertificateTransparencyLoggingPreference(va
 	)
 }
 
+func (j *jsiiProxy_CfnCertificate)SetCertificateUsage(val *string) {
+	_jsii_.Set(
+		j,
+		"certificateUsage",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnCertificate)SetDomainName(val *string) {
 	if err := j.validateSetDomainNameParameters(val); err != nil {
 		panic(err)
@@ -627,6 +663,14 @@ func (j *jsiiProxy_CfnCertificate)SetKeyAlgorithm(val *string) {
 	_jsii_.Set(
 		j,
 		"keyAlgorithm",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnCertificate)SetRootHierarchyType(val *string) {
+	_jsii_.Set(
+		j,
+		"rootHierarchyType",
 		val,
 	)
 }

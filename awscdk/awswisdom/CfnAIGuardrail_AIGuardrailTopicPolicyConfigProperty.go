@@ -9,14 +9,14 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   aIGuardrailTopicPolicyConfigProperty := &AIGuardrailTopicPolicyConfigProperty{
-//   	TopicsConfig: []interface{}{
+//   	TopicsConfig: &[]interface{}{
 //   		&GuardrailTopicConfigProperty{
 //   			Definition: jsii.String("definition"),
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
 //
 //   			// the properties below are optional
-//   			Examples: []*string{
+//   			Examples: &[]*string{
 //   				jsii.String("examples"),
 //   			},
 //   		},

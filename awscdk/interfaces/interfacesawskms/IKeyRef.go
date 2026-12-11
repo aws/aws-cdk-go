@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Key.
-// Experimental.
 type IKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Key resource.
-	// Experimental.
 	KeyRef() *KeyReference
 }
 

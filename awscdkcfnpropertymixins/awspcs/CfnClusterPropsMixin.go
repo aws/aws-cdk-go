@@ -26,10 +26,10 @@ import (
 //   	Name: jsii.String("name"),
 //   	Networking: &NetworkingProperty{
 //   		NetworkType: jsii.String("networkType"),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
@@ -47,7 +47,7 @@ import (
 //   			SecretArn: jsii.String("secretArn"),
 //   			SecretVersion: jsii.String("secretVersion"),
 //   		},
-//   		CgroupCustomSettings: []interface{}{
+//   		CgroupCustomSettings: &[]interface{}{
 //   			&CgroupCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),
@@ -60,13 +60,13 @@ import (
 //   			},
 //   		},
 //   		ScaleDownIdleTimeInSeconds: jsii.Number(123),
-//   		SlurmCustomSettings: []interface{}{
+//   		SlurmCustomSettings: &[]interface{}{
 //   			&SlurmCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),
 //   			},
 //   		},
-//   		SlurmdbdCustomSettings: []interface{}{
+//   		SlurmdbdCustomSettings: &[]interface{}{
 //   			&SlurmdbdCustomSettingProperty{
 //   				ParameterName: jsii.String("parameterName"),
 //   				ParameterValue: jsii.String("parameterValue"),

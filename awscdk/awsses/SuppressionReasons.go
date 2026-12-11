@@ -5,18 +5,15 @@ package awsses
 //
 // Example:
 //   // Only bounces will be suppressed.
-//   // Only bounces will be suppressed.
 //   ses.NewConfigurationSet(this, jsii.String("ConfigurationSet"), &ConfigurationSetProps{
 //   	SuppressionReasons: ses.SuppressionReasons_BOUNCES_ONLY,
 //   })
 //
 //   // Only complaints will be suppressed.
-//   // Only complaints will be suppressed.
 //   ses.NewConfigurationSet(this, jsii.String("ConfigurationSet"), &ConfigurationSetProps{
 //   	SuppressionReasons: ses.SuppressionReasons_COMPLAINTS_ONLY,
 //   })
 //
-//   // Both bounces and complaints will be suppressed.
 //   // Both bounces and complaints will be suppressed.
 //   ses.NewConfigurationSet(this, jsii.String("ConfigurationSet"), &ConfigurationSetProps{
 //   	SuppressionReasons: ses.SuppressionReasons_BOUNCES_AND_COMPLAINTS,

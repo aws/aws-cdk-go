@@ -26,7 +26,7 @@ import (
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		Alarms: []*string{
+//   		Alarms: &[]*string{
 //   			jsii.String("alarms"),
 //   		},
 //   		Interval: jsii.Number(123),
@@ -34,7 +34,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	RoutingConfiguration: []interface{}{
+//   	RoutingConfiguration: &[]interface{}{
 //   		&RoutingConfigurationVersionProperty{
 //   			StateMachineVersionArn: jsii.String("stateMachineVersionArn"),
 //   			Weight: jsii.Number(123),

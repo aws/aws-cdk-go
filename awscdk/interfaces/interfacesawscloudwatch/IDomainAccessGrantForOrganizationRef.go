@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainAccessGrantForOrganization.
-// Experimental.
 type IDomainAccessGrantForOrganizationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainAccessGrantForOrganization resource.
-	// Experimental.
 	DomainAccessGrantForOrganizationRef() *DomainAccessGrantForOrganizationReference
 }
 

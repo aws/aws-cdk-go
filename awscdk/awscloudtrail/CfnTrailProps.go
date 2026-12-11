@@ -16,29 +16,29 @@ import (
 //   	S3BucketName: jsii.String("s3BucketName"),
 //
 //   	// the properties below are optional
-//   	AdvancedEventSelectors: []interface{}{
+//   	AdvancedEventSelectors: &[]interface{}{
 //   		&AdvancedEventSelectorProperty{
-//   			FieldSelectors: []interface{}{
+//   			FieldSelectors: &[]interface{}{
 //   				&AdvancedFieldSelectorProperty{
 //   					Field: jsii.String("field"),
 //
 //   					// the properties below are optional
-//   					EndsWith: []*string{
+//   					EndsWith: &[]*string{
 //   						jsii.String("endsWith"),
 //   					},
-//   					EqualTo: []*string{
+//   					EqualTo: &[]*string{
 //   						jsii.String("equalTo"),
 //   					},
-//   					NotEndsWith: []*string{
+//   					NotEndsWith: &[]*string{
 //   						jsii.String("notEndsWith"),
 //   					},
-//   					NotEquals: []*string{
+//   					NotEquals: &[]*string{
 //   						jsii.String("notEquals"),
 //   					},
-//   					NotStartsWith: []*string{
+//   					NotStartsWith: &[]*string{
 //   						jsii.String("notStartsWith"),
 //   					},
-//   					StartsWith: []*string{
+//   					StartsWith: &[]*string{
 //   						jsii.String("startsWith"),
 //   					},
 //   				},
@@ -48,10 +48,10 @@ import (
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	AggregationConfigurations: []interface{}{
+//   	AggregationConfigurations: &[]interface{}{
 //   		&AggregationConfigurationProperty{
 //   			EventCategory: jsii.String("eventCategory"),
-//   			Templates: []*string{
+//   			Templates: &[]*string{
 //   				jsii.String("templates"),
 //   			},
 //   		},
@@ -59,19 +59,19 @@ import (
 //   	CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
 //   	CloudWatchLogsRoleArn: jsii.String("cloudWatchLogsRoleArn"),
 //   	EnableLogFileValidation: jsii.Boolean(false),
-//   	EventSelectors: []interface{}{
+//   	EventSelectors: &[]interface{}{
 //   		&EventSelectorProperty{
-//   			DataResources: []interface{}{
+//   			DataResources: &[]interface{}{
 //   				&DataResourceProperty{
 //   					Type: jsii.String("type"),
 //
 //   					// the properties below are optional
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
 //   			},
-//   			ExcludeManagementEventSources: []*string{
+//   			ExcludeManagementEventSources: &[]*string{
 //   				jsii.String("excludeManagementEventSources"),
 //   			},
 //   			IncludeManagementEvents: jsii.Boolean(false),
@@ -79,9 +79,9 @@ import (
 //   		},
 //   	},
 //   	IncludeGlobalServiceEvents: jsii.Boolean(false),
-//   	InsightSelectors: []interface{}{
+//   	InsightSelectors: &[]interface{}{
 //   		&InsightSelectorProperty{
-//   			EventCategories: []*string{
+//   			EventCategories: &[]*string{
 //   				jsii.String("eventCategories"),
 //   			},
 //   			InsightType: jsii.String("insightType"),
@@ -93,7 +93,7 @@ import (
 //   	RecursiveLogging: jsii.Boolean(false),
 //   	S3KeyPrefix: jsii.String("s3KeyPrefix"),
 //   	SnsTopicName: jsii.String("snsTopicName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

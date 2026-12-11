@@ -7,7 +7,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   reservedCapacityFallbackOptionsRequestProperty := &ReservedCapacityFallbackOptionsRequestProperty{
-//   	MarketTypes: []*string{
+//   	MarketTypes: &[]*string{
 //   		jsii.String("marketTypes"),
 //   	},
 //   }

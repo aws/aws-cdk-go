@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataTransformationProfile.
-// Experimental.
 type IDataTransformationProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataTransformationProfile resource.
-	// Experimental.
 	DataTransformationProfileRef() *DataTransformationProfileReference
 }
 

@@ -9,7 +9,7 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnListenerCertificateProps := &CfnListenerCertificateProps{
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   		},

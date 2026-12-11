@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessGrantsLocation.
-// Experimental.
 type IAccessGrantsLocationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessGrantsLocation resource.
-	// Experimental.
 	AccessGrantsLocationRef() *AccessGrantsLocationReference
 }
 

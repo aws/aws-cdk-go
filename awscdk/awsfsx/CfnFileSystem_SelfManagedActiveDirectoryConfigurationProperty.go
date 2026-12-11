@@ -11,7 +11,7 @@ package awsfsx
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   selfManagedActiveDirectoryConfigurationProperty := &SelfManagedActiveDirectoryConfigurationProperty{
-//   	DnsIps: []*string{
+//   	DnsIps: &[]*string{
 //   		jsii.String("dnsIps"),
 //   	},
 //   	DomainJoinServiceAccountSecret: jsii.String("domainJoinServiceAccountSecret"),

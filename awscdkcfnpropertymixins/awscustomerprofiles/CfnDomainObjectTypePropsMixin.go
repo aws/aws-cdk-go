@@ -26,14 +26,14 @@ import (
 //   	EncryptionKey: jsii.String("encryptionKey"),
 //   	Fields: map[string]interface{}{
 //   		"fieldsKey": &DomainObjectTypeFieldProperty{
-//   			"contentType": jsii.String("contentType"),
-//   			"featureType": jsii.String("featureType"),
-//   			"source": jsii.String("source"),
-//   			"target": jsii.String("target"),
+//   			ContentType: jsii.String("contentType"),
+//   			FeatureType: jsii.String("featureType"),
+//   			Source: jsii.String("source"),
+//   			Target: jsii.String("target"),
 //   		},
 //   	},
 //   	ObjectTypeName: jsii.String("objectTypeName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

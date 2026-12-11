@@ -45,7 +45,7 @@ import (
 //   	})
 //
 //   	*target.bucketEncryption = &BucketEncryptionProperty{
-//   		ServerSideEncryptionConfiguration: []interface{}{
+//   		ServerSideEncryptionConfiguration: &[]interface{}{
 //   			&ServerSideEncryptionRuleProperty{
 //   				BucketKeyEnabled: jsii.Boolean(true),
 //   				ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{

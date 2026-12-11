@@ -13,7 +13,7 @@ package awskinesisfirehose
 //   serializerProperty := &SerializerProperty{
 //   	OrcSerDe: &OrcSerDeProperty{
 //   		BlockSizeBytes: jsii.Number(123),
-//   		BloomFilterColumns: []*string{
+//   		BloomFilterColumns: &[]*string{
 //   			jsii.String("bloomFilterColumns"),
 //   		},
 //   		BloomFilterFalsePositiveProbability: jsii.Number(123),

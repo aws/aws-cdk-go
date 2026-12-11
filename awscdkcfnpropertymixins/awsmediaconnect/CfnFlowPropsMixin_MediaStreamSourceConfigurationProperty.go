@@ -10,7 +10,7 @@ package awsmediaconnect
 //
 //   mediaStreamSourceConfigurationProperty := &MediaStreamSourceConfigurationProperty{
 //   	EncodingName: jsii.String("encodingName"),
-//   	InputConfigurations: []interface{}{
+//   	InputConfigurations: &[]interface{}{
 //   		&InputConfigurationProperty{
 //   			InputPort: jsii.Number(123),
 //   			Interface: &InterfaceProperty{

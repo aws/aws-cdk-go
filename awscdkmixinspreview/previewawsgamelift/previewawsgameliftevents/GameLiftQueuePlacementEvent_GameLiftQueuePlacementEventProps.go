@@ -12,52 +12,52 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   gameLiftQueuePlacementEventProps := &GameLiftQueuePlacementEventProps{
-//   	DnsName: []*string{
+//   	DnsName: &[]*string{
 //   		jsii.String("dnsName"),
 //   	},
-//   	EndTime: []*string{
+//   	EndTime: &[]*string{
 //   		jsii.String("endTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	GameSessionArn: []*string{
+//   	GameSessionArn: &[]*string{
 //   		jsii.String("gameSessionArn"),
 //   	},
-//   	GameSessionRegion: []*string{
+//   	GameSessionRegion: &[]*string{
 //   		jsii.String("gameSessionRegion"),
 //   	},
-//   	IpAddress: []*string{
+//   	IpAddress: &[]*string{
 //   		jsii.String("ipAddress"),
 //   	},
-//   	PlacedPlayerSessions: []GameLiftQueuePlacementEventItem{
+//   	PlacedPlayerSessions: &[]GameLiftQueuePlacementEventItem{
 //   		&GameLiftQueuePlacementEventItem{
-//   			PlayerId: []*string{
+//   			PlayerId: &[]*string{
 //   				jsii.String("playerId"),
 //   			},
-//   			PlayerSessionId: []*string{
+//   			PlayerSessionId: &[]*string{
 //   				jsii.String("playerSessionId"),
 //   			},
 //   		},
 //   	},
-//   	PlacementId: []*string{
+//   	PlacementId: &[]*string{
 //   		jsii.String("placementId"),
 //   	},
-//   	Port: []*string{
+//   	Port: &[]*string{
 //   		jsii.String("port"),
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

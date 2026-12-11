@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MatchingWorkflow.
-// Experimental.
 type IMatchingWorkflowRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MatchingWorkflow resource.
-	// Experimental.
 	MatchingWorkflowRef() *MatchingWorkflowReference
 }
 

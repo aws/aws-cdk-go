@@ -11,10 +11,10 @@ package awsdatabrew
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   statisticsConfigurationProperty := &StatisticsConfigurationProperty{
-//   	IncludedStatistics: []*string{
+//   	IncludedStatistics: &[]*string{
 //   		jsii.String("includedStatistics"),
 //   	},
-//   	Overrides: []interface{}{
+//   	Overrides: &[]interface{}{
 //   		&StatisticOverrideProperty{
 //   			Parameters: map[string]*string{
 //   				"parametersKey": jsii.String("parameters"),

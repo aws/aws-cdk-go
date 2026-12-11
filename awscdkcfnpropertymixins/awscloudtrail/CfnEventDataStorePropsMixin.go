@@ -21,27 +21,27 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnEventDataStorePropsMixin := awscdkcfnpropertymixins.Aws_cloudtrail.NewCfnEventDataStorePropsMixin(&CfnEventDataStoreMixinProps{
-//   	AdvancedEventSelectors: []interface{}{
+//   	AdvancedEventSelectors: &[]interface{}{
 //   		&AdvancedEventSelectorProperty{
-//   			FieldSelectors: []interface{}{
+//   			FieldSelectors: &[]interface{}{
 //   				&AdvancedFieldSelectorProperty{
-//   					EndsWith: []*string{
+//   					EndsWith: &[]*string{
 //   						jsii.String("endsWith"),
 //   					},
-//   					EqualTo: []*string{
+//   					EqualTo: &[]*string{
 //   						jsii.String("equalTo"),
 //   					},
 //   					Field: jsii.String("field"),
-//   					NotEndsWith: []*string{
+//   					NotEndsWith: &[]*string{
 //   						jsii.String("notEndsWith"),
 //   					},
-//   					NotEquals: []*string{
+//   					NotEquals: &[]*string{
 //   						jsii.String("notEquals"),
 //   					},
-//   					NotStartsWith: []*string{
+//   					NotStartsWith: &[]*string{
 //   						jsii.String("notStartsWith"),
 //   					},
-//   					StartsWith: []*string{
+//   					StartsWith: &[]*string{
 //   						jsii.String("startsWith"),
 //   					},
 //   				},
@@ -50,9 +50,9 @@ import (
 //   		},
 //   	},
 //   	BillingMode: jsii.String("billingMode"),
-//   	ContextKeySelectors: []interface{}{
+//   	ContextKeySelectors: &[]interface{}{
 //   		&ContextKeySelectorProperty{
-//   			EqualTo: []*string{
+//   			EqualTo: &[]*string{
 //   				jsii.String("equalTo"),
 //   			},
 //   			Type: jsii.String("type"),
@@ -62,7 +62,7 @@ import (
 //   	FederationRoleArn: jsii.String("federationRoleArn"),
 //   	IngestionEnabled: jsii.Boolean(false),
 //   	InsightsDestination: jsii.String("insightsDestination"),
-//   	InsightSelectors: []interface{}{
+//   	InsightSelectors: &[]interface{}{
 //   		&InsightSelectorProperty{
 //   			InsightType: jsii.String("insightType"),
 //   		},
@@ -73,7 +73,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	OrganizationEnabled: jsii.Boolean(false),
 //   	RetentionPeriod: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

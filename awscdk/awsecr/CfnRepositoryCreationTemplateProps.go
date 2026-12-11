@@ -9,7 +9,7 @@ package awsecr
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRepositoryCreationTemplateProps := &CfnRepositoryCreationTemplateProps{
-//   	AppliedFor: []*string{
+//   	AppliedFor: &[]*string{
 //   		jsii.String("appliedFor"),
 //   	},
 //   	Prefix: jsii.String("prefix"),
@@ -24,7 +24,7 @@ package awsecr
 //   		KmsKey: jsii.String("kmsKey"),
 //   	},
 //   	ImageTagMutability: jsii.String("imageTagMutability"),
-//   	ImageTagMutabilityExclusionFilters: []interface{}{
+//   	ImageTagMutabilityExclusionFilters: &[]interface{}{
 //   		&ImageTagMutabilityExclusionFilterProperty{
 //   			ImageTagMutabilityExclusionFilterType: jsii.String("imageTagMutabilityExclusionFilterType"),
 //   			ImageTagMutabilityExclusionFilterValue: jsii.String("imageTagMutabilityExclusionFilterValue"),
@@ -32,7 +32,7 @@ package awsecr
 //   	},
 //   	LifecyclePolicy: jsii.String("lifecyclePolicy"),
 //   	RepositoryPolicy: jsii.String("repositoryPolicy"),
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -26,13 +26,13 @@ import (
 //   	Name: jsii.String("name"),
 //   	ResolverEndpointId: jsii.String("resolverEndpointId"),
 //   	RuleType: jsii.String("ruleType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetIps: []interface{}{
+//   	TargetIps: &[]interface{}{
 //   		&TargetAddressProperty{
 //   			Ip: jsii.String("ip"),
 //   			Ipv6: jsii.String("ipv6"),

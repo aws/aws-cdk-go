@@ -20,7 +20,7 @@ import (
 //
 //   cfnReceiptRule := awscdk.Aws_ses.NewCfnReceiptRule(this, jsii.String("MyCfnReceiptRule"), &CfnReceiptRuleProps{
 //   	Rule: &RuleProperty{
-//   		Actions: []interface{}{
+//   		Actions: &[]interface{}{
 //   			&ActionProperty{
 //   				AddHeaderAction: &AddHeaderActionProperty{
 //   					HeaderName: jsii.String("headerName"),
@@ -75,7 +75,7 @@ import (
 //   		},
 //   		Enabled: jsii.Boolean(false),
 //   		Name: jsii.String("name"),
-//   		Recipients: []*string{
+//   		Recipients: &[]*string{
 //   			jsii.String("recipients"),
 //   		},
 //   		ScanEnabled: jsii.Boolean(false),

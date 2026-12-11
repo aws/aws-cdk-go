@@ -17,10 +17,10 @@ import (
 //
 //   gateway := awsmediaconnectalpha.NewGateway(stack, jsii.String("MyGateway"), &GatewayProps{
 //   	GatewayName: jsii.String("my-gateway"),
-//   	EgressCidrBlocks: []*string{
+//   	EgressCidrBlocks: &[]*string{
 //   		jsii.String("10.0.0.0/16"),
 //   	},
-//   	Networks: []GatewayNetwork{
+//   	Networks: &[]GatewayNetwork{
 //   		productionNetwork,
 //   	},
 //   })
@@ -30,7 +30,7 @@ import (
 //   	Config: awsmediaconnectalpha.BridgeConfiguration_Ingress(&IngressBridgeConfiguration{
 //   		MaxBitrate: awscdk.Bitrate_Mbps(jsii.Number(10)),
 //   		MaxOutputs: jsii.Number(2),
-//   		NetworkSources: []BridgeNetworkInput{
+//   		NetworkSources: &[]BridgeNetworkInput{
 //   			&BridgeNetworkInput{
 //   				Name: jsii.String("on-prem-source"),
 //   				Source: &BridgeNetworkSource{

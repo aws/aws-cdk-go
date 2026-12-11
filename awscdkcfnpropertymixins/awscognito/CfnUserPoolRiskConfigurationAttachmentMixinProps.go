@@ -50,15 +50,15 @@ package awscognito
 //   		Actions: &CompromisedCredentialsActionsTypeProperty{
 //   			EventAction: jsii.String("eventAction"),
 //   		},
-//   		EventFilter: []*string{
+//   		EventFilter: &[]*string{
 //   			jsii.String("eventFilter"),
 //   		},
 //   	},
 //   	RiskExceptionConfiguration: &RiskExceptionConfigurationTypeProperty{
-//   		BlockedIpRangeList: []*string{
+//   		BlockedIpRangeList: &[]*string{
 //   			jsii.String("blockedIpRangeList"),
 //   		},
-//   		SkippedIpRangeList: []*string{
+//   		SkippedIpRangeList: &[]*string{
 //   			jsii.String("skippedIpRangeList"),
 //   		},
 //   	},

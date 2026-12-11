@@ -12,12 +12,18 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnNetworkMigrationDefinitionMixinProps := &CfnNetworkMigrationDefinitionMixinProps{
+//   	CidrMappings: &[]interface{}{
+//   		&CidrMappingProperty{
+//   			OriginalCidr: jsii.String("originalCidr"),
+//   			UpdatedCidr: jsii.String("updatedCidr"),
+//   		},
+//   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
 //   	ScopeTags: map[string]*string{
 //   		"scopeTagsKey": jsii.String("scopeTags"),
 //   	},
-//   	SourceConfigurations: []interface{}{
+//   	SourceConfigurations: &[]interface{}{
 //   		&SourceConfigurationProperty{
 //   			SourceEnvironment: jsii.String("sourceEnvironment"),
 //   			SourceS3Configuration: &SourceS3ConfigurationProperty{
@@ -27,7 +33,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -44,11 +50,18 @@ import (
 //   		S3Bucket: jsii.String("s3Bucket"),
 //   		S3BucketOwner: jsii.String("s3BucketOwner"),
 //   	},
+//   	VpcProvisioningStrategy: jsii.String("vpcProvisioningStrategy"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mgn-networkmigrationdefinition.html
 //
 type CfnNetworkMigrationDefinitionMixinProps struct {
+	// A list of CIDR mappings that map original source CIDR ranges to updated target CIDR ranges.
+	//
+	// CIDR mappings can be provided only when VpcProvisioningStrategy is USE_EXISTING.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mgn-networkmigrationdefinition.html#cfn-mgn-networkmigrationdefinition-cidrmappings
+	//
+	CidrMappings interface{} `field:"optional" json:"cidrMappings" yaml:"cidrMappings"`
 	// A description of the network migration definition.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mgn-networkmigrationdefinition.html#cfn-mgn-networkmigrationdefinition-description
 	//
@@ -81,5 +94,11 @@ type CfnNetworkMigrationDefinitionMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mgn-networkmigrationdefinition.html#cfn-mgn-networkmigrationdefinition-targets3configuration
 	//
 	TargetS3Configuration interface{} `field:"optional" json:"targetS3Configuration" yaml:"targetS3Configuration"`
+	// Specifies whether to create new target VPCs or use existing ones.
+	//
+	// CREATE_NEW provisions new target VPCs as part of the migration; USE_EXISTING migrates into existing VPCs in the target account.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mgn-networkmigrationdefinition.html#cfn-mgn-networkmigrationdefinition-vpcprovisioningstrategy
+	//
+	VpcProvisioningStrategy *string `field:"optional" json:"vpcProvisioningStrategy" yaml:"vpcProvisioningStrategy"`
 }
 

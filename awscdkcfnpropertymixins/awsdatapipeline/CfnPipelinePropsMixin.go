@@ -39,9 +39,9 @@ import (
 //   	Activate: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	ParameterObjects: []interface{}{
+//   	ParameterObjects: &[]interface{}{
 //   		&ParameterObjectProperty{
-//   			Attributes: []interface{}{
+//   			Attributes: &[]interface{}{
 //   				&ParameterAttributeProperty{
 //   					Key: jsii.String("key"),
 //   					StringValue: jsii.String("stringValue"),
@@ -50,15 +50,15 @@ import (
 //   			Id: jsii.String("id"),
 //   		},
 //   	},
-//   	ParameterValues: []interface{}{
+//   	ParameterValues: &[]interface{}{
 //   		&ParameterValueProperty{
 //   			Id: jsii.String("id"),
 //   			StringValue: jsii.String("stringValue"),
 //   		},
 //   	},
-//   	PipelineObjects: []interface{}{
+//   	PipelineObjects: &[]interface{}{
 //   		&PipelineObjectProperty{
-//   			Fields: []interface{}{
+//   			Fields: &[]interface{}{
 //   				&FieldProperty{
 //   					Key: jsii.String("key"),
 //   					RefValue: jsii.String("refValue"),
@@ -69,7 +69,7 @@ import (
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	PipelineTags: []PipelineTagProperty{
+//   	PipelineTags: &[]PipelineTagProperty{
 //   		&PipelineTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

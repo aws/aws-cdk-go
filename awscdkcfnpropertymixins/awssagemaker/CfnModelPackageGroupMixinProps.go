@@ -17,7 +17,7 @@ import (
 //   	ModelPackageGroupDescription: jsii.String("modelPackageGroupDescription"),
 //   	ModelPackageGroupName: jsii.String("modelPackageGroupName"),
 //   	ModelPackageGroupPolicy: modelPackageGroupPolicy,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

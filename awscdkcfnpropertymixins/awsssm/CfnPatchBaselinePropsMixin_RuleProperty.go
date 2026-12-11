@@ -16,10 +16,10 @@ package awsssm
 //   	ComplianceLevel: jsii.String("complianceLevel"),
 //   	EnableNonSecurity: jsii.Boolean(false),
 //   	PatchFilterGroup: &PatchFilterGroupProperty{
-//   		PatchFilters: []interface{}{
+//   		PatchFilters: &[]interface{}{
 //   			&PatchFilterProperty{
 //   				Key: jsii.String("key"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

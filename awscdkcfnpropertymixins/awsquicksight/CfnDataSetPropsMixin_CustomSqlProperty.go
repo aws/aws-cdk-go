@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   customSqlProperty := &CustomSqlProperty{
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&InputColumnProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),

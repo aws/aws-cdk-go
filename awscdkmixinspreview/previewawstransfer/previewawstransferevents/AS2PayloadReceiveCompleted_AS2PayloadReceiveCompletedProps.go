@@ -12,68 +12,68 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   aS2PayloadReceiveCompletedProps := &AS2PayloadReceiveCompletedProps{
-//   	AgreementId: []*string{
+//   	AgreementId: &[]*string{
 //   		jsii.String("agreementId"),
 //   	},
-//   	As2From: []*string{
+//   	As2From: &[]*string{
 //   		jsii.String("as2From"),
 //   	},
-//   	As2MessageId: []*string{
+//   	As2MessageId: &[]*string{
 //   		jsii.String("as2MessageId"),
 //   	},
-//   	As2To: []*string{
+//   	As2To: &[]*string{
 //   		jsii.String("as2To"),
 //   	},
-//   	Bytes: []*string{
+//   	Bytes: &[]*string{
 //   		jsii.String("bytes"),
 //   	},
-//   	ClientIp: []*string{
+//   	ClientIp: &[]*string{
 //   		jsii.String("clientIp"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	MessageSubject: []*string{
+//   	MessageSubject: &[]*string{
 //   		jsii.String("messageSubject"),
 //   	},
-//   	RequesterFileName: []*string{
+//   	RequesterFileName: &[]*string{
 //   		jsii.String("requesterFileName"),
 //   	},
-//   	RequestPath: []*string{
+//   	RequestPath: &[]*string{
 //   		jsii.String("requestPath"),
 //   	},
 //   	S3Attributes: &S3Attributes{
-//   		FileBucket: []*string{
+//   		FileBucket: &[]*string{
 //   			jsii.String("fileBucket"),
 //   		},
-//   		FileKey: []*string{
+//   		FileKey: &[]*string{
 //   			jsii.String("fileKey"),
 //   		},
-//   		JsonBucket: []*string{
+//   		JsonBucket: &[]*string{
 //   			jsii.String("jsonBucket"),
 //   		},
-//   		JsonKey: []*string{
+//   		JsonKey: &[]*string{
 //   			jsii.String("jsonKey"),
 //   		},
 //   	},
-//   	ServerId: []*string{
+//   	ServerId: &[]*string{
 //   		jsii.String("serverId"),
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
 //   }

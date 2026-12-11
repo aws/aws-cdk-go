@@ -9,10 +9,10 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   resourceStatementRequestProperty := &ResourceStatementRequestProperty{
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   }

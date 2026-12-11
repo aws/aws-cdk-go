@@ -13,7 +13,7 @@ package awsapptest
 //   	BatchJobParameters: map[string]*string{
 //   		"batchJobParametersKey": jsii.String("batchJobParameters"),
 //   	},
-//   	ExportDataSetNames: []*string{
+//   	ExportDataSetNames: &[]*string{
 //   		jsii.String("exportDataSetNames"),
 //   	},
 //   }

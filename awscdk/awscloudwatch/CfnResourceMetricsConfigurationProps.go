@@ -12,9 +12,9 @@ package awscloudwatch
 //   	ResourceArn: jsii.String("resourceArn"),
 //
 //   	// the properties below are optional
-//   	MetricSelections: []interface{}{
+//   	MetricSelections: &[]interface{}{
 //   		&ResourceMetricSelectionProperty{
-//   			IncludeMetrics: []*string{
+//   			IncludeMetrics: &[]*string{
 //   				jsii.String("includeMetrics"),
 //   			},
 //   		},

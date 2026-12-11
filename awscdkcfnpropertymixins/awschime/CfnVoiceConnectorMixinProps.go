@@ -16,7 +16,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	NetworkType: jsii.String("networkType"),
 //   	RequireEncryption: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

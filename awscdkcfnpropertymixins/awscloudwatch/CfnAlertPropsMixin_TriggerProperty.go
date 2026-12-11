@@ -9,7 +9,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   triggerProperty := &TriggerProperty{
-//   	StateValues: []*string{
+//   	StateValues: &[]*string{
 //   		jsii.String("stateValues"),
 //   	},
 //   }

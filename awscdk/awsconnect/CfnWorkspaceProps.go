@@ -16,11 +16,11 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Associations: []*string{
+//   	Associations: &[]*string{
 //   		jsii.String("associations"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	Media: []interface{}{
+//   	Media: &[]interface{}{
 //   		&MediaItemProperty{
 //   			Type: jsii.String("type"),
 //
@@ -28,7 +28,7 @@ import (
 //   			Source: jsii.String("source"),
 //   		},
 //   	},
-//   	Pages: []interface{}{
+//   	Pages: &[]interface{}{
 //   		&WorkspacePageProperty{
 //   			Page: jsii.String("page"),
 //   			ResourceArn: jsii.String("resourceArn"),
@@ -38,7 +38,7 @@ import (
 //   			Slug: jsii.String("slug"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

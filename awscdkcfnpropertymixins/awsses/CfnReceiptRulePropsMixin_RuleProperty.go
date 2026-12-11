@@ -13,7 +13,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ruleProperty := &RuleProperty{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			AddHeaderAction: &AddHeaderActionProperty{
 //   				HeaderName: jsii.String("headerName"),
@@ -58,7 +58,7 @@ package awsses
 //   	},
 //   	Enabled: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	Recipients: []*string{
+//   	Recipients: &[]*string{
 //   		jsii.String("recipients"),
 //   	},
 //   	ScanEnabled: jsii.Boolean(false),

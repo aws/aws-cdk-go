@@ -28,10 +28,10 @@ import (
 //
 //   gateway := awsmediaconnectalpha.NewGateway(stack, jsii.String("MyGateway"), &GatewayProps{
 //   	GatewayName: jsii.String("my-gateway"),
-//   	EgressCidrBlocks: []*string{
+//   	EgressCidrBlocks: &[]*string{
 //   		jsii.String("10.0.0.0/16"),
 //   	},
-//   	Networks: []GatewayNetwork{
+//   	Networks: &[]GatewayNetwork{
 //   		productionNetwork,
 //   	},
 //   })

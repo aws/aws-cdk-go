@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EntityRecognizerEndpoint.
-// Experimental.
 type IEntityRecognizerEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EntityRecognizerEndpoint resource.
-	// Experimental.
 	EntityRecognizerEndpointRef() *EntityRecognizerEndpointReference
 }
 

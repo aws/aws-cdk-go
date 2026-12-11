@@ -27,7 +27,7 @@ import (
 //   	Policy: jsii.String("policy"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	ServiceAccount: jsii.String("serviceAccount"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

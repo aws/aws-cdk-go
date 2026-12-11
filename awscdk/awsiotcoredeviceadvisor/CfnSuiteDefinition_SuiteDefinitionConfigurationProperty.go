@@ -39,7 +39,7 @@ package awsiotcoredeviceadvisor
 //   	RootGroup: jsii.String("rootGroup"),
 //
 //   	// the properties below are optional
-//   	Devices: []interface{}{
+//   	Devices: &[]interface{}{
 //   		&DeviceUnderTestProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			ThingArn: jsii.String("thingArn"),

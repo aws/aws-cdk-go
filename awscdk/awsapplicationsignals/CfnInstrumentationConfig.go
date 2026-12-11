@@ -33,10 +33,10 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			CaptureArguments: []*string{
+//   			CaptureArguments: &[]*string{
 //   				jsii.String("captureArguments"),
 //   			},
-//   			CaptureLocals: []*string{
+//   			CaptureLocals: &[]*string{
 //   				jsii.String("captureLocals"),
 //   			},
 //   			CaptureReturn: jsii.Boolean(false),
@@ -61,14 +61,14 @@ import (
 //   	SignalType: jsii.String("signalType"),
 //
 //   	// the properties below are optional
-//   	AttributeFilters: []interface{}{
+//   	AttributeFilters: &[]interface{}{
 //   		map[string]*string{
 //   			"attributeFiltersKey": jsii.String("attributeFilters"),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
 //   	ExpiresAt: jsii.String("expiresAt"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

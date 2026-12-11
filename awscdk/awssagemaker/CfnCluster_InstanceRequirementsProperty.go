@@ -11,7 +11,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   instanceRequirementsProperty := &InstanceRequirementsProperty{
-//   	InstanceTypes: []*string{
+//   	InstanceTypes: &[]*string{
 //   		jsii.String("instanceTypes"),
 //   	},
 //   }

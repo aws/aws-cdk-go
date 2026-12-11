@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DirectoryConfig.
-// Experimental.
 type IDirectoryConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DirectoryConfig resource.
-	// Experimental.
 	DirectoryConfigRef() *DirectoryConfigReference
 }
 

@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   validationSpecificationProperty := &ValidationSpecificationProperty{
-//   	ValidationProfiles: []interface{}{
+//   	ValidationProfiles: &[]interface{}{
 //   		&ValidationProfileProperty{
 //   			ProfileName: jsii.String("profileName"),
 //   			TransformJobDefinition: &TransformJobDefinitionProperty{

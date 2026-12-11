@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPAM.
-// Experimental.
 type IIPAMRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPAM resource.
-	// Experimental.
 	IpamRef() *IPAMReference
 }
 

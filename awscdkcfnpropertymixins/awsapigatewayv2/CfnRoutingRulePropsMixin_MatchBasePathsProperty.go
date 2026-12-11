@@ -9,7 +9,7 @@ package awsapigatewayv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   matchBasePathsProperty := &MatchBasePathsProperty{
-//   	AnyOf: []*string{
+//   	AnyOf: &[]*string{
 //   		jsii.String("anyOf"),
 //   	},
 //   }

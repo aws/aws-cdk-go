@@ -16,7 +16,7 @@ package awsbackup
 //   	ControlName: jsii.String("controlName"),
 //
 //   	// the properties below are optional
-//   	ControlInputParameters: []interface{}{
+//   	ControlInputParameters: &[]interface{}{
 //   		&ControlInputParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),

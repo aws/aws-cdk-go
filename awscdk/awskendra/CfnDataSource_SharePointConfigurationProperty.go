@@ -11,7 +11,7 @@ package awskendra
 //   sharePointConfigurationProperty := &SharePointConfigurationProperty{
 //   	SecretArn: jsii.String("secretArn"),
 //   	SharePointVersion: jsii.String("sharePointVersion"),
-//   	Urls: []*string{
+//   	Urls: &[]*string{
 //   		jsii.String("urls"),
 //   	},
 //
@@ -19,10 +19,10 @@ package awskendra
 //   	CrawlAttachments: jsii.Boolean(false),
 //   	DisableLocalGroups: jsii.Boolean(false),
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
@@ -31,7 +31,7 @@ package awskendra
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   		},
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   	SslCertificateS3Path: &S3PathProperty{
@@ -40,10 +40,10 @@ package awskendra
 //   	},
 //   	UseChangeLog: jsii.Boolean(false),
 //   	VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

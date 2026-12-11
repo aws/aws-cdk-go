@@ -36,7 +36,7 @@ import (
 //   	ClientToken: jsii.String("clientToken"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	ScheduledQueryName: jsii.String("scheduledQueryName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -45,7 +45,7 @@ import (
 //   	TargetConfiguration: &TargetConfigurationProperty{
 //   		TimestreamConfiguration: &TimestreamConfigurationProperty{
 //   			DatabaseName: jsii.String("databaseName"),
-//   			DimensionMappings: []interface{}{
+//   			DimensionMappings: &[]interface{}{
 //   				&DimensionMappingProperty{
 //   					DimensionValueType: jsii.String("dimensionValueType"),
 //   					Name: jsii.String("name"),
@@ -56,13 +56,13 @@ import (
 //
 //   			// the properties below are optional
 //   			MeasureNameColumn: jsii.String("measureNameColumn"),
-//   			MixedMeasureMappings: []interface{}{
+//   			MixedMeasureMappings: &[]interface{}{
 //   				&MixedMeasureMappingProperty{
 //   					MeasureValueType: jsii.String("measureValueType"),
 //
 //   					// the properties below are optional
 //   					MeasureName: jsii.String("measureName"),
-//   					MultiMeasureAttributeMappings: []interface{}{
+//   					MultiMeasureAttributeMappings: &[]interface{}{
 //   						&MultiMeasureAttributeMappingProperty{
 //   							MeasureValueType: jsii.String("measureValueType"),
 //   							SourceColumn: jsii.String("sourceColumn"),
@@ -76,7 +76,7 @@ import (
 //   				},
 //   			},
 //   			MultiMeasureMappings: &MultiMeasureMappingsProperty{
-//   				MultiMeasureAttributeMappings: []interface{}{
+//   				MultiMeasureAttributeMappings: &[]interface{}{
 //   					&MultiMeasureAttributeMappingProperty{
 //   						MeasureValueType: jsii.String("measureValueType"),
 //   						SourceColumn: jsii.String("sourceColumn"),

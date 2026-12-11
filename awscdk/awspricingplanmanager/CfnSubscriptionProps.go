@@ -11,7 +11,7 @@ package awspricingplanmanager
 //   cfnSubscriptionProps := &CfnSubscriptionProps{
 //   	PlanFamily: jsii.String("planFamily"),
 //   	PlanTier: jsii.String("planTier"),
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //

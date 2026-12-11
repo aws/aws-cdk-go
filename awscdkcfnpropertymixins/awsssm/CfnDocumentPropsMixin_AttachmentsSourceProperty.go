@@ -11,7 +11,7 @@ package awsssm
 //   attachmentsSourceProperty := &AttachmentsSourceProperty{
 //   	Key: jsii.String("key"),
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

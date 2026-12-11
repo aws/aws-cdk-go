@@ -12,11 +12,11 @@ package awslakeformation
 //   var tableWildcard interface{}
 //
 //   cfnTagAssociationMixinProps := &CfnTagAssociationMixinProps{
-//   	LfTags: []interface{}{
+//   	LfTags: &[]interface{}{
 //   		&LFTagPairProperty{
 //   			CatalogId: jsii.String("catalogId"),
 //   			TagKey: jsii.String("tagKey"),
-//   			TagValues: []*string{
+//   			TagValues: &[]*string{
 //   				jsii.String("tagValues"),
 //   			},
 //   		},
@@ -35,7 +35,7 @@ package awslakeformation
 //   		},
 //   		TableWithColumns: &TableWithColumnsResourceProperty{
 //   			CatalogId: jsii.String("catalogId"),
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("columnNames"),
 //   			},
 //   			DatabaseName: jsii.String("databaseName"),

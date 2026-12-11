@@ -13,20 +13,20 @@ package awsamplifyuibuilder
 //   valueMappingsProperty := &ValueMappingsProperty{
 //   	BindingProperties: map[string]interface{}{
 //   		"bindingPropertiesKey": &FormInputBindingPropertiesValueProperty{
-//   			"bindingProperties": &FormInputBindingPropertiesValuePropertiesProperty{
-//   				"model": jsii.String("model"),
+//   			BindingProperties: &FormInputBindingPropertiesValuePropertiesProperty{
+//   				Model: jsii.String("model"),
 //   			},
-//   			"type": jsii.String("type"),
+//   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&ValueMappingProperty{
 //   			DisplayValue: &FormInputValuePropertyProperty{
 //   				BindingProperties: &FormInputValuePropertyBindingPropertiesProperty{
 //   					Field: jsii.String("field"),
 //   					Property: jsii.String("property"),
 //   				},
-//   				Concat: []interface{}{
+//   				Concat: &[]interface{}{
 //   					formInputValuePropertyProperty_,
 //   				},
 //   				Value: jsii.String("value"),
@@ -36,7 +36,7 @@ package awsamplifyuibuilder
 //   					Field: jsii.String("field"),
 //   					Property: jsii.String("property"),
 //   				},
-//   				Concat: []interface{}{
+//   				Concat: &[]interface{}{
 //   					formInputValuePropertyProperty_,
 //   				},
 //   				Value: jsii.String("value"),

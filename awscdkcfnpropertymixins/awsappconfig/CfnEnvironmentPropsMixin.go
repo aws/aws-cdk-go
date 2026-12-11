@@ -36,14 +36,14 @@ import (
 //   	ApplicationId: jsii.String("applicationId"),
 //   	DeletionProtectionCheck: jsii.String("deletionProtectionCheck"),
 //   	Description: jsii.String("description"),
-//   	Monitors: []interface{}{
+//   	Monitors: &[]interface{}{
 //   		&MonitorsProperty{
 //   			AlarmArn: jsii.String("alarmArn"),
 //   			AlarmRoleArn: jsii.String("alarmRoleArn"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

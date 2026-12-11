@@ -13,7 +13,7 @@ import (
 //
 //   cfnExperimentMixinProps := &CfnExperimentMixinProps{
 //   	Description: jsii.String("description"),
-//   	MetricGoals: []interface{}{
+//   	MetricGoals: &[]interface{}{
 //   		&MetricGoalObjectProperty{
 //   			DesiredChange: jsii.String("desiredChange"),
 //   			EntityIdKey: jsii.String("entityIdKey"),
@@ -26,7 +26,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	OnlineAbConfig: &OnlineAbConfigObjectProperty{
 //   		ControlTreatmentName: jsii.String("controlTreatmentName"),
-//   		TreatmentWeights: []interface{}{
+//   		TreatmentWeights: &[]interface{}{
 //   			&TreatmentToWeightProperty{
 //   				SplitWeight: jsii.Number(123),
 //   				Treatment: jsii.String("treatment"),
@@ -44,13 +44,13 @@ import (
 //   	},
 //   	SamplingRate: jsii.Number(123),
 //   	Segment: jsii.String("segment"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Treatments: []interface{}{
+//   	Treatments: &[]interface{}{
 //   		&TreatmentObjectProperty{
 //   			Description: jsii.String("description"),
 //   			Feature: jsii.String("feature"),

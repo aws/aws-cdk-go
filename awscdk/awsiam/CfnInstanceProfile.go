@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnInstanceProfile := awscdk.Aws_iam.NewCfnInstanceProfile(this, jsii.String("MyCfnInstanceProfile"), &CfnInstanceProfileProps{
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		jsii.String("roles"),
 //   	},
 //

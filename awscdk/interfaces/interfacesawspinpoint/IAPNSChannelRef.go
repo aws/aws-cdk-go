@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a APNSChannel.
-// Experimental.
 type IAPNSChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a APNSChannel resource.
-	// Experimental.
 	ApnsChannelRef() *APNSChannelReference
 }
 

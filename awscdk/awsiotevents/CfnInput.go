@@ -22,7 +22,7 @@ import (
 //
 //   cfnInput := awscdk.Aws_iotevents.NewCfnInput(this, jsii.String("MyCfnInput"), &CfnInputProps{
 //   	InputDefinition: &InputDefinitionProperty{
-//   		Attributes: []interface{}{
+//   		Attributes: &[]interface{}{
 //   			&AttributeProperty{
 //   				JsonPath: jsii.String("jsonPath"),
 //   			},
@@ -32,7 +32,7 @@ import (
 //   	// the properties below are optional
 //   	InputDescription: jsii.String("inputDescription"),
 //   	InputName: jsii.String("inputName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

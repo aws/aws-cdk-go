@@ -10,11 +10,11 @@ package awsdatazone
 //
 //   physicalConnectionRequirementsProperty := &PhysicalConnectionRequirementsProperty{
 //   	AvailabilityZone: jsii.String("availabilityZone"),
-//   	SecurityGroupIdList: []*string{
+//   	SecurityGroupIdList: &[]*string{
 //   		jsii.String("securityGroupIdList"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	SubnetIdList: []*string{
+//   	SubnetIdList: &[]*string{
 //   		jsii.String("subnetIdList"),
 //   	},
 //   }

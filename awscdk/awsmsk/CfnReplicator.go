@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnReplicator := awscdk.Aws_msk.NewCfnReplicator(this, jsii.String("MyCfnReplicator"), &CfnReplicatorProps{
-//   	KafkaClusters: []interface{}{
+//   	KafkaClusters: &[]interface{}{
 //   		&KafkaClusterProperty{
 //   			AmazonMskCluster: &AmazonMskClusterProperty{
 //   				MskClusterArn: jsii.String("mskClusterArn"),
@@ -69,27 +69,27 @@ import (
 //   				RootCaCertificate: jsii.String("rootCaCertificate"),
 //   			},
 //   			VpcConfig: &KafkaClusterClientVpcConfigProperty{
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //
 //   				// the properties below are optional
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	ReplicationInfoList: []interface{}{
+//   	ReplicationInfoList: &[]interface{}{
 //   		&ReplicationInfoProperty{
 //   			ConsumerGroupReplication: &ConsumerGroupReplicationProperty{
-//   				ConsumerGroupsToReplicate: []*string{
+//   				ConsumerGroupsToReplicate: &[]*string{
 //   					jsii.String("consumerGroupsToReplicate"),
 //   				},
 //
 //   				// the properties below are optional
 //   				ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
-//   				ConsumerGroupsToExclude: []*string{
+//   				ConsumerGroupsToExclude: &[]*string{
 //   					jsii.String("consumerGroupsToExclude"),
 //   				},
 //   				DetectAndCopyNewConsumerGroups: jsii.Boolean(false),
@@ -97,7 +97,7 @@ import (
 //   			},
 //   			TargetCompressionType: jsii.String("targetCompressionType"),
 //   			TopicReplication: &TopicReplicationProperty{
-//   				TopicsToReplicate: []*string{
+//   				TopicsToReplicate: &[]*string{
 //   					jsii.String("topicsToReplicate"),
 //   				},
 //
@@ -111,7 +111,7 @@ import (
 //   				TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
 //   					Type: jsii.String("type"),
 //   				},
-//   				TopicsToExclude: []*string{
+//   				TopicsToExclude: &[]*string{
 //   					jsii.String("topicsToExclude"),
 //   				},
 //   			},
@@ -151,7 +151,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

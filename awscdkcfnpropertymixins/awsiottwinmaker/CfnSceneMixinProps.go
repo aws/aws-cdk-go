@@ -9,7 +9,7 @@ package awsiottwinmaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnSceneMixinProps := &CfnSceneMixinProps{
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	ContentLocation: jsii.String("contentLocation"),

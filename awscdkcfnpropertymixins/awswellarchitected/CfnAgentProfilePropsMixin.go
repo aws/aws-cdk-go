@@ -23,11 +23,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAgentProfilePropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnAgentProfilePropsMixin(&CfnAgentProfileMixinProps{
-//   	AggregationConfiguration: []interface{}{
+//   	AggregationConfiguration: &[]interface{}{
 //   		&AggregationConfigurationProperty{
 //   			AccessRoleArn: jsii.String("accessRoleArn"),
 //   			AccountId: jsii.String("accountId"),
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
 //   		},
@@ -38,10 +38,10 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	Name: jsii.String("name"),
-//   	Pillars: []*string{
+//   	Pillars: &[]*string{
 //   		jsii.String("pillars"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

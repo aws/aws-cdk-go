@@ -13,14 +13,14 @@ import (
 //
 //   cfnEventTriggerProps := &CfnEventTriggerProps{
 //   	DomainName: jsii.String("domainName"),
-//   	EventTriggerConditions: []interface{}{
+//   	EventTriggerConditions: &[]interface{}{
 //   		&EventTriggerConditionProperty{
-//   			EventTriggerDimensions: []interface{}{
+//   			EventTriggerDimensions: &[]interface{}{
 //   				&EventTriggerDimensionProperty{
-//   					ObjectAttributes: []interface{}{
+//   					ObjectAttributes: &[]interface{}{
 //   						&ObjectAttributeProperty{
 //   							ComparisonOperator: jsii.String("comparisonOperator"),
-//   							Values: []*string{
+//   							Values: &[]*string{
 //   								jsii.String("values"),
 //   							},
 //
@@ -41,7 +41,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	EventTriggerLimits: &EventTriggerLimitsProperty{
 //   		EventExpiration: jsii.Number(123),
-//   		Periods: []interface{}{
+//   		Periods: &[]interface{}{
 //   			&PeriodProperty{
 //   				Unit: jsii.String("unit"),
 //   				Value: jsii.Number(123),
@@ -53,16 +53,16 @@ import (
 //   		},
 //   	},
 //   	IntentFilterDefinition: &IntentFilterDefinitionProperty{
-//   		Groups: []interface{}{
+//   		Groups: &[]interface{}{
 //   			&IntentFilterGroupProperty{
-//   				Conditions: []interface{}{
+//   				Conditions: &[]interface{}{
 //   					&IntentFilterConditionProperty{
 //   						ComparisonOperator: jsii.String("comparisonOperator"),
 //   						Intent: &IntentProperty{
 //   							IntentDomain: jsii.String("intentDomain"),
 //   							Type: jsii.String("type"),
 //   						},
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -73,7 +73,7 @@ import (
 //   		LogicalOperator: jsii.String("logicalOperator"),
 //   	},
 //   	SegmentFilter: jsii.String("segmentFilter"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

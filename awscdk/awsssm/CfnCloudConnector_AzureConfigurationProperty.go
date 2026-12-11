@@ -15,7 +15,7 @@ package awsssm
 //   	// the properties below are optional
 //   	ApplicationDisplayName: jsii.String("applicationDisplayName"),
 //   	Targets: &ConfigurationTargetsProperty{
-//   		Subscriptions: []interface{}{
+//   		Subscriptions: &[]interface{}{
 //   			&AzureSubscriptionProperty{
 //   				Id: jsii.String("id"),
 //

@@ -9,9 +9,9 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnResourceMetricsConfigurationMixinProps := &CfnResourceMetricsConfigurationMixinProps{
-//   	MetricSelections: []interface{}{
+//   	MetricSelections: &[]interface{}{
 //   		&ResourceMetricSelectionProperty{
-//   			IncludeMetrics: []*string{
+//   			IncludeMetrics: &[]*string{
 //   				jsii.String("includeMetrics"),
 //   			},
 //   		},

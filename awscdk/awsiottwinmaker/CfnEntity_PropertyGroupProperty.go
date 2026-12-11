@@ -10,7 +10,7 @@ package awsiottwinmaker
 //
 //   propertyGroupProperty := &PropertyGroupProperty{
 //   	GroupType: jsii.String("groupType"),
-//   	PropertyNames: []*string{
+//   	PropertyNames: &[]*string{
 //   		jsii.String("propertyNames"),
 //   	},
 //   }

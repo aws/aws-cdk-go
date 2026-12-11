@@ -9,7 +9,7 @@ package awsimagebuilder
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ecrConfigurationProperty := &EcrConfigurationProperty{
-//   	ContainerTags: []*string{
+//   	ContainerTags: &[]*string{
 //   		jsii.String("containerTags"),
 //   	},
 //   	RepositoryName: jsii.String("repositoryName"),

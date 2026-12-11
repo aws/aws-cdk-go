@@ -10,7 +10,7 @@ package awscustomerprofiles
 //
 //   profileTypeDimensionProperty := &ProfileTypeDimensionProperty{
 //   	DimensionType: jsii.String("dimensionType"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

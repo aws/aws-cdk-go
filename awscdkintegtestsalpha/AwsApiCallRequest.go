@@ -16,7 +16,7 @@ package awscdkintegtestsalpha
 //
 //   	// the properties below are optional
 //   	FlattenResponse: jsii.String("flattenResponse"),
-//   	OutputPaths: []*string{
+//   	OutputPaths: &[]*string{
 //   		jsii.String("outputPaths"),
 //   	},
 //   	Parameters: parameters,

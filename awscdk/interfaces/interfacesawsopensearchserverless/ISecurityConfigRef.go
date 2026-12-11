@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecurityConfig.
-// Experimental.
 type ISecurityConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecurityConfig resource.
-	// Experimental.
 	SecurityConfigRef() *SecurityConfigReference
 }
 

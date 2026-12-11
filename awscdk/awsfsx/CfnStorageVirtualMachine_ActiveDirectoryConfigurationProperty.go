@@ -13,7 +13,7 @@ package awsfsx
 //   activeDirectoryConfigurationProperty := &ActiveDirectoryConfigurationProperty{
 //   	NetBiosName: jsii.String("netBiosName"),
 //   	SelfManagedActiveDirectoryConfiguration: &SelfManagedActiveDirectoryConfigurationProperty{
-//   		DnsIps: []*string{
+//   		DnsIps: &[]*string{
 //   			jsii.String("dnsIps"),
 //   		},
 //   		DomainJoinServiceAccountSecret: jsii.String("domainJoinServiceAccountSecret"),

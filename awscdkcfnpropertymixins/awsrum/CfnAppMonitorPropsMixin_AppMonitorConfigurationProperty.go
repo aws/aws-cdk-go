@@ -11,23 +11,23 @@ package awsrum
 //   appMonitorConfigurationProperty := &AppMonitorConfigurationProperty{
 //   	AllowCookies: jsii.Boolean(false),
 //   	EnableXRay: jsii.Boolean(false),
-//   	ExcludedPages: []*string{
+//   	ExcludedPages: &[]*string{
 //   		jsii.String("excludedPages"),
 //   	},
-//   	FavoritePages: []*string{
+//   	FavoritePages: &[]*string{
 //   		jsii.String("favoritePages"),
 //   	},
 //   	GuestRoleArn: jsii.String("guestRoleArn"),
 //   	IdentityPoolId: jsii.String("identityPoolId"),
-//   	IncludedPages: []*string{
+//   	IncludedPages: &[]*string{
 //   		jsii.String("includedPages"),
 //   	},
-//   	MetricDestinations: []interface{}{
+//   	MetricDestinations: &[]interface{}{
 //   		&MetricDestinationProperty{
 //   			Destination: jsii.String("destination"),
 //   			DestinationArn: jsii.String("destinationArn"),
 //   			IamRoleArn: jsii.String("iamRoleArn"),
-//   			MetricDefinitions: []interface{}{
+//   			MetricDefinitions: &[]interface{}{
 //   				&MetricDefinitionProperty{
 //   					DimensionKeys: map[string]*string{
 //   						"dimensionKeysKey": jsii.String("dimensionKeys"),
@@ -42,7 +42,7 @@ package awsrum
 //   		},
 //   	},
 //   	SessionSampleRate: jsii.Number(123),
-//   	Telemetries: []*string{
+//   	Telemetries: &[]*string{
 //   		jsii.String("telemetries"),
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awscloudfront
 //   cfnKeyGroupMixinProps := &CfnKeyGroupMixinProps{
 //   	KeyGroupConfig: &KeyGroupConfigProperty{
 //   		Comment: jsii.String("comment"),
-//   		Items: []interface{}{
+//   		Items: &[]interface{}{
 //   			jsii.String("items"),
 //   		},
 //   		Name: jsii.String("name"),

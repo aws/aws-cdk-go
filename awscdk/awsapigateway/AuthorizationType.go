@@ -6,7 +6,7 @@ package awsapigateway
 //   userPool := cognito.NewUserPool(this, jsii.String("UserPool"))
 //
 //   auth := apigateway.NewCognitoUserPoolsAuthorizer(this, jsii.String("booksAuthorizer"), &CognitoUserPoolsAuthorizerProps{
-//   	CognitoUserPools: []IUserPool{
+//   	CognitoUserPools: &[]IUserPool{
 //   		userPool,
 //   	},
 //   })

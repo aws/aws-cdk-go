@@ -19,7 +19,7 @@ import (
 //
 //
 //   authorizer := awscdk.NewHttpLambdaAuthorizer(jsii.String("BooksAuthorizer"), authHandler, &HttpLambdaAuthorizerProps{
-//   	ResponseTypes: []HttpLambdaResponseType{
+//   	ResponseTypes: &[]HttpLambdaResponseType{
 //   		awscdk.HttpLambdaResponseType_SIMPLE,
 //   	},
 //   	 // Define if returns simple and/or iam response

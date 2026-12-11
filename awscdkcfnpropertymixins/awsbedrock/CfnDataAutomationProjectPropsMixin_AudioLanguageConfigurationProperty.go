@@ -13,7 +13,7 @@ package awsbedrock
 //   audioLanguageConfigurationProperty := &AudioLanguageConfigurationProperty{
 //   	GenerativeOutputLanguage: jsii.String("generativeOutputLanguage"),
 //   	IdentifyMultipleLanguages: jsii.Boolean(false),
-//   	InputLanguages: []*string{
+//   	InputLanguages: &[]*string{
 //   		jsii.String("inputLanguages"),
 //   	},
 //   }

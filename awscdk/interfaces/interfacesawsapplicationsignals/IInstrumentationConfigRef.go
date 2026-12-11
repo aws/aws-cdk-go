@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstrumentationConfig.
-// Experimental.
 type IInstrumentationConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstrumentationConfig resource.
-	// Experimental.
 	InstrumentationConfigRef() *InstrumentationConfigReference
 }
 

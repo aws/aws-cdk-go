@@ -52,7 +52,7 @@ import (
 //   })
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Source"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		cdkSourceAction,
 //   		lambdaSourceAction,
 //   	},
@@ -88,7 +88,7 @@ import (
 //   	ActionName: jsii.String("CDK_Build"),
 //   	Project: cdkBuildProject,
 //   	Input: cdkSourceOutput,
-//   	Outputs: []Artifact{
+//   	Outputs: &[]Artifact{
 //   		cdkBuildOutput,
 //   	},
 //   })
@@ -123,14 +123,14 @@ import (
 //   	ActionName: jsii.String("Lambda_Build"),
 //   	Project: lambdaBuildProject,
 //   	Input: lambdaSourceOutput,
-//   	Outputs: []Artifact{
+//   	Outputs: &[]Artifact{
 //   		lambdaBuildOutput,
 //   	},
 //   })
 //
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Build"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		cdkBuildAction,
 //   		lambdaBuildAction,
 //   	},
@@ -139,14 +139,14 @@ import (
 //   // finally, deploy your Lambda Stack
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Deploy"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		codepipeline_actions.NewCloudFormationCreateUpdateStackAction(&CloudFormationCreateUpdateStackActionProps{
 //   			ActionName: jsii.String("Lambda_CFN_Deploy"),
 //   			TemplatePath: cdkBuildOutput.AtPath(jsii.String("LambdaStack.template.yaml")),
 //   			StackName: jsii.String("LambdaStackDeployedName"),
 //   			AdminPermissions: jsii.Boolean(true),
 //   			ParameterOverrides: lambdaCode.Assign(lambdaBuildOutput.s3Location),
-//   			ExtraInputs: []Artifact{
+//   			ExtraInputs: &[]Artifact{
 //   				lambdaBuildOutput,
 //   			},
 //   		}),

@@ -28,9 +28,9 @@ import (
 //   	Aggregation: jsii.String("aggregation"),
 //   	DeviceIndex: jsii.Number(123),
 //   	FailureThreshold: jsii.Number(123),
-//   	HealthCheckPaths: []interface{}{
+//   	HealthCheckPaths: &[]interface{}{
 //   		&HealthCheckPathProperty{
-//   			Destinations: []interface{}{
+//   			Destinations: &[]interface{}{
 //   				&HealthCheckPathDestinationProperty{
 //   					SecurityGroupId: jsii.String("securityGroupId"),
 //   					SubnetId: jsii.String("subnetId"),
@@ -49,7 +49,7 @@ import (
 //   	Path: jsii.String("path"),
 //   	StatusCodeMatcher: jsii.String("statusCodeMatcher"),
 //   	SuccessThreshold: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

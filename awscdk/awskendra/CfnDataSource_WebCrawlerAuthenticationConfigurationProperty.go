@@ -9,7 +9,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   webCrawlerAuthenticationConfigurationProperty := &WebCrawlerAuthenticationConfigurationProperty{
-//   	BasicAuthentication: []interface{}{
+//   	BasicAuthentication: &[]interface{}{
 //   		&WebCrawlerBasicAuthenticationProperty{
 //   			Credentials: jsii.String("credentials"),
 //   			Host: jsii.String("host"),

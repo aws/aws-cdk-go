@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ListenerCertificate.
-// Experimental.
 type IListenerCertificateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ListenerCertificate resource.
-	// Experimental.
 	ListenerCertificateRef() *ListenerCertificateReference
 }
 

@@ -9,23 +9,23 @@ package awsconfig
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnOrganizationConfigRuleMixinProps := &CfnOrganizationConfigRuleMixinProps{
-//   	ExcludedAccounts: []*string{
+//   	ExcludedAccounts: &[]*string{
 //   		jsii.String("excludedAccounts"),
 //   	},
 //   	OrganizationConfigRuleName: jsii.String("organizationConfigRuleName"),
 //   	OrganizationCustomPolicyRuleMetadata: &OrganizationCustomPolicyRuleMetadataProperty{
-//   		DebugLogDeliveryAccounts: []*string{
+//   		DebugLogDeliveryAccounts: &[]*string{
 //   			jsii.String("debugLogDeliveryAccounts"),
 //   		},
 //   		Description: jsii.String("description"),
 //   		InputParameters: jsii.String("inputParameters"),
 //   		MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
-//   		OrganizationConfigRuleTriggerTypes: []*string{
+//   		OrganizationConfigRuleTriggerTypes: &[]*string{
 //   			jsii.String("organizationConfigRuleTriggerTypes"),
 //   		},
 //   		PolicyText: jsii.String("policyText"),
 //   		ResourceIdScope: jsii.String("resourceIdScope"),
-//   		ResourceTypesScope: []*string{
+//   		ResourceTypesScope: &[]*string{
 //   			jsii.String("resourceTypesScope"),
 //   		},
 //   		Runtime: jsii.String("runtime"),
@@ -37,11 +37,11 @@ package awsconfig
 //   		InputParameters: jsii.String("inputParameters"),
 //   		LambdaFunctionArn: jsii.String("lambdaFunctionArn"),
 //   		MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
-//   		OrganizationConfigRuleTriggerTypes: []*string{
+//   		OrganizationConfigRuleTriggerTypes: &[]*string{
 //   			jsii.String("organizationConfigRuleTriggerTypes"),
 //   		},
 //   		ResourceIdScope: jsii.String("resourceIdScope"),
-//   		ResourceTypesScope: []*string{
+//   		ResourceTypesScope: &[]*string{
 //   			jsii.String("resourceTypesScope"),
 //   		},
 //   		TagKeyScope: jsii.String("tagKeyScope"),
@@ -52,7 +52,7 @@ package awsconfig
 //   		InputParameters: jsii.String("inputParameters"),
 //   		MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
 //   		ResourceIdScope: jsii.String("resourceIdScope"),
-//   		ResourceTypesScope: []*string{
+//   		ResourceTypesScope: &[]*string{
 //   			jsii.String("resourceTypesScope"),
 //   		},
 //   		RuleIdentifier: jsii.String("ruleIdentifier"),

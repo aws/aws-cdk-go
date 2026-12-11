@@ -13,7 +13,7 @@ package awsbedrockagentcorealpha
 //   mcpConfiguration := &McpConfiguration{
 //   	Instructions: jsii.String("instructions"),
 //   	SearchType: bedrock_agentcore_alpha.McpGatewaySearchType_SEMANTIC,
-//   	SupportedVersions: []MCPProtocolVersion{
+//   	SupportedVersions: &[]MCPProtocolVersion{
 //   		bedrock_agentcore_alpha.MCPProtocolVersion_MCP_2025_06_18,
 //   	},
 //   }

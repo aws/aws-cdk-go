@@ -59,7 +59,7 @@ var alarm Alarm
 deploymentGroup := codedeploy.NewServerDeploymentGroup(this, jsii.String("CodeDeployDeploymentGroup"), &ServerDeploymentGroupProps{
 	Application: Application,
 	DeploymentGroupName: jsii.String("MyDeploymentGroup"),
-	AutoScalingGroups: []IAutoScalingGroup{
+	AutoScalingGroups: &[]IAutoScalingGroup{
 		asg,
 	},
 	// adds User Data that installs the CodeDeploy agent on your auto-scaling groups hosts
@@ -92,7 +92,7 @@ deploymentGroup := codedeploy.NewServerDeploymentGroup(this, jsii.String("CodeDe
 		},
 	}),
 	// CloudWatch alarms
-	Alarms: []IAlarmRef{
+	Alarms: &[]IAlarmRef{
 		alarm,
 	},
 	// whether to ignore failure to fetch the status of alarms from CloudWatch
@@ -196,7 +196,7 @@ nlbTargetGroup := nlbListener.AddTargets(jsii.String("NLBFleet"), &AddNetworkTar
 })
 
 deploymentGroup := codedeploy.NewServerDeploymentGroup(this, jsii.String("DeploymentGroup"), &ServerDeploymentGroupProps{
-	LoadBalancers: []LoadBalancer{
+	LoadBalancers: &[]LoadBalancer{
 		codedeploy.LoadBalancer_Classic(clb),
 		codedeploy.LoadBalancer_Application(albTargetGroup),
 		codedeploy.LoadBalancer_Network(nlbTargetGroup),
@@ -321,7 +321,7 @@ alarm := cloudwatch.NewAlarm(this, jsii.String("Errors"), &AlarmProps{
 deploymentGroup := codedeploy.NewLambdaDeploymentGroup(this, jsii.String("BlueGreenDeployment"), &LambdaDeploymentGroupProps{
 	Alias: Alias,
 	DeploymentConfig: codedeploy.LambdaDeploymentConfig_LINEAR_10PERCENT_EVERY_1MINUTE(),
-	Alarms: []IAlarmRef{
+	Alarms: &[]IAlarmRef{
 		alarm,
 	},
 })
@@ -556,7 +556,7 @@ greenApiFailure := cloudwatch.NewAlarm(this, jsii.String("Green5xx"), &AlarmProp
 
 codedeploy.NewEcsDeploymentGroup(this, jsii.String("BlueGreenDG"), &EcsDeploymentGroupProps{
 	// CodeDeploy will monitor these alarms during a deployment and automatically roll back
-	Alarms: []IAlarmRef{
+	Alarms: &[]IAlarmRef{
 		blueUnhealthyHosts,
 		greenUnhealthyHosts,
 		blueApiFailure,
@@ -681,7 +681,7 @@ codedeploy.NewEcsDeploymentGroup(this, jsii.String("BlueGreenDG"), &EcsDeploymen
 	},
 	// CodeDeploy will continue to monitor these alarms during the 30-minute bake time and will automatically
 	// roll back if they go into a failed state at any point during the deployment.
-	Alarms: []IAlarmRef{
+	Alarms: &[]IAlarmRef{
 		blueUnhealthyHosts,
 		greenUnhealthyHosts,
 		blueApiFailure,

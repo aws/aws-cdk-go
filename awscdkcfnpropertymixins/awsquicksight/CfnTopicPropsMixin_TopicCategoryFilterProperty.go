@@ -13,7 +13,7 @@ package awsquicksight
 //   	CategoryFilterType: jsii.String("categoryFilterType"),
 //   	Constant: &TopicCategoryFilterConstantProperty{
 //   		CollectiveConstant: &CollectiveConstantProperty{
-//   			ValueList: []*string{
+//   			ValueList: &[]*string{
 //   				jsii.String("valueList"),
 //   			},
 //   		},

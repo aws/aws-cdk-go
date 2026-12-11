@@ -12,7 +12,7 @@ package awsiotevents
 //   	EventName: jsii.String("eventName"),
 //
 //   	// the properties below are optional
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			ClearTimer: &ClearTimerProperty{
 //   				TimerName: jsii.String("timerName"),

@@ -9,7 +9,7 @@ package awscomprehend
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   entityRecognitionConfigProperty := &EntityRecognitionConfigProperty{
-//   	EntityTypes: []interface{}{
+//   	EntityTypes: &[]interface{}{
 //   		&EntityTypesListItemProperty{
 //   			Type: jsii.String("type"),
 //   		},

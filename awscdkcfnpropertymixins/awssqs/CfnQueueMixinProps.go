@@ -29,7 +29,7 @@ import (
 //   	RedriveAllowPolicy: redriveAllowPolicy,
 //   	RedrivePolicy: redrivePolicy,
 //   	SqsManagedSseEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

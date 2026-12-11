@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MessageTemplateVersion.
-// Experimental.
 type IMessageTemplateVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MessageTemplateVersion resource.
-	// Experimental.
 	MessageTemplateVersionRef() *MessageTemplateVersionReference
 }
 

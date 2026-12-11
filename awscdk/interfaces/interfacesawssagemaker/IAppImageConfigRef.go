@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AppImageConfig.
-// Experimental.
 type IAppImageConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AppImageConfig resource.
-	// Experimental.
 	AppImageConfigRef() *AppImageConfigReference
 }
 

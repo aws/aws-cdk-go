@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAggregatorV2PropsMixin := awscdkcfnpropertymixins.Aws_securityhub.NewCfnAggregatorV2PropsMixin(&CfnAggregatorV2MixinProps{
-//   	LinkedRegions: []*string{
+//   	LinkedRegions: &[]*string{
 //   		jsii.String("linkedRegions"),
 //   	},
 //   	RegionLinkingMode: jsii.String("regionLinkingMode"),

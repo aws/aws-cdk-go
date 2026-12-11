@@ -11,12 +11,12 @@ package awsec2
 //   	DeleteOnTermination: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	DeviceIndex: jsii.Number(123),
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	InterfaceType: jsii.String("interfaceType"),
 //   	Ipv6AddressCount: jsii.Number(123),
-//   	Ipv6Addresses: []interface{}{
+//   	Ipv6Addresses: &[]interface{}{
 //   		&Ipv6AddressRequestProperty{
 //   			Ipv6Address: jsii.String("ipv6Address"),
 //   		},
@@ -24,7 +24,7 @@ package awsec2
 //   	NetworkCardIndex: jsii.Number(123),
 //   	NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   	PrivateIpAddress: jsii.String("privateIpAddress"),
-//   	PrivateIpAddresses: []interface{}{
+//   	PrivateIpAddresses: &[]interface{}{
 //   		&PrivateIpAddressSpecificationRequestProperty{
 //   			Primary: jsii.Boolean(false),
 //   			PrivateIpAddress: jsii.String("privateIpAddress"),

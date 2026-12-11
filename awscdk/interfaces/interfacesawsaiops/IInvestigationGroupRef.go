@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InvestigationGroup.
-// Experimental.
 type IInvestigationGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InvestigationGroup resource.
-	// Experimental.
 	InvestigationGroupRef() *InvestigationGroupReference
 }
 

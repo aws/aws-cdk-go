@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomActionType.
-// Experimental.
 type ICustomActionTypeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomActionType resource.
-	// Experimental.
 	CustomActionTypeRef() *CustomActionTypeReference
 }
 

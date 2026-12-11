@@ -26,10 +26,10 @@ import (
 //
 //   cfnAnomalySubscription := awscdk.Aws_ce.NewCfnAnomalySubscription(this, jsii.String("MyCfnAnomalySubscription"), &CfnAnomalySubscriptionProps{
 //   	Frequency: jsii.String("frequency"),
-//   	MonitorArnList: []interface{}{
+//   	MonitorArnList: &[]interface{}{
 //   		jsii.String("monitorArnList"),
 //   	},
-//   	Subscribers: []interface{}{
+//   	Subscribers: &[]interface{}{
 //   		&SubscriberProperty{
 //   			Address: jsii.String("address"),
 //   			Type: jsii.String("type"),
@@ -41,7 +41,7 @@ import (
 //   	SubscriptionName: jsii.String("subscriptionName"),
 //
 //   	// the properties below are optional
-//   	ResourceTags: []ResourceTagProperty{
+//   	ResourceTags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

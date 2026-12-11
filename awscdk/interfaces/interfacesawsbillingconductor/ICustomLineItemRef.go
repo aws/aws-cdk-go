@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomLineItem.
-// Experimental.
 type ICustomLineItemRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomLineItem resource.
-	// Experimental.
 	CustomLineItemRef() *CustomLineItemReference
 }
 

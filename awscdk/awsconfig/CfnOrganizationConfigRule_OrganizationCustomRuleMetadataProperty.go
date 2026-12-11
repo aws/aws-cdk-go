@@ -12,7 +12,7 @@ package awsconfig
 //
 //   organizationCustomRuleMetadataProperty := &OrganizationCustomRuleMetadataProperty{
 //   	LambdaFunctionArn: jsii.String("lambdaFunctionArn"),
-//   	OrganizationConfigRuleTriggerTypes: []*string{
+//   	OrganizationConfigRuleTriggerTypes: &[]*string{
 //   		jsii.String("organizationConfigRuleTriggerTypes"),
 //   	},
 //
@@ -21,7 +21,7 @@ package awsconfig
 //   	InputParameters: jsii.String("inputParameters"),
 //   	MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
 //   	ResourceIdScope: jsii.String("resourceIdScope"),
-//   	ResourceTypesScope: []*string{
+//   	ResourceTypesScope: &[]*string{
 //   		jsii.String("resourceTypesScope"),
 //   	},
 //   	TagKeyScope: jsii.String("tagKeyScope"),

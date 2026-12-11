@@ -26,7 +26,7 @@ import (
 //   	Content: build,
 //   	InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_C5, ec2.InstanceSize_LARGE),
 //   	RuntimeConfiguration: &RuntimeConfiguration{
-//   		ServerProcesses: []ServerProcess{
+//   		ServerProcesses: &[]ServerProcess{
 //   			&ServerProcess{
 //   				LaunchPath: jsii.String("/local/game/GameLiftExampleServer.x86_64"),
 //   			},

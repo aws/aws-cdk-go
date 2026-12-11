@@ -12,31 +12,31 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnConfiguredTableAssociationMixinProps := &CfnConfiguredTableAssociationMixinProps{
-//   	ConfiguredTableAssociationAnalysisRules: []interface{}{
+//   	ConfiguredTableAssociationAnalysisRules: &[]interface{}{
 //   		&ConfiguredTableAssociationAnalysisRuleProperty{
 //   			Policy: &ConfiguredTableAssociationAnalysisRulePolicyProperty{
 //   				V1: &ConfiguredTableAssociationAnalysisRulePolicyV1Property{
 //   					Aggregation: &ConfiguredTableAssociationAnalysisRuleAggregationProperty{
-//   						AllowedAdditionalAnalyses: []*string{
+//   						AllowedAdditionalAnalyses: &[]*string{
 //   							jsii.String("allowedAdditionalAnalyses"),
 //   						},
-//   						AllowedResultReceivers: []*string{
+//   						AllowedResultReceivers: &[]*string{
 //   							jsii.String("allowedResultReceivers"),
 //   						},
 //   					},
 //   					Custom: &ConfiguredTableAssociationAnalysisRuleCustomProperty{
-//   						AllowedAdditionalAnalyses: []*string{
+//   						AllowedAdditionalAnalyses: &[]*string{
 //   							jsii.String("allowedAdditionalAnalyses"),
 //   						},
-//   						AllowedResultReceivers: []*string{
+//   						AllowedResultReceivers: &[]*string{
 //   							jsii.String("allowedResultReceivers"),
 //   						},
 //   					},
 //   					List: &ConfiguredTableAssociationAnalysisRuleListProperty{
-//   						AllowedAdditionalAnalyses: []*string{
+//   						AllowedAdditionalAnalyses: &[]*string{
 //   							jsii.String("allowedAdditionalAnalyses"),
 //   						},
-//   						AllowedResultReceivers: []*string{
+//   						AllowedResultReceivers: &[]*string{
 //   							jsii.String("allowedResultReceivers"),
 //   						},
 //   					},
@@ -50,7 +50,7 @@ import (
 //   	MembershipIdentifier: jsii.String("membershipIdentifier"),
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

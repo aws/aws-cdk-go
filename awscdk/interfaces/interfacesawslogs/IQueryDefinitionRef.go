@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QueryDefinition.
-// Experimental.
 type IQueryDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QueryDefinition resource.
-	// Experimental.
 	QueryDefinitionRef() *QueryDefinitionReference
 }
 

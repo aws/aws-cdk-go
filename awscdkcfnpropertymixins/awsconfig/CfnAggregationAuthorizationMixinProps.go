@@ -14,7 +14,7 @@ import (
 //   cfnAggregationAuthorizationMixinProps := &CfnAggregationAuthorizationMixinProps{
 //   	AuthorizedAccountId: jsii.String("authorizedAccountId"),
 //   	AuthorizedAwsRegion: jsii.String("authorizedAwsRegion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

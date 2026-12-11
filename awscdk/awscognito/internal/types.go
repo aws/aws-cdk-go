@@ -5,6 +5,7 @@ import (
 )
 type Type__awscdkCfnResource = awscdk.CfnResource
 type Type__awscdkIInspectable = awscdk.IInspectable
+type Type__interfacesawscognitoICIMDPolicyRef = interfacesawscognito.ICIMDPolicyRef
 type Type__interfacesawscognitoIIdentityPoolRef = interfacesawscognito.IIdentityPoolRef
 type Type__awscdkITaggableV2 = awscdk.ITaggableV2
 type Type__interfacesawscognitoIIdentityPoolPrincipalTagRef = interfacesawscognito.IIdentityPoolPrincipalTagRef

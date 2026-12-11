@@ -41,7 +41,7 @@ package awsdatazone
 //   		},
 //   		CreateProjectFromProjectProfile: &CreateProjectFromProjectProfilePolicyGrantDetailProperty{
 //   			IncludeChildDomainUnits: jsii.Boolean(false),
-//   			ProjectProfiles: []*string{
+//   			ProjectProfiles: &[]*string{
 //   				jsii.String("projectProfiles"),
 //   			},
 //   		},
@@ -79,6 +79,7 @@ package awsdatazone
 //   				},
 //   			},
 //   			ProjectIdentifier: jsii.String("projectIdentifier"),
+//   			UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   		},
 //   		User: &UserPolicyGrantPrincipalProperty{
 //   			AllUsersGrantFilter: allUsersGrantFilter,

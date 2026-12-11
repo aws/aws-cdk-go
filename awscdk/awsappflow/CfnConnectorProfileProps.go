@@ -239,7 +239,7 @@ package awsappflow
 //   				LogonLanguage: jsii.String("logonLanguage"),
 //   				OAuthProperties: &OAuthPropertiesProperty{
 //   					AuthCodeUrl: jsii.String("authCodeUrl"),
-//   					OAuthScopes: []*string{
+//   					OAuthScopes: &[]*string{
 //   						jsii.String("oAuthScopes"),
 //   					},
 //   					TokenUrl: jsii.String("tokenUrl"),

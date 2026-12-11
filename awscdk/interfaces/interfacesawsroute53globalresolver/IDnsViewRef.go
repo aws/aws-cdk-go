@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DnsView.
-// Experimental.
 type IDnsViewRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DnsView resource.
-	// Experimental.
 	DnsViewRef() *DnsViewReference
 }
 

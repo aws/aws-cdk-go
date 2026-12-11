@@ -12,7 +12,7 @@ package awsbillingconductor
 //
 //   accountGroupingProperty := &AccountGroupingProperty{
 //   	AutoAssociate: jsii.Boolean(false),
-//   	LinkedAccountIds: []*string{
+//   	LinkedAccountIds: &[]*string{
 //   		jsii.String("linkedAccountIds"),
 //   	},
 //   	ResponsibilityTransferArn: jsii.String("responsibilityTransferArn"),

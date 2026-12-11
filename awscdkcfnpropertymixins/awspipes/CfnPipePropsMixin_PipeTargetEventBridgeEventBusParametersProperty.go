@@ -11,7 +11,7 @@ package awspipes
 //   pipeTargetEventBridgeEventBusParametersProperty := &PipeTargetEventBridgeEventBusParametersProperty{
 //   	DetailType: jsii.String("detailType"),
 //   	EndpointId: jsii.String("endpointId"),
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
 //   	Source: jsii.String("source"),

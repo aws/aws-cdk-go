@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowTemplate.
-// Experimental.
 type IFlowTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowTemplate resource.
-	// Experimental.
 	FlowTemplateRef() *FlowTemplateReference
 }
 

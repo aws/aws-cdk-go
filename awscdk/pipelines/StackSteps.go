@@ -19,13 +19,13 @@ import (
 //   	Stack: stack,
 //
 //   	// the properties below are optional
-//   	ChangeSet: []Step{
+//   	ChangeSet: &[]Step{
 //   		step,
 //   	},
-//   	Post: []Step{
+//   	Post: &[]Step{
 //   		step,
 //   	},
-//   	Pre: []Step{
+//   	Pre: &[]Step{
 //   		step,
 //   	},
 //   }

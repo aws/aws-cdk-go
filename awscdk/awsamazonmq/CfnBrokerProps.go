@@ -32,7 +32,7 @@ package awsamazonmq
 //   	},
 //   	EngineVersion: jsii.String("engineVersion"),
 //   	LdapServerMetadata: &LdapServerMetadataProperty{
-//   		Hosts: []*string{
+//   		Hosts: &[]*string{
 //   			jsii.String("hosts"),
 //   		},
 //   		RoleBase: jsii.String("roleBase"),
@@ -57,31 +57,31 @@ package awsamazonmq
 //   		TimeOfDay: jsii.String("timeOfDay"),
 //   		TimeZone: jsii.String("timeZone"),
 //   	},
-//   	ResourceShareArns: []*string{
+//   	ResourceShareArns: &[]*string{
 //   		jsii.String("resourceShareArns"),
 //   	},
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	StorageSize: jsii.Number(123),
 //   	StorageType: jsii.String("storageType"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Users: []interface{}{
+//   	Users: &[]interface{}{
 //   		&UserProperty{
 //   			Password: jsii.String("password"),
 //   			Username: jsii.String("username"),
 //
 //   			// the properties below are optional
 //   			ConsoleAccess: jsii.Boolean(false),
-//   			Groups: []*string{
+//   			Groups: &[]*string{
 //   				jsii.String("groups"),
 //   			},
 //   			ReplicationUser: jsii.Boolean(false),

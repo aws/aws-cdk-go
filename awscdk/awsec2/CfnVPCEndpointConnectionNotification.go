@@ -23,7 +23,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVPCEndpointConnectionNotification := awscdk.Aws_ec2.NewCfnVPCEndpointConnectionNotification(this, jsii.String("MyCfnVPCEndpointConnectionNotification"), &CfnVPCEndpointConnectionNotificationProps{
-//   	ConnectionEvents: []*string{
+//   	ConnectionEvents: &[]*string{
 //   		jsii.String("connectionEvents"),
 //   	},
 //   	ConnectionNotificationArn: jsii.String("connectionNotificationArn"),

@@ -14,7 +14,7 @@ import (
 //   cfnMitigationActionProps := &CfnMitigationActionProps{
 //   	ActionParams: &ActionParamsProperty{
 //   		AddThingsToThingGroupParams: &AddThingsToThingGroupParamsProperty{
-//   			ThingGroupNames: []*string{
+//   			ThingGroupNames: &[]*string{
 //   				jsii.String("thingGroupNames"),
 //   			},
 //
@@ -42,7 +42,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ActionName: jsii.String("actionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

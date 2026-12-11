@@ -9,11 +9,11 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   primaryAttributeAccessControlConfigurationItemProperty := &PrimaryAttributeAccessControlConfigurationItemProperty{
-//   	PrimaryAttributeValues: []interface{}{
+//   	PrimaryAttributeValues: &[]interface{}{
 //   		&PrimaryAttributeValueProperty{
 //   			AccessType: jsii.String("accessType"),
 //   			AttributeName: jsii.String("attributeName"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

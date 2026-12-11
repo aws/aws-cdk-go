@@ -42,12 +42,12 @@ package awslambdanodejs
 //   		 // do not escape non-ASCII characters, defaults to Charset.ASCII
 //   		Format: nodejs.OutputFormat_ESM,
 //   		 // ECMAScript module output format, defaults to OutputFormat.CJS (OutputFormat.ESM requires Node.js >= 14)
-//   		MainFields: []*string{
+//   		MainFields: &[]*string{
 //   			jsii.String("module"),
 //   			jsii.String("main"),
 //   		},
 //   		 // prefer ECMAScript versions of dependencies
-//   		Inject: []*string{
+//   		Inject: &[]*string{
 //   			jsii.String("./my-shim.js"),
 //   			jsii.String("./other-shim.js"),
 //   		},

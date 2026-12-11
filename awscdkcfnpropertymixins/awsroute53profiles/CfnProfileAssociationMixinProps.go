@@ -17,7 +17,7 @@ import (
 //   	Priority: jsii.Number(123),
 //   	ProfileId: jsii.String("profileId"),
 //   	ResourceId: jsii.String("resourceId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

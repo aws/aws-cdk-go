@@ -13,7 +13,7 @@ import (
 //   app := awscdk.NewApp()
 //
 //   associatedApp := appreg.NewApplicationAssociator(app, jsii.String("AssociatedApplication"), &ApplicationAssociatorProps{
-//   	Applications: []TargetApplication{
+//   	Applications: &[]TargetApplication{
 //   		appreg.TargetApplication_CreateApplicationStack(&CreateTargetApplicationOptions{
 //   			ApplicationName: jsii.String("MyAssociatedApplication"),
 //   			// 'Application containing stacks deployed via CDK.' is the default

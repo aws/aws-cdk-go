@@ -10,7 +10,7 @@ package awsgreengrass
 //
 //   cfnSubscriptionDefinitionVersionProps := &CfnSubscriptionDefinitionVersionProps{
 //   	SubscriptionDefinitionId: jsii.String("subscriptionDefinitionId"),
-//   	Subscriptions: []interface{}{
+//   	Subscriptions: &[]interface{}{
 //   		&SubscriptionProperty{
 //   			Id: jsii.String("id"),
 //   			Source: jsii.String("source"),

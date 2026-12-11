@@ -10,11 +10,11 @@ package awsdocdb
 //
 //   cfnEventSubscriptionMixinProps := &CfnEventSubscriptionMixinProps{
 //   	Enabled: jsii.Boolean(false),
-//   	EventCategories: []*string{
+//   	EventCategories: &[]*string{
 //   		jsii.String("eventCategories"),
 //   	},
 //   	SnsTopicArn: jsii.String("snsTopicArn"),
-//   	SourceIds: []*string{
+//   	SourceIds: &[]*string{
 //   		jsii.String("sourceIds"),
 //   	},
 //   	SourceType: jsii.String("sourceType"),

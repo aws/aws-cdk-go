@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AwsLogSource.
-// Experimental.
 type IAwsLogSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AwsLogSource resource.
-	// Experimental.
 	AwsLogSourceRef() *AwsLogSourceReference
 }
 

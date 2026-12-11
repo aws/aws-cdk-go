@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   queryStringsConfigProperty := &QueryStringsConfigProperty{
 //   	QueryStringBehavior: jsii.String("queryStringBehavior"),
-//   	QueryStrings: []*string{
+//   	QueryStrings: &[]*string{
 //   		jsii.String("queryStrings"),
 //   	},
 //   }

@@ -19,10 +19,10 @@ package awsbedrockagentcore
 //   	Gateway: gateway,
 //   	RestApi: api,
 //   	ApiGatewayToolConfiguration: &ApiGatewayToolConfiguration{
-//   		ToolFilters: []ApiGatewayToolFilter{
+//   		ToolFilters: &[]ApiGatewayToolFilter{
 //   			&ApiGatewayToolFilter{
 //   				FilterPath: jsii.String("/pets/*"),
-//   				Methods: []ApiGatewayHttpMethod{
+//   				Methods: &[]ApiGatewayHttpMethod{
 //   					agentcore.ApiGatewayHttpMethod_GET(),
 //   					agentcore.ApiGatewayHttpMethod_POST(),
 //   				},
@@ -30,10 +30,10 @@ package awsbedrockagentcore
 //   		},
 //   	},
 //   	MetadataConfiguration: &MetadataConfiguration{
-//   		AllowedRequestHeaders: []*string{
+//   		AllowedRequestHeaders: &[]*string{
 //   			jsii.String("X-User-Id"),
 //   		},
-//   		AllowedQueryParameters: []*string{
+//   		AllowedQueryParameters: &[]*string{
 //   			jsii.String("limit"),
 //   		},
 //   	},

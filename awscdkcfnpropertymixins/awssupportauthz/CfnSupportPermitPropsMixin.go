@@ -29,12 +29,12 @@ import (
 //   	Name: jsii.String("name"),
 //   	Permit: &PermitProperty{
 //   		Actions: &ActionSetProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			AllActions: allActions,
 //   		},
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&ConditionProperty{
 //   				AllowAfter: jsii.String("allowAfter"),
 //   				AllowBefore: jsii.String("allowBefore"),
@@ -42,7 +42,7 @@ import (
 //   		},
 //   		Resources: &ResourceSetProperty{
 //   			AllResourcesInRegion: allResourcesInRegion,
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				jsii.String("resources"),
 //   			},
 //   		},
@@ -51,7 +51,7 @@ import (
 //   		KmsKey: jsii.String("kmsKey"),
 //   	},
 //   	SupportCaseDisplayId: jsii.String("supportCaseDisplayId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -8,7 +8,7 @@ package previewawselementalinferencemixins
 //
 //   cfnFeedApplicationLogsFirehoseProps := &CfnFeedApplicationLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnFeedApplicationLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnFeedApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnFeedApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnFeedApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -9,10 +9,10 @@ package awsbatch
 //   securityContextProperty := &SecurityContextProperty{
 //   	AllowPrivilegeEscalation: jsii.Boolean(false),
 //   	Capabilities: &EksContainerLinuxCapabilitiesProperty{
-//   		Add: []*string{
+//   		Add: &[]*string{
 //   			jsii.String("add"),
 //   		},
-//   		Drop: []*string{
+//   		Drop: &[]*string{
 //   			jsii.String("drop"),
 //   		},
 //   	},

@@ -22,13 +22,13 @@ import (
 //   	FileCacheType: jsii.String("fileCacheType"),
 //   	FileCacheTypeVersion: jsii.String("fileCacheTypeVersion"),
 //   	StorageCapacity: jsii.Number(123),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //
 //   	// the properties below are optional
 //   	CopyTagsToDataRepositoryAssociations: jsii.Boolean(false),
-//   	DataRepositoryAssociations: []interface{}{
+//   	DataRepositoryAssociations: &[]interface{}{
 //   		&DataRepositoryAssociationProperty{
 //   			DataRepositoryPath: jsii.String("dataRepositoryPath"),
 //   			FileCachePath: jsii.String("fileCachePath"),
@@ -52,10 +52,10 @@ import (
 //   		MountName: jsii.String("mountName"),
 //   		WeeklyMaintenanceStartTime: jsii.String("weeklyMaintenanceStartTime"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

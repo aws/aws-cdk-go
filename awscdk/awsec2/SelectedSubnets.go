@@ -8,12 +8,12 @@ import (
 //
 // Example:
 //   vpc := ec2.NewVpc(this, jsii.String("VpcWithExplicitAzs"), &VpcProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   		jsii.String("us-east-1b"),
 //   	},
 //   	NatGateways: jsii.Number(0),
-//   	SubnetConfiguration: []SubnetConfiguration{
+//   	SubnetConfiguration: &[]SubnetConfiguration{
 //   		&SubnetConfiguration{
 //   			Name: jsii.String("Application"),
 //   			SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
@@ -23,7 +23,7 @@ import (
 //
 //   selectedSubnets := vpc.selectSubnets(&SubnetSelection{
 //   	SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-east-1a"),
 //   	},
 //   })

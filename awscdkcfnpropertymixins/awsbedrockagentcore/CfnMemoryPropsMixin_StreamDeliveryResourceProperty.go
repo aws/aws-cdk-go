@@ -8,7 +8,7 @@ package awsbedrockagentcore
 //
 //   streamDeliveryResourceProperty := &StreamDeliveryResourceProperty{
 //   	Kinesis: &KinesisResourceProperty{
-//   		ContentConfigurations: []interface{}{
+//   		ContentConfigurations: &[]interface{}{
 //   			&ContentConfigurationProperty{
 //   				Level: jsii.String("level"),
 //   				Type: jsii.String("type"),

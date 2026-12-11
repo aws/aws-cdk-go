@@ -18,7 +18,7 @@ package awsamazonmq
 //
 //   	// the properties below are optional
 //   	ConsoleAccess: jsii.Boolean(false),
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
 //   	ReplicationUser: jsii.Boolean(false),

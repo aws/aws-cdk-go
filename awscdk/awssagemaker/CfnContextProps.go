@@ -24,7 +24,7 @@ package awssagemaker
 //   	Properties: map[string]*string{
 //   		"propertiesKey": jsii.String("properties"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

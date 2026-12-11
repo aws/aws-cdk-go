@@ -20,7 +20,7 @@ package awsapigatewayv2
 //   	ResponseModels: responseModels,
 //   	ResponseParameters: map[string]interface{}{
 //   		"responseParametersKey": &ParameterConstraintsProperty{
-//   			"required": jsii.Boolean(false),
+//   			Required: jsii.Boolean(false),
 //   		},
 //   	},
 //   }

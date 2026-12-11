@@ -11,7 +11,7 @@ package awsimagebuilder
 //   cfnLifecyclePolicyProps := &CfnLifecyclePolicyProps{
 //   	ExecutionRole: jsii.String("executionRole"),
 //   	Name: jsii.String("name"),
-//   	PolicyDetails: []interface{}{
+//   	PolicyDetails: &[]interface{}{
 //   		&PolicyDetailProperty{
 //   			Action: &ActionProperty{
 //   				Type: jsii.String("type"),
@@ -40,10 +40,10 @@ package awsimagebuilder
 //   						Unit: jsii.String("unit"),
 //   						Value: jsii.Number(123),
 //   					},
-//   					Regions: []*string{
+//   					Regions: &[]*string{
 //   						jsii.String("regions"),
 //   					},
-//   					SharedAccounts: []*string{
+//   					SharedAccounts: &[]*string{
 //   						jsii.String("sharedAccounts"),
 //   					},
 //   					TagMap: map[string]*string{
@@ -57,7 +57,7 @@ package awsimagebuilder
 //   		},
 //   	},
 //   	ResourceSelection: &ResourceSelectionProperty{
-//   		Recipes: []interface{}{
+//   		Recipes: &[]interface{}{
 //   			&RecipeSelectionProperty{
 //   				Name: jsii.String("name"),
 //   				SemanticVersion: jsii.String("semanticVersion"),

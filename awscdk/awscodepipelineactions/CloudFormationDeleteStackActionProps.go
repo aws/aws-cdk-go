@@ -28,11 +28,11 @@ import (
 //
 //   	// the properties below are optional
 //   	Account: jsii.String("account"),
-//   	CfnCapabilities: []CfnCapabilities{
+//   	CfnCapabilities: &[]CfnCapabilities{
 //   		cdk.CfnCapabilities_NONE,
 //   	},
 //   	DeploymentRole: role,
-//   	ExtraInputs: []Artifact{
+//   	ExtraInputs: &[]Artifact{
 //   		artifact,
 //   	},
 //   	Output: artifact,

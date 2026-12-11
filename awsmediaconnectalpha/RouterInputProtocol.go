@@ -16,7 +16,7 @@ import (
 //   networkInterface := awsmediaconnectalpha.NewRouterNetworkInterface(stack, jsii.String("NetworkInterface"), &RouterNetworkInterfaceProps{
 //   	RouterNetworkInterfaceName: jsii.String("camera-network"),
 //   	Configuration: awsmediaconnectalpha.RouterNetworkConfiguration_PublicNetwork(&PublicNetworkConfigurationProps{
-//   		Cidr: []*string{
+//   		Cidr: &[]*string{
 //   			jsii.String("203.0.113.0/24"),
 //   		},
 //   	}),

@@ -8,7 +8,7 @@ package previewawseksmixins
 //
 //   cfnCapabilityEksCapabilityArgocdNotificationLogsFirehoseProps := &CfnCapabilityEksCapabilityArgocdNotificationLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields{
+//   	RecordFields: &[]CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

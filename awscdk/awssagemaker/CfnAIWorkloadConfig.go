@@ -30,7 +30,7 @@ import (
 //   		},
 //   	},
 //   	DatasetConfig: &AIDatasetConfigProperty{
-//   		InputDataConfig: []interface{}{
+//   		InputDataConfig: &[]interface{}{
 //   			&AIWorkloadInputDataConfigProperty{
 //   				ChannelName: jsii.String("channelName"),
 //   				DataSource: &AIWorkloadDataSourceProperty{
@@ -41,7 +41,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -23,13 +23,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTemplatePropsMixin := awscdkcfnpropertymixins.Aws_networksecuritymanager.NewCfnTemplatePropsMixin(&CfnTemplateMixinProps{
-//   	AssociatedRuleList: []interface{}{
+//   	AssociatedRuleList: &[]interface{}{
 //   		&AssociatedRuleProperty{
 //   			RuleArn: jsii.String("ruleArn"),
 //   		},
 //   	},
 //   	FirewallType: jsii.String("firewallType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

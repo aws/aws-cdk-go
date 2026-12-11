@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SourceApiAssociation.
-// Experimental.
 type ISourceApiAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SourceApiAssociation resource.
-	// Experimental.
 	SourceApiAssociationRef() *SourceApiAssociationReference
 }
 

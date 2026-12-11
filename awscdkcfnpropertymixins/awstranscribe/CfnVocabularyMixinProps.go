@@ -14,10 +14,10 @@ import (
 //   cfnVocabularyMixinProps := &CfnVocabularyMixinProps{
 //   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
 //   	LanguageCode: jsii.String("languageCode"),
-//   	Phrases: []*string{
+//   	Phrases: &[]*string{
 //   		jsii.String("phrases"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

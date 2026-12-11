@@ -13,7 +13,7 @@ package awssagemaker
 //   	TemplateUrl: jsii.String("templateUrl"),
 //
 //   	// the properties below are optional
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&CfnStackParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

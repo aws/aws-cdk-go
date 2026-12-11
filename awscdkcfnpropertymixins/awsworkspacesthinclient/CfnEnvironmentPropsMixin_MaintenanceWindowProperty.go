@@ -10,7 +10,7 @@ package awsworkspacesthinclient
 //
 //   maintenanceWindowProperty := &MaintenanceWindowProperty{
 //   	ApplyTimeOf: jsii.String("applyTimeOf"),
-//   	DaysOfTheWeek: []*string{
+//   	DaysOfTheWeek: &[]*string{
 //   		jsii.String("daysOfTheWeek"),
 //   	},
 //   	EndTimeHour: jsii.Number(123),

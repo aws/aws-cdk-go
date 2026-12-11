@@ -13,7 +13,7 @@ package awss3
 //   replicationRuleFilterProperty := &ReplicationRuleFilterProperty{
 //   	And: &ReplicationRuleAndOperatorProperty{
 //   		Prefix: jsii.String("prefix"),
-//   		TagFilters: []interface{}{
+//   		TagFilters: &[]interface{}{
 //   			&TagFilterProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

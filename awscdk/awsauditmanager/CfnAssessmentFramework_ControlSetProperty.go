@@ -9,7 +9,7 @@ package awsauditmanager
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   controlSetProperty := &ControlSetProperty{
-//   	Controls: []interface{}{
+//   	Controls: &[]interface{}{
 //   		&ControlSetControlProperty{
 //   			Id: jsii.String("id"),
 //   		},

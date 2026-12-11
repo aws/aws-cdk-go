@@ -9,10 +9,10 @@ package awsemrserverless
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   networkConfigurationProperty := &NetworkConfigurationProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

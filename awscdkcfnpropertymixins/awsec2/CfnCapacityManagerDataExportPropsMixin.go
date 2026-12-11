@@ -27,7 +27,7 @@ import (
 //   	S3BucketName: jsii.String("s3BucketName"),
 //   	S3BucketPrefix: jsii.String("s3BucketPrefix"),
 //   	Schedule: jsii.String("schedule"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

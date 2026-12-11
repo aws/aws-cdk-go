@@ -13,11 +13,11 @@ package awss3tables
 //   var type interface{}
 //
 //   icebergSchemaV2Property := &IcebergSchemaV2Property{
-//   	IdentifierFieldIds: []interface{}{
+//   	IdentifierFieldIds: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	SchemaId: jsii.Number(123),
-//   	SchemaV2FieldList: []interface{}{
+//   	SchemaV2FieldList: &[]interface{}{
 //   		&SchemaV2FieldProperty{
 //   			Doc: jsii.String("doc"),
 //   			Id: jsii.Number(123),

@@ -9,7 +9,7 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   configurationAuthentication := &ConfigurationAuthentication{
-//   	AcceptanceThreshold: []*string{
+//   	AcceptanceThreshold: &[]*string{
 //   		jsii.String("acceptanceThreshold"),
 //   	},
 //   }

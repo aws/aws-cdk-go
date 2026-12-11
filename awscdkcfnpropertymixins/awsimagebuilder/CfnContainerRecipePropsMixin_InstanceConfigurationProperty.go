@@ -9,7 +9,7 @@ package awsimagebuilder
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   instanceConfigurationProperty := &InstanceConfigurationProperty{
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&InstanceBlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EbsInstanceBlockDeviceSpecificationProperty{

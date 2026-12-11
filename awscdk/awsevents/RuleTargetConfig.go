@@ -44,7 +44,7 @@ import (
 //   		TaskDefinitionArn: jsii.String("taskDefinitionArn"),
 //
 //   		// the properties below are optional
-//   		CapacityProviderStrategy: []interface{}{
+//   		CapacityProviderStrategy: &[]interface{}{
 //   			&CapacityProviderStrategyItemProperty{
 //   				CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -59,24 +59,24 @@ import (
 //   		LaunchType: jsii.String("launchType"),
 //   		NetworkConfiguration: &NetworkConfigurationProperty{
 //   			AwsVpcConfiguration: &AwsVpcConfigurationProperty{
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //
 //   				// the properties below are optional
 //   				AssignPublicIp: jsii.String("assignPublicIp"),
-//   				SecurityGroups: []*string{
+//   				SecurityGroups: &[]*string{
 //   					jsii.String("securityGroups"),
 //   				},
 //   			},
 //   		},
-//   		PlacementConstraints: []interface{}{
+//   		PlacementConstraints: &[]interface{}{
 //   			&PlacementConstraintProperty{
 //   				Expression: jsii.String("expression"),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		PlacementStrategies: []interface{}{
+//   		PlacementStrategies: &[]interface{}{
 //   			&PlacementStrategyProperty{
 //   				Field: jsii.String("field"),
 //   				Type: jsii.String("type"),
@@ -85,7 +85,7 @@ import (
 //   		PlatformVersion: jsii.String("platformVersion"),
 //   		PropagateTags: jsii.String("propagateTags"),
 //   		ReferenceId: jsii.String("referenceId"),
-//   		TagList: []interface{}{
+//   		TagList: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -97,7 +97,7 @@ import (
 //   		HeaderParameters: map[string]*string{
 //   			"headerParametersKey": jsii.String("headerParameters"),
 //   		},
-//   		PathParameterValues: []*string{
+//   		PathParameterValues: &[]*string{
 //   			jsii.String("pathParameterValues"),
 //   		},
 //   		QueryStringParameters: map[string]*string{
@@ -115,7 +115,7 @@ import (
 //   		DbUser: jsii.String("dbUser"),
 //   		SecretManagerArn: jsii.String("secretManagerArn"),
 //   		Sql: jsii.String("sql"),
-//   		Sqls: []*string{
+//   		Sqls: &[]*string{
 //   			jsii.String("sqls"),
 //   		},
 //   		StatementName: jsii.String("statementName"),
@@ -127,10 +127,10 @@ import (
 //   	},
 //   	Role: role,
 //   	RunCommandParameters: &RunCommandParametersProperty{
-//   		RunCommandTargets: []interface{}{
+//   		RunCommandTargets: &[]interface{}{
 //   			&RunCommandTargetProperty{
 //   				Key: jsii.String("key"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

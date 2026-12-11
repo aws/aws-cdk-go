@@ -14,7 +14,7 @@ import (
 //   cfnAppMixinProps := &CfnAppMixinProps{
 //   	AccessToken: jsii.String("accessToken"),
 //   	AutoBranchCreationConfig: &AutoBranchCreationConfigProperty{
-//   		AutoBranchCreationPatterns: []*string{
+//   		AutoBranchCreationPatterns: &[]*string{
 //   			jsii.String("autoBranchCreationPatterns"),
 //   		},
 //   		BasicAuthConfig: &BasicAuthConfigProperty{
@@ -27,7 +27,7 @@ import (
 //   		EnableAutoBuild: jsii.Boolean(false),
 //   		EnablePerformanceMode: jsii.Boolean(false),
 //   		EnablePullRequestPreview: jsii.Boolean(false),
-//   		EnvironmentVariables: []interface{}{
+//   		EnvironmentVariables: &[]interface{}{
 //   			&EnvironmentVariableProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -48,7 +48,7 @@ import (
 //   	},
 //   	ComputeRoleArn: jsii.String("computeRoleArn"),
 //   	CustomHeaders: jsii.String("customHeaders"),
-//   	CustomRules: []interface{}{
+//   	CustomRules: &[]interface{}{
 //   		&CustomRuleProperty{
 //   			Condition: jsii.String("condition"),
 //   			Source: jsii.String("source"),
@@ -58,7 +58,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	EnableBranchAutoDeletion: jsii.Boolean(false),
-//   	EnvironmentVariables: []interface{}{
+//   	EnvironmentVariables: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -72,7 +72,7 @@ import (
 //   	OauthToken: jsii.String("oauthToken"),
 //   	Platform: jsii.String("platform"),
 //   	Repository: jsii.String("repository"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

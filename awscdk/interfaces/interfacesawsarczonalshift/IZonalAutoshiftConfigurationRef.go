@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ZonalAutoshiftConfiguration.
-// Experimental.
 type IZonalAutoshiftConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ZonalAutoshiftConfiguration resource.
-	// Experimental.
 	ZonalAutoshiftConfigurationRef() *ZonalAutoshiftConfigurationReference
 }
 

@@ -10,7 +10,7 @@ package awsservicecatalog
 //
 //   cfnStackSetConstraintMixinProps := &CfnStackSetConstraintMixinProps{
 //   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	AccountList: []*string{
+//   	AccountList: &[]*string{
 //   		jsii.String("accountList"),
 //   	},
 //   	AdminRole: jsii.String("adminRole"),
@@ -18,7 +18,7 @@ package awsservicecatalog
 //   	ExecutionRole: jsii.String("executionRole"),
 //   	PortfolioId: jsii.String("portfolioId"),
 //   	ProductId: jsii.String("productId"),
-//   	RegionList: []*string{
+//   	RegionList: &[]*string{
 //   		jsii.String("regionList"),
 //   	},
 //   	StackInstanceControl: jsii.String("stackInstanceControl"),

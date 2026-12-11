@@ -13,33 +13,33 @@ import (
 //
 //   firewallTransitGatewayAttachmentStatusChangedProps := &FirewallTransitGatewayAttachmentStatusChangedProps{
 //   	Data: &Data{
-//   		AttachmentId: []*string{
+//   		AttachmentId: &[]*string{
 //   			jsii.String("attachmentId"),
 //   		},
-//   		CurrentTransitGatewayAttachmentStatus: []*string{
+//   		CurrentTransitGatewayAttachmentStatus: &[]*string{
 //   			jsii.String("currentTransitGatewayAttachmentStatus"),
 //   		},
-//   		PreviousTransitGatewayAttachmentStatus: []*string{
+//   		PreviousTransitGatewayAttachmentStatus: &[]*string{
 //   			jsii.String("previousTransitGatewayAttachmentStatus"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	Metadata: &Metadata{
-//   		StateChangeId: []*string{
+//   		StateChangeId: &[]*string{
 //   			jsii.String("stateChangeId"),
 //   		},
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

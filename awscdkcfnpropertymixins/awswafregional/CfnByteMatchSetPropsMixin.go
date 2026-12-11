@@ -27,7 +27,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnByteMatchSetPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnByteMatchSetPropsMixin(&CfnByteMatchSetMixinProps{
-//   	ByteMatchTuples: []interface{}{
+//   	ByteMatchTuples: &[]interface{}{
 //   		&ByteMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Data: jsii.String("data"),

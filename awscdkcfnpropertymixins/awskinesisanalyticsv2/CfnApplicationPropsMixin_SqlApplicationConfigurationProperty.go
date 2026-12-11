@@ -9,7 +9,7 @@ package awskinesisanalyticsv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   sqlApplicationConfigurationProperty := &SqlApplicationConfigurationProperty{
-//   	Inputs: []interface{}{
+//   	Inputs: &[]interface{}{
 //   		&InputProperty{
 //   			InputParallelism: &InputParallelismProperty{
 //   				Count: jsii.Number(123),
@@ -20,7 +20,7 @@ package awskinesisanalyticsv2
 //   				},
 //   			},
 //   			InputSchema: &InputSchemaProperty{
-//   				RecordColumns: []interface{}{
+//   				RecordColumns: &[]interface{}{
 //   					&RecordColumnProperty{
 //   						Mapping: jsii.String("mapping"),
 //   						Name: jsii.String("name"),

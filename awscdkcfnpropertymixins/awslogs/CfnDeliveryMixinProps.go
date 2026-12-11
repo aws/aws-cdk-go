@@ -15,12 +15,12 @@ import (
 //   	DeliveryDestinationArn: jsii.String("deliveryDestinationArn"),
 //   	DeliverySourceName: jsii.String("deliverySourceName"),
 //   	FieldDelimiter: jsii.String("fieldDelimiter"),
-//   	RecordFields: []*string{
+//   	RecordFields: &[]*string{
 //   		jsii.String("recordFields"),
 //   	},
 //   	S3EnableHiveCompatiblePath: jsii.Boolean(false),
 //   	S3SuffixPath: jsii.String("s3SuffixPath"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

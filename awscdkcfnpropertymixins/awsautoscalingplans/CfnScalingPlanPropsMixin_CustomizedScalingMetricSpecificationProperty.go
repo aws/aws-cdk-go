@@ -16,7 +16,7 @@ package awsautoscalingplans
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   customizedScalingMetricSpecificationProperty := &CustomizedScalingMetricSpecificationProperty{
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&MetricDimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

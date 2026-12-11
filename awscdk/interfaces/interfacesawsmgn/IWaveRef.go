@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Wave.
-// Experimental.
 type IWaveRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Wave resource.
-	// Experimental.
 	WaveRef() *WaveReference
 }
 

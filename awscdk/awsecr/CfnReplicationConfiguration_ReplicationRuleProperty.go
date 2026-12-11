@@ -9,7 +9,7 @@ package awsecr
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   replicationRuleProperty := &ReplicationRuleProperty{
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&ReplicationDestinationProperty{
 //   			Region: jsii.String("region"),
 //   			RegistryId: jsii.String("registryId"),
@@ -20,7 +20,7 @@ package awsecr
 //   	DeleteReplication: &DeleteReplicationProperty{
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	RepositoryFilters: []interface{}{
+//   	RepositoryFilters: &[]interface{}{
 //   		&RepositoryFilterProperty{
 //   			Filter: jsii.String("filter"),
 //   			FilterType: jsii.String("filterType"),

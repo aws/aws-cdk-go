@@ -8,7 +8,7 @@ package previewawsec2mixins
 //
 //   cfnRouteServerPeerEventLogsFirehoseProps := &CfnRouteServerPeerEventLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnRouteServerPeerEventLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnRouteServerPeerEventLogsRecordFields{
+//   	RecordFields: &[]CfnRouteServerPeerEventLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnRouteServerPeerEventLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

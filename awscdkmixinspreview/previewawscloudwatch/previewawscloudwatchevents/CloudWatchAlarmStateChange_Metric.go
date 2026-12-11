@@ -9,13 +9,13 @@ package previewawscloudwatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   metric := &Metric{
-//   	Dimensions: []*string{
+//   	Dimensions: &[]*string{
 //   		jsii.String("dimensions"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	Namespace: []*string{
+//   	Namespace: &[]*string{
 //   		jsii.String("namespace"),
 //   	},
 //   }

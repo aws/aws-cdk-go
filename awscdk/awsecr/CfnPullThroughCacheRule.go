@@ -27,6 +27,7 @@ import (
 //   	UpstreamRegistry: jsii.String("upstreamRegistry"),
 //   	UpstreamRegistryUrl: jsii.String("upstreamRegistryUrl"),
 //   	UpstreamRepositoryPrefix: jsii.String("upstreamRepositoryPrefix"),
+//   	UpstreamRoleArn: jsii.String("upstreamRoleArn"),
 //   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-pullthroughcacherule.html
@@ -100,6 +101,9 @@ type CfnPullThroughCacheRule interface {
 	// The upstream repository prefix associated with the pull through cache rule.
 	UpstreamRepositoryPrefix() *string
 	SetUpstreamRepositoryPrefix(val *string)
+	// The ARN of the IAM role that Amazon ECR assumes through the CustomRoleArn to authenticate to the ECR Public Premium upstream registry.
+	UpstreamRoleArn() *string
+	SetUpstreamRoleArn(val *string)
 	// Syntactic sugar for `addOverride(path, undefined)`.
 	AddDeletionOverride(path *string)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
@@ -460,6 +464,16 @@ func (j *jsiiProxy_CfnPullThroughCacheRule) UpstreamRepositoryPrefix() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnPullThroughCacheRule) UpstreamRoleArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"upstreamRoleArn",
+		&returns,
+	)
+	return returns
+}
+
 
 // Create a new `AWS::ECR::PullThroughCacheRule`.
 func NewCfnPullThroughCacheRule(scope constructs.Construct, id *string, props *CfnPullThroughCacheRuleProps) CfnPullThroughCacheRule {
@@ -534,6 +548,14 @@ func (j *jsiiProxy_CfnPullThroughCacheRule)SetUpstreamRepositoryPrefix(val *stri
 	_jsii_.Set(
 		j,
 		"upstreamRepositoryPrefix",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnPullThroughCacheRule)SetUpstreamRoleArn(val *string) {
+	_jsii_.Set(
+		j,
+		"upstreamRoleArn",
 		val,
 	)
 }

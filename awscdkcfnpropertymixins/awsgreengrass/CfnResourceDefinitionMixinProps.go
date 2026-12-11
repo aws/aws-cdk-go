@@ -12,7 +12,7 @@ package awsgreengrass
 //
 //   cfnResourceDefinitionMixinProps := &CfnResourceDefinitionMixinProps{
 //   	InitialVersion: &ResourceDefinitionVersionProperty{
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&ResourceInstanceProperty{
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),
@@ -49,7 +49,7 @@ package awsgreengrass
 //   						SageMakerJobArn: jsii.String("sageMakerJobArn"),
 //   					},
 //   					SecretsManagerSecretResourceData: &SecretsManagerSecretResourceDataProperty{
-//   						AdditionalStagingLabelsToDownload: []*string{
+//   						AdditionalStagingLabelsToDownload: &[]*string{
 //   							jsii.String("additionalStagingLabelsToDownload"),
 //   						},
 //   						Arn: jsii.String("arn"),

@@ -15,7 +15,7 @@ import (
 //   var policyStatement PolicyStatement
 //
 //   untrustedCodeBoundaryPolicyProps := &UntrustedCodeBoundaryPolicyProps{
-//   	AdditionalStatements: []PolicyStatement{
+//   	AdditionalStatements: &[]PolicyStatement{
 //   		policyStatement,
 //   	},
 //   	ManagedPolicyName: jsii.String("managedPolicyName"),

@@ -25,7 +25,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ContentPolicyConfig: &AIGuardrailContentPolicyConfigProperty{
-//   		FiltersConfig: []interface{}{
+//   		FiltersConfig: &[]interface{}{
 //   			&GuardrailContentFilterConfigProperty{
 //   				InputStrength: jsii.String("inputStrength"),
 //   				OutputStrength: jsii.String("outputStrength"),
@@ -34,7 +34,7 @@ import (
 //   		},
 //   	},
 //   	ContextualGroundingPolicyConfig: &AIGuardrailContextualGroundingPolicyConfigProperty{
-//   		FiltersConfig: []interface{}{
+//   		FiltersConfig: &[]interface{}{
 //   			&GuardrailContextualGroundingFilterConfigProperty{
 //   				Threshold: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -44,13 +44,13 @@ import (
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
 //   	SensitiveInformationPolicyConfig: &AIGuardrailSensitiveInformationPolicyConfigProperty{
-//   		PiiEntitiesConfig: []interface{}{
+//   		PiiEntitiesConfig: &[]interface{}{
 //   			&GuardrailPiiEntityConfigProperty{
 //   				Action: jsii.String("action"),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		RegexesConfig: []interface{}{
+//   		RegexesConfig: &[]interface{}{
 //   			&GuardrailRegexConfigProperty{
 //   				Action: jsii.String("action"),
 //   				Name: jsii.String("name"),
@@ -65,26 +65,26 @@ import (
 //   		"tagsKey": jsii.String("tags"),
 //   	},
 //   	TopicPolicyConfig: &AIGuardrailTopicPolicyConfigProperty{
-//   		TopicsConfig: []interface{}{
+//   		TopicsConfig: &[]interface{}{
 //   			&GuardrailTopicConfigProperty{
 //   				Definition: jsii.String("definition"),
 //   				Name: jsii.String("name"),
 //   				Type: jsii.String("type"),
 //
 //   				// the properties below are optional
-//   				Examples: []*string{
+//   				Examples: &[]*string{
 //   					jsii.String("examples"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	WordPolicyConfig: &AIGuardrailWordPolicyConfigProperty{
-//   		ManagedWordListsConfig: []interface{}{
+//   		ManagedWordListsConfig: &[]interface{}{
 //   			&GuardrailManagedWordsConfigProperty{
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		WordsConfig: []interface{}{
+//   		WordsConfig: &[]interface{}{
 //   			&GuardrailWordConfigProperty{
 //   				Text: jsii.String("text"),
 //   			},

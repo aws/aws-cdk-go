@@ -12,7 +12,7 @@ package awsbatch
 //   	FairsharePolicy: &FairsharePolicyProperty{
 //   		ComputeReservation: jsii.Number(123),
 //   		ShareDecaySeconds: jsii.Number(123),
-//   		ShareDistribution: []interface{}{
+//   		ShareDistribution: &[]interface{}{
 //   			&ShareAttributesProperty{
 //   				ShareIdentifier: jsii.String("shareIdentifier"),
 //   				WeightFactor: jsii.Number(123),

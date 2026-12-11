@@ -32,7 +32,7 @@ import (
 //   		IsIncidentLogsEnabled: jsii.Boolean(false),
 //   	},
 //   	DataStorageSizeInTBs: jsii.Number(123),
-//   	DbNodes: []interface{}{
+//   	DbNodes: &[]interface{}{
 //   		&DbNodeProperty{
 //   			BackupIpId: jsii.String("backupIpId"),
 //   			BackupVnic2Id: jsii.String("backupVnic2Id"),
@@ -47,7 +47,7 @@ import (
 //   			MemorySizeInGBs: jsii.Number(123),
 //   			Ocid: jsii.String("ocid"),
 //   			Status: jsii.String("status"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -58,13 +58,13 @@ import (
 //   		},
 //   	},
 //   	DbNodeStorageSizeInGBs: jsii.Number(123),
-//   	DbServers: []*string{
+//   	DbServers: &[]*string{
 //   		jsii.String("dbServers"),
 //   	},
 //   	DisplayName: jsii.String("displayName"),
 //   	GiVersion: jsii.String("giVersion"),
 //   	Hostname: jsii.String("hostname"),
-//   	IamRoles: []interface{}{
+//   	IamRoles: &[]interface{}{
 //   		&IamRoleProperty{
 //   			AwsIntegration: jsii.String("awsIntegration"),
 //   			IamRoleArn: jsii.String("iamRoleArn"),
@@ -77,11 +77,11 @@ import (
 //   	MemorySizeInGBs: jsii.Number(123),
 //   	OdbNetworkId: jsii.String("odbNetworkId"),
 //   	ScanListenerPortTcp: jsii.Number(123),
-//   	SshPublicKeys: []*string{
+//   	SshPublicKeys: &[]*string{
 //   		jsii.String("sshPublicKeys"),
 //   	},
 //   	SystemVersion: jsii.String("systemVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

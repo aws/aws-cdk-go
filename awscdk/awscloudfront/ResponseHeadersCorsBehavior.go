@@ -26,18 +26,18 @@ import (
 //   	Comment: jsii.String("A default policy"),
 //   	CorsBehavior: &ResponseHeadersCorsBehavior{
 //   		AccessControlAllowCredentials: jsii.Boolean(false),
-//   		AccessControlAllowHeaders: []*string{
+//   		AccessControlAllowHeaders: &[]*string{
 //   			jsii.String("X-Custom-Header-1"),
 //   			jsii.String("X-Custom-Header-2"),
 //   		},
-//   		AccessControlAllowMethods: []*string{
+//   		AccessControlAllowMethods: &[]*string{
 //   			jsii.String("GET"),
 //   			jsii.String("POST"),
 //   		},
-//   		AccessControlAllowOrigins: []*string{
+//   		AccessControlAllowOrigins: &[]*string{
 //   			jsii.String("*"),
 //   		},
-//   		AccessControlExposeHeaders: []*string{
+//   		AccessControlExposeHeaders: &[]*string{
 //   			jsii.String("X-Custom-Header-1"),
 //   			jsii.String("X-Custom-Header-2"),
 //   		},
@@ -45,7 +45,7 @@ import (
 //   		OriginOverride: jsii.Boolean(true),
 //   	},
 //   	CustomHeadersBehavior: &ResponseCustomHeadersBehavior{
-//   		CustomHeaders: []ResponseCustomHeader{
+//   		CustomHeaders: &[]ResponseCustomHeader{
 //   			&ResponseCustomHeader{
 //   				Header: jsii.String("X-Amz-Date"),
 //   				Value: jsii.String("some-value"),
@@ -86,7 +86,7 @@ import (
 //   			Override: jsii.Boolean(true),
 //   		},
 //   	},
-//   	RemoveHeaders: []*string{
+//   	RemoveHeaders: &[]*string{
 //   		jsii.String("Server"),
 //   	},
 //   	ServerTimingSamplingRate: jsii.Number(50),

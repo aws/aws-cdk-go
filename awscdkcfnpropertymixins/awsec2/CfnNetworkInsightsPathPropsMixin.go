@@ -53,7 +53,7 @@ import (
 //   	Protocol: jsii.String("protocol"),
 //   	Source: jsii.String("source"),
 //   	SourceIp: jsii.String("sourceIp"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,7 +10,7 @@ package awselementalinference
 //
 //   cfnFeedProps := &CfnFeedProps{
 //   	Name: jsii.String("name"),
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&GetOutputProperty{
 //   			Name: jsii.String("name"),
 //   			OutputConfig: &OutputConfigProperty{
@@ -21,10 +21,10 @@ package awselementalinference
 //   					},
 //   				},
 //   				Cropping: &CroppingConfigProperty{
-//   					TemplateGroups: []interface{}{
+//   					TemplateGroups: &[]interface{}{
 //   						&TemplateGroupProperty{
 //   							Name: jsii.String("name"),
-//   							TemplateUris: []*string{
+//   							TemplateUris: &[]*string{
 //   								jsii.String("templateUris"),
 //   							},
 //   						},

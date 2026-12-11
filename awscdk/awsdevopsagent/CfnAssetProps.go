@@ -15,7 +15,7 @@ package awsdevopsagent
 //   	AssetType: jsii.String("assetType"),
 //
 //   	// the properties below are optional
-//   	Files: []interface{}{
+//   	Files: &[]interface{}{
 //   		&AssetFileProperty{
 //   			Path: jsii.String("path"),
 //

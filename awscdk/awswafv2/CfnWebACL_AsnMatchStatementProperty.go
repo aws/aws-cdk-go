@@ -11,7 +11,7 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   asnMatchStatementProperty := &AsnMatchStatementProperty{
-//   	AsnList: []interface{}{
+//   	AsnList: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	ForwardedIpConfig: &ForwardedIPConfigurationProperty{

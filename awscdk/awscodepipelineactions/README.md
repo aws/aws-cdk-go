@@ -29,7 +29,7 @@ sourceAction := codepipeline_actions.NewCodeCommitSourceAction(&CodeCommitSource
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		sourceAction,
 	},
 })
@@ -69,7 +69,7 @@ buildAction := codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	Project: Project,
 	Input: sourceOutput,
 	 // The build action must use the CodeCommitSourceAction output as input.
-	Outputs: []Artifact{
+	Outputs: &[]Artifact{
 		codepipeline.NewArtifact(),
 	},
 })
@@ -91,14 +91,13 @@ sourceAction := codepipeline_actions.NewCodeCommitSourceAction(&CodeCommitSource
 
 // later:
 
-// later:
 codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	ActionName: jsii.String("CodeBuild"),
 	Project: Project,
 	Input: sourceOutput,
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"COMMIT_ID": &BuildEnvironmentVariable{
-			"value": sourceAction.variables.commitId,
+			Value: sourceAction.variables.CommitId,
 		},
 	},
 })
@@ -175,7 +174,7 @@ sourceAction := codepipeline_actions.NewGitHubSourceAction(&GitHubSourceActionPr
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		sourceAction,
 	},
 })
@@ -199,14 +198,13 @@ sourceAction := codepipeline_actions.NewGitHubSourceAction(&GitHubSourceActionPr
 
 // later:
 
-// later:
 codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	ActionName: jsii.String("CodeBuild"),
 	Project: Project,
 	Input: sourceOutput,
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"COMMIT_URL": &BuildEnvironmentVariable{
-			"value": sourceAction.variables.commitUrl,
+			Value: sourceAction.variables.CommitUrl,
 		},
 	},
 })
@@ -260,14 +258,13 @@ sourceAction := codepipeline_actions.NewCodeStarConnectionsSourceAction(&CodeSta
 
 // later:
 
-// later:
 codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	ActionName: jsii.String("CodeBuild"),
 	Project: Project,
 	Input: sourceOutput,
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"COMMIT_ID": &BuildEnvironmentVariable{
-			"value": sourceAction.variables.commitId,
+			Value: sourceAction.variables.CommitId,
 		},
 	},
 })
@@ -292,7 +289,7 @@ sourceAction := codepipeline_actions.NewS3SourceAction(&S3SourceActionProps{
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		sourceAction,
 	},
 })
@@ -366,7 +363,7 @@ codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	Input: sourceOutput,
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"VERSION_ID": &BuildEnvironmentVariable{
-			"value": sourceAction.variables.versionId,
+			Value: sourceAction.variables.VersionId,
 		},
 	},
 })
@@ -392,7 +389,7 @@ sourceAction := codepipeline_actions.NewEcrSourceAction(&EcrSourceActionProps{
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		sourceAction,
 	},
 })
@@ -421,7 +418,7 @@ codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	Input: sourceOutput,
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"IMAGE_URI": &BuildEnvironmentVariable{
-			"value": sourceAction.variables.imageUri,
+			Value: sourceAction.variables.ImageUri,
 		},
 	},
 })
@@ -451,7 +448,7 @@ buildAction := codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	ActionName: jsii.String("CodeBuild"),
 	Project: Project,
 	Input: sourceOutput,
-	Outputs: []Artifact{
+	Outputs: &[]Artifact{
 		codepipeline.NewArtifact(),
 	},
 	 // optional
@@ -461,16 +458,16 @@ buildAction := codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 })
 
 codepipeline.NewPipeline(this, jsii.String("MyPipeline"), &PipelineProps{
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 		},
@@ -493,6 +490,155 @@ testAction := codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	Type: codepipeline_actions.CodeBuildActionType_TEST,
 })
 ```
+
+#### Overriding the CodeBuild service role
+
+Pass `serviceRoleOverride` to override the CodeBuild project's default service role for
+builds triggered by this action — useful when a project is shared across pipelines and you
+want to grant each one custom permissions without making the shared service role overly
+permissive. CDK grants `iam:PassRole` on it, limited to CodeBuild, to the role the action runs
+as: the action's `role` if you set one, the role CDK creates for the action, or the pipeline
+role when `usePipelineRoleForActions` is set. The identity that deploys the pipeline, for CDK
+the CloudFormation execution role, must also have `iam:PassRole` on the override role.
+
+The role must be in the same account as the project, and its trust policy must allow
+`codebuild.amazonaws.com` to assume it. If the project is in a different account or region
+than the pipeline, create the role in the project's stack with
+`roleName: PhysicalName.GENERATE_IF_NEEDED`. If the pipeline is in the same account and region
+as the role but in a different stack, for example a central roles stack, import the role into
+the pipeline's stack with `Role.fromRoleArn()`. Passing a role from another stack in the same
+environment directly fails with a cyclic reference, because the pipeline stack reads the role's
+ARN while the artifact bucket grant writes the pipeline's bucket into the role's policy.
+
+CDK grants the override role access to the pipeline artifact bucket the action uses and its
+KMS key: read, or read/write if the action has outputs. For a cross-region action this is the
+replication bucket in the action's region. A role imported with `mutable: false` gets no
+statement in its own policy: CDK then grants it through the bucket's resource policy only if
+the role is in another account or was imported with `addGrantsToResources: true`, so otherwise
+grant it the bucket yourself. CDK grants nothing else to the override role, and
+the action stops granting the project's role access to the artifact bucket and to the action's
+source connections, CodeCommit repositories and environment variable secrets, so a shared
+project's role does not collect those permissions for builds it never runs. Other actions that
+use the same project without an override still grant them to the project's role as before.
+Grant the override role everything else the build needs, for example:
+
+* encrypt/decrypt on the project's own `encryptionKey`, if it has one;
+* CloudWatch Logs for `/aws/codebuild/<project name>`, or the project's `logging` destinations;
+* test report groups, if the buildspec publishes reports;
+* `UseConnection` for CodeConnections sources with `codeBuildCloneOutput: true`, and
+  `codecommit:GitPull` for CodeCommit sources with `codeBuildCloneOutput: true`;
+* `PARAMETER_STORE` and `SECRETS_MANAGER` environment variables, and the KMS keys that encrypt
+  them;
+* anything else the project's configuration relies on, such as VPC access, a custom ECR build
+  image or its registry credentials, Session Manager, or statements added with
+  `project.addToRolePolicy()`.
+
+CodeBuild encrypts build outputs with the project's encryption key. If the project has no
+`encryptionKey` of its own and the artifact bucket uses a customer-managed KMS key in the
+project's account and region, CDK still sets that key on the project (for a project defined in
+CDK) and grants the project's role encrypt/decrypt on it.
+
+For example, to scope a shared project's builds to one repository:
+
+```go
+var pipeline Pipeline
+var project PipelineProject // shared with other pipelines
+var sourceOutput Artifact
+
+connectionArn := "arn:aws:codeconnections:us-east-1:123456789012:connection/12345678-abcd-12ab-34cdef5678gh"
+
+// Only builds of this project, in its account, can assume the role
+buildRole := iam.NewRole(this, jsii.String("BuildRole"), &RoleProps{
+	AssumedBy: iam.NewServicePrincipal(jsii.String("codebuild.amazonaws.com"), &ServicePrincipalOpts{
+		Conditions: map[string]interface{}{
+			"StringEquals": map[string]*string{
+				"aws:SourceAccount": project.env.account,
+				"aws:SourceArn": project.projectArn,
+			},
+		},
+	}),
+})
+// CDK grants the artifact bucket. If the project has its own encryptionKey,
+// also call key.grantEncryptDecrypt(buildRole).
+
+account := project.env.Account
+region := project.env.Region
+
+// Write the build logs
+logGroupArn := awscdk.stack_Of(project).FormatArn(&ArnComponents{
+	Service: jsii.String("logs"),
+	Account: jsii.String(Account),
+	Region: jsii.String(Region),
+	Resource: jsii.String("log-group"),
+	ArnFormat: awscdk.ArnFormat_COLON_RESOURCE_NAME,
+	ResourceName: fmt.Sprintf("/aws/codebuild/%v", project.projectName),
+})
+buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+	Actions: &[]*string{
+		jsii.String("logs:CreateLogGroup"),
+		jsii.String("logs:CreateLogStream"),
+		jsii.String("logs:PutLogEvents"),
+	},
+	Resources: &[]*string{
+		logGroupArn,
+		fmt.Sprintf("%v:*", logGroupArn),
+	},
+}))
+
+// Publish test and coverage reports
+buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+	Actions: &[]*string{
+		jsii.String("codebuild:CreateReportGroup"),
+		jsii.String("codebuild:CreateReport"),
+		jsii.String("codebuild:UpdateReport"),
+		jsii.String("codebuild:BatchPutTestCases"),
+		jsii.String("codebuild:BatchPutCodeCoverages"),
+	},
+	Resources: &[]*string{
+		awscdk.*stack_*Of(project).*FormatArn(&ArnComponents{
+			Service: jsii.String("codebuild"),
+			Account: jsii.String(*Account),
+			Region: jsii.String(*Region),
+			Resource: jsii.String("report-group"),
+			ResourceName: fmt.Sprintf("%v-*", project.projectName),
+		}),
+	},
+}))
+
+// Clone only the repository this pipeline builds (needed when the source action sets
+// codeBuildCloneOutput: true). Use your connection ARN's service prefix for both the
+// action and the condition key: `codeconnections` here, `codestar-connections` for older
+// connections.
+buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+	Actions: &[]*string{
+		jsii.String("codeconnections:UseConnection"),
+	},
+	Resources: &[]*string{
+		connectionArn,
+	},
+	Conditions: map[string]interface{}{
+		"StringEquals": map[string]*string{
+			"codeconnections:FullRepositoryId": jsii.String("my-org/my-repo"),
+		},
+	},
+}))
+
+pipeline.AddStage(&StageOptions{
+	StageName: jsii.String("Build"),
+	Actions: &[]IAction{
+		codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
+			ActionName: jsii.String("CodeBuild"),
+			Project: *Project,
+			Input: sourceOutput,
+			ServiceRoleOverride: buildRole,
+		}),
+	},
+})
+```
+
+For more on scoping a build role to one repository, see
+[Add CodeBuild GitClone permissions for connections](https://docs.aws.amazon.com/codepipeline/latest/userguide/troubleshooting.html#codebuild-role-connections)
+in the CodePipeline User Guide.
 
 #### Multiple inputs and outputs
 
@@ -524,10 +670,10 @@ buildAction := codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	ActionName: jsii.String("Build"),
 	Project: Project,
 	Input: sourceOutput1,
-	ExtraInputs: []Artifact{
+	ExtraInputs: &[]Artifact{
 		sourceOutput2,
 	},
-	Outputs: []Artifact{
+	Outputs: &[]Artifact{
 		codepipeline.NewArtifact(jsii.String("artifact1")),
 		 // for better buildspec readability - see below
 		codepipeline.NewArtifact(jsii.String("artifact2")),
@@ -603,7 +749,7 @@ codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	Input: sourceOutput,
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"MyVar": &BuildEnvironmentVariable{
-			"value": buildAction.variable(jsii.String("MY_VAR")),
+			Value: buildAction.Variable(jsii.String("MY_VAR")),
 		},
 	},
 })
@@ -689,7 +835,7 @@ buildAction := codepipeline_actions.NewEcrBuildAndPublishAction(&EcrBuildAndPubl
 	RegistryType: codepipeline_actions.RegistryType_PRIVATE,
 	DockerfileDirectoryPath: jsii.String("./my-dir"),
 	 // The path indicates ./my-dir/Dockerfile in the source repository
-	ImageTags: []*string{
+	ImageTags: &[]*string{
 		jsii.String("my-tag-1"),
 		jsii.String("my-tag-2"),
 	},
@@ -698,13 +844,13 @@ buildAction := codepipeline_actions.NewEcrBuildAndPublishAction(&EcrBuildAndPubl
 
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		sourceAction,
 	},
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Build"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		buildAction,
 	},
 })
@@ -746,29 +892,29 @@ prodStage := map[string]interface{}{
 	"stageName": jsii.String("Deploy"),
 	"actions": []interface{}{
 		cpactions.NewCloudFormationCreateReplaceChangeSetAction(&CloudFormationCreateReplaceChangeSetActionProps{
-			"actionName": jsii.String("PrepareChanges"),
-			"stackName": jsii.String(stackName),
-			"changeSetName": jsii.String(changeSetName),
-			"adminPermissions": jsii.Boolean(true),
-			"templatePath": sourceOutput.atPath(jsii.String("template.yaml")),
-			"runOrder": jsii.Number(1),
+			ActionName: jsii.String("PrepareChanges"),
+			StackName: jsii.String(StackName),
+			ChangeSetName: jsii.String(ChangeSetName),
+			AdminPermissions: jsii.Boolean(true),
+			TemplatePath: sourceOutput.AtPath(jsii.String("template.yaml")),
+			RunOrder: jsii.Number(1),
 		}),
 		cpactions.NewManualApprovalAction(&ManualApprovalActionProps{
-			"actionName": jsii.String("ApproveChanges"),
-			"runOrder": jsii.Number(2),
+			ActionName: jsii.String("ApproveChanges"),
+			RunOrder: jsii.Number(2),
 		}),
 		cpactions.NewCloudFormationExecuteChangeSetAction(&CloudFormationExecuteChangeSetActionProps{
-			"actionName": jsii.String("ExecuteChanges"),
-			"stackName": jsii.String(stackName),
-			"changeSetName": jsii.String(changeSetName),
-			"runOrder": jsii.Number(3),
+			ActionName: jsii.String("ExecuteChanges"),
+			StackName: jsii.String(StackName),
+			ChangeSetName: jsii.String(ChangeSetName),
+			RunOrder: jsii.Number(3),
 		}),
 	},
 }
 
 codepipeline.NewPipeline(stack, jsii.String("Pipeline"), &PipelineProps{
 	CrossAccountKeys: jsii.Boolean(true),
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		sourceStage,
 		prodStage,
 	},
@@ -815,7 +961,7 @@ var sourceOutput Artifact
 
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("DeployStackSets"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		// First, update the StackSet itself with the newest template
 		codepipeline_actions.NewCloudFormationDeployStackSetAction(&CloudFormationDeployStackSetActionProps{
 			ActionName: jsii.String("UpdateStackSet"),
@@ -895,7 +1041,7 @@ lambdaSourceAction := codepipeline_actions.NewCodeCommitSourceAction(&CodeCommit
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		cdkSourceAction,
 		lambdaSourceAction,
 	},
@@ -931,7 +1077,7 @@ cdkBuildAction := codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	ActionName: jsii.String("CDK_Build"),
 	Project: cdkBuildProject,
 	Input: cdkSourceOutput,
-	Outputs: []Artifact{
+	Outputs: &[]Artifact{
 		cdkBuildOutput,
 	},
 })
@@ -966,14 +1112,14 @@ lambdaBuildAction := codepipeline_actions.NewCodeBuildAction(&CodeBuildActionPro
 	ActionName: jsii.String("Lambda_Build"),
 	Project: lambdaBuildProject,
 	Input: lambdaSourceOutput,
-	Outputs: []Artifact{
+	Outputs: &[]Artifact{
 		lambdaBuildOutput,
 	},
 })
 
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Build"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		cdkBuildAction,
 		lambdaBuildAction,
 	},
@@ -982,14 +1128,14 @@ pipeline.AddStage(&StageOptions{
 // finally, deploy your Lambda Stack
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Deploy"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		codepipeline_actions.NewCloudFormationCreateUpdateStackAction(&CloudFormationCreateUpdateStackActionProps{
 			ActionName: jsii.String("Lambda_CFN_Deploy"),
 			TemplatePath: cdkBuildOutput.AtPath(jsii.String("LambdaStack.template.yaml")),
 			StackName: jsii.String("LambdaStackDeployedName"),
 			AdminPermissions: jsii.Boolean(true),
 			ParameterOverrides: lambdaCode.Assign(lambdaBuildOutput.s3Location),
-			ExtraInputs: []Artifact{
+			ExtraInputs: &[]Artifact{
 				lambdaBuildOutput,
 			},
 		}),
@@ -1065,7 +1211,7 @@ deployAction := codepipeline_actions.NewCodeDeployServerDeployAction(&CodeDeploy
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Deploy"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		deployAction,
 	},
 })
@@ -1114,7 +1260,7 @@ pipeline := codepipeline.NewPipeline(this, jsii.String("MyPipeline"))
 buildOutput := codepipeline.NewArtifact()
 deployStage := pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Deploy"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		codepipeline_actions.NewEcsDeployAction(&EcsDeployActionProps{
 			ActionName: jsii.String("DeployAction"),
 			Service: *Service,
@@ -1148,7 +1294,7 @@ buildOutput := codepipeline.NewArtifact()
 // add source and build stages to the pipeline as usual...
 deployStage := pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Deploy"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		codepipeline_actions.NewEcsDeployAction(&EcsDeployActionProps{
 			ActionName: jsii.String("DeployAction"),
 			Service: service,
@@ -1263,7 +1409,7 @@ func NewPipelineStack(scope Construct, id *string, props StackProps) *PipelineSt
 		}),
 		EnvironmentVariables: map[string]BuildEnvironmentVariable{
 			"REPOSITORY_URI": &BuildEnvironmentVariable{
-				"value": appEcrRepo.repositoryUri,
+				Value: appEcrRepo.repositoryUri,
 			},
 		},
 	})
@@ -1309,10 +1455,10 @@ func NewPipelineStack(scope Construct, id *string, props StackProps) *PipelineSt
 		ArtifactBucket: s3.NewBucket(this, jsii.String("ArtifactBucket"), &BucketProps{
 			RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 		}),
-		Stages: []StageProps{
+		Stages: &[]StageProps{
 			&StageProps{
 				StageName: jsii.String("Source"),
-				Actions: []IAction{
+				Actions: &[]IAction{
 					// this is the Action that takes the source of your application code
 					codepipeline_actions.NewCodeCommitSourceAction(&CodeCommitSourceActionProps{
 						ActionName: jsii.String("AppCodeSource"),
@@ -1334,13 +1480,13 @@ func NewPipelineStack(scope Construct, id *string, props StackProps) *PipelineSt
 			},
 			&StageProps{
 				StageName: jsii.String("Build"),
-				Actions: []IAction{
+				Actions: &[]IAction{
 					appCodeBuildAction,
 					codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 						ActionName: jsii.String("CdkCodeBuildAndSynth"),
 						Project: cdkCodeBuild,
 						Input: cdkCodeSourceOutput,
-						Outputs: []Artifact{
+						Outputs: &[]Artifact{
 							cdkCodeBuildOutput,
 						},
 					}),
@@ -1348,7 +1494,7 @@ func NewPipelineStack(scope Construct, id *string, props StackProps) *PipelineSt
 			},
 			&StageProps{
 				StageName: jsii.String("Deploy"),
-				Actions: []IAction{
+				Actions: &[]IAction{
 					codepipeline_actions.NewCloudFormationCreateUpdateStackAction(&CloudFormationCreateUpdateStackActionProps{
 						ActionName: jsii.String("CFN_Deploy"),
 						StackName: jsii.String("SampleEcsStackDeployedFromCodePipeline"),
@@ -1372,7 +1518,6 @@ app := cdk.NewApp()
 
 // the CodePipeline Stack needs to be created first
 pipelineStack := NewPipelineStack(app, jsii.String("aws-cdk-pipeline-ecs-separate-sources"))
-// we supply the image to the ECS application Stack from the CodePipeline Stack
 // we supply the image to the ECS application Stack from the CodePipeline Stack
 NewEcsAppStack(app, jsii.String("EcsStackDeployedInPipeline"), &EcsAppStackProps{
 	image: pipelineStack.tagParameterContainerImage,
@@ -1406,7 +1551,7 @@ deployAction := codepipeline_actions.NewEc2DeployAction(&Ec2DeployActionProps{
 })
 deployStage := pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Deploy"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		deployAction,
 	},
 })
@@ -1437,7 +1582,7 @@ deployAction := codepipeline_actions.NewS3DeployAction(&S3DeployActionProps{
 })
 deployStage := pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Deploy"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		deployAction,
 	},
 })
@@ -1469,7 +1614,7 @@ invalidateBuildProject := codebuild.NewPipelineProject(this, jsii.String("Invali
 	}),
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"CLOUDFRONT_ID": &BuildEnvironmentVariable{
-			"value": distribution.distributionId,
+			Value: distribution.DistributionId,
 		},
 	},
 })
@@ -1477,10 +1622,10 @@ invalidateBuildProject := codebuild.NewPipelineProject(this, jsii.String("Invali
 // Add Cloudfront invalidation permissions to the project
 distributionArn := fmt.Sprintf("arn:aws:cloudfront::%v:distribution/%v", this.Account, distribution.DistributionId)
 invalidateBuildProject.addToRolePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Resources: []*string{
+	Resources: &[]*string{
 		distributionArn,
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("cloudfront:CreateInvalidation"),
 	},
 }))
@@ -1489,10 +1634,10 @@ invalidateBuildProject.addToRolePolicy(iam.NewPolicyStatement(&PolicyStatementPr
 deployBucket := s3.NewBucket(this, jsii.String("DeployBucket"))
 deployInput := codepipeline.NewArtifact()
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Deploy"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				codepipeline_actions.NewS3DeployAction(&S3DeployActionProps{
 					ActionName: jsii.String("S3Deploy"),
 					Bucket: deployBucket,
@@ -1529,7 +1674,7 @@ deployAction := codepipeline_actions.NewElasticBeanstalkDeployAction(&ElasticBea
 
 deployStage := pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Deploy"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		deployAction,
 	},
 })
@@ -1622,7 +1767,7 @@ manualApprovalAction := codepipeline_actions.NewManualApprovalAction(&ManualAppr
 	ActionName: jsii.String("Approve"),
 	NotificationTopic: sns.NewTopic(this, jsii.String("Topic")),
 	 // optional
-	NotifyEmails: []*string{
+	NotifyEmails: &[]*string{
 		jsii.String("some_email@example.com"),
 	},
 	 // optional
@@ -1673,7 +1818,7 @@ lambdaAction := codepipeline_actions.NewLambdaInvokeAction(&LambdaInvokeActionPr
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Lambda"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		lambdaAction,
 	},
 })
@@ -1689,11 +1834,11 @@ sourceOutput := codepipeline.NewArtifact()
 buildOutput := codepipeline.NewArtifact()
 lambdaAction := codepipeline_actions.NewLambdaInvokeAction(&LambdaInvokeActionProps{
 	ActionName: jsii.String("Lambda"),
-	Inputs: []Artifact{
+	Inputs: &[]Artifact{
 		sourceOutput,
 		buildOutput,
 	},
-	Outputs: []Artifact{
+	Outputs: &[]Artifact{
 		codepipeline.NewArtifact(jsii.String("Out1")),
 		codepipeline.NewArtifact(jsii.String("Out2")),
 	},
@@ -1758,7 +1903,7 @@ codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 	Input: sourceOutput,
 	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 		"MyVar": &BuildEnvironmentVariable{
-			"value": lambdaInvokeAction.variable(jsii.String("MY_VAR")),
+			Value: lambdaInvokeAction.Variable(jsii.String("MY_VAR")),
 		},
 	},
 })
@@ -1788,7 +1933,7 @@ stepFunctionAction := codepipeline_actions.NewStepFunctionInvokeAction(&StepFunc
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("StepFunctions"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		stepFunctionAction,
 	},
 })
@@ -1814,7 +1959,7 @@ stepFunctionAction := codepipeline_actions.NewStepFunctionInvokeAction(&StepFunc
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("StepFunctions"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		stepFunctionAction,
 	},
 })
@@ -1835,17 +1980,17 @@ pipeline := codepipeline.NewPipeline(this, jsii.String("MyPipeline"))
 targetPipeline := codepipeline.Pipeline_FromPipelineArn(this, jsii.String("Pipeline"), jsii.String("arn:aws:codepipeline:us-east-1:123456789012:InvokePipelineAction")) // If targetPipeline is not created by cdk, import from arn.
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("stageName"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		cpactions.NewPipelineInvokeAction(&PipelineInvokeActionProps{
 			ActionName: jsii.String("Invoke"),
 			TargetPipeline: *TargetPipeline,
-			Variables: []Variable{
+			Variables: &[]Variable{
 				&Variable{
 					Name: jsii.String("name1"),
 					Value: jsii.String("value1"),
 				},
 			},
-			SourceRevisions: []SourceRevision{
+			SourceRevisions: &[]SourceRevision{
 				&SourceRevision{
 					ActionName: jsii.String("Source"),
 					RevisionType: cpactions.RevisionType_S3_OBJECT_VERSION_ID,
@@ -1900,13 +2045,13 @@ scanAction := codepipeline_actions.NewInspectorSourceCodeScanAction(&InspectorSo
 
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		sourceAction,
 	},
 })
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Scan"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		scanAction,
 	},
 })
@@ -1932,7 +2077,7 @@ scanAction := codepipeline_actions.NewInspectorEcrImageScanAction(&InspectorEcrI
 
 pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Scan"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 		scanAction,
 	},
 })
@@ -1964,7 +2109,7 @@ sourceAction := codepipeline_actions.NewS3SourceAction(&S3SourceActionProps{
 outputArtifact := codepipeline.NewArtifact(jsii.String("OutputArtifact"))
 commandsAction := codepipeline_actions.NewCommandsAction(&CommandsActionProps{
 	ActionName: jsii.String("Commands"),
-	Commands: []*string{
+	Commands: &[]*string{
 		jsii.String("echo \"some commands\""),
 	},
 	Input: sourceArtifact,
@@ -1972,16 +2117,16 @@ commandsAction := codepipeline_actions.NewCommandsAction(&CommandsActionProps{
 })
 
 pipeline := codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Commands"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				commandsAction,
 			},
 		},
@@ -2002,7 +2147,7 @@ outputArtifact := codepipeline.NewArtifact(jsii.String("OutputArtifact"), []*str
 })
 commandsAction := codepipeline_actions.NewCommandsAction(&CommandsActionProps{
 	ActionName: jsii.String("Commands"),
-	Commands: []*string{
+	Commands: &[]*string{
 		jsii.String("mkdir -p my-dir"),
 		jsii.String("echo \"HelloWorld\" > my-dir/file.txt"),
 	},
@@ -2026,12 +2171,12 @@ var outputArtifact Artifact
 
 commandsAction := codepipeline_actions.NewCommandsAction(&CommandsActionProps{
 	ActionName: jsii.String("Commands"),
-	Commands: []*string{
+	Commands: &[]*string{
 		jsii.String("export MY_OUTPUT=my-key"),
 	},
 	Input: sourceArtifact,
 	Output: outputArtifact,
-	OutputVariables: []*string{
+	OutputVariables: &[]*string{
 		jsii.String("MY_OUTPUT"),
 		jsii.String("CODEBUILD_BUILD_ID"),
 	},

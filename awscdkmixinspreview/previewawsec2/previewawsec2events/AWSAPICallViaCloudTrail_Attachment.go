@@ -9,19 +9,19 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   attachment := &Attachment{
-//   	AttachmentId: []*string{
+//   	AttachmentId: &[]*string{
 //   		jsii.String("attachmentId"),
 //   	},
-//   	AttachTime: []*string{
+//   	AttachTime: &[]*string{
 //   		jsii.String("attachTime"),
 //   	},
-//   	DeleteOnTermination: []*string{
+//   	DeleteOnTermination: &[]*string{
 //   		jsii.String("deleteOnTermination"),
 //   	},
-//   	DeviceIndex: []*string{
+//   	DeviceIndex: &[]*string{
 //   		jsii.String("deviceIndex"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

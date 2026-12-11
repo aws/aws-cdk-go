@@ -23,7 +23,7 @@ import (
 //   var timeout Timeout
 //
 //   eventBridgePutEventsJsonataProps := &EventBridgePutEventsJsonataProps{
-//   	Entries: []EventBridgePutEventsEntry{
+//   	Entries: &[]EventBridgePutEventsEntry{
 //   		&EventBridgePutEventsEntry{
 //   			Detail: taskInput,
 //   			DetailType: jsii.String("detailType"),

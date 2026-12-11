@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ThingGroup.
-// Experimental.
 type IThingGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ThingGroup resource.
-	// Experimental.
 	ThingGroupRef() *ThingGroupReference
 }
 

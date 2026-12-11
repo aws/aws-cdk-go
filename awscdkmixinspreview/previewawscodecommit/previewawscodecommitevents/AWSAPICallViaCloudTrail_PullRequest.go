@@ -11,70 +11,70 @@ package previewawscodecommitevents
 //   var approvalRules interface{}
 //
 //   pullRequest := &PullRequest{
-//   	ApprovalRules: []interface{}{
+//   	ApprovalRules: &[]interface{}{
 //   		approvalRules,
 //   	},
-//   	AuthorArn: []*string{
+//   	AuthorArn: &[]*string{
 //   		jsii.String("authorArn"),
 //   	},
-//   	ClientRequestToken: []*string{
+//   	ClientRequestToken: &[]*string{
 //   		jsii.String("clientRequestToken"),
 //   	},
-//   	CreationDate: []*string{
+//   	CreationDate: &[]*string{
 //   		jsii.String("creationDate"),
 //   	},
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
-//   	LastActivityDate: []*string{
+//   	LastActivityDate: &[]*string{
 //   		jsii.String("lastActivityDate"),
 //   	},
-//   	PullRequestId: []*string{
+//   	PullRequestId: &[]*string{
 //   		jsii.String("pullRequestId"),
 //   	},
-//   	PullRequestStatus: []*string{
+//   	PullRequestStatus: &[]*string{
 //   		jsii.String("pullRequestStatus"),
 //   	},
-//   	PullRequestTargets: []PullRequestItem{
+//   	PullRequestTargets: &[]PullRequestItem{
 //   		&PullRequestItem{
-//   			DestinationCommit: []*string{
+//   			DestinationCommit: &[]*string{
 //   				jsii.String("destinationCommit"),
 //   			},
-//   			DestinationReference: []*string{
+//   			DestinationReference: &[]*string{
 //   				jsii.String("destinationReference"),
 //   			},
-//   			MergeBase: []*string{
+//   			MergeBase: &[]*string{
 //   				jsii.String("mergeBase"),
 //   			},
 //   			MergeMetadata: &MergeMetadata{
-//   				IsMerged: []*string{
+//   				IsMerged: &[]*string{
 //   					jsii.String("isMerged"),
 //   				},
-//   				MergeCommitId: []*string{
+//   				MergeCommitId: &[]*string{
 //   					jsii.String("mergeCommitId"),
 //   				},
-//   				MergedBy: []*string{
+//   				MergedBy: &[]*string{
 //   					jsii.String("mergedBy"),
 //   				},
-//   				MergeOption: []*string{
+//   				MergeOption: &[]*string{
 //   					jsii.String("mergeOption"),
 //   				},
 //   			},
-//   			RepositoryName: []*string{
+//   			RepositoryName: &[]*string{
 //   				jsii.String("repositoryName"),
 //   			},
-//   			SourceCommit: []*string{
+//   			SourceCommit: &[]*string{
 //   				jsii.String("sourceCommit"),
 //   			},
-//   			SourceReference: []*string{
+//   			SourceReference: &[]*string{
 //   				jsii.String("sourceReference"),
 //   			},
 //   		},
 //   	},
-//   	RevisionId: []*string{
+//   	RevisionId: &[]*string{
 //   		jsii.String("revisionId"),
 //   	},
-//   	Title: []*string{
+//   	Title: &[]*string{
 //   		jsii.String("title"),
 //   	},
 //   }

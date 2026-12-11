@@ -9,10 +9,10 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   tagType := &TagType{
-//   	AppBoundaryKey: []*string{
+//   	AppBoundaryKey: &[]*string{
 //   		jsii.String("appBoundaryKey"),
 //   	},
-//   	TagValues: []*string{
+//   	TagValues: &[]*string{
 //   		jsii.String("tagValues"),
 //   	},
 //   }

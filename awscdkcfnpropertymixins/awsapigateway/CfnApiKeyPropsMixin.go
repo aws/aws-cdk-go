@@ -28,13 +28,13 @@ import (
 //   	Enabled: jsii.Boolean(false),
 //   	GenerateDistinctId: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	StageKeys: []interface{}{
+//   	StageKeys: &[]interface{}{
 //   		&StageKeyProperty{
 //   			RestApiId: jsii.String("restApiId"),
 //   			StageName: jsii.String("stageName"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

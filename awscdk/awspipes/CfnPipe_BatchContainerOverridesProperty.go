@@ -9,17 +9,17 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   batchContainerOverridesProperty := &BatchContainerOverridesProperty{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
-//   	Environment: []interface{}{
+//   	Environment: &[]interface{}{
 //   		&BatchEnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	InstanceType: jsii.String("instanceType"),
-//   	ResourceRequirements: []interface{}{
+//   	ResourceRequirements: &[]interface{}{
 //   		&BatchResourceRequirementProperty{
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),

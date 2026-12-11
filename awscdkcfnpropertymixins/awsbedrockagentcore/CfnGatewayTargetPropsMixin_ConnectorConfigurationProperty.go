@@ -11,7 +11,7 @@ package awsbedrockagentcore
 //   connectorConfigurationProperty := &ConnectorConfigurationProperty{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	ParameterOverrides: []interface{}{
+//   	ParameterOverrides: &[]interface{}{
 //   		&ConnectorParameterOverrideProperty{
 //   			Description: jsii.String("description"),
 //   			Path: jsii.String("path"),

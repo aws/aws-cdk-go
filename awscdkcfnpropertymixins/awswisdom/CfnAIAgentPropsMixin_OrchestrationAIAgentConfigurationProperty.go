@@ -14,11 +14,11 @@ package awswisdom
 //
 //   orchestrationAIAgentConfigurationProperty := &OrchestrationAIAgentConfigurationProperty{
 //   	ConnectInstanceArn: jsii.String("connectInstanceArn"),
-//   	InputSchemas: []interface{}{
+//   	InputSchemas: &[]interface{}{
 //   		inputSchemas,
 //   	},
 //   	Locale: jsii.String("locale"),
-//   	MultiAgentConfigurations: []interface{}{
+//   	MultiAgentConfigurations: &[]interface{}{
 //   		&MultiAgentConfigurationProperty{
 //   			DelegateAgentConfiguration: &DelegateAgentConfigurationProperty{
 //   				AgentTarget: &AgentTargetProperty{
@@ -26,7 +26,7 @@ package awswisdom
 //   					ApplicationId: jsii.String("applicationId"),
 //   				},
 //   				Instruction: &MultiAgentInstructionProperty{
-//   					Examples: []*string{
+//   					Examples: &[]*string{
 //   						jsii.String("examples"),
 //   					},
 //   					Instruction: jsii.String("instruction"),
@@ -40,7 +40,7 @@ package awswisdom
 //   				AudioStreamingEnabled: jsii.Boolean(false),
 //   				ImmediateHandoff: jsii.Boolean(false),
 //   				Instruction: &MultiAgentInstructionProperty{
-//   					Examples: []*string{
+//   					Examples: &[]*string{
 //   						jsii.String("examples"),
 //   					},
 //   					Instruction: jsii.String("instruction"),
@@ -50,21 +50,21 @@ package awswisdom
 //   	},
 //   	OrchestrationAiGuardrailId: jsii.String("orchestrationAiGuardrailId"),
 //   	OrchestrationAiPromptId: jsii.String("orchestrationAiPromptId"),
-//   	OutputSchemas: []interface{}{
+//   	OutputSchemas: &[]interface{}{
 //   		outputSchemas,
 //   	},
-//   	ToolConfigurations: []interface{}{
+//   	ToolConfigurations: &[]interface{}{
 //   		&ToolConfigurationProperty{
 //   			Annotations: annotations,
 //   			Description: jsii.String("description"),
 //   			InputSchema: inputSchema,
 //   			Instruction: &ToolInstructionProperty{
-//   				Examples: []*string{
+//   				Examples: &[]*string{
 //   					jsii.String("examples"),
 //   				},
 //   				Instruction: jsii.String("instruction"),
 //   			},
-//   			OutputFilters: []interface{}{
+//   			OutputFilters: &[]interface{}{
 //   				&ToolOutputFilterProperty{
 //   					JsonPath: jsii.String("jsonPath"),
 //   					OutputConfiguration: &ToolOutputConfigurationProperty{
@@ -74,7 +74,7 @@ package awswisdom
 //   				},
 //   			},
 //   			OutputSchema: outputSchema,
-//   			OverrideInputValues: []interface{}{
+//   			OverrideInputValues: &[]interface{}{
 //   				&ToolOverrideInputValueProperty{
 //   					JsonPath: jsii.String("jsonPath"),
 //   					Value: &ToolOverrideInputValueConfigurationProperty{

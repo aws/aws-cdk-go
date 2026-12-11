@@ -14,7 +14,7 @@ package awspipes
 //   	HeaderParameters: map[string]*string{
 //   		"headerParametersKey": jsii.String("headerParameters"),
 //   	},
-//   	PathParameterValues: []*string{
+//   	PathParameterValues: &[]*string{
 //   		jsii.String("pathParameterValues"),
 //   	},
 //   	QueryStringParameters: map[string]*string{

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LogicallyAirGappedBackupVault.
-// Experimental.
 type ILogicallyAirGappedBackupVaultRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LogicallyAirGappedBackupVault resource.
-	// Experimental.
 	LogicallyAirGappedBackupVaultRef() *LogicallyAirGappedBackupVaultReference
 }
 

@@ -14,7 +14,7 @@ package awsqbusiness
 //   	Action: jsii.String("action"),
 //   	FilterConfiguration: &ActionFilterConfigurationProperty{
 //   		DocumentAttributeFilter: &AttributeFilterProperty{
-//   			AndAllFilters: []interface{}{
+//   			AndAllFilters: &[]interface{}{
 //   				attributeFilterProperty_,
 //   			},
 //   			ContainsAll: &DocumentAttributeProperty{
@@ -22,7 +22,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -33,7 +33,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -44,7 +44,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -55,7 +55,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -66,7 +66,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -77,7 +77,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -88,14 +88,14 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
 //   				},
 //   			},
 //   			NotFilter: attributeFilterProperty_,
-//   			OrAllFilters: []interface{}{
+//   			OrAllFilters: &[]interface{}{
 //   				attributeFilterProperty_,
 //   			},
 //   		},

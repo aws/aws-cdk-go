@@ -30,7 +30,7 @@ import (
 //   		"headerParametersKey": jsii.String("headerParameters"),
 //   	},
 //   	MaxEventAge: cdk.Duration_Minutes(jsii.Number(30)),
-//   	PathParameterValues: []*string{
+//   	PathParameterValues: &[]*string{
 //   		jsii.String("pathParameterValues"),
 //   	},
 //   	QueryStringParameters: map[string]*string{

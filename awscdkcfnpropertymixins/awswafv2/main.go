@@ -400,6 +400,10 @@ func init() {
 		reflect.TypeOf((*CfnWebACLPropsMixin_AllowActionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_wafv2.CfnWebACLPropsMixin.AnalyticsConfigProperty",
+		reflect.TypeOf((*CfnWebACLPropsMixin_AnalyticsConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_wafv2.CfnWebACLPropsMixin.AndStatementProperty",
 		reflect.TypeOf((*CfnWebACLPropsMixin_AndStatementProperty)(nil)).Elem(),
 	)

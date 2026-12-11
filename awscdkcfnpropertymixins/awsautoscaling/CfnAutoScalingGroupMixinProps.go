@@ -13,24 +13,24 @@ package awsautoscaling
 //   	AvailabilityZoneDistribution: &AvailabilityZoneDistributionProperty{
 //   		CapacityDistributionStrategy: jsii.String("capacityDistributionStrategy"),
 //   	},
-//   	AvailabilityZoneIds: []*string{
+//   	AvailabilityZoneIds: &[]*string{
 //   		jsii.String("availabilityZoneIds"),
 //   	},
 //   	AvailabilityZoneImpairmentPolicy: &AvailabilityZoneImpairmentPolicyProperty{
 //   		ImpairedZoneHealthCheckBehavior: jsii.String("impairedZoneHealthCheckBehavior"),
 //   		ZonalShiftEnabled: jsii.Boolean(false),
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	CapacityRebalance: jsii.Boolean(false),
 //   	CapacityReservationSpecification: &CapacityReservationSpecificationProperty{
 //   		CapacityReservationPreference: jsii.String("capacityReservationPreference"),
 //   		CapacityReservationTarget: &CapacityReservationTargetProperty{
-//   			CapacityReservationIds: []*string{
+//   			CapacityReservationIds: &[]*string{
 //   				jsii.String("capacityReservationIds"),
 //   			},
-//   			CapacityReservationResourceGroupArns: []*string{
+//   			CapacityReservationResourceGroupArns: &[]*string{
 //   				jsii.String("capacityReservationResourceGroupArns"),
 //   			},
 //   		},
@@ -59,7 +59,7 @@ package awsautoscaling
 //   		LaunchTemplateName: jsii.String("launchTemplateName"),
 //   		Version: jsii.String("version"),
 //   	},
-//   	LifecycleHookSpecificationList: []interface{}{
+//   	LifecycleHookSpecificationList: &[]interface{}{
 //   		&LifecycleHookSpecificationProperty{
 //   			DefaultResult: jsii.String("defaultResult"),
 //   			HeartbeatTimeout: jsii.Number(123),
@@ -70,15 +70,15 @@ package awsautoscaling
 //   			RoleArn: jsii.String("roleArn"),
 //   		},
 //   	},
-//   	LoadBalancerNames: []*string{
+//   	LoadBalancerNames: &[]*string{
 //   		jsii.String("loadBalancerNames"),
 //   	},
 //   	MaxInstanceLifetime: jsii.Number(123),
 //   	MaxSize: jsii.String("maxSize"),
-//   	MetricsCollection: []interface{}{
+//   	MetricsCollection: &[]interface{}{
 //   		&MetricsCollectionProperty{
 //   			Granularity: jsii.String("granularity"),
-//   			Metrics: []*string{
+//   			Metrics: &[]*string{
 //   				jsii.String("metrics"),
 //   			},
 //   		},
@@ -86,9 +86,9 @@ package awsautoscaling
 //   	MinSize: jsii.String("minSize"),
 //   	MixedInstancesPolicy: &MixedInstancesPolicyProperty{
 //   		InstancesDistribution: &InstancesDistributionProperty{
-//   			DistributionSegments: []interface{}{
+//   			DistributionSegments: &[]interface{}{
 //   				&DistributionSegmentProperty{
-//   					TargetCapacityTypes: []*string{
+//   					TargetCapacityTypes: &[]*string{
 //   						jsii.String("targetCapacityTypes"),
 //   					},
 //   				},
@@ -106,7 +106,7 @@ package awsautoscaling
 //   				LaunchTemplateName: jsii.String("launchTemplateName"),
 //   				Version: jsii.String("version"),
 //   			},
-//   			Overrides: []interface{}{
+//   			Overrides: &[]interface{}{
 //   				&LaunchTemplateOverridesProperty{
 //   					ImageId: jsii.String("imageId"),
 //   					InstanceRequirements: &InstanceRequirementsProperty{
@@ -114,20 +114,20 @@ package awsautoscaling
 //   							Max: jsii.Number(123),
 //   							Min: jsii.Number(123),
 //   						},
-//   						AcceleratorManufacturers: []*string{
+//   						AcceleratorManufacturers: &[]*string{
 //   							jsii.String("acceleratorManufacturers"),
 //   						},
-//   						AcceleratorNames: []*string{
+//   						AcceleratorNames: &[]*string{
 //   							jsii.String("acceleratorNames"),
 //   						},
 //   						AcceleratorTotalMemoryMiB: &AcceleratorTotalMemoryMiBRequestProperty{
 //   							Max: jsii.Number(123),
 //   							Min: jsii.Number(123),
 //   						},
-//   						AcceleratorTypes: []*string{
+//   						AcceleratorTypes: &[]*string{
 //   							jsii.String("acceleratorTypes"),
 //   						},
-//   						AllowedInstanceTypes: []*string{
+//   						AllowedInstanceTypes: &[]*string{
 //   							jsii.String("allowedInstanceTypes"),
 //   						},
 //   						BareMetal: jsii.String("bareMetal"),
@@ -137,7 +137,7 @@ package awsautoscaling
 //   						},
 //   						BaselinePerformanceFactors: &BaselinePerformanceFactorsRequestProperty{
 //   							Cpu: &CpuPerformanceFactorRequestProperty{
-//   								References: []interface{}{
+//   								References: &[]interface{}{
 //   									&PerformanceFactorReferenceRequestProperty{
 //   										InstanceFamily: jsii.String("instanceFamily"),
 //   									},
@@ -145,17 +145,17 @@ package awsautoscaling
 //   							},
 //   						},
 //   						BurstablePerformance: jsii.String("burstablePerformance"),
-//   						CpuManufacturers: []*string{
+//   						CpuManufacturers: &[]*string{
 //   							jsii.String("cpuManufacturers"),
 //   						},
-//   						ExcludedInstanceTypes: []*string{
+//   						ExcludedInstanceTypes: &[]*string{
 //   							jsii.String("excludedInstanceTypes"),
 //   						},
-//   						InstanceGenerations: []*string{
+//   						InstanceGenerations: &[]*string{
 //   							jsii.String("instanceGenerations"),
 //   						},
 //   						LocalStorage: jsii.String("localStorage"),
-//   						LocalStorageTypes: []*string{
+//   						LocalStorageTypes: &[]*string{
 //   							jsii.String("localStorageTypes"),
 //   						},
 //   						MaxSpotPriceAsPercentageOfOptimalOnDemandPrice: jsii.Number(123),
@@ -200,14 +200,14 @@ package awsautoscaling
 //   	},
 //   	NewInstancesProtectedFromScaleIn: jsii.Boolean(false),
 //   	NotificationConfiguration: &NotificationConfigurationProperty{
-//   		NotificationTypes: []*string{
+//   		NotificationTypes: &[]*string{
 //   			jsii.String("notificationTypes"),
 //   		},
 //   		TopicArn: jsii.String("topicArn"),
 //   	},
-//   	NotificationConfigurations: []interface{}{
+//   	NotificationConfigurations: &[]interface{}{
 //   		&NotificationConfigurationProperty{
-//   			NotificationTypes: []*string{
+//   			NotificationTypes: &[]*string{
 //   				jsii.String("notificationTypes"),
 //   			},
 //   			TopicArn: jsii.String("topicArn"),
@@ -216,26 +216,26 @@ package awsautoscaling
 //   	PlacementGroup: jsii.String("placementGroup"),
 //   	ServiceLinkedRoleArn: jsii.String("serviceLinkedRoleArn"),
 //   	SkipZonalShiftValidation: jsii.Boolean(false),
-//   	Tags: []TagPropertyProperty{
+//   	Tags: &[]TagPropertyProperty{
 //   		&TagPropertyProperty{
 //   			Key: jsii.String("key"),
 //   			PropagateAtLaunch: jsii.Boolean(false),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetGroupArns: []interface{}{
+//   	TargetGroupArns: &[]interface{}{
 //   		jsii.String("targetGroupArns"),
 //   	},
-//   	TerminationPolicies: []*string{
+//   	TerminationPolicies: &[]*string{
 //   		jsii.String("terminationPolicies"),
 //   	},
-//   	TrafficSources: []interface{}{
+//   	TrafficSources: &[]interface{}{
 //   		&TrafficSourceIdentifierProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	VpcZoneIdentifier: []interface{}{
+//   	VpcZoneIdentifier: &[]interface{}{
 //   		jsii.String("vpcZoneIdentifier"),
 //   	},
 //   }

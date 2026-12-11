@@ -9,16 +9,16 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   accessKeyDetails := &AccessKeyDetails{
-//   	AccessKeyId: []*string{
+//   	AccessKeyId: &[]*string{
 //   		jsii.String("accessKeyId"),
 //   	},
-//   	PrincipalId: []*string{
+//   	PrincipalId: &[]*string{
 //   		jsii.String("principalId"),
 //   	},
-//   	UserName: []*string{
+//   	UserName: &[]*string{
 //   		jsii.String("userName"),
 //   	},
-//   	UserType: []*string{
+//   	UserType: &[]*string{
 //   		jsii.String("userType"),
 //   	},
 //   }

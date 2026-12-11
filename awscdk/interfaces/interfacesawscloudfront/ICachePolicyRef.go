@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CachePolicy.
-// Experimental.
 type ICachePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CachePolicy resource.
-	// Experimental.
 	CachePolicyRef() *CachePolicyReference
 }
 

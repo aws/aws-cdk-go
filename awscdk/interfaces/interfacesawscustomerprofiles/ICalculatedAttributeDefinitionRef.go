@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CalculatedAttributeDefinition.
-// Experimental.
 type ICalculatedAttributeDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CalculatedAttributeDefinition resource.
-	// Experimental.
 	CalculatedAttributeDefinitionRef() *CalculatedAttributeDefinitionReference
 }
 

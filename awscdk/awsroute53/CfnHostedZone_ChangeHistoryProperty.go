@@ -1,0 +1,28 @@
+package awsroute53
+
+
+// Example:
+//   // The code below shows an example of how to instantiate this type.
+//   // The values are placeholders you should change.
+//   import "github.com/aws/aws-cdk-go/awscdk"
+//
+//   changeHistoryProperty := &ChangeHistoryProperty{
+//   	RetentionStartsAt: jsii.String("retentionStartsAt"),
+//   	Status: jsii.String("status"),
+//   }
+//
+// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-changehistory.html
+//
+type CfnHostedZone_ChangeHistoryProperty struct {
+	// The earliest time the hosted zone's change history can be read from, as an ISO 8601 timestamp.
+	//
+	// Present only when Status is ENABLED.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-changehistory.html#cfn-route53-hostedzone-changehistory-retentionstartsat
+	//
+	RetentionStartsAt *string `field:"optional" json:"retentionStartsAt" yaml:"retentionStartsAt"`
+	// Whether change history is enabled for the hosted zone.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-changehistory.html#cfn-route53-hostedzone-changehistory-status
+	//
+	Status *string `field:"optional" json:"status" yaml:"status"`
+}
+

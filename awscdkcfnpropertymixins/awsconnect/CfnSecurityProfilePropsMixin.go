@@ -24,21 +24,21 @@ import (
 //
 //   cfnSecurityProfilePropsMixin := awscdkcfnpropertymixins.Aws_connect.NewCfnSecurityProfilePropsMixin(&CfnSecurityProfileMixinProps{
 //   	AllowedAccessControlHierarchyGroupId: jsii.String("allowedAccessControlHierarchyGroupId"),
-//   	AllowedAccessControlTags: []interface{}{
+//   	AllowedAccessControlTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	AllowedFlowModules: []interface{}{
+//   	AllowedFlowModules: &[]interface{}{
 //   		&FlowModuleProperty{
 //   			FlowModuleId: jsii.String("flowModuleId"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	Applications: []interface{}{
+//   	Applications: &[]interface{}{
 //   		&ApplicationProperty{
-//   			ApplicationPermissions: []*string{
+//   			ApplicationPermissions: &[]*string{
 //   				jsii.String("applicationPermissions"),
 //   			},
 //   			Namespace: jsii.String("namespace"),
@@ -49,11 +49,11 @@ import (
 //   	GranularAccessControlConfiguration: &GranularAccessControlConfigurationProperty{
 //   		DataTableAccessControlConfiguration: &DataTableAccessControlConfigurationProperty{
 //   			PrimaryAttributeAccessControlConfiguration: &PrimaryAttributeAccessControlConfigurationItemProperty{
-//   				PrimaryAttributeValues: []interface{}{
+//   				PrimaryAttributeValues: &[]interface{}{
 //   					&PrimaryAttributeValueProperty{
 //   						AccessType: jsii.String("accessType"),
 //   						AttributeName: jsii.String("attributeName"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -61,18 +61,18 @@ import (
 //   			},
 //   		},
 //   	},
-//   	HierarchyRestrictedResources: []*string{
+//   	HierarchyRestrictedResources: &[]*string{
 //   		jsii.String("hierarchyRestrictedResources"),
 //   	},
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
 //   	SecurityProfileName: jsii.String("securityProfileName"),
-//   	TagRestrictedResources: []*string{
+//   	TagRestrictedResources: &[]*string{
 //   		jsii.String("tagRestrictedResources"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

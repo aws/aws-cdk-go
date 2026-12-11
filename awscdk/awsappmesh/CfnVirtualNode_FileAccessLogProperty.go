@@ -13,7 +13,7 @@ package awsappmesh
 //
 //   	// the properties below are optional
 //   	Format: &LoggingFormatProperty{
-//   		Json: []interface{}{
+//   		Json: &[]interface{}{
 //   			&JsonFormatRefProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

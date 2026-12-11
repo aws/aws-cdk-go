@@ -9,7 +9,7 @@ package awsinspectorv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   continuousIntegrationScanConfigurationProperty := &ContinuousIntegrationScanConfigurationProperty{
-//   	SupportedEvents: []*string{
+//   	SupportedEvents: &[]*string{
 //   		jsii.String("supportedEvents"),
 //   	},
 //   }

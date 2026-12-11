@@ -20,7 +20,7 @@ package awsbedrock
 //   			},
 //   		},
 //   	},
-//   	Types: []*string{
+//   	Types: &[]*string{
 //   		jsii.String("types"),
 //   	},
 //   }

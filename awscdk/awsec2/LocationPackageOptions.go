@@ -12,7 +12,7 @@ package awsec2
 //
 //   locationPackageOptions := &LocationPackageOptions{
 //   	Key: jsii.String("key"),
-//   	ServiceRestartHandles: []InitServiceRestartHandle{
+//   	ServiceRestartHandles: &[]InitServiceRestartHandle{
 //   		initServiceRestartHandle,
 //   	},
 //   }

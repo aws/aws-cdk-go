@@ -30,6 +30,7 @@ import (
 //   		UserIdentifier: jsii.String("userIdentifier"),
 //   	},
 //   	ProjectIdentifier: jsii.String("projectIdentifier"),
+//   	UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,
 //   })

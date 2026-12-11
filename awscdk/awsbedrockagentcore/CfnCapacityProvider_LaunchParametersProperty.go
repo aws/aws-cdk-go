@@ -10,7 +10,7 @@ package awsbedrockagentcore
 //
 //   launchParametersProperty := &LaunchParametersProperty{
 //   	InstanceRequirements: &InstanceRequirementsProperty{
-//   		AllowedInstanceTypes: []*string{
+//   		AllowedInstanceTypes: &[]*string{
 //   			jsii.String("allowedInstanceTypes"),
 //   		},
 //   	},
@@ -24,7 +24,10 @@ package awsbedrockagentcore
 //   			CapacityReservationResourceGroupArn: jsii.String("capacityReservationResourceGroupArn"),
 //   		},
 //   	},
-//   	EphemeralVolumes: []interface{}{
+//   	CpuOptions: &CpuOptionsProperty{
+//   		NestedVirtualization: jsii.String("nestedVirtualization"),
+//   	},
+//   	EphemeralVolumes: &[]interface{}{
 //   		&EphemeralBlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EphemeralEBSVolumeConfigurationProperty{
@@ -42,7 +45,7 @@ package awsbedrockagentcore
 //   		},
 //   	},
 //   	InstanceProfileArn: jsii.String("instanceProfileArn"),
-//   	LicenseSpecifications: []interface{}{
+//   	LicenseSpecifications: &[]interface{}{
 //   		&LicenseSpecificationProperty{
 //   			LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   		},
@@ -69,6 +72,10 @@ type CfnCapacityProvider_LaunchParametersProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-capacityprovider-launchparameters.html#cfn-bedrockagentcore-capacityprovider-launchparameters-capacityreservationspecification
 	//
 	CapacityReservationSpecification interface{} `field:"optional" json:"capacityReservationSpecification" yaml:"capacityReservationSpecification"`
+	// The CPU options for the instances.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-capacityprovider-launchparameters.html#cfn-bedrockagentcore-capacityprovider-launchparameters-cpuoptions
+	//
+	CpuOptions interface{} `field:"optional" json:"cpuOptions" yaml:"cpuOptions"`
 	// The block device mapping for ephemeral (instance store) volumes.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-capacityprovider-launchparameters.html#cfn-bedrockagentcore-capacityprovider-launchparameters-ephemeralvolumes
 	//

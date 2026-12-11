@@ -9,10 +9,10 @@ package awsmediapackagev2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   scteProperty := &ScteProperty{
-//   	CustomAdTypes: []*string{
+//   	CustomAdTypes: &[]*string{
 //   		jsii.String("customAdTypes"),
 //   	},
-//   	ScteFilter: []*string{
+//   	ScteFilter: &[]*string{
 //   		jsii.String("scteFilter"),
 //   	},
 //   	ScteInSegments: jsii.String("scteInSegments"),

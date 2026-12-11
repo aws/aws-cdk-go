@@ -62,7 +62,7 @@ package awsses
 //   		Relay: jsii.String("relay"),
 //   	},
 //   	ReplaceRecipient: &ReplaceRecipientActionProperty{
-//   		ReplaceWith: []*string{
+//   		ReplaceWith: &[]*string{
 //   			jsii.String("replaceWith"),
 //   		},
 //   	},

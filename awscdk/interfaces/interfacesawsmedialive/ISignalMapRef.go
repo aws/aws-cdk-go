@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SignalMap.
-// Experimental.
 type ISignalMapRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SignalMap resource.
-	// Experimental.
 	SignalMapRef() *SignalMapReference
 }
 

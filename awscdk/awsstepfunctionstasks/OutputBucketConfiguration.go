@@ -26,7 +26,7 @@ import (
 //   	CustomModelKmsKey: kmsKey,
 //   	CustomModelName: jsii.String("MyCustomModel"),
 //   	 // required
-//   	CustomModelTags: []CustomModelTag{
+//   	CustomModelTags: &[]CustomModelTag{
 //   		&CustomModelTag{
 //   			Key: jsii.String("key1"),
 //   			Value: jsii.String("value1"),
@@ -37,7 +37,7 @@ import (
 //   	},
 //   	JobName: jsii.String("MyCustomizationJob"),
 //   	 // required
-//   	JobTags: []CustomModelTag{
+//   	JobTags: &[]CustomModelTag{
 //   		&CustomModelTag{
 //   			Key: jsii.String("key2"),
 //   			Value: jsii.String("value2"),
@@ -54,7 +54,7 @@ import (
 //   	},
 //   	 // required
 //   	// If you don't provide validation data, you have to specify `Evaluation percentage` hyperparameter.
-//   	ValidationData: []ValidationBucketConfiguration{
+//   	ValidationData: &[]ValidationBucketConfiguration{
 //   		&ValidationBucketConfiguration{
 //   			Bucket: validationBucket,
 //   			Path: jsii.String("validation-data/data.json"),
@@ -63,7 +63,7 @@ import (
 //   	VpcConfig: map[string][]ISecurityGroup{
 //   		"securityGroups": []ISecurityGroup{
 //   			ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &SecurityGroupProps{
-//   				"vpc": vpc,
+//   				Vpc: *Vpc,
 //   			}),
 //   		},
 //   		"subnets": vpc.privateSubnets,

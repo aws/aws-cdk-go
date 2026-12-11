@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QueryLoggingConfig.
-// Experimental.
 type IQueryLoggingConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QueryLoggingConfig resource.
-	// Experimental.
 	QueryLoggingConfigRef() *QueryLoggingConfigReference
 }
 

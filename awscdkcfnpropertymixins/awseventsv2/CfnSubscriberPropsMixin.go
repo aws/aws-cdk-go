@@ -30,7 +30,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	EventBusArn: jsii.String("eventBusArn"),
 //   	FilterConfiguration: &FilterConfigurationProperty{
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				Pattern: jsii.String("pattern"),
 //   				Scope: jsii.String("scope"),
@@ -56,7 +56,7 @@ import (
 //   				"headerParametersKey": jsii.String("headerParameters"),
 //   			},
 //   			InvocationTimeoutSeconds: jsii.String("invocationTimeoutSeconds"),
-//   			PathParameterValues: []*string{
+//   			PathParameterValues: &[]*string{
 //   				jsii.String("pathParameterValues"),
 //   			},
 //   			QueryStringParameters: map[string]*string{
@@ -74,13 +74,27 @@ import (
 //   			Qualifier: jsii.String("qualifier"),
 //   			TenantId: jsii.String("tenantId"),
 //   		},
+//   		MskParameters: &MskParametersProperty{
+//   			Acks: jsii.String("acks"),
+//   			ClientId: jsii.String("clientId"),
+//   			Compression: jsii.String("compression"),
+//   			Connectivity: jsii.String("connectivity"),
+//   			Headers: &[]interface{}{
+//   				&MskHeaderProperty{
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   			PartitionKey: jsii.String("partitionKey"),
+//   			TopicName: jsii.String("topicName"),
+//   		},
 //   		RoleArn: jsii.String("roleArn"),
 //   		SnsParameters: &SnsParametersProperty{
 //   			MessageAttributes: map[string]interface{}{
 //   				"messageAttributesKey": &MessageAttributeValueProperty{
-//   					"binaryValue": jsii.String("binaryValue"),
-//   					"dataType": jsii.String("dataType"),
-//   					"stringValue": jsii.String("stringValue"),
+//   					BinaryValue: jsii.String("binaryValue"),
+//   					DataType: jsii.String("dataType"),
+//   					StringValue: jsii.String("stringValue"),
 //   				},
 //   			},
 //   			MessageDeduplicationId: jsii.String("messageDeduplicationId"),
@@ -92,18 +106,18 @@ import (
 //   			DelaySeconds: jsii.String("delaySeconds"),
 //   			MessageAttributes: map[string]interface{}{
 //   				"messageAttributesKey": &MessageAttributeValueProperty{
-//   					"binaryValue": jsii.String("binaryValue"),
-//   					"dataType": jsii.String("dataType"),
-//   					"stringValue": jsii.String("stringValue"),
+//   					BinaryValue: jsii.String("binaryValue"),
+//   					DataType: jsii.String("dataType"),
+//   					StringValue: jsii.String("stringValue"),
 //   				},
 //   			},
 //   			MessageDeduplicationId: jsii.String("messageDeduplicationId"),
 //   			MessageGroupId: jsii.String("messageGroupId"),
 //   			MessageSystemAttributes: map[string]interface{}{
 //   				"messageSystemAttributesKey": &MessageAttributeValueProperty{
-//   					"binaryValue": jsii.String("binaryValue"),
-//   					"dataType": jsii.String("dataType"),
-//   					"stringValue": jsii.String("stringValue"),
+//   					BinaryValue: jsii.String("binaryValue"),
+//   					DataType: jsii.String("dataType"),
+//   					StringValue: jsii.String("stringValue"),
 //   				},
 //   			},
 //   		},
@@ -140,7 +154,7 @@ import (
 //   	},
 //   	StartingPosition: jsii.String("startingPosition"),
 //   	State: jsii.String("state"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

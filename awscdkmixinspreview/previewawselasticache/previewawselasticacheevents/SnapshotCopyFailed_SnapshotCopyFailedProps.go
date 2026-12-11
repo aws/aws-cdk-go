@@ -12,33 +12,33 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   snapshotCopyFailedProps := &SnapshotCopyFailedProps{
-//   	EventCategories: []*string{
+//   	EventCategories: &[]*string{
 //   		jsii.String("eventCategories"),
 //   	},
-//   	EventId: []*string{
+//   	EventId: &[]*string{
 //   		jsii.String("eventId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	SourceArn: []*string{
+//   	SourceArn: &[]*string{
 //   		jsii.String("sourceArn"),
 //   	},
-//   	SourceIdentifier: []*string{
+//   	SourceIdentifier: &[]*string{
 //   		jsii.String("sourceIdentifier"),
 //   	},
-//   	SourceType: []*string{
+//   	SourceType: &[]*string{
 //   		jsii.String("sourceType"),
 //   	},
 //   }

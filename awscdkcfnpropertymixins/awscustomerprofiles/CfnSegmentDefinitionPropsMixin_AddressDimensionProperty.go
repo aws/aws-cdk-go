@@ -11,37 +11,37 @@ package awscustomerprofiles
 //   addressDimensionProperty := &AddressDimensionProperty{
 //   	City: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	Country: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	County: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	PostalCode: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	Province: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	State: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

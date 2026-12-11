@@ -8,7 +8,7 @@ package awsglue
 //
 //   myTable.AddPartitionIndex(&PartitionIndex{
 //   	IndexName: jsii.String("my-index"),
-//   	KeyNames: []*string{
+//   	KeyNames: &[]*string{
 //   		jsii.String("year"),
 //   	},
 //   })

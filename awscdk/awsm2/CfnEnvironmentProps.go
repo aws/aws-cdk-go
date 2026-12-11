@@ -23,10 +23,10 @@ package awsm2
 //   	NetworkType: jsii.String("networkType"),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
 //   	PubliclyAccessible: jsii.Boolean(false),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	StorageConfigurations: []interface{}{
+//   	StorageConfigurations: &[]interface{}{
 //   		&StorageConfigurationProperty{
 //   			Efs: &EfsStorageConfigurationProperty{
 //   				FileSystemId: jsii.String("fileSystemId"),
@@ -38,7 +38,7 @@ package awsm2
 //   			},
 //   		},
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	Tags: map[string]*string{

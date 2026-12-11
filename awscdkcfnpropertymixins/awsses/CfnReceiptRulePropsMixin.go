@@ -23,7 +23,7 @@ import (
 //   cfnReceiptRulePropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnReceiptRulePropsMixin(&CfnReceiptRuleMixinProps{
 //   	After: jsii.String("after"),
 //   	Rule: &RuleProperty{
-//   		Actions: []interface{}{
+//   		Actions: &[]interface{}{
 //   			&ActionProperty{
 //   				AddHeaderAction: &AddHeaderActionProperty{
 //   					HeaderName: jsii.String("headerName"),
@@ -68,7 +68,7 @@ import (
 //   		},
 //   		Enabled: jsii.Boolean(false),
 //   		Name: jsii.String("name"),
-//   		Recipients: []*string{
+//   		Recipients: &[]*string{
 //   			jsii.String("recipients"),
 //   		},
 //   		ScanEnabled: jsii.Boolean(false),

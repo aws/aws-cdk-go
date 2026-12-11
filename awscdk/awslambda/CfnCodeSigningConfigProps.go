@@ -13,7 +13,7 @@ import (
 //
 //   cfnCodeSigningConfigProps := &CfnCodeSigningConfigProps{
 //   	AllowedPublishers: &AllowedPublishersProperty{
-//   		SigningProfileVersionArns: []*string{
+//   		SigningProfileVersionArns: &[]*string{
 //   			jsii.String("signingProfileVersionArns"),
 //   		},
 //   	},
@@ -23,7 +23,7 @@ import (
 //   		UntrustedArtifactOnDeployment: jsii.String("untrustedArtifactOnDeployment"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

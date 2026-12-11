@@ -9,10 +9,10 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   badge := &Badge{
-//   	BadgeEnabled: []*string{
+//   	BadgeEnabled: &[]*string{
 //   		jsii.String("badgeEnabled"),
 //   	},
-//   	BadgeRequestUrl: []*string{
+//   	BadgeRequestUrl: &[]*string{
 //   		jsii.String("badgeRequestUrl"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SnapshotSchedule.
-// Experimental.
 type ISnapshotScheduleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SnapshotSchedule resource.
-	// Experimental.
 	SnapshotScheduleRef() *SnapshotScheduleReference
 }
 

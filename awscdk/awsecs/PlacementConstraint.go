@@ -38,12 +38,12 @@ import (
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	LaunchTarget: tasks.NewEcsEc2LaunchTarget(&EcsEc2LaunchTargetOptions{
-//   		PlacementStrategies: []PlacementStrategy{
+//   		PlacementStrategies: &[]PlacementStrategy{
 //   			ecs.PlacementStrategy_SpreadAcrossInstances(),
 //   			ecs.PlacementStrategy_PackedByCpu(),
 //   			ecs.PlacementStrategy_Randomly(),
 //   		},
-//   		PlacementConstraints: []PlacementConstraint{
+//   		PlacementConstraints: &[]PlacementConstraint{
 //   			ecs.PlacementConstraint_MemberOf(jsii.String("blieptuut")),
 //   		},
 //   	}),

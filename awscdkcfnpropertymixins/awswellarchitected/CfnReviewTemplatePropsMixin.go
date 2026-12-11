@@ -22,11 +22,11 @@ import (
 //
 //   cfnReviewTemplatePropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnReviewTemplatePropsMixin(&CfnReviewTemplateMixinProps{
 //   	Description: jsii.String("description"),
-//   	Lenses: []*string{
+//   	Lenses: &[]*string{
 //   		jsii.String("lenses"),
 //   	},
 //   	Notes: jsii.String("notes"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

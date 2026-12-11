@@ -19,15 +19,15 @@ import (
 //   	Control: &TreatmentProperty{
 //   		AttributeValues: map[string]interface{}{
 //   			"attributeValuesKey": &AttributeValueProperty{
-//   				"booleanValue": jsii.Boolean(false),
-//   				"numberArray": []interface{}{
+//   				BooleanValue: jsii.Boolean(false),
+//   				NumberArray: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
-//   				"numberValue": jsii.Number(123),
-//   				"stringArray": []*string{
+//   				NumberValue: jsii.Number(123),
+//   				StringArray: &[]*string{
 //   					jsii.String("stringArray"),
 //   				},
-//   				"stringValue": jsii.String("stringValue"),
+//   				StringValue: jsii.String("stringValue"),
 //   			},
 //   		},
 //   		Description: jsii.String("description"),
@@ -40,25 +40,25 @@ import (
 //   	Hypothesis: jsii.String("hypothesis"),
 //   	LaunchCriteria: jsii.String("launchCriteria"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Treatments: []interface{}{
+//   	Treatments: &[]interface{}{
 //   		&TreatmentProperty{
 //   			AttributeValues: map[string]interface{}{
 //   				"attributeValuesKey": &AttributeValueProperty{
-//   					"booleanValue": jsii.Boolean(false),
-//   					"numberArray": []interface{}{
+//   					BooleanValue: jsii.Boolean(false),
+//   					NumberArray: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					"numberValue": jsii.Number(123),
-//   					"stringArray": []*string{
+//   					NumberValue: jsii.Number(123),
+//   					StringArray: &[]*string{
 //   						jsii.String("stringArray"),
 //   					},
-//   					"stringValue": jsii.String("stringValue"),
+//   					StringValue: jsii.String("stringValue"),
 //   				},
 //   			},
 //   			Description: jsii.String("description"),

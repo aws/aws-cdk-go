@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Evaluator.
-// Experimental.
 type IEvaluatorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Evaluator resource.
-	// Experimental.
 	EvaluatorRef() *EvaluatorReference
 }
 

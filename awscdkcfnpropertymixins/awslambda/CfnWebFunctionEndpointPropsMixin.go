@@ -28,10 +28,10 @@ import (
 //   	EndpointName: jsii.String("endpointName"),
 //   	EndpointType: jsii.String("endpointType"),
 //   	FunctionName: jsii.String("functionName"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
-//   	RevisionWeights: []interface{}{
+//   	RevisionWeights: &[]interface{}{
 //   		&RevisionWeightProperty{
 //   			RevisionId: jsii.String("revisionId"),
 //   			Weight: jsii.Number(123),

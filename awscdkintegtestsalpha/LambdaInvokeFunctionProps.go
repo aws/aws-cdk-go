@@ -14,7 +14,7 @@ import (
 //   stack := awscdk.NewStack(app, jsii.String("cdk-integ-lambda-bundling"))
 //
 //   integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("IntegTest"), &IntegTestProps{
-//   	TestCases: []Stack{
+//   	TestCases: &[]Stack{
 //   		stack,
 //   	},
 //   })

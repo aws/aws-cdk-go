@@ -15,42 +15,42 @@ package awssam
 //   	// the properties below are optional
 //   	Auth: &AuthProperty{
 //   		ApiKeyRequired: jsii.Boolean(false),
-//   		AuthorizationScopes: []*string{
+//   		AuthorizationScopes: &[]*string{
 //   			jsii.String("authorizationScopes"),
 //   		},
 //   		Authorizer: jsii.String("authorizer"),
 //   		ResourcePolicy: &AuthResourcePolicyProperty{
-//   			AwsAccountBlacklist: []*string{
+//   			AwsAccountBlacklist: &[]*string{
 //   				jsii.String("awsAccountBlacklist"),
 //   			},
-//   			AwsAccountWhitelist: []*string{
+//   			AwsAccountWhitelist: &[]*string{
 //   				jsii.String("awsAccountWhitelist"),
 //   			},
-//   			CustomStatements: []interface{}{
+//   			CustomStatements: &[]interface{}{
 //   				customStatements,
 //   			},
-//   			IntrinsicVpcBlacklist: []*string{
+//   			IntrinsicVpcBlacklist: &[]*string{
 //   				jsii.String("intrinsicVpcBlacklist"),
 //   			},
-//   			IntrinsicVpceBlacklist: []*string{
+//   			IntrinsicVpceBlacklist: &[]*string{
 //   				jsii.String("intrinsicVpceBlacklist"),
 //   			},
-//   			IntrinsicVpceWhitelist: []*string{
+//   			IntrinsicVpceWhitelist: &[]*string{
 //   				jsii.String("intrinsicVpceWhitelist"),
 //   			},
-//   			IntrinsicVpcWhitelist: []*string{
+//   			IntrinsicVpcWhitelist: &[]*string{
 //   				jsii.String("intrinsicVpcWhitelist"),
 //   			},
-//   			IpRangeBlacklist: []*string{
+//   			IpRangeBlacklist: &[]*string{
 //   				jsii.String("ipRangeBlacklist"),
 //   			},
-//   			IpRangeWhitelist: []*string{
+//   			IpRangeWhitelist: &[]*string{
 //   				jsii.String("ipRangeWhitelist"),
 //   			},
-//   			SourceVpcBlacklist: []*string{
+//   			SourceVpcBlacklist: &[]*string{
 //   				jsii.String("sourceVpcBlacklist"),
 //   			},
-//   			SourceVpcWhitelist: []*string{
+//   			SourceVpcWhitelist: &[]*string{
 //   				jsii.String("sourceVpcWhitelist"),
 //   			},
 //   		},
@@ -63,7 +63,7 @@ package awssam
 //   		ValidateBody: jsii.Boolean(false),
 //   		ValidateParameters: jsii.Boolean(false),
 //   	},
-//   	RequestParameters: []interface{}{
+//   	RequestParameters: &[]interface{}{
 //   		jsii.String("requestParameters"),
 //   	},
 //   	RestApiId: jsii.String("restApiId"),

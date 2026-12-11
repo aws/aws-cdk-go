@@ -40,35 +40,35 @@ import (
 //   	TaskDefinition: taskDefinition,
 //
 //   	// the properties below are optional
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	ContainerName: jsii.String("containerName"),
 //   	Cpu: jsii.Number(123),
-//   	CredentialSpecs: []CredentialSpec{
+//   	CredentialSpecs: &[]CredentialSpec{
 //   		credentialSpec,
 //   	},
 //   	DisableNetworking: jsii.Boolean(false),
-//   	DnsSearchDomains: []*string{
+//   	DnsSearchDomains: &[]*string{
 //   		jsii.String("dnsSearchDomains"),
 //   	},
-//   	DnsServers: []*string{
+//   	DnsServers: &[]*string{
 //   		jsii.String("dnsServers"),
 //   	},
 //   	DockerLabels: map[string]*string{
 //   		"dockerLabelsKey": jsii.String("dockerLabels"),
 //   	},
-//   	DockerSecurityOptions: []*string{
+//   	DockerSecurityOptions: &[]*string{
 //   		jsii.String("dockerSecurityOptions"),
 //   	},
 //   	EnableRestartPolicy: jsii.Boolean(false),
-//   	EntryPoint: []*string{
+//   	EntryPoint: &[]*string{
 //   		jsii.String("entryPoint"),
 //   	},
 //   	Environment: map[string]*string{
 //   		"environmentKey": jsii.String("environment"),
 //   	},
-//   	EnvironmentFiles: []EnvironmentFile{
+//   	EnvironmentFiles: &[]EnvironmentFile{
 //   		environmentFile,
 //   	},
 //   	Essential: jsii.Boolean(false),
@@ -77,7 +77,7 @@ import (
 //   	},
 //   	GpuCount: jsii.Number(123),
 //   	HealthCheck: &HealthCheck{
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
 //
@@ -88,7 +88,7 @@ import (
 //   		Timeout: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	},
 //   	Hostname: jsii.String("hostname"),
-//   	InferenceAcceleratorResources: []*string{
+//   	InferenceAcceleratorResources: &[]*string{
 //   		jsii.String("inferenceAcceleratorResources"),
 //   	},
 //   	Interactive: jsii.Boolean(false),
@@ -96,7 +96,7 @@ import (
 //   	Logging: logDriver,
 //   	MemoryLimitMiB: jsii.Number(123),
 //   	MemoryReservationMiB: jsii.Number(123),
-//   	PortMappings: []PortMapping{
+//   	PortMappings: &[]PortMapping{
 //   		&PortMapping{
 //   			ContainerPort: jsii.Number(123),
 //
@@ -112,7 +112,7 @@ import (
 //   	PseudoTerminal: jsii.Boolean(false),
 //   	ReadonlyRootFilesystem: jsii.Boolean(false),
 //   	RestartAttemptPeriod: cdk.Duration_*Minutes(jsii.Number(30)),
-//   	RestartIgnoredExitCodes: []*f64{
+//   	RestartIgnoredExitCodes: &[]*f64{
 //   		jsii.Number(123),
 //   	},
 //   	Secrets: map[string]Secret{
@@ -120,13 +120,13 @@ import (
 //   	},
 //   	StartTimeout: cdk.Duration_*Minutes(jsii.Number(30)),
 //   	StopTimeout: cdk.Duration_*Minutes(jsii.Number(30)),
-//   	SystemControls: []SystemControl{
+//   	SystemControls: &[]SystemControl{
 //   		&SystemControl{
 //   			Namespace: jsii.String("namespace"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Ulimits: []Ulimit{
+//   	Ulimits: &[]Ulimit{
 //   		&Ulimit{
 //   			HardLimit: jsii.Number(123),
 //   			Name: awscdk.*Aws_ecs.UlimitName_CORE,

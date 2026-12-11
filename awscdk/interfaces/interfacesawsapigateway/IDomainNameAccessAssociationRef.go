@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainNameAccessAssociation.
-// Experimental.
 type IDomainNameAccessAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainNameAccessAssociation resource.
-	// Experimental.
 	DomainNameAccessAssociationRef() *DomainNameAccessAssociationReference
 }
 

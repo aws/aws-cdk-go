@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Grant.
-// Experimental.
 type IGrantRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Grant resource.
-	// Experimental.
 	GrantRef() *GrantReference
 }
 

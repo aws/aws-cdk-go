@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Component.
-// Experimental.
 type IComponentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Component resource.
-	// Experimental.
 	ComponentRef() *ComponentReference
 }
 

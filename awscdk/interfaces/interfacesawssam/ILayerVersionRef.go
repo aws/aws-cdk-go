@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LayerVersion.
-// Experimental.
 type ILayerVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LayerVersion resource.
-	// Experimental.
 	LayerVersionRef() *LayerVersionReference
 }
 

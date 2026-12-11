@@ -11,7 +11,7 @@ package awswafv2
 //   jsonBodyProperty := &JsonBodyProperty{
 //   	MatchPattern: &MatchPatternProperty{
 //   		All: all,
-//   		IncludedPaths: []*string{
+//   		IncludedPaths: &[]*string{
 //   			jsii.String("includedPaths"),
 //   		},
 //   	},

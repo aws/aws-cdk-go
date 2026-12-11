@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StreamProcessor.
-// Experimental.
 type IStreamProcessorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StreamProcessor resource.
-	// Experimental.
 	StreamProcessorRef() *StreamProcessorReference
 }
 

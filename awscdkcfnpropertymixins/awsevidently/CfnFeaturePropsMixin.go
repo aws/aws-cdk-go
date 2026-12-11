@@ -25,7 +25,7 @@ import (
 //   cfnFeaturePropsMixin := awscdkcfnpropertymixins.Aws_evidently.NewCfnFeaturePropsMixin(&CfnFeatureMixinProps{
 //   	DefaultVariation: jsii.String("defaultVariation"),
 //   	Description: jsii.String("description"),
-//   	EntityOverrides: []interface{}{
+//   	EntityOverrides: &[]interface{}{
 //   		&EntityOverrideProperty{
 //   			EntityId: jsii.String("entityId"),
 //   			Variation: jsii.String("variation"),
@@ -34,13 +34,13 @@ import (
 //   	EvaluationStrategy: jsii.String("evaluationStrategy"),
 //   	Name: jsii.String("name"),
 //   	Project: jsii.String("project"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Variations: []interface{}{
+//   	Variations: &[]interface{}{
 //   		&VariationObjectProperty{
 //   			BooleanValue: jsii.Boolean(false),
 //   			DoubleValue: jsii.Number(123),

@@ -11,14 +11,14 @@ package awsinvoicing
 //   einvoiceDeliveryPreferenceProperty := &EinvoiceDeliveryPreferenceProperty{
 //   	ConnectionTestingMethod: jsii.String("connectionTestingMethod"),
 //   	EinvoiceDeliveryActivationDate: jsii.String("einvoiceDeliveryActivationDate"),
-//   	EinvoiceDeliveryAttachmentTypes: []*string{
+//   	EinvoiceDeliveryAttachmentTypes: &[]*string{
 //   		jsii.String("einvoiceDeliveryAttachmentTypes"),
 //   	},
-//   	EinvoiceDeliveryDocumentTypes: []*string{
+//   	EinvoiceDeliveryDocumentTypes: &[]*string{
 //   		jsii.String("einvoiceDeliveryDocumentTypes"),
 //   	},
 //   	Protocol: jsii.String("protocol"),
-//   	PurchaseOrderDataSources: []interface{}{
+//   	PurchaseOrderDataSources: &[]interface{}{
 //   		&PurchaseOrderDataSourceProperty{
 //   			EinvoiceDeliveryDocumentType: jsii.String("einvoiceDeliveryDocumentType"),
 //   			PurchaseOrderDataSourceType: jsii.String("purchaseOrderDataSourceType"),

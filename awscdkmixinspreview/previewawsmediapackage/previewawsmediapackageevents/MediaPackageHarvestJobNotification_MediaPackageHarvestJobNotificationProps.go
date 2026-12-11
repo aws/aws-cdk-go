@@ -13,47 +13,47 @@ import (
 //
 //   mediaPackageHarvestJobNotificationProps := &MediaPackageHarvestJobNotificationProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	HarvestJob: &HarvestJob{
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		CreatedAt: []*string{
+//   		CreatedAt: &[]*string{
 //   			jsii.String("createdAt"),
 //   		},
-//   		EndTime: []*string{
+//   		EndTime: &[]*string{
 //   			jsii.String("endTime"),
 //   		},
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
-//   		OriginEndpointId: []*string{
+//   		OriginEndpointId: &[]*string{
 //   			jsii.String("originEndpointId"),
 //   		},
 //   		S3Destination: &S3Destination{
-//   			BucketName: []*string{
+//   			BucketName: &[]*string{
 //   				jsii.String("bucketName"),
 //   			},
-//   			ManifestKey: []*string{
+//   			ManifestKey: &[]*string{
 //   				jsii.String("manifestKey"),
 //   			},
-//   			RoleArn: []*string{
+//   			RoleArn: &[]*string{
 //   				jsii.String("roleArn"),
 //   			},
 //   		},
-//   		StartTime: []*string{
+//   		StartTime: &[]*string{
 //   			jsii.String("startTime"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
 //   	},

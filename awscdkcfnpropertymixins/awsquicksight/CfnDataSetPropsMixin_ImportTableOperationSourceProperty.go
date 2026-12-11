@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   importTableOperationSourceProperty := &ImportTableOperationSourceProperty{
-//   	ColumnIdMappings: []interface{}{
+//   	ColumnIdMappings: &[]interface{}{
 //   		&DataSetColumnIdMappingProperty{
 //   			SourceColumnId: jsii.String("sourceColumnId"),
 //   			TargetColumnId: jsii.String("targetColumnId"),

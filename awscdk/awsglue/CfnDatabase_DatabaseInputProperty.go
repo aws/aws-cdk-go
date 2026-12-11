@@ -11,9 +11,9 @@ package awsglue
 //   var parameters interface{}
 //
 //   databaseInputProperty := &DatabaseInputProperty{
-//   	CreateTableDefaultPermissions: []interface{}{
+//   	CreateTableDefaultPermissions: &[]interface{}{
 //   		&PrincipalPrivilegesProperty{
-//   			Permissions: []*string{
+//   			Permissions: &[]*string{
 //   				jsii.String("permissions"),
 //   			},
 //   			Principal: &DataLakePrincipalProperty{

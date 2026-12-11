@@ -9,7 +9,7 @@ package awsresiliencehub
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   permissionModelProperty := &PermissionModelProperty{
-//   	CrossAccountRoleArns: []*string{
+//   	CrossAccountRoleArns: &[]*string{
 //   		jsii.String("crossAccountRoleArns"),
 //   	},
 //   	InvokerRoleName: jsii.String("invokerRoleName"),

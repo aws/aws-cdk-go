@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Listener.
-// Experimental.
 type IListenerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Listener resource.
-	// Experimental.
 	ListenerRef() *ListenerReference
 }
 

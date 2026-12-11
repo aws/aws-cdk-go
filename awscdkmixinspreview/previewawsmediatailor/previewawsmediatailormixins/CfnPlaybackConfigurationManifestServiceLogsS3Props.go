@@ -15,7 +15,7 @@ import (
 //   cfnPlaybackConfigurationManifestServiceLogsS3Props := &CfnPlaybackConfigurationManifestServiceLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnPlaybackConfigurationManifestServiceLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnPlaybackConfigurationManifestServiceLogsRecordFields{
+//   	RecordFields: &[]CfnPlaybackConfigurationManifestServiceLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnPlaybackConfigurationManifestServiceLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

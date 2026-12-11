@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VirtualCluster.
-// Experimental.
 type IVirtualClusterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VirtualCluster resource.
-	// Experimental.
 	VirtualClusterRef() *VirtualClusterReference
 }
 

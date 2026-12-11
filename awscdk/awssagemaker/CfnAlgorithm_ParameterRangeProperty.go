@@ -8,7 +8,7 @@ package awssagemaker
 //
 //   parameterRangeProperty := &ParameterRangeProperty{
 //   	CategoricalParameterRangeSpecification: &CategoricalParameterRangeSpecificationProperty{
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

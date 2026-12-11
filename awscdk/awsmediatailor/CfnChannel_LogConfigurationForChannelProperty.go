@@ -9,7 +9,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   logConfigurationForChannelProperty := &LogConfigurationForChannelProperty{
-//   	LogTypes: []*string{
+//   	LogTypes: &[]*string{
 //   		jsii.String("logTypes"),
 //   	},
 //   }

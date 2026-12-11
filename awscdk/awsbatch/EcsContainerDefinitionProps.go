@@ -30,7 +30,7 @@ import (
 //   	Memory: size,
 //
 //   	// the properties below are optional
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	EnableExecuteCommand: jsii.Boolean(false),
@@ -46,7 +46,7 @@ import (
 //   		"secretsKey": secret,
 //   	},
 //   	User: jsii.String("user"),
-//   	Volumes: []EcsVolume{
+//   	Volumes: &[]EcsVolume{
 //   		ecsVolume,
 //   	},
 //   }

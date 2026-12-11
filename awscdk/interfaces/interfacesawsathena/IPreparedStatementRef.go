@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PreparedStatement.
-// Experimental.
 type IPreparedStatementRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PreparedStatement resource.
-	// Experimental.
 	PreparedStatementRef() *PreparedStatementReference
 }
 

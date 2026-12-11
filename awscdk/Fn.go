@@ -16,7 +16,7 @@ import (
 //
 //
 //   myBucketDeployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployMeWithoutExtractingFilesOnDestination"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Asset(path.join(__dirname, jsii.String("my-website"))),
 //   	},
 //   	DestinationBucket: DestinationBucket,

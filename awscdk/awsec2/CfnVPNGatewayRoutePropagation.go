@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVPNGatewayRoutePropagation := awscdk.Aws_ec2.NewCfnVPNGatewayRoutePropagation(this, jsii.String("MyCfnVPNGatewayRoutePropagation"), &CfnVPNGatewayRoutePropagationProps{
-//   	RouteTableIds: []*string{
+//   	RouteTableIds: &[]*string{
 //   		jsii.String("routeTableIds"),
 //   	},
 //   	VpnGatewayId: jsii.String("vpnGatewayId"),

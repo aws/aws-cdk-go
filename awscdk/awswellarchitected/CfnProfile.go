@@ -21,17 +21,17 @@ import (
 //   cfnProfile := awscdk.Aws_wellarchitected.NewCfnProfile(this, jsii.String("MyCfnProfile"), &CfnProfileProps{
 //   	ProfileDescription: jsii.String("profileDescription"),
 //   	ProfileName: jsii.String("profileName"),
-//   	ProfileQuestions: []interface{}{
+//   	ProfileQuestions: &[]interface{}{
 //   		&ProfileQuestionUpdateProperty{
 //   			QuestionId: jsii.String("questionId"),
-//   			SelectedChoiceIds: []*string{
+//   			SelectedChoiceIds: &[]*string{
 //   				jsii.String("selectedChoiceIds"),
 //   			},
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

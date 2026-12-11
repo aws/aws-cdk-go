@@ -11,7 +11,7 @@ package awsdirectoryservice
 //   cfnMicrosoftADProps := &CfnMicrosoftADProps{
 //   	Name: jsii.String("name"),
 //   	VpcSettings: &VpcSettingsProperty{
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

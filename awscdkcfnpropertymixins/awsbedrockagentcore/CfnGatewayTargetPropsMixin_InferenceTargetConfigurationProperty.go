@@ -20,9 +20,9 @@ package awsbedrockagentcore
 //   				Strip: jsii.Boolean(false),
 //   			},
 //   		},
-//   		Operations: []interface{}{
+//   		Operations: &[]interface{}{
 //   			&InferenceOperationConfigurationProperty{
-//   				Models: []interface{}{
+//   				Models: &[]interface{}{
 //   					&ModelEntryProperty{
 //   						Model: jsii.String("model"),
 //   					},

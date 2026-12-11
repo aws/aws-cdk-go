@@ -12,7 +12,7 @@ package awsapigatewayv2
 //   	AuthorizationType: jsii.String("authorizationType"),
 //
 //   	// the properties below are optional
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	AuthorizerId: jsii.String("authorizerId"),

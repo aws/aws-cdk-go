@@ -243,6 +243,30 @@ func (j *jsiiProxy_CfnRecordSet) validateSetAliasTargetParameters(val interface{
 	return nil
 }
 
+func (j *jsiiProxy_CfnRecordSet) validateSetAzAffinityParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnRecordSet_AZAffinityProperty:
+		val := val.(*CfnRecordSet_AZAffinityProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnRecordSet_AZAffinityProperty:
+		val_ := val.(CfnRecordSet_AZAffinityProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnRecordSet_AZAffinityProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnRecordSet) validateSetCidrRoutingConfigParameters(val interface{}) error {
 	switch val.(type) {
 	case awscdk.IResolvable:

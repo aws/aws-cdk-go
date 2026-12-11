@@ -14,7 +14,7 @@ import (
 //   cfnConnectAttachmentMixinProps := &CfnConnectAttachmentMixinProps{
 //   	CoreNetworkId: jsii.String("coreNetworkId"),
 //   	EdgeLocation: jsii.String("edgeLocation"),
-//   	NatGatewayRules: []interface{}{
+//   	NatGatewayRules: &[]interface{}{
 //   		&NatRuleProperty{
 //   			MatchSourceCidr: jsii.String("matchSourceCidr"),
 //   			NatCidr: jsii.String("natCidr"),
@@ -29,7 +29,7 @@ import (
 //   	ProposedSegmentChange: &ProposedSegmentChangeProperty{
 //   		AttachmentPolicyRuleNumber: jsii.Number(123),
 //   		SegmentName: jsii.String("segmentName"),
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -37,7 +37,7 @@ import (
 //   		},
 //   	},
 //   	RoutingPolicyLabel: jsii.String("routingPolicyLabel"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

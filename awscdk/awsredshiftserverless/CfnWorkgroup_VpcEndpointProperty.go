@@ -9,7 +9,7 @@ package awsredshiftserverless
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcEndpointProperty := &VpcEndpointProperty{
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		&NetworkInterfaceProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			NetworkInterfaceId: jsii.String("networkInterfaceId"),

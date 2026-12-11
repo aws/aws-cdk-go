@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnStackSetConstraint := awscdk.Aws_servicecatalog.NewCfnStackSetConstraint(this, jsii.String("MyCfnStackSetConstraint"), &CfnStackSetConstraintProps{
-//   	AccountList: []*string{
+//   	AccountList: &[]*string{
 //   		jsii.String("accountList"),
 //   	},
 //   	AdminRole: jsii.String("adminRole"),
@@ -27,7 +27,7 @@ import (
 //   	ExecutionRole: jsii.String("executionRole"),
 //   	PortfolioId: jsii.String("portfolioId"),
 //   	ProductId: jsii.String("productId"),
-//   	RegionList: []*string{
+//   	RegionList: &[]*string{
 //   		jsii.String("regionList"),
 //   	},
 //   	StackInstanceControl: jsii.String("stackInstanceControl"),

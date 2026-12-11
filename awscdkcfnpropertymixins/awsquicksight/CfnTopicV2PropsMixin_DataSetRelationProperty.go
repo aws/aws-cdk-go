@@ -10,13 +10,13 @@ package awsquicksight
 //
 //   dataSetRelationProperty := &DataSetRelationProperty{
 //   	Left: &DataSetRelationEndpointProperty{
-//   		ColumnNames: []*string{
+//   		ColumnNames: &[]*string{
 //   			jsii.String("columnNames"),
 //   		},
 //   		DataSetArn: jsii.String("dataSetArn"),
 //   	},
 //   	Right: &DataSetRelationEndpointProperty{
-//   		ColumnNames: []*string{
+//   		ColumnNames: &[]*string{
 //   			jsii.String("columnNames"),
 //   		},
 //   		DataSetArn: jsii.String("dataSetArn"),

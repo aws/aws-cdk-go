@@ -11,7 +11,6 @@ package awscdkgameliftalpha
 //   liveAlias := fleet.AddAlias(jsii.String("live"))
 //
 //   // You can also create a standalone alias
-//   // You can also create a standalone alias
 //   gamelift.NewAlias(this, jsii.String("TerminalAlias"), &AliasProps{
 //   	AliasName: jsii.String("terminal-alias"),
 //   	TerminalMessage: jsii.String("A terminal message"),

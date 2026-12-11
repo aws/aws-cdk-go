@@ -15,12 +15,12 @@ package awswisdom
 //   	Description: jsii.String("description"),
 //   	InputSchema: inputSchema,
 //   	Instruction: &ToolInstructionProperty{
-//   		Examples: []*string{
+//   		Examples: &[]*string{
 //   			jsii.String("examples"),
 //   		},
 //   		Instruction: jsii.String("instruction"),
 //   	},
-//   	OutputFilters: []interface{}{
+//   	OutputFilters: &[]interface{}{
 //   		&ToolOutputFilterProperty{
 //   			JsonPath: jsii.String("jsonPath"),
 //   			OutputConfiguration: &ToolOutputConfigurationProperty{
@@ -30,7 +30,7 @@ package awswisdom
 //   		},
 //   	},
 //   	OutputSchema: outputSchema,
-//   	OverrideInputValues: []interface{}{
+//   	OverrideInputValues: &[]interface{}{
 //   		&ToolOverrideInputValueProperty{
 //   			JsonPath: jsii.String("jsonPath"),
 //   			Value: &ToolOverrideInputValueConfigurationProperty{

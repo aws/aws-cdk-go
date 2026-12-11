@@ -14,7 +14,7 @@ import (
 //   cfnGuardrailMixinProps := &CfnGuardrailMixinProps{
 //   	AutomatedReasoningPolicyConfig: &AutomatedReasoningPolicyConfigProperty{
 //   		ConfidenceThreshold: jsii.Number(123),
-//   		Policies: []*string{
+//   		Policies: &[]*string{
 //   			jsii.String("policies"),
 //   		},
 //   	},
@@ -24,17 +24,17 @@ import (
 //   		ContentFiltersTierConfig: &ContentFiltersTierConfigProperty{
 //   			TierName: jsii.String("tierName"),
 //   		},
-//   		FiltersConfig: []interface{}{
+//   		FiltersConfig: &[]interface{}{
 //   			&ContentFilterConfigProperty{
 //   				InputAction: jsii.String("inputAction"),
 //   				InputEnabled: jsii.Boolean(false),
-//   				InputModalities: []*string{
+//   				InputModalities: &[]*string{
 //   					jsii.String("inputModalities"),
 //   				},
 //   				InputStrength: jsii.String("inputStrength"),
 //   				OutputAction: jsii.String("outputAction"),
 //   				OutputEnabled: jsii.Boolean(false),
-//   				OutputModalities: []*string{
+//   				OutputModalities: &[]*string{
 //   					jsii.String("outputModalities"),
 //   				},
 //   				OutputStrength: jsii.String("outputStrength"),
@@ -43,7 +43,7 @@ import (
 //   		},
 //   	},
 //   	ContextualGroundingPolicyConfig: &ContextualGroundingPolicyConfigProperty{
-//   		FiltersConfig: []interface{}{
+//   		FiltersConfig: &[]interface{}{
 //   			&ContextualGroundingFilterConfigProperty{
 //   				Action: jsii.String("action"),
 //   				Enabled: jsii.Boolean(false),
@@ -59,7 +59,7 @@ import (
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	Name: jsii.String("name"),
 //   	SensitiveInformationPolicyConfig: &SensitiveInformationPolicyConfigProperty{
-//   		PiiEntitiesConfig: []interface{}{
+//   		PiiEntitiesConfig: &[]interface{}{
 //   			&PiiEntityConfigProperty{
 //   				Action: jsii.String("action"),
 //   				InputAction: jsii.String("inputAction"),
@@ -69,7 +69,7 @@ import (
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		RegexesConfig: []interface{}{
+//   		RegexesConfig: &[]interface{}{
 //   			&RegexConfigProperty{
 //   				Action: jsii.String("action"),
 //   				Description: jsii.String("description"),
@@ -82,17 +82,17 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TopicPolicyConfig: &TopicPolicyConfigProperty{
-//   		TopicsConfig: []interface{}{
+//   		TopicsConfig: &[]interface{}{
 //   			&TopicConfigProperty{
 //   				Definition: jsii.String("definition"),
-//   				Examples: []*string{
+//   				Examples: &[]*string{
 //   					jsii.String("examples"),
 //   				},
 //   				InputAction: jsii.String("inputAction"),
@@ -108,7 +108,7 @@ import (
 //   		},
 //   	},
 //   	WordPolicyConfig: &WordPolicyConfigProperty{
-//   		ManagedWordListsConfig: []interface{}{
+//   		ManagedWordListsConfig: &[]interface{}{
 //   			&ManagedWordsConfigProperty{
 //   				InputAction: jsii.String("inputAction"),
 //   				InputEnabled: jsii.Boolean(false),
@@ -117,7 +117,7 @@ import (
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		WordsConfig: []interface{}{
+//   		WordsConfig: &[]interface{}{
 //   			&WordConfigProperty{
 //   				InputAction: jsii.String("inputAction"),
 //   				InputEnabled: jsii.Boolean(false),

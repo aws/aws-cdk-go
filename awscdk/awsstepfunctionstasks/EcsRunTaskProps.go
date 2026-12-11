@@ -34,10 +34,10 @@ import (
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	AssignPublicIp: jsii.Boolean(true),
-//   	ContainerOverrides: []ContainerOverride{
+//   	ContainerOverrides: &[]ContainerOverride{
 //   		&ContainerOverride{
 //   			ContainerDefinition: *ContainerDefinition,
-//   			Environment: []TaskEnvironmentVariable{
+//   			Environment: &[]TaskEnvironmentVariable{
 //   				&TaskEnvironmentVariable{
 //   					Name: jsii.String("SOME_KEY"),
 //   					Value: sfn.JsonPath_StringAt(jsii.String("$.SomeKey")),

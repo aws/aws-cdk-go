@@ -9,7 +9,7 @@ package awsamplifyuibuilder
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   fileUploaderFieldConfigProperty := &FileUploaderFieldConfigProperty{
-//   	AcceptedFileTypes: []*string{
+//   	AcceptedFileTypes: &[]*string{
 //   		jsii.String("acceptedFileTypes"),
 //   	},
 //   	AccessLevel: jsii.String("accessLevel"),

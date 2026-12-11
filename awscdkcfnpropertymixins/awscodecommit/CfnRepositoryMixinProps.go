@@ -23,20 +23,20 @@ import (
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	RepositoryDescription: jsii.String("repositoryDescription"),
 //   	RepositoryName: jsii.String("repositoryName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Triggers: []interface{}{
+//   	Triggers: &[]interface{}{
 //   		&RepositoryTriggerProperty{
-//   			Branches: []*string{
+//   			Branches: &[]*string{
 //   				jsii.String("branches"),
 //   			},
 //   			CustomData: jsii.String("customData"),
 //   			DestinationArn: jsii.String("destinationArn"),
-//   			Events: []*string{
+//   			Events: &[]*string{
 //   				jsii.String("events"),
 //   			},
 //   			Name: jsii.String("name"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Accessor.
-// Experimental.
 type IAccessorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Accessor resource.
-	// Experimental.
 	AccessorRef() *AccessorReference
 }
 

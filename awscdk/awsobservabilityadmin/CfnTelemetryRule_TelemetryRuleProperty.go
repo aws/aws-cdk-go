@@ -17,27 +17,27 @@ package awsobservabilityadmin
 //   	AllRegions: jsii.Boolean(false),
 //   	DestinationConfiguration: &TelemetryDestinationConfigurationProperty{
 //   		CloudtrailParameters: &CloudtrailParametersProperty{
-//   			AdvancedEventSelectors: []interface{}{
+//   			AdvancedEventSelectors: &[]interface{}{
 //   				&AdvancedEventSelectorProperty{
-//   					FieldSelectors: []interface{}{
+//   					FieldSelectors: &[]interface{}{
 //   						&AdvancedFieldSelectorProperty{
-//   							EndsWith: []*string{
+//   							EndsWith: &[]*string{
 //   								jsii.String("endsWith"),
 //   							},
-//   							EqualTo: []*string{
+//   							EqualTo: &[]*string{
 //   								jsii.String("equalTo"),
 //   							},
 //   							Field: jsii.String("field"),
-//   							NotEndsWith: []*string{
+//   							NotEndsWith: &[]*string{
 //   								jsii.String("notEndsWith"),
 //   							},
-//   							NotEquals: []*string{
+//   							NotEquals: &[]*string{
 //   								jsii.String("notEquals"),
 //   							},
-//   							NotStartsWith: []*string{
+//   							NotStartsWith: &[]*string{
 //   								jsii.String("notStartsWith"),
 //   							},
-//   							StartsWith: []*string{
+//   							StartsWith: &[]*string{
 //   								jsii.String("startsWith"),
 //   							},
 //   						},
@@ -56,7 +56,7 @@ package awsobservabilityadmin
 //   		},
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		LogDeliveryParameters: &LogDeliveryParametersProperty{
-//   			LogTypes: []*string{
+//   			LogTypes: &[]*string{
 //   				jsii.String("logTypes"),
 //   			},
 //   		},
@@ -72,10 +72,10 @@ package awsobservabilityadmin
 //   		WafLoggingParameters: &WAFLoggingParametersProperty{
 //   			LoggingFilter: &LoggingFilterProperty{
 //   				DefaultBehavior: jsii.String("defaultBehavior"),
-//   				Filters: []interface{}{
+//   				Filters: &[]interface{}{
 //   					&FilterProperty{
 //   						Behavior: jsii.String("behavior"),
-//   						Conditions: []interface{}{
+//   						Conditions: &[]interface{}{
 //   							&ConditionProperty{
 //   								ActionCondition: &ActionConditionProperty{
 //   									Action: jsii.String("action"),
@@ -90,7 +90,7 @@ package awsobservabilityadmin
 //   				},
 //   			},
 //   			LogType: jsii.String("logType"),
-//   			RedactedFields: []interface{}{
+//   			RedactedFields: &[]interface{}{
 //   				&FieldToMatchProperty{
 //   					Method: jsii.String("method"),
 //   					QueryString: jsii.String("queryString"),
@@ -102,11 +102,11 @@ package awsobservabilityadmin
 //   			},
 //   		},
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	SelectionCriteria: jsii.String("selectionCriteria"),
-//   	TelemetrySourceTypes: []*string{
+//   	TelemetrySourceTypes: &[]*string{
 //   		jsii.String("telemetrySourceTypes"),
 //   	},
 //   }

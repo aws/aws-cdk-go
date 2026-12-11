@@ -23,7 +23,7 @@ import (
 //   cfnPortalProductPropsMixin := awscdkcfnpropertymixins.Aws_apigatewayv2.NewCfnPortalProductPropsMixin(&CfnPortalProductMixinProps{
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

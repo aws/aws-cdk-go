@@ -29,7 +29,7 @@ import (
 //   stepScalingPolicy := awscdk.Aws_autoscaling.NewStepScalingPolicy(this, jsii.String("MyStepScalingPolicy"), &StepScalingPolicyProps{
 //   	AutoScalingGroup: autoScalingGroupRef,
 //   	Metric: metric,
-//   	ScalingSteps: []ScalingInterval{
+//   	ScalingSteps: &[]ScalingInterval{
 //   		&ScalingInterval{
 //   			Change: jsii.Number(123),
 //

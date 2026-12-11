@@ -9,26 +9,26 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   googleDriveConfigurationProperty := &GoogleDriveConfigurationProperty{
-//   	ExcludeMimeTypes: []*string{
+//   	ExcludeMimeTypes: &[]*string{
 //   		jsii.String("excludeMimeTypes"),
 //   	},
-//   	ExcludeSharedDrives: []*string{
+//   	ExcludeSharedDrives: &[]*string{
 //   		jsii.String("excludeSharedDrives"),
 //   	},
-//   	ExcludeUserAccounts: []*string{
+//   	ExcludeUserAccounts: &[]*string{
 //   		jsii.String("excludeUserAccounts"),
 //   	},
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
 //   		},
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   	SecretArn: jsii.String("secretArn"),

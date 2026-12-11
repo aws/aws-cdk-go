@@ -9,7 +9,7 @@ package awsbackup
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   indexActionsResourceTypeProperty := &IndexActionsResourceTypeProperty{
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   }

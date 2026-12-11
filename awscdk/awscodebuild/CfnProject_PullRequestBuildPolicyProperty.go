@@ -10,7 +10,7 @@ package awscodebuild
 //   	RequiresCommentApproval: jsii.String("requiresCommentApproval"),
 //
 //   	// the properties below are optional
-//   	ApproverRoles: []*string{
+//   	ApproverRoles: &[]*string{
 //   		jsii.String("approverRoles"),
 //   	},
 //   }

@@ -15,7 +15,7 @@ package awsconnect
 //   		MaxPointValue: jsii.Number(123),
 //   		MinPointValue: jsii.Number(123),
 //   	},
-//   	ScoreThresholds: []interface{}{
+//   	ScoreThresholds: &[]interface{}{
 //   		&EvaluationFormScoreThresholdProperty{
 //   			MaxScorePercentage: jsii.Number(123),
 //   			MinScorePercentage: jsii.Number(123),

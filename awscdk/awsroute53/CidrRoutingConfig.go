@@ -13,9 +13,9 @@ import (
 //
 //   cidrCollection := route53.NewCfnCidrCollection(this, jsii.String("CidrCollection"), &CfnCidrCollectionProps{
 //   	Name: jsii.String("test-collection"),
-//   	Locations: []interface{}{
+//   	Locations: &[]interface{}{
 //   		&LocationProperty{
-//   			CidrList: []*string{
+//   			CidrList: &[]*string{
 //   				jsii.String("192.168.1.0/24"),
 //   			},
 //   			LocationName: jsii.String("my_location"),

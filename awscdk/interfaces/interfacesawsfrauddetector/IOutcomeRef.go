@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Outcome.
-// Experimental.
 type IOutcomeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Outcome resource.
-	// Experimental.
 	OutcomeRef() *OutcomeReference
 }
 

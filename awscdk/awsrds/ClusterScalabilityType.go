@@ -22,7 +22,7 @@ package awsrds
 //   	// Requires I/O optimized storage type
 //   	StorageType: rds.DBClusterStorageType_AURORA_IOPT1,
 //   	// Requires exporting the PostgreSQL log to Amazon CloudWatch Logs.
-//   	CloudwatchLogsExports: []*string{
+//   	CloudwatchLogsExports: &[]*string{
 //   		jsii.String("postgresql"),
 //   	},
 //   })

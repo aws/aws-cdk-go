@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UsagePlanKey.
-// Experimental.
 type IUsagePlanKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UsagePlanKey resource.
-	// Experimental.
 	UsagePlanKeyRef() *UsagePlanKeyReference
 }
 

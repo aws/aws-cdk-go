@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OIDCProvider.
-// Experimental.
 type IOIDCProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OIDCProvider resource.
-	// Experimental.
 	OidcProviderRef() *OIDCProviderReference
 }
 

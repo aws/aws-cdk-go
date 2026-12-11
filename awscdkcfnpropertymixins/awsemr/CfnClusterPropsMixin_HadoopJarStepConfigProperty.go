@@ -11,12 +11,12 @@ package awsemr
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   hadoopJarStepConfigProperty := &HadoopJarStepConfigProperty{
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
 //   	Jar: jsii.String("jar"),
 //   	MainClass: jsii.String("mainClass"),
-//   	StepProperties: []interface{}{
+//   	StepProperties: &[]interface{}{
 //   		&KeyValueProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

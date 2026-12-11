@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkerConfiguration.
-// Experimental.
 type IWorkerConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkerConfiguration resource.
-	// Experimental.
 	WorkerConfigurationRef() *WorkerConfigurationReference
 }
 

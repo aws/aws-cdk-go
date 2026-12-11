@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MailManagerAddonSubscription.
-// Experimental.
 type IMailManagerAddonSubscriptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MailManagerAddonSubscription resource.
-	// Experimental.
 	MailManagerAddonSubscriptionRef() *MailManagerAddonSubscriptionReference
 }
 

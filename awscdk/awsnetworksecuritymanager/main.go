@@ -155,8 +155,16 @@ func init() {
 		reflect.TypeOf((*CfnPolicy_AssociatedTemplateAndRuleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_networksecuritymanager.CfnPolicy.IgwFirewallConfigProperty",
+		reflect.TypeOf((*CfnPolicy_IgwFirewallConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_networksecuritymanager.CfnPolicy.PolicyConfigurationProperty",
 		reflect.TypeOf((*CfnPolicy_PolicyConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_networksecuritymanager.CfnPolicy.SubnetConnectivityOverrideProperty",
+		reflect.TypeOf((*CfnPolicy_SubnetConnectivityOverrideProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_networksecuritymanager.CfnPolicy.WafConfigProperty",
@@ -277,6 +285,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "scopeName", GoGetter: "ScopeName"},
 			_jsii_.MemberProperty{JsiiProperty: "scopeRef", GoGetter: "ScopeRef"},
 			_jsii_.MemberMethod{JsiiMethod: "shouldSynthesize", GoMethod: "ShouldSynthesize"},
+			_jsii_.MemberProperty{JsiiProperty: "specializedScopeType", GoGetter: "SpecializedScopeType"},
 			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
 			_jsii_.MemberProperty{JsiiProperty: "tags", GoGetter: "Tags"},
 			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Macro.
-// Experimental.
 type IMacroRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Macro resource.
-	// Experimental.
 	MacroRef() *MacroReference
 }
 

@@ -142,7 +142,7 @@ Configure custom infrastructure and distribution settings:
 ```go
 infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this, jsii.String("Infrastructure"), &InfrastructureConfigurationProps{
 	InfrastructureConfigurationName: jsii.String("production-infrastructure"),
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.InstanceType_*Of(ec2.InstanceClass_COMPUTE7_INTEL, ec2.InstanceSize_LARGE),
 	},
 	Vpc: vpc,
@@ -154,7 +154,7 @@ infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this,
 distributionConfiguration := imagebuilder.NewDistributionConfiguration(this, jsii.String("Distribution"))
 distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 	AmiName: jsii.String("production-ami-{{ imagebuilder:buildDate }}"),
-	AmiTargetAccountIds: []*string{
+	AmiTargetAccountIds: &[]*string{
 		jsii.String("123456789012"),
 		jsii.String("098765432109"),
 	},
@@ -196,7 +196,7 @@ Use AWS-managed workflows for common pipeline phases:
 ```go
 workflowPipeline := imagebuilder.NewImagePipeline(this, jsii.String("WorkflowPipeline"), &ImagePipelineProps{
 	Recipe: exampleImageRecipe,
-	Workflows: []WorkflowConfiguration{
+	Workflows: &[]WorkflowConfiguration{
 		&WorkflowConfiguration{
 			Workflow: imagebuilder.AmazonManagedWorkflow_BuildImage(this, jsii.String("BuildWorkflow")),
 		},
@@ -212,7 +212,7 @@ For container pipelines, use container-specific workflows:
 ```go
 containerWorkflowPipeline := imagebuilder.NewImagePipeline(this, jsii.String("ContainerWorkflowPipeline"), &ImagePipelineProps{
 	Recipe: exampleContainerRecipe,
-	Workflows: []WorkflowConfiguration{
+	Workflows: &[]WorkflowConfiguration{
 		&WorkflowConfiguration{
 			Workflow: imagebuilder.AmazonManagedWorkflow_BuildContainer(this, jsii.String("BuildContainer")),
 		},
@@ -237,7 +237,7 @@ scannedContainerPipeline := imagebuilder.NewImagePipeline(this, jsii.String("Sca
 	Recipe: exampleContainerRecipe,
 	ImageScanningEnabled: jsii.Boolean(true),
 	ImageScanningEcrRepository: scanningRepository,
-	ImageScanningEcrTags: []*string{
+	ImageScanningEcrTags: &[]*string{
 		jsii.String("security-scan"),
 		jsii.String("latest"),
 	},
@@ -382,7 +382,7 @@ Configure custom infrastructure and distribution settings:
 ```go
 infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this, jsii.String("Infrastructure"), &InfrastructureConfigurationProps{
 	InfrastructureConfigurationName: jsii.String("production-infrastructure"),
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.InstanceType_*Of(ec2.InstanceClass_COMPUTE7_INTEL, ec2.InstanceSize_LARGE),
 	},
 	Vpc: vpc,
@@ -394,7 +394,7 @@ infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this,
 distributionConfiguration := imagebuilder.NewDistributionConfiguration(this, jsii.String("Distribution"))
 distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 	AmiName: jsii.String("production-ami-{{ imagebuilder:buildDate }}"),
-	AmiTargetAccountIds: []*string{
+	AmiTargetAccountIds: &[]*string{
 		jsii.String("123456789012"),
 		jsii.String("098765432109"),
 	},
@@ -430,7 +430,7 @@ Use workflows for custom build, test, and distribution processes:
 ```go
 imageWithWorkflows := imagebuilder.NewImage(this, jsii.String("ImageWithWorkflows"), &ImageProps{
 	Recipe: exampleImageRecipe,
-	Workflows: []WorkflowConfiguration{
+	Workflows: &[]WorkflowConfiguration{
 		&WorkflowConfiguration{
 			Workflow: imagebuilder.AmazonManagedWorkflow_BuildImage(this, jsii.String("BuildWorkflow")),
 		},
@@ -452,7 +452,7 @@ advancedContainerImage := imagebuilder.NewImage(this, jsii.String("AdvancedConta
 	Recipe: exampleContainerRecipe,
 	ImageScanningEnabled: jsii.Boolean(true),
 	ImageScanningEcrRepository: scanningRepository,
-	ImageScanningEcrTags: []*string{
+	ImageScanningEcrTags: &[]*string{
 		jsii.String("security-scan"),
 		jsii.String("latest"),
 	},
@@ -576,7 +576,7 @@ customComponent := imagebuilder.NewComponent(this, jsii.String("MyComponent"), &
 
 imageRecipe := imagebuilder.NewImageRecipe(this, jsii.String("ComponentImageRecipe"), &ImageRecipeProps{
 	BaseImage: imagebuilder.BaseImage_*FromSsmParameterName(jsii.String("/aws/service/ami-amazon-linux-latest/al2023-ami-minimal-kernel-default-x86_64")),
-	Components: []ComponentConfiguration{
+	Components: &[]ComponentConfiguration{
 		&ComponentConfiguration{
 			Component: customComponent,
 		},
@@ -591,7 +591,7 @@ Use pre-built AWS components:
 ```go
 imageRecipe := imagebuilder.NewImageRecipe(this, jsii.String("AmazonManagedImageRecipe"), &ImageRecipeProps{
 	BaseImage: imagebuilder.BaseImage_*FromSsmParameterName(jsii.String("/aws/service/ami-amazon-linux-latest/al2023-ami-minimal-kernel-default-x86_64")),
-	Components: []ComponentConfiguration{
+	Components: &[]ComponentConfiguration{
 		&ComponentConfiguration{
 			Component: imagebuilder.AmazonManagedComponent_UpdateOs(this, jsii.String("UpdateOS"), &AmazonManagedComponentOptions{
 				Platform: imagebuilder.Platform_LINUX,
@@ -615,7 +615,7 @@ parameterizedComponent := imagebuilder.Component_FromComponentName(this, jsii.St
 
 imageRecipe := imagebuilder.NewImageRecipe(this, jsii.String("ParameterizedImageRecipe"), &ImageRecipeProps{
 	BaseImage: imagebuilder.BaseImage_*FromSsmParameterName(jsii.String("/aws/service/ami-amazon-linux-latest/al2023-ami-minimal-kernel-default-x86_64")),
-	Components: []ComponentConfiguration{
+	Components: &[]ComponentConfiguration{
 		&ComponentConfiguration{
 			Component: parameterizedComponent,
 			Parameters: map[string]ComponentParameterValue{
@@ -636,7 +636,7 @@ Configure storage for the build instance:
 ```go
 imageRecipe := imagebuilder.NewImageRecipe(this, jsii.String("BlockDeviceImageRecipe"), &ImageRecipeProps{
 	BaseImage: imagebuilder.BaseImage_*FromSsmParameterName(jsii.String("/aws/service/ami-amazon-linux-latest/al2023-ami-minimal-kernel-default-x86_64")),
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/sda1"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(100), &EbsDeviceOptions{
@@ -751,7 +751,7 @@ customComponent := imagebuilder.NewComponent(this, jsii.String("MyComponent"), &
 containerRecipe := imagebuilder.NewContainerRecipe(this, jsii.String("ComponentContainerRecipe"), &ContainerRecipeProps{
 	BaseImage: imagebuilder.BaseContainerImage_*FromDockerHub(jsii.String("amazonlinux"), jsii.String("latest")),
 	TargetRepository: imagebuilder.Repository_*FromEcr(ecr.Repository_*FromRepositoryName(this, jsii.String("Repository"), jsii.String("my-container-repo"))),
-	Components: []ComponentConfiguration{
+	Components: &[]ComponentConfiguration{
 		&ComponentConfiguration{
 			Component: customComponent,
 		},
@@ -767,7 +767,7 @@ Use pre-built AWS components:
 containerRecipe := imagebuilder.NewContainerRecipe(this, jsii.String("AmazonManagedContainerRecipe"), &ContainerRecipeProps{
 	BaseImage: imagebuilder.BaseContainerImage_*FromDockerHub(jsii.String("amazonlinux"), jsii.String("latest")),
 	TargetRepository: imagebuilder.Repository_*FromEcr(ecr.Repository_*FromRepositoryName(this, jsii.String("Repository"), jsii.String("my-container-repo"))),
-	Components: []ComponentConfiguration{
+	Components: &[]ComponentConfiguration{
 		&ComponentConfiguration{
 			Component: imagebuilder.AmazonManagedComponent_UpdateOs(this, jsii.String("UpdateOS"), &AmazonManagedComponentOptions{
 				Platform: imagebuilder.Platform_LINUX,
@@ -812,7 +812,7 @@ containerRecipe := imagebuilder.NewContainerRecipe(this, jsii.String("InstanceCo
 	// Custom ECS-optimized AMI for building
 	InstanceImage: imagebuilder.ContainerInstanceImage_FromSsmParameterName(jsii.String("/aws/service/ecs/optimized-ami/amazon-linux-2023/recommended/image_id")),
 	// Additional storage for build process
-	InstanceBlockDevices: []BlockDevice{
+	InstanceBlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/xvda"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(50), &EbsDeviceOptions{
@@ -942,7 +942,7 @@ Phases group steps together, which run in sequence when building, validating or 
 ```go
 phase := &ComponentDocumentPhase{
 	Name: imagebuilder.ComponentPhaseName_BUILD,
-	Steps: []ComponentDocumentStep{
+	Steps: &[]ComponentDocumentStep{
 		&ComponentDocumentStep{
 			Name: jsii.String("configure-app"),
 			Action: imagebuilder.ComponentAction_CREATE_FILE,
@@ -964,10 +964,10 @@ component := imagebuilder.NewComponent(this, jsii.String("StructuredComponent"),
 	Platform: imagebuilder.Platform_LINUX,
 	Data: imagebuilder.ComponentData_FromComponentDocumentJsonObject(&ComponentDocument{
 		SchemaVersion: imagebuilder.ComponentSchemaVersion_V1_0,
-		Phases: []ComponentDocumentPhase{
+		Phases: &[]ComponentDocumentPhase{
 			&ComponentDocumentPhase{
 				Name: imagebuilder.ComponentPhaseName_BUILD,
-				Steps: []ComponentDocumentStep{
+				Steps: &[]ComponentDocumentStep{
 					&ComponentDocumentStep{
 						Name: jsii.String("install-with-timeout"),
 						Action: imagebuilder.ComponentAction_EXECUTE_BASH,
@@ -1078,7 +1078,7 @@ infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this,
 	InfrastructureConfigurationName: jsii.String("test-infrastructure-configuration"),
 	Description: jsii.String("An Infrastructure Configuration"),
 	// Optional - instance types to use for build/test
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.InstanceType_*Of(ec2.InstanceClass_STANDARD7_INTEL, ec2.InstanceSize_LARGE),
 		ec2.InstanceType_*Of(ec2.InstanceClass_BURSTABLE3, ec2.InstanceSize_LARGE),
 	},
@@ -1087,7 +1087,7 @@ infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this,
 		InstanceProfileName: jsii.String("test-instance-profile"),
 		Role: iam.NewRole(this, jsii.String("InstanceProfileRole"), &RoleProps{
 			AssumedBy: iam.ServicePrincipal_FromStaticServicePrincipleName(jsii.String("ec2.amazonaws.com")),
-			ManagedPolicies: []IManagedPolicy{
+			ManagedPolicies: &[]IManagedPolicy{
 				iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("AmazonSSMManagedInstanceCore")),
 				iam.ManagedPolicy_*FromAwsManagedPolicyName(jsii.String("EC2InstanceProfileForImageBuilder")),
 			},
@@ -1098,7 +1098,7 @@ infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this,
 	SubnetSelection: &SubnetSelection{
 		SubnetType: ec2.SubnetType_PUBLIC,
 	},
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		ec2.SecurityGroup_FromSecurityGroupId(this, jsii.String("SecurityGroup"), vpc.VpcDefaultSecurityGroup),
 	},
 	KeyPair: ec2.KeyPair_FromKeyPairName(this, jsii.String("KeyPair"), jsii.String("imagebuilder-instance-key-pair")),
@@ -1143,11 +1143,11 @@ templates, SSM parameters, etc.:
 distributionConfiguration := imagebuilder.NewDistributionConfiguration(this, jsii.String("DistributionConfiguration"), &DistributionConfigurationProps{
 	DistributionConfigurationName: jsii.String("test-distribution-configuration"),
 	Description: jsii.String("A Distribution Configuration"),
-	AmiDistributions: []AmiDistribution{
+	AmiDistributions: &[]AmiDistribution{
 		&AmiDistribution{
 			// Distribute AMI to us-east-2 and publish the AMI ID to an SSM parameter
 			Region: jsii.String("us-east-2"),
-			SsmParameters: []SSMParameterConfigurations{
+			SsmParameters: &[]SSMParameterConfigurations{
 				&SSMParameterConfigurations{
 					Parameter: ssm.StringParameter_FromStringParameterAttributes(this, jsii.String("CrossRegionParameter"), &StringParameterAttributes{
 						ParameterName: jsii.String("/imagebuilder/ami"),
@@ -1167,13 +1167,13 @@ distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 		AliasName: jsii.String("alias/distribution-encryption-key"),
 	}),
 	// Copy the AMI to different accounts
-	AmiTargetAccountIds: []*string{
+	AmiTargetAccountIds: &[]*string{
 		jsii.String("123456789012"),
 		jsii.String("098765432109"),
 	},
 	// Add launch permissions on the AMI
 	AmiLaunchPermission: &AmiLaunchPermission{
-		OrganizationArns: []*string{
+		OrganizationArns: &[]*string{
 			this.FormatArn(&ArnComponents{
 				Region: jsii.String(""),
 				Service: jsii.String("organizations"),
@@ -1181,7 +1181,7 @@ distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 				ResourceName: jsii.String("o-1234567abc"),
 			}),
 		},
-		OrganizationalUnitArns: []*string{
+		OrganizationalUnitArns: &[]*string{
 			this.*FormatArn(&ArnComponents{
 				Region: jsii.String(""),
 				Service: jsii.String("organizations"),
@@ -1190,7 +1190,7 @@ distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 			}),
 		},
 		IsPublicUserGroup: jsii.Boolean(true),
-		AccountIds: []*string{
+		AccountIds: &[]*string{
 			jsii.String("234567890123"),
 		},
 	},
@@ -1200,7 +1200,7 @@ distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 		"Version": jsii.String("{{ imagebuilder:buildVersion }}"),
 	},
 	// Optional - publish the distributed AMI ID to an SSM parameter
-	SsmParameters: []SSMParameterConfigurations{
+	SsmParameters: &[]SSMParameterConfigurations{
 		&SSMParameterConfigurations{
 			Parameter: ssm.StringParameter_*FromStringParameterAttributes(this, jsii.String("Parameter"), &StringParameterAttributes{
 				ParameterName: jsii.String("/imagebuilder/ami"),
@@ -1217,7 +1217,7 @@ distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 		},
 	},
 	// Optional - create a new launch template version with the distributed AMI ID
-	LaunchTemplates: []LaunchTemplateConfiguration{
+	LaunchTemplates: &[]LaunchTemplateConfiguration{
 		&LaunchTemplateConfiguration{
 			LaunchTemplate: ec2.LaunchTemplate_FromLaunchTemplateAttributes(this, jsii.String("LaunchTemplate"), &LaunchTemplateAttributes{
 				LaunchTemplateId: jsii.String("lt-1234"),
@@ -1233,7 +1233,7 @@ distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 		},
 	},
 	// Optional - enable Fast Launch on an imported launch template
-	FastLaunchConfigurations: []FastLaunchConfiguration{
+	FastLaunchConfigurations: &[]FastLaunchConfiguration{
 		&FastLaunchConfiguration{
 			Enabled: jsii.Boolean(true),
 			LaunchTemplate: ec2.LaunchTemplate_*FromLaunchTemplateAttributes(this, jsii.String("FastLaunchLT"), &LaunchTemplateAttributes{
@@ -1244,7 +1244,7 @@ distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 		},
 	},
 	// Optional - license configurations to apply to the AMI
-	LicenseConfigurationArns: []*string{
+	LicenseConfigurationArns: &[]*string{
 		jsii.String("arn:aws:license-manager:us-west-2:123456789012:license-configuration:lic-abcdefghijklmnopqrstuvwxyz"),
 	},
 })
@@ -1274,7 +1274,7 @@ containerDistributionConfiguration := imagebuilder.NewDistributionConfiguration(
 containerDistributionConfiguration.AddContainerDistributions(&ContainerDistribution{
 	ContainerRepository: ContainerRepository,
 	ContainerDescription: jsii.String("Test container image"),
-	ContainerTags: []*string{
+	ContainerTags: &[]*string{
 		jsii.String("latest"),
 		jsii.String("latest-1.0"),
 	},
@@ -1520,7 +1520,7 @@ Create a lifecycle policy to automatically delete old AMI images after 30 days:
 ```go
 lifecyclePolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("MyLifecyclePolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1545,7 +1545,7 @@ Create a lifecycle policy to keep only the 10 most recent container images:
 ```go
 containerLifecyclePolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("ContainerLifecyclePolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_CONTAINER_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1574,7 +1574,7 @@ Apply lifecycle policies to images with specific tags:
 ```go
 tagBasedPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("TagBasedPolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1611,7 +1611,7 @@ containerRecipe := imagebuilder.NewContainerRecipe(this, jsii.String("MyContaine
 
 recipeBasedPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("RecipeBasedPolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1624,7 +1624,7 @@ recipeBasedPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("RecipeBa
 		},
 	},
 	ResourceSelection: &LifecyclePolicyResourceSelection{
-		Recipes: []IRecipeBase{
+		Recipes: &[]IRecipeBase{
 			imageRecipe,
 			containerRecipe,
 		},
@@ -1641,7 +1641,7 @@ Delete images older than a specific time period:
 ```go
 ageBasedPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("AgeBasedPolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1671,7 +1671,7 @@ Keep only a specific number of the most recent images:
 ```go
 countBasedPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("CountBasedPolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_CONTAINER_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1698,7 +1698,7 @@ Implement a graduated approach with multiple actions:
 ```go
 graduatedPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("GraduatedPolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			// First: Deprecate images after 30 days
 			Action: &LifecyclePolicyAction{
@@ -1757,7 +1757,7 @@ Exclude specific AMIs from lifecycle actions based on various criteria:
 ```go
 excludeAmisPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("ExcludeAmisPolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1773,12 +1773,12 @@ excludeAmisPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("ExcludeA
 					 // Exclude public AMIs
 					LastLaunched: awscdk.Duration_*Days(jsii.Number(7)),
 					 // Exclude AMIs launched in last 7 days
-					Regions: []*string{
+					Regions: &[]*string{
 						jsii.String("us-west-2"),
 						jsii.String("eu-west-1"),
 					},
 					 // Exclude AMIs in specific regions
-					SharedAccounts: []*string{
+					SharedAccounts: &[]*string{
 						jsii.String("123456789012"),
 					},
 					 // Exclude AMIs shared with specific accounts
@@ -1805,7 +1805,7 @@ Exclude Image Builder images with protective tags:
 ```go
 excludeImagesPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("ExcludeImagesPolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_CONTAINER_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1842,7 +1842,7 @@ Provide your own IAM execution role with specific permissions:
 ```go
 executionRole := iam.NewRole(this, jsii.String("LifecycleExecutionRole"), &RoleProps{
 	AssumedBy: iam.NewServicePrincipal(jsii.String("imagebuilder.amazonaws.com")),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("service-role/EC2ImageBuilderLifecycleExecutionPolicy")),
 	},
 })
@@ -1850,7 +1850,7 @@ executionRole := iam.NewRole(this, jsii.String("LifecycleExecutionRole"), &RoleP
 customRolePolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("CustomRolePolicy"), &LifecyclePolicyProps{
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
 	ExecutionRole: executionRole,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,
@@ -1880,7 +1880,7 @@ disabledPolicy := imagebuilder.NewLifecyclePolicy(this, jsii.String("DisabledPol
 	Description: jsii.String("A lifecycle policy that is temporarily disabled"),
 	Status: imagebuilder.LifecyclePolicyStatus_DISABLED,
 	ResourceType: imagebuilder.LifecyclePolicyResourceType_AMI_IMAGE,
-	Details: []LifecyclePolicyDetail{
+	Details: &[]LifecyclePolicyDetail{
 		&LifecyclePolicyDetail{
 			Action: &LifecyclePolicyAction{
 				Type: imagebuilder.LifecyclePolicyActionType_DELETE,

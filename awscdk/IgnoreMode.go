@@ -6,7 +6,7 @@ package awscdk
 // Example:
 //   lambda.NewFunction(this, jsii.String("Function"), &FunctionProps{
 //   	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("my-python-handler")), &AssetOptions{
-//   		Exclude: []*string{
+//   		Exclude: &[]*string{
 //   			jsii.String("*.ignore"),
 //   		},
 //   		IgnoreMode: awscdk.IgnoreMode_DOCKER,

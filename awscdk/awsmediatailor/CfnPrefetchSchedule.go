@@ -27,7 +27,7 @@ import (
 //   		EndTime: jsii.String("endTime"),
 //
 //   		// the properties below are optional
-//   		AvailMatchingCriteria: []interface{}{
+//   		AvailMatchingCriteria: &[]interface{}{
 //   			&AvailMatchingCriteriaProperty{
 //   				DynamicVariable: jsii.String("dynamicVariable"),
 //   				Operator: jsii.String("operator"),
@@ -38,7 +38,7 @@ import (
 //   	RecurringPrefetchConfiguration: &RecurringPrefetchConfigurationProperty{
 //   		EndTime: jsii.String("endTime"),
 //   		RecurringConsumption: &RecurringConsumptionProperty{
-//   			AvailMatchingCriteria: []interface{}{
+//   			AvailMatchingCriteria: &[]interface{}{
 //   				&AvailMatchingCriteriaProperty{
 //   					DynamicVariable: jsii.String("dynamicVariable"),
 //   					Operator: jsii.String("operator"),
@@ -83,7 +83,7 @@ import (
 //   	},
 //   	ScheduleType: jsii.String("scheduleType"),
 //   	StreamId: jsii.String("streamId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -22,7 +22,7 @@ import (
 //   		AllowMultipathResilience: jsii.Boolean(false),
 //   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

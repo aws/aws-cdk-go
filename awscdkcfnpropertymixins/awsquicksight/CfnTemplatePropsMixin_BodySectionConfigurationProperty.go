@@ -12,7 +12,7 @@ package awsquicksight
 //   	Content: &BodySectionContentProperty{
 //   		Layout: &SectionLayoutConfigurationProperty{
 //   			FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   				Elements: []interface{}{
+//   				Elements: &[]interface{}{
 //   					&FreeFormLayoutElementProperty{
 //   						BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
 //   							Color: jsii.String("color"),
@@ -28,7 +28,7 @@ package awsquicksight
 //   						LoadingAnimation: &LoadingAnimationProperty{
 //   							Visibility: jsii.String("visibility"),
 //   						},
-//   						RenderingRules: []interface{}{
+//   						RenderingRules: &[]interface{}{
 //   							&SheetElementRenderingRuleProperty{
 //   								ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
 //   									Visibility: jsii.String("visibility"),
@@ -55,7 +55,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	RepeatConfiguration: &BodySectionRepeatConfigurationProperty{
-//   		DimensionConfigurations: []interface{}{
+//   		DimensionConfigurations: &[]interface{}{
 //   			&BodySectionRepeatDimensionConfigurationProperty{
 //   				DynamicCategoryDimensionConfiguration: &BodySectionDynamicCategoryDimensionConfigurationProperty{
 //   					Column: &ColumnIdentifierProperty{
@@ -64,7 +64,7 @@ package awsquicksight
 //   						TopicIdentifier: jsii.String("topicIdentifier"),
 //   					},
 //   					Limit: jsii.Number(123),
-//   					SortByMetrics: []interface{}{
+//   					SortByMetrics: &[]interface{}{
 //   						&ColumnSortProperty{
 //   							AggregationFunction: &AggregationFunctionProperty{
 //   								AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
@@ -96,7 +96,7 @@ package awsquicksight
 //   						TopicIdentifier: jsii.String("topicIdentifier"),
 //   					},
 //   					Limit: jsii.Number(123),
-//   					SortByMetrics: []interface{}{
+//   					SortByMetrics: &[]interface{}{
 //   						&ColumnSortProperty{
 //   							AggregationFunction: &AggregationFunctionProperty{
 //   								AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
@@ -123,7 +123,7 @@ package awsquicksight
 //   				},
 //   			},
 //   		},
-//   		NonRepeatingVisuals: []*string{
+//   		NonRepeatingVisuals: &[]*string{
 //   			jsii.String("nonRepeatingVisuals"),
 //   		},
 //   		PageBreakConfiguration: &BodySectionRepeatPageBreakConfigurationProperty{

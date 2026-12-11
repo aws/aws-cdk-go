@@ -31,7 +31,7 @@ import (
 //   	EgressAccessLogs: &LogConfigurationProperty{
 //   		LogGroupName: jsii.String("logGroupName"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -8,6 +8,126 @@ import (
 
 func init() {
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabaseBackupMixinProps",
+		reflect.TypeOf((*CfnAutonomousDatabaseBackupMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabaseBackupPropsMixin",
+		reflect.TypeOf((*CfnAutonomousDatabaseBackupPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnAutonomousDatabaseBackupPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabaseMixinProps",
+		reflect.TypeOf((*CfnAutonomousDatabaseMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnAutonomousDatabasePropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.AdminPasswordSourceConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_AdminPasswordSourceConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.AutonomousDatabaseApexProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_AutonomousDatabaseApexProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.AutonomousDatabaseConnectionStringsProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_AutonomousDatabaseConnectionStringsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.AutonomousDatabaseConnectionUrlsProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_AutonomousDatabaseConnectionUrlsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.AwsEncryptionKeyConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_AwsEncryptionKeyConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.CloneToRefreshableConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_CloneToRefreshableConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.CrossRegionDataGuardConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_CrossRegionDataGuardConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.CrossRegionDisasterRecoveryConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_CrossRegionDisasterRecoveryConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.CustomerContactProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_CustomerContactProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.DatabaseCloneConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_DatabaseCloneConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.DatabaseStandbySummaryProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_DatabaseStandbySummaryProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.DatabaseToolProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_DatabaseToolProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.DisasterRecoveryConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_DisasterRecoveryConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.EncryptionKeyConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_EncryptionKeyConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.LongTermBackupScheduleProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_LongTermBackupScheduleProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.PointInTimeRestoreConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_PointInTimeRestoreConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.ResourcePoolSummaryProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_ResourcePoolSummaryProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.RestoreFromBackupConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_RestoreFromBackupConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.ScheduledOperationDetailsProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_ScheduledOperationDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_odb.CfnAutonomousDatabasePropsMixin.SourceConfigurationProperty",
+		reflect.TypeOf((*CfnAutonomousDatabasePropsMixin_SourceConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_odb.CfnCloudAutonomousVmClusterMixinProps",
 		reflect.TypeOf((*CfnCloudAutonomousVmClusterMixinProps)(nil)).Elem(),
 	)

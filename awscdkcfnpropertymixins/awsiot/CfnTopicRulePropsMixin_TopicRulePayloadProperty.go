@@ -9,7 +9,7 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   topicRulePayloadProperty := &TopicRulePayloadProperty{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			CloudwatchAlarm: &CloudwatchAlarmActionProperty{
 //   				AlarmName: jsii.String("alarmName"),
@@ -76,7 +76,7 @@ package awsiot
 //   				},
 //   				ConfirmationUrl: jsii.String("confirmationUrl"),
 //   				EnableBatching: jsii.Boolean(false),
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&HttpActionHeaderProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -113,13 +113,13 @@ package awsiot
 //   				RoleArn: jsii.String("roleArn"),
 //   			},
 //   			IotSiteWise: &IotSiteWiseActionProperty{
-//   				PutAssetPropertyValueEntries: []interface{}{
+//   				PutAssetPropertyValueEntries: &[]interface{}{
 //   					&PutAssetPropertyValueEntryProperty{
 //   						AssetId: jsii.String("assetId"),
 //   						EntryId: jsii.String("entryId"),
 //   						PropertyAlias: jsii.String("propertyAlias"),
 //   						PropertyId: jsii.String("propertyId"),
-//   						PropertyValues: []interface{}{
+//   						PropertyValues: &[]interface{}{
 //   							&AssetPropertyValueProperty{
 //   								Quality: jsii.String("quality"),
 //   								Timestamp: &AssetPropertyTimestampProperty{
@@ -143,7 +143,7 @@ package awsiot
 //   					"clientPropertiesKey": jsii.String("clientProperties"),
 //   				},
 //   				DestinationArn: jsii.String("destinationArn"),
-//   				Headers: []interface{}{
+//   				Headers: &[]interface{}{
 //   					&KafkaActionHeaderProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -186,7 +186,7 @@ package awsiot
 //   					MessageExpiry: jsii.String("messageExpiry"),
 //   					PayloadFormatIndicator: jsii.String("payloadFormatIndicator"),
 //   					ResponseTopic: jsii.String("responseTopic"),
-//   					UserProperties: []interface{}{
+//   					UserProperties: &[]interface{}{
 //   						&UserPropertyProperty{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),
@@ -220,7 +220,7 @@ package awsiot
 //   			},
 //   			Timestream: &TimestreamActionProperty{
 //   				DatabaseName: jsii.String("databaseName"),
-//   				Dimensions: []interface{}{
+//   				Dimensions: &[]interface{}{
 //   					&TimestreamDimensionProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),
@@ -303,7 +303,7 @@ package awsiot
 //   			},
 //   			ConfirmationUrl: jsii.String("confirmationUrl"),
 //   			EnableBatching: jsii.Boolean(false),
-//   			Headers: []interface{}{
+//   			Headers: &[]interface{}{
 //   				&HttpActionHeaderProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -340,13 +340,13 @@ package awsiot
 //   			RoleArn: jsii.String("roleArn"),
 //   		},
 //   		IotSiteWise: &IotSiteWiseActionProperty{
-//   			PutAssetPropertyValueEntries: []interface{}{
+//   			PutAssetPropertyValueEntries: &[]interface{}{
 //   				&PutAssetPropertyValueEntryProperty{
 //   					AssetId: jsii.String("assetId"),
 //   					EntryId: jsii.String("entryId"),
 //   					PropertyAlias: jsii.String("propertyAlias"),
 //   					PropertyId: jsii.String("propertyId"),
-//   					PropertyValues: []interface{}{
+//   					PropertyValues: &[]interface{}{
 //   						&AssetPropertyValueProperty{
 //   							Quality: jsii.String("quality"),
 //   							Timestamp: &AssetPropertyTimestampProperty{
@@ -370,7 +370,7 @@ package awsiot
 //   				"clientPropertiesKey": jsii.String("clientProperties"),
 //   			},
 //   			DestinationArn: jsii.String("destinationArn"),
-//   			Headers: []interface{}{
+//   			Headers: &[]interface{}{
 //   				&KafkaActionHeaderProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -413,7 +413,7 @@ package awsiot
 //   				MessageExpiry: jsii.String("messageExpiry"),
 //   				PayloadFormatIndicator: jsii.String("payloadFormatIndicator"),
 //   				ResponseTopic: jsii.String("responseTopic"),
-//   				UserProperties: []interface{}{
+//   				UserProperties: &[]interface{}{
 //   					&UserPropertyProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -447,7 +447,7 @@ package awsiot
 //   		},
 //   		Timestream: &TimestreamActionProperty{
 //   			DatabaseName: jsii.String("databaseName"),
-//   			Dimensions: []interface{}{
+//   			Dimensions: &[]interface{}{
 //   				&TimestreamDimensionProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

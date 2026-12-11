@@ -9,10 +9,10 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   transformResources := &TransformResources{
-//   	InstanceCount: []*string{
+//   	InstanceCount: &[]*string{
 //   		jsii.String("instanceCount"),
 //   	},
-//   	InstanceType: []*string{
+//   	InstanceType: &[]*string{
 //   		jsii.String("instanceType"),
 //   	},
 //   }

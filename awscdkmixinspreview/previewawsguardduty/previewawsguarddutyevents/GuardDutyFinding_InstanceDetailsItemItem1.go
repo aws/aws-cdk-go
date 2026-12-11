@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   instanceDetailsItemItem1 := &InstanceDetailsItemItem1{
-//   	GroupId: []*string{
+//   	GroupId: &[]*string{
 //   		jsii.String("groupId"),
 //   	},
-//   	GroupName: []*string{
+//   	GroupName: &[]*string{
 //   		jsii.String("groupName"),
 //   	},
 //   }

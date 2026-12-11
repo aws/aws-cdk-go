@@ -1,6 +1,8 @@
 package awsdynamodb
 
 
+// Contains the configuration settings for a vector index, including the index name, vector attribute, dimensions, distance function, search schema, and projection.
+//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
@@ -11,12 +13,12 @@ package awsdynamodb
 //   	DistanceFunction: jsii.String("distanceFunction"),
 //   	IndexName: jsii.String("indexName"),
 //   	Projection: &ProjectionProperty{
-//   		NonKeyAttributes: []*string{
+//   		NonKeyAttributes: &[]*string{
 //   			jsii.String("nonKeyAttributes"),
 //   		},
 //   		ProjectionType: jsii.String("projectionType"),
 //   	},
-//   	SearchSchema: []interface{}{
+//   	SearchSchema: &[]interface{}{
 //   		&SearchSchemaElementProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			SearchSchemaElementType: jsii.String("searchSchemaElementType"),
@@ -30,12 +32,17 @@ package awsdynamodb
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dynamodb-table-vectorindex.html
 //
 type CfnTablePropsMixin_VectorIndexProperty struct {
+	// The number of dimensions in each vector.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dynamodb-table-vectorindex.html#cfn-dynamodb-table-vectorindex-dimensions
 	//
 	Dimensions *float64 `field:"optional" json:"dimensions" yaml:"dimensions"`
+	// The distance function used to calculate similarity between vectors.
+	//
+	// Valid values: ``COSINE``, ``EUCLIDEAN``, ``DOT_PRODUCT``.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dynamodb-table-vectorindex.html#cfn-dynamodb-table-vectorindex-distancefunction
 	//
 	DistanceFunction *string `field:"optional" json:"distanceFunction" yaml:"distanceFunction"`
+	// The name of the vector index.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dynamodb-table-vectorindex.html#cfn-dynamodb-table-vectorindex-indexname
 	//
 	IndexName *string `field:"optional" json:"indexName" yaml:"indexName"`
@@ -45,9 +52,13 @@ type CfnTablePropsMixin_VectorIndexProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dynamodb-table-vectorindex.html#cfn-dynamodb-table-vectorindex-projection
 	//
 	Projection interface{} `field:"optional" json:"projection" yaml:"projection"`
+	// The search schema that defines partition key and inline filter attributes for the vector index.
+	//
+	// Every attribute that you reference in ``SearchSchema`` must also be declared in the table's ``AttributeDefinitions``, the same way key attributes are declared for a global secondary index. Otherwise, the request fails with a ``ValidationException``.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dynamodb-table-vectorindex.html#cfn-dynamodb-table-vectorindex-searchschema
 	//
 	SearchSchema interface{} `field:"optional" json:"searchSchema" yaml:"searchSchema"`
+	// The definition of a vector attribute for a vector index.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dynamodb-table-vectorindex.html#cfn-dynamodb-table-vectorindex-vectorattribute
 	//
 	VectorAttribute interface{} `field:"optional" json:"vectorAttribute" yaml:"vectorAttribute"`

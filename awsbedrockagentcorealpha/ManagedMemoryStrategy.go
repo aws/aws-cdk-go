@@ -23,7 +23,7 @@ import (
 //
 //   managedMemoryStrategy := bedrock_agentcore_alpha.NewManagedMemoryStrategy(bedrock_agentcore_alpha.MemoryStrategyType_SUMMARIZATION, &ManagedStrategyProps{
 //   	Name: jsii.String("name"),
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("namespaces"),
 //   	},
 //
@@ -38,7 +38,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	ReflectionConfiguration: &EpisodicReflectionConfiguration{
-//   		Namespaces: []*string{
+//   		Namespaces: &[]*string{
 //   			jsii.String("namespaces"),
 //   		},
 //   	},

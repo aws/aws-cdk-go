@@ -9,16 +9,16 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   instancesSet1Item := &InstancesSet1Item{
-//   	ImageId: []*string{
+//   	ImageId: &[]*string{
 //   		jsii.String("imageId"),
 //   	},
-//   	InstanceId: []*string{
+//   	InstanceId: &[]*string{
 //   		jsii.String("instanceId"),
 //   	},
-//   	MaxCount: []*string{
+//   	MaxCount: &[]*string{
 //   		jsii.String("maxCount"),
 //   	},
-//   	MinCount: []*string{
+//   	MinCount: &[]*string{
 //   		jsii.String("minCount"),
 //   	},
 //   }

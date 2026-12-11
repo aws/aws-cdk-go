@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVPCEndpointConnectionNotificationProps := &CfnVPCEndpointConnectionNotificationProps{
-//   	ConnectionEvents: []*string{
+//   	ConnectionEvents: &[]*string{
 //   		jsii.String("connectionEvents"),
 //   	},
 //   	ConnectionNotificationArn: jsii.String("connectionNotificationArn"),

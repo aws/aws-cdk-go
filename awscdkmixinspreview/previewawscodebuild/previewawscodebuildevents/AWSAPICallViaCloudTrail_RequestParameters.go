@@ -9,16 +9,16 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	AwsActId: []*string{
+//   	AwsActId: &[]*string{
 //   		jsii.String("awsActId"),
 //   	},
-//   	InvokedBy: []*string{
+//   	InvokedBy: &[]*string{
 //   		jsii.String("invokedBy"),
 //   	},
-//   	PayerId: []*string{
+//   	PayerId: &[]*string{
 //   		jsii.String("payerId"),
 //   	},
-//   	UserArn: []*string{
+//   	UserArn: &[]*string{
 //   		jsii.String("userArn"),
 //   	},
 //   }

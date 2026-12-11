@@ -70,9 +70,9 @@ package awsglue
 //   		},
 //   	},
 //   	RequestMethod: jsii.String("requestMethod"),
-//   	RequestParameters: []interface{}{
+//   	RequestParameters: &[]interface{}{
 //   		&ConnectorPropertyProperty{
-//   			AllowedValues: []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
 //   			DefaultValue: jsii.String("defaultValue"),

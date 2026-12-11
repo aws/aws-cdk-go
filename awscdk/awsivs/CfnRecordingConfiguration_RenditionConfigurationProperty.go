@@ -9,7 +9,7 @@ package awsivs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   renditionConfigurationProperty := &RenditionConfigurationProperty{
-//   	Renditions: []*string{
+//   	Renditions: &[]*string{
 //   		jsii.String("renditions"),
 //   	},
 //   	RenditionSelection: jsii.String("renditionSelection"),

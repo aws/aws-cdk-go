@@ -12,7 +12,7 @@ package awsiam
 //
 //   groupProps := &GroupProps{
 //   	GroupName: jsii.String("groupName"),
-//   	ManagedPolicies: []IManagedPolicy{
+//   	ManagedPolicies: &[]IManagedPolicy{
 //   		managedPolicy,
 //   	},
 //   	Path: jsii.String("path"),

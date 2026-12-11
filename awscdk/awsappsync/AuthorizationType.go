@@ -13,7 +13,7 @@ package awsappsync
 //   	GraphqlApiArn: jsii.String("<api-arn>"),
 //   	GraphQLEndpointArn: jsii.String("<api-endpoint-arn>"),
 //   	Visibility: appsync.Visibility_GLOBAL,
-//   	Modes: []AuthorizationType{
+//   	Modes: &[]AuthorizationType{
 //   		appsync.AuthorizationType_IAM,
 //   	},
 //   })

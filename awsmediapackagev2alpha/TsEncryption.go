@@ -24,7 +24,7 @@ import (
 //   			Role: spekeRole,
 //   		}),
 //   	}),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),

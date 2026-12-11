@@ -10,7 +10,7 @@ package awspersonalize
 //
 //   cfnMetricAttributionProps := &CfnMetricAttributionProps{
 //   	DatasetGroupArn: jsii.String("datasetGroupArn"),
-//   	Metrics: []interface{}{
+//   	Metrics: &[]interface{}{
 //   		&MetricAttributeProperty{
 //   			EventType: jsii.String("eventType"),
 //   			Expression: jsii.String("expression"),

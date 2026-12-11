@@ -25,13 +25,13 @@ import (
 //   var stack Stack
 //
 //   integTestCase := integ_tests_alpha.NewIntegTestCase(this, jsii.String("MyIntegTestCase"), &IntegTestCaseProps{
-//   	Stacks: []Stack{
+//   	Stacks: &[]Stack{
 //   		stack,
 //   	},
 //
 //   	// the properties below are optional
 //   	AllowDeleteFailures: jsii.Boolean(false),
-//   	AllowDestroy: []*string{
+//   	AllowDestroy: &[]*string{
 //   		jsii.String("allowDestroy"),
 //   	},
 //   	AssertionStack: stack,
@@ -58,7 +58,7 @@ import (
 //   				Json: jsii.Boolean(false),
 //   				Lookups: jsii.Boolean(false),
 //   				Notices: jsii.Boolean(false),
-//   				NotificationArns: []*string{
+//   				NotificationArns: &[]*string{
 //   					jsii.String("notificationArns"),
 //   				},
 //   				Output: jsii.String("output"),
@@ -70,12 +70,12 @@ import (
 //   				Profile: jsii.String("profile"),
 //   				Proxy: jsii.String("proxy"),
 //   				RequireApproval: awscdk.Cloud_assembly_schema.RequireApproval_NEVER,
-//   				ReuseAssets: []*string{
+//   				ReuseAssets: &[]*string{
 //   					jsii.String("reuseAssets"),
 //   				},
 //   				RoleArn: jsii.String("roleArn"),
 //   				Rollback: jsii.Boolean(false),
-//   				Stacks: []*string{
+//   				Stacks: &[]*string{
 //   					jsii.String("stacks"),
 //   				},
 //   				Staging: jsii.Boolean(false),
@@ -113,7 +113,7 @@ import (
 //   				Profile: jsii.String("profile"),
 //   				Proxy: jsii.String("proxy"),
 //   				RoleArn: jsii.String("roleArn"),
-//   				Stacks: []*string{
+//   				Stacks: &[]*string{
 //   					jsii.String("stacks"),
 //   				},
 //   				Staging: jsii.Boolean(false),
@@ -129,21 +129,21 @@ import (
 //   	},
 //   	DiffAssets: jsii.Boolean(false),
 //   	Hooks: &Hooks{
-//   		PostDeploy: []*string{
+//   		PostDeploy: &[]*string{
 //   			jsii.String("postDeploy"),
 //   		},
-//   		PostDestroy: []*string{
+//   		PostDestroy: &[]*string{
 //   			jsii.String("postDestroy"),
 //   		},
-//   		PreDeploy: []*string{
+//   		PreDeploy: &[]*string{
 //   			jsii.String("preDeploy"),
 //   		},
-//   		PreDestroy: []*string{
+//   		PreDestroy: &[]*string{
 //   			jsii.String("preDestroy"),
 //   		},
 //   	},
 //   	ProviderLogLevel: awscdk.Aws_lambda.ApplicationLogLevel_INFO,
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   	StackUpdateWorkflow: jsii.Boolean(false),

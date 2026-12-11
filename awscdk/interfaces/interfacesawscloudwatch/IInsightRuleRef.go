@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InsightRule.
-// Experimental.
 type IInsightRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InsightRule resource.
-	// Experimental.
 	InsightRuleRef() *InsightRuleReference
 }
 

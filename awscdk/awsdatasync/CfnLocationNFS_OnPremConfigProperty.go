@@ -9,7 +9,7 @@ package awsdatasync
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   onPremConfigProperty := &OnPremConfigProperty{
-//   	AgentArns: []*string{
+//   	AgentArns: &[]*string{
 //   		jsii.String("agentArns"),
 //   	},
 //   }

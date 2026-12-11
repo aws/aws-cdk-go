@@ -30,7 +30,7 @@ package cloudassemblyschema
 //   	Profile: jsii.String("profile"),
 //   	Proxy: jsii.String("proxy"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Stacks: []*string{
+//   	Stacks: &[]*string{
 //   		jsii.String("stacks"),
 //   	},
 //   	Staging: jsii.Boolean(false),

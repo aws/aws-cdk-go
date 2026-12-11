@@ -10,10 +10,10 @@ package awsglue
 //
 //   jdbcTargetProperty := &JdbcTargetProperty{
 //   	ConnectionName: jsii.String("connectionName"),
-//   	EnableAdditionalMetadata: []*string{
+//   	EnableAdditionalMetadata: &[]*string{
 //   		jsii.String("enableAdditionalMetadata"),
 //   	},
-//   	Exclusions: []*string{
+//   	Exclusions: &[]*string{
 //   		jsii.String("exclusions"),
 //   	},
 //   	Path: jsii.String("path"),

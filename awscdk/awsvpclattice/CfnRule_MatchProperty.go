@@ -10,7 +10,7 @@ package awsvpclattice
 //
 //   matchProperty := &MatchProperty{
 //   	HttpMatch: &HttpMatchProperty{
-//   		HeaderMatches: []interface{}{
+//   		HeaderMatches: &[]interface{}{
 //   			&HeaderMatchProperty{
 //   				Match: &HeaderMatchTypeProperty{
 //   					Contains: jsii.String("contains"),

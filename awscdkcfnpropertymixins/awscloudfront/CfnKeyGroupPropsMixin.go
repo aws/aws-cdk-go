@@ -25,7 +25,7 @@ import (
 //   cfnKeyGroupPropsMixin := awscdkcfnpropertymixins.Aws_cloudfront.NewCfnKeyGroupPropsMixin(&CfnKeyGroupMixinProps{
 //   	KeyGroupConfig: &KeyGroupConfigProperty{
 //   		Comment: jsii.String("comment"),
-//   		Items: []interface{}{
+//   		Items: &[]interface{}{
 //   			jsii.String("items"),
 //   		},
 //   		Name: jsii.String("name"),

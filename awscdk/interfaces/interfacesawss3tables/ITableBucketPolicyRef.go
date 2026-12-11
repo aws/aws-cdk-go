@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TableBucketPolicy.
-// Experimental.
 type ITableBucketPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TableBucketPolicy resource.
-	// Experimental.
 	TableBucketPolicyRef() *TableBucketPolicyReference
 }
 

@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   visualPaletteProperty := &VisualPaletteProperty{
 //   	ChartColor: jsii.String("chartColor"),
-//   	ColorMap: []interface{}{
+//   	ColorMap: &[]interface{}{
 //   		&DataPathColorProperty{
 //   			Color: jsii.String("color"),
 //   			Element: &DataPathValueProperty{

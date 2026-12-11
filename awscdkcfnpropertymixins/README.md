@@ -37,7 +37,7 @@ myKey := kms.NewKey(scope, jsii.String("MyKey"))
 
 s3.NewBucket(scope, jsii.String("EncryptedBucket")).With(awscdkcfnpropertymixins.NewCfnBucketPropsMixin(&CfnBucketMixinProps{
 	BucketEncryption: &BucketEncryptionProperty{
-		ServerSideEncryptionConfiguration: []interface{}{
+		ServerSideEncryptionConfiguration: &[]interface{}{
 			&ServerSideEncryptionRuleProperty{
 				ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{
 					SseAlgorithm: jsii.String("aws:kms"),
@@ -141,7 +141,7 @@ table := dynamodb.NewTableV2(scope, jsii.String("Table"), &TablePropsV2{
 		Type: dynamodb.AttributeType_STRING,
 	},
 	// L2 prop: pointInTimeRecovery is a boolean
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 			PointInTimeRecovery: jsii.Boolean(true),
@@ -152,7 +152,7 @@ table := dynamodb.NewTableV2(scope, jsii.String("Table"), &TablePropsV2{
 // Mixins always use L1 (CloudFormation) property names and shapes,
 // regardless of what the L2 API looks like.
 table.With(awscdkcfnpropertymixins.NewCfnGlobalTablePropsMixin(&CfnGlobalTableMixinProps{
-	Replicas: []interface{}{
+	Replicas: &[]interface{}{
 		&ReplicaSpecificationProperty{
 			Region: jsii.String("eu-west-1"),
 			// L1 prop: pointInTimeRecoverySpecification is an object
@@ -193,14 +193,12 @@ This means you can apply them to L1 constructs, L2 constructs, and custom constr
 
 ```go
 // L1 construct
-// L1 construct
 s3.NewCfnBucket(scope, jsii.String("L1Bucket")).With(awscdkcfnpropertymixins.NewCfnBucketPropsMixin(&CfnBucketMixinProps{
 	VersioningConfiguration: &VersioningConfigurationProperty{
 		Status: jsii.String("Enabled"),
 	},
 }))
 
-// L2 construct — the mixin finds the CfnBucket default child
 // L2 construct — the mixin finds the CfnBucket default child
 s3.NewBucket(scope, jsii.String("L2Bucket")).With(awscdkcfnpropertymixins.NewCfnBucketPropsMixin(&CfnBucketMixinProps{
 	VersioningConfiguration: &VersioningConfigurationProperty{

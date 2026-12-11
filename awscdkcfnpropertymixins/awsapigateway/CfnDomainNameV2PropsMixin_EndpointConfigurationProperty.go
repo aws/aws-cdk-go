@@ -10,7 +10,7 @@ package awsapigateway
 //
 //   endpointConfigurationProperty := &EndpointConfigurationProperty{
 //   	IpAddressType: jsii.String("ipAddressType"),
-//   	Types: []*string{
+//   	Types: &[]*string{
 //   		jsii.String("types"),
 //   	},
 //   }

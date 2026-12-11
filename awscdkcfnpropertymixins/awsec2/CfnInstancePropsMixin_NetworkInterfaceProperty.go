@@ -24,18 +24,18 @@ package awsec2
 //   			EnaSrdUdpEnabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	GroupSet: []interface{}{
+//   	GroupSet: &[]interface{}{
 //   		jsii.String("groupSet"),
 //   	},
 //   	Ipv6AddressCount: jsii.Number(123),
-//   	Ipv6Addresses: []interface{}{
+//   	Ipv6Addresses: &[]interface{}{
 //   		&InstanceIpv6AddressProperty{
 //   			Ipv6Address: jsii.String("ipv6Address"),
 //   		},
 //   	},
 //   	NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   	PrivateIpAddress: jsii.String("privateIpAddress"),
-//   	PrivateIpAddresses: []interface{}{
+//   	PrivateIpAddresses: &[]interface{}{
 //   		&PrivateIpAddressSpecificationProperty{
 //   			Primary: jsii.Boolean(false),
 //   			PrivateIpAddress: jsii.String("privateIpAddress"),

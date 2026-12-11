@@ -18,7 +18,7 @@ import (
 //   	PacketSize: jsii.Number(123),
 //   	Protocol: jsii.String("protocol"),
 //   	SourceArn: jsii.String("sourceArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

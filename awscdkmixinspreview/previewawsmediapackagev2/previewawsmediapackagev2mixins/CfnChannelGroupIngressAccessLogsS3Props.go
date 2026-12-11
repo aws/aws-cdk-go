@@ -15,7 +15,7 @@ import (
 //   cfnChannelGroupIngressAccessLogsS3Props := &CfnChannelGroupIngressAccessLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnChannelGroupIngressAccessLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnChannelGroupIngressAccessLogsRecordFields{
+//   	RecordFields: &[]CfnChannelGroupIngressAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnChannelGroupIngressAccessLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

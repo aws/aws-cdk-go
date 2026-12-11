@@ -11,7 +11,7 @@ package awsredshift
 //   loggingPropertiesProperty := &LoggingPropertiesProperty{
 //   	BucketName: jsii.String("bucketName"),
 //   	LogDestinationType: jsii.String("logDestinationType"),
-//   	LogExports: []*string{
+//   	LogExports: &[]*string{
 //   		jsii.String("logExports"),
 //   	},
 //   	S3KeyPrefix: jsii.String("s3KeyPrefix"),

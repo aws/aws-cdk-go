@@ -21,18 +21,18 @@ import (
 //   	LicenseCount: jsii.Number(123),
 //   	LicenseCountHardLimit: jsii.Boolean(false),
 //   	LicenseExpiry: jsii.Number(123),
-//   	LicenseRules: []*string{
+//   	LicenseRules: &[]*string{
 //   		jsii.String("licenseRules"),
 //   	},
-//   	ProductInformationList: []interface{}{
+//   	ProductInformationList: &[]interface{}{
 //   		&ProductInformationProperty{
-//   			ProductInformationFilterList: []interface{}{
+//   			ProductInformationFilterList: &[]interface{}{
 //   				&ProductInformationFilterProperty{
 //   					ProductInformationFilterComparator: jsii.String("productInformationFilterComparator"),
 //   					ProductInformationFilterName: jsii.String("productInformationFilterName"),
 //
 //   					// the properties below are optional
-//   					ProductInformationFilterValue: []*string{
+//   					ProductInformationFilterValue: &[]*string{
 //   						jsii.String("productInformationFilterValue"),
 //   					},
 //   				},
@@ -40,7 +40,7 @@ import (
 //   			ResourceType: jsii.String("resourceType"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,14 +9,14 @@ package awsworkspacesweb
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cookieSynchronizationConfigurationProperty := &CookieSynchronizationConfigurationProperty{
-//   	Allowlist: []interface{}{
+//   	Allowlist: &[]interface{}{
 //   		&CookieSpecificationProperty{
 //   			Domain: jsii.String("domain"),
 //   			Name: jsii.String("name"),
 //   			Path: jsii.String("path"),
 //   		},
 //   	},
-//   	Blocklist: []interface{}{
+//   	Blocklist: &[]interface{}{
 //   		&CookieSpecificationProperty{
 //   			Domain: jsii.String("domain"),
 //   			Name: jsii.String("name"),

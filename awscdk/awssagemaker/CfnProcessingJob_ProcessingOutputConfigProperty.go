@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   processingOutputConfigProperty := &ProcessingOutputConfigProperty{
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&ProcessingOutputsObjectProperty{
 //   			OutputName: jsii.String("outputName"),
 //

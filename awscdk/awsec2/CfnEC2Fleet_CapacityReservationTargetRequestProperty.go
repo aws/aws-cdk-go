@@ -7,10 +7,10 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   capacityReservationTargetRequestProperty := &CapacityReservationTargetRequestProperty{
-//   	CapacityReservationIds: []*string{
+//   	CapacityReservationIds: &[]*string{
 //   		jsii.String("capacityReservationIds"),
 //   	},
-//   	CapacityReservationResourceGroupArns: []*string{
+//   	CapacityReservationResourceGroupArns: &[]*string{
 //   		jsii.String("capacityReservationResourceGroupArns"),
 //   	},
 //   }

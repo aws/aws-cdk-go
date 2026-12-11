@@ -16,7 +16,7 @@ package awslex
 //   	},
 //
 //   	// the properties below are optional
-//   	Synonyms: []interface{}{
+//   	Synonyms: &[]interface{}{
 //   		&SampleValueProperty{
 //   			Value: jsii.String("value"),
 //   		},

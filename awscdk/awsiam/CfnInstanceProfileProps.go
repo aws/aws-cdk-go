@@ -9,7 +9,7 @@ package awsiam
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnInstanceProfileProps := &CfnInstanceProfileProps{
-//   	Roles: []interface{}{
+//   	Roles: &[]interface{}{
 //   		jsii.String("roles"),
 //   	},
 //

@@ -13,7 +13,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   tenantConfigProperty := &TenantConfigProperty{
-//   	ParameterDefinitions: []interface{}{
+//   	ParameterDefinitions: &[]interface{}{
 //   		&ParameterDefinitionProperty{
 //   			Definition: &DefinitionProperty{
 //   				StringSchema: &StringSchemaProperty{

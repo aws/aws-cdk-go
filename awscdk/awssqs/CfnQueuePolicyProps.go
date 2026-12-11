@@ -12,7 +12,7 @@ package awssqs
 //
 //   cfnQueuePolicyProps := &CfnQueuePolicyProps{
 //   	PolicyDocument: policyDocument,
-//   	Queues: []*string{
+//   	Queues: &[]*string{
 //   		jsii.String("queues"),
 //   	},
 //   }

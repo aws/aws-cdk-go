@@ -8,7 +8,7 @@ package awspinpoint
 //
 //   attributeDimensionProperty := &AttributeDimensionProperty{
 //   	AttributeType: jsii.String("attributeType"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

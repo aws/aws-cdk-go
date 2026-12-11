@@ -14,7 +14,7 @@ package awsappconfig
 //   	Description: jsii.String("description"),
 //   	ExtensionName: jsii.String("extensionName"),
 //   	LatestVersionNumber: jsii.Number(123),
-//   	Parameters: []Parameter{
+//   	Parameters: &[]Parameter{
 //   		parameter,
 //   	},
 //   }

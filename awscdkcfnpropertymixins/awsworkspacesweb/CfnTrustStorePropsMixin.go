@@ -23,10 +23,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnTrustStorePropsMixin := awscdkcfnpropertymixins.Aws_workspacesweb.NewCfnTrustStorePropsMixin(&CfnTrustStoreMixinProps{
-//   	CertificateList: []*string{
+//   	CertificateList: &[]*string{
 //   		jsii.String("certificateList"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

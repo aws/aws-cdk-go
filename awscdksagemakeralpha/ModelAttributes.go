@@ -22,7 +22,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

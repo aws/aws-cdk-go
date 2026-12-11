@@ -13,7 +13,7 @@ package awsguardduty
 //   	Status: jsii.String("status"),
 //
 //   	// the properties below are optional
-//   	AdditionalConfiguration: []interface{}{
+//   	AdditionalConfiguration: &[]interface{}{
 //   		&CFNFeatureAdditionalConfigurationProperty{
 //   			Name: jsii.String("name"),
 //   			Status: jsii.String("status"),

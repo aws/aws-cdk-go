@@ -47,7 +47,7 @@ import (
 //
 //   cfnDBCluster := awscdk.Aws_rds.NewCfnDBCluster(this, jsii.String("MyCfnDBCluster"), &CfnDBClusterProps{
 //   	AllocatedStorage: jsii.Number(123),
-//   	AssociatedRoles: []interface{}{
+//   	AssociatedRoles: &[]interface{}{
 //   		&DBClusterRoleProperty{
 //   			RoleArn: jsii.String("roleArn"),
 //
@@ -56,7 +56,7 @@ import (
 //   		},
 //   	},
 //   	AutoMinorVersionUpgrade: jsii.Boolean(false),
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	BacktrackWindow: jsii.Number(123),
@@ -75,7 +75,7 @@ import (
 //   	DeletionProtection: jsii.Boolean(false),
 //   	Domain: jsii.String("domain"),
 //   	DomainIamRoleName: jsii.String("domainIamRoleName"),
-//   	EnableCloudwatchLogsExports: []*string{
+//   	EnableCloudwatchLogsExports: &[]*string{
 //   		jsii.String("enableCloudwatchLogsExports"),
 //   	},
 //   	EnableGlobalWriteForwarding: jsii.Boolean(false),
@@ -129,14 +129,14 @@ import (
 //   	SourceRegion: jsii.String("sourceRegion"),
 //   	StorageEncrypted: jsii.Boolean(false),
 //   	StorageType: jsii.String("storageType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	UseLatestRestorableTime: jsii.Boolean(false),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   	WithExpressConfiguration: jsii.Boolean(false),

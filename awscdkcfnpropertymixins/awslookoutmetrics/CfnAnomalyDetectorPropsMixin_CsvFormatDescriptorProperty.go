@@ -13,7 +13,7 @@ package awslookoutmetrics
 //   	ContainsHeader: jsii.Boolean(false),
 //   	Delimiter: jsii.String("delimiter"),
 //   	FileCompression: jsii.String("fileCompression"),
-//   	HeaderList: []*string{
+//   	HeaderList: &[]*string{
 //   		jsii.String("headerList"),
 //   	},
 //   	QuoteSymbol: jsii.String("quoteSymbol"),

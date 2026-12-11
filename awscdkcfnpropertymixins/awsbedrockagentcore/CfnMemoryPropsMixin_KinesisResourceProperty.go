@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   kinesisResourceProperty := &KinesisResourceProperty{
-//   	ContentConfigurations: []interface{}{
+//   	ContentConfigurations: &[]interface{}{
 //   		&ContentConfigurationProperty{
 //   			Level: jsii.String("level"),
 //   			Type: jsii.String("type"),

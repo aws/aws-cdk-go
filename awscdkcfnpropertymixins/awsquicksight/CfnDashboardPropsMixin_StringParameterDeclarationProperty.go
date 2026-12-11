@@ -27,11 +27,11 @@ package awsquicksight
 //   				TopicIdentifier: jsii.String("topicIdentifier"),
 //   			},
 //   		},
-//   		StaticValues: []*string{
+//   		StaticValues: &[]*string{
 //   			jsii.String("staticValues"),
 //   		},
 //   	},
-//   	MappedDataSetParameters: []interface{}{
+//   	MappedDataSetParameters: &[]interface{}{
 //   		&MappedDataSetParameterProperty{
 //   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   			DataSetParameterName: jsii.String("dataSetParameterName"),

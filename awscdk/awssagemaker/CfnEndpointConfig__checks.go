@@ -252,6 +252,30 @@ func (j *jsiiProxy_CfnEndpointConfig) validateSetAsyncInferenceConfigParameters(
 	return nil
 }
 
+func (j *jsiiProxy_CfnEndpointConfig) validateSetCrossRegionTrafficConfigParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnEndpointConfig_CrossRegionTrafficConfigProperty:
+		val := val.(*CfnEndpointConfig_CrossRegionTrafficConfigProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnEndpointConfig_CrossRegionTrafficConfigProperty:
+		val_ := val.(CfnEndpointConfig_CrossRegionTrafficConfigProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnEndpointConfig_CrossRegionTrafficConfigProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnEndpointConfig) validateSetDataCaptureConfigParameters(val interface{}) error {
 	switch val.(type) {
 	case awscdk.IResolvable:

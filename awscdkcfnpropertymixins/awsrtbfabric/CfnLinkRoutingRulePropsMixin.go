@@ -37,7 +37,7 @@ import (
 //   	GatewayId: jsii.String("gatewayId"),
 //   	LinkId: jsii.String("linkId"),
 //   	Priority: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

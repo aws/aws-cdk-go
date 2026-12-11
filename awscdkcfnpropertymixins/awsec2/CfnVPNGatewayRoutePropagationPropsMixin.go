@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVPNGatewayRoutePropagationPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnVPNGatewayRoutePropagationPropsMixin(&CfnVPNGatewayRoutePropagationMixinProps{
-//   	RouteTableIds: []*string{
+//   	RouteTableIds: &[]*string{
 //   		jsii.String("routeTableIds"),
 //   	},
 //   	VpnGatewayId: jsii.String("vpnGatewayId"),

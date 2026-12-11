@@ -17,7 +17,7 @@ package awsecs
 //   deploymentLifecycleHookProperty := &DeploymentLifecycleHookProperty{
 //   	HookDetails: hookDetails,
 //   	HookTargetArn: jsii.String("hookTargetArn"),
-//   	LifecycleStages: []*string{
+//   	LifecycleStages: &[]*string{
 //   		jsii.String("lifecycleStages"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),

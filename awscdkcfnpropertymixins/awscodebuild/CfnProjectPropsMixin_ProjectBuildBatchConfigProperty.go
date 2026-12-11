@@ -12,10 +12,10 @@ package awscodebuild
 //   	BatchReportMode: jsii.String("batchReportMode"),
 //   	CombineArtifacts: jsii.Boolean(false),
 //   	Restrictions: &BatchRestrictionsProperty{
-//   		ComputeTypesAllowed: []*string{
+//   		ComputeTypesAllowed: &[]*string{
 //   			jsii.String("computeTypesAllowed"),
 //   		},
-//   		FleetsAllowed: []*string{
+//   		FleetsAllowed: &[]*string{
 //   			jsii.String("fleetsAllowed"),
 //   		},
 //   		MaximumBuildsAllowed: jsii.Number(123),

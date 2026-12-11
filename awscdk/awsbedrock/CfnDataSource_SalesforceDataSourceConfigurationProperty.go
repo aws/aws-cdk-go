@@ -22,15 +22,15 @@ package awsbedrock
 //
 //   			// the properties below are optional
 //   			PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   				Filters: []interface{}{
+//   				Filters: &[]interface{}{
 //   					&PatternObjectFilterProperty{
 //   						ObjectType: jsii.String("objectType"),
 //
 //   						// the properties below are optional
-//   						ExclusionFilters: []*string{
+//   						ExclusionFilters: &[]*string{
 //   							jsii.String("exclusionFilters"),
 //   						},
-//   						InclusionFilters: []*string{
+//   						InclusionFilters: &[]*string{
 //   							jsii.String("inclusionFilters"),
 //   						},
 //   					},

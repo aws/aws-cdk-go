@@ -7,9 +7,9 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   performanceConfigurationProperty := &PerformanceConfigurationProperty{
-//   	UniqueKeys: []interface{}{
+//   	UniqueKeys: &[]interface{}{
 //   		&UniqueKeyProperty{
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("columnNames"),
 //   			},
 //   		},

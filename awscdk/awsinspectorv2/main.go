@@ -284,6 +284,12 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationAzureScopeConfigurationServerlessScanningStateReason", GoGetter: "AttrProviderConfigurationAzureScopeConfigurationServerlessScanningStateReason"},
 			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationAzureScopeConfigurationVmScanningState", GoGetter: "AttrProviderConfigurationAzureScopeConfigurationVmScanningState"},
 			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationAzureScopeConfigurationVmScanningStateReason", GoGetter: "AttrProviderConfigurationAzureScopeConfigurationVmScanningStateReason"},
+			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationGcpScopeConfigurationContainerImageScanningState", GoGetter: "AttrProviderConfigurationGcpScopeConfigurationContainerImageScanningState"},
+			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationGcpScopeConfigurationContainerImageScanningStateReason", GoGetter: "AttrProviderConfigurationGcpScopeConfigurationContainerImageScanningStateReason"},
+			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationGcpScopeConfigurationServerlessScanningState", GoGetter: "AttrProviderConfigurationGcpScopeConfigurationServerlessScanningState"},
+			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationGcpScopeConfigurationServerlessScanningStateReason", GoGetter: "AttrProviderConfigurationGcpScopeConfigurationServerlessScanningStateReason"},
+			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationGcpScopeConfigurationVmScanningState", GoGetter: "AttrProviderConfigurationGcpScopeConfigurationVmScanningState"},
+			_jsii_.MemberProperty{JsiiProperty: "attrProviderConfigurationGcpScopeConfigurationVmScanningStateReason", GoGetter: "AttrProviderConfigurationGcpScopeConfigurationVmScanningStateReason"},
 			_jsii_.MemberProperty{JsiiProperty: "cdkTagManager", GoGetter: "CdkTagManager"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnOptions", GoGetter: "CfnOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnProperties", GoGetter: "CfnProperties"},
@@ -338,6 +344,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnConnector.ConnectorHealthProperty",
 		reflect.TypeOf((*CfnConnector_ConnectorHealthProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnConnector.GcpProviderConfigurationProperty",
+		reflect.TypeOf((*CfnConnector_GcpProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnConnector.GcpScopeConfigurationMapProperty",
+		reflect.TypeOf((*CfnConnector_GcpScopeConfigurationMapProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnConnector.ProviderConfigurationProperty",

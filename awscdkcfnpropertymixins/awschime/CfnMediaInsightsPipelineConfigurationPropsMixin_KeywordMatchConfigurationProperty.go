@@ -7,7 +7,7 @@ package awschime
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   keywordMatchConfigurationProperty := &KeywordMatchConfigurationProperty{
-//   	Keywords: []*string{
+//   	Keywords: &[]*string{
 //   		jsii.String("keywords"),
 //   	},
 //   	Negate: jsii.Boolean(false),

@@ -9,11 +9,11 @@ package interfacesawsdocdb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dBInstanceReference := &DBInstanceReference{
-//   	DbInstanceId: jsii.String("dbInstanceId"),
+//   	DbInstanceIdentifier: jsii.String("dbInstanceIdentifier"),
 //   }
 //
 type DBInstanceReference struct {
-	// The Id of the DBInstance resource.
-	DbInstanceId *string `field:"required" json:"dbInstanceId" yaml:"dbInstanceId"`
+	// The DBInstanceIdentifier of the DBInstance resource.
+	DbInstanceIdentifier *string `field:"required" json:"dbInstanceIdentifier" yaml:"dbInstanceIdentifier"`
 }
 

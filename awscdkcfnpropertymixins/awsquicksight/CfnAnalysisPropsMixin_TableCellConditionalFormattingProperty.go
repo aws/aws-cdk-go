@@ -14,7 +14,7 @@ package awsquicksight
 //   		BackgroundColor: &ConditionalFormattingColorProperty{
 //   			Gradient: &ConditionalFormattingGradientColorProperty{
 //   				Color: &GradientColorProperty{
-//   					Stops: []interface{}{
+//   					Stops: &[]interface{}{
 //   						&GradientStopProperty{
 //   							Color: jsii.String("color"),
 //   							DataValue: jsii.Number(123),
@@ -49,7 +49,7 @@ package awsquicksight
 //   		TextColor: &ConditionalFormattingColorProperty{
 //   			Gradient: &ConditionalFormattingGradientColorProperty{
 //   				Color: &GradientColorProperty{
-//   					Stops: []interface{}{
+//   					Stops: &[]interface{}{
 //   						&GradientStopProperty{
 //   							Color: jsii.String("color"),
 //   							DataValue: jsii.Number(123),

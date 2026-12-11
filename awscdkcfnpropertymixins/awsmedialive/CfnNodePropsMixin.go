@@ -23,7 +23,7 @@ import (
 //   cfnNodePropsMixin := awscdkcfnpropertymixins.Aws_medialive.NewCfnNodePropsMixin(&CfnNodeMixinProps{
 //   	ClusterId: jsii.String("clusterId"),
 //   	Name: jsii.String("name"),
-//   	NodeInterfaceMappings: []interface{}{
+//   	NodeInterfaceMappings: &[]interface{}{
 //   		&NodeInterfaceMappingProperty{
 //   			LogicalInterfaceName: jsii.String("logicalInterfaceName"),
 //   			NetworkInterfaceMode: jsii.String("networkInterfaceMode"),
@@ -31,14 +31,14 @@ import (
 //   		},
 //   	},
 //   	Role: jsii.String("role"),
-//   	SdiSourceMappings: []interface{}{
+//   	SdiSourceMappings: &[]interface{}{
 //   		&SdiSourceMappingProperty{
 //   			CardNumber: jsii.Number(123),
 //   			ChannelNumber: jsii.Number(123),
 //   			SdiSource: jsii.String("sdiSource"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

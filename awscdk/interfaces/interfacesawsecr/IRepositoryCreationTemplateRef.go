@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RepositoryCreationTemplate.
-// Experimental.
 type IRepositoryCreationTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RepositoryCreationTemplate resource.
-	// Experimental.
 	RepositoryCreationTemplateRef() *RepositoryCreationTemplateReference
 }
 

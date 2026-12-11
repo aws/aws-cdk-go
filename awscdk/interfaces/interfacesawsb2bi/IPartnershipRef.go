@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Partnership.
-// Experimental.
 type IPartnershipRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Partnership resource.
-	// Experimental.
 	PartnershipRef() *PartnershipReference
 }
 

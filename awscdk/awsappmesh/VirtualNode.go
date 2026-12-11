@@ -30,7 +30,7 @@ import (
 //   service := namespace.CreateService(jsii.String("Svc"))
 //   node := mesh.addVirtualNode(jsii.String("virtual-node"), &VirtualNodeBaseProps{
 //   	ServiceDiscovery: appmesh.ServiceDiscovery_CloudMap(service),
-//   	Listeners: []VirtualNodeListener{
+//   	Listeners: &[]VirtualNodeListener{
 //   		appmesh.VirtualNodeListener_Http(&HttpVirtualNodeListenerOptions{
 //   			OutlierDetection: &OutlierDetection{
 //   				BaseEjectionDuration: awscdk.Duration_Seconds(jsii.Number(10)),

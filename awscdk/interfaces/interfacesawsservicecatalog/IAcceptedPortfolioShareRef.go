@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AcceptedPortfolioShare.
-// Experimental.
 type IAcceptedPortfolioShareRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AcceptedPortfolioShare resource.
-	// Experimental.
 	AcceptedPortfolioShareRef() *AcceptedPortfolioShareReference
 }
 

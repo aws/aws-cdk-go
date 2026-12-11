@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventSubscription.
-// Experimental.
 type IEventSubscriptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventSubscription resource.
-	// Experimental.
 	EventSubscriptionRef() *EventSubscriptionReference
 }
 

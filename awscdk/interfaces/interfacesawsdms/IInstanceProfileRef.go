@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceProfile.
-// Experimental.
 type IInstanceProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceProfile resource.
-	// Experimental.
 	InstanceProfileRef() *InstanceProfileReference
 }
 

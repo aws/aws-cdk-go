@@ -9,7 +9,7 @@ package awsinvoicing
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ruleProperty := &RuleProperty{
-//   	LinkedAccounts: []*string{
+//   	LinkedAccounts: &[]*string{
 //   		jsii.String("linkedAccounts"),
 //   	},
 //   }

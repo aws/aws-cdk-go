@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccountCustomization.
-// Experimental.
 type IAccountCustomizationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccountCustomization resource.
-	// Experimental.
 	AccountCustomizationRef() *AccountCustomizationReference
 }
 

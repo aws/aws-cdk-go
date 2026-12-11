@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DelegatedAdmin.
-// Experimental.
 type IDelegatedAdminRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DelegatedAdmin resource.
-	// Experimental.
 	DelegatedAdminRef() *DelegatedAdminReference
 }
 

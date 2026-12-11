@@ -18,7 +18,7 @@ package awsemr
 //   	AdditionalInfo: map[string]*string{
 //   		"additionalInfoKey": jsii.String("additionalInfo"),
 //   	},
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
 //   	Name: jsii.String("name"),

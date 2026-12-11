@@ -13,7 +13,7 @@ package awscdk
 //   		LogicalId: jsii.String("logicalId"),
 //   		Type: jsii.String("type"),
 //   	},
-//   	TargetGroups: []*string{
+//   	TargetGroups: &[]*string{
 //   		jsii.String("targetGroups"),
 //   	},
 //   	TestTrafficRoute: &CfnTrafficRoute{

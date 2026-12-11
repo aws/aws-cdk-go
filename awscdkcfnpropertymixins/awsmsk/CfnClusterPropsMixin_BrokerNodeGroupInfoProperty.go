@@ -10,7 +10,7 @@ package awsmsk
 //
 //   brokerNodeGroupInfoProperty := &BrokerNodeGroupInfoProperty{
 //   	BrokerAzDistribution: jsii.String("brokerAzDistribution"),
-//   	ClientSubnets: []interface{}{
+//   	ClientSubnets: &[]interface{}{
 //   		jsii.String("clientSubnets"),
 //   	},
 //   	ConnectivityInfo: &ConnectivityInfoProperty{
@@ -35,7 +35,7 @@ package awsmsk
 //   		},
 //   	},
 //   	InstanceType: jsii.String("instanceType"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	StorageInfo: &StorageInfoProperty{

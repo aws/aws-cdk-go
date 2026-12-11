@@ -22,7 +22,7 @@ import (
 //
 //   cfnApplicationPropsMixin := awscdkcfnpropertymixins.Aws_sam.NewCfnApplicationPropsMixin(&CfnApplicationMixinProps{
 //   	Location: jsii.String("location"),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	Parameters: map[string]*string{

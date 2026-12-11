@@ -10,10 +10,10 @@ package awsssmcontacts
 //
 //   stageProperty := &StageProperty{
 //   	DurationInMinutes: jsii.Number(123),
-//   	RotationIds: []*string{
+//   	RotationIds: &[]*string{
 //   		jsii.String("rotationIds"),
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetsProperty{
 //   			ChannelTargetInfo: &ChannelTargetInfoProperty{
 //   				ChannelId: jsii.String("channelId"),

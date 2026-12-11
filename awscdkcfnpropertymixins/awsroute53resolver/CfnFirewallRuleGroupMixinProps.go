@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnFirewallRuleGroupMixinProps := &CfnFirewallRuleGroupMixinProps{
-//   	FirewallRules: []interface{}{
+//   	FirewallRules: &[]interface{}{
 //   		&FirewallRuleProperty{
 //   			Action: jsii.String("action"),
 //   			BlockOverrideDnsType: jsii.String("blockOverrideDnsType"),
@@ -24,6 +24,11 @@ import (
 //   			FirewallDomainListId: jsii.String("firewallDomainListId"),
 //   			FirewallDomainRedirectionAction: jsii.String("firewallDomainRedirectionAction"),
 //   			FirewallRuleType: &FirewallRuleTypeProperty{
+//   				AutoAllowlist: &AutoAllowlistConfigProperty{
+//   					AutoAllowlistFirewallDomainListId: jsii.String("autoAllowlistFirewallDomainListId"),
+//   					ImportFromFirewallDomainListId: jsii.String("importFromFirewallDomainListId"),
+//   					InitialDataTimeframeHours: jsii.Number(123),
+//   				},
 //   				FirewallAdvancedContentCategory: &FirewallAdvancedContentCategoryConfigProperty{
 //   					Category: jsii.String("category"),
 //   				},
@@ -41,7 +46,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

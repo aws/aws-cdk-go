@@ -11,7 +11,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   manifestServiceInteractionLogProperty := &ManifestServiceInteractionLogProperty{
-//   	ExcludeEventTypes: []*string{
+//   	ExcludeEventTypes: &[]*string{
 //   		jsii.String("excludeEventTypes"),
 //   	},
 //   }

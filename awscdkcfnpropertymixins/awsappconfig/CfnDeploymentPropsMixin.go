@@ -40,7 +40,7 @@ import (
 //   	ConfigurationVersion: jsii.String("configurationVersion"),
 //   	DeploymentStrategyId: jsii.String("deploymentStrategyId"),
 //   	Description: jsii.String("description"),
-//   	DynamicExtensionParameters: []interface{}{
+//   	DynamicExtensionParameters: &[]interface{}{
 //   		&DynamicExtensionParametersProperty{
 //   			ExtensionReference: jsii.String("extensionReference"),
 //   			ParameterName: jsii.String("parameterName"),
@@ -49,7 +49,7 @@ import (
 //   	},
 //   	EnvironmentId: jsii.String("environmentId"),
 //   	KmsKeyIdentifier: jsii.String("kmsKeyIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

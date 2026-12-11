@@ -79,6 +79,10 @@ func init() {
 		reflect.TypeOf((*CfnIndex_MetadataConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3vectors.CfnIndex.TextSearchConfigurationProperty",
+		reflect.TypeOf((*CfnIndex_TextSearchConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_s3vectors.CfnIndexProps",
 		reflect.TypeOf((*CfnIndexProps)(nil)).Elem(),
 	)

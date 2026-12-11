@@ -11,7 +11,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   explicitHierarchyProperty := &ExplicitHierarchyProperty{
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&ColumnIdentifierProperty{
 //   			ColumnName: jsii.String("columnName"),
 //
@@ -23,10 +23,10 @@ package awsquicksight
 //   	HierarchyId: jsii.String("hierarchyId"),
 //
 //   	// the properties below are optional
-//   	DrillDownFilters: []interface{}{
+//   	DrillDownFilters: &[]interface{}{
 //   		&DrillDownFilterProperty{
 //   			CategoryFilter: &CategoryDrillDownFilterProperty{
-//   				CategoryValues: []*string{
+//   				CategoryValues: &[]*string{
 //   					jsii.String("categoryValues"),
 //   				},
 //   				Column: &ColumnIdentifierProperty{

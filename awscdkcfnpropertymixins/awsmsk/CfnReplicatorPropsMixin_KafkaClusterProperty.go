@@ -49,10 +49,10 @@ package awsmsk
 //   		RootCaCertificate: jsii.String("rootCaCertificate"),
 //   	},
 //   	VpcConfig: &KafkaClusterClientVpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

@@ -25,10 +25,10 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	JobNames: []*string{
+//   	JobNames: &[]*string{
 //   		jsii.String("jobNames"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

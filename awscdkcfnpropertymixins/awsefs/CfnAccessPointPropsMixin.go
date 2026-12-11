@@ -25,7 +25,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnAccessPointPropsMixin := awscdkcfnpropertymixins.Aws_efs.NewCfnAccessPointPropsMixin(&CfnAccessPointMixinProps{
-//   	AccessPointTags: []AccessPointTagProperty{
+//   	AccessPointTags: &[]AccessPointTagProperty{
 //   		&AccessPointTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -35,7 +35,7 @@ import (
 //   	FileSystemId: jsii.String("fileSystemId"),
 //   	PosixUser: &PosixUserProperty{
 //   		Gid: jsii.String("gid"),
-//   		SecondaryGids: []*string{
+//   		SecondaryGids: &[]*string{
 //   			jsii.String("secondaryGids"),
 //   		},
 //   		Uid: jsii.String("uid"),

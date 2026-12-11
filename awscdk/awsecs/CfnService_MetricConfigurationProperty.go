@@ -9,7 +9,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   metricConfigurationProperty := &MetricConfigurationProperty{
-//   	MetricNames: []*string{
+//   	MetricNames: &[]*string{
 //   		jsii.String("metricNames"),
 //   	},
 //   	ResolutionSeconds: jsii.Number(123),

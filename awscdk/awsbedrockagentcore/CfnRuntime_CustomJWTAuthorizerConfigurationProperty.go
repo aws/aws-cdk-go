@@ -12,32 +12,32 @@ package awsbedrockagentcore
 //   	DiscoveryUrl: jsii.String("discoveryUrl"),
 //
 //   	// the properties below are optional
-//   	AllowedAudience: []*string{
+//   	AllowedAudience: &[]*string{
 //   		jsii.String("allowedAudience"),
 //   	},
-//   	AllowedClients: []*string{
+//   	AllowedClients: &[]*string{
 //   		jsii.String("allowedClients"),
 //   	},
-//   	AllowedScopes: []*string{
+//   	AllowedScopes: &[]*string{
 //   		jsii.String("allowedScopes"),
 //   	},
 //   	AllowedWorkloadConfiguration: &AllowedWorkloadConfigurationProperty{
-//   		HostingEnvironments: []interface{}{
+//   		HostingEnvironments: &[]interface{}{
 //   			&HostingEnvironmentProperty{
 //   				Arn: jsii.String("arn"),
 //   			},
 //   		},
-//   		WorkloadIdentities: []*string{
+//   		WorkloadIdentities: &[]*string{
 //   			jsii.String("workloadIdentities"),
 //   		},
 //   	},
-//   	CustomClaims: []interface{}{
+//   	CustomClaims: &[]interface{}{
 //   		&CustomClaimValidationTypeProperty{
 //   			AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
 //   				ClaimMatchOperator: jsii.String("claimMatchOperator"),
 //   				ClaimMatchValue: &ClaimMatchValueTypeProperty{
 //   					MatchValueString: jsii.String("matchValueString"),
-//   					MatchValueStringList: []*string{
+//   					MatchValueStringList: &[]*string{
 //   						jsii.String("matchValueStringList"),
 //   					},
 //   				},
@@ -49,14 +49,14 @@ package awsbedrockagentcore
 //   	PrivateEndpoint: &PrivateEndpointProperty{
 //   		ManagedVpcResource: &ManagedVpcResourceProperty{
 //   			EndpointIpAddressType: jsii.String("endpointIpAddressType"),
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   			VpcIdentifier: jsii.String("vpcIdentifier"),
 //
 //   			// the properties below are optional
 //   			RoutingDomain: jsii.String("routingDomain"),
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
 //   			Tags: map[string]*string{
@@ -67,20 +67,20 @@ package awsbedrockagentcore
 //   			ResourceConfigurationIdentifier: jsii.String("resourceConfigurationIdentifier"),
 //   		},
 //   	},
-//   	PrivateEndpointOverrides: []interface{}{
+//   	PrivateEndpointOverrides: &[]interface{}{
 //   		&PrivateEndpointOverrideProperty{
 //   			Domain: jsii.String("domain"),
 //   			PrivateEndpoint: &PrivateEndpointProperty{
 //   				ManagedVpcResource: &ManagedVpcResourceProperty{
 //   					EndpointIpAddressType: jsii.String("endpointIpAddressType"),
-//   					SubnetIds: []*string{
+//   					SubnetIds: &[]*string{
 //   						jsii.String("subnetIds"),
 //   					},
 //   					VpcIdentifier: jsii.String("vpcIdentifier"),
 //
 //   					// the properties below are optional
 //   					RoutingDomain: jsii.String("routingDomain"),
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
 //   					Tags: map[string]*string{

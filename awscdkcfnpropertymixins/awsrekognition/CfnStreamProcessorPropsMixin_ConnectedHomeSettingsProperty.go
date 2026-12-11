@@ -13,7 +13,7 @@ package awsrekognition
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   connectedHomeSettingsProperty := &ConnectedHomeSettingsProperty{
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	MinConfidence: jsii.Number(123),

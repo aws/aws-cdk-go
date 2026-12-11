@@ -30,7 +30,7 @@ import (
 //
 //   cfnObservabilityConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_apprunner.NewCfnObservabilityConfigurationPropsMixin(&CfnObservabilityConfigurationMixinProps{
 //   	ObservabilityConfigurationName: jsii.String("observabilityConfigurationName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

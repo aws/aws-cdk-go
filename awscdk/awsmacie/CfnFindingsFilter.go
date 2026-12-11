@@ -26,14 +26,14 @@ import (
 //   	FindingCriteria: &FindingCriteriaProperty{
 //   		Criterion: map[string]interface{}{
 //   			"criterionKey": &CriterionAdditionalPropertiesProperty{
-//   				"eq": []*string{
+//   				Eq: &[]*string{
 //   					jsii.String("eq"),
 //   				},
-//   				"gt": jsii.Number(123),
-//   				"gte": jsii.Number(123),
-//   				"lt": jsii.Number(123),
-//   				"lte": jsii.Number(123),
-//   				"neq": []*string{
+//   				Gt: jsii.Number(123),
+//   				Gte: jsii.Number(123),
+//   				Lt: jsii.Number(123),
+//   				Lte: jsii.Number(123),
+//   				Neq: &[]*string{
 //   					jsii.String("neq"),
 //   				},
 //   			},
@@ -45,7 +45,7 @@ import (
 //   	Action: jsii.String("action"),
 //   	Description: jsii.String("description"),
 //   	Position: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

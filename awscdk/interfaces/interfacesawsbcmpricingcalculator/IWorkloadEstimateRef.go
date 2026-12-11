@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkloadEstimate.
-// Experimental.
 type IWorkloadEstimateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkloadEstimate resource.
-	// Experimental.
 	WorkloadEstimateRef() *WorkloadEstimateReference
 }
 

@@ -9,7 +9,7 @@ package awsodb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   crossRegionS3RestoreSourcesAccessProperty := &CrossRegionS3RestoreSourcesAccessProperty{
-//   	Ipv4Addresses: []*string{
+//   	Ipv4Addresses: &[]*string{
 //   		jsii.String("ipv4Addresses"),
 //   	},
 //   	Region: jsii.String("region"),

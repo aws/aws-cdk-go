@@ -9,7 +9,7 @@ package awsbillingconductor
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   tieringProperty := &TieringProperty{
-//   	CustomTiers: []interface{}{
+//   	CustomTiers: &[]interface{}{
 //   		&CustomTierProperty{
 //   			BeginRangeInclusive: jsii.Number(123),
 //   			RateValue: jsii.Number(123),

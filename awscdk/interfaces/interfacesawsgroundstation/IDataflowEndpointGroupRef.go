@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataflowEndpointGroup.
-// Experimental.
 type IDataflowEndpointGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataflowEndpointGroup resource.
-	// Experimental.
 	DataflowEndpointGroupRef() *DataflowEndpointGroupReference
 }
 

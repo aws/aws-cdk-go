@@ -13,26 +13,26 @@ package awsbedrockagentcore
 //   			Mode: jsii.String("mode"),
 //   		},
 //   		FirstByteTimeoutMilliseconds: jsii.Number(123),
-//   		TargetFallback: []interface{}{
+//   		TargetFallback: &[]interface{}{
 //   			&FallbackTargetProperty{
 //   				FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   				Model: jsii.String("model"),
 //   				TargetName: jsii.String("targetName"),
 //   				TriggerOn: &FallbackTriggersProperty{
-//   					Errors: []*string{
+//   					Errors: &[]*string{
 //   						jsii.String("errors"),
 //   					},
-//   					StatusCodes: []*string{
+//   					StatusCodes: &[]*string{
 //   						jsii.String("statusCodes"),
 //   					},
 //   				},
 //   			},
 //   		},
 //   		TriggerOn: &FallbackTriggersProperty{
-//   			Errors: []*string{
+//   			Errors: &[]*string{
 //   				jsii.String("errors"),
 //   			},
-//   			StatusCodes: []*string{
+//   			StatusCodes: &[]*string{
 //   				jsii.String("statusCodes"),
 //   			},
 //   		},

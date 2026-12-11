@@ -14,7 +14,7 @@ import (
 //   var inlinePolicy interface{}
 //
 //   cfnPermissionSetMixinProps := &CfnPermissionSetMixinProps{
-//   	CustomerManagedPolicyReferences: []interface{}{
+//   	CustomerManagedPolicyReferences: &[]interface{}{
 //   		&CustomerManagedPolicyReferenceProperty{
 //   			Name: jsii.String("name"),
 //   			Path: jsii.String("path"),
@@ -23,7 +23,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	InlinePolicy: inlinePolicy,
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	ManagedPolicies: []*string{
+//   	ManagedPolicies: &[]*string{
 //   		jsii.String("managedPolicies"),
 //   	},
 //   	Name: jsii.String("name"),
@@ -36,7 +36,7 @@ import (
 //   	},
 //   	RelayStateType: jsii.String("relayStateType"),
 //   	SessionDuration: jsii.String("sessionDuration"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

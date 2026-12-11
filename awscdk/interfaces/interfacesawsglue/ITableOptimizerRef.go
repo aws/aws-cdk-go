@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TableOptimizer.
-// Experimental.
 type ITableOptimizerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TableOptimizer resource.
-	// Experimental.
 	TableOptimizerRef() *TableOptimizerReference
 }
 

@@ -14,11 +14,19 @@ package awsconnect
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
+//   		AiMetricsField: jsii.String("aiMetricsField"),
+//   		ContactAttributeKey: jsii.String("contactAttributeKey"),
+//   		ContactField: jsii.String("contactField"),
+//   		EvaluationMetadataField: jsii.String("evaluationMetadataField"),
 //   		RefId: jsii.String("refId"),
+//   		SegmentAttributeKey: jsii.String("segmentAttributeKey"),
 //   	},
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&EvaluationFormItemEnablementSourceValueProperty{
+//   			BooleanValue: jsii.Boolean(false),
+//   			NumericValue: jsii.Number(123),
 //   			RefId: jsii.String("refId"),
+//   			StringValue: jsii.String("stringValue"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},

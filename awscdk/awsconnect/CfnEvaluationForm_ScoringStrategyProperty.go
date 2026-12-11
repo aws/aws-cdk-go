@@ -13,7 +13,7 @@ package awsconnect
 //   	Status: jsii.String("status"),
 //
 //   	// the properties below are optional
-//   	ScoreThresholds: []interface{}{
+//   	ScoreThresholds: &[]interface{}{
 //   		&EvaluationFormScoreThresholdProperty{
 //   			PerformanceCategory: jsii.String("performanceCategory"),
 //

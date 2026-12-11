@@ -21,7 +21,7 @@ import (
 //   var accessPolicies interface{}
 //
 //   cfnDomain := awscdk.Aws_opensearchservice.NewCfnDomain(this, jsii.String("MyCfnDomain"), &CfnDomainProps{
-//   	AcceptedWarnings: []*string{
+//   	AcceptedWarnings: &[]*string{
 //   		jsii.String("acceptedWarnings"),
 //   	},
 //   	AccessPolicies: accessPolicies,
@@ -87,7 +87,7 @@ import (
 //   		InstanceCount: jsii.Number(123),
 //   		InstanceType: jsii.String("instanceType"),
 //   		MultiAzWithStandbyEnabled: jsii.Boolean(false),
-//   		NodeOptions: []interface{}{
+//   		NodeOptions: &[]interface{}{
 //   			&NodeOptionProperty{
 //   				NodeConfig: &NodeConfigProperty{
 //   					Count: jsii.Number(123),
@@ -148,8 +148,8 @@ import (
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	LogPublishingOptions: map[string]interface{}{
 //   		"logPublishingOptionsKey": &LogPublishingOptionProperty{
-//   			"cloudWatchLogsLogGroupArn": jsii.String("cloudWatchLogsLogGroupArn"),
-//   			"enabled": jsii.Boolean(false),
+//   			CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
+//   			Enabled: jsii.Boolean(false),
 //   		},
 //   	},
 //   	NodeToNodeEncryptionOptions: &NodeToNodeEncryptionOptionsProperty{
@@ -172,7 +172,7 @@ import (
 //   		AutoSoftwareUpdateEnabled: jsii.Boolean(false),
 //   		UseLatestServiceSoftwareForBlueGreen: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -181,10 +181,10 @@ import (
 //   	UseCase: jsii.String("useCase"),
 //   	VpcOptions: &VPCOptionsProperty{
 //   		EgressEnabled: jsii.Boolean(false),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

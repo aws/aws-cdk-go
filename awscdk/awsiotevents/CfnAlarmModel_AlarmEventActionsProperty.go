@@ -9,7 +9,7 @@ package awsiotevents
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   alarmEventActionsProperty := &AlarmEventActionsProperty{
-//   	AlarmActions: []interface{}{
+//   	AlarmActions: &[]interface{}{
 //   		&AlarmActionProperty{
 //   			DynamoDb: &DynamoDBProperty{
 //   				HashKeyField: jsii.String("hashKeyField"),

@@ -18,10 +18,10 @@ import (
 //   	Version: jsii.String("version"),
 //
 //   	// the properties below are optional
-//   	RemediationTypes: []*string{
+//   	RemediationTypes: &[]*string{
 //   		jsii.String("remediationTypes"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

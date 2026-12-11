@@ -21,211 +21,211 @@ import (
 //   cfnFilter := awscdk.Aws_inspectorv2.NewCfnFilter(this, jsii.String("MyCfnFilter"), &CfnFilterProps{
 //   	FilterAction: jsii.String("filterAction"),
 //   	FilterCriteria: &FilterCriteriaProperty{
-//   		AwsAccountId: []interface{}{
+//   		AwsAccountId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		CodeVulnerabilityDetectorName: []interface{}{
+//   		CodeVulnerabilityDetectorName: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		CodeVulnerabilityDetectorTags: []interface{}{
+//   		CodeVulnerabilityDetectorTags: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		CodeVulnerabilityFilePath: []interface{}{
+//   		CodeVulnerabilityFilePath: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ComponentId: []interface{}{
+//   		ComponentId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ComponentType: []interface{}{
+//   		ComponentType: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Ec2InstanceImageId: []interface{}{
+//   		Ec2InstanceImageId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Ec2InstanceSubnetId: []interface{}{
+//   		Ec2InstanceSubnetId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Ec2InstanceVpcId: []interface{}{
+//   		Ec2InstanceVpcId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		EcrImageArchitecture: []interface{}{
+//   		EcrImageArchitecture: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		EcrImageHash: []interface{}{
+//   		EcrImageHash: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		EcrImageInUseCount: []interface{}{
+//   		EcrImageInUseCount: &[]interface{}{
 //   			&NumberFilterProperty{
 //   				LowerInclusive: jsii.Number(123),
 //   				UpperInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		EcrImagePushedAt: []interface{}{
+//   		EcrImagePushedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				EndInclusive: jsii.Number(123),
 //   				StartInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		EcrImageRegistry: []interface{}{
+//   		EcrImageRegistry: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		EcrImageRepositoryName: []interface{}{
+//   		EcrImageRepositoryName: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		EcrImageTags: []interface{}{
+//   		EcrImageTags: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		EpssScore: []interface{}{
+//   		EpssScore: &[]interface{}{
 //   			&NumberFilterProperty{
 //   				LowerInclusive: jsii.Number(123),
 //   				UpperInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		ExploitAvailable: []interface{}{
+//   		ExploitAvailable: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		FindingArn: []interface{}{
+//   		FindingArn: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		FindingStatus: []interface{}{
+//   		FindingStatus: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		FindingType: []interface{}{
+//   		FindingType: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		FirstObservedAt: []interface{}{
+//   		FirstObservedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				EndInclusive: jsii.Number(123),
 //   				StartInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		FixAvailable: []interface{}{
+//   		FixAvailable: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		InspectorScore: []interface{}{
+//   		InspectorScore: &[]interface{}{
 //   			&NumberFilterProperty{
 //   				LowerInclusive: jsii.Number(123),
 //   				UpperInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		LambdaFunctionExecutionRoleArn: []interface{}{
+//   		LambdaFunctionExecutionRoleArn: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		LambdaFunctionLastModifiedAt: []interface{}{
+//   		LambdaFunctionLastModifiedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				EndInclusive: jsii.Number(123),
 //   				StartInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		LambdaFunctionLayers: []interface{}{
+//   		LambdaFunctionLayers: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		LambdaFunctionName: []interface{}{
+//   		LambdaFunctionName: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		LambdaFunctionRuntime: []interface{}{
+//   		LambdaFunctionRuntime: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		LastObservedAt: []interface{}{
+//   		LastObservedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				EndInclusive: jsii.Number(123),
 //   				StartInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		NetworkProtocol: []interface{}{
+//   		NetworkProtocol: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		PortRange: []interface{}{
+//   		PortRange: &[]interface{}{
 //   			&PortRangeFilterProperty{
 //   				BeginInclusive: jsii.Number(123),
 //   				EndInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		RelatedVulnerabilities: []interface{}{
+//   		RelatedVulnerabilities: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceId: []interface{}{
+//   		ResourceId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceTags: []interface{}{
+//   		ResourceTags: &[]interface{}{
 //   			&MapFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //
@@ -234,49 +234,49 @@ import (
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResourceType: []interface{}{
+//   		ResourceType: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Severity: []interface{}{
+//   		Severity: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		Title: []interface{}{
+//   		Title: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		UpdatedAt: []interface{}{
+//   		UpdatedAt: &[]interface{}{
 //   			&DateFilterProperty{
 //   				EndInclusive: jsii.Number(123),
 //   				StartInclusive: jsii.Number(123),
 //   			},
 //   		},
-//   		VendorSeverity: []interface{}{
+//   		VendorSeverity: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		VulnerabilityId: []interface{}{
+//   		VulnerabilityId: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		VulnerabilitySource: []interface{}{
+//   		VulnerabilitySource: &[]interface{}{
 //   			&StringFilterProperty{
 //   				Comparison: jsii.String("comparison"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		VulnerablePackages: []interface{}{
+//   		VulnerablePackages: &[]interface{}{
 //   			&PackageFilterProperty{
 //   				Architecture: &StringFilterProperty{
 //   					Comparison: jsii.String("comparison"),

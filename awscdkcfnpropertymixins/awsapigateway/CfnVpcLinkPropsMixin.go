@@ -25,13 +25,13 @@ import (
 //   cfnVpcLinkPropsMixin := awscdkcfnpropertymixins.Aws_apigateway.NewCfnVpcLinkPropsMixin(&CfnVpcLinkMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetArns: []interface{}{
+//   	TargetArns: &[]interface{}{
 //   		jsii.String("targetArns"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

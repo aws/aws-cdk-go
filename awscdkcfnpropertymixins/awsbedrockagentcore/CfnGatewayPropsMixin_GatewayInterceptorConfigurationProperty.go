@@ -10,20 +10,24 @@ package awsbedrockagentcore
 //   	InputConfiguration: &InterceptorInputConfigurationProperty{
 //   		PassRequestHeaders: jsii.Boolean(false),
 //   		PayloadFilter: &InterceptorPayloadFilterProperty{
-//   			Exclude: []interface{}{
+//   			Exclude: &[]interface{}{
 //   				&InterceptorPayloadExclusionSelectorProperty{
 //   					Field: jsii.String("field"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	InterceptionPoints: []*string{
+//   	InterceptionPoints: &[]*string{
 //   		jsii.String("interceptionPoints"),
 //   	},
 //   	Interceptor: &InterceptorConfigurationProperty{
 //   		Lambda: &LambdaInterceptorConfigurationProperty{
 //   			Arn: jsii.String("arn"),
 //   		},
+//   	},
+//   	ResponseInterceptionMode: jsii.String("responseInterceptionMode"),
+//   	ResponseStreamingConfiguration: &ResponseStreamingConfigurationProperty{
+//   		MaxEventsPerInvocation: jsii.Number(123),
 //   	},
 //   }
 //
@@ -39,5 +43,11 @@ type CfnGatewayPropsMixin_GatewayInterceptorConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gateway-gatewayinterceptorconfiguration.html#cfn-bedrockagentcore-gateway-gatewayinterceptorconfiguration-interceptor
 	//
 	Interceptor interface{} `field:"optional" json:"interceptor" yaml:"interceptor"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gateway-gatewayinterceptorconfiguration.html#cfn-bedrockagentcore-gateway-gatewayinterceptorconfiguration-responseinterceptionmode
+	//
+	ResponseInterceptionMode *string `field:"optional" json:"responseInterceptionMode" yaml:"responseInterceptionMode"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gateway-gatewayinterceptorconfiguration.html#cfn-bedrockagentcore-gateway-gatewayinterceptorconfiguration-responsestreamingconfiguration
+	//
+	ResponseStreamingConfiguration interface{} `field:"optional" json:"responseStreamingConfiguration" yaml:"responseStreamingConfiguration"`
 }
 

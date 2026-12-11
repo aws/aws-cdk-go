@@ -14,11 +14,11 @@ package awsemr
 //   	Jar: jsii.String("jar"),
 //
 //   	// the properties below are optional
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
 //   	MainClass: jsii.String("mainClass"),
-//   	StepProperties: []interface{}{
+//   	StepProperties: &[]interface{}{
 //   		&KeyValueProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

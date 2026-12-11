@@ -45,7 +45,7 @@ import (
 //   	},
 //   	ConfigRuleName: jsii.String("configRuleName"),
 //   	Description: jsii.String("description"),
-//   	EvaluationModes: []interface{}{
+//   	EvaluationModes: &[]interface{}{
 //   		&EvaluationModeConfigurationProperty{
 //   			Mode: jsii.String("mode"),
 //   		},
@@ -54,7 +54,7 @@ import (
 //   	MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
 //   	Scope: &ScopeProperty{
 //   		ComplianceResourceId: jsii.String("complianceResourceId"),
-//   		ComplianceResourceTypes: []*string{
+//   		ComplianceResourceTypes: &[]*string{
 //   			jsii.String("complianceResourceTypes"),
 //   		},
 //   		TagKey: jsii.String("tagKey"),
@@ -67,7 +67,7 @@ import (
 //   			PolicyText: jsii.String("policyText"),
 //   		},
 //   		Owner: jsii.String("owner"),
-//   		SourceDetails: []interface{}{
+//   		SourceDetails: &[]interface{}{
 //   			&SourceDetailProperty{
 //   				EventSource: jsii.String("eventSource"),
 //   				MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),

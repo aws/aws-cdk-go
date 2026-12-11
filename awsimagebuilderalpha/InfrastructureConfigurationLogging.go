@@ -11,7 +11,7 @@ import (
 //   	InfrastructureConfigurationName: jsii.String("test-infrastructure-configuration"),
 //   	Description: jsii.String("An Infrastructure Configuration"),
 //   	// Optional - instance types to use for build/test
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		ec2.InstanceType_*Of(ec2.InstanceClass_STANDARD7_INTEL, ec2.InstanceSize_LARGE),
 //   		ec2.InstanceType_*Of(ec2.InstanceClass_BURSTABLE3, ec2.InstanceSize_LARGE),
 //   	},
@@ -20,7 +20,7 @@ import (
 //   		InstanceProfileName: jsii.String("test-instance-profile"),
 //   		Role: iam.NewRole(this, jsii.String("InstanceProfileRole"), &RoleProps{
 //   			AssumedBy: iam.ServicePrincipal_FromStaticServicePrincipleName(jsii.String("ec2.amazonaws.com")),
-//   			ManagedPolicies: []IManagedPolicy{
+//   			ManagedPolicies: &[]IManagedPolicy{
 //   				iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("AmazonSSMManagedInstanceCore")),
 //   				iam.ManagedPolicy_*FromAwsManagedPolicyName(jsii.String("EC2InstanceProfileForImageBuilder")),
 //   			},
@@ -31,7 +31,7 @@ import (
 //   	SubnetSelection: &SubnetSelection{
 //   		SubnetType: ec2.SubnetType_PUBLIC,
 //   	},
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		ec2.SecurityGroup_FromSecurityGroupId(this, jsii.String("SecurityGroup"), vpc.VpcDefaultSecurityGroup),
 //   	},
 //   	KeyPair: ec2.KeyPair_FromKeyPairName(this, jsii.String("KeyPair"), jsii.String("imagebuilder-instance-key-pair")),

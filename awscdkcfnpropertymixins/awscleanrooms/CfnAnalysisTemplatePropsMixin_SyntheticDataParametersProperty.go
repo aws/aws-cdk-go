@@ -11,7 +11,7 @@ package awscleanrooms
 //   syntheticDataParametersProperty := &SyntheticDataParametersProperty{
 //   	MlSyntheticDataParameters: &MLSyntheticDataParametersProperty{
 //   		ColumnClassification: &ColumnClassificationDetailsProperty{
-//   			ColumnMapping: []interface{}{
+//   			ColumnMapping: &[]interface{}{
 //   				&SyntheticDataColumnPropertiesProperty{
 //   					ColumnName: jsii.String("columnName"),
 //   					ColumnType: jsii.String("columnType"),

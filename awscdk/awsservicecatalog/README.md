@@ -109,7 +109,7 @@ You can use `CloudFormationTemplate.fromUrl` to create a Product from a CloudFor
 product := servicecatalog.NewCloudFormationProduct(this, jsii.String("MyFirstProduct"), &CloudFormationProductProps{
 	ProductName: jsii.String("My Product"),
 	Owner: jsii.String("Product Owner"),
-	ProductVersions: []CloudFormationProductVersion{
+	ProductVersions: &[]CloudFormationProductVersion{
 		&CloudFormationProductVersion{
 			ProductVersionName: jsii.String("v1"),
 			CloudFormationTemplate: servicecatalog.CloudFormationTemplate_FromUrl(jsii.String("https://raw.githubusercontent.com/awslabs/aws-cloudformation-templates/master/aws/services/ServiceCatalog/Product.yaml")),
@@ -131,7 +131,7 @@ import path "github.com/aws-samples/dummy/path"
 product := servicecatalog.NewCloudFormationProduct(this, jsii.String("Product"), &CloudFormationProductProps{
 	ProductName: jsii.String("My Product"),
 	Owner: jsii.String("Product Owner"),
-	ProductVersions: []CloudFormationProductVersion{
+	ProductVersions: &[]CloudFormationProductVersion{
 		&CloudFormationProductVersion{
 			ProductVersionName: jsii.String("v1"),
 			CloudFormationTemplate: servicecatalog.CloudFormationTemplate_FromUrl(jsii.String("https://raw.githubusercontent.com/awslabs/aws-cloudformation-templates/master/aws/services/ServiceCatalog/Product.yaml")),
@@ -170,7 +170,7 @@ func newS3BucketProduct(scope Construct, id *string) *s3BucketProduct {
 product := servicecatalog.NewCloudFormationProduct(this, jsii.String("Product"), &CloudFormationProductProps{
 	ProductName: jsii.String("My Product"),
 	Owner: jsii.String("Product Owner"),
-	ProductVersions: []CloudFormationProductVersion{
+	ProductVersions: &[]CloudFormationProductVersion{
 		&CloudFormationProductVersion{
 			ProductVersionName: jsii.String("v1"),
 			CloudFormationTemplate: servicecatalog.CloudFormationTemplate_FromProductStack(newS3BucketProduct(this, jsii.String("S3BucketProduct"))),
@@ -213,7 +213,7 @@ userDefinedBucket := awscdk.NewBucket(this, jsii.String("UserDefinedBucket"), &B
 product := servicecatalog.NewCloudFormationProduct(this, jsii.String("Product"), &CloudFormationProductProps{
 	ProductName: jsii.String("My Product"),
 	Owner: jsii.String("Product Owner"),
-	ProductVersions: []CloudFormationProductVersion{
+	ProductVersions: &[]CloudFormationProductVersion{
 		&CloudFormationProductVersion{
 			ProductVersionName: jsii.String("v1"),
 			CloudFormationTemplate: servicecatalog.CloudFormationTemplate_FromProductStack(newLambdaProduct(this, jsii.String("LambdaFunctionProduct"), &ProductStackProps{
@@ -237,17 +237,17 @@ var bucket IBucket
 
 
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject*"),
 		jsii.String("s3:GetBucket*"),
 		jsii.String("s3:List*"),
 	},
 	Effect: iam.Effect_ALLOW,
-	Resources: []*string{
+	Resources: &[]*string{
 		bucket.BucketArn,
 		bucket.ArnForObjects(jsii.String("*")),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewArnPrincipal(awscdk.*stack_Of(this).FormatArn(&ArnComponents{
 			Service: jsii.String("iam"),
 			Region: jsii.String(""),
@@ -350,7 +350,7 @@ productStackHistory := servicecatalog.NewProductStackHistory(this, jsii.String("
 product := servicecatalog.NewCloudFormationProduct(this, jsii.String("MyFirstProduct"), &CloudFormationProductProps{
 	ProductName: jsii.String("My Product"),
 	Owner: jsii.String("Product Owner"),
-	ProductVersions: []CloudFormationProductVersion{
+	ProductVersions: &[]CloudFormationProductVersion{
 		productStackHistory.CurrentVersion(),
 	},
 })
@@ -387,7 +387,7 @@ productStackHistory := servicecatalog.NewProductStackHistory(this, jsii.String("
 product := servicecatalog.NewCloudFormationProduct(this, jsii.String("MyFirstProduct"), &CloudFormationProductProps{
 	ProductName: jsii.String("My Product"),
 	Owner: jsii.String("Product Owner"),
-	ProductVersions: []CloudFormationProductVersion{
+	ProductVersions: &[]CloudFormationProductVersion{
 		productStackHistory.CurrentVersion(),
 		productStackHistory.VersionFromSnapshot(jsii.String("v1")),
 	},
@@ -533,7 +533,7 @@ portfolio.constrainCloudFormationParameters(product, &CloudFormationRuleConstrai
 	Rule: &TemplateRule{
 		RuleName: jsii.String("testInstanceType"),
 		Condition: awscdk.Fn_ConditionEquals(awscdk.Fn_Ref(jsii.String("Environment")), jsii.String("test")),
-		Assertions: []TemplateRuleAssertion{
+		Assertions: &[]TemplateRuleAssertion{
 			&TemplateRuleAssertion{
 				Assert: awscdk.Fn_ConditionContains([]*string{
 					jsii.String("t2.micro"),
@@ -622,12 +622,12 @@ adminRole := iam.NewRole(this, jsii.String("AdminRole"), &RoleProps{
 })
 
 portfolio.deployWithStackSets(product, &StackSetsConstraintOptions{
-	Accounts: []*string{
+	Accounts: &[]*string{
 		jsii.String("012345678901"),
 		jsii.String("012345678902"),
 		jsii.String("012345678903"),
 	},
-	Regions: []*string{
+	Regions: &[]*string{
 		jsii.String("us-west-1"),
 		jsii.String("us-east-1"),
 		jsii.String("us-west-2"),

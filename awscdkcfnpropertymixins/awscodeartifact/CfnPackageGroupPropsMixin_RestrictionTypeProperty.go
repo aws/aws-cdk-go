@@ -7,7 +7,7 @@ package awscodeartifact
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   restrictionTypeProperty := &RestrictionTypeProperty{
-//   	Repositories: []*string{
+//   	Repositories: &[]*string{
 //   		jsii.String("repositories"),
 //   	},
 //   	RestrictionMode: jsii.String("restrictionMode"),

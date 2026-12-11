@@ -12,12 +12,12 @@ package awscognito
 //   	ClientMetadata: map[string]*string{
 //   		"clientMetadataKey": jsii.String("clientMetadata"),
 //   	},
-//   	DesiredDeliveryMediums: []*string{
+//   	DesiredDeliveryMediums: &[]*string{
 //   		jsii.String("desiredDeliveryMediums"),
 //   	},
 //   	ForceAliasCreation: jsii.Boolean(false),
 //   	MessageAction: jsii.String("messageAction"),
-//   	UserAttributes: []interface{}{
+//   	UserAttributes: &[]interface{}{
 //   		&AttributeTypeProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -25,7 +25,7 @@ package awscognito
 //   	},
 //   	Username: jsii.String("username"),
 //   	UserPoolId: jsii.String("userPoolId"),
-//   	ValidationData: []interface{}{
+//   	ValidationData: &[]interface{}{
 //   		&AttributeTypeProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

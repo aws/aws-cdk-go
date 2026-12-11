@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserGroup.
-// Experimental.
 type IUserGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserGroup resource.
-	// Experimental.
 	UserGroupRef() *UserGroupReference
 }
 

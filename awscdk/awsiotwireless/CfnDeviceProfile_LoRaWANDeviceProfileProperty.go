@@ -11,7 +11,7 @@ package awsiotwireless
 //   loRaWANDeviceProfileProperty := &LoRaWANDeviceProfileProperty{
 //   	ClassBTimeout: jsii.Number(123),
 //   	ClassCTimeout: jsii.Number(123),
-//   	FactoryPresetFreqsList: []interface{}{
+//   	FactoryPresetFreqsList: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	MacVersion: jsii.String("macVersion"),

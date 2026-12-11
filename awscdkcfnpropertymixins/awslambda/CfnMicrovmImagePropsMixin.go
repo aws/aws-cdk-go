@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnMicrovmImagePropsMixin := awscdkcfnpropertymixins.Aws_lambda.NewCfnMicrovmImagePropsMixin(&CfnMicrovmImageMixinProps{
-//   	AdditionalOsCapabilities: []*string{
+//   	AdditionalOsCapabilities: &[]*string{
 //   		jsii.String("additionalOsCapabilities"),
 //   	},
 //   	BaseImageArn: jsii.String("baseImageArn"),
@@ -30,16 +30,16 @@ import (
 //   	CodeArtifact: &CodeArtifactProperty{
 //   		Uri: jsii.String("uri"),
 //   	},
-//   	CpuConfigurations: []interface{}{
+//   	CpuConfigurations: &[]interface{}{
 //   		&CpuConfigurationProperty{
 //   			Architecture: jsii.String("architecture"),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	EgressNetworkConnectors: []*string{
+//   	EgressNetworkConnectors: &[]*string{
 //   		jsii.String("egressNetworkConnectors"),
 //   	},
-//   	EnvironmentVariables: []interface{}{
+//   	EnvironmentVariables: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -73,12 +73,12 @@ import (
 //   		Disabled: jsii.Boolean(false),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourcesProperty{
 //   			MinimumMemoryInMiB: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

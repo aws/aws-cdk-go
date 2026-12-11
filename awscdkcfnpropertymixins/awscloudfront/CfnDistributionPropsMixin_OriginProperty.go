@@ -29,20 +29,21 @@ package awscloudfront
 //   		HttpPort: jsii.Number(123),
 //   		HttpsPort: jsii.Number(123),
 //   		IpAddressType: jsii.String("ipAddressType"),
+//   		OriginHttpVersion: jsii.String("originHttpVersion"),
 //   		OriginKeepaliveTimeout: jsii.Number(123),
 //   		OriginMtlsConfig: &OriginMtlsConfigProperty{
 //   			ClientCertificateArn: jsii.String("clientCertificateArn"),
 //   		},
 //   		OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
 //   		OriginReadTimeout: jsii.Number(123),
-//   		OriginSslProtocols: []*string{
+//   		OriginSslProtocols: &[]*string{
 //   			jsii.String("originSslProtocols"),
 //   		},
 //   	},
 //   	DomainName: jsii.String("domainName"),
 //   	Id: jsii.String("id"),
 //   	OriginAccessControlId: jsii.String("originAccessControlId"),
-//   	OriginCustomHeaders: []interface{}{
+//   	OriginCustomHeaders: &[]interface{}{
 //   		&OriginCustomHeaderProperty{
 //   			HeaderName: jsii.String("headerName"),
 //   			HeaderValue: jsii.String("headerValue"),
@@ -59,6 +60,7 @@ package awscloudfront
 //   		OriginReadTimeout: jsii.Number(123),
 //   	},
 //   	VpcOriginConfig: &VpcOriginConfigProperty{
+//   		OriginHttpVersion: jsii.String("originHttpVersion"),
 //   		OriginKeepaliveTimeout: jsii.Number(123),
 //   		OriginReadTimeout: jsii.Number(123),
 //   		OwnerAccountId: jsii.String("ownerAccountId"),

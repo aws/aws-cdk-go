@@ -17,10 +17,10 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   kernelCapabilitiesProperty := &KernelCapabilitiesProperty{
-//   	Add: []*string{
+//   	Add: &[]*string{
 //   		jsii.String("add"),
 //   	},
-//   	Drop: []*string{
+//   	Drop: &[]*string{
 //   		jsii.String("drop"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Session.
-// Experimental.
 type ISessionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Session resource.
-	// Experimental.
 	SessionRef() *SessionReference
 }
 

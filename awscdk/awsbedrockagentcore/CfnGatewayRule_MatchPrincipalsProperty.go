@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   matchPrincipalsProperty := &MatchPrincipalsProperty{
-//   	AnyOf: []interface{}{
+//   	AnyOf: &[]interface{}{
 //   		&MatchPrincipalEntryProperty{
 //   			IamPrincipal: &IamPrincipalProperty{
 //   				Arn: jsii.String("arn"),

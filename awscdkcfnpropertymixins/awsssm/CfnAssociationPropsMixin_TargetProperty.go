@@ -10,7 +10,7 @@ package awsssm
 //
 //   targetProperty := &TargetProperty{
 //   	Key: jsii.String("key"),
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		jsii.String("values"),
 //   	},
 //   }

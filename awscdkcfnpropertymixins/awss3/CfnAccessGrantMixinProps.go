@@ -23,7 +23,7 @@ import (
 //   	},
 //   	Permission: jsii.String("permission"),
 //   	S3PrefixType: jsii.String("s3PrefixType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

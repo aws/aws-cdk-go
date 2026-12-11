@@ -17,18 +17,18 @@ package awscdk
 //
 //   	// the properties below are optional
 //   	StackNames: &StackNamesProperty{
-//   		Exclude: []*string{
+//   		Exclude: &[]*string{
 //   			jsii.String("exclude"),
 //   		},
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},
 //   	StackRoles: &StackRolesProperty{
-//   		Exclude: []*string{
+//   		Exclude: &[]*string{
 //   			jsii.String("exclude"),
 //   		},
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},

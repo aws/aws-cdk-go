@@ -24,7 +24,7 @@ import (
 //   			OnDemandPercentageAboveBaseCapacity: jsii.Number(50),
 //   		},
 //   		LaunchTemplate: launchTemplate1,
-//   		LaunchTemplateOverrides: []LaunchTemplateOverrides{
+//   		LaunchTemplateOverrides: &[]LaunchTemplateOverrides{
 //   			&LaunchTemplateOverrides{
 //   				InstanceType: ec2.NewInstanceType(jsii.String("t3.micro")),
 //   			},

@@ -23,12 +23,12 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDeploymentPropsMixin := awscdkcfnpropertymixins.Aws_networksecuritymanager.NewCfnDeploymentPropsMixin(&CfnDeploymentMixinProps{
-//   	AssociatedPolicyList: []interface{}{
+//   	AssociatedPolicyList: &[]interface{}{
 //   		&AssociatedPolicyProperty{
 //   			PolicyArn: jsii.String("policyArn"),
 //   		},
 //   	},
-//   	AssociatedScopeList: []interface{}{
+//   	AssociatedScopeList: &[]interface{}{
 //   		&AssociatedScopeProperty{
 //   			ScopeArn: jsii.String("scopeArn"),
 //   		},
@@ -38,7 +38,7 @@ import (
 //   	},
 //   	DeploymentDescription: jsii.String("deploymentDescription"),
 //   	DeploymentName: jsii.String("deploymentName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

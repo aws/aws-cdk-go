@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Permission.
-// Experimental.
 type IPermissionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Permission resource.
-	// Experimental.
 	PermissionRef() *PermissionReference
 }
 

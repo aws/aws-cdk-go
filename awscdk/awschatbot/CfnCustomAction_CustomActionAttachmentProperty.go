@@ -12,7 +12,7 @@ package awschatbot
 //
 //   customActionAttachmentProperty := &CustomActionAttachmentProperty{
 //   	ButtonText: jsii.String("buttonText"),
-//   	Criteria: []interface{}{
+//   	Criteria: &[]interface{}{
 //   		&CustomActionAttachmentCriteriaProperty{
 //   			Operator: jsii.String("operator"),
 //   			VariableName: jsii.String("variableName"),

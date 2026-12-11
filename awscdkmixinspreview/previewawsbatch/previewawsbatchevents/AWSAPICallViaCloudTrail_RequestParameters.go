@@ -10,24 +10,24 @@ package previewawsbatchevents
 //
 //   requestParameters := &RequestParameters{
 //   	ContainerOverrides: &ContainerOverrides{
-//   		Environment: []ContainerOverridesItem{
+//   		Environment: &[]ContainerOverridesItem{
 //   			&ContainerOverridesItem{
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	JobDefinition: []*string{
+//   	JobDefinition: &[]*string{
 //   		jsii.String("jobDefinition"),
 //   	},
-//   	JobName: []*string{
+//   	JobName: &[]*string{
 //   		jsii.String("jobName"),
 //   	},
-//   	JobQueue: []*string{
+//   	JobQueue: &[]*string{
 //   		jsii.String("jobQueue"),
 //   	},
 //   }

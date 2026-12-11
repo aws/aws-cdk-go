@@ -10,14 +10,14 @@ package previewawskmsevents
 //
 //   requestParameters := &RequestParameters{
 //   	EncryptionContext: &EncryptionContext{
-//   		AwsS3Arn: []*string{
+//   		AwsS3Arn: &[]*string{
 //   			jsii.String("awsS3Arn"),
 //   		},
 //   	},
-//   	KeyId: []*string{
+//   	KeyId: &[]*string{
 //   		jsii.String("keyId"),
 //   	},
-//   	KeySpec: []*string{
+//   	KeySpec: &[]*string{
 //   		jsii.String("keySpec"),
 //   	},
 //   }

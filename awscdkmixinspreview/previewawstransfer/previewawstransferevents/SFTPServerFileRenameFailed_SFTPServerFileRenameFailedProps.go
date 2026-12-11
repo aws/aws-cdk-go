@@ -12,51 +12,51 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sFTPServerFileRenameFailedProps := &SFTPServerFileRenameFailedProps{
-//   	ClientIp: []*string{
+//   	ClientIp: &[]*string{
 //   		jsii.String("clientIp"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	FailureCode: []*string{
+//   	FailureCode: &[]*string{
 //   		jsii.String("failureCode"),
 //   	},
-//   	FailureMessage: []*string{
+//   	FailureMessage: &[]*string{
 //   		jsii.String("failureMessage"),
 //   	},
-//   	OriginalFilePath: []*string{
+//   	OriginalFilePath: &[]*string{
 //   		jsii.String("originalFilePath"),
 //   	},
-//   	Protocol: []*string{
+//   	Protocol: &[]*string{
 //   		jsii.String("protocol"),
 //   	},
-//   	RenamedFilePath: []*string{
+//   	RenamedFilePath: &[]*string{
 //   		jsii.String("renamedFilePath"),
 //   	},
-//   	ServerId: []*string{
+//   	ServerId: &[]*string{
 //   		jsii.String("serverId"),
 //   	},
-//   	SessionId: []*string{
+//   	SessionId: &[]*string{
 //   		jsii.String("sessionId"),
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	Username: []*string{
+//   	Username: &[]*string{
 //   		jsii.String("username"),
 //   	},
 //   }

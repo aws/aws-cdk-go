@@ -26,7 +26,7 @@ import (
 //   		Status: jsii.String("status"),
 //   	},
 //   	DirectoryName: jsii.String("directoryName"),
-//   	OrganizationalUnitDistinguishedNames: []*string{
+//   	OrganizationalUnitDistinguishedNames: &[]*string{
 //   		jsii.String("organizationalUnitDistinguishedNames"),
 //   	},
 //   	ServiceAccountCredentials: &ServiceAccountCredentialsProperty{

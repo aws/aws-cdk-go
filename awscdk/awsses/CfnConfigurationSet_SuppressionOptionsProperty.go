@@ -9,7 +9,7 @@ package awsses
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   suppressionOptionsProperty := &SuppressionOptionsProperty{
-//   	SuppressedReasons: []*string{
+//   	SuppressedReasons: &[]*string{
 //   		jsii.String("suppressedReasons"),
 //   	},
 //   	ValidationOptions: &ValidationOptionsProperty{

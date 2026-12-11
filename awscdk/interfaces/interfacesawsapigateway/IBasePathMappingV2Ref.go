@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BasePathMappingV2.
-// Experimental.
 type IBasePathMappingV2Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BasePathMappingV2 resource.
-	// Experimental.
 	BasePathMappingV2Ref() *BasePathMappingV2Reference
 }
 

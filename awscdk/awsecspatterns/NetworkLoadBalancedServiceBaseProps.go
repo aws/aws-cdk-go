@@ -35,7 +35,7 @@ import (
 //   var vpc Vpc
 //
 //   networkLoadBalancedServiceBaseProps := &NetworkLoadBalancedServiceBaseProps{
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //

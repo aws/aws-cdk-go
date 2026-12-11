@@ -11,7 +11,6 @@ import (
 //   var cluster Cluster
 //
 //   // option 1: use a construct
-//   // option 1: use a construct
 //   eks.NewHelmChart(this, jsii.String("MyOCIChart"), &HelmChartProps{
 //   	Cluster: Cluster,
 //   	Chart: jsii.String("some-chart"),

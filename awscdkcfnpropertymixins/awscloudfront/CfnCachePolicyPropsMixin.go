@@ -37,7 +37,7 @@ import (
 //   		ParametersInCacheKeyAndForwardedToOrigin: &ParametersInCacheKeyAndForwardedToOriginProperty{
 //   			CookiesConfig: &CookiesConfigProperty{
 //   				CookieBehavior: jsii.String("cookieBehavior"),
-//   				Cookies: []*string{
+//   				Cookies: &[]*string{
 //   					jsii.String("cookies"),
 //   				},
 //   			},
@@ -45,13 +45,13 @@ import (
 //   			EnableAcceptEncodingGzip: jsii.Boolean(false),
 //   			HeadersConfig: &HeadersConfigProperty{
 //   				HeaderBehavior: jsii.String("headerBehavior"),
-//   				Headers: []*string{
+//   				Headers: &[]*string{
 //   					jsii.String("headers"),
 //   				},
 //   			},
 //   			QueryStringsConfig: &QueryStringsConfigProperty{
 //   				QueryStringBehavior: jsii.String("queryStringBehavior"),
-//   				QueryStrings: []*string{
+//   				QueryStrings: &[]*string{
 //   					jsii.String("queryStrings"),
 //   				},
 //   			},

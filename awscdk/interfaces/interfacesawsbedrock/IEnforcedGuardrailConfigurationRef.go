@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnforcedGuardrailConfiguration.
-// Experimental.
 type IEnforcedGuardrailConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnforcedGuardrailConfiguration resource.
-	// Experimental.
 	EnforcedGuardrailConfigurationRef() *EnforcedGuardrailConfigurationReference
 }
 

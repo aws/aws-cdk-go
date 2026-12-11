@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FcaPolicy.
-// Experimental.
 type IFcaPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FcaPolicy resource.
-	// Experimental.
 	FcaPolicyRef() *FcaPolicyReference
 }
 

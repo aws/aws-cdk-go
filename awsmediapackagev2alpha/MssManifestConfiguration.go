@@ -13,7 +13,7 @@ import (
 //   awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 //   	Channel: Channel,
 //   	Segment: awsmediapackagev2alpha.Segment_Ism(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Mss(&MssManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   			ManifestWindow: awscdk.Duration_Seconds(jsii.Number(60)),

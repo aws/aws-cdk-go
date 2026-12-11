@@ -24,27 +24,39 @@ import (
 //
 //   cfnFirewallPropsMixin := awscdkcfnpropertymixins.Aws_networkfirewall.NewCfnFirewallPropsMixin(&CfnFirewallMixinProps{
 //   	AvailabilityZoneChangeProtection: jsii.Boolean(false),
-//   	AvailabilityZoneMappings: []interface{}{
+//   	AvailabilityZoneMappings: &[]interface{}{
 //   		&AvailabilityZoneMappingProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   		},
 //   	},
+//   	DeleteAssociatedNatGateways: jsii.Boolean(false),
 //   	DeleteProtection: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
-//   	EnabledAnalysisTypes: []*string{
+//   	EnabledAnalysisTypes: &[]*string{
 //   		jsii.String("enabledAnalysisTypes"),
 //   	},
 //   	FirewallName: jsii.String("firewallName"),
 //   	FirewallPolicyArn: jsii.String("firewallPolicyArn"),
 //   	FirewallPolicyChangeProtection: jsii.Boolean(false),
-//   	NatGatewayMappings: []interface{}{
+//   	NatGatewayCreateMappings: &[]interface{}{
+//   		&NatGatewayCreateMappingProperty{
+//   			AllocationIds: &[]*string{
+//   				jsii.String("allocationIds"),
+//   			},
+//   			PrivateIps: &[]*string{
+//   				jsii.String("privateIps"),
+//   			},
+//   			SubnetId: jsii.String("subnetId"),
+//   		},
+//   	},
+//   	NatGatewayMappings: &[]interface{}{
 //   		&NatGatewayMappingProperty{
 //   			NatGatewayId: jsii.String("natGatewayId"),
 //   		},
 //   	},
 //   	NoSourcePreservation: jsii.Boolean(false),
 //   	ProxySettings: &ProxySettingsProperty{
-//   		ListenerProperties: []interface{}{
+//   		ListenerProperties: &[]interface{}{
 //   			&ListenerPropertyProperty{
 //   				Port: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -52,21 +64,22 @@ import (
 //   		},
 //   	},
 //   	SubnetChangeProtection: jsii.Boolean(false),
-//   	SubnetMappings: []interface{}{
+//   	SubnetMappings: &[]interface{}{
 //   		&SubnetMappingProperty{
 //   			IpAddressType: jsii.String("ipAddressType"),
 //   			SubnetId: jsii.String("subnetId"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TransitGatewayId: jsii.String("transitGatewayId"),
+//   	TransparentFilteringNatScope: jsii.String("transparentFilteringNatScope"),
 //   	VpcEndpoint: &VpcEndpointProperty{
-//   		SubnetMappings: []interface{}{
+//   		SubnetMappings: &[]interface{}{
 //   			&SubnetMappingProperty{
 //   				IpAddressType: jsii.String("ipAddressType"),
 //   				SubnetId: jsii.String("subnetId"),

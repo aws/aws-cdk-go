@@ -24,7 +24,7 @@ import (
 //   	OrganizationConformancePackName: jsii.String("organizationConformancePackName"),
 //
 //   	// the properties below are optional
-//   	ConformancePackInputParameters: []interface{}{
+//   	ConformancePackInputParameters: &[]interface{}{
 //   		&ConformancePackInputParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),
@@ -32,10 +32,10 @@ import (
 //   	},
 //   	DeliveryS3Bucket: jsii.String("deliveryS3Bucket"),
 //   	DeliveryS3KeyPrefix: jsii.String("deliveryS3KeyPrefix"),
-//   	ExcludedAccounts: []*string{
+//   	ExcludedAccounts: &[]*string{
 //   		jsii.String("excludedAccounts"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

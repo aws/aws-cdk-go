@@ -61,7 +61,7 @@ import (
 //   	ReadCapacity: jsii.Number(123),
 //   	RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 //   	ReplicaRemovalPolicy: cdk.RemovalPolicy_DESTROY,
-//   	ReplicationRegions: []*string{
+//   	ReplicationRegions: &[]*string{
 //   		jsii.String("replicationRegions"),
 //   	},
 //   	ReplicationTimeout: cdk.Duration_Minutes(jsii.Number(30)),

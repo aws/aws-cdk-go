@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HostedZoneAssociation.
-// Experimental.
 type IHostedZoneAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HostedZoneAssociation resource.
-	// Experimental.
 	HostedZoneAssociationRef() *HostedZoneAssociationReference
 }
 

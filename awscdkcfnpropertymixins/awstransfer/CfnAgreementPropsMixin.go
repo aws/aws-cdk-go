@@ -43,7 +43,7 @@ import (
 //   	PreserveFilename: jsii.String("preserveFilename"),
 //   	ServerId: jsii.String("serverId"),
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

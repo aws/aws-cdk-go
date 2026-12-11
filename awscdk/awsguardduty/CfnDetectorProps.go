@@ -27,13 +27,13 @@ package awsguardduty
 //   			Enable: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Features: []interface{}{
+//   	Features: &[]interface{}{
 //   		&CFNFeatureConfigurationProperty{
 //   			Name: jsii.String("name"),
 //   			Status: jsii.String("status"),
 //
 //   			// the properties below are optional
-//   			AdditionalConfiguration: []interface{}{
+//   			AdditionalConfiguration: &[]interface{}{
 //   				&CFNFeatureAdditionalConfigurationProperty{
 //   					Name: jsii.String("name"),
 //   					Status: jsii.String("status"),
@@ -42,7 +42,7 @@ package awsguardduty
 //   		},
 //   	},
 //   	FindingPublishingFrequency: jsii.String("findingPublishingFrequency"),
-//   	Tags: []TagItemProperty{
+//   	Tags: &[]TagItemProperty{
 //   		&TagItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

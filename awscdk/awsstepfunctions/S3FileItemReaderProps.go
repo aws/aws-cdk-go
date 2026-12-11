@@ -38,15 +38,15 @@ import (
 //
 type S3FileItemReaderProps struct {
 	// S3 Bucket containing objects to iterate over or a file with a list to iterate over.
-	// See: bucketNamePath.
-	//
-	// Default: - S3 bucket will be determined from.
+	// Default: - The bucket name is supplied by `bucketNamePath`.
 	//
 	Bucket awss3.IBucket `field:"optional" json:"bucket" yaml:"bucket"`
 	// S3 bucket name containing objects to iterate over or a file with a list to iterate over, as JsonPath.
-	// See: bucket.
 	//
-	// Default: - S3 bucket will be determined from.
+	// Use `JsonPath.stringAt('$.bucketName')` to read the bucket name from the state input
+	// in a JSONPath workflow. A plain string such as `'$.bucketName'` is treated as a literal
+	// bucket name. Specify either `bucket` or `bucketNamePath`, but not both.
+	// Default: - The bucket name is taken from `bucket`.
 	//
 	BucketNamePath *string `field:"optional" json:"bucketNamePath" yaml:"bucketNamePath"`
 	// Limits the number of items passed to the Distributed Map state.
@@ -54,6 +54,10 @@ type S3FileItemReaderProps struct {
 	//
 	MaxItems *float64 `field:"optional" json:"maxItems" yaml:"maxItems"`
 	// Key of file stored in S3 bucket containing an array to iterate over.
+	//
+	// For a JSONPath workflow, use `JsonPath.stringAt('$.key')` to read the key from the
+	// state input. A plain string such as `'$.key'` is treated as a literal S3 object key.
+	// For a JSONata workflow, use an expression such as `'{% $states.input.key %}'`.
 	Key *string `field:"required" json:"key" yaml:"key"`
 }
 

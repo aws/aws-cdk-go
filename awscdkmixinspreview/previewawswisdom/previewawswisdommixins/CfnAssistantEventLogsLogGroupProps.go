@@ -8,7 +8,7 @@ package previewawswisdommixins
 //
 //   cfnAssistantEventLogsLogGroupProps := &CfnAssistantEventLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnAssistantEventLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnAssistantEventLogsRecordFields{
+//   	RecordFields: &[]CfnAssistantEventLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnAssistantEventLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

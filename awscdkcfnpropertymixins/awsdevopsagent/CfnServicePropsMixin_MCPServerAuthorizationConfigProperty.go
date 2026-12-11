@@ -25,7 +25,7 @@ package awsdevopsagent
 //   		ClientSecret: jsii.String("clientSecret"),
 //   		ExchangeParameters: exchangeParameters,
 //   		ExchangeUrl: jsii.String("exchangeUrl"),
-//   		Scopes: []*string{
+//   		Scopes: &[]*string{
 //   			jsii.String("scopes"),
 //   		},
 //   	},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApiCache.
-// Experimental.
 type IApiCacheRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApiCache resource.
-	// Experimental.
 	ApiCacheRef() *ApiCacheReference
 }
 

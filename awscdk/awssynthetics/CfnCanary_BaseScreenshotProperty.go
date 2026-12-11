@@ -12,7 +12,7 @@ package awssynthetics
 //   	ScreenshotName: jsii.String("screenshotName"),
 //
 //   	// the properties below are optional
-//   	IgnoreCoordinates: []*string{
+//   	IgnoreCoordinates: &[]*string{
 //   		jsii.String("ignoreCoordinates"),
 //   	},
 //   }

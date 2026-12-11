@@ -9,9 +9,9 @@ package awsdlm
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   policyDetailsProperty := &PolicyDetailsProperty{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
-//   			CrossRegionCopy: []interface{}{
+//   			CrossRegionCopy: &[]interface{}{
 //   				&CrossRegionCopyActionProperty{
 //   					EncryptionConfiguration: &EncryptionConfigurationProperty{
 //   						Encrypted: jsii.Boolean(false),
@@ -33,7 +33,7 @@ package awsdlm
 //   	},
 //   	CopyTags: jsii.Boolean(false),
 //   	CreateInterval: jsii.Number(123),
-//   	CrossRegionCopyTargets: []interface{}{
+//   	CrossRegionCopyTargets: &[]interface{}{
 //   		&CrossRegionCopyTargetProperty{
 //   			TargetRegion: jsii.String("targetRegion"),
 //   		},
@@ -44,7 +44,7 @@ package awsdlm
 //   		// the properties below are optional
 //   		Parameters: &EventParametersProperty{
 //   			EventType: jsii.String("eventType"),
-//   			SnapshotOwner: []*string{
+//   			SnapshotOwner: &[]*string{
 //   				jsii.String("snapshotOwner"),
 //   			},
 //
@@ -54,20 +54,20 @@ package awsdlm
 //   	},
 //   	Exclusions: &ExclusionsProperty{
 //   		ExcludeBootVolumes: jsii.Boolean(false),
-//   		ExcludeTags: []interface{}{
+//   		ExcludeTags: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ExcludeVolumeTypes: []*string{
+//   		ExcludeVolumeTypes: &[]*string{
 //   			jsii.String("excludeVolumeTypes"),
 //   		},
 //   	},
 //   	ExtendDeletion: jsii.Boolean(false),
 //   	Parameters: &ParametersProperty{
 //   		ExcludeBootVolume: jsii.Boolean(false),
-//   		ExcludeDataVolumeTags: []interface{}{
+//   		ExcludeDataVolumeTags: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -77,15 +77,15 @@ package awsdlm
 //   	},
 //   	PolicyLanguage: jsii.String("policyLanguage"),
 //   	PolicyType: jsii.String("policyType"),
-//   	ResourceLocations: []*string{
+//   	ResourceLocations: &[]*string{
 //   		jsii.String("resourceLocations"),
 //   	},
 //   	ResourceType: jsii.String("resourceType"),
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   	RetainInterval: jsii.Number(123),
-//   	Schedules: []interface{}{
+//   	Schedules: &[]interface{}{
 //   		&ScheduleProperty{
 //   			ArchiveRule: &ArchiveRuleProperty{
 //   				RetainRule: &ArchiveRetainRuleProperty{
@@ -102,23 +102,23 @@ package awsdlm
 //   				Interval: jsii.Number(123),
 //   				IntervalUnit: jsii.String("intervalUnit"),
 //   				Location: jsii.String("location"),
-//   				Scripts: []interface{}{
+//   				Scripts: &[]interface{}{
 //   					&ScriptProperty{
 //   						ExecuteOperationOnScriptFailure: jsii.Boolean(false),
 //   						ExecutionHandler: jsii.String("executionHandler"),
 //   						ExecutionHandlerService: jsii.String("executionHandlerService"),
 //   						ExecutionTimeout: jsii.Number(123),
 //   						MaximumRetryCount: jsii.Number(123),
-//   						Stages: []*string{
+//   						Stages: &[]*string{
 //   							jsii.String("stages"),
 //   						},
 //   					},
 //   				},
-//   				Times: []*string{
+//   				Times: &[]*string{
 //   					jsii.String("times"),
 //   				},
 //   			},
-//   			CrossRegionCopyRules: []interface{}{
+//   			CrossRegionCopyRules: &[]interface{}{
 //   				&CrossRegionCopyRuleProperty{
 //   					Encrypted: jsii.Boolean(false),
 //
@@ -143,10 +143,10 @@ package awsdlm
 //   				IntervalUnit: jsii.String("intervalUnit"),
 //   			},
 //   			FastRestoreRule: &FastRestoreRuleProperty{
-//   				AvailabilityZoneIds: []*string{
+//   				AvailabilityZoneIds: &[]*string{
 //   					jsii.String("availabilityZoneIds"),
 //   				},
-//   				AvailabilityZones: []*string{
+//   				AvailabilityZones: &[]*string{
 //   					jsii.String("availabilityZones"),
 //   				},
 //   				Count: jsii.Number(123),
@@ -159,22 +159,22 @@ package awsdlm
 //   				Interval: jsii.Number(123),
 //   				IntervalUnit: jsii.String("intervalUnit"),
 //   			},
-//   			ShareRules: []interface{}{
+//   			ShareRules: &[]interface{}{
 //   				&ShareRuleProperty{
-//   					TargetAccounts: []*string{
+//   					TargetAccounts: &[]*string{
 //   						jsii.String("targetAccounts"),
 //   					},
 //   					UnshareInterval: jsii.Number(123),
 //   					UnshareIntervalUnit: jsii.String("unshareIntervalUnit"),
 //   				},
 //   			},
-//   			TagsToAdd: []interface{}{
+//   			TagsToAdd: &[]interface{}{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			VariableTags: []interface{}{
+//   			VariableTags: &[]interface{}{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -182,7 +182,7 @@ package awsdlm
 //   			},
 //   		},
 //   	},
-//   	TargetTags: []interface{}{
+//   	TargetTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

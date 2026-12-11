@@ -23,7 +23,7 @@ import (
 //   cfnFlowAlias := awscdk.Aws_bedrock.NewCfnFlowAlias(this, jsii.String("MyCfnFlowAlias"), &CfnFlowAliasProps{
 //   	FlowArn: jsii.String("flowArn"),
 //   	Name: jsii.String("name"),
-//   	RoutingConfiguration: []interface{}{
+//   	RoutingConfiguration: &[]interface{}{
 //   		&FlowAliasRoutingConfigurationListItemProperty{
 //   			FlowVersion: jsii.String("flowVersion"),
 //   		},

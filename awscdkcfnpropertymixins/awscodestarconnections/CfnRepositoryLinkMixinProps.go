@@ -16,7 +16,7 @@ import (
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   	OwnerId: jsii.String("ownerId"),
 //   	RepositoryName: jsii.String("repositoryName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

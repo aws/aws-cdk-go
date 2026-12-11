@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Endpoint.
-// Experimental.
 type IEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Endpoint resource.
-	// Experimental.
 	EndpointRef() *EndpointReference
 }
 

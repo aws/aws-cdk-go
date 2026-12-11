@@ -28,7 +28,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnGeoMatchSetPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnGeoMatchSetPropsMixin(&CfnGeoMatchSetMixinProps{
-//   	GeoMatchConstraints: []interface{}{
+//   	GeoMatchConstraints: &[]interface{}{
 //   		&GeoMatchConstraintProperty{
 //   			Type: jsii.String("type"),
 //   			Value: jsii.String("value"),

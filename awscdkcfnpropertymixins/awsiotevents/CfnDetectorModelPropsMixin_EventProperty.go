@@ -9,7 +9,7 @@ package awsiotevents
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   eventProperty := &EventProperty{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			ClearTimer: &ClearTimerProperty{
 //   				TimerName: jsii.String("timerName"),

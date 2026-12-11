@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomEntityType.
-// Experimental.
 type ICustomEntityTypeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomEntityType resource.
-	// Experimental.
 	CustomEntityTypeRef() *CustomEntityTypeReference
 }
 

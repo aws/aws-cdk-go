@@ -9,20 +9,20 @@ package previewawsgameliftevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   ticket := &Ticket{
-//   	Players: []GameSessionInfoItem{
+//   	Players: &[]GameSessionInfoItem{
 //   		&GameSessionInfoItem{
-//   			PlayerId: []*string{
+//   			PlayerId: &[]*string{
 //   				jsii.String("playerId"),
 //   			},
-//   			Team: []*string{
+//   			Team: &[]*string{
 //   				jsii.String("team"),
 //   			},
 //   		},
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	TicketId: []*string{
+//   	TicketId: &[]*string{
 //   		jsii.String("ticketId"),
 //   	},
 //   }

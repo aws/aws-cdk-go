@@ -14,7 +14,7 @@ package awsbedrockagentcore
 //
 //   dataSourceTypeProperty := &DataSourceTypeProperty{
 //   	InlineExamples: &InlineExamplesSourceProperty{
-//   		Examples: []interface{}{
+//   		Examples: &[]interface{}{
 //   			examples,
 //   		},
 //   	},

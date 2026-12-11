@@ -12,8 +12,8 @@ package awscodebuild
 //
 //   projectTriggersProperty := &ProjectTriggersProperty{
 //   	BuildType: jsii.String("buildType"),
-//   	FilterGroups: []interface{}{
-//   		[]interface{}{
+//   	FilterGroups: &[]interface{}{
+//   		&[]interface{}{
 //   			&WebhookFilterProperty{
 //   				ExcludeMatchedPattern: jsii.Boolean(false),
 //   				Pattern: jsii.String("pattern"),
@@ -22,7 +22,7 @@ package awscodebuild
 //   		},
 //   	},
 //   	PullRequestBuildPolicy: &PullRequestBuildPolicyProperty{
-//   		ApproverRoles: []*string{
+//   		ApproverRoles: &[]*string{
 //   			jsii.String("approverRoles"),
 //   		},
 //   		RequiresCommentApproval: jsii.String("requiresCommentApproval"),

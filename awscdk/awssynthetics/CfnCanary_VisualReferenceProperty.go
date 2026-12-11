@@ -16,12 +16,12 @@ package awssynthetics
 //   	BaseCanaryRunId: jsii.String("baseCanaryRunId"),
 //
 //   	// the properties below are optional
-//   	BaseScreenshots: []interface{}{
+//   	BaseScreenshots: &[]interface{}{
 //   		&BaseScreenshotProperty{
 //   			ScreenshotName: jsii.String("screenshotName"),
 //
 //   			// the properties below are optional
-//   			IgnoreCoordinates: []*string{
+//   			IgnoreCoordinates: &[]*string{
 //   				jsii.String("ignoreCoordinates"),
 //   			},
 //   		},

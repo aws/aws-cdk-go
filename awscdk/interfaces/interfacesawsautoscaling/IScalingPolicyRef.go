@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScalingPolicy.
-// Experimental.
 type IScalingPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScalingPolicy resource.
-	// Experimental.
 	ScalingPolicyRef() *ScalingPolicyReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VirtualService.
-// Experimental.
 type IVirtualServiceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VirtualService resource.
-	// Experimental.
 	VirtualServiceRef() *VirtualServiceReference
 }
 

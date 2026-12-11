@@ -9,7 +9,7 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   loggingConfigurationProperty := &LoggingConfigurationProperty{
-//   	LogDestinationConfigs: []interface{}{
+//   	LogDestinationConfigs: &[]interface{}{
 //   		&LogDestinationConfigProperty{
 //   			LogDestination: map[string]*string{
 //   				"logDestinationKey": jsii.String("logDestination"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataAccessor.
-// Experimental.
 type IDataAccessorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataAccessor resource.
-	// Experimental.
 	DataAccessorRef() *DataAccessorReference
 }
 

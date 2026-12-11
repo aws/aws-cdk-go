@@ -22,7 +22,7 @@ import (
 //   	CreatedAt: jsii.String("createdAt"),
 //   	Description: jsii.String("description"),
 //   	State: jsii.String("state"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -554,6 +554,44 @@ func CfnGlobalNetwork_ArnForGlobalNetwork(resource interfacesawsnetworkmanager.I
 		"aws-cdk-lib.aws_networkmanager.CfnGlobalNetwork",
 		"arnForGlobalNetwork",
 		[]interface{}{resource},
+		&returns,
+	)
+
+	return returns
+}
+
+// Creates a new IGlobalNetworkRef from an ARN.
+func CfnGlobalNetwork_FromGlobalNetworkArn(scope constructs.Construct, id *string, arn *string) interfacesawsnetworkmanager.IGlobalNetworkRef {
+	_init_.Initialize()
+
+	if err := validateCfnGlobalNetwork_FromGlobalNetworkArnParameters(scope, id, arn); err != nil {
+		panic(err)
+	}
+	var returns interfacesawsnetworkmanager.IGlobalNetworkRef
+
+	_jsii_.StaticInvoke(
+		"aws-cdk-lib.aws_networkmanager.CfnGlobalNetwork",
+		"fromGlobalNetworkArn",
+		[]interface{}{scope, id, arn},
+		&returns,
+	)
+
+	return returns
+}
+
+// Creates a new IGlobalNetworkRef from a globalNetworkId.
+func CfnGlobalNetwork_FromGlobalNetworkId(scope constructs.Construct, id *string, globalNetworkId *string) interfacesawsnetworkmanager.IGlobalNetworkRef {
+	_init_.Initialize()
+
+	if err := validateCfnGlobalNetwork_FromGlobalNetworkIdParameters(scope, id, globalNetworkId); err != nil {
+		panic(err)
+	}
+	var returns interfacesawsnetworkmanager.IGlobalNetworkRef
+
+	_jsii_.StaticInvoke(
+		"aws-cdk-lib.aws_networkmanager.CfnGlobalNetwork",
+		"fromGlobalNetworkId",
+		[]interface{}{scope, id, globalNetworkId},
 		&returns,
 	)
 

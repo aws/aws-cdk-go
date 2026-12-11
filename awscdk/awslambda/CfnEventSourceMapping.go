@@ -37,7 +37,7 @@ import (
 //   	AmazonManagedKafkaEventSourceConfig: &AmazonManagedKafkaEventSourceConfigProperty{
 //   		ConsumerGroupId: jsii.String("consumerGroupId"),
 //   		SchemaRegistryConfig: &SchemaRegistryConfigProperty{
-//   			AccessConfigs: []interface{}{
+//   			AccessConfigs: &[]interface{}{
 //   				&SchemaRegistryAccessConfigProperty{
 //   					Type: jsii.String("type"),
 //   					Uri: jsii.String("uri"),
@@ -45,7 +45,7 @@ import (
 //   			},
 //   			EventRecordFormat: jsii.String("eventRecordFormat"),
 //   			SchemaRegistryUri: jsii.String("schemaRegistryUri"),
-//   			SchemaValidationConfigs: []interface{}{
+//   			SchemaValidationConfigs: &[]interface{}{
 //   				&SchemaValidationConfigProperty{
 //   					Attribute: jsii.String("attribute"),
 //   				},
@@ -67,13 +67,13 @@ import (
 //   	Enabled: jsii.Boolean(false),
 //   	EventSourceArn: jsii.String("eventSourceArn"),
 //   	FilterCriteria: &FilterCriteriaProperty{
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				Pattern: jsii.String("pattern"),
 //   			},
 //   		},
 //   	},
-//   	FunctionResponseTypes: []*string{
+//   	FunctionResponseTypes: &[]*string{
 //   		jsii.String("functionResponseTypes"),
 //   	},
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
@@ -84,7 +84,7 @@ import (
 //   	MaximumRecordAgeInSeconds: jsii.Number(123),
 //   	MaximumRetryAttempts: jsii.Number(123),
 //   	MetricsConfig: &MetricsConfigProperty{
-//   		Metrics: []*string{
+//   		Metrics: &[]*string{
 //   			jsii.String("metrics"),
 //   		},
 //   	},
@@ -94,7 +94,7 @@ import (
 //   		MinimumPollers: jsii.Number(123),
 //   		PollerGroupName: jsii.String("pollerGroupName"),
 //   	},
-//   	Queues: []*string{
+//   	Queues: &[]*string{
 //   		jsii.String("queues"),
 //   	},
 //   	ScalingConfig: &ScalingConfigProperty{
@@ -102,7 +102,7 @@ import (
 //   	},
 //   	SelfManagedEventSource: &SelfManagedEventSourceProperty{
 //   		Endpoints: &EndpointsProperty{
-//   			KafkaBootstrapServers: []*string{
+//   			KafkaBootstrapServers: &[]*string{
 //   				jsii.String("kafkaBootstrapServers"),
 //   			},
 //   		},
@@ -111,7 +111,7 @@ import (
 //   		ConsumerGroupId: jsii.String("consumerGroupId"),
 //   		ConsumptionMode: jsii.String("consumptionMode"),
 //   		SchemaRegistryConfig: &SchemaRegistryConfigProperty{
-//   			AccessConfigs: []interface{}{
+//   			AccessConfigs: &[]interface{}{
 //   				&SchemaRegistryAccessConfigProperty{
 //   					Type: jsii.String("type"),
 //   					Uri: jsii.String("uri"),
@@ -119,14 +119,14 @@ import (
 //   			},
 //   			EventRecordFormat: jsii.String("eventRecordFormat"),
 //   			SchemaRegistryUri: jsii.String("schemaRegistryUri"),
-//   			SchemaValidationConfigs: []interface{}{
+//   			SchemaValidationConfigs: &[]interface{}{
 //   				&SchemaValidationConfigProperty{
 //   					Attribute: jsii.String("attribute"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	SourceAccessConfigurations: []interface{}{
+//   	SourceAccessConfigurations: &[]interface{}{
 //   		&SourceAccessConfigurationProperty{
 //   			Type: jsii.String("type"),
 //   			Uri: jsii.String("uri"),
@@ -134,13 +134,13 @@ import (
 //   	},
 //   	StartingPosition: jsii.String("startingPosition"),
 //   	StartingPositionTimestamp: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Topics: []*string{
+//   	Topics: &[]*string{
 //   		jsii.String("topics"),
 //   	},
 //   	TumblingWindowInSeconds: jsii.Number(123),

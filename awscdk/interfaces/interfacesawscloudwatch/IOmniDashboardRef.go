@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OmniDashboard.
-// Experimental.
 type IOmniDashboardRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OmniDashboard resource.
-	// Experimental.
 	OmniDashboardRef() *OmniDashboardReference
 }
 

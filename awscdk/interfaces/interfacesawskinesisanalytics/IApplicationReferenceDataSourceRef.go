@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationReferenceDataSource.
-// Experimental.
 type IApplicationReferenceDataSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationReferenceDataSource resource.
-	// Experimental.
 	ApplicationReferenceDataSourceRef() *ApplicationReferenceDataSourceReference
 }
 

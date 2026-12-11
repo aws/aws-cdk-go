@@ -36,7 +36,7 @@ import (
 //   	GatewayTargetName: jsii.String("my-api-target"),
 //   	Description: jsii.String("Target for external API integration"),
 //   	ApiSchema: s3mySchema,
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		agentcore.GatewayCredentialProvider_FromApiKeyIdentity(apiKeyProvider, &FromApiKeyIdentityOptions{
 //   			CredentialLocation: agentcore.ApiKeyCredentialLocation_Header(&ApiKeyAdditionalConfiguration{
 //   				CredentialParameterName: jsii.String("X-API-Key"),

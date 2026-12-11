@@ -26,7 +26,7 @@ import (
 //   	AvailabilityZone: jsii.String("availabilityZone"),
 //   	AvailabilityZoneId: jsii.String("availabilityZoneId"),
 //   	ComputeCount: jsii.Number(123),
-//   	CustomerContactsToSendToOci: []interface{}{
+//   	CustomerContactsToSendToOci: &[]interface{}{
 //   		&CustomerContactProperty{
 //   			Email: jsii.String("email"),
 //   		},
@@ -35,27 +35,27 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	MaintenanceWindow: &MaintenanceWindowProperty{
 //   		CustomActionTimeoutInMins: jsii.Number(123),
-//   		DaysOfWeek: []*string{
+//   		DaysOfWeek: &[]*string{
 //   			jsii.String("daysOfWeek"),
 //   		},
-//   		HoursOfDay: []interface{}{
+//   		HoursOfDay: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		IsCustomActionTimeoutEnabled: jsii.Boolean(false),
 //   		LeadTimeInWeeks: jsii.Number(123),
-//   		Months: []*string{
+//   		Months: &[]*string{
 //   			jsii.String("months"),
 //   		},
 //   		PatchingMode: jsii.String("patchingMode"),
 //   		Preference: jsii.String("preference"),
-//   		WeeksOfMonth: []interface{}{
+//   		WeeksOfMonth: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   	},
 //   	Shape: jsii.String("shape"),
 //   	StorageCount: jsii.Number(123),
 //   	StorageServerType: jsii.String("storageServerType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,7 +10,7 @@ package awspcs
 //
 //   nodeLifecycleActionsProperty := &NodeLifecycleActionsProperty{
 //   	Stages: &NodeLifecycleStagesProperty{
-//   		NodeBootstrapped: []interface{}{
+//   		NodeBootstrapped: &[]interface{}{
 //   			&NodeLifecycleScriptProperty{
 //   				Name: jsii.String("name"),
 //   				ScriptSource: &ScriptSourceProperty{
@@ -22,14 +22,14 @@ package awspcs
 //   				},
 //
 //   				// the properties below are optional
-//   				Arguments: []*string{
+//   				Arguments: &[]*string{
 //   					jsii.String("arguments"),
 //   				},
 //   				ExecutionPolicy: jsii.String("executionPolicy"),
 //   				OnError: jsii.String("onError"),
 //   			},
 //   		},
-//   		NodeReady: []interface{}{
+//   		NodeReady: &[]interface{}{
 //   			&NodeLifecycleScriptProperty{
 //   				Name: jsii.String("name"),
 //   				ScriptSource: &ScriptSourceProperty{
@@ -41,7 +41,7 @@ package awspcs
 //   				},
 //
 //   				// the properties below are optional
-//   				Arguments: []*string{
+//   				Arguments: &[]*string{
 //   					jsii.String("arguments"),
 //   				},
 //   				ExecutionPolicy: jsii.String("executionPolicy"),

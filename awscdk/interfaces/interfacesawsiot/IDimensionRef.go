@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Dimension.
-// Experimental.
 type IDimensionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Dimension resource.
-	// Experimental.
 	DimensionRef() *DimensionReference
 }
 

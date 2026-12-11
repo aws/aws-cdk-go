@@ -12,7 +12,7 @@ package awskinesisfirehose
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ProcessorParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),

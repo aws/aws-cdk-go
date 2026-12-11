@@ -13,10 +13,10 @@ import (
 //
 //   cfnDimensionMixinProps := &CfnDimensionMixinProps{
 //   	Name: jsii.String("name"),
-//   	StringValues: []*string{
+//   	StringValues: &[]*string{
 //   		jsii.String("stringValues"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

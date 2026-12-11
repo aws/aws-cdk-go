@@ -11,25 +11,25 @@ package awsautoscalingplans
 //   cfnScalingPlanProps := &CfnScalingPlanProps{
 //   	ApplicationSource: &ApplicationSourceProperty{
 //   		CloudFormationStackArn: jsii.String("cloudFormationStackArn"),
-//   		TagFilters: []interface{}{
+//   		TagFilters: &[]interface{}{
 //   			&TagFilterProperty{
 //   				Key: jsii.String("key"),
 //
 //   				// the properties below are optional
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	ScalingInstructions: []interface{}{
+//   	ScalingInstructions: &[]interface{}{
 //   		&ScalingInstructionProperty{
 //   			MaxCapacity: jsii.Number(123),
 //   			MinCapacity: jsii.Number(123),
 //   			ResourceId: jsii.String("resourceId"),
 //   			ScalableDimension: jsii.String("scalableDimension"),
 //   			ServiceNamespace: jsii.String("serviceNamespace"),
-//   			TargetTrackingConfigurations: []interface{}{
+//   			TargetTrackingConfigurations: &[]interface{}{
 //   				&TargetTrackingConfigurationProperty{
 //   					TargetValue: jsii.Number(123),
 //
@@ -40,7 +40,7 @@ package awsautoscalingplans
 //   						Statistic: jsii.String("statistic"),
 //
 //   						// the properties below are optional
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&MetricDimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -68,7 +68,7 @@ package awsautoscalingplans
 //   				Statistic: jsii.String("statistic"),
 //
 //   				// the properties below are optional
-//   				Dimensions: []interface{}{
+//   				Dimensions: &[]interface{}{
 //   					&MetricDimensionProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),

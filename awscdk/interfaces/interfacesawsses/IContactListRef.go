@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContactList.
-// Experimental.
 type IContactListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContactList resource.
-	// Experimental.
 	ContactListRef() *ContactListReference
 }
 

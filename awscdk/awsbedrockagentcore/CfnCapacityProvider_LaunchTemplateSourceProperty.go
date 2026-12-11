@@ -11,7 +11,7 @@ package awsbedrockagentcore
 //   launchTemplateSourceProperty := &LaunchTemplateSourceProperty{
 //   	LaunchParameters: &LaunchParametersProperty{
 //   		InstanceRequirements: &InstanceRequirementsProperty{
-//   			AllowedInstanceTypes: []*string{
+//   			AllowedInstanceTypes: &[]*string{
 //   				jsii.String("allowedInstanceTypes"),
 //   			},
 //   		},
@@ -25,7 +25,10 @@ package awsbedrockagentcore
 //   				CapacityReservationResourceGroupArn: jsii.String("capacityReservationResourceGroupArn"),
 //   			},
 //   		},
-//   		EphemeralVolumes: []interface{}{
+//   		CpuOptions: &CpuOptionsProperty{
+//   			NestedVirtualization: jsii.String("nestedVirtualization"),
+//   		},
+//   		EphemeralVolumes: &[]interface{}{
 //   			&EphemeralBlockDeviceMappingProperty{
 //   				DeviceName: jsii.String("deviceName"),
 //   				Ebs: &EphemeralEBSVolumeConfigurationProperty{
@@ -43,7 +46,7 @@ package awsbedrockagentcore
 //   			},
 //   		},
 //   		InstanceProfileArn: jsii.String("instanceProfileArn"),
-//   		LicenseSpecifications: []interface{}{
+//   		LicenseSpecifications: &[]interface{}{
 //   			&LicenseSpecificationProperty{
 //   				LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   			},

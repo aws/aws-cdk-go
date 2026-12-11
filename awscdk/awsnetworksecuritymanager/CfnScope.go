@@ -26,7 +26,8 @@ import (
 //   	// the properties below are optional
 //   	ScopeConfiguration: jsii.String("scopeConfiguration"),
 //   	ScopeDescription: jsii.String("scopeDescription"),
-//   	Tags: []CfnTag{
+//   	SpecializedScopeType: jsii.String("specializedScopeType"),
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -92,6 +93,9 @@ type CfnScope interface {
 	SetScopeName(val *string)
 	// A reference to a Scope resource.
 	ScopeRef() *interfacesawsnetworksecuritymanager.ScopeReference
+	// Marks the scope as built for one specific use.
+	SpecializedScopeType() *string
+	SetSpecializedScopeType(val *string)
 	// The stack in which this element is defined.
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
@@ -473,6 +477,16 @@ func (j *jsiiProxy_CfnScope) ScopeRef() *interfacesawsnetworksecuritymanager.Sco
 	return returns
 }
 
+func (j *jsiiProxy_CfnScope) SpecializedScopeType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"specializedScopeType",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnScope) Stack() awscdk.Stack {
 	var returns awscdk.Stack
 	_jsii_.Get(
@@ -566,6 +580,14 @@ func (j *jsiiProxy_CfnScope)SetScopeName(val *string) {
 	_jsii_.Set(
 		j,
 		"scopeName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnScope)SetSpecializedScopeType(val *string) {
+	_jsii_.Set(
+		j,
+		"specializedScopeType",
 		val,
 	)
 }

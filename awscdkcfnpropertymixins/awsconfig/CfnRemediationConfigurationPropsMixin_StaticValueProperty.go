@@ -7,10 +7,10 @@ package awsconfig
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   staticValueProperty := &StaticValueProperty{
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

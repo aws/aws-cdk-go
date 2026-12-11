@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Parameter.
-// Experimental.
 type IParameterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Parameter resource.
-	// Experimental.
 	ParameterRef() *ParameterReference
 }
 

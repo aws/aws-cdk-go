@@ -18,13 +18,13 @@ import (
 //   	PolicyDocument: iam.NewPolicyDocument(),
 //   }).With(#error#.NewBucketPolicyStatements([]PolicyStatement{
 //   	iam.NewPolicyStatement(&PolicyStatementProps{
-//   		Actions: []*string{
+//   		Actions: &[]*string{
 //   			jsii.String("s3:GetObject"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("*"),
 //   		},
-//   		Principals: []IPrincipal{
+//   		Principals: &[]IPrincipal{
 //   			iam.NewAnyPrincipal(),
 //   		},
 //   	}),

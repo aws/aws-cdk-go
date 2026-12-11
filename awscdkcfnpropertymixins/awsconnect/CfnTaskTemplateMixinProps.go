@@ -20,7 +20,7 @@ import (
 //   	ContactHooks: &ContactHooksProperty{
 //   		WrapUpFlowArn: jsii.String("wrapUpFlowArn"),
 //   	},
-//   	Defaults: []interface{}{
+//   	Defaults: &[]interface{}{
 //   		&DefaultFieldValueProperty{
 //   			DefaultValue: jsii.String("defaultValue"),
 //   			Id: &FieldIdentifierProperty{
@@ -29,13 +29,13 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldProperty{
 //   			Description: jsii.String("description"),
 //   			Id: &FieldIdentifierProperty{
 //   				Name: jsii.String("name"),
 //   			},
-//   			SingleSelectOptions: []*string{
+//   			SingleSelectOptions: &[]*string{
 //   				jsii.String("singleSelectOptions"),
 //   			},
 //   			Type: jsii.String("type"),
@@ -45,7 +45,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	SelfAssignContactFlowArn: jsii.String("selfAssignContactFlowArn"),
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

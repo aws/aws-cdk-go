@@ -9,7 +9,7 @@ package awsrtbfabric
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   trustStoreConfigurationProperty := &TrustStoreConfigurationProperty{
-//   	CertificateAuthorityCertificates: []*string{
+//   	CertificateAuthorityCertificates: &[]*string{
 //   		jsii.String("certificateAuthorityCertificates"),
 //   	},
 //   }

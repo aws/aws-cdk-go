@@ -41,7 +41,7 @@ import (
 //   	DestinationResourceArn: jsii.String("destinationResourceArn"),
 //   	Name: jsii.String("name"),
 //   	OutputFormat: jsii.String("outputFormat"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

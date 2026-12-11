@@ -12,14 +12,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDimensionProps := &CfnDimensionProps{
-//   	StringValues: []*string{
+//   	StringValues: &[]*string{
 //   		jsii.String("stringValues"),
 //   	},
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

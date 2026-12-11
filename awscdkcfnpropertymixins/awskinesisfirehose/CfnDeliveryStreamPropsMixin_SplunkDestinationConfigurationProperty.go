@@ -24,9 +24,9 @@ package awskinesisfirehose
 //   	HecToken: jsii.String("hecToken"),
 //   	ProcessingConfiguration: &ProcessingConfigurationProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		Processors: []interface{}{
+//   		Processors: &[]interface{}{
 //   			&ProcessorProperty{
-//   				Parameters: []interface{}{
+//   				Parameters: &[]interface{}{
 //   					&ProcessorParameterProperty{
 //   						ParameterName: jsii.String("parameterName"),
 //   						ParameterValue: jsii.String("parameterValue"),

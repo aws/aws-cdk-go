@@ -12,15 +12,15 @@ package awsssmcontacts
 //   	ContactId: jsii.String("contactId"),
 //
 //   	// the properties below are optional
-//   	RotationIds: []*string{
+//   	RotationIds: &[]*string{
 //   		jsii.String("rotationIds"),
 //   	},
-//   	Stages: []interface{}{
+//   	Stages: &[]interface{}{
 //   		&StageProperty{
 //   			DurationInMinutes: jsii.Number(123),
 //
 //   			// the properties below are optional
-//   			Targets: []interface{}{
+//   			Targets: &[]interface{}{
 //   				&TargetsProperty{
 //   					ChannelTargetInfo: &ChannelTargetInfoProperty{
 //   						ChannelId: jsii.String("channelId"),

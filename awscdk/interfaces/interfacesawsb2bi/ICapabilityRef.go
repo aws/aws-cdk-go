@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Capability.
-// Experimental.
 type ICapabilityRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Capability resource.
-	// Experimental.
 	CapabilityRef() *CapabilityReference
 }
 

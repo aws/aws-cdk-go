@@ -20,15 +20,11 @@ import (
 //
 // Example:
 //   // Apply mixins fluently with .with()
-//   // Apply mixins fluently with .with()
 //   s3.NewCfnBucket(scope, jsii.String("MyL1Bucket")).With(awscdk.NewBucketBlockPublicAccess()).With(awscdk.NewBucketAutoDeleteObjects())
 //
 //   // Apply multiple mixins to the same construct
-//   // Apply multiple mixins to the same construct
 //   s3.NewCfnBucket(scope, jsii.String("MyL1Bucket")).With(awscdk.NewBucketBlockPublicAccess(), awscdk.NewBucketAutoDeleteObjects())
 //
-//   // Mixins work with all types of constructs:
-//   // L1, L2 and even custom constructs
 //   // Mixins work with all types of constructs:
 //   // L1, L2 and even custom constructs
 //   s3.NewBucket(stack, jsii.String("MyL2Bucket")).With(awscdk.NewBucketBlockPublicAccess())

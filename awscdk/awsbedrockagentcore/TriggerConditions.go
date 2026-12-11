@@ -39,7 +39,7 @@ import (
 //   	MemoryName: jsii.String("my-custom-memory"),
 //   	Description: jsii.String("Memory with custom strategy"),
 //   	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-//   	MemoryStrategies: []IMemoryStrategy{
+//   	MemoryStrategies: &[]IMemoryStrategy{
 //   		selfManagedStrategy,
 //   	},
 //   })

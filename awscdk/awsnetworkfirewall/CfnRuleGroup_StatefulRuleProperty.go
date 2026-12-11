@@ -20,12 +20,12 @@ package awsnetworkfirewall
 //   		Source: jsii.String("source"),
 //   		SourcePort: jsii.String("sourcePort"),
 //   	},
-//   	RuleOptions: []interface{}{
+//   	RuleOptions: &[]interface{}{
 //   		&RuleOptionProperty{
 //   			Keyword: jsii.String("keyword"),
 //
 //   			// the properties below are optional
-//   			Settings: []*string{
+//   			Settings: &[]*string{
 //   				jsii.String("settings"),
 //   			},
 //   		},

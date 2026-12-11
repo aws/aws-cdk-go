@@ -23,16 +23,16 @@ import (
 //   	TaskDefinition: taskDefinition,
 //
 //   	// the properties below are optional
-//   	ContainerOverrides: []ContainerOverride{
+//   	ContainerOverrides: &[]ContainerOverride{
 //   		&ContainerOverride{
 //   			ContainerDefinition: containerDefinition,
 //
 //   			// the properties below are optional
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
 //   			Cpu: jsii.Number(123),
-//   			Environment: []TaskEnvironmentVariable{
+//   			Environment: &[]TaskEnvironmentVariable{
 //   				&TaskEnvironmentVariable{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

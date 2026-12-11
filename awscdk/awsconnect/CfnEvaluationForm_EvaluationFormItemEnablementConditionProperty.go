@@ -8,20 +8,31 @@ package awsconnect
 //   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
+//   var evaluationFormItemEnablementConditionProperty_ EvaluationFormItemEnablementConditionProperty
+//
 //   evaluationFormItemEnablementConditionProperty := &EvaluationFormItemEnablementConditionProperty{
-//   	Operands: []interface{}{
+//   	Operands: &[]interface{}{
 //   		&EvaluationFormItemEnablementConditionOperandProperty{
+//   			Condition: evaluationFormItemEnablementConditionProperty_,
 //   			Expression: &EvaluationFormItemEnablementExpressionProperty{
 //   				Comparator: jsii.String("comparator"),
 //   				Source: &EvaluationFormItemEnablementSourceProperty{
 //   					Type: jsii.String("type"),
 //
 //   					// the properties below are optional
+//   					AiMetricsField: jsii.String("aiMetricsField"),
+//   					ContactAttributeKey: jsii.String("contactAttributeKey"),
+//   					ContactField: jsii.String("contactField"),
+//   					EvaluationMetadataField: jsii.String("evaluationMetadataField"),
 //   					RefId: jsii.String("refId"),
+//   					SegmentAttributeKey: jsii.String("segmentAttributeKey"),
 //   				},
-//   				Values: []interface{}{
+//   				Values: &[]interface{}{
 //   					&EvaluationFormItemEnablementSourceValueProperty{
+//   						BooleanValue: jsii.Boolean(false),
+//   						NumericValue: jsii.Number(123),
 //   						RefId: jsii.String("refId"),
+//   						StringValue: jsii.String("stringValue"),
 //   						Type: jsii.String("type"),
 //   					},
 //   				},

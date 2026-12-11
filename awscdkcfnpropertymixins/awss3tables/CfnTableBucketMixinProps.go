@@ -30,9 +30,9 @@ import (
 //   	},
 //   	ReplicationConfiguration: &ReplicationConfigurationProperty{
 //   		Role: jsii.String("role"),
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&ReplicationRuleProperty{
-//   				Destinations: []interface{}{
+//   				Destinations: &[]interface{}{
 //   					&ReplicationDestinationProperty{
 //   						DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
 //   					},
@@ -44,7 +44,7 @@ import (
 //   		StorageClass: jsii.String("storageClass"),
 //   	},
 //   	TableBucketName: jsii.String("tableBucketName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

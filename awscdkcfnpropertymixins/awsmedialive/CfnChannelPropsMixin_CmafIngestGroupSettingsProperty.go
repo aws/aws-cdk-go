@@ -7,14 +7,14 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cmafIngestGroupSettingsProperty := &CmafIngestGroupSettingsProperty{
-//   	AdditionalDestinations: []interface{}{
+//   	AdditionalDestinations: &[]interface{}{
 //   		&AdditionalDestinationsProperty{
 //   			Destination: &OutputLocationRefProperty{
 //   				DestinationRefId: jsii.String("destinationRefId"),
 //   			},
 //   		},
 //   	},
-//   	CaptionLanguageMappings: []interface{}{
+//   	CaptionLanguageMappings: &[]interface{}{
 //   		&CmafIngestCaptionLanguageMappingProperty{
 //   			CaptionChannel: jsii.Number(123),
 //   			LanguageCode: jsii.String("languageCode"),
@@ -39,7 +39,7 @@ package awsmedialive
 //   	TimedMetadataPassthrough: jsii.String("timedMetadataPassthrough"),
 //   	WatermarkingSettings: &CmafIngestWatermarkingSettingsProperty{
 //   		CmafIngestAbWatermarkerIrdetoSettings: &CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty{
-//   			AdditionalDestinationsAlternateDestinations: []interface{}{
+//   			AdditionalDestinationsAlternateDestinations: &[]interface{}{
 //   				&OutputLocationRefProperty{
 //   					DestinationRefId: jsii.String("destinationRefId"),
 //   				},

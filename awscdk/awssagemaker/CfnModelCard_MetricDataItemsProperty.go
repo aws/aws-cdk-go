@@ -19,10 +19,10 @@ package awssagemaker
 //
 //   	// the properties below are optional
 //   	Notes: jsii.String("notes"),
-//   	XAxisName: []*string{
+//   	XAxisName: &[]*string{
 //   		jsii.String("xAxisName"),
 //   	},
-//   	YAxisName: []*string{
+//   	YAxisName: &[]*string{
 //   		jsii.String("yAxisName"),
 //   	},
 //   }

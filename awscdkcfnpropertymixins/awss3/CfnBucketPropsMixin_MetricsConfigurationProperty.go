@@ -14,7 +14,7 @@ package awss3
 //   	AccessPointArn: jsii.String("accessPointArn"),
 //   	Id: jsii.String("id"),
 //   	Prefix: jsii.String("prefix"),
-//   	TagFilters: []interface{}{
+//   	TagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

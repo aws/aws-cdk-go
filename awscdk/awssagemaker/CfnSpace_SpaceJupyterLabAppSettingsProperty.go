@@ -14,7 +14,7 @@ package awssagemaker
 //   			IdleTimeoutInMinutes: jsii.Number(123),
 //   		},
 //   	},
-//   	CodeRepositories: []interface{}{
+//   	CodeRepositories: &[]interface{}{
 //   		&CodeRepositoryProperty{
 //   			RepositoryUrl: jsii.String("repositoryUrl"),
 //   		},

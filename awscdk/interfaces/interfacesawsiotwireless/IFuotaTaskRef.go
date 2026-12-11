@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FuotaTask.
-// Experimental.
 type IFuotaTaskRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FuotaTask resource.
-	// Experimental.
 	FuotaTaskRef() *FuotaTaskReference
 }
 

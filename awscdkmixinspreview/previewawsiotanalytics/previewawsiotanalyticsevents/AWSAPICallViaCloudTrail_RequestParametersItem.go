@@ -9,34 +9,34 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem := &RequestParametersItem{
-//   	Address: []*string{
+//   	Address: &[]*string{
 //   		jsii.String("address"),
 //   	},
-//   	BigEndian: []*string{
+//   	BigEndian: &[]*string{
 //   		jsii.String("bigEndian"),
 //   	},
-//   	Capacity: []*string{
+//   	Capacity: &[]*string{
 //   		jsii.String("capacity"),
 //   	},
-//   	Hb: []*f64{
+//   	Hb: &[]*f64{
 //   		jsii.Number(123),
 //   	},
-//   	IsReadOnly: []*string{
+//   	IsReadOnly: &[]*string{
 //   		jsii.String("isReadOnly"),
 //   	},
-//   	Limit: []*string{
+//   	Limit: &[]*string{
 //   		jsii.String("limit"),
 //   	},
-//   	Mark: []*string{
+//   	Mark: &[]*string{
 //   		jsii.String("mark"),
 //   	},
-//   	NativeByteOrder: []*string{
+//   	NativeByteOrder: &[]*string{
 //   		jsii.String("nativeByteOrder"),
 //   	},
-//   	Offset: []*string{
+//   	Offset: &[]*string{
 //   		jsii.String("offset"),
 //   	},
-//   	Position: []*string{
+//   	Position: &[]*string{
 //   		jsii.String("position"),
 //   	},
 //   }

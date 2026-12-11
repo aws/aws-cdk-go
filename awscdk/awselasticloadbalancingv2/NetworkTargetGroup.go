@@ -36,7 +36,7 @@ import (
 //   })
 //
 //   deploymentGroup := codedeploy.NewServerDeploymentGroup(this, jsii.String("DeploymentGroup"), &ServerDeploymentGroupProps{
-//   	LoadBalancers: []LoadBalancer{
+//   	LoadBalancers: &[]LoadBalancer{
 //   		codedeploy.LoadBalancer_Classic(clb),
 //   		codedeploy.LoadBalancer_Application(albTargetGroup),
 //   		codedeploy.LoadBalancer_Network(nlbTargetGroup),

@@ -13,7 +13,7 @@ import (
 //
 //   cfnCallAnalyticsCategoryProps := &CfnCallAnalyticsCategoryProps{
 //   	CategoryName: jsii.String("categoryName"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			InterruptionFilter: &InterruptionFilterProperty{
 //   				AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
@@ -49,7 +49,7 @@ import (
 //   				Threshold: jsii.Number(123),
 //   			},
 //   			SentimentFilter: &SentimentFilterProperty{
-//   				Sentiments: []*string{
+//   				Sentiments: &[]*string{
 //   					jsii.String("sentiments"),
 //   				},
 //
@@ -70,7 +70,7 @@ import (
 //   				},
 //   			},
 //   			TranscriptFilter: &TranscriptFilterProperty{
-//   				Targets: []*string{
+//   				Targets: &[]*string{
 //   					jsii.String("targets"),
 //   				},
 //   				TranscriptFilterType: jsii.String("transcriptFilterType"),
@@ -96,7 +96,7 @@ import (
 //
 //   	// the properties below are optional
 //   	InputType: jsii.String("inputType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -59,20 +59,20 @@ audio := medialive.EncodeConfiguration_Audio(&AudioEncodeProps{
 })
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 						audio,
 					},
@@ -119,7 +119,7 @@ var passphrase ISecret
 
 
 sg := medialive.NewInputSecurityGroup(stack, jsii.String("SrtSg"), &InputSecurityGroupProps{
-	AllowlistRules: []*string{
+	AllowlistRules: &[]*string{
 		jsii.String("203.0.113.0/24"),
 	},
 })
@@ -127,7 +127,7 @@ sg := medialive.NewInputSecurityGroup(stack, jsii.String("SrtSg"), &InputSecurit
 medialive.NewInput(stack, jsii.String("SrtListenerInput"), &InputProps{
 	InputName: jsii.String("srt-listener"),
 	Input: medialive.InputConfiguration_SrtListener(&SrtListenerInputProps{
-		InputSecurityGroups: []IInputSecurityGroupRef{
+		InputSecurityGroups: &[]IInputSecurityGroupRef{
 			sg,
 		},
 		MinimumLatency: awscdk.Duration_Millis(jsii.Number(500)),
@@ -188,7 +188,7 @@ An input security group controls which IPv4 CIDR blocks can push content to a pu
 var stack Stack
 
 sg := medialive.NewInputSecurityGroup(stack, jsii.String("SG"), &InputSecurityGroupProps{
-	AllowlistRules: []*string{
+	AllowlistRules: &[]*string{
 		jsii.String("203.0.113.0/24"),
 	},
 })
@@ -234,20 +234,20 @@ audio := medialive.EncodeConfiguration_Audio(&AudioEncodeProps{
 })
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 						audio,
 					},
@@ -304,16 +304,16 @@ audio := medialive.EncodeConfiguration_Audio(&AudioEncodeProps{
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 	ChannelClass: medialive.ChannelClass_STANDARD(),
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_MediaPackageV2(&MediaPackageV2OutputGroupProps{
 			Name: jsii.String("emp"),
 			Channel: mpChannel,
-			Outputs: []MediaPackageV2OutputDefinition{
+			Outputs: &[]MediaPackageV2OutputDefinition{
 				&MediaPackageV2OutputDefinition{
 					Encode: hdVideo,
 					OutputName: jsii.String("hd"),
@@ -345,7 +345,7 @@ var audio EncodeConfiguration
 
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
@@ -357,15 +357,15 @@ medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 		OutputLocking: medialive.OutputLocking_Epoch(),
 		OutputTimingSource: medialive.OutputTimingSource_INPUT_CLOCK(),
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 						audio,
 					},
@@ -455,27 +455,27 @@ var destination OutputDestination
 
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
 	},
-	ColorCorrections: []ColorCorrection{
+	ColorCorrections: &[]ColorCorrection{
 		&ColorCorrection{
 			InputColorSpace: medialive.ColorSpace_REC_601(),
 			OutputColorSpace: medialive.ColorSpace_REC_709(),
 			Lut: medialive.Lut_FromBucket(bucket, jsii.String("luts/rec601-to-rec709.cube")),
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				destination,
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 					},
 					OutputName: jsii.String("video"),
@@ -622,10 +622,10 @@ var ttml EncodeConfiguration
 medialive.OutputGroupConfiguration_MediaPackageV2(&MediaPackageV2OutputGroupProps{
 	Name: jsii.String("emp"),
 	Channel: mpChannel,
-	Outputs: []MediaPackageV2OutputDefinition{
+	Outputs: &[]MediaPackageV2OutputDefinition{
 		&MediaPackageV2OutputDefinition{
 			Encode: hdVideo,
-			Captions: []EncodeConfiguration{
+			Captions: &[]EncodeConfiguration{
 				burnIn,
 			},
 			OutputName: jsii.String("hd"),
@@ -655,11 +655,11 @@ var hdVideo EncodeConfiguration
 
 medialive.OutputGroupConfiguration_MediaPackageV2PerPipeline(&MediaPackageV2PerPipelineOutputGroupProps{
 	Name: jsii.String("emp"),
-	Destinations: []MediaPackageV2Destination{
+	Destinations: &[]MediaPackageV2Destination{
 		medialive.MediaPackageV2Destination_Channel(primary, medialive.MediaPackageV2EndpointId_ENDPOINT_2()),
 		medialive.MediaPackageV2Destination_*Channel(primary, medialive.MediaPackageV2EndpointId_ENDPOINT_1()),
 	},
-	Outputs: []MediaPackageV2OutputDefinition{
+	Outputs: &[]MediaPackageV2OutputDefinition{
 		&MediaPackageV2OutputDefinition{
 			Encode: hdVideo,
 			OutputName: jsii.String("hd"),
@@ -681,12 +681,12 @@ var audio EncodeConfiguration
 // HLS to S3
 medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 	Name: jsii.String("hls_s3"),
-	Destinations: []OutputDestination{
+	Destinations: &[]OutputDestination{
 		medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 	},
-	Outputs: []HlsOutputDefinition{
+	Outputs: &[]HlsOutputDefinition{
 		&HlsOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -698,13 +698,13 @@ medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 // HLS to an HTTPS CDN origin.
 medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 	Name: jsii.String("hls-http"),
-	Destinations: []OutputDestination{
+	Destinations: &[]OutputDestination{
 		medialive.OutputDestination_Url(jsii.String("https://203.0.113.10/ingest/stream")),
 	},
 	HlsCdnSettings: medialive.HlsCdnSettings_BasicPut(),
-	Outputs: []HlsOutputDefinition{
+	Outputs: &[]HlsOutputDefinition{
 		&HlsOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -726,13 +726,13 @@ var audio EncodeConfiguration
 
 medialive.OutputGroupConfiguration_Archive(&ArchiveOutputGroupProps{
 	Name: jsii.String("archive"),
-	Destinations: []S3OutputDestination{
+	Destinations: &[]S3OutputDestination{
 		medialive.S3OutputDestination_ToBucket(bucket, jsii.String("archive/recording")),
 	},
 	RolloverInterval: awscdk.Duration_Seconds(jsii.Number(600)),
-	Outputs: []ArchiveOutputDefinition{
+	Outputs: &[]ArchiveOutputDefinition{
 		&ArchiveOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -753,14 +753,14 @@ var audio EncodeConfiguration
 
 medialive.OutputGroupConfiguration_Rtmp(&RtmpOutputGroupProps{
 	Name: jsii.String("social"),
-	Outputs: []RtmpOutputDefinition{
+	Outputs: &[]RtmpOutputDefinition{
 		&RtmpOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
 			OutputName: jsii.String("live"),
-			Destinations: []RtmpDestination{
+			Destinations: &[]RtmpDestination{
 				medialive.RtmpDestination_Url(jsii.String("rtmp://rtmp.example.com/live"), jsii.String("your-stream-key")),
 			},
 		},
@@ -781,14 +781,14 @@ var passphrase ISecret
 // SRT caller to a remote listener
 medialive.OutputGroupConfiguration_Srt(&SrtOutputGroupProps{
 	Name: jsii.String("srt_out"),
-	Outputs: []SrtOutputDefinition{
+	Outputs: &[]SrtOutputDefinition{
 		&SrtOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
 			OutputName: jsii.String("srt_caller"),
-			Destinations: []SrtDestination{
+			Destinations: &[]SrtDestination{
 				medialive.SrtDestination_Caller(&SrtCallerDestinationProps{
 					Address: jsii.String("203.0.113.20"),
 					Port: jsii.Number(5000),
@@ -802,14 +802,14 @@ medialive.OutputGroupConfiguration_Srt(&SrtOutputGroupProps{
 // SRT listener — MediaLive waits for the downstream system to connect
 medialive.OutputGroupConfiguration_Srt(&SrtOutputGroupProps{
 	Name: jsii.String("srt_listen"),
-	Outputs: []SrtOutputDefinition{
+	Outputs: &[]SrtOutputDefinition{
 		&SrtOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
 			OutputName: jsii.String("srt_listener"),
-			Destinations: []SrtDestination{
+			Destinations: &[]SrtDestination{
 				medialive.SrtDestination_Listener(&SrtListenerDestinationProps{
 					ListenerPort: jsii.Number(5000),
 					EncryptionPassphraseSecret: passphrase,
@@ -834,12 +834,12 @@ var passphrase1 ISecret
 // AUTOMATIC encryption on every pipeline (MPEG-TS container, like UDP)
 medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputGroupProps{
 	Name: jsii.String("router_out"),
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 	},
-	Outputs: []MediaConnectRouterOutputDefinition{
+	Outputs: &[]MediaConnectRouterOutputDefinition{
 		&MediaConnectRouterOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -851,15 +851,15 @@ medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputG
 // One shared Secrets Manager passphrase across all pipelines (SECRETS_MANAGER encryption)
 medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputGroupProps{
 	Name: jsii.String("router_out"),
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 	},
 	RouterSettings: medialive.MediaConnectRouterSettings_Shared(&MediaConnectRouterPipelineConfig{
 		EncryptionSecret: passphrase,
 	}),
-	Outputs: []MediaConnectRouterOutputDefinition{
+	Outputs: &[]MediaConnectRouterOutputDefinition{
 		&MediaConnectRouterOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -871,7 +871,7 @@ medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputG
 // Distinct encryption per pipeline — an omitted pipeline stays AUTOMATIC (STANDARD channels)
 medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputGroupProps{
 	Name: jsii.String("router_out"),
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 		jsii.String("us-east-1b"),
 	},
@@ -880,9 +880,9 @@ medialive.OutputGroupConfiguration_MediaConnectRouter(&MediaConnectRouterOutputG
 			EncryptionSecret: passphrase1,
 		},
 	}),
-	Outputs: []MediaConnectRouterOutputDefinition{
+	Outputs: &[]MediaConnectRouterOutputDefinition{
 		&MediaConnectRouterOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -905,15 +905,15 @@ var audio EncodeConfiguration
 
 medialive.OutputGroupConfiguration_Udp(&UdpOutputGroupProps{
 	Name: jsii.String("udp_out"),
-	Destinations: []UdpOutputDestination{
+	Destinations: &[]UdpOutputDestination{
 		medialive.UdpOutputDestination_Udp(&TransportOutputDestinationProps{
 			Address: jsii.String("203.0.113.5"),
 			Port: jsii.Number(5000),
 		}),
 	},
-	Outputs: []UdpOutputDefinition{
+	Outputs: &[]UdpOutputDefinition{
 		&UdpOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -934,12 +934,12 @@ var video EncodeConfiguration
 
 medialive.OutputGroupConfiguration_FrameCapture(&FrameCaptureOutputGroupProps{
 	Name: jsii.String("thumbnails"),
-	Destinations: []S3OutputDestination{
+	Destinations: &[]S3OutputDestination{
 		medialive.S3OutputDestination_ToBucket(bucket, jsii.String("thumbnails/live")),
 	},
-	Outputs: []FrameCaptureOutputDefinition{
+	Outputs: &[]FrameCaptureOutputDefinition{
 		&FrameCaptureOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 			},
 			OutputName: jsii.String("thumb"),
@@ -959,12 +959,12 @@ var audio EncodeConfiguration
 
 medialive.OutputGroupConfiguration_MsSmooth(&MsSmoothOutputGroupProps{
 	Name: jsii.String("smooth"),
-	Destinations: []OutputDestination{
+	Destinations: &[]OutputDestination{
 		medialive.OutputDestination_Url(jsii.String("https://smooth.example.com/live")),
 	},
-	Outputs: []MsSmoothOutputDefinition{
+	Outputs: &[]MsSmoothOutputDefinition{
 		&MsSmoothOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -989,12 +989,12 @@ var audio EncodeConfiguration
 
 medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 	Name: jsii.String("hls"),
-	Destinations: []OutputDestination{
+	Destinations: &[]OutputDestination{
 		medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 	},
-	Outputs: []HlsOutputDefinition{
+	Outputs: &[]HlsOutputDefinition{
 		&HlsOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 			},
 			OutputName: jsii.String("video"),
@@ -1006,7 +1006,7 @@ medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			}),
 		},
 		&HlsOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				audio,
 			},
 			OutputName: jsii.String("audio"),
@@ -1030,15 +1030,15 @@ var video EncodeConfiguration
 
 medialive.OutputGroupConfiguration_Udp(&UdpOutputGroupProps{
 	Name: jsii.String("udp"),
-	Destinations: []UdpOutputDestination{
+	Destinations: &[]UdpOutputDestination{
 		medialive.UdpOutputDestination_Rtp(&TransportOutputDestinationProps{
 			Address: jsii.String("203.0.113.5"),
 			Port: jsii.Number(5000),
 		}),
 	},
-	Outputs: []UdpOutputDefinition{
+	Outputs: &[]UdpOutputDefinition{
 		&UdpOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 			},
 			OutputName: jsii.String("ts"),
@@ -1063,15 +1063,15 @@ var audio EncodeConfiguration
 
 medialive.OutputGroupConfiguration_Udp(&UdpOutputGroupProps{
 	Name: jsii.String("udp_out"),
-	Destinations: []UdpOutputDestination{
+	Destinations: &[]UdpOutputDestination{
 		medialive.UdpOutputDestination_Udp(&TransportOutputDestinationProps{
 			Address: jsii.String("203.0.113.5"),
 			Port: jsii.Number(5000),
 		}),
 	},
-	Outputs: []UdpOutputDefinition{
+	Outputs: &[]UdpOutputDefinition{
 		&UdpOutputDefinition{
-			Encodes: []EncodeConfiguration{
+			Encodes: &[]EncodeConfiguration{
 				video,
 				audio,
 			},
@@ -1133,10 +1133,10 @@ backupChannel := mediapackagev2.Channel_FromChannelAttributes(this, jsii.String(
 medialive.OutputGroupConfiguration_MediaPackageV2(&MediaPackageV2OutputGroupProps{
 	Name: jsii.String("emp"),
 	Channel: primaryChannel,
-	AdditionalDestinations: []MediaPackageV2Destination{
+	AdditionalDestinations: &[]MediaPackageV2Destination{
 		medialive.MediaPackageV2Destination_Channel(backupChannel, medialive.MediaPackageV2EndpointId_ENDPOINT_1()),
 	},
-	Outputs: []MediaPackageV2OutputDefinition{
+	Outputs: &[]MediaPackageV2OutputDefinition{
 		&MediaPackageV2OutputDefinition{
 			Encode: video,
 			OutputName: jsii.String("video"),
@@ -1169,21 +1169,21 @@ var audio EncodeConfiguration
 
 medialive.NewChannel(stack, jsii.String("StandardChannel"), &ChannelProps{
 	ChannelClass: medialive.ChannelClass_STANDARD(),
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/pipeline0")),
 				medialive.OutputDestination_*ToBucket(bucket, jsii.String("live/pipeline1")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 						audio,
 					},
@@ -1214,13 +1214,13 @@ var video EncodeConfiguration
 
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
-			AudioSelectors: []AudioSelector{
+			AudioSelectors: &[]AudioSelector{
 				medialive.AudioSelector_ByLanguage(jsii.String("eng"), jsii.String("eng"), medialive.AudioLanguageSelectionPolicy_STRICT()),
 			},
-			CaptionSelectors: []CaptionSelector{
+			CaptionSelectors: &[]CaptionSelector{
 				medialive.CaptionSelector_Embedded(jsii.String("embedded")),
 			},
 			VideoSelector: &VideoSelectorSettings{
@@ -1230,15 +1230,15 @@ medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 			},
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 					},
 					OutputName: jsii.String("hls_out"),
@@ -1262,7 +1262,7 @@ var video EncodeConfiguration
 
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 			NetworkInputSettings: &NetworkInputSettings{
@@ -1272,21 +1272,21 @@ medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 					Scte35Source: medialive.HlsScte35Source_MANIFEST(),
 				},
 			},
-			LogicalInterfaceNames: []*string{
+			LogicalInterfaceNames: &[]*string{
 				jsii.String("eth0"),
 				jsii.String("eth1"),
 			},
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 					},
 					OutputName: jsii.String("hls_out"),
@@ -1318,14 +1318,14 @@ var bucket IBucket
 
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: primaryInput,
 			AutomaticInputFailover: &AutomaticInputFailover{
 				SecondaryInput: *SecondaryInput,
 				InputPreference: medialive.InputPreference_PRIMARY_INPUT_PREFERRED(),
 				ErrorClearTime: awscdk.Duration_Seconds(jsii.Number(3)),
-				FailoverConditions: []FailoverCondition{
+				FailoverConditions: &[]FailoverCondition{
 					medialive.FailoverCondition_InputLoss(&InputLossFailoverProps{
 						Threshold: awscdk.Duration_Millis(jsii.Number(1500)),
 					}),
@@ -1345,15 +1345,15 @@ medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 			Input: secondaryInput,
 		},
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 						audio,
 					},
@@ -1385,7 +1385,7 @@ var video EncodeConfiguration
 
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
@@ -1398,15 +1398,15 @@ medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 		State: medialive.BlackoutSlateState_ENABLED(),
 		Image: medialive.FileLocation_*FromBucket(bucket, jsii.String("slates/blackout.png")),
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 					},
 					OutputName: jsii.String("hls_out"),
@@ -1434,7 +1434,7 @@ var poisPassword StringParameter
 
 
 medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
@@ -1449,15 +1449,15 @@ medialive.NewChannel(stack, jsii.String("Channel"), &ChannelProps{
 		AdAvailOffset: awscdk.Duration_Millis(jsii.Number(200)),
 	}),
 	Scte35SegmentationScope: medialive.Scte35SegmentationScope_SCTE35_ENABLED_OUTPUT_GROUPS(),
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 					},
 					OutputName: jsii.String("hls_out"),
@@ -1576,10 +1576,10 @@ var stack Stack
 
 network := medialive.NewNetwork(stack, jsii.String("Network"), &NetworkProps{
 	NetworkName: jsii.String("on-prem-network"),
-	IpPools: []*string{
+	IpPools: &[]*string{
 		jsii.String("10.0.0.0/24"),
 	},
-	Routes: []NetworkRoute{
+	Routes: &[]NetworkRoute{
 		&NetworkRoute{
 			Cidr: jsii.String("0.0.0.0/0"),
 			Gateway: jsii.String("10.0.0.1"),
@@ -1622,7 +1622,7 @@ cpg := medialive.NewChannelPlacementGroup(stack, jsii.String("CPG"), &ChannelPla
 })
 
 medialive.NewChannel(stack, jsii.String("AnywhereChannel"), &ChannelProps{
-	Inputs: []InputAttachment{
+	Inputs: &[]InputAttachment{
 		&InputAttachment{
 			Input: *Input,
 		},
@@ -1631,15 +1631,15 @@ medialive.NewChannel(stack, jsii.String("AnywhereChannel"), &ChannelProps{
 		Cluster: *Cluster,
 		ChannelPlacementGroup: cpg,
 	},
-	OutputGroups: []OutputGroupConfiguration{
+	OutputGroups: &[]OutputGroupConfiguration{
 		medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 			Name: jsii.String("hls"),
-			Destinations: []OutputDestination{
+			Destinations: &[]OutputDestination{
 				medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 			},
-			Outputs: []HlsOutputDefinition{
+			Outputs: &[]HlsOutputDefinition{
 				&HlsOutputDefinition{
-					Encodes: []EncodeConfiguration{
+					Encodes: &[]EncodeConfiguration{
 						video,
 					},
 					OutputName: jsii.String("hls_out"),
@@ -1676,7 +1676,7 @@ var stack Stack
 
 network := medialive.NewNetwork(stack, jsii.String("Network"), &NetworkProps{
 	NetworkName: jsii.String("on-prem-network"),
-	IpPools: []*string{
+	IpPools: &[]*string{
 		jsii.String("192.168.1.0/24"),
 	},
 })
@@ -1685,10 +1685,10 @@ medialive.NewInput(stack, jsii.String("OnPremInput"), &InputProps{
 	InputName: jsii.String("on-prem-rtp"),
 	InputNetworkLocation: medialive.InputNetworkLocation_ON_PREMISES(),
 	Input: medialive.InputConfiguration_RtpPush(&PushInputProps{
-		Destinations: []PushInputDestination{
+		Destinations: &[]PushInputDestination{
 			&PushInputDestination{
 				Network: *Network,
-				NetworkRoutes: []NetworkRoute{
+				NetworkRoutes: &[]NetworkRoute{
 					&NetworkRoute{
 						Cidr: jsii.String("10.0.0.0/24"),
 						Gateway: jsii.String("10.0.0.1"),
@@ -1711,7 +1711,7 @@ var sg IInputSecurityGroup
 medialive.NewInput(stack, jsii.String("SrtListener"), &InputProps{
 	InputName: jsii.String("srt-listener"),
 	Input: medialive.InputConfiguration_SrtListener(&SrtListenerInputProps{
-		InputSecurityGroups: []IInputSecurityGroupRef{
+		InputSecurityGroups: &[]IInputSecurityGroupRef{
 			sg,
 		},
 		StreamId: jsii.String("my-stream-id"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationVersion.
-// Experimental.
 type IApplicationVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationVersion resource.
-	// Experimental.
 	ApplicationVersionRef() *ApplicationVersionReference
 }
 

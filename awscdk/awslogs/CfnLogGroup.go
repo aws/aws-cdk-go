@@ -34,7 +34,7 @@ import (
 //   	BearerTokenAuthenticationEnabled: jsii.Boolean(false),
 //   	DataProtectionPolicy: dataProtectionPolicy,
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
-//   	FieldIndexPolicies: []interface{}{
+//   	FieldIndexPolicies: &[]interface{}{
 //   		fieldIndexPolicies,
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
@@ -42,7 +42,7 @@ import (
 //   	LogGroupName: jsii.String("logGroupName"),
 //   	ResourcePolicyDocument: resourcePolicyDocument,
 //   	RetentionInDays: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

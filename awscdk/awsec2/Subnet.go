@@ -26,7 +26,7 @@ import (
 //   	},
 //   	MinHealthyPercent: jsii.Number(100),
 //   	TaskSubnets: &SubnetSelection{
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			ec2.Subnet_FromSubnetId(this, jsii.String("subnet"), jsii.String("VpcISOLATEDSubnet1Subnet80F07FA0")),
 //   		},
 //   	},

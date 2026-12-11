@@ -30,7 +30,7 @@ import (
 //   	Password: jsii.String("password"),
 //   	ShortName: jsii.String("shortName"),
 //   	VpcSettings: &VpcSettingsProperty{
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

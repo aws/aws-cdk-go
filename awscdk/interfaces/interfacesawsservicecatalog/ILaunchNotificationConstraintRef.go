@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LaunchNotificationConstraint.
-// Experimental.
 type ILaunchNotificationConstraintRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LaunchNotificationConstraint resource.
-	// Experimental.
 	LaunchNotificationConstraintRef() *LaunchNotificationConstraintReference
 }
 

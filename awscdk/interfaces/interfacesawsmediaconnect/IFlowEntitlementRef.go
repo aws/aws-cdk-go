@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowEntitlement.
-// Experimental.
 type IFlowEntitlementRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowEntitlement resource.
-	// Experimental.
 	FlowEntitlementRef() *FlowEntitlementReference
 }
 

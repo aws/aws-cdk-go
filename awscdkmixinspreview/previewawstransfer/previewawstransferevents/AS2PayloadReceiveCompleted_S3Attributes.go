@@ -9,16 +9,16 @@ package previewawstransferevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   s3Attributes := &S3Attributes{
-//   	FileBucket: []*string{
+//   	FileBucket: &[]*string{
 //   		jsii.String("fileBucket"),
 //   	},
-//   	FileKey: []*string{
+//   	FileKey: &[]*string{
 //   		jsii.String("fileKey"),
 //   	},
-//   	JsonBucket: []*string{
+//   	JsonBucket: &[]*string{
 //   		jsii.String("jsonBucket"),
 //   	},
-//   	JsonKey: []*string{
+//   	JsonKey: &[]*string{
 //   		jsii.String("jsonKey"),
 //   	},
 //   }

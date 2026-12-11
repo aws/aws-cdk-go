@@ -11,7 +11,7 @@ package awsnetworkmanager
 //   coreNetworkEdgeProperty := &CoreNetworkEdgeProperty{
 //   	Asn: jsii.Number(123),
 //   	EdgeLocation: jsii.String("edgeLocation"),
-//   	InsideCidrBlocks: []*string{
+//   	InsideCidrBlocks: &[]*string{
 //   		jsii.String("insideCidrBlocks"),
 //   	},
 //   }

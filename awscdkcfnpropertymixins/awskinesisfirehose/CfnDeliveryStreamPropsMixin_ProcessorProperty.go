@@ -9,7 +9,7 @@ package awskinesisfirehose
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   processorProperty := &ProcessorProperty{
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&ProcessorParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),

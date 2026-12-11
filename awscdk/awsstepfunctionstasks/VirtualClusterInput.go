@@ -19,7 +19,7 @@ import (
 //   			EntryPoint: sfn.TaskInput_FromText(jsii.String("local:///usr/lib/spark/examples/src/main/python/pi.py")),
 //   		},
 //   	},
-//   	ApplicationConfig: []ApplicationConfiguration{
+//   	ApplicationConfig: &[]ApplicationConfiguration{
 //   		&ApplicationConfiguration{
 //   			Classification: tasks.Classification_SPARK_DEFAULTS(),
 //   			Properties: map[string]*string{

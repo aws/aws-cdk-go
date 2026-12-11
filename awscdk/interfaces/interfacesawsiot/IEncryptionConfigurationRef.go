@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EncryptionConfiguration.
-// Experimental.
 type IEncryptionConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EncryptionConfiguration resource.
-	// Experimental.
 	EncryptionConfigurationRef() *EncryptionConfigurationReference
 }
 

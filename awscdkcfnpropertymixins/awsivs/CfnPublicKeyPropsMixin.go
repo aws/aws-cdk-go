@@ -25,7 +25,7 @@ import (
 //   cfnPublicKeyPropsMixin := awscdkcfnpropertymixins.Aws_ivs.NewCfnPublicKeyPropsMixin(&CfnPublicKeyMixinProps{
 //   	Name: jsii.String("name"),
 //   	PublicKeyMaterial: jsii.String("publicKeyMaterial"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

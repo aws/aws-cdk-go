@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Addon.
-// Experimental.
 type IAddonRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Addon resource.
-	// Experimental.
 	AddonRef() *AddonReference
 }
 

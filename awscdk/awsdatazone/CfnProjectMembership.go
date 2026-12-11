@@ -28,6 +28,9 @@ import (
 //   		UserIdentifier: jsii.String("userIdentifier"),
 //   	},
 //   	ProjectIdentifier: jsii.String("projectIdentifier"),
+//
+//   	// the properties below are optional
+//   	UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-datazone-projectmembership.html
@@ -97,6 +100,8 @@ type CfnProjectMembership interface {
 	// Resources that expose mutable properties should override this function to
 	// collect and return the properties object for this resource.
 	UpdatedProperties() *map[string]interface{}
+	UserCreatedDesignationId() *string
+	SetUserCreatedDesignationId(val *string)
 	// Syntactic sugar for `addOverride(path, undefined)`.
 	AddDeletionOverride(path *string)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
@@ -457,6 +462,16 @@ func (j *jsiiProxy_CfnProjectMembership) UpdatedProperties() *map[string]interfa
 	return returns
 }
 
+func (j *jsiiProxy_CfnProjectMembership) UserCreatedDesignationId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"userCreatedDesignationId",
+		&returns,
+	)
+	return returns
+}
+
 
 // Create a new `AWS::DataZone::ProjectMembership`.
 func NewCfnProjectMembership(scope constructs.Construct, id *string, props *CfnProjectMembershipProps) CfnProjectMembership {
@@ -527,6 +542,14 @@ func (j *jsiiProxy_CfnProjectMembership)SetProjectIdentifier(val *string) {
 	_jsii_.Set(
 		j,
 		"projectIdentifier",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnProjectMembership)SetUserCreatedDesignationId(val *string) {
+	_jsii_.Set(
+		j,
+		"userCreatedDesignationId",
 		val,
 	)
 }

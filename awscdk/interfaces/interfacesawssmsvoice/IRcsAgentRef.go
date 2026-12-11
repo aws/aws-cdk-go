@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RcsAgent.
-// Experimental.
 type IRcsAgentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RcsAgent resource.
-	// Experimental.
 	RcsAgentRef() *RcsAgentReference
 }
 

@@ -9,7 +9,7 @@ package awscassandra
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnTypeMixinProps := &CfnTypeMixinProps{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			FieldType: jsii.String("fieldType"),

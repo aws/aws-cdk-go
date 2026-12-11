@@ -72,7 +72,6 @@ sfn.NewStateMachine(this, jsii.String("MixedStateMachine"), &StateMachineProps{
 })
 
 // This throws an error. If JSONata is specified at the top level, JSONPath cannot be used in the state machine definition.
-// This throws an error. If JSONata is specified at the top level, JSONPath cannot be used in the state machine definition.
 sfn.NewStateMachine(this, jsii.String("JSONataOnlyStateMachine"), &StateMachineProps{
 	QueryLanguage: sfn.QueryLanguage_JSONATA,
 	DefinitionBody: sfn.DefinitionBody_*FromChainable(definition),
@@ -104,7 +103,6 @@ sfn.Pass_JsonPath(this, jsii.String("JSONPath Pattern"), &PassJsonPathProps{
 	OutputPath: jsii.String("$.status"),
 })
 
-// Constructor (Legacy) Pattern
 // Constructor (Legacy) Pattern
 sfn.NewPass(this, jsii.String("Constructor Pattern"), &PassProps{
 	QueryLanguage: sfn.QueryLanguage_JSONATA,
@@ -1013,7 +1011,7 @@ distributedMap.ItemProcessor(sfn.NewPass(this, jsii.String("Pass State")))
   distributedMap.ItemProcessor(sfn.NewPass(this, jsii.String("Pass")))
   ```
 
-  * If information about `bucket` is only known while starting execution of `StateMachine` (dynamically or at run-time) via state input:
+  * If the bucket name or object key is only known at execution time, use `JsonPath.stringAt()` to read it from the JSON state input in a JSONPath workflow:
 
   ```go
   /**
@@ -1031,6 +1029,19 @@ distributedMap.ItemProcessor(sfn.NewPass(this, jsii.String("Pass State")))
   })
   distributedMap.ItemProcessor(sfn.NewPass(this, jsii.String("Pass")))
   ```
+
+  The `key` property accepts both a literal object key, such as `'input.json'`, and an encoded JSONPath, such as `sfn.JsonPath.stringAt('$.key')`.
+  A plain string `'$.key'` is a literal S3 object key; it does not read the `key` field from the state input.
+  The same distinction applies to `bucketNamePath`: use `sfn.JsonPath.stringAt('$.bucketName')` for a dynamic bucket name.
+  These encoded paths produce `"Key.$": "$.key"` and `"Bucket.$": "$.bucketName"` in the ItemReader's `Parameters`.
+  For a known bucket and a dynamic key, set `bucket` to the bucket construct and `key` to `sfn.JsonPath.stringAt('$.key')`.
+  Specify either `bucket` or `bucketNamePath`, but not both.
+
+  When using `bucketNamePath`, grant the state machine's execution role read access to the S3 objects that the input can select; CDK cannot infer these permissions from a dynamic bucket name.
+  See [IAM policies for Distributed Map](https://docs.aws.amazon.com/step-functions/latest/dg/iam-policies-eg-dist-map.html) for how to scope permissions to the source data.
+
+  This key behavior also applies to `S3JsonLItemReader`, `S3CsvItemReader`, and `S3ManifestItemReader`.
+  In JSONata workflows, use an expression such as `'{% $states.input.key %}'` for `key` instead.
 * CSV file stored in S3
 * S3 inventory manifest stored in S3
 
@@ -1165,7 +1176,7 @@ custom.AddCatch(errorHandler)
 
 // retry the task if something goes wrong
 custom.AddRetry(&RetryProps{
-	Errors: []*string{
+	Errors: &[]*string{
 		sfn.Errors_ALL(),
 	},
 	Interval: awscdk.Duration_Seconds(jsii.Number(10)),
@@ -1363,8 +1374,6 @@ activity := sfn.NewActivity(this, jsii.String("Activity"))
 
 // Read this CloudFormation Output from your application and use it to poll for work on
 // the activity.
-// Read this CloudFormation Output from your application and use it to poll for work on
-// the activity.
 awscdk.NewCfnOutput(this, jsii.String("ActivityArn"), &CfnOutputProps{
 	Value: activity.activityArn,
 })
@@ -1502,26 +1511,26 @@ logGroupKey := kms.NewKey(this, jsii.String("LogGroup Key"))
   customer managed kms key. See: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html#cmk-permissions
 */
 logGroupKey.addToResourcePolicy(aws_iam.NewPolicyStatement(&PolicyStatementProps{
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("kms:Encrypt*"),
 		jsii.String("kms:Decrypt*"),
 		jsii.String("kms:ReEncrypt*"),
 		jsii.String("kms:GenerateDataKey*"),
 		jsii.String("kms:Describe*"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		aws_iam.NewServicePrincipal(fmt.Sprintf("logs.%v.amazonaws.com", cdk.Stack_Of(this).Region)),
 	},
 	Conditions: map[string]interface{}{
 		"ArnEquals": map[string]*string{
 			"kms:EncryptionContext:aws:logs:arn": cdk.Stack_*Of(this).formatArn(&ArnComponents{
-				"service": jsii.String("logs"),
-				"resource": jsii.String("log-group"),
-				"sep": jsii.String(":"),
-				"resourceName": jsii.String("/aws/vendedlogs/states/MyLogGroup"),
+				Service: jsii.String("logs"),
+				Resource: jsii.String("log-group"),
+				Sep: jsii.String(":"),
+				ResourceName: jsii.String("/aws/vendedlogs/states/MyLogGroup"),
 			}),
 		},
 	},

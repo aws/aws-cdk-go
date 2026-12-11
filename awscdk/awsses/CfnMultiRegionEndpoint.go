@@ -22,7 +22,7 @@ import (
 //
 //   cfnMultiRegionEndpoint := awscdk.Aws_ses.NewCfnMultiRegionEndpoint(this, jsii.String("MyCfnMultiRegionEndpoint"), &CfnMultiRegionEndpointProps{
 //   	Details: &DetailsProperty{
-//   		RouteDetails: []interface{}{
+//   		RouteDetails: &[]interface{}{
 //   			&RouteDetailsItemsProperty{
 //   				Region: jsii.String("region"),
 //   			},
@@ -31,7 +31,7 @@ import (
 //   	EndpointName: jsii.String("endpointName"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

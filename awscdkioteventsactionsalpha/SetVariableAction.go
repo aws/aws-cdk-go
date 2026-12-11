@@ -18,11 +18,11 @@ import (
 //
 //   state := iotevents.NewState(&StateProps{
 //   	StateName: jsii.String("MyState"),
-//   	OnEnter: []Event{
+//   	OnEnter: &[]Event{
 //   		&Event{
 //   			EventName: jsii.String("test-event"),
 //   			Condition: iotevents.Expression_CurrentInput(input),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				actions.NewSetVariableAction(jsii.String("MyVariable"), iotevents.Expression_InputAttribute(input, jsii.String("payload.temperature"))),
 //   			},
 //   		},

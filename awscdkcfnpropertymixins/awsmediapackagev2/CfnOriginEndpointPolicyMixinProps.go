@@ -12,7 +12,7 @@ package awsmediapackagev2
 //
 //   cfnOriginEndpointPolicyMixinProps := &CfnOriginEndpointPolicyMixinProps{
 //   	CdnAuthConfiguration: &CdnAuthConfigurationProperty{
-//   		CdnIdentifierSecretArns: []*string{
+//   		CdnIdentifierSecretArns: &[]*string{
 //   			jsii.String("cdnIdentifierSecretArns"),
 //   		},
 //   		SecretsRoleArn: jsii.String("secretsRoleArn"),

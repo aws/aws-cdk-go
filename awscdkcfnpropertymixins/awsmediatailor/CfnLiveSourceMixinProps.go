@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnLiveSourceMixinProps := &CfnLiveSourceMixinProps{
-//   	HttpPackageConfigurations: []interface{}{
+//   	HttpPackageConfigurations: &[]interface{}{
 //   		&HttpPackageConfigurationProperty{
 //   			Path: jsii.String("path"),
 //   			SourceGroup: jsii.String("sourceGroup"),
@@ -21,7 +21,7 @@ import (
 //   	},
 //   	LiveSourceName: jsii.String("liveSourceName"),
 //   	SourceLocationName: jsii.String("sourceLocationName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

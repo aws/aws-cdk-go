@@ -26,7 +26,7 @@ import (
 //   	FileSystemId: jsii.String("fileSystemId"),
 //
 //   	// the properties below are optional
-//   	AccessPointTags: []AccessPointTagProperty{
+//   	AccessPointTags: &[]AccessPointTagProperty{
 //   		&AccessPointTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -38,7 +38,7 @@ import (
 //   		Uid: jsii.String("uid"),
 //
 //   		// the properties below are optional
-//   		SecondaryGids: []*string{
+//   		SecondaryGids: &[]*string{
 //   			jsii.String("secondaryGids"),
 //   		},
 //   	},

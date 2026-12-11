@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Schema.
-// Experimental.
 type ISchemaRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Schema resource.
-	// Experimental.
 	SchemaRef() *SchemaReference
 }
 

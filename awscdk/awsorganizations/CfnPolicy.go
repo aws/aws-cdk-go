@@ -35,13 +35,13 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetIds: []*string{
+//   	TargetIds: &[]*string{
 //   		jsii.String("targetIds"),
 //   	},
 //   })

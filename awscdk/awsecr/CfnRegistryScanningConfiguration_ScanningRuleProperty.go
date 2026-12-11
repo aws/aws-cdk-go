@@ -9,7 +9,7 @@ package awsecr
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   scanningRuleProperty := &ScanningRuleProperty{
-//   	RepositoryFilters: []interface{}{
+//   	RepositoryFilters: &[]interface{}{
 //   		&RepositoryFilterProperty{
 //   			Filter: jsii.String("filter"),
 //   			FilterType: jsii.String("filterType"),

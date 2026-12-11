@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a List.
-// Experimental.
 type IListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a List resource.
-	// Experimental.
 	ListRef() *ListReference
 }
 

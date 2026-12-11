@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LogAnomalyDetector.
-// Experimental.
 type ILogAnomalyDetectorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LogAnomalyDetector resource.
-	// Experimental.
 	LogAnomalyDetectorRef() *LogAnomalyDetectorReference
 }
 

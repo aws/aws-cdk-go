@@ -9,7 +9,7 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   jobExecutionsRetryConfigProperty := &JobExecutionsRetryConfigProperty{
-//   	RetryCriteriaList: []interface{}{
+//   	RetryCriteriaList: &[]interface{}{
 //   		&RetryCriteriaProperty{
 //   			FailureType: jsii.String("failureType"),
 //   			NumberOfRetries: jsii.Number(123),

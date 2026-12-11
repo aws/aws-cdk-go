@@ -23,14 +23,14 @@ package awsbedrock
 //   						},
 //   					},
 //   				},
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
 //   		},
 //   		GenerativeField: &AudioStandardGenerativeFieldProperty{
 //   			State: jsii.String("state"),
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},
@@ -41,7 +41,7 @@ package awsbedrock
 //   				State: jsii.String("state"),
 //   			},
 //   			Granularity: &DocumentExtractionGranularityProperty{
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -54,7 +54,7 @@ package awsbedrock
 //   				State: jsii.String("state"),
 //   			},
 //   			TextFormat: &DocumentOutputTextFormatProperty{
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -67,14 +67,14 @@ package awsbedrock
 //   			},
 //   			Category: &ImageExtractionCategoryProperty{
 //   				State: jsii.String("state"),
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
 //   		},
 //   		GenerativeField: &ImageStandardGenerativeFieldProperty{
 //   			State: jsii.String("state"),
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},
@@ -86,14 +86,14 @@ package awsbedrock
 //   			},
 //   			Category: &VideoExtractionCategoryProperty{
 //   				State: jsii.String("state"),
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
 //   		},
 //   		GenerativeField: &VideoStandardGenerativeFieldProperty{
 //   			State: jsii.String("state"),
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},

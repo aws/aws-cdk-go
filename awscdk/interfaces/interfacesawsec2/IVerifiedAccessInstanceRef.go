@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VerifiedAccessInstance.
-// Experimental.
 type IVerifiedAccessInstanceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VerifiedAccessInstance resource.
-	// Experimental.
 	VerifiedAccessInstanceRef() *VerifiedAccessInstanceReference
 }
 

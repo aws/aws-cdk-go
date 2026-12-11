@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnListenerProps := &CfnListenerProps{
-//   	DefaultActions: []interface{}{
+//   	DefaultActions: &[]interface{}{
 //   		&ActionProperty{
 //   			Type: jsii.String("type"),
 //
@@ -57,7 +57,7 @@ import (
 //   				MessageBody: jsii.String("messageBody"),
 //   			},
 //   			ForwardConfig: &ForwardConfigProperty{
-//   				TargetGroups: []interface{}{
+//   				TargetGroups: &[]interface{}{
 //   					&TargetGroupTupleProperty{
 //   						TargetGroupArn: jsii.String("targetGroupArn"),
 //   						Weight: jsii.Number(123),
@@ -73,11 +73,11 @@ import (
 //   				JwksEndpoint: jsii.String("jwksEndpoint"),
 //
 //   				// the properties below are optional
-//   				AdditionalClaims: []interface{}{
+//   				AdditionalClaims: &[]interface{}{
 //   					&JwtValidationActionAdditionalClaimProperty{
 //   						Format: jsii.String("format"),
 //   						Name: jsii.String("name"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -100,15 +100,15 @@ import (
 //   	LoadBalancerArn: jsii.String("loadBalancerArn"),
 //
 //   	// the properties below are optional
-//   	AlpnPolicy: []*string{
+//   	AlpnPolicy: &[]*string{
 //   		jsii.String("alpnPolicy"),
 //   	},
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   		},
 //   	},
-//   	ListenerAttributes: []interface{}{
+//   	ListenerAttributes: &[]interface{}{
 //   		&ListenerAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -123,7 +123,7 @@ import (
 //   	Port: jsii.Number(123),
 //   	Protocol: jsii.String("protocol"),
 //   	SslPolicy: jsii.String("sslPolicy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

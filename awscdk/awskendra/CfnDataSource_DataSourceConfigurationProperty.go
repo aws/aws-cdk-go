@@ -16,7 +16,7 @@ package awskendra
 //
 //   		// the properties below are optional
 //   		AttachmentConfiguration: &ConfluenceAttachmentConfigurationProperty{
-//   			AttachmentFieldMappings: []interface{}{
+//   			AttachmentFieldMappings: &[]interface{}{
 //   				&ConfluenceAttachmentToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -28,7 +28,7 @@ package awskendra
 //   			CrawlAttachments: jsii.Boolean(false),
 //   		},
 //   		BlogConfiguration: &ConfluenceBlogConfigurationProperty{
-//   			BlogFieldMappings: []interface{}{
+//   			BlogFieldMappings: &[]interface{}{
 //   				&ConfluenceBlogToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -38,14 +38,14 @@ package awskendra
 //   				},
 //   			},
 //   		},
-//   		ExclusionPatterns: []*string{
+//   		ExclusionPatterns: &[]*string{
 //   			jsii.String("exclusionPatterns"),
 //   		},
-//   		InclusionPatterns: []*string{
+//   		InclusionPatterns: &[]*string{
 //   			jsii.String("inclusionPatterns"),
 //   		},
 //   		PageConfiguration: &ConfluencePageConfigurationProperty{
-//   			PageFieldMappings: []interface{}{
+//   			PageFieldMappings: &[]interface{}{
 //   				&ConfluencePageToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -58,13 +58,13 @@ package awskendra
 //   		SpaceConfiguration: &ConfluenceSpaceConfigurationProperty{
 //   			CrawlArchivedSpaces: jsii.Boolean(false),
 //   			CrawlPersonalSpaces: jsii.Boolean(false),
-//   			ExcludeSpaces: []*string{
+//   			ExcludeSpaces: &[]*string{
 //   				jsii.String("excludeSpaces"),
 //   			},
-//   			IncludeSpaces: []*string{
+//   			IncludeSpaces: &[]*string{
 //   				jsii.String("includeSpaces"),
 //   			},
-//   			SpaceFieldMappings: []interface{}{
+//   			SpaceFieldMappings: &[]interface{}{
 //   				&ConfluenceSpaceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -75,17 +75,17 @@ package awskendra
 //   			},
 //   		},
 //   		VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},
 //   	},
 //   	DatabaseConfiguration: &DatabaseConfigurationProperty{
 //   		ColumnConfiguration: &ColumnConfigurationProperty{
-//   			ChangeDetectingColumns: []*string{
+//   			ChangeDetectingColumns: &[]*string{
 //   				jsii.String("changeDetectingColumns"),
 //   			},
 //   			DocumentDataColumnName: jsii.String("documentDataColumnName"),
@@ -93,7 +93,7 @@ package awskendra
 //
 //   			// the properties below are optional
 //   			DocumentTitleColumnName: jsii.String("documentTitleColumnName"),
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -120,10 +120,10 @@ package awskendra
 //   			QueryIdentifiersEnclosingOption: jsii.String("queryIdentifiersEnclosingOption"),
 //   		},
 //   		VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},
@@ -132,19 +132,19 @@ package awskendra
 //   		SecretArn: jsii.String("secretArn"),
 //
 //   		// the properties below are optional
-//   		ExcludeMimeTypes: []*string{
+//   		ExcludeMimeTypes: &[]*string{
 //   			jsii.String("excludeMimeTypes"),
 //   		},
-//   		ExcludeSharedDrives: []*string{
+//   		ExcludeSharedDrives: &[]*string{
 //   			jsii.String("excludeSharedDrives"),
 //   		},
-//   		ExcludeUserAccounts: []*string{
+//   		ExcludeUserAccounts: &[]*string{
 //   			jsii.String("excludeUserAccounts"),
 //   		},
-//   		ExclusionPatterns: []*string{
+//   		ExclusionPatterns: &[]*string{
 //   			jsii.String("exclusionPatterns"),
 //   		},
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -153,13 +153,13 @@ package awskendra
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			},
 //   		},
-//   		InclusionPatterns: []*string{
+//   		InclusionPatterns: &[]*string{
 //   			jsii.String("inclusionPatterns"),
 //   		},
 //   	},
 //   	OneDriveConfiguration: &OneDriveConfigurationProperty{
 //   		OneDriveUsers: &OneDriveUsersProperty{
-//   			OneDriveUserList: []*string{
+//   			OneDriveUserList: &[]*string{
 //   				jsii.String("oneDriveUserList"),
 //   			},
 //   			OneDriveUserS3Path: &S3PathProperty{
@@ -172,10 +172,10 @@ package awskendra
 //
 //   		// the properties below are optional
 //   		DisableLocalGroups: jsii.Boolean(false),
-//   		ExclusionPatterns: []*string{
+//   		ExclusionPatterns: &[]*string{
 //   			jsii.String("exclusionPatterns"),
 //   		},
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -184,7 +184,7 @@ package awskendra
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			},
 //   		},
-//   		InclusionPatterns: []*string{
+//   		InclusionPatterns: &[]*string{
 //   			jsii.String("inclusionPatterns"),
 //   		},
 //   	},
@@ -198,13 +198,13 @@ package awskendra
 //   		DocumentsMetadataConfiguration: &DocumentsMetadataConfigurationProperty{
 //   			S3Prefix: jsii.String("s3Prefix"),
 //   		},
-//   		ExclusionPatterns: []*string{
+//   		ExclusionPatterns: &[]*string{
 //   			jsii.String("exclusionPatterns"),
 //   		},
-//   		InclusionPatterns: []*string{
+//   		InclusionPatterns: &[]*string{
 //   			jsii.String("inclusionPatterns"),
 //   		},
-//   		InclusionPrefixes: []*string{
+//   		InclusionPrefixes: &[]*string{
 //   			jsii.String("inclusionPrefixes"),
 //   		},
 //   	},
@@ -218,7 +218,7 @@ package awskendra
 //
 //   			// the properties below are optional
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -227,31 +227,31 @@ package awskendra
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
 //   				},
 //   			},
-//   			IncludeFilterTypes: []*string{
+//   			IncludeFilterTypes: &[]*string{
 //   				jsii.String("includeFilterTypes"),
 //   			},
 //   		},
 //   		CrawlAttachments: jsii.Boolean(false),
-//   		ExcludeAttachmentFilePatterns: []*string{
+//   		ExcludeAttachmentFilePatterns: &[]*string{
 //   			jsii.String("excludeAttachmentFilePatterns"),
 //   		},
-//   		IncludeAttachmentFilePatterns: []*string{
+//   		IncludeAttachmentFilePatterns: &[]*string{
 //   			jsii.String("includeAttachmentFilePatterns"),
 //   		},
 //   		KnowledgeArticleConfiguration: &SalesforceKnowledgeArticleConfigurationProperty{
-//   			IncludedStates: []*string{
+//   			IncludedStates: &[]*string{
 //   				jsii.String("includedStates"),
 //   			},
 //
 //   			// the properties below are optional
-//   			CustomKnowledgeArticleTypeConfigurations: []interface{}{
+//   			CustomKnowledgeArticleTypeConfigurations: &[]interface{}{
 //   				&SalesforceCustomKnowledgeArticleTypeConfigurationProperty{
 //   					DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   					Name: jsii.String("name"),
 //
 //   					// the properties below are optional
 //   					DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   					FieldMappings: []interface{}{
+//   					FieldMappings: &[]interface{}{
 //   						&DataSourceToIndexFieldMappingProperty{
 //   							DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   							IndexFieldName: jsii.String("indexFieldName"),
@@ -267,7 +267,7 @@ package awskendra
 //
 //   				// the properties below are optional
 //   				DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						IndexFieldName: jsii.String("indexFieldName"),
@@ -280,7 +280,7 @@ package awskendra
 //   		},
 //   		StandardObjectAttachmentConfiguration: &SalesforceStandardObjectAttachmentConfigurationProperty{
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -290,14 +290,14 @@ package awskendra
 //   				},
 //   			},
 //   		},
-//   		StandardObjectConfigurations: []interface{}{
+//   		StandardObjectConfigurations: &[]interface{}{
 //   			&SalesforceStandardObjectConfigurationProperty{
 //   				DocumentDataFieldName: jsii.String("documentDataFieldName"),
 //   				Name: jsii.String("name"),
 //
 //   				// the properties below are optional
 //   				DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   				FieldMappings: []interface{}{
+//   				FieldMappings: &[]interface{}{
 //   					&DataSourceToIndexFieldMappingProperty{
 //   						DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   						IndexFieldName: jsii.String("indexFieldName"),
@@ -322,10 +322,10 @@ package awskendra
 //   			// the properties below are optional
 //   			CrawlAttachments: jsii.Boolean(false),
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			ExcludeAttachmentFilePatterns: []*string{
+//   			ExcludeAttachmentFilePatterns: &[]*string{
 //   				jsii.String("excludeAttachmentFilePatterns"),
 //   			},
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -335,7 +335,7 @@ package awskendra
 //   				},
 //   			},
 //   			FilterQuery: jsii.String("filterQuery"),
-//   			IncludeAttachmentFilePatterns: []*string{
+//   			IncludeAttachmentFilePatterns: &[]*string{
 //   				jsii.String("includeAttachmentFilePatterns"),
 //   			},
 //   		},
@@ -345,10 +345,10 @@ package awskendra
 //   			// the properties below are optional
 //   			CrawlAttachments: jsii.Boolean(false),
 //   			DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   			ExcludeAttachmentFilePatterns: []*string{
+//   			ExcludeAttachmentFilePatterns: &[]*string{
 //   				jsii.String("excludeAttachmentFilePatterns"),
 //   			},
-//   			FieldMappings: []interface{}{
+//   			FieldMappings: &[]interface{}{
 //   				&DataSourceToIndexFieldMappingProperty{
 //   					DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   					IndexFieldName: jsii.String("indexFieldName"),
@@ -357,7 +357,7 @@ package awskendra
 //   					DateFieldFormat: jsii.String("dateFieldFormat"),
 //   				},
 //   			},
-//   			IncludeAttachmentFilePatterns: []*string{
+//   			IncludeAttachmentFilePatterns: &[]*string{
 //   				jsii.String("includeAttachmentFilePatterns"),
 //   			},
 //   		},
@@ -365,7 +365,7 @@ package awskendra
 //   	SharePointConfiguration: &SharePointConfigurationProperty{
 //   		SecretArn: jsii.String("secretArn"),
 //   		SharePointVersion: jsii.String("sharePointVersion"),
-//   		Urls: []*string{
+//   		Urls: &[]*string{
 //   			jsii.String("urls"),
 //   		},
 //
@@ -373,10 +373,10 @@ package awskendra
 //   		CrawlAttachments: jsii.Boolean(false),
 //   		DisableLocalGroups: jsii.Boolean(false),
 //   		DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   		ExclusionPatterns: []*string{
+//   		ExclusionPatterns: &[]*string{
 //   			jsii.String("exclusionPatterns"),
 //   		},
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -385,7 +385,7 @@ package awskendra
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			},
 //   		},
-//   		InclusionPatterns: []*string{
+//   		InclusionPatterns: &[]*string{
 //   			jsii.String("inclusionPatterns"),
 //   		},
 //   		SslCertificateS3Path: &S3PathProperty{
@@ -394,10 +394,10 @@ package awskendra
 //   		},
 //   		UseChangeLog: jsii.Boolean(false),
 //   		VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},
@@ -408,7 +408,7 @@ package awskendra
 //   	WebCrawlerConfiguration: &WebCrawlerConfigurationProperty{
 //   		Urls: &WebCrawlerUrlsProperty{
 //   			SeedUrlConfiguration: &WebCrawlerSeedUrlConfigurationProperty{
-//   				SeedUrls: []*string{
+//   				SeedUrls: &[]*string{
 //   					jsii.String("seedUrls"),
 //   				},
 //
@@ -416,7 +416,7 @@ package awskendra
 //   				WebCrawlerMode: jsii.String("webCrawlerMode"),
 //   			},
 //   			SiteMapsConfiguration: &WebCrawlerSiteMapsConfigurationProperty{
-//   				SiteMaps: []*string{
+//   				SiteMaps: &[]*string{
 //   					jsii.String("siteMaps"),
 //   				},
 //   			},
@@ -424,7 +424,7 @@ package awskendra
 //
 //   		// the properties below are optional
 //   		AuthenticationConfiguration: &WebCrawlerAuthenticationConfigurationProperty{
-//   			BasicAuthentication: []interface{}{
+//   			BasicAuthentication: &[]interface{}{
 //   				&WebCrawlerBasicAuthenticationProperty{
 //   					Credentials: jsii.String("credentials"),
 //   					Host: jsii.String("host"),
@@ -443,10 +443,10 @@ package awskendra
 //   			// the properties below are optional
 //   			Credentials: jsii.String("credentials"),
 //   		},
-//   		UrlExclusionPatterns: []*string{
+//   		UrlExclusionPatterns: &[]*string{
 //   			jsii.String("urlExclusionPatterns"),
 //   		},
-//   		UrlInclusionPatterns: []*string{
+//   		UrlInclusionPatterns: &[]*string{
 //   			jsii.String("urlInclusionPatterns"),
 //   		},
 //   	},
@@ -455,10 +455,10 @@ package awskendra
 //
 //   		// the properties below are optional
 //   		CrawlComments: jsii.Boolean(false),
-//   		ExclusionPatterns: []*string{
+//   		ExclusionPatterns: &[]*string{
 //   			jsii.String("exclusionPatterns"),
 //   		},
-//   		FieldMappings: []interface{}{
+//   		FieldMappings: &[]interface{}{
 //   			&DataSourceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -467,7 +467,7 @@ package awskendra
 //   				DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			},
 //   		},
-//   		InclusionPatterns: []*string{
+//   		InclusionPatterns: &[]*string{
 //   			jsii.String("inclusionPatterns"),
 //   		},
 //   		UseChangeLog: jsii.Boolean(false),

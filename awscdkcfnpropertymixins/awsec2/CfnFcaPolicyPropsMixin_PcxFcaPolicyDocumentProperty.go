@@ -10,7 +10,7 @@ package awsec2
 //
 //   pcxFcaPolicyDocumentProperty := &PcxFcaPolicyDocumentProperty{
 //   	CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   		Prefixes: []interface{}{
+//   		Prefixes: &[]interface{}{
 //   			&CidrMappingProperty{
 //   				CidrLabel: jsii.String("cidrLabel"),
 //   				CidrRange: jsii.String("cidrRange"),
@@ -18,10 +18,10 @@ package awsec2
 //   		},
 //   		PrefixesType: jsii.String("prefixesType"),
 //   	},
-//   	Dimensions: []*string{
+//   	Dimensions: &[]*string{
 //   		jsii.String("dimensions"),
 //   	},
-//   	ReportingGranularity: []*string{
+//   	ReportingGranularity: &[]*string{
 //   		jsii.String("reportingGranularity"),
 //   	},
 //   }

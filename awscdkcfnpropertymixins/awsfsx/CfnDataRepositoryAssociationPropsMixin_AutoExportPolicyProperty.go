@@ -13,7 +13,7 @@ package awsfsx
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   autoExportPolicyProperty := &AutoExportPolicyProperty{
-//   	Events: []*string{
+//   	Events: &[]*string{
 //   		jsii.String("events"),
 //   	},
 //   }

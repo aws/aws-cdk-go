@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResponsePlan.
-// Experimental.
 type IResponsePlanRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResponsePlan resource.
-	// Experimental.
 	ResponsePlanRef() *ResponsePlanReference
 }
 

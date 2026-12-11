@@ -19,7 +19,7 @@ import (
 //   		"headerParametersKey": jsii.String("headerParameters"),
 //   	},
 //   	InputTransformation: inputTransformation,
-//   	PathParameterValues: []*string{
+//   	PathParameterValues: &[]*string{
 //   		jsii.String("pathParameterValues"),
 //   	},
 //   	QueryStringParameters: map[string]*string{

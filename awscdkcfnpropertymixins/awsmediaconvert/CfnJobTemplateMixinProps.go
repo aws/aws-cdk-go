@@ -17,7 +17,7 @@ package awsmediaconvert
 //   	},
 //   	Category: jsii.String("category"),
 //   	Description: jsii.String("description"),
-//   	HopDestinations: []interface{}{
+//   	HopDestinations: &[]interface{}{
 //   		&HopDestinationProperty{
 //   			Priority: jsii.Number(123),
 //   			Queue: jsii.String("queue"),

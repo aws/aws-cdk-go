@@ -9,7 +9,7 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   gitSubmodulesConfig := &GitSubmodulesConfig{
-//   	FetchSubmodules: []*string{
+//   	FetchSubmodules: &[]*string{
 //   		jsii.String("fetchSubmodules"),
 //   	},
 //   }

@@ -14,7 +14,7 @@ package awscdk
 //   	// the properties below are optional
 //   	DeployTime: jsii.Boolean(false),
 //   	DisplayName: jsii.String("displayName"),
-//   	Executable: []*string{
+//   	Executable: &[]*string{
 //   		jsii.String("executable"),
 //   	},
 //   	FileName: jsii.String("fileName"),

@@ -11,7 +11,7 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   csvProperty := &CsvProperty{
-//   	Columns: []*string{
+//   	Columns: &[]*string{
 //   		jsii.String("columns"),
 //   	},
 //   	Delimiter: awscdk.Aws_logs.DelimiterCharacter_COMMA,

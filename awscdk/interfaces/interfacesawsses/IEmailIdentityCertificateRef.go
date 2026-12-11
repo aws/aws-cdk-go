@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EmailIdentityCertificate.
-// Experimental.
 type IEmailIdentityCertificateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EmailIdentityCertificate resource.
-	// Experimental.
 	EmailIdentityCertificateRef() *EmailIdentityCertificateReference
 }
 

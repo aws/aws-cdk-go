@@ -29,7 +29,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnResourceSetPropsMixin := awscdkcfnpropertymixins.Aws_route53recoveryreadiness.NewCfnResourceSetPropsMixin(&CfnResourceSetMixinProps{
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceProperty{
 //   			ComponentId: jsii.String("componentId"),
 //   			DnsTargetResource: &DNSTargetResourceProperty{
@@ -47,7 +47,7 @@ import (
 //   					},
 //   				},
 //   			},
-//   			ReadinessScopes: []*string{
+//   			ReadinessScopes: &[]*string{
 //   				jsii.String("readinessScopes"),
 //   			},
 //   			ResourceArn: jsii.String("resourceArn"),
@@ -55,7 +55,7 @@ import (
 //   	},
 //   	ResourceSetName: jsii.String("resourceSetName"),
 //   	ResourceSetType: jsii.String("resourceSetType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

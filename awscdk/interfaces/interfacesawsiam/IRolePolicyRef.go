@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RolePolicy.
-// Experimental.
 type IRolePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RolePolicy resource.
-	// Experimental.
 	RolePolicyRef() *RolePolicyReference
 }
 

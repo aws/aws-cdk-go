@@ -35,10 +35,10 @@ userPoolClient := awscdk.Aws_cognito.NewUserPoolClient(this, jsii.String("Client
 		Flows: &OAuthFlows{
 			AuthorizationCodeGrant: jsii.Boolean(true),
 		},
-		Scopes: []OAuthScope{
+		Scopes: &[]OAuthScope{
 			awscdk.*Aws_cognito.OAuthScope_EMAIL(),
 		},
-		CallbackUrls: []*string{
+		CallbackUrls: &[]*string{
 			fmt.Sprintf("https://%v/oauth2/idpresponse", lb.LoadBalancerDnsName),
 		},
 	},
@@ -58,7 +58,7 @@ userPoolDomain := awscdk.Aws_cognito.NewUserPoolDomain(this, jsii.String("Domain
 
 lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProps{
 	Port: jsii.Number(443),
-	Certificates: []IListenerCertificate{
+	Certificates: &[]IListenerCertificate{
 		certificate,
 	},
 	DefaultAction: actions.NewAuthenticateCognitoAction(&AuthenticateCognitoActionProps{

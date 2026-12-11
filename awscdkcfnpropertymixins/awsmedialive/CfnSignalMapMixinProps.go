@@ -9,12 +9,12 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnSignalMapMixinProps := &CfnSignalMapMixinProps{
-//   	CloudWatchAlarmTemplateGroupIdentifiers: []*string{
+//   	CloudWatchAlarmTemplateGroupIdentifiers: &[]*string{
 //   		jsii.String("cloudWatchAlarmTemplateGroupIdentifiers"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	DiscoveryEntryPointArn: jsii.String("discoveryEntryPointArn"),
-//   	EventBridgeRuleTemplateGroupIdentifiers: []*string{
+//   	EventBridgeRuleTemplateGroupIdentifiers: &[]*string{
 //   		jsii.String("eventBridgeRuleTemplateGroupIdentifiers"),
 //   	},
 //   	ForceRediscovery: jsii.Boolean(false),

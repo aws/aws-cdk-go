@@ -21,7 +21,7 @@ import (
 //   var template interface{}
 //
 //   cfnView := awscdk.Aws_connect.NewCfnView(this, jsii.String("MyCfnView"), &CfnViewProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	InstanceArn: jsii.String("instanceArn"),
@@ -30,7 +30,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

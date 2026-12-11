@@ -24,7 +24,7 @@ import (
 //   	Family: jsii.String("family"),
 //   	ProxyConfiguration: proxyConfiguration,
 //   	TaskRole: role,
-//   	Volumes: []Volume{
+//   	Volumes: &[]Volume{
 //   		&Volume{
 //   			Name: jsii.String("name"),
 //

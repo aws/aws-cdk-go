@@ -61,7 +61,7 @@ exampleNet := route53.NewHostedZone(this, jsii.String("ExampleNet"), &HostedZone
 
 cert := acm.NewCertificate(this, jsii.String("Certificate"), &CertificateProps{
 	DomainName: jsii.String("test.example.com"),
-	SubjectAlternativeNames: []*string{
+	SubjectAlternativeNames: &[]*string{
 		jsii.String("cool.example.com"),
 		jsii.String("test.example.net"),
 	},
@@ -128,7 +128,7 @@ awscdk.Aws_cloudfront.NewDistribution(stack2, jsii.String("Distribution"), &Dist
 	DefaultBehavior: &BehaviorOptions{
 		Origin: awscdk.Aws_cloudfront_origins.NewHttpOrigin(jsii.String("example.com")),
 	},
-	DomainNames: []*string{
+	DomainNames: &[]*string{
 		jsii.String("dev.example.com"),
 	},
 	Certificate: cert,
@@ -145,7 +145,7 @@ import acmpca "github.com/aws/aws-cdk-go/awscdk"
 
 acm.NewPrivateCertificate(this, jsii.String("PrivateCertificate"), &PrivateCertificateProps{
 	DomainName: jsii.String("test.example.com"),
-	SubjectAlternativeNames: []*string{
+	SubjectAlternativeNames: &[]*string{
 		jsii.String("cool.example.com"),
 		jsii.String("test.example.net"),
 	},

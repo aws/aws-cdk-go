@@ -252,8 +252,6 @@ func (j *jsiiProxy_CfnGuardHook) validateSetHookStatusParameters(val *string) er
 
 func (j *jsiiProxy_CfnGuardHook) validateSetOptionsParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnGuardHook_OptionsProperty:
 		val := val.(*CfnGuardHook_OptionsProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -265,9 +263,11 @@ func (j *jsiiProxy_CfnGuardHook) validateSetOptionsParameters(val interface{}) e
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnGuardHook_OptionsProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnGuardHook_OptionsProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 
@@ -279,8 +279,6 @@ func (j *jsiiProxy_CfnGuardHook) validateSetRuleLocationParameters(val interface
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnGuardHook_S3LocationProperty:
 		val := val.(*CfnGuardHook_S3LocationProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -292,9 +290,11 @@ func (j *jsiiProxy_CfnGuardHook) validateSetRuleLocationParameters(val interface
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnGuardHook_S3LocationProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnGuardHook_S3LocationProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 
@@ -303,8 +303,6 @@ func (j *jsiiProxy_CfnGuardHook) validateSetRuleLocationParameters(val interface
 
 func (j *jsiiProxy_CfnGuardHook) validateSetStackFiltersParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnGuardHook_StackFiltersProperty:
 		val := val.(*CfnGuardHook_StackFiltersProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -316,9 +314,11 @@ func (j *jsiiProxy_CfnGuardHook) validateSetStackFiltersParameters(val interface
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnGuardHook_StackFiltersProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnGuardHook_StackFiltersProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 
@@ -327,8 +327,6 @@ func (j *jsiiProxy_CfnGuardHook) validateSetStackFiltersParameters(val interface
 
 func (j *jsiiProxy_CfnGuardHook) validateSetTargetFiltersParameters(val interface{}) error {
 	switch val.(type) {
-	case IResolvable:
-		// ok
 	case *CfnGuardHook_TargetFiltersProperty:
 		val := val.(*CfnGuardHook_TargetFiltersProperty)
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
@@ -340,9 +338,11 @@ func (j *jsiiProxy_CfnGuardHook) validateSetTargetFiltersParameters(val interfac
 		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 			return err
 		}
+	case IResolvable:
+		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: IResolvable, *CfnGuardHook_TargetFiltersProperty; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: *CfnGuardHook_TargetFiltersProperty, IResolvable; received %#v (a %T)", val, val)
 		}
 	}
 

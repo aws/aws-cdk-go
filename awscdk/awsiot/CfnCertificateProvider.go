@@ -21,14 +21,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnCertificateProvider := awscdk.Aws_iot.NewCfnCertificateProvider(this, jsii.String("MyCfnCertificateProvider"), &CfnCertificateProviderProps{
-//   	AccountDefaultForOperations: []*string{
+//   	AccountDefaultForOperations: &[]*string{
 //   		jsii.String("accountDefaultForOperations"),
 //   	},
 //   	LambdaFunctionArn: jsii.String("lambdaFunctionArn"),
 //
 //   	// the properties below are optional
 //   	CertificateProviderName: jsii.String("certificateProviderName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

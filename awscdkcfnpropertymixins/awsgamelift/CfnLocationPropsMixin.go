@@ -22,7 +22,7 @@ import (
 //
 //   cfnLocationPropsMixin := awscdkcfnpropertymixins.Aws_gamelift.NewCfnLocationPropsMixin(&CfnLocationMixinProps{
 //   	LocationName: jsii.String("locationName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -53,11 +53,19 @@ import (
 //   	},
 //   	IndexName: jsii.String("indexName"),
 //   	MetadataConfiguration: &MetadataConfigurationProperty{
-//   		NonFilterableMetadataKeys: []*string{
+//   		NonFilterableMetadataKeys: &[]*string{
 //   			jsii.String("nonFilterableMetadataKeys"),
 //   		},
+//   		TextSearchConfigurations: &[]interface{}{
+//   			&TextSearchConfigurationProperty{
+//   				MetadataKey: jsii.String("metadataKey"),
+//
+//   				// the properties below are optional
+//   				Language: jsii.String("language"),
+//   			},
+//   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

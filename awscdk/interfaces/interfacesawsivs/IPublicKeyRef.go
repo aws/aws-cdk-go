@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PublicKey.
-// Experimental.
 type IPublicKeyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PublicKey resource.
-	// Experimental.
 	PublicKeyRef() *PublicKeyReference
 }
 

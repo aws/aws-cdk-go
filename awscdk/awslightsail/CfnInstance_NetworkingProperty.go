@@ -9,20 +9,20 @@ package awslightsail
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   networkingProperty := &NetworkingProperty{
-//   	Ports: []interface{}{
+//   	Ports: &[]interface{}{
 //   		&PortProperty{
 //   			AccessDirection: jsii.String("accessDirection"),
 //   			AccessFrom: jsii.String("accessFrom"),
 //   			AccessType: jsii.String("accessType"),
-//   			CidrListAliases: []*string{
+//   			CidrListAliases: &[]*string{
 //   				jsii.String("cidrListAliases"),
 //   			},
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   			CommonName: jsii.String("commonName"),
 //   			FromPort: jsii.Number(123),
-//   			Ipv6Cidrs: []*string{
+//   			Ipv6Cidrs: &[]*string{
 //   				jsii.String("ipv6Cidrs"),
 //   			},
 //   			Protocol: jsii.String("protocol"),

@@ -15,9 +15,9 @@ import (
 //   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
 //   	DocumentClassifierName: jsii.String("documentClassifierName"),
 //   	InputDataConfig: &DocumentClassifierInputDataConfigProperty{
-//   		AugmentedManifests: []interface{}{
+//   		AugmentedManifests: &[]interface{}{
 //   			&AugmentedManifestsListItemProperty{
-//   				AttributeNames: []*string{
+//   				AttributeNames: &[]*string{
 //   					jsii.String("attributeNames"),
 //   				},
 //   				S3Uri: jsii.String("s3Uri"),
@@ -32,7 +32,7 @@ import (
 //
 //   			// the properties below are optional
 //   			DocumentReadMode: jsii.String("documentReadMode"),
-//   			FeatureTypes: []*string{
+//   			FeatureTypes: &[]*string{
 //   				jsii.String("featureTypes"),
 //   			},
 //   		},
@@ -57,7 +57,7 @@ import (
 //   		KmsKeyId: jsii.String("kmsKeyId"),
 //   		S3Uri: jsii.String("s3Uri"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -66,10 +66,10 @@ import (
 //   	VersionName: jsii.String("versionName"),
 //   	VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

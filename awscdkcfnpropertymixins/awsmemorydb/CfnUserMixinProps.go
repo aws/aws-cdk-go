@@ -16,7 +16,7 @@ import (
 //   cfnUserMixinProps := &CfnUserMixinProps{
 //   	AccessString: jsii.String("accessString"),
 //   	AuthenticationMode: authenticationMode,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -16,14 +16,14 @@ import (
 //   	LoadBalancerName: jsii.String("loadBalancerName"),
 //
 //   	// the properties below are optional
-//   	AttachedInstances: []*string{
+//   	AttachedInstances: &[]*string{
 //   		jsii.String("attachedInstances"),
 //   	},
 //   	HealthCheckPath: jsii.String("healthCheckPath"),
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	SessionStickinessEnabled: jsii.Boolean(false),
 //   	SessionStickinessLbCookieDurationSeconds: jsii.String("sessionStickinessLbCookieDurationSeconds"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

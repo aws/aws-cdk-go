@@ -33,7 +33,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnProactiveEngagement := awscdk.Aws_shield.NewCfnProactiveEngagement(this, jsii.String("MyCfnProactiveEngagement"), &CfnProactiveEngagementProps{
-//   	EmergencyContactList: []interface{}{
+//   	EmergencyContactList: &[]interface{}{
 //   		&EmergencyContactProperty{
 //   			EmailAddress: jsii.String("emailAddress"),
 //

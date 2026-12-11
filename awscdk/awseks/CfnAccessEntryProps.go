@@ -16,23 +16,23 @@ import (
 //   	PrincipalArn: jsii.String("principalArn"),
 //
 //   	// the properties below are optional
-//   	AccessPolicies: []interface{}{
+//   	AccessPolicies: &[]interface{}{
 //   		&AccessPolicyProperty{
 //   			AccessScope: &AccessScopeProperty{
 //   				Type: jsii.String("type"),
 //
 //   				// the properties below are optional
-//   				Namespaces: []*string{
+//   				Namespaces: &[]*string{
 //   					jsii.String("namespaces"),
 //   				},
 //   			},
 //   			PolicyArn: jsii.String("policyArn"),
 //   		},
 //   	},
-//   	KubernetesGroups: []*string{
+//   	KubernetesGroups: &[]*string{
 //   		jsii.String("kubernetesGroups"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

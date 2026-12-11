@@ -9,7 +9,7 @@ package awsarcregionswitch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ec2AsgCapacityIncreaseConfigurationProperty := &Ec2AsgCapacityIncreaseConfigurationProperty{
-//   	Asgs: []interface{}{
+//   	Asgs: &[]interface{}{
 //   		&AsgProperty{
 //   			Arn: jsii.String("arn"),
 //   			CrossAccountRole: jsii.String("crossAccountRole"),

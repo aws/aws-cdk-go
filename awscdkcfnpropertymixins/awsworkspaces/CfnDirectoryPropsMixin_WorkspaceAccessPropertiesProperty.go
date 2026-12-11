@@ -10,13 +10,13 @@ package awsworkspaces
 //
 //   workspaceAccessPropertiesProperty := &WorkspaceAccessPropertiesProperty{
 //   	AccessEndpointConfig: &AccessEndpointConfigProperty{
-//   		AccessEndpoints: []interface{}{
+//   		AccessEndpoints: &[]interface{}{
 //   			&AccessEndpointProperty{
 //   				AccessEndpointType: jsii.String("accessEndpointType"),
 //   				VpcEndpointId: jsii.String("vpcEndpointId"),
 //   			},
 //   		},
-//   		InternetFallbackProtocols: []*string{
+//   		InternetFallbackProtocols: &[]*string{
 //   			jsii.String("internetFallbackProtocols"),
 //   		},
 //   	},

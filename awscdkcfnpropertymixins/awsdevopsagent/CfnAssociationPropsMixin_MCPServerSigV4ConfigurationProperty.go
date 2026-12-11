@@ -9,7 +9,7 @@ package awsdevopsagent
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   mCPServerSigV4ConfigurationProperty := &MCPServerSigV4ConfigurationProperty{
-//   	Tools: []*string{
+//   	Tools: &[]*string{
 //   		jsii.String("tools"),
 //   	},
 //   }

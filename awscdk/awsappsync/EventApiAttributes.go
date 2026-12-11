@@ -16,7 +16,7 @@ package awsappsync
 //   	// the properties below are optional
 //   	ApiArn: jsii.String("apiArn"),
 //   	ApiName: jsii.String("apiName"),
-//   	AuthProviderTypes: []AppSyncAuthorizationType{
+//   	AuthProviderTypes: &[]AppSyncAuthorizationType{
 //   		awscdk.Aws_appsync.AppSyncAuthorizationType_API_KEY,
 //   	},
 //   }

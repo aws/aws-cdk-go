@@ -17,11 +17,11 @@ package awsbedrockagentcore
 //   	GatewayTargetName: jsii.String("my-mcp-server"),
 //   	Description: jsii.String("External MCP server integration"),
 //   	Endpoint: jsii.String("https://my-mcp-server.example.com"),
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		agentcore.GatewayCredentialProvider_FromOauthIdentityArn(&OAuthConfiguration{
 //   			ProviderArn: oauthProviderArn,
 //   			SecretArn: oauthSecretArn,
-//   			Scopes: []*string{
+//   			Scopes: &[]*string{
 //   				jsii.String("mcp-runtime-server/invoke"),
 //   			},
 //   		}),

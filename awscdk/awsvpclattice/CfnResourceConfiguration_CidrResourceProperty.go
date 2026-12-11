@@ -11,7 +11,7 @@ package awsvpclattice
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cidrResourceProperty := &CidrResourceProperty{
-//   	CidrRanges: []*string{
+//   	CidrRanges: &[]*string{
 //   		jsii.String("cidrRanges"),
 //   	},
 //   }

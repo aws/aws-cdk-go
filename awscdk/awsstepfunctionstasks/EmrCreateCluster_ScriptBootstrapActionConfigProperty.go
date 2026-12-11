@@ -12,7 +12,7 @@ package awsstepfunctionstasks
 //   	Path: jsii.String("path"),
 //
 //   	// the properties below are optional
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrackerConsumer.
-// Experimental.
 type ITrackerConsumerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrackerConsumer resource.
-	// Experimental.
 	TrackerConsumerRef() *TrackerConsumerReference
 }
 

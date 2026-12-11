@@ -7,7 +7,7 @@ package awssns
 //   var role Role
 //
 //   topic := sns.NewTopic(this, jsii.String("MyTopic"), &TopicProps{
-//   	LoggingConfigs: []LoggingConfig{
+//   	LoggingConfigs: &[]LoggingConfig{
 //   		&LoggingConfig{
 //   			Protocol: sns.LoggingProtocol_SQS,
 //   			FailureFeedbackRole: role,

@@ -9,13 +9,13 @@ package awsworkspacesweb
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   webContentFilteringPolicyProperty := &WebContentFilteringPolicyProperty{
-//   	AllowedUrls: []*string{
+//   	AllowedUrls: &[]*string{
 //   		jsii.String("allowedUrls"),
 //   	},
-//   	BlockedCategories: []*string{
+//   	BlockedCategories: &[]*string{
 //   		jsii.String("blockedCategories"),
 //   	},
-//   	BlockedUrls: []*string{
+//   	BlockedUrls: &[]*string{
 //   		jsii.String("blockedUrls"),
 //   	},
 //   }

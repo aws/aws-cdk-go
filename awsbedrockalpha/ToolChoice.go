@@ -14,18 +14,18 @@ import (
 //   variantChat := bedrock.PromptVariant_Chat(&ChatPromptVariantProps{
 //   	VariantName: jsii.String("variant1"),
 //   	Model: bedrock.BedrockFoundationModel_ANTHROPIC_CLAUDE_3_5_SONNET_V1_0(),
-//   	Messages: []ChatMessage{
+//   	Messages: &[]ChatMessage{
 //   		bedrock.ChatMessage_User(jsii.String("From now on, you speak Japanese!")),
 //   		bedrock.ChatMessage_Assistant(jsii.String("Konnichiwa!")),
 //   		bedrock.ChatMessage_*User(jsii.String("From now on, you speak {{language}}!")),
 //   	},
 //   	System: jsii.String("You are a helpful assistant that only speaks the language you`re told."),
-//   	PromptVariables: []*string{
+//   	PromptVariables: &[]*string{
 //   		jsii.String("language"),
 //   	},
 //   	ToolConfiguration: &ToolConfiguration{
 //   		ToolChoice: bedrock.ToolChoice_AUTO(),
-//   		Tools: []Tool{
+//   		Tools: &[]Tool{
 //   			bedrock.Tool_Function(&FunctionToolProps{
 //   				Name: jsii.String("top_song"),
 //   				Description: jsii.String("Get the most popular song played on a radio station."),
@@ -50,7 +50,7 @@ import (
 //   	PromptName: jsii.String("prompt-chat"),
 //   	Description: jsii.String("my first chat prompt"),
 //   	DefaultVariant: variantChat,
-//   	Variants: []IPromptVariant{
+//   	Variants: &[]IPromptVariant{
 //   		variantChat,
 //   	},
 //   	KmsKey: cmk,

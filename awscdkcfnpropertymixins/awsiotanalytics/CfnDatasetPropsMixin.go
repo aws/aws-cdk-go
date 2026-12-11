@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDatasetPropsMixin := awscdkcfnpropertymixins.Aws_iotanalytics.NewCfnDatasetPropsMixin(&CfnDatasetMixinProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			ActionName: jsii.String("actionName"),
 //   			ContainerAction: &ContainerActionProperty{
@@ -33,7 +33,7 @@ import (
 //   					ComputeType: jsii.String("computeType"),
 //   					VolumeSizeInGb: jsii.Number(123),
 //   				},
-//   				Variables: []interface{}{
+//   				Variables: &[]interface{}{
 //   					&VariableProperty{
 //   						DatasetContentVersionValue: &DatasetContentVersionValueProperty{
 //   							DatasetName: jsii.String("datasetName"),
@@ -48,7 +48,7 @@ import (
 //   				},
 //   			},
 //   			QueryAction: &QueryActionProperty{
-//   				Filters: []interface{}{
+//   				Filters: &[]interface{}{
 //   					&FilterProperty{
 //   						DeltaTime: &DeltaTimeProperty{
 //   							OffsetSeconds: jsii.Number(123),
@@ -60,7 +60,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	ContentDeliveryRules: []interface{}{
+//   	ContentDeliveryRules: &[]interface{}{
 //   		&DatasetContentDeliveryRuleProperty{
 //   			Destination: &DatasetContentDeliveryRuleDestinationProperty{
 //   				IotEventsDestinationConfiguration: &IotEventsDestinationConfigurationProperty{
@@ -81,7 +81,7 @@ import (
 //   		},
 //   	},
 //   	DatasetName: jsii.String("datasetName"),
-//   	LateDataRules: []interface{}{
+//   	LateDataRules: &[]interface{}{
 //   		&LateDataRuleProperty{
 //   			RuleConfiguration: &LateDataRuleConfigurationProperty{
 //   				DeltaTimeSessionWindowConfiguration: &DeltaTimeSessionWindowConfigurationProperty{
@@ -95,13 +95,13 @@ import (
 //   		NumberOfDays: jsii.Number(123),
 //   		Unlimited: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Triggers: []interface{}{
+//   	Triggers: &[]interface{}{
 //   		&TriggerProperty{
 //   			Schedule: &ScheduleProperty{
 //   				ScheduleExpression: jsii.String("scheduleExpression"),

@@ -22,30 +22,30 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	EnablePrimaryIpv6: jsii.Boolean(false),
-//   	GroupSet: []interface{}{
+//   	GroupSet: &[]interface{}{
 //   		jsii.String("groupSet"),
 //   	},
 //   	InterfaceType: jsii.String("interfaceType"),
 //   	Ipv4PrefixCount: jsii.Number(123),
-//   	Ipv4Prefixes: []interface{}{
+//   	Ipv4Prefixes: &[]interface{}{
 //   		&Ipv4PrefixSpecificationProperty{
 //   			Ipv4Prefix: jsii.String("ipv4Prefix"),
 //   		},
 //   	},
 //   	Ipv6AddressCount: jsii.Number(123),
-//   	Ipv6Addresses: []interface{}{
+//   	Ipv6Addresses: &[]interface{}{
 //   		&InstanceIpv6AddressProperty{
 //   			Ipv6Address: jsii.String("ipv6Address"),
 //   		},
 //   	},
 //   	Ipv6PrefixCount: jsii.Number(123),
-//   	Ipv6Prefixes: []interface{}{
+//   	Ipv6Prefixes: &[]interface{}{
 //   		&Ipv6PrefixSpecificationProperty{
 //   			Ipv6Prefix: jsii.String("ipv6Prefix"),
 //   		},
 //   	},
 //   	PrivateIpAddress: jsii.String("privateIpAddress"),
-//   	PrivateIpAddresses: []interface{}{
+//   	PrivateIpAddresses: &[]interface{}{
 //   		&PrivateIpAddressSpecificationProperty{
 //   			Primary: jsii.Boolean(false),
 //   			PrivateIpAddress: jsii.String("privateIpAddress"),
@@ -54,7 +54,7 @@ import (
 //   	PublicIpDnsHostnameTypeSpecification: jsii.String("publicIpDnsHostnameTypeSpecification"),
 //   	SecondaryPrivateIpAddressCount: jsii.Number(123),
 //   	SourceDestCheck: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

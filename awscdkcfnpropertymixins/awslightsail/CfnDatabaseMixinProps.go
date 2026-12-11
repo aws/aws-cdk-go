@@ -24,7 +24,7 @@ import (
 //   	RelationalDatabaseBlueprintId: jsii.String("relationalDatabaseBlueprintId"),
 //   	RelationalDatabaseBundleId: jsii.String("relationalDatabaseBundleId"),
 //   	RelationalDatabaseName: jsii.String("relationalDatabaseName"),
-//   	RelationalDatabaseParameters: []interface{}{
+//   	RelationalDatabaseParameters: &[]interface{}{
 //   		&RelationalDatabaseParameterProperty{
 //   			AllowedValues: jsii.String("allowedValues"),
 //   			ApplyMethod: jsii.String("applyMethod"),
@@ -37,7 +37,7 @@ import (
 //   		},
 //   	},
 //   	RotateMasterUserPassword: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

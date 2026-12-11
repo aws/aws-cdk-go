@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StoredQuery.
-// Experimental.
 type IStoredQueryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StoredQuery resource.
-	// Experimental.
 	StoredQueryRef() *StoredQueryReference
 }
 

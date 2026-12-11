@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RouterInput.
-// Experimental.
 type IRouterInputRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RouterInput resource.
-	// Experimental.
 	RouterInputRef() *RouterInputReference
 }
 

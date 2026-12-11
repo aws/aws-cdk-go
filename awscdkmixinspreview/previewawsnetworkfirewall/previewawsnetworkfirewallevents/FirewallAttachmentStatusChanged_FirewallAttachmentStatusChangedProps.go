@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   firewallAttachmentStatusChangedProps := &FirewallAttachmentStatusChangedProps{
-//   	Data: []DataItem{
+//   	Data: &[]DataItem{
 //   		&DataItem{
-//   			AvailabilityZone: []*string{
+//   			AvailabilityZone: &[]*string{
 //   				jsii.String("availabilityZone"),
 //   			},
-//   			CurrentAttachmentStatus: []*string{
+//   			CurrentAttachmentStatus: &[]*string{
 //   				jsii.String("currentAttachmentStatus"),
 //   			},
-//   			EndpointId: []*string{
+//   			EndpointId: &[]*string{
 //   				jsii.String("endpointId"),
 //   			},
-//   			PreviousAttachmentStatus: []*string{
+//   			PreviousAttachmentStatus: &[]*string{
 //   				jsii.String("previousAttachmentStatus"),
 //   			},
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	Metadata: &Metadata{
-//   		StateChangeId: []*string{
+//   		StateChangeId: &[]*string{
 //   			jsii.String("stateChangeId"),
 //   		},
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

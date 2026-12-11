@@ -35,7 +35,7 @@ import (
 //   	BucketName: jsii.String("bucketName"),
 //   	ConnectionArn: jsii.String("connectionArn"),
 //   	Owner: jsii.String("owner"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

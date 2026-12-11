@@ -17,10 +17,10 @@ package awsworkspacesweb
 //   		PatternName: jsii.String("patternName"),
 //   		PatternRegex: jsii.String("patternRegex"),
 //   	},
-//   	EnforcedUrls: []*string{
+//   	EnforcedUrls: &[]*string{
 //   		jsii.String("enforcedUrls"),
 //   	},
-//   	ExemptUrls: []*string{
+//   	ExemptUrls: &[]*string{
 //   		jsii.String("exemptUrls"),
 //   	},
 //   	RedactionPlaceHolder: &RedactionPlaceHolderProperty{

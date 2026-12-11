@@ -8,7 +8,7 @@ package awscodebuild
 //
 //   dockerServerProperty := &DockerServerProperty{
 //   	ComputeType: jsii.String("computeType"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   }

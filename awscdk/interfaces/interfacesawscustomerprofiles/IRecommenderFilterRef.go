@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RecommenderFilter.
-// Experimental.
 type IRecommenderFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RecommenderFilter resource.
-	// Experimental.
 	RecommenderFilterRef() *RecommenderFilterReference
 }
 

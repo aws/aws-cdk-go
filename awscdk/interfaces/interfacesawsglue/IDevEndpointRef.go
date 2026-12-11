@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DevEndpoint.
-// Experimental.
 type IDevEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DevEndpoint resource.
-	// Experimental.
 	DevEndpointRef() *DevEndpointReference
 }
 

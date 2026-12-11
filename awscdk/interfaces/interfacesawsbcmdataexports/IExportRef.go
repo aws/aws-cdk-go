@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Export.
-// Experimental.
 type IExportRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Export resource.
-	// Experimental.
 	ExportRef() *ExportReference
 }
 

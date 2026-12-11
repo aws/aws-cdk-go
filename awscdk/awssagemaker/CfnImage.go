@@ -27,7 +27,7 @@ import (
 //   	// the properties below are optional
 //   	ImageDescription: jsii.String("imageDescription"),
 //   	ImageDisplayName: jsii.String("imageDisplayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

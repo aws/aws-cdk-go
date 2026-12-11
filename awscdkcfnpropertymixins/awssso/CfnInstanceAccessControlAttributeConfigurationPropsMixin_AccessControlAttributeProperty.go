@@ -13,7 +13,7 @@ package awssso
 //   accessControlAttributeProperty := &AccessControlAttributeProperty{
 //   	Key: jsii.String("key"),
 //   	Value: &AccessControlAttributeValueProperty{
-//   		Source: []*string{
+//   		Source: &[]*string{
 //   			jsii.String("source"),
 //   		},
 //   	},

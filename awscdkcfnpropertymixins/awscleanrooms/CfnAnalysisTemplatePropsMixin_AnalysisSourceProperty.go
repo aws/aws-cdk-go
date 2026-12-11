@@ -10,7 +10,7 @@ package awscleanrooms
 //
 //   analysisSourceProperty := &AnalysisSourceProperty{
 //   	Artifacts: &AnalysisTemplateArtifactsProperty{
-//   		AdditionalArtifacts: []interface{}{
+//   		AdditionalArtifacts: &[]interface{}{
 //   			&AnalysisTemplateArtifactProperty{
 //   				Location: &S3LocationProperty{
 //   					Bucket: jsii.String("bucket"),

@@ -25,7 +25,7 @@ package awsservicecatalog
 //   product := servicecatalog.NewCloudFormationProduct(this, jsii.String("MyFirstProduct"), &CloudFormationProductProps{
 //   	ProductName: jsii.String("My Product"),
 //   	Owner: jsii.String("Product Owner"),
-//   	ProductVersions: []CloudFormationProductVersion{
+//   	ProductVersions: &[]CloudFormationProductVersion{
 //   		productStackHistory.CurrentVersion(),
 //   	},
 //   })

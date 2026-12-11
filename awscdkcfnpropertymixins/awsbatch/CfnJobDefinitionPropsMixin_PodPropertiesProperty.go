@@ -11,15 +11,15 @@ package awsbatch
 //   var requests interface{}
 //
 //   podPropertiesProperty := &PodPropertiesProperty{
-//   	Containers: []interface{}{
+//   	Containers: &[]interface{}{
 //   		&EksContainerProperty{
-//   			Args: []*string{
+//   			Args: &[]*string{
 //   				jsii.String("args"),
 //   			},
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
-//   			Env: []interface{}{
+//   			Env: &[]interface{}{
 //   				&EksContainerEnvironmentVariableProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -35,10 +35,10 @@ package awsbatch
 //   			SecurityContext: &SecurityContextProperty{
 //   				AllowPrivilegeEscalation: jsii.Boolean(false),
 //   				Capabilities: &EksContainerLinuxCapabilitiesProperty{
-//   					Add: []*string{
+//   					Add: &[]*string{
 //   						jsii.String("add"),
 //   					},
-//   					Drop: []*string{
+//   					Drop: &[]*string{
 //   						jsii.String("drop"),
 //   					},
 //   				},
@@ -52,7 +52,7 @@ package awsbatch
 //   					Type: jsii.String("type"),
 //   				},
 //   			},
-//   			VolumeMounts: []interface{}{
+//   			VolumeMounts: &[]interface{}{
 //   				&EksContainerVolumeMountProperty{
 //   					MountPath: jsii.String("mountPath"),
 //   					Name: jsii.String("name"),
@@ -64,20 +64,20 @@ package awsbatch
 //   	},
 //   	DnsPolicy: jsii.String("dnsPolicy"),
 //   	HostNetwork: jsii.Boolean(false),
-//   	ImagePullSecrets: []interface{}{
+//   	ImagePullSecrets: &[]interface{}{
 //   		&ImagePullSecretProperty{
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	InitContainers: []interface{}{
+//   	InitContainers: &[]interface{}{
 //   		&EksContainerProperty{
-//   			Args: []*string{
+//   			Args: &[]*string{
 //   				jsii.String("args"),
 //   			},
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
-//   			Env: []interface{}{
+//   			Env: &[]interface{}{
 //   				&EksContainerEnvironmentVariableProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -93,10 +93,10 @@ package awsbatch
 //   			SecurityContext: &SecurityContextProperty{
 //   				AllowPrivilegeEscalation: jsii.Boolean(false),
 //   				Capabilities: &EksContainerLinuxCapabilitiesProperty{
-//   					Add: []*string{
+//   					Add: &[]*string{
 //   						jsii.String("add"),
 //   					},
-//   					Drop: []*string{
+//   					Drop: &[]*string{
 //   						jsii.String("drop"),
 //   					},
 //   				},
@@ -110,7 +110,7 @@ package awsbatch
 //   					Type: jsii.String("type"),
 //   				},
 //   			},
-//   			VolumeMounts: []interface{}{
+//   			VolumeMounts: &[]interface{}{
 //   				&EksContainerVolumeMountProperty{
 //   					MountPath: jsii.String("mountPath"),
 //   					Name: jsii.String("name"),
@@ -135,7 +135,7 @@ package awsbatch
 //   	},
 //   	ServiceAccountName: jsii.String("serviceAccountName"),
 //   	ShareProcessNamespace: jsii.Boolean(false),
-//   	Volumes: []interface{}{
+//   	Volumes: &[]interface{}{
 //   		&EksVolumeProperty{
 //   			EmptyDir: &EmptyDirProperty{
 //   				Medium: jsii.String("medium"),

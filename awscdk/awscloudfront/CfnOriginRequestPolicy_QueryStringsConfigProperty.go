@@ -12,7 +12,7 @@ package awscloudfront
 //   	QueryStringBehavior: jsii.String("queryStringBehavior"),
 //
 //   	// the properties below are optional
-//   	QueryStrings: []*string{
+//   	QueryStrings: &[]*string{
 //   		jsii.String("queryStrings"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   scoringStrategyProperty := &ScoringStrategyProperty{
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceWeightProperty{
 //   			Name: jsii.String("name"),
 //   			Weight: jsii.Number(123),

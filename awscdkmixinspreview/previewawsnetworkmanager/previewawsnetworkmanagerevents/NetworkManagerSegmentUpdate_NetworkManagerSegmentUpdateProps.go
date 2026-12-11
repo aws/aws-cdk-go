@@ -12,48 +12,48 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkManagerSegmentUpdateProps := &NetworkManagerSegmentUpdateProps{
-//   	AttachmentArn: []*string{
+//   	AttachmentArn: &[]*string{
 //   		jsii.String("attachmentArn"),
 //   	},
-//   	ChangeDescription: []*string{
+//   	ChangeDescription: &[]*string{
 //   		jsii.String("changeDescription"),
 //   	},
-//   	ChangeType: []*string{
+//   	ChangeType: &[]*string{
 //   		jsii.String("changeType"),
 //   	},
-//   	CoreNetworkArn: []*string{
+//   	CoreNetworkArn: &[]*string{
 //   		jsii.String("coreNetworkArn"),
 //   	},
-//   	EdgeLocation: []*string{
+//   	EdgeLocation: &[]*string{
 //   		jsii.String("edgeLocation"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	NetworkFunctionGroupName: []*string{
+//   	NetworkFunctionGroupName: &[]*string{
 //   		jsii.String("networkFunctionGroupName"),
 //   	},
-//   	NewNetworkFunctionGroupName: []*string{
+//   	NewNetworkFunctionGroupName: &[]*string{
 //   		jsii.String("newNetworkFunctionGroupName"),
 //   	},
-//   	NewSegmentName: []*string{
+//   	NewSegmentName: &[]*string{
 //   		jsii.String("newSegmentName"),
 //   	},
-//   	PreviousNetworkFunctionGroupName: []*string{
+//   	PreviousNetworkFunctionGroupName: &[]*string{
 //   		jsii.String("previousNetworkFunctionGroupName"),
 //   	},
-//   	PreviousSegmentName: []*string{
+//   	PreviousSegmentName: &[]*string{
 //   		jsii.String("previousSegmentName"),
 //   	},
-//   	SegmentName: []*string{
+//   	SegmentName: &[]*string{
 //   		jsii.String("segmentName"),
 //   	},
 //   }

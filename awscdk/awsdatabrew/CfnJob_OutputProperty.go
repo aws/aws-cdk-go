@@ -27,7 +27,7 @@ package awsdatabrew
 //   	},
 //   	MaxOutputFiles: jsii.Number(123),
 //   	Overwrite: jsii.Boolean(false),
-//   	PartitionColumns: []*string{
+//   	PartitionColumns: &[]*string{
 //   		jsii.String("partitionColumns"),
 //   	},
 //   }

@@ -15,7 +15,7 @@ package awsgrafana
 //   	},
 //
 //   	// the properties below are optional
-//   	AllowedOrganizations: []*string{
+//   	AllowedOrganizations: &[]*string{
 //   		jsii.String("allowedOrganizations"),
 //   	},
 //   	AssertionAttributes: &AssertionAttributesProperty{
@@ -28,10 +28,10 @@ package awsgrafana
 //   	},
 //   	LoginValidityDuration: jsii.Number(123),
 //   	RoleValues: &RoleValuesProperty{
-//   		Admin: []*string{
+//   		Admin: &[]*string{
 //   			jsii.String("admin"),
 //   		},
-//   		Editor: []*string{
+//   		Editor: &[]*string{
 //   			jsii.String("editor"),
 //   		},
 //   	},

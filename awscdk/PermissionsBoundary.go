@@ -18,7 +18,6 @@ import (
 //
 // Example:
 //   // no permissions boundary for dev stage
-//   // no permissions boundary for dev stage
 //   awscdk.NewStage(app, jsii.String("DevStage"))
 //
 //   // default boundary for prod stage
@@ -27,12 +26,10 @@ import (
 //   })
 //
 //   // overriding the pb applied for this stack
-//   // overriding the pb applied for this stack
 //   awscdk.Newstack(prodStage, jsii.String("ProdStack1"), &StackProps{
 //   	PermissionsBoundary: awscdk.PermissionsBoundary_*FromName(jsii.String("stack-pb")),
 //   })
 //
-//   // will inherit the permissions boundary from the stage
 //   // will inherit the permissions boundary from the stage
 //   awscdk.Newstack(prodStage, jsii.String("ProdStack2"))
 //

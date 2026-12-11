@@ -15,7 +15,7 @@ package awsec2
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	MultiAvailabilityZoneConfiguration: &MultiAvailabilityZoneConfigurationProperty{
 //   		ConfigurationType: jsii.String("configurationType"),
-//   		StandbyAvailabilityZones: []interface{}{
+//   		StandbyAvailabilityZones: &[]interface{}{
 //   			&StandbyAvailabilityZoneProperty{
 //   				AvailabilityZone: jsii.String("availabilityZone"),
 //   				AvailabilityZoneId: jsii.String("availabilityZoneId"),

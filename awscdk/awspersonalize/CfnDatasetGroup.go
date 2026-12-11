@@ -29,7 +29,7 @@ import (
 //   	Domain: jsii.String("domain"),
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

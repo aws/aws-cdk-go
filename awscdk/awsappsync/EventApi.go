@@ -40,7 +40,7 @@ import (
 //   	ApiName: jsii.String("api"),
 //   	AuthorizationConfig: &EventApiAuthConfig{
 //   		// set auth providers
-//   		AuthProviders: []AppSyncAuthProvider{
+//   		AuthProviders: &[]AppSyncAuthProvider{
 //   			iamProvider,
 //   			apiKeyProvider,
 //   		},

@@ -21,7 +21,7 @@ package awss3
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   blockedEncryptionTypesProperty := &BlockedEncryptionTypesProperty{
-//   	EncryptionType: []*string{
+//   	EncryptionType: &[]*string{
 //   		jsii.String("encryptionType"),
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awscodepipeline
 //   var configuration interface{}
 //
 //   stageDeclarationProperty := &StageDeclarationProperty{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionDeclarationProperty{
 //   			ActionTypeId: &ActionTypeIdProperty{
 //   				Category: jsii.String("category"),
@@ -22,11 +22,11 @@ package awscodepipeline
 //   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			Commands: []*string{
+//   			Commands: &[]*string{
 //   				jsii.String("commands"),
 //   			},
 //   			Configuration: configuration,
-//   			EnvironmentVariables: []interface{}{
+//   			EnvironmentVariables: &[]interface{}{
 //   				&EnvironmentVariableProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -35,23 +35,23 @@ package awscodepipeline
 //   					Type: jsii.String("type"),
 //   				},
 //   			},
-//   			InputArtifacts: []interface{}{
+//   			InputArtifacts: &[]interface{}{
 //   				&InputArtifactProperty{
 //   					Name: jsii.String("name"),
 //   				},
 //   			},
 //   			Namespace: jsii.String("namespace"),
-//   			OutputArtifacts: []interface{}{
+//   			OutputArtifacts: &[]interface{}{
 //   				&OutputArtifactProperty{
 //   					Name: jsii.String("name"),
 //
 //   					// the properties below are optional
-//   					Files: []*string{
+//   					Files: &[]*string{
 //   						jsii.String("files"),
 //   					},
 //   				},
 //   			},
-//   			OutputVariables: []*string{
+//   			OutputVariables: &[]*string{
 //   				jsii.String("outputVariables"),
 //   			},
 //   			Region: jsii.String("region"),
@@ -64,16 +64,16 @@ package awscodepipeline
 //
 //   	// the properties below are optional
 //   	BeforeEntry: &BeforeEntryConditionsProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&ConditionProperty{
 //   				Result: jsii.String("result"),
-//   				Rules: []interface{}{
+//   				Rules: &[]interface{}{
 //   					&RuleDeclarationProperty{
-//   						Commands: []*string{
+//   						Commands: &[]*string{
 //   							jsii.String("commands"),
 //   						},
 //   						Configuration: configuration,
-//   						InputArtifacts: []interface{}{
+//   						InputArtifacts: &[]interface{}{
 //   							&InputArtifactProperty{
 //   								Name: jsii.String("name"),
 //   							},
@@ -92,23 +92,23 @@ package awscodepipeline
 //   			},
 //   		},
 //   	},
-//   	Blockers: []interface{}{
+//   	Blockers: &[]interface{}{
 //   		&BlockerDeclarationProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	OnFailure: &FailureConditionsProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&ConditionProperty{
 //   				Result: jsii.String("result"),
-//   				Rules: []interface{}{
+//   				Rules: &[]interface{}{
 //   					&RuleDeclarationProperty{
-//   						Commands: []*string{
+//   						Commands: &[]*string{
 //   							jsii.String("commands"),
 //   						},
 //   						Configuration: configuration,
-//   						InputArtifacts: []interface{}{
+//   						InputArtifacts: &[]interface{}{
 //   							&InputArtifactProperty{
 //   								Name: jsii.String("name"),
 //   							},
@@ -132,16 +132,16 @@ package awscodepipeline
 //   		},
 //   	},
 //   	OnSuccess: &SuccessConditionsProperty{
-//   		Conditions: []interface{}{
+//   		Conditions: &[]interface{}{
 //   			&ConditionProperty{
 //   				Result: jsii.String("result"),
-//   				Rules: []interface{}{
+//   				Rules: &[]interface{}{
 //   					&RuleDeclarationProperty{
-//   						Commands: []*string{
+//   						Commands: &[]*string{
 //   							jsii.String("commands"),
 //   						},
 //   						Configuration: configuration,
-//   						InputArtifacts: []interface{}{
+//   						InputArtifacts: &[]interface{}{
 //   							&InputArtifactProperty{
 //   								Name: jsii.String("name"),
 //   							},

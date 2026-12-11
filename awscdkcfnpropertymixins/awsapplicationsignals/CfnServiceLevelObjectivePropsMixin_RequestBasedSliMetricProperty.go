@@ -10,7 +10,7 @@ package awsapplicationsignals
 //
 //   requestBasedSliMetricProperty := &RequestBasedSliMetricProperty{
 //   	CompositeSliConfig: &CompositeSliConfigProperty{
-//   		CompositeSliComponents: []interface{}{
+//   		CompositeSliComponents: &[]interface{}{
 //   			&CompositeSliComponentProperty{
 //   				OperationName: jsii.String("operationName"),
 //   			},
@@ -40,14 +40,14 @@ package awsapplicationsignals
 //   	},
 //   	MetricType: jsii.String("metricType"),
 //   	MonitoredRequestCountMetric: &MonitoredRequestCountMetricProperty{
-//   		BadCountMetric: []interface{}{
+//   		BadCountMetric: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				AccountId: jsii.String("accountId"),
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				MetricStat: &MetricStatProperty{
 //   					Metric: &MetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&DimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -63,14 +63,14 @@ package awsapplicationsignals
 //   				ReturnData: jsii.Boolean(false),
 //   			},
 //   		},
-//   		GoodCountMetric: []interface{}{
+//   		GoodCountMetric: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				AccountId: jsii.String("accountId"),
 //   				Expression: jsii.String("expression"),
 //   				Id: jsii.String("id"),
 //   				MetricStat: &MetricStatProperty{
 //   					Metric: &MetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&DimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -88,14 +88,14 @@ package awsapplicationsignals
 //   		},
 //   	},
 //   	OperationName: jsii.String("operationName"),
-//   	TotalRequestCountMetric: []interface{}{
+//   	TotalRequestCountMetric: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			Expression: jsii.String("expression"),
 //   			Id: jsii.String("id"),
 //   			MetricStat: &MetricStatProperty{
 //   				Metric: &MetricProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

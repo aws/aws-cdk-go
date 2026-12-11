@@ -13,7 +13,6 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   var assumeRoleAdditionalOptions interface{}
 //   var cloudAssembly CloudAssembly
 //
 //   treeCloudArtifact := awscdk.Cx_api.NewTreeCloudArtifact(cloudAssembly, jsii.String("name"), &ArtifactManifest{
@@ -21,7 +20,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AdditionalMetadataFile: jsii.String("additionalMetadataFile"),
-//   	Dependencies: []*string{
+//   	Dependencies: &[]*string{
 //   		jsii.String("dependencies"),
 //   	},
 //   	DisplayName: jsii.String("displayName"),
@@ -29,52 +28,22 @@ import (
 //   	Metadata: map[string][]MetadataEntry{
 //   		"metadataKey": []MetadataEntry{
 //   			&MetadataEntry{
-//   				"type": jsii.String("type"),
+//   				Type: jsii.String("type"),
 //
 //   				// the properties below are optional
-//   				"data": jsii.String("data"),
-//   				"trace": []*string{
+//   				Data: jsii.Boolean(false),
+//   				Trace: &[]*string{
 //   					jsii.String("trace"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	Properties: &AwsCloudFormationStackProperties{
-//   		TemplateFile: jsii.String("templateFile"),
+//   		File: jsii.String("file"),
 //
 //   		// the properties below are optional
-//   		AssumeRoleAdditionalOptions: map[string]interface{}{
-//   			"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
-//   		},
-//   		AssumeRoleArn: jsii.String("assumeRoleArn"),
-//   		AssumeRoleExternalId: jsii.String("assumeRoleExternalId"),
 //   		BootstrapStackVersionSsmParameter: jsii.String("bootstrapStackVersionSsmParameter"),
-//   		CloudFormationExecutionRoleArn: jsii.String("cloudFormationExecutionRoleArn"),
-//   		LookupRole: &BootstrapRole{
-//   			Arn: jsii.String("arn"),
-//
-//   			// the properties below are optional
-//   			AssumeRoleAdditionalOptions: map[string]interface{}{
-//   				"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
-//   			},
-//   			AssumeRoleExternalId: jsii.String("assumeRoleExternalId"),
-//   			BootstrapStackVersionSsmParameter: jsii.String("bootstrapStackVersionSsmParameter"),
-//   			RequiresBootstrapStackVersion: jsii.Number(123),
-//   		},
-//   		NotificationArns: []*string{
-//   			jsii.String("notificationArns"),
-//   		},
-//   		Parameters: map[string]*string{
-//   			"parametersKey": jsii.String("parameters"),
-//   		},
 //   		RequiresBootstrapStackVersion: jsii.Number(123),
-//   		StackName: jsii.String("stackName"),
-//   		StackTemplateAssetObjectUrl: jsii.String("stackTemplateAssetObjectUrl"),
-//   		Tags: map[string]*string{
-//   			"tagsKey": jsii.String("tags"),
-//   		},
-//   		TerminationProtection: jsii.Boolean(false),
-//   		ValidateOnSynth: jsii.Boolean(false),
 //   	},
 //   })
 //

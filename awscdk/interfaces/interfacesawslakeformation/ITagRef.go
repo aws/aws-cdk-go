@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Tag.
-// Experimental.
 type ITagRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Tag resource.
-	// Experimental.
 	TagRef() *TagReference
 }
 

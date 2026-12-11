@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBClusterEndpoint.
-// Experimental.
 type IDBClusterEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBClusterEndpoint resource.
-	// Experimental.
 	DbClusterEndpointRef() *DBClusterEndpointReference
 }
 

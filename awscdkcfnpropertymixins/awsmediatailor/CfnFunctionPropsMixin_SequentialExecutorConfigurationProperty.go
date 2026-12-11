@@ -11,7 +11,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   sequentialExecutorConfigurationProperty := &SequentialExecutorConfigurationProperty{
-//   	FunctionList: []interface{}{
+//   	FunctionList: &[]interface{}{
 //   		&FunctionRefProperty{
 //   			Alias: jsii.String("alias"),
 //   			FunctionId: jsii.String("functionId"),

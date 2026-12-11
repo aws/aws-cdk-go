@@ -14,7 +14,7 @@ package awswisdom
 //
 //   	// the properties below are optional
 //   	Instruction: &MultiAgentInstructionProperty{
-//   		Examples: []*string{
+//   		Examples: &[]*string{
 //   			jsii.String("examples"),
 //   		},
 //   		Instruction: jsii.String("instruction"),

@@ -9,7 +9,7 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   selectorProperty := &SelectorProperty{
-//   	Labels: []interface{}{
+//   	Labels: &[]interface{}{
 //   		&LabelProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

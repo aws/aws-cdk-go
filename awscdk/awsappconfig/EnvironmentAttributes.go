@@ -17,7 +17,7 @@ package awsappconfig
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Monitors: []Monitor{
+//   	Monitors: &[]Monitor{
 //   		monitor,
 //   	},
 //   	Name: jsii.String("name"),

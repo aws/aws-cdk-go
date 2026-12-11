@@ -8,7 +8,7 @@ package awsconnect
 //
 //   metricFilterNumberConditionProperty := &MetricFilterNumberConditionProperty{
 //   	Comparison: jsii.String("comparison"),
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

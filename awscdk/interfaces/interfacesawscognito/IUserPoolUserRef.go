@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserPoolUser.
-// Experimental.
 type IUserPoolUserRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserPoolUser resource.
-	// Experimental.
 	UserPoolUserRef() *UserPoolUserReference
 }
 

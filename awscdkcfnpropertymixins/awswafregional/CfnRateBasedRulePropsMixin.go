@@ -36,7 +36,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRateBasedRulePropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnRateBasedRulePropsMixin(&CfnRateBasedRuleMixinProps{
-//   	MatchPredicates: []interface{}{
+//   	MatchPredicates: &[]interface{}{
 //   		&PredicateProperty{
 //   			DataId: jsii.String("dataId"),
 //   			Negated: jsii.Boolean(false),

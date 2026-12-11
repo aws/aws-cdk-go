@@ -21,7 +21,7 @@ package awsemrcontainers
 //   			EntryPoint: jsii.String("entryPoint"),
 //
 //   			// the properties below are optional
-//   			EntryPointArguments: []*string{
+//   			EntryPointArguments: &[]*string{
 //   				jsii.String("entryPointArguments"),
 //   			},
 //   			SparkSubmitParameters: jsii.String("sparkSubmitParameters"),
@@ -31,12 +31,12 @@ package awsemrcontainers
 //
 //   	// the properties below are optional
 //   	ConfigurationOverrides: &ParametricConfigurationOverridesProperty{
-//   		ApplicationConfiguration: []interface{}{
+//   		ApplicationConfiguration: &[]interface{}{
 //   			&ConfigurationProperty{
 //   				Classification: jsii.String("classification"),
 //
 //   				// the properties below are optional
-//   				Configurations: []interface{}{
+//   				Configurations: &[]interface{}{
 //   					configurationProperty_,
 //   				},
 //   				Properties: map[string]*string{
@@ -60,8 +60,8 @@ package awsemrcontainers
 //   	},
 //   	ParameterConfiguration: map[string]interface{}{
 //   		"parameterConfigurationKey": &TemplateParameterConfigurationProperty{
-//   			"defaultValue": jsii.String("defaultValue"),
-//   			"type": jsii.String("type"),
+//   			DefaultValue: jsii.String("defaultValue"),
+//   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   }

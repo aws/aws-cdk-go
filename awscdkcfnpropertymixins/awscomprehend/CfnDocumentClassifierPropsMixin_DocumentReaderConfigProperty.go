@@ -21,7 +21,7 @@ package awscomprehend
 //   documentReaderConfigProperty := &DocumentReaderConfigProperty{
 //   	DocumentReadAction: jsii.String("documentReadAction"),
 //   	DocumentReadMode: jsii.String("documentReadMode"),
-//   	FeatureTypes: []*string{
+//   	FeatureTypes: &[]*string{
 //   		jsii.String("featureTypes"),
 //   	},
 //   }

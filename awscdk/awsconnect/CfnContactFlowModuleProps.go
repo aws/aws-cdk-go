@@ -23,7 +23,7 @@ import (
 //   	},
 //   	Settings: jsii.String("settings"),
 //   	State: jsii.String("state"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

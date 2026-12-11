@@ -9,7 +9,7 @@ package awsevents
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnEndpointProps := &CfnEndpointProps{
-//   	EventBuses: []interface{}{
+//   	EventBuses: &[]interface{}{
 //   		&EndpointEventBusProperty{
 //   			EventBusArn: jsii.String("eventBusArn"),
 //   		},

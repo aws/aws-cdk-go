@@ -11,7 +11,7 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   urlConfigurationProperty := &UrlConfigurationProperty{
-//   	SeedUrls: []interface{}{
+//   	SeedUrls: &[]interface{}{
 //   		&SeedUrlProperty{
 //   			Url: jsii.String("url"),
 //   		},

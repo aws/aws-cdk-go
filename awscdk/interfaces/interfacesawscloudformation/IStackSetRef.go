@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StackSet.
-// Experimental.
 type IStackSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StackSet resource.
-	// Experimental.
 	StackSetRef() *StackSetReference
 }
 

@@ -16,8 +16,8 @@ package awsconnect
 //   	Name: jsii.String("name"),
 //   	References: map[string]interface{}{
 //   		"referencesKey": &ReferenceProperty{
-//   			"type": jsii.String("type"),
-//   			"value": jsii.String("value"),
+//   			Type: jsii.String("type"),
+//   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   }

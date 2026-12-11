@@ -16,7 +16,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	RecursiveDeleteOption: jsii.Boolean(false),
 //   	State: jsii.String("state"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -33,7 +33,7 @@ import (
 //   			AdditionalConfigs: map[string]*string{
 //   				"additionalConfigsKey": jsii.String("additionalConfigs"),
 //   			},
-//   			Classifications: []interface{}{
+//   			Classifications: &[]interface{}{
 //   				&ClassificationProperty{
 //   					Name: jsii.String("name"),
 //   					Properties: map[string]*string{
@@ -105,7 +105,7 @@ import (
 //   			AdditionalConfigs: map[string]*string{
 //   				"additionalConfigsKey": jsii.String("additionalConfigs"),
 //   			},
-//   			Classifications: []interface{}{
+//   			Classifications: &[]interface{}{
 //   				&ClassificationProperty{
 //   					Name: jsii.String("name"),
 //   					Properties: map[string]*string{

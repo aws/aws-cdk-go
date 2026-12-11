@@ -12,7 +12,7 @@ package awsfis
 //
 //   experimentTemplateTargetFilterProperty := &ExperimentTemplateTargetFilterProperty{
 //   	Path: jsii.String("path"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

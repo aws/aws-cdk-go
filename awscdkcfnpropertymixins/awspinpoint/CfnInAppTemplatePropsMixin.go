@@ -25,7 +25,7 @@ import (
 //   var tags interface{}
 //
 //   cfnInAppTemplatePropsMixin := awscdkcfnpropertymixins.Aws_pinpoint.NewCfnInAppTemplatePropsMixin(&CfnInAppTemplateMixinProps{
-//   	Content: []interface{}{
+//   	Content: &[]interface{}{
 //   		&InAppMessageContentProperty{
 //   			BackgroundColor: jsii.String("backgroundColor"),
 //   			BodyConfig: &BodyConfigProperty{

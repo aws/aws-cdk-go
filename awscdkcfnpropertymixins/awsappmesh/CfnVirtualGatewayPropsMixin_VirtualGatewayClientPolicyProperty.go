@@ -20,20 +20,20 @@ package awsappmesh
 //   			},
 //   		},
 //   		Enforce: jsii.Boolean(false),
-//   		Ports: []interface{}{
+//   		Ports: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		Validation: &VirtualGatewayTlsValidationContextProperty{
 //   			SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   				Match: &SubjectAlternativeNameMatchersProperty{
-//   					Exact: []*string{
+//   					Exact: &[]*string{
 //   						jsii.String("exact"),
 //   					},
 //   				},
 //   			},
 //   			Trust: &VirtualGatewayTlsValidationContextTrustProperty{
 //   				Acm: &VirtualGatewayTlsValidationContextAcmTrustProperty{
-//   					CertificateAuthorityArns: []*string{
+//   					CertificateAuthorityArns: &[]*string{
 //   						jsii.String("certificateAuthorityArns"),
 //   					},
 //   				},

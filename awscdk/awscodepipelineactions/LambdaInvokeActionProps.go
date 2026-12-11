@@ -18,7 +18,7 @@ import (
 //   })
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Lambda"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		lambdaAction,
 //   	},
 //   })

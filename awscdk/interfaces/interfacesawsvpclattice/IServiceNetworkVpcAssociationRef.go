@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceNetworkVpcAssociation.
-// Experimental.
 type IServiceNetworkVpcAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceNetworkVpcAssociation resource.
-	// Experimental.
 	ServiceNetworkVpcAssociationRef() *ServiceNetworkVpcAssociationReference
 }
 

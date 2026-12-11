@@ -27,7 +27,7 @@ import (
 //   var policyDocument interface{}
 //
 //   cfnTable := awscdk.Aws_dynamodb.NewCfnTable(this, jsii.String("MyCfnTable"), &CfnTableProps{
-//   	KeySchema: []interface{}{
+//   	KeySchema: &[]interface{}{
 //   		&KeySchemaProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			KeyType: jsii.String("keyType"),
@@ -35,7 +35,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AttributeDefinitions: []interface{}{
+//   	AttributeDefinitions: &[]interface{}{
 //   		&AttributeDefinitionProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			AttributeType: jsii.String("attributeType"),
@@ -49,17 +49,17 @@ import (
 //   		Mode: jsii.String("mode"),
 //   	},
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
-//   	GlobalSecondaryIndexes: []interface{}{
+//   	GlobalSecondaryIndexes: &[]interface{}{
 //   		&GlobalSecondaryIndexProperty{
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
 //   				},
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -101,7 +101,7 @@ import (
 //   		InputFormatOptions: &InputFormatOptionsProperty{
 //   			Csv: &CsvProperty{
 //   				Delimiter: jsii.String("delimiter"),
-//   				HeaderList: []*string{
+//   				HeaderList: &[]*string{
 //   					jsii.String("headerList"),
 //   				},
 //   			},
@@ -113,17 +113,17 @@ import (
 //   		// the properties below are optional
 //   		ApproximateCreationDateTimePrecision: jsii.String("approximateCreationDateTimePrecision"),
 //   	},
-//   	LocalSecondaryIndexes: []interface{}{
+//   	LocalSecondaryIndexes: &[]interface{}{
 //   		&LocalSecondaryIndexProperty{
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
 //   				},
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -159,7 +159,7 @@ import (
 //   		ResourcePolicy: &ResourcePolicyProperty{
 //   			PolicyDocument: policyDocument,
 //   		},
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -168,7 +168,7 @@ import (
 //   	},
 //   	TableClass: jsii.String("tableClass"),
 //   	TableName: jsii.String("tableName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -180,13 +180,13 @@ import (
 //   		// the properties below are optional
 //   		AttributeName: jsii.String("attributeName"),
 //   	},
-//   	VectorIndexes: []interface{}{
+//   	VectorIndexes: &[]interface{}{
 //   		&VectorIndexProperty{
 //   			Dimensions: jsii.Number(123),
 //   			DistanceFunction: jsii.String("distanceFunction"),
 //   			IndexName: jsii.String("indexName"),
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -196,7 +196,7 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			SearchSchema: []interface{}{
+//   			SearchSchema: &[]interface{}{
 //   				&SearchSchemaElementProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					SearchSchemaElementType: jsii.String("searchSchemaElementType"),
@@ -331,6 +331,7 @@ type CfnTable interface {
 	// Resources that expose mutable properties should override this function to
 	// collect and return the properties object for this resource.
 	UpdatedProperties() *map[string]interface{}
+	// The vector indexes to create on the table.
 	VectorIndexes() interface{}
 	SetVectorIndexes(val interface{})
 	// Represents the warm throughput (in read units per second and write units per second) for creating a table.

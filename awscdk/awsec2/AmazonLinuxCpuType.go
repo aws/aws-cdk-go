@@ -27,7 +27,7 @@ package awsec2
 //   // in the 'name' field:
 //   natAmi := ec2.MachineImage_Lookup(&LookupMachineImageProps{
 //   	Name: jsii.String("amzn-ami-vpc-nat-*"),
-//   	Owners: []*string{
+//   	Owners: &[]*string{
 //   		jsii.String("amazon"),
 //   	},
 //   })

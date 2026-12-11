@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Build.
-// Experimental.
 type IBuildRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Build resource.
-	// Experimental.
 	BuildRef() *BuildReference
 }
 

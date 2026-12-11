@@ -25,7 +25,7 @@ import (
 //
 //   cfnTransitGatewayMulticastDomainPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnTransitGatewayMulticastDomainPropsMixin(&CfnTransitGatewayMulticastDomainMixinProps{
 //   	Options: options,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

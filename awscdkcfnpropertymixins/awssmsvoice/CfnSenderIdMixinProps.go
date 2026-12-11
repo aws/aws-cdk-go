@@ -15,7 +15,7 @@ import (
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
 //   	IsoCountryCode: jsii.String("isoCountryCode"),
 //   	SenderId: jsii.String("senderId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -27,7 +27,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnCodeInterpreterCustomPropsMixin := awscdkcfnpropertymixins.Aws_bedrockagentcore.NewCfnCodeInterpreterCustomPropsMixin(&CfnCodeInterpreterCustomMixinProps{
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateLocation: &CertificateLocationProperty{
 //   				SecretArn: jsii.String("secretArn"),
@@ -40,10 +40,10 @@ import (
 //   	NetworkConfiguration: &CodeInterpreterNetworkConfigurationProperty{
 //   		NetworkMode: jsii.String("networkMode"),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},

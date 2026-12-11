@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   categoryDrillDownFilterProperty := &CategoryDrillDownFilterProperty{
-//   	CategoryValues: []*string{
+//   	CategoryValues: &[]*string{
 //   		jsii.String("categoryValues"),
 //   	},
 //   	Column: &ColumnIdentifierProperty{

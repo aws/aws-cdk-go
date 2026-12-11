@@ -20,7 +20,7 @@ import (
 //   	Storage: glue.S3TableStorage_ManagedBucket(glue.S3TableEncryption_S3Managed()),
 //   	// ...
 //   	Database: myDatabase,
-//   	Columns: []Column{
+//   	Columns: &[]Column{
 //   		&Column{
 //   			Name: jsii.String("col1"),
 //   			Type: glue.Schema_STRING(),

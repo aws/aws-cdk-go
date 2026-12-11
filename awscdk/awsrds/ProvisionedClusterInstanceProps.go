@@ -17,7 +17,7 @@ import (
 //   	Writer: rds.ClusterInstance_Provisioned(jsii.String("Instance"), &ProvisionedClusterInstanceProps{
 //   		InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_BURSTABLE3, ec2.InstanceSize_SMALL),
 //   	}),
-//   	Readers: []IClusterInstance{
+//   	Readers: &[]IClusterInstance{
 //   		rds.ClusterInstance_*Provisioned(jsii.String("reader")),
 //   	},
 //   	InstanceUpdateBehaviour: rds.InstanceUpdateBehaviour_ROLLING,

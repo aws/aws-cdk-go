@@ -13,7 +13,7 @@ import (
 //
 //   cfnPrefixListMixinProps := &CfnPrefixListMixinProps{
 //   	AddressFamily: jsii.String("addressFamily"),
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&EntryProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			Description: jsii.String("description"),
@@ -21,7 +21,7 @@ import (
 //   	},
 //   	MaxEntries: jsii.Number(123),
 //   	PrefixListName: jsii.String("prefixListName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

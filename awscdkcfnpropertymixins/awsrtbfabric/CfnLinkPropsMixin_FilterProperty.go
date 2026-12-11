@@ -9,10 +9,10 @@ package awsrtbfabric
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   filterProperty := &FilterProperty{
-//   	Criteria: []interface{}{
+//   	Criteria: &[]interface{}{
 //   		&FilterCriterionProperty{
 //   			Path: jsii.String("path"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

@@ -20,7 +20,7 @@ import (
 //   		S3OutputEnabled: jsii.Boolean(false),
 //   	},
 //   	SsmInstanceId: jsii.String("ssmInstanceId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

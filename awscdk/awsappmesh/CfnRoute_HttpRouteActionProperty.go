@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   httpRouteActionProperty := &HttpRouteActionProperty{
-//   	WeightedTargets: []interface{}{
+//   	WeightedTargets: &[]interface{}{
 //   		&WeightedTargetProperty{
 //   			VirtualNode: jsii.String("virtualNode"),
 //   			Weight: jsii.Number(123),

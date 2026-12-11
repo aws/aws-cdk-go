@@ -21,10 +21,10 @@ import (
 //   cfnPipelineEndpoint := awscdk.Aws_osis.NewCfnPipelineEndpoint(this, jsii.String("MyCfnPipelineEndpoint"), &CfnPipelineEndpointProps{
 //   	PipelineArn: jsii.String("pipelineArn"),
 //   	VpcOptions: &VpcOptionsProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

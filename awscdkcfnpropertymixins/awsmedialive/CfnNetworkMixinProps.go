@@ -12,19 +12,19 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnNetworkMixinProps := &CfnNetworkMixinProps{
-//   	IpPools: []interface{}{
+//   	IpPools: &[]interface{}{
 //   		&IpPoolProperty{
 //   			Cidr: jsii.String("cidr"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Routes: []interface{}{
+//   	Routes: &[]interface{}{
 //   		&RouteProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			Gateway: jsii.String("gateway"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

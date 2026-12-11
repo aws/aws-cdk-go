@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContainerAssociation.
-// Experimental.
 type IContainerAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContainerAssociation resource.
-	// Experimental.
 	ContainerAssociationRef() *ContainerAssociationReference
 }
 

@@ -9,13 +9,13 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   errorInfo := &ErrorInfo{
-//   	ErrorCode: []*string{
+//   	ErrorCode: &[]*string{
 //   		jsii.String("errorCode"),
 //   	},
-//   	ErrorMessage: []*string{
+//   	ErrorMessage: &[]*string{
 //   		jsii.String("errorMessage"),
 //   	},
-//   	ErrorType: []*string{
+//   	ErrorType: &[]*string{
 //   		jsii.String("errorType"),
 //   	},
 //   }

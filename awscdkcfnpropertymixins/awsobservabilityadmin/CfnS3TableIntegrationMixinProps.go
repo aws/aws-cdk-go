@@ -16,7 +16,7 @@ import (
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		SseAlgorithm: jsii.String("sseAlgorithm"),
 //   	},
-//   	LogSources: []interface{}{
+//   	LogSources: &[]interface{}{
 //   		&LogSourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Name: jsii.String("name"),
@@ -24,7 +24,7 @@ import (
 //   		},
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

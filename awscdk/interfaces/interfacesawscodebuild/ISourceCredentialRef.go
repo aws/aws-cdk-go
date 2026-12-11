@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SourceCredential.
-// Experimental.
 type ISourceCredentialRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SourceCredential resource.
-	// Experimental.
 	SourceCredentialRef() *SourceCredentialReference
 }
 

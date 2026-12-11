@@ -17,21 +17,21 @@ package awsdeadline
 //   		Max: jsii.Number(123),
 //   		Min: jsii.Number(123),
 //   	},
-//   	AcceleratorTypes: []*string{
+//   	AcceleratorTypes: &[]*string{
 //   		jsii.String("acceleratorTypes"),
 //   	},
 //   	CpuArchitectureType: jsii.String("cpuArchitectureType"),
-//   	CustomAmounts: []interface{}{
+//   	CustomAmounts: &[]interface{}{
 //   		&FleetAmountCapabilityProperty{
 //   			Max: jsii.Number(123),
 //   			Min: jsii.Number(123),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	CustomAttributes: []interface{}{
+//   	CustomAttributes: &[]interface{}{
 //   		&FleetAttributeCapabilityProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

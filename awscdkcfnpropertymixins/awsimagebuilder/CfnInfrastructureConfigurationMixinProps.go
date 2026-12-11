@@ -15,7 +15,7 @@ package awsimagebuilder
 //   		HttpTokens: jsii.String("httpTokens"),
 //   	},
 //   	InstanceProfileName: jsii.String("instanceProfileName"),
-//   	InstanceTypes: []*string{
+//   	InstanceTypes: &[]*string{
 //   		jsii.String("instanceTypes"),
 //   	},
 //   	KeyPair: jsii.String("keyPair"),
@@ -41,7 +41,7 @@ package awsimagebuilder
 //   	ResourceTags: map[string]*string{
 //   		"resourceTagsKey": jsii.String("resourceTags"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SnsTopicArn: jsii.String("snsTopicArn"),

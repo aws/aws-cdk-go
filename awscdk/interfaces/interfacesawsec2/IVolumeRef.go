@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Volume.
-// Experimental.
 type IVolumeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Volume resource.
-	// Experimental.
 	VolumeRef() *VolumeReference
 }
 

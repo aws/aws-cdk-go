@@ -11,14 +11,14 @@ package awsresourcegroups
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   queryProperty := &QueryProperty{
-//   	ResourceTypeFilters: []*string{
+//   	ResourceTypeFilters: &[]*string{
 //   		jsii.String("resourceTypeFilters"),
 //   	},
 //   	StackIdentifier: jsii.String("stackIdentifier"),
-//   	TagFilters: []interface{}{
+//   	TagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

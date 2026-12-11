@@ -12,87 +12,87 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   codePipelineActionExecutionStateChangeProps := &CodePipelineActionExecutionStateChangeProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExecutionId: []*string{
+//   	ExecutionId: &[]*string{
 //   		jsii.String("executionId"),
 //   	},
 //   	ExecutionResult: &ExecutionResult{
-//   		ExternalExecutionId: []*string{
+//   		ExternalExecutionId: &[]*string{
 //   			jsii.String("externalExecutionId"),
 //   		},
-//   		ExternalExecutionSummary: []*string{
+//   		ExternalExecutionSummary: &[]*string{
 //   			jsii.String("externalExecutionSummary"),
 //   		},
-//   		ExternalExecutionUrl: []*string{
+//   		ExternalExecutionUrl: &[]*string{
 //   			jsii.String("externalExecutionUrl"),
 //   		},
 //   	},
 //   	InputArtifacts: &InputArtifacts{
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
 //   		S3Location: &S3Location{
-//   			Bucket: []*string{
+//   			Bucket: &[]*string{
 //   				jsii.String("bucket"),
 //   			},
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
 //   		},
 //   	},
 //   	OutputArtifacts: &OutputArtifacts{
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
 //   		S3Location: &S3Location{
-//   			Bucket: []*string{
+//   			Bucket: &[]*string{
 //   				jsii.String("bucket"),
 //   			},
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
 //   		},
 //   	},
-//   	Pipeline: []*string{
+//   	Pipeline: &[]*string{
 //   		jsii.String("pipeline"),
 //   	},
-//   	Region: []*string{
+//   	Region: &[]*string{
 //   		jsii.String("region"),
 //   	},
-//   	Stage: []*string{
+//   	Stage: &[]*string{
 //   		jsii.String("stage"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
 //   	Type: &Type{
-//   		Category: []*string{
+//   		Category: &[]*string{
 //   			jsii.String("category"),
 //   		},
-//   		Owner: []*string{
+//   		Owner: &[]*string{
 //   			jsii.String("owner"),
 //   		},
-//   		Provider: []*string{
+//   		Provider: &[]*string{
 //   			jsii.String("provider"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

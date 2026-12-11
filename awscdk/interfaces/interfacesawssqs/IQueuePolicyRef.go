@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QueuePolicy.
-// Experimental.
 type IQueuePolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QueuePolicy resource.
-	// Experimental.
 	QueuePolicyRef() *QueuePolicyReference
 }
 

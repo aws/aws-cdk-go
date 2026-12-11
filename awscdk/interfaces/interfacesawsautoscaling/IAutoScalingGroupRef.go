@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AutoScalingGroup.
-// Experimental.
 type IAutoScalingGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AutoScalingGroup resource.
-	// Experimental.
 	AutoScalingGroupRef() *AutoScalingGroupReference
 }
 

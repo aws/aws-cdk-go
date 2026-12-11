@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ParallelData.
-// Experimental.
 type IParallelDataRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ParallelData resource.
-	// Experimental.
 	ParallelDataRef() *ParallelDataReference
 }
 

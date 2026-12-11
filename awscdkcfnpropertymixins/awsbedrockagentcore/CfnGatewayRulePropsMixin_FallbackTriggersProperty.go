@@ -7,10 +7,10 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   fallbackTriggersProperty := &FallbackTriggersProperty{
-//   	Errors: []*string{
+//   	Errors: &[]*string{
 //   		jsii.String("errors"),
 //   	},
-//   	StatusCodes: []*string{
+//   	StatusCodes: &[]*string{
 //   		jsii.String("statusCodes"),
 //   	},
 //   }

@@ -12,7 +12,7 @@ package awssecurityhub
 //   	ScopeType: jsii.String("scopeType"),
 //
 //   	// the properties below are optional
-//   	ScopeValues: []*string{
+//   	ScopeValues: &[]*string{
 //   		jsii.String("scopeValues"),
 //   	},
 //   }

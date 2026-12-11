@@ -12,15 +12,15 @@ package awsmgn
 //   	ActionName: jsii.String("actionName"),
 //   	ExternalParameters: map[string]interface{}{
 //   		"externalParametersKey": &SsmExternalParameterProperty{
-//   			"dynamicPath": jsii.String("dynamicPath"),
+//   			DynamicPath: jsii.String("dynamicPath"),
 //   		},
 //   	},
 //   	MustSucceedForCutover: jsii.Boolean(false),
 //   	Parameters: map[string]interface{}{
 //   		"parametersKey": []interface{}{
 //   			&SsmParameterStoreParameterProperty{
-//   				"parameterName": jsii.String("parameterName"),
-//   				"parameterType": jsii.String("parameterType"),
+//   				ParameterName: jsii.String("parameterName"),
+//   				ParameterType: jsii.String("parameterType"),
 //   			},
 //   		},
 //   	},

@@ -22,7 +22,7 @@ import (
 //
 //   cfnEventBridgeRuleTemplatePropsMixin := awscdkcfnpropertymixins.Aws_medialive.NewCfnEventBridgeRuleTemplatePropsMixin(&CfnEventBridgeRuleTemplateMixinProps{
 //   	Description: jsii.String("description"),
-//   	EventTargets: []interface{}{
+//   	EventTargets: &[]interface{}{
 //   		&EventBridgeRuleTemplateTargetProperty{
 //   			Arn: jsii.String("arn"),
 //   		},

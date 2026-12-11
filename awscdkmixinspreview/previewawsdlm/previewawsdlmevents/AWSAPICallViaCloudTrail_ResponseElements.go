@@ -9,7 +9,7 @@ package previewawsdlmevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElements := &ResponseElements{
-//   	PolicyId: []*string{
+//   	PolicyId: &[]*string{
 //   		jsii.String("policyId"),
 //   	},
 //   }

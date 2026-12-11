@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LogGroup.
-// Experimental.
 type ILogGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LogGroup resource.
-	// Experimental.
 	LogGroupRef() *LogGroupReference
 }
 

@@ -15,7 +15,7 @@ package awsconnect
 //   		SourceType: jsii.String("sourceType"),
 //   	},
 //   	DefaultOptionRefId: jsii.String("defaultOptionRefId"),
-//   	Options: []interface{}{
+//   	Options: &[]interface{}{
 //   		&EvaluationFormSingleSelectQuestionAutomationOptionProperty{
 //   			RuleCategory: &SingleSelectQuestionRuleCategoryAutomationProperty{
 //   				Category: jsii.String("category"),

@@ -17,13 +17,13 @@ import (
 //
 //   	// the properties below are optional
 //   	CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   	Excludes: []interface{}{
+//   	Excludes: &[]interface{}{
 //   		&FilterRuleProperty{
 //   			FilterType: jsii.String("filterType"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Includes: []interface{}{
+//   	Includes: &[]interface{}{
 //   		&FilterRuleProperty{
 //   			FilterType: jsii.String("filterType"),
 //   			Value: jsii.String("value"),
@@ -66,7 +66,7 @@ import (
 //   		ScheduleExpression: jsii.String("scheduleExpression"),
 //   		Status: jsii.String("status"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

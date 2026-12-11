@@ -36,7 +36,7 @@ import (
 //   			Message: jsii.String("message"),
 //   		},
 //   	},
-//   	OptionalKeywords: []interface{}{
+//   	OptionalKeywords: &[]interface{}{
 //   		&OptionalKeywordProperty{
 //   			Action: jsii.String("action"),
 //   			Keyword: jsii.String("keyword"),
@@ -44,12 +44,12 @@ import (
 //   		},
 //   	},
 //   	OptOutListName: jsii.String("optOutListName"),
-//   	OriginationIdentities: []*string{
+//   	OriginationIdentities: &[]*string{
 //   		jsii.String("originationIdentities"),
 //   	},
 //   	SelfManagedOptOutsEnabled: jsii.Boolean(false),
 //   	SharedRoutesEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

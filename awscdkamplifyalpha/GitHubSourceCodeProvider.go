@@ -14,7 +14,7 @@ import (
 //   		Repository: jsii.String("<repo>"),
 //   		OauthToken: awscdk.SecretValue_SecretsManager(jsii.String("my-github-token")),
 //   	}),
-//   	CustomResponseHeaders: []CustomResponseHeader{
+//   	CustomResponseHeaders: &[]CustomResponseHeader{
 //   		&CustomResponseHeader{
 //   			Pattern: jsii.String("*.json"),
 //   			Headers: map[string]*string{

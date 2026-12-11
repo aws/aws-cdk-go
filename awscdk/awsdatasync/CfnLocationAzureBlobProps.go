@@ -15,7 +15,7 @@ import (
 //   	AzureBlobAuthenticationType: jsii.String("azureBlobAuthenticationType"),
 //
 //   	// the properties below are optional
-//   	AgentArns: []*string{
+//   	AgentArns: &[]*string{
 //   		jsii.String("agentArns"),
 //   	},
 //   	AzureAccessTier: jsii.String("azureAccessTier"),
@@ -40,7 +40,7 @@ import (
 //   		},
 //   	},
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -48,7 +48,7 @@ import (
 //   			RollbackEnabled: jsii.Boolean(false),
 //   		},
 //   		EnvironmentProperties: &EnvironmentPropertiesProperty{
-//   			PropertyGroups: []interface{}{
+//   			PropertyGroups: &[]interface{}{
 //   				&PropertyGroupProperty{
 //   					PropertyGroupId: jsii.String("propertyGroupId"),
 //   					PropertyMap: map[string]*string{
@@ -77,7 +77,7 @@ import (
 //   			},
 //   		},
 //   		SqlApplicationConfiguration: &SqlApplicationConfigurationProperty{
-//   			Inputs: []interface{}{
+//   			Inputs: &[]interface{}{
 //   				&InputProperty{
 //   					InputParallelism: &InputParallelismProperty{
 //   						Count: jsii.Number(123),
@@ -88,7 +88,7 @@ import (
 //   						},
 //   					},
 //   					InputSchema: &InputSchemaProperty{
-//   						RecordColumns: []interface{}{
+//   						RecordColumns: &[]interface{}{
 //   							&RecordColumnProperty{
 //   								Mapping: jsii.String("mapping"),
 //   								Name: jsii.String("name"),
@@ -119,12 +119,12 @@ import (
 //   				},
 //   			},
 //   		},
-//   		VpcConfigurations: []interface{}{
+//   		VpcConfigurations: &[]interface{}{
 //   			&VpcConfigurationProperty{
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //   			},
@@ -135,7 +135,7 @@ import (
 //   					DatabaseArn: jsii.String("databaseArn"),
 //   				},
 //   			},
-//   			CustomArtifactsConfiguration: []interface{}{
+//   			CustomArtifactsConfiguration: &[]interface{}{
 //   				&CustomArtifactConfigurationProperty{
 //   					ArtifactType: jsii.String("artifactType"),
 //   					MavenReference: &MavenReferenceProperty{
@@ -179,7 +179,7 @@ import (
 //   	},
 //   	RuntimeEnvironment: jsii.String("runtimeEnvironment"),
 //   	ServiceExecutionRole: jsii.String("serviceExecutionRole"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

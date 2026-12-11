@@ -26,7 +26,7 @@ import (
 //   // Add targets on a particular port.
 //   listener.AddTargets(jsii.String("AppFleet"), &AddNetworkTargetsProps{
 //   	Port: jsii.Number(443),
-//   	Targets: []INetworkLoadBalancerTarget{
+//   	Targets: &[]INetworkLoadBalancerTarget{
 //   		asg,
 //   	},
 //   })

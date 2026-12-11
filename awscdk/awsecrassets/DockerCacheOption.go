@@ -9,7 +9,7 @@ package awsecrassets
 //
 //   asset := awscdk.NewDockerImageAsset(this, jsii.String("MyBuildImage"), &DockerImageAssetProps{
 //   	Directory: path.join(__dirname, jsii.String("my-image")),
-//   	CacheFrom: []DockerCacheOption{
+//   	CacheFrom: &[]DockerCacheOption{
 //   		&DockerCacheOption{
 //   			Type: jsii.String("registry"),
 //   			Params: map[string]*string{

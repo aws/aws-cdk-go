@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GatewayRouteTableAssociation.
-// Experimental.
 type IGatewayRouteTableAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GatewayRouteTableAssociation resource.
-	// Experimental.
 	GatewayRouteTableAssociationRef() *GatewayRouteTableAssociationReference
 }
 

@@ -13,7 +13,7 @@ package awsquicksight
 //   filterOperationTargetVisualsConfigurationProperty := &FilterOperationTargetVisualsConfigurationProperty{
 //   	SameSheetTargetVisualConfiguration: &SameSheetTargetVisualConfigurationProperty{
 //   		TargetVisualOptions: jsii.String("targetVisualOptions"),
-//   		TargetVisuals: []*string{
+//   		TargetVisuals: &[]*string{
 //   			jsii.String("targetVisuals"),
 //   		},
 //   	},

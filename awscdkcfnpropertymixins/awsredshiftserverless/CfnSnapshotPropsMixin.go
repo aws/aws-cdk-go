@@ -24,7 +24,7 @@ import (
 //   	NamespaceName: jsii.String("namespaceName"),
 //   	RetentionPeriod: jsii.Number(123),
 //   	SnapshotName: jsii.String("snapshotName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

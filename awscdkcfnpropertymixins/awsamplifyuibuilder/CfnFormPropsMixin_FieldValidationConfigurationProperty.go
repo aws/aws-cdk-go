@@ -9,10 +9,10 @@ package awsamplifyuibuilder
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   fieldValidationConfigurationProperty := &FieldValidationConfigurationProperty{
-//   	NumValues: []interface{}{
+//   	NumValues: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	StrValues: []*string{
+//   	StrValues: &[]*string{
 //   		jsii.String("strValues"),
 //   	},
 //   	Type: jsii.String("type"),

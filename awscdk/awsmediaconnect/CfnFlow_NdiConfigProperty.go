@@ -12,7 +12,7 @@ package awsmediaconnect
 //
 //   ndiConfigProperty := &NdiConfigProperty{
 //   	MachineName: jsii.String("machineName"),
-//   	NdiDiscoveryServers: []interface{}{
+//   	NdiDiscoveryServers: &[]interface{}{
 //   		&NdiDiscoveryServerConfigProperty{
 //   			DiscoveryServerAddress: jsii.String("discoveryServerAddress"),
 //   			VpcInterfaceAdapter: jsii.String("vpcInterfaceAdapter"),

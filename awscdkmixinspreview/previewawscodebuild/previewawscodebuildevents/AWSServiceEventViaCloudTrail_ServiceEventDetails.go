@@ -9,7 +9,7 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   serviceEventDetails := &ServiceEventDetails{
-//   	Response: []*string{
+//   	Response: &[]*string{
 //   		jsii.String("response"),
 //   	},
 //   }

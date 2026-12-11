@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FargateProfile.
-// Experimental.
 type IFargateProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FargateProfile resource.
-	// Experimental.
 	FargateProfileRef() *FargateProfileReference
 }
 

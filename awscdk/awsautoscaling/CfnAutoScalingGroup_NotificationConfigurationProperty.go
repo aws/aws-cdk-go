@@ -16,7 +16,7 @@ package awsautoscaling
 //   	TopicArn: jsii.String("topicArn"),
 //
 //   	// the properties below are optional
-//   	NotificationTypes: []*string{
+//   	NotificationTypes: &[]*string{
 //   		jsii.String("notificationTypes"),
 //   	},
 //   }

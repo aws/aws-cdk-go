@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AutomatedReasoningPolicy.
-// Experimental.
 type IAutomatedReasoningPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AutomatedReasoningPolicy resource.
-	// Experimental.
 	AutomatedReasoningPolicyRef() *AutomatedReasoningPolicyReference
 }
 

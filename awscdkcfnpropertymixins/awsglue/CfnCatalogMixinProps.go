@@ -28,9 +28,9 @@ import (
 //   			RedshiftDatabaseName: jsii.String("redshiftDatabaseName"),
 //   		},
 //   	},
-//   	CreateDatabaseDefaultPermissions: []interface{}{
+//   	CreateDatabaseDefaultPermissions: &[]interface{}{
 //   		&PrincipalPermissionsProperty{
-//   			Permissions: []*string{
+//   			Permissions: &[]*string{
 //   				jsii.String("permissions"),
 //   			},
 //   			Principal: &DataLakePrincipalProperty{
@@ -38,9 +38,9 @@ import (
 //   			},
 //   		},
 //   	},
-//   	CreateTableDefaultPermissions: []interface{}{
+//   	CreateTableDefaultPermissions: &[]interface{}{
 //   		&PrincipalPermissionsProperty{
-//   			Permissions: []*string{
+//   			Permissions: &[]*string{
 //   				jsii.String("permissions"),
 //   			},
 //   			Principal: &DataLakePrincipalProperty{
@@ -86,7 +86,7 @@ import (
 //   	Parameters: map[string]*string{
 //   		"parametersKey": jsii.String("parameters"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnMediaInsightsPipelineConfigurationProps := &CfnMediaInsightsPipelineConfigurationProps{
-//   	Elements: []interface{}{
+//   	Elements: &[]interface{}{
 //   		&MediaInsightsPipelineConfigurationElementProperty{
 //   			Type: jsii.String("type"),
 //
@@ -21,7 +21,7 @@ import (
 //   				LanguageCode: jsii.String("languageCode"),
 //
 //   				// the properties below are optional
-//   				CallAnalyticsStreamCategories: []*string{
+//   				CallAnalyticsStreamCategories: &[]*string{
 //   					jsii.String("callAnalyticsStreamCategories"),
 //   				},
 //   				ContentIdentificationType: jsii.String("contentIdentificationType"),
@@ -78,7 +78,7 @@ import (
 //   	// the properties below are optional
 //   	RealTimeAlertConfiguration: &RealTimeAlertConfigurationProperty{
 //   		Disabled: jsii.Boolean(false),
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RealTimeAlertRuleProperty{
 //   				Type: jsii.String("type"),
 //
@@ -87,7 +87,7 @@ import (
 //   					RuleName: jsii.String("ruleName"),
 //   				},
 //   				KeywordMatchConfiguration: &KeywordMatchConfigurationProperty{
-//   					Keywords: []*string{
+//   					Keywords: &[]*string{
 //   						jsii.String("keywords"),
 //   					},
 //   					RuleName: jsii.String("ruleName"),
@@ -103,7 +103,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

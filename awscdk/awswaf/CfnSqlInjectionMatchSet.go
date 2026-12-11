@@ -29,7 +29,7 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	SqlInjectionMatchTuples: []interface{}{
+//   	SqlInjectionMatchTuples: &[]interface{}{
 //   		&SqlInjectionMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Type: jsii.String("type"),

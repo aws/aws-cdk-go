@@ -9,19 +9,19 @@ package previewawss3events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParameters := &RequestParameters{
-//   	BucketName: []*string{
+//   	BucketName: &[]*string{
 //   		jsii.String("bucketName"),
 //   	},
-//   	Host: []*string{
+//   	Host: &[]*string{
 //   		jsii.String("host"),
 //   	},
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
-//   	LegalHold: []*string{
+//   	LegalHold: &[]*string{
 //   		jsii.String("legalHold"),
 //   	},
-//   	Retention: []*string{
+//   	Retention: &[]*string{
 //   		jsii.String("retention"),
 //   	},
 //   }

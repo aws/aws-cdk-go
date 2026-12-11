@@ -19,7 +19,7 @@ import (
 //   route53.NewDsRecord(this, jsii.String("DSRecord"), &DsRecordProps{
 //   	Zone: myZone,
 //   	RecordName: jsii.String("foo"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("12345 3 1 123456789abcdef67890123456789abcdef67890"),
 //   	},
 //   	Ttl: awscdk.Duration_Minutes(jsii.Number(90)),

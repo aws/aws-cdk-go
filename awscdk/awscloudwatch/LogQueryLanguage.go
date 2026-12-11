@@ -8,7 +8,7 @@ package awscloudwatch
 //
 //
 //   dashboard.AddWidgets(cloudwatch.NewLogQueryWidget(&LogQueryWidgetProps{
-//   	LogGroupNames: []*string{
+//   	LogGroupNames: &[]*string{
 //   		jsii.String("my-log-group"),
 //   	},
 //   	View: cloudwatch.LogQueryVisualizationType_TABLE,

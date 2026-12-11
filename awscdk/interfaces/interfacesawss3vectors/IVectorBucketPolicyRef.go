@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VectorBucketPolicy.
-// Experimental.
 type IVectorBucketPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VectorBucketPolicy resource.
-	// Experimental.
 	VectorBucketPolicyRef() *VectorBucketPolicyReference
 }
 

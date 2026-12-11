@@ -10,10 +10,10 @@ package awsobservabilityadmin
 //
 //   loggingFilterProperty := &LoggingFilterProperty{
 //   	DefaultBehavior: jsii.String("defaultBehavior"),
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&FilterProperty{
 //   			Behavior: jsii.String("behavior"),
-//   			Conditions: []interface{}{
+//   			Conditions: &[]interface{}{
 //   				&ConditionProperty{
 //   					ActionCondition: &ActionConditionProperty{
 //   						Action: jsii.String("action"),

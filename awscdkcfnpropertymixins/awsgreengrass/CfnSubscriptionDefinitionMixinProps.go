@@ -12,7 +12,7 @@ package awsgreengrass
 //
 //   cfnSubscriptionDefinitionMixinProps := &CfnSubscriptionDefinitionMixinProps{
 //   	InitialVersion: &SubscriptionDefinitionVersionProperty{
-//   		Subscriptions: []interface{}{
+//   		Subscriptions: &[]interface{}{
 //   			&SubscriptionProperty{
 //   				Id: jsii.String("id"),
 //   				Source: jsii.String("source"),

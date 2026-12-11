@@ -22,7 +22,7 @@ import (
 //
 //   cfnChannel := awscdk.Aws_mediatailor.NewCfnChannel(this, jsii.String("MyCfnChannel"), &CfnChannelProps{
 //   	ChannelName: jsii.String("channelName"),
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&RequestOutputItemProperty{
 //   			ManifestName: jsii.String("manifestName"),
 //   			SourceGroup: jsii.String("sourceGroup"),
@@ -35,7 +35,7 @@ import (
 //   				SuggestedPresentationDelaySeconds: jsii.Number(123),
 //   			},
 //   			HlsPlaylistSettings: &HlsPlaylistSettingsProperty{
-//   				AdMarkupType: []*string{
+//   				AdMarkupType: &[]*string{
 //   					jsii.String("adMarkupType"),
 //   				},
 //   				ManifestWindowSeconds: jsii.Number(123),
@@ -45,7 +45,7 @@ import (
 //   	PlaybackMode: jsii.String("playbackMode"),
 //
 //   	// the properties below are optional
-//   	Audiences: []*string{
+//   	Audiences: &[]*string{
 //   		jsii.String("audiences"),
 //   	},
 //   	FillerSlate: &SlateSourceProperty{
@@ -53,11 +53,11 @@ import (
 //   		VodSourceName: jsii.String("vodSourceName"),
 //   	},
 //   	LogConfiguration: &LogConfigurationForChannelProperty{
-//   		LogTypes: []*string{
+//   		LogTypes: &[]*string{
 //   			jsii.String("logTypes"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

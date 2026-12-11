@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MicrosoftAD.
-// Experimental.
 type IMicrosoftADRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MicrosoftAD resource.
-	// Experimental.
 	MicrosoftAdRef() *MicrosoftADReference
 }
 

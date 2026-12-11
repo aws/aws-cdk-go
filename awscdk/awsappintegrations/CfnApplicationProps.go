@@ -17,7 +17,7 @@ import (
 //   			AccessUrl: jsii.String("accessUrl"),
 //
 //   			// the properties below are optional
-//   			ApprovedOrigins: []*string{
+//   			ApprovedOrigins: &[]*string{
 //   				jsii.String("approvedOrigins"),
 //   			},
 //   		},
@@ -41,19 +41,19 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	IframeConfig: &IframeConfigProperty{
-//   		Allow: []*string{
+//   		Allow: &[]*string{
 //   			jsii.String("allow"),
 //   		},
-//   		Sandbox: []*string{
+//   		Sandbox: &[]*string{
 //   			jsii.String("sandbox"),
 //   		},
 //   	},
 //   	InitializationTimeout: jsii.Number(123),
 //   	IsService: jsii.Boolean(false),
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

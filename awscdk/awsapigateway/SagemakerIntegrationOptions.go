@@ -18,7 +18,7 @@ import (
 //   var vpcLink VpcLink
 //
 //   sagemakerIntegrationOptions := &SagemakerIntegrationOptions{
-//   	CacheKeyParameters: []*string{
+//   	CacheKeyParameters: &[]*string{
 //   		jsii.String("cacheKeyParameters"),
 //   	},
 //   	CacheNamespace: jsii.String("cacheNamespace"),
@@ -26,7 +26,7 @@ import (
 //   	ContentHandling: awscdk.*Aws_apigateway.ContentHandling_CONVERT_TO_BINARY,
 //   	CredentialsPassthrough: jsii.Boolean(false),
 //   	CredentialsRole: role,
-//   	IntegrationResponses: []IntegrationResponse{
+//   	IntegrationResponses: &[]IntegrationResponse{
 //   		&IntegrationResponse{
 //   			StatusCode: jsii.String("statusCode"),
 //
@@ -133,7 +133,7 @@ type SagemakerIntegrationOptions struct {
 	// via a quota increase request for your account.
 	// This increase might require a reduction in your account-level throttle quota limit.
 	//
-	// See {@link https://docs.aws.amazon.com/apigateway/latest/developerguide/limits.html Amazon API Gateway quotas} for more details.
+	// See {@link https://docs.aws.amazon.com/apigateway/latest/developerguide/limits.html | Amazon API Gateway quotas} for more details.
 	// Default: Duration.seconds(29)
 	//
 	Timeout awscdk.Duration `field:"optional" json:"timeout" yaml:"timeout"`

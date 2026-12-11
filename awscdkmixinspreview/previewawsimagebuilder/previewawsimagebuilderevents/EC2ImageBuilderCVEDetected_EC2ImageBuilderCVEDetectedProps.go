@@ -13,31 +13,31 @@ import (
 //
 //   eC2ImageBuilderCVEDetectedProps := &EC2ImageBuilderCVEDetectedProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	FindingSeverityCounts: &FindingSeverityCounts{
-//   		All: []*string{
+//   		All: &[]*string{
 //   			jsii.String("all"),
 //   		},
-//   		Critical: []*string{
+//   		Critical: &[]*string{
 //   			jsii.String("critical"),
 //   		},
-//   		High: []*string{
+//   		High: &[]*string{
 //   			jsii.String("high"),
 //   		},
-//   		Medium: []*string{
+//   		Medium: &[]*string{
 //   			jsii.String("medium"),
 //   		},
 //   	},
-//   	ResourceId: []*string{
+//   	ResourceId: &[]*string{
 //   		jsii.String("resourceId"),
 //   	},
 //   }

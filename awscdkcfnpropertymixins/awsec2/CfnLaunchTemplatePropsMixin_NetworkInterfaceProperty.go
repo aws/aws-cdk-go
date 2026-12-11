@@ -28,24 +28,24 @@ package awsec2
 //   			EnaSrdUdpEnabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Groups: []interface{}{
+//   	Groups: &[]interface{}{
 //   		jsii.String("groups"),
 //   	},
 //   	InterfaceType: jsii.String("interfaceType"),
 //   	Ipv4PrefixCount: jsii.Number(123),
-//   	Ipv4Prefixes: []interface{}{
+//   	Ipv4Prefixes: &[]interface{}{
 //   		&Ipv4PrefixSpecificationProperty{
 //   			Ipv4Prefix: jsii.String("ipv4Prefix"),
 //   		},
 //   	},
 //   	Ipv6AddressCount: jsii.Number(123),
-//   	Ipv6Addresses: []interface{}{
+//   	Ipv6Addresses: &[]interface{}{
 //   		&Ipv6AddProperty{
 //   			Ipv6Address: jsii.String("ipv6Address"),
 //   		},
 //   	},
 //   	Ipv6PrefixCount: jsii.Number(123),
-//   	Ipv6Prefixes: []interface{}{
+//   	Ipv6Prefixes: &[]interface{}{
 //   		&Ipv6PrefixSpecificationProperty{
 //   			Ipv6Prefix: jsii.String("ipv6Prefix"),
 //   		},
@@ -54,7 +54,7 @@ package awsec2
 //   	NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   	PrimaryIpv6: jsii.Boolean(false),
 //   	PrivateIpAddress: jsii.String("privateIpAddress"),
-//   	PrivateIpAddresses: []interface{}{
+//   	PrivateIpAddresses: &[]interface{}{
 //   		&PrivateIpAddProperty{
 //   			Primary: jsii.Boolean(false),
 //   			PrivateIpAddress: jsii.String("privateIpAddress"),

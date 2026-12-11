@@ -14,17 +14,17 @@ package awsbedrockagentcore
 //   mcpTargetConfigurationProperty := &McpTargetConfigurationProperty{
 //   	ApiGateway: &ApiGatewayTargetConfigurationProperty{
 //   		ApiGatewayToolConfiguration: &ApiGatewayToolConfigurationProperty{
-//   			ToolFilters: []interface{}{
+//   			ToolFilters: &[]interface{}{
 //   				&ApiGatewayToolFilterProperty{
 //   					FilterPath: jsii.String("filterPath"),
-//   					Methods: []*string{
+//   					Methods: &[]*string{
 //   						jsii.String("methods"),
 //   					},
 //   				},
 //   			},
 //
 //   			// the properties below are optional
-//   			ToolOverrides: []interface{}{
+//   			ToolOverrides: &[]interface{}{
 //   				&ApiGatewayToolOverrideProperty{
 //   					Method: jsii.String("method"),
 //   					Name: jsii.String("name"),
@@ -44,13 +44,13 @@ package awsbedrockagentcore
 //   		},
 //
 //   		// the properties below are optional
-//   		Configurations: []interface{}{
+//   		Configurations: &[]interface{}{
 //   			&ConnectorConfigurationProperty{
 //   				Name: jsii.String("name"),
 //
 //   				// the properties below are optional
 //   				Description: jsii.String("description"),
-//   				ParameterOverrides: []interface{}{
+//   				ParameterOverrides: &[]interface{}{
 //   					&ConnectorParameterOverrideProperty{
 //   						Path: jsii.String("path"),
 //
@@ -62,14 +62,14 @@ package awsbedrockagentcore
 //   				ParameterValues: parameterValues,
 //   			},
 //   		},
-//   		Enabled: []*string{
+//   		Enabled: &[]*string{
 //   			jsii.String("enabled"),
 //   		},
 //   	},
 //   	Lambda: &McpLambdaTargetConfigurationProperty{
 //   		LambdaArn: jsii.String("lambdaArn"),
 //   		ToolSchema: &ToolSchemaProperty{
-//   			InlinePayload: []interface{}{
+//   			InlinePayload: &[]interface{}{
 //   				&ToolDefinitionProperty{
 //   					Description: jsii.String("description"),
 //   					InputSchema: &SchemaDefinitionProperty{
@@ -81,7 +81,7 @@ package awsbedrockagentcore
 //   						Properties: map[string]interface{}{
 //   							"propertiesKey": schemaDefinitionProperty_,
 //   						},
-//   						Required: []*string{
+//   						Required: &[]*string{
 //   							jsii.String("required"),
 //   						},
 //   					},
@@ -97,7 +97,7 @@ package awsbedrockagentcore
 //   						Properties: map[string]interface{}{
 //   							"propertiesKey": schemaDefinitionProperty_,
 //   						},
-//   						Required: []*string{
+//   						Required: &[]*string{
 //   							jsii.String("required"),
 //   						},
 //   					},

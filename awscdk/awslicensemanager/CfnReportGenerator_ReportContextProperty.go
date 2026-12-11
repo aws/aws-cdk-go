@@ -9,10 +9,10 @@ package awslicensemanager
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   reportContextProperty := &ReportContextProperty{
-//   	LicenseAssetGroupArns: []*string{
+//   	LicenseAssetGroupArns: &[]*string{
 //   		jsii.String("licenseAssetGroupArns"),
 //   	},
-//   	LicenseConfigurationArns: []*string{
+//   	LicenseConfigurationArns: &[]*string{
 //   		jsii.String("licenseConfigurationArns"),
 //   	},
 //   	ReportEndDate: jsii.String("reportEndDate"),

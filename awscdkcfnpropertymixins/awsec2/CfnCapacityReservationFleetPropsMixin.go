@@ -26,7 +26,7 @@ import (
 //   	AllocationStrategy: jsii.String("allocationStrategy"),
 //   	EndDate: jsii.String("endDate"),
 //   	InstanceMatchCriteria: jsii.String("instanceMatchCriteria"),
-//   	InstanceTypeSpecifications: []interface{}{
+//   	InstanceTypeSpecifications: &[]interface{}{
 //   		&InstanceTypeSpecificationProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
 //   			AvailabilityZoneId: jsii.String("availabilityZoneId"),
@@ -39,10 +39,10 @@ import (
 //   	},
 //   	NoRemoveEndDate: jsii.Boolean(false),
 //   	RemoveEndDate: jsii.Boolean(false),
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&TagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

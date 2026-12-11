@@ -18,7 +18,7 @@ import (
 //   	IdentityProviderName: jsii.String("identityProviderName"),
 //   	IdentityProviderType: jsii.String("identityProviderType"),
 //   	PortalArn: jsii.String("portalArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

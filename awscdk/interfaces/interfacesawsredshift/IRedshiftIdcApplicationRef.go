@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RedshiftIdcApplication.
-// Experimental.
 type IRedshiftIdcApplicationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RedshiftIdcApplication resource.
-	// Experimental.
 	RedshiftIdcApplicationRef() *RedshiftIdcApplicationReference
 }
 

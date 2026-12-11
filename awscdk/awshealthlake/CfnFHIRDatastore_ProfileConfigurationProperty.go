@@ -9,7 +9,7 @@ package awshealthlake
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   profileConfigurationProperty := &ProfileConfigurationProperty{
-//   	DefaultProfiles: []*string{
+//   	DefaultProfiles: &[]*string{
 //   		jsii.String("defaultProfiles"),
 //   	},
 //   }

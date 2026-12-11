@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SipMediaApplication.
-// Experimental.
 type ISipMediaApplicationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SipMediaApplication resource.
-	// Experimental.
 	SipMediaApplicationRef() *SipMediaApplicationReference
 }
 

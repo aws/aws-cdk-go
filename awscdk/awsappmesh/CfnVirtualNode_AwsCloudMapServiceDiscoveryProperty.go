@@ -15,7 +15,7 @@ package awsappmesh
 //   	ServiceName: jsii.String("serviceName"),
 //
 //   	// the properties below are optional
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&AwsCloudMapInstanceAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

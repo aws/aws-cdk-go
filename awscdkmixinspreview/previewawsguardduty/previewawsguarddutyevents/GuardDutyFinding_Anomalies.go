@@ -9,7 +9,7 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   anomalies := &Anomalies{
-//   	AnomalousApIs: []*string{
+//   	AnomalousApIs: &[]*string{
 //   		jsii.String("anomalousApIs"),
 //   	},
 //   }

@@ -28,15 +28,15 @@ import (
 //   topic := sns.NewTopic(this, jsii.String("Topic"))
 //   policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 //   	AssignSids: jsii.Boolean(true),
-//   	Statements: []PolicyStatement{
+//   	Statements: &[]PolicyStatement{
 //   		iam.NewPolicyStatement(&PolicyStatementProps{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("sns:Subscribe"),
 //   			},
-//   			Principals: []IPrincipal{
+//   			Principals: &[]IPrincipal{
 //   				iam.NewAnyPrincipal(),
 //   			},
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				topic.topicArn,
 //   			},
 //   		}),
@@ -44,7 +44,7 @@ import (
 //   })
 //
 //   topicPolicy := sns.NewTopicPolicy(this, jsii.String("Policy"), &TopicPolicyProps{
-//   	Topics: []ITopic{
+//   	Topics: &[]ITopic{
 //   		topic,
 //   	},
 //   	PolicyDocument: PolicyDocument,

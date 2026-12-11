@@ -19,7 +19,7 @@ package awsresourcegroups
 //
 //   tagFilterProperty := &TagFilterProperty{
 //   	Key: jsii.String("key"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

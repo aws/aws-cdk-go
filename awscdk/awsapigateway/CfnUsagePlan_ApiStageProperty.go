@@ -13,8 +13,8 @@ package awsapigateway
 //   	Stage: jsii.String("stage"),
 //   	Throttle: map[string]interface{}{
 //   		"throttleKey": &ThrottleSettingsProperty{
-//   			"burstLimit": jsii.Number(123),
-//   			"rateLimit": jsii.Number(123),
+//   			BurstLimit: jsii.Number(123),
+//   			RateLimit: jsii.Number(123),
 //   		},
 //   	},
 //   }

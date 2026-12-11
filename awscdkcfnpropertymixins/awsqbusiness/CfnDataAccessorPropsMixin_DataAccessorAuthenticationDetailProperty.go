@@ -17,7 +17,7 @@ package awsqbusiness
 //   		},
 //   	},
 //   	AuthenticationType: jsii.String("authenticationType"),
-//   	ExternalIds: []*string{
+//   	ExternalIds: &[]*string{
 //   		jsii.String("externalIds"),
 //   	},
 //   }

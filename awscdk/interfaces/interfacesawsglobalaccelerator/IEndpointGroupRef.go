@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EndpointGroup.
-// Experimental.
 type IEndpointGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EndpointGroup resource.
-	// Experimental.
 	EndpointGroupRef() *EndpointGroupReference
 }
 

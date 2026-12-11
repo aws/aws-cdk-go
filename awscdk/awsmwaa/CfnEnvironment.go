@@ -64,10 +64,10 @@ import (
 //   	MinWebservers: jsii.Number(123),
 //   	MinWorkers: jsii.Number(123),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

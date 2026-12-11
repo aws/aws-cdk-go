@@ -10,7 +10,7 @@ package awscloudwatch
 //
 //   cfnAnomalyDetectorMixinProps := &CfnAnomalyDetectorMixinProps{
 //   	Configuration: &ConfigurationProperty{
-//   		ExcludedTimeRanges: []interface{}{
+//   		ExcludedTimeRanges: &[]interface{}{
 //   			&RangeProperty{
 //   				EndTime: jsii.String("endTime"),
 //   				StartTime: jsii.String("startTime"),
@@ -18,7 +18,7 @@ package awscloudwatch
 //   		},
 //   		MetricTimeZone: jsii.String("metricTimeZone"),
 //   	},
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&DimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -28,7 +28,7 @@ package awscloudwatch
 //   		PeriodicSpikes: jsii.Boolean(false),
 //   	},
 //   	MetricMathAnomalyDetector: &MetricMathAnomalyDetectorProperty{
-//   		MetricDataQueries: []interface{}{
+//   		MetricDataQueries: &[]interface{}{
 //   			&MetricDataQueryProperty{
 //   				AccountId: jsii.String("accountId"),
 //   				Expression: jsii.String("expression"),
@@ -36,7 +36,7 @@ package awscloudwatch
 //   				Label: jsii.String("label"),
 //   				MetricStat: &MetricStatProperty{
 //   					Metric: &MetricProperty{
-//   						Dimensions: []interface{}{
+//   						Dimensions: &[]interface{}{
 //   							&DimensionProperty{
 //   								Name: jsii.String("name"),
 //   								Value: jsii.String("value"),
@@ -58,7 +58,7 @@ package awscloudwatch
 //   	Namespace: jsii.String("namespace"),
 //   	SingleMetricAnomalyDetector: &SingleMetricAnomalyDetectorProperty{
 //   		AccountId: jsii.String("accountId"),
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&DimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

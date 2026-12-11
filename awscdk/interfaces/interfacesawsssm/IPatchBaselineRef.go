@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PatchBaseline.
-// Experimental.
 type IPatchBaselineRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PatchBaseline resource.
-	// Experimental.
 	PatchBaselineRef() *PatchBaselineReference
 }
 

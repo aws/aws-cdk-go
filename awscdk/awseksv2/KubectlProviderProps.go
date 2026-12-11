@@ -35,13 +35,13 @@ import (
 //   		"environmentKey": jsii.String("environment"),
 //   	},
 //   	Memory: size,
-//   	PrivateSubnets: []ISubnet{
+//   	PrivateSubnets: &[]ISubnet{
 //   		subnet,
 //   	},
 //   	RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 //   	Role: role,
 //   	SecurityGroup: securityGroup,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }
@@ -54,6 +54,9 @@ type KubectlProviderProps struct {
 	//
 	AwscliLayer awslambda.ILayerVersion `field:"optional" json:"awscliLayer" yaml:"awscliLayer"`
 	// Custom environment variables when running `kubectl` against this cluster.
+	//
+	// `AWS_URL_SUFFIX` is reserved: the provider always sets it to the stack's URL suffix
+	// and ignores any value given here.
 	// Default: - No custom environment variables.
 	//
 	Environment *map[string]*string `field:"optional" json:"environment" yaml:"environment"`

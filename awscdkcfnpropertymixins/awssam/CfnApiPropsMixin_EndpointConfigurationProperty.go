@@ -8,7 +8,7 @@ package awssam
 //
 //   endpointConfigurationProperty := &EndpointConfigurationProperty{
 //   	Type: jsii.String("type"),
-//   	VpcEndpointIds: []*string{
+//   	VpcEndpointIds: &[]*string{
 //   		jsii.String("vpcEndpointIds"),
 //   	},
 //   }

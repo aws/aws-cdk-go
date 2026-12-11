@@ -83,7 +83,7 @@ gitHubSource := codebuild.Source_GitHub(&GitHubSourceProps{
 	 // optional, default: true if `webhookFilters` were provided, false otherwise
 	WebhookTriggersBatchBuild: jsii.Boolean(true),
 	 // optional, default is false
-	WebhookFilters: []FilterGroup{
+	WebhookFilters: &[]FilterGroup{
 		codebuild.FilterGroup_InEventOf(codebuild.EventAction_PUSH).AndBranchIs(jsii.String("main")).AndCommitMessageIs(jsii.String("the commit message")),
 		codebuild.FilterGroup_*InEventOf(codebuild.EventAction_RELEASED).*AndBranchIs(jsii.String("main")),
 	},
@@ -98,7 +98,7 @@ gitHubSource := codebuild.Source_GitHub(&GitHubSourceProps{
 	Owner: jsii.String("aws"),
 	WebhookTriggersBatchBuild: jsii.Boolean(true),
 	 // optional, default is false
-	WebhookFilters: []FilterGroup{
+	WebhookFilters: &[]FilterGroup{
 		codebuild.FilterGroup_InEventOf(codebuild.EventAction_WORKFLOW_JOB_QUEUED).AndRepositoryNameIs(jsii.String("aws-.*")).AndRepositoryNameIsNot(jsii.String("aws-cdk-lib")),
 	},
 })
@@ -1004,13 +1004,13 @@ var bucket Bucket
 
 
 project := codebuild.NewProject(this, jsii.String("MyProject"), &ProjectProps{
-	SecondarySources: []ISource{
+	SecondarySources: &[]ISource{
 		codebuild.Source_CodeCommit(&CodeCommitSourceProps{
 			Identifier: jsii.String("source2"),
 			Repository: repo,
 		}),
 	},
-	SecondaryArtifacts: []IArtifacts{
+	SecondaryArtifacts: &[]IArtifacts{
 		codebuild.Artifacts_S3(&S3ArtifactsProps{
 			Identifier: jsii.String("artifact2"),
 			Bucket: bucket,
@@ -1121,7 +1121,7 @@ codebuild.NewProject(this, jsii.String("MyProject"), &ProjectProps{
 	BuildSpec: codebuild.BuildSpec_FromObject(map[string]interface{}{
 		"version": jsii.String("0.2"),
 	}),
-	FileSystemLocations: []IFileSystemLocation{
+	FileSystemLocations: &[]IFileSystemLocation{
 		codebuild.FileSystemLocation_Efs(&EfsFileSystemLocationProps{
 			Identifier: jsii.String("myidentifier2"),
 			Location: jsii.String("myclodation.mydnsroot.com:/loc"),

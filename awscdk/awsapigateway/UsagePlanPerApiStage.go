@@ -11,7 +11,7 @@ package awsapigateway
 //
 //   plan.AddApiStage(&UsagePlanPerApiStage{
 //   	Stage: api.DeploymentStage,
-//   	Throttle: []ThrottlingPerMethod{
+//   	Throttle: &[]ThrottlingPerMethod{
 //   		&ThrottlingPerMethod{
 //   			Method: echoMethod,
 //   			Throttle: &ThrottleSettings{

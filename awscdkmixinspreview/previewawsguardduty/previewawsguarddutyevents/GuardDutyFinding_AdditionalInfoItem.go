@@ -9,16 +9,16 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   additionalInfoItem := &AdditionalInfoItem{
-//   	Count: []*string{
+//   	Count: &[]*string{
 //   		jsii.String("count"),
 //   	},
-//   	FirstSeen: []*string{
+//   	FirstSeen: &[]*string{
 //   		jsii.String("firstSeen"),
 //   	},
-//   	LastSeen: []*string{
+//   	LastSeen: &[]*string{
 //   		jsii.String("lastSeen"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

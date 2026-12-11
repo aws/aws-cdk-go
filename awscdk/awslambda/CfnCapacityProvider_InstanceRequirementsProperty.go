@@ -9,13 +9,13 @@ package awslambda
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   instanceRequirementsProperty := &InstanceRequirementsProperty{
-//   	AllowedInstanceTypes: []*string{
+//   	AllowedInstanceTypes: &[]*string{
 //   		jsii.String("allowedInstanceTypes"),
 //   	},
-//   	Architectures: []*string{
+//   	Architectures: &[]*string{
 //   		jsii.String("architectures"),
 //   	},
-//   	ExcludedInstanceTypes: []*string{
+//   	ExcludedInstanceTypes: &[]*string{
 //   		jsii.String("excludedInstanceTypes"),
 //   	},
 //   }

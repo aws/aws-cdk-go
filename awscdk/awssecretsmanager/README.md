@@ -274,7 +274,7 @@ Secrets can be replicated to multiple regions by specifying `replicaRegions`:
 var myKey Key
 
 secretsmanager.NewSecret(this, jsii.String("Secret"), &SecretProps{
-	ReplicaRegions: []ReplicaRegion{
+	ReplicaRegions: &[]ReplicaRegion{
 		&ReplicaRegion{
 			Region: jsii.String("eu-west-1"),
 		},

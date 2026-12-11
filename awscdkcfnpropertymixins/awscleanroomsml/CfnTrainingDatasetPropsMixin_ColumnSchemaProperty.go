@@ -10,7 +10,7 @@ package awscleanroomsml
 //
 //   columnSchemaProperty := &ColumnSchemaProperty{
 //   	ColumnName: jsii.String("columnName"),
-//   	ColumnTypes: []*string{
+//   	ColumnTypes: &[]*string{
 //   		jsii.String("columnTypes"),
 //   	},
 //   }

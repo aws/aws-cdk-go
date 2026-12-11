@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SequenceStore.
-// Experimental.
 type ISequenceStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SequenceStore resource.
-	// Experimental.
 	SequenceStoreRef() *SequenceStoreReference
 }
 

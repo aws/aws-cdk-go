@@ -13,7 +13,7 @@ package awsquicksight
 //   	NullOption: jsii.String("nullOption"),
 //
 //   	// the properties below are optional
-//   	CategoryValues: []*string{
+//   	CategoryValues: &[]*string{
 //   		jsii.String("categoryValues"),
 //   	},
 //   	SelectAllOptions: jsii.String("selectAllOptions"),

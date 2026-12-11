@@ -9,13 +9,13 @@ package previewawselasticloadbalancingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem := &RequestParametersItem{
-//   	InstancePort: []*string{
+//   	InstancePort: &[]*string{
 //   		jsii.String("instancePort"),
 //   	},
-//   	LoadBalancerPort: []*string{
+//   	LoadBalancerPort: &[]*string{
 //   		jsii.String("loadBalancerPort"),
 //   	},
-//   	Protocol: []*string{
+//   	Protocol: &[]*string{
 //   		jsii.String("protocol"),
 //   	},
 //   }

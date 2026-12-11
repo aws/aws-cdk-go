@@ -33,7 +33,7 @@ import (
 //   	Credentials: &Credentials{
 //   		Role: taskRole,
 //   	},
-//   	ExecutionParameters: []*string{
+//   	ExecutionParameters: &[]*string{
 //   		jsii.String("executionParameters"),
 //   	},
 //   	Heartbeat: cdk.Duration_Minutes(jsii.Number(30)),

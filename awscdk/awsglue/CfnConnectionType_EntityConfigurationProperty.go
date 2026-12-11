@@ -11,27 +11,27 @@ package awsglue
 //   entityConfigurationProperty := &EntityConfigurationProperty{
 //   	Schema: map[string]interface{}{
 //   		"schemaKey": &FieldDefinitionProperty{
-//   			"fieldDataType": jsii.String("fieldDataType"),
-//   			"name": jsii.String("name"),
+//   			FieldDataType: jsii.String("fieldDataType"),
+//   			Name: jsii.String("name"),
 //
 //   			// the properties below are optional
-//   			"filterOverrides": &FilterOverridesProperty{
-//   				"betweenConfiguration": &BetweenConfigurationProperty{
-//   					"highBoundKey": jsii.String("highBoundKey"),
-//   					"lowBoundKey": jsii.String("lowBoundKey"),
-//   					"template": jsii.String("template"),
+//   			FilterOverrides: &FilterOverridesProperty{
+//   				BetweenConfiguration: &BetweenConfigurationProperty{
+//   					HighBoundKey: jsii.String("highBoundKey"),
+//   					LowBoundKey: jsii.String("lowBoundKey"),
+//   					Template: jsii.String("template"),
 //   				},
-//   				"dateTimeFormat": jsii.String("dateTimeFormat"),
-//   				"fieldName": jsii.String("fieldName"),
-//   				"operatorMappings": map[string]*string{
+//   				DateTimeFormat: jsii.String("dateTimeFormat"),
+//   				FieldName: jsii.String("fieldName"),
+//   				OperatorMappings: map[string]*string{
 //   					"operatorMappingsKey": jsii.String("operatorMappings"),
 //   				},
 //   			},
-//   			"isNullable": jsii.Boolean(false),
-//   			"isOrderable": jsii.Boolean(false),
-//   			"isPartitionable": jsii.Boolean(false),
-//   			"isQueryable": jsii.Boolean(false),
-//   			"responseDateFormat": jsii.String("responseDateFormat"),
+//   			IsNullable: jsii.Boolean(false),
+//   			IsOrderable: jsii.Boolean(false),
+//   			IsPartitionable: jsii.Boolean(false),
+//   			IsQueryable: jsii.Boolean(false),
+//   			ResponseDateFormat: jsii.String("responseDateFormat"),
 //   		},
 //   	},
 //   	SourceConfiguration: &SourceConfigurationProperty{
@@ -102,14 +102,14 @@ package awsglue
 //   			},
 //   		},
 //   		RequestMethod: jsii.String("requestMethod"),
-//   		RequestParameters: []interface{}{
+//   		RequestParameters: &[]interface{}{
 //   			&ConnectorPropertyProperty{
 //   				Name: jsii.String("name"),
 //   				PropertyType: jsii.String("propertyType"),
 //   				Required: jsii.Boolean(false),
 //
 //   				// the properties below are optional
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				DefaultValue: jsii.String("defaultValue"),

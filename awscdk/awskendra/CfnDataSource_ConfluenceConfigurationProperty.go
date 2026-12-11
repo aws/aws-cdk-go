@@ -15,7 +15,7 @@ package awskendra
 //
 //   	// the properties below are optional
 //   	AttachmentConfiguration: &ConfluenceAttachmentConfigurationProperty{
-//   		AttachmentFieldMappings: []interface{}{
+//   		AttachmentFieldMappings: &[]interface{}{
 //   			&ConfluenceAttachmentToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -27,7 +27,7 @@ package awskendra
 //   		CrawlAttachments: jsii.Boolean(false),
 //   	},
 //   	BlogConfiguration: &ConfluenceBlogConfigurationProperty{
-//   		BlogFieldMappings: []interface{}{
+//   		BlogFieldMappings: &[]interface{}{
 //   			&ConfluenceBlogToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -37,14 +37,14 @@ package awskendra
 //   			},
 //   		},
 //   	},
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   	PageConfiguration: &ConfluencePageConfigurationProperty{
-//   		PageFieldMappings: []interface{}{
+//   		PageFieldMappings: &[]interface{}{
 //   			&ConfluencePageToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -57,13 +57,13 @@ package awskendra
 //   	SpaceConfiguration: &ConfluenceSpaceConfigurationProperty{
 //   		CrawlArchivedSpaces: jsii.Boolean(false),
 //   		CrawlPersonalSpaces: jsii.Boolean(false),
-//   		ExcludeSpaces: []*string{
+//   		ExcludeSpaces: &[]*string{
 //   			jsii.String("excludeSpaces"),
 //   		},
-//   		IncludeSpaces: []*string{
+//   		IncludeSpaces: &[]*string{
 //   			jsii.String("includeSpaces"),
 //   		},
-//   		SpaceFieldMappings: []interface{}{
+//   		SpaceFieldMappings: &[]interface{}{
 //   			&ConfluenceSpaceToIndexFieldMappingProperty{
 //   				DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   				IndexFieldName: jsii.String("indexFieldName"),
@@ -74,10 +74,10 @@ package awskendra
 //   		},
 //   	},
 //   	VpcConfiguration: &DataSourceVpcConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

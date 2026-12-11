@@ -50,7 +50,7 @@ package awsconnectcampaignsv2
 //   				BandwidthAllocation: jsii.Number(123),
 //   			},
 //   			PreviewConfig: &PreviewConfigProperty{
-//   				AgentActions: []*string{
+//   				AgentActions: &[]*string{
 //   					jsii.String("agentActions"),
 //   				},
 //   				BandwidthAllocation: jsii.Number(123),

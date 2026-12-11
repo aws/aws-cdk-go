@@ -12,27 +12,27 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   storageGatewayFileUploadEventProps := &StorageGatewayFileUploadEventProps{
-//   	Completed: []*string{
+//   	Completed: &[]*string{
 //   		jsii.String("completed"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventType: []*string{
+//   	EventType: &[]*string{
 //   		jsii.String("eventType"),
 //   	},
-//   	NotificationId: []*string{
+//   	NotificationId: &[]*string{
 //   		jsii.String("notificationId"),
 //   	},
-//   	RequestReceived: []*string{
+//   	RequestReceived: &[]*string{
 //   		jsii.String("requestReceived"),
 //   	},
 //   }

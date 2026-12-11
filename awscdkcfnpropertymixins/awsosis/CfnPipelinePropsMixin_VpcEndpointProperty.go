@@ -12,10 +12,10 @@ package awsosis
 //   	VpcEndpointId: jsii.String("vpcEndpointId"),
 //   	VpcId: jsii.String("vpcId"),
 //   	VpcOptions: &VpcOptionsProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcAttachmentOptions: &VpcAttachmentOptionsProperty{

@@ -12,14 +12,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSnapshotScheduleProps := &CfnSnapshotScheduleProps{
-//   	ScheduleDefinitions: []*string{
+//   	ScheduleDefinitions: &[]*string{
 //   		jsii.String("scheduleDefinitions"),
 //   	},
 //   	ScheduleIdentifier: jsii.String("scheduleIdentifier"),
 //
 //   	// the properties below are optional
 //   	ScheduleDescription: jsii.String("scheduleDescription"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

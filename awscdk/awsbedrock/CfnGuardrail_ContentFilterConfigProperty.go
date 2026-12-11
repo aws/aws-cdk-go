@@ -27,12 +27,12 @@ package awsbedrock
 //   	// the properties below are optional
 //   	InputAction: jsii.String("inputAction"),
 //   	InputEnabled: jsii.Boolean(false),
-//   	InputModalities: []*string{
+//   	InputModalities: &[]*string{
 //   		jsii.String("inputModalities"),
 //   	},
 //   	OutputAction: jsii.String("outputAction"),
 //   	OutputEnabled: jsii.Boolean(false),
-//   	OutputModalities: []*string{
+//   	OutputModalities: &[]*string{
 //   		jsii.String("outputModalities"),
 //   	},
 //   }

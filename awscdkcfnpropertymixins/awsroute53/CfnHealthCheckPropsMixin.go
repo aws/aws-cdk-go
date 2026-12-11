@@ -42,19 +42,21 @@ import (
 //   			Name: jsii.String("name"),
 //   			Region: jsii.String("region"),
 //   		},
-//   		ChildHealthChecks: []interface{}{
+//   		ChildHealthChecks: &[]interface{}{
 //   			jsii.String("childHealthChecks"),
 //   		},
 //   		EnableSni: jsii.Boolean(false),
+//   		EndpointType: jsii.String("endpointType"),
 //   		FailureThreshold: jsii.Number(123),
 //   		FullyQualifiedDomainName: jsii.String("fullyQualifiedDomainName"),
+//   		HealthCheckSourceId: jsii.String("healthCheckSourceId"),
 //   		HealthThreshold: jsii.Number(123),
 //   		InsufficientDataHealthStatus: jsii.String("insufficientDataHealthStatus"),
 //   		Inverted: jsii.Boolean(false),
 //   		IpAddress: jsii.String("ipAddress"),
 //   		MeasureLatency: jsii.Boolean(false),
 //   		Port: jsii.Number(123),
-//   		Regions: []*string{
+//   		Regions: &[]*string{
 //   			jsii.String("regions"),
 //   		},
 //   		RequestInterval: jsii.Number(123),
@@ -63,7 +65,7 @@ import (
 //   		SearchString: jsii.String("searchString"),
 //   		Type: jsii.String("type"),
 //   	},
-//   	HealthCheckTags: []HealthCheckTagProperty{
+//   	HealthCheckTags: &[]HealthCheckTagProperty{
 //   		&HealthCheckTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -5,8 +5,10 @@ import (
 )
 type Type__awscdkCfnResource = awscdk.CfnResource
 type Type__awscdkIInspectable = awscdk.IInspectable
-type Type__interfacesawsodbICloudAutonomousVmClusterRef = interfacesawsodb.ICloudAutonomousVmClusterRef
+type Type__interfacesawsodbIAutonomousDatabaseRef = interfacesawsodb.IAutonomousDatabaseRef
 type Type__awscdkITaggableV2 = awscdk.ITaggableV2
+type Type__interfacesawsodbIAutonomousDatabaseBackupRef = interfacesawsodb.IAutonomousDatabaseBackupRef
+type Type__interfacesawsodbICloudAutonomousVmClusterRef = interfacesawsodb.ICloudAutonomousVmClusterRef
 type Type__interfacesawsodbICloudExadataInfrastructureRef = interfacesawsodb.ICloudExadataInfrastructureRef
 type Type__interfacesawsodbICloudVmClusterRef = interfacesawsodb.ICloudVmClusterRef
 type Type__interfacesawsodbIOdbNetworkRef = interfacesawsodb.IOdbNetworkRef

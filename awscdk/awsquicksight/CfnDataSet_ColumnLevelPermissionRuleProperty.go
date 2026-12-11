@@ -11,10 +11,10 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   columnLevelPermissionRuleProperty := &ColumnLevelPermissionRuleProperty{
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
-//   	Principals: []*string{
+//   	Principals: &[]*string{
 //   		jsii.String("principals"),
 //   	},
 //   }

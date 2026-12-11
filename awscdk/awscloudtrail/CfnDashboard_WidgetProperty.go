@@ -12,7 +12,7 @@ package awscloudtrail
 //   	QueryStatement: jsii.String("queryStatement"),
 //
 //   	// the properties below are optional
-//   	QueryParameters: []*string{
+//   	QueryParameters: &[]*string{
 //   		jsii.String("queryParameters"),
 //   	},
 //   	ViewProperties: map[string]*string{

@@ -14,9 +14,9 @@ package awsentityresolution
 //
 //   	// the properties below are optional
 //   	RuleDefinitionType: jsii.String("ruleDefinitionType"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
-//   			MatchingKeys: []*string{
+//   			MatchingKeys: &[]*string{
 //   				jsii.String("matchingKeys"),
 //   			},
 //   			RuleName: jsii.String("ruleName"),

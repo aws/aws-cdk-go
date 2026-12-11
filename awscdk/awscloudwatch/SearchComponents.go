@@ -9,7 +9,7 @@ package awscloudwatch
 //
 //   dashboard := cw.NewDashboard(this, jsii.String("Dash"), &DashboardProps{
 //   	DefaultInterval: awscdk.Duration_Days(jsii.Number(7)),
-//   	Variables: []IVariable{
+//   	Variables: &[]IVariable{
 //   		cw.NewDashboardVariable(&DashboardVariableOptions{
 //   			Id: jsii.String("functionName"),
 //   			Type: cw.VariableType_PATTERN,
@@ -19,7 +19,7 @@ package awscloudwatch
 //   			// equivalent to cw.Values.fromSearch('{AWS/Lambda,FunctionName} MetricName=\"Duration\"', 'FunctionName')
 //   			Values: cw.Values_FromSearchComponents(&SearchComponents{
 //   				Namespace: jsii.String("AWS/Lambda"),
-//   				Dimensions: []*string{
+//   				Dimensions: &[]*string{
 //   					jsii.String("FunctionName"),
 //   				},
 //   				MetricName: jsii.String("Duration"),

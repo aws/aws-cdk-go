@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GatewayRateLimit.
-// Experimental.
 type IGatewayRateLimitRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GatewayRateLimit resource.
-	// Experimental.
 	GatewayRateLimitRef() *GatewayRateLimitReference
 }
 

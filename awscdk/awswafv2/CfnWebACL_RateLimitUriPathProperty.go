@@ -11,7 +11,7 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   rateLimitUriPathProperty := &RateLimitUriPathProperty{
-//   	TextTransformations: []interface{}{
+//   	TextTransformations: &[]interface{}{
 //   		&TextTransformationProperty{
 //   			Priority: jsii.Number(123),
 //   			Type: jsii.String("type"),

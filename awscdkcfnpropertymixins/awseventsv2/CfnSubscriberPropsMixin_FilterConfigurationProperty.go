@@ -11,7 +11,7 @@ package awseventsv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   filterConfigurationProperty := &FilterConfigurationProperty{
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&FilterProperty{
 //   			Pattern: jsii.String("pattern"),
 //   			Scope: jsii.String("scope"),

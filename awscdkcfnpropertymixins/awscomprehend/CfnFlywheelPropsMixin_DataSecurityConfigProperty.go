@@ -13,10 +13,10 @@ package awscomprehend
 //   	ModelKmsKeyId: jsii.String("modelKmsKeyId"),
 //   	VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

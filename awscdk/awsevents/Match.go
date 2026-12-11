@@ -24,7 +24,7 @@ import (
 //   		},
 //
 //   		// If you prefer, you can use a low level array of strings, as directly consumed by EventBridge
-//   		Source: []*string{
+//   		Source: &[]*string{
 //   			jsii.String("aws.s3"),
 //   		},
 //

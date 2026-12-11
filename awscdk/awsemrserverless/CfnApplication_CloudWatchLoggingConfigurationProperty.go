@@ -15,10 +15,10 @@ package awsemrserverless
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   	LogGroupName: jsii.String("logGroupName"),
 //   	LogStreamNamePrefix: jsii.String("logStreamNamePrefix"),
-//   	LogTypeMap: []interface{}{
+//   	LogTypeMap: &[]interface{}{
 //   		&LogTypeMapKeyValuePairProperty{
 //   			Key: jsii.String("key"),
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

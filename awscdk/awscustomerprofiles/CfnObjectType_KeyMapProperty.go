@@ -10,12 +10,12 @@ package awscustomerprofiles
 //
 //   keyMapProperty := &KeyMapProperty{
 //   	Name: jsii.String("name"),
-//   	ObjectTypeKeyList: []interface{}{
+//   	ObjectTypeKeyList: &[]interface{}{
 //   		&ObjectTypeKeyProperty{
-//   			FieldNames: []*string{
+//   			FieldNames: &[]*string{
 //   				jsii.String("fieldNames"),
 //   			},
-//   			StandardIdentifiers: []*string{
+//   			StandardIdentifiers: &[]*string{
 //   				jsii.String("standardIdentifiers"),
 //   			},
 //   		},

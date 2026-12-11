@@ -12,7 +12,7 @@ package awscloudwatch
 //
 //   singleMetricAnomalyDetectorProperty := &SingleMetricAnomalyDetectorProperty{
 //   	AccountId: jsii.String("accountId"),
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&DimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

@@ -34,13 +34,23 @@ import (
 //   	PeerRegion: jsii.String("peerRegion"),
 //   	PeerRoleArn: jsii.String("peerRoleArn"),
 //   	PeerVpcId: jsii.String("peerVpcId"),
-//   	Tags: []CfnTag{
+//   	PeerVpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
+//   	},
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcId: jsii.String("vpcId"),
+//   	VpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
+//   	},
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,
 //   })

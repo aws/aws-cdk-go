@@ -16,13 +16,13 @@ package awskendra
 //   	DocumentsMetadataConfiguration: &DocumentsMetadataConfigurationProperty{
 //   		S3Prefix: jsii.String("s3Prefix"),
 //   	},
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
-//   	InclusionPrefixes: []*string{
+//   	InclusionPrefixes: &[]*string{
 //   		jsii.String("inclusionPrefixes"),
 //   	},
 //   }

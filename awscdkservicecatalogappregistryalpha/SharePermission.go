@@ -9,7 +9,7 @@ package awscdkservicecatalogappregistryalpha
 //
 //   application.shareApplication(jsii.String("MyShareId"), &ShareOptions{
 //   	Name: jsii.String("MyShare"),
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("123456789012"),
 //   		jsii.String("234567890123"),
 //   	},

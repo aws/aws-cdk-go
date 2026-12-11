@@ -12,16 +12,17 @@ package awsdatazone
 //   	Description: jsii.String("description"),
 //   	DomainIdentifier: jsii.String("domainIdentifier"),
 //   	DomainUnitId: jsii.String("domainUnitId"),
-//   	GlossaryTerms: []*string{
+//   	GlossaryTerms: &[]*string{
 //   		jsii.String("glossaryTerms"),
 //   	},
-//   	MembershipAssignments: []interface{}{
+//   	MembershipAssignments: &[]interface{}{
 //   		&ProjectMembershipAssignmentProperty{
 //   			Designation: jsii.String("designation"),
 //   			Member: &MemberProperty{
 //   				GroupIdentifier: jsii.String("groupIdentifier"),
 //   				UserIdentifier: jsii.String("userIdentifier"),
 //   			},
+//   			UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
@@ -29,17 +30,17 @@ package awsdatazone
 //   	ProjectExecutionRole: jsii.String("projectExecutionRole"),
 //   	ProjectProfileId: jsii.String("projectProfileId"),
 //   	ProjectProfileVersion: jsii.String("projectProfileVersion"),
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	UserParameters: []interface{}{
+//   	UserParameters: &[]interface{}{
 //   		&EnvironmentConfigurationUserParameterProperty{
 //   			EnvironmentConfigurationName: jsii.String("environmentConfigurationName"),
 //   			EnvironmentId: jsii.String("environmentId"),
-//   			EnvironmentParameters: []interface{}{
+//   			EnvironmentParameters: &[]interface{}{
 //   				&EnvironmentParameterProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),

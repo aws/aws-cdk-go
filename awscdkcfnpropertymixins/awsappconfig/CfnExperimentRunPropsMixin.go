@@ -25,7 +25,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	ExperimentDefinitionIdentifier: jsii.String("experimentDefinitionIdentifier"),
 //   	ExposurePercentage: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

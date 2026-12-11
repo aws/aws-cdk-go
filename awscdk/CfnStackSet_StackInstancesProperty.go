@@ -11,20 +11,20 @@ package awscdk
 //   stackInstancesProperty := &StackInstancesProperty{
 //   	DeploymentTargets: &DeploymentTargetsProperty{
 //   		AccountFilterType: jsii.String("accountFilterType"),
-//   		Accounts: []*string{
+//   		Accounts: &[]*string{
 //   			jsii.String("accounts"),
 //   		},
 //   		AccountsUrl: jsii.String("accountsUrl"),
-//   		OrganizationalUnitIds: []*string{
+//   		OrganizationalUnitIds: &[]*string{
 //   			jsii.String("organizationalUnitIds"),
 //   		},
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //
 //   	// the properties below are optional
-//   	ParameterOverrides: []interface{}{
+//   	ParameterOverrides: &[]interface{}{
 //   		&ParameterProperty{
 //   			ParameterKey: jsii.String("parameterKey"),
 //   			ParameterValue: jsii.String("parameterValue"),

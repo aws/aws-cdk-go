@@ -18,16 +18,16 @@ package awsamplifyuibuilder
 //   	Field: jsii.String("field"),
 //   	Key: jsii.String("key"),
 //   	Model: jsii.String("model"),
-//   	Predicates: []interface{}{
+//   	Predicates: &[]interface{}{
 //   		&PredicateProperty{
-//   			And: []interface{}{
+//   			And: &[]interface{}{
 //   				predicateProperty_,
 //   			},
 //   			Field: jsii.String("field"),
 //   			Operand: jsii.String("operand"),
 //   			OperandType: jsii.String("operandType"),
 //   			Operator: jsii.String("operator"),
-//   			Or: []interface{}{
+//   			Or: &[]interface{}{
 //   				predicateProperty_,
 //   			},
 //   		},

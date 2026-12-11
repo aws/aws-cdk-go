@@ -9,9 +9,9 @@ package awsiotevents
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   onInputProperty := &OnInputProperty{
-//   	Events: []interface{}{
+//   	Events: &[]interface{}{
 //   		&EventProperty{
-//   			Actions: []interface{}{
+//   			Actions: &[]interface{}{
 //   				&ActionProperty{
 //   					ClearTimer: &ClearTimerProperty{
 //   						TimerName: jsii.String("timerName"),
@@ -119,9 +119,9 @@ package awsiotevents
 //   			EventName: jsii.String("eventName"),
 //   		},
 //   	},
-//   	TransitionEvents: []interface{}{
+//   	TransitionEvents: &[]interface{}{
 //   		&TransitionEventProperty{
-//   			Actions: []interface{}{
+//   			Actions: &[]interface{}{
 //   				&ActionProperty{
 //   					ClearTimer: &ClearTimerProperty{
 //   						TimerName: jsii.String("timerName"),

@@ -19,13 +19,13 @@ import (
 //   var subnetRef ISubnetRef
 //
 //   cdiInputProps := &CdiInputProps{
-//   	Subnets: []ISubnetRef{
+//   	Subnets: &[]ISubnetRef{
 //   		subnetRef,
 //   	},
 //
 //   	// the properties below are optional
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroupRef{
+//   	SecurityGroups: &[]ISecurityGroupRef{
 //   		securityGroupRef,
 //   	},
 //   }

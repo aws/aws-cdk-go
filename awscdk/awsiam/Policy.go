@@ -25,12 +25,12 @@ import (
 //
 //   // provide permissions to describe the user pool scoped to the ARN the user pool
 //   postAuthFn.Role.AttachInlinePolicy(iam.NewPolicy(this, jsii.String("userpool-policy"), &PolicyProps{
-//   	Statements: []PolicyStatement{
+//   	Statements: &[]PolicyStatement{
 //   		iam.NewPolicyStatement(&PolicyStatementProps{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("cognito-idp:DescribeUserPool"),
 //   			},
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				userpool.UserPoolArn,
 //   			},
 //   		}),

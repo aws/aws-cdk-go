@@ -15,7 +15,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   deploymentAlarmsProperty := &DeploymentAlarmsProperty{
-//   	AlarmNames: []interface{}{
+//   	AlarmNames: &[]interface{}{
 //   		jsii.String("alarmNames"),
 //   	},
 //   	Enable: jsii.Boolean(false),

@@ -11,7 +11,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   oidcMemberDefinitionProperty := &OidcMemberDefinitionProperty{
-//   	OidcGroups: []*string{
+//   	OidcGroups: &[]*string{
 //   		jsii.String("oidcGroups"),
 //   	},
 //   }

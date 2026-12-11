@@ -11,7 +11,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   supplementalDataStorageConfigurationProperty := &SupplementalDataStorageConfigurationProperty{
-//   	SupplementalDataStorageLocations: []interface{}{
+//   	SupplementalDataStorageLocations: &[]interface{}{
 //   		&SupplementalDataStorageLocationProperty{
 //   			S3Location: &S3LocationProperty{
 //   				Uri: jsii.String("uri"),

@@ -58,7 +58,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -87,7 +87,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -133,7 +133,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 	PointInTimeRecoverySpecification: &PointInTimeRecoverySpecification{
 		PointInTimeRecoveryEnabled: jsii.Boolean(true),
 	},
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 			TableClass: dynamodb.TableClass_STANDARD_INFREQUENT_ACCESS,
@@ -173,7 +173,7 @@ func newFooStack(scope Construct, id *string, props StackProps) *fooStack {
 			Name: jsii.String("pk"),
 			Type: dynamodb.AttributeType_STRING,
 		},
-		Replicas: []ReplicaTableProps{
+		Replicas: &[]ReplicaTableProps{
 			&ReplicaTableProps{
 				Region: jsii.String("us-east-1"),
 			},
@@ -382,7 +382,7 @@ mrscTable := dynamodb.NewTableV2(stack, jsii.String("MRSCTable"), &TablePropsV2{
 		Type: dynamodb.AttributeType_STRING,
 	},
 	MultiRegionConsistency: dynamodb.MultiRegionConsistency_STRONG,
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -412,7 +412,7 @@ mrscTable := dynamodb.NewTableV2(stack, jsii.String("MRSCTable"), &TablePropsV2{
 		Type: dynamodb.AttributeType_STRING,
 	},
 	MultiRegionConsistency: dynamodb.MultiRegionConsistency_STRONG,
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -512,7 +512,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 			MaxCapacity: jsii.Number(15),
 		}),
 	}),
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -630,7 +630,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 		Type: dynamodb.AttributeType_STRING,
 	},
 	Encryption: dynamodb.TableEncryptionV2_CustomerManagedKey(tableKey, replicaKeyArns),
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -666,7 +666,7 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	GlobalSecondaryIndexes: []GlobalSecondaryIndexPropsV2{
+	GlobalSecondaryIndexes: &[]GlobalSecondaryIndexPropsV2{
 		&GlobalSecondaryIndexPropsV2{
 			IndexName: jsii.String("gsi"),
 			PartitionKey: &Attribute{
@@ -700,10 +700,10 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	GlobalSecondaryIndexes: []GlobalSecondaryIndexPropsV2{
+	GlobalSecondaryIndexes: &[]GlobalSecondaryIndexPropsV2{
 		&GlobalSecondaryIndexPropsV2{
 			IndexName: jsii.String("multi-attribute-gsi"),
-			PartitionKeys: []Attribute{
+			PartitionKeys: &[]Attribute{
 				&Attribute{
 					Name: jsii.String("gsi_pk1"),
 					Type: dynamodb.AttributeType_STRING,
@@ -713,7 +713,7 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 					Type: dynamodb.AttributeType_NUMBER,
 				},
 			},
-			SortKeys: []Attribute{
+			SortKeys: &[]Attribute{
 				&Attribute{
 					Name: jsii.String("gsi_sk1"),
 					Type: dynamodb.AttributeType_STRING,
@@ -736,7 +736,7 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	GlobalSecondaryIndexes: []GlobalSecondaryIndexPropsV2{
+	GlobalSecondaryIndexes: &[]GlobalSecondaryIndexPropsV2{
 		&GlobalSecondaryIndexPropsV2{
 			IndexName: jsii.String("gsi1"),
 			PartitionKey: &Attribute{
@@ -758,7 +758,7 @@ table.AddGlobalSecondaryIndex(&GlobalSecondaryIndexPropsV2{
 // Add a GSI with multi-attribute keys
 table.AddGlobalSecondaryIndex(&GlobalSecondaryIndexPropsV2{
 	IndexName: jsii.String("multi-attribute-gsi2"),
-	PartitionKeys: []Attribute{
+	PartitionKeys: &[]Attribute{
 		&Attribute{
 			Name: jsii.String("multi-attribute_pk1"),
 			Type: dynamodb.AttributeType_STRING,
@@ -789,7 +789,7 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 			MaxCapacity: jsii.Number(10),
 		}),
 	}),
-	GlobalSecondaryIndexes: []GlobalSecondaryIndexPropsV2{
+	GlobalSecondaryIndexes: &[]GlobalSecondaryIndexPropsV2{
 		&GlobalSecondaryIndexPropsV2{
 			IndexName: jsii.String("gsi1"),
 			PartitionKey: &Attribute{
@@ -841,7 +841,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 		}),
 	}),
 	// each global secondary index will inherit contributor insights as true
-	GlobalSecondaryIndexes: []GlobalSecondaryIndexPropsV2{
+	GlobalSecondaryIndexes: &[]GlobalSecondaryIndexPropsV2{
 		&GlobalSecondaryIndexPropsV2{
 			IndexName: jsii.String("gsi1"),
 			PartitionKey: &Attribute{
@@ -862,14 +862,14 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 			}),
 		},
 	},
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 			GlobalSecondaryIndexOptions: map[string]ReplicaGlobalSecondaryIndexOptions{
 				"gsi1": &ReplicaGlobalSecondaryIndexOptions{
-					"readCapacity": dynamodb.Capacity_*Autoscaled(&AutoscaledCapacityOptions{
-						"minCapacity": jsii.Number(1),
-						"maxCapacity": jsii.Number(10),
+					ReadCapacity: dynamodb.Capacity_*Autoscaled(&AutoscaledCapacityOptions{
+						MinCapacity: jsii.Number(1),
+						MaxCapacity: jsii.Number(10),
 					}),
 				},
 			},
@@ -878,8 +878,8 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 			Region: jsii.String("us-east-2"),
 			GlobalSecondaryIndexOptions: map[string]ReplicaGlobalSecondaryIndexOptions{
 				"gsi2": &ReplicaGlobalSecondaryIndexOptions{
-					"contributorInsightsSpecification": &ContributorInsightsSpecification{
-						"enabled": jsii.Boolean(false),
+					ContributorInsightsSpecification: &ContributorInsightsSpecification{
+						Enabled: jsii.Boolean(false),
 					},
 				},
 			},
@@ -904,7 +904,7 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 		Name: jsii.String("sk"),
 		Type: dynamodb.AttributeType_NUMBER,
 	},
-	LocalSecondaryIndexes: []LocalSecondaryIndexProps{
+	LocalSecondaryIndexes: &[]LocalSecondaryIndexProps{
 		&LocalSecondaryIndexProps{
 			IndexName: jsii.String("lsi"),
 			SortKey: &Attribute{
@@ -928,7 +928,7 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 		Name: jsii.String("sk"),
 		Type: dynamodb.AttributeType_NUMBER,
 	},
-	LocalSecondaryIndexes: []LocalSecondaryIndexProps{
+	LocalSecondaryIndexes: &[]LocalSecondaryIndexProps{
 		&LocalSecondaryIndexProps{
 			IndexName: jsii.String("lsi1"),
 			SortKey: &Attribute{
@@ -978,7 +978,7 @@ globalTable := dynamodb.NewTableV2(this, jsii.String("GlobalTable"), &TableProps
 	},
 	DynamoStream: dynamodb.StreamViewType_OLD_IMAGE,
 	// tables in us-west-2, us-east-1, and us-east-2 all have dynamo stream type of OLD_IMAGES
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -1018,7 +1018,7 @@ globalTable := dynamodb.NewTableV2(this, jsii.String("GlobalTable"), &TableProps
 	},
 	KinesisStream: stream1,
 	 // for table in us-west-2
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -1138,7 +1138,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 	},
 	// applies to all replicas, i.e., us-west-2, us-east-1, us-east-2
 	RemovalPolicy: cdk.RemovalPolicy_DESTROY,
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -1170,7 +1170,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 	RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 	DeletionProtection: jsii.Boolean(true),
 	// only the replica in us-east-1 will be deleted during stack deletion
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 			DeletionProtection: jsii.Boolean(false),
@@ -1233,7 +1233,7 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	Tags: []CfnTag{
+	Tags: &[]CfnTag{
 		&CfnTag{
 			Key: jsii.String("primaryTableTagKey"),
 			Value: jsii.String("primaryTableTagValue"),
@@ -1250,10 +1250,10 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-west-1"),
-			Tags: []CfnTag{
+			Tags: &[]CfnTag{
 				&CfnTag{
 					Key: jsii.String("replicaTableTagKey"),
 					Value: jsii.String("replicaTableTagValue"),
@@ -1325,28 +1325,28 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 
 // Standard resource policy (recommended approach)
 table.AddToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("dynamodb:GetItem"),
 		jsii.String("dynamodb:PutItem"),
 		jsii.String("dynamodb:Query"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
 }))
 
 // Allow specific service access
 table.AddToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("dynamodb:Query"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewServicePrincipal(jsii.String("lambda.amazonaws.com")),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
 }))
@@ -1372,13 +1372,13 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 
 // Now you can use scoped resources
 table.AddToResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("dynamodb:GetItem"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		awscdk.Fn_Sub(jsii.String("arn:aws:dynamodb:${AWS::Region}:${AWS::AccountId}:table/my-explicit-table-name")),
 		awscdk.Fn_*Sub(jsii.String("arn:aws:dynamodb:${AWS::Region}:${AWS::AccountId}:table/my-explicit-table-name/index/*")),
 	},
@@ -1429,17 +1429,17 @@ You can attach a resource policy to a DynamoDB stream using `streamResourcePolic
 
 ```go
 streamPolicy := iam.NewPolicyDocument(&PolicyDocumentProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("dynamodb:DescribeStream"),
 				jsii.String("dynamodb:GetRecords"),
 				jsii.String("dynamodb:GetShardIterator"),
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAccountRootPrincipal(),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				jsii.String("*"),
 			},
 		}),
@@ -1453,7 +1453,7 @@ dynamodb.NewTableV2(this, jsii.String("GlobalTable"), &TablePropsV2{
 	},
 	DynamoStream: dynamodb.StreamViewType_NEW_AND_OLD_IMAGES,
 	StreamResourcePolicy: streamPolicy,
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-west-2"),
 			StreamResourcePolicy: streamPolicy,
@@ -1474,15 +1474,15 @@ table := dynamodb.NewTableV2(this, jsii.String("Table"), &TablePropsV2{
 })
 
 table.AddToStreamResourcePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("dynamodb:DescribeStream"),
 		jsii.String("dynamodb:GetRecords"),
 		jsii.String("dynamodb:GetShardIterator"),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
 }))
@@ -1520,7 +1520,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 		Type: dynamodb.AttributeType_STRING,
 	},
 	Encryption: dynamodb.TableEncryptionV2_CustomerManagedKey(tableKey, replicaKeyArns),
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -1562,7 +1562,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 		Type: dynamodb.AttributeType_STRING,
 	},
 	Encryption: dynamodb.TableEncryptionV2_CustomerManagedKey(tableKey, replicaKeyArns),
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -1597,7 +1597,7 @@ globalTable := dynamodb.NewTableV2(stack, jsii.String("GlobalTable"), &TableProp
 		Name: jsii.String("pk"),
 		Type: dynamodb.AttributeType_STRING,
 	},
-	Replicas: []ReplicaTableProps{
+	Replicas: &[]ReplicaTableProps{
 		&ReplicaTableProps{
 			Region: jsii.String("us-east-1"),
 		},
@@ -1638,7 +1638,7 @@ func newFooStack(scope Construct, id *string, props StackProps) *fooStack {
 			Name: jsii.String("pk"),
 			Type: dynamodb.AttributeType_STRING,
 		},
-		Replicas: []ReplicaTableProps{
+		Replicas: &[]ReplicaTableProps{
 			&ReplicaTableProps{
 				Region: jsii.String("us-east-1"),
 			},
@@ -1723,7 +1723,7 @@ dynamodb.NewTable(stack, jsii.String("Table"), &TableProps{
 		CompressionType: dynamodb.InputCompressionType_GZIP,
 		InputFormat: dynamodb.InputFormat_Csv(&CsvOptions{
 			Delimiter: jsii.String(","),
-			HeaderList: []*string{
+			HeaderList: &[]*string{
 				jsii.String("id"),
 				jsii.String("name"),
 			},

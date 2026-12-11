@@ -16,10 +16,10 @@ import (
 //
 //   httpUserPoolAuthorizerProps := &HttpUserPoolAuthorizerProps{
 //   	AuthorizerName: jsii.String("authorizerName"),
-//   	IdentitySource: []*string{
+//   	IdentitySource: &[]*string{
 //   		jsii.String("identitySource"),
 //   	},
-//   	UserPoolClients: []IUserPoolClient{
+//   	UserPoolClients: &[]IUserPoolClient{
 //   		userPoolClient,
 //   	},
 //   	UserPoolRegion: jsii.String("userPoolRegion"),

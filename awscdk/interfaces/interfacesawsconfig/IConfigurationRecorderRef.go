@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfigurationRecorder.
-// Experimental.
 type IConfigurationRecorderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfigurationRecorder resource.
-	// Experimental.
 	ConfigurationRecorderRef() *ConfigurationRecorderReference
 }
 

@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   virtualRouterSpecProperty := &VirtualRouterSpecProperty{
-//   	Listeners: []interface{}{
+//   	Listeners: &[]interface{}{
 //   		&VirtualRouterListenerProperty{
 //   			PortMapping: &PortMappingProperty{
 //   				Port: jsii.Number(123),

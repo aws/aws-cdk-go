@@ -26,7 +26,7 @@ import (
 //   commonDestinationProps := &CommonDestinationProps{
 //   	LoggingConfig: loggingConfig,
 //   	Processor: dataProcessor,
-//   	Processors: []IDataProcessor{
+//   	Processors: &[]IDataProcessor{
 //   		dataProcessor,
 //   	},
 //   	Role: role,

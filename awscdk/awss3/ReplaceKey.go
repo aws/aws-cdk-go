@@ -7,7 +7,7 @@ import (
 
 // Example:
 //   bucket := s3.NewBucket(this, jsii.String("MyRedirectedBucket"), &BucketProps{
-//   	WebsiteRoutingRules: []RoutingRule{
+//   	WebsiteRoutingRules: &[]RoutingRule{
 //   		&RoutingRule{
 //   			HostName: jsii.String("www.example.com"),
 //   			HttpRedirectCode: jsii.String("302"),

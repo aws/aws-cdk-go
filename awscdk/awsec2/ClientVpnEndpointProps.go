@@ -36,14 +36,14 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	DisconnectOnSessionTimeout: jsii.Boolean(false),
-//   	DnsServers: []*string{
+//   	DnsServers: &[]*string{
 //   		jsii.String("dnsServers"),
 //   	},
 //   	Logging: jsii.Boolean(false),
 //   	LogGroup: logGroupRef,
 //   	LogStream: logStreamRef,
 //   	Port: awscdk.Aws_ec2.VpnPort_HTTPS,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	SelfServicePortal: jsii.Boolean(false),
@@ -52,15 +52,15 @@ import (
 //   	TransportProtocol: awscdk.*Aws_ec2.TransportProtocol_TCP,
 //   	UserBasedAuthentication: clientVpnUserBasedAuthentication,
 //   	VpcSubnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.*Aws_ec2.SubnetType_PRIVATE_ISOLATED,

@@ -17,7 +17,7 @@ import (
 //   	InstanceName: jsii.String("instanceName"),
 //
 //   	// the properties below are optional
-//   	AddOns: []interface{}{
+//   	AddOns: &[]interface{}{
 //   		&AddOnProperty{
 //   			AddOnType: jsii.String("addOnType"),
 //
@@ -31,7 +31,7 @@ import (
 //   	AvailabilityZone: jsii.String("availabilityZone"),
 //   	Hardware: &HardwareProperty{
 //   		CpuCount: jsii.Number(123),
-//   		Disks: []interface{}{
+//   		Disks: &[]interface{}{
 //   			&DiskProperty{
 //   				DiskName: jsii.String("diskName"),
 //   				Path: jsii.String("path"),
@@ -52,20 +52,20 @@ import (
 //   		RegionName: jsii.String("regionName"),
 //   	},
 //   	Networking: &NetworkingProperty{
-//   		Ports: []interface{}{
+//   		Ports: &[]interface{}{
 //   			&PortProperty{
 //   				AccessDirection: jsii.String("accessDirection"),
 //   				AccessFrom: jsii.String("accessFrom"),
 //   				AccessType: jsii.String("accessType"),
-//   				CidrListAliases: []*string{
+//   				CidrListAliases: &[]*string{
 //   					jsii.String("cidrListAliases"),
 //   				},
-//   				Cidrs: []*string{
+//   				Cidrs: &[]*string{
 //   					jsii.String("cidrs"),
 //   				},
 //   				CommonName: jsii.String("commonName"),
 //   				FromPort: jsii.Number(123),
-//   				Ipv6Cidrs: []*string{
+//   				Ipv6Cidrs: &[]*string{
 //   					jsii.String("ipv6Cidrs"),
 //   				},
 //   				Protocol: jsii.String("protocol"),
@@ -82,7 +82,7 @@ import (
 //   		Code: jsii.Number(123),
 //   		Name: jsii.String("name"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

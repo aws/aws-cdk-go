@@ -11,7 +11,7 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   audioDescriptionProperty := &AudioDescriptionProperty{
-//   	AudioDashRoles: []*string{
+//   	AudioDashRoles: &[]*string{
 //   		jsii.String("audioDashRoles"),
 //   	},
 //   	AudioNormalizationSettings: &AudioNormalizationSettingsProperty{
@@ -115,9 +115,9 @@ package awsmedialive
 //   	LanguageCodeControl: jsii.String("languageCodeControl"),
 //   	Name: jsii.String("name"),
 //   	RemixSettings: &RemixSettingsProperty{
-//   		ChannelMappings: []interface{}{
+//   		ChannelMappings: &[]interface{}{
 //   			&AudioChannelMappingProperty{
-//   				InputChannelLevels: []interface{}{
+//   				InputChannelLevels: &[]interface{}{
 //   					&InputChannelLevelProperty{
 //   						Gain: jsii.Number(123),
 //   						InputChannel: jsii.Number(123),

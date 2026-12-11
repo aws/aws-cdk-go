@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Repository.
-// Experimental.
 type IRepositoryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Repository resource.
-	// Experimental.
 	RepositoryRef() *RepositoryReference
 }
 

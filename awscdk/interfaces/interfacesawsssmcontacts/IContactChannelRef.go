@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContactChannel.
-// Experimental.
 type IContactChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContactChannel resource.
-	// Experimental.
 	ContactChannelRef() *ContactChannelReference
 }
 

@@ -25,7 +25,7 @@ import (
 //   cfnDatabasePropsMixin := awscdkcfnpropertymixins.Aws_timestream.NewCfnDatabasePropsMixin(&CfnDatabaseMixinProps{
 //   	DatabaseName: jsii.String("databaseName"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,14 +11,14 @@ package awsmacie
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   criterionAdditionalPropertiesProperty := &CriterionAdditionalPropertiesProperty{
-//   	Eq: []*string{
+//   	Eq: &[]*string{
 //   		jsii.String("eq"),
 //   	},
 //   	Gt: jsii.Number(123),
 //   	Gte: jsii.Number(123),
 //   	Lt: jsii.Number(123),
 //   	Lte: jsii.Number(123),
-//   	Neq: []*string{
+//   	Neq: &[]*string{
 //   		jsii.String("neq"),
 //   	},
 //   }

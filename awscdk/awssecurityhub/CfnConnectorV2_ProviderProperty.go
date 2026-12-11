@@ -11,14 +11,28 @@ package awssecurityhub
 //   providerProperty := &ProviderProperty{
 //   	Azure: &AzureProviderConfigurationProperty{
 //   		AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   		AzureRegions: []*string{
+//   		AzureRegions: &[]*string{
 //   			jsii.String("azureRegions"),
 //   		},
 //   		ScopeConfiguration: &AzureScopeConfigurationProperty{
 //   			ScopeType: jsii.String("scopeType"),
 //
 //   			// the properties below are optional
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
+//   				jsii.String("scopeValues"),
+//   			},
+//   		},
+//   	},
+//   	Gcp: &GcpProviderConfigurationProperty{
+//   		AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   		GcpRegions: &[]*string{
+//   			jsii.String("gcpRegions"),
+//   		},
+//   		ScopeConfiguration: &GcpScopeConfigurationProperty{
+//   			ScopeType: jsii.String("scopeType"),
+//
+//   			// the properties below are optional
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   		},
@@ -39,6 +53,10 @@ type CfnConnectorV2_ProviderProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connectorv2-provider.html#cfn-securityhub-connectorv2-provider-azure
 	//
 	Azure interface{} `field:"optional" json:"azure" yaml:"azure"`
+	// The configuration settings required to establish an integration between AWS Security Hub and GCP.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connectorv2-provider.html#cfn-securityhub-connectorv2-provider-gcp
+	//
+	Gcp interface{} `field:"optional" json:"gcp" yaml:"gcp"`
 	// Details about a Jira Cloud integration.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connectorv2-provider.html#cfn-securityhub-connectorv2-provider-jiracloud
 	//

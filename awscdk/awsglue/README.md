@@ -247,7 +247,7 @@ glue.NewPySparkEtlJob(stack, jsii.String("PySparkETLJob"), &PySparkEtlJobProps{
 	},
 	MaxConcurrentRuns: jsii.Number(100),
 	Timeout: cdk.Duration_Hours(jsii.Number(2)),
-	Connections: []IConnection{
+	Connections: &[]IConnection{
 		glue.Connection_FromConnectionName(stack, jsii.String("Connection"), jsii.String("connectionName")),
 	},
 	SecurityConfiguration: glue.SecurityConfiguration_FromSecurityConfigurationName(stack, jsii.String("SecurityConfig"), jsii.String("securityConfigName")),
@@ -315,7 +315,7 @@ glue.NewPySparkStreamingJob(stack, jsii.String("PySparkStreamingJob"), &PySparkS
 	},
 	MaxConcurrentRuns: jsii.Number(100),
 	Timeout: cdk.Duration_Hours(jsii.Number(2)),
-	Connections: []IConnection{
+	Connections: &[]IConnection{
 		glue.Connection_FromConnectionName(stack, jsii.String("Connection"), jsii.String("connectionName")),
 	},
 	SecurityConfiguration: glue.SecurityConfiguration_FromSecurityConfigurationName(stack, jsii.String("SecurityConfig"), jsii.String("securityConfigName")),
@@ -381,7 +381,7 @@ glue.NewPySparkFlexEtlJob(stack, jsii.String("pySparkFlexEtlJob"), &PySparkFlexE
 	},
 	MaxConcurrentRuns: jsii.Number(100),
 	Timeout: cdk.Duration_Hours(jsii.Number(2)),
-	Connections: []IConnection{
+	Connections: &[]IConnection{
 		glue.Connection_FromConnectionName(stack, jsii.String("Connection"), jsii.String("connectionName")),
 	},
 	SecurityConfiguration: glue.SecurityConfiguration_FromSecurityConfigurationName(stack, jsii.String("SecurityConfig"), jsii.String("securityConfigName")),
@@ -439,7 +439,7 @@ glue.NewPythonShellJob(stack, jsii.String("PythonShellJob"), &PythonShellJobProp
 	MaxCapacity: glue.MaxCapacity_DPU_1,
 	Role: Role,
 	Script: Script,
-	ExtraPythonFiles: []Code{
+	ExtraPythonFiles: &[]Code{
 		extraPythonFile,
 	},
 	GlueVersion: glue.GlueVersion_V3_0,
@@ -448,7 +448,7 @@ glue.NewPythonShellJob(stack, jsii.String("PythonShellJob"), &PythonShellJobProp
 	},
 	MaxConcurrentRuns: jsii.Number(100),
 	Timeout: cdk.Duration_Hours(jsii.Number(2)),
-	Connections: []IConnection{
+	Connections: &[]IConnection{
 		glue.Connection_FromConnectionName(stack, jsii.String("Connection"), jsii.String("connectionName")),
 	},
 	SecurityConfiguration: glue.SecurityConfiguration_FromSecurityConfigurationName(stack, jsii.String("SecurityConfig"), jsii.String("securityConfigName")),
@@ -474,7 +474,6 @@ var script Code
 
 
 // Disable both metrics for cost optimization
-// Disable both metrics for cost optimization
 glue.NewPySparkEtlJob(stack, jsii.String("CostOptimizedJob"), &PySparkEtlJobProps{
 	Role: Role,
 	Script: Script,
@@ -482,7 +481,6 @@ glue.NewPySparkEtlJob(stack, jsii.String("CostOptimizedJob"), &PySparkEtlJobProp
 	EnableObservabilityMetrics: jsii.Boolean(false),
 })
 
-// Selective control - keep observability, disable profiling
 // Selective control - keep observability, disable profiling
 glue.NewPySparkEtlJob(stack, jsii.String("SelectiveJob"), &PySparkEtlJobProps{
 	Role: Role,
@@ -607,7 +605,7 @@ job := glue.NewPySparkEtlJob(stack, jsii.String("Job"), &PySparkEtlJobProps{
 // Create a workflow and add a trigger that runs the job
 workflow := glue.NewWorkflow(stack, jsii.String("Workflow"))
 workflow.AddOnDemandTrigger(jsii.String("OnDemandTrigger"), &OnDemandTriggerOptions{
-	Actions: []Action{
+	Actions: &[]Action{
 		glue.Action_Job(job),
 	},
 })
@@ -643,7 +641,7 @@ job := glue.NewPySparkEtlJob(stack, jsii.String("Job"), &PySparkEtlJobProps{
 workflow := glue.NewWorkflow(stack, jsii.String("Workflow"))
 
 workflow.AddScheduledTrigger(jsii.String("WeeklyTrigger"), &ScheduledTriggerOptions{
-	Actions: []Action{
+	Actions: &[]Action{
 		glue.Action_Job(job),
 	},
 	Schedule: glue.TriggerSchedule_Weekly(),
@@ -692,7 +690,7 @@ var subnet Subnet
 glue.NewConnection(this, jsii.String("MyConnection"), &ConnectionProps{
 	Type: glue.ConnectionType_NETWORK(),
 	// The security groups granting AWS Glue inbound access to the data source within the VPC
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	// The VPC subnet which contains the data source
@@ -708,7 +706,7 @@ var vpc Vpc
 
 glue.NewConnection(this, jsii.String("MyConnection"), &ConnectionProps{
 	Type: glue.ConnectionType_NETWORK(),
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	// vpcSubnets is optional - defaults to private subnets
@@ -727,7 +725,7 @@ var db DatabaseCluster
 
 glue.NewConnection(this, jsii.String("RdsConnection"), &ConnectionProps{
 	Type: glue.ConnectionType_JDBC(),
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	Network: glue.ConnectionNetwork_Subnet(subnet),
@@ -853,13 +851,11 @@ glue.Catalog_EncryptAccount(this, &CatalogEncryptionOptions{
 })
 
 // SSE-KMS with an AWS-managed key (omit the key)
-// SSE-KMS with an AWS-managed key (omit the key)
 glue.NewCatalog(this, jsii.String("ManagedKeyCatalog"), &CatalogProps{
 	CatalogName: jsii.String("managed-key-catalog"),
 	EncryptionAtRest: glue.DataCatalogEncryptionAtRest_*Kms(),
 })
 
-// Disable encryption at rest
 // Disable encryption at rest
 glue.NewCatalog(this, jsii.String("PlaintextCatalog"), &CatalogProps{
 	CatalogName: jsii.String("plaintext-catalog"),
@@ -975,7 +971,7 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1001,7 +997,7 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	S3Prefix: jsii.String("my-table/"),
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1017,14 +1013,14 @@ Glue tables can be configured to contain user-defined properties, to describe th
 var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
-	StorageParameters: []StorageParameter{
+	StorageParameters: &[]StorageParameter{
 		glue.StorageParameter_SkipHeaderLineCount(jsii.Number(1)),
 		glue.StorageParameter_CompressionType(glue.CompressionType_GZIP),
 		glue.StorageParameter_Custom(jsii.String("separatorChar"), jsii.String(",")),
 	},
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1045,7 +1041,7 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 		"key2": jsii.String("val2"),
 	},
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1064,13 +1060,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("year"),
 			Type: glue.Schema_SMALL_INT(),
@@ -1101,13 +1097,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("year"),
 			Type: glue.Schema_SMALL_INT(),
@@ -1117,11 +1113,11 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 			Type: glue.Schema_SMALL_INT(),
 		},
 	},
-	PartitionIndexes: []PartitionIndex{
+	PartitionIndexes: &[]PartitionIndex{
 		&PartitionIndex{
 			IndexName: jsii.String("my-index"),
 			 // optional
-			KeyNames: []*string{
+			KeyNames: &[]*string{
 				jsii.String("year"),
 			},
 		},
@@ -1138,7 +1134,7 @@ var myTable S3Table
 
 myTable.AddPartitionIndex(&PartitionIndex{
 	IndexName: jsii.String("my-index"),
-	KeyNames: []*string{
+	KeyNames: &[]*string{
 		jsii.String("year"),
 	},
 })
@@ -1153,13 +1149,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("year"),
 			Type: glue.Schema_SMALL_INT(),
@@ -1189,13 +1185,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("data"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("year"),
 			Type: glue.Schema_INTEGER(),
@@ -1204,11 +1200,11 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	DataFormat: glue.DataFormat_JSON(),
 	PartitionProjection: map[string]PartitionProjectionConfiguration{
 		"year": glue.PartitionProjectionConfiguration_integer(&IntegerPartitionProjectionConfigurationProps{
-			"min": jsii.Number(2020),
-			"max": jsii.Number(2023),
-			"interval": jsii.Number(1),
+			Min: jsii.Number(2020),
+			Max: jsii.Number(2023),
+			Interval: jsii.Number(1),
 			 // optional, defaults to 1
-			"digits": jsii.Number(4),
+			Digits: jsii.Number(4),
 		}),
 	},
 })
@@ -1223,13 +1219,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("data"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("date"),
 			Type: glue.Schema_STRING(),
@@ -1238,14 +1234,14 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	DataFormat: glue.DataFormat_JSON(),
 	PartitionProjection: map[string]PartitionProjectionConfiguration{
 		"date": glue.PartitionProjectionConfiguration_date(&DatePartitionProjectionConfigurationProps{
-			"min": jsii.String("2020-01-01"),
-			"max": jsii.String("2023-12-31"),
-			"format": jsii.String("yyyy-MM-dd"),
+			Min: jsii.String("2020-01-01"),
+			Max: jsii.String("2023-12-31"),
+			Format: jsii.String("yyyy-MM-dd"),
 			// `step` bundles interval + unit (supply both or neither). Optional at day
 			// precision or coarser; required when the format is sub-day (e.g. hours).
-			"step": &DateProjectionStep{
-				"interval": jsii.Number(1),
-				"intervalUnit": glue.DateIntervalUnit_DAYS,
+			Step: &DateProjectionStep{
+				Interval: jsii.Number(1),
+				IntervalUnit: glue.DateIntervalUnit_DAYS,
 			},
 		}),
 	},
@@ -1259,13 +1255,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("data"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("date"),
 			Type: glue.Schema_STRING(),
@@ -1274,9 +1270,9 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	DataFormat: glue.DataFormat_JSON(),
 	PartitionProjection: map[string]PartitionProjectionConfiguration{
 		"date": glue.PartitionProjectionConfiguration_date(&DatePartitionProjectionConfigurationProps{
-			"min": jsii.String("NOW-3YEARS"),
-			"max": jsii.String("NOW"),
-			"format": jsii.String("yyyy-MM-dd"),
+			Min: jsii.String("NOW-3YEARS"),
+			Max: jsii.String("NOW"),
+			Format: jsii.String("yyyy-MM-dd"),
 		}),
 	},
 })
@@ -1291,13 +1287,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("data"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("region"),
 			Type: glue.Schema_STRING(),
@@ -1306,7 +1302,7 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	DataFormat: glue.DataFormat_JSON(),
 	PartitionProjection: map[string]PartitionProjectionConfiguration{
 		"region": glue.PartitionProjectionConfiguration_enum(&EnumPartitionProjectionConfigurationProps{
-			"values": []*string{
+			Values: &[]*string{
 				jsii.String("us-east-1"),
 				jsii.String("us-west-2"),
 				jsii.String("eu-west-1"),
@@ -1325,13 +1321,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("data"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("custom"),
 			Type: glue.Schema_STRING(),
@@ -1353,13 +1349,13 @@ var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("data"),
 			Type: glue.Schema_STRING(),
 		},
 	},
-	PartitionKeys: []Column{
+	PartitionKeys: &[]Column{
 		&Column{
 			Name: jsii.String("year"),
 			Type: glue.Schema_INTEGER(),
@@ -1376,16 +1372,16 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	DataFormat: glue.DataFormat_JSON(),
 	PartitionProjection: map[string]PartitionProjectionConfiguration{
 		"year": glue.PartitionProjectionConfiguration_integer(&IntegerPartitionProjectionConfigurationProps{
-			"min": jsii.Number(2020),
-			"max": jsii.Number(2023),
+			Min: jsii.Number(2020),
+			Max: jsii.Number(2023),
 		}),
 		"month": glue.PartitionProjectionConfiguration_integer(&IntegerPartitionProjectionConfigurationProps{
-			"min": jsii.Number(1),
-			"max": jsii.Number(12),
-			"digits": jsii.Number(2),
+			Min: jsii.Number(1),
+			Max: jsii.Number(12),
+			Digits: jsii.Number(2),
 		}),
 		"region": glue.PartitionProjectionConfiguration_enum(&EnumPartitionProjectionConfigurationProps{
-			"values": []*string{
+			Values: &[]*string{
 				jsii.String("us-east-1"),
 				jsii.String("us-west-2"),
 			},
@@ -1410,7 +1406,7 @@ glue.NewExternalTable(this, jsii.String("MyTable"), &ExternalTableProps{
 	 // A table in Redshift
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1457,7 +1453,7 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Storage: glue.S3TableStorage_ManagedBucket(glue.S3TableEncryption_S3Managed()),
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1473,12 +1469,11 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 var myDatabase Database
 
 // KMS key is created automatically
-// KMS key is created automatically
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Storage: glue.S3TableStorage_ManagedBucket(glue.S3TableEncryption_Kms()),
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1488,12 +1483,11 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 })
 
 // with an explicit KMS key
-// with an explicit KMS key
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Storage: glue.S3TableStorage_*ManagedBucket(glue.S3TableEncryption_*Kms(kms.NewKey(this, jsii.String("MyKey")))),
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1512,7 +1506,7 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	Storage: glue.S3TableStorage_ManagedBucket(glue.S3TableEncryption_KmsManaged()),
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1528,12 +1522,11 @@ Client-side encryption ([CSE-KMS](https://docs.aws.amazon.com/AmazonS3/latest/de
 var myDatabase Database
 
 // KMS key is created automatically
-// KMS key is created automatically
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	ClientSideEncryption: glue.TableClientSideEncryption_Kms(),
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1543,12 +1536,11 @@ glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 })
 
 // with an explicit KMS key
-// with an explicit KMS key
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	ClientSideEncryption: glue.TableClientSideEncryption_*Kms(kms.NewKey(this, jsii.String("MyKey"))),
 	// ...
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1572,7 +1564,7 @@ var myDatabase Database
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
 	HasEncryptedData: jsii.Boolean(false),
 	Database: myDatabase,
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("col1"),
 			Type: glue.Schema_STRING(),
@@ -1593,7 +1585,7 @@ A table's schema is a collection of columns, each of which have a `name` and a `
 var myDatabase Database
 
 glue.NewS3Table(this, jsii.String("MyTable"), &S3TableProps{
-	Columns: []Column{
+	Columns: &[]Column{
 		&Column{
 			Name: jsii.String("primitive_column"),
 			Type: glue.Schema_STRING(),

@@ -11,10 +11,10 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   adsInteractionLogProperty := &AdsInteractionLogProperty{
-//   	ExcludeEventTypes: []*string{
+//   	ExcludeEventTypes: &[]*string{
 //   		jsii.String("excludeEventTypes"),
 //   	},
-//   	PublishOptInEventTypes: []*string{
+//   	PublishOptInEventTypes: &[]*string{
 //   		jsii.String("publishOptInEventTypes"),
 //   	},
 //   }

@@ -9,10 +9,10 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   artifacts := &Artifacts{
-//   	EncryptionDisabled: []*string{
+//   	EncryptionDisabled: &[]*string{
 //   		jsii.String("encryptionDisabled"),
 //   	},
-//   	Location: []*string{
+//   	Location: &[]*string{
 //   		jsii.String("location"),
 //   	},
 //   }

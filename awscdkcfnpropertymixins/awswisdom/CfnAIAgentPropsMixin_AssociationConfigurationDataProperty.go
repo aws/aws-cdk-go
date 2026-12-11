@@ -11,15 +11,15 @@ package awswisdom
 //   associationConfigurationDataProperty := &AssociationConfigurationDataProperty{
 //   	KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
 //   		ContentTagFilter: &TagFilterProperty{
-//   			AndConditions: []interface{}{
+//   			AndConditions: &[]interface{}{
 //   				&TagConditionProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
 //   				},
 //   			},
-//   			OrConditions: []interface{}{
+//   			OrConditions: &[]interface{}{
 //   				&OrConditionProperty{
-//   					AndConditions: []interface{}{
+//   					AndConditions: &[]interface{}{
 //   						&TagConditionProperty{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),

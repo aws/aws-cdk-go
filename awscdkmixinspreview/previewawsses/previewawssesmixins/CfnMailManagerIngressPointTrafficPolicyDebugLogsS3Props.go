@@ -15,7 +15,7 @@ import (
 //   cfnMailManagerIngressPointTrafficPolicyDebugLogsS3Props := &CfnMailManagerIngressPointTrafficPolicyDebugLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields{
+//   	RecordFields: &[]CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

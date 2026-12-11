@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnEndpointGroupPropsMixin := awscdkcfnpropertymixins.Aws_globalaccelerator.NewCfnEndpointGroupPropsMixin(&CfnEndpointGroupMixinProps{
-//   	EndpointConfigurations: []interface{}{
+//   	EndpointConfigurations: &[]interface{}{
 //   		&EndpointConfigurationProperty{
 //   			AttachmentArn: jsii.String("attachmentArn"),
 //   			ClientIpPreservationEnabled: jsii.Boolean(false),
@@ -37,7 +37,7 @@ import (
 //   	HealthCheckPort: jsii.Number(123),
 //   	HealthCheckProtocol: jsii.String("healthCheckProtocol"),
 //   	ListenerArn: jsii.String("listenerArn"),
-//   	PortOverrides: []interface{}{
+//   	PortOverrides: &[]interface{}{
 //   		&PortOverrideProperty{
 //   			EndpointPort: jsii.Number(123),
 //   			ListenerPort: jsii.Number(123),

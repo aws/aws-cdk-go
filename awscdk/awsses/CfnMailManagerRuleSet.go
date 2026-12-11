@@ -21,9 +21,9 @@ import (
 //   var drop interface{}
 //
 //   cfnMailManagerRuleSet := awscdk.Aws_ses.NewCfnMailManagerRuleSet(this, jsii.String("MyCfnMailManagerRuleSet"), &CfnMailManagerRuleSetProps{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
-//   			Actions: []interface{}{
+//   			Actions: &[]interface{}{
 //   				&RuleActionProperty{
 //   					AddHeader: &AddHeaderActionProperty{
 //   						HeaderName: jsii.String("headerName"),
@@ -88,7 +88,7 @@ import (
 //   						MailFrom: jsii.String("mailFrom"),
 //   					},
 //   					ReplaceRecipient: &ReplaceRecipientActionProperty{
-//   						ReplaceWith: []*string{
+//   						ReplaceWith: &[]*string{
 //   							jsii.String("replaceWith"),
 //   						},
 //   					},
@@ -111,7 +111,7 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			Conditions: []interface{}{
+//   			Conditions: &[]interface{}{
 //   				&RuleConditionProperty{
 //   					BooleanExpression: &RuleBooleanExpressionProperty{
 //   						Evaluate: &RuleBooleanToEvaluateProperty{
@@ -121,7 +121,7 @@ import (
 //   							},
 //   							Attribute: jsii.String("attribute"),
 //   							IsInAddressList: &RuleIsInAddressListProperty{
-//   								AddressLists: []*string{
+//   								AddressLists: &[]*string{
 //   									jsii.String("addressLists"),
 //   								},
 //   								Attribute: jsii.String("attribute"),
@@ -131,7 +131,7 @@ import (
 //   					},
 //   					DmarcExpression: &RuleDmarcExpressionProperty{
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -140,7 +140,7 @@ import (
 //   							Attribute: jsii.String("attribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -162,7 +162,7 @@ import (
 //   							MimeHeaderAttribute: jsii.String("mimeHeaderAttribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -175,14 +175,14 @@ import (
 //   							Attribute: jsii.String("attribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
 //   				},
 //   			},
 //   			Name: jsii.String("name"),
-//   			Unless: []interface{}{
+//   			Unless: &[]interface{}{
 //   				&RuleConditionProperty{
 //   					BooleanExpression: &RuleBooleanExpressionProperty{
 //   						Evaluate: &RuleBooleanToEvaluateProperty{
@@ -192,7 +192,7 @@ import (
 //   							},
 //   							Attribute: jsii.String("attribute"),
 //   							IsInAddressList: &RuleIsInAddressListProperty{
-//   								AddressLists: []*string{
+//   								AddressLists: &[]*string{
 //   									jsii.String("addressLists"),
 //   								},
 //   								Attribute: jsii.String("attribute"),
@@ -202,7 +202,7 @@ import (
 //   					},
 //   					DmarcExpression: &RuleDmarcExpressionProperty{
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -211,7 +211,7 @@ import (
 //   							Attribute: jsii.String("attribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -233,7 +233,7 @@ import (
 //   							MimeHeaderAttribute: jsii.String("mimeHeaderAttribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -246,7 +246,7 @@ import (
 //   							Attribute: jsii.String("attribute"),
 //   						},
 //   						Operator: jsii.String("operator"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -257,7 +257,7 @@ import (
 //
 //   	// the properties below are optional
 //   	RuleSetName: jsii.String("ruleSetName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

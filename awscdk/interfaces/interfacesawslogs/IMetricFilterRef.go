@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MetricFilter.
-// Experimental.
 type IMetricFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MetricFilter resource.
-	// Experimental.
 	MetricFilterRef() *MetricFilterReference
 }
 

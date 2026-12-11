@@ -10,16 +10,16 @@ package awsquicksight
 //
 //   overrideDatasetParameterOperationProperty := &OverrideDatasetParameterOperationProperty{
 //   	NewDefaultValues: &NewDefaultValuesProperty{
-//   		DateTimeStaticValues: []*string{
+//   		DateTimeStaticValues: &[]*string{
 //   			jsii.String("dateTimeStaticValues"),
 //   		},
-//   		DecimalStaticValues: []interface{}{
+//   		DecimalStaticValues: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		IntegerStaticValues: []interface{}{
+//   		IntegerStaticValues: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		StringStaticValues: []*string{
+//   		StringStaticValues: &[]*string{
 //   			jsii.String("stringStaticValues"),
 //   		},
 //   	},

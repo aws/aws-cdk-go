@@ -18,7 +18,7 @@ import (
 //   var size Size
 //
 //   batchContainerOverrides := &BatchContainerOverrides{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	Environment: map[string]*string{

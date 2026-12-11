@@ -11,7 +11,7 @@ package awscognito
 //   var settings interface{}
 //
 //   cfnManagedLoginBrandingMixinProps := &CfnManagedLoginBrandingMixinProps{
-//   	Assets: []interface{}{
+//   	Assets: &[]interface{}{
 //   		&AssetTypeProperty{
 //   			Bytes: jsii.String("bytes"),
 //   			Category: jsii.String("category"),

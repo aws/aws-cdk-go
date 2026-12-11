@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCDHCPOptionsAssociation.
-// Experimental.
 type IVPCDHCPOptionsAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCDHCPOptionsAssociation resource.
-	// Experimental.
 	VpcdhcpOptionsAssociationRef() *VPCDHCPOptionsAssociationReference
 }
 

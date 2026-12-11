@@ -30,7 +30,7 @@ import (
 //   	AgentAliasName: jsii.String("agentAliasName"),
 //   	AgentId: jsii.String("agentId"),
 //   	Description: jsii.String("description"),
-//   	RoutingConfiguration: []interface{}{
+//   	RoutingConfiguration: &[]interface{}{
 //   		&AgentAliasRoutingConfigurationListItemProperty{
 //   			AgentVersion: jsii.String("agentVersion"),
 //   		},

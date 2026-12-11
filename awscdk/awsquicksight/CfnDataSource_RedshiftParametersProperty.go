@@ -21,7 +21,7 @@ package awsquicksight
 //
 //   		// the properties below are optional
 //   		AutoCreateDatabaseUser: jsii.Boolean(false),
-//   		DatabaseGroups: []*string{
+//   		DatabaseGroups: &[]*string{
 //   			jsii.String("databaseGroups"),
 //   		},
 //   		DatabaseUser: jsii.String("databaseUser"),

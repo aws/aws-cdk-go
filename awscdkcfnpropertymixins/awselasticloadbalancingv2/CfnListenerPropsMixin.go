@@ -21,15 +21,15 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnListenerPropsMixin := awscdkcfnpropertymixins.Aws_elasticloadbalancingv2.NewCfnListenerPropsMixin(&CfnListenerMixinProps{
-//   	AlpnPolicy: []*string{
+//   	AlpnPolicy: &[]*string{
 //   		jsii.String("alpnPolicy"),
 //   	},
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   		},
 //   	},
-//   	DefaultActions: []interface{}{
+//   	DefaultActions: &[]interface{}{
 //   		&ActionProperty{
 //   			AuthenticateCognitoConfig: &AuthenticateCognitoConfigProperty{
 //   				AuthenticationRequestExtraParams: map[string]*string{
@@ -65,7 +65,7 @@ import (
 //   				StatusCode: jsii.String("statusCode"),
 //   			},
 //   			ForwardConfig: &ForwardConfigProperty{
-//   				TargetGroups: []interface{}{
+//   				TargetGroups: &[]interface{}{
 //   					&TargetGroupTupleProperty{
 //   						TargetGroupArn: jsii.String("targetGroupArn"),
 //   						Weight: jsii.Number(123),
@@ -77,11 +77,11 @@ import (
 //   				},
 //   			},
 //   			JwtValidationConfig: &JwtValidationConfigProperty{
-//   				AdditionalClaims: []interface{}{
+//   				AdditionalClaims: &[]interface{}{
 //   					&JwtValidationActionAdditionalClaimProperty{
 //   						Format: jsii.String("format"),
 //   						Name: jsii.String("name"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -102,7 +102,7 @@ import (
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	ListenerAttributes: []interface{}{
+//   	ListenerAttributes: &[]interface{}{
 //   		&ListenerAttributeProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -118,7 +118,7 @@ import (
 //   	Port: jsii.Number(123),
 //   	Protocol: jsii.String("protocol"),
 //   	SslPolicy: jsii.String("sslPolicy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

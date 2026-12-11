@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnRule) validateSetNameParameters(val *string) error {
 	return nil
 }
 
+func (j *jsiiProxy_CfnRule) validateSetPreEvaluationFiltersParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnRule) validateSetPublishStatusParameters(val *string) error {
 	return nil
 }

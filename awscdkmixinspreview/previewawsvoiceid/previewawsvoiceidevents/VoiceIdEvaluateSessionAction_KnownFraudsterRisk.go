@@ -9,10 +9,10 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   knownFraudsterRisk := &KnownFraudsterRisk{
-//   	GeneratedFraudsterId: []*string{
+//   	GeneratedFraudsterId: &[]*string{
 //   		jsii.String("generatedFraudsterId"),
 //   	},
-//   	RiskScore: []*string{
+//   	RiskScore: &[]*string{
 //   		jsii.String("riskScore"),
 //   	},
 //   }

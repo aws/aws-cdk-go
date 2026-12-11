@@ -7,14 +7,14 @@ package awscleanroomsml
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   containerConfigProperty := &ContainerConfigProperty{
-//   	Arguments: []*string{
+//   	Arguments: &[]*string{
 //   		jsii.String("arguments"),
 //   	},
-//   	Entrypoint: []*string{
+//   	Entrypoint: &[]*string{
 //   		jsii.String("entrypoint"),
 //   	},
 //   	ImageUri: jsii.String("imageUri"),
-//   	MetricDefinitions: []interface{}{
+//   	MetricDefinitions: &[]interface{}{
 //   		&MetricDefinitionProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),

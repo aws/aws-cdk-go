@@ -11,7 +11,7 @@ package awsworkspacesinstances
 //   	InstanceType: jsii.String("instanceType"),
 //
 //   	// the properties below are optional
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EbsBlockDeviceProperty{
@@ -55,7 +55,7 @@ package awsworkspacesinstances
 //   	},
 //   	Ipv6AddressCount: jsii.Number(123),
 //   	KeyName: jsii.String("keyName"),
-//   	LicenseSpecifications: []interface{}{
+//   	LicenseSpecifications: &[]interface{}{
 //   		&LicenseConfigurationRequestProperty{
 //   			LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   		},
@@ -73,11 +73,11 @@ package awsworkspacesinstances
 //   	Monitoring: &RunInstancesMonitoringEnabledProperty{
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		&InstanceNetworkInterfaceSpecificationProperty{
 //   			Description: jsii.String("description"),
 //   			DeviceIndex: jsii.Number(123),
-//   			Groups: []*string{
+//   			Groups: &[]*string{
 //   				jsii.String("groups"),
 //   			},
 //   			SubnetId: jsii.String("subnetId"),
@@ -99,10 +99,10 @@ package awsworkspacesinstances
 //   		HostnameType: jsii.String("hostnameType"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&TagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

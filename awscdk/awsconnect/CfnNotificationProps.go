@@ -30,10 +30,10 @@ import (
 //   	// the properties below are optional
 //   	ExpiresAt: jsii.String("expiresAt"),
 //   	Priority: jsii.String("priority"),
-//   	Recipients: []*string{
+//   	Recipients: &[]*string{
 //   		jsii.String("recipients"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

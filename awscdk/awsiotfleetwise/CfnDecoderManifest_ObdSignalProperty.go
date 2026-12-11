@@ -20,7 +20,7 @@ package awsiotfleetwise
 //   	// the properties below are optional
 //   	BitMaskLength: jsii.String("bitMaskLength"),
 //   	BitRightShift: jsii.String("bitRightShift"),
-//   	IsSigned: jsii.String("isSigned"),
+//   	IsSigned: jsii.Boolean(false),
 //   	SignalValueType: jsii.String("signalValueType"),
 //   }
 //

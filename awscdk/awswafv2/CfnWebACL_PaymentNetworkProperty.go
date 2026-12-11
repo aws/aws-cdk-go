@@ -10,7 +10,7 @@ package awswafv2
 //
 //   paymentNetworkProperty := &PaymentNetworkProperty{
 //   	Chain: jsii.String("chain"),
-//   	Prices: []interface{}{
+//   	Prices: &[]interface{}{
 //   		&PriceProperty{
 //   			Amount: jsii.String("amount"),
 //   			Currency: jsii.String("currency"),

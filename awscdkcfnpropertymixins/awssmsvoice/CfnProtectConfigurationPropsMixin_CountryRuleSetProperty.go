@@ -11,19 +11,19 @@ package awssmsvoice
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   countryRuleSetProperty := &CountryRuleSetProperty{
-//   	Mms: []interface{}{
+//   	Mms: &[]interface{}{
 //   		&CountryRuleProperty{
 //   			CountryCode: jsii.String("countryCode"),
 //   			ProtectStatus: jsii.String("protectStatus"),
 //   		},
 //   	},
-//   	Sms: []interface{}{
+//   	Sms: &[]interface{}{
 //   		&CountryRuleProperty{
 //   			CountryCode: jsii.String("countryCode"),
 //   			ProtectStatus: jsii.String("protectStatus"),
 //   		},
 //   	},
-//   	Voice: []interface{}{
+//   	Voice: &[]interface{}{
 //   		&CountryRuleProperty{
 //   			CountryCode: jsii.String("countryCode"),
 //   			ProtectStatus: jsii.String("protectStatus"),

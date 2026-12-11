@@ -10,7 +10,7 @@ package awsimagebuilder
 //
 //   workflowParameterProperty := &WorkflowParameterProperty{
 //   	Name: jsii.String("name"),
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

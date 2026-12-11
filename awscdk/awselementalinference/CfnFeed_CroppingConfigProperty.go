@@ -7,10 +7,10 @@ package awselementalinference
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   croppingConfigProperty := &CroppingConfigProperty{
-//   	TemplateGroups: []interface{}{
+//   	TemplateGroups: &[]interface{}{
 //   		&TemplateGroupProperty{
 //   			Name: jsii.String("name"),
-//   			TemplateUris: []*string{
+//   			TemplateUris: &[]*string{
 //   				jsii.String("templateUris"),
 //   			},
 //   		},

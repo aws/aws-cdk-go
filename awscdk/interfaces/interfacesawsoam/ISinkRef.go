@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Sink.
-// Experimental.
 type ISinkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Sink resource.
-	// Experimental.
 	SinkRef() *SinkReference
 }
 

@@ -23,7 +23,7 @@ import (
 //
 //   client := pool.addClient(jsii.String("app-client"), &UserPoolClientOptions{
 //   	// ...
-//   	SupportedIdentityProviders: []UserPoolClientIdentityProvider{
+//   	SupportedIdentityProviders: &[]UserPoolClientIdentityProvider{
 //   		cognito.UserPoolClientIdentityProvider_AMAZON(),
 //   	},
 //   })

@@ -17,6 +17,20 @@ import (
 //
 //   	// the properties below are optional
 //   	ProviderConfigurationInput: &PaymentProviderConfigurationInputProperty{
+//   		AmazonPayConfiguration: &AmazonPayConfigurationInputProperty{
+//   			AmazonPayRegion: jsii.String("amazonPayRegion"),
+//   			Environment: jsii.String("environment"),
+//   			MerchantId: jsii.String("merchantId"),
+//   			StoreId: jsii.String("storeId"),
+//
+//   			// the properties below are optional
+//   			AuthorizationToken: jsii.String("authorizationToken"),
+//   			AuthorizationTokenConfig: &SecretReferenceProperty{
+//   				JsonKey: jsii.String("jsonKey"),
+//   				SecretId: jsii.String("secretId"),
+//   			},
+//   			AuthorizationTokenSource: jsii.String("authorizationTokenSource"),
+//   		},
 //   		CoinbaseCdpConfiguration: &CoinbaseCdpConfigurationInputProperty{
 //   			ApiKeyId: jsii.String("apiKeyId"),
 //
@@ -33,6 +47,27 @@ import (
 //   				SecretId: jsii.String("secretId"),
 //   			},
 //   			WalletSecretSource: jsii.String("walletSecretSource"),
+//   		},
+//   		PayPalConfiguration: &PayPalConfigurationInputProperty{
+//   			ClientId: jsii.String("clientId"),
+//   			Environment: jsii.String("environment"),
+//
+//   			// the properties below are optional
+//   			ClientSecret: jsii.String("clientSecret"),
+//   			ClientSecretConfig: &SecretReferenceProperty{
+//   				JsonKey: jsii.String("jsonKey"),
+//   				SecretId: jsii.String("secretId"),
+//   			},
+//   			ClientSecretSource: jsii.String("clientSecretSource"),
+//   		},
+//   		StripeConfiguration: &StripeConfigurationInputProperty{
+//   			PublishableKey: jsii.String("publishableKey"),
+//   			RestrictedKey: jsii.String("restrictedKey"),
+//   			RestrictedKeyConfig: &SecretReferenceProperty{
+//   				JsonKey: jsii.String("jsonKey"),
+//   				SecretId: jsii.String("secretId"),
+//   			},
+//   			RestrictedKeySource: jsii.String("restrictedKeySource"),
 //   		},
 //   		StripePrivyConfiguration: &StripePrivyConfigurationInputProperty{
 //   			AppId: jsii.String("appId"),
@@ -53,7 +88,7 @@ import (
 //   			AuthorizationPrivateKeySource: jsii.String("authorizationPrivateKeySource"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -14,7 +14,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   natGatewayProvider := awscdk.Aws_ec2.NewNatGatewayProvider(&NatGatewayProps{
-//   	EipAllocationIds: []*string{
+//   	EipAllocationIds: &[]*string{
 //   		jsii.String("eipAllocationIds"),
 //   	},
 //   	MaxDrainDuration: cdk.Duration_Minutes(jsii.Number(30)),

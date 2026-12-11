@@ -14,13 +14,13 @@ package awsquicksight
 //   	VisualId: jsii.String("visualId"),
 //
 //   	// the properties below are optional
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&VisualCustomActionProperty{
-//   			ActionOperations: []interface{}{
+//   			ActionOperations: &[]interface{}{
 //   				&VisualCustomActionOperationProperty{
 //   					FilterOperation: &CustomActionFilterOperationProperty{
 //   						SelectedFieldsConfiguration: &FilterOperationSelectedFieldsConfigurationProperty{
-//   							SelectedColumns: []interface{}{
+//   							SelectedColumns: &[]interface{}{
 //   								&ColumnIdentifierProperty{
 //   									ColumnName: jsii.String("columnName"),
 //
@@ -30,14 +30,14 @@ package awsquicksight
 //   								},
 //   							},
 //   							SelectedFieldOptions: jsii.String("selectedFieldOptions"),
-//   							SelectedFields: []*string{
+//   							SelectedFields: &[]*string{
 //   								jsii.String("selectedFields"),
 //   							},
 //   						},
 //   						TargetVisualsConfiguration: &FilterOperationTargetVisualsConfigurationProperty{
 //   							SameSheetTargetVisualConfiguration: &SameSheetTargetVisualConfigurationProperty{
 //   								TargetVisualOptions: jsii.String("targetVisualOptions"),
-//   								TargetVisuals: []*string{
+//   								TargetVisuals: &[]*string{
 //   									jsii.String("targetVisuals"),
 //   								},
 //   							},
@@ -49,22 +49,22 @@ package awsquicksight
 //   						},
 //   					},
 //   					SetParametersOperation: &CustomActionSetParametersOperationProperty{
-//   						ParameterValueConfigurations: []interface{}{
+//   						ParameterValueConfigurations: &[]interface{}{
 //   							&SetParameterValueConfigurationProperty{
 //   								DestinationParameterName: jsii.String("destinationParameterName"),
 //   								Value: &DestinationParameterValueConfigurationProperty{
 //   									CustomValuesConfiguration: &CustomValuesConfigurationProperty{
 //   										CustomValues: &CustomParameterValuesProperty{
-//   											DateTimeValues: []*string{
+//   											DateTimeValues: &[]*string{
 //   												jsii.String("dateTimeValues"),
 //   											},
-//   											DecimalValues: []interface{}{
+//   											DecimalValues: &[]interface{}{
 //   												jsii.Number(123),
 //   											},
-//   											IntegerValues: []interface{}{
+//   											IntegerValues: &[]interface{}{
 //   												jsii.Number(123),
 //   											},
-//   											StringValues: []*string{
+//   											StringValues: &[]*string{
 //   												jsii.String("stringValues"),
 //   											},
 //   										},

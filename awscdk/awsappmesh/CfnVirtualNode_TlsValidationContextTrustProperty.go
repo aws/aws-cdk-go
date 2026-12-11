@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   tlsValidationContextTrustProperty := &TlsValidationContextTrustProperty{
 //   	Acm: &TlsValidationContextAcmTrustProperty{
-//   		CertificateAuthorityArns: []*string{
+//   		CertificateAuthorityArns: &[]*string{
 //   			jsii.String("certificateAuthorityArns"),
 //   		},
 //   	},

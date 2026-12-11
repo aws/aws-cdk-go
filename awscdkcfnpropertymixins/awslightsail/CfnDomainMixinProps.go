@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnDomainMixinProps := &CfnDomainMixinProps{
-//   	DomainEntries: []interface{}{
+//   	DomainEntries: &[]interface{}{
 //   		&DomainEntryProperty{
 //   			Id: jsii.String("id"),
 //   			IsAlias: jsii.Boolean(false),
@@ -22,7 +22,7 @@ import (
 //   		},
 //   	},
 //   	DomainName: jsii.String("domainName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

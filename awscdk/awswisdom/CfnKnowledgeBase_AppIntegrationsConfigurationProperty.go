@@ -12,7 +12,7 @@ package awswisdom
 //   	AppIntegrationArn: jsii.String("appIntegrationArn"),
 //
 //   	// the properties below are optional
-//   	ObjectFields: []*string{
+//   	ObjectFields: &[]*string{
 //   		jsii.String("objectFields"),
 //   	},
 //   }

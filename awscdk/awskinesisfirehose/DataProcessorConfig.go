@@ -16,7 +16,7 @@ package awskinesisfirehose
 //   	ProcessorType: jsii.String("processorType"),
 //
 //   	// the properties below are optional
-//   	Parameters: []ProcessorParameterProperty{
+//   	Parameters: &[]ProcessorParameterProperty{
 //   		&ProcessorParameterProperty{
 //   			ParameterName: jsii.String("parameterName"),
 //   			ParameterValue: jsii.String("parameterValue"),

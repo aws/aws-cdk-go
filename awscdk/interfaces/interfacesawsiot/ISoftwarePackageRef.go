@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SoftwarePackage.
-// Experimental.
 type ISoftwarePackageRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SoftwarePackage resource.
-	// Experimental.
 	SoftwarePackageRef() *SoftwarePackageReference
 }
 

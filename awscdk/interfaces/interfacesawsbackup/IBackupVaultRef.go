@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BackupVault.
-// Experimental.
 type IBackupVaultRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BackupVault resource.
-	// Experimental.
 	BackupVaultRef() *BackupVaultReference
 }
 

@@ -13,7 +13,7 @@ package awscases
 //   var emptyValue interface{}
 //
 //   requiredCaseRuleProperty := &RequiredCaseRuleProperty{
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&BooleanConditionProperty{
 //   			EqualTo: &BooleanOperandsProperty{
 //   				OperandOne: &OperandOneProperty{

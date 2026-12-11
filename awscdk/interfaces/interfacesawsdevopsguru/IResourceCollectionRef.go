@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourceCollection.
-// Experimental.
 type IResourceCollectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourceCollection resource.
-	// Experimental.
 	ResourceCollectionRef() *ResourceCollectionReference
 }
 

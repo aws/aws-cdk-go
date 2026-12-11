@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Map.
-// Experimental.
 type IMapRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Map resource.
-	// Experimental.
 	MapRef() *MapReference
 }
 

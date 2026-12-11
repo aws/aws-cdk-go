@@ -11,7 +11,7 @@ package awsemr
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   scriptBootstrapActionConfigProperty := &ScriptBootstrapActionConfigProperty{
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
 //   	Path: jsii.String("path"),

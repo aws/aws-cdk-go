@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProfilePermission.
-// Experimental.
 type IProfilePermissionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProfilePermission resource.
-	// Experimental.
 	ProfilePermissionRef() *ProfilePermissionReference
 }
 

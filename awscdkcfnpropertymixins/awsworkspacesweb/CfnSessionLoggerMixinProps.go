@@ -21,7 +21,7 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	EventFilter: &EventFilterProperty{
 //   		All: all,
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},
@@ -34,7 +34,7 @@ import (
 //   			LogFileFormat: jsii.String("logFileFormat"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

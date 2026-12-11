@@ -27,29 +27,29 @@ package awsmedialive
 //   		},
 //   	},
 //   	PacketIdentifiersMap: &MultiplexProgramPacketIdentifiersMapProperty{
-//   		AudioPids: []interface{}{
+//   		AudioPids: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		DvbSubPids: []interface{}{
+//   		DvbSubPids: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		DvbTeletextPid: jsii.Number(123),
 //   		EtvPlatformPid: jsii.Number(123),
 //   		EtvSignalPid: jsii.Number(123),
-//   		KlvDataPids: []interface{}{
+//   		KlvDataPids: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		PcrPid: jsii.Number(123),
 //   		PmtPid: jsii.Number(123),
 //   		PrivateMetadataPid: jsii.Number(123),
-//   		Scte27Pids: []interface{}{
+//   		Scte27Pids: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		Scte35Pid: jsii.Number(123),
 //   		TimedMetadataPid: jsii.Number(123),
 //   		VideoPid: jsii.Number(123),
 //   	},
-//   	PipelineDetails: []interface{}{
+//   	PipelineDetails: &[]interface{}{
 //   		&MultiplexProgramPipelineDetailProperty{
 //   			ActiveChannelPipeline: jsii.String("activeChannelPipeline"),
 //   			PipelineId: jsii.String("pipelineId"),

@@ -10,7 +10,7 @@ package awsiot
 //
 //   timestreamActionProperty := &TimestreamActionProperty{
 //   	DatabaseName: jsii.String("databaseName"),
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&TimestreamDimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

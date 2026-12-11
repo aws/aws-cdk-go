@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a XssMatchSet.
-// Experimental.
 type IXssMatchSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a XssMatchSet resource.
-	// Experimental.
 	XssMatchSetRef() *XssMatchSetReference
 }
 

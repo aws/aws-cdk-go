@@ -16,7 +16,7 @@ package awsmediastore
 //   	ContainerLevelMetrics: jsii.String("containerLevelMetrics"),
 //
 //   	// the properties below are optional
-//   	MetricPolicyRules: []interface{}{
+//   	MetricPolicyRules: &[]interface{}{
 //   		&MetricPolicyRuleProperty{
 //   			ObjectGroup: jsii.String("objectGroup"),
 //   			ObjectGroupName: jsii.String("objectGroupName"),

@@ -9,10 +9,10 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   dataQualityAppSpecificationProperty := &DataQualityAppSpecificationProperty{
-//   	ContainerArguments: []*string{
+//   	ContainerArguments: &[]*string{
 //   		jsii.String("containerArguments"),
 //   	},
-//   	ContainerEntrypoint: []*string{
+//   	ContainerEntrypoint: &[]*string{
 //   		jsii.String("containerEntrypoint"),
 //   	},
 //   	Environment: map[string]*string{

@@ -11,7 +11,7 @@ package awsssm
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   configurationTargetsProperty := &ConfigurationTargetsProperty{
-//   	Subscriptions: []interface{}{
+//   	Subscriptions: &[]interface{}{
 //   		&AzureSubscriptionProperty{
 //   			Id: jsii.String("id"),
 //

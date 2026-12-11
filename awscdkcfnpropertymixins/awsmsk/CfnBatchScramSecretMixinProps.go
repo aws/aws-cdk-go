@@ -10,7 +10,7 @@ package awsmsk
 //
 //   cfnBatchScramSecretMixinProps := &CfnBatchScramSecretMixinProps{
 //   	ClusterArn: jsii.String("clusterArn"),
-//   	SecretArnList: []*string{
+//   	SecretArnList: &[]*string{
 //   		jsii.String("secretArnList"),
 //   	},
 //   }

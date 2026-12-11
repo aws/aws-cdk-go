@@ -25,7 +25,7 @@ import (
 //
 //   mediaPackageV2OutputGroupBaseProps := &MediaPackageV2OutputGroupBaseProps{
 //   	Name: jsii.String("name"),
-//   	Outputs: []MediaPackageV2OutputDefinition{
+//   	Outputs: &[]MediaPackageV2OutputDefinition{
 //   		&MediaPackageV2OutputDefinition{
 //   			Encode: encodeConfiguration,
 //   			OutputName: jsii.String("outputName"),
@@ -33,7 +33,7 @@ import (
 //   			// the properties below are optional
 //   			AudioGroupId: jsii.String("audioGroupId"),
 //   			AudioRenditionSets: jsii.String("audioRenditionSets"),
-//   			Captions: []EncodeConfiguration{
+//   			Captions: &[]EncodeConfiguration{
 //   				encodeConfiguration,
 //   			},
 //   			HlsAutoSelect: mediaPackageV2HlsSetting,
@@ -42,10 +42,10 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AdditionalDestinations: []MediaPackageV2Destination{
+//   	AdditionalDestinations: &[]MediaPackageV2Destination{
 //   		mediaPackageV2Destination,
 //   	},
-//   	CaptionLanguageMappings: []CaptionLanguageMapping{
+//   	CaptionLanguageMappings: &[]CaptionLanguageMapping{
 //   		&CaptionLanguageMapping{
 //   			CaptionChannel: jsii.Number(123),
 //   			LanguageCode: jsii.String("languageCode"),

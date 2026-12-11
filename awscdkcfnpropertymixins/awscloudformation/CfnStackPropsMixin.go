@@ -65,13 +65,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnStackPropsMixin := awscdkcfnpropertymixins.Aws_cloudformation.NewCfnStackPropsMixin(&CfnStackMixinProps{
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	Parameters: map[string]*string{
 //   		"parametersKey": jsii.String("parameters"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

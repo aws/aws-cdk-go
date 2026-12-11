@@ -14,7 +14,7 @@ import (
 //   cfnCallAnalyticsCategoryMixinProps := &CfnCallAnalyticsCategoryMixinProps{
 //   	CategoryName: jsii.String("categoryName"),
 //   	InputType: jsii.String("inputType"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			InterruptionFilter: &InterruptionFilterProperty{
 //   				AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
@@ -64,7 +64,7 @@ import (
 //   					Last: jsii.Number(123),
 //   					StartPercentage: jsii.Number(123),
 //   				},
-//   				Sentiments: []*string{
+//   				Sentiments: &[]*string{
 //   					jsii.String("sentiments"),
 //   				},
 //   			},
@@ -83,14 +83,14 @@ import (
 //   					Last: jsii.Number(123),
 //   					StartPercentage: jsii.Number(123),
 //   				},
-//   				Targets: []*string{
+//   				Targets: &[]*string{
 //   					jsii.String("targets"),
 //   				},
 //   				TranscriptFilterType: jsii.String("transcriptFilterType"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

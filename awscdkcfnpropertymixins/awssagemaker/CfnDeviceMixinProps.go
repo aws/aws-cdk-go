@@ -18,7 +18,7 @@ import (
 //   		IotThingName: jsii.String("iotThingName"),
 //   	},
 //   	DeviceFleetName: jsii.String("deviceFleetName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

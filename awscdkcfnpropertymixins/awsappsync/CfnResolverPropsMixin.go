@@ -29,7 +29,7 @@ import (
 //   cfnResolverPropsMixin := awscdkcfnpropertymixins.Aws_appsync.NewCfnResolverPropsMixin(&CfnResolverMixinProps{
 //   	ApiId: jsii.String("apiId"),
 //   	CachingConfig: &CachingConfigProperty{
-//   		CachingKeys: []*string{
+//   		CachingKeys: &[]*string{
 //   			jsii.String("cachingKeys"),
 //   		},
 //   		Ttl: jsii.Number(123),
@@ -42,7 +42,7 @@ import (
 //   	MaxBatchSize: jsii.Number(123),
 //   	MetricsConfig: jsii.String("metricsConfig"),
 //   	PipelineConfig: &PipelineConfigProperty{
-//   		Functions: []*string{
+//   		Functions: &[]*string{
 //   			jsii.String("functions"),
 //   		},
 //   	},

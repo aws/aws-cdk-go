@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReportGroup.
-// Experimental.
 type IReportGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReportGroup resource.
-	// Experimental.
 	ReportGroupRef() *ReportGroupReference
 }
 

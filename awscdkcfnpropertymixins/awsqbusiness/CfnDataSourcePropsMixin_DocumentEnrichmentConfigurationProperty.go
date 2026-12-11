@@ -11,7 +11,7 @@ package awsqbusiness
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   documentEnrichmentConfigurationProperty := &DocumentEnrichmentConfigurationProperty{
-//   	InlineConfigurations: []interface{}{
+//   	InlineConfigurations: &[]interface{}{
 //   		&InlineDocumentEnrichmentConfigurationProperty{
 //   			Condition: &DocumentAttributeConditionProperty{
 //   				Key: jsii.String("key"),
@@ -19,7 +19,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -32,7 +32,7 @@ package awsqbusiness
 //   				Value: &DocumentAttributeValueProperty{
 //   					DateValue: jsii.String("dateValue"),
 //   					LongValue: jsii.Number(123),
-//   					StringListValue: []*string{
+//   					StringListValue: &[]*string{
 //   						jsii.String("stringListValue"),
 //   					},
 //   					StringValue: jsii.String("stringValue"),
@@ -47,7 +47,7 @@ package awsqbusiness
 //   			Value: &DocumentAttributeValueProperty{
 //   				DateValue: jsii.String("dateValue"),
 //   				LongValue: jsii.Number(123),
-//   				StringListValue: []*string{
+//   				StringListValue: &[]*string{
 //   					jsii.String("stringListValue"),
 //   				},
 //   				StringValue: jsii.String("stringValue"),
@@ -64,7 +64,7 @@ package awsqbusiness
 //   			Value: &DocumentAttributeValueProperty{
 //   				DateValue: jsii.String("dateValue"),
 //   				LongValue: jsii.Number(123),
-//   				StringListValue: []*string{
+//   				StringListValue: &[]*string{
 //   					jsii.String("stringListValue"),
 //   				},
 //   				StringValue: jsii.String("stringValue"),

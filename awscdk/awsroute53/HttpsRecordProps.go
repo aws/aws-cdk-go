@@ -13,18 +13,16 @@ import (
 //   var distribution CloudFrontWebDistribution
 //
 //   // Alias to CloudFront target
-//   // Alias to CloudFront target
 //   route53.NewHttpsRecord(this, jsii.String("HttpsRecord-CloudFrontAlias"), &HttpsRecordProps{
 //   	Zone: myZone,
 //   	Target: route53.RecordTarget_FromAlias(targets.NewCloudFrontTarget(distribution)),
 //   })
 //   // ServiceMode (priority >= 1)
-//   // ServiceMode (priority >= 1)
 //   route53.NewHttpsRecord(this, jsii.String("HttpsRecord-ServiceMode"), &HttpsRecordProps{
 //   	Zone: myZone,
-//   	Values: []HttpsRecordValue{
+//   	Values: &[]HttpsRecordValue{
 //   		route53.HttpsRecordValue_Service(&HttpsRecordServiceModeProps{
-//   			Alpn: []Alpn{
+//   			Alpn: &[]Alpn{
 //   				route53.Alpn_H3(),
 //   				route53.Alpn_H2(),
 //   			},
@@ -32,10 +30,9 @@ import (
 //   	},
 //   })
 //   // AliasMode (priority = 0)
-//   // AliasMode (priority = 0)
 //   route53.NewHttpsRecord(this, jsii.String("HttpsRecord-AliasMode"), &HttpsRecordProps{
 //   	Zone: myZone,
-//   	Values: []HttpsRecordValue{
+//   	Values: &[]HttpsRecordValue{
 //   		route53.HttpsRecordValue_Alias(jsii.String("service.example.com")),
 //   	},
 //   })

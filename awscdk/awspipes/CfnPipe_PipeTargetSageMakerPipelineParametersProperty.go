@@ -9,7 +9,7 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   pipeTargetSageMakerPipelineParametersProperty := &PipeTargetSageMakerPipelineParametersProperty{
-//   	PipelineParameterList: []interface{}{
+//   	PipelineParameterList: &[]interface{}{
 //   		&SageMakerPipelineParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

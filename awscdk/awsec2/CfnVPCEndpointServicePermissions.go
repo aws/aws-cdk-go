@@ -24,10 +24,10 @@ import (
 //   	ServiceId: jsii.String("serviceId"),
 //
 //   	// the properties below are optional
-//   	AllowedPrincipals: []*string{
+//   	AllowedPrincipals: &[]*string{
 //   		jsii.String("allowedPrincipals"),
 //   	},
-//   	TransitGatewayAttachmentAllowedPrincipals: []*string{
+//   	TransitGatewayAttachmentAllowedPrincipals: &[]*string{
 //   		jsii.String("transitGatewayAttachmentAllowedPrincipals"),
 //   	},
 //   })

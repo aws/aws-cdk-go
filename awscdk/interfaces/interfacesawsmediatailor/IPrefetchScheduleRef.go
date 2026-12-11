@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrefetchSchedule.
-// Experimental.
 type IPrefetchScheduleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrefetchSchedule resource.
-	// Experimental.
 	PrefetchScheduleRef() *PrefetchScheduleReference
 }
 

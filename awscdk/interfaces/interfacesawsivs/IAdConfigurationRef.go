@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AdConfiguration.
-// Experimental.
 type IAdConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AdConfiguration resource.
-	// Experimental.
 	AdConfigurationRef() *AdConfigurationReference
 }
 

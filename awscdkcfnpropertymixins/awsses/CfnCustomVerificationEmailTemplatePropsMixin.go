@@ -24,7 +24,7 @@ import (
 //   	FailureRedirectionUrl: jsii.String("failureRedirectionUrl"),
 //   	FromEmailAddress: jsii.String("fromEmailAddress"),
 //   	SuccessRedirectionUrl: jsii.String("successRedirectionUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

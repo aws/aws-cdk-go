@@ -63,9 +63,28 @@ type CreateAlarmOptions struct {
 	// Default: - Not configured.
 	//
 	EvaluateLowSampleCountPercentile *string `field:"optional" json:"evaluateLowSampleCountPercentile" yaml:"evaluateLowSampleCountPercentile"`
+	// The evaluation window the alarm uses to select the range of metric data it evaluates.
+	//
+	// Use `EvaluationWindow.wallClockWindow()` to align the evaluated range to fixed clock
+	// boundaries that match the alarm's period, or `EvaluationWindow.slidingWindow()` for the
+	// default behavior of evaluating the most recent data points as they arrive.
+	// See: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation-window.html
+	//
+	// Default: - The alarm uses a sliding window.
+	//
+	EvaluationWindow EvaluationWindow `field:"optional" json:"evaluationWindow" yaml:"evaluationWindow"`
 	// Sets how this alarm is to handle missing data points.
 	// Default: TreatMissingData.Missing
 	//
 	TreatMissingData TreatMissingData `field:"optional" json:"treatMissingData" yaml:"treatMissingData"`
+	// The warm-up configuration for the alarm.
+	//
+	// A warm-up period keeps a newly created alarm in `INSUFFICIENT_DATA`, without performing alarm
+	// actions, until the period ends or enough metric data is available.
+	// See: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-warm-up.html
+	//
+	// Default: - No warm-up period.
+	//
+	WarmUpConfiguration *AlarmWarmUpConfiguration `field:"optional" json:"warmUpConfiguration" yaml:"warmUpConfiguration"`
 }
 

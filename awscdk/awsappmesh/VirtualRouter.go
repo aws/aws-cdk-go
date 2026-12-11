@@ -15,7 +15,7 @@ import (
 //   var mesh Mesh
 //
 //   router := mesh.addVirtualRouter(jsii.String("router"), &VirtualRouterBaseProps{
-//   	Listeners: []VirtualRouterListener{
+//   	Listeners: &[]VirtualRouterListener{
 //   		appmesh.VirtualRouterListener_Http(jsii.Number(8080)),
 //   	},
 //   })

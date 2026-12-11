@@ -6,10 +6,10 @@ package awsstepfunctionstasks
 // Example:
 //   tasks.NewEmrCreateCluster(this, jsii.String("CreateCluster"), &EmrCreateClusterProps{
 //   	Instances: &InstancesConfigProperty{
-//   		InstanceFleets: []InstanceFleetConfigProperty{
+//   		InstanceFleets: &[]InstanceFleetConfigProperty{
 //   			&InstanceFleetConfigProperty{
 //   				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_CORE,
-//   				InstanceTypeConfigs: []InstanceTypeConfigProperty{
+//   				InstanceTypeConfigs: &[]InstanceTypeConfigProperty{
 //   					&InstanceTypeConfigProperty{
 //   						InstanceType: jsii.String("m5.xlarge"),
 //   					},
@@ -18,7 +18,7 @@ package awsstepfunctionstasks
 //   			},
 //   			&InstanceFleetConfigProperty{
 //   				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_MASTER,
-//   				InstanceTypeConfigs: []InstanceTypeConfigProperty{
+//   				InstanceTypeConfigs: &[]InstanceTypeConfigProperty{
 //   					&InstanceTypeConfigProperty{
 //   						InstanceType: jsii.String("m5.xlarge"),
 //   					},

@@ -22,7 +22,7 @@ import (
 //   // Create the simple Origin
 //   myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 //   s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-//   	OriginAccessLevels: []AccessLevel{
+//   	OriginAccessLevels: &[]AccessLevel{
 //   		cloudfront.AccessLevel_READ,
 //   		cloudfront.AccessLevel_LIST,
 //   	},
@@ -43,7 +43,7 @@ import (
 //   	TargetOriginId: myBucket.bucketArn,
 //   	ViewerProtocolPolicy: jsii.String("allow-all"),
 //   	Compress: jsii.Boolean(false),
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("GET"),
 //   		jsii.String("HEAD"),
 //   	},
@@ -55,7 +55,7 @@ import (
 //   	Enabled: jsii.Boolean(true),
 //   	// the properties below are optional
 //   	ConnectionMode: jsii.String("tenant-only"),
-//   	Origins: []interface{}{
+//   	Origins: &[]interface{}{
 //   		&OriginProperty{
 //   			Id: myBucket.bucketArn,
 //   			DomainName: myBucket.BucketDomainName,
@@ -65,7 +65,7 @@ import (
 //   		},
 //   	},
 //   	TenantConfig: &TenantConfigProperty{
-//   		ParameterDefinitions: []interface{}{
+//   		ParameterDefinitions: &[]interface{}{
 //   			&ParameterDefinitionProperty{
 //   				Definition: &DefinitionProperty{
 //   					StringSchema: &StringSchemaProperty{
@@ -109,7 +109,7 @@ import (
 //   cloudfrontHostedTenant := cloudfront.NewCfnDistributionTenant(this, jsii.String("cf-hosted-tenant"), &CfnDistributionTenantProps{
 //   	DistributionId: myMultiTenantDistribution.DistributionId,
 //   	Name: jsii.String("cf-hosted-tenant"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("cf-hosted-tenant.my.domain.com"),
 //   	},
 //   	ConnectionGroupId: connectionGroup.attrId,
@@ -206,6 +206,8 @@ type CfnConnectionGroup interface {
 	// Resources that expose mutable properties should override this function to
 	// collect and return the properties object for this resource.
 	UpdatedProperties() *map[string]interface{}
+	ViewerFallback() interface{}
+	SetViewerFallback(val interface{})
 	// Syntactic sugar for `addOverride(path, undefined)`.
 	AddDeletionOverride(path *string)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
@@ -647,6 +649,16 @@ func (j *jsiiProxy_CfnConnectionGroup) UpdatedProperties() *map[string]interface
 	return returns
 }
 
+func (j *jsiiProxy_CfnConnectionGroup) ViewerFallback() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"viewerFallback",
+		&returns,
+	)
+	return returns
+}
+
 
 // Create a new `AWS::CloudFront::ConnectionGroup`.
 func NewCfnConnectionGroup(scope constructs.Construct, id *string, props *CfnConnectionGroupProps) CfnConnectionGroup {
@@ -725,6 +737,17 @@ func (j *jsiiProxy_CfnConnectionGroup)SetTags(val *[]*awscdk.CfnTag) {
 	_jsii_.Set(
 		j,
 		"tags",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnConnectionGroup)SetViewerFallback(val interface{}) {
+	if err := j.validateSetViewerFallbackParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"viewerFallback",
 		val,
 	)
 }

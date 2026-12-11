@@ -15,7 +15,7 @@ import (
 //   cfnCapabilityEksCapabilityKroLogsS3Props := &CfnCapabilityEksCapabilityKroLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityKroLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnCapabilityEksCapabilityKroLogsRecordFields{
+//   	RecordFields: &[]CfnCapabilityEksCapabilityKroLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityKroLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

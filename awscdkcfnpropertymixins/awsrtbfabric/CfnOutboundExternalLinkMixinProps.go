@@ -15,11 +15,11 @@ import (
 //   	GatewayId: jsii.String("gatewayId"),
 //   	LinkAttributes: &LinkAttributesProperty{
 //   		CustomerProvidedId: jsii.String("customerProvidedId"),
-//   		ResponderErrorMasking: []interface{}{
+//   		ResponderErrorMasking: &[]interface{}{
 //   			&ResponderErrorMaskingForHttpCodeProperty{
 //   				Action: jsii.String("action"),
 //   				HttpCode: jsii.String("httpCode"),
-//   				LoggingTypes: []*string{
+//   				LoggingTypes: &[]*string{
 //   					jsii.String("loggingTypes"),
 //   				},
 //   				ResponseLoggingPercentage: jsii.Number(123),
@@ -35,7 +35,7 @@ import (
 //   		},
 //   	},
 //   	PublicEndpoint: jsii.String("publicEndpoint"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

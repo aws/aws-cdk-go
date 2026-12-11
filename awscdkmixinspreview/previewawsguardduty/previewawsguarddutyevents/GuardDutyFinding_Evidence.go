@@ -9,12 +9,12 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   evidence := &Evidence{
-//   	ThreatIntelligenceDetails: []EvidenceItem{
+//   	ThreatIntelligenceDetails: &[]EvidenceItem{
 //   		&EvidenceItem{
-//   			ThreatListName: []*string{
+//   			ThreatListName: &[]*string{
 //   				jsii.String("threatListName"),
 //   			},
-//   			ThreatNames: []*string{
+//   			ThreatNames: &[]*string{
 //   				jsii.String("threatNames"),
 //   			},
 //   		},

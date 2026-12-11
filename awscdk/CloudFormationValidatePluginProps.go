@@ -9,7 +9,7 @@ package awscdk
 //   app := awscdk.NewApp()
 //
 //   awscdk.Validations_Of(app).AddPlugins(awscdk.NewCloudFormationValidatePlugin(&CloudFormationValidatePluginProps{
-//   	GuardRules: []ValidationRuleSource{
+//   	GuardRules: &[]ValidationRuleSource{
 //   		&ValidationRuleSource{
 //   			Name: jsii.String("My rules"),
 //   			Content: myRules,

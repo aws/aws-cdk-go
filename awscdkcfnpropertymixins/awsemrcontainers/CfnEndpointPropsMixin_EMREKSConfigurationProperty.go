@@ -10,7 +10,7 @@ package awsemrcontainers
 //
 //   eMREKSConfigurationProperty := &EMREKSConfigurationProperty{
 //   	Classification: jsii.String("classification"),
-//   	Configurations: []interface{}{
+//   	Configurations: &[]interface{}{
 //   		eMREKSConfigurationProperty_,
 //   	},
 //   	Properties: map[string]*string{

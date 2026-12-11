@@ -15,13 +15,11 @@ import (
 //
 //
 //   // auto generate a regional replication destination file system
-//   // auto generate a regional replication destination file system
 //   efs.NewFileSystem(this, jsii.String("RegionalReplicationFileSystem"), &FileSystemProps{
 //   	Vpc: Vpc,
 //   	ReplicationConfiguration: efs.ReplicationConfiguration_RegionalFileSystem(jsii.String("us-west-2")),
 //   })
 //
-//   // auto generate a one zone replication destination file system
 //   // auto generate a one zone replication destination file system
 //   efs.NewFileSystem(this, jsii.String("OneZoneReplicationFileSystem"), &FileSystemProps{
 //   	Vpc: Vpc,
@@ -33,7 +31,6 @@ import (
 //   	// set as the read-only file system for use as a replication destination
 //   	ReplicationOverwriteProtection: efs.ReplicationOverwriteProtection_DISABLED,
 //   })
-//   // specify the replication destination file system
 //   // specify the replication destination file system
 //   efs.NewFileSystem(this, jsii.String("ReplicationFileSystem"), &FileSystemProps{
 //   	Vpc: Vpc,

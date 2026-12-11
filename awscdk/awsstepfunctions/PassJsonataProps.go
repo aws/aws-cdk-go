@@ -19,7 +19,6 @@ package awsstepfunctions
 //   })
 //
 //   // Constructor (Legacy) Pattern
-//   // Constructor (Legacy) Pattern
 //   sfn.NewPass(this, jsii.String("Constructor Pattern"), &PassProps{
 //   	QueryLanguage: sfn.QueryLanguage_JSONATA,
 //   	 // or JSON_PATH

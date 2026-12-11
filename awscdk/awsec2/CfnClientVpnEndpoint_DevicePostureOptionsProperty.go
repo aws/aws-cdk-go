@@ -8,7 +8,7 @@ package awsec2
 //
 //   devicePostureOptionsProperty := &DevicePostureOptionsProperty{
 //   	Enabled: jsii.Boolean(false),
-//   	TrustProviders: []interface{}{
+//   	TrustProviders: &[]interface{}{
 //   		&DevicePostureTrustProviderProperty{
 //   			TenantId: jsii.String("tenantId"),
 //   			TrustProviderType: jsii.String("trustProviderType"),

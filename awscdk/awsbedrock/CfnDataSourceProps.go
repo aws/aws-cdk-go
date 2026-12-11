@@ -32,15 +32,15 @@ package awsbedrock
 //
 //   					// the properties below are optional
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
 //   								ObjectType: jsii.String("objectType"),
 //
 //   								// the properties below are optional
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   							},
@@ -86,7 +86,7 @@ package awsbedrock
 //
 //   			// the properties below are optional
 //   			BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
-//   			InclusionPrefixes: []*string{
+//   			InclusionPrefixes: &[]*string{
 //   				jsii.String("inclusionPrefixes"),
 //   			},
 //   		},
@@ -104,15 +104,15 @@ package awsbedrock
 //
 //   					// the properties below are optional
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
 //   								ObjectType: jsii.String("objectType"),
 //
 //   								// the properties below are optional
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   							},
@@ -127,7 +127,7 @@ package awsbedrock
 //   				CredentialsSecretArn: jsii.String("credentialsSecretArn"),
 //   				Domain: jsii.String("domain"),
 //   				HostType: jsii.String("hostType"),
-//   				SiteUrls: []*string{
+//   				SiteUrls: &[]*string{
 //   					jsii.String("siteUrls"),
 //   				},
 //
@@ -142,15 +142,15 @@ package awsbedrock
 //
 //   					// the properties below are optional
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
 //   								ObjectType: jsii.String("objectType"),
 //
 //   								// the properties below are optional
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   							},
@@ -162,7 +162,7 @@ package awsbedrock
 //   		WebConfiguration: &WebDataSourceConfigurationProperty{
 //   			SourceConfiguration: &WebSourceConfigurationProperty{
 //   				UrlConfiguration: &UrlConfigurationProperty{
-//   					SeedUrls: []interface{}{
+//   					SeedUrls: &[]interface{}{
 //   						&SeedUrlProperty{
 //   							Url: jsii.String("url"),
 //   						},
@@ -176,10 +176,10 @@ package awsbedrock
 //   					MaxPages: jsii.Number(123),
 //   					RateLimit: jsii.Number(123),
 //   				},
-//   				ExclusionFilters: []*string{
+//   				ExclusionFilters: &[]*string{
 //   					jsii.String("exclusionFilters"),
 //   				},
-//   				InclusionFilters: []*string{
+//   				InclusionFilters: &[]*string{
 //   					jsii.String("inclusionFilters"),
 //   				},
 //   				Scope: jsii.String("scope"),
@@ -207,7 +207,7 @@ package awsbedrock
 //   				OverlapPercentage: jsii.Number(123),
 //   			},
 //   			HierarchicalChunkingConfiguration: &HierarchicalChunkingConfigurationProperty{
-//   				LevelConfigurations: []interface{}{
+//   				LevelConfigurations: &[]interface{}{
 //   					&HierarchicalChunkingLevelConfigurationProperty{
 //   						MaxTokens: jsii.Number(123),
 //   					},
@@ -237,7 +237,7 @@ package awsbedrock
 //   					Uri: jsii.String("uri"),
 //   				},
 //   			},
-//   			Transformations: []interface{}{
+//   			Transformations: &[]interface{}{
 //   				&TransformationProperty{
 //   					StepToApply: jsii.String("stepToApply"),
 //   					TransformationFunction: &TransformationFunctionProperty{

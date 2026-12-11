@@ -9,7 +9,7 @@ package awsmediapackagev2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   forceEndpointErrorConfigurationProperty := &ForceEndpointErrorConfigurationProperty{
-//   	EndpointErrorConditions: []*string{
+//   	EndpointErrorConditions: &[]*string{
 //   		jsii.String("endpointErrorConditions"),
 //   	},
 //   }

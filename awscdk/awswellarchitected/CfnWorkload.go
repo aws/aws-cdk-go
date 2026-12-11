@@ -21,33 +21,39 @@ import (
 //   cfnWorkload := awscdk.Aws_wellarchitected.NewCfnWorkload(this, jsii.String("MyCfnWorkload"), &CfnWorkloadProps{
 //   	Description: jsii.String("description"),
 //   	Environment: jsii.String("environment"),
-//   	Lenses: []*string{
+//   	Lenses: &[]*string{
 //   		jsii.String("lenses"),
 //   	},
 //   	WorkloadName: jsii.String("workloadName"),
 //
 //   	// the properties below are optional
-//   	AccountIds: []*string{
+//   	AccountIds: &[]*string{
 //   		jsii.String("accountIds"),
 //   	},
 //   	ArchitecturalDesign: jsii.String("architecturalDesign"),
-//   	AwsRegions: []*string{
+//   	AwsRegions: &[]*string{
 //   		jsii.String("awsRegions"),
 //   	},
 //   	DiscoveryConfig: &DiscoveryConfigProperty{
 //   		TrustedAdvisorIntegrationStatus: jsii.String("trustedAdvisorIntegrationStatus"),
-//   		WorkloadResourceDefinition: []*string{
+//   		WorkloadResourceDefinition: &[]*string{
 //   			jsii.String("workloadResourceDefinition"),
 //   		},
 //   	},
 //   	Industry: jsii.String("industry"),
 //   	IndustryType: jsii.String("industryType"),
-//   	NonAwsRegions: []*string{
+//   	NonAwsRegions: &[]*string{
 //   		jsii.String("nonAwsRegions"),
 //   	},
 //   	Notes: jsii.String("notes"),
+//   	PillarPriorities: &[]*string{
+//   		jsii.String("pillarPriorities"),
+//   	},
+//   	ProfileArns: &[]*string{
+//   		jsii.String("profileArns"),
+//   	},
 //   	ReviewOwner: jsii.String("reviewOwner"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -126,6 +132,12 @@ type CfnWorkload interface {
 	// The notes associated with the workload.
 	Notes() *string
 	SetNotes(val *string)
+	// The priorities of the pillars, which are used to order items in the improvement plan.
+	PillarPriorities() *[]*string
+	SetPillarPriorities(val *[]*string)
+	// The list of profile ARNs associated with the workload.
+	ProfileArns() *[]*string
+	SetProfileArns(val *[]*string)
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
 	//
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
@@ -560,6 +572,26 @@ func (j *jsiiProxy_CfnWorkload) Notes() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnWorkload) PillarPriorities() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"pillarPriorities",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnWorkload) ProfileArns() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"profileArns",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnWorkload) Ref() *string {
 	var returns *string
 	_jsii_.Get(
@@ -766,6 +798,22 @@ func (j *jsiiProxy_CfnWorkload)SetNotes(val *string) {
 	_jsii_.Set(
 		j,
 		"notes",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnWorkload)SetPillarPriorities(val *[]*string) {
+	_jsii_.Set(
+		j,
+		"pillarPriorities",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnWorkload)SetProfileArns(val *[]*string) {
+	_jsii_.Set(
+		j,
+		"profileArns",
 		val,
 	)
 }

@@ -9,16 +9,16 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   smpte2110ReceiverGroupSettingsProperty := &Smpte2110ReceiverGroupSettingsProperty{
-//   	Smpte2110ReceiverGroups: []interface{}{
+//   	Smpte2110ReceiverGroups: &[]interface{}{
 //   		&Smpte2110ReceiverGroupProperty{
 //   			SdpSettings: &Smpte2110ReceiverGroupSdpSettingsProperty{
-//   				AncillarySdps: []interface{}{
+//   				AncillarySdps: &[]interface{}{
 //   					&InputSdpLocationProperty{
 //   						MediaIndex: jsii.Number(123),
 //   						SdpUrl: jsii.String("sdpUrl"),
 //   					},
 //   				},
-//   				AudioSdps: []interface{}{
+//   				AudioSdps: &[]interface{}{
 //   					&InputSdpLocationProperty{
 //   						MediaIndex: jsii.Number(123),
 //   						SdpUrl: jsii.String("sdpUrl"),

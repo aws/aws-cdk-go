@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InvoiceUnit.
-// Experimental.
 type IInvoiceUnitRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InvoiceUnit resource.
-	// Experimental.
 	InvoiceUnitRef() *InvoiceUnitReference
 }
 

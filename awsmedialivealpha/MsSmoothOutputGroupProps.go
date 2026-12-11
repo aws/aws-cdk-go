@@ -13,12 +13,12 @@ import (
 //
 //   medialive.OutputGroupConfiguration_MsSmooth(&MsSmoothOutputGroupProps{
 //   	Name: jsii.String("smooth"),
-//   	Destinations: []OutputDestination{
+//   	Destinations: &[]OutputDestination{
 //   		medialive.OutputDestination_Url(jsii.String("https://smooth.example.com/live")),
 //   	},
-//   	Outputs: []MsSmoothOutputDefinition{
+//   	Outputs: &[]MsSmoothOutputDefinition{
 //   		&MsSmoothOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   				audio,
 //   			},

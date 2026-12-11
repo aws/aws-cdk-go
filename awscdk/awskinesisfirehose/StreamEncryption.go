@@ -16,12 +16,10 @@ import (
 //
 //
 //   // SSE with an AWS-owned key
-//   // SSE with an AWS-owned key
 //   firehose.NewDeliveryStream(this, jsii.String("Delivery Stream with AWS Owned Key"), &DeliveryStreamProps{
 //   	Encryption: firehose.StreamEncryption_AwsOwnedKey(),
 //   	Destination: destination,
 //   })
-//   // SSE with an customer-managed key that is created automatically by the CDK
 //   // SSE with an customer-managed key that is created automatically by the CDK
 //   firehose.NewDeliveryStream(this, jsii.String("Delivery Stream with Customer Managed Key"), &DeliveryStreamProps{
 //   	Encryption: firehose.StreamEncryption_CustomerManagedKey(),

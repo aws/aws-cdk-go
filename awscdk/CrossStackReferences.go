@@ -23,6 +23,9 @@ type CrossStackReferences interface {
 	// incoming cross-stack references are resolved for this scope and its descendants.
 	//
 	// Equivalent to `scope.node.setContext(DEFAULT_CROSS_STACK_REFERENCES, strength)`.
+	//
+	// If there is a disagreement in default strength between the producing and
+	// consuming sides, the producing side's setting takes precedence.
 	Consume(strength ReferenceStrength)
 	// Set how this resource is referenced when consumed from another stack.
 	//
@@ -30,6 +33,9 @@ type CrossStackReferences interface {
 	// this resource will use the specified strength instead of the global default.
 	//
 	// Equivalent to `scope.applyCrossStackReferenceStrength(strength)`.
+	//
+	// If there is a disagreement in default strength between the producing and
+	// consuming sides, the producing side's setting takes precedence.
 	Produce(strength ReferenceStrength)
 }
 

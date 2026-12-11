@@ -27,7 +27,7 @@ import (
 //
 //   rule := events.NewRule(this, jsii.String("Rule"), &RuleProps{
 //   	Schedule: events.Schedule_Rate(awscdk.Duration_Minutes(jsii.Number(1))),
-//   	Targets: []IRuleTarget{
+//   	Targets: &[]IRuleTarget{
 //   		targets.NewApiDestination(destination),
 //   	},
 //   })

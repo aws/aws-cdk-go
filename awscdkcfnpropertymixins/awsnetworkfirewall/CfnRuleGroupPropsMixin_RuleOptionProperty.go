@@ -10,7 +10,7 @@ package awsnetworkfirewall
 //
 //   ruleOptionProperty := &RuleOptionProperty{
 //   	Keyword: jsii.String("keyword"),
-//   	Settings: []*string{
+//   	Settings: &[]*string{
 //   		jsii.String("settings"),
 //   	},
 //   }

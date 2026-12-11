@@ -17,7 +17,7 @@ package awsecs
 //   		Format: jsii.String("format"),
 //   		IncludeQueryParameters: jsii.String("includeQueryParameters"),
 //   	},
-//   	ContainerConfigurations: []interface{}{
+//   	ContainerConfigurations: &[]interface{}{
 //   		&ServiceConnectContainerConfigurationProperty{
 //   			LogLevel: jsii.String("logLevel"),
 //   		},
@@ -28,7 +28,7 @@ package awsecs
 //   		Options: map[string]*string{
 //   			"optionsKey": jsii.String("options"),
 //   		},
-//   		SecretOptions: []interface{}{
+//   		SecretOptions: &[]interface{}{
 //   			&SecretProperty{
 //   				Name: jsii.String("name"),
 //   				ValueFrom: jsii.String("valueFrom"),
@@ -36,9 +36,9 @@ package awsecs
 //   		},
 //   	},
 //   	Namespace: jsii.String("namespace"),
-//   	Services: []interface{}{
+//   	Services: &[]interface{}{
 //   		&ServiceConnectServiceProperty{
-//   			ClientAliases: []interface{}{
+//   			ClientAliases: &[]interface{}{
 //   				&ServiceConnectClientAliasProperty{
 //   					DnsName: jsii.String("dnsName"),
 //   					Port: jsii.Number(123),

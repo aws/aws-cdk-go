@@ -9,10 +9,10 @@ package awscdk
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
 //   encryptedPermissionsOptions := &EncryptedPermissionsOptions{
-//   	KeyActions: []*string{
+//   	KeyActions: &[]*string{
 //   		jsii.String("keyActions"),
 //   	},
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awsquicksight
 //   tooltipOptionsProperty := &TooltipOptionsProperty{
 //   	FieldBasedTooltip: &FieldBasedTooltipProperty{
 //   		AggregationVisibility: jsii.String("aggregationVisibility"),
-//   		TooltipFields: []interface{}{
+//   		TooltipFields: &[]interface{}{
 //   			&TooltipItemProperty{
 //   				ColumnTooltipItem: &ColumnTooltipItemProperty{
 //   					Aggregation: &AggregationFunctionProperty{

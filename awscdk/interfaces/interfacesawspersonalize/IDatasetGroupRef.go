@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DatasetGroup.
-// Experimental.
 type IDatasetGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DatasetGroup resource.
-	// Experimental.
 	DatasetGroupRef() *DatasetGroupReference
 }
 

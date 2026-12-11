@@ -12,12 +12,12 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnResponsePlanMixinProps := &CfnResponsePlanMixinProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			SsmAutomation: &SsmAutomationProperty{
 //   				DocumentName: jsii.String("documentName"),
 //   				DocumentVersion: jsii.String("documentVersion"),
-//   				DynamicParameters: []interface{}{
+//   				DynamicParameters: &[]interface{}{
 //   					&DynamicSsmParameterProperty{
 //   						Key: jsii.String("key"),
 //   						Value: &DynamicSsmParameterValueProperty{
@@ -25,10 +25,10 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Parameters: []interface{}{
+//   				Parameters: &[]interface{}{
 //   					&SsmParameterProperty{
 //   						Key: jsii.String("key"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -39,24 +39,24 @@ import (
 //   		},
 //   	},
 //   	ChatChannel: &ChatChannelProperty{
-//   		ChatbotSns: []*string{
+//   		ChatbotSns: &[]*string{
 //   			jsii.String("chatbotSns"),
 //   		},
 //   	},
 //   	DisplayName: jsii.String("displayName"),
-//   	Engagements: []*string{
+//   	Engagements: &[]*string{
 //   		jsii.String("engagements"),
 //   	},
 //   	IncidentTemplate: &IncidentTemplateProperty{
 //   		DedupeString: jsii.String("dedupeString"),
 //   		Impact: jsii.Number(123),
-//   		IncidentTags: []interface{}{
+//   		IncidentTags: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		NotificationTargets: []interface{}{
+//   		NotificationTargets: &[]interface{}{
 //   			&NotificationTargetItemProperty{
 //   				SnsTopicArn: jsii.String("snsTopicArn"),
 //   			},
@@ -64,7 +64,7 @@ import (
 //   		Summary: jsii.String("summary"),
 //   		Title: jsii.String("title"),
 //   	},
-//   	Integrations: []interface{}{
+//   	Integrations: &[]interface{}{
 //   		&IntegrationProperty{
 //   			PagerDutyConfiguration: &PagerDutyConfigurationProperty{
 //   				Name: jsii.String("name"),
@@ -76,7 +76,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

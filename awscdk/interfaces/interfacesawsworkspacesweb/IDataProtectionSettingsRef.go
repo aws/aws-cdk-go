@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataProtectionSettings.
-// Experimental.
 type IDataProtectionSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataProtectionSettings resource.
-	// Experimental.
 	DataProtectionSettingsRef() *DataProtectionSettingsReference
 }
 

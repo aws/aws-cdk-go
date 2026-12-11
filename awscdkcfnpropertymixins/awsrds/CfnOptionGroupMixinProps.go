@@ -14,13 +14,13 @@ import (
 //   cfnOptionGroupMixinProps := &CfnOptionGroupMixinProps{
 //   	EngineName: jsii.String("engineName"),
 //   	MajorEngineVersion: jsii.String("majorEngineVersion"),
-//   	OptionConfigurations: []interface{}{
+//   	OptionConfigurations: &[]interface{}{
 //   		&OptionConfigurationProperty{
-//   			DbSecurityGroupMemberships: []*string{
+//   			DbSecurityGroupMemberships: &[]*string{
 //   				jsii.String("dbSecurityGroupMemberships"),
 //   			},
 //   			OptionName: jsii.String("optionName"),
-//   			OptionSettings: []interface{}{
+//   			OptionSettings: &[]interface{}{
 //   				&OptionSettingProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -28,14 +28,14 @@ import (
 //   			},
 //   			OptionVersion: jsii.String("optionVersion"),
 //   			Port: jsii.Number(123),
-//   			VpcSecurityGroupMemberships: []*string{
+//   			VpcSecurityGroupMemberships: &[]*string{
 //   				jsii.String("vpcSecurityGroupMemberships"),
 //   			},
 //   		},
 //   	},
 //   	OptionGroupDescription: jsii.String("optionGroupDescription"),
 //   	OptionGroupName: jsii.String("optionGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

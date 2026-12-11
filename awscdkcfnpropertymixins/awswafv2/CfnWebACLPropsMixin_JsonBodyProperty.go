@@ -22,7 +22,7 @@ package awswafv2
 //   	InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
 //   	MatchPattern: &JsonMatchPatternProperty{
 //   		All: all,
-//   		IncludedPaths: []*string{
+//   		IncludedPaths: &[]*string{
 //   			jsii.String("includedPaths"),
 //   		},
 //   	},

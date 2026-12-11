@@ -9,11 +9,11 @@ package awslicensemanager
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   andRuleStatementProperty := &AndRuleStatementProperty{
-//   	MatchingRuleStatements: []interface{}{
+//   	MatchingRuleStatements: &[]interface{}{
 //   		&MatchingRuleStatementProperty{
 //   			Constraint: jsii.String("constraint"),
 //   			KeyToMatch: jsii.String("keyToMatch"),
-//   			ValueToMatch: []*string{
+//   			ValueToMatch: &[]*string{
 //   				jsii.String("valueToMatch"),
 //   			},
 //   		},

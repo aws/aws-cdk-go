@@ -17,6 +17,7 @@ package awsdatazone
 //   		},
 //   	},
 //   	ProjectIdentifier: jsii.String("projectIdentifier"),
+//   	UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-policygrant-projectpolicygrantprincipal.html
@@ -34,5 +35,8 @@ type CfnPolicyGrantPropsMixin_ProjectPolicyGrantPrincipalProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-policygrant-projectpolicygrantprincipal.html#cfn-datazone-policygrant-projectpolicygrantprincipal-projectidentifier
 	//
 	ProjectIdentifier *string `field:"optional" json:"projectIdentifier" yaml:"projectIdentifier"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-policygrant-projectpolicygrantprincipal.html#cfn-datazone-policygrant-projectpolicygrantprincipal-usercreateddesignationid
+	//
+	UserCreatedDesignationId *string `field:"optional" json:"userCreatedDesignationId" yaml:"userCreatedDesignationId"`
 }
 

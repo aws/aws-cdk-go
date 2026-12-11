@@ -25,7 +25,7 @@ import (
 //   cfnCustomDetectionRuleAssociationPropsMixin := awscdkcfnpropertymixins.Aws_guardduty.NewCfnCustomDetectionRuleAssociationPropsMixin(&CfnCustomDetectionRuleAssociationMixinProps{
 //   	Mode: jsii.String("mode"),
 //   	RuleId: jsii.String("ruleId"),
-//   	Tags: []TagItemProperty{
+//   	Tags: &[]TagItemProperty{
 //   		&TagItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,7 +10,7 @@ package awsstepfunctionstasks
 //   		AlgorithmName: jsii.String("BlazingText"),
 //   		TrainingInputMode: tasks.InputMode_FILE,
 //   	},
-//   	InputDataConfig: []Channel{
+//   	InputDataConfig: &[]Channel{
 //   		&Channel{
 //   			ChannelName: jsii.String("train"),
 //   			DataSource: &DataSource{

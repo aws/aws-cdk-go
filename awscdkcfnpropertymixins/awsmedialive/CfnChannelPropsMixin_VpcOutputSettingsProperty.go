@@ -11,13 +11,13 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   vpcOutputSettingsProperty := &VpcOutputSettingsProperty{
-//   	PublicAddressAllocationIds: []*string{
+//   	PublicAddressAllocationIds: &[]*string{
 //   		jsii.String("publicAddressAllocationIds"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

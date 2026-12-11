@@ -16,7 +16,7 @@ import (
 //
 //   cfnFeatureGroupProps := &CfnFeatureGroupProps{
 //   	EventTimeFeatureName: jsii.String("eventTimeFeatureName"),
-//   	FeatureDefinitions: []interface{}{
+//   	FeatureDefinitions: &[]interface{}{
 //   		&FeatureDefinitionProperty{
 //   			FeatureName: jsii.String("featureName"),
 //   			FeatureType: jsii.String("featureType"),
@@ -30,7 +30,7 @@ import (
 //   	OfflineStoreConfig: offlineStoreConfig,
 //   	OnlineStoreConfig: onlineStoreConfig,
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

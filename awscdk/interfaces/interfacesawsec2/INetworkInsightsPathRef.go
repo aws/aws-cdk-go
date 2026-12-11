@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkInsightsPath.
-// Experimental.
 type INetworkInsightsPathRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkInsightsPath resource.
-	// Experimental.
 	NetworkInsightsPathRef() *NetworkInsightsPathReference
 }
 

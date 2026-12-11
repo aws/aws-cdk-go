@@ -13,22 +13,22 @@ package awsagentregistry
 //   discoveryConfigurationProperty := &DiscoveryConfigurationProperty{
 //   	AuthorizerConfiguration: &AuthorizerConfigurationProperty{
 //   		CustomJwtAuthorizer: &CustomJWTAuthorizerConfigurationProperty{
-//   			AllowedAudience: []*string{
+//   			AllowedAudience: &[]*string{
 //   				jsii.String("allowedAudience"),
 //   			},
-//   			AllowedClients: []*string{
+//   			AllowedClients: &[]*string{
 //   				jsii.String("allowedClients"),
 //   			},
-//   			AllowedScopes: []*string{
+//   			AllowedScopes: &[]*string{
 //   				jsii.String("allowedScopes"),
 //   			},
-//   			CustomClaims: []interface{}{
+//   			CustomClaims: &[]interface{}{
 //   				&CustomClaimValidationTypeProperty{
 //   					AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
 //   						ClaimMatchOperator: jsii.String("claimMatchOperator"),
 //   						ClaimMatchValue: &ClaimMatchValueTypeProperty{
 //   							MatchValueString: jsii.String("matchValueString"),
-//   							MatchValueStringList: []*string{
+//   							MatchValueStringList: &[]*string{
 //   								jsii.String("matchValueStringList"),
 //   							},
 //   						},

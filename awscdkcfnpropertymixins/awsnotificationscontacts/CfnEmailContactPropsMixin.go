@@ -23,7 +23,7 @@ import (
 //   cfnEmailContactPropsMixin := awscdkcfnpropertymixins.Aws_notificationscontacts.NewCfnEmailContactPropsMixin(&CfnEmailContactMixinProps{
 //   	EmailAddress: jsii.String("emailAddress"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

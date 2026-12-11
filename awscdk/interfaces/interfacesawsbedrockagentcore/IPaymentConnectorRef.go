@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PaymentConnector.
-// Experimental.
 type IPaymentConnectorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PaymentConnector resource.
-	// Experimental.
 	PaymentConnectorRef() *PaymentConnectorReference
 }
 

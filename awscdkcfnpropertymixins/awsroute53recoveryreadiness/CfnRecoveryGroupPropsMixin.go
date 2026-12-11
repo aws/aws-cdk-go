@@ -27,11 +27,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRecoveryGroupPropsMixin := awscdkcfnpropertymixins.Aws_route53recoveryreadiness.NewCfnRecoveryGroupPropsMixin(&CfnRecoveryGroupMixinProps{
-//   	Cells: []*string{
+//   	Cells: &[]*string{
 //   		jsii.String("cells"),
 //   	},
 //   	RecoveryGroupName: jsii.String("recoveryGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

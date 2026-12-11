@@ -9,7 +9,7 @@ package awsdatasync
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ec2ConfigProperty := &Ec2ConfigProperty{
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
 //   	SubnetArn: jsii.String("subnetArn"),

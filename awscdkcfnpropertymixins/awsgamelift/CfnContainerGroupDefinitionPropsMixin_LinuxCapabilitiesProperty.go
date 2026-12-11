@@ -11,7 +11,7 @@ package awsgamelift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   linuxCapabilitiesProperty := &LinuxCapabilitiesProperty{
-//   	Include: []*string{
+//   	Include: &[]*string{
 //   		jsii.String("include"),
 //   	},
 //   }

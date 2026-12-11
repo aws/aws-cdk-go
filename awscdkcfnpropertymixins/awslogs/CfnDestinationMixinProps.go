@@ -15,7 +15,7 @@ import (
 //   	DestinationName: jsii.String("destinationName"),
 //   	DestinationPolicy: jsii.String("destinationPolicy"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

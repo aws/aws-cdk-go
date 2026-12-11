@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Probe.
-// Experimental.
 type IProbeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Probe resource.
-	// Experimental.
 	ProbeRef() *ProbeReference
 }
 

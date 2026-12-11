@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataSetSchemaProperty := &DataSetSchemaProperty{
-//   	ColumnSchemaList: []interface{}{
+//   	ColumnSchemaList: &[]interface{}{
 //   		&ColumnSchemaProperty{
 //   			DataType: jsii.String("dataType"),
 //   			GeographicRole: jsii.String("geographicRole"),

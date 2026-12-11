@@ -11,7 +11,7 @@ package awsentityresolution
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   outputSourceProperty := &OutputSourceProperty{
-//   	Output: []interface{}{
+//   	Output: &[]interface{}{
 //   		&OutputAttributeProperty{
 //   			Name: jsii.String("name"),
 //

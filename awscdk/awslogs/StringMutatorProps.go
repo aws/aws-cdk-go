@@ -12,11 +12,11 @@ package awslogs
 //   	Type: awscdk.Aws_logs.StringMutatorType_LOWER_CASE,
 //
 //   	// the properties below are optional
-//   	LowerCaseKeys: []*string{
+//   	LowerCaseKeys: &[]*string{
 //   		jsii.String("lowerCaseKeys"),
 //   	},
 //   	SplitOptions: &SplitStringProperty{
-//   		Entries: []SplitStringEntryProperty{
+//   		Entries: &[]SplitStringEntryProperty{
 //   			&SplitStringEntryProperty{
 //   				Delimiter: awscdk.*Aws_logs.DelimiterCharacter_COMMA,
 //   				Source: jsii.String("source"),
@@ -24,7 +24,7 @@ package awslogs
 //   		},
 //   	},
 //   	SubstituteOptions: &SubstituteStringProperty{
-//   		Entries: []SubstituteStringEntryProperty{
+//   		Entries: &[]SubstituteStringEntryProperty{
 //   			&SubstituteStringEntryProperty{
 //   				From: jsii.String("from"),
 //   				Source: jsii.String("source"),
@@ -32,10 +32,10 @@ package awslogs
 //   			},
 //   		},
 //   	},
-//   	TrimKeys: []*string{
+//   	TrimKeys: &[]*string{
 //   		jsii.String("trimKeys"),
 //   	},
-//   	UpperCaseKeys: []*string{
+//   	UpperCaseKeys: &[]*string{
 //   		jsii.String("upperCaseKeys"),
 //   	},
 //   }

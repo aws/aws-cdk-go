@@ -19,7 +19,7 @@ package awsqbusiness
 //   			IdcTrustedTokenIssuerArn: jsii.String("idcTrustedTokenIssuerArn"),
 //   		},
 //   	},
-//   	ExternalIds: []*string{
+//   	ExternalIds: &[]*string{
 //   		jsii.String("externalIds"),
 //   	},
 //   }

@@ -9,10 +9,10 @@ package awsappstream
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcConfigProperty := &VpcConfigProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

@@ -26,7 +26,7 @@ import (
 //   	// the properties below are optional
 //   	DeploymentConfig: &InferenceComponentDeploymentConfigProperty{
 //   		AutoRollbackConfiguration: &AutoRollbackConfigurationProperty{
-//   			Alarms: []interface{}{
+//   			Alarms: &[]interface{}{
 //   				&AlarmProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   				},
@@ -51,7 +51,7 @@ import (
 //   		CopyCount: jsii.Number(123),
 //   		CurrentCopyCount: jsii.Number(123),
 //   		DesiredCopyCount: jsii.Number(123),
-//   		PlacementStatus: []interface{}{
+//   		PlacementStatus: &[]interface{}{
 //   			&InferenceComponentPlacementStatusProperty{
 //   				CurrentCopyCount: jsii.Number(123),
 //   				InstanceType: jsii.String("instanceType"),
@@ -69,7 +69,7 @@ import (
 //   		Container: &InferenceComponentContainerSpecificationProperty{
 //   			ArtifactUrl: jsii.String("artifactUrl"),
 //   			ContainerMetricsConfig: &ContainerMetricsConfigProperty{
-//   				MetricsEndpoints: []interface{}{
+//   				MetricsEndpoints: &[]interface{}{
 //   					&MetricsEndpointProperty{
 //   						MetricsEndpointPath: jsii.String("metricsEndpointPath"),
 //
@@ -109,7 +109,7 @@ import (
 //   			ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
 //   		},
 //   	},
-//   	Specifications: []interface{}{
+//   	Specifications: &[]interface{}{
 //   		&InferenceComponentSpecificationForInstanceTypeProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //
@@ -123,7 +123,7 @@ import (
 //   			Container: &InferenceComponentContainerSpecificationForInstanceTypeProperty{
 //   				ArtifactUrl: jsii.String("artifactUrl"),
 //   				ContainerMetricsConfig: &ContainerMetricsConfigProperty{
-//   					MetricsEndpoints: []interface{}{
+//   					MetricsEndpoints: &[]interface{}{
 //   						&MetricsEndpointProperty{
 //   							MetricsEndpointPath: jsii.String("metricsEndpointPath"),
 //
@@ -159,7 +159,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

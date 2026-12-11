@@ -56,7 +56,7 @@ import (
 //   		},
 //   	},
 //   	QueryLogStatus: jsii.String("queryLogStatus"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

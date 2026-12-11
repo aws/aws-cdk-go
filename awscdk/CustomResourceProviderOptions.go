@@ -17,7 +17,7 @@ package awscdk
 //   		"environmentKey": jsii.String("environment"),
 //   	},
 //   	MemorySize: size,
-//   	PolicyStatements: []interface{}{
+//   	PolicyStatements: &[]interface{}{
 //   		policyStatements,
 //   	},
 //   	Timeout: cdk.Duration_Minutes(jsii.Number(30)),
@@ -49,7 +49,7 @@ type CustomResourceProviderOptions struct {
 	//   provider := awscdk.CustomResourceProvider_GetOrCreateProvider(this, jsii.String("Custom::MyCustomResourceType"), &CustomResourceProviderProps{
 	//   	CodeDirectory: fmt.Sprintf("%v/my-handler", __dirname),
 	//   	Runtime: awscdk.CustomResourceProviderRuntime_NODEJS_18_X,
-	//   	PolicyStatements: []interface{}{
+	//   	PolicyStatements: &[]interface{}{
 	//   		map[string]*string{
 	//   			"Effect": jsii.String("Allow"),
 	//   			"Action": jsii.String("s3:PutObject*"),

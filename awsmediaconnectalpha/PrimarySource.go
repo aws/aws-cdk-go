@@ -15,7 +15,7 @@ package awsmediaconnectalpha
 //   	Tier: awsmediaconnectalpha.RouterInputTier_INPUT_20(),
 //   	Configuration: awsmediaconnectalpha.RouterInputConfiguration_Failover(&FailoverConfigurationProps{
 //   		NetworkInterface: networkInterface,
-//   		Protocols: []RouterInputProtocol{
+//   		Protocols: &[]RouterInputProtocol{
 //   			awsmediaconnectalpha.RouterInputProtocol_Rist(&RistProtocolProps{
 //   				Port: jsii.Number(5000),
 //   				RecoveryLatency: awscdk.Duration_Millis(jsii.Number(1000)),

@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   limitEntryProperty := &LimitEntryProperty{
-//   	Connections: []interface{}{
+//   	Connections: &[]interface{}{
 //   		&RateConfigProperty{
 //   			Period: jsii.String("period"),
 //   			Rate: jsii.Number(123),
@@ -18,13 +18,13 @@ package awsbedrockagentcore
 //   	Dimensions: map[string]*string{
 //   		"dimensionsKey": jsii.String("dimensions"),
 //   	},
-//   	Requests: []interface{}{
+//   	Requests: &[]interface{}{
 //   		&RateConfigProperty{
 //   			Period: jsii.String("period"),
 //   			Rate: jsii.Number(123),
 //   		},
 //   	},
-//   	Tokens: []interface{}{
+//   	Tokens: &[]interface{}{
 //   		&RateConfigProperty{
 //   			Period: jsii.String("period"),
 //   			Rate: jsii.Number(123),

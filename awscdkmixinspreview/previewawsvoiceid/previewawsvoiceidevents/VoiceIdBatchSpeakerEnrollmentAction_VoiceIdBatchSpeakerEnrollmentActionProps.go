@@ -12,75 +12,75 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   voiceIdBatchSpeakerEnrollmentActionProps := &VoiceIdBatchSpeakerEnrollmentActionProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
-//   	BatchJobId: []*string{
+//   	BatchJobId: &[]*string{
 //   		jsii.String("batchJobId"),
 //   	},
 //   	Data: &Data{
-//   		DataAccessRoleArn: []*string{
+//   		DataAccessRoleArn: &[]*string{
 //   			jsii.String("dataAccessRoleArn"),
 //   		},
 //   		EnrollmentConfig: &EnrollmentConfig{
-//   			ExistingEnrollmentAction: []*string{
+//   			ExistingEnrollmentAction: &[]*string{
 //   				jsii.String("existingEnrollmentAction"),
 //   			},
 //   			FraudDetectionConfig: &FraudDetectionConfig{
-//   				FraudDetectionAction: []*string{
+//   				FraudDetectionAction: &[]*string{
 //   					jsii.String("fraudDetectionAction"),
 //   				},
-//   				FraudDetectionThreshold: []*string{
+//   				FraudDetectionThreshold: &[]*string{
 //   					jsii.String("fraudDetectionThreshold"),
 //   				},
-//   				WatchlistIds: []*string{
+//   				WatchlistIds: &[]*string{
 //   					jsii.String("watchlistIds"),
 //   				},
 //   			},
 //   		},
 //   		InputDataConfig: &InputDataConfig{
-//   			S3Uri: []*string{
+//   			S3Uri: &[]*string{
 //   				jsii.String("s3Uri"),
 //   			},
 //   		},
 //   		OutputDataConfig: &OutputDataConfig{
-//   			KmsKeyId: []*string{
+//   			KmsKeyId: &[]*string{
 //   				jsii.String("kmsKeyId"),
 //   			},
-//   			S3Uri: []*string{
+//   			S3Uri: &[]*string{
 //   				jsii.String("s3Uri"),
 //   			},
 //   		},
 //   	},
-//   	DomainId: []*string{
+//   	DomainId: &[]*string{
 //   		jsii.String("domainId"),
 //   	},
 //   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: []*string{
+//   		ErrorCode: &[]*string{
 //   			jsii.String("errorCode"),
 //   		},
-//   		ErrorMessage: []*string{
+//   		ErrorMessage: &[]*string{
 //   			jsii.String("errorMessage"),
 //   		},
-//   		ErrorType: []*string{
+//   		ErrorType: &[]*string{
 //   			jsii.String("errorType"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	SourceId: []*string{
+//   	SourceId: &[]*string{
 //   		jsii.String("sourceId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

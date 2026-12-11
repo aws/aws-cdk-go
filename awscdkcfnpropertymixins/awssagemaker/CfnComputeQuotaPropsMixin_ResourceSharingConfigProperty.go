@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   resourceSharingConfigProperty := &ResourceSharingConfigProperty{
-//   	AbsoluteBorrowLimits: []interface{}{
+//   	AbsoluteBorrowLimits: &[]interface{}{
 //   		&ComputeQuotaResourceConfigProperty{
 //   			AcceleratorPartition: &AcceleratorPartitionConfigProperty{
 //   				Count: jsii.Number(123),

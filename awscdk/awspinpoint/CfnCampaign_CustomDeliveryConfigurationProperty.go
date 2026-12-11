@@ -12,7 +12,7 @@ package awspinpoint
 //
 //   customDeliveryConfigurationProperty := &CustomDeliveryConfigurationProperty{
 //   	DeliveryUri: jsii.String("deliveryUri"),
-//   	EndpointTypes: []*string{
+//   	EndpointTypes: &[]*string{
 //   		jsii.String("endpointTypes"),
 //   	},
 //   }

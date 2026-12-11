@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationAssignment.
-// Experimental.
 type IApplicationAssignmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationAssignment resource.
-	// Experimental.
 	ApplicationAssignmentRef() *ApplicationAssignmentReference
 }
 

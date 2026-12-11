@@ -18,7 +18,7 @@ import (
 //   	KeyFormat: jsii.String("keyFormat"),
 //   	KeyType: jsii.String("keyType"),
 //   	PublicKeyMaterial: jsii.String("publicKeyMaterial"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

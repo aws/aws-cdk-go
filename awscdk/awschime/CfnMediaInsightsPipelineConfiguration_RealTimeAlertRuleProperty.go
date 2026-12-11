@@ -14,7 +14,7 @@ package awschime
 //   		RuleName: jsii.String("ruleName"),
 //   	},
 //   	KeywordMatchConfiguration: &KeywordMatchConfigurationProperty{
-//   		Keywords: []*string{
+//   		Keywords: &[]*string{
 //   			jsii.String("keywords"),
 //   		},
 //   		RuleName: jsii.String("ruleName"),

@@ -66,6 +66,9 @@ type ClusterAttributes struct {
 	//
 	IpFamily IpFamily `field:"optional" json:"ipFamily" yaml:"ipFamily"`
 	// Environment variables to use when running `kubectl` against this cluster.
+	//
+	// `AWS_URL_SUFFIX` is reserved: the kubectl provider always sets it to the stack's URL suffix
+	// and ignores any value given here.
 	// Default: - no additional variables.
 	//
 	KubectlEnvironment *map[string]*string `field:"optional" json:"kubectlEnvironment" yaml:"kubectlEnvironment"`

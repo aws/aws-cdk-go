@@ -9,7 +9,7 @@ package awsmediatailor
 //   recurringPrefetchConfigurationProperty := &RecurringPrefetchConfigurationProperty{
 //   	EndTime: jsii.String("endTime"),
 //   	RecurringConsumption: &RecurringConsumptionProperty{
-//   		AvailMatchingCriteria: []interface{}{
+//   		AvailMatchingCriteria: &[]interface{}{
 //   			&AvailMatchingCriteriaProperty{
 //   				DynamicVariable: jsii.String("dynamicVariable"),
 //   				Operator: jsii.String("operator"),

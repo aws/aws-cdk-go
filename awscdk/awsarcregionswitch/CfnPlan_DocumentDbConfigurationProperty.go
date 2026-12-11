@@ -10,7 +10,7 @@ package awsarcregionswitch
 //
 //   documentDbConfigurationProperty := &DocumentDbConfigurationProperty{
 //   	Behavior: jsii.String("behavior"),
-//   	DatabaseClusterArns: []*string{
+//   	DatabaseClusterArns: &[]*string{
 //   		jsii.String("databaseClusterArns"),
 //   	},
 //   	GlobalClusterIdentifier: jsii.String("globalClusterIdentifier"),

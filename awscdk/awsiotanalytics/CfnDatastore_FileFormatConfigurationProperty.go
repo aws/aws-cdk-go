@@ -18,7 +18,7 @@ package awsiotanalytics
 //   	JsonConfiguration: jsonConfiguration,
 //   	ParquetConfiguration: &ParquetConfigurationProperty{
 //   		SchemaDefinition: &SchemaDefinitionProperty{
-//   			Columns: []interface{}{
+//   			Columns: &[]interface{}{
 //   				&ColumnProperty{
 //   					Name: jsii.String("name"),
 //   					Type: jsii.String("type"),

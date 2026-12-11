@@ -12,75 +12,75 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   codeCommitPullRequestStateChangeProps := &CodeCommitPullRequestStateChangeProps{
-//   	ApprovalStatus: []*string{
+//   	ApprovalStatus: &[]*string{
 //   		jsii.String("approvalStatus"),
 //   	},
-//   	Author: []*string{
+//   	Author: &[]*string{
 //   		jsii.String("author"),
 //   	},
-//   	CallerUserArn: []*string{
+//   	CallerUserArn: &[]*string{
 //   		jsii.String("callerUserArn"),
 //   	},
-//   	CreationDate: []*string{
+//   	CreationDate: &[]*string{
 //   		jsii.String("creationDate"),
 //   	},
-//   	Description: []*string{
+//   	Description: &[]*string{
 //   		jsii.String("description"),
 //   	},
-//   	DestinationCommit: []*string{
+//   	DestinationCommit: &[]*string{
 //   		jsii.String("destinationCommit"),
 //   	},
-//   	DestinationReference: []*string{
+//   	DestinationReference: &[]*string{
 //   		jsii.String("destinationReference"),
 //   	},
-//   	Event: []*string{
+//   	Event: &[]*string{
 //   		jsii.String("event"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	IsMerged: []*string{
+//   	IsMerged: &[]*string{
 //   		jsii.String("isMerged"),
 //   	},
-//   	LastModifiedDate: []*string{
+//   	LastModifiedDate: &[]*string{
 //   		jsii.String("lastModifiedDate"),
 //   	},
-//   	MergeOption: []*string{
+//   	MergeOption: &[]*string{
 //   		jsii.String("mergeOption"),
 //   	},
-//   	NotificationBody: []*string{
+//   	NotificationBody: &[]*string{
 //   		jsii.String("notificationBody"),
 //   	},
-//   	OverrideStatus: []*string{
+//   	OverrideStatus: &[]*string{
 //   		jsii.String("overrideStatus"),
 //   	},
-//   	PullRequestId: []*string{
+//   	PullRequestId: &[]*string{
 //   		jsii.String("pullRequestId"),
 //   	},
-//   	PullRequestStatus: []*string{
+//   	PullRequestStatus: &[]*string{
 //   		jsii.String("pullRequestStatus"),
 //   	},
-//   	RepositoryNames: []*string{
+//   	RepositoryNames: &[]*string{
 //   		jsii.String("repositoryNames"),
 //   	},
-//   	RevisionId: []*string{
+//   	RevisionId: &[]*string{
 //   		jsii.String("revisionId"),
 //   	},
-//   	SourceCommit: []*string{
+//   	SourceCommit: &[]*string{
 //   		jsii.String("sourceCommit"),
 //   	},
-//   	SourceReference: []*string{
+//   	SourceReference: &[]*string{
 //   		jsii.String("sourceReference"),
 //   	},
-//   	Title: []*string{
+//   	Title: &[]*string{
 //   		jsii.String("title"),
 //   	},
 //   }

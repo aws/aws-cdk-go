@@ -16,7 +16,7 @@ package awsmediapackagev2
 //   			TsEncryptionMethod: jsii.String("tsEncryptionMethod"),
 //   		},
 //   		SpekeKeyProvider: &SpekeKeyProviderProperty{
-//   			DrmSystems: []*string{
+//   			DrmSystems: &[]*string{
 //   				jsii.String("drmSystems"),
 //   			},
 //   			EncryptionContractConfiguration: &EncryptionContractConfigurationProperty{
@@ -43,10 +43,10 @@ package awsmediapackagev2
 //   	IncludeIframeOnlyStreams: jsii.Boolean(false),
 //   	OutputTimestampMode: jsii.String("outputTimestampMode"),
 //   	Scte: &ScteProperty{
-//   		CustomAdTypes: []*string{
+//   		CustomAdTypes: &[]*string{
 //   			jsii.String("customAdTypes"),
 //   		},
-//   		ScteFilter: []*string{
+//   		ScteFilter: &[]*string{
 //   			jsii.String("scteFilter"),
 //   		},
 //   		ScteInSegments: jsii.String("scteInSegments"),

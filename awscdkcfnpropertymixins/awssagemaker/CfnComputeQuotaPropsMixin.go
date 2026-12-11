@@ -26,7 +26,7 @@ import (
 //   	ActivationState: jsii.String("activationState"),
 //   	ClusterArn: jsii.String("clusterArn"),
 //   	ComputeQuotaConfig: &ComputeQuotaConfigProperty{
-//   		ComputeQuotaResources: []interface{}{
+//   		ComputeQuotaResources: &[]interface{}{
 //   			&ComputeQuotaResourceConfigProperty{
 //   				AcceleratorPartition: &AcceleratorPartitionConfigProperty{
 //   					Count: jsii.Number(123),
@@ -41,7 +41,7 @@ import (
 //   		},
 //   		PreemptTeamTasks: jsii.String("preemptTeamTasks"),
 //   		ResourceSharingConfig: &ResourceSharingConfigProperty{
-//   			AbsoluteBorrowLimits: []interface{}{
+//   			AbsoluteBorrowLimits: &[]interface{}{
 //   				&ComputeQuotaResourceConfigProperty{
 //   					AcceleratorPartition: &AcceleratorPartitionConfigProperty{
 //   						Count: jsii.Number(123),
@@ -64,7 +64,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

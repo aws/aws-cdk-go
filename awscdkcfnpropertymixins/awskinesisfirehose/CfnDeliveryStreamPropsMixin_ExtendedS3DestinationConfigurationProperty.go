@@ -26,7 +26,7 @@ package awskinesisfirehose
 //   		InputFormatConfiguration: &InputFormatConfigurationProperty{
 //   			Deserializer: &DeserializerProperty{
 //   				HiveJsonSerDe: &HiveJsonSerDeProperty{
-//   					TimestampFormats: []*string{
+//   					TimestampFormats: &[]*string{
 //   						jsii.String("timestampFormats"),
 //   					},
 //   				},
@@ -43,7 +43,7 @@ package awskinesisfirehose
 //   			Serializer: &SerializerProperty{
 //   				OrcSerDe: &OrcSerDeProperty{
 //   					BlockSizeBytes: jsii.Number(123),
-//   					BloomFilterColumns: []*string{
+//   					BloomFilterColumns: &[]*string{
 //   						jsii.String("bloomFilterColumns"),
 //   					},
 //   					BloomFilterFalsePositiveProbability: jsii.Number(123),
@@ -91,9 +91,9 @@ package awskinesisfirehose
 //   	Prefix: jsii.String("prefix"),
 //   	ProcessingConfiguration: &ProcessingConfigurationProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		Processors: []interface{}{
+//   		Processors: &[]interface{}{
 //   			&ProcessorProperty{
-//   				Parameters: []interface{}{
+//   				Parameters: &[]interface{}{
 //   					&ProcessorParameterProperty{
 //   						ParameterName: jsii.String("parameterName"),
 //   						ParameterValue: jsii.String("parameterValue"),

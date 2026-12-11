@@ -9,7 +9,7 @@ package awsguardduty
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cFNFeatureConfigurationProperty := &CFNFeatureConfigurationProperty{
-//   	AdditionalConfiguration: []interface{}{
+//   	AdditionalConfiguration: &[]interface{}{
 //   		&CFNFeatureAdditionalConfigurationProperty{
 //   			Name: jsii.String("name"),
 //   			Status: jsii.String("status"),

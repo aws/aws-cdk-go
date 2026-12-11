@@ -12,7 +12,7 @@ package awscognito
 //   	Actions: &CompromisedCredentialsActionsTypeProperty{
 //   		EventAction: jsii.String("eventAction"),
 //   	},
-//   	EventFilter: []*string{
+//   	EventFilter: &[]*string{
 //   		jsii.String("eventFilter"),
 //   	},
 //   }

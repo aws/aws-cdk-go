@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DLPSetting.
-// Experimental.
 type IDLPSettingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DLPSetting resource.
-	// Experimental.
 	DlpSettingRef() *DLPSettingReference
 }
 

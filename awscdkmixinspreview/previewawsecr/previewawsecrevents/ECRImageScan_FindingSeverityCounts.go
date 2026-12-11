@@ -9,22 +9,22 @@ package previewawsecrevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   findingSeverityCounts := &FindingSeverityCounts{
-//   	Critical: []*string{
+//   	Critical: &[]*string{
 //   		jsii.String("critical"),
 //   	},
-//   	High: []*string{
+//   	High: &[]*string{
 //   		jsii.String("high"),
 //   	},
-//   	Informational: []*string{
+//   	Informational: &[]*string{
 //   		jsii.String("informational"),
 //   	},
-//   	Low: []*string{
+//   	Low: &[]*string{
 //   		jsii.String("low"),
 //   	},
-//   	Medium: []*string{
+//   	Medium: &[]*string{
 //   		jsii.String("medium"),
 //   	},
-//   	Undefined: []*string{
+//   	Undefined: &[]*string{
 //   		jsii.String("undefined"),
 //   	},
 //   }

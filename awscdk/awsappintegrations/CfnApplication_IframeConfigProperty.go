@@ -7,10 +7,10 @@ package awsappintegrations
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   iframeConfigProperty := &IframeConfigProperty{
-//   	Allow: []*string{
+//   	Allow: &[]*string{
 //   		jsii.String("allow"),
 //   	},
-//   	Sandbox: []*string{
+//   	Sandbox: &[]*string{
 //   		jsii.String("sandbox"),
 //   	},
 //   }

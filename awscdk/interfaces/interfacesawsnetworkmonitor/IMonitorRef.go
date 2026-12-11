@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Monitor.
-// Experimental.
 type IMonitorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Monitor resource.
-	// Experimental.
 	MonitorRef() *MonitorReference
 }
 

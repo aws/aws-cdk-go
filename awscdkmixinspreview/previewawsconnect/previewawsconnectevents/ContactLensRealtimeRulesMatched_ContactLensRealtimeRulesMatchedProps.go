@@ -12,36 +12,36 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   contactLensRealtimeRulesMatchedProps := &ContactLensRealtimeRulesMatchedProps{
-//   	ActionName: []*string{
+//   	ActionName: &[]*string{
 //   		jsii.String("actionName"),
 //   	},
-//   	AgentArn: []*string{
+//   	AgentArn: &[]*string{
 //   		jsii.String("agentArn"),
 //   	},
-//   	ContactArn: []*string{
+//   	ContactArn: &[]*string{
 //   		jsii.String("contactArn"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InstanceArn: []*string{
+//   	InstanceArn: &[]*string{
 //   		jsii.String("instanceArn"),
 //   	},
-//   	QueueArn: []*string{
+//   	QueueArn: &[]*string{
 //   		jsii.String("queueArn"),
 //   	},
-//   	RuleName: []*string{
+//   	RuleName: &[]*string{
 //   		jsii.String("ruleName"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

@@ -10,71 +10,71 @@ package previewawsguarddutyevents
 //
 //   awsApiCallAction1 := &AwsApiCallAction1{
 //   	AffectedResources: &AffectedResources1{
-//   		AwsCloudTrailTrail: []*string{
+//   		AwsCloudTrailTrail: &[]*string{
 //   			jsii.String("awsCloudTrailTrail"),
 //   		},
-//   		AwsEc2Instance: []*string{
+//   		AwsEc2Instance: &[]*string{
 //   			jsii.String("awsEc2Instance"),
 //   		},
-//   		AwsS3Bucket: []*string{
+//   		AwsS3Bucket: &[]*string{
 //   			jsii.String("awsS3Bucket"),
 //   		},
 //   	},
-//   	Api: []*string{
+//   	Api: &[]*string{
 //   		jsii.String("api"),
 //   	},
-//   	CallerType: []*string{
+//   	CallerType: &[]*string{
 //   		jsii.String("callerType"),
 //   	},
-//   	ErrorCode: []*string{
+//   	ErrorCode: &[]*string{
 //   		jsii.String("errorCode"),
 //   	},
 //   	RemoteAccountDetails: &RemoteAccountDetails{
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		Affiliated: []*string{
+//   		Affiliated: &[]*string{
 //   			jsii.String("affiliated"),
 //   		},
 //   	},
 //   	RemoteIpDetails: &RemoteIpDetails1{
 //   		City: &City1{
-//   			CityName: []*string{
+//   			CityName: &[]*string{
 //   				jsii.String("cityName"),
 //   			},
 //   		},
 //   		Country: &Country1{
-//   			CountryName: []*string{
+//   			CountryName: &[]*string{
 //   				jsii.String("countryName"),
 //   			},
 //   		},
 //   		GeoLocation: &GeoLocation{
-//   			Lat: []*string{
+//   			Lat: &[]*string{
 //   				jsii.String("lat"),
 //   			},
-//   			Lon: []*string{
+//   			Lon: &[]*string{
 //   				jsii.String("lon"),
 //   			},
 //   		},
-//   		IpAddressV4: []*string{
+//   		IpAddressV4: &[]*string{
 //   			jsii.String("ipAddressV4"),
 //   		},
 //   		Organization: &Organization1{
-//   			Asn: []*string{
+//   			Asn: &[]*string{
 //   				jsii.String("asn"),
 //   			},
-//   			AsnOrg: []*string{
+//   			AsnOrg: &[]*string{
 //   				jsii.String("asnOrg"),
 //   			},
-//   			Isp: []*string{
+//   			Isp: &[]*string{
 //   				jsii.String("isp"),
 //   			},
-//   			Org: []*string{
+//   			Org: &[]*string{
 //   				jsii.String("org"),
 //   			},
 //   		},
 //   	},
-//   	ServiceName: []*string{
+//   	ServiceName: &[]*string{
 //   		jsii.String("serviceName"),
 //   	},
 //   }

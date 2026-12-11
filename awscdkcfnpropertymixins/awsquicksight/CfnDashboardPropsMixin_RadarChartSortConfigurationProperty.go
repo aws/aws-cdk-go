@@ -13,7 +13,7 @@ package awsquicksight
 //   		ItemsLimit: jsii.Number(123),
 //   		OtherCategories: jsii.String("otherCategories"),
 //   	},
-//   	CategorySort: []interface{}{
+//   	CategorySort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				AggregationFunction: &AggregationFunctionProperty{
@@ -47,7 +47,7 @@ package awsquicksight
 //   		ItemsLimit: jsii.Number(123),
 //   		OtherCategories: jsii.String("otherCategories"),
 //   	},
-//   	ColorSort: []interface{}{
+//   	ColorSort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				AggregationFunction: &AggregationFunctionProperty{

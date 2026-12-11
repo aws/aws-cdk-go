@@ -12,14 +12,14 @@ package previewawsautoscalingevents
 //
 //   launchTemplate1 := &LaunchTemplate1{
 //   	LaunchTemplateSpecification: &LaunchTemplateSpecification{
-//   		LaunchTemplateName: []*string{
+//   		LaunchTemplateName: &[]*string{
 //   			jsii.String("launchTemplateName"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	Overrides: []interface{}{
+//   	Overrides: &[]interface{}{
 //   		overrides,
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   sourceAlgorithmSpecificationProperty := &SourceAlgorithmSpecificationProperty{
-//   	SourceAlgorithms: []interface{}{
+//   	SourceAlgorithms: &[]interface{}{
 //   		&SourceAlgorithmProperty{
 //   			AlgorithmName: jsii.String("algorithmName"),
 //   			ModelDataUrl: jsii.String("modelDataUrl"),

@@ -31,7 +31,7 @@ import (
 //   	CacheAttributes: &CacheAttributesProperty{
 //   		CacheStaleTimeoutInSeconds: jsii.Number(123),
 //   	},
-//   	ClientList: []*string{
+//   	ClientList: &[]*string{
 //   		jsii.String("clientList"),
 //   	},
 //   	DefaultStorageClass: jsii.String("defaultStorageClass"),
@@ -51,7 +51,7 @@ import (
 //   	ReadOnly: jsii.Boolean(false),
 //   	RequesterPays: jsii.Boolean(false),
 //   	Squash: jsii.String("squash"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

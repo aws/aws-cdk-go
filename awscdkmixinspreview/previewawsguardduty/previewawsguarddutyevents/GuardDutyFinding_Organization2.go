@@ -9,16 +9,16 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   organization2 := &Organization2{
-//   	Asn: []*string{
+//   	Asn: &[]*string{
 //   		jsii.String("asn"),
 //   	},
-//   	AsnOrg: []*string{
+//   	AsnOrg: &[]*string{
 //   		jsii.String("asnOrg"),
 //   	},
-//   	Isp: []*string{
+//   	Isp: &[]*string{
 //   		jsii.String("isp"),
 //   	},
-//   	Org: []*string{
+//   	Org: &[]*string{
 //   		jsii.String("org"),
 //   	},
 //   }

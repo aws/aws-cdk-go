@@ -11,105 +11,105 @@ package previewawsguarddutyevents
 //   var ipv6Addresses interface{}
 //
 //   instanceDetails := &InstanceDetails{
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
 //   	IamInstanceProfile: &IamInstanceProfile{
-//   		Arn: []*string{
+//   		Arn: &[]*string{
 //   			jsii.String("arn"),
 //   		},
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
 //   	},
-//   	ImageDescription: []*string{
+//   	ImageDescription: &[]*string{
 //   		jsii.String("imageDescription"),
 //   	},
-//   	ImageId: []*string{
+//   	ImageId: &[]*string{
 //   		jsii.String("imageId"),
 //   	},
-//   	InstanceId: []*string{
+//   	InstanceId: &[]*string{
 //   		jsii.String("instanceId"),
 //   	},
-//   	InstanceState: []*string{
+//   	InstanceState: &[]*string{
 //   		jsii.String("instanceState"),
 //   	},
-//   	InstanceType: []*string{
+//   	InstanceType: &[]*string{
 //   		jsii.String("instanceType"),
 //   	},
-//   	LaunchTime: []*string{
+//   	LaunchTime: &[]*string{
 //   		jsii.String("launchTime"),
 //   	},
-//   	NetworkInterfaces: []InstanceDetailsItem{
+//   	NetworkInterfaces: &[]InstanceDetailsItem{
 //   		&InstanceDetailsItem{
-//   			Ipv6Addresses: []interface{}{
+//   			Ipv6Addresses: &[]interface{}{
 //   				ipv6Addresses,
 //   			},
-//   			NetworkInterfaceId: []*string{
+//   			NetworkInterfaceId: &[]*string{
 //   				jsii.String("networkInterfaceId"),
 //   			},
-//   			PrivateDnsName: []*string{
+//   			PrivateDnsName: &[]*string{
 //   				jsii.String("privateDnsName"),
 //   			},
-//   			PrivateIpAddress: []*string{
+//   			PrivateIpAddress: &[]*string{
 //   				jsii.String("privateIpAddress"),
 //   			},
-//   			PrivateIpAddresses: []InstanceDetailsItemItem{
+//   			PrivateIpAddresses: &[]InstanceDetailsItemItem{
 //   				&InstanceDetailsItemItem{
-//   					PrivateDnsName: []*string{
+//   					PrivateDnsName: &[]*string{
 //   						jsii.String("privateDnsName"),
 //   					},
-//   					PrivateIpAddress: []*string{
+//   					PrivateIpAddress: &[]*string{
 //   						jsii.String("privateIpAddress"),
 //   					},
 //   				},
 //   			},
-//   			PublicDnsName: []*string{
+//   			PublicDnsName: &[]*string{
 //   				jsii.String("publicDnsName"),
 //   			},
-//   			PublicIp: []*string{
+//   			PublicIp: &[]*string{
 //   				jsii.String("publicIp"),
 //   			},
-//   			SecurityGroups: []InstanceDetailsItemItem1{
+//   			SecurityGroups: &[]InstanceDetailsItemItem1{
 //   				&InstanceDetailsItemItem1{
-//   					GroupId: []*string{
+//   					GroupId: &[]*string{
 //   						jsii.String("groupId"),
 //   					},
-//   					GroupName: []*string{
+//   					GroupName: &[]*string{
 //   						jsii.String("groupName"),
 //   					},
 //   				},
 //   			},
-//   			SubnetId: []*string{
+//   			SubnetId: &[]*string{
 //   				jsii.String("subnetId"),
 //   			},
-//   			VpcId: []*string{
+//   			VpcId: &[]*string{
 //   				jsii.String("vpcId"),
 //   			},
 //   		},
 //   	},
-//   	OutpostArn: []*string{
+//   	OutpostArn: &[]*string{
 //   		jsii.String("outpostArn"),
 //   	},
-//   	Platform: []*string{
+//   	Platform: &[]*string{
 //   		jsii.String("platform"),
 //   	},
-//   	ProductCodes: []InstanceDetailsItem1{
+//   	ProductCodes: &[]InstanceDetailsItem1{
 //   		&InstanceDetailsItem1{
-//   			ProductCodeId: []*string{
+//   			ProductCodeId: &[]*string{
 //   				jsii.String("productCodeId"),
 //   			},
-//   			ProductCodeType: []*string{
+//   			ProductCodeType: &[]*string{
 //   				jsii.String("productCodeType"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []EcsClusterDetailsItem{
+//   	Tags: &[]EcsClusterDetailsItem{
 //   		&EcsClusterDetailsItem{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

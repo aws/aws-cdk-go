@@ -11,7 +11,7 @@ package awseksv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   clusterLoggingProperty := &ClusterLoggingProperty{
-//   	EnabledTypes: []interface{}{
+//   	EnabledTypes: &[]interface{}{
 //   		&LoggingTypeConfigProperty{
 //   			Type: jsii.String("type"),
 //   		},

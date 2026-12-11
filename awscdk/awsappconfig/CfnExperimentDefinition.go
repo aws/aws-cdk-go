@@ -29,15 +29,15 @@ import (
 //   		// the properties below are optional
 //   		AttributeValues: map[string]interface{}{
 //   			"attributeValuesKey": &AttributeValueProperty{
-//   				"booleanValue": jsii.Boolean(false),
-//   				"numberArray": []interface{}{
+//   				BooleanValue: jsii.Boolean(false),
+//   				NumberArray: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
-//   				"numberValue": jsii.Number(123),
-//   				"stringArray": []*string{
+//   				NumberValue: jsii.Number(123),
+//   				StringArray: &[]*string{
 //   					jsii.String("stringArray"),
 //   				},
-//   				"stringValue": jsii.String("stringValue"),
+//   				StringValue: jsii.String("stringValue"),
 //   			},
 //   		},
 //   		Description: jsii.String("description"),
@@ -46,7 +46,7 @@ import (
 //   	EnvironmentIdentifier: jsii.String("environmentIdentifier"),
 //   	FlagKey: jsii.String("flagKey"),
 //   	Name: jsii.String("name"),
-//   	Treatments: []interface{}{
+//   	Treatments: &[]interface{}{
 //   		&TreatmentProperty{
 //   			Enabled: jsii.Boolean(false),
 //   			Weight: jsii.Number(123),
@@ -54,15 +54,15 @@ import (
 //   			// the properties below are optional
 //   			AttributeValues: map[string]interface{}{
 //   				"attributeValuesKey": &AttributeValueProperty{
-//   					"booleanValue": jsii.Boolean(false),
-//   					"numberArray": []interface{}{
+//   					BooleanValue: jsii.Boolean(false),
+//   					NumberArray: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					"numberValue": jsii.Number(123),
-//   					"stringArray": []*string{
+//   					NumberValue: jsii.Number(123),
+//   					StringArray: &[]*string{
 //   						jsii.String("stringArray"),
 //   					},
-//   					"stringValue": jsii.String("stringValue"),
+//   					StringValue: jsii.String("stringValue"),
 //   				},
 //   			},
 //   			Description: jsii.String("description"),
@@ -74,7 +74,7 @@ import (
 //   	AudienceDescription: jsii.String("audienceDescription"),
 //   	Hypothesis: jsii.String("hypothesis"),
 //   	LaunchCriteria: jsii.String("launchCriteria"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

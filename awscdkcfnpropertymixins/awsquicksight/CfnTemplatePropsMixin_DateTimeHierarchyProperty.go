@@ -9,10 +9,10 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   dateTimeHierarchyProperty := &DateTimeHierarchyProperty{
-//   	DrillDownFilters: []interface{}{
+//   	DrillDownFilters: &[]interface{}{
 //   		&DrillDownFilterProperty{
 //   			CategoryFilter: &CategoryDrillDownFilterProperty{
-//   				CategoryValues: []*string{
+//   				CategoryValues: &[]*string{
 //   					jsii.String("categoryValues"),
 //   				},
 //   				Column: &ColumnIdentifierProperty{

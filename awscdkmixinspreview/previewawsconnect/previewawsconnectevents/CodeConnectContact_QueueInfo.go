@@ -9,10 +9,10 @@ package previewawsconnectevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   queueInfo := &QueueInfo{
-//   	QueueArn: []*string{
+//   	QueueArn: &[]*string{
 //   		jsii.String("queueArn"),
 //   	},
-//   	QueueType: []*string{
+//   	QueueType: &[]*string{
 //   		jsii.String("queueType"),
 //   	},
 //   }

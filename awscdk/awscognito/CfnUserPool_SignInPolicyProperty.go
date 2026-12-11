@@ -11,7 +11,7 @@ package awscognito
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   signInPolicyProperty := &SignInPolicyProperty{
-//   	AllowedFirstAuthFactors: []*string{
+//   	AllowedFirstAuthFactors: &[]*string{
 //   		jsii.String("allowedFirstAuthFactors"),
 //   	},
 //   }

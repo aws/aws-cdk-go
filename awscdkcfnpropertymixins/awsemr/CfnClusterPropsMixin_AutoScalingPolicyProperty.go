@@ -15,7 +15,7 @@ package awsemr
 //   		MaxCapacity: jsii.Number(123),
 //   		MinCapacity: jsii.Number(123),
 //   	},
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ScalingRuleProperty{
 //   			Action: &ScalingActionProperty{
 //   				Market: jsii.String("market"),
@@ -30,7 +30,7 @@ package awsemr
 //   			Trigger: &ScalingTriggerProperty{
 //   				CloudWatchAlarmDefinition: &CloudWatchAlarmDefinitionProperty{
 //   					ComparisonOperator: jsii.String("comparisonOperator"),
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&MetricDimensionProperty{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),

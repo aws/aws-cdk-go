@@ -9,16 +9,16 @@ package previewawsimagebuilderevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   findingSeverityCounts := &FindingSeverityCounts{
-//   	All: []*string{
+//   	All: &[]*string{
 //   		jsii.String("all"),
 //   	},
-//   	Critical: []*string{
+//   	Critical: &[]*string{
 //   		jsii.String("critical"),
 //   	},
-//   	High: []*string{
+//   	High: &[]*string{
 //   		jsii.String("high"),
 //   	},
-//   	Medium: []*string{
+//   	Medium: &[]*string{
 //   		jsii.String("medium"),
 //   	},
 //   }

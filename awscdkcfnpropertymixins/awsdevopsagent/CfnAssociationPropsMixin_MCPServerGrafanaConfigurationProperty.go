@@ -9,12 +9,12 @@ package awsdevopsagent
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   mCPServerGrafanaConfigurationProperty := &MCPServerGrafanaConfigurationProperty{
-//   	EnabledElevatedTools: []*string{
+//   	EnabledElevatedTools: &[]*string{
 //   		jsii.String("enabledElevatedTools"),
 //   	},
 //   	EnableWebhookUpdates: jsii.Boolean(false),
 //   	Endpoint: jsii.String("endpoint"),
-//   	Tools: []*string{
+//   	Tools: &[]*string{
 //   		jsii.String("tools"),
 //   	},
 //   }

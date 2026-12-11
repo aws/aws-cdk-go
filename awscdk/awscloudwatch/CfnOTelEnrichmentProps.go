@@ -9,22 +9,22 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnOTelEnrichmentProps := &CfnOTelEnrichmentProps{
-//   	ExcludeFilters: []interface{}{
+//   	ExcludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
 //   			Namespace: jsii.String("namespace"),
 //
 //   			// the properties below are optional
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   		},
 //   	},
-//   	IncludeFilters: []interface{}{
+//   	IncludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
 //   			Namespace: jsii.String("namespace"),
 //
 //   			// the properties below are optional
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   		},

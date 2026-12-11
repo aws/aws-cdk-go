@@ -104,6 +104,10 @@ func (j *jsiiProxy_CfnRecordSet) validateSetAliasTargetParameters(val interface{
 	return nil
 }
 
+func (j *jsiiProxy_CfnRecordSet) validateSetAzAffinityParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnRecordSet) validateSetCidrRoutingConfigParameters(val interface{}) error {
 	return nil
 }

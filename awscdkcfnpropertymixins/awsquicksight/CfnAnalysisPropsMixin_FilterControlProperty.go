@@ -13,7 +13,7 @@ package awsquicksight
 //   filterControlProperty := &FilterControlProperty{
 //   	CrossSheet: &FilterCrossSheetControlProperty{
 //   		CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   			SourceControls: []interface{}{
+//   			SourceControls: &[]interface{}{
 //   				&CascadingControlSourceProperty{
 //   					ColumnToMatch: &ColumnIdentifierProperty{
 //   						ColumnName: jsii.String("columnName"),
@@ -62,7 +62,7 @@ package awsquicksight
 //   	},
 //   	Dropdown: &FilterDropDownControlProperty{
 //   		CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   			SourceControls: []interface{}{
+//   			SourceControls: &[]interface{}{
 //   				&CascadingControlSourceProperty{
 //   					ColumnToMatch: &ColumnIdentifierProperty{
 //   						ColumnName: jsii.String("columnName"),
@@ -102,7 +102,7 @@ package awsquicksight
 //   		},
 //   		FilterControlId: jsii.String("filterControlId"),
 //   		SelectableValues: &FilterSelectableValuesProperty{
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -112,7 +112,7 @@ package awsquicksight
 //   	},
 //   	List: &FilterListControlProperty{
 //   		CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   			SourceControls: []interface{}{
+//   			SourceControls: &[]interface{}{
 //   				&CascadingControlSourceProperty{
 //   					ColumnToMatch: &ColumnIdentifierProperty{
 //   						ColumnName: jsii.String("columnName"),
@@ -154,7 +154,7 @@ package awsquicksight
 //   		},
 //   		FilterControlId: jsii.String("filterControlId"),
 //   		SelectableValues: &FilterSelectableValuesProperty{
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

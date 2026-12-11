@@ -19,10 +19,10 @@ import (
 //   var rtmpDestination RtmpDestination
 //
 //   rtmpOutputDefinition := &RtmpOutputDefinition{
-//   	Destinations: []RtmpDestination{
+//   	Destinations: &[]RtmpDestination{
 //   		rtmpDestination,
 //   	},
-//   	Encodes: []EncodeConfiguration{
+//   	Encodes: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	OutputName: jsii.String("outputName"),

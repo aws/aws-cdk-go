@@ -11,7 +11,7 @@ import (
 // Example:
 //   workflowPipeline := imagebuilder.NewImagePipeline(this, jsii.String("WorkflowPipeline"), &ImagePipelineProps{
 //   	Recipe: exampleImageRecipe,
-//   	Workflows: []WorkflowConfiguration{
+//   	Workflows: &[]WorkflowConfiguration{
 //   		&WorkflowConfiguration{
 //   			Workflow: imagebuilder.AmazonManagedWorkflow_BuildImage(this, jsii.String("BuildWorkflow")),
 //   		},

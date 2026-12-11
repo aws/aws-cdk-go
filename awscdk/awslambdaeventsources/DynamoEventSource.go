@@ -27,7 +27,7 @@ import (
 //   fn.AddEventSource(eventsources.NewDynamoEventSource(table, &DynamoEventSourceProps{
 //   	StartingPosition: lambda.StartingPosition_LATEST,
 //   	MetricsConfig: &MetricsConfig{
-//   		Metrics: []MetricType{
+//   		Metrics: &[]MetricType{
 //   			lambda.MetricType_EVENT_COUNT,
 //   		},
 //   	},

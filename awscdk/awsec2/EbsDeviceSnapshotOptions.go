@@ -8,7 +8,7 @@ import (
 //
 // Example:
 //   launchTemplate := ec2.NewLaunchTemplate(this, jsii.String("LaunchTemplate"), &LaunchTemplateProps{
-//   	BlockDevices: []BlockDevice{
+//   	BlockDevices: &[]BlockDevice{
 //   		&BlockDevice{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Volume: ec2.BlockDeviceVolume_EbsFromSnapshot(jsii.String("snap-1234567890abcdef0"), &EbsDeviceSnapshotOptions{

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NotebookInstanceLifecycleConfig.
-// Experimental.
 type INotebookInstanceLifecycleConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NotebookInstanceLifecycleConfig resource.
-	// Experimental.
 	NotebookInstanceLifecycleConfigRef() *NotebookInstanceLifecycleConfigReference
 }
 

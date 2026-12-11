@@ -20,16 +20,16 @@ import (
 //
 //   vpcInterfaceProperty := &VpcInterfaceProperty{
 //   	Name: jsii.String("name"),
-//   	NetworkInterfaceIds: []*string{
+//   	NetworkInterfaceIds: &[]*string{
 //   		jsii.String("networkInterfaceIds"),
 //   	},
 //   	NetworkInterfaceType: jsii.String("networkInterfaceType"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,14 +12,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnInstrumentationConfigMixinProps := &CfnInstrumentationConfigMixinProps{
-//   	AttributeFilters: []interface{}{
+//   	AttributeFilters: &[]interface{}{
 //   		map[string]*string{
 //   			"attributeFiltersKey": jsii.String("attributeFilters"),
 //   		},
 //   	},
 //   	CaptureConfiguration: &CaptureConfigurationProperty{
 //   		CodeCapture: &CodeCaptureConfigurationProperty{
-//   			CaptureArguments: []*string{
+//   			CaptureArguments: &[]*string{
 //   				jsii.String("captureArguments"),
 //   			},
 //   			CaptureLimits: &CaptureLimitsConfigProperty{
@@ -32,7 +32,7 @@ import (
 //   				MaxStackTraceSize: jsii.Number(123),
 //   				MaxStringLength: jsii.Number(123),
 //   			},
-//   			CaptureLocals: []*string{
+//   			CaptureLocals: &[]*string{
 //   				jsii.String("captureLocals"),
 //   			},
 //   			CaptureReturn: jsii.Boolean(false),
@@ -55,7 +55,7 @@ import (
 //   	},
 //   	Service: jsii.String("service"),
 //   	SignalType: jsii.String("signalType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

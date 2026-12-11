@@ -25,7 +25,7 @@ import (
 //
 //   	// the properties below are optional
 //   	ApiKeyRequired: jsii.Boolean(false),
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	AuthorizationType: jsii.String("authorizationType"),
@@ -34,7 +34,7 @@ import (
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		CacheKeyParameters: []*string{
+//   		CacheKeyParameters: &[]*string{
 //   			jsii.String("cacheKeyParameters"),
 //   		},
 //   		CacheNamespace: jsii.String("cacheNamespace"),
@@ -43,7 +43,7 @@ import (
 //   		ContentHandling: jsii.String("contentHandling"),
 //   		Credentials: jsii.String("credentials"),
 //   		IntegrationHttpMethod: jsii.String("integrationHttpMethod"),
-//   		IntegrationResponses: []interface{}{
+//   		IntegrationResponses: &[]interface{}{
 //   			&IntegrationResponseProperty{
 //   				StatusCode: jsii.String("statusCode"),
 //
@@ -70,7 +70,7 @@ import (
 //   		TimeoutInMillis: jsii.Number(123),
 //   		Uri: jsii.String("uri"),
 //   	},
-//   	MethodResponses: []interface{}{
+//   	MethodResponses: &[]interface{}{
 //   		&MethodResponseProperty{
 //   			StatusCode: jsii.String("statusCode"),
 //

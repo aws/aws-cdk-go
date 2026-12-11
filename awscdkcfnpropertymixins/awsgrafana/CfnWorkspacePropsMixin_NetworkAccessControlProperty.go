@@ -19,10 +19,10 @@ package awsgrafana
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   networkAccessControlProperty := &NetworkAccessControlProperty{
-//   	PrefixListIds: []*string{
+//   	PrefixListIds: &[]*string{
 //   		jsii.String("prefixListIds"),
 //   	},
-//   	VpceIds: []*string{
+//   	VpceIds: &[]*string{
 //   		jsii.String("vpceIds"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DeliveryDestination.
-// Experimental.
 type IDeliveryDestinationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DeliveryDestination resource.
-	// Experimental.
 	DeliveryDestinationRef() *DeliveryDestinationReference
 }
 

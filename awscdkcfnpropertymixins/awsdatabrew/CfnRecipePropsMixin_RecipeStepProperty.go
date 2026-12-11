@@ -15,7 +15,7 @@ package awsdatabrew
 //   			"parametersKey": jsii.String("parameters"),
 //   		},
 //   	},
-//   	ConditionExpressions: []interface{}{
+//   	ConditionExpressions: &[]interface{}{
 //   		&ConditionExpressionProperty{
 //   			Condition: jsii.String("condition"),
 //   			TargetColumn: jsii.String("targetColumn"),

@@ -11,7 +11,7 @@ package awsbedrockagentcore
 //   var examples interface{}
 //
 //   inlineExamplesSourceProperty := &InlineExamplesSourceProperty{
-//   	Examples: []interface{}{
+//   	Examples: &[]interface{}{
 //   		examples,
 //   	},
 //   }
@@ -21,7 +21,7 @@ package awsbedrockagentcore
 type CfnDatasetPropsMixin_InlineExamplesSourceProperty struct {
 	// Examples to add.
 	//
-	// Each example is a free-form JSON document validated against the declared schemaType.
+	// Each example is a free-form JSON document validated against the scenario rules.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-dataset-inlineexamplessource.html#cfn-bedrockagentcore-dataset-inlineexamplessource-examples
 	//
 	Examples interface{} `field:"optional" json:"examples" yaml:"examples"`

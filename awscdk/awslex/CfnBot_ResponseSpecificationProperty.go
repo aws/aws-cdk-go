@@ -9,7 +9,7 @@ package awslex
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   responseSpecificationProperty := &ResponseSpecificationProperty{
-//   	MessageGroupsList: []interface{}{
+//   	MessageGroupsList: &[]interface{}{
 //   		&MessageGroupProperty{
 //   			Message: &MessageProperty{
 //   				CustomPayload: &CustomPayloadProperty{
@@ -19,7 +19,7 @@ package awslex
 //   					Title: jsii.String("title"),
 //
 //   					// the properties below are optional
-//   					Buttons: []interface{}{
+//   					Buttons: &[]interface{}{
 //   						&ButtonProperty{
 //   							Text: jsii.String("text"),
 //   							Value: jsii.String("value"),
@@ -37,7 +37,7 @@ package awslex
 //   			},
 //
 //   			// the properties below are optional
-//   			Variations: []interface{}{
+//   			Variations: &[]interface{}{
 //   				&MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
 //   						Value: jsii.String("value"),
@@ -46,7 +46,7 @@ package awslex
 //   						Title: jsii.String("title"),
 //
 //   						// the properties below are optional
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),

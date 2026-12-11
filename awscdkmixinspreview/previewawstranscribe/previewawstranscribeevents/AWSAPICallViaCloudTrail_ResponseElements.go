@@ -9,46 +9,46 @@ package previewawstranscribeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElements := &ResponseElements{
-//   	LanguageCode: []*string{
+//   	LanguageCode: &[]*string{
 //   		jsii.String("languageCode"),
 //   	},
 //   	TranscriptionJob: &TranscriptionJob{
-//   		CreationTime: []*string{
+//   		CreationTime: &[]*string{
 //   			jsii.String("creationTime"),
 //   		},
-//   		LanguageCode: []*string{
+//   		LanguageCode: &[]*string{
 //   			jsii.String("languageCode"),
 //   		},
 //   		Media: &Media1{
-//   			MediaFileUri: []*string{
+//   			MediaFileUri: &[]*string{
 //   				jsii.String("mediaFileUri"),
 //   			},
 //   		},
-//   		MediaFormat: []*string{
+//   		MediaFormat: &[]*string{
 //   			jsii.String("mediaFormat"),
 //   		},
-//   		MediaSampleRateHertz: []*string{
+//   		MediaSampleRateHertz: &[]*string{
 //   			jsii.String("mediaSampleRateHertz"),
 //   		},
 //   		Settings: &Settings1{
-//   			ChannelIdentification: []*string{
+//   			ChannelIdentification: &[]*string{
 //   				jsii.String("channelIdentification"),
 //   			},
-//   			VocabularyName: []*string{
+//   			VocabularyName: &[]*string{
 //   				jsii.String("vocabularyName"),
 //   			},
 //   		},
-//   		TranscriptionJobName: []*string{
+//   		TranscriptionJobName: &[]*string{
 //   			jsii.String("transcriptionJobName"),
 //   		},
-//   		TranscriptionJobStatus: []*string{
+//   		TranscriptionJobStatus: &[]*string{
 //   			jsii.String("transcriptionJobStatus"),
 //   		},
 //   	},
-//   	VocabularyName: []*string{
+//   	VocabularyName: &[]*string{
 //   		jsii.String("vocabularyName"),
 //   	},
-//   	VocabularyState: []*string{
+//   	VocabularyState: &[]*string{
 //   		jsii.String("vocabularyState"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awsiot
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   mqtt5ConfigurationProperty := &Mqtt5ConfigurationProperty{
-//   	PropagatingAttributes: []interface{}{
+//   	PropagatingAttributes: &[]interface{}{
 //   		&PropagatingAttributeProperty{
 //   			UserPropertyKey: jsii.String("userPropertyKey"),
 //

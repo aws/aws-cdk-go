@@ -28,7 +28,7 @@ import (
 //   })
 //
 //   queue := batch.NewJobQueue(this, jsii.String("JobQueue"), &JobQueueProps{
-//   	ComputeEnvironments: []OrderedComputeEnvironment{
+//   	ComputeEnvironments: &[]OrderedComputeEnvironment{
 //   		&OrderedComputeEnvironment{
 //   			ComputeEnvironment: batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("managedEc2CE"), &ManagedEc2EcsComputeEnvironmentProps{
 //   				Vpc: *Vpc,

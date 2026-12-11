@@ -18,7 +18,7 @@ package cloudassemblyschema
 //   	ResourceModel: map[string]interface{}{
 //   		"SomeArn": jsii.String("arn:aws:...."),
 //   	},
-//   	PropertiesToReturn: []*string{
+//   	PropertiesToReturn: &[]*string{
 //   		jsii.String("SomeProp"),
 //   	},
 //   	Account: jsii.String("11111111111"),

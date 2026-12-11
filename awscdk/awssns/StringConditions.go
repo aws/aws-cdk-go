@@ -18,29 +18,29 @@ package awssns
 //   myTopic.AddSubscription(subscriptions.NewLambdaSubscription(fn, &LambdaSubscriptionProps{
 //   	FilterPolicy: map[string]SubscriptionFilter{
 //   		"color": sns.SubscriptionFilter_stringFilter(&StringConditions{
-//   			"allowlist": []*string{
+//   			Allowlist: &[]*string{
 //   				jsii.String("red"),
 //   				jsii.String("orange"),
 //   			},
-//   			"matchPrefixes": []*string{
+//   			MatchPrefixes: &[]*string{
 //   				jsii.String("bl"),
 //   			},
-//   			"matchSuffixes": []*string{
+//   			MatchSuffixes: &[]*string{
 //   				jsii.String("ue"),
 //   			},
 //   		}),
 //   		"size": sns.SubscriptionFilter_stringFilter(&StringConditions{
-//   			"denylist": []*string{
+//   			Denylist: &[]*string{
 //   				jsii.String("small"),
 //   				jsii.String("medium"),
 //   			},
 //   		}),
 //   		"price": sns.SubscriptionFilter_numericFilter(&NumericConditions{
-//   			"between": &BetweenCondition{
-//   				"start": jsii.Number(100),
-//   				"stop": jsii.Number(200),
+//   			Between: &BetweenCondition{
+//   				Start: jsii.Number(100),
+//   				Stop: jsii.Number(200),
 //   			},
-//   			"greaterThan": jsii.Number(300),
+//   			GreaterThan: jsii.Number(300),
 //   		}),
 //   		"store": sns.SubscriptionFilter_existsFilter(),
 //   	},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecurityControl.
-// Experimental.
 type ISecurityControlRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecurityControl resource.
-	// Experimental.
 	SecurityControlRef() *SecurityControlReference
 }
 

@@ -9,12 +9,12 @@ package awsecr
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSigningConfigurationProps := &CfnSigningConfigurationProps{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			SigningProfileArn: jsii.String("signingProfileArn"),
 //
 //   			// the properties below are optional
-//   			RepositoryFilters: []interface{}{
+//   			RepositoryFilters: &[]interface{}{
 //   				&RepositoryFilterProperty{
 //   					Filter: jsii.String("filter"),
 //   					FilterType: jsii.String("filterType"),

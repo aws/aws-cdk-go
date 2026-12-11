@@ -11,10 +11,10 @@ package awsdeadline
 //   hostPropertiesRequestProperty := &HostPropertiesRequestProperty{
 //   	HostName: jsii.String("hostName"),
 //   	IpAddresses: &IpAddressesProperty{
-//   		IpV4Addresses: []*string{
+//   		IpV4Addresses: &[]*string{
 //   			jsii.String("ipV4Addresses"),
 //   		},
-//   		IpV6Addresses: []*string{
+//   		IpV6Addresses: &[]*string{
 //   			jsii.String("ipV6Addresses"),
 //   		},
 //   	},

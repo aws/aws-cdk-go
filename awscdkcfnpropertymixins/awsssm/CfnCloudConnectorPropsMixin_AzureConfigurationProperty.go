@@ -12,7 +12,7 @@ package awsssm
 //   	ApplicationDisplayName: jsii.String("applicationDisplayName"),
 //   	ApplicationId: jsii.String("applicationId"),
 //   	Targets: &ConfigurationTargetsProperty{
-//   		Subscriptions: []interface{}{
+//   		Subscriptions: &[]interface{}{
 //   			&AzureSubscriptionProperty{
 //   				DisplayName: jsii.String("displayName"),
 //   				Id: jsii.String("id"),

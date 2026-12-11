@@ -14,7 +14,7 @@ package awscodedeploy
 //
 //   autoRollbackConfigurationProperty := &AutoRollbackConfigurationProperty{
 //   	Enabled: jsii.Boolean(false),
-//   	Events: []*string{
+//   	Events: &[]*string{
 //   		jsii.String("events"),
 //   	},
 //   }

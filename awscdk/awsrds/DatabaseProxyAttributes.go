@@ -18,7 +18,7 @@ import (
 //   	DbProxyArn: jsii.String("dbProxyArn"),
 //   	DbProxyName: jsii.String("dbProxyName"),
 //   	Endpoint: jsii.String("endpoint"),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

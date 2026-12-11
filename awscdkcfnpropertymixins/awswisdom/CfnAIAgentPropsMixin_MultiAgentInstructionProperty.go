@@ -7,7 +7,7 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   multiAgentInstructionProperty := &MultiAgentInstructionProperty{
-//   	Examples: []*string{
+//   	Examples: &[]*string{
 //   		jsii.String("examples"),
 //   	},
 //   	Instruction: jsii.String("instruction"),

@@ -11,7 +11,7 @@ package awscodedeploy
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   trafficRouteProperty := &TrafficRouteProperty{
-//   	ListenerArns: []*string{
+//   	ListenerArns: &[]*string{
 //   		jsii.String("listenerArns"),
 //   	},
 //   }

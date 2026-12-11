@@ -46,7 +46,7 @@ import (
 //   	HeartbeatTimeout: timeout,
 //   	IntegrationPattern: awscdk.Aws_stepfunctions.IntegrationPattern_REQUEST_RESPONSE,
 //   	Outputs: outputs,
-//   	ProjectionExpression: []DynamoProjectionExpression{
+//   	ProjectionExpression: &[]DynamoProjectionExpression{
 //   		dynamoProjectionExpression,
 //   	},
 //   	QueryLanguage: awscdk.*Aws_stepfunctions.QueryLanguage_JSON_PATH,

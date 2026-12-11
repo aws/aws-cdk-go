@@ -11,7 +11,7 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pipeSourceSelfManagedKafkaParametersProperty := &PipeSourceSelfManagedKafkaParametersProperty{
-//   	AdditionalBootstrapServers: []*string{
+//   	AdditionalBootstrapServers: &[]*string{
 //   		jsii.String("additionalBootstrapServers"),
 //   	},
 //   	BatchSize: jsii.Number(123),
@@ -27,10 +27,10 @@ package awspipes
 //   	StartingPosition: jsii.String("startingPosition"),
 //   	TopicName: jsii.String("topicName"),
 //   	Vpc: &SelfManagedKafkaAccessConfigurationVpcProperty{
-//   		SecurityGroup: []*string{
+//   		SecurityGroup: &[]*string{
 //   			jsii.String("securityGroup"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},

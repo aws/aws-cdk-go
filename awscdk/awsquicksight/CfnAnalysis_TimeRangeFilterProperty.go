@@ -81,7 +81,7 @@ package awsquicksight
 //   					},
 //   				},
 //   				SelectableValues: &FilterSelectableValuesProperty{
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
@@ -118,7 +118,7 @@ package awsquicksight
 //   					},
 //   				},
 //   				SelectableValues: &FilterSelectableValuesProperty{
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},

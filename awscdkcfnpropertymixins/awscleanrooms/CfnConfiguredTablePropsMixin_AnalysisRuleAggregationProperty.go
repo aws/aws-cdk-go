@@ -10,32 +10,32 @@ package awscleanrooms
 //
 //   analysisRuleAggregationProperty := &AnalysisRuleAggregationProperty{
 //   	AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   	AggregateColumns: []interface{}{
+//   	AggregateColumns: &[]interface{}{
 //   		&AggregateColumnProperty{
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("columnNames"),
 //   			},
 //   			Function: jsii.String("function"),
 //   		},
 //   	},
-//   	AllowedJoinOperators: []*string{
+//   	AllowedJoinOperators: &[]*string{
 //   		jsii.String("allowedJoinOperators"),
 //   	},
-//   	DimensionColumns: []*string{
+//   	DimensionColumns: &[]*string{
 //   		jsii.String("dimensionColumns"),
 //   	},
-//   	JoinColumns: []*string{
+//   	JoinColumns: &[]*string{
 //   		jsii.String("joinColumns"),
 //   	},
 //   	JoinRequired: jsii.String("joinRequired"),
-//   	OutputConstraints: []interface{}{
+//   	OutputConstraints: &[]interface{}{
 //   		&AggregationConstraintProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			Minimum: jsii.Number(123),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	ScalarFunctions: []*string{
+//   	ScalarFunctions: &[]*string{
 //   		jsii.String("scalarFunctions"),
 //   	},
 //   }

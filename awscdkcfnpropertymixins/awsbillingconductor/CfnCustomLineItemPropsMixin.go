@@ -34,20 +34,20 @@ import (
 //   		Flat: &CustomLineItemFlatChargeDetailsProperty{
 //   			ChargeValue: jsii.Number(123),
 //   		},
-//   		LineItemFilters: []interface{}{
+//   		LineItemFilters: &[]interface{}{
 //   			&LineItemFilterProperty{
 //   				Attribute: jsii.String("attribute"),
-//   				AttributeValues: []*string{
+//   				AttributeValues: &[]*string{
 //   					jsii.String("attributeValues"),
 //   				},
 //   				MatchOption: jsii.String("matchOption"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
 //   		Percentage: &CustomLineItemPercentageChargeDetailsProperty{
-//   			ChildAssociatedResources: []*string{
+//   			ChildAssociatedResources: &[]*string{
 //   				jsii.String("childAssociatedResources"),
 //   			},
 //   			PercentageValue: jsii.Number(123),
@@ -59,7 +59,7 @@ import (
 //   	PresentationDetails: &PresentationDetailsProperty{
 //   		Service: jsii.String("service"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

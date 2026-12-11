@@ -10,7 +10,7 @@ package awsiot
 //
 //   thingTypePropertiesProperty := &ThingTypePropertiesProperty{
 //   	Mqtt5Configuration: &Mqtt5ConfigurationProperty{
-//   		PropagatingAttributes: []interface{}{
+//   		PropagatingAttributes: &[]interface{}{
 //   			&PropagatingAttributeProperty{
 //   				ConnectionAttribute: jsii.String("connectionAttribute"),
 //   				ThingAttribute: jsii.String("thingAttribute"),
@@ -18,7 +18,7 @@ package awsiot
 //   			},
 //   		},
 //   	},
-//   	SearchableAttributes: []*string{
+//   	SearchableAttributes: &[]*string{
 //   		jsii.String("searchableAttributes"),
 //   	},
 //   	ThingTypeDescription: jsii.String("thingTypeDescription"),

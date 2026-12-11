@@ -31,7 +31,7 @@ import (
 //   		NumberOfJobs: jsii.Number(123),
 //   		SelectionRules: jsii.String("selectionRules"),
 //   	},
-//   	SourceDataSettings: []interface{}{
+//   	SourceDataSettings: &[]interface{}{
 //   		&SourceDataSettingsProperty{
 //   			CdcStartPosition: jsii.String("cdcStartPosition"),
 //   			CdcStartTime: jsii.String("cdcStartTime"),
@@ -39,7 +39,7 @@ import (
 //   			SlotName: jsii.String("slotName"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

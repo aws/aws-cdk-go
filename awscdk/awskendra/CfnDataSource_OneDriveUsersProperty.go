@@ -9,7 +9,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   oneDriveUsersProperty := &OneDriveUsersProperty{
-//   	OneDriveUserList: []*string{
+//   	OneDriveUserList: &[]*string{
 //   		jsii.String("oneDriveUserList"),
 //   	},
 //   	OneDriveUserS3Path: &S3PathProperty{

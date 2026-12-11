@@ -17,7 +17,7 @@ package awsemr
 //   	ConfigurationProperties: map[string]*string{
 //   		"configurationPropertiesKey": jsii.String("configurationProperties"),
 //   	},
-//   	Configurations: []interface{}{
+//   	Configurations: &[]interface{}{
 //   		configurationProperty_,
 //   	},
 //   }

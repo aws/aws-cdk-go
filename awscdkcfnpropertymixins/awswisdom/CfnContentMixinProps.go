@@ -18,7 +18,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	OverrideLinkOutUri: jsii.String("overrideLinkOutUri"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

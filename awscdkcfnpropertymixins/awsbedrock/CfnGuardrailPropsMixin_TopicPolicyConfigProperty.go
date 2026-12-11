@@ -9,10 +9,10 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   topicPolicyConfigProperty := &TopicPolicyConfigProperty{
-//   	TopicsConfig: []interface{}{
+//   	TopicsConfig: &[]interface{}{
 //   		&TopicConfigProperty{
 //   			Definition: jsii.String("definition"),
-//   			Examples: []*string{
+//   			Examples: &[]*string{
 //   				jsii.String("examples"),
 //   			},
 //   			InputAction: jsii.String("inputAction"),

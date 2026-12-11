@@ -30,7 +30,7 @@ package awspipes
 //   		StartingPosition: jsii.String("startingPosition"),
 //   	},
 //   	FilterCriteria: &FilterCriteriaProperty{
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				Pattern: jsii.String("pattern"),
 //   			},
@@ -70,7 +70,7 @@ package awspipes
 //   		VirtualHost: jsii.String("virtualHost"),
 //   	},
 //   	SelfManagedKafkaParameters: &PipeSourceSelfManagedKafkaParametersProperty{
-//   		AdditionalBootstrapServers: []*string{
+//   		AdditionalBootstrapServers: &[]*string{
 //   			jsii.String("additionalBootstrapServers"),
 //   		},
 //   		BatchSize: jsii.Number(123),
@@ -86,10 +86,10 @@ package awspipes
 //   		StartingPosition: jsii.String("startingPosition"),
 //   		TopicName: jsii.String("topicName"),
 //   		Vpc: &SelfManagedKafkaAccessConfigurationVpcProperty{
-//   			SecurityGroup: []*string{
+//   			SecurityGroup: &[]*string{
 //   				jsii.String("securityGroup"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},

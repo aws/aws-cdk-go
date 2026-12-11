@@ -10,10 +10,10 @@ package awsneptunegraph
 //
 //   cfnPrivateGraphEndpointMixinProps := &CfnPrivateGraphEndpointMixinProps{
 //   	GraphIdentifier: jsii.String("graphIdentifier"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),

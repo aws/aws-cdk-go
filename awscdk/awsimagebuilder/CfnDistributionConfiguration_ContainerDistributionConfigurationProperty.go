@@ -9,7 +9,7 @@ package awsimagebuilder
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   containerDistributionConfigurationProperty := &ContainerDistributionConfigurationProperty{
-//   	ContainerTags: []*string{
+//   	ContainerTags: &[]*string{
 //   		jsii.String("containerTags"),
 //   	},
 //   	Description: jsii.String("description"),

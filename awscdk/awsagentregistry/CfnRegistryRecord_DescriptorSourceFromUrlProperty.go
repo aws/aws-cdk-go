@@ -12,7 +12,7 @@ package awsagentregistry
 //   	Url: jsii.String("url"),
 //
 //   	// the properties below are optional
-//   	CredentialProviderConfigurations: []interface{}{
+//   	CredentialProviderConfigurations: &[]interface{}{
 //   		&RegistryRecordCredentialProviderConfigurationProperty{
 //   			CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   				IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -28,7 +28,7 @@ package awsagentregistry
 //   						"customParametersKey": jsii.String("customParameters"),
 //   					},
 //   					GrantType: jsii.String("grantType"),
-//   					Scopes: []*string{
+//   					Scopes: &[]*string{
 //   						jsii.String("scopes"),
 //   					},
 //   				},

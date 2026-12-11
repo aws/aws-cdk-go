@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCEConfiguration.
-// Experimental.
 type IVPCEConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCEConfiguration resource.
-	// Experimental.
 	VpceConfigurationRef() *VPCEConfigurationReference
 }
 

@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnIpAccessSettingsProps := &CfnIpAccessSettingsProps{
-//   	IpRules: []interface{}{
+//   	IpRules: &[]interface{}{
 //   		&IpRuleProperty{
 //   			IpRange: jsii.String("ipRange"),
 //
@@ -28,7 +28,7 @@ import (
 //   	CustomerManagedKey: jsii.String("customerManagedKey"),
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

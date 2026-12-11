@@ -31,7 +31,7 @@ import (
 //   	DirectoryId: jsii.String("directoryId"),
 //   	IdentityManagementType: jsii.String("identityManagementType"),
 //   	InstanceAlias: jsii.String("instanceAlias"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

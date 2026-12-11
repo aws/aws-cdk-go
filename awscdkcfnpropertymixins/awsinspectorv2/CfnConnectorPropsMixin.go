@@ -10,7 +10,7 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
-// Creates and manages a multi-cloud connector for Amazon Inspector, enabling vulnerability scanning of Azure resources.
+// Creates and manages a multi-cloud connector for Amazon Inspector, enabling vulnerability scanning of Azure or GCP resources.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -28,13 +28,13 @@ import (
 //   		Azure: &AzureProviderConfigurationProperty{
 //   			AutoInstallVmScanner: jsii.Boolean(false),
 //   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   			AzureRegions: []*string{
+//   			AzureRegions: &[]*string{
 //   				jsii.String("azureRegions"),
 //   			},
 //   			ScopeConfiguration: &AzureScopeConfigurationMapProperty{
 //   				ContainerImageScanning: &ScopeConfigurationProperty{
 //   					ScopeType: jsii.String("scopeType"),
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -42,7 +42,7 @@ import (
 //   				},
 //   				ServerlessScanning: &ScopeConfigurationProperty{
 //   					ScopeType: jsii.String("scopeType"),
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -50,7 +50,40 @@ import (
 //   				},
 //   				VmScanning: &ScopeConfigurationProperty{
 //   					ScopeType: jsii.String("scopeType"),
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   			},
+//   		},
+//   		Gcp: &GcpProviderConfigurationProperty{
+//   			AutoInstallVmScanner: jsii.Boolean(false),
+//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   			GcpRegions: &[]*string{
+//   				jsii.String("gcpRegions"),
+//   			},
+//   			ScopeConfiguration: &GcpScopeConfigurationMapProperty{
+//   				ContainerImageScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   				ServerlessScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   				VmScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -59,7 +92,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

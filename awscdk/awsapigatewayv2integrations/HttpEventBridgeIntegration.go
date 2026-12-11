@@ -21,7 +21,7 @@ import (
 //   // default integration (PutEvents)
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/default"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpEventBridgeIntegration(jsii.String("DefaultEventBridgeIntegration"), &HttpEventBridgeIntegrationProps{
@@ -32,7 +32,7 @@ import (
 //   // explicit subtype
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/put-events"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_POST,
 //   	},
 //   	Integration: awscdk.NewHttpEventBridgeIntegration(jsii.String("ExplicitSubtypeIntegration"), &HttpEventBridgeIntegrationProps{

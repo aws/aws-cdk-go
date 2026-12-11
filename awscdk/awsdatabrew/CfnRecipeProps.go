@@ -13,7 +13,7 @@ import (
 //
 //   cfnRecipeProps := &CfnRecipeProps{
 //   	Name: jsii.String("name"),
-//   	Steps: []interface{}{
+//   	Steps: &[]interface{}{
 //   		&RecipeStepProperty{
 //   			Action: &ActionProperty{
 //   				Operation: jsii.String("operation"),
@@ -25,7 +25,7 @@ import (
 //   			},
 //
 //   			// the properties below are optional
-//   			ConditionExpressions: []interface{}{
+//   			ConditionExpressions: &[]interface{}{
 //   				&ConditionExpressionProperty{
 //   					Condition: jsii.String("condition"),
 //   					TargetColumn: jsii.String("targetColumn"),
@@ -39,7 +39,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

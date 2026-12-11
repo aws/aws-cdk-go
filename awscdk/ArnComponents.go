@@ -2,42 +2,50 @@ package awscdk
 
 
 // Example:
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //   import "github.com/aws/aws-cdk-go/awscdk"
-//   import "github.com/aws/aws-cdk-go/awscdk"
-//
-//   // This function handles your connect route
-//   var connectHandler Function
 //
 //
-//   webSocketApi := apigwv2.NewWebSocketApi(this, jsii.String("WebSocketApi"))
-//
-//   webSocketApi.AddRoute(jsii.String("$connect"), &WebSocketRouteOptions{
-//   	Integration: awscdk.NewWebSocketLambdaIntegration(jsii.String("Integration"), connectHandler),
-//   	Authorizer: awscdk.NewWebSocketIamAuthorizer(),
-//   })
-//
-//   // Create an IAM user (identity)
-//   user := iam.NewUser(this, jsii.String("User"))
-//
-//   webSocketArn := awscdk.stack_Of(this).FormatArn(&ArnComponents{
-//   	Service: jsii.String("execute-api"),
-//   	Resource: webSocketApi.ApiId,
-//   })
-//
-//   // Grant access to the IAM user
-//   user.AttachInlinePolicy(iam.NewPolicy(this, jsii.String("AllowInvoke"), &PolicyProps{
-//   	Statements: []PolicyStatement{
-//   		iam.NewPolicyStatement(&PolicyStatementProps{
-//   			Actions: []*string{
-//   				jsii.String("execute-api:Invoke"),
-//   			},
-//   			Effect: iam.Effect_ALLOW,
-//   			Resources: []*string{
-//   				webSocketArn,
-//   			},
-//   		}),
+//   stack := awscdk.Newstack()
+//   myBucket := s3.NewBucket(this, jsii.String("myBucket"))
+//   s3Origin := origins.NewS3Origin(myBucket)
+//   distribution := cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
+//   	DefaultBehavior: &BehaviorOptions{
+//   		Origin: s3Origin,
 //   	},
-//   }))
+//   })
+//
+//   // Construct the bucket policy statement
+//   distributionArn := stack.FormatArn(&ArnComponents{
+//   	Service: jsii.String("cloudfront"),
+//   	Region: jsii.String(""),
+//   	Resource: jsii.String("distribution"),
+//   	ResourceName: distribution.DistributionId,
+//   	ArnFormat: cdk.ArnFormat_SLASH_RESOURCE_NAME,
+//   })
+//
+//   cloudfrontSP := iam.NewServicePrincipal(jsii.String("cloudfront.amazonaws.com"))
+//
+//   oacBucketPolicyStatement := iam.NewPolicyStatement(&PolicyStatementProps{
+//   	Effect: iam.Effect_ALLOW,
+//   	Principals: &[]IPrincipal{
+//   		cloudfrontSP,
+//   	},
+//   	Actions: &[]*string{
+//   		jsii.String("s3:GetObject"),
+//   	},
+//   	Resources: &[]*string{
+//   		myBucket.ArnForObjects(jsii.String("*")),
+//   	},
+//   	Conditions: map[string]interface{}{
+//   		"StringEquals": map[string]*string{
+//   			"AWS:SourceArn": distributionArn,
+//   		},
+//   	},
+//   })
+//
+//   // Add statement to bucket policy
+//   myBucket.AddToResourcePolicy(oacBucketPolicyStatement)
 //
 type ArnComponents struct {
 	// Resource type (e.g. "table", "autoScalingGroup", "certificate"). For some resource types, e.g. S3 buckets, this field defines the bucket name.

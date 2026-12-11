@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Outpost.
-// Experimental.
 type IOutpostRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Outpost resource.
-	// Experimental.
 	OutpostRef() *OutpostReference
 }
 

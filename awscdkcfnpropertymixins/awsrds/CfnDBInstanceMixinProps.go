@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnDBInstanceMixinProps := &CfnDBInstanceMixinProps{
-//   	AdditionalStorageVolumes: []interface{}{
+//   	AdditionalStorageVolumes: &[]interface{}{
 //   		&AdditionalStorageVolumeProperty{
 //   			AllocatedStorage: jsii.String("allocatedStorage"),
 //   			Iops: jsii.Number(123),
@@ -27,7 +27,7 @@ import (
 //   	AllocatedStorage: jsii.String("allocatedStorage"),
 //   	AllowMajorVersionUpgrade: jsii.Boolean(false),
 //   	ApplyImmediately: jsii.Boolean(false),
-//   	AssociatedRoles: []interface{}{
+//   	AssociatedRoles: &[]interface{}{
 //   		&DBInstanceRoleProperty{
 //   			FeatureName: jsii.String("featureName"),
 //   			RoleArn: jsii.String("roleArn"),
@@ -52,7 +52,7 @@ import (
 //   	DbInstanceIdentifier: jsii.String("dbInstanceIdentifier"),
 //   	DbName: jsii.String("dbName"),
 //   	DbParameterGroupName: jsii.String("dbParameterGroupName"),
-//   	DbSecurityGroups: []*string{
+//   	DbSecurityGroups: &[]*string{
 //   		jsii.String("dbSecurityGroups"),
 //   	},
 //   	DbSnapshotIdentifier: jsii.String("dbSnapshotIdentifier"),
@@ -63,13 +63,13 @@ import (
 //   	DeletionProtection: jsii.Boolean(false),
 //   	Domain: jsii.String("domain"),
 //   	DomainAuthSecretArn: jsii.String("domainAuthSecretArn"),
-//   	DomainDnsIps: []*string{
+//   	DomainDnsIps: &[]*string{
 //   		jsii.String("domainDnsIps"),
 //   	},
 //   	DomainFqdn: jsii.String("domainFqdn"),
 //   	DomainIamRoleName: jsii.String("domainIamRoleName"),
 //   	DomainOu: jsii.String("domainOu"),
-//   	EnableCloudwatchLogsExports: []*string{
+//   	EnableCloudwatchLogsExports: &[]*string{
 //   		jsii.String("enableCloudwatchLogsExports"),
 //   	},
 //   	EnableIamDatabaseAuthentication: jsii.Boolean(false),
@@ -100,7 +100,7 @@ import (
 //   	Port: jsii.String("port"),
 //   	PreferredBackupWindow: jsii.String("preferredBackupWindow"),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
-//   	ProcessorFeatures: []interface{}{
+//   	ProcessorFeatures: &[]interface{}{
 //   		&ProcessorFeatureProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -118,7 +118,7 @@ import (
 //   	StorageEncrypted: jsii.Boolean(false),
 //   	StorageThroughput: jsii.Number(123),
 //   	StorageType: jsii.String("storageType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -129,7 +129,7 @@ import (
 //   	Timezone: jsii.String("timezone"),
 //   	UseDefaultProcessorFeatures: jsii.Boolean(false),
 //   	UseLatestRestorableTime: jsii.Boolean(false),
-//   	VpcSecurityGroups: []interface{}{
+//   	VpcSecurityGroups: &[]interface{}{
 //   		jsii.String("vpcSecurityGroups"),
 //   	},
 //   }

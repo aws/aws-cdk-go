@@ -38,7 +38,6 @@ To learn more about SSE-SQS on Amazon SQS, please visit the
 
 ```go
 // Use managed key
-// Use managed key
 sqs.NewQueue(this, jsii.String("Queue"), &QueueProps{
 	Encryption: sqs.QueueEncryption_KMS_MANAGED,
 })
@@ -52,12 +51,10 @@ sqs.NewQueue(this, jsii.String("Queue"), &QueueProps{
 })
 
 // Use SQS managed server side encryption (SSE-SQS)
-// Use SQS managed server side encryption (SSE-SQS)
 sqs.NewQueue(this, jsii.String("Queue"), &QueueProps{
 	Encryption: sqs.QueueEncryption_SQS_MANAGED,
 })
 
-// Unencrypted queue
 // Unencrypted queue
 sqs.NewQueue(this, jsii.String("Queue"), &QueueProps{
 	Encryption: sqs.QueueEncryption_UNENCRYPTED,
@@ -99,7 +96,7 @@ var sourceQueue IQueue
 // Only the sourceQueue can specify this queue as the dead-letter queue.
 queue1 := sqs.NewQueue(this, jsii.String("Queue2"), &QueueProps{
 	RedriveAllowPolicy: &RedriveAllowPolicy{
-		SourceQueues: []IQueue{
+		SourceQueues: &[]IQueue{
 			sourceQueue,
 		},
 	},
@@ -159,7 +156,7 @@ taskCount.ScaleOnMetric(jsii.String("ScaleOutOnWaitingWork"), &BasicStepScalingP
 	Metric: queue.metricApproximateNumberOfMessagesVisible(&MetricOptions{
 		Period: awscdk.Duration_Minutes(jsii.Number(1)),
 	}),
-	ScalingSteps: []ScalingInterval{
+	ScalingSteps: &[]ScalingInterval{
 		&ScalingInterval{
 			Upper: jsii.Number(30),
 			Change: jsii.Number(0),
@@ -177,7 +174,7 @@ taskCount.ScaleOnMetric(jsii.String("ScaleInOnOutstandingWork"), &BasicStepScali
 	Metric: queue.MetricApproximateNumberOfMessagesOutstanding(&MetricOptions{
 		Period: awscdk.Duration_*Minutes(jsii.Number(1)),
 	}),
-	ScalingSteps: []ScalingInterval{
+	ScalingSteps: &[]ScalingInterval{
 		&ScalingInterval{
 			Upper: jsii.Number(0),
 			Change: -jsii.Number(1),

@@ -17,7 +17,7 @@ package awsconfig
 //   		PolicyRuntime: jsii.String("policyRuntime"),
 //   		PolicyText: jsii.String("policyText"),
 //   	},
-//   	SourceDetails: []interface{}{
+//   	SourceDetails: &[]interface{}{
 //   		&SourceDetailProperty{
 //   			EventSource: jsii.String("eventSource"),
 //   			MessageType: jsii.String("messageType"),

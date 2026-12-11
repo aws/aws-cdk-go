@@ -9,13 +9,13 @@ package previewawsecsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   versionInfo := &VersionInfo{
-//   	AgentHash: []*string{
+//   	AgentHash: &[]*string{
 //   		jsii.String("agentHash"),
 //   	},
-//   	AgentVersion: []*string{
+//   	AgentVersion: &[]*string{
 //   		jsii.String("agentVersion"),
 //   	},
-//   	DockerVersion: []*string{
+//   	DockerVersion: &[]*string{
 //   		jsii.String("dockerVersion"),
 //   	},
 //   }

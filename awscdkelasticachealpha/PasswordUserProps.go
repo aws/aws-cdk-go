@@ -21,7 +21,7 @@ import (
 //   	UserName: jsii.String("my-user-name"),
 //
 //   	// set up to two passwords
-//   	Passwords: []SecretValue{
+//   	Passwords: &[]SecretValue{
 //   		awscdk.SecretValue_SecretsManager(jsii.String("SecretIdForPassword")),
 //   		awscdk.SecretValue_*SecretsManager(jsii.String("AnotherSecretIdForPassword")),
 //   	},

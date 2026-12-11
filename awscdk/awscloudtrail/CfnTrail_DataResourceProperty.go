@@ -35,7 +35,7 @@ package awscloudtrail
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

@@ -17,7 +17,7 @@ import (
 //   // Create the simple Origin
 //   myBucket := s3.NewBucket(this, jsii.String("myBucket"))
 //   s3Origin := origins.S3BucketOrigin_WithOriginAccessControl(myBucket, &S3BucketOriginWithOACProps{
-//   	OriginAccessLevels: []AccessLevel{
+//   	OriginAccessLevels: &[]AccessLevel{
 //   		cloudfront.AccessLevel_READ,
 //   		cloudfront.AccessLevel_LIST,
 //   	},
@@ -38,7 +38,7 @@ import (
 //   	TargetOriginId: myBucket.bucketArn,
 //   	ViewerProtocolPolicy: jsii.String("allow-all"),
 //   	Compress: jsii.Boolean(false),
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("GET"),
 //   		jsii.String("HEAD"),
 //   	},
@@ -50,7 +50,7 @@ import (
 //   	Enabled: jsii.Boolean(true),
 //   	// the properties below are optional
 //   	ConnectionMode: jsii.String("tenant-only"),
-//   	Origins: []interface{}{
+//   	Origins: &[]interface{}{
 //   		&OriginProperty{
 //   			Id: myBucket.bucketArn,
 //   			DomainName: myBucket.BucketDomainName,
@@ -60,7 +60,7 @@ import (
 //   		},
 //   	},
 //   	TenantConfig: &TenantConfigProperty{
-//   		ParameterDefinitions: []interface{}{
+//   		ParameterDefinitions: &[]interface{}{
 //   			&ParameterDefinitionProperty{
 //   				Definition: &DefinitionProperty{
 //   					StringSchema: &StringSchemaProperty{
@@ -87,7 +87,6 @@ import (
 //   })
 //
 //   // Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
-//   // Export the RoutingEndpoint, skip this step if you'd prefer to fetch it from the CloudFront console or via Cloudfront.ListConnectionGroups API
 //   awscdk.NewCfnOutput(this, jsii.String("RoutingEndpoint"), &CfnOutputProps{
 //   	Value: connectionGroup.attrRoutingEndpoint,
 //   	Description: jsii.String("CloudFront Routing Endpoint to be added to my hosted zone CNAME records"),
@@ -98,7 +97,7 @@ import (
 //   	DistributionId: myMultiTenantDistribution.DistributionId,
 //   	ConnectionGroupId: connectionGroup.attrId,
 //   	Name: jsii.String("self-hosted-tenant"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("self-hosted-tenant.my.domain.com"),
 //   	},
 //   	Enabled: jsii.Boolean(true),
@@ -151,6 +150,8 @@ type CfnDistributionTenant interface {
 	SetDistributionId(val *string)
 	// A reference to a DistributionTenant resource.
 	DistributionTenantRef() *interfacesawscloudfront.DistributionTenantReference
+	DomainMappings() interface{}
+	SetDomainMappings(val interface{})
 	// The domains associated with the distribution tenant.
 	Domains() *[]*string
 	SetDomains(val *[]*string)
@@ -176,6 +177,8 @@ type CfnDistributionTenant interface {
 	SetName(val *string)
 	// The tree node.
 	Node() constructs.Node
+	OnDomainTakeover() *string
+	SetOnDomainTakeover(val *string)
 	// A list of parameter values to add to the resource.
 	Parameters() interface{}
 	SetParameters(val interface{})
@@ -545,6 +548,16 @@ func (j *jsiiProxy_CfnDistributionTenant) DistributionTenantRef() *interfacesaws
 	return returns
 }
 
+func (j *jsiiProxy_CfnDistributionTenant) DomainMappings() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"domainMappings",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnDistributionTenant) Domains() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -610,6 +623,16 @@ func (j *jsiiProxy_CfnDistributionTenant) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnDistributionTenant) OnDomainTakeover() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"onDomainTakeover",
 		&returns,
 	)
 	return returns
@@ -735,6 +758,17 @@ func (j *jsiiProxy_CfnDistributionTenant)SetDistributionId(val *string) {
 	)
 }
 
+func (j *jsiiProxy_CfnDistributionTenant)SetDomainMappings(val interface{}) {
+	if err := j.validateSetDomainMappingsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"domainMappings",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnDistributionTenant)SetDomains(val *[]*string) {
 	if err := j.validateSetDomainsParameters(val); err != nil {
 		panic(err)
@@ -775,6 +809,14 @@ func (j *jsiiProxy_CfnDistributionTenant)SetName(val *string) {
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnDistributionTenant)SetOnDomainTakeover(val *string) {
+	_jsii_.Set(
+		j,
+		"onDomainTakeover",
 		val,
 	)
 }

@@ -25,7 +25,7 @@ import (
 //   		},
 //   	},
 //   	Compression: jsii.String("compression"),
-//   	DataDestinationConfigs: []interface{}{
+//   	DataDestinationConfigs: &[]interface{}{
 //   		&DataDestinationConfigProperty{
 //   			MqttTopicConfig: &MqttTopicConfigProperty{
 //   				ExecutionRoleArn: jsii.String("executionRoleArn"),
@@ -43,10 +43,10 @@ import (
 //   			},
 //   		},
 //   	},
-//   	DataExtraDimensions: []*string{
+//   	DataExtraDimensions: &[]*string{
 //   		jsii.String("dataExtraDimensions"),
 //   	},
-//   	DataPartitions: []interface{}{
+//   	DataPartitions: &[]interface{}{
 //   		&DataPartitionProperty{
 //   			Id: jsii.String("id"),
 //   			StorageOptions: &DataPartitionStorageOptionsProperty{
@@ -73,7 +73,7 @@ import (
 //   	PostTriggerCollectionDuration: jsii.Number(123),
 //   	Priority: jsii.Number(123),
 //   	SignalCatalogArn: jsii.String("signalCatalogArn"),
-//   	SignalsToCollect: []interface{}{
+//   	SignalsToCollect: &[]interface{}{
 //   		&SignalInformationProperty{
 //   			DataPartitionId: jsii.String("dataPartitionId"),
 //   			MaxSampleCount: jsii.Number(123),
@@ -81,9 +81,9 @@ import (
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	SignalsToFetch: []interface{}{
+//   	SignalsToFetch: &[]interface{}{
 //   		&SignalFetchInformationProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			ConditionLanguageVersion: jsii.Number(123),
@@ -101,7 +101,7 @@ import (
 //   	},
 //   	SpoolingMode: jsii.String("spoolingMode"),
 //   	StartTime: jsii.String("startTime"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

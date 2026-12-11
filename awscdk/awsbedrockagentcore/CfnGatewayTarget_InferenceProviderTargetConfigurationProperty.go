@@ -16,12 +16,12 @@ package awsbedrockagentcore
 //   			Strip: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Operations: []interface{}{
+//   	Operations: &[]interface{}{
 //   		&InferenceOperationConfigurationProperty{
 //   			Path: jsii.String("path"),
 //
 //   			// the properties below are optional
-//   			Models: []interface{}{
+//   			Models: &[]interface{}{
 //   				&ModelEntryProperty{
 //   					Model: jsii.String("model"),
 //   				},

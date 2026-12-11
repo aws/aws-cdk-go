@@ -29,7 +29,7 @@ import (
 //   		},
 //   	},
 //   	EvaluationIntervalInSeconds: jsii.Number(123),
-//   	Labels: []interface{}{
+//   	Labels: &[]interface{}{
 //   		&LabelProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -39,7 +39,7 @@ import (
 //   		MarkAsAnomaly: jsii.Boolean(false),
 //   		Skip: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

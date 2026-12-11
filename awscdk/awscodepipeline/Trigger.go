@@ -22,43 +22,43 @@ import (
 //   		SourceAction: action,
 //
 //   		// the properties below are optional
-//   		PullRequestFilter: []GitPullRequestFilter{
+//   		PullRequestFilter: &[]GitPullRequestFilter{
 //   			&GitPullRequestFilter{
-//   				BranchesExcludes: []*string{
+//   				BranchesExcludes: &[]*string{
 //   					jsii.String("branchesExcludes"),
 //   				},
-//   				BranchesIncludes: []*string{
+//   				BranchesIncludes: &[]*string{
 //   					jsii.String("branchesIncludes"),
 //   				},
-//   				Events: []GitPullRequestEvent{
+//   				Events: &[]GitPullRequestEvent{
 //   					awscdk.*Aws_codepipeline.GitPullRequestEvent_OPEN,
 //   				},
-//   				FilePathsExcludes: []*string{
+//   				FilePathsExcludes: &[]*string{
 //   					jsii.String("filePathsExcludes"),
 //   				},
-//   				FilePathsIncludes: []*string{
+//   				FilePathsIncludes: &[]*string{
 //   					jsii.String("filePathsIncludes"),
 //   				},
 //   			},
 //   		},
-//   		PushFilter: []GitPushFilter{
+//   		PushFilter: &[]GitPushFilter{
 //   			&GitPushFilter{
-//   				BranchesExcludes: []*string{
+//   				BranchesExcludes: &[]*string{
 //   					jsii.String("branchesExcludes"),
 //   				},
-//   				BranchesIncludes: []*string{
+//   				BranchesIncludes: &[]*string{
 //   					jsii.String("branchesIncludes"),
 //   				},
-//   				FilePathsExcludes: []*string{
+//   				FilePathsExcludes: &[]*string{
 //   					jsii.String("filePathsExcludes"),
 //   				},
-//   				FilePathsIncludes: []*string{
+//   				FilePathsIncludes: &[]*string{
 //   					jsii.String("filePathsIncludes"),
 //   				},
-//   				TagsExcludes: []*string{
+//   				TagsExcludes: &[]*string{
 //   					jsii.String("tagsExcludes"),
 //   				},
-//   				TagsIncludes: []*string{
+//   				TagsIncludes: &[]*string{
 //   					jsii.String("tagsIncludes"),
 //   				},
 //   			},

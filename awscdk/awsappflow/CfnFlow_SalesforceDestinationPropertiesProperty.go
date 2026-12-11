@@ -18,7 +18,7 @@ package awsappflow
 //   		BucketPrefix: jsii.String("bucketPrefix"),
 //   		FailOnFirstError: jsii.Boolean(false),
 //   	},
-//   	IdFieldNames: []*string{
+//   	IdFieldNames: &[]*string{
 //   		jsii.String("idFieldNames"),
 //   	},
 //   	WriteOperationType: jsii.String("writeOperationType"),

@@ -20,13 +20,13 @@ import (
 //   })
 //
 //   iamUser.AttachInlinePolicy(iam.NewPolicy(this, jsii.String("AllowBooks"), &PolicyProps{
-//   	Statements: []PolicyStatement{
+//   	Statements: &[]PolicyStatement{
 //   		iam.NewPolicyStatement(&PolicyStatementProps{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("execute-api:Invoke"),
 //   			},
 //   			Effect: iam.Effect_ALLOW,
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				getBooks.methodArn,
 //   			},
 //   		}),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OAuth2CredentialProvider.
-// Experimental.
 type IOAuth2CredentialProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OAuth2CredentialProvider resource.
-	// Experimental.
 	OAuth2CredentialProviderRef() *OAuth2CredentialProviderReference
 }
 

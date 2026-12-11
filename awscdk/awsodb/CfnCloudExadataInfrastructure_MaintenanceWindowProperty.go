@@ -12,20 +12,20 @@ package awsodb
 //
 //   maintenanceWindowProperty := &MaintenanceWindowProperty{
 //   	CustomActionTimeoutInMins: jsii.Number(123),
-//   	DaysOfWeek: []*string{
+//   	DaysOfWeek: &[]*string{
 //   		jsii.String("daysOfWeek"),
 //   	},
-//   	HoursOfDay: []interface{}{
+//   	HoursOfDay: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	IsCustomActionTimeoutEnabled: jsii.Boolean(false),
 //   	LeadTimeInWeeks: jsii.Number(123),
-//   	Months: []*string{
+//   	Months: &[]*string{
 //   		jsii.String("months"),
 //   	},
 //   	PatchingMode: jsii.String("patchingMode"),
 //   	Preference: jsii.String("preference"),
-//   	WeeksOfMonth: []interface{}{
+//   	WeeksOfMonth: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

@@ -11,7 +11,7 @@ package awscodebuild
 //   projectCacheProperty := &ProjectCacheProperty{
 //   	CacheNamespace: jsii.String("cacheNamespace"),
 //   	Location: jsii.String("location"),
-//   	Modes: []*string{
+//   	Modes: &[]*string{
 //   		jsii.String("modes"),
 //   	},
 //   	Type: jsii.String("type"),

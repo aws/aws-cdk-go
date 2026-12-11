@@ -13,7 +13,7 @@ package awseventschemas
 //   	Description: jsii.String("description"),
 //   	RegistryName: jsii.String("registryName"),
 //   	SchemaName: jsii.String("schemaName"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

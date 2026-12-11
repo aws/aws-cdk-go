@@ -4,6 +4,7 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/awscodebuild"
 	"github.com/aws/aws-cdk-go/awscdk/v2/awscodepipeline"
 	"github.com/aws/aws-cdk-go/awscdk/v2/awsiam"
+	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces/interfacesawsiam"
 )
 
 // Construction properties of the `CodeBuildAction CodeBuild build CodePipeline action`.
@@ -28,7 +29,7 @@ import (
 //   	}),
 //   	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   		"CLOUDFRONT_ID": &BuildEnvironmentVariable{
-//   			"value": distribution.distributionId,
+//   			Value: distribution.DistributionId,
 //   		},
 //   	},
 //   })
@@ -36,10 +37,10 @@ import (
 //   // Add Cloudfront invalidation permissions to the project
 //   distributionArn := fmt.Sprintf("arn:aws:cloudfront::%v:distribution/%v", this.Account, distribution.DistributionId)
 //   invalidateBuildProject.addToRolePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		distributionArn,
 //   	},
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("cloudfront:CreateInvalidation"),
 //   	},
 //   }))
@@ -48,10 +49,10 @@ import (
 //   deployBucket := s3.NewBucket(this, jsii.String("DeployBucket"))
 //   deployInput := codepipeline.NewArtifact()
 //   codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		&StageProps{
 //   			StageName: jsii.String("Deploy"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				codepipeline_actions.NewS3DeployAction(&S3DeployActionProps{
 //   					ActionName: jsii.String("S3Deploy"),
 //   					Bucket: deployBucket,
@@ -145,6 +146,40 @@ type CodeBuildActionProps struct {
 	// Default: the action will not have any outputs.
 	//
 	Outputs *[]awscodepipeline.Artifact `field:"optional" json:"outputs" yaml:"outputs"`
+	// A service role to use for this CodeBuild action, overriding the CodeBuild project's default service role for builds triggered by this pipeline action.
+	//
+	// Maps to the CodePipeline `ServiceRoleArnOverride` action configuration property.
+	// The role must be in the same account as the CodeBuild project, and its trust
+	// policy must allow `codebuild.amazonaws.com` to assume it. A role from another stack
+	// in the pipeline's account and region must be imported into the pipeline's stack with
+	// `Role.fromRoleArn()`, or synthesis fails with a cyclic reference between the stacks.
+	//
+	// CDK grants `iam:PassRole` on this role, limited to CodeBuild, to the role the
+	// action runs as: the action's `role` if you set one, the role CDK creates for the
+	// action (in the project's account for a cross-account action), or the pipeline role
+	// when `usePipelineRoleForActions` is set. The identity that deploys the pipeline (for
+	// CDK, the CloudFormation execution role) must also have `iam:PassRole` on this role.
+	//
+	// CDK grants this role access to the pipeline artifact bucket the action uses, and
+	// its KMS key: read, or read/write if the action has outputs. For a cross-region
+	// action that is the replication bucket in the action's region. A role imported with
+	// `mutable: false` gets no statement in its own policy: CDK then grants it through the
+	// bucket's resource policy only if the role is in another account or was imported with
+	// `addGrantsToResources: true`, so otherwise grant it the bucket yourself. CDK grants
+	// nothing else to this role, and this action stops granting the project's role access to the
+	// artifact bucket, source connections, CodeCommit repositories and environment
+	// variable secrets. Grant this role everything else the build needs.
+	//
+	// CodeBuild encrypts build outputs with the project's encryption key. If the project
+	// has no `encryptionKey` of its own and the artifact bucket uses a customer-managed KMS
+	// key in the project's account and region, CDK still sets that key on the project (for
+	// a project defined in CDK) and grants the project's role encrypt/decrypt on it. If the project has its own
+	// `encryptionKey`, grant this role access to that key too.
+	// See: https://docs.aws.amazon.com/codepipeline/latest/userguide/action-reference-CodeBuild.html
+	//
+	// Default: - no override; the CodeBuild project's default service role is used.
+	//
+	ServiceRoleOverride interface{ interfacesawsiam.IRoleRef;awsiam.IGrantable } `field:"optional" json:"serviceRoleOverride" yaml:"serviceRoleOverride"`
 	// The type of the action that determines its CodePipeline Category - Build, or Test.
 	// Default: CodeBuildActionType.BUILD
 	//

@@ -26,7 +26,7 @@ import (
 //   	// the properties below are optional
 //   	ResourceIdentifier: jsii.String("resourceIdentifier"),
 //   	ServiceNetworkLogType: jsii.String("serviceNetworkLogType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

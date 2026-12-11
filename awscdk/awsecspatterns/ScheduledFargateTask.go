@@ -14,11 +14,10 @@ import (
 // A scheduled Fargate task that will be initiated off of CloudWatch Events.
 //
 // Example:
-//   vpc := ec2.NewVpc(this, jsii.String("Vpc"), &VpcProps{
-//   	MaxAzs: jsii.Number(1),
-//   })
-//   cluster := ecs.NewCluster(this, jsii.String("EcsCluster"), &ClusterProps{
-//   	Vpc: Vpc,
+//   var cluster Cluster
+//
+//   role := iam.NewRole(this, jsii.String("EventsRole"), &RoleProps{
+//   	AssumedBy: iam.NewServicePrincipal(jsii.String("events.amazonaws.com")),
 //   })
 //   scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("ScheduledFargateTask"), &ScheduledFargateTaskProps{
 //   	Cluster: Cluster,
@@ -27,12 +26,7 @@ import (
 //   		MemoryLimitMiB: jsii.Number(512),
 //   	},
 //   	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
-//   	Tags: []Tag{
-//   		&Tag{
-//   			Key: jsii.String("my-tag"),
-//   			Value: jsii.String("my-tag-value"),
-//   		},
-//   	},
+//   	Role: Role,
 //   })
 //
 type ScheduledFargateTask interface {

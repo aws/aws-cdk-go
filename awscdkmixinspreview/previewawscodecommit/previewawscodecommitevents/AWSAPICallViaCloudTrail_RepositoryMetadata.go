@@ -9,31 +9,31 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   repositoryMetadata := &RepositoryMetadata{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	CloneUrlHttp: []*string{
+//   	CloneUrlHttp: &[]*string{
 //   		jsii.String("cloneUrlHttp"),
 //   	},
-//   	CloneUrlSsh: []*string{
+//   	CloneUrlSsh: &[]*string{
 //   		jsii.String("cloneUrlSsh"),
 //   	},
-//   	CreationDate: []*string{
+//   	CreationDate: &[]*string{
 //   		jsii.String("creationDate"),
 //   	},
-//   	LastModifiedDate: []*string{
+//   	LastModifiedDate: &[]*string{
 //   		jsii.String("lastModifiedDate"),
 //   	},
-//   	RepositoryDescription: []*string{
+//   	RepositoryDescription: &[]*string{
 //   		jsii.String("repositoryDescription"),
 //   	},
-//   	RepositoryId: []*string{
+//   	RepositoryId: &[]*string{
 //   		jsii.String("repositoryId"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
 //   }

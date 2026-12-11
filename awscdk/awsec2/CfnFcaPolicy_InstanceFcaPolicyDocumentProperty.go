@@ -9,16 +9,16 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   instanceFcaPolicyDocumentProperty := &InstanceFcaPolicyDocumentProperty{
-//   	Dimensions: []*string{
+//   	Dimensions: &[]*string{
 //   		jsii.String("dimensions"),
 //   	},
-//   	ReportingGranularity: []*string{
+//   	ReportingGranularity: &[]*string{
 //   		jsii.String("reportingGranularity"),
 //   	},
 //
 //   	// the properties below are optional
 //   	CidrRangeSpecifications: &CidrRangeSpecificationsProperty{
-//   		Prefixes: []interface{}{
+//   		Prefixes: &[]interface{}{
 //   			&CidrMappingProperty{
 //   				CidrLabel: jsii.String("cidrLabel"),
 //   				CidrRange: jsii.String("cidrRange"),

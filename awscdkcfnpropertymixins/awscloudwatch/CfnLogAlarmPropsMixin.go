@@ -26,10 +26,10 @@ import (
 //   	ActionConfiguration: &ActionConfigurationProperty{
 //   		AlarmTagsPropagation: &AlarmTagsPropagationProperty{
 //   			Enabled: jsii.Boolean(false),
-//   			ExcludedTagKeys: []*string{
+//   			ExcludedTagKeys: &[]*string{
 //   				jsii.String("excludedTagKeys"),
 //   			},
-//   			IncludedTagKeys: []*string{
+//   			IncludedTagKeys: &[]*string{
 //   				jsii.String("includedTagKeys"),
 //   			},
 //   		},
@@ -37,23 +37,23 @@ import (
 //   	ActionLogLineCount: jsii.Number(123),
 //   	ActionLogLineRoleArn: jsii.String("actionLogLineRoleArn"),
 //   	ActionsEnabled: jsii.Boolean(false),
-//   	AlarmActions: []*string{
+//   	AlarmActions: &[]*string{
 //   		jsii.String("alarmActions"),
 //   	},
 //   	AlarmDescription: jsii.String("alarmDescription"),
 //   	AlarmName: jsii.String("alarmName"),
 //   	ComparisonOperator: jsii.String("comparisonOperator"),
-//   	InsufficientDataActions: []*string{
+//   	InsufficientDataActions: &[]*string{
 //   		jsii.String("insufficientDataActions"),
 //   	},
-//   	OkActions: []*string{
+//   	OkActions: &[]*string{
 //   		jsii.String("okActions"),
 //   	},
 //   	QueryResultsToAlarm: jsii.Number(123),
 //   	QueryResultsToEvaluate: jsii.Number(123),
 //   	ScheduledQueryConfiguration: &ScheduledQueryConfigurationProperty{
 //   		AggregationExpression: jsii.String("aggregationExpression"),
-//   		LogGroupIdentifiers: []*string{
+//   		LogGroupIdentifiers: &[]*string{
 //   			jsii.String("logGroupIdentifiers"),
 //   		},
 //   		QueryString: jsii.String("queryString"),
@@ -63,14 +63,14 @@ import (
 //   			StartTimeOffset: jsii.Number(123),
 //   		},
 //   		ScheduledQueryRoleArn: jsii.String("scheduledQueryRoleArn"),
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

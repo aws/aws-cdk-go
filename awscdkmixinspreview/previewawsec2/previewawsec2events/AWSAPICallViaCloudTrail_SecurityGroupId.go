@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   securityGroupId := &SecurityGroupId{
-//   	Content: []*string{
+//   	Content: &[]*string{
 //   		jsii.String("content"),
 //   	},
-//   	Tag: []*string{
+//   	Tag: &[]*string{
 //   		jsii.String("tag"),
 //   	},
 //   }

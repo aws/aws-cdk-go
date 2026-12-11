@@ -20,7 +20,7 @@ package awsrobomaker
 //   	CurrentRevisionId: jsii.String("currentRevisionId"),
 //   	Environment: jsii.String("environment"),
 //   	Name: jsii.String("name"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&SourceConfigProperty{
 //   			Architecture: jsii.String("architecture"),
 //   			S3Bucket: jsii.String("s3Bucket"),

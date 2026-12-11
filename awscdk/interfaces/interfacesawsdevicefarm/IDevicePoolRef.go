@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DevicePool.
-// Experimental.
 type IDevicePoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DevicePool resource.
-	// Experimental.
 	DevicePoolRef() *DevicePoolReference
 }
 

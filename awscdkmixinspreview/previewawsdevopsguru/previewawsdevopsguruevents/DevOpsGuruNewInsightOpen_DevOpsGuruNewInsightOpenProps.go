@@ -12,213 +12,213 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   devOpsGuruNewInsightOpenProps := &DevOpsGuruNewInsightOpenProps{
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Anomalies: []Anomaly{
+//   	Anomalies: &[]Anomaly{
 //   		&Anomaly{
-//   			AnomalyResources: []AnomalyResource{
+//   			AnomalyResources: &[]AnomalyResource{
 //   				&AnomalyResource{
-//   					Name: []*string{
+//   					Name: &[]*string{
 //   						jsii.String("name"),
 //   					},
-//   					Type: []*string{
+//   					Type: &[]*string{
 //   						jsii.String("type"),
 //   					},
 //   				},
 //   			},
-//   			AnomalySeverity: []*string{
+//   			AnomalySeverity: &[]*string{
 //   				jsii.String("anomalySeverity"),
 //   			},
-//   			AssociatedResourceArns: []*string{
+//   			AssociatedResourceArns: &[]*string{
 //   				jsii.String("associatedResourceArns"),
 //   			},
-//   			Description: []*string{
+//   			Description: &[]*string{
 //   				jsii.String("description"),
 //   			},
-//   			EarliestImpactTime: []*string{
+//   			EarliestImpactTime: &[]*string{
 //   				jsii.String("earliestImpactTime"),
 //   			},
-//   			EarliestImpactTimeIso: []*string{
+//   			EarliestImpactTimeIso: &[]*string{
 //   				jsii.String("earliestImpactTimeIso"),
 //   			},
-//   			EndTime: []*string{
+//   			EndTime: &[]*string{
 //   				jsii.String("endTime"),
 //   			},
-//   			Id: []*string{
+//   			Id: &[]*string{
 //   				jsii.String("id"),
 //   			},
-//   			LatestImpactTime: []*string{
+//   			LatestImpactTime: &[]*string{
 //   				jsii.String("latestImpactTime"),
 //   			},
-//   			LatestImpactTimeIso: []*string{
+//   			LatestImpactTimeIso: &[]*string{
 //   				jsii.String("latestImpactTimeIso"),
 //   			},
-//   			Limit: []*string{
+//   			Limit: &[]*string{
 //   				jsii.String("limit"),
 //   			},
-//   			OpenTime: []*string{
+//   			OpenTime: &[]*string{
 //   				jsii.String("openTime"),
 //   			},
-//   			OpenTimeIso: []*string{
+//   			OpenTimeIso: &[]*string{
 //   				jsii.String("openTimeIso"),
 //   			},
-//   			SourceDetails: []SourceDetail{
+//   			SourceDetails: &[]SourceDetail{
 //   				&SourceDetail{
 //   					DataIdentifiers: &DataIdentifiers{
 //   						AlarmCondition: &AlarmCondition{
-//   							DetectionBand: []*string{
+//   							DetectionBand: &[]*string{
 //   								jsii.String("detectionBand"),
 //   							},
 //   							ReferenceValue: &ReferenceValue{
-//   								ComparisonOperator: []*string{
+//   								ComparisonOperator: &[]*string{
 //   									jsii.String("comparisonOperator"),
 //   								},
-//   								DatapointsToAlarm: []*string{
+//   								DatapointsToAlarm: &[]*string{
 //   									jsii.String("datapointsToAlarm"),
 //   								},
-//   								EvaluationPeriod: []*string{
+//   								EvaluationPeriod: &[]*string{
 //   									jsii.String("evaluationPeriod"),
 //   								},
-//   								Threshold: []*string{
+//   								Threshold: &[]*string{
 //   									jsii.String("threshold"),
 //   								},
 //   							},
 //   						},
-//   						Dimensions: []CloudWatchDimension{
+//   						Dimensions: &[]CloudWatchDimension{
 //   							&CloudWatchDimension{
-//   								Name: []*string{
+//   								Name: &[]*string{
 //   									jsii.String("name"),
 //   								},
-//   								Value: []*string{
+//   								Value: &[]*string{
 //   									jsii.String("value"),
 //   								},
 //   							},
 //   						},
-//   						MetricDisplayName: []*string{
+//   						MetricDisplayName: &[]*string{
 //   							jsii.String("metricDisplayName"),
 //   						},
 //   						MetricQuery: &MetricQuery{
 //   							GroupBy: &GroupBy{
-//   								Dimensions: []*string{
+//   								Dimensions: &[]*string{
 //   									jsii.String("dimensions"),
 //   								},
-//   								Group: []*string{
+//   								Group: &[]*string{
 //   									jsii.String("group"),
 //   								},
 //   							},
-//   							Metric: []*string{
+//   							Metric: &[]*string{
 //   								jsii.String("metric"),
 //   							},
 //   						},
-//   						Name: []*string{
+//   						Name: &[]*string{
 //   							jsii.String("name"),
 //   						},
-//   						Namespace: []*string{
+//   						Namespace: &[]*string{
 //   							jsii.String("namespace"),
 //   						},
-//   						Period: []*string{
+//   						Period: &[]*string{
 //   							jsii.String("period"),
 //   						},
-//   						ResourceId: []*string{
+//   						ResourceId: &[]*string{
 //   							jsii.String("resourceId"),
 //   						},
-//   						ResourceType: []*string{
+//   						ResourceType: &[]*string{
 //   							jsii.String("resourceType"),
 //   						},
-//   						Stat: []*string{
+//   						Stat: &[]*string{
 //   							jsii.String("stat"),
 //   						},
-//   						Unit: []*string{
+//   						Unit: &[]*string{
 //   							jsii.String("unit"),
 //   						},
 //   					},
-//   					DataSource: []*string{
+//   					DataSource: &[]*string{
 //   						jsii.String("dataSource"),
 //   					},
-//   					DataSourceDetail: []*string{
+//   					DataSourceDetail: &[]*string{
 //   						jsii.String("dataSourceDetail"),
 //   					},
 //   				},
 //   			},
 //   			SourceMetadata: &AnomalySourceMetadata{
-//   				Source: []*string{
+//   				Source: &[]*string{
 //   					jsii.String("source"),
 //   				},
-//   				SourceResourceArn: []*string{
+//   				SourceResourceArn: &[]*string{
 //   					jsii.String("sourceResourceArn"),
 //   				},
-//   				SourceResourceType: []*string{
+//   				SourceResourceType: &[]*string{
 //   					jsii.String("sourceResourceType"),
 //   				},
 //   			},
-//   			StartTime: []*string{
+//   			StartTime: &[]*string{
 //   				jsii.String("startTime"),
 //   			},
-//   			StartTimeIso: []*string{
+//   			StartTimeIso: &[]*string{
 //   				jsii.String("startTimeIso"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InsightDescription: []*string{
+//   	InsightDescription: &[]*string{
 //   		jsii.String("insightDescription"),
 //   	},
-//   	InsightId: []*string{
+//   	InsightId: &[]*string{
 //   		jsii.String("insightId"),
 //   	},
-//   	InsightName: []*string{
+//   	InsightName: &[]*string{
 //   		jsii.String("insightName"),
 //   	},
-//   	InsightSeverity: []*string{
+//   	InsightSeverity: &[]*string{
 //   		jsii.String("insightSeverity"),
 //   	},
-//   	InsightType: []*string{
+//   	InsightType: &[]*string{
 //   		jsii.String("insightType"),
 //   	},
-//   	InsightUrl: []*string{
+//   	InsightUrl: &[]*string{
 //   		jsii.String("insightUrl"),
 //   	},
-//   	MessageType: []*string{
+//   	MessageType: &[]*string{
 //   		jsii.String("messageType"),
 //   	},
-//   	Region: []*string{
+//   	Region: &[]*string{
 //   		jsii.String("region"),
 //   	},
 //   	ResourceCollection: &ResourceCollection{
 //   		CloudFormation: &CloudFormation{
-//   			StackNames: []*string{
+//   			StackNames: &[]*string{
 //   				jsii.String("stackNames"),
 //   			},
 //   		},
-//   		Tags: []TagType{
+//   		Tags: &[]TagType{
 //   			&TagType{
-//   				AppBoundaryKey: []*string{
+//   				AppBoundaryKey: &[]*string{
 //   					jsii.String("appBoundaryKey"),
 //   				},
-//   				TagValues: []*string{
+//   				TagValues: &[]*string{
 //   					jsii.String("tagValues"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	StartTimeIso: []*string{
+//   	StartTimeIso: &[]*string{
 //   		jsii.String("startTimeIso"),
 //   	},
 //   }

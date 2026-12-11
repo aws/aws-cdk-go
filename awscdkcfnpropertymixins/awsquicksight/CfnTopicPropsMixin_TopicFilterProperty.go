@@ -14,7 +14,7 @@ package awsquicksight
 //   		CategoryFilterType: jsii.String("categoryFilterType"),
 //   		Constant: &TopicCategoryFilterConstantProperty{
 //   			CollectiveConstant: &CollectiveConstantProperty{
-//   				ValueList: []*string{
+//   				ValueList: &[]*string{
 //   					jsii.String("valueList"),
 //   				},
 //   			},
@@ -36,7 +36,7 @@ package awsquicksight
 //   	FilterClass: jsii.String("filterClass"),
 //   	FilterDescription: jsii.String("filterDescription"),
 //   	FilterName: jsii.String("filterName"),
-//   	FilterSynonyms: []*string{
+//   	FilterSynonyms: &[]*string{
 //   		jsii.String("filterSynonyms"),
 //   	},
 //   	FilterType: jsii.String("filterType"),

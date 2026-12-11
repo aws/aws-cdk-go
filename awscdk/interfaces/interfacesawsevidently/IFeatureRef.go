@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Feature.
-// Experimental.
 type IFeatureRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Feature resource.
-	// Experimental.
 	FeatureRef() *FeatureReference
 }
 

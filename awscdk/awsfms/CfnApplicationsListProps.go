@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnApplicationsListProps := &CfnApplicationsListProps{
-//   	AppsList: []interface{}{
+//   	AppsList: &[]interface{}{
 //   		&AppProperty{
 //   			AppName: jsii.String("appName"),
 //   			Port: jsii.Number(123),
@@ -22,7 +22,7 @@ import (
 //   	ListName: jsii.String("listName"),
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

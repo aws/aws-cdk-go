@@ -9,7 +9,7 @@ package awsapigatewayv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   grantInvokeOptions := &GrantInvokeOptions{
-//   	HttpMethods: []HttpMethod{
+//   	HttpMethods: &[]HttpMethod{
 //   		awscdk.Aws_apigatewayv2.HttpMethod_ANY,
 //   	},
 //   }

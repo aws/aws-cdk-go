@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ProjectProfile.
-// Experimental.
 type IProjectProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ProjectProfile resource.
-	// Experimental.
 	ProjectProfileRef() *ProjectProfileReference
 }
 

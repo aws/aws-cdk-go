@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAdConfiguration := awscdk.Aws_ivs.NewCfnAdConfiguration(this, jsii.String("MyCfnAdConfiguration"), &CfnAdConfigurationProps{
-//   	MediaTailorPlaybackConfigurations: []interface{}{
+//   	MediaTailorPlaybackConfigurations: &[]interface{}{
 //   		&MediaTailorPlaybackConfigurationProperty{
 //   			PlaybackConfigurationArn: jsii.String("playbackConfigurationArn"),
 //   		},
@@ -33,7 +33,7 @@ import (
 //   		DurationSeconds: jsii.Number(123),
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

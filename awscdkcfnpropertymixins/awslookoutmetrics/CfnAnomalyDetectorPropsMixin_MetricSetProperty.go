@@ -9,10 +9,10 @@ package awslookoutmetrics
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   metricSetProperty := &MetricSetProperty{
-//   	DimensionList: []*string{
+//   	DimensionList: &[]*string{
 //   		jsii.String("dimensionList"),
 //   	},
-//   	MetricList: []interface{}{
+//   	MetricList: &[]interface{}{
 //   		&MetricProperty{
 //   			AggregationFunction: jsii.String("aggregationFunction"),
 //   			MetricName: jsii.String("metricName"),
@@ -39,10 +39,10 @@ package awslookoutmetrics
 //   			SecretManagerArn: jsii.String("secretManagerArn"),
 //   			TableName: jsii.String("tableName"),
 //   			VpcConfiguration: &VpcConfigurationProperty{
-//   				SecurityGroupIdList: []*string{
+//   				SecurityGroupIdList: &[]*string{
 //   					jsii.String("securityGroupIdList"),
 //   				},
-//   				SubnetIdList: []*string{
+//   				SubnetIdList: &[]*string{
 //   					jsii.String("subnetIdList"),
 //   				},
 //   			},
@@ -56,10 +56,10 @@ package awslookoutmetrics
 //   			SecretManagerArn: jsii.String("secretManagerArn"),
 //   			TableName: jsii.String("tableName"),
 //   			VpcConfiguration: &VpcConfigurationProperty{
-//   				SecurityGroupIdList: []*string{
+//   				SecurityGroupIdList: &[]*string{
 //   					jsii.String("securityGroupIdList"),
 //   				},
-//   				SubnetIdList: []*string{
+//   				SubnetIdList: &[]*string{
 //   					jsii.String("subnetIdList"),
 //   				},
 //   			},
@@ -71,7 +71,7 @@ package awslookoutmetrics
 //   					ContainsHeader: jsii.Boolean(false),
 //   					Delimiter: jsii.String("delimiter"),
 //   					FileCompression: jsii.String("fileCompression"),
-//   					HeaderList: []*string{
+//   					HeaderList: &[]*string{
 //   						jsii.String("headerList"),
 //   					},
 //   					QuoteSymbol: jsii.String("quoteSymbol"),
@@ -81,11 +81,11 @@ package awslookoutmetrics
 //   					FileCompression: jsii.String("fileCompression"),
 //   				},
 //   			},
-//   			HistoricalDataPathList: []*string{
+//   			HistoricalDataPathList: &[]*string{
 //   				jsii.String("historicalDataPathList"),
 //   			},
 //   			RoleArn: jsii.String("roleArn"),
-//   			TemplatedPathList: []*string{
+//   			TemplatedPathList: &[]*string{
 //   				jsii.String("templatedPathList"),
 //   			},
 //   		},

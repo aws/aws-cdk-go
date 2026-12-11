@@ -18,14 +18,14 @@ import (
 //   	SourceRoleArn: jsii.String("sourceRoleArn"),
 //
 //   	// the properties below are optional
-//   	EgressEndpoints: []interface{}{
+//   	EgressEndpoints: &[]interface{}{
 //   		&EgressEndpointProperty{
 //   			PackagingConfigurationId: jsii.String("packagingConfigurationId"),
 //   			Url: jsii.String("url"),
 //   		},
 //   	},
 //   	ResourceId: jsii.String("resourceId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

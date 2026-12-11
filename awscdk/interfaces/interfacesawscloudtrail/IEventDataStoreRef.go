@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventDataStore.
-// Experimental.
 type IEventDataStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventDataStore resource.
-	// Experimental.
 	EventDataStoreRef() *EventDataStoreReference
 }
 

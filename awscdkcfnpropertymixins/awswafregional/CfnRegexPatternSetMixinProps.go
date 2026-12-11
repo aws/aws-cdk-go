@@ -10,7 +10,7 @@ package awswafregional
 //
 //   cfnRegexPatternSetMixinProps := &CfnRegexPatternSetMixinProps{
 //   	Name: jsii.String("name"),
-//   	RegexPatternStrings: []*string{
+//   	RegexPatternStrings: &[]*string{
 //   		jsii.String("regexPatternStrings"),
 //   	},
 //   }

@@ -21,21 +21,21 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnMonitorPropsMixin := awscdkcfnpropertymixins.Aws_networkflowmonitor.NewCfnMonitorPropsMixin(&CfnMonitorMixinProps{
-//   	LocalResources: []interface{}{
+//   	LocalResources: &[]interface{}{
 //   		&MonitorLocalResourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	MonitorName: jsii.String("monitorName"),
-//   	RemoteResources: []interface{}{
+//   	RemoteResources: &[]interface{}{
 //   		&MonitorRemoteResourceProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	ScopeArn: jsii.String("scopeArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

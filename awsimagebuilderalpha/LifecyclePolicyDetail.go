@@ -35,10 +35,10 @@ package awsimagebuilderalpha
 //   		AmiExclusionRules: &LifecyclePolicyAmiExclusionRules{
 //   			IsPublic: jsii.Boolean(false),
 //   			LastLaunched: cdk.Duration_*Minutes(jsii.Number(30)),
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
-//   			SharedAccounts: []*string{
+//   			SharedAccounts: &[]*string{
 //   				jsii.String("sharedAccounts"),
 //   			},
 //   			Tags: map[string]*string{

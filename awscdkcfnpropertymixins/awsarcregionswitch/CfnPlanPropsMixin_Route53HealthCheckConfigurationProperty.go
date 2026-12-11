@@ -13,7 +13,7 @@ package awsarcregionswitch
 //   	ExternalId: jsii.String("externalId"),
 //   	HostedZoneId: jsii.String("hostedZoneId"),
 //   	RecordName: jsii.String("recordName"),
-//   	RecordSets: []interface{}{
+//   	RecordSets: &[]interface{}{
 //   		&Route53ResourceRecordSetProperty{
 //   			RecordSetIdentifier: jsii.String("recordSetIdentifier"),
 //   			Region: jsii.String("region"),

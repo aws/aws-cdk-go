@@ -12,7 +12,7 @@ package awskinesisfirehose
 //
 //   orcSerDeProperty := &OrcSerDeProperty{
 //   	BlockSizeBytes: jsii.Number(123),
-//   	BloomFilterColumns: []*string{
+//   	BloomFilterColumns: &[]*string{
 //   		jsii.String("bloomFilterColumns"),
 //   	},
 //   	BloomFilterFalsePositiveProbability: jsii.Number(123),

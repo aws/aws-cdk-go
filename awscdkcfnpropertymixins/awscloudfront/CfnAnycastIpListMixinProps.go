@@ -10,7 +10,7 @@ package awscloudfront
 //
 //   cfnAnycastIpListMixinProps := &CfnAnycastIpListMixinProps{
 //   	IpAddressType: jsii.String("ipAddressType"),
-//   	IpamCidrConfigs: []interface{}{
+//   	IpamCidrConfigs: &[]interface{}{
 //   		&IpamCidrConfigProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			IpamPoolArn: jsii.String("ipamPoolArn"),
@@ -19,7 +19,7 @@ package awscloudfront
 //   	IpCount: jsii.Number(123),
 //   	Name: jsii.String("name"),
 //   	Tags: &TagsProperty{
-//   		Items: []interface{}{
+//   		Items: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

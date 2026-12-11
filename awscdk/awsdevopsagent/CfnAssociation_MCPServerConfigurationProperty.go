@@ -11,7 +11,7 @@ package awsdevopsagent
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   mCPServerConfigurationProperty := &MCPServerConfigurationProperty{
-//   	Tools: []*string{
+//   	Tools: &[]*string{
 //   		jsii.String("tools"),
 //   	},
 //

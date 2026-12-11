@@ -9,7 +9,7 @@ package awsentityresolution
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   ruleConditionPropertiesProperty := &RuleConditionPropertiesProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleConditionProperty{
 //   			Condition: jsii.String("condition"),
 //   			RuleName: jsii.String("ruleName"),

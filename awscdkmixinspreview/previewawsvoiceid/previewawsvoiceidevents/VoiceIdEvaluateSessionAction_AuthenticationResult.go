@@ -9,24 +9,24 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   authenticationResult := &AuthenticationResult{
-//   	AudioAggregationEndedAt: []*string{
+//   	AudioAggregationEndedAt: &[]*string{
 //   		jsii.String("audioAggregationEndedAt"),
 //   	},
-//   	AudioAggregationStartedAt: []*string{
+//   	AudioAggregationStartedAt: &[]*string{
 //   		jsii.String("audioAggregationStartedAt"),
 //   	},
-//   	AuthenticationResultId: []*string{
+//   	AuthenticationResultId: &[]*string{
 //   		jsii.String("authenticationResultId"),
 //   	},
 //   	Configuration: &ConfigurationAuthentication{
-//   		AcceptanceThreshold: []*string{
+//   		AcceptanceThreshold: &[]*string{
 //   			jsii.String("acceptanceThreshold"),
 //   		},
 //   	},
-//   	Decision: []*string{
+//   	Decision: &[]*string{
 //   		jsii.String("decision"),
 //   	},
-//   	Score: []*string{
+//   	Score: &[]*string{
 //   		jsii.String("score"),
 //   	},
 //   }

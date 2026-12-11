@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BackupSelection.
-// Experimental.
 type IBackupSelectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BackupSelection resource.
-	// Experimental.
 	BackupSelectionRef() *BackupSelectionReference
 }
 

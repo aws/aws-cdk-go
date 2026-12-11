@@ -11,7 +11,7 @@ package awsmedialive
 //   inputDestinationProperty := &InputDestinationProperty{
 //   	Ip: jsii.String("ip"),
 //   	Network: jsii.String("network"),
-//   	NetworkRoutes: []interface{}{
+//   	NetworkRoutes: &[]interface{}{
 //   		&InputDestinationRouteProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			Gateway: jsii.String("gateway"),

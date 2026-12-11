@@ -7,7 +7,7 @@ package previewawselementalinferencemixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnFeedApplicationLogsDestProps := &CfnFeedApplicationLogsDestProps{
-//   	RecordFields: []CfnFeedApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnFeedApplicationLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnFeedApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

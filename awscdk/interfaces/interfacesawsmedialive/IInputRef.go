@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Input.
-// Experimental.
 type IInputRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Input resource.
-	// Experimental.
 	InputRef() *InputReference
 }
 

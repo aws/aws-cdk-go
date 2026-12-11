@@ -27,7 +27,7 @@ import (
 //   	// the properties below are optional
 //   	ConfigurationValues: jsii.String("configurationValues"),
 //   	ExtensionVersion: jsii.String("extensionVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

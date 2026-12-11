@@ -12,14 +12,14 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnCertificateProviderProps := &CfnCertificateProviderProps{
-//   	AccountDefaultForOperations: []*string{
+//   	AccountDefaultForOperations: &[]*string{
 //   		jsii.String("accountDefaultForOperations"),
 //   	},
 //   	LambdaFunctionArn: jsii.String("lambdaFunctionArn"),
 //
 //   	// the properties below are optional
 //   	CertificateProviderName: jsii.String("certificateProviderName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

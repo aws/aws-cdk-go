@@ -23,10 +23,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnSubscriptionTargetPropsMixin := awscdkcfnpropertymixins.Aws_datazone.NewCfnSubscriptionTargetPropsMixin(&CfnSubscriptionTargetMixinProps{
-//   	ApplicableAssetTypes: []*string{
+//   	ApplicableAssetTypes: &[]*string{
 //   		jsii.String("applicableAssetTypes"),
 //   	},
-//   	AuthorizedPrincipals: []*string{
+//   	AuthorizedPrincipals: &[]*string{
 //   		jsii.String("authorizedPrincipals"),
 //   	},
 //   	DomainIdentifier: jsii.String("domainIdentifier"),
@@ -34,7 +34,7 @@ import (
 //   	ManageAccessRole: jsii.String("manageAccessRole"),
 //   	Name: jsii.String("name"),
 //   	Provider: jsii.String("provider"),
-//   	SubscriptionTargetConfig: []interface{}{
+//   	SubscriptionTargetConfig: &[]interface{}{
 //   		&SubscriptionTargetFormProperty{
 //   			Content: jsii.String("content"),
 //   			FormName: jsii.String("formName"),

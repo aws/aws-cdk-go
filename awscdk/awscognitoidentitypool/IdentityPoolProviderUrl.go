@@ -15,7 +15,7 @@ import (
 //
 //   awscdk.NewIdentityPool(this, jsii.String("myidentitypool"), &IdentityPoolProps{
 //   	IdentityPoolName: jsii.String("myidentitypool"),
-//   	RoleMappings: []IdentityPoolRoleMapping{
+//   	RoleMappings: &[]IdentityPoolRoleMapping{
 //   		&IdentityPoolRoleMapping{
 //   			ProviderUrl: awscdk.IdentityPoolProviderUrl_Custom(jsii.String("my-custom-provider.com")),
 //   			UseToken: jsii.Boolean(true),

@@ -30,17 +30,17 @@ import (
 //   				},
 //   				ResourceId: jsii.String("resourceId"),
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
 //   			},
 //   		},
-//   		HlsManifests: []interface{}{
+//   		HlsManifests: &[]interface{}{
 //   			&HlsManifestProperty{
 //   				AdMarkers: jsii.String("adMarkers"),
 //   				AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   				AdTriggers: []*string{
+//   				AdTriggers: &[]*string{
 //   					jsii.String("adTriggers"),
 //   				},
 //   				Id: jsii.String("id"),
@@ -62,7 +62,7 @@ import (
 //   	},
 //   	DashPackage: &DashPackageProperty{
 //   		AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   		AdTriggers: []*string{
+//   		AdTriggers: &[]*string{
 //   			jsii.String("adTriggers"),
 //   		},
 //   		Encryption: &DashEncryptionProperty{
@@ -75,7 +75,7 @@ import (
 //   				},
 //   				ResourceId: jsii.String("resourceId"),
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -86,7 +86,7 @@ import (
 //   		ManifestWindowSeconds: jsii.Number(123),
 //   		MinBufferTimeSeconds: jsii.Number(123),
 //   		MinUpdatePeriodSeconds: jsii.Number(123),
-//   		PeriodTriggers: []*string{
+//   		PeriodTriggers: &[]*string{
 //   			jsii.String("periodTriggers"),
 //   		},
 //   		Profile: jsii.String("profile"),
@@ -105,7 +105,7 @@ import (
 //   	HlsPackage: &HlsPackageProperty{
 //   		AdMarkers: jsii.String("adMarkers"),
 //   		AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   		AdTriggers: []*string{
+//   		AdTriggers: &[]*string{
 //   			jsii.String("adTriggers"),
 //   		},
 //   		Encryption: &HlsEncryptionProperty{
@@ -121,7 +121,7 @@ import (
 //   				},
 //   				ResourceId: jsii.String("resourceId"),
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -152,7 +152,7 @@ import (
 //   				},
 //   				ResourceId: jsii.String("resourceId"),
 //   				RoleArn: jsii.String("roleArn"),
-//   				SystemIds: []*string{
+//   				SystemIds: &[]*string{
 //   					jsii.String("systemIds"),
 //   				},
 //   				Url: jsii.String("url"),
@@ -168,14 +168,14 @@ import (
 //   	},
 //   	Origination: jsii.String("origination"),
 //   	StartoverWindowSeconds: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TimeDelaySeconds: jsii.Number(123),
-//   	Whitelist: []*string{
+//   	Whitelist: &[]*string{
 //   		jsii.String("whitelist"),
 //   	},
 //   }

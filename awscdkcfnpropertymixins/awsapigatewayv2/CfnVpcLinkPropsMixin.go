@@ -24,10 +24,10 @@ import (
 //
 //   cfnVpcLinkPropsMixin := awscdkcfnpropertymixins.Aws_apigatewayv2.NewCfnVpcLinkPropsMixin(&CfnVpcLinkMixinProps{
 //   	Name: jsii.String("name"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	Tags: map[string]*string{

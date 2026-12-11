@@ -13,29 +13,29 @@ import (
 //
 //   translateTextTranslationJobStateChangeProps := &TranslateTextTranslationJobStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	LatestUpdateAttemptAt: []*string{
+//   	LatestUpdateAttemptAt: &[]*string{
 //   		jsii.String("latestUpdateAttemptAt"),
 //   	},
-//   	LatestUpdateAttemptStatus: []*string{
+//   	LatestUpdateAttemptStatus: &[]*string{
 //   		jsii.String("latestUpdateAttemptStatus"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	Operation: []*string{
+//   	Operation: &[]*string{
 //   		jsii.String("operation"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ThreatIntelSet.
-// Experimental.
 type IThreatIntelSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ThreatIntelSet resource.
-	// Experimental.
 	ThreatIntelSetRef() *ThreatIntelSetReference
 }
 

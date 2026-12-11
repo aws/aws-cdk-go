@@ -12,7 +12,7 @@ package awsdevopsagent
 //
 //   mCPServerDatadogConfigurationProperty := &MCPServerDatadogConfigurationProperty{
 //   	Description: jsii.String("description"),
-//   	EnabledElevatedTools: []*string{
+//   	EnabledElevatedTools: &[]*string{
 //   		jsii.String("enabledElevatedTools"),
 //   	},
 //   	EnableWebhookUpdates: jsii.Boolean(false),

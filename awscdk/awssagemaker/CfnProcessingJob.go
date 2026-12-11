@@ -30,10 +30,10 @@ import (
 //   		ImageUri: jsii.String("imageUri"),
 //
 //   		// the properties below are optional
-//   		ContainerArguments: []*string{
+//   		ContainerArguments: &[]*string{
 //   			jsii.String("containerArguments"),
 //   		},
-//   		ContainerEntrypoint: []*string{
+//   		ContainerEntrypoint: &[]*string{
 //   			jsii.String("containerEntrypoint"),
 //   		},
 //   	},
@@ -63,15 +63,15 @@ import (
 //   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
 //   		EnableNetworkIsolation: jsii.Boolean(false),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
 //   	},
-//   	ProcessingInputs: []interface{}{
+//   	ProcessingInputs: &[]interface{}{
 //   		&ProcessingInputsObjectProperty{
 //   			InputName: jsii.String("inputName"),
 //
@@ -121,7 +121,7 @@ import (
 //   	},
 //   	ProcessingJobName: jsii.String("processingJobName"),
 //   	ProcessingOutputConfig: &ProcessingOutputConfigProperty{
-//   		Outputs: []interface{}{
+//   		Outputs: &[]interface{}{
 //   			&ProcessingOutputsObjectProperty{
 //   				OutputName: jsii.String("outputName"),
 //
@@ -146,7 +146,7 @@ import (
 //   	StoppingCondition: &StoppingConditionProperty{
 //   		MaxRuntimeInSeconds: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

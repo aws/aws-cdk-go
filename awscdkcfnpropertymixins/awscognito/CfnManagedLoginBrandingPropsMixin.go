@@ -30,7 +30,7 @@ import (
 //   var settings interface{}
 //
 //   cfnManagedLoginBrandingPropsMixin := awscdkcfnpropertymixins.Aws_cognito.NewCfnManagedLoginBrandingPropsMixin(&CfnManagedLoginBrandingMixinProps{
-//   	Assets: []interface{}{
+//   	Assets: &[]interface{}{
 //   		&AssetTypeProperty{
 //   			Bytes: jsii.String("bytes"),
 //   			Category: jsii.String("category"),

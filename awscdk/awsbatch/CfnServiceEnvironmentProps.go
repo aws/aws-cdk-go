@@ -9,7 +9,7 @@ package awsbatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnServiceEnvironmentProps := &CfnServiceEnvironmentProps{
-//   	CapacityLimits: []interface{}{
+//   	CapacityLimits: &[]interface{}{
 //   		&CapacityLimitProperty{
 //   			CapacityUnit: jsii.String("capacityUnit"),
 //   			MaxCapacity: jsii.Number(123),

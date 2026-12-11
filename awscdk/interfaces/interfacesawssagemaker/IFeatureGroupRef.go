@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FeatureGroup.
-// Experimental.
 type IFeatureGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FeatureGroup resource.
-	// Experimental.
 	FeatureGroupRef() *FeatureGroupReference
 }
 

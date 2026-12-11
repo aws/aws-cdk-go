@@ -27,9 +27,9 @@ package awskinesisfirehose
 //   	IndexRotationPeriod: jsii.String("indexRotationPeriod"),
 //   	ProcessingConfiguration: &ProcessingConfigurationProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		Processors: []interface{}{
+//   		Processors: &[]interface{}{
 //   			&ProcessorProperty{
-//   				Parameters: []interface{}{
+//   				Parameters: &[]interface{}{
 //   					&ProcessorParameterProperty{
 //   						ParameterName: jsii.String("parameterName"),
 //   						ParameterValue: jsii.String("parameterValue"),
@@ -69,10 +69,10 @@ package awskinesisfirehose
 //   	TypeName: jsii.String("typeName"),
 //   	VpcConfiguration: &VpcConfigurationProperty{
 //   		RoleArn: jsii.String("roleArn"),
-//   		SecurityGroupIds: []interface{}{
+//   		SecurityGroupIds: &[]interface{}{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []interface{}{
+//   		SubnetIds: &[]interface{}{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

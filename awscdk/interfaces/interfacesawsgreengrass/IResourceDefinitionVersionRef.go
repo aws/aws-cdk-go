@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResourceDefinitionVersion.
-// Experimental.
 type IResourceDefinitionVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResourceDefinitionVersion resource.
-	// Experimental.
 	ResourceDefinitionVersionRef() *ResourceDefinitionVersionReference
 }
 

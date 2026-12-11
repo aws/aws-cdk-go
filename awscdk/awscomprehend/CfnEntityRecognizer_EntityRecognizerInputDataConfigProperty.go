@@ -9,7 +9,7 @@ package awscomprehend
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   entityRecognizerInputDataConfigProperty := &EntityRecognizerInputDataConfigProperty{
-//   	EntityTypes: []interface{}{
+//   	EntityTypes: &[]interface{}{
 //   		&EntityTypesListItemProperty{
 //   			Type: jsii.String("type"),
 //   		},
@@ -22,9 +22,9 @@ package awscomprehend
 //   		// the properties below are optional
 //   		TestS3Uri: jsii.String("testS3Uri"),
 //   	},
-//   	AugmentedManifests: []interface{}{
+//   	AugmentedManifests: &[]interface{}{
 //   		&AugmentedManifestsListItemProperty{
-//   			AttributeNames: []*string{
+//   			AttributeNames: &[]*string{
 //   				jsii.String("attributeNames"),
 //   			},
 //   			S3Uri: jsii.String("s3Uri"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Member.
-// Experimental.
 type IMemberRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Member resource.
-	// Experimental.
 	MemberRef() *MemberReference
 }
 

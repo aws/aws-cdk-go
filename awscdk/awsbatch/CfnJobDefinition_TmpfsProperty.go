@@ -15,7 +15,7 @@ package awsbatch
 //   	Size: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	MountOptions: []*string{
+//   	MountOptions: &[]*string{
 //   		jsii.String("mountOptions"),
 //   	},
 //   }

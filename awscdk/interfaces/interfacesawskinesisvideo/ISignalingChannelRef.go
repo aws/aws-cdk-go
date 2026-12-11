@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SignalingChannel.
-// Experimental.
 type ISignalingChannelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SignalingChannel resource.
-	// Experimental.
 	SignalingChannelRef() *SignalingChannelReference
 }
 

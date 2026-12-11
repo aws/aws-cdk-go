@@ -30,14 +30,14 @@ import (
 //   		TotalNodes: jsii.Number(123),
 //   		TotalSensors: jsii.Number(123),
 //   	},
-//   	Nodes: []interface{}{
+//   	Nodes: &[]interface{}{
 //   		&NodeProperty{
 //   			Actuator: &ActuatorProperty{
 //   				DataType: jsii.String("dataType"),
 //   				FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //
 //   				// the properties below are optional
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				AssignedValue: jsii.String("assignedValue"),
@@ -51,7 +51,7 @@ import (
 //   				FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //
 //   				// the properties below are optional
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				AssignedValue: jsii.String("assignedValue"),
@@ -72,7 +72,7 @@ import (
 //   				FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //
 //   				// the properties below are optional
-//   				AllowedValues: []*string{
+//   				AllowedValues: &[]*string{
 //   					jsii.String("allowedValues"),
 //   				},
 //   				Description: jsii.String("description"),
@@ -82,7 +82,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

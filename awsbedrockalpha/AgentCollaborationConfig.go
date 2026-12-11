@@ -11,7 +11,7 @@ package awsbedrockalpha
 //   var agentCollaborator AgentCollaborator
 //
 //   agentCollaborationConfig := &AgentCollaborationConfig{
-//   	Collaborators: []AgentCollaborator{
+//   	Collaborators: &[]AgentCollaborator{
 //   		agentCollaborator,
 //   	},
 //   	Type: bedrock_alpha.AgentCollaboratorType_SUPERVISOR,

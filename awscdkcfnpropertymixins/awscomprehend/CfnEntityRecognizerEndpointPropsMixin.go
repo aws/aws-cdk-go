@@ -26,7 +26,7 @@ import (
 //   	EndpointName: jsii.String("endpointName"),
 //   	FlywheelArn: jsii.String("flywheelArn"),
 //   	ModelArn: jsii.String("modelArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

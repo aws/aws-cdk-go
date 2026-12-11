@@ -13,7 +13,7 @@ package awsbedrock
 //   	CredentialsSecretArn: jsii.String("credentialsSecretArn"),
 //   	Domain: jsii.String("domain"),
 //   	HostType: jsii.String("hostType"),
-//   	SiteUrls: []*string{
+//   	SiteUrls: &[]*string{
 //   		jsii.String("siteUrls"),
 //   	},
 //

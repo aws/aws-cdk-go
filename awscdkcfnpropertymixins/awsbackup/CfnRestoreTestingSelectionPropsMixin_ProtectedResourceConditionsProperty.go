@@ -9,13 +9,13 @@ package awsbackup
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   protectedResourceConditionsProperty := &ProtectedResourceConditionsProperty{
-//   	StringEquals: []interface{}{
+//   	StringEquals: &[]interface{}{
 //   		&KeyValueProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	StringNotEquals: []interface{}{
+//   	StringNotEquals: &[]interface{}{
 //   		&KeyValueProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

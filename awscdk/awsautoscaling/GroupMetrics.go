@@ -14,7 +14,6 @@ import (
 //
 //
 //   // Enable monitoring of all group metrics
-//   // Enable monitoring of all group metrics
 //   autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps{
 //   	Vpc: Vpc,
 //   	InstanceType: InstanceType,
@@ -22,13 +21,12 @@ import (
 //
 //   	// ...
 //
-//   	GroupMetrics: []GroupMetrics{
+//   	GroupMetrics: &[]GroupMetrics{
 //   		autoscaling.GroupMetrics_All(),
 //   	},
 //   })
 //
 //   // Enable monitoring for a subset of group metrics
-//   // Enable monitoring for a subset of group metrics
 //   autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps{
 //   	Vpc: Vpc,
 //   	InstanceType: InstanceType,
@@ -36,7 +34,7 @@ import (
 //
 //   	// ...
 //
-//   	GroupMetrics: []GroupMetrics{
+//   	GroupMetrics: &[]GroupMetrics{
 //   		autoscaling.NewGroupMetrics(autoscaling.GroupMetric_MIN_SIZE(), autoscaling.GroupMetric_MAX_SIZE()),
 //   	},
 //   })

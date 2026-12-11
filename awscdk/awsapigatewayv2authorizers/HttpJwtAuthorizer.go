@@ -17,7 +17,7 @@ import (
 //
 //   issuer := "https://test.us.auth0.com"
 //   authorizer := awscdk.NewHttpJwtAuthorizer(jsii.String("BooksAuthorizer"), issuer, &HttpJwtAuthorizerProps{
-//   	JwtAudience: []*string{
+//   	JwtAudience: &[]*string{
 //   		jsii.String("3131231"),
 //   	},
 //   })

@@ -18,10 +18,10 @@ package awscloudhsm
 //   	},
 //   	Mode: jsii.String("mode"),
 //   	NetworkType: jsii.String("networkType"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

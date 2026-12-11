@@ -11,10 +11,10 @@ package awsec2
 //   var initServiceRestartHandle InitServiceRestartHandle
 //
 //   namedPackageOptions := &NamedPackageOptions{
-//   	ServiceRestartHandles: []InitServiceRestartHandle{
+//   	ServiceRestartHandles: &[]InitServiceRestartHandle{
 //   		initServiceRestartHandle,
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

@@ -7,7 +7,7 @@ package previewawssecurityhubmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnHubV2SecurityFindingLogsDestProps := &CfnHubV2SecurityFindingLogsDestProps{
-//   	RecordFields: []eVENT{
+//   	RecordFields: &[]eVENT{
 //   		awscdkmixinspreview.Mixins.CfnHubV2SecurityFindingLogsRecordFields_*eVENT,
 //   	},
 //   }

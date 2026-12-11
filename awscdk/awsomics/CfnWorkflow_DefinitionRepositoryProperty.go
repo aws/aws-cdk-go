@@ -10,7 +10,7 @@ package awsomics
 //
 //   definitionRepositoryProperty := &DefinitionRepositoryProperty{
 //   	ConnectionArn: jsii.String("connectionArn"),
-//   	ExcludeFilePatterns: []*string{
+//   	ExcludeFilePatterns: &[]*string{
 //   		jsii.String("excludeFilePatterns"),
 //   	},
 //   	FullRepositoryId: jsii.String("fullRepositoryId"),

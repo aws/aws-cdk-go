@@ -15,6 +15,7 @@ package awsecr
 //   	UpstreamRegistry: jsii.String("upstreamRegistry"),
 //   	UpstreamRegistryUrl: jsii.String("upstreamRegistryUrl"),
 //   	UpstreamRepositoryPrefix: jsii.String("upstreamRepositoryPrefix"),
+//   	UpstreamRoleArn: jsii.String("upstreamRoleArn"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-pullthroughcacherule.html
@@ -44,5 +45,11 @@ type CfnPullThroughCacheRuleMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-pullthroughcacherule.html#cfn-ecr-pullthroughcacherule-upstreamrepositoryprefix
 	//
 	UpstreamRepositoryPrefix *string `field:"optional" json:"upstreamRepositoryPrefix" yaml:"upstreamRepositoryPrefix"`
+	// The ARN of the IAM role that Amazon ECR assumes through the CustomRoleArn to authenticate to the ECR Public Premium upstream registry.
+	//
+	// This role can be in a different account from the registry that you are configuring.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-pullthroughcacherule.html#cfn-ecr-pullthroughcacherule-upstreamrolearn
+	//
+	UpstreamRoleArn *string `field:"optional" json:"upstreamRoleArn" yaml:"upstreamRoleArn"`
 }
 

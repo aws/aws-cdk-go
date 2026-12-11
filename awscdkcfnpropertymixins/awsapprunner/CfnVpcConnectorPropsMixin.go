@@ -25,13 +25,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVpcConnectorPropsMixin := awscdkcfnpropertymixins.Aws_apprunner.NewCfnVpcConnectorPropsMixin(&CfnVpcConnectorMixinProps{
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

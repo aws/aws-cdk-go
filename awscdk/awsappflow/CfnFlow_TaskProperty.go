@@ -11,7 +11,7 @@ package awsappflow
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   taskProperty := &TaskProperty{
-//   	SourceFields: []*string{
+//   	SourceFields: &[]*string{
 //   		jsii.String("sourceFields"),
 //   	},
 //   	TaskType: jsii.String("taskType"),
@@ -37,7 +37,7 @@ package awsappflow
 //   		Zendesk: jsii.String("zendesk"),
 //   	},
 //   	DestinationField: jsii.String("destinationField"),
-//   	TaskProperties: []interface{}{
+//   	TaskProperties: &[]interface{}{
 //   		&TaskPropertiesObjectProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

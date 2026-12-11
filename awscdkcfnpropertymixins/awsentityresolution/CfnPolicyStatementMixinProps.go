@@ -9,13 +9,13 @@ package awsentityresolution
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnPolicyStatementMixinProps := &CfnPolicyStatementMixinProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
 //   	Arn: jsii.String("arn"),
 //   	Condition: jsii.String("condition"),
 //   	Effect: jsii.String("effect"),
-//   	Principal: []*string{
+//   	Principal: &[]*string{
 //   		jsii.String("principal"),
 //   	},
 //   	StatementId: jsii.String("statementId"),

@@ -35,7 +35,7 @@ import (
 //   	LambdaEndpoint: &LambdaEndpointInputProperty{
 //   		Arn: jsii.String("arn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

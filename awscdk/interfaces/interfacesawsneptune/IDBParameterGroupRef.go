@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBParameterGroup.
-// Experimental.
 type IDBParameterGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBParameterGroup resource.
-	// Experimental.
 	DbParameterGroupRef() *DBParameterGroupReference
 }
 

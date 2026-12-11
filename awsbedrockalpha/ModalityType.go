@@ -19,11 +19,11 @@ package awsbedrockalpha
 //   	InputEnabled: jsii.Boolean(true),
 //   	OutputAction: bedrock.GuardrailAction_NONE,
 //   	OutputEnabled: jsii.Boolean(true),
-//   	InputModalities: []ModalityType{
+//   	InputModalities: &[]ModalityType{
 //   		bedrock.ModalityType_TEXT,
 //   		bedrock.ModalityType_IMAGE,
 //   	},
-//   	OutputModalities: []ModalityType{
+//   	OutputModalities: &[]ModalityType{
 //   		bedrock.ModalityType_TEXT,
 //   	},
 //   })

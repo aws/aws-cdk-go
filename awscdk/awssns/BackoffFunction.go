@@ -27,13 +27,13 @@ package awssns
 type BackoffFunction string
 
 const (
-	// Arithmetic, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png this image} for how this function compares to others.
+	// Arithmetic, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png | this image} for how this function compares to others.
 	BackoffFunction_ARITHMETIC BackoffFunction = "ARITHMETIC"
-	// Exponential, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png this image} for how this function compares to others.
+	// Exponential, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png | this image} for how this function compares to others.
 	BackoffFunction_EXPONENTIAL BackoffFunction = "EXPONENTIAL"
-	// Geometric, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png this image} for how this function compares to others.
+	// Geometric, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png | this image} for how this function compares to others.
 	BackoffFunction_GEOMETRIC BackoffFunction = "GEOMETRIC"
-	// Linear, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png this image} for how this function compares to others.
+	// Linear, see {@link https://docs.aws.amazon.com/images/sns/latest/dg/images/backoff-graph.png | this image} for how this function compares to others.
 	BackoffFunction_LINEAR BackoffFunction = "LINEAR"
 )
 

@@ -14,7 +14,7 @@ package awsssm
 //
 //   patchFilterProperty := &PatchFilterProperty{
 //   	Key: jsii.String("key"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

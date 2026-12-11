@@ -9,7 +9,7 @@ package awselasticloadbalancingv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnTrustStoreRevocationMixinProps := &CfnTrustStoreRevocationMixinProps{
-//   	RevocationContents: []interface{}{
+//   	RevocationContents: &[]interface{}{
 //   		&RevocationContentProperty{
 //   			RevocationType: jsii.String("revocationType"),
 //   			S3Bucket: jsii.String("s3Bucket"),

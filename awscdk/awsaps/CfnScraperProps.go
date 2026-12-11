@@ -26,20 +26,20 @@ import (
 //   	Source: &SourceProperty{
 //   		EksConfiguration: &EksConfigurationProperty{
 //   			ClusterArn: jsii.String("clusterArn"),
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //
 //   			// the properties below are optional
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
 //   		},
 //   		VpcConfiguration: &VpcConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},
@@ -47,7 +47,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Alias: jsii.String("alias"),
-//   	Exporters: []interface{}{
+//   	Exporters: &[]interface{}{
 //   		&ExporterConfigurationProperty{
 //   			OpenSearchConfiguration: &OpenSearchConfigurationProperty{
 //   				DomainArn: jsii.String("domainArn"),
@@ -64,7 +64,7 @@ import (
 //   				LogGroupArn: jsii.String("logGroupArn"),
 //   			},
 //   		},
-//   		ScraperComponents: []interface{}{
+//   		ScraperComponents: &[]interface{}{
 //   			&ScraperComponentProperty{
 //   				Type: jsii.String("type"),
 //
@@ -77,7 +77,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

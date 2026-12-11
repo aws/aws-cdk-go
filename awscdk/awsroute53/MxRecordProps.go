@@ -18,7 +18,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   mxRecordProps := &MxRecordProps{
-//   	Values: []MxRecordValue{
+//   	Values: &[]MxRecordValue{
 //   		&MxRecordValue{
 //   			HostName: jsii.String("hostName"),
 //   			Priority: jsii.Number(123),

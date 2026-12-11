@@ -43,7 +43,7 @@ import (
 //   	// the properties below are optional
 //   	CustomerEncryptionKeyArn: jsii.String("customerEncryptionKeyArn"),
 //   	Definition: &FlowDefinitionProperty{
-//   		Connections: []interface{}{
+//   		Connections: &[]interface{}{
 //   			&FlowConnectionProperty{
 //   				Name: jsii.String("name"),
 //   				Source: jsii.String("source"),
@@ -62,7 +62,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		Nodes: []interface{}{
+//   		Nodes: &[]interface{}{
 //   			&FlowNodeProperty{
 //   				Name: jsii.String("name"),
 //   				Type: jsii.String("type"),
@@ -74,7 +74,7 @@ import (
 //   					},
 //   					Collector: collector,
 //   					Condition: &ConditionFlowNodeConfigurationProperty{
-//   						Conditions: []interface{}{
+//   						Conditions: &[]interface{}{
 //   							&FlowConditionProperty{
 //   								Name: jsii.String("name"),
 //
@@ -100,7 +100,7 @@ import (
 //   						InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   							Text: &PromptModelInferenceConfigurationProperty{
 //   								MaxTokens: jsii.Number(123),
-//   								StopSequences: []*string{
+//   								StopSequences: &[]*string{
 //   									jsii.String("stopSequences"),
 //   								},
 //   								Temperature: jsii.Number(123),
@@ -114,7 +114,7 @@ import (
 //   							InferenceConfig: &PromptInferenceConfigurationProperty{
 //   								Text: &PromptModelInferenceConfigurationProperty{
 //   									MaxTokens: jsii.Number(123),
-//   									StopSequences: []*string{
+//   									StopSequences: &[]*string{
 //   										jsii.String("stopSequences"),
 //   									},
 //   									Temperature: jsii.Number(123),
@@ -149,12 +149,12 @@ import (
 //
 //   									// the properties below are optional
 //   									SelectiveModeConfiguration: &RerankingMetadataSelectiveModeConfigurationProperty{
-//   										FieldsToExclude: []interface{}{
+//   										FieldsToExclude: &[]interface{}{
 //   											&FieldForRerankingProperty{
 //   												FieldName: jsii.String("fieldName"),
 //   											},
 //   										},
-//   										FieldsToInclude: []interface{}{
+//   										FieldsToInclude: &[]interface{}{
 //   											&FieldForRerankingProperty{
 //   												FieldName: jsii.String("fieldName"),
 //   											},
@@ -197,7 +197,7 @@ import (
 //   										Text: jsii.String("text"),
 //
 //   										// the properties below are optional
-//   										InputVariables: []interface{}{
+//   										InputVariables: &[]interface{}{
 //   											&PromptInputVariableProperty{
 //   												Name: jsii.String("name"),
 //   											},
@@ -210,7 +210,7 @@ import (
 //   								InferenceConfiguration: &PromptInferenceConfigurationProperty{
 //   									Text: &PromptModelInferenceConfigurationProperty{
 //   										MaxTokens: jsii.Number(123),
-//   										StopSequences: []*string{
+//   										StopSequences: &[]*string{
 //   											jsii.String("stopSequences"),
 //   										},
 //   										Temperature: jsii.Number(123),
@@ -244,7 +244,7 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Inputs: []interface{}{
+//   				Inputs: &[]interface{}{
 //   					&FlowNodeInputProperty{
 //   						Expression: jsii.String("expression"),
 //   						Name: jsii.String("name"),
@@ -254,7 +254,7 @@ import (
 //   						Category: jsii.String("category"),
 //   					},
 //   				},
-//   				Outputs: []interface{}{
+//   				Outputs: &[]interface{}{
 //   					&FlowNodeOutputProperty{
 //   						Name: jsii.String("name"),
 //   						Type: jsii.String("type"),
@@ -272,7 +272,7 @@ import (
 //   	},
 //   	DefinitionString: jsii.String("definitionString"),
 //   	DefinitionSubstitutions: map[string]interface{}{
-//   		"definitionSubstitutionsKey": jsii.String("definitionSubstitutions"),
+//   		"definitionSubstitutionsKey": jsii.Boolean(false),
 //   	},
 //   	Description: jsii.String("description"),
 //   	Tags: map[string]*string{

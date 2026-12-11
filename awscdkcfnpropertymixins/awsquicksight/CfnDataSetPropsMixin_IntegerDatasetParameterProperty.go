@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   integerDatasetParameterProperty := &IntegerDatasetParameterProperty{
 //   	DefaultValues: &IntegerDatasetParameterDefaultValuesProperty{
-//   		StaticValues: []interface{}{
+//   		StaticValues: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   	},

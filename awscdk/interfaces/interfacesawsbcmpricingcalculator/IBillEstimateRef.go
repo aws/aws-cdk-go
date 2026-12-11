@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BillEstimate.
-// Experimental.
 type IBillEstimateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BillEstimate resource.
-	// Experimental.
 	BillEstimateRef() *BillEstimateReference
 }
 

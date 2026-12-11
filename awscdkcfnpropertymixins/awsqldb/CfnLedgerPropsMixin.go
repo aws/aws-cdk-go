@@ -29,7 +29,7 @@ import (
 //   	KmsKey: jsii.String("kmsKey"),
 //   	Name: jsii.String("name"),
 //   	PermissionsMode: jsii.String("permissionsMode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -22,14 +22,14 @@ import (
 //
 //   cfnDataset := awscdk.Aws_bedrockagentcore.NewCfnDataset(this, jsii.String("MyCfnDataset"), &CfnDatasetProps{
 //   	DatasetName: jsii.String("datasetName"),
-//   	SchemaType: jsii.String("schemaType"),
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	SchemaType: jsii.String("schemaType"),
 //   	Source: &DataSourceTypeProperty{
 //   		InlineExamples: &InlineExamplesSourceProperty{
-//   			Examples: []interface{}{
+//   			Examples: &[]interface{}{
 //   				examples,
 //   			},
 //   		},
@@ -37,7 +37,7 @@ import (
 //   			S3Uri: jsii.String("s3Uri"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -105,8 +105,10 @@ type CfnDataset interface {
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
 	// coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
 	Ref() *string
-	// Versioned schema type governing the structure of examples.
+	// Deprecated.
+	// Deprecated: this property has been deprecated.
 	SchemaType() *string
+	// Deprecated: this property has been deprecated.
 	SetSchemaType(val *string)
 	// Source of initial examples.
 	Source() interface{}
@@ -620,9 +622,6 @@ func (j *jsiiProxy_CfnDataset)SetKmsKeyArn(val *string) {
 }
 
 func (j *jsiiProxy_CfnDataset)SetSchemaType(val *string) {
-	if err := j.validateSetSchemaTypeParameters(val); err != nil {
-		panic(err)
-	}
 	_jsii_.Set(
 		j,
 		"schemaType",

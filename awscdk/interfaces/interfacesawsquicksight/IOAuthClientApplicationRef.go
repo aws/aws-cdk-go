@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OAuthClientApplication.
-// Experimental.
 type IOAuthClientApplicationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OAuthClientApplication resource.
-	// Experimental.
 	OAuthClientApplicationRef() *OAuthClientApplicationReference
 }
 

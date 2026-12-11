@@ -88,6 +88,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_route53resolver.CfnFirewallRuleGroupPropsMixin.AutoAllowlistConfigProperty",
+		reflect.TypeOf((*CfnFirewallRuleGroupPropsMixin_AutoAllowlistConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_route53resolver.CfnFirewallRuleGroupPropsMixin.FirewallAdvancedContentCategoryConfigProperty",
 		reflect.TypeOf((*CfnFirewallRuleGroupPropsMixin_FirewallAdvancedContentCategoryConfigProperty)(nil)).Elem(),
 	)

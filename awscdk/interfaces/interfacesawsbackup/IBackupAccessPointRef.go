@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BackupAccessPoint.
-// Experimental.
 type IBackupAccessPointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BackupAccessPoint resource.
-	// Experimental.
 	BackupAccessPointRef() *BackupAccessPointReference
 }
 

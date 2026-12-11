@@ -28,18 +28,18 @@ import (
 //   	DefinitionUri: jsii.String("definitionUri"),
 //   	Events: map[string]interface{}{
 //   		"eventsKey": &EventSourceProperty{
-//   			"properties": &ApiEventProperty{
-//   				"method": jsii.String("method"),
-//   				"path": jsii.String("path"),
+//   			Properties: &ApiEventProperty{
+//   				Method: jsii.String("method"),
+//   				Path: jsii.String("path"),
 //
 //   				// the properties below are optional
-//   				"restApiId": jsii.String("restApiId"),
+//   				RestApiId: jsii.String("restApiId"),
 //   			},
-//   			"type": jsii.String("type"),
+//   			Type: jsii.String("type"),
 //   		},
 //   	},
 //   	Logging: &LoggingConfigurationProperty{
-//   		Destinations: []interface{}{
+//   		Destinations: &[]interface{}{
 //   			&LogDestinationProperty{
 //   				CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
 //   					LogGroupArn: jsii.String("logGroupArn"),

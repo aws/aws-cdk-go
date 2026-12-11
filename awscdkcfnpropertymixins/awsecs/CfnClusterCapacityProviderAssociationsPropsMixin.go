@@ -21,11 +21,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnClusterCapacityProviderAssociationsPropsMixin := awscdkcfnpropertymixins.Aws_ecs.NewCfnClusterCapacityProviderAssociationsPropsMixin(&CfnClusterCapacityProviderAssociationsMixinProps{
-//   	CapacityProviders: []interface{}{
+//   	CapacityProviders: &[]interface{}{
 //   		jsii.String("capacityProviders"),
 //   	},
 //   	Cluster: jsii.String("cluster"),
-//   	DefaultCapacityProviderStrategy: []interface{}{
+//   	DefaultCapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyProperty{
 //   			Base: jsii.Number(123),
 //   			CapacityProvider: jsii.String("capacityProvider"),

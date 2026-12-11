@@ -23,7 +23,7 @@ import (
 //   		// the properties below are optional
 //   		ObjectVersion: jsii.String("objectVersion"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

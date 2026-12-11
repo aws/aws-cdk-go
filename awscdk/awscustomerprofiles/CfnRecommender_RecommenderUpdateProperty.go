@@ -14,7 +14,7 @@ package awscustomerprofiles
 //   	LastUpdatedDateTime: jsii.String("lastUpdatedDateTime"),
 //   	RecommenderConfig: &RecommenderConfigProperty{
 //   		EventsConfig: &EventsConfigProperty{
-//   			EventParametersList: []interface{}{
+//   			EventParametersList: &[]interface{}{
 //   				&EventParametersProperty{
 //   					EventType: jsii.String("eventType"),
 //

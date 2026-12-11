@@ -32,9 +32,9 @@ import (
 //   			AttributeMatchingModel: jsii.String("attributeMatchingModel"),
 //   			RecordMatchingModel: jsii.String("recordMatchingModel"),
 //   			RuleDefinitionType: jsii.String("ruleDefinitionType"),
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&RuleProperty{
-//   					MatchingKeys: []*string{
+//   					MatchingKeys: &[]*string{
 //   						jsii.String("matchingKeys"),
 //   					},
 //   					RuleName: jsii.String("ruleName"),
@@ -42,21 +42,21 @@ import (
 //   			},
 //   		},
 //   	},
-//   	InputSourceConfig: []interface{}{
+//   	InputSourceConfig: &[]interface{}{
 //   		&IdMappingWorkflowInputSourceProperty{
 //   			InputSourceArn: jsii.String("inputSourceArn"),
 //   			SchemaArn: jsii.String("schemaArn"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	OutputSourceConfig: []interface{}{
+//   	OutputSourceConfig: &[]interface{}{
 //   		&IdMappingWorkflowOutputSourceProperty{
 //   			KmsArn: jsii.String("kmsArn"),
 //   			OutputS3Path: jsii.String("outputS3Path"),
 //   		},
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

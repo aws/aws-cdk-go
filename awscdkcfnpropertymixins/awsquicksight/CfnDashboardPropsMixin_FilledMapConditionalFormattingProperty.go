@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   filledMapConditionalFormattingProperty := &FilledMapConditionalFormattingProperty{
-//   	ConditionalFormattingOptions: []interface{}{
+//   	ConditionalFormattingOptions: &[]interface{}{
 //   		&FilledMapConditionalFormattingOptionProperty{
 //   			Shape: &FilledMapShapeConditionalFormattingProperty{
 //   				FieldId: jsii.String("fieldId"),
@@ -17,7 +17,7 @@ package awsquicksight
 //   					BackgroundColor: &ConditionalFormattingColorProperty{
 //   						Gradient: &ConditionalFormattingGradientColorProperty{
 //   							Color: &GradientColorProperty{
-//   								Stops: []interface{}{
+//   								Stops: &[]interface{}{
 //   									&GradientStopProperty{
 //   										Color: jsii.String("color"),
 //   										DataValue: jsii.Number(123),

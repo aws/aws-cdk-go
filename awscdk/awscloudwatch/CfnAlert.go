@@ -13,7 +13,7 @@ import (
 
 // Resource Type definition for AWS::CloudWatch::Alert.
 //
-// An alert runs a SQL or PromQL query in a CloudWatch Omni space on a fixed interval, compares the result against warning and critical thresholds, and sends notifications to Amazon SNS topics or integrations when its state changes.
+// An alert runs a SQL or PromQL query in a CloudWatch Omni space on a fixed interval, or reads the burn rate or error budget of a service level objective (SLO), compares the result against warning and critical thresholds, and sends notifications to Amazon SNS topics or integrations, or requests an investigation, when its state changes.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -24,6 +24,35 @@ import (
 //   	Name: jsii.String("name"),
 //   	ProfileId: jsii.String("profileId"),
 //   	Rule: &RuleProperty{
+//   		SloRule: &SloRuleProperty{
+//   			Condition: &SloAlertConditionProperty{
+//   				BurnRate: &SloBurnRateConditionProperty{
+//   					WindowMinutes: jsii.Number(123),
+//
+//   					// the properties below are optional
+//   					CriticalThreshold: jsii.Number(123),
+//   					ShortWindowMinutes: jsii.Number(123),
+//   					WarningThreshold: jsii.Number(123),
+//   				},
+//   				ErrorBudget: &SloErrorBudgetConditionProperty{
+//   					CriticalThreshold: jsii.Number(123),
+//   					WarningThreshold: jsii.Number(123),
+//   				},
+//   			},
+//   			Evaluation: &SloEvaluationProperty{
+//   				IntervalSeconds: jsii.Number(123),
+//
+//   				// the properties below are optional
+//   				PendingDurationSeconds: jsii.Number(123),
+//   				RecoveryDurationSeconds: jsii.Number(123),
+//   			},
+//   			SloId: jsii.String("sloId"),
+//
+//   			// the properties below are optional
+//   			NoData: &NoDataProperty{
+//   				TreatAs: jsii.String("treatAs"),
+//   			},
+//   		},
 //   		TelemetryRule: &TelemetryRuleProperty{
 //   			Condition: &ConditionProperty{
 //   				Comparator: jsii.String("comparator"),
@@ -54,7 +83,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	NotificationRules: []interface{}{
+//   	NotificationRules: &[]interface{}{
 //   		&NotificationRuleProperty{
 //   			Target: &TargetProperty{
 //   				Arn: jsii.String("arn"),
@@ -66,14 +95,14 @@ import (
 //   				},
 //   			},
 //   			Trigger: &TriggerProperty{
-//   				StateValues: []*string{
+//   				StateValues: &[]*string{
 //   					jsii.String("stateValues"),
 //   				},
 //   			},
 //   		},
 //   	},
 //   	NotificationsEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -1674,6 +1674,28 @@ func FoundationModelIdentifier_OPENAI_GPT_6_1_SOL() FoundationModelIdentifier {
 	return returns
 }
 
+func FoundationModelIdentifier_OPENAI_GPT_6_2_ASTRA() FoundationModelIdentifier {
+	_init_.Initialize()
+	var returns FoundationModelIdentifier
+	_jsii_.StaticGet(
+		"aws-cdk-lib.aws_bedrock.FoundationModelIdentifier",
+		"OPENAI_GPT_6_2_ASTRA",
+		&returns,
+	)
+	return returns
+}
+
+func FoundationModelIdentifier_OPENAI_GPT_6_2_SOL() FoundationModelIdentifier {
+	_init_.Initialize()
+	var returns FoundationModelIdentifier
+	_jsii_.StaticGet(
+		"aws-cdk-lib.aws_bedrock.FoundationModelIdentifier",
+		"OPENAI_GPT_6_2_SOL",
+		&returns,
+	)
+	return returns
+}
+
 func FoundationModelIdentifier_OPENAI_GPT_6_ASTRA() FoundationModelIdentifier {
 	_init_.Initialize()
 	var returns FoundationModelIdentifier

@@ -15,7 +15,7 @@ import (
 //   	Cors: &FunctionUrlCorsOptions{
 //   		// Allow this to be called from websites on https://example.com.
 //   		// Can also be ['*'] to allow all domain.
-//   		AllowedOrigins: []*string{
+//   		AllowedOrigins: &[]*string{
 //   			jsii.String("https://example.com"),
 //   		},
 //   	},

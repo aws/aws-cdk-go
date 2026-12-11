@@ -9,10 +9,10 @@ package previewawss3events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   legalHoldInfo := &LegalHoldInfo{
-//   	IsUnderLegalHold: []*string{
+//   	IsUnderLegalHold: &[]*string{
 //   		jsii.String("isUnderLegalHold"),
 //   	},
-//   	LastModifiedTime: []*string{
+//   	LastModifiedTime: &[]*string{
 //   		jsii.String("lastModifiedTime"),
 //   	},
 //   }

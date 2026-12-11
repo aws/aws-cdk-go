@@ -17,7 +17,7 @@ package awsiotanalytics
 //   	},
 //
 //   	// the properties below are optional
-//   	Variables: []interface{}{
+//   	Variables: &[]interface{}{
 //   		&VariableProperty{
 //   			VariableName: jsii.String("variableName"),
 //

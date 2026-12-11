@@ -11,14 +11,14 @@ package awsmediapackage
 //   hlsPackageProperty := &HlsPackageProperty{
 //   	AdMarkers: jsii.String("adMarkers"),
 //   	AdsOnDeliveryRestrictions: jsii.String("adsOnDeliveryRestrictions"),
-//   	AdTriggers: []*string{
+//   	AdTriggers: &[]*string{
 //   		jsii.String("adTriggers"),
 //   	},
 //   	Encryption: &HlsEncryptionProperty{
 //   		SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   			ResourceId: jsii.String("resourceId"),
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),

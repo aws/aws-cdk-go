@@ -22,7 +22,7 @@ import (
 //
 //   cfnEncoderConfiguration := awscdk.Aws_ivs.NewCfnEncoderConfiguration(this, jsii.String("MyCfnEncoderConfiguration"), &CfnEncoderConfigurationProps{
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

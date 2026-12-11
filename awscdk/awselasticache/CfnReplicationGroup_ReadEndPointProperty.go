@@ -8,11 +8,11 @@ package awselasticache
 //
 //   readEndPointProperty := &ReadEndPointProperty{
 //   	Addresses: jsii.String("addresses"),
-//   	AddressesList: []*string{
+//   	AddressesList: &[]*string{
 //   		jsii.String("addressesList"),
 //   	},
 //   	Ports: jsii.String("ports"),
-//   	PortsList: []*string{
+//   	PortsList: &[]*string{
 //   		jsii.String("portsList"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserJourney.
-// Experimental.
 type IUserJourneyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserJourney resource.
-	// Experimental.
 	UserJourneyRef() *UserJourneyReference
 }
 

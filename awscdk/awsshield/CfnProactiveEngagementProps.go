@@ -9,7 +9,7 @@ package awsshield
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnProactiveEngagementProps := &CfnProactiveEngagementProps{
-//   	EmergencyContactList: []interface{}{
+//   	EmergencyContactList: &[]interface{}{
 //   		&EmergencyContactProperty{
 //   			EmailAddress: jsii.String("emailAddress"),
 //

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OrganizationCentralizationRule.
-// Experimental.
 type IOrganizationCentralizationRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OrganizationCentralizationRule resource.
-	// Experimental.
 	OrganizationCentralizationRuleRef() *OrganizationCentralizationRuleReference
 }
 

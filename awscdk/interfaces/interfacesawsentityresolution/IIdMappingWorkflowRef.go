@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdMappingWorkflow.
-// Experimental.
 type IIdMappingWorkflowRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdMappingWorkflow resource.
-	// Experimental.
 	IdMappingWorkflowRef() *IdMappingWorkflowReference
 }
 

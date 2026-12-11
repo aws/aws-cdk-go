@@ -12,17 +12,17 @@ package awslambda
 //
 //   configProperty := &ConfigProperty{
 //   	VpcEgressConfiguration: &VpcEgressConfigurationProperty{
-//   		AssociatedComputeResourceTypes: []*string{
+//   		AssociatedComputeResourceTypes: &[]*string{
 //   			jsii.String("associatedComputeResourceTypes"),
 //   		},
 //   		ElasticIpConfiguration: &ElasticIpConfigurationProperty{
 //   			Type: jsii.String("type"),
 //   		},
 //   		NetworkProtocol: jsii.String("networkProtocol"),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

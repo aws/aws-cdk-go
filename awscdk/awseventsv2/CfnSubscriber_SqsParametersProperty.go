@@ -12,22 +12,22 @@ package awseventsv2
 //   	DelaySeconds: jsii.String("delaySeconds"),
 //   	MessageAttributes: map[string]interface{}{
 //   		"messageAttributesKey": &MessageAttributeValueProperty{
-//   			"dataType": jsii.String("dataType"),
+//   			DataType: jsii.String("dataType"),
 //
 //   			// the properties below are optional
-//   			"binaryValue": jsii.String("binaryValue"),
-//   			"stringValue": jsii.String("stringValue"),
+//   			BinaryValue: jsii.String("binaryValue"),
+//   			StringValue: jsii.String("stringValue"),
 //   		},
 //   	},
 //   	MessageDeduplicationId: jsii.String("messageDeduplicationId"),
 //   	MessageGroupId: jsii.String("messageGroupId"),
 //   	MessageSystemAttributes: map[string]interface{}{
 //   		"messageSystemAttributesKey": &MessageAttributeValueProperty{
-//   			"dataType": jsii.String("dataType"),
+//   			DataType: jsii.String("dataType"),
 //
 //   			// the properties below are optional
-//   			"binaryValue": jsii.String("binaryValue"),
-//   			"stringValue": jsii.String("stringValue"),
+//   			BinaryValue: jsii.String("binaryValue"),
+//   			StringValue: jsii.String("stringValue"),
 //   		},
 //   	},
 //   }

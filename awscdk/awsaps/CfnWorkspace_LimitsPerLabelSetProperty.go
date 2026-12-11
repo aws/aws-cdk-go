@@ -11,7 +11,7 @@ package awsaps
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   limitsPerLabelSetProperty := &LimitsPerLabelSetProperty{
-//   	LabelSet: []interface{}{
+//   	LabelSet: &[]interface{}{
 //   		&LabelProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

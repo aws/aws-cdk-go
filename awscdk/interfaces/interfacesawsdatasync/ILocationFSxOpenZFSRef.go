@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocationFSxOpenZFS.
-// Experimental.
 type ILocationFSxOpenZFSRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocationFSxOpenZFS resource.
-	// Experimental.
 	LocationFSxOpenZfsRef() *LocationFSxOpenZFSReference
 }
 

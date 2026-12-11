@@ -14,7 +14,7 @@ import (
 //   cfnDirectConnectGatewayMixinProps := &CfnDirectConnectGatewayMixinProps{
 //   	AmazonSideAsn: jsii.String("amazonSideAsn"),
 //   	DirectConnectGatewayName: jsii.String("directConnectGatewayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

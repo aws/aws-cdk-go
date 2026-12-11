@@ -7,7 +7,7 @@ package awsconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataTableRecordProperty := &DataTableRecordProperty{
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&ValueProperty{
 //   			AttributeId: jsii.String("attributeId"),
 //   			AttributeValue: jsii.String("attributeValue"),
@@ -15,7 +15,7 @@ package awsconnect
 //   	},
 //
 //   	// the properties below are optional
-//   	PrimaryValues: []interface{}{
+//   	PrimaryValues: &[]interface{}{
 //   		&ValueProperty{
 //   			AttributeId: jsii.String("attributeId"),
 //   			AttributeValue: jsii.String("attributeValue"),

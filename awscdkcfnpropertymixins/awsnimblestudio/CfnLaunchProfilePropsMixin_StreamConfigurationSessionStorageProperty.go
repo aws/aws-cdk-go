@@ -7,7 +7,7 @@ package awsnimblestudio
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   streamConfigurationSessionStorageProperty := &StreamConfigurationSessionStorageProperty{
-//   	Mode: []*string{
+//   	Mode: &[]*string{
 //   		jsii.String("mode"),
 //   	},
 //   	Root: &StreamingSessionStorageRootProperty{

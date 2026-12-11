@@ -11,7 +11,7 @@ package awsglue
 //   var tags interface{}
 //
 //   cfnCrawlerMixinProps := &CfnCrawlerMixinProps{
-//   	Classifiers: []*string{
+//   	Classifiers: &[]*string{
 //   		jsii.String("classifiers"),
 //   	},
 //   	Configuration: jsii.String("configuration"),
@@ -37,82 +37,82 @@ package awsglue
 //   	TablePrefix: jsii.String("tablePrefix"),
 //   	Tags: tags,
 //   	Targets: &TargetsProperty{
-//   		CatalogTargets: []interface{}{
+//   		CatalogTargets: &[]interface{}{
 //   			&CatalogTargetProperty{
 //   				ConnectionName: jsii.String("connectionName"),
 //   				DatabaseName: jsii.String("databaseName"),
 //   				DlqEventQueueArn: jsii.String("dlqEventQueueArn"),
 //   				EventQueueArn: jsii.String("eventQueueArn"),
-//   				Tables: []*string{
+//   				Tables: &[]*string{
 //   					jsii.String("tables"),
 //   				},
 //   			},
 //   		},
-//   		DeltaTargets: []interface{}{
+//   		DeltaTargets: &[]interface{}{
 //   			&DeltaTargetProperty{
 //   				ConnectionName: jsii.String("connectionName"),
 //   				CreateNativeDeltaTable: jsii.Boolean(false),
-//   				DeltaTables: []*string{
+//   				DeltaTables: &[]*string{
 //   					jsii.String("deltaTables"),
 //   				},
 //   				WriteManifest: jsii.Boolean(false),
 //   			},
 //   		},
-//   		DynamoDbTargets: []interface{}{
+//   		DynamoDbTargets: &[]interface{}{
 //   			&DynamoDBTargetProperty{
 //   				Path: jsii.String("path"),
 //   				ScanAll: jsii.Boolean(false),
 //   				ScanRate: jsii.Number(123),
 //   			},
 //   		},
-//   		HudiTargets: []interface{}{
+//   		HudiTargets: &[]interface{}{
 //   			&HudiTargetProperty{
 //   				ConnectionName: jsii.String("connectionName"),
-//   				Exclusions: []*string{
+//   				Exclusions: &[]*string{
 //   					jsii.String("exclusions"),
 //   				},
 //   				MaximumTraversalDepth: jsii.Number(123),
-//   				Paths: []*string{
+//   				Paths: &[]*string{
 //   					jsii.String("paths"),
 //   				},
 //   			},
 //   		},
-//   		IcebergTargets: []interface{}{
+//   		IcebergTargets: &[]interface{}{
 //   			&IcebergTargetProperty{
 //   				ConnectionName: jsii.String("connectionName"),
-//   				Exclusions: []*string{
+//   				Exclusions: &[]*string{
 //   					jsii.String("exclusions"),
 //   				},
 //   				MaximumTraversalDepth: jsii.Number(123),
-//   				Paths: []*string{
+//   				Paths: &[]*string{
 //   					jsii.String("paths"),
 //   				},
 //   			},
 //   		},
-//   		JdbcTargets: []interface{}{
+//   		JdbcTargets: &[]interface{}{
 //   			&JdbcTargetProperty{
 //   				ConnectionName: jsii.String("connectionName"),
-//   				EnableAdditionalMetadata: []*string{
+//   				EnableAdditionalMetadata: &[]*string{
 //   					jsii.String("enableAdditionalMetadata"),
 //   				},
-//   				Exclusions: []*string{
+//   				Exclusions: &[]*string{
 //   					jsii.String("exclusions"),
 //   				},
 //   				Path: jsii.String("path"),
 //   			},
 //   		},
-//   		MongoDbTargets: []interface{}{
+//   		MongoDbTargets: &[]interface{}{
 //   			&MongoDBTargetProperty{
 //   				ConnectionName: jsii.String("connectionName"),
 //   				Path: jsii.String("path"),
 //   			},
 //   		},
-//   		S3Targets: []interface{}{
+//   		S3Targets: &[]interface{}{
 //   			&S3TargetProperty{
 //   				ConnectionName: jsii.String("connectionName"),
 //   				DlqEventQueueArn: jsii.String("dlqEventQueueArn"),
 //   				EventQueueArn: jsii.String("eventQueueArn"),
-//   				Exclusions: []*string{
+//   				Exclusions: &[]*string{
 //   					jsii.String("exclusions"),
 //   				},
 //   				Path: jsii.String("path"),

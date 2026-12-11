@@ -9,7 +9,7 @@ package previewawselasticloadbalancingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElementsItem := &ResponseElementsItem{
-//   	InstanceId: []*string{
+//   	InstanceId: &[]*string{
 //   		jsii.String("instanceId"),
 //   	},
 //   }

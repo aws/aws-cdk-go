@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Namespace.
-// Experimental.
 type INamespaceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Namespace resource.
-	// Experimental.
 	NamespaceRef() *NamespaceReference
 }
 

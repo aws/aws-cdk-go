@@ -23,6 +23,17 @@ import (
 //   cfnPolicy := awscdk.Aws_networksecuritymanager.NewCfnPolicy(this, jsii.String("MyCfnPolicy"), &CfnPolicyProps{
 //   	FirewallType: jsii.String("firewallType"),
 //   	PolicyConfiguration: &PolicyConfigurationProperty{
+//   		IgwFirewallConfig: &IgwFirewallConfigProperty{
+//   			DefaultSubnetConnectivity: jsii.String("defaultSubnetConnectivity"),
+//   			SubnetConnectivityOverrides: &[]interface{}{
+//   				&SubnetConnectivityOverrideProperty{
+//   					ConnectivityType: jsii.String("connectivityType"),
+//   					Scopes: &[]*string{
+//   						jsii.String("scopes"),
+//   					},
+//   				},
+//   			},
+//   		},
 //   		RemediationEnabled: jsii.Boolean(false),
 //   		ResourcesCleanUp: jsii.Boolean(false),
 //   		WafConfig: &WafConfigProperty{
@@ -34,14 +45,14 @@ import (
 //   	Priority: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	AssociatedTemplateAndRuleList: []interface{}{
+//   	AssociatedTemplateAndRuleList: &[]interface{}{
 //   		&AssociatedTemplateAndRuleProperty{
 //   			RuleArn: jsii.String("ruleArn"),
 //   			TemplateArn: jsii.String("templateArn"),
 //   		},
 //   	},
 //   	PolicyDescription: jsii.String("policyDescription"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

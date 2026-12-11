@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SubscriberNotification.
-// Experimental.
 type ISubscriberNotificationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SubscriberNotification resource.
-	// Experimental.
 	SubscriberNotificationRef() *SubscriberNotificationReference
 }
 

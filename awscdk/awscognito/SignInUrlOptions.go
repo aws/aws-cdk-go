@@ -12,7 +12,7 @@ package awscognito
 //   		Flows: &OAuthFlows{
 //   			ImplicitCodeGrant: jsii.Boolean(true),
 //   		},
-//   		CallbackUrls: []*string{
+//   		CallbackUrls: &[]*string{
 //   			jsii.String("https://myapp.com/home"),
 //   			jsii.String("https://myapp.com/users"),
 //   		},

@@ -17,7 +17,7 @@ package awsbedrock
 //   	CachePoint: &CachePointBlockProperty{
 //   		Type: jsii.String("type"),
 //   	},
-//   	InputVariables: []interface{}{
+//   	InputVariables: &[]interface{}{
 //   		&PromptInputVariableProperty{
 //   			Name: jsii.String("name"),
 //   		},

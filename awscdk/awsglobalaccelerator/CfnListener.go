@@ -22,7 +22,7 @@ import (
 //
 //   cfnListener := awscdk.Aws_globalaccelerator.NewCfnListener(this, jsii.String("MyCfnListener"), &CfnListenerProps{
 //   	AcceleratorArn: jsii.String("acceleratorArn"),
-//   	PortRanges: []interface{}{
+//   	PortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),

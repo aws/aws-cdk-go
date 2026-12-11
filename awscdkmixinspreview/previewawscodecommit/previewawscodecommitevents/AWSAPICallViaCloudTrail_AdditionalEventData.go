@@ -9,25 +9,25 @@ package previewawscodecommitevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   additionalEventData := &AdditionalEventData{
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
-//   	Clone: []*string{
+//   	Clone: &[]*string{
 //   		jsii.String("clone"),
 //   	},
-//   	DataTransferred: []*string{
+//   	DataTransferred: &[]*string{
 //   		jsii.String("dataTransferred"),
 //   	},
-//   	Protocol: []*string{
+//   	Protocol: &[]*string{
 //   		jsii.String("protocol"),
 //   	},
-//   	RepositoryId: []*string{
+//   	RepositoryId: &[]*string{
 //   		jsii.String("repositoryId"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	Shallow: []*string{
+//   	Shallow: &[]*string{
 //   		jsii.String("shallow"),
 //   	},
 //   }

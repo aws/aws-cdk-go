@@ -49,7 +49,7 @@ import (
 //   	Origin: jsii.String("origin"),
 //   	PendingWindowInDays: jsii.Number(123),
 //   	RotationPeriodInDays: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

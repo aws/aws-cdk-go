@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServerCertificate.
-// Experimental.
 type IServerCertificateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServerCertificate resource.
-	// Experimental.
 	ServerCertificateRef() *ServerCertificateReference
 }
 

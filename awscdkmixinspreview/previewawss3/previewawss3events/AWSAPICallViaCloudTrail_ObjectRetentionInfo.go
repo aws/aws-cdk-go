@@ -10,21 +10,21 @@ package previewawss3events
 //
 //   objectRetentionInfo := &ObjectRetentionInfo{
 //   	LegalHoldInfo: &LegalHoldInfo{
-//   		IsUnderLegalHold: []*string{
+//   		IsUnderLegalHold: &[]*string{
 //   			jsii.String("isUnderLegalHold"),
 //   		},
-//   		LastModifiedTime: []*string{
+//   		LastModifiedTime: &[]*string{
 //   			jsii.String("lastModifiedTime"),
 //   		},
 //   	},
 //   	RetentionInfo: &RetentionInfo{
-//   		LastModifiedTime: []*string{
+//   		LastModifiedTime: &[]*string{
 //   			jsii.String("lastModifiedTime"),
 //   		},
-//   		RetainUntilMode: []*string{
+//   		RetainUntilMode: &[]*string{
 //   			jsii.String("retainUntilMode"),
 //   		},
-//   		RetainUntilTime: []*string{
+//   		RetainUntilTime: &[]*string{
 //   			jsii.String("retainUntilTime"),
 //   		},
 //   	},

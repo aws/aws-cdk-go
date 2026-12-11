@@ -25,7 +25,7 @@ import (
 //   	},
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
 //   	DisassociationProtectionEnabled: jsii.Boolean(false),
-//   	GlobalSecondaryIndexes: []interface{}{
+//   	GlobalSecondaryIndexes: &[]interface{}{
 //   		&ReplicaGlobalSecondaryIndexSpecificationProperty{
 //   			IndexName: jsii.String("indexName"),
 //
@@ -95,7 +95,7 @@ import (
 //   		ResourcePolicy: &ResourcePolicyProperty{
 //   			PolicyDocument: policyDocument,
 //   		},
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -109,7 +109,7 @@ import (
 //   		KmsMasterKeyId: jsii.String("kmsMasterKeyId"),
 //   	},
 //   	TableClass: jsii.String("tableClass"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

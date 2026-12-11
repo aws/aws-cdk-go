@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReferenceStore.
-// Experimental.
 type IReferenceStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReferenceStore resource.
-	// Experimental.
 	ReferenceStoreRef() *ReferenceStoreReference
 }
 

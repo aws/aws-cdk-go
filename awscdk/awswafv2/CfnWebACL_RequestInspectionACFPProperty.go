@@ -16,7 +16,7 @@ package awswafv2
 //   	PayloadType: jsii.String("payloadType"),
 //
 //   	// the properties below are optional
-//   	AddressFields: []interface{}{
+//   	AddressFields: &[]interface{}{
 //   		&FieldIdentifierProperty{
 //   			Identifier: jsii.String("identifier"),
 //   		},
@@ -27,7 +27,7 @@ package awswafv2
 //   	PasswordField: &FieldIdentifierProperty{
 //   		Identifier: jsii.String("identifier"),
 //   	},
-//   	PhoneNumberFields: []interface{}{
+//   	PhoneNumberFields: &[]interface{}{
 //   		&FieldIdentifierProperty{
 //   			Identifier: jsii.String("identifier"),
 //   		},

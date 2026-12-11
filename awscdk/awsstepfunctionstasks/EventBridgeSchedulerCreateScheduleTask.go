@@ -29,10 +29,10 @@ import (
 //   // To send the message to the queue
 //   // This policy changes depending on the type of target.
 //   schedulerRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("sqs:SendMessage"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		targetQueue.queueArn,
 //   	},
 //   }))

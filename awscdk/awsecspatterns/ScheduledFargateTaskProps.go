@@ -5,16 +5,16 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/awsec2"
 	"github.com/aws/aws-cdk-go/awscdk/v2/awsecs"
 	"github.com/aws/aws-cdk-go/awscdk/v2/awseventstargets"
+	"github.com/aws/aws-cdk-go/awscdk/v2/awsiam"
 )
 
 // The properties for the ScheduledFargateTask task.
 //
 // Example:
-//   vpc := ec2.NewVpc(this, jsii.String("Vpc"), &VpcProps{
-//   	MaxAzs: jsii.Number(1),
-//   })
-//   cluster := ecs.NewCluster(this, jsii.String("EcsCluster"), &ClusterProps{
-//   	Vpc: Vpc,
+//   var cluster Cluster
+//
+//   role := iam.NewRole(this, jsii.String("EventsRole"), &RoleProps{
+//   	AssumedBy: iam.NewServicePrincipal(jsii.String("events.amazonaws.com")),
 //   })
 //   scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("ScheduledFargateTask"), &ScheduledFargateTaskProps{
 //   	Cluster: Cluster,
@@ -23,12 +23,7 @@ import (
 //   		MemoryLimitMiB: jsii.Number(512),
 //   	},
 //   	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
-//   	Tags: []Tag{
-//   		&Tag{
-//   			Key: jsii.String("my-tag"),
-//   			Value: jsii.String("my-tag-value"),
-//   		},
-//   	},
+//   	Role: Role,
 //   })
 //
 type ScheduledFargateTaskProps struct {
@@ -58,6 +53,18 @@ type ScheduledFargateTaskProps struct {
 	// Default: - Tags will not be propagated.
 	//
 	PropagateTags awsecs.PropagatedTagSource `field:"optional" json:"propagateTags" yaml:"propagateTags"`
+	// The IAM role that EventBridge assumes to run the ECS task.
+	//
+	// This is not the task role or the task execution role. The construct adds the
+	// `ecs:RunTask`, `ecs:TagResource` and `iam:PassRole` permissions it needs to this role.
+	// If the role is imported as immutable (for example with `Role.fromRoleArn(..., { mutable: false })`), these permissions are not added and the role must already grant them.
+	//
+	// [disable-awslint:prefer-ref-interface] EcsTask in aws-events-targets accepts IRole, so this prop uses the same type.
+	// See: https://docs.aws.amazon.com/AmazonECS/latest/developerguide/CWE_IAM_role.html
+	//
+	// Default: - A new IAM role is created.
+	//
+	Role awsiam.IRole `field:"optional" json:"role" yaml:"role"`
 	// A name for the rule.
 	// Default: - AWS CloudFormation generates a unique physical ID and uses that ID
 	// for the rule name. For more information, see [Name Type](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-name.html).

@@ -9,7 +9,7 @@ package awsglobalacceleratorendpoints
 //
 //
 //   listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-//   	Endpoints: []IEndpoint{
+//   	Endpoints: &[]IEndpoint{
 //   		ga_endpoints.NewCfnEipEndpoint(eip, &CfnEipEndpointProps{
 //   			Weight: jsii.Number(128),
 //   		}),

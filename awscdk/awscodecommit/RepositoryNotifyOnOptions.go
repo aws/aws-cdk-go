@@ -13,7 +13,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   repositoryNotifyOnOptions := &RepositoryNotifyOnOptions{
-//   	Events: []RepositoryNotificationEvents{
+//   	Events: &[]RepositoryNotificationEvents{
 //   		awscdk.Aws_codecommit.RepositoryNotificationEvents_COMMIT_COMMENT,
 //   	},
 //

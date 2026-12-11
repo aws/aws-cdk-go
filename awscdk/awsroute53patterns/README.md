@@ -34,7 +34,7 @@ As an existing certificate is not provided, one will be created in `us-east-1` b
 
 ```go
 patterns.NewHttpsRedirect(this, jsii.String("Redirect"), &HttpsRedirectProps{
-	RecordNames: []*string{
+	RecordNames: &[]*string{
 		jsii.String("foo.example.com"),
 	},
 	TargetDomain: jsii.String("bar.example.com"),
@@ -62,7 +62,7 @@ stack := awscdk.Newstack(app, jsii.String("Stack"), &StackProps{
 })
 
 patterns.NewHttpsRedirect(this, jsii.String("Redirect"), &HttpsRedirectProps{
-	RecordNames: []*string{
+	RecordNames: &[]*string{
 		jsii.String("foo.example.com"),
 	},
 	TargetDomain: jsii.String("bar.example.com"),

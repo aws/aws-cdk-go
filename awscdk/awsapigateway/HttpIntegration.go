@@ -23,7 +23,7 @@ import (
 //
 //   auth := apigateway.NewRequestAuthorizer(this, jsii.String("booksAuthorizer"), &RequestAuthorizerProps{
 //   	Handler: authFn,
-//   	IdentitySources: []*string{
+//   	IdentitySources: &[]*string{
 //   		apigateway.IdentitySource_Header(jsii.String("Authorization")),
 //   	},
 //   })

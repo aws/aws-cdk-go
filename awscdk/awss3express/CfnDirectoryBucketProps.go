@@ -17,7 +17,7 @@ import (
 //
 //   	// the properties below are optional
 //   	BucketEncryption: &BucketEncryptionProperty{
-//   		ServerSideEncryptionConfiguration: []interface{}{
+//   		ServerSideEncryptionConfiguration: &[]interface{}{
 //   			&ServerSideEncryptionRuleProperty{
 //   				BucketKeyEnabled: jsii.Boolean(false),
 //   				ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{
@@ -30,7 +30,7 @@ import (
 //   		},
 //   	},
 //   	BucketName: jsii.String("bucketName"),
-//   	InventoryConfigurations: []interface{}{
+//   	InventoryConfigurations: &[]interface{}{
 //   		&InventoryConfigurationProperty{
 //   			Destination: &DestinationProperty{
 //   				BucketArn: jsii.String("bucketArn"),
@@ -46,14 +46,14 @@ import (
 //   			ScheduleFrequency: jsii.String("scheduleFrequency"),
 //
 //   			// the properties below are optional
-//   			OptionalFields: []*string{
+//   			OptionalFields: &[]*string{
 //   				jsii.String("optionalFields"),
 //   			},
 //   			Prefix: jsii.String("prefix"),
 //   		},
 //   	},
 //   	LifecycleConfiguration: &LifecycleConfigurationProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RuleProperty{
 //   				Status: jsii.String("status"),
 //
@@ -69,7 +69,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	MetricsConfigurations: []interface{}{
+//   	MetricsConfigurations: &[]interface{}{
 //   		&MetricsConfigurationProperty{
 //   			Id: jsii.String("id"),
 //
@@ -78,7 +78,7 @@ import (
 //   			Prefix: jsii.String("prefix"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

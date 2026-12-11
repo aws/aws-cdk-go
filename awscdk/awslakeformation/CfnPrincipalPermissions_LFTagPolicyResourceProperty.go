@@ -12,10 +12,10 @@ package awslakeformation
 //
 //   lFTagPolicyResourceProperty := &LFTagPolicyResourceProperty{
 //   	CatalogId: jsii.String("catalogId"),
-//   	Expression: []interface{}{
+//   	Expression: &[]interface{}{
 //   		&LFTagProperty{
 //   			TagKey: jsii.String("tagKey"),
-//   			TagValues: []*string{
+//   			TagValues: &[]*string{
 //   				jsii.String("tagValues"),
 //   			},
 //   		},

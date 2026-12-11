@@ -14,7 +14,6 @@ package awsstepfunctions
 //   })
 //
 //   // This throws an error. If JSONata is specified at the top level, JSONPath cannot be used in the state machine definition.
-//   // This throws an error. If JSONata is specified at the top level, JSONPath cannot be used in the state machine definition.
 //   sfn.NewStateMachine(this, jsii.String("JSONataOnlyStateMachine"), &StateMachineProps{
 //   	QueryLanguage: sfn.QueryLanguage_JSONATA,
 //   	DefinitionBody: sfn.DefinitionBody_*FromChainable(definition),

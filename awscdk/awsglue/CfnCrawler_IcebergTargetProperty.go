@@ -10,11 +10,11 @@ package awsglue
 //
 //   icebergTargetProperty := &IcebergTargetProperty{
 //   	ConnectionName: jsii.String("connectionName"),
-//   	Exclusions: []*string{
+//   	Exclusions: &[]*string{
 //   		jsii.String("exclusions"),
 //   	},
 //   	MaximumTraversalDepth: jsii.Number(123),
-//   	Paths: []*string{
+//   	Paths: &[]*string{
 //   		jsii.String("paths"),
 //   	},
 //   }

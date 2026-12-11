@@ -25,7 +25,7 @@ import (
 //
 //   httpApi.AddRoutes(&AddRoutesOptions{
 //   	Path: jsii.String("/books"),
-//   	Methods: []HttpMethod{
+//   	Methods: &[]HttpMethod{
 //   		apigwv2.HttpMethod_GET,
 //   	},
 //   	Integration: booksIntegration,

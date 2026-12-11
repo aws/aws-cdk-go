@@ -31,7 +31,7 @@ import (
 //   	DetectorId: jsii.String("detectorId"),
 //
 //   	// the properties below are optional
-//   	Tags: []TagItemProperty{
+//   	Tags: &[]TagItemProperty{
 //   		&TagItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

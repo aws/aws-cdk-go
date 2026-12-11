@@ -17,10 +17,10 @@ import (
 //   	TaskImageOptions: &NetworkLoadBalancedTaskImageProps{
 //   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 //   	},
-//   	LoadBalancers: []NetworkLoadBalancerProps{
+//   	LoadBalancers: &[]NetworkLoadBalancerProps{
 //   		&NetworkLoadBalancerProps{
 //   			Name: jsii.String("lb1"),
-//   			Listeners: []NetworkListenerProps{
+//   			Listeners: &[]NetworkListenerProps{
 //   				&NetworkListenerProps{
 //   					Name: jsii.String("listener1"),
 //   				},
@@ -28,14 +28,14 @@ import (
 //   		},
 //   		&NetworkLoadBalancerProps{
 //   			Name: jsii.String("lb2"),
-//   			Listeners: []NetworkListenerProps{
+//   			Listeners: &[]NetworkListenerProps{
 //   				&NetworkListenerProps{
 //   					Name: jsii.String("listener2"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	TargetGroups: []NetworkTargetProps{
+//   	TargetGroups: &[]NetworkTargetProps{
 //   		&NetworkTargetProps{
 //   			ContainerPort: jsii.Number(80),
 //   			Listener: jsii.String("listener1"),

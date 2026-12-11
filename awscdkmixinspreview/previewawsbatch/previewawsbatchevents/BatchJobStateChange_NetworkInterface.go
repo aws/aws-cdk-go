@@ -9,13 +9,13 @@ package previewawsbatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkInterface := &NetworkInterface{
-//   	AttachmentId: []*string{
+//   	AttachmentId: &[]*string{
 //   		jsii.String("attachmentId"),
 //   	},
-//   	Ipv6Address: []*string{
+//   	Ipv6Address: &[]*string{
 //   		jsii.String("ipv6Address"),
 //   	},
-//   	PrivateIpv4Address: []*string{
+//   	PrivateIpv4Address: &[]*string{
 //   		jsii.String("privateIpv4Address"),
 //   	},
 //   }

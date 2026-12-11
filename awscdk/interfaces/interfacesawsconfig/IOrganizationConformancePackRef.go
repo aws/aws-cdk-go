@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OrganizationConformancePack.
-// Experimental.
 type IOrganizationConformancePackRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OrganizationConformancePack resource.
-	// Experimental.
 	OrganizationConformancePackRef() *OrganizationConformancePackReference
 }
 

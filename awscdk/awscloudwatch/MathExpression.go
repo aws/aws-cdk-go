@@ -31,7 +31,7 @@ import (
 //   	Expression: jsii.String("1 - (ruleEvaluationsPassed / ruleEvaluationsFailed)"),
 //   	UsingMetrics: map[string]IMetric{
 //   		"ruleEvaluationsPassed": matchmakingRuleSet.metricRuleEvaluationsPassed(&MetricOptions{
-//   			"statistic": cloudwatch.Statistic_SUM,
+//   			Statistic: cloudwatch.Statistic_SUM,
 //   		}),
 //   		"ruleEvaluationsFailed": matchmakingRuleSet.metric(jsii.String("ruleEvaluationsFailed")),
 //   	},
@@ -50,7 +50,13 @@ type MathExpression interface {
 	Expression() *string
 	// Label for this metric when added to a Graph.
 	Label() *string
-	// Aggregation period of this metric.
+	// The period over which the math expression's statistics are applied.
+	//
+	// This period overrides the periods of all metrics in `usingMetrics`.
+	// When an input metric has a non-default period that differs from this one,
+	// a `CloudWatch:Math:MetricsPeriodsOverridden` warning is reported when the
+	// expression is used in an alarm or dashboard. Defaults to
+	// `Duration.minutes(5)` when no period was given in the props.
 	Period() awscdk.Duration
 	// Account to evaluate search expressions within.
 	SearchAccount() *string

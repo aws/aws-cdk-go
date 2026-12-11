@@ -5,7 +5,7 @@ package awskinesisfirehose
 //
 // Example:
 //   inputFormat := firehose.NewHiveJsonInputFormat(&HiveJsonInputFormatProps{
-//   	TimestampParsers: []TimestampParser{
+//   	TimestampParsers: &[]TimestampParser{
 //   		firehose.TimestampParser_FromFormatString(jsii.String("yyyy-MM-dd")),
 //   		firehose.TimestampParser_EPOCH_MILLIS(),
 //   	},

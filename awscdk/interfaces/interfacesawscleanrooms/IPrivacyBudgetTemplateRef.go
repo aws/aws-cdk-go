@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrivacyBudgetTemplate.
-// Experimental.
 type IPrivacyBudgetTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrivacyBudgetTemplate resource.
-	// Experimental.
 	PrivacyBudgetTemplateRef() *PrivacyBudgetTemplateReference
 }
 

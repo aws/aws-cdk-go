@@ -8,7 +8,7 @@ package previewawss3mixins
 //
 //   cfnBucketS3ServerAccessLogsLogGroupProps := &CfnBucketS3ServerAccessLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnBucketS3ServerAccessLogsOutputFormat.LogGroup_JSON,
-//   	RecordFields: []CfnBucketS3ServerAccessLogsRecordFields{
+//   	RecordFields: &[]CfnBucketS3ServerAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnBucketS3ServerAccessLogsRecordFields_SCHEMA_VERSION_ID,
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomPermissions.
-// Experimental.
 type ICustomPermissionsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomPermissions resource.
-	// Experimental.
 	CustomPermissionsRef() *CustomPermissionsReference
 }
 

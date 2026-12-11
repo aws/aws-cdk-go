@@ -7,7 +7,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   matchPathsProperty := &MatchPathsProperty{
-//   	AnyOf: []*string{
+//   	AnyOf: &[]*string{
 //   		jsii.String("anyOf"),
 //   	},
 //   }

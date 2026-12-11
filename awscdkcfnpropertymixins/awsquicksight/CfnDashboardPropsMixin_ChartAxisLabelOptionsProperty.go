@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   chartAxisLabelOptionsProperty := &ChartAxisLabelOptionsProperty{
-//   	AxisLabelOptions: []interface{}{
+//   	AxisLabelOptions: &[]interface{}{
 //   		&AxisLabelOptionsProperty{
 //   			ApplyTo: &AxisLabelReferenceOptionsProperty{
 //   				Column: &ColumnIdentifierProperty{

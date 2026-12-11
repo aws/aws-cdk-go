@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DefaultHostManagementConfiguration.
-// Experimental.
 type IDefaultHostManagementConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DefaultHostManagementConfiguration resource.
-	// Experimental.
 	DefaultHostManagementConfigurationRef() *DefaultHostManagementConfigurationReference
 }
 

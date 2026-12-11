@@ -13,15 +13,15 @@ package awssagemaker
 //   		EnableExplanations: jsii.String("enableExplanations"),
 //   		InferenceConfig: &ClarifyInferenceConfigProperty{
 //   			ContentTemplate: jsii.String("contentTemplate"),
-//   			FeatureHeaders: []*string{
+//   			FeatureHeaders: &[]*string{
 //   				jsii.String("featureHeaders"),
 //   			},
 //   			FeaturesAttribute: jsii.String("featuresAttribute"),
-//   			FeatureTypes: []*string{
+//   			FeatureTypes: &[]*string{
 //   				jsii.String("featureTypes"),
 //   			},
 //   			LabelAttribute: jsii.String("labelAttribute"),
-//   			LabelHeaders: []*string{
+//   			LabelHeaders: &[]*string{
 //   				jsii.String("labelHeaders"),
 //   			},
 //   			LabelIndex: jsii.Number(123),

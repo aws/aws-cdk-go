@@ -52,10 +52,10 @@ package awsmwaa
 //   	MinWorkers: jsii.Number(123),
 //   	Name: jsii.String("name"),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		SecurityGroupIds: []interface{}{
+//   		SecurityGroupIds: &[]interface{}{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []interface{}{
+//   		SubnetIds: &[]interface{}{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

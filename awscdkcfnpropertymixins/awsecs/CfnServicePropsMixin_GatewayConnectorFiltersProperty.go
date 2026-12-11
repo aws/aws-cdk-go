@@ -7,7 +7,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   gatewayConnectorFiltersProperty := &GatewayConnectorFiltersProperty{
-//   	AccessTypes: []*string{
+//   	AccessTypes: &[]*string{
 //   		jsii.String("accessTypes"),
 //   	},
 //   }

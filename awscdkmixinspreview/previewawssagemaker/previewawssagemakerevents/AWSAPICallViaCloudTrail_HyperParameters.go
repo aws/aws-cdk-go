@@ -9,13 +9,13 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   hyperParameters := &HyperParameters{
-//   	EvalMetric: []*string{
+//   	EvalMetric: &[]*string{
 //   		jsii.String("evalMetric"),
 //   	},
-//   	NumRound: []*string{
+//   	NumRound: &[]*string{
 //   		jsii.String("numRound"),
 //   	},
-//   	Objective: []*string{
+//   	Objective: &[]*string{
 //   		jsii.String("objective"),
 //   	},
 //   }

@@ -14,7 +14,7 @@ import (
 //   cfnDatasetMixinProps := &CfnDatasetMixinProps{
 //   	DatasetType: jsii.String("datasetType"),
 //   	ProjectArn: jsii.String("projectArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

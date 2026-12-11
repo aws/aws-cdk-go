@@ -16,7 +16,7 @@ import (
 //   var cluster Cluster
 //
 //   accessEntryProps := &AccessEntryProps{
-//   	AccessPolicies: []IAccessPolicy{
+//   	AccessPolicies: &[]IAccessPolicy{
 //   		accessPolicy,
 //   	},
 //   	Cluster: cluster,

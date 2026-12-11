@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   grpcRouteMatchProperty := &GrpcRouteMatchProperty{
-//   	Metadata: []interface{}{
+//   	Metadata: &[]interface{}{
 //   		&GrpcRouteMetadataProperty{
 //   			Invert: jsii.Boolean(false),
 //   			Match: &GrpcRouteMetadataMatchMethodProperty{

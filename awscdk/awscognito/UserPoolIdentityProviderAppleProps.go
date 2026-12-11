@@ -48,7 +48,7 @@ import (
 //   	},
 //   	PrivateKey: jsii.String("privateKey"),
 //   	PrivateKeyValue: secretValue,
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   }

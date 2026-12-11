@@ -13,7 +13,7 @@ package awssam
 //   	// the properties below are optional
 //   	BatchSize: jsii.Number(123),
 //   	Enabled: jsii.Boolean(false),
-//   	FunctionResponseTypes: []*string{
+//   	FunctionResponseTypes: &[]*string{
 //   		jsii.String("functionResponseTypes"),
 //   	},
 //   }

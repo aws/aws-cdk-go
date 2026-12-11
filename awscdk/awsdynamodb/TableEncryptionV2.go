@@ -33,7 +33,7 @@ import (
 //   		Type: dynamodb.AttributeType_STRING,
 //   	},
 //   	Encryption: dynamodb.TableEncryptionV2_CustomerManagedKey(tableKey, replicaKeyArns),
-//   	Replicas: []ReplicaTableProps{
+//   	Replicas: &[]ReplicaTableProps{
 //   		&ReplicaTableProps{
 //   			Region: jsii.String("us-east-1"),
 //   		},

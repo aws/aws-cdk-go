@@ -12,14 +12,14 @@ package awsdevopsagent
 //   	AuthorizationConfig: &NewRelicAuthorizationConfigProperty{
 //   		ApiKey: &NewRelicApiKeyConfigProperty{
 //   			AccountId: jsii.String("accountId"),
-//   			AlertPolicyIds: []*string{
+//   			AlertPolicyIds: &[]*string{
 //   				jsii.String("alertPolicyIds"),
 //   			},
 //   			ApiKey: jsii.String("apiKey"),
-//   			ApplicationIds: []*string{
+//   			ApplicationIds: &[]*string{
 //   				jsii.String("applicationIds"),
 //   			},
-//   			EntityGuids: []*string{
+//   			EntityGuids: &[]*string{
 //   				jsii.String("entityGuids"),
 //   			},
 //   			Region: jsii.String("region"),

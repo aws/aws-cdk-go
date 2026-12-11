@@ -30,7 +30,7 @@ package awsquicksight
 //   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   		Expression: jsii.String("expression"),
 //   	},
-//   	StaticValues: []*string{
+//   	StaticValues: &[]*string{
 //   		jsii.String("staticValues"),
 //   	},
 //   }

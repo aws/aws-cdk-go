@@ -12,7 +12,7 @@ package awsquicksight
 //
 //   createColumnsOperationProperty := &CreateColumnsOperationProperty{
 //   	Alias: jsii.String("alias"),
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&CalculatedColumnProperty{
 //   			ColumnId: jsii.String("columnId"),
 //   			ColumnName: jsii.String("columnName"),
@@ -20,7 +20,7 @@ package awsquicksight
 //   		},
 //   	},
 //   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

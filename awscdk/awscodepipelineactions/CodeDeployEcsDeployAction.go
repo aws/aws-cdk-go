@@ -29,7 +29,7 @@ import (
 //   	// the properties below are optional
 //   	AppSpecTemplateFile: artifactPath,
 //   	AppSpecTemplateInput: artifact,
-//   	ContainerImageInputs: []CodeDeployEcsContainerImageInput{
+//   	ContainerImageInputs: &[]CodeDeployEcsContainerImageInput{
 //   		&CodeDeployEcsContainerImageInput{
 //   			Input: artifact,
 //

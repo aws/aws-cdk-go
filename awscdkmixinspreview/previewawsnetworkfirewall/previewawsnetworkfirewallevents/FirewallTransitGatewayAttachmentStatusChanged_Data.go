@@ -9,13 +9,13 @@ package previewawsnetworkfirewallevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   data := &Data{
-//   	AttachmentId: []*string{
+//   	AttachmentId: &[]*string{
 //   		jsii.String("attachmentId"),
 //   	},
-//   	CurrentTransitGatewayAttachmentStatus: []*string{
+//   	CurrentTransitGatewayAttachmentStatus: &[]*string{
 //   		jsii.String("currentTransitGatewayAttachmentStatus"),
 //   	},
-//   	PreviousTransitGatewayAttachmentStatus: []*string{
+//   	PreviousTransitGatewayAttachmentStatus: &[]*string{
 //   		jsii.String("previousTransitGatewayAttachmentStatus"),
 //   	},
 //   }

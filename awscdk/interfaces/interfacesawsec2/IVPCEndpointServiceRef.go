@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCEndpointService.
-// Experimental.
 type IVPCEndpointServiceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCEndpointService resource.
-	// Experimental.
 	VpcEndpointServiceRef() *VPCEndpointServiceReference
 }
 

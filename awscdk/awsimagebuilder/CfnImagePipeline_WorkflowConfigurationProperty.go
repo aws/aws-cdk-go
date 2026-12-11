@@ -11,10 +11,10 @@ package awsimagebuilder
 //   workflowConfigurationProperty := &WorkflowConfigurationProperty{
 //   	OnFailure: jsii.String("onFailure"),
 //   	ParallelGroup: jsii.String("parallelGroup"),
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&WorkflowParameterProperty{
 //   			Name: jsii.String("name"),
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

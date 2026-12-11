@@ -21,10 +21,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLayerVersionPropsMixin := awscdkcfnpropertymixins.Aws_lambda.NewCfnLayerVersionPropsMixin(&CfnLayerVersionMixinProps{
-//   	CompatibleArchitectures: []*string{
+//   	CompatibleArchitectures: &[]*string{
 //   		jsii.String("compatibleArchitectures"),
 //   	},
-//   	CompatibleRuntimes: []*string{
+//   	CompatibleRuntimes: &[]*string{
 //   		jsii.String("compatibleRuntimes"),
 //   	},
 //   	Content: &ContentProperty{

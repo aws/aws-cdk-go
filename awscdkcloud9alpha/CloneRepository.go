@@ -25,7 +25,7 @@ import (
 //   repoExisting := codecommit.Repository_FromRepositoryName(this, jsii.String("RepoExisting"), jsii.String("existing-repo"))
 //   cloud9.NewEc2Environment(this, jsii.String("C9Env"), &Ec2EnvironmentProps{
 //   	Vpc: Vpc,
-//   	ClonedRepositories: []CloneRepository{
+//   	ClonedRepositories: &[]CloneRepository{
 //   		cloud9.CloneRepository_FromCodeCommit(repoNew, jsii.String("/src/new-repo")),
 //   		cloud9.CloneRepository_*FromCodeCommit(repoExisting, jsii.String("/src/existing-repo")),
 //   	},

@@ -9,15 +9,15 @@ package awsqbusiness
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnPermissionMixinProps := &CfnPermissionMixinProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	ApplicationId: jsii.String("applicationId"),
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			ConditionKey: jsii.String("conditionKey"),
 //   			ConditionOperator: jsii.String("conditionOperator"),
-//   			ConditionValues: []*string{
+//   			ConditionValues: &[]*string{
 //   				jsii.String("conditionValues"),
 //   			},
 //   		},

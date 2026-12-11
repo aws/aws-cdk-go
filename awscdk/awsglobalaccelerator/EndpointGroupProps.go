@@ -22,7 +22,7 @@ import (
 //
 //   	// the properties below are optional
 //   	EndpointGroupName: jsii.String("endpointGroupName"),
-//   	Endpoints: []IEndpoint{
+//   	Endpoints: &[]IEndpoint{
 //   		endpoint,
 //   	},
 //   	HealthCheckInterval: cdk.Duration_Minutes(jsii.Number(30)),
@@ -30,7 +30,7 @@ import (
 //   	HealthCheckPort: jsii.Number(123),
 //   	HealthCheckProtocol: awscdk.Aws_globalaccelerator.HealthCheckProtocol_TCP,
 //   	HealthCheckThreshold: jsii.Number(123),
-//   	PortOverrides: []PortOverride{
+//   	PortOverrides: &[]PortOverride{
 //   		&PortOverride{
 //   			EndpointPort: jsii.Number(123),
 //   			ListenerPort: jsii.Number(123),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClusterCapacityProviderAssociations.
-// Experimental.
 type IClusterCapacityProviderAssociationsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClusterCapacityProviderAssociations resource.
-	// Experimental.
 	ClusterCapacityProviderAssociationsRef() *ClusterCapacityProviderAssociationsReference
 }
 

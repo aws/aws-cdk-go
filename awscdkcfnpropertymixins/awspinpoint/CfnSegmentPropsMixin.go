@@ -37,37 +37,37 @@ import (
 //   		Demographic: &DemographicProperty{
 //   			AppVersion: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			Channel: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			DeviceType: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			Make: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			Model: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   			Platform: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -75,7 +75,7 @@ import (
 //   		Location: &LocationProperty{
 //   			Country: &SetDimensionProperty{
 //   				DimensionType: jsii.String("dimensionType"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
@@ -92,9 +92,9 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	SegmentGroups: &SegmentGroupsProperty{
-//   		Groups: []interface{}{
+//   		Groups: &[]interface{}{
 //   			&GroupsProperty{
-//   				Dimensions: []interface{}{
+//   				Dimensions: &[]interface{}{
 //   					&SegmentDimensionsProperty{
 //   						Attributes: attributes,
 //   						Behavior: &BehaviorProperty{
@@ -106,37 +106,37 @@ import (
 //   						Demographic: &DemographicProperty{
 //   							AppVersion: &SetDimensionProperty{
 //   								DimensionType: jsii.String("dimensionType"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
 //   							Channel: &SetDimensionProperty{
 //   								DimensionType: jsii.String("dimensionType"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
 //   							DeviceType: &SetDimensionProperty{
 //   								DimensionType: jsii.String("dimensionType"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
 //   							Make: &SetDimensionProperty{
 //   								DimensionType: jsii.String("dimensionType"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
 //   							Model: &SetDimensionProperty{
 //   								DimensionType: jsii.String("dimensionType"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
 //   							Platform: &SetDimensionProperty{
 //   								DimensionType: jsii.String("dimensionType"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
@@ -144,7 +144,7 @@ import (
 //   						Location: &LocationProperty{
 //   							Country: &SetDimensionProperty{
 //   								DimensionType: jsii.String("dimensionType"),
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
@@ -160,7 +160,7 @@ import (
 //   						UserAttributes: userAttributes,
 //   					},
 //   				},
-//   				SourceSegments: []interface{}{
+//   				SourceSegments: &[]interface{}{
 //   					&SourceSegmentsProperty{
 //   						Id: jsii.String("id"),
 //   						Version: jsii.Number(123),

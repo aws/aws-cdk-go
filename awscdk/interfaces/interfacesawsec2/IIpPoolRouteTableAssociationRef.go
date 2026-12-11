@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IpPoolRouteTableAssociation.
-// Experimental.
 type IIpPoolRouteTableAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IpPoolRouteTableAssociation resource.
-	// Experimental.
 	IpPoolRouteTableAssociationRef() *IpPoolRouteTableAssociationReference
 }
 

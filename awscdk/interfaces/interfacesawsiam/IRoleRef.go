@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Role.
-// Experimental.
 type IRoleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Role resource.
-	// Experimental.
 	RoleRef() *RoleReference
 }
 

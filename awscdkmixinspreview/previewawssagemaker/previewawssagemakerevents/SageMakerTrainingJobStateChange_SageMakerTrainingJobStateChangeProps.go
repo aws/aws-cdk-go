@@ -13,130 +13,130 @@ import (
 //
 //   sageMakerTrainingJobStateChangeProps := &SageMakerTrainingJobStateChangeProps{
 //   	AlgorithmSpecification: &AlgorithmSpecification{
-//   		TrainingImage: []*string{
+//   		TrainingImage: &[]*string{
 //   			jsii.String("trainingImage"),
 //   		},
-//   		TrainingInputMode: []*string{
+//   		TrainingInputMode: &[]*string{
 //   			jsii.String("trainingInputMode"),
 //   		},
 //   	},
-//   	CreationTime: []*string{
+//   	CreationTime: &[]*string{
 //   		jsii.String("creationTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	HyperParameters: []*string{
+//   	HyperParameters: &[]*string{
 //   		jsii.String("hyperParameters"),
 //   	},
-//   	InputDataConfig: []SageMakerTrainingJobStateChangeItem{
+//   	InputDataConfig: &[]SageMakerTrainingJobStateChangeItem{
 //   		&SageMakerTrainingJobStateChangeItem{
-//   			ChannelName: []*string{
+//   			ChannelName: &[]*string{
 //   				jsii.String("channelName"),
 //   			},
-//   			CompressionType: []*string{
+//   			CompressionType: &[]*string{
 //   				jsii.String("compressionType"),
 //   			},
-//   			ContentType: []*string{
+//   			ContentType: &[]*string{
 //   				jsii.String("contentType"),
 //   			},
 //   			DataSource: &DataSource{
 //   				S3DataSource: &S3DataSource{
-//   					S3DataDistributionType: []*string{
+//   					S3DataDistributionType: &[]*string{
 //   						jsii.String("s3DataDistributionType"),
 //   					},
-//   					S3DataType: []*string{
+//   					S3DataType: &[]*string{
 //   						jsii.String("s3DataType"),
 //   					},
-//   					S3Uri: []*string{
+//   					S3Uri: &[]*string{
 //   						jsii.String("s3Uri"),
 //   					},
 //   				},
 //   			},
-//   			RecordWrapperType: []*string{
+//   			RecordWrapperType: &[]*string{
 //   				jsii.String("recordWrapperType"),
 //   			},
 //   		},
 //   	},
-//   	LastModifiedTime: []*string{
+//   	LastModifiedTime: &[]*string{
 //   		jsii.String("lastModifiedTime"),
 //   	},
 //   	ModelArtifacts: &ModelArtifacts{
-//   		S3ModelArtifacts: []*string{
+//   		S3ModelArtifacts: &[]*string{
 //   			jsii.String("s3ModelArtifacts"),
 //   		},
 //   	},
 //   	OutputDataConfig: &OutputDataConfig{
-//   		S3OutputPath: []*string{
+//   		S3OutputPath: &[]*string{
 //   			jsii.String("s3OutputPath"),
 //   		},
 //   	},
 //   	ResourceConfig: &ResourceConfig{
-//   		InstanceCount: []*string{
+//   		InstanceCount: &[]*string{
 //   			jsii.String("instanceCount"),
 //   		},
-//   		InstanceType: []*string{
+//   		InstanceType: &[]*string{
 //   			jsii.String("instanceType"),
 //   		},
-//   		VolumeSizeInGb: []*string{
+//   		VolumeSizeInGb: &[]*string{
 //   			jsii.String("volumeSizeInGb"),
 //   		},
 //   	},
-//   	RoleArn: []*string{
+//   	RoleArn: &[]*string{
 //   		jsii.String("roleArn"),
 //   	},
-//   	SecondaryStatus: []*string{
+//   	SecondaryStatus: &[]*string{
 //   		jsii.String("secondaryStatus"),
 //   	},
-//   	SecondaryStatusTransitions: []SageMakerTrainingJobStateChangeItem1{
+//   	SecondaryStatusTransitions: &[]SageMakerTrainingJobStateChangeItem1{
 //   		&SageMakerTrainingJobStateChangeItem1{
-//   			StartTime: []*string{
+//   			StartTime: &[]*string{
 //   				jsii.String("startTime"),
 //   			},
-//   			Status: []*string{
+//   			Status: &[]*string{
 //   				jsii.String("status"),
 //   			},
-//   			StatusMessage: []*string{
+//   			StatusMessage: &[]*string{
 //   				jsii.String("statusMessage"),
 //   			},
 //   		},
 //   	},
 //   	StoppingCondition: &StoppingCondition{
-//   		MaxRuntimeInSeconds: []*string{
+//   		MaxRuntimeInSeconds: &[]*string{
 //   			jsii.String("maxRuntimeInSeconds"),
 //   		},
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	TrainingEndTime: []*string{
+//   	TrainingEndTime: &[]*string{
 //   		jsii.String("trainingEndTime"),
 //   	},
-//   	TrainingJobArn: []*string{
+//   	TrainingJobArn: &[]*string{
 //   		jsii.String("trainingJobArn"),
 //   	},
-//   	TrainingJobName: []*string{
+//   	TrainingJobName: &[]*string{
 //   		jsii.String("trainingJobName"),
 //   	},
-//   	TrainingJobStatus: []*string{
+//   	TrainingJobStatus: &[]*string{
 //   		jsii.String("trainingJobStatus"),
 //   	},
-//   	TrainingStartTime: []*string{
+//   	TrainingStartTime: &[]*string{
 //   		jsii.String("trainingStartTime"),
 //   	},
 //   }

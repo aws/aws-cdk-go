@@ -15,11 +15,11 @@ import (
 //   awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 //   	Channel: Channel,
 //   	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   			FilterConfiguration: &FilterConfiguration{
-//   				ManifestFilter: []ManifestFilter{
+//   				ManifestFilter: &[]ManifestFilter{
 //   					awsmediapackagev2alpha.ManifestFilter_NumericCombo(awsmediapackagev2alpha.NumericFilterKey_VIDEO_HEIGHT, []NumericExpression{
 //   						awsmediapackagev2alpha.NumericExpression_Range(jsii.Number(240), jsii.Number(360)),
 //   						awsmediapackagev2alpha.NumericExpression_*Range(jsii.Number(720), jsii.Number(1080)),

@@ -24,9 +24,18 @@ import (
 //   	PaymentManagerId: jsii.String("paymentManagerId"),
 //
 //   	// the properties below are optional
-//   	CredentialProviderConfigurations: []interface{}{
+//   	CredentialProviderConfigurations: &[]interface{}{
 //   		&CredentialsProviderConfigurationProperty{
+//   			AmazonPay: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
 //   			CoinbaseCdp: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
+//   			PayPal: &PaymentCredentialProviderConfigurationProperty{
+//   				CredentialProviderArn: jsii.String("credentialProviderArn"),
+//   			},
+//   			Stripe: &PaymentCredentialProviderConfigurationProperty{
 //   				CredentialProviderArn: jsii.String("credentialProviderArn"),
 //   			},
 //   			StripePrivy: &PaymentCredentialProviderConfigurationProperty{
@@ -48,6 +57,10 @@ type CfnPaymentConnector interface {
 	//
 	// Only present when ConnectorStatus is PENDING_AUTHENTICATION.
 	AttrAuthorizationUrl() *string
+	// The ARN of the AWS Marketplace service-linked role in the payment manager's account, set by the service.
+	//
+	// Only present for AwsBilling connectors.
+	AttrAwsBillingIamRoleArn() *string
 	// The timestamp when the connector was created.
 	AttrConnectorCreatedAt() *string
 	// The timestamp when the connector was last updated.
@@ -295,6 +308,16 @@ func (j *jsiiProxy_CfnPaymentConnector) AttrAuthorizationUrl() *string {
 	_jsii_.Get(
 		j,
 		"attrAuthorizationUrl",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnPaymentConnector) AttrAwsBillingIamRoleArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrAwsBillingIamRoleArn",
 		&returns,
 	)
 	return returns

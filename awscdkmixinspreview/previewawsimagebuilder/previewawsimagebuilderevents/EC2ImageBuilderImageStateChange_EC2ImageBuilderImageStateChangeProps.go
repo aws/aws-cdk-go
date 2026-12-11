@@ -13,29 +13,29 @@ import (
 //
 //   eC2ImageBuilderImageStateChangeProps := &EC2ImageBuilderImageStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	PreviousState: &ImageState{
-//   		Reason: []*string{
+//   		Reason: &[]*string{
 //   			jsii.String("reason"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
 //   	},
 //   	State: &ImageState{
-//   		Reason: []*string{
+//   		Reason: &[]*string{
 //   			jsii.String("reason"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
 //   	},

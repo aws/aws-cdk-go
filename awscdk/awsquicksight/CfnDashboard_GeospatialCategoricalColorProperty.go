@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   geospatialCategoricalColorProperty := &GeospatialCategoricalColorProperty{
-//   	CategoryDataColors: []interface{}{
+//   	CategoryDataColors: &[]interface{}{
 //   		&GeospatialCategoricalDataColorProperty{
 //   			Color: jsii.String("color"),
 //   			DataValue: jsii.String("dataValue"),

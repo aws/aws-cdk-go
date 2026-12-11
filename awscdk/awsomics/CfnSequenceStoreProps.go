@@ -18,7 +18,7 @@ package awsomics
 //   	Description: jsii.String("description"),
 //   	ETagAlgorithmFamily: jsii.String("eTagAlgorithmFamily"),
 //   	FallbackLocation: jsii.String("fallbackLocation"),
-//   	PropagatedSetLevelTags: []*string{
+//   	PropagatedSetLevelTags: &[]*string{
 //   		jsii.String("propagatedSetLevelTags"),
 //   	},
 //   	S3AccessPolicy: s3AccessPolicy,

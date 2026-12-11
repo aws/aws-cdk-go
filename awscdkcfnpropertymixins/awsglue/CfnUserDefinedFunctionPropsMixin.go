@@ -21,14 +21,17 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnUserDefinedFunctionPropsMixin := awscdkcfnpropertymixins.Aws_glue.NewCfnUserDefinedFunctionPropsMixin(&CfnUserDefinedFunctionMixinProps{
+//   	ArtifactLocation: jsii.String("artifactLocation"),
 //   	ClassName: jsii.String("className"),
 //   	DatabaseName: jsii.String("databaseName"),
 //   	FunctionName: jsii.String("functionName"),
 //   	FunctionType: jsii.String("functionType"),
+//   	GovernanceMode: jsii.String("governanceMode"),
 //   	OwnerName: jsii.String("ownerName"),
 //   	OwnerType: jsii.String("ownerType"),
-//   	ResourceUris: []interface{}{
+//   	ResourceUris: &[]interface{}{
 //   		&ResourceUriProperty{
+//   			LastModified: jsii.String("lastModified"),
 //   			ResourceType: jsii.String("resourceType"),
 //   			Uri: jsii.String("uri"),
 //   		},

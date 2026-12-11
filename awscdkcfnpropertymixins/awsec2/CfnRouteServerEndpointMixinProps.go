@@ -14,7 +14,7 @@ import (
 //   cfnRouteServerEndpointMixinProps := &CfnRouteServerEndpointMixinProps{
 //   	RouteServerId: jsii.String("routeServerId"),
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

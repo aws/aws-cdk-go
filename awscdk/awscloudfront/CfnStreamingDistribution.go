@@ -32,13 +32,13 @@ import (
 //   			Enabled: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			AwsAccountNumbers: []*string{
+//   			AwsAccountNumbers: &[]*string{
 //   				jsii.String("awsAccountNumbers"),
 //   			},
 //   		},
 //
 //   		// the properties below are optional
-//   		Aliases: []*string{
+//   		Aliases: &[]*string{
 //   			jsii.String("aliases"),
 //   		},
 //   		Logging: &LoggingProperty{
@@ -50,7 +50,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

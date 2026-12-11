@@ -15,7 +15,7 @@ import (
 //   	DesiredSoftwareSetId: jsii.String("desiredSoftwareSetId"),
 //   	DesktopArn: jsii.String("desktopArn"),
 //   	DesktopEndpoint: jsii.String("desktopEndpoint"),
-//   	DeviceCreationTags: []interface{}{
+//   	DeviceCreationTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -24,7 +24,7 @@ import (
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	MaintenanceWindow: &MaintenanceWindowProperty{
 //   		ApplyTimeOf: jsii.String("applyTimeOf"),
-//   		DaysOfTheWeek: []*string{
+//   		DaysOfTheWeek: &[]*string{
 //   			jsii.String("daysOfTheWeek"),
 //   		},
 //   		EndTimeHour: jsii.Number(123),
@@ -36,7 +36,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	SoftwareSetUpdateMode: jsii.String("softwareSetUpdateMode"),
 //   	SoftwareSetUpdateSchedule: jsii.String("softwareSetUpdateSchedule"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

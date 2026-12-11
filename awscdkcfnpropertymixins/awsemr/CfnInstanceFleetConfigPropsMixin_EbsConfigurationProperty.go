@@ -9,7 +9,7 @@ package awsemr
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ebsConfigurationProperty := &EbsConfigurationProperty{
-//   	EbsBlockDeviceConfigs: []interface{}{
+//   	EbsBlockDeviceConfigs: &[]interface{}{
 //   		&EbsBlockDeviceConfigProperty{
 //   			VolumeSpecification: &VolumeSpecificationProperty{
 //   				Iops: jsii.Number(123),

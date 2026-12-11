@@ -9,13 +9,13 @@ package previewawsgameliftevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   ruleEvaluationMetrics := &RuleEvaluationMetrics{
-//   	FailedCount: []*string{
+//   	FailedCount: &[]*string{
 //   		jsii.String("failedCount"),
 //   	},
-//   	PassedCount: []*string{
+//   	PassedCount: &[]*string{
 //   		jsii.String("passedCount"),
 //   	},
-//   	RuleName: []*string{
+//   	RuleName: &[]*string{
 //   		jsii.String("ruleName"),
 //   	},
 //   }

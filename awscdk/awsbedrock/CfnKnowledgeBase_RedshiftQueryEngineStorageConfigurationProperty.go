@@ -15,7 +15,7 @@ package awsbedrock
 //
 //   	// the properties below are optional
 //   	AwsDataCatalogConfiguration: &RedshiftQueryEngineAwsDataCatalogStorageConfigurationProperty{
-//   		TableNames: []*string{
+//   		TableNames: &[]*string{
 //   			jsii.String("tableNames"),
 //   		},
 //   	},

@@ -13,7 +13,7 @@ package awsiot
 //   	EntryId: jsii.String("entryId"),
 //   	PropertyAlias: jsii.String("propertyAlias"),
 //   	PropertyId: jsii.String("propertyId"),
-//   	PropertyValues: []interface{}{
+//   	PropertyValues: &[]interface{}{
 //   		&AssetPropertyValueProperty{
 //   			Quality: jsii.String("quality"),
 //   			Timestamp: &AssetPropertyTimestampProperty{

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServerlessCacheSnapshot.
-// Experimental.
 type IServerlessCacheSnapshotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServerlessCacheSnapshot resource.
-	// Experimental.
 	ServerlessCacheSnapshotRef() *ServerlessCacheSnapshotReference
 }
 

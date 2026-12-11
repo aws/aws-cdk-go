@@ -20,7 +20,7 @@ import (
 //   					Validation: &TlsValidationContextProperty{
 //   						Trust: &TlsValidationContextTrustProperty{
 //   							Acm: &TlsValidationContextAcmTrustProperty{
-//   								CertificateAuthorityArns: []*string{
+//   								CertificateAuthorityArns: &[]*string{
 //   									jsii.String("certificateAuthorityArns"),
 //   								},
 //   							},
@@ -35,7 +35,7 @@ import (
 //   						// the properties below are optional
 //   						SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   							Match: &SubjectAlternativeNameMatchersProperty{
-//   								Exact: []*string{
+//   								Exact: &[]*string{
 //   									jsii.String("exact"),
 //   								},
 //   							},
@@ -53,13 +53,13 @@ import (
 //   						},
 //   					},
 //   					Enforce: jsii.Boolean(false),
-//   					Ports: []interface{}{
+//   					Ports: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		Backends: []interface{}{
+//   		Backends: &[]interface{}{
 //   			&BackendProperty{
 //   				VirtualService: &VirtualServiceBackendProperty{
 //   					VirtualServiceName: jsii.String("virtualServiceName"),
@@ -70,7 +70,7 @@ import (
 //   							Validation: &TlsValidationContextProperty{
 //   								Trust: &TlsValidationContextTrustProperty{
 //   									Acm: &TlsValidationContextAcmTrustProperty{
-//   										CertificateAuthorityArns: []*string{
+//   										CertificateAuthorityArns: &[]*string{
 //   											jsii.String("certificateAuthorityArns"),
 //   										},
 //   									},
@@ -85,7 +85,7 @@ import (
 //   								// the properties below are optional
 //   								SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   									Match: &SubjectAlternativeNameMatchersProperty{
-//   										Exact: []*string{
+//   										Exact: &[]*string{
 //   											jsii.String("exact"),
 //   										},
 //   									},
@@ -103,7 +103,7 @@ import (
 //   								},
 //   							},
 //   							Enforce: jsii.Boolean(false),
-//   							Ports: []interface{}{
+//   							Ports: &[]interface{}{
 //   								jsii.Number(123),
 //   							},
 //   						},
@@ -111,7 +111,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		Listeners: []interface{}{
+//   		Listeners: &[]interface{}{
 //   			&ListenerProperty{
 //   				PortMapping: &PortMappingProperty{
 //   					Port: jsii.Number(123),
@@ -226,7 +226,7 @@ import (
 //   						// the properties below are optional
 //   						SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   							Match: &SubjectAlternativeNameMatchersProperty{
-//   								Exact: []*string{
+//   								Exact: &[]*string{
 //   									jsii.String("exact"),
 //   								},
 //   							},
@@ -242,7 +242,7 @@ import (
 //
 //   					// the properties below are optional
 //   					Format: &LoggingFormatProperty{
-//   						Json: []interface{}{
+//   						Json: &[]interface{}{
 //   							&JsonFormatRefProperty{
 //   								Key: jsii.String("key"),
 //   								Value: jsii.String("value"),
@@ -259,7 +259,7 @@ import (
 //   				ServiceName: jsii.String("serviceName"),
 //
 //   				// the properties below are optional
-//   				Attributes: []interface{}{
+//   				Attributes: &[]interface{}{
 //   					&AwsCloudMapInstanceAttributeProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -279,7 +279,7 @@ import (
 //
 //   	// the properties below are optional
 //   	MeshOwner: jsii.String("meshOwner"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

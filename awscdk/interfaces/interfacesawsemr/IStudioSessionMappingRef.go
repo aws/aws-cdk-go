@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StudioSessionMapping.
-// Experimental.
 type IStudioSessionMappingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StudioSessionMapping resource.
-	// Experimental.
 	StudioSessionMappingRef() *StudioSessionMappingReference
 }
 

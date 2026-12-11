@@ -12,7 +12,7 @@ package awsssm
 //
 //   targetsProperty := &TargetsProperty{
 //   	Key: jsii.String("key"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

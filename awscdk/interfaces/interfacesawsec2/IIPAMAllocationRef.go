@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPAMAllocation.
-// Experimental.
 type IIPAMAllocationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPAMAllocation resource.
-	// Experimental.
 	IpamAllocationRef() *IPAMAllocationReference
 }
 

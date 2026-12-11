@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   queryGenerationTableProperty := &QueryGenerationTableProperty{
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&QueryGenerationColumnProperty{
 //   			Description: jsii.String("description"),
 //   			Inclusion: jsii.String("inclusion"),

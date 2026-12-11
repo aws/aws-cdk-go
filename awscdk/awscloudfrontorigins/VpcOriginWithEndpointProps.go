@@ -29,7 +29,7 @@ import (
 //   	OriginPath: jsii.String("originPath"),
 //   	OriginShieldEnabled: jsii.Boolean(false),
 //   	OriginShieldRegion: jsii.String("originShieldRegion"),
-//   	OriginSslProtocols: []OriginSslPolicy{
+//   	OriginSslProtocols: &[]OriginSslPolicy{
 //   		awscdk.Aws_cloudfront.OriginSslPolicy_SSL_V3,
 //   	},
 //   	ProtocolPolicy: awscdk.*Aws_cloudfront.OriginProtocolPolicy_HTTP_ONLY,

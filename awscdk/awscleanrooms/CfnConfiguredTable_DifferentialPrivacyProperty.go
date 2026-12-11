@@ -15,7 +15,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   differentialPrivacyProperty := &DifferentialPrivacyProperty{
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&DifferentialPrivacyColumnProperty{
 //   			Name: jsii.String("name"),
 //   		},

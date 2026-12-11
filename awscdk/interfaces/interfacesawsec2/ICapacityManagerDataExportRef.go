@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CapacityManagerDataExport.
-// Experimental.
 type ICapacityManagerDataExportRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CapacityManagerDataExport resource.
-	// Experimental.
 	CapacityManagerDataExportRef() *CapacityManagerDataExportReference
 }
 

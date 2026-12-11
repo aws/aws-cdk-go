@@ -24,7 +24,7 @@ import (
 //   	DomainConfigurationName: jsii.String("domainConfigurationName"),
 //   	DomainConfigurationStatus: jsii.String("domainConfigurationStatus"),
 //   	DomainName: jsii.String("domainName"),
-//   	ServerCertificateArns: []*string{
+//   	ServerCertificateArns: &[]*string{
 //   		jsii.String("serverCertificateArns"),
 //   	},
 //   	ServerCertificateConfig: &ServerCertificateConfigProperty{
@@ -33,7 +33,7 @@ import (
 //   		OcspLambdaArn: jsii.String("ocspLambdaArn"),
 //   	},
 //   	ServiceType: jsii.String("serviceType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

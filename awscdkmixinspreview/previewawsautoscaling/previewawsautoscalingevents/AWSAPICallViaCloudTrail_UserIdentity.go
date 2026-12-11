@@ -9,19 +9,19 @@ package previewawsautoscalingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   userIdentity := &UserIdentity{
-//   	AccessKeyId: []*string{
+//   	AccessKeyId: &[]*string{
 //   		jsii.String("accessKeyId"),
 //   	},
-//   	AccountId: []*string{
+//   	AccountId: &[]*string{
 //   		jsii.String("accountId"),
 //   	},
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	PrincipalId: []*string{
+//   	PrincipalId: &[]*string{
 //   		jsii.String("principalId"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

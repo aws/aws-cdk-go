@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ComputationModel.
-// Experimental.
 type IComputationModelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ComputationModel resource.
-	// Experimental.
 	ComputationModelRef() *ComputationModelReference
 }
 

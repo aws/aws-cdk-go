@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Domain.
-// Experimental.
 type IDomainRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Domain resource.
-	// Experimental.
 	DomainRef() *DomainReference
 }
 

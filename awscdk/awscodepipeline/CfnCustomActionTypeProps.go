@@ -25,7 +25,7 @@ import (
 //   	Version: jsii.String("version"),
 //
 //   	// the properties below are optional
-//   	ConfigurationProperties: []interface{}{
+//   	ConfigurationProperties: &[]interface{}{
 //   		&ConfigurationPropertiesProperty{
 //   			Key: jsii.Boolean(false),
 //   			Name: jsii.String("name"),
@@ -44,7 +44,7 @@ import (
 //   		RevisionUrlTemplate: jsii.String("revisionUrlTemplate"),
 //   		ThirdPartyConfigurationUrl: jsii.String("thirdPartyConfigurationUrl"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

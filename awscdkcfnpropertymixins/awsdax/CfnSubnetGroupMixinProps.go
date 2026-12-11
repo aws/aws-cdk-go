@@ -11,7 +11,7 @@ package awsdax
 //   cfnSubnetGroupMixinProps := &CfnSubnetGroupMixinProps{
 //   	Description: jsii.String("description"),
 //   	SubnetGroupName: jsii.String("subnetGroupName"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

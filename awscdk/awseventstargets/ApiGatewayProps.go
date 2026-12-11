@@ -35,7 +35,7 @@ import (
 //   	Path: jsii.String("/*/test"),
 //   	Method: jsii.String("GET"),
 //   	Stage: jsii.String("prod"),
-//   	PathParameterValues: []*string{
+//   	PathParameterValues: &[]*string{
 //   		jsii.String("path-value"),
 //   	},
 //   	HeaderParameters: map[string]*string{

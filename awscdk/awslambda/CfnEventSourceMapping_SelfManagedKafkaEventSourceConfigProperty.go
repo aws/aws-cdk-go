@@ -12,7 +12,7 @@ package awslambda
 //   	ConsumerGroupId: jsii.String("consumerGroupId"),
 //   	ConsumptionMode: jsii.String("consumptionMode"),
 //   	SchemaRegistryConfig: &SchemaRegistryConfigProperty{
-//   		AccessConfigs: []interface{}{
+//   		AccessConfigs: &[]interface{}{
 //   			&SchemaRegistryAccessConfigProperty{
 //   				Type: jsii.String("type"),
 //   				Uri: jsii.String("uri"),
@@ -20,7 +20,7 @@ package awslambda
 //   		},
 //   		EventRecordFormat: jsii.String("eventRecordFormat"),
 //   		SchemaRegistryUri: jsii.String("schemaRegistryUri"),
-//   		SchemaValidationConfigs: []interface{}{
+//   		SchemaValidationConfigs: &[]interface{}{
 //   			&SchemaValidationConfigProperty{
 //   				Attribute: jsii.String("attribute"),
 //   			},

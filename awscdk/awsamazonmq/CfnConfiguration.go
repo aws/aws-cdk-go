@@ -29,7 +29,7 @@ import (
 //   	Data: jsii.String("data"),
 //   	Description: jsii.String("description"),
 //   	EngineVersion: jsii.String("engineVersion"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

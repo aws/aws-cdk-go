@@ -14,7 +14,7 @@ package awsappconfig
 //   	DeletionProtectionCheck: awscdk.Aws_appconfig.DeletionProtectionCheck_ACCOUNT_DEFAULT,
 //   	Description: jsii.String("description"),
 //   	EnvironmentName: jsii.String("environmentName"),
-//   	Monitors: []Monitor{
+//   	Monitors: &[]Monitor{
 //   		monitor,
 //   	},
 //   }

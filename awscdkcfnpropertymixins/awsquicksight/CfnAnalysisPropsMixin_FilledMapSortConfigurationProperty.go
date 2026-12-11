@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   filledMapSortConfigurationProperty := &FilledMapSortConfigurationProperty{
-//   	CategorySort: []interface{}{
+//   	CategorySort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				AggregationFunction: &AggregationFunctionProperty{

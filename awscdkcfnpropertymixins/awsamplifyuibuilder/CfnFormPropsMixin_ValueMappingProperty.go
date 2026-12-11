@@ -18,7 +18,7 @@ package awsamplifyuibuilder
 //   			Field: jsii.String("field"),
 //   			Property: jsii.String("property"),
 //   		},
-//   		Concat: []interface{}{
+//   		Concat: &[]interface{}{
 //   			formInputValuePropertyProperty_,
 //   		},
 //   		Value: jsii.String("value"),
@@ -28,7 +28,7 @@ package awsamplifyuibuilder
 //   			Field: jsii.String("field"),
 //   			Property: jsii.String("property"),
 //   		},
-//   		Concat: []interface{}{
+//   		Concat: &[]interface{}{
 //   			formInputValuePropertyProperty_,
 //   		},
 //   		Value: jsii.String("value"),

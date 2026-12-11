@@ -32,17 +32,17 @@ import (
 //
 //   cfnCrossAccountAttachmentPropsMixin := awscdkcfnpropertymixins.Aws_globalaccelerator.NewCfnCrossAccountAttachmentPropsMixin(&CfnCrossAccountAttachmentMixinProps{
 //   	Name: jsii.String("name"),
-//   	Principals: []*string{
+//   	Principals: &[]*string{
 //   		jsii.String("principals"),
 //   	},
-//   	Resources: []interface{}{
+//   	Resources: &[]interface{}{
 //   		&ResourceProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			EndpointId: jsii.String("endpointId"),
 //   			Region: jsii.String("region"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

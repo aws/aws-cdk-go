@@ -20,6 +20,10 @@ package awsroute53
 //   		// the properties below are optional
 //   		EvaluateTargetHealth: jsii.Boolean(false),
 //   	},
+//   	AzAffinity: &AZAffinityProperty{
+//   		LocationId: jsii.String("locationId"),
+//   		LocationType: jsii.String("locationType"),
+//   	},
 //   	CidrRoutingConfig: &CidrRoutingConfigProperty{
 //   		CollectionId: jsii.String("collectionId"),
 //   		LocationName: jsii.String("locationName"),
@@ -36,7 +40,7 @@ package awsroute53
 //   	HostedZoneName: jsii.String("hostedZoneName"),
 //   	MultiValueAnswer: jsii.Boolean(false),
 //   	Region: jsii.String("region"),
-//   	ResourceRecords: []*string{
+//   	ResourceRecords: &[]*string{
 //   		jsii.String("resourceRecords"),
 //   	},
 //   	SetIdentifier: jsii.String("setIdentifier"),
@@ -100,6 +104,9 @@ type CfnRecordSetProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-recordset.html#cfn-route53-recordset-aliastarget
 	//
 	AliasTarget interface{} `field:"optional" json:"aliasTarget" yaml:"aliasTarget"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-recordset.html#cfn-route53-recordset-azaffinity
+	//
+	AzAffinity interface{} `field:"optional" json:"azAffinity" yaml:"azAffinity"`
 	// The object that is specified in resource record set object when you are linking a resource record set to a CIDR location.
 	//
 	// A `LocationName` with an asterisk “*” can be used to create a default CIDR record. `CollectionId` is still required for default record.

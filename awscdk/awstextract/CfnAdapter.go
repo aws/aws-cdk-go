@@ -20,14 +20,14 @@ import (
 //
 //   cfnAdapter := awscdk.Aws_textract.NewCfnAdapter(this, jsii.String("MyCfnAdapter"), &CfnAdapterProps{
 //   	AdapterName: jsii.String("adapterName"),
-//   	FeatureTypes: []*string{
+//   	FeatureTypes: &[]*string{
 //   		jsii.String("featureTypes"),
 //   	},
 //
 //   	// the properties below are optional
 //   	AutoUpdate: jsii.String("autoUpdate"),
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

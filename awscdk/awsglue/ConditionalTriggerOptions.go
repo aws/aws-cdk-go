@@ -12,11 +12,11 @@ package awsglue
 //   var condition Condition
 //
 //   conditionalTriggerOptions := &ConditionalTriggerOptions{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		action,
 //   	},
 //   	Predicate: &Predicate{
-//   		Conditions: []Condition{
+//   		Conditions: &[]Condition{
 //   			condition,
 //   		},
 //   		Logical: awscdk.Aws_glue.PredicateLogical_AND,

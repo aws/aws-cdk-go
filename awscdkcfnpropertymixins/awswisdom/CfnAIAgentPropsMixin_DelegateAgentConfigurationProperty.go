@@ -12,7 +12,7 @@ package awswisdom
 //   		ApplicationId: jsii.String("applicationId"),
 //   	},
 //   	Instruction: &MultiAgentInstructionProperty{
-//   		Examples: []*string{
+//   		Examples: &[]*string{
 //   			jsii.String("examples"),
 //   		},
 //   		Instruction: jsii.String("instruction"),

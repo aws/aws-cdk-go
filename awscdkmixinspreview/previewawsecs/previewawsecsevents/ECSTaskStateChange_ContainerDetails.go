@@ -9,72 +9,72 @@ package previewawsecsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   containerDetails := &ContainerDetails{
-//   	ContainerArn: []*string{
+//   	ContainerArn: &[]*string{
 //   		jsii.String("containerArn"),
 //   	},
-//   	Cpu: []*string{
+//   	Cpu: &[]*string{
 //   		jsii.String("cpu"),
 //   	},
-//   	ExitCode: []*string{
+//   	ExitCode: &[]*string{
 //   		jsii.String("exitCode"),
 //   	},
-//   	GpuIds: []*string{
+//   	GpuIds: &[]*string{
 //   		jsii.String("gpuIds"),
 //   	},
-//   	Image: []*string{
+//   	Image: &[]*string{
 //   		jsii.String("image"),
 //   	},
-//   	ImageDigest: []*string{
+//   	ImageDigest: &[]*string{
 //   		jsii.String("imageDigest"),
 //   	},
-//   	LastStatus: []*string{
+//   	LastStatus: &[]*string{
 //   		jsii.String("lastStatus"),
 //   	},
-//   	Memory: []*string{
+//   	Memory: &[]*string{
 //   		jsii.String("memory"),
 //   	},
-//   	MemoryReservation: []*string{
+//   	MemoryReservation: &[]*string{
 //   		jsii.String("memoryReservation"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	NetworkBindings: []NetworkBindingDetails{
+//   	NetworkBindings: &[]NetworkBindingDetails{
 //   		&NetworkBindingDetails{
-//   			BindIp: []*string{
+//   			BindIp: &[]*string{
 //   				jsii.String("bindIp"),
 //   			},
-//   			ContainerPort: []*string{
+//   			ContainerPort: &[]*string{
 //   				jsii.String("containerPort"),
 //   			},
-//   			HostPort: []*string{
+//   			HostPort: &[]*string{
 //   				jsii.String("hostPort"),
 //   			},
-//   			Protocol: []*string{
+//   			Protocol: &[]*string{
 //   				jsii.String("protocol"),
 //   			},
 //   		},
 //   	},
-//   	NetworkInterfaces: []NetworkInterfaceDetails{
+//   	NetworkInterfaces: &[]NetworkInterfaceDetails{
 //   		&NetworkInterfaceDetails{
-//   			AttachmentId: []*string{
+//   			AttachmentId: &[]*string{
 //   				jsii.String("attachmentId"),
 //   			},
-//   			Ipv6Address: []*string{
+//   			Ipv6Address: &[]*string{
 //   				jsii.String("ipv6Address"),
 //   			},
-//   			PrivateIpv4Address: []*string{
+//   			PrivateIpv4Address: &[]*string{
 //   				jsii.String("privateIpv4Address"),
 //   			},
 //   		},
 //   	},
-//   	Reason: []*string{
+//   	Reason: &[]*string{
 //   		jsii.String("reason"),
 //   	},
-//   	RuntimeId: []*string{
+//   	RuntimeId: &[]*string{
 //   		jsii.String("runtimeId"),
 //   	},
-//   	TaskArn: []*string{
+//   	TaskArn: &[]*string{
 //   		jsii.String("taskArn"),
 //   	},
 //   }

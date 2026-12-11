@@ -10,7 +10,7 @@ package awsbedrockagentcore
 //
 //   gatewayOAuth2IdentityBinding := &GatewayOAuth2IdentityBinding{
 //   	ProviderArn: jsii.String("providerArn"),
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   	SecretArn: jsii.String("secretArn"),

@@ -26,7 +26,7 @@ import (
 //   	CreatedAt: jsii.String("createdAt"),
 //   	Description: jsii.String("description"),
 //   	LastUpdatedAt: jsii.String("lastUpdatedAt"),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

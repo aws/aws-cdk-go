@@ -15,7 +15,7 @@ package awsamazonmq
 //   	EngineType: jsii.String("engineType"),
 //   	EngineVersion: jsii.String("engineVersion"),
 //   	Name: jsii.String("name"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

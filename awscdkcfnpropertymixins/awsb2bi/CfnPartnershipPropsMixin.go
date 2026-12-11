@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnPartnershipPropsMixin := awscdkcfnpropertymixins.Aws_b2bi.NewCfnPartnershipPropsMixin(&CfnPartnershipMixinProps{
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	CapabilityOptions: &CapabilityOptionsProperty{
@@ -77,7 +77,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	Phone: jsii.String("phone"),
 //   	ProfileId: jsii.String("profileId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

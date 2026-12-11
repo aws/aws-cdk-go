@@ -14,7 +14,7 @@ package awsbedrockagentcore
 //   	},
 //
 //   	// the properties below are optional
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&FilterProperty{
 //   			Key: jsii.String("key"),
 //   			Operator: jsii.String("operator"),

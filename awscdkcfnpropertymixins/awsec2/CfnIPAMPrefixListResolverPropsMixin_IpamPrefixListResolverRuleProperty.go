@@ -11,7 +11,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ipamPrefixListResolverRuleProperty := &IpamPrefixListResolverRuleProperty{
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&IpamPrefixListResolverRuleConditionProperty{
 //   			Cidr: jsii.String("cidr"),
 //   			IpamPoolId: jsii.String("ipamPoolId"),

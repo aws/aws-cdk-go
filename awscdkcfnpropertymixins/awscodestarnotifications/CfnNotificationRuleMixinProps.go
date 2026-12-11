@@ -12,7 +12,7 @@ package awscodestarnotifications
 //   	CreatedBy: jsii.String("createdBy"),
 //   	DetailType: jsii.String("detailType"),
 //   	EventTypeId: jsii.String("eventTypeId"),
-//   	EventTypeIds: []*string{
+//   	EventTypeIds: &[]*string{
 //   		jsii.String("eventTypeIds"),
 //   	},
 //   	Name: jsii.String("name"),
@@ -22,7 +22,7 @@ package awscodestarnotifications
 //   		"tagsKey": jsii.String("tags"),
 //   	},
 //   	TargetAddress: jsii.String("targetAddress"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			TargetAddress: jsii.String("targetAddress"),
 //   			TargetType: jsii.String("targetType"),

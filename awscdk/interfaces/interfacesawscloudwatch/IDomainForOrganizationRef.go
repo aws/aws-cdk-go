@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainForOrganization.
-// Experimental.
 type IDomainForOrganizationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainForOrganization resource.
-	// Experimental.
 	DomainForOrganizationRef() *DomainForOrganizationReference
 }
 

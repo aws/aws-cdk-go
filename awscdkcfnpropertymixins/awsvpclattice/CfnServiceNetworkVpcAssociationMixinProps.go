@@ -14,16 +14,16 @@ import (
 //   cfnServiceNetworkVpcAssociationMixinProps := &CfnServiceNetworkVpcAssociationMixinProps{
 //   	DnsOptions: &DnsOptionsProperty{
 //   		PrivateDnsPreference: jsii.String("privateDnsPreference"),
-//   		PrivateDnsSpecifiedDomains: []*string{
+//   		PrivateDnsSpecifiedDomains: &[]*string{
 //   			jsii.String("privateDnsSpecifiedDomains"),
 //   		},
 //   	},
 //   	PrivateDnsEnabled: jsii.Boolean(false),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	ServiceNetworkIdentifier: jsii.String("serviceNetworkIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

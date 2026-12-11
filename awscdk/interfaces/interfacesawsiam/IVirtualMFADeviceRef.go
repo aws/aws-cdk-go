@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VirtualMFADevice.
-// Experimental.
 type IVirtualMFADeviceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VirtualMFADevice resource.
-	// Experimental.
 	VirtualMfaDeviceRef() *VirtualMFADeviceReference
 }
 

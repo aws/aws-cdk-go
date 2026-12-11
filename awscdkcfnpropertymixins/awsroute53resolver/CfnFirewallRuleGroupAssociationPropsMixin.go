@@ -25,7 +25,7 @@ import (
 //   	MutationProtection: jsii.String("mutationProtection"),
 //   	Name: jsii.String("name"),
 //   	Priority: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -11,7 +11,7 @@ package awscloudformation
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   targetFiltersProperty := &TargetFiltersProperty{
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&HookTargetProperty{
 //   			Action: jsii.String("action"),
 //   			InvocationPoint: jsii.String("invocationPoint"),
@@ -20,13 +20,13 @@ package awscloudformation
 //   	},
 //
 //   	// the properties below are optional
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
-//   	InvocationPoints: []*string{
+//   	InvocationPoints: &[]*string{
 //   		jsii.String("invocationPoints"),
 //   	},
-//   	TargetNames: []*string{
+//   	TargetNames: &[]*string{
 //   		jsii.String("targetNames"),
 //   	},
 //   }

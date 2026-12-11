@@ -9,13 +9,13 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   mathType := &MathType{
-//   	Attribute: []*string{
+//   	Attribute: &[]*string{
 //   		jsii.String("attribute"),
 //   	},
-//   	Math: []*string{
+//   	Math: &[]*string{
 //   		jsii.String("math"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
 //   }

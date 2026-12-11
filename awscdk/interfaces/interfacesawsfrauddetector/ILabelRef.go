@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Label.
-// Experimental.
 type ILabelRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Label resource.
-	// Experimental.
 	LabelRef() *LabelReference
 }
 

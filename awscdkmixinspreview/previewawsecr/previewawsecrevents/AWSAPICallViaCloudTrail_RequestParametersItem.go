@@ -9,7 +9,7 @@ package previewawsecrevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   requestParametersItem := &RequestParametersItem{
-//   	ImageTag: []*string{
+//   	ImageTag: &[]*string{
 //   		jsii.String("imageTag"),
 //   	},
 //   }

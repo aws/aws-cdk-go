@@ -17,12 +17,12 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	IpamId: jsii.String("ipamId"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&IpamPrefixListResolverRuleProperty{
 //   			RuleType: jsii.String("ruleType"),
 //
 //   			// the properties below are optional
-//   			Conditions: []interface{}{
+//   			Conditions: &[]interface{}{
 //   				&IpamPrefixListResolverRuleConditionProperty{
 //   					Operation: jsii.String("operation"),
 //
@@ -43,7 +43,7 @@ import (
 //   			StaticCidr: jsii.String("staticCidr"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

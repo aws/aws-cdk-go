@@ -28,7 +28,7 @@ package awswafv2
 //
 //   challengeActionProperty := &ChallengeActionProperty{
 //   	CustomRequestHandling: &CustomRequestHandlingProperty{
-//   		InsertHeaders: []interface{}{
+//   		InsertHeaders: &[]interface{}{
 //   			&CustomHTTPHeaderProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),

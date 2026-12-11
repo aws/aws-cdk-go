@@ -14,7 +14,7 @@ import (
 //   cfnStreamConsumerMixinProps := &CfnStreamConsumerMixinProps{
 //   	ConsumerName: jsii.String("consumerName"),
 //   	StreamArn: jsii.String("streamArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

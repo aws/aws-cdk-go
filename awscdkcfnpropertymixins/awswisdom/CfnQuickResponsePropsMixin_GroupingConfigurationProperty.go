@@ -10,7 +10,7 @@ package awswisdom
 //
 //   groupingConfigurationProperty := &GroupingConfigurationProperty{
 //   	Criteria: jsii.String("criteria"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

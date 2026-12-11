@@ -11,7 +11,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   availabilityZoneAddress := &AvailabilityZoneAddress{
-//   	AllocationIds: []*string{
+//   	AllocationIds: &[]*string{
 //   		jsii.String("allocationIds"),
 //   	},
 //

@@ -16,7 +16,7 @@ package awsiotfleetwise
 //   		FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		AssignedValue: jsii.String("assignedValue"),
@@ -30,7 +30,7 @@ package awsiotfleetwise
 //   		FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		AssignedValue: jsii.String("assignedValue"),
@@ -51,7 +51,7 @@ package awsiotfleetwise
 //   		FullyQualifiedName: jsii.String("fullyQualifiedName"),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		Description: jsii.String("description"),

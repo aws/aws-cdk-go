@@ -19,7 +19,7 @@ package awsses
 //   			},
 //   			Attribute: jsii.String("attribute"),
 //   			IsInAddressList: &RuleIsInAddressListProperty{
-//   				AddressLists: []*string{
+//   				AddressLists: &[]*string{
 //   					jsii.String("addressLists"),
 //   				},
 //   				Attribute: jsii.String("attribute"),
@@ -29,7 +29,7 @@ package awsses
 //   	},
 //   	DmarcExpression: &RuleDmarcExpressionProperty{
 //   		Operator: jsii.String("operator"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
@@ -38,7 +38,7 @@ package awsses
 //   			Attribute: jsii.String("attribute"),
 //   		},
 //   		Operator: jsii.String("operator"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
@@ -60,7 +60,7 @@ package awsses
 //   			MimeHeaderAttribute: jsii.String("mimeHeaderAttribute"),
 //   		},
 //   		Operator: jsii.String("operator"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
@@ -73,7 +73,7 @@ package awsses
 //   			Attribute: jsii.String("attribute"),
 //   		},
 //   		Operator: jsii.String("operator"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

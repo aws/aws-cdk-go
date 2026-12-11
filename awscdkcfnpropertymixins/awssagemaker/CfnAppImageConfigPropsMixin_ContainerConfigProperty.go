@@ -9,13 +9,13 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   containerConfigProperty := &ContainerConfigProperty{
-//   	ContainerArguments: []*string{
+//   	ContainerArguments: &[]*string{
 //   		jsii.String("containerArguments"),
 //   	},
-//   	ContainerEntrypoint: []*string{
+//   	ContainerEntrypoint: &[]*string{
 //   		jsii.String("containerEntrypoint"),
 //   	},
-//   	ContainerEnvironmentVariables: []interface{}{
+//   	ContainerEnvironmentVariables: &[]interface{}{
 //   		&CustomImageContainerEnvironmentVariableProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

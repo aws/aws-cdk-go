@@ -12,219 +12,219 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eCSTaskStateChangeProps := &ECSTaskStateChangeProps{
-//   	Attachments: []AttachmentDetails{
+//   	Attachments: &[]AttachmentDetails{
 //   		&AttachmentDetails{
 //   			Details: &Details{
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
-//   				Value: []*string{
+//   				Value: &[]*string{
 //   					jsii.String("value"),
 //   				},
 //   			},
-//   			Id: []*string{
+//   			Id: &[]*string{
 //   				jsii.String("id"),
 //   			},
-//   			Status: []*string{
+//   			Status: &[]*string{
 //   				jsii.String("status"),
 //   			},
-//   			Type: []*string{
+//   			Type: &[]*string{
 //   				jsii.String("type"),
 //   			},
 //   		},
 //   	},
-//   	Attributes: []AttributesDetails{
+//   	Attributes: &[]AttributesDetails{
 //   		&AttributesDetails{
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
-//   	ClusterArn: []*string{
+//   	ClusterArn: &[]*string{
 //   		jsii.String("clusterArn"),
 //   	},
-//   	Connectivity: []*string{
+//   	Connectivity: &[]*string{
 //   		jsii.String("connectivity"),
 //   	},
-//   	ConnectivityAt: []*string{
+//   	ConnectivityAt: &[]*string{
 //   		jsii.String("connectivityAt"),
 //   	},
-//   	ContainerInstanceArn: []*string{
+//   	ContainerInstanceArn: &[]*string{
 //   		jsii.String("containerInstanceArn"),
 //   	},
-//   	Containers: []ContainerDetails{
+//   	Containers: &[]ContainerDetails{
 //   		&ContainerDetails{
-//   			ContainerArn: []*string{
+//   			ContainerArn: &[]*string{
 //   				jsii.String("containerArn"),
 //   			},
-//   			Cpu: []*string{
+//   			Cpu: &[]*string{
 //   				jsii.String("cpu"),
 //   			},
-//   			ExitCode: []*string{
+//   			ExitCode: &[]*string{
 //   				jsii.String("exitCode"),
 //   			},
-//   			GpuIds: []*string{
+//   			GpuIds: &[]*string{
 //   				jsii.String("gpuIds"),
 //   			},
-//   			Image: []*string{
+//   			Image: &[]*string{
 //   				jsii.String("image"),
 //   			},
-//   			ImageDigest: []*string{
+//   			ImageDigest: &[]*string{
 //   				jsii.String("imageDigest"),
 //   			},
-//   			LastStatus: []*string{
+//   			LastStatus: &[]*string{
 //   				jsii.String("lastStatus"),
 //   			},
-//   			Memory: []*string{
+//   			Memory: &[]*string{
 //   				jsii.String("memory"),
 //   			},
-//   			MemoryReservation: []*string{
+//   			MemoryReservation: &[]*string{
 //   				jsii.String("memoryReservation"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
-//   			NetworkBindings: []NetworkBindingDetails{
+//   			NetworkBindings: &[]NetworkBindingDetails{
 //   				&NetworkBindingDetails{
-//   					BindIp: []*string{
+//   					BindIp: &[]*string{
 //   						jsii.String("bindIp"),
 //   					},
-//   					ContainerPort: []*string{
+//   					ContainerPort: &[]*string{
 //   						jsii.String("containerPort"),
 //   					},
-//   					HostPort: []*string{
+//   					HostPort: &[]*string{
 //   						jsii.String("hostPort"),
 //   					},
-//   					Protocol: []*string{
+//   					Protocol: &[]*string{
 //   						jsii.String("protocol"),
 //   					},
 //   				},
 //   			},
-//   			NetworkInterfaces: []NetworkInterfaceDetails{
+//   			NetworkInterfaces: &[]NetworkInterfaceDetails{
 //   				&NetworkInterfaceDetails{
-//   					AttachmentId: []*string{
+//   					AttachmentId: &[]*string{
 //   						jsii.String("attachmentId"),
 //   					},
-//   					Ipv6Address: []*string{
+//   					Ipv6Address: &[]*string{
 //   						jsii.String("ipv6Address"),
 //   					},
-//   					PrivateIpv4Address: []*string{
+//   					PrivateIpv4Address: &[]*string{
 //   						jsii.String("privateIpv4Address"),
 //   					},
 //   				},
 //   			},
-//   			Reason: []*string{
+//   			Reason: &[]*string{
 //   				jsii.String("reason"),
 //   			},
-//   			RuntimeId: []*string{
+//   			RuntimeId: &[]*string{
 //   				jsii.String("runtimeId"),
 //   			},
-//   			TaskArn: []*string{
+//   			TaskArn: &[]*string{
 //   				jsii.String("taskArn"),
 //   			},
 //   		},
 //   	},
-//   	Cpu: []*string{
+//   	Cpu: &[]*string{
 //   		jsii.String("cpu"),
 //   	},
-//   	CreatedAt: []*string{
+//   	CreatedAt: &[]*string{
 //   		jsii.String("createdAt"),
 //   	},
-//   	DesiredStatus: []*string{
+//   	DesiredStatus: &[]*string{
 //   		jsii.String("desiredStatus"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExecutionStoppedAt: []*string{
+//   	ExecutionStoppedAt: &[]*string{
 //   		jsii.String("executionStoppedAt"),
 //   	},
-//   	Group: []*string{
+//   	Group: &[]*string{
 //   		jsii.String("group"),
 //   	},
-//   	LastStatus: []*string{
+//   	LastStatus: &[]*string{
 //   		jsii.String("lastStatus"),
 //   	},
-//   	LaunchType: []*string{
+//   	LaunchType: &[]*string{
 //   		jsii.String("launchType"),
 //   	},
-//   	Memory: []*string{
+//   	Memory: &[]*string{
 //   		jsii.String("memory"),
 //   	},
 //   	Overrides: &Overrides{
-//   		ContainerOverrides: []OverridesItem{
+//   		ContainerOverrides: &[]OverridesItem{
 //   			&OverridesItem{
-//   				Command: []*string{
+//   				Command: &[]*string{
 //   					jsii.String("command"),
 //   				},
-//   				Cpu: []*string{
+//   				Cpu: &[]*string{
 //   					jsii.String("cpu"),
 //   				},
-//   				Environment: []map[string]*string{
+//   				Environment: &[]map[string]*string{
 //   					map[string]*string{
 //   						"environmentKey": jsii.String("environment"),
 //   					},
 //   				},
-//   				Memory: []*string{
+//   				Memory: &[]*string{
 //   					jsii.String("memory"),
 //   				},
-//   				Name: []*string{
+//   				Name: &[]*string{
 //   					jsii.String("name"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	PlatformVersion: []*string{
+//   	PlatformVersion: &[]*string{
 //   		jsii.String("platformVersion"),
 //   	},
-//   	PullStartedAt: []*string{
+//   	PullStartedAt: &[]*string{
 //   		jsii.String("pullStartedAt"),
 //   	},
-//   	PullStoppedAt: []*string{
+//   	PullStoppedAt: &[]*string{
 //   		jsii.String("pullStoppedAt"),
 //   	},
-//   	StartedAt: []*string{
+//   	StartedAt: &[]*string{
 //   		jsii.String("startedAt"),
 //   	},
-//   	StartedBy: []*string{
+//   	StartedBy: &[]*string{
 //   		jsii.String("startedBy"),
 //   	},
-//   	StopCode: []*string{
+//   	StopCode: &[]*string{
 //   		jsii.String("stopCode"),
 //   	},
-//   	StoppedAt: []*string{
+//   	StoppedAt: &[]*string{
 //   		jsii.String("stoppedAt"),
 //   	},
-//   	StoppedReason: []*string{
+//   	StoppedReason: &[]*string{
 //   		jsii.String("stoppedReason"),
 //   	},
-//   	StoppingAt: []*string{
+//   	StoppingAt: &[]*string{
 //   		jsii.String("stoppingAt"),
 //   	},
-//   	TaskArn: []*string{
+//   	TaskArn: &[]*string{
 //   		jsii.String("taskArn"),
 //   	},
-//   	TaskDefinitionArn: []*string{
+//   	TaskDefinitionArn: &[]*string{
 //   		jsii.String("taskDefinitionArn"),
 //   	},
-//   	UpdatedAt: []*string{
+//   	UpdatedAt: &[]*string{
 //   		jsii.String("updatedAt"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

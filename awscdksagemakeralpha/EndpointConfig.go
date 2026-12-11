@@ -20,7 +20,7 @@ import (
 //
 //
 //   endpointConfig := sagemaker.NewEndpointConfig(this, jsii.String("EndpointConfig"), &EndpointConfigProps{
-//   	InstanceProductionVariants: []InstanceProductionVariantProps{
+//   	InstanceProductionVariants: &[]InstanceProductionVariantProps{
 //   		&InstanceProductionVariantProps{
 //   			Model: modelA,
 //   			VariantName: jsii.String("modelA"),

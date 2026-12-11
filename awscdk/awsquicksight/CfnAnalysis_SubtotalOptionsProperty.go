@@ -11,7 +11,7 @@ package awsquicksight
 //   subtotalOptionsProperty := &SubtotalOptionsProperty{
 //   	CustomLabel: jsii.String("customLabel"),
 //   	FieldLevel: jsii.String("fieldLevel"),
-//   	FieldLevelOptions: []interface{}{
+//   	FieldLevelOptions: &[]interface{}{
 //   		&PivotTableFieldSubtotalOptionsProperty{
 //   			FieldId: jsii.String("fieldId"),
 //   		},
@@ -76,7 +76,7 @@ package awsquicksight
 //   		VerticalTextAlignment: jsii.String("verticalTextAlignment"),
 //   		Visibility: jsii.String("visibility"),
 //   	},
-//   	StyleTargets: []interface{}{
+//   	StyleTargets: &[]interface{}{
 //   		&TableStyleTargetProperty{
 //   			CellType: jsii.String("cellType"),
 //   		},

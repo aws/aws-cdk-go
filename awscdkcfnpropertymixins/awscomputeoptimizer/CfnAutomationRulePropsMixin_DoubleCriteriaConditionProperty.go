@@ -8,7 +8,7 @@ package awscomputeoptimizer
 //
 //   doubleCriteriaConditionProperty := &DoubleCriteriaConditionProperty{
 //   	Comparison: jsii.String("comparison"),
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

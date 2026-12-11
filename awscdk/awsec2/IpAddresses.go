@@ -23,7 +23,7 @@ import (
 //   	// 'subnetConfiguration' specifies the "subnet groups" to create.
 //   	// Every subnet group will have a subnet for each AZ, so this
 //   	// configuration will create `3 groups × 3 AZs = 9` subnets.
-//   	SubnetConfiguration: []SubnetConfiguration{
+//   	SubnetConfiguration: &[]SubnetConfiguration{
 //   		&SubnetConfiguration{
 //   			// 'subnetType' controls Internet access, as described above.
 //   			SubnetType: ec2.SubnetType_PUBLIC,

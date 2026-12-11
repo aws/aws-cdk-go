@@ -13,17 +13,17 @@ package awsbedrockagentcorealpha
 //   import "github.com/aws/aws-cdk-go/awsbedrockagentcorealpha"
 //
 //   apiGatewayToolConfiguration := &ApiGatewayToolConfiguration{
-//   	ToolFilters: []ApiGatewayToolFilter{
+//   	ToolFilters: &[]ApiGatewayToolFilter{
 //   		&ApiGatewayToolFilter{
 //   			FilterPath: jsii.String("filterPath"),
-//   			Methods: []ApiGatewayHttpMethod{
+//   			Methods: &[]ApiGatewayHttpMethod{
 //   				bedrock_agentcore_alpha.ApiGatewayHttpMethod_GET,
 //   			},
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	ToolOverrides: []ApiGatewayToolOverride{
+//   	ToolOverrides: &[]ApiGatewayToolOverride{
 //   		&ApiGatewayToolOverride{
 //   			Method: bedrock_agentcore_alpha.ApiGatewayHttpMethod_GET,
 //   			Name: jsii.String("name"),

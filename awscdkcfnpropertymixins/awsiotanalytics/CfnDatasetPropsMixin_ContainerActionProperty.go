@@ -15,7 +15,7 @@ package awsiotanalytics
 //   		ComputeType: jsii.String("computeType"),
 //   		VolumeSizeInGb: jsii.Number(123),
 //   	},
-//   	Variables: []interface{}{
+//   	Variables: &[]interface{}{
 //   		&VariableProperty{
 //   			DatasetContentVersionValue: &DatasetContentVersionValueProperty{
 //   				DatasetName: jsii.String("datasetName"),

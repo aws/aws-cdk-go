@@ -20,13 +20,13 @@ package awsiottwinmaker
 //   		Type: jsii.String("type"),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []interface{}{
+//   		AllowedValues: &[]interface{}{
 //   			&DataValueProperty{
 //   				BooleanValue: jsii.Boolean(false),
 //   				DoubleValue: jsii.Number(123),
 //   				Expression: jsii.String("expression"),
 //   				IntegerValue: jsii.Number(123),
-//   				ListValue: []interface{}{
+//   				ListValue: &[]interface{}{
 //   					dataValueProperty_,
 //   				},
 //   				LongValue: jsii.Number(123),
@@ -49,7 +49,7 @@ package awsiottwinmaker
 //   		DoubleValue: jsii.Number(123),
 //   		Expression: jsii.String("expression"),
 //   		IntegerValue: jsii.Number(123),
-//   		ListValue: []interface{}{
+//   		ListValue: &[]interface{}{
 //   			dataValueProperty_,
 //   		},
 //   		LongValue: jsii.Number(123),

@@ -13,10 +13,10 @@ package awsdatazone
 //   		AutoImportDataQualityResult: jsii.Boolean(false),
 //   		CatalogName: jsii.String("catalogName"),
 //   		DataAccessRole: jsii.String("dataAccessRole"),
-//   		RelationalFilterConfigurations: []interface{}{
+//   		RelationalFilterConfigurations: &[]interface{}{
 //   			&RelationalFilterConfigurationProperty{
 //   				DatabaseName: jsii.String("databaseName"),
-//   				FilterExpressions: []interface{}{
+//   				FilterExpressions: &[]interface{}{
 //   					&FilterExpressionProperty{
 //   						Expression: jsii.String("expression"),
 //   						Type: jsii.String("type"),
@@ -39,10 +39,10 @@ package awsdatazone
 //   				WorkgroupName: jsii.String("workgroupName"),
 //   			},
 //   		},
-//   		RelationalFilterConfigurations: []interface{}{
+//   		RelationalFilterConfigurations: &[]interface{}{
 //   			&RelationalFilterConfigurationProperty{
 //   				DatabaseName: jsii.String("databaseName"),
-//   				FilterExpressions: []interface{}{
+//   				FilterExpressions: &[]interface{}{
 //   					&FilterExpressionProperty{
 //   						Expression: jsii.String("expression"),
 //   						Type: jsii.String("type"),

@@ -16,7 +16,7 @@ import (
 //   	Vpc: Vpc,
 //   	InstanceType: InstanceType,
 //   	MachineImage: MachineImage,
-//   	BlockDevices: []BlockDevice{
+//   	BlockDevices: &[]BlockDevice{
 //   		&BlockDevice{
 //   			DeviceName: jsii.String("gp3-volume"),
 //   			Volume: autoscaling.BlockDeviceVolume_Ebs(jsii.Number(15), &EbsDeviceOptions{

@@ -10,15 +10,15 @@ package previewawsvoiceidevents
 //
 //   riskDetails := &RiskDetails{
 //   	KnownFraudsterRisk: &KnownFraudsterRisk{
-//   		GeneratedFraudsterId: []*string{
+//   		GeneratedFraudsterId: &[]*string{
 //   			jsii.String("generatedFraudsterId"),
 //   		},
-//   		RiskScore: []*string{
+//   		RiskScore: &[]*string{
 //   			jsii.String("riskScore"),
 //   		},
 //   	},
 //   	VoiceSpoofingRisk: &VoiceSpoofingRisk{
-//   		RiskScore: []*string{
+//   		RiskScore: &[]*string{
 //   			jsii.String("riskScore"),
 //   		},
 //   	},

@@ -26,13 +26,13 @@ package awsbedrockagentcore
 //   	GatewayName: jsii.String("my-gateway"),
 //   	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCognito(&CognitoAuthorizerProps{
 //   		UserPool: userPool,
-//   		AllowedClients: []IUserPoolClient{
+//   		AllowedClients: &[]IUserPoolClient{
 //   			userPoolClient,
 //   		},
-//   		AllowedAudiences: []*string{
+//   		AllowedAudiences: &[]*string{
 //   			jsii.String("audience1"),
 //   		},
-//   		AllowedScopes: []*string{
+//   		AllowedScopes: &[]*string{
 //   			jsii.String("read"),
 //   			jsii.String("write"),
 //   		},

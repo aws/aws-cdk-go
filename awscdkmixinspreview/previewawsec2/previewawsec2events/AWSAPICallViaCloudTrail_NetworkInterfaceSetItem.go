@@ -9,10 +9,10 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkInterfaceSetItem := &NetworkInterfaceSetItem{
-//   	DeviceIndex: []*string{
+//   	DeviceIndex: &[]*string{
 //   		jsii.String("deviceIndex"),
 //   	},
-//   	SubnetId: []*string{
+//   	SubnetId: &[]*string{
 //   		jsii.String("subnetId"),
 //   	},
 //   }

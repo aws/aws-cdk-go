@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataLakeSettings.
-// Experimental.
 type IDataLakeSettingsRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataLakeSettings resource.
-	// Experimental.
 	DataLakeSettingsRef() *DataLakeSettingsReference
 }
 

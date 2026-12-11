@@ -1,0 +1,72 @@
+package interfacesawsfsx
+
+import (
+	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
+
+	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces"
+	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces/interfacesawsfsx/internal"
+	"github.com/aws/constructs-go/constructs/v10"
+)
+
+// Indicates that this resource can be referenced as a ClusterPeer.
+type IClusterPeerRef interface {
+	constructs.IConstruct
+	interfaces.IEnvironmentAware
+	// A reference to a ClusterPeer resource.
+	ClusterPeerRef() *ClusterPeerReference
+}
+
+// The jsii proxy for IClusterPeerRef
+type jsiiProxy_IClusterPeerRef struct {
+	internal.Type__constructsIConstruct
+	internal.Type__interfacesIEnvironmentAware
+}
+
+func (i *jsiiProxy_IClusterPeerRef) With(mixins ...constructs.IMixin) constructs.IConstruct {
+	args := []interface{}{}
+	for _, a := range mixins {
+		args = append(args, a)
+	}
+
+	var returns constructs.IConstruct
+
+	_jsii_.Invoke(
+		i,
+		"with",
+		args,
+		&returns,
+	)
+
+	return returns
+}
+
+func (j *jsiiProxy_IClusterPeerRef) ClusterPeerRef() *ClusterPeerReference {
+	var returns *ClusterPeerReference
+	_jsii_.Get(
+		j,
+		"clusterPeerRef",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IClusterPeerRef) Env() *interfaces.ResourceEnvironment {
+	var returns *interfaces.ResourceEnvironment
+	_jsii_.Get(
+		j,
+		"env",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IClusterPeerRef) Node() constructs.Node {
+	var returns constructs.Node
+	_jsii_.Get(
+		j,
+		"node",
+		&returns,
+	)
+	return returns
+}
+

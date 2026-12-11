@@ -24,7 +24,7 @@ import (
 //
 //   cfnDomainNamePropsMixin := awscdkcfnpropertymixins.Aws_apigatewayv2.NewCfnDomainNamePropsMixin(&CfnDomainNameMixinProps{
 //   	DomainName: jsii.String("domainName"),
-//   	DomainNameConfigurations: []interface{}{
+//   	DomainNameConfigurations: &[]interface{}{
 //   		&DomainNameConfigurationProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			CertificateName: jsii.String("certificateName"),

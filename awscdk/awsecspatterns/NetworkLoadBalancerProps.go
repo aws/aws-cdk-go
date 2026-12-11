@@ -15,7 +15,7 @@ import (
 //   var hostedZone HostedZone
 //
 //   networkLoadBalancerProps := &NetworkLoadBalancerProps{
-//   	Listeners: []NetworkListenerProps{
+//   	Listeners: &[]NetworkListenerProps{
 //   		&NetworkListenerProps{
 //   			Name: jsii.String("name"),
 //

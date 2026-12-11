@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OptOutList.
-// Experimental.
 type IOptOutListRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OptOutList resource.
-	// Experimental.
 	OptOutListRef() *OptOutListReference
 }
 

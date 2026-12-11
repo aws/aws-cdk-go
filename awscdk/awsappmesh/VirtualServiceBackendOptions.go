@@ -24,7 +24,7 @@ package awsappmesh
 //   		// the properties below are optional
 //   		Enforce: jsii.Boolean(false),
 //   		MutualTlsCertificate: mutualTlsCertificate,
-//   		Ports: []*f64{
+//   		Ports: &[]*f64{
 //   			jsii.Number(123),
 //   		},
 //   	},

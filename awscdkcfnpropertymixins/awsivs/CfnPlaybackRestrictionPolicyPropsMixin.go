@@ -23,15 +23,15 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnPlaybackRestrictionPolicyPropsMixin := awscdkcfnpropertymixins.Aws_ivs.NewCfnPlaybackRestrictionPolicyPropsMixin(&CfnPlaybackRestrictionPolicyMixinProps{
-//   	AllowedCountries: []*string{
+//   	AllowedCountries: &[]*string{
 //   		jsii.String("allowedCountries"),
 //   	},
-//   	AllowedOrigins: []*string{
+//   	AllowedOrigins: &[]*string{
 //   		jsii.String("allowedOrigins"),
 //   	},
 //   	EnableStrictOriginEnforcement: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

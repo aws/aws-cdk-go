@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Pool.
-// Experimental.
 type IPoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Pool resource.
-	// Experimental.
 	PoolRef() *PoolReference
 }
 

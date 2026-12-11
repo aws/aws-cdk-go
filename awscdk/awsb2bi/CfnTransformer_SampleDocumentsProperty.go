@@ -10,7 +10,7 @@ package awsb2bi
 //
 //   sampleDocumentsProperty := &SampleDocumentsProperty{
 //   	BucketName: jsii.String("bucketName"),
-//   	Keys: []interface{}{
+//   	Keys: &[]interface{}{
 //   		&SampleDocumentKeysProperty{
 //   			Input: jsii.String("input"),
 //   			Output: jsii.String("output"),

@@ -10,7 +10,7 @@ package awsroute53
 //
 //   subnetConfigurationProperty := &SubnetConfigurationProperty{
 //   	AvailabilityZoneId: jsii.String("availabilityZoneId"),
-//   	SecurityGroupIdList: []*string{
+//   	SecurityGroupIdList: &[]*string{
 //   		jsii.String("securityGroupIdList"),
 //   	},
 //   	SubnetId: jsii.String("subnetId"),

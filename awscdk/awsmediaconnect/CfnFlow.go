@@ -53,13 +53,13 @@ import (
 //   		MaxBitrate: jsii.Number(123),
 //   		MaxLatency: jsii.Number(123),
 //   		MaxSyncBuffer: jsii.Number(123),
-//   		MediaStreamSourceConfigurations: []interface{}{
+//   		MediaStreamSourceConfigurations: &[]interface{}{
 //   			&MediaStreamSourceConfigurationProperty{
 //   				EncodingName: jsii.String("encodingName"),
 //   				MediaStreamName: jsii.String("mediaStreamName"),
 //
 //   				// the properties below are optional
-//   				InputConfigurations: []interface{}{
+//   				InputConfigurations: &[]interface{}{
 //   					&InputConfigurationProperty{
 //   						InputPort: jsii.Number(123),
 //   						Interface: &InterfaceProperty{
@@ -109,7 +109,7 @@ import (
 //   		SourceListenerAddress: jsii.String("sourceListenerAddress"),
 //   		SourceListenerPort: jsii.Number(123),
 //   		StreamId: jsii.String("streamId"),
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -130,7 +130,7 @@ import (
 //   		MaintenanceDay: jsii.String("maintenanceDay"),
 //   		MaintenanceStartHour: jsii.String("maintenanceStartHour"),
 //   	},
-//   	MediaStreams: []interface{}{
+//   	MediaStreams: &[]interface{}{
 //   		&MediaStreamProperty{
 //   			MediaStreamId: jsii.Number(123),
 //   			MediaStreamName: jsii.String("mediaStreamName"),
@@ -152,7 +152,7 @@ import (
 //   			ClockRate: jsii.Number(123),
 //   			Description: jsii.String("description"),
 //   			Fmt: jsii.Number(123),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -163,7 +163,7 @@ import (
 //   	},
 //   	NdiConfig: &NdiConfigProperty{
 //   		MachineName: jsii.String("machineName"),
-//   		NdiDiscoveryServers: []interface{}{
+//   		NdiDiscoveryServers: &[]interface{}{
 //   			&NdiDiscoveryServerConfigProperty{
 //   				DiscoveryServerAddress: jsii.String("discoveryServerAddress"),
 //   				VpcInterfaceAdapter: jsii.String("vpcInterfaceAdapter"),
@@ -183,7 +183,7 @@ import (
 //   		State: jsii.String("state"),
 //   	},
 //   	SourceMonitoringConfig: &SourceMonitoringConfigProperty{
-//   		AudioMonitoringSettings: []interface{}{
+//   		AudioMonitoringSettings: &[]interface{}{
 //   			&AudioMonitoringSettingProperty{
 //   				SilentAudio: &SilentAudioProperty{
 //   					State: jsii.String("state"),
@@ -193,7 +193,7 @@ import (
 //   		},
 //   		ContentQualityAnalysisState: jsii.String("contentQualityAnalysisState"),
 //   		ThumbnailState: jsii.String("thumbnailState"),
-//   		VideoMonitoringSettings: []interface{}{
+//   		VideoMonitoringSettings: &[]interface{}{
 //   			&VideoMonitoringSettingProperty{
 //   				BlackFrames: &BlackFramesProperty{
 //   					State: jsii.String("state"),
@@ -206,27 +206,27 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VpcInterfaces: []interface{}{
+//   	VpcInterfaces: &[]interface{}{
 //   		&VpcInterfaceProperty{
 //   			Name: jsii.String("name"),
 //   			RoleArn: jsii.String("roleArn"),
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
 //   			SubnetId: jsii.String("subnetId"),
 //
 //   			// the properties below are optional
-//   			NetworkInterfaceIds: []*string{
+//   			NetworkInterfaceIds: &[]*string{
 //   				jsii.String("networkInterfaceIds"),
 //   			},
 //   			NetworkInterfaceType: jsii.String("networkInterfaceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Agent.
-// Experimental.
 type IAgentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Agent resource.
-	// Experimental.
 	AgentRef() *AgentReference
 }
 

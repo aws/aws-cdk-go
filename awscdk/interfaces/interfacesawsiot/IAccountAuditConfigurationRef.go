@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccountAuditConfiguration.
-// Experimental.
 type IAccountAuditConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccountAuditConfiguration resource.
-	// Experimental.
 	AccountAuditConfigurationRef() *AccountAuditConfigurationReference
 }
 

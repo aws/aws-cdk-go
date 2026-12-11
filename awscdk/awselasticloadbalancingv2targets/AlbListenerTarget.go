@@ -23,7 +23,7 @@ import (
 //   })
 //   task.AddContainer(jsii.String("nginx"), &ContainerDefinitionOptions{
 //   	Image: ecs.ContainerImage_FromRegistry(jsii.String("public.ecr.aws/nginx/nginx:latest")),
-//   	PortMappings: []PortMapping{
+//   	PortMappings: &[]PortMapping{
 //   		&PortMapping{
 //   			ContainerPort: jsii.Number(80),
 //   		},
@@ -47,7 +47,7 @@ import (
 //   })
 //
 //   listener.AddTargets(jsii.String("Targets"), &AddNetworkTargetsProps{
-//   	Targets: []INetworkLoadBalancerTarget{
+//   	Targets: &[]INetworkLoadBalancerTarget{
 //   		targets.NewAlbListenerTarget(svc.Listener),
 //   	},
 //   	Port: jsii.Number(80),

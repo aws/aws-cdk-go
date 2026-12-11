@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OdbPeeringConnection.
-// Experimental.
 type IOdbPeeringConnectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OdbPeeringConnection resource.
-	// Experimental.
 	OdbPeeringConnectionRef() *OdbPeeringConnectionReference
 }
 

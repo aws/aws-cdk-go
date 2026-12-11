@@ -9,7 +9,7 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   accessScopeProperty := &AccessScopeProperty{
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("namespaces"),
 //   	},
 //   	Type: jsii.String("type"),

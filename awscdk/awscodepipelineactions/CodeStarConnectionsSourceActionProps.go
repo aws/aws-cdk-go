@@ -23,14 +23,13 @@ import (
 //
 //   // later:
 //
-//   // later:
 //   codepipeline_actions.NewCodeBuildAction(&CodeBuildActionProps{
 //   	ActionName: jsii.String("CodeBuild"),
 //   	Project: Project,
 //   	Input: sourceOutput,
 //   	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   		"COMMIT_ID": &BuildEnvironmentVariable{
-//   			"value": sourceAction.variables.commitId,
+//   			Value: sourceAction.variables.CommitId,
 //   		},
 //   	},
 //   })

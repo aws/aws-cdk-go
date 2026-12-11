@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DBShardGroup.
-// Experimental.
 type IDBShardGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DBShardGroup resource.
-	// Experimental.
 	DbShardGroupRef() *DBShardGroupReference
 }
 

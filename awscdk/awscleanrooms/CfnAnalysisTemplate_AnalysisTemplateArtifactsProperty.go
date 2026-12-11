@@ -18,7 +18,7 @@ package awscleanrooms
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	AdditionalArtifacts: []interface{}{
+//   	AdditionalArtifacts: &[]interface{}{
 //   		&AnalysisTemplateArtifactProperty{
 //   			Location: &S3LocationProperty{
 //   				Bucket: jsii.String("bucket"),

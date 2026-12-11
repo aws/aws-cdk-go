@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   tablePinnedFieldOptionsProperty := &TablePinnedFieldOptionsProperty{
-//   	PinnedLeftFields: []*string{
+//   	PinnedLeftFields: &[]*string{
 //   		jsii.String("pinnedLeftFields"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   threatsDetectedItemCount := &ThreatsDetectedItemCount{
-//   	Files: []*string{
+//   	Files: &[]*string{
 //   		jsii.String("files"),
 //   	},
 //   }

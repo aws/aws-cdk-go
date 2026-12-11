@@ -46,17 +46,17 @@ import (
 //   	Password: jsii.String("password"),
 //   	Port: jsii.Number(123),
 //   	PubliclyAccessible: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Username: jsii.String("username"),
-//   	VpcSecurityGroupIds: []*string{
+//   	VpcSecurityGroupIds: &[]*string{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
-//   	VpcSubnetIds: []*string{
+//   	VpcSubnetIds: &[]*string{
 //   		jsii.String("vpcSubnetIds"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

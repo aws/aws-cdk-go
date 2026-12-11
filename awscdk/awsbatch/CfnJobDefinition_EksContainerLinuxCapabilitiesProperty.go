@@ -7,10 +7,10 @@ package awsbatch
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eksContainerLinuxCapabilitiesProperty := &EksContainerLinuxCapabilitiesProperty{
-//   	Add: []*string{
+//   	Add: &[]*string{
 //   		jsii.String("add"),
 //   	},
-//   	Drop: []*string{
+//   	Drop: &[]*string{
 //   		jsii.String("drop"),
 //   	},
 //   }

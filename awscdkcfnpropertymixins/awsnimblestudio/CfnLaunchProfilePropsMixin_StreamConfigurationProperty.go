@@ -9,7 +9,7 @@ package awsnimblestudio
 //   streamConfigurationProperty := &StreamConfigurationProperty{
 //   	AutomaticTerminationMode: jsii.String("automaticTerminationMode"),
 //   	ClipboardMode: jsii.String("clipboardMode"),
-//   	Ec2InstanceTypes: []*string{
+//   	Ec2InstanceTypes: &[]*string{
 //   		jsii.String("ec2InstanceTypes"),
 //   	},
 //   	MaxSessionLengthInMinutes: jsii.Number(123),
@@ -20,7 +20,7 @@ package awsnimblestudio
 //   	},
 //   	SessionPersistenceMode: jsii.String("sessionPersistenceMode"),
 //   	SessionStorage: &StreamConfigurationSessionStorageProperty{
-//   		Mode: []*string{
+//   		Mode: &[]*string{
 //   			jsii.String("mode"),
 //   		},
 //   		Root: &StreamingSessionStorageRootProperty{
@@ -28,7 +28,7 @@ package awsnimblestudio
 //   			Windows: jsii.String("windows"),
 //   		},
 //   	},
-//   	StreamingImageIds: []*string{
+//   	StreamingImageIds: &[]*string{
 //   		jsii.String("streamingImageIds"),
 //   	},
 //   	VolumeConfiguration: &VolumeConfigurationProperty{

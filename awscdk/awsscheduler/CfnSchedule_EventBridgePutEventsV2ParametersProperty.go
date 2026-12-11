@@ -1,0 +1,28 @@
+package awsscheduler
+
+
+// EventBridge PutEvent V2 predefined target type.
+//
+// Example:
+//   // The code below shows an example of how to instantiate this type.
+//   // The values are placeholders you should change.
+//   import "github.com/aws/aws-cdk-go/awscdk"
+//
+//   eventBridgePutEventsV2ParametersProperty := &EventBridgePutEventsV2ParametersProperty{
+//   	DetailType: jsii.String("detailType"),
+//   	Source: jsii.String("source"),
+//   }
+//
+// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-eventbridgeputeventsv2parameters.html
+//
+type CfnSchedule_EventBridgePutEventsV2ParametersProperty struct {
+	// Free-form string, with a maximum of 128 characters, used to decide what fields to expect in the event detail.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-eventbridgeputeventsv2parameters.html#cfn-scheduler-schedule-eventbridgeputeventsv2parameters-detailtype
+	//
+	DetailType *string `field:"required" json:"detailType" yaml:"detailType"`
+	// The source of the event.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-eventbridgeputeventsv2parameters.html#cfn-scheduler-schedule-eventbridgeputeventsv2parameters-source
+	//
+	Source *string `field:"required" json:"source" yaml:"source"`
+}
+

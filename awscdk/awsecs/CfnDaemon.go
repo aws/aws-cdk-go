@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDaemon := awscdk.Aws_ecs.NewCfnDaemon(this, jsii.String("MyCfnDaemon"), &CfnDaemonProps{
-//   	CapacityProviderArns: []*string{
+//   	CapacityProviderArns: &[]*string{
 //   		jsii.String("capacityProviderArns"),
 //   	},
 //   	ClusterArn: jsii.String("clusterArn"),
@@ -28,7 +28,7 @@ import (
 //   	DaemonTaskDefinitionArn: jsii.String("daemonTaskDefinitionArn"),
 //   	DeploymentConfiguration: &DaemonDeploymentConfigurationProperty{
 //   		Alarms: &DaemonAlarmConfigurationProperty{
-//   			AlarmNames: []*string{
+//   			AlarmNames: &[]*string{
 //   				jsii.String("alarmNames"),
 //   			},
 //   			Enable: jsii.Boolean(false),
@@ -39,7 +39,7 @@ import (
 //   	EnableEcsManagedTags: jsii.Boolean(false),
 //   	EnableExecuteCommand: jsii.Boolean(false),
 //   	PropagateTags: jsii.String("propagateTags"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

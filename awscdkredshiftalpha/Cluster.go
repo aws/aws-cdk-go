@@ -30,7 +30,7 @@ import (
 //   		MasterUsername: jsii.String("admin"),
 //   	},
 //   	Vpc: Vpc,
-//   	Roles: []IRole{
+//   	Roles: &[]IRole{
 //   		defaultRole,
 //   	},
 //   	DefaultRole: defaultRole,

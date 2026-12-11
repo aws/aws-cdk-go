@@ -22,7 +22,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	Distributor: jsii.String("distributor"),
 //   	ProductType: jsii.String("productType"),
-//   	ProvisioningArtifactParameters: []interface{}{
+//   	ProvisioningArtifactParameters: &[]interface{}{
 //   		&ProvisioningArtifactPropertiesProperty{
 //   			Info: info,
 //
@@ -48,7 +48,7 @@ import (
 //   	SupportDescription: jsii.String("supportDescription"),
 //   	SupportEmail: jsii.String("supportEmail"),
 //   	SupportUrl: jsii.String("supportUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

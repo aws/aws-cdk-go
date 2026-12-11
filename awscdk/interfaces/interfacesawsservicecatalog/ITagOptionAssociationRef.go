@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TagOptionAssociation.
-// Experimental.
 type ITagOptionAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TagOptionAssociation resource.
-	// Experimental.
 	TagOptionAssociationRef() *TagOptionAssociationReference
 }
 

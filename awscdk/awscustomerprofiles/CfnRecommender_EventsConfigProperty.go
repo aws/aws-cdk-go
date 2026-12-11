@@ -9,7 +9,7 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eventsConfigProperty := &EventsConfigProperty{
-//   	EventParametersList: []interface{}{
+//   	EventParametersList: &[]interface{}{
 //   		&EventParametersProperty{
 //   			EventType: jsii.String("eventType"),
 //

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Authorizer.
-// Experimental.
 type IAuthorizerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Authorizer resource.
-	// Experimental.
 	AuthorizerRef() *AuthorizerReference
 }
 

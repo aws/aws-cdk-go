@@ -16,14 +16,14 @@ package awsbedrock
 //
 //   promptTemplateConfigurationProperty := &PromptTemplateConfigurationProperty{
 //   	Chat: &ChatPromptTemplateConfigurationProperty{
-//   		InputVariables: []interface{}{
+//   		InputVariables: &[]interface{}{
 //   			&PromptInputVariableProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		Messages: []interface{}{
+//   		Messages: &[]interface{}{
 //   			&MessageProperty{
-//   				Content: []interface{}{
+//   				Content: &[]interface{}{
 //   					&ContentBlockProperty{
 //   						CachePoint: &CachePointBlockProperty{
 //   							Type: jsii.String("type"),
@@ -34,7 +34,7 @@ package awsbedrock
 //   				Role: jsii.String("role"),
 //   			},
 //   		},
-//   		System: []interface{}{
+//   		System: &[]interface{}{
 //   			&SystemContentBlockProperty{
 //   				CachePoint: &CachePointBlockProperty{
 //   					Type: jsii.String("type"),
@@ -50,7 +50,7 @@ package awsbedrock
 //   					Name: jsii.String("name"),
 //   				},
 //   			},
-//   			Tools: []interface{}{
+//   			Tools: &[]interface{}{
 //   				&ToolProperty{
 //   					CachePoint: &CachePointBlockProperty{
 //   						Type: jsii.String("type"),
@@ -70,7 +70,7 @@ package awsbedrock
 //   		CachePoint: &CachePointBlockProperty{
 //   			Type: jsii.String("type"),
 //   		},
-//   		InputVariables: []interface{}{
+//   		InputVariables: &[]interface{}{
 //   			&PromptInputVariableProperty{
 //   				Name: jsii.String("name"),
 //   			},

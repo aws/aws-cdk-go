@@ -7,7 +7,7 @@ package previewawseksmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnCapabilityEksCapabilityArgocdReposerverLogsDestProps := &CfnCapabilityEksCapabilityArgocdReposerverLogsDestProps{
-//   	RecordFields: []CfnCapabilityEksCapabilityArgocdReposerverLogsRecordFields{
+//   	RecordFields: &[]CfnCapabilityEksCapabilityArgocdReposerverLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityArgocdReposerverLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

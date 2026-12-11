@@ -9,19 +9,19 @@ package previewawscloudformationevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   targetDetail := &TargetDetail{
-//   	TargetAction: []*string{
+//   	TargetAction: &[]*string{
 //   		jsii.String("targetAction"),
 //   	},
-//   	TargetId: []*string{
+//   	TargetId: &[]*string{
 //   		jsii.String("targetId"),
 //   	},
-//   	TargetInvocationPoint: []*string{
+//   	TargetInvocationPoint: &[]*string{
 //   		jsii.String("targetInvocationPoint"),
 //   	},
-//   	TargetName: []*string{
+//   	TargetName: &[]*string{
 //   		jsii.String("targetName"),
 //   	},
-//   	TargetType: []*string{
+//   	TargetType: &[]*string{
 //   		jsii.String("targetType"),
 //   	},
 //   }

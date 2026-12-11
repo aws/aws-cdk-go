@@ -9,16 +9,16 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   webhook := &Webhook{
-//   	BranchFilter: []*string{
+//   	BranchFilter: &[]*string{
 //   		jsii.String("branchFilter"),
 //   	},
-//   	LastModifiedSecret: []*string{
+//   	LastModifiedSecret: &[]*string{
 //   		jsii.String("lastModifiedSecret"),
 //   	},
-//   	PayloadUrl: []*string{
+//   	PayloadUrl: &[]*string{
 //   		jsii.String("payloadUrl"),
 //   	},
-//   	Url: []*string{
+//   	Url: &[]*string{
 //   		jsii.String("url"),
 //   	},
 //   }

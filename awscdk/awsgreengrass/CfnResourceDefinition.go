@@ -33,7 +33,7 @@ import (
 //
 //   	// the properties below are optional
 //   	InitialVersion: &ResourceDefinitionVersionProperty{
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&ResourceInstanceProperty{
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),
@@ -85,7 +85,7 @@ import (
 //   						Arn: jsii.String("arn"),
 //
 //   						// the properties below are optional
-//   						AdditionalStagingLabelsToDownload: []*string{
+//   						AdditionalStagingLabelsToDownload: &[]*string{
 //   							jsii.String("additionalStagingLabelsToDownload"),
 //   						},
 //   					},

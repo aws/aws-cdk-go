@@ -37,7 +37,7 @@ import (
 //   			jsii.String("filters"),
 //   		},
 //   	},
-//   	Owners: []*string{
+//   	Owners: &[]*string{
 //   		jsii.String("owners"),
 //   	},
 //   	UserData: userData,

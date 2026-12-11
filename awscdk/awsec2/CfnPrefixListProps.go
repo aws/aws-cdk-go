@@ -16,7 +16,7 @@ import (
 //   	PrefixListName: jsii.String("prefixListName"),
 //
 //   	// the properties below are optional
-//   	Entries: []interface{}{
+//   	Entries: &[]interface{}{
 //   		&EntryProperty{
 //   			Cidr: jsii.String("cidr"),
 //
@@ -25,7 +25,7 @@ import (
 //   		},
 //   	},
 //   	MaxEntries: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

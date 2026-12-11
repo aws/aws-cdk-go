@@ -8,7 +8,7 @@ package awsmedialive
 //
 //   cmafIngestWatermarkingSettingsProperty := &CmafIngestWatermarkingSettingsProperty{
 //   	CmafIngestAbWatermarkerIrdetoSettings: &CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty{
-//   		AdditionalDestinationsAlternateDestinations: []interface{}{
+//   		AdditionalDestinationsAlternateDestinations: &[]interface{}{
 //   			&OutputLocationRefProperty{
 //   				DestinationRefId: jsii.String("destinationRefId"),
 //   			},

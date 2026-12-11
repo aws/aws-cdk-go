@@ -24,7 +24,7 @@ import (
 //
 //   pipeline.AddStage(&StageOptions{
 //   	StageName: jsii.String("Scan"),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		scanAction,
 //   	},
 //   })

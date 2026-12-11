@@ -11,11 +11,11 @@ package awseventsv2
 //   snsParametersProperty := &SnsParametersProperty{
 //   	MessageAttributes: map[string]interface{}{
 //   		"messageAttributesKey": &MessageAttributeValueProperty{
-//   			"dataType": jsii.String("dataType"),
+//   			DataType: jsii.String("dataType"),
 //
 //   			// the properties below are optional
-//   			"binaryValue": jsii.String("binaryValue"),
-//   			"stringValue": jsii.String("stringValue"),
+//   			BinaryValue: jsii.String("binaryValue"),
+//   			StringValue: jsii.String("stringValue"),
 //   		},
 //   	},
 //   	MessageDeduplicationId: jsii.String("messageDeduplicationId"),

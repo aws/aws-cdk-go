@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PushTemplate.
-// Experimental.
 type IPushTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PushTemplate resource.
-	// Experimental.
 	PushTemplateRef() *PushTemplateReference
 }
 

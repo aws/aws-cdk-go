@@ -160,6 +160,14 @@ func init() {
 		reflect.TypeOf((*CfnConnectorPropsMixin_ConnectorHealthProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnConnectorPropsMixin.GcpProviderConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_GcpProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnConnectorPropsMixin.GcpScopeConfigurationMapProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_GcpScopeConfigurationMapProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnConnectorPropsMixin.ProviderConfigurationProperty",
 		reflect.TypeOf((*CfnConnectorPropsMixin_ProviderConfigurationProperty)(nil)).Elem(),
 	)

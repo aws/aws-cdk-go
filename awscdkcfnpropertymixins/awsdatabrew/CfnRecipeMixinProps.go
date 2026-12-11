@@ -14,7 +14,7 @@ import (
 //   cfnRecipeMixinProps := &CfnRecipeMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Steps: []interface{}{
+//   	Steps: &[]interface{}{
 //   		&RecipeStepProperty{
 //   			Action: &ActionProperty{
 //   				Operation: jsii.String("operation"),
@@ -22,7 +22,7 @@ import (
 //   					"parametersKey": jsii.String("parameters"),
 //   				},
 //   			},
-//   			ConditionExpressions: []interface{}{
+//   			ConditionExpressions: &[]interface{}{
 //   				&ConditionExpressionProperty{
 //   					Condition: jsii.String("condition"),
 //   					TargetColumn: jsii.String("targetColumn"),
@@ -31,7 +31,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

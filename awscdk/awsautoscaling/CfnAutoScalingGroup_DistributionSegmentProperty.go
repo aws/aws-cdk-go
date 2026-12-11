@@ -9,7 +9,7 @@ package awsautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   distributionSegmentProperty := &DistributionSegmentProperty{
-//   	TargetCapacityTypes: []*string{
+//   	TargetCapacityTypes: &[]*string{
 //   		jsii.String("targetCapacityTypes"),
 //   	},
 //   }

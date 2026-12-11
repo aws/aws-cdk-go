@@ -9,7 +9,7 @@ package awsacmpca
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnPermissionMixinProps := &CfnPermissionMixinProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),

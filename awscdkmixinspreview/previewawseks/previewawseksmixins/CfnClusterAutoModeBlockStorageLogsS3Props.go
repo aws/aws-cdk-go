@@ -15,7 +15,7 @@ import (
 //   cfnClusterAutoModeBlockStorageLogsS3Props := &CfnClusterAutoModeBlockStorageLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeBlockStorageLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnClusterAutoModeBlockStorageLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAutoModeBlockStorageLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeBlockStorageLogsRecordFields_LEVEL,
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FunctionConfiguration.
-// Experimental.
 type IFunctionConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FunctionConfiguration resource.
-	// Experimental.
 	FunctionConfigurationRef() *FunctionConfigurationReference
 }
 

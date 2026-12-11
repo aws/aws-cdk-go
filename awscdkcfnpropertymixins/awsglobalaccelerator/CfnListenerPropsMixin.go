@@ -25,7 +25,7 @@ import (
 //   cfnListenerPropsMixin := awscdkcfnpropertymixins.Aws_globalaccelerator.NewCfnListenerPropsMixin(&CfnListenerMixinProps{
 //   	AcceleratorArn: jsii.String("acceleratorArn"),
 //   	ClientAffinity: jsii.String("clientAffinity"),
-//   	PortRanges: []interface{}{
+//   	PortRanges: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),

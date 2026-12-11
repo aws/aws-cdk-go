@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Mesh.
-// Experimental.
 type IMeshRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Mesh resource.
-	// Experimental.
 	MeshRef() *MeshReference
 }
 

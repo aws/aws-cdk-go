@@ -29,7 +29,7 @@ import (
 //   cfnReadinessCheckPropsMixin := awscdkcfnpropertymixins.Aws_route53recoveryreadiness.NewCfnReadinessCheckPropsMixin(&CfnReadinessCheckMixinProps{
 //   	ReadinessCheckName: jsii.String("readinessCheckName"),
 //   	ResourceSetName: jsii.String("resourceSetName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VectorBucket.
-// Experimental.
 type IVectorBucketRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VectorBucket resource.
-	// Experimental.
 	VectorBucketRef() *VectorBucketReference
 }
 

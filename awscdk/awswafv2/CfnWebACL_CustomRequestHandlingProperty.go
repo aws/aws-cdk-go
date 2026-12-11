@@ -13,7 +13,7 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   customRequestHandlingProperty := &CustomRequestHandlingProperty{
-//   	InsertHeaders: []interface{}{
+//   	InsertHeaders: &[]interface{}{
 //   		&CustomHTTPHeaderProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

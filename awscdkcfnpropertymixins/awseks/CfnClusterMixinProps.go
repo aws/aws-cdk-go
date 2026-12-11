@@ -27,7 +27,7 @@ import (
 //   	},
 //   	ComputeConfig: &ComputeConfigProperty{
 //   		Enabled: jsii.Boolean(false),
-//   		NodePools: []*string{
+//   		NodePools: &[]*string{
 //   			jsii.String("nodePools"),
 //   		},
 //   		NodeRoleArn: jsii.String("nodeRoleArn"),
@@ -36,12 +36,12 @@ import (
 //   		Tier: jsii.String("tier"),
 //   	},
 //   	DeletionProtection: jsii.Boolean(false),
-//   	EncryptionConfig: []interface{}{
+//   	EncryptionConfig: &[]interface{}{
 //   		&EncryptionConfigProperty{
 //   			Provider: &ProviderProperty{
 //   				KeyArn: jsii.String("keyArn"),
 //   			},
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				jsii.String("resources"),
 //   			},
 //   		},
@@ -78,7 +78,7 @@ import (
 //   	KubeSchedulerConfig: &KubeSchedulerConfigProperty{
 //   		NodeResourcesFit: &NodeResourcesFitConfigProperty{
 //   			ScoringStrategy: &ScoringStrategyProperty{
-//   				Resources: []interface{}{
+//   				Resources: &[]interface{}{
 //   					&ResourceWeightProperty{
 //   						Name: jsii.String("name"),
 //   						Weight: jsii.Number(123),
@@ -90,7 +90,7 @@ import (
 //   	},
 //   	Logging: &LoggingProperty{
 //   		ClusterLogging: &ClusterLoggingProperty{
-//   			EnabledTypes: []interface{}{
+//   			EnabledTypes: &[]interface{}{
 //   				&LoggingTypeConfigProperty{
 //   					Type: jsii.String("type"),
 //   				},
@@ -108,21 +108,21 @@ import (
 //   		EtcdPlacement: &EtcdPlacementProperty{
 //   			SpreadLevel: jsii.String("spreadLevel"),
 //   		},
-//   		OutpostArns: []*string{
+//   		OutpostArns: &[]*string{
 //   			jsii.String("outpostArns"),
 //   		},
 //   	},
 //   	RemoteNetworkConfig: &RemoteNetworkConfigProperty{
-//   		RemoteNodeNetworks: []interface{}{
+//   		RemoteNodeNetworks: &[]interface{}{
 //   			&RemoteNodeNetworkProperty{
-//   				Cidrs: []*string{
+//   				Cidrs: &[]*string{
 //   					jsii.String("cidrs"),
 //   				},
 //   			},
 //   		},
-//   		RemotePodNetworks: []interface{}{
+//   		RemotePodNetworks: &[]interface{}{
 //   			&RemotePodNetworkProperty{
-//   				Cidrs: []*string{
+//   				Cidrs: &[]*string{
 //   					jsii.String("cidrs"),
 //   				},
 //   			},
@@ -132,13 +132,13 @@ import (
 //   		ControlPlaneEgressMode: jsii.String("controlPlaneEgressMode"),
 //   		EndpointPrivateAccess: jsii.Boolean(false),
 //   		EndpointPublicAccess: jsii.Boolean(false),
-//   		PublicAccessCidrs: []*string{
+//   		PublicAccessCidrs: &[]*string{
 //   			jsii.String("publicAccessCidrs"),
 //   		},
-//   		SecurityGroupIds: []interface{}{
+//   		SecurityGroupIds: &[]interface{}{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []interface{}{
+//   		SubnetIds: &[]interface{}{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
@@ -151,7 +151,7 @@ import (
 //   			Enabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -34,7 +34,7 @@ import (
 //   cfnAccessGrantsLocationPropsMixin := awscdkcfnpropertymixins.Aws_s3.NewCfnAccessGrantsLocationPropsMixin(&CfnAccessGrantsLocationMixinProps{
 //   	IamRoleArn: jsii.String("iamRoleArn"),
 //   	LocationScope: jsii.String("locationScope"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

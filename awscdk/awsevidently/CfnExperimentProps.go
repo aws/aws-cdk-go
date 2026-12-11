@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnExperimentProps := &CfnExperimentProps{
-//   	MetricGoals: []interface{}{
+//   	MetricGoals: &[]interface{}{
 //   		&MetricGoalObjectProperty{
 //   			DesiredChange: jsii.String("desiredChange"),
 //   			EntityIdKey: jsii.String("entityIdKey"),
@@ -27,7 +27,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	OnlineAbConfig: &OnlineAbConfigObjectProperty{
 //   		ControlTreatmentName: jsii.String("controlTreatmentName"),
-//   		TreatmentWeights: []interface{}{
+//   		TreatmentWeights: &[]interface{}{
 //   			&TreatmentToWeightProperty{
 //   				SplitWeight: jsii.Number(123),
 //   				Treatment: jsii.String("treatment"),
@@ -35,7 +35,7 @@ import (
 //   		},
 //   	},
 //   	Project: jsii.String("project"),
-//   	Treatments: []interface{}{
+//   	Treatments: &[]interface{}{
 //   		&TreatmentObjectProperty{
 //   			Feature: jsii.String("feature"),
 //   			TreatmentName: jsii.String("treatmentName"),
@@ -60,7 +60,7 @@ import (
 //   	},
 //   	SamplingRate: jsii.Number(123),
 //   	Segment: jsii.String("segment"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -27,7 +27,7 @@ import (
 //   	ImageDisplayName: jsii.String("imageDisplayName"),
 //   	ImageName: jsii.String("imageName"),
 //   	ImageRoleArn: jsii.String("imageRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

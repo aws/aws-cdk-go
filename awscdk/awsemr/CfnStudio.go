@@ -26,7 +26,7 @@ import (
 //   	EngineSecurityGroupId: jsii.String("engineSecurityGroupId"),
 //   	Name: jsii.String("name"),
 //   	ServiceRole: jsii.String("serviceRole"),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),
@@ -39,7 +39,7 @@ import (
 //   	IdcUserAssignment: jsii.String("idcUserAssignment"),
 //   	IdpAuthUrl: jsii.String("idpAuthUrl"),
 //   	IdpRelayStateParameterName: jsii.String("idpRelayStateParameterName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   applicableToProperty := &ApplicableToProperty{
-//   	GroupArns: []*string{
+//   	GroupArns: &[]*string{
 //   		jsii.String("groupArns"),
 //   	},
 //   	Type: jsii.String("type"),

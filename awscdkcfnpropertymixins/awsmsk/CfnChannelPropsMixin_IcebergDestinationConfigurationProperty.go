@@ -21,13 +21,13 @@ package awsmsk
 //   		ErrorOutputPrefix: jsii.String("errorOutputPrefix"),
 //   		ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
 //   	},
-//   	DestinationTableList: []interface{}{
+//   	DestinationTableList: &[]interface{}{
 //   		&DestinationTableProperty{
 //   			DestinationDatabaseName: jsii.String("destinationDatabaseName"),
 //   			DestinationTableName: jsii.String("destinationTableName"),
 //   			PartitionSpec: &PartitionSpecProperty{
 //   				PartitionStrategy: jsii.String("partitionStrategy"),
-//   				SourceList: []interface{}{
+//   				SourceList: &[]interface{}{
 //   					&PartitionSourceProperty{
 //   						SourceName: jsii.String("sourceName"),
 //   					},

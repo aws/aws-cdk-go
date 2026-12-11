@@ -23,17 +23,17 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnGrantPropsMixin := awscdkcfnpropertymixins.Aws_licensemanager.NewCfnGrantPropsMixin(&CfnGrantMixinProps{
-//   	AllowedOperations: []*string{
+//   	AllowedOperations: &[]*string{
 //   		jsii.String("allowedOperations"),
 //   	},
 //   	GrantName: jsii.String("grantName"),
 //   	HomeRegion: jsii.String("homeRegion"),
 //   	LicenseArn: jsii.String("licenseArn"),
-//   	Principals: []*string{
+//   	Principals: &[]*string{
 //   		jsii.String("principals"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RoutingProfile.
-// Experimental.
 type IRoutingProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RoutingProfile resource.
-	// Experimental.
 	RoutingProfileRef() *RoutingProfileReference
 }
 

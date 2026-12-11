@@ -15,12 +15,12 @@ import (
 //   	DeploymentName: jsii.String("deploymentName"),
 //
 //   	// the properties below are optional
-//   	AssociatedPolicyList: []interface{}{
+//   	AssociatedPolicyList: &[]interface{}{
 //   		&AssociatedPolicyProperty{
 //   			PolicyArn: jsii.String("policyArn"),
 //   		},
 //   	},
-//   	AssociatedScopeList: []interface{}{
+//   	AssociatedScopeList: &[]interface{}{
 //   		&AssociatedScopeProperty{
 //   			ScopeArn: jsii.String("scopeArn"),
 //   		},
@@ -29,7 +29,7 @@ import (
 //   		EnableCrossAccountVisibility: jsii.Boolean(false),
 //   	},
 //   	DeploymentDescription: jsii.String("deploymentDescription"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

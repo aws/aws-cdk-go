@@ -37,7 +37,7 @@ package awsquicksight
 //   	},
 //   	DataPath: &DataPathSortProperty{
 //   		Direction: jsii.String("direction"),
-//   		SortPaths: []interface{}{
+//   		SortPaths: &[]interface{}{
 //   			&DataPathValueProperty{
 //   				DataPathType: &DataPathTypeProperty{
 //   					PivotTableDataPathType: jsii.String("pivotTableDataPathType"),

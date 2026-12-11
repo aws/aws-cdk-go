@@ -16,7 +16,7 @@ package awspcaconnectorad
 //   	},
 //   	VpcInformation: &VpcInformationProperty{
 //   		IpAddressType: jsii.String("ipAddressType"),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   	},

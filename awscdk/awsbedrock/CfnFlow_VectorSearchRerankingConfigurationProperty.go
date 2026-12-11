@@ -30,12 +30,12 @@ package awsbedrock
 //
 //   			// the properties below are optional
 //   			SelectiveModeConfiguration: &RerankingMetadataSelectiveModeConfigurationProperty{
-//   				FieldsToExclude: []interface{}{
+//   				FieldsToExclude: &[]interface{}{
 //   					&FieldForRerankingProperty{
 //   						FieldName: jsii.String("fieldName"),
 //   					},
 //   				},
-//   				FieldsToInclude: []interface{}{
+//   				FieldsToInclude: &[]interface{}{
 //   					&FieldForRerankingProperty{
 //   						FieldName: jsii.String("fieldName"),
 //   					},

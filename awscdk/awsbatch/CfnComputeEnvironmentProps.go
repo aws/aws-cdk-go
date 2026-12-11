@@ -24,7 +24,7 @@ package awsbatch
 //   			"capacityTagsKey": jsii.String("capacityTags"),
 //   		},
 //   		DesiredvCpus: jsii.Number(123),
-//   		Ec2Configuration: []interface{}{
+//   		Ec2Configuration: &[]interface{}{
 //   			&Ec2ConfigurationObjectProperty{
 //   				ImageType: jsii.String("imageType"),
 //
@@ -37,17 +37,17 @@ package awsbatch
 //   		Ec2KeyPair: jsii.String("ec2KeyPair"),
 //   		ImageId: jsii.String("imageId"),
 //   		InstanceRole: jsii.String("instanceRole"),
-//   		InstanceTypes: []*string{
+//   		InstanceTypes: &[]*string{
 //   			jsii.String("instanceTypes"),
 //   		},
 //   		LaunchTemplate: &LaunchTemplateSpecificationProperty{
 //   			LaunchTemplateId: jsii.String("launchTemplateId"),
 //   			LaunchTemplateName: jsii.String("launchTemplateName"),
-//   			Overrides: []interface{}{
+//   			Overrides: &[]interface{}{
 //   				&LaunchTemplateSpecificationOverrideProperty{
 //   					LaunchTemplateId: jsii.String("launchTemplateId"),
 //   					LaunchTemplateName: jsii.String("launchTemplateName"),
-//   					TargetInstanceTypes: []*string{
+//   					TargetInstanceTypes: &[]*string{
 //   						jsii.String("targetInstanceTypes"),
 //   					},
 //   					UserdataType: jsii.String("userdataType"),
@@ -62,10 +62,10 @@ package awsbatch
 //   			InstanceLaunchTemplate: &InstanceLaunchTemplateProperty{
 //   				Ec2InstanceProfileArn: jsii.String("ec2InstanceProfileArn"),
 //   				NetworkConfiguration: &ManagedInstancesNetworkConfigurationProperty{
-//   					SecurityGroups: []*string{
+//   					SecurityGroups: &[]*string{
 //   						jsii.String("securityGroups"),
 //   					},
-//   					Subnets: []*string{
+//   					Subnets: &[]*string{
 //   						jsii.String("subnets"),
 //   					},
 //   				},
@@ -79,7 +79,7 @@ package awsbatch
 //   				FipsEnabled: jsii.Boolean(false),
 //   				InstanceMetadataTagsPropagation: jsii.Boolean(false),
 //   				InstanceRequirements: &InstanceRequirementsProperty{
-//   					AllowedInstanceTypes: []*string{
+//   					AllowedInstanceTypes: &[]*string{
 //   						jsii.String("allowedInstanceTypes"),
 //   					},
 //   				},
@@ -103,11 +103,11 @@ package awsbatch
 //   		ScalingPolicy: &ComputeScalingPolicyProperty{
 //   			MinScaleDownDelayMinutes: jsii.Number(123),
 //   		},
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   		SpotIamFleetRole: jsii.String("spotIamFleetRole"),
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   		Tags: map[string]*string{

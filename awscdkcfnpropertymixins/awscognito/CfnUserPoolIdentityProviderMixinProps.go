@@ -13,7 +13,7 @@ package awscognito
 //
 //   cfnUserPoolIdentityProviderMixinProps := &CfnUserPoolIdentityProviderMixinProps{
 //   	AttributeMapping: attributeMapping,
-//   	IdpIdentifiers: []*string{
+//   	IdpIdentifiers: &[]*string{
 //   		jsii.String("idpIdentifiers"),
 //   	},
 //   	ProviderDetails: providerDetails,

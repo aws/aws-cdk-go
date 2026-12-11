@@ -18,12 +18,12 @@ import (
 //   		IncludeDvbSubtitles: jsii.Boolean(true),
 //   		UseAudioRenditionGroup: jsii.Boolean(true),
 //   		IncludeIframeOnlyStreams: jsii.Boolean(false),
-//   		ScteFilter: []ScteMessageType{
+//   		ScteFilter: &[]ScteMessageType{
 //   			awsmediapackagev2alpha.ScteMessageType_BREAK,
 //   			awsmediapackagev2alpha.ScteMessageType_DISTRIBUTOR_ADVERTISEMENT,
 //   		},
 //   	}),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),
@@ -36,11 +36,11 @@ import (
 //   		Duration: awscdk.Duration_*Seconds(jsii.Number(6)),
 //   		Name: jsii.String("segment"),
 //   		IncludeIframeOnlyStreams: jsii.Boolean(true),
-//   		ScteFilter: []ScteMessageType{
+//   		ScteFilter: &[]ScteMessageType{
 //   			awsmediapackagev2alpha.ScteMessageType_DISTRIBUTOR_ADVERTISEMENT,
 //   		},
 //   	}),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_*Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),
@@ -50,7 +50,7 @@ import (
 //   awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 //   	Channel: Channel,
 //   	Segment: awsmediapackagev2alpha.Segment_*Cmaf(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_*Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),

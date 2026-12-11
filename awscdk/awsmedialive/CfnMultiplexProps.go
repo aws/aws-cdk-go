@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnMultiplexProps := &CfnMultiplexProps{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	MultiplexSettings: &MultiplexSettingsProperty{
@@ -26,14 +26,14 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&MultiplexOutputDestinationProperty{
 //   			MultiplexMediaConnectOutputDestinationSettings: &MultiplexMediaConnectOutputDestinationSettingsProperty{
 //   				EntitlementArn: jsii.String("entitlementArn"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -24,7 +24,7 @@ import (
 //
 //   cfnSchemaMappingPropsMixin := awscdkcfnpropertymixins.Aws_entityresolution.NewCfnSchemaMappingPropsMixin(&CfnSchemaMappingMixinProps{
 //   	Description: jsii.String("description"),
-//   	MappedInputFields: []interface{}{
+//   	MappedInputFields: &[]interface{}{
 //   		&SchemaInputAttributeProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			GroupName: jsii.String("groupName"),
@@ -35,7 +35,7 @@ import (
 //   		},
 //   	},
 //   	SchemaName: jsii.String("schemaName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

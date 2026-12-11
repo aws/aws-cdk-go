@@ -32,7 +32,7 @@ import (
 //   	ParallelismConfiguration: parallelismConfiguration,
 //   	PipelineDescription: jsii.String("pipelineDescription"),
 //   	PipelineDisplayName: jsii.String("pipelineDisplayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

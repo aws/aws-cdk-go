@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VoiceConnector.
-// Experimental.
 type IVoiceConnectorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VoiceConnector resource.
-	// Experimental.
 	VoiceConnectorRef() *VoiceConnectorReference
 }
 

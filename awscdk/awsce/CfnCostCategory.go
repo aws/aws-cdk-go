@@ -28,7 +28,7 @@ import (
 //   	// the properties below are optional
 //   	DefaultValue: jsii.String("defaultValue"),
 //   	SplitChargeRules: jsii.String("splitChargeRules"),
-//   	Tags: []ResourceTagProperty{
+//   	Tags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

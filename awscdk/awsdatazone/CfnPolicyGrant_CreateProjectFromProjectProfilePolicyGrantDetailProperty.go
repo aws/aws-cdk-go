@@ -10,7 +10,7 @@ package awsdatazone
 //
 //   createProjectFromProjectProfilePolicyGrantDetailProperty := &CreateProjectFromProjectProfilePolicyGrantDetailProperty{
 //   	IncludeChildDomainUnits: jsii.Boolean(false),
-//   	ProjectProfiles: []*string{
+//   	ProjectProfiles: &[]*string{
 //   		jsii.String("projectProfiles"),
 //   	},
 //   }

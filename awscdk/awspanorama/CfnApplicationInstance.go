@@ -37,7 +37,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	RuntimeRoleArn: jsii.String("runtimeRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

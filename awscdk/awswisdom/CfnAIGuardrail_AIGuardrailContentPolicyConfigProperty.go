@@ -9,7 +9,7 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   aIGuardrailContentPolicyConfigProperty := &AIGuardrailContentPolicyConfigProperty{
-//   	FiltersConfig: []interface{}{
+//   	FiltersConfig: &[]interface{}{
 //   		&GuardrailContentFilterConfigProperty{
 //   			InputStrength: jsii.String("inputStrength"),
 //   			OutputStrength: jsii.String("outputStrength"),

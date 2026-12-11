@@ -16,7 +16,7 @@ import (
 //
 //   	// the properties below are optional
 //   	GroupName: jsii.String("groupName"),
-//   	SecurityGroupEgress: []interface{}{
+//   	SecurityGroupEgress: &[]interface{}{
 //   		&EgressProperty{
 //   			IpProtocol: jsii.String("ipProtocol"),
 //
@@ -30,7 +30,7 @@ import (
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
-//   	SecurityGroupIngress: []interface{}{
+//   	SecurityGroupIngress: &[]interface{}{
 //   		&IngressProperty{
 //   			IpProtocol: jsii.String("ipProtocol"),
 //
@@ -46,7 +46,7 @@ import (
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

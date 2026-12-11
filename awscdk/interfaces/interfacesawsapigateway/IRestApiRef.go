@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RestApi.
-// Experimental.
 type IRestApiRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RestApi resource.
-	// Experimental.
 	RestApiRef() *RestApiReference
 }
 

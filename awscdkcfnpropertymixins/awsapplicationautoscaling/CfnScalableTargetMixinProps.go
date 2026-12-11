@@ -17,7 +17,7 @@ import (
 //   	ResourceId: jsii.String("resourceId"),
 //   	RoleArn: jsii.String("roleArn"),
 //   	ScalableDimension: jsii.String("scalableDimension"),
-//   	ScheduledActions: []interface{}{
+//   	ScheduledActions: &[]interface{}{
 //   		&ScheduledActionProperty{
 //   			EndTime: NewDate(),
 //   			ScalableTargetAction: &ScalableTargetActionProperty{
@@ -36,7 +36,7 @@ import (
 //   		DynamicScalingOutSuspended: jsii.Boolean(false),
 //   		ScheduledScalingSuspended: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

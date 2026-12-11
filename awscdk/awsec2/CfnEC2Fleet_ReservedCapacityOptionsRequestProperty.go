@@ -9,18 +9,18 @@ package awsec2
 //   reservedCapacityOptionsRequestProperty := &ReservedCapacityOptionsRequestProperty{
 //   	AllocationStrategy: jsii.String("allocationStrategy"),
 //   	CapacityReservationTarget: &CapacityReservationTargetRequestProperty{
-//   		CapacityReservationIds: []*string{
+//   		CapacityReservationIds: &[]*string{
 //   			jsii.String("capacityReservationIds"),
 //   		},
-//   		CapacityReservationResourceGroupArns: []*string{
+//   		CapacityReservationResourceGroupArns: &[]*string{
 //   			jsii.String("capacityReservationResourceGroupArns"),
 //   		},
 //   	},
-//   	ReservationTypes: []*string{
+//   	ReservationTypes: &[]*string{
 //   		jsii.String("reservationTypes"),
 //   	},
 //   	ReservedCapacityFallbackOptions: &ReservedCapacityFallbackOptionsRequestProperty{
-//   		MarketTypes: []*string{
+//   		MarketTypes: &[]*string{
 //   			jsii.String("marketTypes"),
 //   		},
 //   	},

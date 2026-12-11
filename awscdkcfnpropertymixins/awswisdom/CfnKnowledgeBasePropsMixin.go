@@ -33,7 +33,7 @@ import (
 //   	SourceConfiguration: &SourceConfigurationProperty{
 //   		AppIntegrations: &AppIntegrationsConfigurationProperty{
 //   			AppIntegrationArn: jsii.String("appIntegrationArn"),
-//   			ObjectFields: []*string{
+//   			ObjectFields: &[]*string{
 //   				jsii.String("objectFields"),
 //   			},
 //   		},
@@ -42,15 +42,15 @@ import (
 //   				CrawlerLimits: &CrawlerLimitsProperty{
 //   					RateLimit: jsii.Number(123),
 //   				},
-//   				ExclusionFilters: []*string{
+//   				ExclusionFilters: &[]*string{
 //   					jsii.String("exclusionFilters"),
 //   				},
-//   				InclusionFilters: []*string{
+//   				InclusionFilters: &[]*string{
 //   					jsii.String("inclusionFilters"),
 //   				},
 //   				Scope: jsii.String("scope"),
 //   				UrlConfiguration: &UrlConfigurationProperty{
-//   					SeedUrls: []interface{}{
+//   					SeedUrls: &[]interface{}{
 //   						&SeedUrlProperty{
 //   							Url: jsii.String("url"),
 //   						},
@@ -59,7 +59,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -73,7 +73,7 @@ import (
 //   				OverlapPercentage: jsii.Number(123),
 //   			},
 //   			HierarchicalChunkingConfiguration: &HierarchicalChunkingConfigurationProperty{
-//   				LevelConfigurations: []interface{}{
+//   				LevelConfigurations: &[]interface{}{
 //   					&HierarchicalChunkingLevelConfigurationProperty{
 //   						MaxTokens: jsii.Number(123),
 //   					},

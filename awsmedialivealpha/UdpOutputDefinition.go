@@ -17,7 +17,7 @@ import (
 //   var m2tsSettings M2tsSettings
 //
 //   udpOutputDefinition := &UdpOutputDefinition{
-//   	Encodes: []EncodeConfiguration{
+//   	Encodes: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	OutputName: jsii.String("outputName"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AutoshiftObserverNotificationStatus.
-// Experimental.
 type IAutoshiftObserverNotificationStatusRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AutoshiftObserverNotificationStatus resource.
-	// Experimental.
 	AutoshiftObserverNotificationStatusRef() *AutoshiftObserverNotificationStatusReference
 }
 

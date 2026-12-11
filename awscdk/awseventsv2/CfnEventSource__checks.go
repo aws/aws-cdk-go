@@ -255,6 +255,30 @@ func (j *jsiiProxy_CfnEventSource) validateSetConfigurationParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_CfnEventSource) validateSetDetailsParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnEventSource_EventSourceDetailsProperty:
+		val := val.(*CfnEventSource_EventSourceDetailsProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnEventSource_EventSourceDetailsProperty:
+		val_ := val.(CfnEventSource_EventSourceDetailsProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnEventSource_EventSourceDetailsProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnEventSource) validateSetEventBusArnParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

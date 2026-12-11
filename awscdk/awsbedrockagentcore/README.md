@@ -275,7 +275,7 @@ Alternatively, you can use local code assets that will be automatically packaged
 agentRuntimeArtifact := agentcore.AgentRuntimeArtifact_FromCodeAsset(&CodeAssetOptions{
 	Path: path.join(__dirname, jsii.String("path/to/agent/code")),
 	Runtime: agentcore.AgentCoreRuntime_PYTHON_3_12(),
-	Entrypoint: []*string{
+	Entrypoint: &[]*string{
 		jsii.String("opentelemetry-instrument"),
 		jsii.String("main.py"),
 	},
@@ -334,10 +334,10 @@ model := bedrock.FoundationModel_FromFoundationModelId(this, jsii.String("Model"
 
 // Grant the runtime permissions to invoke the model
 runtime.Role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("bedrock:InvokeModel"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		model.ModelArn,
 	},
 }))
@@ -823,10 +823,10 @@ runtime.Grant([]*string{
 
 // Add a policy statement to the runtime's execution role
 runtime.AddToRolePolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("arn:aws:s3:::my-bucket/*"),
 	},
 }))
@@ -879,7 +879,7 @@ agentcore.NewRuntime(this, jsii.String("test-runtime"), &RuntimeProps{
 	RuntimeName: jsii.String("test_runtime"),
 	AgentRuntimeArtifact: agentRuntimeArtifact,
 	RequestHeaderConfiguration: &RequestHeaderConfiguration{
-		AllowlistedHeaders: []*string{
+		AllowlistedHeaders: &[]*string{
 			jsii.String("X-Amzn-Bedrock-AgentCore-Runtime-Custom-H1"),
 		},
 	},
@@ -925,7 +925,7 @@ agentcore.NewRuntime(this, jsii.String("test-runtime"), &RuntimeProps{
 	RuntimeName: jsii.String("test_runtime"),
 	AgentRuntimeArtifact: agentRuntimeArtifact,
 	TracingEnabled: jsii.Boolean(true),
-	LoggingConfigs: []LoggingConfig{
+	LoggingConfigs: &[]LoggingConfig{
 		&LoggingConfig{
 			LogType: agentcore.LogType_APPLICATION_LOGS(),
 			Destination: agentcore.LoggingDestination_CloudWatchLogs(logGroup),
@@ -955,7 +955,7 @@ agentcore.NewRuntime(this, jsii.String("test-runtime"), &RuntimeProps{
 	RuntimeName: jsii.String("test_runtime"),
 	AgentRuntimeArtifact: agentRuntimeArtifact,
 	TracingEnabled: jsii.Boolean(true),
-	LoggingConfigs: []LoggingConfig{
+	LoggingConfigs: &[]LoggingConfig{
 		&LoggingConfig{
 			LogType: agentcore.LogType_APPLICATION_LOGS(),
 			Destination: agentcore.LoggingDestination_CloudWatchLogs(logGroup),
@@ -1187,7 +1187,7 @@ browser := agentcore.NewBrowserCustom(this, jsii.String("MyBrowser"), &BrowserCu
 // Create a custom execution role
 executionRole := iam.NewRole(this, jsii.String("BrowserExecutionRole"), &RoleProps{
 	AssumedBy: iam.NewServicePrincipal(jsii.String("bedrock-agentcore.amazonaws.com")),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("AmazonBedrockAgentCoreBrowserExecutionRolePolicy")),
 	},
 })
@@ -1468,7 +1468,7 @@ gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	ProtocolConfiguration: agentcore.NewMcpProtocolConfiguration(&McpConfiguration{
 		Instructions: jsii.String("Use this gateway to connect to external MCP tools"),
 		SearchType: agentcore.McpGatewaySearchType_SEMANTIC(),
-		SupportedVersions: []MCPProtocolVersion{
+		SupportedVersions: &[]MCPProtocolVersion{
 			agentcore.MCPProtocolVersion_MCP_2025_03_26(),
 		},
 	}),
@@ -1490,7 +1490,7 @@ Use `MCPProtocolVersion.of()` for a version that is not yet defined in the class
 gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	GatewayName: jsii.String("my-gateway"),
 	ProtocolConfiguration: agentcore.NewMcpProtocolConfiguration(&McpConfiguration{
-		SupportedVersions: []MCPProtocolVersion{
+		SupportedVersions: &[]MCPProtocolVersion{
 			agentcore.MCPProtocolVersion_MCP_2025_03_26(),
 			agentcore.MCPProtocolVersion_MCP_2025_11_25(),
 			agentcore.MCPProtocolVersion_MCP_2026_07_28(),
@@ -1538,13 +1538,13 @@ gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	GatewayName: jsii.String("my-gateway"),
 	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCustomJwt(&CustomJwtConfiguration{
 		DiscoveryUrl: jsii.String("https://auth.example.com/.well-known/openid-configuration"),
-		AllowedAudience: []*string{
+		AllowedAudience: &[]*string{
 			jsii.String("my-app"),
 		},
-		AllowedClients: []*string{
+		AllowedClients: &[]*string{
 			jsii.String("my-client-id"),
 		},
-		AllowedScopes: []*string{
+		AllowedScopes: &[]*string{
 			jsii.String("read"),
 			jsii.String("write"),
 		},
@@ -1626,13 +1626,13 @@ gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	GatewayName: jsii.String("my-gateway"),
 	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCognito(&CognitoAuthorizerProps{
 		UserPool: userPool,
-		AllowedClients: []IUserPoolClient{
+		AllowedClients: &[]IUserPoolClient{
 			userPoolClient,
 		},
-		AllowedAudiences: []*string{
+		AllowedAudiences: &[]*string{
 			jsii.String("audience1"),
 		},
-		AllowedScopes: []*string{
+		AllowedScopes: &[]*string{
 			jsii.String("read"),
 			jsii.String("write"),
 		},
@@ -1672,19 +1672,19 @@ gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	ProtocolConfiguration: agentcore.NewMcpProtocolConfiguration(&McpConfiguration{
 		Instructions: jsii.String("Use this gateway to connect to external MCP tools"),
 		SearchType: agentcore.McpGatewaySearchType_SEMANTIC(),
-		SupportedVersions: []MCPProtocolVersion{
+		SupportedVersions: &[]MCPProtocolVersion{
 			agentcore.MCPProtocolVersion_MCP_2025_03_26(),
 		},
 	}),
 	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCustomJwt(&CustomJwtConfiguration{
 		DiscoveryUrl: jsii.String("https://auth.example.com/.well-known/openid-configuration"),
-		AllowedAudience: []*string{
+		AllowedAudience: &[]*string{
 			jsii.String("my-app"),
 		},
-		AllowedClients: []*string{
+		AllowedClients: &[]*string{
 			jsii.String("my-client-id"),
 		},
-		AllowedScopes: []*string{
+		AllowedScopes: &[]*string{
 			jsii.String("read"),
 			jsii.String("write"),
 		},
@@ -1700,7 +1700,7 @@ gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 // Create a custom execution role
 executionRole := iam.NewRole(this, jsii.String("GatewayExecutionRole"), &RoleProps{
 	AssumedBy: iam.NewServicePrincipal(jsii.String("bedrock-agentcore.amazonaws.com")),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("AmazonBedrockAgentCoreGatewayExecutionRolePolicy")),
 	},
 })
@@ -1712,19 +1712,19 @@ gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	ProtocolConfiguration: agentcore.NewMcpProtocolConfiguration(&McpConfiguration{
 		Instructions: jsii.String("Use this gateway to connect to external MCP tools"),
 		SearchType: agentcore.McpGatewaySearchType_SEMANTIC(),
-		SupportedVersions: []MCPProtocolVersion{
+		SupportedVersions: &[]MCPProtocolVersion{
 			agentcore.MCPProtocolVersion_MCP_2025_03_26(),
 		},
 	}),
 	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCustomJwt(&CustomJwtConfiguration{
 		DiscoveryUrl: jsii.String("https://auth.example.com/.well-known/openid-configuration"),
-		AllowedAudience: []*string{
+		AllowedAudience: &[]*string{
 			jsii.String("my-app"),
 		},
-		AllowedClients: []*string{
+		AllowedClients: &[]*string{
 			jsii.String("my-client-id"),
 		},
-		AllowedScopes: []*string{
+		AllowedScopes: &[]*string{
 			jsii.String("read"),
 			jsii.String("write"),
 		},
@@ -1745,19 +1745,19 @@ gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	ProtocolConfiguration: agentcore.NewMcpProtocolConfiguration(&McpConfiguration{
 		Instructions: jsii.String("Use this gateway to connect to external MCP tools"),
 		SearchType: agentcore.McpGatewaySearchType_SEMANTIC(),
-		SupportedVersions: []MCPProtocolVersion{
+		SupportedVersions: &[]MCPProtocolVersion{
 			agentcore.MCPProtocolVersion_MCP_2025_03_26(),
 		},
 	}),
 	AuthorizerConfiguration: agentcore.GatewayAuthorizer_UsingCustomJwt(&CustomJwtConfiguration{
 		DiscoveryUrl: jsii.String("https://auth.example.com/.well-known/openid-configuration"),
-		AllowedAudience: []*string{
+		AllowedAudience: &[]*string{
 			jsii.String("my-app"),
 		},
-		AllowedClients: []*string{
+		AllowedClients: &[]*string{
 			jsii.String("my-client-id"),
 		},
-		AllowedScopes: []*string{
+		AllowedScopes: &[]*string{
 			jsii.String("read"),
 			jsii.String("write"),
 		},
@@ -1927,11 +1927,11 @@ toolSchema := agentcore.ToolSchema_FromInline([]ToolDefinition{
 			Type: agentcore.SchemaDefinitionType_OBJECT(),
 			Properties: map[string]SchemaDefinition{
 				"name": &SchemaDefinition{
-					"type": agentcore.SchemaDefinitionType_STRING(),
-					"description": jsii.String("The name to greet"),
+					Type: agentcore.SchemaDefinitionType_STRING(),
+					Description: jsii.String("The name to greet"),
 				},
 			},
-			Required: []*string{
+			Required: &[]*string{
 				jsii.String("name"),
 			},
 		},
@@ -2041,9 +2041,9 @@ gateway.AddMcpServerTarget(jsii.String("Mcp"), &AddMcpServerTargetOptions{
 	GatewayTargetName: jsii.String("mcp-server"),
 	Description: jsii.String("MCP with GitHub OAuth"),
 	Endpoint: jsii.String("https://my-mcp-server.example.com"),
-	CredentialProviderConfigurations: []ICredentialProviderConfig{
+	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 		agentcore.GatewayCredentialProvider_FromOauthIdentity(oauth, &FromOauthIdentityOptions{
-			Scopes: []*string{
+			Scopes: &[]*string{
 				jsii.String("read:user"),
 			},
 		}),
@@ -2091,7 +2091,7 @@ A **workload identity** is the stable identity of an agent in your AWS account w
 ```go
 agentcore.NewWorkloadIdentity(this, jsii.String("MyWorkloadIdentity"), &WorkloadIdentityProps{
 	WorkloadIdentityName: jsii.String("customer-support-agent-prod"),
-	AllowedResourceOauth2ReturnUrls: []*string{
+	AllowedResourceOauth2ReturnUrls: &[]*string{
 		jsii.String("https://app.example.com/oauth/callback"),
 	},
 	Tags: map[string]*string{
@@ -2142,11 +2142,11 @@ lambdaTarget := gateway.AddLambdaTarget(jsii.String("MyLambdaTarget"), &AddLambd
 				Type: agentcore.SchemaDefinitionType_OBJECT(),
 				Properties: map[string]SchemaDefinition{
 					"name": &SchemaDefinition{
-						"type": agentcore.SchemaDefinitionType_STRING(),
-						"description": jsii.String("The name to greet"),
+						Type: agentcore.SchemaDefinitionType_STRING(),
+						Description: jsii.String("The name to greet"),
 					},
 				},
-				Required: []*string{
+				Required: &[]*string{
 					jsii.String("name"),
 				},
 			},
@@ -2175,7 +2175,7 @@ target := gateway.AddOpenApiTarget(jsii.String("MyTarget"), &AddOpenApiTargetOpt
 	GatewayTargetName: jsii.String("my-api-target"),
 	Description: jsii.String("Target for external API integration"),
 	ApiSchema: s3mySchema,
-	CredentialProviderConfigurations: []ICredentialProviderConfig{
+	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 		agentcore.GatewayCredentialProvider_FromApiKeyIdentity(apiKeyProvider, &FromApiKeyIdentityOptions{
 			CredentialLocation: agentcore.ApiKeyCredentialLocation_Header(&ApiKeyAdditionalConfiguration{
 				CredentialParameterName: jsii.String("X-API-Key"),
@@ -2207,7 +2207,7 @@ target := gateway.AddOpenApiTarget(jsii.String("MyTarget"), &AddOpenApiTargetOpt
 	GatewayTargetName: jsii.String("my-api-target"),
 	Description: jsii.String("Target for external API integration"),
 	ApiSchema: s3mySchema,
-	CredentialProviderConfigurations: []ICredentialProviderConfig{
+	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 		agentcore.GatewayCredentialProvider_FromApiKeyIdentityArn(&ApiKeyCredentialProviderOptions{
 			ProviderArn: apiKeyProviderArn,
 			SecretArn: apiKeySecretArn,
@@ -2255,11 +2255,11 @@ mcpTarget := gateway.AddMcpServerTarget(jsii.String("MyMcpServer"), &AddMcpServe
 	GatewayTargetName: jsii.String("my-mcp-server"),
 	Description: jsii.String("External MCP server integration"),
 	Endpoint: jsii.String("https://my-mcp-server.example.com"),
-	CredentialProviderConfigurations: []ICredentialProviderConfig{
+	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 		agentcore.GatewayCredentialProvider_FromOauthIdentityArn(&OAuthConfiguration{
 			ProviderArn: oauthProviderArn,
 			SecretArn: oauthSecretArn,
-			Scopes: []*string{
+			Scopes: &[]*string{
 				jsii.String("mcp-runtime-server/invoke"),
 			},
 		}),
@@ -2301,10 +2301,10 @@ api := apigateway.NewRestApi(this, jsii.String("MyApi"), &RestApiProps{
 apiGatewayTarget := gateway.AddApiGatewayTarget(jsii.String("MyApiGatewayTarget"), &AddApiGatewayTargetOptions{
 	RestApi: api,
 	ApiGatewayToolConfiguration: &ApiGatewayToolConfiguration{
-		ToolFilters: []ApiGatewayToolFilter{
+		ToolFilters: &[]ApiGatewayToolFilter{
 			&ApiGatewayToolFilter{
 				FilterPath: jsii.String("/pets/*"),
-				Methods: []ApiGatewayHttpMethod{
+				Methods: &[]ApiGatewayHttpMethod{
 					agentcore.ApiGatewayHttpMethod_GET(),
 				},
 			},
@@ -2370,7 +2370,7 @@ target := agentcore.GatewayTarget_ForOpenApi(this, jsii.String("MyTarget"), &Gat
 	Gateway: gateway,
 	 // Note: you need to pass the gateway reference
 	ApiSchema: opneapiSchema,
-	CredentialProviderConfigurations: []ICredentialProviderConfig{
+	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 		agentcore.GatewayCredentialProvider_FromApiKeyIdentityArn(&ApiKeyCredentialProviderOptions{
 			ProviderArn: apiKeyIdentityArn,
 			SecretArn: apiKeySecretArn,
@@ -2415,11 +2415,11 @@ mcpTarget := agentcore.GatewayTarget_ForMcpServer(this, jsii.String("MyMcpServer
 	Description: jsii.String("External MCP server integration"),
 	Gateway: gateway,
 	Endpoint: jsii.String("https://my-mcp-server.example.com"),
-	CredentialProviderConfigurations: []ICredentialProviderConfig{
+	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 		agentcore.GatewayCredentialProvider_FromOauthIdentityArn(&OAuthConfiguration{
 			ProviderArn: oauthProviderArn,
 			SecretArn: oauthSecretArn,
-			Scopes: []*string{
+			Scopes: &[]*string{
 				jsii.String("mcp-runtime-server/invoke"),
 			},
 		}),
@@ -2445,10 +2445,10 @@ apiGatewayTarget := agentcore.GatewayTarget_ForApiGateway(this, jsii.String("MyA
 	Gateway: gateway,
 	RestApi: api,
 	ApiGatewayToolConfiguration: &ApiGatewayToolConfiguration{
-		ToolFilters: []ApiGatewayToolFilter{
+		ToolFilters: &[]ApiGatewayToolFilter{
 			&ApiGatewayToolFilter{
 				FilterPath: jsii.String("/pets/*"),
-				Methods: []ApiGatewayHttpMethod{
+				Methods: &[]ApiGatewayHttpMethod{
 					agentcore.ApiGatewayHttpMethod_GET(),
 					agentcore.ApiGatewayHttpMethod_POST(),
 				},
@@ -2456,10 +2456,10 @@ apiGatewayTarget := agentcore.GatewayTarget_ForApiGateway(this, jsii.String("MyA
 		},
 	},
 	MetadataConfiguration: &MetadataConfiguration{
-		AllowedRequestHeaders: []*string{
+		AllowedRequestHeaders: &[]*string{
 			jsii.String("X-User-Id"),
 		},
-		AllowedQueryParameters: []*string{
+		AllowedQueryParameters: &[]*string{
 			jsii.String("limit"),
 		},
 	},
@@ -2515,7 +2515,7 @@ target := agentcore.NewGatewayTarget(this, jsii.String("AdvancedTarget"), &Gatew
 	GatewayTargetName: jsii.String("advanced-target"),
 	TargetConfiguration: customConfig,
 	 // Manually created configuration
-	CredentialProviderConfigurations: []ICredentialProviderConfig{
+	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 		agentcore.GatewayCredentialProvider_FromIamRole(),
 	},
 })
@@ -2578,7 +2578,7 @@ responseInterceptorFn := lambda.NewFunction(this, jsii.String("ResponseIntercept
 // Create gateway with interceptors
 gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
 	GatewayName: jsii.String("my-gateway"),
-	InterceptorConfigurations: []IInterceptor{
+	InterceptorConfigurations: &[]IInterceptor{
 		agentcore.LambdaInterceptor_ForRequest(requestInterceptorFn, &InterceptorOptions{
 			PassRequestHeaders: jsii.Boolean(true),
 		}),
@@ -2694,7 +2694,7 @@ To write to long-term memory, you need to configure extraction strategies which 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `memoryName` | `string` | No | The name of the memory. If not provided, a unique name will be auto-generated |
-| `expirationDuration` | `Duration` | No | Short-term memory expiration in days (between 7 and 365). Default: 90 days |
+| `expirationDuration` | `Duration` | No | Short-term memory expiration in days (between 3 and 365). Default: 90 days |
 | `description` | `string` | No | Optional description for the memory. Default: no description. |
 | `kmsKey` | `IKey` | No | Custom KMS key to use for encryption. Default: Your data is encrypted with a key that AWS owns and manages for you |
 | `memoryStrategies` | `MemoryStrategyBase[]` | No | Built-in extraction strategies to use for this memory. Default: No extraction strategies (short term memory only) |
@@ -2787,7 +2787,7 @@ memory := agentcore.NewMemory(this, jsii.String("MyMemory"), &MemoryProps{
 	MemoryName: jsii.String("my_memory"),
 	Description: jsii.String("Memory with built-in strategies"),
 	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-	MemoryStrategies: []IMemoryStrategy{
+	MemoryStrategies: &[]IMemoryStrategy{
 		agentcore.MemoryStrategy_UsingBuiltInSummarization(),
 		agentcore.MemoryStrategy_UsingBuiltInSemantic(),
 		agentcore.MemoryStrategy_UsingBuiltInUserPreference(),
@@ -2851,26 +2851,26 @@ memory := agentcore.NewMemory(this, jsii.String("MyMemory"), &MemoryProps{
 	MemoryName: jsii.String("my_memory"),
 	Description: jsii.String("Memory with custom strategies"),
 	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-	MemoryStrategies: []IMemoryStrategy{
+	MemoryStrategies: &[]IMemoryStrategy{
 		agentcore.MemoryStrategy_UsingUserPreference(&ManagedStrategyProps{
 			StrategyName: jsii.String("CustomerPreferences"),
-			Namespaces: []*string{
+			Namespaces: &[]*string{
 				jsii.String("support/customer/{actorId}/preferences"),
 			},
 		}),
 		agentcore.MemoryStrategy_UsingSemantic(&ManagedStrategyProps{
 			StrategyName: jsii.String("CustomerSupportSemantic"),
-			Namespaces: []*string{
+			Namespaces: &[]*string{
 				jsii.String("support/customer/{actorId}/semantic"),
 			},
 		}),
 		agentcore.MemoryStrategy_UsingEpisodic(&ManagedStrategyProps{
 			StrategyName: jsii.String("customerJourneyEpisodic"),
-			Namespaces: []*string{
+			Namespaces: &[]*string{
 				jsii.String("/journey/customer/{actorId}/episodes"),
 			},
 			ReflectionConfiguration: &EpisodicReflectionConfiguration{
-				Namespaces: []*string{
+				Namespaces: &[]*string{
 					jsii.String("/journey/customer/{actorId}/reflections"),
 				},
 			},
@@ -2900,7 +2900,7 @@ So even if you provide it, it will be ignored as it will never be used.
 // Create a custom execution role
 executionRole := iam.NewRole(this, jsii.String("MemoryExecutionRole"), &RoleProps{
 	AssumedBy: iam.NewServicePrincipal(jsii.String("bedrock-agentcore.amazonaws.com")),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("AmazonBedrockAgentCoreMemoryBedrockModelInferenceExecutionRolePolicy")),
 	},
 })
@@ -2921,7 +2921,7 @@ In customConsolidation and customExtraction, the model property uses `IModel` fr
 customSemanticStrategy := agentcore.MemoryStrategy_UsingSemantic(&ManagedStrategyProps{
 	StrategyName: jsii.String("customSemanticStrategy"),
 	Description: jsii.String("Custom semantic memory strategy"),
-	Namespaces: []*string{
+	Namespaces: &[]*string{
 		jsii.String("/custom/strategies/{memoryStrategyId}/actors/{actorId}"),
 	},
 	CustomConsolidation: &OverrideConfig{
@@ -2939,7 +2939,7 @@ memory := agentcore.NewMemory(this, jsii.String("MyMemory"), &MemoryProps{
 	MemoryName: jsii.String("my-custom-memory"),
 	Description: jsii.String("Memory with custom strategy"),
 	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-	MemoryStrategies: []IMemoryStrategy{
+	MemoryStrategies: &[]IMemoryStrategy{
 		customSemanticStrategy,
 	},
 })
@@ -2992,7 +2992,7 @@ memory := agentcore.NewMemory(this, jsii.String("MyMemory"), &MemoryProps{
 	MemoryName: jsii.String("my-custom-memory"),
 	Description: jsii.String("Memory with custom strategy"),
 	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-	MemoryStrategies: []IMemoryStrategy{
+	MemoryStrategies: &[]IMemoryStrategy{
 		selfManagedStrategy,
 	},
 })
@@ -3031,9 +3031,9 @@ memory := agentcore.NewMemory(this, jsii.String("MemoryWithStreamDelivery"), &Me
 	MemoryName: jsii.String("memory_with_stream"),
 	Description: jsii.String("Memory with Kinesis stream delivery"),
 	ExpirationDuration: cdk.Duration_Days(jsii.Number(90)),
-	StreamDeliveryResources: []StreamDeliveryResource{
+	StreamDeliveryResources: &[]StreamDeliveryResource{
 		agentcore.StreamDeliveryResource_Kinesis(stream, &KinesisStreamDeliveryOptions{
-			ContentConfigurations: []StreamDeliveryContentConfiguration{
+			ContentConfigurations: &[]StreamDeliveryContentConfiguration{
 				&StreamDeliveryContentConfiguration{
 					Type: agentcore.StreamDeliveryContentType_MEMORY_RECORDS,
 					Level: agentcore.StreamDeliveryContentLevel_METADATA_ONLY,
@@ -3051,9 +3051,9 @@ stream := kinesis.NewStream(this, jsii.String("MemoryEventStream"))
 
 memory := agentcore.NewMemory(this, jsii.String("MemoryWithStreamDelivery"), &MemoryProps{
 	MemoryName: jsii.String("memory_with_stream"),
-	StreamDeliveryResources: []StreamDeliveryResource{
+	StreamDeliveryResources: &[]StreamDeliveryResource{
 		agentcore.StreamDeliveryResource_Kinesis(stream, &KinesisStreamDeliveryOptions{
-			ContentConfigurations: []StreamDeliveryContentConfiguration{
+			ContentConfigurations: &[]StreamDeliveryContentConfiguration{
 				&StreamDeliveryContentConfiguration{
 					Type: agentcore.StreamDeliveryContentType_MEMORY_RECORDS,
 					// Streams complete memory record bodies, which may include sensitive data
@@ -3075,7 +3075,7 @@ memory := agentcore.NewMemory(this, jsii.String("MyMemory"), &MemoryProps{
 stream := kinesis.NewStream(this, jsii.String("EventStream"))
 
 memory.AddStreamDeliveryResource(agentcore.StreamDeliveryResource_Kinesis(stream, &KinesisStreamDeliveryOptions{
-	ContentConfigurations: []StreamDeliveryContentConfiguration{
+	ContentConfigurations: &[]StreamDeliveryContentConfiguration{
 		&StreamDeliveryContentConfiguration{
 			Type: agentcore.StreamDeliveryContentType_MEMORY_RECORDS,
 			Level: agentcore.StreamDeliveryContentLevel_METADATA_ONLY,
@@ -3250,7 +3250,7 @@ conditionalPolicy := agentcore.NewPolicy(this, jsii.String("ConditionalPolicy"),
 		Action: agentcore.PolicyAction_Any(),
 		Resource: agentcore.PolicyResource_Instance(jsii.String("AgentCore::Gateway"), gateway.GatewayArn),
 		 // Specific ARN
-		When: []PolicyCondition{
+		When: &[]PolicyCondition{
 			agentcore.PolicyCondition_StringEquals(agentcore.PolicyAttribute_Principal(jsii.String("department")), jsii.String("Engineering")),
 			agentcore.PolicyCondition_*StringEquals(agentcore.PolicyAttribute_Context(jsii.String("input.priority")), jsii.String("high")),
 		},
@@ -3278,7 +3278,7 @@ policyWithUnless := agentcore.NewPolicy(this, jsii.String("UnlessPolicy"), &Poli
 		Principal: agentcore.PolicyPrincipal_EntityType(jsii.String("AgentCore::OAuthUser")),
 		Action: agentcore.PolicyAction_Any(),
 		Resource: agentcore.PolicyResource_Instance(jsii.String("AgentCore::Gateway"), gateway.GatewayArn),
-		Unless: []PolicyCondition{
+		Unless: &[]PolicyCondition{
 			agentcore.PolicyCondition_BooleanEquals(agentcore.PolicyAttribute_Principal(jsii.String("suspended")), jsii.Boolean(true)),
 		},
 	}),
@@ -3301,10 +3301,10 @@ policyEngine.AddPolicy(jsii.String("CombinedConditions"), &AddPolicyOptions{
 		Principal: agentcore.PolicyPrincipal_EntityType(jsii.String("AgentCore::OAuthUser")),
 		Action: agentcore.PolicyAction_Any(),
 		Resource: agentcore.PolicyResource_Instance(jsii.String("AgentCore::Gateway"), gateway.GatewayArn),
-		When: []PolicyCondition{
+		When: &[]PolicyCondition{
 			agentcore.PolicyCondition_StringEquals(agentcore.PolicyAttribute_Principal(jsii.String("department")), jsii.String("Engineering")),
 		},
-		Unless: []PolicyCondition{
+		Unless: &[]PolicyCondition{
 			agentcore.PolicyCondition_*StringEquals(agentcore.PolicyAttribute_*Principal(jsii.String("status")), jsii.String("probation")),
 		},
 	}),
@@ -3504,15 +3504,15 @@ Create an online evaluation configuration with built-in evaluators:
 ```go
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("MyEvaluation"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("my_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_CORRECTNESS()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-		LogGroupNames: []*string{
+		LogGroupNames: &[]*string{
 			jsii.String("/aws/bedrock-agentcore/my-agent"),
 		},
-		ServiceNames: []*string{
+		ServiceNames: &[]*string{
 			jsii.String("my-agent.default"),
 		},
 	}),
@@ -3548,7 +3548,7 @@ Amazon Bedrock AgentCore provides 13 built-in evaluators that assess different a
 ```go
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("ComprehensiveEval"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("comprehensive_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_GOAL_SUCCESS_RATE()),
 		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_CORRECTNESS()),
@@ -3558,10 +3558,10 @@ evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("Comprehensi
 		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_TOOL_SELECTION_ACCURACY()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-		LogGroupNames: []*string{
+		LogGroupNames: &[]*string{
 			jsii.String("/aws/bedrock-agentcore/my-agent"),
 		},
-		ServiceNames: []*string{
+		ServiceNames: &[]*string{
 			jsii.String("my-agent.default"),
 		},
 	}),
@@ -3686,16 +3686,16 @@ var customEvaluator Evaluator
 
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("MixedEvaluation"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("mixed_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_CORRECTNESS()),
 		agentcore.EvaluatorSelector_Custom(customEvaluator),
 	},
 	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-		LogGroupNames: []*string{
+		LogGroupNames: &[]*string{
 			jsii.String("/aws/bedrock-agentcore/my-agent"),
 		},
-		ServiceNames: []*string{
+		ServiceNames: &[]*string{
 			jsii.String("my-agent.default"),
 		},
 	}),
@@ -3723,7 +3723,7 @@ runtime := agentcore.NewRuntime(this, jsii.String("MyRuntime"), &RuntimeProps{
 // Using default endpoint (simplest)
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("RuntimeEval"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("runtime_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromAgentRuntimeEndpoint(runtime),
@@ -3740,7 +3740,7 @@ var runtime Runtime
 prodEndpoint := runtime.AddEndpoint(jsii.String("PROD"))
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("ProdEval"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("prod_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_CORRECTNESS()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromAgentRuntimeEndpoint(runtime, prodEndpoint),
@@ -3749,7 +3749,7 @@ evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("ProdEval"),
 // Or using endpoint name as string
 stagingEval := agentcore.NewOnlineEvaluationConfig(this, jsii.String("StagingEval"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("staging_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_CORRECTNESS()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromAgentRuntimeEndpointName(runtime, jsii.String("STAGING")),
@@ -3763,15 +3763,15 @@ For external agents or when you need to specify log groups directly:
 ```go
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("CloudWatchEval"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("cloudwatch_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-		LogGroupNames: []*string{
+		LogGroupNames: &[]*string{
 			jsii.String("/aws/bedrock-agentcore/agent1"),
 			jsii.String("/aws/bedrock-agentcore/agent2"),
 		},
-		ServiceNames: []*string{
+		ServiceNames: &[]*string{
 			jsii.String("agent1.default"),
 		},
 	}),
@@ -3785,21 +3785,21 @@ Configure sampling percentage and filters to control which traces are evaluated:
 ```go
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("FilteredEval"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("filtered_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-		LogGroupNames: []*string{
+		LogGroupNames: &[]*string{
 			jsii.String("/aws/bedrock-agentcore/my-agent"),
 		},
-		ServiceNames: []*string{
+		ServiceNames: &[]*string{
 			jsii.String("my-agent.default"),
 		},
 	}),
 	// Sample 25% of traces
 	SamplingPercentage: jsii.Number(25),
 	// Only evaluate traces matching these filters
-	Filters: []FilterConfig{
+	Filters: &[]FilterConfig{
 		&FilterConfig{
 			Key: jsii.String("user.region"),
 			Operator: agentcore.FilterOperator_EQUAL(),
@@ -3828,26 +3828,26 @@ executionRole := iam.NewRole(this, jsii.String("EvaluationRole"), &RoleProps{
 
 // Add required permissions
 executionRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("logs:DescribeLogGroups"),
 		jsii.String("logs:GetQueryResults"),
 		jsii.String("logs:StartQuery"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("arn:aws:logs:*:*:log-group:/aws/bedrock-agentcore/*"),
 	},
 }))
 
 evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("CustomRoleEval"), &OnlineEvaluationConfigProps{
 	OnlineEvaluationConfigName: jsii.String("custom_role_evaluation"),
-	Evaluators: []EvaluatorSelector{
+	Evaluators: &[]EvaluatorSelector{
 		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 	},
 	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-		LogGroupNames: []*string{
+		LogGroupNames: &[]*string{
 			jsii.String("/aws/bedrock-agentcore/my-agent"),
 		},
-		ServiceNames: []*string{
+		ServiceNames: &[]*string{
 			jsii.String("my-agent.default"),
 		},
 	}),

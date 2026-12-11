@@ -16,7 +16,7 @@ package awskinesis
 //
 //   	// the properties below are optional
 //   	PartitionSpec: &PartitionSpecProperty{
-//   		PartitionFields: []interface{}{
+//   		PartitionFields: &[]interface{}{
 //   			&PartitionFieldProperty{
 //   				SourceName: jsii.String("sourceName"),
 //   				Transform: jsii.String("transform"),

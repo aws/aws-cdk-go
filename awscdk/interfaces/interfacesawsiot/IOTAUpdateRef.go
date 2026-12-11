@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OTAUpdate.
-// Experimental.
 type IOTAUpdateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OTAUpdate resource.
-	// Experimental.
 	OtaUpdateRef() *OTAUpdateReference
 }
 

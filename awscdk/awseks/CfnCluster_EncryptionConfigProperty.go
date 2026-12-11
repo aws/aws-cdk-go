@@ -12,7 +12,7 @@ package awseks
 //   	Provider: &ProviderProperty{
 //   		KeyArn: jsii.String("keyArn"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
 //   }

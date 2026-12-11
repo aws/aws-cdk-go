@@ -9,21 +9,21 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkInterface1 := &NetworkInterface1{
-//   	DeviceIndex: []*string{
+//   	DeviceIndex: &[]*string{
 //   		jsii.String("deviceIndex"),
 //   	},
 //   	SecurityGroupId: &SecurityGroupId{
-//   		Content: []*string{
+//   		Content: &[]*string{
 //   			jsii.String("content"),
 //   		},
-//   		Tag: []*string{
+//   		Tag: &[]*string{
 //   			jsii.String("tag"),
 //   		},
 //   	},
-//   	SubnetId: []*string{
+//   	SubnetId: &[]*string{
 //   		jsii.String("subnetId"),
 //   	},
-//   	Tag: []*string{
+//   	Tag: &[]*string{
 //   		jsii.String("tag"),
 //   	},
 //   }

@@ -11,13 +11,13 @@ package awsdatabrew
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   entityDetectorConfigurationProperty := &EntityDetectorConfigurationProperty{
-//   	EntityTypes: []*string{
+//   	EntityTypes: &[]*string{
 //   		jsii.String("entityTypes"),
 //   	},
 //
 //   	// the properties below are optional
 //   	AllowedStatistics: &AllowedStatisticsProperty{
-//   		Statistics: []*string{
+//   		Statistics: &[]*string{
 //   			jsii.String("statistics"),
 //   		},
 //   	},

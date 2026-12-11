@@ -11,25 +11,25 @@ package awsbackup
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   conditionsProperty := &ConditionsProperty{
-//   	StringEquals: []interface{}{
+//   	StringEquals: &[]interface{}{
 //   		&ConditionParameterProperty{
 //   			ConditionKey: jsii.String("conditionKey"),
 //   			ConditionValue: jsii.String("conditionValue"),
 //   		},
 //   	},
-//   	StringLike: []interface{}{
+//   	StringLike: &[]interface{}{
 //   		&ConditionParameterProperty{
 //   			ConditionKey: jsii.String("conditionKey"),
 //   			ConditionValue: jsii.String("conditionValue"),
 //   		},
 //   	},
-//   	StringNotEquals: []interface{}{
+//   	StringNotEquals: &[]interface{}{
 //   		&ConditionParameterProperty{
 //   			ConditionKey: jsii.String("conditionKey"),
 //   			ConditionValue: jsii.String("conditionValue"),
 //   		},
 //   	},
-//   	StringNotLike: []interface{}{
+//   	StringNotLike: &[]interface{}{
 //   		&ConditionParameterProperty{
 //   			ConditionKey: jsii.String("conditionKey"),
 //   			ConditionValue: jsii.String("conditionValue"),

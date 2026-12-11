@@ -9,7 +9,7 @@ package awsiotsecuretunneling
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   destinationConfigProperty := &DestinationConfigProperty{
-//   	Services: []*string{
+//   	Services: &[]*string{
 //   		jsii.String("services"),
 //   	},
 //

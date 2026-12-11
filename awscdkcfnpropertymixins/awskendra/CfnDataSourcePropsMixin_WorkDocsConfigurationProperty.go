@@ -12,17 +12,17 @@ package awskendra
 //
 //   workDocsConfigurationProperty := &WorkDocsConfigurationProperty{
 //   	CrawlComments: jsii.Boolean(false),
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
 //   		},
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   	OrganizationId: jsii.String("organizationId"),

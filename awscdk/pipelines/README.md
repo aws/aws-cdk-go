@@ -102,7 +102,7 @@ func newMyPipelineStack(scope Construct, id *string, props StackProps) *myPipeli
 			Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 				ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 			}),
-			Commands: []*string{
+			Commands: &[]*string{
 				jsii.String("npm ci"),
 				jsii.String("npm run build"),
 				jsii.String("npx cdk synth"),
@@ -146,7 +146,6 @@ func newMyApplication(scope Construct, id *string, props StageProps) *myApplicat
 	return this
 }
 
-// In your main file
 // In your main file
 newMyPipelineStack(this, jsii.String("PipelineStack"), &StackProps{
 	Env: &Environment{
@@ -207,7 +206,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -243,7 +242,7 @@ var source IFileSetProducer
 pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 		Input: source,
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -264,7 +263,7 @@ var source IFileSetProducer
 pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 		Input: source,
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("cd mysubdir"),
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
@@ -297,7 +296,7 @@ var source IFileSetProducer
 pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 		Input: source,
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("yarn install --frozen-lockfile"),
 			jsii.String("yarn build"),
 			jsii.String("npx cdk synth"),
@@ -316,7 +315,7 @@ var source IFileSetProducer
 pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 		Input: source,
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("pip install -r requirements.txt"),
 			jsii.String("npm install -g aws-cdk"),
 			jsii.String("cdk synth"),
@@ -337,7 +336,7 @@ var source IFileSetProducer
 pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 		Input: source,
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm install -g aws-cdk"),
 			jsii.String("cdk synth"),
 		},
@@ -370,7 +369,7 @@ var source IFileSetProducer
 pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 		Input: source,
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("./build.sh"),
 		},
 	}),
@@ -456,7 +455,7 @@ also other `ShellStep`:
 prebuild := pipelines.NewShellStep(jsii.String("Prebuild"), &ShellStepProps{
 	Input: pipelines.CodePipelineSource_GitHub(jsii.String("myorg/repo1"), jsii.String("main")),
 	PrimaryOutputDirectory: jsii.String("./build"),
-	Commands: []*string{
+	Commands: &[]*string{
 		jsii.String("./build.sh"),
 	},
 })
@@ -469,7 +468,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 			"../siblingdir": prebuild,
 		},
 
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("./build.sh"),
 		},
 	}),
@@ -561,7 +560,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -642,16 +641,16 @@ prod := newMyApplicationStage(this, jsii.String("Prod"))
 topic := sns.NewTopic(this, jsii.String("ChangeApprovalTopic"))
 
 pipeline.AddStage(preprod, &AddStageOpts{
-	Post: []Step{
+	Post: &[]Step{
 		pipelines.NewShellStep(jsii.String("Validate Endpoint"), &ShellStepProps{
-			Commands: []*string{
+			Commands: &[]*string{
 				jsii.String("curl -Ssf https://my.webservice.com/"),
 			},
 		}),
 	},
 })
 pipeline.AddStage(prod, &AddStageOpts{
-	Pre: []Step{
+	Pre: &[]Step{
 		pipelines.NewManualApprovalStep(jsii.String("PromoteToProd"), &ManualApprovalStepProps{
 			//All options below are optional
 			Comment: jsii.String("Please validate changes"),
@@ -682,24 +681,24 @@ func newMyStacksStage(scope Construct, id *string, props StageProps) *myStacksSt
 prod := newMyStacksStage(this, jsii.String("Prod"))
 
 pipeline.AddStage(prod, &AddStageOpts{
-	StackSteps: []StackSteps{
+	StackSteps: &[]StackSteps{
 		&StackSteps{
 			Stack: prod.stack1,
-			Pre: []Step{
+			Pre: &[]Step{
 				pipelines.NewManualApprovalStep(jsii.String("Pre-Stack Check")),
 			},
 			 // Executed before stack is prepared
-			ChangeSet: []Step{
+			ChangeSet: &[]Step{
 				pipelines.NewManualApprovalStep(jsii.String("ChangeSet Approval")),
 			},
 			 // Executed after stack is prepared but before the stack is deployed
-			Post: []Step{
+			Post: &[]Step{
 				pipelines.NewManualApprovalStep(jsii.String("Post-Deploy Check")),
 			},
 		},
 		&StackSteps{
 			Stack: prod.stack2,
-			Post: []Step{
+			Post: &[]Step{
 				pipelines.NewManualApprovalStep(jsii.String("Post-Deploy Check")),
 			},
 		},
@@ -755,13 +754,13 @@ func newMyOutputStage(scope Construct, id *string, props StageProps) *myOutputSt
 
 lbApp := newMyOutputStage(this, jsii.String("MyApp"))
 pipeline.AddStage(lbApp, &AddStageOpts{
-	Post: []Step{
+	Post: &[]Step{
 		pipelines.NewShellStep(jsii.String("HitEndpoint"), &ShellStepProps{
 			EnvFromCfnOutputs: map[string]CfnOutput{
 				// Make the load balancer address available as $URL inside the commands
 				"URL": lbApp.loadBalancerAddress,
 			},
-			Commands: []*string{
+			Commands: &[]*string{
 				jsii.String("curl -Ssf $URL"),
 			},
 		}),
@@ -790,11 +789,11 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 })
 
 pipeline.AddStage(stage, &AddStageOpts{
-	Post: []Step{
+	Post: &[]Step{
 		pipelines.NewShellStep(jsii.String("Approve"), &ShellStepProps{
 			// Use the contents of the 'integ' directory from the synth step as the input
 			Input: synth.AddOutputDirectory(jsii.String("integ")),
-			Commands: []*string{
+			Commands: &[]*string{
 				jsii.String("cd integ && ./run.sh"),
 			},
 		}),
@@ -816,7 +815,7 @@ var mySecurityGroup SecurityGroup
 
 pipelines.NewCodeBuildStep(jsii.String("Synth"), &CodeBuildStepProps{
 	// ...standard ShellStep props...
-	Commands: []*string{
+	Commands: &[]*string{
 	},
 	Env: map[string]interface{}{
 	},
@@ -839,13 +838,13 @@ pipelines.NewCodeBuildStep(jsii.String("Synth"), &CodeBuildStepProps{
 		Privileged: jsii.Boolean(true),
 		DockerServer: &DockerServerOptions{
 			ComputeType: codebuild.DockerServerComputeType_SMALL,
-			SecurityGroups: []ISecurityGroup{
+			SecurityGroups: &[]ISecurityGroup{
 				mySecurityGroup,
 			},
 		},
 	},
 	Timeout: awscdk.Duration_Minutes(jsii.Number(90)),
-	FileSystemLocations: []IFileSystemLocation{
+	FileSystemLocations: &[]IFileSystemLocation{
 		codebuild.FileSystemLocation_Efs(&EfsFileSystemLocationProps{
 			Identifier: jsii.String("myidentifier2"),
 			Location: jsii.String("myclodation.mydnsroot.com:/loc"),
@@ -859,7 +858,7 @@ pipelines.NewCodeBuildStep(jsii.String("Synth"), &CodeBuildStepProps{
 	SubnetSelection: &SubnetSelection{
 		SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 	},
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		mySecurityGroup,
 	},
 
@@ -867,7 +866,7 @@ pipelines.NewCodeBuildStep(jsii.String("Synth"), &CodeBuildStepProps{
 	Cache: codebuild.Cache_Bucket(s3.NewBucket(this, jsii.String("Cache"))),
 
 	// Additional policy statements for the execution role
-	RolePolicyStatements: []PolicyStatement{
+	RolePolicyStatements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
 		}),
 	},
@@ -891,7 +890,7 @@ pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -915,12 +914,12 @@ pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 		SubnetSelection: &SubnetSelection{
 			SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 		},
-		SecurityGroups: []ISecurityGroup{
+		SecurityGroups: &[]ISecurityGroup{
 			mySecurityGroup,
 		},
 
 		// Additional policy statements for the execution role
-		RolePolicy: []PolicyStatement{
+		RolePolicy: &[]PolicyStatement{
 			iam.NewPolicyStatement(&PolicyStatementProps{
 			}),
 		},
@@ -987,7 +986,7 @@ func (this *myJenkinsStep) produceAction(stage IStage, options ProduceActionOpti
 		ProjectName: jsii.String("MyJenkinsProject"),
 
 		// Translate the FileSet into a codepipeline.Artifact
-		Inputs: []Artifact{
+		Inputs: &[]Artifact{
 			options.Artifacts.ToCodePipeline(this.input),
 		},
 	}))
@@ -1055,7 +1054,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 	CodePipeline: codePipeline,
 	Synth: pipelines.NewShellStep(jsii.String("Synth"), &ShellStepProps{
 		Input: pipelines.CodePipelineFileSet_FromArtifact(sourceArtifact),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -1124,7 +1123,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -1136,9 +1135,9 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 })
 
 pipeline.AddWave(jsii.String("MyWave"), &WaveOptions{
-	Post: []Step{
+	Post: &[]Step{
 		pipelines.NewCodeBuildStep(jsii.String("RunApproval"), &CodeBuildStepProps{
-			Commands: []*string{
+			Commands: &[]*string{
 				jsii.String("command-from-image"),
 			},
 			BuildEnvironment: &BuildEnvironment{
@@ -1169,7 +1168,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -1212,7 +1211,7 @@ repo1 := ecr.Repository_FromRepositoryArn(this, jsii.String("Repo"), jsii.String
 repo2 := ecr.Repository_FromRepositoryArn(this, jsii.String("Repo"), jsii.String("arn:aws:ecr:eu-west-1:0123456789012:repository/Repo2"))
 
 pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
-	DockerCredentials: []DockerCredential{
+	DockerCredentials: &[]DockerCredential{
 		pipelines.DockerCredential_DockerHub(dockerHubSecret),
 		pipelines.DockerCredential_CustomRegistry(jsii.String("dockerregistry.example.com"), customRegSecret),
 		pipelines.DockerCredential_Ecr([]IRepository{
@@ -1224,7 +1223,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -1245,7 +1244,7 @@ the **Synth**, **Self-Update**, and **Asset Publishing** actions within the
 dockerHubSecret := secretsmanager.Secret_FromSecretCompleteArn(this, jsii.String("DHSecret"), jsii.String("arn:aws:..."))
 // Only the image asset publishing actions will be granted read access to the secret.
 creds := pipelines.DockerCredential_DockerHub(dockerHubSecret, &ExternalDockerCredentialOptions{
-	Usages: []DockerCredentialUsage{
+	Usages: &[]DockerCredentialUsage{
 		pipelines.DockerCredentialUsage_ASSET_PUBLISHING,
 	},
 })
@@ -1436,7 +1435,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
@@ -1482,19 +1481,19 @@ pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipelineProps{
 		Input: pipelines.CodePipelineSource_Connection(jsii.String("my-org/my-app"), jsii.String("main"), &ConnectionSourceOptions{
 			ConnectionArn: jsii.String("arn:aws:codestar-connections:us-east-1:222222222222:connection/7d2469ff-514a-4e4f-9003-5ca4a43cdc41"),
 		}),
-		Commands: []*string{
+		Commands: &[]*string{
 			jsii.String("..."),
 			jsii.String("npm ci"),
 			jsii.String("npm run build"),
 			jsii.String("npx cdk synth"),
 			jsii.String("..."),
 		},
-		RolePolicyStatements: []PolicyStatement{
+		RolePolicyStatements: &[]PolicyStatement{
 			iam.NewPolicyStatement(&PolicyStatementProps{
-				Actions: []*string{
+				Actions: &[]*string{
 					jsii.String("sts:AssumeRole"),
 				},
-				Resources: []*string{
+				Resources: &[]*string{
 					jsii.String("*"),
 				},
 				Conditions: map[string]interface{}{
@@ -1572,7 +1571,7 @@ var pipeline CodePipeline
 
 stage := newMyApplicationStage(this, jsii.String("MyApplication"))
 pipeline.AddStage(stage, &AddStageOpts{
-	Pre: []Step{
+	Pre: &[]Step{
 		pipelines.NewConfirmPermissionsBroadening(jsii.String("Check"), &PermissionsBroadeningCheckProps{
 			Stage: *Stage,
 		}),
@@ -1592,7 +1591,7 @@ topic.AddSubscription(subscriptions.NewEmailSubscription(jsii.String("test@email
 
 stage := newMyApplicationStage(this, jsii.String("MyApplication"))
 pipeline.AddStage(stage, &AddStageOpts{
-	Pre: []Step{
+	Pre: &[]Step{
 		pipelines.NewConfirmPermissionsBroadening(jsii.String("Check"), &PermissionsBroadeningCheckProps{
 			Stage: *Stage,
 			NotificationTopic: topic,
@@ -1895,7 +1894,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 				// `docker` when building / publishing docker images.
 				// e.g., `drop-in-replacement build . -f path/to/Dockerfile`
 				"CDK_DOCKER": &BuildEnvironmentVariable{
-					"value": jsii.String("drop-in-replacement"),
+					Value: jsii.String("drop-in-replacement"),
 				},
 			},
 		},
@@ -1933,7 +1932,7 @@ pipeline := pipelines.NewCodePipeline(this, jsii.String("Pipeline"), &CodePipeli
 				// `CDK_DOCKER`, then you must provide the name of the command that
 				// the AWS CDK should run instead of `docker` here.
 				"CDK_DOCKER": &BuildEnvironmentVariable{
-					"value": jsii.String("drop-in-replacement"),
+					Value: jsii.String("drop-in-replacement"),
 				},
 			},
 		},

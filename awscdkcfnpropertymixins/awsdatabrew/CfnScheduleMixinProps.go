@@ -13,11 +13,11 @@ import (
 //
 //   cfnScheduleMixinProps := &CfnScheduleMixinProps{
 //   	CronExpression: jsii.String("cronExpression"),
-//   	JobNames: []*string{
+//   	JobNames: &[]*string{
 //   		jsii.String("jobNames"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

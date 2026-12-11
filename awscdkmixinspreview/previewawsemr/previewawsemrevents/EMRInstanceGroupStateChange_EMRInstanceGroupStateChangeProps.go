@@ -12,51 +12,51 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eMRInstanceGroupStateChangeProps := &EMRInstanceGroupStateChangeProps{
-//   	BidPrice: []*string{
+//   	BidPrice: &[]*string{
 //   		jsii.String("bidPrice"),
 //   	},
-//   	BidPriceAsPercentageOfOnDemandPrice: []*string{
+//   	BidPriceAsPercentageOfOnDemandPrice: &[]*string{
 //   		jsii.String("bidPriceAsPercentageOfOnDemandPrice"),
 //   	},
-//   	ClusterId: []*string{
+//   	ClusterId: &[]*string{
 //   		jsii.String("clusterId"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InstanceGroupId: []*string{
+//   	InstanceGroupId: &[]*string{
 //   		jsii.String("instanceGroupId"),
 //   	},
-//   	InstanceGroupType: []*string{
+//   	InstanceGroupType: &[]*string{
 //   		jsii.String("instanceGroupType"),
 //   	},
-//   	InstanceType: []*string{
+//   	InstanceType: &[]*string{
 //   		jsii.String("instanceType"),
 //   	},
-//   	Market: []*string{
+//   	Market: &[]*string{
 //   		jsii.String("market"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	RequestedInstanceCount: []*string{
+//   	RequestedInstanceCount: &[]*string{
 //   		jsii.String("requestedInstanceCount"),
 //   	},
-//   	RunningInstanceCount: []*string{
+//   	RunningInstanceCount: &[]*string{
 //   		jsii.String("runningInstanceCount"),
 //   	},
-//   	Severity: []*string{
+//   	Severity: &[]*string{
 //   		jsii.String("severity"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TargetGroup.
-// Experimental.
 type ITargetGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TargetGroup resource.
-	// Experimental.
 	TargetGroupRef() *TargetGroupReference
 }
 

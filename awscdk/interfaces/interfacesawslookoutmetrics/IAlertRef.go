@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Alert.
-// Experimental.
 type IAlertRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Alert resource.
-	// Experimental.
 	AlertRef() *AlertReference
 }
 

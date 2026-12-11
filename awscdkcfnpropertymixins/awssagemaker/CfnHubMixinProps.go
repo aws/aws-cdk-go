@@ -15,13 +15,13 @@ import (
 //   	HubDescription: jsii.String("hubDescription"),
 //   	HubDisplayName: jsii.String("hubDisplayName"),
 //   	HubName: jsii.String("hubName"),
-//   	HubSearchKeywords: []*string{
+//   	HubSearchKeywords: &[]*string{
 //   		jsii.String("hubSearchKeywords"),
 //   	},
 //   	S3StorageConfig: &S3StorageConfigProperty{
 //   		S3OutputPath: jsii.String("s3OutputPath"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

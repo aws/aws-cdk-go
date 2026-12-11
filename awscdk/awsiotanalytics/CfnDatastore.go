@@ -26,7 +26,7 @@ import (
 //   cfnDatastore := awscdk.Aws_iotanalytics.NewCfnDatastore(this, jsii.String("MyCfnDatastore"), &CfnDatastoreProps{
 //   	DatastoreName: jsii.String("datastoreName"),
 //   	DatastorePartitions: &DatastorePartitionsProperty{
-//   		Partitions: []interface{}{
+//   		Partitions: &[]interface{}{
 //   			&DatastorePartitionProperty{
 //   				Partition: &PartitionProperty{
 //   					AttributeName: jsii.String("attributeName"),
@@ -62,7 +62,7 @@ import (
 //   		JsonConfiguration: jsonConfiguration,
 //   		ParquetConfiguration: &ParquetConfigurationProperty{
 //   			SchemaDefinition: &SchemaDefinitionProperty{
-//   				Columns: []interface{}{
+//   				Columns: &[]interface{}{
 //   					&ColumnProperty{
 //   						Name: jsii.String("name"),
 //   						Type: jsii.String("type"),
@@ -75,7 +75,7 @@ import (
 //   		NumberOfDays: jsii.Number(123),
 //   		Unlimited: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -15,7 +15,7 @@ import (
 //   	ConnectionName: jsii.String("connectionName"),
 //   	HostArn: jsii.String("hostArn"),
 //   	ProviderType: jsii.String("providerType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -30,7 +30,7 @@ import (
 //   		HttpPutResponseHopLimit: jsii.Number(123),
 //   		HttpTokens: jsii.String("httpTokens"),
 //   	},
-//   	InstanceTypes: []*string{
+//   	InstanceTypes: &[]*string{
 //   		jsii.String("instanceTypes"),
 //   	},
 //   	KeyPair: jsii.String("keyPair"),
@@ -57,7 +57,7 @@ import (
 //   	ResourceTags: map[string]*string{
 //   		"resourceTagsKey": jsii.String("resourceTags"),
 //   	},
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	SnsTopicArn: jsii.String("snsTopicArn"),

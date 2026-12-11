@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Fleet.
-// Experimental.
 type IFleetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Fleet resource.
-	// Experimental.
 	FleetRef() *FleetReference
 }
 

@@ -9,7 +9,7 @@ package awscodepipeline
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   outputArtifactProperty := &OutputArtifactProperty{
-//   	Files: []*string{
+//   	Files: &[]*string{
 //   		jsii.String("files"),
 //   	},
 //   	Name: jsii.String("name"),

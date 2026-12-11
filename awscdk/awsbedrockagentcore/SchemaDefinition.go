@@ -34,11 +34,11 @@ package awsbedrockagentcore
 //   				Type: agentcore.SchemaDefinitionType_OBJECT(),
 //   				Properties: map[string]SchemaDefinition{
 //   					"name": &SchemaDefinition{
-//   						"type": agentcore.SchemaDefinitionType_STRING(),
-//   						"description": jsii.String("The name to greet"),
+//   						Type: agentcore.SchemaDefinitionType_STRING(),
+//   						Description: jsii.String("The name to greet"),
 //   					},
 //   				},
-//   				Required: []*string{
+//   				Required: &[]*string{
 //   					jsii.String("name"),
 //   				},
 //   			},

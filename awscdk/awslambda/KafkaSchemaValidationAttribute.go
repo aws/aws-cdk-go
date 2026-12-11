@@ -35,7 +35,7 @@ import (
 //   		EventRecordFormat: lambda.EventRecordFormat_JSON(),
 //   		AuthenticationType: lambda.KafkaSchemaRegistryAccessConfigType_BASIC_AUTH(),
 //   		Secret: secret,
-//   		SchemaValidationConfigs: []KafkaSchemaValidationConfig{
+//   		SchemaValidationConfigs: &[]KafkaSchemaValidationConfig{
 //   			&KafkaSchemaValidationConfig{
 //   				Attribute: lambda.KafkaSchemaValidationAttribute_KEY(),
 //   			},

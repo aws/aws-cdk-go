@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   kernelGatewayImageConfigProperty := &KernelGatewayImageConfigProperty{
-//   	KernelSpecs: []interface{}{
+//   	KernelSpecs: &[]interface{}{
 //   		&KernelSpecProperty{
 //   			Name: jsii.String("name"),
 //

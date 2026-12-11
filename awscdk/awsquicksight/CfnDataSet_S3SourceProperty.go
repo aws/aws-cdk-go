@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   s3SourceProperty := &S3SourceProperty{
 //   	DataSourceArn: jsii.String("dataSourceArn"),
-//   	InputColumns: []interface{}{
+//   	InputColumns: &[]interface{}{
 //   		&InputColumnProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),

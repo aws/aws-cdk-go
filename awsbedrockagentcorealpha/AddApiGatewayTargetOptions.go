@@ -17,17 +17,17 @@ import (
 //
 //   addApiGatewayTargetOptions := &AddApiGatewayTargetOptions{
 //   	ApiGatewayToolConfiguration: &ApiGatewayToolConfiguration{
-//   		ToolFilters: []ApiGatewayToolFilter{
+//   		ToolFilters: &[]ApiGatewayToolFilter{
 //   			&ApiGatewayToolFilter{
 //   				FilterPath: jsii.String("filterPath"),
-//   				Methods: []ApiGatewayHttpMethod{
+//   				Methods: &[]ApiGatewayHttpMethod{
 //   					bedrock_agentcore_alpha.ApiGatewayHttpMethod_GET,
 //   				},
 //   			},
 //   		},
 //
 //   		// the properties below are optional
-//   		ToolOverrides: []ApiGatewayToolOverride{
+//   		ToolOverrides: &[]ApiGatewayToolOverride{
 //   			&ApiGatewayToolOverride{
 //   				Method: bedrock_agentcore_alpha.ApiGatewayHttpMethod_GET,
 //   				Name: jsii.String("name"),
@@ -41,19 +41,19 @@ import (
 //   	RestApi: restApi,
 //
 //   	// the properties below are optional
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		credentialProviderConfig,
 //   	},
 //   	Description: jsii.String("description"),
 //   	GatewayTargetName: jsii.String("gatewayTargetName"),
 //   	MetadataConfiguration: &MetadataConfiguration{
-//   		AllowedQueryParameters: []*string{
+//   		AllowedQueryParameters: &[]*string{
 //   			jsii.String("allowedQueryParameters"),
 //   		},
-//   		AllowedRequestHeaders: []*string{
+//   		AllowedRequestHeaders: &[]*string{
 //   			jsii.String("allowedRequestHeaders"),
 //   		},
-//   		AllowedResponseHeaders: []*string{
+//   		AllowedResponseHeaders: &[]*string{
 //   			jsii.String("allowedResponseHeaders"),
 //   		},
 //   	},

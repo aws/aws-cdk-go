@@ -9,23 +9,23 @@ package previewawsecsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   overrides := &Overrides{
-//   	ContainerOverrides: []OverridesItem{
+//   	ContainerOverrides: &[]OverridesItem{
 //   		&OverridesItem{
-//   			Command: []*string{
+//   			Command: &[]*string{
 //   				jsii.String("command"),
 //   			},
-//   			Cpu: []*string{
+//   			Cpu: &[]*string{
 //   				jsii.String("cpu"),
 //   			},
-//   			Environment: []map[string]*string{
+//   			Environment: &[]map[string]*string{
 //   				map[string]*string{
 //   					"environmentKey": jsii.String("environment"),
 //   				},
 //   			},
-//   			Memory: []*string{
+//   			Memory: &[]*string{
 //   				jsii.String("memory"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
 //   		},

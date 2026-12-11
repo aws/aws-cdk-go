@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Detector.
-// Experimental.
 type IDetectorRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Detector resource.
-	// Experimental.
 	DetectorRef() *DetectorReference
 }
 

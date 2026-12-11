@@ -21,20 +21,20 @@ import (
 //   	ReplicationStatus: &ReplicaReplicationStatusProperty{
 //   		State: jsii.String("state"),
 //   	},
-//   	ResourcesToReplicateTags: []*string{
+//   	ResourcesToReplicateTags: &[]*string{
 //   		jsii.String("resourcesToReplicateTags"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VPCConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //

@@ -9,14 +9,28 @@ package awssecurityhub
 //   providerProperty := &ProviderProperty{
 //   	Azure: &AzureProviderConfigurationProperty{
 //   		AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   		AzureRegions: []*string{
+//   		AzureRegions: &[]*string{
 //   			jsii.String("azureRegions"),
 //   		},
 //   		ScopeConfiguration: &AzureScopeConfigurationProperty{
 //   			ScopeType: jsii.String("scopeType"),
 //
 //   			// the properties below are optional
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
+//   				jsii.String("scopeValues"),
+//   			},
+//   		},
+//   	},
+//   	Gcp: &GcpProviderConfigurationProperty{
+//   		AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   		GcpRegions: &[]*string{
+//   			jsii.String("gcpRegions"),
+//   		},
+//   		ScopeConfiguration: &GcpScopeConfigurationProperty{
+//   			ScopeType: jsii.String("scopeType"),
+//
+//   			// the properties below are optional
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   		},
@@ -29,6 +43,9 @@ type CfnConnector_ProviderProperty struct {
 	// The configuration for connecting to an Azure environment.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connector-provider.html#cfn-securityhub-connector-provider-azure
 	//
-	Azure interface{} `field:"required" json:"azure" yaml:"azure"`
+	Azure interface{} `field:"optional" json:"azure" yaml:"azure"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connector-provider.html#cfn-securityhub-connector-provider-gcp
+	//
+	Gcp interface{} `field:"optional" json:"gcp" yaml:"gcp"`
 }
 

@@ -31,7 +31,7 @@ import (
 //   		TemplateName: jsii.String("templateName"),
 //   	},
 //   	RemoveAutoRegistration: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -12,56 +12,56 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   voiceIdSpeakerActionProps := &VoiceIdSpeakerActionProps{
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
 //   	Data: &Data{
-//   		EnrollmentSource: []*string{
+//   		EnrollmentSource: &[]*string{
 //   			jsii.String("enrollmentSource"),
 //   		},
-//   		EnrollmentSourceId: []*string{
+//   		EnrollmentSourceId: &[]*string{
 //   			jsii.String("enrollmentSourceId"),
 //   		},
-//   		EnrollmentStatus: []*string{
+//   		EnrollmentStatus: &[]*string{
 //   			jsii.String("enrollmentStatus"),
 //   		},
 //   	},
-//   	DomainId: []*string{
+//   	DomainId: &[]*string{
 //   		jsii.String("domainId"),
 //   	},
 //   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: []*string{
+//   		ErrorCode: &[]*string{
 //   			jsii.String("errorCode"),
 //   		},
-//   		ErrorMessage: []*string{
+//   		ErrorMessage: &[]*string{
 //   			jsii.String("errorMessage"),
 //   		},
-//   		ErrorType: []*string{
+//   		ErrorType: &[]*string{
 //   			jsii.String("errorType"),
 //   		},
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	GeneratedSpeakerId: []*string{
+//   	GeneratedSpeakerId: &[]*string{
 //   		jsii.String("generatedSpeakerId"),
 //   	},
-//   	SourceId: []*string{
+//   	SourceId: &[]*string{
 //   		jsii.String("sourceId"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   	SystemAttributes: &SystemAttributes{
-//   		AwsConnectOriginalContactArn: []*string{
+//   		AwsConnectOriginalContactArn: &[]*string{
 //   			jsii.String("awsConnectOriginalContactArn"),
 //   		},
 //   	},

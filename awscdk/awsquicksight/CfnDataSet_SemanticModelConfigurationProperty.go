@@ -11,9 +11,9 @@ package awsquicksight
 //   var tagRuleConfigurations interface{}
 //
 //   semanticModelConfigurationProperty := &SemanticModelConfigurationProperty{
-//   	SemanticMetadata: []interface{}{
+//   	SemanticMetadata: &[]interface{}{
 //   		&DataSetSemanticMetadataProperty{
-//   			CustomInstructions: []interface{}{
+//   			CustomInstructions: &[]interface{}{
 //   				&CustomInstructionProperty{
 //   					InlineCustomInstruction: &InlineCustomInstructionProperty{
 //   						InstructionText: jsii.String("instructionText"),
@@ -32,56 +32,56 @@ package awsquicksight
 //   	},
 //   	TableMap: map[string]interface{}{
 //   		"tableMapKey": &SemanticTableProperty{
-//   			"alias": jsii.String("alias"),
-//   			"destinationTableId": jsii.String("destinationTableId"),
+//   			Alias: jsii.String("alias"),
+//   			DestinationTableId: jsii.String("destinationTableId"),
 //
 //   			// the properties below are optional
-//   			"rowLevelPermissionConfiguration": &RowLevelPermissionConfigurationProperty{
-//   				"rowLevelPermissionDataSet": &RowLevelPermissionDataSetProperty{
-//   					"arn": jsii.String("arn"),
-//   					"permissionPolicy": jsii.String("permissionPolicy"),
+//   			RowLevelPermissionConfiguration: &RowLevelPermissionConfigurationProperty{
+//   				RowLevelPermissionDataSet: &RowLevelPermissionDataSetProperty{
+//   					Arn: jsii.String("arn"),
+//   					PermissionPolicy: jsii.String("permissionPolicy"),
 //
 //   					// the properties below are optional
-//   					"formatVersion": jsii.String("formatVersion"),
-//   					"namespace": jsii.String("namespace"),
-//   					"status": jsii.String("status"),
+//   					FormatVersion: jsii.String("formatVersion"),
+//   					Namespace: jsii.String("namespace"),
+//   					Status: jsii.String("status"),
 //   				},
-//   				"tagConfiguration": &RowLevelPermissionTagConfigurationProperty{
-//   					"tagRules": []interface{}{
+//   				TagConfiguration: &RowLevelPermissionTagConfigurationProperty{
+//   					TagRules: &[]interface{}{
 //   						&RowLevelPermissionTagRuleProperty{
-//   							"columnName": jsii.String("columnName"),
-//   							"tagKey": jsii.String("tagKey"),
+//   							ColumnName: jsii.String("columnName"),
+//   							TagKey: jsii.String("tagKey"),
 //
 //   							// the properties below are optional
-//   							"matchAllValue": jsii.String("matchAllValue"),
-//   							"tagMultiValueDelimiter": jsii.String("tagMultiValueDelimiter"),
+//   							MatchAllValue: jsii.String("matchAllValue"),
+//   							TagMultiValueDelimiter: jsii.String("tagMultiValueDelimiter"),
 //   						},
 //   					},
 //
 //   					// the properties below are optional
-//   					"status": jsii.String("status"),
-//   					"tagRuleConfigurations": tagRuleConfigurations,
+//   					Status: jsii.String("status"),
+//   					TagRuleConfigurations: tagRuleConfigurations,
 //   				},
 //   			},
-//   			"semanticMetadata": &TableSemanticMetadataProperty{
-//   				"columnMetadata": []interface{}{
+//   			SemanticMetadata: &TableSemanticMetadataProperty{
+//   				ColumnMetadata: &[]interface{}{
 //   					&SharedColumnSemanticMetadataProperty{
-//   						"columnProperties": []interface{}{
+//   						ColumnProperties: &[]interface{}{
 //   							&ColumnSemanticPropertyProperty{
-//   								"additionalNotes": &AdditionalNotesProperty{
-//   									"text": jsii.String("text"),
+//   								AdditionalNotes: &AdditionalNotesProperty{
+//   									Text: jsii.String("text"),
 //   								},
-//   								"description": &ColumnDescriptionProperty{
-//   									"text": jsii.String("text"),
+//   								Description: &ColumnDescriptionProperty{
+//   									Text: jsii.String("text"),
 //   								},
-//   								"semanticType": &ColumnSemanticTypeProperty{
-//   									"geographicalRole": jsii.String("geographicalRole"),
+//   								SemanticType: &ColumnSemanticTypeProperty{
+//   									GeographicalRole: jsii.String("geographicalRole"),
 //   								},
 //   							},
 //   						},
 //
 //   						// the properties below are optional
-//   						"columnNames": []*string{
+//   						ColumnNames: &[]*string{
 //   							jsii.String("columnNames"),
 //   						},
 //   					},

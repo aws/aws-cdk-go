@@ -16,7 +16,7 @@ import (
 //
 //   stage := newMyApplicationStage(this, jsii.String("MyApplication"))
 //   pipeline.AddStage(stage, &AddStageOpts{
-//   	Pre: []Step{
+//   	Pre: &[]Step{
 //   		pipelines.NewConfirmPermissionsBroadening(jsii.String("Check"), &PermissionsBroadeningCheckProps{
 //   			Stage: *Stage,
 //   		}),

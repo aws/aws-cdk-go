@@ -23,7 +23,7 @@ import (
 //   variant1 := bedrock.PromptVariant_Text(&TextPromptVariantProps{
 //   	VariantName: jsii.String("variant1"),
 //   	Model: claudeModel,
-//   	PromptVariables: []*string{
+//   	PromptVariables: &[]*string{
 //   		jsii.String("topic"),
 //   	},
 //   	PromptText: jsii.String("This is my first text prompt. Please summarize our conversation on: {{topic}}."),
@@ -38,7 +38,7 @@ import (
 //   	PromptName: jsii.String("prompt1"),
 //   	Description: jsii.String("my first prompt"),
 //   	DefaultVariant: variant1,
-//   	Variants: []IPromptVariant{
+//   	Variants: &[]IPromptVariant{
 //   		variant1,
 //   	},
 //   	KmsKey: cmk,

@@ -9,7 +9,7 @@ package awsbatch
 //
 //   batch.NewManagedEc2EcsComputeEnvironment(this, jsii.String("myEc2ComputeEnv"), &ManagedEc2EcsComputeEnvironmentProps{
 //   	Vpc: Vpc,
-//   	Images: []EcsMachineImage{
+//   	Images: &[]EcsMachineImage{
 //   		&EcsMachineImage{
 //   			ImageType: batch.EcsMachineImageType_ECS_AL2023,
 //   		},

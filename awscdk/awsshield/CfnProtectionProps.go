@@ -26,10 +26,10 @@ import (
 //   		},
 //   		Status: jsii.String("status"),
 //   	},
-//   	HealthCheckArns: []*string{
+//   	HealthCheckArns: &[]*string{
 //   		jsii.String("healthCheckArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

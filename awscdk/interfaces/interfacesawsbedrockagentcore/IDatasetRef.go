@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Dataset.
-// Experimental.
 type IDatasetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Dataset resource.
-	// Experimental.
 	DatasetRef() *DatasetReference
 }
 

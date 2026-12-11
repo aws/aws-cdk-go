@@ -24,13 +24,13 @@ import (
 //   	TemplateName: jsii.String("templateName"),
 //
 //   	// the properties below are optional
-//   	AssociatedRuleList: []interface{}{
+//   	AssociatedRuleList: &[]interface{}{
 //   		&AssociatedRuleProperty{
 //   			RuleArn: jsii.String("ruleArn"),
 //   		},
 //   	},
 //   	FirewallType: jsii.String("firewallType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

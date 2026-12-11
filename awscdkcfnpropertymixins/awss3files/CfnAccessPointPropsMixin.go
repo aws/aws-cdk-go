@@ -25,7 +25,7 @@ import (
 //   	FileSystemId: jsii.String("fileSystemId"),
 //   	PosixUser: &PosixUserProperty{
 //   		Gid: jsii.String("gid"),
-//   		SecondaryGids: []*string{
+//   		SecondaryGids: &[]*string{
 //   			jsii.String("secondaryGids"),
 //   		},
 //   		Uid: jsii.String("uid"),
@@ -38,7 +38,7 @@ import (
 //   		},
 //   		Path: jsii.String("path"),
 //   	},
-//   	Tags: []AccessPointTagProperty{
+//   	Tags: &[]AccessPointTagProperty{
 //   		&AccessPointTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

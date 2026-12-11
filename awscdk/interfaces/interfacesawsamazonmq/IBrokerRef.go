@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Broker.
-// Experimental.
 type IBrokerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Broker resource.
-	// Experimental.
 	BrokerRef() *BrokerReference
 }
 

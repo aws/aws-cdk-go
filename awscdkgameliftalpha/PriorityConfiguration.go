@@ -21,26 +21,26 @@ package awscdkgameliftalpha
 //   gamelift.NewGameSessionQueue(this, jsii.String("MyGameSessionQueue"), &GameSessionQueueProps{
 //   	GameSessionQueueName: jsii.String("test-gameSessionQueue"),
 //   	CustomEventData: jsii.String("test-event-data"),
-//   	AllowedLocations: []*string{
+//   	AllowedLocations: &[]*string{
 //   		jsii.String("eu-west-1"),
 //   		jsii.String("eu-west-2"),
 //   	},
-//   	Destinations: []IGameSessionQueueDestination{
+//   	Destinations: &[]IGameSessionQueueDestination{
 //   		fleet,
 //   	},
 //   	NotificationTarget: topic,
-//   	PlayerLatencyPolicies: []PlayerLatencyPolicy{
+//   	PlayerLatencyPolicies: &[]PlayerLatencyPolicy{
 //   		&PlayerLatencyPolicy{
 //   			MaximumIndividualPlayerLatency: awscdk.Duration_Millis(jsii.Number(100)),
 //   			PolicyDuration: awscdk.Duration_Seconds(jsii.Number(300)),
 //   		},
 //   	},
 //   	PriorityConfiguration: &PriorityConfiguration{
-//   		LocationOrder: []*string{
+//   		LocationOrder: &[]*string{
 //   			jsii.String("eu-west-1"),
 //   			jsii.String("eu-west-2"),
 //   		},
-//   		PriorityOrder: []PriorityType{
+//   		PriorityOrder: &[]PriorityType{
 //   			gamelift.PriorityType_LATENCY,
 //   			gamelift.PriorityType_COST,
 //   			gamelift.PriorityType_DESTINATION,

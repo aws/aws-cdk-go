@@ -12,42 +12,42 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   eCRReferrerActionProps := &ECRReferrerActionProps{
-//   	ActionType: []*string{
+//   	ActionType: &[]*string{
 //   		jsii.String("actionType"),
 //   	},
-//   	ArtifactMediaType: []*string{
+//   	ArtifactMediaType: &[]*string{
 //   		jsii.String("artifactMediaType"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ImageDigest: []*string{
+//   	ImageDigest: &[]*string{
 //   		jsii.String("imageDigest"),
 //   	},
-//   	ImageTag: []*string{
+//   	ImageTag: &[]*string{
 //   		jsii.String("imageTag"),
 //   	},
-//   	LastActivatedAt: []*string{
+//   	LastActivatedAt: &[]*string{
 //   		jsii.String("lastActivatedAt"),
 //   	},
-//   	ManifestMediaType: []*string{
+//   	ManifestMediaType: &[]*string{
 //   		jsii.String("manifestMediaType"),
 //   	},
-//   	RepositoryName: []*string{
+//   	RepositoryName: &[]*string{
 //   		jsii.String("repositoryName"),
 //   	},
-//   	Result: []*string{
+//   	Result: &[]*string{
 //   		jsii.String("result"),
 //   	},
-//   	TargetStorageClass: []*string{
+//   	TargetStorageClass: &[]*string{
 //   		jsii.String("targetStorageClass"),
 //   	},
 //   }

@@ -29,12 +29,14 @@ we would need to create a file to contain our integration test application.
 
 ```go
 app := awscdk.NewApp()
-stack := awscdk.NewStack()
+stack := awscdk.NewStack(app, jsii.String("stack"))
 lambda.NewFunction(stack, jsii.String("MyFunction"), &FunctionProps{
 	Runtime: lambda.Runtime_NODEJS_LATEST(),
 	Handler: jsii.String("index.handler"),
 	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("lambda-handler"))),
 })
+
+app.Synth()
 ```
 
 This is a self contained CDK application which we could deploy by running
@@ -44,14 +46,14 @@ cdk deploy --app 'node test/integ.my-function.js'
 ```
 
 In order to turn this into an integration test, all that is needed is to
-use the `IntegTest` construct.
+use the `IntegTest` construct, before the call to `app.synth()`.
 
 ```go
 var app App
 var stack Stack
 
 awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -124,7 +126,7 @@ func newStackUnderTest(scope Construct, id *string, props stackUnderTestProps) *
 app := awscdk.NewApp()
 
 awscdkintegtestsalpha.NewIntegTest(app, jsii.String("DifferentArchitectures"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		newStackUnderTest(app, jsii.String("Stack1"), &stackUnderTestProps{
 			architecture: lambda.Architecture_ARM_64(),
 		}),
@@ -133,6 +135,8 @@ awscdkintegtestsalpha.NewIntegTest(app, jsii.String("DifferentArchitectures"), &
 		}),
 	},
 })
+
+app.Synth()
 ```
 
 This is all the instruction you need for the integration test runner to know
@@ -147,7 +151,7 @@ stackUnderTest := awscdk.NewStack(app, jsii.String("StackUnderTest"))
 stack := awscdk.NewStack(app, jsii.String("stack"))
 
 testCase := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("CustomizedDeploymentWorkflow"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stackUnderTest,
 	},
 	DiffAssets: jsii.Boolean(true),
@@ -166,6 +170,8 @@ testCase := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("CustomizedDeplo
 		},
 	},
 })
+
+app.Synth()
 ```
 
 ### IntegTestCaseStack
@@ -187,7 +193,7 @@ testCaseWithAssets := awscdkintegtestsalpha.NewIntegTestCaseStack(app, jsii.Stri
 })
 
 awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stackUnderTest,
 		testCaseWithAssets,
 	},
@@ -211,7 +217,7 @@ var stack Stack
 
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -227,7 +233,7 @@ var assertionStack Stack
 
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 	AssertionStack: assertionStack,
@@ -265,7 +271,7 @@ var app App
 
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -308,7 +314,7 @@ var app App
 var stack Stack
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -341,7 +347,7 @@ var app App
 var stack Stack
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -436,7 +442,7 @@ var fn IFunction
 
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("Integ"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -513,7 +519,7 @@ var app App
 stack := awscdk.NewStack(app, jsii.String("cdk-integ-lambda-bundling"))
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("IntegTest"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -540,7 +546,7 @@ var app App
 stack := awscdk.NewStack(app, jsii.String("cdk-integ-lambda-bundling"))
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("IntegTest"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -563,7 +569,7 @@ var stack Stack
 
 
 integ := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("IntegTest"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 	ProviderLogLevel: lambda.ApplicationLogLevel_INFO,
@@ -582,7 +588,7 @@ var sm IStateMachine
 
 
 testCase := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("IntegTest"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
@@ -638,7 +644,7 @@ var sm IStateMachine
 
 
 testCase := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("IntegTest"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })

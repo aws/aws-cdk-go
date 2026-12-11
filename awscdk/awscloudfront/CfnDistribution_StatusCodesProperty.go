@@ -9,7 +9,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   statusCodesProperty := &StatusCodesProperty{
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   	Quantity: jsii.Number(123),

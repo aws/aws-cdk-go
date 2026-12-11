@@ -10,7 +10,7 @@ package awspinpoint
 //
 //   setDimensionProperty := &SetDimensionProperty{
 //   	DimensionType: jsii.String("dimensionType"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

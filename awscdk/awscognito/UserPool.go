@@ -22,13 +22,13 @@ import (
 //   		Flows: &OAuthFlows{
 //   			AuthorizationCodeGrant: jsii.Boolean(true),
 //   		},
-//   		Scopes: []OAuthScope{
+//   		Scopes: &[]OAuthScope{
 //   			cognito.OAuthScope_OPENID(),
 //   		},
-//   		CallbackUrls: []*string{
+//   		CallbackUrls: &[]*string{
 //   			jsii.String("https://my-app-domain.com/welcome"),
 //   		},
-//   		LogoutUrls: []*string{
+//   		LogoutUrls: &[]*string{
 //   			jsii.String("https://my-app-domain.com/signin"),
 //   		},
 //   	},

@@ -10,37 +10,37 @@ package previewawsguarddutyevents
 //
 //   remoteIpDetails3 := &RemoteIpDetails3{
 //   	City: &City3{
-//   		CityName: []*string{
+//   		CityName: &[]*string{
 //   			jsii.String("cityName"),
 //   		},
 //   	},
 //   	Country: &Country3{
-//   		CountryName: []*string{
+//   		CountryName: &[]*string{
 //   			jsii.String("countryName"),
 //   		},
 //   	},
 //   	GeoLocation: &GeoLocation{
-//   		Lat: []*string{
+//   		Lat: &[]*string{
 //   			jsii.String("lat"),
 //   		},
-//   		Lon: []*string{
+//   		Lon: &[]*string{
 //   			jsii.String("lon"),
 //   		},
 //   	},
-//   	IpAddressV4: []*string{
+//   	IpAddressV4: &[]*string{
 //   		jsii.String("ipAddressV4"),
 //   	},
 //   	Organization: &Organization3{
-//   		Asn: []*string{
+//   		Asn: &[]*string{
 //   			jsii.String("asn"),
 //   		},
-//   		AsnOrg: []*string{
+//   		AsnOrg: &[]*string{
 //   			jsii.String("asnOrg"),
 //   		},
-//   		Isp: []*string{
+//   		Isp: &[]*string{
 //   			jsii.String("isp"),
 //   		},
-//   		Org: []*string{
+//   		Org: &[]*string{
 //   			jsii.String("org"),
 //   		},
 //   	},

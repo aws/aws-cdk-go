@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessGrantsInstance.
-// Experimental.
 type IAccessGrantsInstanceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessGrantsInstance resource.
-	// Experimental.
 	AccessGrantsInstanceRef() *AccessGrantsInstanceReference
 }
 

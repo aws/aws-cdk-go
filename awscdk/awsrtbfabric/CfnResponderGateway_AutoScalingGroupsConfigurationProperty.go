@@ -9,7 +9,7 @@ package awsrtbfabric
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   autoScalingGroupsConfigurationProperty := &AutoScalingGroupsConfigurationProperty{
-//   	AutoScalingGroupNameList: []*string{
+//   	AutoScalingGroupNameList: &[]*string{
 //   		jsii.String("autoScalingGroupNameList"),
 //   	},
 //   	RoleArn: jsii.String("roleArn"),

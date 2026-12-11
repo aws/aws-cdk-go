@@ -9,7 +9,7 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   country3 := &Country3{
-//   	CountryName: []*string{
+//   	CountryName: &[]*string{
 //   		jsii.String("countryName"),
 //   	},
 //   }

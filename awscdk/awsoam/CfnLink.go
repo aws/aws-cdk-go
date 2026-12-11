@@ -27,7 +27,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLink := awscdk.Aws_oam.NewCfnLink(this, jsii.String("MyCfnLink"), &CfnLinkProps{
-//   	ResourceTypes: []*string{
+//   	ResourceTypes: &[]*string{
 //   		jsii.String("resourceTypes"),
 //   	},
 //   	SinkIdentifier: jsii.String("sinkIdentifier"),

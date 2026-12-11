@@ -9,7 +9,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   clusteringConfigProperty := &ClusteringConfigProperty{
-//   	Frequencies: []*string{
+//   	Frequencies: &[]*string{
 //   		jsii.String("frequencies"),
 //   	},
 //   }

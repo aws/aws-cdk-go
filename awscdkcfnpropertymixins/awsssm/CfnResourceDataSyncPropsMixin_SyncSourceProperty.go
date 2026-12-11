@@ -10,13 +10,13 @@ package awsssm
 //
 //   syncSourceProperty := &SyncSourceProperty{
 //   	AwsOrganizationsSource: &AwsOrganizationsSourceProperty{
-//   		OrganizationalUnits: []*string{
+//   		OrganizationalUnits: &[]*string{
 //   			jsii.String("organizationalUnits"),
 //   		},
 //   		OrganizationSourceType: jsii.String("organizationSourceType"),
 //   	},
 //   	IncludeFutureRegions: jsii.Boolean(false),
-//   	SourceRegions: []*string{
+//   	SourceRegions: &[]*string{
 //   		jsii.String("sourceRegions"),
 //   	},
 //   	SourceType: jsii.String("sourceType"),

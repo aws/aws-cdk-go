@@ -18,14 +18,14 @@ package awsdevopsagent
 //   		AccountType: jsii.String("accountType"),
 //   		AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
 //   		AssumableRoleArn: jsii.String("assumableRoleArn"),
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&AWSResourceProperty{
 //   				ResourceArn: jsii.String("resourceArn"),
 //   				ResourceMetadata: resourceMetadata,
 //   				ResourceType: jsii.String("resourceType"),
 //   			},
 //   		},
-//   		Tags: []KeyValuePairProperty{
+//   		Tags: &[]KeyValuePairProperty{
 //   			&KeyValuePairProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -38,7 +38,7 @@ package awsdevopsagent
 //   	Dynatrace: &DynatraceConfigurationProperty{
 //   		EnableWebhookUpdates: jsii.Boolean(false),
 //   		EnvId: jsii.String("envId"),
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
 //   	},
@@ -64,13 +64,13 @@ package awsdevopsagent
 //   		EnableWebhookUpdates: jsii.Boolean(false),
 //   		Endpoint: jsii.String("endpoint"),
 //   		Name: jsii.String("name"),
-//   		Tools: []*string{
+//   		Tools: &[]*string{
 //   			jsii.String("tools"),
 //   		},
 //   	},
 //   	McpServerDatadog: &MCPServerDatadogConfigurationProperty{
 //   		Description: jsii.String("description"),
-//   		EnabledElevatedTools: []*string{
+//   		EnabledElevatedTools: &[]*string{
 //   			jsii.String("enabledElevatedTools"),
 //   		},
 //   		EnableWebhookUpdates: jsii.Boolean(false),
@@ -78,12 +78,12 @@ package awsdevopsagent
 //   		Name: jsii.String("name"),
 //   	},
 //   	McpServerGrafana: &MCPServerGrafanaConfigurationProperty{
-//   		EnabledElevatedTools: []*string{
+//   		EnabledElevatedTools: &[]*string{
 //   			jsii.String("enabledElevatedTools"),
 //   		},
 //   		EnableWebhookUpdates: jsii.Boolean(false),
 //   		Endpoint: jsii.String("endpoint"),
-//   		Tools: []*string{
+//   		Tools: &[]*string{
 //   			jsii.String("tools"),
 //   		},
 //   	},
@@ -92,7 +92,7 @@ package awsdevopsagent
 //   		Endpoint: jsii.String("endpoint"),
 //   	},
 //   	McpServerSigV4: &MCPServerSigV4ConfigurationProperty{
-//   		Tools: []*string{
+//   		Tools: &[]*string{
 //   			jsii.String("tools"),
 //   		},
 //   	},
@@ -105,7 +105,7 @@ package awsdevopsagent
 //   	PagerDuty: &PagerDutyConfigurationProperty{
 //   		CustomerEmail: jsii.String("customerEmail"),
 //   		EnableWebhookUpdates: jsii.Boolean(false),
-//   		Services: []*string{
+//   		Services: &[]*string{
 //   			jsii.String("services"),
 //   		},
 //   	},
@@ -141,14 +141,14 @@ package awsdevopsagent
 //   		AccountType: jsii.String("accountType"),
 //   		AgentElevatedRoleArn: jsii.String("agentElevatedRoleArn"),
 //   		AssumableRoleArn: jsii.String("assumableRoleArn"),
-//   		Resources: []interface{}{
+//   		Resources: &[]interface{}{
 //   			&AWSResourceProperty{
 //   				ResourceArn: jsii.String("resourceArn"),
 //   				ResourceMetadata: resourceMetadata,
 //   				ResourceType: jsii.String("resourceType"),
 //   			},
 //   		},
-//   		Tags: []KeyValuePairProperty{
+//   		Tags: &[]KeyValuePairProperty{
 //   			&KeyValuePairProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

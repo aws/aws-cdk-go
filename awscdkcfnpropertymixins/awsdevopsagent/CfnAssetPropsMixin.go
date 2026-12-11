@@ -26,7 +26,7 @@ import (
 //   cfnAssetPropsMixin := awscdkcfnpropertymixins.Aws_devopsagent.NewCfnAssetPropsMixin(&CfnAssetMixinProps{
 //   	AgentSpaceId: jsii.String("agentSpaceId"),
 //   	AssetType: jsii.String("assetType"),
-//   	Files: []interface{}{
+//   	Files: &[]interface{}{
 //   		&AssetFileProperty{
 //   			ContentBytes: jsii.String("contentBytes"),
 //   			ContentText: jsii.String("contentText"),

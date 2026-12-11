@@ -11,7 +11,7 @@ package awswellarchitected
 //   aggregationConfigurationProperty := &AggregationConfigurationProperty{
 //   	AccessRoleArn: jsii.String("accessRoleArn"),
 //   	AccountId: jsii.String("accountId"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   }

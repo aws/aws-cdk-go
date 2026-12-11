@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Server.
-// Experimental.
 type IServerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Server resource.
-	// Experimental.
 	ServerRef() *ServerReference
 }
 

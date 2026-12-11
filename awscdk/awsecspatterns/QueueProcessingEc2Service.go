@@ -20,7 +20,7 @@ import (
 //   	Cluster: Cluster,
 //   	MemoryLimitMiB: jsii.Number(1024),
 //   	Image: ecs.ContainerImage_FromRegistry(jsii.String("test")),
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("-c"),
 //   		jsii.String("4"),
 //   		jsii.String("amazon.com"),

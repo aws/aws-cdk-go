@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AnomalySubscription.
-// Experimental.
 type IAnomalySubscriptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AnomalySubscription resource.
-	// Experimental.
 	AnomalySubscriptionRef() *AnomalySubscriptionReference
 }
 

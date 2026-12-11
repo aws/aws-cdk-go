@@ -15,7 +15,7 @@ package awsec2
 //   	RdsDbInstanceArn: jsii.String("rdsDbInstanceArn"),
 //   	RdsDbProxyArn: jsii.String("rdsDbProxyArn"),
 //   	RdsEndpoint: jsii.String("rdsEndpoint"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

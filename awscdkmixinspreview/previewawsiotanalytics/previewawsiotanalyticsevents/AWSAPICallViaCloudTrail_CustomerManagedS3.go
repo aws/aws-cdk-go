@@ -9,13 +9,13 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   customerManagedS3 := &CustomerManagedS3{
-//   	Bucket: []*string{
+//   	Bucket: &[]*string{
 //   		jsii.String("bucket"),
 //   	},
-//   	KeyPrefix: []*string{
+//   	KeyPrefix: &[]*string{
 //   		jsii.String("keyPrefix"),
 //   	},
-//   	RoleArn: []*string{
+//   	RoleArn: &[]*string{
 //   		jsii.String("roleArn"),
 //   	},
 //   }

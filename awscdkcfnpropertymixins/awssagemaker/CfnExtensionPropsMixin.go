@@ -27,7 +27,7 @@ import (
 //   	ConfigurationValues: jsii.String("configurationValues"),
 //   	ExtensionName: jsii.String("extensionName"),
 //   	ExtensionVersion: jsii.String("extensionVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

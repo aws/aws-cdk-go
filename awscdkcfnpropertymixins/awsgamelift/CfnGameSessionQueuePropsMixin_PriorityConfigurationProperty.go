@@ -16,10 +16,10 @@ package awsgamelift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   priorityConfigurationProperty := &PriorityConfigurationProperty{
-//   	LocationOrder: []*string{
+//   	LocationOrder: &[]*string{
 //   		jsii.String("locationOrder"),
 //   	},
-//   	PriorityOrder: []*string{
+//   	PriorityOrder: &[]*string{
 //   		jsii.String("priorityOrder"),
 //   	},
 //   }

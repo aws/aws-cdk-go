@@ -20,33 +20,33 @@ package awsdeadline
 //   				Max: jsii.Number(123),
 //   				Min: jsii.Number(123),
 //   			},
-//   			Selections: []interface{}{
+//   			Selections: &[]interface{}{
 //   				&AcceleratorSelectionProperty{
 //   					Name: jsii.String("name"),
 //   					Runtime: jsii.String("runtime"),
 //   				},
 //   			},
 //   		},
-//   		AllowedInstanceTypes: []*string{
+//   		AllowedInstanceTypes: &[]*string{
 //   			jsii.String("allowedInstanceTypes"),
 //   		},
 //   		CpuArchitectureType: jsii.String("cpuArchitectureType"),
-//   		CustomAmounts: []interface{}{
+//   		CustomAmounts: &[]interface{}{
 //   			&FleetAmountCapabilityProperty{
 //   				Max: jsii.Number(123),
 //   				Min: jsii.Number(123),
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		CustomAttributes: []interface{}{
+//   		CustomAttributes: &[]interface{}{
 //   			&FleetAttributeCapabilityProperty{
 //   				Name: jsii.String("name"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
-//   		ExcludedInstanceTypes: []*string{
+//   		ExcludedInstanceTypes: &[]*string{
 //   			jsii.String("excludedInstanceTypes"),
 //   		},
 //   		MemoryMiB: &MemoryMiBRangeProperty{
@@ -59,7 +59,7 @@ package awsdeadline
 //   			SizeGiB: jsii.Number(123),
 //   			ThroughputMiB: jsii.Number(123),
 //   		},
-//   		SoftwareAddOns: []interface{}{
+//   		SoftwareAddOns: &[]interface{}{
 //   			&FleetSoftwareAddOnProperty{
 //   				Name: jsii.String("name"),
 //   			},
@@ -81,7 +81,7 @@ package awsdeadline
 //   	},
 //   	StorageProfileId: jsii.String("storageProfileId"),
 //   	VpcConfiguration: &VpcConfigurationProperty{
-//   		ResourceConfigurationArns: []*string{
+//   		ResourceConfigurationArns: &[]*string{
 //   			jsii.String("resourceConfigurationArns"),
 //   		},
 //   	},

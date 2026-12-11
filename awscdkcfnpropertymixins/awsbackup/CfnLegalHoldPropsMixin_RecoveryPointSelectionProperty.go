@@ -13,10 +13,10 @@ package awsbackup
 //   		FromDate: jsii.String("fromDate"),
 //   		ToDate: jsii.String("toDate"),
 //   	},
-//   	ResourceIdentifiers: []*string{
+//   	ResourceIdentifiers: &[]*string{
 //   		jsii.String("resourceIdentifiers"),
 //   	},
-//   	VaultNames: []*string{
+//   	VaultNames: &[]*string{
 //   		jsii.String("vaultNames"),
 //   	},
 //   }

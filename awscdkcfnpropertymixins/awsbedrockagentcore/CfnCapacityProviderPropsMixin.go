@@ -34,7 +34,10 @@ import (
 //   							CapacityReservationResourceGroupArn: jsii.String("capacityReservationResourceGroupArn"),
 //   						},
 //   					},
-//   					EphemeralVolumes: []interface{}{
+//   					CpuOptions: &CpuOptionsProperty{
+//   						NestedVirtualization: jsii.String("nestedVirtualization"),
+//   					},
+//   					EphemeralVolumes: &[]interface{}{
 //   						&EphemeralBlockDeviceMappingProperty{
 //   							DeviceName: jsii.String("deviceName"),
 //   							Ebs: &EphemeralEBSVolumeConfigurationProperty{
@@ -53,11 +56,11 @@ import (
 //   					},
 //   					InstanceProfileArn: jsii.String("instanceProfileArn"),
 //   					InstanceRequirements: &InstanceRequirementsProperty{
-//   						AllowedInstanceTypes: []*string{
+//   						AllowedInstanceTypes: &[]*string{
 //   							jsii.String("allowedInstanceTypes"),
 //   						},
 //   					},
-//   					LicenseSpecifications: []interface{}{
+//   					LicenseSpecifications: &[]interface{}{
 //   						&LicenseSpecificationProperty{
 //   							LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
 //   						},
@@ -82,7 +85,7 @@ import (
 //   				Throughput: jsii.Number(123),
 //   				VolumeType: jsii.String("volumeType"),
 //   			},
-//   			Volumes: []interface{}{
+//   			Volumes: &[]interface{}{
 //   				&VolumeConfigurationProperty{
 //   					EbsConfiguration: &EbsVolumeConfigurationProperty{
 //   						Encrypted: jsii.Boolean(false),
@@ -97,10 +100,10 @@ import (
 //   				},
 //   			},
 //   			VpcConfiguration: &VpcConfigurationProperty{
-//   				SecurityGroups: []*string{
+//   				SecurityGroups: &[]*string{
 //   					jsii.String("securityGroups"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
@@ -111,7 +114,7 @@ import (
 //   	PermissionsConfiguration: &PermissionsConfigurationProperty{
 //   		CapacityProviderOperatorRoleArn: jsii.String("capacityProviderOperatorRoleArn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -29,7 +29,7 @@ import (
 //
 //   cfnXssMatchSetPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnXssMatchSetPropsMixin(&CfnXssMatchSetMixinProps{
 //   	Name: jsii.String("name"),
-//   	XssMatchTuples: []interface{}{
+//   	XssMatchTuples: &[]interface{}{
 //   		&XssMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Data: jsii.String("data"),

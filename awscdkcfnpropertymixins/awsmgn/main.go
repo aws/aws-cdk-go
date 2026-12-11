@@ -116,6 +116,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_mgn.CfnNetworkMigrationDefinitionPropsMixin.CidrMappingProperty",
+		reflect.TypeOf((*CfnNetworkMigrationDefinitionPropsMixin_CidrMappingProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_mgn.CfnNetworkMigrationDefinitionPropsMixin.SourceConfigurationProperty",
 		reflect.TypeOf((*CfnNetworkMigrationDefinitionPropsMixin_SourceConfigurationProperty)(nil)).Elem(),
 	)

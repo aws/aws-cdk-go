@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecurityProfile.
-// Experimental.
 type ISecurityProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecurityProfile resource.
-	// Experimental.
 	SecurityProfileRef() *SecurityProfileReference
 }
 

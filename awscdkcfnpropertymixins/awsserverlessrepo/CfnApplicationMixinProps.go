@@ -12,7 +12,7 @@ package awsserverlessrepo
 //   	Author: jsii.String("author"),
 //   	Description: jsii.String("description"),
 //   	HomePageUrl: jsii.String("homePageUrl"),
-//   	Labels: []*string{
+//   	Labels: &[]*string{
 //   		jsii.String("labels"),
 //   	},
 //   	LicenseBody: jsii.String("licenseBody"),

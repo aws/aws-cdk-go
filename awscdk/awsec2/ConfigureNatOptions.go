@@ -15,10 +15,10 @@ package awsec2
 //   var vpc Vpc
 //
 //   configureNatOptions := &ConfigureNatOptions{
-//   	NatSubnets: []PublicSubnet{
+//   	NatSubnets: &[]PublicSubnet{
 //   		publicSubnet,
 //   	},
-//   	PrivateSubnets: []PrivateSubnet{
+//   	PrivateSubnets: &[]PrivateSubnet{
 //   		privateSubnet,
 //   	},
 //   	Vpc: vpc,

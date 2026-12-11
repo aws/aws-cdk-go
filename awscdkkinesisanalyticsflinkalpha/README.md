@@ -55,10 +55,12 @@ flinkRuntimes.forEach((runtime) => {
 })
 
 integ.NewIntegTest(app, jsii.String("ApplicationTest"), &IntegTestProps{
-	TestCases: []Stack{
+	TestCases: &[]Stack{
 		stack,
 	},
 })
+
+app.Synth()
 ```
 
 The `code` property can use `fromAsset` as shown above to reference a local jar

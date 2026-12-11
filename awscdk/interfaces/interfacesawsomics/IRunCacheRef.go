@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RunCache.
-// Experimental.
 type IRunCacheRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RunCache resource.
-	// Experimental.
 	RunCacheRef() *RunCacheReference
 }
 

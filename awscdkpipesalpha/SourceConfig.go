@@ -77,7 +77,7 @@ package awscdkpipesalpha
 //   			TopicName: jsii.String("topicName"),
 //
 //   			// the properties below are optional
-//   			AdditionalBootstrapServers: []*string{
+//   			AdditionalBootstrapServers: &[]*string{
 //   				jsii.String("additionalBootstrapServers"),
 //   			},
 //   			BatchSize: jsii.Number(123),
@@ -92,10 +92,10 @@ package awscdkpipesalpha
 //   			ServerRootCaCertificate: jsii.String("serverRootCaCertificate"),
 //   			StartingPosition: jsii.String("startingPosition"),
 //   			Vpc: &SelfManagedKafkaAccessConfigurationVpcProperty{
-//   				SecurityGroup: []*string{
+//   				SecurityGroup: &[]*string{
 //   					jsii.String("securityGroup"),
 //   				},
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},

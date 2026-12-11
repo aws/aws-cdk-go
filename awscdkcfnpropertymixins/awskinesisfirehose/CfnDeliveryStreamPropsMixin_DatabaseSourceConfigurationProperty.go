@@ -12,18 +12,18 @@ package awskinesisfirehose
 //
 //   databaseSourceConfigurationProperty := &DatabaseSourceConfigurationProperty{
 //   	Columns: &DatabaseColumnsProperty{
-//   		Exclude: []*string{
+//   		Exclude: &[]*string{
 //   			jsii.String("exclude"),
 //   		},
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},
 //   	Databases: &DatabasesProperty{
-//   		Exclude: []*string{
+//   		Exclude: &[]*string{
 //   			jsii.String("exclude"),
 //   		},
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},
@@ -43,14 +43,14 @@ package awskinesisfirehose
 //   	PublicCertificate: jsii.String("publicCertificate"),
 //   	SnapshotWatermarkTable: jsii.String("snapshotWatermarkTable"),
 //   	SslMode: jsii.String("sslMode"),
-//   	SurrogateKeys: []*string{
+//   	SurrogateKeys: &[]*string{
 //   		jsii.String("surrogateKeys"),
 //   	},
 //   	Tables: &DatabaseTablesProperty{
-//   		Exclude: []*string{
+//   		Exclude: &[]*string{
 //   			jsii.String("exclude"),
 //   		},
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},

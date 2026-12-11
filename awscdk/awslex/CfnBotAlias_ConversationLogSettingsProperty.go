@@ -9,7 +9,7 @@ package awslex
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   conversationLogSettingsProperty := &ConversationLogSettingsProperty{
-//   	AudioLogSettings: []interface{}{
+//   	AudioLogSettings: &[]interface{}{
 //   		&AudioLogSettingProperty{
 //   			Destination: &AudioLogDestinationProperty{
 //   				S3Bucket: &S3BucketLogDestinationProperty{
@@ -23,7 +23,7 @@ package awslex
 //   			Enabled: jsii.Boolean(false),
 //   		},
 //   	},
-//   	TextLogSettings: []interface{}{
+//   	TextLogSettings: &[]interface{}{
 //   		&TextLogSettingProperty{
 //   			Destination: &TextLogDestinationProperty{
 //   				CloudWatch: &CloudWatchLogGroupLogDestinationProperty{

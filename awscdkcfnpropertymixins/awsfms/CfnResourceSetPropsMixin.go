@@ -23,13 +23,13 @@ import (
 //   cfnResourceSetPropsMixin := awscdkcfnpropertymixins.Aws_fms.NewCfnResourceSetPropsMixin(&CfnResourceSetMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
-//   	ResourceTypeList: []*string{
+//   	ResourceTypeList: &[]*string{
 //   		jsii.String("resourceTypeList"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

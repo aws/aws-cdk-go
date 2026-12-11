@@ -14,7 +14,7 @@ package awsquicksight
 //   			LineSymbolStyle: &GeospatialLineSymbolStyleProperty{
 //   				FillColor: &GeospatialColorProperty{
 //   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: []interface{}{
+//   						CategoryDataColors: &[]interface{}{
 //   							&GeospatialCategoricalDataColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.String("dataValue"),
@@ -40,7 +40,7 @@ package awsquicksight
 //   							},
 //   						},
 //   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: []interface{}{
+//   						StepColors: &[]interface{}{
 //   							&GeospatialGradientStepColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.Number(123),
@@ -66,7 +66,7 @@ package awsquicksight
 //   				},
 //   				FillColor: &GeospatialColorProperty{
 //   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: []interface{}{
+//   						CategoryDataColors: &[]interface{}{
 //   							&GeospatialCategoricalDataColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.String("dataValue"),
@@ -92,7 +92,7 @@ package awsquicksight
 //   							},
 //   						},
 //   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: []interface{}{
+//   						StepColors: &[]interface{}{
 //   							&GeospatialGradientStepColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.Number(123),
@@ -106,7 +106,7 @@ package awsquicksight
 //   				},
 //   				StrokeColor: &GeospatialColorProperty{
 //   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: []interface{}{
+//   						CategoryDataColors: &[]interface{}{
 //   							&GeospatialCategoricalDataColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.String("dataValue"),
@@ -132,7 +132,7 @@ package awsquicksight
 //   							},
 //   						},
 //   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: []interface{}{
+//   						StepColors: &[]interface{}{
 //   							&GeospatialGradientStepColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.Number(123),
@@ -155,7 +155,7 @@ package awsquicksight
 //   			PolygonSymbolStyle: &GeospatialPolygonSymbolStyleProperty{
 //   				FillColor: &GeospatialColorProperty{
 //   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: []interface{}{
+//   						CategoryDataColors: &[]interface{}{
 //   							&GeospatialCategoricalDataColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.String("dataValue"),
@@ -181,7 +181,7 @@ package awsquicksight
 //   							},
 //   						},
 //   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: []interface{}{
+//   						StepColors: &[]interface{}{
 //   							&GeospatialGradientStepColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.Number(123),
@@ -195,7 +195,7 @@ package awsquicksight
 //   				},
 //   				StrokeColor: &GeospatialColorProperty{
 //   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: []interface{}{
+//   						CategoryDataColors: &[]interface{}{
 //   							&GeospatialCategoricalDataColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.String("dataValue"),
@@ -221,7 +221,7 @@ package awsquicksight
 //   							},
 //   						},
 //   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: []interface{}{
+//   						StepColors: &[]interface{}{
 //   							&GeospatialGradientStepColorProperty{
 //   								Color: jsii.String("color"),
 //   								DataValue: jsii.Number(123),

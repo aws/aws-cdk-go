@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EC2Fleet.
-// Experimental.
 type IEC2FleetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EC2Fleet resource.
-	// Experimental.
 	Ec2FleetRef() *EC2FleetReference
 }
 

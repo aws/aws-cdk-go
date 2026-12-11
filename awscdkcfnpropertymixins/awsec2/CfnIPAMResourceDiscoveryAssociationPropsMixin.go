@@ -25,7 +25,7 @@ import (
 //   cfnIPAMResourceDiscoveryAssociationPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnIPAMResourceDiscoveryAssociationPropsMixin(&CfnIPAMResourceDiscoveryAssociationMixinProps{
 //   	IpamId: jsii.String("ipamId"),
 //   	IpamResourceDiscoveryId: jsii.String("ipamResourceDiscoveryId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

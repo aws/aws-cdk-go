@@ -24,7 +24,7 @@ package awsapptest
 //   								Type: jsii.String("type"),
 //   							},
 //   						},
-//   						DataSets: []interface{}{
+//   						DataSets: &[]interface{}{
 //   							&DataSetProperty{
 //   								Ccsid: jsii.String("ccsid"),
 //   								Format: jsii.String("format"),
@@ -55,7 +55,7 @@ package awsapptest
 //   					BatchJobParameters: map[string]*string{
 //   						"batchJobParametersKey": jsii.String("batchJobParameters"),
 //   					},
-//   					ExportDataSetNames: []*string{
+//   					ExportDataSetNames: &[]*string{
 //   						jsii.String("exportDataSetNames"),
 //   					},
 //   				},
@@ -66,7 +66,7 @@ package awsapptest
 //   					},
 //
 //   					// the properties below are optional
-//   					ExportDataSetNames: []*string{
+//   					ExportDataSetNames: &[]*string{
 //   						jsii.String("exportDataSetNames"),
 //   					},
 //   				},

@@ -14,10 +14,10 @@ package awsglobalaccelerator
 //
 //   	// the properties below are optional
 //   	DualStackDnsName: jsii.String("dualStackDnsName"),
-//   	Ipv4Addresses: []*string{
+//   	Ipv4Addresses: &[]*string{
 //   		jsii.String("ipv4Addresses"),
 //   	},
-//   	Ipv6Addresses: []*string{
+//   	Ipv6Addresses: &[]*string{
 //   		jsii.String("ipv6Addresses"),
 //   	},
 //   }

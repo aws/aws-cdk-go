@@ -11,11 +11,11 @@ package awsdevopsagent
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   triggerFilterGroupProperty := &TriggerFilterGroupProperty{
-//   	Events: []*string{
+//   	Events: &[]*string{
 //   		jsii.String("events"),
 //   	},
 //   	TargetBranches: &PatternFilterProperty{
-//   		Patterns: []*string{
+//   		Patterns: &[]*string{
 //   			jsii.String("patterns"),
 //   		},
 //   	},

@@ -16,11 +16,11 @@ package awswafv2
 //   var uriPath interface{}
 //
 //   cfnLoggingConfigurationMixinProps := &CfnLoggingConfigurationMixinProps{
-//   	LogDestinationConfigs: []interface{}{
+//   	LogDestinationConfigs: &[]interface{}{
 //   		jsii.String("logDestinationConfigs"),
 //   	},
 //   	LoggingFilter: loggingFilter,
-//   	RedactedFields: []interface{}{
+//   	RedactedFields: &[]interface{}{
 //   		&FieldToMatchProperty{
 //   			JsonBody: jsonBody,
 //   			Method: method,

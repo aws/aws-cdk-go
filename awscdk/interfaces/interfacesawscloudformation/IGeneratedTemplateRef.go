@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GeneratedTemplate.
-// Experimental.
 type IGeneratedTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GeneratedTemplate resource.
-	// Experimental.
 	GeneratedTemplateRef() *GeneratedTemplateReference
 }
 

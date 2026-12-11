@@ -16,7 +16,7 @@ import (
 //   	DefaultOutboundQueueArn: jsii.String("defaultOutboundQueueArn"),
 //   	Description: jsii.String("description"),
 //   	InstanceArn: jsii.String("instanceArn"),
-//   	ManualAssignmentQueueConfigs: []interface{}{
+//   	ManualAssignmentQueueConfigs: &[]interface{}{
 //   		&RoutingProfileManualAssignmentQueueConfigProperty{
 //   			QueueReference: &RoutingProfileQueueReferenceProperty{
 //   				Channel: jsii.String("channel"),
@@ -24,7 +24,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	MediaConcurrencies: []interface{}{
+//   	MediaConcurrencies: &[]interface{}{
 //   		&MediaConcurrencyProperty{
 //   			Channel: jsii.String("channel"),
 //   			Concurrency: jsii.Number(123),
@@ -34,7 +34,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	QueueConfigs: []interface{}{
+//   	QueueConfigs: &[]interface{}{
 //   		&RoutingProfileQueueConfigProperty{
 //   			Delay: jsii.Number(123),
 //   			Priority: jsii.Number(123),
@@ -44,7 +44,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

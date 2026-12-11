@@ -14,7 +14,7 @@ package awslightsail
 //   	LoadBalancerName: jsii.String("loadBalancerName"),
 //
 //   	// the properties below are optional
-//   	CertificateAlternativeNames: []*string{
+//   	CertificateAlternativeNames: &[]*string{
 //   		jsii.String("certificateAlternativeNames"),
 //   	},
 //   	HttpsRedirectionEnabled: jsii.Boolean(false),

@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDBSecurityGroup := awscdk.Aws_rds.NewCfnDBSecurityGroup(this, jsii.String("MyCfnDBSecurityGroup"), &CfnDBSecurityGroupProps{
-//   	DbSecurityGroupIngress: []interface{}{
+//   	DbSecurityGroupIngress: &[]interface{}{
 //   		&IngressProperty{
 //   			Cidrip: jsii.String("cidrip"),
 //   			Ec2SecurityGroupId: jsii.String("ec2SecurityGroupId"),
@@ -33,7 +33,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Ec2VpcId: jsii.String("ec2VpcId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

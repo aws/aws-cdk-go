@@ -38,34 +38,34 @@ import (
 //   	RoleArn: jsii.String("roleArn"),
 //
 //   	// the properties below are optional
-//   	ExcludeFilters: []interface{}{
+//   	ExcludeFilters: &[]interface{}{
 //   		&MetricStreamFilterProperty{
 //   			Namespace: jsii.String("namespace"),
 //
 //   			// the properties below are optional
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   		},
 //   	},
-//   	IncludeFilters: []interface{}{
+//   	IncludeFilters: &[]interface{}{
 //   		&MetricStreamFilterProperty{
 //   			Namespace: jsii.String("namespace"),
 //
 //   			// the properties below are optional
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   		},
 //   	},
 //   	IncludeLinkedAccountsMetrics: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	StatisticsConfigurations: []interface{}{
+//   	StatisticsConfigurations: &[]interface{}{
 //   		&MetricStreamStatisticsConfigurationProperty{
-//   			AdditionalStatistics: []*string{
+//   			AdditionalStatistics: &[]*string{
 //   				jsii.String("additionalStatistics"),
 //   			},
-//   			IncludeMetrics: []interface{}{
+//   			IncludeMetrics: &[]interface{}{
 //   				&MetricStreamStatisticsMetricProperty{
 //   					MetricName: jsii.String("metricName"),
 //   					Namespace: jsii.String("namespace"),
@@ -73,7 +73,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

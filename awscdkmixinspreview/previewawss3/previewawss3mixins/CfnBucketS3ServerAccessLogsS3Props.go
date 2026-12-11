@@ -15,7 +15,7 @@ import (
 //   cfnBucketS3ServerAccessLogsS3Props := &CfnBucketS3ServerAccessLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnBucketS3ServerAccessLogsOutputFormat.S3_JSON,
-//   	RecordFields: []CfnBucketS3ServerAccessLogsRecordFields{
+//   	RecordFields: &[]CfnBucketS3ServerAccessLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnBucketS3ServerAccessLogsRecordFields_SCHEMA_VERSION_ID,
 //   	},
 //   }

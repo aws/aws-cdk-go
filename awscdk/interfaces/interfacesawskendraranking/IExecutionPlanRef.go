@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ExecutionPlan.
-// Experimental.
 type IExecutionPlanRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ExecutionPlan resource.
-	// Experimental.
 	ExecutionPlanRef() *ExecutionPlanReference
 }
 

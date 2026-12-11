@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataCatalog.
-// Experimental.
 type IDataCatalogRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataCatalog resource.
-	// Experimental.
 	DataCatalogRef() *DataCatalogReference
 }
 

@@ -9,7 +9,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   adBreakProperty := &AdBreakProperty{
-//   	AdBreakMetadata: []interface{}{
+//   	AdBreakMetadata: &[]interface{}{
 //   		&KeyValuePairProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -28,7 +28,7 @@ package awsmediatailor
 //   		UniqueProgramId: jsii.Number(123),
 //   	},
 //   	TimeSignalMessage: &TimeSignalMessageProperty{
-//   		SegmentationDescriptors: []interface{}{
+//   		SegmentationDescriptors: &[]interface{}{
 //   			&SegmentationDescriptorProperty{
 //   				SegmentationEventId: jsii.Number(123),
 //   				SegmentationTypeId: jsii.Number(123),

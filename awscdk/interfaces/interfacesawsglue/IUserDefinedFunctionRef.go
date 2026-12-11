@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a UserDefinedFunction.
-// Experimental.
 type IUserDefinedFunctionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a UserDefinedFunction resource.
-	// Experimental.
 	UserDefinedFunctionRef() *UserDefinedFunctionReference
 }
 

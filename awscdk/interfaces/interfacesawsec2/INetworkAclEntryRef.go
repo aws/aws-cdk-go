@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkAclEntry.
-// Experimental.
 type INetworkAclEntryRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkAclEntry resource.
-	// Experimental.
 	NetworkAclEntryRef() *NetworkAclEntryReference
 }
 

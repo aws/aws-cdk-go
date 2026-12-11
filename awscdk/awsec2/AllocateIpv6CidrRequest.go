@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   allocateIpv6CidrRequest := &AllocateIpv6CidrRequest{
-//   	AllocatedSubnets: []AllocatedSubnet{
+//   	AllocatedSubnets: &[]AllocatedSubnet{
 //   		&AllocatedSubnet{
 //   			Cidr: jsii.String("cidr"),
 //
@@ -17,7 +17,7 @@ package awsec2
 //   			Ipv6Cidr: jsii.String("ipv6Cidr"),
 //   		},
 //   	},
-//   	Ipv6Cidrs: []*string{
+//   	Ipv6Cidrs: &[]*string{
 //   		jsii.String("ipv6Cidrs"),
 //   	},
 //   }

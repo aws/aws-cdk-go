@@ -9,13 +9,13 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   dnsRequestAction := &DnsRequestAction{
-//   	Blocked: []*string{
+//   	Blocked: &[]*string{
 //   		jsii.String("blocked"),
 //   	},
-//   	Domain: []*string{
+//   	Domain: &[]*string{
 //   		jsii.String("domain"),
 //   	},
-//   	Protocol: []*string{
+//   	Protocol: &[]*string{
 //   		jsii.String("protocol"),
 //   	},
 //   }

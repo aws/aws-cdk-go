@@ -21,13 +21,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnHoursOfOperationPropsMixin := awscdkcfnpropertymixins.Aws_connect.NewCfnHoursOfOperationPropsMixin(&CfnHoursOfOperationMixinProps{
-//   	ChildHoursOfOperations: []interface{}{
+//   	ChildHoursOfOperations: &[]interface{}{
 //   		&HoursOfOperationsIdentifierProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Config: []interface{}{
+//   	Config: &[]interface{}{
 //   		&HoursOfOperationConfigProperty{
 //   			Day: jsii.String("day"),
 //   			EndTime: &HoursOfOperationTimeSliceProperty{
@@ -41,12 +41,12 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	HoursOfOperationOverrides: []interface{}{
+//   	HoursOfOperationOverrides: &[]interface{}{
 //   		&HoursOfOperationOverrideProperty{
 //   			EffectiveFrom: jsii.String("effectiveFrom"),
 //   			EffectiveTill: jsii.String("effectiveTill"),
 //   			HoursOfOperationOverrideId: jsii.String("hoursOfOperationOverrideId"),
-//   			OverrideConfig: []interface{}{
+//   			OverrideConfig: &[]interface{}{
 //   				&HoursOfOperationOverrideConfigProperty{
 //   					Day: jsii.String("day"),
 //   					EndTime: &OverrideTimeSliceProperty{
@@ -64,13 +64,13 @@ import (
 //   			OverrideType: jsii.String("overrideType"),
 //   			RecurrenceConfig: &RecurrenceConfigProperty{
 //   				RecurrencePattern: &RecurrencePatternProperty{
-//   					ByMonth: []interface{}{
+//   					ByMonth: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					ByMonthDay: []interface{}{
+//   					ByMonthDay: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
-//   					ByWeekdayOccurrence: []interface{}{
+//   					ByWeekdayOccurrence: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   					Frequency: jsii.String("frequency"),
@@ -81,13 +81,13 @@ import (
 //   	},
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Name: jsii.String("name"),
-//   	ParentHoursOfOperations: []interface{}{
+//   	ParentHoursOfOperations: &[]interface{}{
 //   		&HoursOfOperationsIdentifierProperty{
 //   			Id: jsii.String("id"),
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

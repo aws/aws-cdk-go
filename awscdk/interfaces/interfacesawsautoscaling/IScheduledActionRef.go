@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ScheduledAction.
-// Experimental.
 type IScheduledActionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ScheduledAction resource.
-	// Experimental.
 	ScheduledActionRef() *ScheduledActionReference
 }
 

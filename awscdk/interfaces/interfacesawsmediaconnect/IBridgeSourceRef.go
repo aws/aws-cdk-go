@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BridgeSource.
-// Experimental.
 type IBridgeSourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BridgeSource resource.
-	// Experimental.
 	BridgeSourceRef() *BridgeSourceReference
 }
 

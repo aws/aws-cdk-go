@@ -10,29 +10,29 @@ package previewawsec2events
 //
 //   deleteLaunchTemplateResponse := &DeleteLaunchTemplateResponse{
 //   	LaunchTemplate: &LaunchTemplate1{
-//   		CreatedBy: []*string{
+//   		CreatedBy: &[]*string{
 //   			jsii.String("createdBy"),
 //   		},
-//   		CreateTime: []*string{
+//   		CreateTime: &[]*string{
 //   			jsii.String("createTime"),
 //   		},
-//   		DefaultVersionNumber: []*string{
+//   		DefaultVersionNumber: &[]*string{
 //   			jsii.String("defaultVersionNumber"),
 //   		},
-//   		LatestVersionNumber: []*string{
+//   		LatestVersionNumber: &[]*string{
 //   			jsii.String("latestVersionNumber"),
 //   		},
-//   		LaunchTemplateId: []*string{
+//   		LaunchTemplateId: &[]*string{
 //   			jsii.String("launchTemplateId"),
 //   		},
-//   		LaunchTemplateName: []*string{
+//   		LaunchTemplateName: &[]*string{
 //   			jsii.String("launchTemplateName"),
 //   		},
 //   	},
-//   	RequestId: []*string{
+//   	RequestId: &[]*string{
 //   		jsii.String("requestId"),
 //   	},
-//   	Xmlns: []*string{
+//   	Xmlns: &[]*string{
 //   		jsii.String("xmlns"),
 //   	},
 //   }

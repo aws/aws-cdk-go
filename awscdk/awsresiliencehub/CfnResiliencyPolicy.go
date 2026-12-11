@@ -23,8 +23,8 @@ import (
 //   cfnResiliencyPolicy := awscdk.Aws_resiliencehub.NewCfnResiliencyPolicy(this, jsii.String("MyCfnResiliencyPolicy"), &CfnResiliencyPolicyProps{
 //   	Policy: map[string]interface{}{
 //   		"policyKey": &FailurePolicyProperty{
-//   			"rpoInSecs": jsii.Number(123),
-//   			"rtoInSecs": jsii.Number(123),
+//   			RpoInSecs: jsii.Number(123),
+//   			RtoInSecs: jsii.Number(123),
 //   		},
 //   	},
 //   	PolicyName: jsii.String("policyName"),

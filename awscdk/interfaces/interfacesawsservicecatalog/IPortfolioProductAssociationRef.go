@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PortfolioProductAssociation.
-// Experimental.
 type IPortfolioProductAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PortfolioProductAssociation resource.
-	// Experimental.
 	PortfolioProductAssociationRef() *PortfolioProductAssociationReference
 }
 

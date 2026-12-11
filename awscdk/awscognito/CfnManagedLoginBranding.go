@@ -32,7 +32,7 @@ import (
 //   	UserPoolId: jsii.String("userPoolId"),
 //
 //   	// the properties below are optional
-//   	Assets: []interface{}{
+//   	Assets: &[]interface{}{
 //   		&AssetTypeProperty{
 //   			Category: jsii.String("category"),
 //   			ColorMode: jsii.String("colorMode"),

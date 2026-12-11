@@ -6,16 +6,16 @@ package awsapigatewayv2
 // Example:
 //   apigwv2.NewHttpApi(this, jsii.String("HttpProxyApi"), &HttpApiProps{
 //   	CorsPreflight: &CorsPreflightOptions{
-//   		AllowHeaders: []*string{
+//   		AllowHeaders: &[]*string{
 //   			jsii.String("Authorization"),
 //   		},
-//   		AllowMethods: []CorsHttpMethod{
+//   		AllowMethods: &[]CorsHttpMethod{
 //   			apigwv2.CorsHttpMethod_GET,
 //   			apigwv2.CorsHttpMethod_HEAD,
 //   			apigwv2.CorsHttpMethod_OPTIONS,
 //   			apigwv2.CorsHttpMethod_POST,
 //   		},
-//   		AllowOrigins: []*string{
+//   		AllowOrigins: &[]*string{
 //   			jsii.String("*"),
 //   		},
 //   		MaxAge: awscdk.Duration_Days(jsii.Number(10)),

@@ -25,14 +25,14 @@ import (
 //
 //   callAwsServiceCrossRegionJsonataProps := &CallAwsServiceCrossRegionJsonataProps{
 //   	Action: jsii.String("action"),
-//   	IamResources: []*string{
+//   	IamResources: &[]*string{
 //   		jsii.String("iamResources"),
 //   	},
 //   	Region: jsii.String("region"),
 //   	Service: jsii.String("service"),
 //
 //   	// the properties below are optional
-//   	AdditionalIamStatements: []PolicyStatement{
+//   	AdditionalIamStatements: &[]PolicyStatement{
 //   		policyStatement,
 //   	},
 //   	Assign: map[string]interface{}{

@@ -15,19 +15,19 @@ package awsresiliencehubv2
 //   	DesignFileS3Url: jsii.String("designFileS3Url"),
 //   	Eks: &EksSourceProperty{
 //   		ClusterArn: jsii.String("clusterArn"),
-//   		Namespaces: []*string{
+//   		Namespaces: &[]*string{
 //   			jsii.String("namespaces"),
 //   		},
 //
 //   		// the properties below are optional
 //   		LabelSelector: &EksLabelSelectorProperty{
-//   			MatchExpressions: []interface{}{
+//   			MatchExpressions: &[]interface{}{
 //   				&EksLabelSelectorRequirementProperty{
 //   					Key: jsii.String("key"),
 //   					Operator: jsii.String("operator"),
 //
 //   					// the properties below are optional
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
@@ -37,10 +37,10 @@ package awsresiliencehubv2
 //   			},
 //   		},
 //   	},
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

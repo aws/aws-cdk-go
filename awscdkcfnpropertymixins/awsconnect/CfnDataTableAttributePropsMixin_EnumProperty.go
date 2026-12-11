@@ -8,7 +8,7 @@ package awsconnect
 //
 //   enumProperty := &EnumProperty{
 //   	Strict: jsii.Boolean(false),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

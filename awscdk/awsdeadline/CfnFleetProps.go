@@ -44,10 +44,10 @@ import (
 //   					// the properties below are optional
 //   					Max: jsii.Number(123),
 //   				},
-//   				AcceleratorTypes: []*string{
+//   				AcceleratorTypes: &[]*string{
 //   					jsii.String("acceleratorTypes"),
 //   				},
-//   				CustomAmounts: []interface{}{
+//   				CustomAmounts: &[]interface{}{
 //   					&FleetAmountCapabilityProperty{
 //   						Min: jsii.Number(123),
 //   						Name: jsii.String("name"),
@@ -56,10 +56,10 @@ import (
 //   						Max: jsii.Number(123),
 //   					},
 //   				},
-//   				CustomAttributes: []interface{}{
+//   				CustomAttributes: &[]interface{}{
 //   					&FleetAttributeCapabilityProperty{
 //   						Name: jsii.String("name"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -94,7 +94,7 @@ import (
 //
 //   				// the properties below are optional
 //   				AcceleratorCapabilities: &AcceleratorCapabilitiesProperty{
-//   					Selections: []interface{}{
+//   					Selections: &[]interface{}{
 //   						&AcceleratorSelectionProperty{
 //   							Name: jsii.String("name"),
 //
@@ -111,10 +111,10 @@ import (
 //   						Max: jsii.Number(123),
 //   					},
 //   				},
-//   				AllowedInstanceTypes: []*string{
+//   				AllowedInstanceTypes: &[]*string{
 //   					jsii.String("allowedInstanceTypes"),
 //   				},
-//   				CustomAmounts: []interface{}{
+//   				CustomAmounts: &[]interface{}{
 //   					&FleetAmountCapabilityProperty{
 //   						Min: jsii.Number(123),
 //   						Name: jsii.String("name"),
@@ -123,15 +123,15 @@ import (
 //   						Max: jsii.Number(123),
 //   					},
 //   				},
-//   				CustomAttributes: []interface{}{
+//   				CustomAttributes: &[]interface{}{
 //   					&FleetAttributeCapabilityProperty{
 //   						Name: jsii.String("name"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
 //   				},
-//   				ExcludedInstanceTypes: []*string{
+//   				ExcludedInstanceTypes: &[]*string{
 //   					jsii.String("excludedInstanceTypes"),
 //   				},
 //   				RootEbsVolume: &Ec2EbsVolumeProperty{
@@ -139,7 +139,7 @@ import (
 //   					SizeGiB: jsii.Number(123),
 //   					ThroughputMiB: jsii.Number(123),
 //   				},
-//   				SoftwareAddOns: []interface{}{
+//   				SoftwareAddOns: &[]interface{}{
 //   					&FleetSoftwareAddOnProperty{
 //   						Name: jsii.String("name"),
 //   					},
@@ -166,7 +166,7 @@ import (
 //   			},
 //   			StorageProfileId: jsii.String("storageProfileId"),
 //   			VpcConfiguration: &VpcConfigurationProperty{
-//   				ResourceConfigurationArns: []*string{
+//   				ResourceConfigurationArns: &[]*string{
 //   					jsii.String("resourceConfigurationArns"),
 //   				},
 //   			},
@@ -186,7 +186,7 @@ import (
 //   		ScriptTimeoutSeconds: jsii.Number(123),
 //   	},
 //   	MinWorkerCount: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

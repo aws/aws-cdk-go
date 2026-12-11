@@ -9,10 +9,10 @@ package previewawsautoscalingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   launchTemplateSpecification := &LaunchTemplateSpecification{
-//   	LaunchTemplateName: []*string{
+//   	LaunchTemplateName: &[]*string{
 //   		jsii.String("launchTemplateName"),
 //   	},
-//   	Version: []*string{
+//   	Version: &[]*string{
 //   		jsii.String("version"),
 //   	},
 //   }

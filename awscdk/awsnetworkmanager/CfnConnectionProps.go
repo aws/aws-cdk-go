@@ -20,7 +20,7 @@ import (
 //   	ConnectedLinkId: jsii.String("connectedLinkId"),
 //   	Description: jsii.String("description"),
 //   	LinkId: jsii.String("linkId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

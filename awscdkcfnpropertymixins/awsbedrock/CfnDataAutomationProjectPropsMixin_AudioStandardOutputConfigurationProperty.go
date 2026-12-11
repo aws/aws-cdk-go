@@ -22,14 +22,14 @@ package awsbedrock
 //   					},
 //   				},
 //   			},
-//   			Types: []*string{
+//   			Types: &[]*string{
 //   				jsii.String("types"),
 //   			},
 //   		},
 //   	},
 //   	GenerativeField: &AudioStandardGenerativeFieldProperty{
 //   		State: jsii.String("state"),
-//   		Types: []*string{
+//   		Types: &[]*string{
 //   			jsii.String("types"),
 //   		},
 //   	},

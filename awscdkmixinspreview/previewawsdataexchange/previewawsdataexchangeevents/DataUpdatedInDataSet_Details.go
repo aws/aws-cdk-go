@@ -10,7 +10,7 @@ package previewawsdataexchangeevents
 //
 //   details := &Details{
 //   	DataUpdate: &DataUpdate{
-//   		DataUpdatedAt: []*string{
+//   		DataUpdatedAt: &[]*string{
 //   			jsii.String("dataUpdatedAt"),
 //   		},
 //   	},

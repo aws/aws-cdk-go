@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContactFlowModuleAlias.
-// Experimental.
 type IContactFlowModuleAliasRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContactFlowModuleAlias resource.
-	// Experimental.
 	ContactFlowModuleAliasRef() *ContactFlowModuleAliasReference
 }
 

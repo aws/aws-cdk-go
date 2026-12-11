@@ -17,7 +17,7 @@ package awsbedrockagentcore
 //   		Principal: agentcore.PolicyPrincipal_EntityType(jsii.String("AgentCore::OAuthUser")),
 //   		Action: agentcore.PolicyAction_Any(),
 //   		Resource: agentcore.PolicyResource_Instance(jsii.String("AgentCore::Gateway"), gateway.GatewayArn),
-//   		Unless: []PolicyCondition{
+//   		Unless: &[]PolicyCondition{
 //   			agentcore.PolicyCondition_BooleanEquals(agentcore.PolicyAttribute_Principal(jsii.String("suspended")), jsii.Boolean(true)),
 //   		},
 //   	}),

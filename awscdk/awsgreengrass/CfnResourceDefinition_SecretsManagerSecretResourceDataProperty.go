@@ -16,7 +16,7 @@ package awsgreengrass
 //   	Arn: jsii.String("arn"),
 //
 //   	// the properties below are optional
-//   	AdditionalStagingLabelsToDownload: []*string{
+//   	AdditionalStagingLabelsToDownload: &[]*string{
 //   		jsii.String("additionalStagingLabelsToDownload"),
 //   	},
 //   }

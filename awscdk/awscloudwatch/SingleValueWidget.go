@@ -12,7 +12,7 @@ import (
 //
 //
 //   dashboard.AddWidgets(cloudwatch.NewSingleValueWidget(&SingleValueWidgetProps{
-//   	Metrics: []IMetric{
+//   	Metrics: &[]IMetric{
 //   	},
 //
 //   	FullPrecision: jsii.Boolean(true),

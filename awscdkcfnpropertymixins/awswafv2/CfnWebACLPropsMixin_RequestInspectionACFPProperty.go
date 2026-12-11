@@ -13,7 +13,7 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   requestInspectionACFPProperty := &RequestInspectionACFPProperty{
-//   	AddressFields: []interface{}{
+//   	AddressFields: &[]interface{}{
 //   		&FieldIdentifierProperty{
 //   			Identifier: jsii.String("identifier"),
 //   		},
@@ -25,7 +25,7 @@ package awswafv2
 //   		Identifier: jsii.String("identifier"),
 //   	},
 //   	PayloadType: jsii.String("payloadType"),
-//   	PhoneNumberFields: []interface{}{
+//   	PhoneNumberFields: &[]interface{}{
 //   		&FieldIdentifierProperty{
 //   			Identifier: jsii.String("identifier"),
 //   		},

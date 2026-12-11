@@ -11,8 +11,8 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   consolidationProperty := &ConsolidationProperty{
-//   	MatchingAttributesList: []interface{}{
-//   		[]*string{
+//   	MatchingAttributesList: &[]interface{}{
+//   		&[]*string{
 //   			jsii.String("matchingAttributesList"),
 //   		},
 //   	},

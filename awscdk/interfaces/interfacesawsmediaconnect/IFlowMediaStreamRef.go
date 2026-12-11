@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FlowMediaStream.
-// Experimental.
 type IFlowMediaStreamRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FlowMediaStream resource.
-	// Experimental.
 	FlowMediaStreamRef() *FlowMediaStreamReference
 }
 

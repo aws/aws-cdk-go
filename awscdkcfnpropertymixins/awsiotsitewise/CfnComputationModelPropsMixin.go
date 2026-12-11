@@ -30,22 +30,22 @@ import (
 //   	},
 //   	ComputationModelDataBinding: map[string]interface{}{
 //   		"computationModelDataBindingKey": &ComputationModelDataBindingValueProperty{
-//   			"assetModelProperty": &AssetModelPropertyBindingValueProperty{
-//   				"assetModelId": jsii.String("assetModelId"),
-//   				"propertyId": jsii.String("propertyId"),
+//   			AssetModelProperty: &AssetModelPropertyBindingValueProperty{
+//   				AssetModelId: jsii.String("assetModelId"),
+//   				PropertyId: jsii.String("propertyId"),
 //   			},
-//   			"assetProperty": &AssetPropertyBindingValueProperty{
-//   				"assetId": jsii.String("assetId"),
-//   				"propertyId": jsii.String("propertyId"),
+//   			AssetProperty: &AssetPropertyBindingValueProperty{
+//   				AssetId: jsii.String("assetId"),
+//   				PropertyId: jsii.String("propertyId"),
 //   			},
-//   			"list": []interface{}{
+//   			List: &[]interface{}{
 //   				computationModelDataBindingValueProperty_,
 //   			},
 //   		},
 //   	},
 //   	ComputationModelDescription: jsii.String("computationModelDescription"),
 //   	ComputationModelName: jsii.String("computationModelName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

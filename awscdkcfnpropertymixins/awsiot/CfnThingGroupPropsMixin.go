@@ -29,7 +29,7 @@ import (
 //   cfnThingGroupPropsMixin := awscdkcfnpropertymixins.Aws_iot.NewCfnThingGroupPropsMixin(&CfnThingGroupMixinProps{
 //   	ParentGroupName: jsii.String("parentGroupName"),
 //   	QueryString: jsii.String("queryString"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

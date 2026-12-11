@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Datastore.
-// Experimental.
 type IDatastoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Datastore resource.
-	// Experimental.
 	DatastoreRef() *DatastoreReference
 }
 

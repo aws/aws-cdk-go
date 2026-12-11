@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Prompt.
-// Experimental.
 type IPromptRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Prompt resource.
-	// Experimental.
 	PromptRef() *PromptReference
 }
 

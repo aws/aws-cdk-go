@@ -9,7 +9,7 @@ package awsconnectcampaignsv2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   previewConfigProperty := &PreviewConfigProperty{
-//   	AgentActions: []*string{
+//   	AgentActions: &[]*string{
 //   		jsii.String("agentActions"),
 //   	},
 //   	BandwidthAllocation: jsii.Number(123),

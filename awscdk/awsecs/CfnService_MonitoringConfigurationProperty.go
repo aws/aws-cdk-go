@@ -11,9 +11,9 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   monitoringConfigurationProperty := &MonitoringConfigurationProperty{
-//   	MetricConfigurations: []interface{}{
+//   	MetricConfigurations: &[]interface{}{
 //   		&MetricConfigurationProperty{
-//   			MetricNames: []*string{
+//   			MetricNames: &[]*string{
 //   				jsii.String("metricNames"),
 //   			},
 //   			ResolutionSeconds: jsii.Number(123),

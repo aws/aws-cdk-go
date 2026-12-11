@@ -14,12 +14,12 @@ import (
 //
 //   commandsAction := codepipeline_actions.NewCommandsAction(&CommandsActionProps{
 //   	ActionName: jsii.String("Commands"),
-//   	Commands: []*string{
+//   	Commands: &[]*string{
 //   		jsii.String("export MY_OUTPUT=my-key"),
 //   	},
 //   	Input: sourceArtifact,
 //   	Output: outputArtifact,
-//   	OutputVariables: []*string{
+//   	OutputVariables: &[]*string{
 //   		jsii.String("MY_OUTPUT"),
 //   		jsii.String("CODEBUILD_BUILD_ID"),
 //   	},

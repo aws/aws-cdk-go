@@ -28,7 +28,7 @@ import (
 //   		Type: jsii.String("type"),
 //   	},
 //   	MergeStrategy: jsii.String("mergeStrategy"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

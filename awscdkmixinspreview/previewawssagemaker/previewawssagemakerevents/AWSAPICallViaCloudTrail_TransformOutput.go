@@ -9,7 +9,7 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   transformOutput := &TransformOutput{
-//   	S3OutputPath: []*string{
+//   	S3OutputPath: &[]*string{
 //   		jsii.String("s3OutputPath"),
 //   	},
 //   }

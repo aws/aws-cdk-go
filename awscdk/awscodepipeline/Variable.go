@@ -22,19 +22,19 @@ import (
 //
 //   codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 //   	PipelineType: codepipeline.PipelineType_V2,
-//   	Variables: []Variable{
+//   	Variables: &[]Variable{
 //   		variable,
 //   	},
-//   	Stages: []StageProps{
+//   	Stages: &[]StageProps{
 //   		&StageProps{
 //   			StageName: jsii.String("Source"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				sourceAction,
 //   			},
 //   		},
 //   		&StageProps{
 //   			StageName: jsii.String("Deploy"),
-//   			Actions: []IAction{
+//   			Actions: &[]IAction{
 //   				codepipeline_actions.NewS3DeployAction(&S3DeployActionProps{
 //   					ActionName: jsii.String("DeployAction"),
 //   					// can reference the variables

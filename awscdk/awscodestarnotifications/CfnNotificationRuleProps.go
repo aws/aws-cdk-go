@@ -10,12 +10,12 @@ package awscodestarnotifications
 //
 //   cfnNotificationRuleProps := &CfnNotificationRuleProps{
 //   	DetailType: jsii.String("detailType"),
-//   	EventTypeIds: []*string{
+//   	EventTypeIds: &[]*string{
 //   		jsii.String("eventTypeIds"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	Resource: jsii.String("resource"),
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetProperty{
 //   			TargetAddress: jsii.String("targetAddress"),
 //   			TargetType: jsii.String("targetType"),

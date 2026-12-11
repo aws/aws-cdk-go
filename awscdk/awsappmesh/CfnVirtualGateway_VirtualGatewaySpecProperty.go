@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   virtualGatewaySpecProperty := &VirtualGatewaySpecProperty{
-//   	Listeners: []interface{}{
+//   	Listeners: &[]interface{}{
 //   		&VirtualGatewayListenerProperty{
 //   			PortMapping: &VirtualGatewayPortMappingProperty{
 //   				Port: jsii.Number(123),
@@ -71,7 +71,7 @@ package awsappmesh
 //   					// the properties below are optional
 //   					SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   						Match: &SubjectAlternativeNameMatchersProperty{
-//   							Exact: []*string{
+//   							Exact: &[]*string{
 //   								jsii.String("exact"),
 //   							},
 //   						},
@@ -88,7 +88,7 @@ package awsappmesh
 //   				Validation: &VirtualGatewayTlsValidationContextProperty{
 //   					Trust: &VirtualGatewayTlsValidationContextTrustProperty{
 //   						Acm: &VirtualGatewayTlsValidationContextAcmTrustProperty{
-//   							CertificateAuthorityArns: []*string{
+//   							CertificateAuthorityArns: &[]*string{
 //   								jsii.String("certificateAuthorityArns"),
 //   							},
 //   						},
@@ -103,7 +103,7 @@ package awsappmesh
 //   					// the properties below are optional
 //   					SubjectAlternativeNames: &SubjectAlternativeNamesProperty{
 //   						Match: &SubjectAlternativeNameMatchersProperty{
-//   							Exact: []*string{
+//   							Exact: &[]*string{
 //   								jsii.String("exact"),
 //   							},
 //   						},
@@ -121,7 +121,7 @@ package awsappmesh
 //   					},
 //   				},
 //   				Enforce: jsii.Boolean(false),
-//   				Ports: []interface{}{
+//   				Ports: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},
@@ -134,7 +134,7 @@ package awsappmesh
 //
 //   				// the properties below are optional
 //   				Format: &LoggingFormatProperty{
-//   					Json: []interface{}{
+//   					Json: &[]interface{}{
 //   						&JsonFormatRefProperty{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),

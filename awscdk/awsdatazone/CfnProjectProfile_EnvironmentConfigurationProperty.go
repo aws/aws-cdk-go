@@ -20,14 +20,14 @@ package awsdatazone
 //   		AwsAccountId: jsii.String("awsAccountId"),
 //   	},
 //   	ConfigurationParameters: &EnvironmentConfigurationParametersDetailsProperty{
-//   		ParameterOverrides: []interface{}{
+//   		ParameterOverrides: &[]interface{}{
 //   			&EnvironmentConfigurationParameterProperty{
 //   				IsEditable: jsii.Boolean(false),
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
 //   			},
 //   		},
-//   		ResolvedParameters: []interface{}{
+//   		ResolvedParameters: &[]interface{}{
 //   			&EnvironmentConfigurationParameterProperty{
 //   				IsEditable: jsii.Boolean(false),
 //   				Name: jsii.String("name"),

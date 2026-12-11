@@ -25,7 +25,7 @@ import (
 //
 //   cfnQueuePolicyPropsMixin := awscdkcfnpropertymixins.Aws_sqs.NewCfnQueuePolicyPropsMixin(&CfnQueuePolicyMixinProps{
 //   	PolicyDocument: policyDocument,
-//   	Queues: []*string{
+//   	Queues: &[]*string{
 //   		jsii.String("queues"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

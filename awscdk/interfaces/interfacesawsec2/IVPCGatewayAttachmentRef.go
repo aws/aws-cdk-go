@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCGatewayAttachment.
-// Experimental.
 type IVPCGatewayAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCGatewayAttachment resource.
-	// Experimental.
 	VpcGatewayAttachmentRef() *VPCGatewayAttachmentReference
 }
 

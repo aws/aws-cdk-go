@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApprovalTeam.
-// Experimental.
 type IApprovalTeamRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApprovalTeam resource.
-	// Experimental.
 	ApprovalTeamRef() *ApprovalTeamReference
 }
 

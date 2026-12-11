@@ -8,26 +8,20 @@ import (
 // An IAM principal that represents an AWS service (i.e. `sqs.amazonaws.com`).
 //
 // Example:
-//   // Create a browser
-//   browser := agentcore.NewBrowserCustom(this, jsii.String("MyBrowser"), &BrowserCustomProps{
-//   	BrowserCustomName: jsii.String("my_browser"),
-//   	Description: jsii.String("Browser for web automation"),
-//   	NetworkConfiguration: agentcore.BrowserNetworkConfiguration_UsingPublicNetwork(),
+//   var cluster Cluster
+//
+//   role := iam.NewRole(this, jsii.String("EventsRole"), &RoleProps{
+//   	AssumedBy: iam.NewServicePrincipal(jsii.String("events.amazonaws.com")),
 //   })
-//
-//   // Create a role that needs access to the browser
-//   userRole := iam.NewRole(this, jsii.String("UserRole"), &RoleProps{
-//   	AssumedBy: iam.NewServicePrincipal(jsii.String("lambda.amazonaws.com")),
+//   scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("ScheduledFargateTask"), &ScheduledFargateTaskProps{
+//   	Cluster: Cluster,
+//   	ScheduledFargateTaskImageOptions: &ScheduledFargateTaskImageOptions{
+//   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
+//   		MemoryLimitMiB: jsii.Number(512),
+//   	},
+//   	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
+//   	Role: Role,
 //   })
-//
-//   // Grant read permissions (Get and List actions)
-//   browser.GrantRead(userRole)
-//
-//   // Grant use permissions (Start, Update, Connect to the automation stream, and Stop actions)
-//   browser.GrantUse(userRole)
-//
-//   // Grant specific custom permissions
-//   browser.Grant(userRole, jsii.String("bedrock-agentcore:GetBrowserSession"))
 //
 type ServicePrincipal interface {
 	PrincipalBase

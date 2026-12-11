@@ -16,7 +16,7 @@ package awsmsk
 //   		},
 //   	},
 //   	Tls: &TlsProperty{
-//   		CertificateAuthorityArnList: []interface{}{
+//   		CertificateAuthorityArnList: &[]interface{}{
 //   			jsii.String("certificateAuthorityArnList"),
 //   		},
 //   		Enabled: jsii.Boolean(false),

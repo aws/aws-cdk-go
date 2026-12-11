@@ -9,7 +9,7 @@ package awsbedrockagentcorealpha
 //   import bedrock_agentcore_alpha "github.com/aws/aws-cdk-go/awsbedrockagentcorealpha"
 //
 //   workloadIdentityProps := &WorkloadIdentityProps{
-//   	AllowedResourceOauth2ReturnUrls: []*string{
+//   	AllowedResourceOauth2ReturnUrls: &[]*string{
 //   		jsii.String("allowedResourceOauth2ReturnUrls"),
 //   	},
 //   	Tags: map[string]*string{

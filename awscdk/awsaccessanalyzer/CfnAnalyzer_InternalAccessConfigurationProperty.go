@@ -12,15 +12,15 @@ package awsaccessanalyzer
 //
 //   internalAccessConfigurationProperty := &InternalAccessConfigurationProperty{
 //   	InternalAccessAnalysisRule: &InternalAccessAnalysisRuleProperty{
-//   		Inclusions: []interface{}{
+//   		Inclusions: &[]interface{}{
 //   			&InternalAccessAnalysisRuleCriteriaProperty{
-//   				AccountIds: []*string{
+//   				AccountIds: &[]*string{
 //   					jsii.String("accountIds"),
 //   				},
-//   				ResourceArns: []*string{
+//   				ResourceArns: &[]*string{
 //   					jsii.String("resourceArns"),
 //   				},
-//   				ResourceTypes: []*string{
+//   				ResourceTypes: &[]*string{
 //   					jsii.String("resourceTypes"),
 //   				},
 //   			},

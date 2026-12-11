@@ -15,7 +15,7 @@ import (
 //   	ClusterIdentifier: jsii.String("clusterIdentifier"),
 //   	ManualSnapshotRetentionPeriod: jsii.Number(123),
 //   	SnapshotIdentifier: jsii.String("snapshotIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

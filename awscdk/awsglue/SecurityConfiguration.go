@@ -41,7 +41,7 @@ import (
 //   	},
 //   	MaxConcurrentRuns: jsii.Number(100),
 //   	Timeout: cdk.Duration_Hours(jsii.Number(2)),
-//   	Connections: []IConnection{
+//   	Connections: &[]IConnection{
 //   		glue.Connection_FromConnectionName(stack, jsii.String("Connection"), jsii.String("connectionName")),
 //   	},
 //   	SecurityConfiguration: glue.SecurityConfiguration_FromSecurityConfigurationName(stack, jsii.String("SecurityConfig"), jsii.String("securityConfigName")),

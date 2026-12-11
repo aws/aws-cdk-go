@@ -243,10 +243,10 @@ taskARNs := cluster.ArnForTasks(jsii.String("*")) // arn:aws:ecs:<region>:<regio
 // Grant the task permission to access other AWS resources
 taskDefinition.AddToTaskRolePolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("ecs:UpdateTaskProtection"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		taskARNs,
 	},
 }))
@@ -498,7 +498,7 @@ var taskDefinition TaskDefinition
 taskDefinition.AddContainer(jsii.String("WebContainer"), &ContainerDefinitionOptions{
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	MemoryLimitMiB: jsii.Number(1024),
-	PortMappings: []PortMapping{
+	PortMappings: &[]PortMapping{
 		&PortMapping{
 			ContainerPort: jsii.Number(3000),
 		},
@@ -637,7 +637,7 @@ newContainer := taskDefinition.AddContainer(jsii.String("container"), &Container
 		 // clear text, not for sensitive data
 		"STAGE": jsii.String("prod"),
 	},
-	EnvironmentFiles: []EnvironmentFile{
+	EnvironmentFiles: &[]EnvironmentFile{
 		ecs.EnvironmentFile_FromAsset(jsii.String("./demo-env-file.env")),
 		ecs.EnvironmentFile_FromBucket(s3Bucket, jsii.String("assets/demo-env-file.env")),
 	},
@@ -647,7 +647,7 @@ newContainer := taskDefinition.AddContainer(jsii.String("container"), &Container
 		"DB_PASSWORD": ecs.Secret_fromSecretsManager(dbSecret, jsii.String("password")),
 		 // Reference a specific JSON field, (requires platform version 1.4.0 or later for Fargate tasks)
 		"API_KEY": ecs.Secret_fromSecretsManagerVersion(secret, &SecretVersionInfo{
-			"versionId": jsii.String("12345"),
+			VersionId: jsii.String("12345"),
 		}, jsii.String("apiKey")),
 		 // Reference a specific version of the secret by its version id or version stage (requires platform version 1.4.0 or later for Fargate tasks)
 		"PARAMETER": ecs.Secret_fromSsmParameter(parameter),
@@ -692,7 +692,7 @@ var taskDefinition TaskDefinition
 taskDefinition.AddContainer(jsii.String("container"), &ContainerDefinitionOptions{
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	MemoryLimitMiB: jsii.Number(1024),
-	SystemControls: []SystemControl{
+	SystemControls: &[]SystemControl{
 		&SystemControl{
 			Namespace: jsii.String("net.ipv6.conf.all.default.disable_ipv6"),
 			Value: jsii.String("1"),
@@ -713,7 +713,7 @@ var taskDefinition TaskDefinition
 taskDefinition.AddContainer(jsii.String("container"), &ContainerDefinitionOptions{
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	EnableRestartPolicy: jsii.Boolean(true),
-	RestartIgnoredExitCodes: []*f64{
+	RestartIgnoredExitCodes: &[]*f64{
 		jsii.Number(0),
 		jsii.Number(127),
 	},
@@ -776,7 +776,7 @@ taskDefinition.AddContainer(jsii.String("windowsservercore"), &ContainerDefiniti
 	Logging: ecs.LogDriver_AwsLogs(&AwsLogDriverProps{
 		StreamPrefix: jsii.String("win-iis-on-fargate"),
 	}),
-	PortMappings: []PortMapping{
+	PortMappings: &[]PortMapping{
 		&PortMapping{
 			ContainerPort: jsii.Number(80),
 		},
@@ -804,7 +804,7 @@ taskDefinition.AddContainer(jsii.String("gmsa-domain-joined-container"), &Contai
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	Cpu: jsii.Number(128),
 	MemoryLimitMiB: jsii.Number(256),
-	CredentialSpecs: []CredentialSpec{
+	CredentialSpecs: &[]CredentialSpec{
 		ecs.DomainJoinedCredentialSpec_FromSsmParameter(parameter),
 	},
 })
@@ -823,7 +823,7 @@ taskDefinition.AddContainer(jsii.String("gmsa-domainless-container"), &Container
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
 	Cpu: jsii.Number(128),
 	MemoryLimitMiB: jsii.Number(256),
-	CredentialSpecs: []CredentialSpec{
+	CredentialSpecs: &[]CredentialSpec{
 		ecs.DomainlessCredentialSpec_FromS3Bucket(bucket, jsii.String("credSpec")),
 	},
 })
@@ -848,7 +848,7 @@ taskDefinition.AddContainer(jsii.String("webarm64"), &ContainerDefinitionOptions
 	Logging: ecs.LogDriver_AwsLogs(&AwsLogDriverProps{
 		StreamPrefix: jsii.String("graviton2-on-fargate"),
 	}),
-	PortMappings: []PortMapping{
+	PortMappings: &[]PortMapping{
 		&PortMapping{
 			ContainerPort: jsii.Number(80),
 		},
@@ -984,7 +984,7 @@ service := ecs.NewFargateService(this, jsii.String("Service"), &FargateServicePr
 	TaskDefinition: TaskDefinition,
 	MinHealthyPercent: jsii.Number(100),
 	DeploymentAlarms: &DeploymentAlarmConfig{
-		AlarmNames: []*string{
+		AlarmNames: &[]*string{
 			elbAlarm.alarmName,
 		},
 		Behavior: ecs.AlarmBehavior_ROLLBACK_ON_ALARM,
@@ -1134,13 +1134,13 @@ listener := lb.AddListener(jsii.String("Listener"), &BaseApplicationListenerProp
 })
 targetGroup1 := listener.AddTargets(jsii.String("ECS1"), &AddApplicationTargetsProps{
 	Port: jsii.Number(80),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		service,
 	},
 })
 targetGroup2 := listener.AddTargets(jsii.String("ECS2"), &AddApplicationTargetsProps{
 	Port: jsii.Number(80),
-	Targets: []IApplicationLoadBalancerTarget{
+	Targets: &[]IApplicationLoadBalancerTarget{
 		service.LoadBalancerTarget(&LoadBalancerTargetOptions{
 			ContainerName: jsii.String("MyContainer"),
 			ContainerPort: jsii.Number(8080),
@@ -1409,10 +1409,10 @@ rule.AddTarget(targets.NewEcsTask(&EcsTaskProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	TaskCount: jsii.Number(1),
-	ContainerOverrides: []ContainerOverride{
+	ContainerOverrides: &[]ContainerOverride{
 		&ContainerOverride{
 			ContainerName: jsii.String("TheContainer"),
-			Environment: []TaskEnvironmentVariable{
+			Environment: &[]TaskEnvironmentVariable{
 				&TaskEnvironmentVariable{
 					Name: jsii.String("I_WAS_TRIGGERED"),
 					Value: jsii.String("From CloudWatch Events"),
@@ -1787,7 +1787,7 @@ ecs.NewFargateService(this, jsii.String("FargateService"), &FargateServiceProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	MinHealthyPercent: jsii.Number(100),
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: jsii.String("FARGATE_SPOT"),
 			Weight: jsii.Number(2),
@@ -1869,7 +1869,7 @@ ecs.NewEc2Service(this, jsii.String("EC2Service"), &Ec2ServiceProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	MinHealthyPercent: jsii.Number(100),
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: capacityProvider.CapacityProviderName,
 			Weight: jsii.Number(1),
@@ -1908,7 +1908,7 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 miCapacityProvider := ecs.NewManagedInstancesCapacityProvider(this, jsii.String("MICapacityProvider"), &ManagedInstancesCapacityProviderProps{
 	CapacityOptionType: ecs.CapacityOptionType_SPOT,
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	InstanceRequirements: &InstanceRequirementsConfig{
@@ -1939,7 +1939,7 @@ ecs.NewFargateService(this, jsii.String("FargateService"), &FargateServiceProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	MinHealthyPercent: jsii.Number(100),
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: miCapacityProvider.CapacityProviderName,
 			Weight: jsii.Number(1),
@@ -1977,10 +1977,10 @@ customInfrastructureRole := iam.NewRole(this, jsii.String("CustomInfrastructureR
 // Add PassRole permission to allow ECS to pass the instance role to EC2.
 customInfrastructureRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("iam:PassRole"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		customInstanceRole.roleArn,
 	},
 	Conditions: map[string]interface{}{
@@ -1999,7 +1999,7 @@ miCapacityProviderCustom := ecs.NewManagedInstancesCapacityProvider(this, jsii.S
 	InfrastructureRole: customInfrastructureRole,
 	Ec2InstanceProfile: customInstanceProfile,
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 })
@@ -2024,7 +2024,7 @@ ecs.NewFargateService(this, jsii.String("FargateService"), &FargateServiceProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	MinHealthyPercent: jsii.Number(100),
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: miCapacityProviderCustom.CapacityProviderName,
 			Weight: jsii.Number(1),
@@ -2046,7 +2046,7 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 
 miCapacityProvider := ecs.NewManagedInstancesCapacityProvider(this, jsii.String("MICapacityProvider"), &ManagedInstancesCapacityProviderProps{
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	InstanceRequirements: &InstanceRequirementsConfig{
@@ -2057,16 +2057,16 @@ miCapacityProvider := ecs.NewManagedInstancesCapacityProvider(this, jsii.String(
 		MemoryMax: awscdk.Size_*Gibibytes(jsii.Number(32)),
 
 		// CPU preferences
-		CpuManufacturers: []CpuManufacturer{
+		CpuManufacturers: &[]CpuManufacturer{
 			ec2.CpuManufacturer_INTEL,
 			ec2.CpuManufacturer_AMD,
 		},
-		InstanceGenerations: []InstanceGeneration{
+		InstanceGenerations: &[]InstanceGeneration{
 			ec2.InstanceGeneration_CURRENT,
 		},
 
 		// Instance type filtering
-		AllowedInstanceTypes: []*string{
+		AllowedInstanceTypes: &[]*string{
 			jsii.String("m5.*"),
 			jsii.String("c5.*"),
 		},
@@ -2076,13 +2076,13 @@ miCapacityProvider := ecs.NewManagedInstancesCapacityProvider(this, jsii.String(
 		BareMetal: ec2.BareMetal_EXCLUDED,
 
 		// Accelerator requirements (for ML/AI workloads)
-		AcceleratorTypes: []AcceleratorType{
+		AcceleratorTypes: &[]AcceleratorType{
 			ec2.AcceleratorType_GPU,
 		},
-		AcceleratorManufacturers: []AcceleratorManufacturer{
+		AcceleratorManufacturers: &[]AcceleratorManufacturer{
 			ec2.AcceleratorManufacturer_NVIDIA,
 		},
-		AcceleratorNames: []AcceleratorName{
+		AcceleratorNames: &[]AcceleratorName{
 			ec2.AcceleratorName_T4,
 			ec2.AcceleratorName_V100,
 		},
@@ -2090,7 +2090,7 @@ miCapacityProvider := ecs.NewManagedInstancesCapacityProvider(this, jsii.String(
 
 		// Storage requirements
 		LocalStorage: ec2.LocalStorage_REQUIRED,
-		LocalStorageTypes: []LocalStorageType{
+		LocalStorageTypes: &[]LocalStorageType{
 			ec2.LocalStorageType_SSD,
 		},
 		TotalLocalStorageGBMin: jsii.Number(100),
@@ -2128,7 +2128,7 @@ var miCapacityProvider ManagedInstancesCapacityProvider
 service := ecs.NewFargateService(this, jsii.String("Service"), &FargateServiceProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
-	CapacityProviderStrategies: []CapacityProviderStrategy{
+	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 		&CapacityProviderStrategy{
 			CapacityProvider: miCapacityProvider.CapacityProviderName,
 			Weight: jsii.Number(1),
@@ -2323,7 +2323,7 @@ service := ecs.NewFargateService(this, jsii.String("Service"), &FargateServicePr
 	TaskDefinition: TaskDefinition,
 	MinHealthyPercent: jsii.Number(100),
 	ServiceConnectConfiguration: &ServiceConnectProps{
-		Services: []ServiceConnectService{
+		Services: &[]ServiceConnectService{
 			&ServiceConnectService{
 				PortMappingName: jsii.String("api"),
 				DnsName: jsii.String("http-api"),
@@ -2367,7 +2367,7 @@ customService := ecs.NewFargateService(this, jsii.String("CustomizedService"), &
 		LogDriver: ecs.LogDrivers_AwsLogs(&AwsLogDriverProps{
 			StreamPrefix: jsii.String("sc-traffic"),
 		}),
-		Services: []ServiceConnectService{
+		Services: &[]ServiceConnectService{
 			&ServiceConnectService{
 				PortMappingName: jsii.String("api"),
 				DnsName: jsii.String("customized-api"),
@@ -2395,7 +2395,7 @@ service := ecs.NewFargateService(this, jsii.String("Service"), &FargateServicePr
 	TaskDefinition: TaskDefinition,
 	MinHealthyPercent: jsii.Number(100),
 	ServiceConnectConfiguration: &ServiceConnectProps{
-		Services: []ServiceConnectService{
+		Services: &[]ServiceConnectService{
 			&ServiceConnectService{
 				PortMappingName: jsii.String("api"),
 				IdleTimeout: awscdk.Duration_Minutes(jsii.Number(5)),
@@ -2422,7 +2422,7 @@ service := ecs.NewFargateService(this, jsii.String("Service"), &FargateServicePr
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	ServiceConnectConfiguration: &ServiceConnectProps{
-		Services: []ServiceConnectService{
+		Services: &[]ServiceConnectService{
 			&ServiceConnectService{
 				PortMappingName: jsii.String("api"),
 			},
@@ -2468,7 +2468,7 @@ taskDefinition := ecs.NewFargateTaskDefinition(this, jsii.String("TaskDef"))
 
 container := taskDefinition.AddContainer(jsii.String("web"), &ContainerDefinitionOptions{
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-	PortMappings: []PortMapping{
+	PortMappings: &[]PortMapping{
 		&PortMapping{
 			ContainerPort: jsii.Number(80),
 			Protocol: ecs.Protocol_TCP,
@@ -2482,7 +2482,7 @@ volume := ecs.NewServiceManagedVolume(this, jsii.String("EBSVolume"), &ServiceMa
 		Size: awscdk.Size_Gibibytes(jsii.Number(15)),
 		VolumeType: ec2.EbsDeviceVolumeType_GP3,
 		FileSystemType: ecs.FileSystemType_XFS,
-		TagSpecifications: []EBSTagSpecification{
+		TagSpecifications: &[]EBSTagSpecification{
 			&EBSTagSpecification{
 				Tags: map[string]*string{
 					"purpose": jsii.String("production"),
@@ -2581,7 +2581,7 @@ to the task definition.
 taskDefinition := ecs.NewEc2TaskDefinition(this, jsii.String("TaskDef"))
 taskDefinition.AddContainer(jsii.String("TheContainer"), &ContainerDefinitionOptions{
 	Image: ecs.ContainerImage_FromRegistry(jsii.String("example-image")),
-	Ulimits: []Ulimit{
+	Ulimits: &[]Ulimit{
 		&Ulimit{
 			HardLimit: jsii.Number(128),
 			Name: ecs.UlimitName_RSS,
@@ -2614,7 +2614,7 @@ service := ecs.NewFargateService(this, jsii.String("FargateService"), &FargateSe
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	ServiceConnectConfiguration: &ServiceConnectProps{
-		Services: []ServiceConnectService{
+		Services: &[]ServiceConnectService{
 			&ServiceConnectService{
 				Tls: &ServiceConnectTlsConfiguration{
 					Role: *Role,
@@ -2653,7 +2653,7 @@ service := ecs.NewFargateService(this, jsii.String("Service"), &FargateServicePr
 })
 
 service.AddLifecycleHook(ecs.NewDeploymentLifecycleLambdaTarget(lambdaHook, jsii.String("PreScaleHook"), &DeploymentLifecycleLambdaTargetProps{
-	LifecycleStages: []DeploymentLifecycleStage{
+	LifecycleStages: &[]DeploymentLifecycleStage{
 		ecs.DeploymentLifecycleStage_PRE_SCALE_UP,
 	},
 }))

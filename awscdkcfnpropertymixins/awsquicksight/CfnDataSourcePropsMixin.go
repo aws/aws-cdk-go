@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnDataSourcePropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnDataSourcePropsMixin(&CfnDataSourceMixinProps{
-//   	AlternateDataSourceParameters: []interface{}{
+//   	AlternateDataSourceParameters: &[]interface{}{
 //   		&DataSourceParametersProperty{
 //   			AmazonElasticsearchParameters: &AmazonElasticsearchParametersProperty{
 //   				Domain: jsii.String("domain"),
@@ -97,7 +97,7 @@ import (
 //   				Host: jsii.String("host"),
 //   				IamParameters: &RedshiftIAMParametersProperty{
 //   					AutoCreateDatabaseUser: jsii.Boolean(false),
-//   					DatabaseGroups: []*string{
+//   					DatabaseGroups: &[]*string{
 //   						jsii.String("databaseGroups"),
 //   					},
 //   					DatabaseUser: jsii.String("databaseUser"),
@@ -174,7 +174,7 @@ import (
 //   	Credentials: &DataSourceCredentialsProperty{
 //   		CopySourceArn: jsii.String("copySourceArn"),
 //   		CredentialPair: &CredentialPairProperty{
-//   			AlternateDataSourceParameters: []interface{}{
+//   			AlternateDataSourceParameters: &[]interface{}{
 //   				&DataSourceParametersProperty{
 //   					AmazonElasticsearchParameters: &AmazonElasticsearchParametersProperty{
 //   						Domain: jsii.String("domain"),
@@ -250,7 +250,7 @@ import (
 //   						Host: jsii.String("host"),
 //   						IamParameters: &RedshiftIAMParametersProperty{
 //   							AutoCreateDatabaseUser: jsii.Boolean(false),
-//   							DatabaseGroups: []*string{
+//   							DatabaseGroups: &[]*string{
 //   								jsii.String("databaseGroups"),
 //   							},
 //   							DatabaseUser: jsii.String("databaseUser"),
@@ -414,7 +414,7 @@ import (
 //   			Host: jsii.String("host"),
 //   			IamParameters: &RedshiftIAMParametersProperty{
 //   				AutoCreateDatabaseUser: jsii.Boolean(false),
-//   				DatabaseGroups: []*string{
+//   				DatabaseGroups: &[]*string{
 //   					jsii.String("databaseGroups"),
 //   				},
 //   				DatabaseUser: jsii.String("databaseUser"),
@@ -490,13 +490,13 @@ import (
 //   		Message: jsii.String("message"),
 //   		Type: jsii.String("type"),
 //   	},
-//   	FolderArns: []*string{
+//   	FolderArns: &[]*string{
 //   		jsii.String("folderArns"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&ResourcePermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),
@@ -506,7 +506,7 @@ import (
 //   	SslProperties: &SslPropertiesProperty{
 //   		DisableSsl: jsii.Boolean(false),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

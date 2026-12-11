@@ -9,7 +9,7 @@ package awsapigateway
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   integrationProperty := &IntegrationProperty{
-//   	CacheKeyParameters: []*string{
+//   	CacheKeyParameters: &[]*string{
 //   		jsii.String("cacheKeyParameters"),
 //   	},
 //   	CacheNamespace: jsii.String("cacheNamespace"),
@@ -18,7 +18,7 @@ package awsapigateway
 //   	ContentHandling: jsii.String("contentHandling"),
 //   	Credentials: jsii.String("credentials"),
 //   	IntegrationHttpMethod: jsii.String("integrationHttpMethod"),
-//   	IntegrationResponses: []interface{}{
+//   	IntegrationResponses: &[]interface{}{
 //   		&IntegrationResponseProperty{
 //   			ContentHandling: jsii.String("contentHandling"),
 //   			ResponseParameters: map[string]*string{

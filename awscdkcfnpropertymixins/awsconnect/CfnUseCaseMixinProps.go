@@ -14,7 +14,7 @@ import (
 //   cfnUseCaseMixinProps := &CfnUseCaseMixinProps{
 //   	InstanceId: jsii.String("instanceId"),
 //   	IntegrationAssociationId: jsii.String("integrationAssociationId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

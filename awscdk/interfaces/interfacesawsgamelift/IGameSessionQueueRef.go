@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GameSessionQueue.
-// Experimental.
 type IGameSessionQueueRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GameSessionQueue resource.
-	// Experimental.
 	GameSessionQueueRef() *GameSessionQueueReference
 }
 

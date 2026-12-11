@@ -17,7 +17,7 @@ package awsapigatewayv2
 //
 //   	// the properties below are optional
 //   	ApiKeyRequired: jsii.Boolean(false),
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	AuthorizationType: jsii.String("authorizationType"),

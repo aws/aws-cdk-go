@@ -14,7 +14,7 @@ import (
 //   cfnDedicatedIpPoolProps := &CfnDedicatedIpPoolProps{
 //   	PoolName: jsii.String("poolName"),
 //   	ScalingMode: jsii.String("scalingMode"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PrivateConnection.
-// Experimental.
 type IPrivateConnectionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PrivateConnection resource.
-	// Experimental.
 	PrivateConnectionRef() *PrivateConnectionReference
 }
 

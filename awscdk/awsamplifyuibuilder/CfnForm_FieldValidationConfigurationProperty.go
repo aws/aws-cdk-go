@@ -12,10 +12,10 @@ package awsamplifyuibuilder
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	NumValues: []interface{}{
+//   	NumValues: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	StrValues: []*string{
+//   	StrValues: &[]*string{
 //   		jsii.String("strValues"),
 //   	},
 //   	ValidationMessage: jsii.String("validationMessage"),

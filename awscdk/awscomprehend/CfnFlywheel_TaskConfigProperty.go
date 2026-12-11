@@ -16,12 +16,12 @@ package awscomprehend
 //   		Mode: jsii.String("mode"),
 //
 //   		// the properties below are optional
-//   		Labels: []*string{
+//   		Labels: &[]*string{
 //   			jsii.String("labels"),
 //   		},
 //   	},
 //   	EntityRecognitionConfig: &EntityRecognitionConfigProperty{
-//   		EntityTypes: []interface{}{
+//   		EntityTypes: &[]interface{}{
 //   			&EntityTypesListItemProperty{
 //   				Type: jsii.String("type"),
 //   			},

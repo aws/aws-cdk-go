@@ -41,9 +41,9 @@ import (
 //   		},
 //   	},
 //   	Enable: jsii.Boolean(false),
-//   	Features: []interface{}{
+//   	Features: &[]interface{}{
 //   		&CFNFeatureConfigurationProperty{
-//   			AdditionalConfiguration: []interface{}{
+//   			AdditionalConfiguration: &[]interface{}{
 //   				&CFNFeatureAdditionalConfigurationProperty{
 //   					Name: jsii.String("name"),
 //   					Status: jsii.String("status"),
@@ -54,7 +54,7 @@ import (
 //   		},
 //   	},
 //   	FindingPublishingFrequency: jsii.String("findingPublishingFrequency"),
-//   	Tags: []TagItemProperty{
+//   	Tags: &[]TagItemProperty{
 //   		&TagItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -30,16 +30,16 @@ package awslakeformation
 //   	LfTag: &LFTagKeyResourceProperty{
 //   		CatalogId: jsii.String("catalogId"),
 //   		TagKey: jsii.String("tagKey"),
-//   		TagValues: []*string{
+//   		TagValues: &[]*string{
 //   			jsii.String("tagValues"),
 //   		},
 //   	},
 //   	LfTagPolicy: &LFTagPolicyResourceProperty{
 //   		CatalogId: jsii.String("catalogId"),
-//   		Expression: []interface{}{
+//   		Expression: &[]interface{}{
 //   			&LFTagProperty{
 //   				TagKey: jsii.String("tagKey"),
-//   				TagValues: []*string{
+//   				TagValues: &[]*string{
 //   					jsii.String("tagValues"),
 //   				},
 //   			},
@@ -54,11 +54,11 @@ package awslakeformation
 //   	},
 //   	TableWithColumns: &TableWithColumnsResourceProperty{
 //   		CatalogId: jsii.String("catalogId"),
-//   		ColumnNames: []*string{
+//   		ColumnNames: &[]*string{
 //   			jsii.String("columnNames"),
 //   		},
 //   		ColumnWildcard: &ColumnWildcardProperty{
-//   			ExcludedColumnNames: []*string{
+//   			ExcludedColumnNames: &[]*string{
 //   				jsii.String("excludedColumnNames"),
 //   			},
 //   		},

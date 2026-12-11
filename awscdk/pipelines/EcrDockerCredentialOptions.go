@@ -16,7 +16,7 @@ import (
 //
 //   ecrDockerCredentialOptions := &EcrDockerCredentialOptions{
 //   	AssumeRole: role,
-//   	Usages: []DockerCredentialUsage{
+//   	Usages: &[]DockerCredentialUsage{
 //   		awscdk.Pipelines.DockerCredentialUsage_SYNTH,
 //   	},
 //   }

@@ -16,7 +16,7 @@ package awswafregional
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			Action: &ActionProperty{
 //   				Type: jsii.String("type"),

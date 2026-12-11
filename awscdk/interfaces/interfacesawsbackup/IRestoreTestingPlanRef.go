@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RestoreTestingPlan.
-// Experimental.
 type IRestoreTestingPlanRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RestoreTestingPlan resource.
-	// Experimental.
 	RestoreTestingPlanRef() *RestoreTestingPlanReference
 }
 

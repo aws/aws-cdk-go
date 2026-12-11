@@ -11,7 +11,7 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
-// Creates and manages a multi-cloud connector for Amazon Inspector, enabling vulnerability scanning of Azure resources.
+// Creates and manages a multi-cloud connector for Amazon Inspector, enabling vulnerability scanning of Azure or GCP resources.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -24,7 +24,7 @@ import (
 //   	ProviderConfiguration: &ProviderConfigurationProperty{
 //   		Azure: &AzureProviderConfigurationProperty{
 //   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   			AzureRegions: []*string{
+//   			AzureRegions: &[]*string{
 //   				jsii.String("azureRegions"),
 //   			},
 //   			ScopeConfiguration: &AzureScopeConfigurationMapProperty{
@@ -32,7 +32,7 @@ import (
 //   					ScopeType: jsii.String("scopeType"),
 //
 //   					// the properties below are optional
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -42,7 +42,7 @@ import (
 //   					ScopeType: jsii.String("scopeType"),
 //
 //   					// the properties below are optional
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -52,7 +52,48 @@ import (
 //   					ScopeType: jsii.String("scopeType"),
 //
 //   					// the properties below are optional
-//   					ScopeValues: []*string{
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   			},
+//
+//   			// the properties below are optional
+//   			AutoInstallVmScanner: jsii.Boolean(false),
+//   		},
+//   		Gcp: &GcpProviderConfigurationProperty{
+//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   			GcpRegions: &[]*string{
+//   				jsii.String("gcpRegions"),
+//   			},
+//   			ScopeConfiguration: &GcpScopeConfigurationMapProperty{
+//   				ContainerImageScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//
+//   					// the properties below are optional
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   				ServerlessScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//
+//   					// the properties below are optional
+//   					ScopeValues: &[]*string{
+//   						jsii.String("scopeValues"),
+//   					},
+//   					State: jsii.String("state"),
+//   					StateReason: jsii.String("stateReason"),
+//   				},
+//   				VmScanning: &ScopeConfigurationProperty{
+//   					ScopeType: jsii.String("scopeType"),
+//
+//   					// the properties below are optional
+//   					ScopeValues: &[]*string{
 //   						jsii.String("scopeValues"),
 //   					},
 //   					State: jsii.String("state"),
@@ -67,7 +108,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -101,6 +142,15 @@ type CfnConnector interface {
 	AttrProviderConfigurationAzureScopeConfigurationVmScanningState() *string
 	// Reason for the current scope state.
 	AttrProviderConfigurationAzureScopeConfigurationVmScanningStateReason() *string
+	AttrProviderConfigurationGcpScopeConfigurationContainerImageScanningState() *string
+	// Reason for the current scope state.
+	AttrProviderConfigurationGcpScopeConfigurationContainerImageScanningStateReason() *string
+	AttrProviderConfigurationGcpScopeConfigurationServerlessScanningState() *string
+	// Reason for the current scope state.
+	AttrProviderConfigurationGcpScopeConfigurationServerlessScanningStateReason() *string
+	AttrProviderConfigurationGcpScopeConfigurationVmScanningState() *string
+	// Reason for the current scope state.
+	AttrProviderConfigurationGcpScopeConfigurationVmScanningStateReason() *string
 	// Tag Manager which manages the tags for this resource.
 	CdkTagManager() awscdk.TagManager
 	// Options for this resource, such as condition, update policy etc.
@@ -136,6 +186,7 @@ type CfnConnector interface {
 	Node() constructs.Node
 	Provider() *string
 	SetProvider(val *string)
+	// Provider-specific configuration.
 	ProviderConfiguration() interface{}
 	SetProviderConfiguration(val interface{})
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
@@ -449,6 +500,66 @@ func (j *jsiiProxy_CfnConnector) AttrProviderConfigurationAzureScopeConfiguratio
 	_jsii_.Get(
 		j,
 		"attrProviderConfigurationAzureScopeConfigurationVmScanningStateReason",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnConnector) AttrProviderConfigurationGcpScopeConfigurationContainerImageScanningState() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrProviderConfigurationGcpScopeConfigurationContainerImageScanningState",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnConnector) AttrProviderConfigurationGcpScopeConfigurationContainerImageScanningStateReason() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrProviderConfigurationGcpScopeConfigurationContainerImageScanningStateReason",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnConnector) AttrProviderConfigurationGcpScopeConfigurationServerlessScanningState() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrProviderConfigurationGcpScopeConfigurationServerlessScanningState",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnConnector) AttrProviderConfigurationGcpScopeConfigurationServerlessScanningStateReason() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrProviderConfigurationGcpScopeConfigurationServerlessScanningStateReason",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnConnector) AttrProviderConfigurationGcpScopeConfigurationVmScanningState() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrProviderConfigurationGcpScopeConfigurationVmScanningState",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnConnector) AttrProviderConfigurationGcpScopeConfigurationVmScanningStateReason() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrProviderConfigurationGcpScopeConfigurationVmScanningStateReason",
 		&returns,
 	)
 	return returns

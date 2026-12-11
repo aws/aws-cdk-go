@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRepositoryCreationTemplatePropsMixin := awscdkcfnpropertymixins.Aws_ecr.NewCfnRepositoryCreationTemplatePropsMixin(&CfnRepositoryCreationTemplateMixinProps{
-//   	AppliedFor: []*string{
+//   	AppliedFor: &[]*string{
 //   		jsii.String("appliedFor"),
 //   	},
 //   	CustomRoleArn: jsii.String("customRoleArn"),
@@ -31,7 +31,7 @@ import (
 //   		KmsKey: jsii.String("kmsKey"),
 //   	},
 //   	ImageTagMutability: jsii.String("imageTagMutability"),
-//   	ImageTagMutabilityExclusionFilters: []interface{}{
+//   	ImageTagMutabilityExclusionFilters: &[]interface{}{
 //   		&ImageTagMutabilityExclusionFilterProperty{
 //   			ImageTagMutabilityExclusionFilterType: jsii.String("imageTagMutabilityExclusionFilterType"),
 //   			ImageTagMutabilityExclusionFilterValue: jsii.String("imageTagMutabilityExclusionFilterValue"),
@@ -40,7 +40,7 @@ import (
 //   	LifecyclePolicy: jsii.String("lifecyclePolicy"),
 //   	Prefix: jsii.String("prefix"),
 //   	RepositoryPolicy: jsii.String("repositoryPolicy"),
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

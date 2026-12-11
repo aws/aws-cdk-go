@@ -13,7 +13,7 @@ package awsdynamodb
 //   		Name: jsii.String("sk"),
 //   		Type: dynamodb.AttributeType_NUMBER,
 //   	},
-//   	LocalSecondaryIndexes: []LocalSecondaryIndexProps{
+//   	LocalSecondaryIndexes: &[]LocalSecondaryIndexProps{
 //   		&LocalSecondaryIndexProps{
 //   			IndexName: jsii.String("lsi1"),
 //   			SortKey: &Attribute{

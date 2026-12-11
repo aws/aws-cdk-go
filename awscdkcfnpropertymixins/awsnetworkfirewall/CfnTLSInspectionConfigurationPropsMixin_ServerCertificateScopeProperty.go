@@ -9,27 +9,28 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   serverCertificateScopeProperty := &ServerCertificateScopeProperty{
-//   	DestinationPorts: []interface{}{
+//   	DeploymentMode: jsii.String("deploymentMode"),
+//   	DestinationPorts: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
-//   	Destinations: []interface{}{
+//   	Destinations: &[]interface{}{
 //   		&AddressProperty{
 //   			AddressDefinition: jsii.String("addressDefinition"),
 //   		},
 //   	},
-//   	Protocols: []interface{}{
+//   	Protocols: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
-//   	SourcePorts: []interface{}{
+//   	SourcePorts: &[]interface{}{
 //   		&PortRangeProperty{
 //   			FromPort: jsii.Number(123),
 //   			ToPort: jsii.Number(123),
 //   		},
 //   	},
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&AddressProperty{
 //   			AddressDefinition: jsii.String("addressDefinition"),
 //   		},
@@ -39,6 +40,12 @@ package awsnetworkfirewall
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networkfirewall-tlsinspectionconfiguration-servercertificatescope.html
 //
 type CfnTLSInspectionConfigurationPropsMixin_ServerCertificateScopeProperty struct {
+	// Which firewall traffic the scope applies to.
+	//
+	// TRANSPARENT_FIREWALL_ONLY applies it to traffic the firewall inspects transparently, EXPLICIT_PROXY_ONLY to traffic sent to a proxy-mode firewall's proxy, and ALL to both. If you don't specify it, the scope applies to both (ALL).
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networkfirewall-tlsinspectionconfiguration-servercertificatescope.html#cfn-networkfirewall-tlsinspectionconfiguration-servercertificatescope-deploymentmode
+	//
+	DeploymentMode *string `field:"optional" json:"deploymentMode" yaml:"deploymentMode"`
 	// The destination ports to decrypt for inspection, in Transmission Control Protocol (TCP) format.
 	//
 	// If not specified, this matches with any destination port.

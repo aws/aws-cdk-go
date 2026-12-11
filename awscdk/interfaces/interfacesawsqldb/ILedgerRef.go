@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Ledger.
-// Experimental.
 type ILedgerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Ledger resource.
-	// Experimental.
 	LedgerRef() *LedgerReference
 }
 

@@ -23,12 +23,12 @@ package awswafv2
 //
 //   statementProperty := &StatementProperty{
 //   	AndStatement: &AndStatementProperty{
-//   		Statements: []interface{}{
+//   		Statements: &[]interface{}{
 //   			statementProperty_,
 //   		},
 //   	},
 //   	AsnMatchStatement: &AsnMatchStatementProperty{
-//   		AsnList: []interface{}{
+//   		AsnList: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		ForwardedIpConfig: &ForwardedIPConfigurationProperty{
@@ -45,10 +45,10 @@ package awswafv2
 //   			Cookies: &CookiesProperty{
 //   				MatchPattern: &CookieMatchPatternProperty{
 //   					All: all,
-//   					ExcludedCookies: []*string{
+//   					ExcludedCookies: &[]*string{
 //   						jsii.String("excludedCookies"),
 //   					},
-//   					IncludedCookies: []*string{
+//   					IncludedCookies: &[]*string{
 //   						jsii.String("includedCookies"),
 //   					},
 //   				},
@@ -61,10 +61,10 @@ package awswafv2
 //   			Headers: &HeadersProperty{
 //   				MatchPattern: &HeaderMatchPatternProperty{
 //   					All: all,
-//   					ExcludedHeaders: []*string{
+//   					ExcludedHeaders: &[]*string{
 //   						jsii.String("excludedHeaders"),
 //   					},
-//   					IncludedHeaders: []*string{
+//   					IncludedHeaders: &[]*string{
 //   						jsii.String("includedHeaders"),
 //   					},
 //   				},
@@ -81,7 +81,7 @@ package awswafv2
 //   				InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
 //   				MatchPattern: &JsonMatchPatternProperty{
 //   					All: all,
-//   					IncludedPaths: []*string{
+//   					IncludedPaths: &[]*string{
 //   						jsii.String("includedPaths"),
 //   					},
 //   				},
@@ -98,7 +98,7 @@ package awswafv2
 //   			UriPath: uriPath,
 //   		},
 //   		PositionalConstraint: jsii.String("positionalConstraint"),
-//   		PreParseTextTransformations: []interface{}{
+//   		PreParseTextTransformations: &[]interface{}{
 //   			&PreParseTextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -106,7 +106,7 @@ package awswafv2
 //   		},
 //   		SearchString: jsii.String("searchString"),
 //   		SearchStringBase64: jsii.String("searchStringBase64"),
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -114,7 +114,7 @@ package awswafv2
 //   		},
 //   	},
 //   	GeoMatchStatement: &GeoMatchStatementProperty{
-//   		CountryCodes: []*string{
+//   		CountryCodes: &[]*string{
 //   			jsii.String("countryCodes"),
 //   		},
 //   		ForwardedIpConfig: &ForwardedIPConfigurationProperty{
@@ -138,18 +138,18 @@ package awswafv2
 //   		Statement: statementProperty_,
 //   	},
 //   	OrStatement: &OrStatementProperty{
-//   		Statements: []interface{}{
+//   		Statements: &[]interface{}{
 //   			statementProperty_,
 //   		},
 //   	},
 //   	RateBasedStatement: &RateBasedStatementProperty{
 //   		AggregateKeyType: jsii.String("aggregateKeyType"),
-//   		CustomKeys: []interface{}{
+//   		CustomKeys: &[]interface{}{
 //   			&RateBasedStatementCustomKeyProperty{
 //   				Asn: asn,
 //   				Cookie: &RateLimitCookieProperty{
 //   					Name: jsii.String("name"),
-//   					TextTransformations: []interface{}{
+//   					TextTransformations: &[]interface{}{
 //   						&TextTransformationProperty{
 //   							Priority: jsii.Number(123),
 //   							Type: jsii.String("type"),
@@ -159,7 +159,7 @@ package awswafv2
 //   				ForwardedIp: forwardedIp,
 //   				Header: &RateLimitHeaderProperty{
 //   					Name: jsii.String("name"),
-//   					TextTransformations: []interface{}{
+//   					TextTransformations: &[]interface{}{
 //   						&TextTransformationProperty{
 //   							Priority: jsii.Number(123),
 //   							Type: jsii.String("type"),
@@ -179,7 +179,7 @@ package awswafv2
 //   				},
 //   				QueryArgument: &RateLimitQueryArgumentProperty{
 //   					Name: jsii.String("name"),
-//   					TextTransformations: []interface{}{
+//   					TextTransformations: &[]interface{}{
 //   						&TextTransformationProperty{
 //   							Priority: jsii.Number(123),
 //   							Type: jsii.String("type"),
@@ -187,7 +187,7 @@ package awswafv2
 //   					},
 //   				},
 //   				QueryString: &RateLimitQueryStringProperty{
-//   					TextTransformations: []interface{}{
+//   					TextTransformations: &[]interface{}{
 //   						&TextTransformationProperty{
 //   							Priority: jsii.Number(123),
 //   							Type: jsii.String("type"),
@@ -195,7 +195,7 @@ package awswafv2
 //   					},
 //   				},
 //   				UriPath: &RateLimitUriPathProperty{
-//   					TextTransformations: []interface{}{
+//   					TextTransformations: &[]interface{}{
 //   						&TextTransformationProperty{
 //   							Priority: jsii.Number(123),
 //   							Type: jsii.String("type"),
@@ -221,10 +221,10 @@ package awswafv2
 //   			Cookies: &CookiesProperty{
 //   				MatchPattern: &CookieMatchPatternProperty{
 //   					All: all,
-//   					ExcludedCookies: []*string{
+//   					ExcludedCookies: &[]*string{
 //   						jsii.String("excludedCookies"),
 //   					},
-//   					IncludedCookies: []*string{
+//   					IncludedCookies: &[]*string{
 //   						jsii.String("includedCookies"),
 //   					},
 //   				},
@@ -237,10 +237,10 @@ package awswafv2
 //   			Headers: &HeadersProperty{
 //   				MatchPattern: &HeaderMatchPatternProperty{
 //   					All: all,
-//   					ExcludedHeaders: []*string{
+//   					ExcludedHeaders: &[]*string{
 //   						jsii.String("excludedHeaders"),
 //   					},
-//   					IncludedHeaders: []*string{
+//   					IncludedHeaders: &[]*string{
 //   						jsii.String("includedHeaders"),
 //   					},
 //   				},
@@ -257,7 +257,7 @@ package awswafv2
 //   				InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
 //   				MatchPattern: &JsonMatchPatternProperty{
 //   					All: all,
-//   					IncludedPaths: []*string{
+//   					IncludedPaths: &[]*string{
 //   						jsii.String("includedPaths"),
 //   					},
 //   				},
@@ -273,14 +273,14 @@ package awswafv2
 //   			},
 //   			UriPath: uriPath,
 //   		},
-//   		PreParseTextTransformations: []interface{}{
+//   		PreParseTextTransformations: &[]interface{}{
 //   			&PreParseTextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
 //   		RegexString: jsii.String("regexString"),
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -297,10 +297,10 @@ package awswafv2
 //   			Cookies: &CookiesProperty{
 //   				MatchPattern: &CookieMatchPatternProperty{
 //   					All: all,
-//   					ExcludedCookies: []*string{
+//   					ExcludedCookies: &[]*string{
 //   						jsii.String("excludedCookies"),
 //   					},
-//   					IncludedCookies: []*string{
+//   					IncludedCookies: &[]*string{
 //   						jsii.String("includedCookies"),
 //   					},
 //   				},
@@ -313,10 +313,10 @@ package awswafv2
 //   			Headers: &HeadersProperty{
 //   				MatchPattern: &HeaderMatchPatternProperty{
 //   					All: all,
-//   					ExcludedHeaders: []*string{
+//   					ExcludedHeaders: &[]*string{
 //   						jsii.String("excludedHeaders"),
 //   					},
-//   					IncludedHeaders: []*string{
+//   					IncludedHeaders: &[]*string{
 //   						jsii.String("includedHeaders"),
 //   					},
 //   				},
@@ -333,7 +333,7 @@ package awswafv2
 //   				InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
 //   				MatchPattern: &JsonMatchPatternProperty{
 //   					All: all,
-//   					IncludedPaths: []*string{
+//   					IncludedPaths: &[]*string{
 //   						jsii.String("includedPaths"),
 //   					},
 //   				},
@@ -349,13 +349,13 @@ package awswafv2
 //   			},
 //   			UriPath: uriPath,
 //   		},
-//   		PreParseTextTransformations: []interface{}{
+//   		PreParseTextTransformations: &[]interface{}{
 //   			&PreParseTextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -372,10 +372,10 @@ package awswafv2
 //   			Cookies: &CookiesProperty{
 //   				MatchPattern: &CookieMatchPatternProperty{
 //   					All: all,
-//   					ExcludedCookies: []*string{
+//   					ExcludedCookies: &[]*string{
 //   						jsii.String("excludedCookies"),
 //   					},
-//   					IncludedCookies: []*string{
+//   					IncludedCookies: &[]*string{
 //   						jsii.String("includedCookies"),
 //   					},
 //   				},
@@ -388,10 +388,10 @@ package awswafv2
 //   			Headers: &HeadersProperty{
 //   				MatchPattern: &HeaderMatchPatternProperty{
 //   					All: all,
-//   					ExcludedHeaders: []*string{
+//   					ExcludedHeaders: &[]*string{
 //   						jsii.String("excludedHeaders"),
 //   					},
-//   					IncludedHeaders: []*string{
+//   					IncludedHeaders: &[]*string{
 //   						jsii.String("includedHeaders"),
 //   					},
 //   				},
@@ -408,7 +408,7 @@ package awswafv2
 //   				InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
 //   				MatchPattern: &JsonMatchPatternProperty{
 //   					All: all,
-//   					IncludedPaths: []*string{
+//   					IncludedPaths: &[]*string{
 //   						jsii.String("includedPaths"),
 //   					},
 //   				},
@@ -424,14 +424,14 @@ package awswafv2
 //   			},
 //   			UriPath: uriPath,
 //   		},
-//   		PreParseTextTransformations: []interface{}{
+//   		PreParseTextTransformations: &[]interface{}{
 //   			&PreParseTextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
 //   		Size: jsii.Number(123),
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -447,10 +447,10 @@ package awswafv2
 //   			Cookies: &CookiesProperty{
 //   				MatchPattern: &CookieMatchPatternProperty{
 //   					All: all,
-//   					ExcludedCookies: []*string{
+//   					ExcludedCookies: &[]*string{
 //   						jsii.String("excludedCookies"),
 //   					},
-//   					IncludedCookies: []*string{
+//   					IncludedCookies: &[]*string{
 //   						jsii.String("includedCookies"),
 //   					},
 //   				},
@@ -463,10 +463,10 @@ package awswafv2
 //   			Headers: &HeadersProperty{
 //   				MatchPattern: &HeaderMatchPatternProperty{
 //   					All: all,
-//   					ExcludedHeaders: []*string{
+//   					ExcludedHeaders: &[]*string{
 //   						jsii.String("excludedHeaders"),
 //   					},
-//   					IncludedHeaders: []*string{
+//   					IncludedHeaders: &[]*string{
 //   						jsii.String("includedHeaders"),
 //   					},
 //   				},
@@ -483,7 +483,7 @@ package awswafv2
 //   				InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
 //   				MatchPattern: &JsonMatchPatternProperty{
 //   					All: all,
-//   					IncludedPaths: []*string{
+//   					IncludedPaths: &[]*string{
 //   						jsii.String("includedPaths"),
 //   					},
 //   				},
@@ -499,14 +499,14 @@ package awswafv2
 //   			},
 //   			UriPath: uriPath,
 //   		},
-//   		PreParseTextTransformations: []interface{}{
+//   		PreParseTextTransformations: &[]interface{}{
 //   			&PreParseTextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
 //   		SensitivityLevel: jsii.String("sensitivityLevel"),
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
@@ -522,10 +522,10 @@ package awswafv2
 //   			Cookies: &CookiesProperty{
 //   				MatchPattern: &CookieMatchPatternProperty{
 //   					All: all,
-//   					ExcludedCookies: []*string{
+//   					ExcludedCookies: &[]*string{
 //   						jsii.String("excludedCookies"),
 //   					},
-//   					IncludedCookies: []*string{
+//   					IncludedCookies: &[]*string{
 //   						jsii.String("includedCookies"),
 //   					},
 //   				},
@@ -538,10 +538,10 @@ package awswafv2
 //   			Headers: &HeadersProperty{
 //   				MatchPattern: &HeaderMatchPatternProperty{
 //   					All: all,
-//   					ExcludedHeaders: []*string{
+//   					ExcludedHeaders: &[]*string{
 //   						jsii.String("excludedHeaders"),
 //   					},
-//   					IncludedHeaders: []*string{
+//   					IncludedHeaders: &[]*string{
 //   						jsii.String("includedHeaders"),
 //   					},
 //   				},
@@ -558,7 +558,7 @@ package awswafv2
 //   				InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
 //   				MatchPattern: &JsonMatchPatternProperty{
 //   					All: all,
-//   					IncludedPaths: []*string{
+//   					IncludedPaths: &[]*string{
 //   						jsii.String("includedPaths"),
 //   					},
 //   				},
@@ -574,13 +574,13 @@ package awswafv2
 //   			},
 //   			UriPath: uriPath,
 //   		},
-//   		PreParseTextTransformations: []interface{}{
+//   		PreParseTextTransformations: &[]interface{}{
 //   			&PreParseTextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		TextTransformations: []interface{}{
+//   		TextTransformations: &[]interface{}{
 //   			&TextTransformationProperty{
 //   				Priority: jsii.Number(123),
 //   				Type: jsii.String("type"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Framework.
-// Experimental.
 type IFrameworkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Framework resource.
-	// Experimental.
 	FrameworkRef() *FrameworkReference
 }
 

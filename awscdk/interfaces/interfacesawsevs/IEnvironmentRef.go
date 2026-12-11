@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Environment.
-// Experimental.
 type IEnvironmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Environment resource.
-	// Experimental.
 	EnvironmentRef() *EnvironmentReference
 }
 

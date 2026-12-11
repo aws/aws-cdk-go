@@ -7,19 +7,19 @@ package awslogs
 //   logs.NewQueryDefinition(this, jsii.String("QueryDefinition"), &QueryDefinitionProps{
 //   	QueryDefinitionName: jsii.String("MyQuery"),
 //   	QueryString: logs.NewQueryString(&QueryStringProps{
-//   		Fields: []*string{
+//   		Fields: &[]*string{
 //   			jsii.String("@timestamp"),
 //   			jsii.String("@message"),
 //   		},
-//   		ParseStatements: []*string{
+//   		ParseStatements: &[]*string{
 //   			jsii.String("@message \"[*] *\" as loggingType, loggingMessage"),
 //   			jsii.String("@message \"<*>: *\" as differentLoggingType, differentLoggingMessage"),
 //   		},
-//   		FilterStatements: []*string{
+//   		FilterStatements: &[]*string{
 //   			jsii.String("loggingType = \"ERROR\""),
 //   			jsii.String("loggingMessage = \"A very strange error occurred!\""),
 //   		},
-//   		StatsStatements: []*string{
+//   		StatsStatements: &[]*string{
 //   			jsii.String("count(loggingMessage) as loggingErrors"),
 //   			jsii.String("count(differentLoggingMessage) as differentLoggingErrors"),
 //   		},

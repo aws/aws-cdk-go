@@ -23,7 +23,7 @@ import (
 //   cfnDatasetPropsMixin := awscdkcfnpropertymixins.Aws_rekognition.NewCfnDatasetPropsMixin(&CfnDatasetMixinProps{
 //   	DatasetType: jsii.String("datasetType"),
 //   	ProjectArn: jsii.String("projectArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

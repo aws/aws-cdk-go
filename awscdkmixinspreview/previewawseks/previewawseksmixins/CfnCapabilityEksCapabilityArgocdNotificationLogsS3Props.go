@@ -15,7 +15,7 @@ import (
 //   cfnCapabilityEksCapabilityArgocdNotificationLogsS3Props := &CfnCapabilityEksCapabilityArgocdNotificationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields{
+//   	RecordFields: &[]CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

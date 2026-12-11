@@ -11,7 +11,7 @@ package awsquicksight
 //   dataSetStringListFilterConditionProperty := &DataSetStringListFilterConditionProperty{
 //   	Operator: jsii.String("operator"),
 //   	Values: &DataSetStringListFilterValueProperty{
-//   		StaticValues: []*string{
+//   		StaticValues: &[]*string{
 //   			jsii.String("staticValues"),
 //   		},
 //   	},

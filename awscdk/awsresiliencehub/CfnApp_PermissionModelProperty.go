@@ -12,7 +12,7 @@ package awsresiliencehub
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	CrossAccountRoleArns: []*string{
+//   	CrossAccountRoleArns: &[]*string{
 //   		jsii.String("crossAccountRoleArns"),
 //   	},
 //   	InvokerRoleName: jsii.String("invokerRoleName"),

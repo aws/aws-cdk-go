@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IntelligentPromptRouter.
-// Experimental.
 type IIntelligentPromptRouterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IntelligentPromptRouter resource.
-	// Experimental.
 	IntelligentPromptRouterRef() *IntelligentPromptRouterReference
 }
 

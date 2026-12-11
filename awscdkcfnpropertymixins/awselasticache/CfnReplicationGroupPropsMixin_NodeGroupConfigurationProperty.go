@@ -11,7 +11,7 @@ package awselasticache
 //   nodeGroupConfigurationProperty := &NodeGroupConfigurationProperty{
 //   	NodeGroupId: jsii.String("nodeGroupId"),
 //   	PrimaryAvailabilityZone: jsii.String("primaryAvailabilityZone"),
-//   	ReplicaAvailabilityZones: []*string{
+//   	ReplicaAvailabilityZones: &[]*string{
 //   		jsii.String("replicaAvailabilityZones"),
 //   	},
 //   	ReplicaCount: jsii.Number(123),

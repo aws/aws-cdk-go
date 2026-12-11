@@ -18,7 +18,7 @@ import (
 //   	DeletionProtection: jsii.Boolean(false),
 //   	KmsKey: jsii.String("kmsKey"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

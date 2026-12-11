@@ -13,11 +13,11 @@ package awscognito
 //
 //   	// the properties below are optional
 //   	AccessTokenValidity: jsii.Number(123),
-//   	AllowedOAuthFlows: []*string{
+//   	AllowedOAuthFlows: &[]*string{
 //   		jsii.String("allowedOAuthFlows"),
 //   	},
 //   	AllowedOAuthFlowsUserPoolClient: jsii.Boolean(false),
-//   	AllowedOAuthScopes: []*string{
+//   	AllowedOAuthScopes: &[]*string{
 //   		jsii.String("allowedOAuthScopes"),
 //   	},
 //   	AnalyticsConfiguration: &AnalyticsConfigurationProperty{
@@ -28,23 +28,23 @@ package awscognito
 //   		UserDataShared: jsii.Boolean(false),
 //   	},
 //   	AuthSessionValidity: jsii.Number(123),
-//   	CallbackUrLs: []*string{
+//   	CallbackUrLs: &[]*string{
 //   		jsii.String("callbackUrLs"),
 //   	},
 //   	ClientName: jsii.String("clientName"),
 //   	DefaultRedirectUri: jsii.String("defaultRedirectUri"),
 //   	EnablePropagateAdditionalUserContextData: jsii.Boolean(false),
 //   	EnableTokenRevocation: jsii.Boolean(false),
-//   	ExplicitAuthFlows: []*string{
+//   	ExplicitAuthFlows: &[]*string{
 //   		jsii.String("explicitAuthFlows"),
 //   	},
 //   	GenerateSecret: jsii.Boolean(false),
 //   	IdTokenValidity: jsii.Number(123),
-//   	LogoutUrLs: []*string{
+//   	LogoutUrLs: &[]*string{
 //   		jsii.String("logoutUrLs"),
 //   	},
 //   	PreventUserExistenceErrors: jsii.String("preventUserExistenceErrors"),
-//   	ReadAttributes: []*string{
+//   	ReadAttributes: &[]*string{
 //   		jsii.String("readAttributes"),
 //   	},
 //   	RefreshTokenRotation: &RefreshTokenRotationProperty{
@@ -52,7 +52,7 @@ package awscognito
 //   		RetryGracePeriodSeconds: jsii.Number(123),
 //   	},
 //   	RefreshTokenValidity: jsii.Number(123),
-//   	SupportedIdentityProviders: []*string{
+//   	SupportedIdentityProviders: &[]*string{
 //   		jsii.String("supportedIdentityProviders"),
 //   	},
 //   	TokenValidityUnits: &TokenValidityUnitsProperty{
@@ -60,7 +60,7 @@ package awscognito
 //   		IdToken: jsii.String("idToken"),
 //   		RefreshToken: jsii.String("refreshToken"),
 //   	},
-//   	WriteAttributes: []*string{
+//   	WriteAttributes: &[]*string{
 //   		jsii.String("writeAttributes"),
 //   	},
 //   }

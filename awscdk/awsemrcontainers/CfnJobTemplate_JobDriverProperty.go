@@ -19,7 +19,7 @@ package awsemrcontainers
 //   		EntryPoint: jsii.String("entryPoint"),
 //
 //   		// the properties below are optional
-//   		EntryPointArguments: []*string{
+//   		EntryPointArguments: &[]*string{
 //   			jsii.String("entryPointArguments"),
 //   		},
 //   		SparkSubmitParameters: jsii.String("sparkSubmitParameters"),

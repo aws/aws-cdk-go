@@ -12,7 +12,7 @@ package awss3
 //
 //   replicationConfigurationProperty := &ReplicationConfigurationProperty{
 //   	Role: jsii.String("role"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&ReplicationRuleProperty{
 //   			DeleteMarkerReplication: &DeleteMarkerReplicationProperty{
 //   				Status: jsii.String("status"),
@@ -43,7 +43,7 @@ package awss3
 //   			Filter: &ReplicationRuleFilterProperty{
 //   				And: &ReplicationRuleAndOperatorProperty{
 //   					Prefix: jsii.String("prefix"),
-//   					TagFilters: []interface{}{
+//   					TagFilters: &[]interface{}{
 //   						&TagFilterProperty{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),

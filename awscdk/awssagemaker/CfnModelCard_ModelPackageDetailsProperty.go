@@ -15,7 +15,7 @@ package awssagemaker
 //   	},
 //   	Domain: jsii.String("domain"),
 //   	InferenceSpecification: &InferenceSpecificationProperty{
-//   		Containers: []interface{}{
+//   		Containers: &[]interface{}{
 //   			&ContainerProperty{
 //   				Image: jsii.String("image"),
 //
@@ -32,7 +32,7 @@ package awssagemaker
 //   	ModelPackageName: jsii.String("modelPackageName"),
 //   	ModelPackageStatus: jsii.String("modelPackageStatus"),
 //   	ModelPackageVersion: jsii.Number(123),
-//   	SourceAlgorithms: []interface{}{
+//   	SourceAlgorithms: &[]interface{}{
 //   		&SourceAlgorithmProperty{
 //   			AlgorithmName: jsii.String("algorithmName"),
 //

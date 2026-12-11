@@ -15,7 +15,7 @@ import (
 //   cfnClusterPcsSchedulerLogsS3Props := &CfnClusterPcsSchedulerLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterPcsSchedulerLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnClusterPcsSchedulerLogsRecordFields{
+//   	RecordFields: &[]CfnClusterPcsSchedulerLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterPcsSchedulerLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

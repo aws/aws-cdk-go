@@ -14,13 +14,13 @@ import (
 //   cfnRestoreTestingPlanMixinProps := &CfnRestoreTestingPlanMixinProps{
 //   	RecoveryPointSelection: &RestoreTestingRecoveryPointSelectionProperty{
 //   		Algorithm: jsii.String("algorithm"),
-//   		ExcludeVaults: []*string{
+//   		ExcludeVaults: &[]*string{
 //   			jsii.String("excludeVaults"),
 //   		},
-//   		IncludeVaults: []*string{
+//   		IncludeVaults: &[]*string{
 //   			jsii.String("includeVaults"),
 //   		},
-//   		RecoveryPointTypes: []*string{
+//   		RecoveryPointTypes: &[]*string{
 //   			jsii.String("recoveryPointTypes"),
 //   		},
 //   		SelectionWindowDays: jsii.Number(123),
@@ -29,7 +29,7 @@ import (
 //   	ScheduleExpression: jsii.String("scheduleExpression"),
 //   	ScheduleExpressionTimezone: jsii.String("scheduleExpressionTimezone"),
 //   	StartWindowHours: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

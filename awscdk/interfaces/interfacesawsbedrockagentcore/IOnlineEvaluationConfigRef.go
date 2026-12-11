@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OnlineEvaluationConfig.
-// Experimental.
 type IOnlineEvaluationConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OnlineEvaluationConfig resource.
-	// Experimental.
 	OnlineEvaluationConfigRef() *OnlineEvaluationConfigReference
 }
 

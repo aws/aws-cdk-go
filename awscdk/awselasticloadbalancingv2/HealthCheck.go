@@ -15,10 +15,10 @@ import (
 //   	Cpu: jsii.Number(512),
 //   	TaskImageOptions: &ApplicationLoadBalancedTaskImageOptions{
 //   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
-//   		EntryPoint: []*string{
+//   		EntryPoint: &[]*string{
 //   			jsii.String("entry"),
 //   			jsii.String("point"),
 //   		},

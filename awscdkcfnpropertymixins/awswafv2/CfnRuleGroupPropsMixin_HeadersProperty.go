@@ -21,10 +21,10 @@ package awswafv2
 //   headersProperty := &HeadersProperty{
 //   	MatchPattern: &HeaderMatchPatternProperty{
 //   		All: all,
-//   		ExcludedHeaders: []*string{
+//   		ExcludedHeaders: &[]*string{
 //   			jsii.String("excludedHeaders"),
 //   		},
-//   		IncludedHeaders: []*string{
+//   		IncludedHeaders: &[]*string{
 //   			jsii.String("includedHeaders"),
 //   		},
 //   	},

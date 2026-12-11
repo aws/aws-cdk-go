@@ -10,10 +10,10 @@ package awswafv2
 //
 //   connectedAccountConfigProperty := &ConnectedAccountConfigProperty{
 //   	ConnectedAccountArn: jsii.String("connectedAccountArn"),
-//   	PaymentNetworks: []interface{}{
+//   	PaymentNetworks: &[]interface{}{
 //   		&ConnectedAccountChainConfigProperty{
 //   			Chain: jsii.String("chain"),
-//   			Prices: []interface{}{
+//   			Prices: &[]interface{}{
 //   				&ConnectedAccountPriceProperty{
 //   					Amount: jsii.String("amount"),
 //   					Currency: jsii.String("currency"),

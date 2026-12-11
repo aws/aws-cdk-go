@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GlobalNetwork.
-// Experimental.
 type IGlobalNetworkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GlobalNetwork resource.
-	// Experimental.
 	GlobalNetworkRef() *GlobalNetworkReference
 }
 

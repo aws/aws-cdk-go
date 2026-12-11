@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HostedConfigurationVersion.
-// Experimental.
 type IHostedConfigurationVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HostedConfigurationVersion resource.
-	// Experimental.
 	HostedConfigurationVersionRef() *HostedConfigurationVersionReference
 }
 

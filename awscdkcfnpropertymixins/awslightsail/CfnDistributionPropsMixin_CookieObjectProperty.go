@@ -11,7 +11,7 @@ package awslightsail
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cookieObjectProperty := &CookieObjectProperty{
-//   	CookiesAllowList: []*string{
+//   	CookiesAllowList: &[]*string{
 //   		jsii.String("cookiesAllowList"),
 //   	},
 //   	Option: jsii.String("option"),

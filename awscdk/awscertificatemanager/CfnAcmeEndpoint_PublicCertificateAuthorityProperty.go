@@ -9,7 +9,7 @@ package awscertificatemanager
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   publicCertificateAuthorityProperty := &PublicCertificateAuthorityProperty{
-//   	AllowedKeyAlgorithms: []*string{
+//   	AllowedKeyAlgorithms: &[]*string{
 //   		jsii.String("allowedKeyAlgorithms"),
 //   	},
 //   }

@@ -24,7 +24,7 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //
 //   	// the properties below are optional
-//   	DomainNameConfigurations: []interface{}{
+//   	DomainNameConfigurations: &[]interface{}{
 //   		&DomainNameConfigurationProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			CertificateName: jsii.String("certificateName"),

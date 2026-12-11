@@ -12,7 +12,7 @@ package awsquicksight
 //   	CustomLabel: jsii.String("customLabel"),
 //   	Placement: jsii.String("placement"),
 //   	ScrollStatus: jsii.String("scrollStatus"),
-//   	TotalAggregationOptions: []interface{}{
+//   	TotalAggregationOptions: &[]interface{}{
 //   		&TotalAggregationOptionProperty{
 //   			FieldId: jsii.String("fieldId"),
 //   			TotalAggregationFunction: &TotalAggregationFunctionProperty{

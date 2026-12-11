@@ -10,14 +10,14 @@ package awsquicksight
 //
 //   unpivotOperationProperty := &UnpivotOperationProperty{
 //   	Alias: jsii.String("alias"),
-//   	ColumnsToUnpivot: []interface{}{
+//   	ColumnsToUnpivot: &[]interface{}{
 //   		&ColumnToUnpivotProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			NewValue: jsii.String("newValue"),
 //   		},
 //   	},
 //   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

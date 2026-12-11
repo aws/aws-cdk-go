@@ -9,7 +9,7 @@ package previewawsnetworkfirewallevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   metadata := &Metadata{
-//   	StateChangeId: []*string{
+//   	StateChangeId: &[]*string{
 //   		jsii.String("stateChangeId"),
 //   	},
 //   }

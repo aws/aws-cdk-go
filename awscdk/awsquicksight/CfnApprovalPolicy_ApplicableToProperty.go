@@ -12,7 +12,7 @@ package awsquicksight
 //   	Type: jsii.String("type"),
 //
 //   	// the properties below are optional
-//   	GroupArns: []*string{
+//   	GroupArns: &[]*string{
 //   		jsii.String("groupArns"),
 //   	},
 //   }

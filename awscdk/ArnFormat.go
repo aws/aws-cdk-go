@@ -4,16 +4,50 @@ package awscdk
 // An enum representing the various ARN formats that different services use.
 //
 // Example:
-//   var stack Stack
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //
-//   // Builds "arn:<PARTITION>:lambda:<REGION>:<ACCOUNT>:function:MyFunction"
-//   stack.FormatArn(&ArnComponents{
-//   	Service: jsii.String("lambda"),
-//   	Resource: jsii.String("function"),
-//   	ArnFormat: awscdk.ArnFormat_COLON_RESOURCE_NAME,
-//   	ResourceName: jsii.String("MyFunction"),
+//   stack := awscdk.Newstack()
+//   myBucket := s3.NewBucket(this, jsii.String("myBucket"))
+//   s3Origin := origins.NewS3Origin(myBucket)
+//   distribution := cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
+//   	DefaultBehavior: &BehaviorOptions{
+//   		Origin: s3Origin,
+//   	},
 //   })
+//
+//   // Construct the bucket policy statement
+//   distributionArn := stack.FormatArn(&ArnComponents{
+//   	Service: jsii.String("cloudfront"),
+//   	Region: jsii.String(""),
+//   	Resource: jsii.String("distribution"),
+//   	ResourceName: distribution.DistributionId,
+//   	ArnFormat: cdk.ArnFormat_SLASH_RESOURCE_NAME,
+//   })
+//
+//   cloudfrontSP := iam.NewServicePrincipal(jsii.String("cloudfront.amazonaws.com"))
+//
+//   oacBucketPolicyStatement := iam.NewPolicyStatement(&PolicyStatementProps{
+//   	Effect: iam.Effect_ALLOW,
+//   	Principals: &[]IPrincipal{
+//   		cloudfrontSP,
+//   	},
+//   	Actions: &[]*string{
+//   		jsii.String("s3:GetObject"),
+//   	},
+//   	Resources: &[]*string{
+//   		myBucket.ArnForObjects(jsii.String("*")),
+//   	},
+//   	Conditions: map[string]interface{}{
+//   		"StringEquals": map[string]*string{
+//   			"AWS:SourceArn": distributionArn,
+//   		},
+//   	},
+//   })
+//
+//   // Add statement to bucket policy
+//   myBucket.AddToResourcePolicy(oacBucketPolicyStatement)
 //
 type ArnFormat string
 

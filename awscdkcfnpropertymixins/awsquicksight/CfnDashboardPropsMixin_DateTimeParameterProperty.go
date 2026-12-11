@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   dateTimeParameterProperty := &DateTimeParameterProperty{
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

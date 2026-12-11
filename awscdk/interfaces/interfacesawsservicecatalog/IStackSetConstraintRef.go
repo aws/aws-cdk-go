@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StackSetConstraint.
-// Experimental.
 type IStackSetConstraintRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StackSetConstraint resource.
-	// Experimental.
 	StackSetConstraintRef() *StackSetConstraintReference
 }
 

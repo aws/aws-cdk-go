@@ -10,16 +10,16 @@ package previewawsroute53resolverevents
 //
 //   dnsFirewallBlockItem := &DnsFirewallBlockItem{
 //   	ResolverEndpointDetails: &ResolverEndpointDetails{
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
 //   	},
 //   	ResolverNetworkInterfaceDetails: &ResolverNetworkInterfaceDetails{
-//   		Id: []*string{
+//   		Id: &[]*string{
 //   			jsii.String("id"),
 //   		},
 //   	},
-//   	ResourceType: []*string{
+//   	ResourceType: &[]*string{
 //   		jsii.String("resourceType"),
 //   	},
 //   }

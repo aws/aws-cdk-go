@@ -739,7 +739,7 @@ fn.AddFunctionUrl(&FunctionUrlOptions{
 	Cors: &FunctionUrlCorsOptions{
 		// Allow this to be called from websites on https://example.com.
 		// Can also be ['*'] to allow all domain.
-		AllowedOrigins: []*string{
+		AllowedOrigins: &[]*string{
 			jsii.String("https://example.com"),
 		},
 	},
@@ -770,7 +770,7 @@ granting permissions to other AWS accounts or organizations.
 ```go
 layer := lambda.NewLayerVersion(stack, jsii.String("MyLayer"), &LayerVersionProps{
 	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("layer-code"))),
-	CompatibleRuntimes: []Runtime{
+	CompatibleRuntimes: &[]Runtime{
 		lambda.Runtime_NODEJS_LATEST(),
 	},
 	License: jsii.String("Apache-2.0"),
@@ -785,13 +785,11 @@ layer.addPermission(jsii.String("remote-account-grant"), &LayerVersionPermission
 // To grant usage to all accounts in some AWS Ogranization
 // layer.grantUsage({ accountId: '*', organizationId });
 
-// To grant usage to all accounts in some AWS Ogranization
-// layer.grantUsage({ accountId: '*', organizationId });
 lambda.NewFunction(stack, jsii.String("MyLayeredLambda"), &FunctionProps{
 	Code: lambda.NewInlineCode(jsii.String("foo")),
 	Handler: jsii.String("index.handler"),
 	Runtime: lambda.Runtime_NODEJS_LATEST(),
-	Layers: []ILayerVersion{
+	Layers: &[]ILayerVersion{
 		layer,
 	},
 })
@@ -832,7 +830,7 @@ Similarly, lambda layer versions can also be tagged with architectures it is com
 lambda.NewLayerVersion(this, jsii.String("MyLayer"), &LayerVersionProps{
 	RemovalPolicy: awscdk.RemovalPolicy_RETAIN,
 	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("lambda-handler"))),
-	CompatibleArchitectures: []Architecture{
+	CompatibleArchitectures: &[]Architecture{
 		lambda.Architecture_X86_64(),
 		lambda.Architecture_ARM_64(),
 	},
@@ -861,7 +859,7 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 capacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProvider"), &CapacityProviderProps{
 	CapacityProviderName: jsii.String("my-capacity-provider"),
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 })
@@ -884,7 +882,7 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 
 capacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProvider"), &CapacityProviderProps{
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	ScalingOptions: lambda.ScalingOptions_Manual([]TargetTrackingScalingPolicy{
@@ -909,7 +907,7 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 // Allow only specific instance families
 allowCapacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProviderAllowed"), &CapacityProviderProps{
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	InstanceTypeFilter: lambda.InstanceTypeFilter_Allow([]InstanceType{
@@ -921,7 +919,7 @@ allowCapacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacit
 // Or exclude specific instance types
 excludeCapacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProviderExcluded"), &CapacityProviderProps{
 	Subnets: vpc.*PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	InstanceTypeFilter: lambda.InstanceTypeFilter_Exclude([]InstanceType{
@@ -946,7 +944,7 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 
 capacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProvider"), &CapacityProviderProps{
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	LogGroup: logs.NewLogGroup(this, jsii.String("CpLogs"), &LogGroupProps{
@@ -971,7 +969,7 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 
 capacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProvider"), &CapacityProviderProps{
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	PropagateTags: lambda.PropagateTags_Explicit(map[string]*string{
@@ -1042,10 +1040,10 @@ securityGroup := ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &Secur
 
 gpuCapacityProvider := lambda.NewCapacityProvider(this, jsii.String("GpuCapacityProvider"), &CapacityProviderProps{
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
-	Architectures: []Architecture{
+	Architectures: &[]Architecture{
 		lambda.Architecture_X86_64(),
 	},
 	InstanceTypeFilter: lambda.InstanceTypeFilter_Allow([]InstanceType{
@@ -1139,7 +1137,7 @@ kmsKey := kms.NewKey(this, jsii.String("MyKey"))
 
 capacityProvider := lambda.NewCapacityProvider(this, jsii.String("MyCapacityProvider"), &CapacityProviderProps{
 	Subnets: vpc.PrivateSubnets,
-	SecurityGroups: []ISecurityGroup{
+	SecurityGroups: &[]ISecurityGroup{
 		securityGroup,
 	},
 	KmsKey: kmsKey,
@@ -1320,11 +1318,11 @@ var fn Function
 
 bucket := s3.NewBucket(this, jsii.String("Bucket"))
 fn.AddEventSource(eventsources.NewS3EventSource(bucket, &S3EventSourceProps{
-	Events: []EventType{
+	Events: &[]EventType{
 		s3.EventType_OBJECT_CREATED,
 		s3.EventType_OBJECT_REMOVED,
 	},
-	Filters: []NotificationKeyFilter{
+	Filters: &[]NotificationKeyFilter{
 		&NotificationKeyFilter{
 			Prefix: jsii.String("subdir/"),
 		},
@@ -1349,7 +1347,7 @@ table := dynamodb.NewTable(this, jsii.String("Table"), &TableProps{
 })
 fn.AddEventSource(eventsources.NewDynamoEventSource(table, &DynamoEventSourceProps{
 	StartingPosition: lambda.StartingPosition_LATEST,
-	Filters: []map[string]interface{}{
+	Filters: &[]map[string]interface{}{
 		lambda.FilterCriteria_Filter(map[string]interface{}{
 			"eventName": lambda.FilterRule_isEqual(jsii.String("INSERT")),
 		}),
@@ -1380,7 +1378,7 @@ var table Table
 
 fn.AddEventSource(eventsources.NewDynamoEventSource(table, &DynamoEventSourceProps{
 	StartingPosition: lambda.StartingPosition_LATEST,
-	Filters: []map[string]interface{}{
+	Filters: &[]map[string]interface{}{
 		lambda.FilterCriteria_Filter(map[string]interface{}{
 			"eventName": lambda.FilterRule_or(jsii.String("INSERT"), jsii.String("MODIFY")),
 			"dynamodb": map[string]map[string]map[string][]map[string]*string{
@@ -1433,7 +1431,7 @@ myKey := awscdk.Key_FromKeyArn(this, jsii.String("SourceBucketEncryptionKey"), j
 
 fn.AddEventSource(eventsources.NewDynamoEventSource(table, &DynamoEventSourceProps{
 	StartingPosition: lambda.StartingPosition_LATEST,
-	Filters: []map[string]interface{}{
+	Filters: &[]map[string]interface{}{
 		lambda.FilterCriteria_Filter(map[string]interface{}{
 			"eventName": lambda.FilterRule_isEqual(jsii.String("INSERT")),
 		}),
@@ -1483,7 +1481,7 @@ table := dynamodb.NewTable(this, jsii.String("Table"), &TableProps{
 fn.AddEventSource(eventsources.NewDynamoEventSource(table, &DynamoEventSourceProps{
 	StartingPosition: lambda.StartingPosition_LATEST,
 	MetricsConfig: &MetricsConfig{
-		Metrics: []MetricType{
+		Metrics: &[]MetricType{
 			lambda.MetricType_EVENT_COUNT,
 		},
 	},
@@ -1750,12 +1748,68 @@ fn := lambda.NewFunction(this, jsii.String("MyFunction"), &FunctionProps{
 ```
 
 *Note:* If adding the `durableConfig` property to an existing lambda function, a resource replacement will be triggered.
-For the resource replacement to succeed, you cannot explicitly set the `functionName` parameter, or else it will
-result in CloudFormation deployment errors. Modifying the parameters within `durableConfig` will not trigger a resource replacement.
+For the resource replacement to succeed, you cannot keep the same explicitly set `functionName`. Use a new name or
+omit it, or else it will result in CloudFormation deployment errors. Modifying the parameters within `durableConfig` will not trigger a resource replacement.
 
 *Further Note:* Deletion for durable functions will wait for all running executions to complete. CloudFormation will wait up to 1 hour,
 after which the stack update or deletion will timeout. If you have functions that are stuck deleting, please check if there
 are any running executions for the function.
+
+Lambda encrypts durable execution data at rest by default. To use a
+customer managed key instead, pass it through `durableConfig.kmsKey`:
+
+```go
+import kms "github.com/aws/aws-cdk-go/awscdk"
+
+
+kmsKey := kms.NewKey(this, jsii.String("MyKey"))
+fn := lambda.NewFunction(this, jsii.String("MyFunction"), &FunctionProps{
+	FunctionName: jsii.String("my-durable-function"),
+	Runtime: lambda.Runtime_NODEJS_LATEST(),
+	Handler: jsii.String("index.handler"),
+	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("lambda-handler"))),
+	DurableConfig: &DurableConfig{
+		ExecutionTimeout: awscdk.Duration_Hours(jsii.Number(1)),
+		RetentionPeriod: awscdk.Duration_Days(jsii.Number(30)),
+		KmsKey: *KmsKey,
+	},
+})
+```
+
+The key must be a symmetric encryption key in the function's Region, not an alias. CDK grants the
+permissions from
+[Encrypting Lambda durable execution data](https://docs.aws.amazon.com/lambda/latest/dg/durable-encryption.html)
+in two places:
+
+* The execution role gets `kms:Decrypt` in its IAM policy, conditioned on `kms:ViaService` and the
+  function's encryption context. KMS applies this IAM policy only when the key policy has the default
+  root statement. A `kms.Key` has it unless you pass your own `policy` without it. CDK cannot add a
+  policy to a role imported with `mutable: false`, so grant that role `kms:Decrypt` yourself.
+* The key policy gets a statement for the Lambda service principal, with `kms:Decrypt` and
+  `kms:GenerateDataKey`, conditioned on `aws:SourceAccount`, `aws:SourceArn` and the encryption context.
+
+If the key is imported, or is a `kms.CfnKey` whose `keyPolicy` is not a JSON object, CDK cannot edit the
+key policy and emits the `durableConfigKmsKeyPolicyNotEditable` warning. Add the Lambda service principal
+statement to the key policy yourself.
+
+If the key is in another account, CDK emits the `durableConfigKmsKeyCrossAccount` warning. The key policy
+must then also allow the execution role, the identity that deploys the function, and durable execution
+operators. Add those statements yourself.
+
+CDK adds no statements for the function author or for durable execution operators. With the default root
+statement, the identity that deploys the function needs `kms:DescribeKey`, `kms:Decrypt` and
+`kms:GenerateDataKey` in its IAM policies, and operators need `kms:Decrypt` in theirs.
+
+Set `functionName` to a literal string to scope the statements to the function. Without it, they match
+every function in the account and Region, and CDK emits a warning. Adding `durableConfig` to an existing
+function replaces it, so you can set a new literal `functionName` in the same deployment. Don't keep an
+existing custom name, as the note above describes. If the function already has `durableConfig`, setting
+`functionName` replaces it.
+
+CDK adds these statements only for the key currently set in `durableConfig.kmsKey`. Removing or switching
+it removes them from the old key's policy and the role's policy on the next deployment, and running
+executions keep the key they started with. Before you do, grant the old key yourself, and keep the grant
+until running executions on it finish. Operators who read retained executions need their own `kms:Decrypt`.
 
 ## AutoScaling
 
@@ -2057,22 +2111,22 @@ role := iam.NewRole(this, jsii.String("S3FilesRole"), &RoleProps{
 
 // S3 permissions: read/write access to the bucket and objects
 role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:ListBucket*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		bucket.bucketArn,
 	},
 }))
 role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:AbortMultipartUpload"),
 		jsii.String("s3:DeleteObject"),
 		jsii.String("s3:GetObject*"),
 		jsii.String("s3:List*"),
 		jsii.String("s3:PutObject*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		bucket.ArnForObjects(jsii.String("*")),
 	},
 }))
@@ -2080,7 +2134,7 @@ role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 // EventBridge permissions: S3 Files creates rules prefixed "DO-NOT-DELETE-S3-Files"
 // to detect S3 object changes and trigger data synchronization.
 role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("events:DeleteRule"),
 		jsii.String("events:DisableRule"),
 		jsii.String("events:EnableRule"),
@@ -2088,7 +2142,7 @@ role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 		jsii.String("events:PutTargets"),
 		jsii.String("events:RemoveTargets"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		fmt.Sprintf("arn:%v:events:*:*:rule/DO-NOT-DELETE-S3-Files*", cdk.Aws_PARTITION()),
 	},
 	Conditions: map[string]interface{}{
@@ -2098,13 +2152,13 @@ role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	},
 }))
 role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("events:DescribeRule"),
 		jsii.String("events:ListRuleNamesByTarget"),
 		jsii.String("events:ListRules"),
 		jsii.String("events:ListTargetsByRule"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		fmt.Sprintf("arn:%v:events:*:*:rule/*", cdk.Aws_PARTITION()),
 	},
 }))
@@ -2170,7 +2224,7 @@ natProvider := ec2.NatProvider_Gateway()
 // create dual-stack VPC
 vpc := ec2.NewVpc(this, jsii.String("DualStackVpc"), &VpcProps{
 	IpProtocol: ec2.IpProtocol_DUAL_STACK,
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			Name: jsii.String("Ipv6Public1"),
 			SubnetType: ec2.SubnetType_PUBLIC,
@@ -2269,7 +2323,7 @@ lambda.NewFunction(this, jsii.String("Function"), &FunctionProps{
 	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("my-python-handler")), &AssetOptions{
 		Bundling: &BundlingOptions{
 			Image: lambda.Runtime_PYTHON_3_9().BundlingImage,
-			Command: []*string{
+			Command: &[]*string{
 				jsii.String("bash"),
 				jsii.String("-c"),
 				jsii.String("pip install -r requirements.txt -t /asset-output && cp -au * /asset-output"),
@@ -2294,7 +2348,7 @@ lambda.NewFunction(this, jsii.String("JavaFunction"), &FunctionProps{
 		Bundling: &BundlingOptions{
 			Image: awscdk.DockerImage_FromRegistry(jsii.String("public.ecr.aws/sam/build-java21:1.153")),
 			 // example: the last image with Gradle 8.x
-			Command: []*string{
+			Command: &[]*string{
 				jsii.String("bash"),
 				jsii.String("-c"),
 				jsii.String("gradle build && cp build/distributions/*.zip /asset-output/"),
@@ -2325,7 +2379,7 @@ lambda.NewFunction(this, jsii.String("Function"), &FunctionProps{
 					"ARG1": jsii.String("value1"),
 				},
 			}),
-			Command: []*string{
+			Command: &[]*string{
 				jsii.String("my"),
 				jsii.String("cool"),
 				jsii.String("command"),
@@ -2362,7 +2416,7 @@ signingProfile := signer.NewSigningProfile(this, jsii.String("SigningProfile"), 
 })
 
 codeSigningConfig := lambda.NewCodeSigningConfig(this, jsii.String("CodeSigningConfig"), &CodeSigningConfigProps{
-	SigningProfiles: []ISigningProfile{
+	SigningProfiles: &[]ISigningProfile{
 		signingProfile,
 	},
 })
@@ -2447,7 +2501,7 @@ The `ignoreMode` property can be used with the `exclude` property to specify the
 ```go
 lambda.NewFunction(this, jsii.String("Function"), &FunctionProps{
 	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("my-python-handler")), &AssetOptions{
-		Exclude: []*string{
+		Exclude: &[]*string{
 			jsii.String("*.ignore"),
 		},
 		IgnoreMode: awscdk.IgnoreMode_DOCKER,
@@ -2462,7 +2516,7 @@ You can also write to include only certain files by using a negation.
 ```go
 lambda.NewFunction(this, jsii.String("Function"), &FunctionProps{
 	Code: lambda.Code_FromAsset(path.join(__dirname, jsii.String("my-python-handler")), &AssetOptions{
-		Exclude: []*string{
+		Exclude: &[]*string{
 			jsii.String("*"),
 			jsii.String("!index.py"),
 		},
@@ -2970,7 +3024,7 @@ connector := lambda.NewNetworkConnector(this, jsii.String("Egress"), &NetworkCon
 		VpcSubnets: &SubnetSelection{
 			SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 		},
-		SecurityGroups: []ISecurityGroupRef{
+		SecurityGroups: &[]ISecurityGroupRef{
 			securityGroup,
 		},
 	}),

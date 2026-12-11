@@ -33,7 +33,7 @@ import (
 //   	DiskSize: jsii.Number(123),
 //   	EnableNodeAutoRepair: jsii.Boolean(false),
 //   	ForceUpdate: jsii.Boolean(false),
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		instanceType,
 //   	},
 //   	Labels: map[string]*string{
@@ -56,21 +56,21 @@ import (
 //   		SshKeyName: jsii.String("sshKeyName"),
 //
 //   		// the properties below are optional
-//   		SourceSecurityGroups: []ISecurityGroup{
+//   		SourceSecurityGroups: &[]ISecurityGroup{
 //   			securityGroup,
 //   		},
 //   	},
 //   	RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 //   	Subnets: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,
@@ -78,7 +78,7 @@ import (
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
-//   	Taints: []TaintSpec{
+//   	Taints: &[]TaintSpec{
 //   		&TaintSpec{
 //   			Effect: awscdk.*Aws_eks_v2.TaintEffect_NO_SCHEDULE,
 //   			Key: jsii.String("key"),

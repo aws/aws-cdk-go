@@ -11,7 +11,7 @@ package awsivs
 //   thumbnailConfigurationProperty := &ThumbnailConfigurationProperty{
 //   	RecordingMode: jsii.String("recordingMode"),
 //   	Resolution: jsii.String("resolution"),
-//   	Storage: []*string{
+//   	Storage: &[]*string{
 //   		jsii.String("storage"),
 //   	},
 //   	TargetIntervalSeconds: jsii.Number(123),

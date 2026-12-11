@@ -24,7 +24,7 @@ import (
 //
 //   cfnVerifiedDestinationNumberPropsMixin := awscdkcfnpropertymixins.Aws_smsvoice.NewCfnVerifiedDestinationNumberPropsMixin(&CfnVerifiedDestinationNumberMixinProps{
 //   	DestinationPhoneNumber: jsii.String("destinationPhoneNumber"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

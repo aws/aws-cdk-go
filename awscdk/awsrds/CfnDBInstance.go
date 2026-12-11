@@ -67,7 +67,7 @@ import (
 //
 //   // Apply RETAIN policy only to specific resource types
 //   awscdk.RemovalPolicies_Of(parent).Retain(&RemovalPolicyProps{
-//   	ApplyToResourceTypes: []*string{
+//   	ApplyToResourceTypes: &[]*string{
 //   		jsii.String("AWS::DynamoDB::Table"),
 //   		bucket.CfnResourceType,
 //   		rds.CfnDBInstance_CFN_RESOURCE_TYPE_NAME(),
@@ -76,7 +76,7 @@ import (
 //
 //   // Apply SNAPSHOT policy excluding specific resource types
 //   awscdk.RemovalPolicies_Of(*scope).Snapshot(&RemovalPolicyProps{
-//   	ExcludeResourceTypes: []*string{
+//   	ExcludeResourceTypes: &[]*string{
 //   		jsii.String("AWS::Test::Resource"),
 //   	},
 //   })

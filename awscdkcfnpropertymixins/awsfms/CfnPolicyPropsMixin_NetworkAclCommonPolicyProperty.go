@@ -14,7 +14,7 @@ package awsfms
 //
 //   networkAclCommonPolicyProperty := &NetworkAclCommonPolicyProperty{
 //   	NetworkAclEntrySet: &NetworkAclEntrySetProperty{
-//   		FirstEntries: []interface{}{
+//   		FirstEntries: &[]interface{}{
 //   			&NetworkAclEntryProperty{
 //   				CidrBlock: jsii.String("cidrBlock"),
 //   				Egress: jsii.Boolean(false),
@@ -33,7 +33,7 @@ package awsfms
 //   		},
 //   		ForceRemediateForFirstEntries: jsii.Boolean(false),
 //   		ForceRemediateForLastEntries: jsii.Boolean(false),
-//   		LastEntries: []interface{}{
+//   		LastEntries: &[]interface{}{
 //   			&NetworkAclEntryProperty{
 //   				CidrBlock: jsii.String("cidrBlock"),
 //   				Egress: jsii.Boolean(false),

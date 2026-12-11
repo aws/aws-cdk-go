@@ -47,7 +47,7 @@ package awsbcmdataexports
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []ResourceTagProperty{
+//   	Tags: &[]ResourceTagProperty{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

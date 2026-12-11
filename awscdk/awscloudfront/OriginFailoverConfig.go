@@ -14,7 +14,7 @@ package awscloudfront
 //   	FailoverOrigin: origin,
 //
 //   	// the properties below are optional
-//   	StatusCodes: []*f64{
+//   	StatusCodes: &[]*f64{
 //   		jsii.Number(123),
 //   	},
 //   }

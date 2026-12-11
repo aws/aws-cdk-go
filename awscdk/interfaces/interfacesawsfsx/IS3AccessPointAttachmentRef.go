@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a S3AccessPointAttachment.
-// Experimental.
 type IS3AccessPointAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a S3AccessPointAttachment resource.
-	// Experimental.
 	S3AccessPointAttachmentRef() *S3AccessPointAttachmentReference
 }
 

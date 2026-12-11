@@ -9,7 +9,7 @@ package awsdlm
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   shareRuleProperty := &ShareRuleProperty{
-//   	TargetAccounts: []*string{
+//   	TargetAccounts: &[]*string{
 //   		jsii.String("targetAccounts"),
 //   	},
 //   	UnshareInterval: jsii.Number(123),

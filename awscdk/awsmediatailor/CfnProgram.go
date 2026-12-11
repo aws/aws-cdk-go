@@ -24,12 +24,12 @@ import (
 //   	SourceLocationName: jsii.String("sourceLocationName"),
 //
 //   	// the properties below are optional
-//   	AdBreaks: []interface{}{
+//   	AdBreaks: &[]interface{}{
 //   		&AdBreakProperty{
 //   			OffsetMillis: jsii.Number(123),
 //
 //   			// the properties below are optional
-//   			AdBreakMetadata: []interface{}{
+//   			AdBreakMetadata: &[]interface{}{
 //   				&KeyValuePairProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -47,7 +47,7 @@ import (
 //   				UniqueProgramId: jsii.Number(123),
 //   			},
 //   			TimeSignalMessage: &TimeSignalMessageProperty{
-//   				SegmentationDescriptors: []interface{}{
+//   				SegmentationDescriptors: &[]interface{}{
 //   					&SegmentationDescriptorProperty{
 //   						SegmentationEventId: jsii.Number(123),
 //   						SegmentationTypeId: jsii.Number(123),
@@ -62,16 +62,16 @@ import (
 //   			},
 //   		},
 //   	},
-//   	AudienceMedia: []interface{}{
+//   	AudienceMedia: &[]interface{}{
 //   		&AudienceMediaProperty{
-//   			AlternateMedia: []interface{}{
+//   			AlternateMedia: &[]interface{}{
 //   				&AlternateMediaProperty{
-//   					AdBreaks: []interface{}{
+//   					AdBreaks: &[]interface{}{
 //   						&AdBreakProperty{
 //   							OffsetMillis: jsii.Number(123),
 //
 //   							// the properties below are optional
-//   							AdBreakMetadata: []interface{}{
+//   							AdBreakMetadata: &[]interface{}{
 //   								&KeyValuePairProperty{
 //   									Key: jsii.String("key"),
 //   									Value: jsii.String("value"),
@@ -89,7 +89,7 @@ import (
 //   								UniqueProgramId: jsii.Number(123),
 //   							},
 //   							TimeSignalMessage: &TimeSignalMessageProperty{
-//   								SegmentationDescriptors: []interface{}{
+//   								SegmentationDescriptors: &[]interface{}{
 //   									&SegmentationDescriptorProperty{
 //   										SegmentationEventId: jsii.Number(123),
 //   										SegmentationTypeId: jsii.Number(123),

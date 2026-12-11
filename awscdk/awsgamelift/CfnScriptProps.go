@@ -24,7 +24,7 @@ import (
 //   	// the properties below are optional
 //   	Name: jsii.String("name"),
 //   	NodeJsVersion: jsii.String("nodeJsVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

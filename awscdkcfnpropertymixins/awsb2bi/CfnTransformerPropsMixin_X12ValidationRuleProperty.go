@@ -12,10 +12,10 @@ package awsb2bi
 //
 //   x12ValidationRuleProperty := &X12ValidationRuleProperty{
 //   	CodeListValidationRule: &X12CodeListValidationRuleProperty{
-//   		CodesToAdd: []*string{
+//   		CodesToAdd: &[]*string{
 //   			jsii.String("codesToAdd"),
 //   		},
-//   		CodesToRemove: []*string{
+//   		CodesToRemove: &[]*string{
 //   			jsii.String("codesToRemove"),
 //   		},
 //   		ElementId: jsii.String("elementId"),

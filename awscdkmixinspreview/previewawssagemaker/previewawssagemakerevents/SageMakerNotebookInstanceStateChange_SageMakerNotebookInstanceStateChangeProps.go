@@ -12,47 +12,47 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerNotebookInstanceStateChangeProps := &SageMakerNotebookInstanceStateChangeProps{
-//   	CreationTime: []*string{
+//   	CreationTime: &[]*string{
 //   		jsii.String("creationTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InstanceType: []*string{
+//   	InstanceType: &[]*string{
 //   		jsii.String("instanceType"),
 //   	},
-//   	LastModifiedTime: []*string{
+//   	LastModifiedTime: &[]*string{
 //   		jsii.String("lastModifiedTime"),
 //   	},
-//   	NotebookInstanceArn: []*string{
+//   	NotebookInstanceArn: &[]*string{
 //   		jsii.String("notebookInstanceArn"),
 //   	},
-//   	NotebookInstanceLifecycleConfigName: []*string{
+//   	NotebookInstanceLifecycleConfigName: &[]*string{
 //   		jsii.String("notebookInstanceLifecycleConfigName"),
 //   	},
-//   	NotebookInstanceName: []*string{
+//   	NotebookInstanceName: &[]*string{
 //   		jsii.String("notebookInstanceName"),
 //   	},
-//   	NotebookInstanceStatus: []*string{
+//   	NotebookInstanceStatus: &[]*string{
 //   		jsii.String("notebookInstanceStatus"),
 //   	},
-//   	RoleArn: []*string{
+//   	RoleArn: &[]*string{
 //   		jsii.String("roleArn"),
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

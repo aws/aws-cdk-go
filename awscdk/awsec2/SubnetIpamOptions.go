@@ -9,7 +9,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   subnetIpamOptions := &SubnetIpamOptions{
-//   	AllocatedSubnets: []AllocatedSubnet{
+//   	AllocatedSubnets: &[]AllocatedSubnet{
 //   		&AllocatedSubnet{
 //   			Cidr: jsii.String("cidr"),
 //

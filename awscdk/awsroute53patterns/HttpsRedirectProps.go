@@ -9,7 +9,7 @@ import (
 //
 // Example:
 //   patterns.NewHttpsRedirect(this, jsii.String("Redirect"), &HttpsRedirectProps{
-//   	RecordNames: []*string{
+//   	RecordNames: &[]*string{
 //   		jsii.String("foo.example.com"),
 //   	},
 //   	TargetDomain: jsii.String("bar.example.com"),

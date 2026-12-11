@@ -54,16 +54,16 @@ import (
 //   			ComputeType: awscdk.*Aws_codebuild.DockerServerComputeType_SMALL,
 //
 //   			// the properties below are optional
-//   			SecurityGroups: []ISecurityGroup{
+//   			SecurityGroups: &[]ISecurityGroup{
 //   				securityGroup,
 //   			},
 //   		},
 //   		EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   			"environmentVariablesKey": &BuildEnvironmentVariable{
-//   				"value": value,
+//   				Value: value,
 //
 //   				// the properties below are optional
-//   				"type": awscdk.*Aws_codebuild.BuildEnvironmentVariableType_PLAINTEXT,
+//   				Type: awscdk.*Aws_codebuild.BuildEnvironmentVariableType_PLAINTEXT,
 //   			},
 //   		},
 //   		Fleet: fleet,
@@ -72,13 +72,13 @@ import (
 //   	},
 //   	EnvironmentVariables: map[string]BuildEnvironmentVariable{
 //   		"environmentVariablesKey": &BuildEnvironmentVariable{
-//   			"value": value,
+//   			Value: value,
 //
 //   			// the properties below are optional
-//   			"type": awscdk.*Aws_codebuild.BuildEnvironmentVariableType_PLAINTEXT,
+//   			Type: awscdk.*Aws_codebuild.BuildEnvironmentVariableType_PLAINTEXT,
 //   		},
 //   	},
-//   	FileSystemLocations: []IFileSystemLocation{
+//   	FileSystemLocations: &[]IFileSystemLocation{
 //   		fileSystemLocation,
 //   	},
 //   	GrantReportGroupPermissions: jsii.Boolean(false),
@@ -100,20 +100,20 @@ import (
 //   	ProjectName: jsii.String("projectName"),
 //   	QueuedTimeout: cdk.Duration_Minutes(jsii.Number(30)),
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   	SsmSessionPermissions: jsii.Boolean(false),
 //   	SubnetSelection: &SubnetSelection{
-//   		AvailabilityZones: []*string{
+//   		AvailabilityZones: &[]*string{
 //   			jsii.String("availabilityZones"),
 //   		},
 //   		OnePerAz: jsii.Boolean(false),
-//   		SubnetFilters: []SubnetFilter{
+//   		SubnetFilters: &[]SubnetFilter{
 //   			subnetFilter,
 //   		},
 //   		SubnetGroupName: jsii.String("subnetGroupName"),
-//   		Subnets: []ISubnet{
+//   		Subnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

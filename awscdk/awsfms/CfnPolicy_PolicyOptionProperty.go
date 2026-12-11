@@ -15,7 +15,7 @@ package awsfms
 //   			ForceRemediateForLastEntries: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			FirstEntries: []interface{}{
+//   			FirstEntries: &[]interface{}{
 //   				&NetworkAclEntryProperty{
 //   					Egress: jsii.Boolean(false),
 //   					Protocol: jsii.String("protocol"),
@@ -34,7 +34,7 @@ package awsfms
 //   					},
 //   				},
 //   			},
-//   			LastEntries: []interface{}{
+//   			LastEntries: &[]interface{}{
 //   				&NetworkAclEntryProperty{
 //   					Egress: jsii.Boolean(false),
 //   					Protocol: jsii.String("protocol"),

@@ -15,7 +15,7 @@ import (
 //   cfnClusterAuditLogsS3Props := &CfnClusterAuditLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAuditLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnClusterAuditLogsRecordFields{
+//   	RecordFields: &[]CfnClusterAuditLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnClusterAuditLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

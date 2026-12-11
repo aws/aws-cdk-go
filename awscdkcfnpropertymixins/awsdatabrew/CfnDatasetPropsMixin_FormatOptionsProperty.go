@@ -15,10 +15,10 @@ package awsdatabrew
 //   	},
 //   	Excel: &ExcelOptionsProperty{
 //   		HeaderRow: jsii.Boolean(false),
-//   		SheetIndexes: []interface{}{
+//   		SheetIndexes: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		SheetNames: []*string{
+//   		SheetNames: &[]*string{
 //   			jsii.String("sheetNames"),
 //   		},
 //   	},

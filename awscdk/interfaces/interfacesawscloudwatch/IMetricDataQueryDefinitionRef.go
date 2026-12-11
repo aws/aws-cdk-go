@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MetricDataQueryDefinition.
-// Experimental.
 type IMetricDataQueryDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MetricDataQueryDefinition resource.
-	// Experimental.
 	MetricDataQueryDefinitionRef() *MetricDataQueryDefinitionReference
 }
 

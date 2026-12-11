@@ -15,10 +15,10 @@ package awskendra
 //
 //   	// the properties below are optional
 //   	CrawlComments: jsii.Boolean(false),
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
@@ -27,7 +27,7 @@ package awskendra
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   		},
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   	UseChangeLog: jsii.Boolean(false),

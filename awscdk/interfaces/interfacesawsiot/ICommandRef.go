@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Command.
-// Experimental.
 type ICommandRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Command resource.
-	// Experimental.
 	CommandRef() *CommandReference
 }
 

@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   relationalTableProperty := &RelationalTableProperty{
 //   	DataSourceArn: jsii.String("dataSourceArn"),
-//   	InputColumns: []interface{}{
+//   	InputColumns: &[]interface{}{
 //   		&InputColumnProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),

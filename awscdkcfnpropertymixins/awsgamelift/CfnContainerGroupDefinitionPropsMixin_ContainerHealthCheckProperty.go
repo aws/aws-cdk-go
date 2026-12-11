@@ -17,7 +17,7 @@ package awsgamelift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   containerHealthCheckProperty := &ContainerHealthCheckProperty{
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	Interval: jsii.Number(123),

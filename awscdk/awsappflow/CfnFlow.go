@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnFlow := awscdk.Aws_appflow.NewCfnFlow(this, jsii.String("MyCfnFlow"), &CfnFlowProps{
-//   	DestinationFlowConfigList: []interface{}{
+//   	DestinationFlowConfigList: &[]interface{}{
 //   		&DestinationFlowConfigProperty{
 //   			ConnectorType: jsii.String("connectorType"),
 //   			DestinationConnectorProperties: &DestinationConnectorPropertiesProperty{
@@ -37,7 +37,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					WriteOperationType: jsii.String("writeOperationType"),
@@ -89,7 +89,7 @@ import (
 //   						},
 //   						FileType: jsii.String("fileType"),
 //   						PrefixConfig: &PrefixConfigProperty{
-//   							PathPrefixHierarchy: []*string{
+//   							PathPrefixHierarchy: &[]*string{
 //   								jsii.String("pathPrefixHierarchy"),
 //   							},
 //   							PrefixFormat: jsii.String("prefixFormat"),
@@ -108,7 +108,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					WriteOperationType: jsii.String("writeOperationType"),
@@ -122,7 +122,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					SuccessResponseHandlingConfig: &SuccessResponseHandlingConfigProperty{
@@ -147,7 +147,7 @@ import (
 //   					BucketName: jsii.String("bucketName"),
 //   					S3OutputFormatConfig: &UpsolverS3OutputFormatConfigProperty{
 //   						PrefixConfig: &PrefixConfigProperty{
-//   							PathPrefixHierarchy: []*string{
+//   							PathPrefixHierarchy: &[]*string{
 //   								jsii.String("pathPrefixHierarchy"),
 //   							},
 //   							PrefixFormat: jsii.String("prefixFormat"),
@@ -174,7 +174,7 @@ import (
 //   						BucketPrefix: jsii.String("bucketPrefix"),
 //   						FailOnFirstError: jsii.Boolean(false),
 //   					},
-//   					IdFieldNames: []*string{
+//   					IdFieldNames: &[]*string{
 //   						jsii.String("idFieldNames"),
 //   					},
 //   					WriteOperationType: jsii.String("writeOperationType"),
@@ -284,9 +284,9 @@ import (
 //   			DatetimeTypeFieldName: jsii.String("datetimeTypeFieldName"),
 //   		},
 //   	},
-//   	Tasks: []interface{}{
+//   	Tasks: &[]interface{}{
 //   		&TaskProperty{
-//   			SourceFields: []*string{
+//   			SourceFields: &[]*string{
 //   				jsii.String("sourceFields"),
 //   			},
 //   			TaskType: jsii.String("taskType"),
@@ -312,7 +312,7 @@ import (
 //   				Zendesk: jsii.String("zendesk"),
 //   			},
 //   			DestinationField: jsii.String("destinationField"),
-//   			TaskProperties: []interface{}{
+//   			TaskProperties: &[]interface{}{
 //   				&TaskPropertiesObjectProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -349,7 +349,7 @@ import (
 //   			TablePrefix: jsii.String("tablePrefix"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

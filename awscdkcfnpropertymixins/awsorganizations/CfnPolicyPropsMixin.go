@@ -33,13 +33,13 @@ import (
 //   	Content: content,
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetIds: []*string{
+//   	TargetIds: &[]*string{
 //   		jsii.String("targetIds"),
 //   	},
 //   	Type: jsii.String("type"),

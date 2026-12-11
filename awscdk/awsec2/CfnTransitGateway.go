@@ -40,13 +40,13 @@ import (
 //   	MulticastSupport: jsii.String("multicastSupport"),
 //   	PropagationDefaultRouteTableId: jsii.String("propagationDefaultRouteTableId"),
 //   	SecurityGroupReferencingSupport: jsii.String("securityGroupReferencingSupport"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TransitGatewayCidrBlocks: []*string{
+//   	TransitGatewayCidrBlocks: &[]*string{
 //   		jsii.String("transitGatewayCidrBlocks"),
 //   	},
 //   	VpnEcmpSupport: jsii.String("vpnEcmpSupport"),

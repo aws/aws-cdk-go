@@ -133,6 +133,14 @@ func init() {
 		"@aws-cdk/aws-redshift-alpha.Column",
 		reflect.TypeOf((*Column)(nil)).Elem(),
 	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/aws-redshift-alpha.ColumnDefault",
+		reflect.TypeOf((*ColumnDefault)(nil)).Elem(),
+		nil, // no members
+		func() interface{} {
+			return &jsiiProxy_ColumnDefault{}
+		},
+	)
 	_jsii_.RegisterEnum(
 		"@aws-cdk/aws-redshift-alpha.ColumnEncoding",
 		reflect.TypeOf((*ColumnEncoding)(nil)).Elem(),
@@ -340,6 +348,10 @@ func init() {
 			"RA3_XLPLUS": NodeType_RA3_XLPLUS,
 			"RA3_4XLARGE": NodeType_RA3_4XLARGE,
 			"RA3_16XLARGE": NodeType_RA3_16XLARGE,
+			"RG_LARGE": NodeType_RG_LARGE,
+			"RG_XLARGE": NodeType_RG_XLARGE,
+			"RG_4XLARGE": NodeType_RG_4XLARGE,
+			"RG_12XLARGE": NodeType_RG_12XLARGE,
 		},
 	)
 	_jsii_.RegisterEnum(

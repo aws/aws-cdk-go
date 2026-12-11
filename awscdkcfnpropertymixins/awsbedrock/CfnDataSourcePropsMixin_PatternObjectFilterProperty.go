@@ -11,10 +11,10 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   patternObjectFilterProperty := &PatternObjectFilterProperty{
-//   	ExclusionFilters: []*string{
+//   	ExclusionFilters: &[]*string{
 //   		jsii.String("exclusionFilters"),
 //   	},
-//   	InclusionFilters: []*string{
+//   	InclusionFilters: &[]*string{
 //   		jsii.String("inclusionFilters"),
 //   	},
 //   	ObjectType: jsii.String("objectType"),

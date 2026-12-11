@@ -9,10 +9,10 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   outputDataConfig := &OutputDataConfig{
-//   	KmsKeyId: []*string{
+//   	KmsKeyId: &[]*string{
 //   		jsii.String("kmsKeyId"),
 //   	},
-//   	S3Uri: []*string{
+//   	S3Uri: &[]*string{
 //   		jsii.String("s3Uri"),
 //   	},
 //   }

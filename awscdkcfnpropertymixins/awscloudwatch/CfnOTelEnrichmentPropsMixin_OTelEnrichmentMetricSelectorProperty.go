@@ -11,7 +11,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   oTelEnrichmentMetricSelectorProperty := &OTelEnrichmentMetricSelectorProperty{
-//   	MetricNames: []*string{
+//   	MetricNames: &[]*string{
 //   		jsii.String("metricNames"),
 //   	},
 //   	Namespace: jsii.String("namespace"),

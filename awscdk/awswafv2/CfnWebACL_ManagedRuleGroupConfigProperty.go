@@ -22,7 +22,7 @@ package awswafv2
 //   			PayloadType: jsii.String("payloadType"),
 //
 //   			// the properties below are optional
-//   			AddressFields: []interface{}{
+//   			AddressFields: &[]interface{}{
 //   				&FieldIdentifierProperty{
 //   					Identifier: jsii.String("identifier"),
 //   				},
@@ -33,7 +33,7 @@ package awswafv2
 //   			PasswordField: &FieldIdentifierProperty{
 //   				Identifier: jsii.String("identifier"),
 //   			},
-//   			PhoneNumberFields: []interface{}{
+//   			PhoneNumberFields: &[]interface{}{
 //   				&FieldIdentifierProperty{
 //   					Identifier: jsii.String("identifier"),
 //   				},
@@ -47,36 +47,36 @@ package awswafv2
 //   		EnableRegexInPath: jsii.Boolean(false),
 //   		ResponseInspection: &ResponseInspectionProperty{
 //   			BodyContains: &ResponseInspectionBodyContainsProperty{
-//   				FailureStrings: []*string{
+//   				FailureStrings: &[]*string{
 //   					jsii.String("failureStrings"),
 //   				},
-//   				SuccessStrings: []*string{
+//   				SuccessStrings: &[]*string{
 //   					jsii.String("successStrings"),
 //   				},
 //   			},
 //   			Header: &ResponseInspectionHeaderProperty{
-//   				FailureValues: []*string{
+//   				FailureValues: &[]*string{
 //   					jsii.String("failureValues"),
 //   				},
 //   				Name: jsii.String("name"),
-//   				SuccessValues: []*string{
+//   				SuccessValues: &[]*string{
 //   					jsii.String("successValues"),
 //   				},
 //   			},
 //   			Json: &ResponseInspectionJsonProperty{
-//   				FailureValues: []*string{
+//   				FailureValues: &[]*string{
 //   					jsii.String("failureValues"),
 //   				},
 //   				Identifier: jsii.String("identifier"),
-//   				SuccessValues: []*string{
+//   				SuccessValues: &[]*string{
 //   					jsii.String("successValues"),
 //   				},
 //   			},
 //   			StatusCode: &ResponseInspectionStatusCodeProperty{
-//   				FailureCodes: []interface{}{
+//   				FailureCodes: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
-//   				SuccessCodes: []interface{}{
+//   				SuccessCodes: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},
@@ -88,7 +88,7 @@ package awswafv2
 //   				UsageOfAction: jsii.String("usageOfAction"),
 //
 //   				// the properties below are optional
-//   				ExemptUriRegularExpressions: []interface{}{
+//   				ExemptUriRegularExpressions: &[]interface{}{
 //   					&RegexProperty{
 //   						RegexString: jsii.String("regexString"),
 //   					},
@@ -116,36 +116,36 @@ package awswafv2
 //   		},
 //   		ResponseInspection: &ResponseInspectionProperty{
 //   			BodyContains: &ResponseInspectionBodyContainsProperty{
-//   				FailureStrings: []*string{
+//   				FailureStrings: &[]*string{
 //   					jsii.String("failureStrings"),
 //   				},
-//   				SuccessStrings: []*string{
+//   				SuccessStrings: &[]*string{
 //   					jsii.String("successStrings"),
 //   				},
 //   			},
 //   			Header: &ResponseInspectionHeaderProperty{
-//   				FailureValues: []*string{
+//   				FailureValues: &[]*string{
 //   					jsii.String("failureValues"),
 //   				},
 //   				Name: jsii.String("name"),
-//   				SuccessValues: []*string{
+//   				SuccessValues: &[]*string{
 //   					jsii.String("successValues"),
 //   				},
 //   			},
 //   			Json: &ResponseInspectionJsonProperty{
-//   				FailureValues: []*string{
+//   				FailureValues: &[]*string{
 //   					jsii.String("failureValues"),
 //   				},
 //   				Identifier: jsii.String("identifier"),
-//   				SuccessValues: []*string{
+//   				SuccessValues: &[]*string{
 //   					jsii.String("successValues"),
 //   				},
 //   			},
 //   			StatusCode: &ResponseInspectionStatusCodeProperty{
-//   				FailureCodes: []interface{}{
+//   				FailureCodes: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
-//   				SuccessCodes: []interface{}{
+//   				SuccessCodes: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},

@@ -9,7 +9,7 @@ package awsbillingconductor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   customLineItemPercentageChargeDetailsProperty := &CustomLineItemPercentageChargeDetailsProperty{
-//   	ChildAssociatedResources: []*string{
+//   	ChildAssociatedResources: &[]*string{
 //   		jsii.String("childAssociatedResources"),
 //   	},
 //   	PercentageValue: jsii.Number(123),

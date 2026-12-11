@@ -12,13 +12,13 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnProjectMixinProps := &CfnProjectMixinProps{
-//   	AssetIds: []*string{
+//   	AssetIds: &[]*string{
 //   		jsii.String("assetIds"),
 //   	},
 //   	PortalId: jsii.String("portalId"),
 //   	ProjectDescription: jsii.String("projectDescription"),
 //   	ProjectName: jsii.String("projectName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

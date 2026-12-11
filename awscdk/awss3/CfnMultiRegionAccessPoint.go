@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnMultiRegionAccessPoint := awscdk.Aws_s3.NewCfnMultiRegionAccessPoint(this, jsii.String("MyCfnMultiRegionAccessPoint"), &CfnMultiRegionAccessPointProps{
-//   	Regions: []interface{}{
+//   	Regions: &[]interface{}{
 //   		&RegionProperty{
 //   			Bucket: jsii.String("bucket"),
 //

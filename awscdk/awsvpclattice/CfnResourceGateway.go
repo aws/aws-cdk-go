@@ -22,7 +22,7 @@ import (
 //
 //   cfnResourceGateway := awscdk.Aws_vpclattice.NewCfnResourceGateway(this, jsii.String("MyCfnResourceGateway"), &CfnResourceGatewayProps{
 //   	Name: jsii.String("name"),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcIdentifier: jsii.String("vpcIdentifier"),
@@ -31,10 +31,10 @@ import (
 //   	IpAddressType: jsii.String("ipAddressType"),
 //   	Ipv4AddressesPerEni: jsii.Number(123),
 //   	ResourceConfigDnsResolution: jsii.String("resourceConfigDnsResolution"),
-//   	SecurityGroupIds: []interface{}{
+//   	SecurityGroupIds: &[]interface{}{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

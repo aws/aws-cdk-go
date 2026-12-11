@@ -28,10 +28,10 @@ package awscloudfront
 //   	ViewerProtocolPolicy: jsii.String("viewerProtocolPolicy"),
 //
 //   	// the properties below are optional
-//   	AllowedMethods: []*string{
+//   	AllowedMethods: &[]*string{
 //   		jsii.String("allowedMethods"),
 //   	},
-//   	CachedMethods: []*string{
+//   	CachedMethods: &[]*string{
 //   		jsii.String("cachedMethods"),
 //   	},
 //   	CachePolicyId: jsii.String("cachePolicyId"),
@@ -46,18 +46,18 @@ package awscloudfront
 //   			Forward: jsii.String("forward"),
 //
 //   			// the properties below are optional
-//   			WhitelistedNames: []*string{
+//   			WhitelistedNames: &[]*string{
 //   				jsii.String("whitelistedNames"),
 //   			},
 //   		},
-//   		Headers: []*string{
+//   		Headers: &[]*string{
 //   			jsii.String("headers"),
 //   		},
-//   		QueryStringCacheKeys: []*string{
+//   		QueryStringCacheKeys: &[]*string{
 //   			jsii.String("queryStringCacheKeys"),
 //   		},
 //   	},
-//   	FunctionAssociations: []interface{}{
+//   	FunctionAssociations: &[]interface{}{
 //   		&FunctionAssociationProperty{
 //   			EventType: jsii.String("eventType"),
 //   			FunctionArn: jsii.String("functionArn"),
@@ -66,7 +66,7 @@ package awscloudfront
 //   	GrpcConfig: &GrpcConfigProperty{
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	LambdaFunctionAssociations: []interface{}{
+//   	LambdaFunctionAssociations: &[]interface{}{
 //   		&LambdaFunctionAssociationProperty{
 //   			EventType: jsii.String("eventType"),
 //   			IncludeBody: jsii.Boolean(false),
@@ -79,10 +79,10 @@ package awscloudfront
 //   	RealtimeLogConfigArn: jsii.String("realtimeLogConfigArn"),
 //   	ResponseHeadersPolicyId: jsii.String("responseHeadersPolicyId"),
 //   	SmoothStreaming: jsii.Boolean(false),
-//   	TrustedKeyGroups: []*string{
+//   	TrustedKeyGroups: &[]*string{
 //   		jsii.String("trustedKeyGroups"),
 //   	},
-//   	TrustedSigners: []*string{
+//   	TrustedSigners: &[]*string{
 //   		jsii.String("trustedSigners"),
 //   	},
 //   }

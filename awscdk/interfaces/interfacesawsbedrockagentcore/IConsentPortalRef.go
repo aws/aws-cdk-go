@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConsentPortal.
-// Experimental.
 type IConsentPortalRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConsentPortal resource.
-	// Experimental.
 	ConsentPortalRef() *ConsentPortalReference
 }
 

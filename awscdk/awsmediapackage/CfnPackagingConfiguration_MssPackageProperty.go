@@ -9,7 +9,7 @@ package awsmediapackage
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   mssPackageProperty := &MssPackageProperty{
-//   	MssManifests: []interface{}{
+//   	MssManifests: &[]interface{}{
 //   		&MssManifestProperty{
 //   			ManifestName: jsii.String("manifestName"),
 //   			StreamSelection: &StreamSelectionProperty{
@@ -24,7 +24,7 @@ package awsmediapackage
 //   	Encryption: &MssEncryptionProperty{
 //   		SpekeKeyProvider: &SpekeKeyProviderProperty{
 //   			RoleArn: jsii.String("roleArn"),
-//   			SystemIds: []*string{
+//   			SystemIds: &[]*string{
 //   				jsii.String("systemIds"),
 //   			},
 //   			Url: jsii.String("url"),

@@ -9,7 +9,7 @@ package awsgamelift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   logConfigurationProperty := &LogConfigurationProperty{
-//   	DeliveryDestinations: []interface{}{
+//   	DeliveryDestinations: &[]interface{}{
 //   		&DeliveryDestinationProperty{
 //   			DestinationArn: jsii.String("destinationArn"),
 //   			LogDestination: jsii.String("logDestination"),

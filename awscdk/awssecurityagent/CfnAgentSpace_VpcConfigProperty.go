@@ -9,10 +9,10 @@ package awssecurityagent
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcConfigProperty := &VpcConfigProperty{
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
-//   	SubnetArns: []*string{
+//   	SubnetArns: &[]*string{
 //   		jsii.String("subnetArns"),
 //   	},
 //   	VpcArn: jsii.String("vpcArn"),

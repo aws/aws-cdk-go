@@ -10,7 +10,7 @@ package awsiotsitewise
 //
 //   computeNodeProperty := &ComputeNodeProperty{
 //   	ComputeNodeName: jsii.String("computeNodeName"),
-//   	DependsOn: []*string{
+//   	DependsOn: &[]*string{
 //   		jsii.String("dependsOn"),
 //   	},
 //   	EnvironmentVariables: map[string]*string{

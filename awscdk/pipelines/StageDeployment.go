@@ -23,24 +23,24 @@ import (
 //   var step Step
 //
 //   stageDeployment := awscdk.Pipelines.StageDeployment_FromStage(stage, &StageDeploymentProps{
-//   	Post: []Step{
+//   	Post: &[]Step{
 //   		step,
 //   	},
-//   	Pre: []Step{
+//   	Pre: &[]Step{
 //   		step,
 //   	},
-//   	StackSteps: []StackSteps{
+//   	StackSteps: &[]StackSteps{
 //   		&StackSteps{
 //   			Stack: stack,
 //
 //   			// the properties below are optional
-//   			ChangeSet: []Step{
+//   			ChangeSet: &[]Step{
 //   				step,
 //   			},
-//   			Post: []Step{
+//   			Post: &[]Step{
 //   				step,
 //   			},
-//   			Pre: []Step{
+//   			Pre: &[]Step{
 //   				step,
 //   			},
 //   		},

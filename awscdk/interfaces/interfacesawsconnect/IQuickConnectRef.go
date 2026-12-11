@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QuickConnect.
-// Experimental.
 type IQuickConnectRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QuickConnect resource.
-	// Experimental.
 	QuickConnectRef() *QuickConnectReference
 }
 

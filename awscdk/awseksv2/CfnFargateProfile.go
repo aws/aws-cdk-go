@@ -33,12 +33,12 @@ import (
 //   cfnFargateProfile := awscdk.Aws_eks_v2.NewCfnFargateProfile(this, jsii.String("MyCfnFargateProfile"), &CfnFargateProfileProps{
 //   	ClusterName: jsii.String("clusterName"),
 //   	PodExecutionRoleArn: jsii.String("podExecutionRoleArn"),
-//   	Selectors: []interface{}{
+//   	Selectors: &[]interface{}{
 //   		&SelectorProperty{
 //   			Namespace: jsii.String("namespace"),
 //
 //   			// the properties below are optional
-//   			Labels: []interface{}{
+//   			Labels: &[]interface{}{
 //   				&LabelProperty{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -49,10 +49,10 @@ import (
 //
 //   	// the properties below are optional
 //   	FargateProfileName: jsii.String("fargateProfileName"),
-//   	Subnets: []*string{
+//   	Subnets: &[]*string{
 //   		jsii.String("subnets"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResponderGateway.
-// Experimental.
 type IResponderGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResponderGateway resource.
-	// Experimental.
 	ResponderGatewayRef() *ResponderGatewayReference
 }
 

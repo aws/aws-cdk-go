@@ -11,7 +11,7 @@ package awsdevopsagent
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   patternFilterProperty := &PatternFilterProperty{
-//   	Patterns: []*string{
+//   	Patterns: &[]*string{
 //   		jsii.String("patterns"),
 //   	},
 //   }

@@ -24,9 +24,9 @@ package awsentityresolution
 //   	ResolutionType: jsii.String("resolutionType"),
 //   	RuleBasedProperties: &RuleBasedPropertiesProperty{
 //   		AttributeMatchingModel: jsii.String("attributeMatchingModel"),
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RuleProperty{
-//   				MatchingKeys: []*string{
+//   				MatchingKeys: &[]*string{
 //   					jsii.String("matchingKeys"),
 //   				},
 //   				RuleName: jsii.String("ruleName"),
@@ -37,7 +37,7 @@ package awsentityresolution
 //   		MatchPurpose: jsii.String("matchPurpose"),
 //   	},
 //   	RuleConditionProperties: &RuleConditionPropertiesProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RuleConditionProperty{
 //   				Condition: jsii.String("condition"),
 //   				RuleName: jsii.String("ruleName"),

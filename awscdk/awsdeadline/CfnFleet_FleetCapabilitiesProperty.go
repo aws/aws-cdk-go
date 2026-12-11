@@ -9,7 +9,7 @@ package awsdeadline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fleetCapabilitiesProperty := &FleetCapabilitiesProperty{
-//   	Amounts: []interface{}{
+//   	Amounts: &[]interface{}{
 //   		&FleetAmountCapabilityProperty{
 //   			Min: jsii.Number(123),
 //   			Name: jsii.String("name"),
@@ -18,10 +18,10 @@ package awsdeadline
 //   			Max: jsii.Number(123),
 //   		},
 //   	},
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&FleetAttributeCapabilityProperty{
 //   			Name: jsii.String("name"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

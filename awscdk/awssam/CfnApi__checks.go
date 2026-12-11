@@ -468,15 +468,15 @@ func (j *jsiiProxy_CfnApi) validateSetGatewayResponsesParameters(val interface{}
 
 func (j *jsiiProxy_CfnApi) validateSetMethodSettingsParameters(val interface{}) error {
 	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
 	case *[]interface{}:
 		// ok
 	case []interface{}:
 		// ok
-	case awscdk.IResolvable:
-		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: *[]interface{}, awscdk.IResolvable; received %#v (a %T)", val, val)
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *[]interface{}; received %#v (a %T)", val, val)
 		}
 	}
 

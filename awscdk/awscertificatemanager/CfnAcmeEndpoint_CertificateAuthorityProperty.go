@@ -10,7 +10,7 @@ package awscertificatemanager
 //
 //   certificateAuthorityProperty := &CertificateAuthorityProperty{
 //   	PublicCertificateAuthority: &PublicCertificateAuthorityProperty{
-//   		AllowedKeyAlgorithms: []*string{
+//   		AllowedKeyAlgorithms: &[]*string{
 //   			jsii.String("allowedKeyAlgorithms"),
 //   		},
 //   	},

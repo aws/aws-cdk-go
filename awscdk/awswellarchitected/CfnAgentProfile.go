@@ -21,18 +21,18 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAgentProfile := awscdk.Aws_wellarchitected.NewCfnAgentProfile(this, jsii.String("MyCfnAgentProfile"), &CfnAgentProfileProps{
-//   	AggregationConfiguration: []interface{}{
+//   	AggregationConfiguration: &[]interface{}{
 //   		&AggregationConfigurationProperty{
 //   			AccessRoleArn: jsii.String("accessRoleArn"),
 //   			AccountId: jsii.String("accountId"),
-//   			Regions: []*string{
+//   			Regions: &[]*string{
 //   				jsii.String("regions"),
 //   			},
 //   		},
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	Name: jsii.String("name"),
-//   	Pillars: []*string{
+//   	Pillars: &[]*string{
 //   		jsii.String("pillars"),
 //   	},
 //
@@ -41,7 +41,7 @@ import (
 //   	DeletionProtection: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

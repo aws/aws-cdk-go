@@ -17,13 +17,13 @@ import (
 //   awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("OriginEndpoint"), &OriginEndpointProps{
 //   	Channel: Channel,
 //   	Segment: awsmediapackagev2alpha.Segment_Ts(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),
 //   	},
 //   	CdnAuth: &CdnAuthConfiguration{
-//   		Secrets: []ISecret{
+//   		Secrets: &[]ISecret{
 //   			mySecret,
 //   		},
 //   	},
@@ -37,7 +37,7 @@ type CdnAuthConfiguration struct {
 	//
 	// Each secret must be a JSON object with a `MediaPackageV2CDNIdentifier` key whose
 	// value is the CDN-Identifier header value. See the
-	// {@link https://docs.aws.amazon.com/mediapackage/latest/userguide/cdn-auth-setup.html MediaPackage CDN authorization docs}.
+	// {@link https://docs.aws.amazon.com/mediapackage/latest/userguide/cdn-auth-setup.html | MediaPackage CDN authorization docs}.
 	// Experimental.
 	Secrets *[]awssecretsmanager.ISecret `field:"required" json:"secrets" yaml:"secrets"`
 	// Role to use for reading the secrets.

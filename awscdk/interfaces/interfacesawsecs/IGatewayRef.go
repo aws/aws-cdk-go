@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Gateway.
-// Experimental.
 type IGatewayRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Gateway resource.
-	// Experimental.
 	GatewayRef() *GatewayReference
 }
 

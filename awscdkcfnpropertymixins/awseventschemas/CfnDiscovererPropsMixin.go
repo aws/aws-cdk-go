@@ -26,7 +26,7 @@ import (
 //   	CrossAccount: jsii.Boolean(false),
 //   	Description: jsii.String("description"),
 //   	SourceArn: jsii.String("sourceArn"),
-//   	Tags: []TagsEntryProperty{
+//   	Tags: &[]TagsEntryProperty{
 //   		&TagsEntryProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

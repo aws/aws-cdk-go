@@ -9,7 +9,7 @@ package previewawsiotanalyticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   queryAction := &QueryAction{
-//   	SqlQuery: []*string{
+//   	SqlQuery: &[]*string{
 //   		jsii.String("sqlQuery"),
 //   	},
 //   }

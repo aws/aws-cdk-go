@@ -12,59 +12,59 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sFTPConnectorDirectoryListingCompletedProps := &SFTPConnectorDirectoryListingCompletedProps{
-//   	ConnectorId: []*string{
+//   	ConnectorId: &[]*string{
 //   		jsii.String("connectorId"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ItemCount: []*string{
+//   	ItemCount: &[]*string{
 //   		jsii.String("itemCount"),
 //   	},
-//   	ListingId: []*string{
+//   	ListingId: &[]*string{
 //   		jsii.String("listingId"),
 //   	},
-//   	MaxItems: []*string{
+//   	MaxItems: &[]*string{
 //   		jsii.String("maxItems"),
 //   	},
-//   	OutputDirectoryPath: []*string{
+//   	OutputDirectoryPath: &[]*string{
 //   		jsii.String("outputDirectoryPath"),
 //   	},
 //   	OutputFileLocation: &OutputFileLocation{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		Domain: []*string{
+//   		Domain: &[]*string{
 //   			jsii.String("domain"),
 //   		},
-//   		Key: []*string{
+//   		Key: &[]*string{
 //   			jsii.String("key"),
 //   		},
 //   	},
-//   	RemoteDirectoryPath: []*string{
+//   	RemoteDirectoryPath: &[]*string{
 //   		jsii.String("remoteDirectoryPath"),
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	StatusCode: []*string{
+//   	StatusCode: &[]*string{
 //   		jsii.String("statusCode"),
 //   	},
-//   	Truncated: []*string{
+//   	Truncated: &[]*string{
 //   		jsii.String("truncated"),
 //   	},
-//   	Url: []*string{
+//   	Url: &[]*string{
 //   		jsii.String("url"),
 //   	},
 //   }

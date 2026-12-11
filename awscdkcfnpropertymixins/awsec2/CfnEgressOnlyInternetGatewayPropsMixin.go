@@ -25,7 +25,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnEgressOnlyInternetGatewayPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnEgressOnlyInternetGatewayPropsMixin(&CfnEgressOnlyInternetGatewayMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

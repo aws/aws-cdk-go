@@ -14,7 +14,7 @@ package awslambda
 //   	LayerVersionArn: jsii.String("layerVersionArn"),
 //
 //   	// the properties below are optional
-//   	CompatibleRuntimes: []Runtime{
+//   	CompatibleRuntimes: &[]Runtime{
 //   		runtime,
 //   	},
 //   }

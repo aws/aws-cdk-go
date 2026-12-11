@@ -25,7 +25,7 @@ import (
 //   	Port: jsii.Number(123),
 //   	ReaderEndpointAddress: jsii.String("readerEndpointAddress"),
 //   	Secret: secret,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

@@ -18,7 +18,7 @@ import (
 //   	CacheClusterId: jsii.String("cacheClusterId"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	ReplicationGroupId: jsii.String("replicationGroupId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

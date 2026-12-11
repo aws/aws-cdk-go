@@ -23,24 +23,24 @@ import (
 //   cfnNetworkConnectorPropsMixin := awscdkcfnpropertymixins.Aws_lambda.NewCfnNetworkConnectorPropsMixin(&CfnNetworkConnectorMixinProps{
 //   	Configuration: &ConfigProperty{
 //   		VpcEgressConfiguration: &VpcEgressConfigurationProperty{
-//   			AssociatedComputeResourceTypes: []*string{
+//   			AssociatedComputeResourceTypes: &[]*string{
 //   				jsii.String("associatedComputeResourceTypes"),
 //   			},
 //   			ElasticIpConfiguration: &ElasticIpConfigurationProperty{
 //   				Type: jsii.String("type"),
 //   			},
 //   			NetworkProtocol: jsii.String("networkProtocol"),
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
-//   			SubnetIds: []*string{
+//   			SubnetIds: &[]*string{
 //   				jsii.String("subnetIds"),
 //   			},
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
 //   	OperatorRole: jsii.String("operatorRole"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

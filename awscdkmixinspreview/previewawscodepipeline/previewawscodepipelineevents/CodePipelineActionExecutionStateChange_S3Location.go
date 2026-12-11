@@ -9,10 +9,10 @@ package previewawscodepipelineevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   s3Location := &S3Location{
-//   	Bucket: []*string{
+//   	Bucket: &[]*string{
 //   		jsii.String("bucket"),
 //   	},
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
 //   }

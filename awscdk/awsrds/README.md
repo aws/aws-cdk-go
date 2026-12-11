@@ -25,7 +25,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer"), &ProvisionedClusterInstanceProps{
 		PubliclyAccessible: jsii.Boolean(false),
 	}),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_*Provisioned(jsii.String("reader1"), &ProvisionedClusterInstanceProps{
 			PromotionTier: jsii.Number(1),
 		}),
@@ -53,7 +53,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer"), &ProvisionedClusterInstanceProps{
 		PubliclyAccessible: jsii.Boolean(false),
 	}),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_*Provisioned(jsii.String("reader")),
 	},
 	StorageType: rds.DBClusterStorageType_AURORA_IOPT1,
@@ -128,7 +128,7 @@ rds.NewDatabaseCluster(this, jsii.String("DatabaseCluster"), &DatabaseClusterPro
 		Version: rds.AuroraMysqlEngineVersion_VER_3_07_0(),
 	}),
 	Writer: rds.ClusterInstance_ServerlessV2(jsii.String("writerInstance")),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_*ServerlessV2(jsii.String("readerInstance1")),
 	},
 	Vpc: Vpc,
@@ -191,7 +191,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("Instance"), &ProvisionedClusterInstanceProps{
 		InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_BURSTABLE3, ec2.InstanceSize_SMALL),
 	}),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_*Provisioned(jsii.String("reader")),
 	},
 	InstanceUpdateBehaviour: rds.InstanceUpdateBehaviour_ROLLING,
@@ -219,7 +219,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 		Version: rds.AuroraMysqlEngineVersion_VER_3_01_0(),
 	}),
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer")),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_ServerlessV2(jsii.String("reader")),
 	},
 	Vpc: Vpc,
@@ -249,7 +249,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 		Version: rds.AuroraMysqlEngineVersion_VER_3_01_0(),
 	}),
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer")),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_ServerlessV2(jsii.String("reader")),
 	},
 	Vpc: Vpc,
@@ -380,7 +380,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 		Version: rds.AuroraMysqlEngineVersion_VER_3_01_0(),
 	}),
 	Writer: rds.ClusterInstance_ServerlessV2(jsii.String("writer")),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_*ServerlessV2(jsii.String("reader1"), &ServerlessV2ClusterInstanceProps{
 			ScaleWithWriter: jsii.Boolean(true),
 		}),
@@ -436,7 +436,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 	}),
 	ServerlessV2MinCapacity: jsii.Number(6.5),
 	ServerlessV2MaxCapacity: jsii.Number(64),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_ServerlessV2(jsii.String("reader1"), &ServerlessV2ClusterInstanceProps{
 			ScaleWithWriter: jsii.Boolean(true),
 		}),
@@ -473,7 +473,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer"), &ProvisionedClusterInstanceProps{
 		CaCertificate: rds.CaCertificate_RDS_CA_RSA2048_G1(),
 	}),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_ServerlessV2(jsii.String("reader"), &ServerlessV2ClusterInstanceProps{
 			CaCertificate: rds.CaCertificate_Of(jsii.String("custom-ca")),
 		}),
@@ -496,7 +496,7 @@ rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseClusterProps{
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer"), &ProvisionedClusterInstanceProps{
 		ApplyImmediately: jsii.Boolean(false),
 	}),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_ServerlessV2(jsii.String("reader"), &ServerlessV2ClusterInstanceProps{
 			ApplyImmediately: jsii.Boolean(false),
 		}),
@@ -520,7 +520,6 @@ By default, when a database cluster is deleted, automated backups are removed im
 ```go
 var vpc IVpc
 
-// Retain automated backups after cluster deletion
 // Retain automated backups after cluster deletion
 rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseClusterProps{
 	Engine: rds.DatabaseClusterEngine_AuroraMysql(&AuroraMysqlClusterEngineProps{
@@ -588,7 +587,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 		InstanceType: instanceProps.instanceType,
 		IsFromLegacyInstanceProps: instanceProps.isFromLegacyInstanceProps,
 	}),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_*Provisioned(jsii.String("Instance2"), &ProvisionedClusterInstanceProps{
 			InstanceType: instanceProps.instanceType,
 			IsFromLegacyInstanceProps: instanceProps.isFromLegacyInstanceProps,
@@ -869,7 +868,6 @@ based on the vpc placement of standalone `DatabaseInstance`.
 var vpc Vpc
 
 // Setting public accessibility for DB instance
-// Setting public accessibility for DB instance
 rds.NewDatabaseInstance(this, jsii.String("Instance"), &DatabaseInstanceProps{
 	Engine: rds.DatabaseInstanceEngine_Mysql(&MySqlInstanceEngineProps{
 		Version: rds.MysqlEngineVersion_VER_8_0_19(),
@@ -881,7 +879,6 @@ rds.NewDatabaseInstance(this, jsii.String("Instance"), &DatabaseInstanceProps{
 	PubliclyAccessible: jsii.Boolean(true),
 })
 
-// Setting public accessibility for DB cluster instance
 // Setting public accessibility for DB cluster instance
 rds.NewDatabaseCluster(this, jsii.String("DatabaseCluster"), &DatabaseClusterProps{
 	Engine: rds.DatabaseClusterEngine_AuroraMysql(&AuroraMysqlClusterEngineProps{
@@ -961,7 +958,7 @@ rds.NewDatabaseInstance(this, jsii.String("InstanceWithCustomizedSecret"), &Data
 		SecretName: jsii.String("my-cool-name"),
 		EncryptionKey: myKey,
 		ExcludeCharacters: jsii.String("!&*^#@()"),
-		ReplicaRegions: []ReplicaRegion{
+		ReplicaRegions: &[]ReplicaRegion{
 			&ReplicaRegion{
 				Region: jsii.String("eu-west-1"),
 			},
@@ -983,7 +980,6 @@ var kmsKey Key
 
 
 // Database cluster with RDS-managed password
-// Database cluster with RDS-managed password
 rds.NewDatabaseCluster(this, jsii.String("Cluster"), &DatabaseClusterProps{
 	Engine: rds.DatabaseClusterEngine_AuroraMysql(&AuroraMysqlClusterEngineProps{
 		Version: rds.AuroraMysqlEngineVersion_VER_3_01_0(),
@@ -996,7 +992,6 @@ rds.NewDatabaseCluster(this, jsii.String("Cluster"), &DatabaseClusterProps{
 	}),
 })
 
-// Database instance with RDS-managed password
 // Database instance with RDS-managed password
 rds.NewDatabaseInstance(this, jsii.String("Instance"), &DatabaseInstanceProps{
 	Engine: rds.DatabaseInstanceEngine_Postgres(&PostgresInstanceEngineProps{
@@ -1029,7 +1024,7 @@ rds.NewDatabaseInstanceFromSnapshot(this, jsii.String("InstanceFromSnapshotWithC
 	Credentials: rds.SnapshotCredentials_FromGeneratedSecret(jsii.String("username"), &SnapshotCredentialsFromGeneratedPasswordOptions{
 		EncryptionKey: myKey,
 		ExcludeCharacters: jsii.String("!&*^#@()"),
-		ReplicaRegions: []ReplicaRegion{
+		ReplicaRegions: &[]ReplicaRegion{
 			&ReplicaRegion{
 				Region: jsii.String("eu-west-1"),
 			},
@@ -1207,7 +1202,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 
 proxy := rds.NewDatabaseProxy(this, jsii.String("Proxy"), &DatabaseProxyProps{
 	ProxyTarget: rds.ProxyTarget_FromCluster(cluster),
-	Secrets: []ISecret{
+	Secrets: &[]ISecret{
 		cluster.Secret,
 	},
 	Vpc: Vpc,
@@ -1238,7 +1233,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 
 proxy := rds.NewDatabaseProxy(this, jsii.String("Proxy"), &DatabaseProxyProps{
 	ProxyTarget: rds.ProxyTarget_FromCluster(cluster),
-	Secrets: []ISecret{
+	Secrets: &[]ISecret{
 		cluster.Secret,
 	},
 	Vpc: Vpc,
@@ -1315,7 +1310,7 @@ role := iam.NewRole(this, jsii.String("RDSDirectoryServicesRole"), &RoleProps{
 	AssumedBy: iam.NewCompositePrincipal(
 	iam.NewServicePrincipal(jsii.String("rds.amazonaws.com")),
 	iam.NewServicePrincipal(jsii.String("directoryservice.rds.amazonaws.com"))),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("service-role/AmazonRDSDirectoryServiceAccess")),
 	},
 })
@@ -1339,7 +1334,7 @@ iamRole := iam.NewRole(this, jsii.String("Role"), &RoleProps{
 	AssumedBy: iam.NewCompositePrincipal(
 	iam.NewServicePrincipal(jsii.String("rds.amazonaws.com")),
 	iam.NewServicePrincipal(jsii.String("directoryservice.rds.amazonaws.com"))),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("service-role/AmazonRDSDirectoryServiceAccess")),
 	},
 })
@@ -1459,10 +1454,10 @@ rds.NewDatabaseCluster(this, jsii.String("dbcluster"), &DatabaseClusterProps{
 	}),
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer")),
 	Vpc: Vpc,
-	S3ImportBuckets: []IBucket{
+	S3ImportBuckets: &[]IBucket{
 		importBucket,
 	},
-	S3ExportBuckets: []IBucket{
+	S3ExportBuckets: &[]IBucket{
 		exportBucket,
 	},
 })
@@ -1533,7 +1528,7 @@ cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseCluste
 	}),
 	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer")),
 	Vpc: Vpc,
-	CloudwatchLogsExports: []*string{
+	CloudwatchLogsExports: &[]*string{
 		jsii.String("error"),
 		jsii.String("general"),
 		jsii.String("slowquery"),
@@ -1558,7 +1553,7 @@ instance := rds.NewDatabaseInstance(this, jsii.String("Instance"), &DatabaseInst
 		Version: rds.PostgresEngineVersion_VER_16_3(),
 	}),
 	Vpc: Vpc,
-	CloudwatchLogsExports: []*string{
+	CloudwatchLogsExports: &[]*string{
 		jsii.String("postgresql"),
 	},
 	 // Export the PostgreSQL logs
@@ -1585,12 +1580,12 @@ rds.NewOptionGroup(this, jsii.String("Options"), &OptionGroupProps{
 	Engine: rds.DatabaseInstanceEngine_OracleSe2(&OracleSe2InstanceEngineProps{
 		Version: rds.OracleEngineVersion_VER_19(),
 	}),
-	Configurations: []OptionConfiguration{
+	Configurations: &[]OptionConfiguration{
 		&OptionConfiguration{
 			Name: jsii.String("OEM"),
 			Port: jsii.Number(5500),
 			Vpc: *Vpc,
-			SecurityGroups: []ISecurityGroup{
+			SecurityGroups: &[]ISecurityGroup{
 				securityGroup,
 			},
 		},
@@ -1890,7 +1885,7 @@ rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseClusterProps{
 		PerformanceInsightRetention: rds.PerformanceInsightRetention_LONG_TERM,
 		PerformanceInsightEncryptionKey: kmsKey,
 	}),
-	Readers: []IClusterInstance{
+	Readers: &[]IClusterInstance{
 		rds.ClusterInstance_*Provisioned(jsii.String("Reader"), &ProvisionedClusterInstanceProps{
 			InstanceType: ec2.InstanceType_*Of(ec2.InstanceClass_R7G, ec2.InstanceSize_LARGE),
 			EnablePerformanceInsights: jsii.Boolean(false),
@@ -1987,7 +1982,6 @@ If you want to enable enhanced monitoring at the cluster level, you can set the 
 var vpc Vpc
 
 // Enable Enhanced Monitoring at instance level to all instances in the cluster
-// Enable Enhanced Monitoring at instance level to all instances in the cluster
 rds.NewDatabaseCluster(this, jsii.String("Cluster"), &DatabaseClusterProps{
 	Engine: rds.DatabaseClusterEngine_AuroraPostgres(&AuroraPostgresClusterEngineProps{
 		Version: rds.AuroraPostgresEngineVersion_VER_16_1(),
@@ -1997,7 +1991,6 @@ rds.NewDatabaseCluster(this, jsii.String("Cluster"), &DatabaseClusterProps{
 	MonitoringInterval: awscdk.Duration_Seconds(jsii.Number(5)),
 })
 
-// Enable Enhanced Monitoring at the cluster level
 // Enable Enhanced Monitoring at the cluster level
 rds.NewDatabaseCluster(this, jsii.String("Cluster"), &DatabaseClusterProps{
 	Engine: rds.DatabaseClusterEngine_*AuroraPostgres(&AuroraPostgresClusterEngineProps{
@@ -2122,7 +2115,7 @@ rds.NewDatabaseCluster(this, jsii.String("LimitlessDatabaseCluster"), &DatabaseC
 	// Requires I/O optimized storage type
 	StorageType: rds.DBClusterStorageType_AURORA_IOPT1,
 	// Requires exporting the PostgreSQL log to Amazon CloudWatch Logs.
-	CloudwatchLogsExports: []*string{
+	CloudwatchLogsExports: &[]*string{
 		jsii.String("postgresql"),
 	},
 })

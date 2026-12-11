@@ -13,15 +13,15 @@ import (
 //
 //   medialive.OutputGroupConfiguration_Udp(&UdpOutputGroupProps{
 //   	Name: jsii.String("udp"),
-//   	Destinations: []UdpOutputDestination{
+//   	Destinations: &[]UdpOutputDestination{
 //   		medialive.UdpOutputDestination_Rtp(&TransportOutputDestinationProps{
 //   			Address: jsii.String("203.0.113.5"),
 //   			Port: jsii.Number(5000),
 //   		}),
 //   	},
-//   	Outputs: []UdpOutputDefinition{
+//   	Outputs: &[]UdpOutputDefinition{
 //   		&UdpOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   			},
 //   			OutputName: jsii.String("ts"),

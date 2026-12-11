@@ -13,14 +13,14 @@ package awsbedrock
 //   var additionalModelRequestFields interface{}
 //
 //   promptOverrideConfigurationProperty := &PromptOverrideConfigurationProperty{
-//   	PromptConfigurations: []interface{}{
+//   	PromptConfigurations: &[]interface{}{
 //   		&PromptConfigurationProperty{
 //   			AdditionalModelRequestFields: additionalModelRequestFields,
 //   			BasePromptTemplate: jsii.String("basePromptTemplate"),
 //   			FoundationModel: jsii.String("foundationModel"),
 //   			InferenceConfiguration: &InferenceConfigurationProperty{
 //   				MaximumLength: jsii.Number(123),
-//   				StopSequences: []*string{
+//   				StopSequences: &[]*string{
 //   					jsii.String("stopSequences"),
 //   				},
 //   				Temperature: jsii.Number(123),

@@ -9,7 +9,7 @@ package awsconnect
 //   var emptyValue interface{}
 //
 //   createCaseActionProperty := &CreateCaseActionProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldProperty{
 //   			Id: jsii.String("id"),
 //   			Value: &FieldValueProperty{

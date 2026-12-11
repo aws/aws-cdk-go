@@ -9,7 +9,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   timeSignalMessageProperty := &TimeSignalMessageProperty{
-//   	SegmentationDescriptors: []interface{}{
+//   	SegmentationDescriptors: &[]interface{}{
 //   		&SegmentationDescriptorProperty{
 //   			SegmentationEventId: jsii.Number(123),
 //   			SegmentationTypeId: jsii.Number(123),

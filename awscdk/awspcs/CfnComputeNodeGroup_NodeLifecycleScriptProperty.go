@@ -19,7 +19,7 @@ package awspcs
 //   	},
 //
 //   	// the properties below are optional
-//   	Arguments: []*string{
+//   	Arguments: &[]*string{
 //   		jsii.String("arguments"),
 //   	},
 //   	ExecutionPolicy: jsii.String("executionPolicy"),

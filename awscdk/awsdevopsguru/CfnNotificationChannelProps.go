@@ -11,10 +11,10 @@ package awsdevopsguru
 //   cfnNotificationChannelProps := &CfnNotificationChannelProps{
 //   	Config: &NotificationChannelConfigProperty{
 //   		Filters: &NotificationFilterConfigProperty{
-//   			MessageTypes: []*string{
+//   			MessageTypes: &[]*string{
 //   				jsii.String("messageTypes"),
 //   			},
-//   			Severities: []*string{
+//   			Severities: &[]*string{
 //   				jsii.String("severities"),
 //   			},
 //   		},

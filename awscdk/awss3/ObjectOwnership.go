@@ -10,14 +10,14 @@ package awss3
 //
 //   accessLogsBucket.AddToResourcePolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("s3:*"),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		accessLogsBucket.bucketArn,
 //   		accessLogsBucket.ArnForObjects(jsii.String("*")),
 //   	},
-//   	Principals: []IPrincipal{
+//   	Principals: &[]IPrincipal{
 //   		iam.NewAnyPrincipal(),
 //   	},
 //   }))

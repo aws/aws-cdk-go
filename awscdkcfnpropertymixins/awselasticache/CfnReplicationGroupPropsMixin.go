@@ -35,7 +35,7 @@ import (
 //   	AutoMinorVersionUpgrade: jsii.Boolean(false),
 //   	CacheNodeType: jsii.String("cacheNodeType"),
 //   	CacheParameterGroupName: jsii.String("cacheParameterGroupName"),
-//   	CacheSecurityGroupNames: []*string{
+//   	CacheSecurityGroupNames: &[]*string{
 //   		jsii.String("cacheSecurityGroupNames"),
 //   	},
 //   	CacheSubnetGroupName: jsii.String("cacheSubnetGroupName"),
@@ -47,7 +47,7 @@ import (
 //   	GlobalReplicationGroupId: jsii.String("globalReplicationGroupId"),
 //   	IpDiscovery: jsii.String("ipDiscovery"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LogDeliveryConfigurations: []interface{}{
+//   	LogDeliveryConfigurations: &[]interface{}{
 //   		&LogDeliveryConfigurationRequestProperty{
 //   			DestinationDetails: &DestinationDetailsProperty{
 //   				CloudWatchLogsDetails: &CloudWatchLogsDestinationDetailsProperty{
@@ -64,11 +64,11 @@ import (
 //   	},
 //   	MultiAzEnabled: jsii.Boolean(false),
 //   	NetworkType: jsii.String("networkType"),
-//   	NodeGroupConfiguration: []interface{}{
+//   	NodeGroupConfiguration: &[]interface{}{
 //   		&NodeGroupConfigurationProperty{
 //   			NodeGroupId: jsii.String("nodeGroupId"),
 //   			PrimaryAvailabilityZone: jsii.String("primaryAvailabilityZone"),
-//   			ReplicaAvailabilityZones: []*string{
+//   			ReplicaAvailabilityZones: &[]*string{
 //   				jsii.String("replicaAvailabilityZones"),
 //   			},
 //   			ReplicaCount: jsii.Number(123),
@@ -79,7 +79,7 @@ import (
 //   	NumCacheClusters: jsii.Number(123),
 //   	NumNodeGroups: jsii.Number(123),
 //   	Port: jsii.Number(123),
-//   	PreferredCacheClusterAZs: []*string{
+//   	PreferredCacheClusterAZs: &[]*string{
 //   		jsii.String("preferredCacheClusterAZs"),
 //   	},
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
@@ -87,17 +87,17 @@ import (
 //   	ReplicasPerNodeGroup: jsii.Number(123),
 //   	ReplicationGroupDescription: jsii.String("replicationGroupDescription"),
 //   	ReplicationGroupId: jsii.String("replicationGroupId"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SnapshotArns: []*string{
+//   	SnapshotArns: &[]*string{
 //   		jsii.String("snapshotArns"),
 //   	},
 //   	SnapshotName: jsii.String("snapshotName"),
 //   	SnapshotRetentionLimit: jsii.Number(123),
 //   	SnapshottingClusterId: jsii.String("snapshottingClusterId"),
 //   	SnapshotWindow: jsii.String("snapshotWindow"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -105,7 +105,7 @@ import (
 //   	},
 //   	TransitEncryptionEnabled: jsii.Boolean(false),
 //   	TransitEncryptionMode: jsii.String("transitEncryptionMode"),
-//   	UserGroupIds: []*string{
+//   	UserGroupIds: &[]*string{
 //   		jsii.String("userGroupIds"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResolverConfig.
-// Experimental.
 type IResolverConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResolverConfig resource.
-	// Experimental.
 	ResolverConfigRef() *ResolverConfigReference
 }
 

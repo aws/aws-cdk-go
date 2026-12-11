@@ -10,7 +10,7 @@ package awsconnect
 //   	Alias: jsii.String("alias"),
 //
 //   	// the properties below are optional
-//   	MetricFilters: []interface{}{
+//   	MetricFilters: &[]interface{}{
 //   		&MetricFilterProperty{
 //   			MetricFilterKey: jsii.String("metricFilterKey"),
 //
@@ -21,13 +21,13 @@ package awsconnect
 //   			Negate: jsii.Boolean(false),
 //   			NumberCondition: &MetricFilterNumberConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []interface{}{
+//   				Values: &[]interface{}{
 //   					jsii.Number(123),
 //   				},
 //   			},
 //   			StringCondition: &MetricFilterStringConditionProperty{
 //   				Comparison: jsii.String("comparison"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

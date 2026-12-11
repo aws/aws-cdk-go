@@ -9,7 +9,7 @@ package awspcs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   nodeLifecycleStagesProperty := &NodeLifecycleStagesProperty{
-//   	NodeBootstrapped: []interface{}{
+//   	NodeBootstrapped: &[]interface{}{
 //   		&NodeLifecycleScriptProperty{
 //   			Name: jsii.String("name"),
 //   			ScriptSource: &ScriptSourceProperty{
@@ -21,14 +21,14 @@ package awspcs
 //   			},
 //
 //   			// the properties below are optional
-//   			Arguments: []*string{
+//   			Arguments: &[]*string{
 //   				jsii.String("arguments"),
 //   			},
 //   			ExecutionPolicy: jsii.String("executionPolicy"),
 //   			OnError: jsii.String("onError"),
 //   		},
 //   	},
-//   	NodeReady: []interface{}{
+//   	NodeReady: &[]interface{}{
 //   		&NodeLifecycleScriptProperty{
 //   			Name: jsii.String("name"),
 //   			ScriptSource: &ScriptSourceProperty{
@@ -40,7 +40,7 @@ package awspcs
 //   			},
 //
 //   			// the properties below are optional
-//   			Arguments: []*string{
+//   			Arguments: &[]*string{
 //   				jsii.String("arguments"),
 //   			},
 //   			ExecutionPolicy: jsii.String("executionPolicy"),

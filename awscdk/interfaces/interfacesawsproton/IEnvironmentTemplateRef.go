@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EnvironmentTemplate.
-// Experimental.
 type IEnvironmentTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EnvironmentTemplate resource.
-	// Experimental.
 	EnvironmentTemplateRef() *EnvironmentTemplateReference
 }
 

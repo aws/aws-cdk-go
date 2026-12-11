@@ -13,7 +13,7 @@ package awsappstream
 //   agentAccessConfigProperty := &AgentAccessConfigProperty{
 //   	ScreenImageFormat: jsii.String("screenImageFormat"),
 //   	ScreenResolution: jsii.String("screenResolution"),
-//   	Settings: []interface{}{
+//   	Settings: &[]interface{}{
 //   		&AgentAccessSettingProperty{
 //   			AgentAction: jsii.String("agentAction"),
 //   			Permission: jsii.String("permission"),
@@ -21,6 +21,8 @@ package awsappstream
 //   	},
 //
 //   	// the properties below are optional
+//   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	ReplaySessionEnabled: jsii.Boolean(false),
 //   	S3BucketArn: jsii.String("s3BucketArn"),
 //   	ScreenshotsUploadEnabled: jsii.Boolean(false),
 //   	UserControlMode: jsii.String("userControlMode"),
@@ -43,9 +45,21 @@ type CfnStack_AgentAccessConfigProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-appstream-stack-agentaccessconfig.html#cfn-appstream-stack-agentaccessconfig-settings
 	//
 	Settings interface{} `field:"required" json:"settings" yaml:"settings"`
-	// The Amazon Resource Name (ARN) of the Amazon S3 bucket where agent screenshots are stored.
+	// The Amazon Resource Name (ARN) of the customer managed symmetric encryption KMS key that encrypts Replay Session artifacts while WorkSpaces Applications processes them.
 	//
-	// Required when ScreenshotsUploadEnabled is true.
+	// The key must be in the same Region as the stack, and ReplaySessionEnabled must be true. To remove the key, use AttributesToDelete with the AGENT_ACCESS_CONFIG_KMS_KEY_ARN value.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-appstream-stack-agentaccessconfig.html#cfn-appstream-stack-agentaccessconfig-kmskeyarn
+	//
+	KmsKeyArn *string `field:"optional" json:"kmsKeyArn" yaml:"kmsKeyArn"`
+	// Indicates whether Replay Session is enabled for agent sessions.
+	//
+	// WorkSpaces Applications delivers a video combining session screenshots, a transcript, and a report for each session. Requires the COMPUTER_VISION agent action. Setting this attribute to false also removes the KmsKeyArn value from the stack.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-appstream-stack-agentaccessconfig.html#cfn-appstream-stack-agentaccessconfig-replaysessionenabled
+	//
+	ReplaySessionEnabled interface{} `field:"optional" json:"replaySessionEnabled" yaml:"replaySessionEnabled"`
+	// The Amazon Resource Name (ARN) of the Amazon S3 bucket where agent screenshots and Replay Session artifacts are stored.
+	//
+	// Required when ScreenshotsUploadEnabled or ReplaySessionEnabled is true.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-appstream-stack-agentaccessconfig.html#cfn-appstream-stack-agentaccessconfig-s3bucketarn
 	//
 	S3BucketArn *string `field:"optional" json:"s3BucketArn" yaml:"s3BucketArn"`

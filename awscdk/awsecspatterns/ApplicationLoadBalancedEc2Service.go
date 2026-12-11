@@ -25,10 +25,10 @@ import (
 //   			"TEST_ENVIRONMENT_VARIABLE1": jsii.String("test environment variable 1 value"),
 //   			"TEST_ENVIRONMENT_VARIABLE2": jsii.String("test environment variable 2 value"),
 //   		},
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
-//   		EntryPoint: []*string{
+//   		EntryPoint: &[]*string{
 //   			jsii.String("entry"),
 //   			jsii.String("point"),
 //   		},

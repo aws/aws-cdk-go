@@ -34,10 +34,10 @@ import (
 //   	IdpRelayStateParameterName: jsii.String("idpRelayStateParameterName"),
 //   	Name: jsii.String("name"),
 //   	ServiceRole: jsii.String("serviceRole"),
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

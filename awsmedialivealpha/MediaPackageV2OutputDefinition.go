@@ -22,7 +22,7 @@ package awsmedialivealpha
 //   	// the properties below are optional
 //   	AudioGroupId: jsii.String("audioGroupId"),
 //   	AudioRenditionSets: jsii.String("audioRenditionSets"),
-//   	Captions: []EncodeConfiguration{
+//   	Captions: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	HlsAutoSelect: mediaPackageV2HlsSetting,

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Subscription.
-// Experimental.
 type ISubscriptionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Subscription resource.
-	// Experimental.
 	SubscriptionRef() *SubscriptionReference
 }
 

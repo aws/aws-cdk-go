@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdentityPoolRoleAttachment.
-// Experimental.
 type IIdentityPoolRoleAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdentityPoolRoleAttachment resource.
-	// Experimental.
 	IdentityPoolRoleAttachmentRef() *IdentityPoolRoleAttachmentReference
 }
 

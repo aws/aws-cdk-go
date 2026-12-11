@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Form.
-// Experimental.
 type IFormRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Form resource.
-	// Experimental.
 	FormRef() *FormReference
 }
 

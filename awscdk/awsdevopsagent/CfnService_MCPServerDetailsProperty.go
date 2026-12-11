@@ -32,7 +32,7 @@ package awsdevopsagent
 //   			// the properties below are optional
 //   			ClientName: jsii.String("clientName"),
 //   			ExchangeParameters: exchangeParameters,
-//   			Scopes: []*string{
+//   			Scopes: &[]*string{
 //   				jsii.String("scopes"),
 //   			},
 //   		},

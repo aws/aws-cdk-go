@@ -304,6 +304,30 @@ func (j *jsiiProxy_CfnImageBuilder) validateSetAccessEndpointsParameters(val int
 	return nil
 }
 
+func (j *jsiiProxy_CfnImageBuilder) validateSetAgentAccessConfigParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnImageBuilder_AgentAccessConfigProperty:
+		val := val.(*CfnImageBuilder_AgentAccessConfigProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnImageBuilder_AgentAccessConfigProperty:
+		val_ := val.(CfnImageBuilder_AgentAccessConfigProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnImageBuilder_AgentAccessConfigProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnImageBuilder) validateSetDisableImdsv1Parameters(val interface{}) error {
 	switch val.(type) {
 	case *bool:

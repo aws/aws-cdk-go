@@ -11,7 +11,6 @@ import (
 //   userpool := cognito.NewUserPool(this, jsii.String("Pool"))
 //
 //   // specify the metadata as a file content
-//   // specify the metadata as a file content
 //   cognito.NewUserPoolIdentityProviderSaml(this, jsii.String("userpoolIdpFile"), &UserPoolIdentityProviderSamlProps{
 //   	UserPool: userpool,
 //   	Metadata: cognito.UserPoolIdentityProviderSamlMetadata_File(jsii.String("my-file-contents")),
@@ -23,7 +22,6 @@ import (
 //   	IdpInitiated: jsii.Boolean(true),
 //   })
 //
-//   // specify the metadata as a URL
 //   // specify the metadata as a URL
 //   cognito.NewUserPoolIdentityProviderSaml(this, jsii.String("userpoolidpUrl"), &UserPoolIdentityProviderSamlProps{
 //   	UserPool: userpool,

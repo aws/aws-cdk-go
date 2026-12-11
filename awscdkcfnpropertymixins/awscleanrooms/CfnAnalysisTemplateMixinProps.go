@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnAnalysisTemplateMixinProps := &CfnAnalysisTemplateMixinProps{
-//   	AnalysisParameters: []interface{}{
+//   	AnalysisParameters: &[]interface{}{
 //   		&AnalysisParameterProperty{
 //   			DefaultValue: jsii.String("defaultValue"),
 //   			Name: jsii.String("name"),
@@ -27,13 +27,13 @@ import (
 //   	MembershipIdentifier: jsii.String("membershipIdentifier"),
 //   	Name: jsii.String("name"),
 //   	Schema: &AnalysisSchemaProperty{
-//   		ReferencedTables: []*string{
+//   		ReferencedTables: &[]*string{
 //   			jsii.String("referencedTables"),
 //   		},
 //   	},
 //   	Source: &AnalysisSourceProperty{
 //   		Artifacts: &AnalysisTemplateArtifactsProperty{
-//   			AdditionalArtifacts: []interface{}{
+//   			AdditionalArtifacts: &[]interface{}{
 //   				&AnalysisTemplateArtifactProperty{
 //   					Location: &S3LocationProperty{
 //   						Bucket: jsii.String("bucket"),
@@ -53,7 +53,7 @@ import (
 //   	},
 //   	SourceMetadata: &AnalysisSourceMetadataProperty{
 //   		Artifacts: &AnalysisTemplateArtifactMetadataProperty{
-//   			AdditionalArtifactHashes: []interface{}{
+//   			AdditionalArtifactHashes: &[]interface{}{
 //   				&HashProperty{
 //   					Sha256: jsii.String("sha256"),
 //   				},
@@ -66,7 +66,7 @@ import (
 //   	SyntheticDataParameters: &SyntheticDataParametersProperty{
 //   		MlSyntheticDataParameters: &MLSyntheticDataParametersProperty{
 //   			ColumnClassification: &ColumnClassificationDetailsProperty{
-//   				ColumnMapping: []interface{}{
+//   				ColumnMapping: &[]interface{}{
 //   					&SyntheticDataColumnPropertiesProperty{
 //   						ColumnName: jsii.String("columnName"),
 //   						ColumnType: jsii.String("columnType"),
@@ -78,7 +78,7 @@ import (
 //   			MaxMembershipInferenceAttackScore: jsii.Number(123),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

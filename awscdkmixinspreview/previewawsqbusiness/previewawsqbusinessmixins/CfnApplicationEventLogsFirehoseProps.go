@@ -8,7 +8,7 @@ package previewawsqbusinessmixins
 //
 //   cfnApplicationEventLogsFirehoseProps := &CfnApplicationEventLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnApplicationEventLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnApplicationEventLogsRecordFields{
+//   	RecordFields: &[]CfnApplicationEventLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnApplicationEventLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

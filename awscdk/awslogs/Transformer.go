@@ -25,7 +25,7 @@ import (
 //   addKeysProcessor := logs.NewJsonMutatorProcessor(&JsonMutatorProps{
 //   	Type: logs.JsonMutatorType_ADD_KEYS,
 //   	AddKeysOptions: &AddKeysProperty{
-//   		Entries: []AddKeyEntryProperty{
+//   		Entries: &[]AddKeyEntryProperty{
 //   			&AddKeyEntryProperty{
 //   				Key: jsii.String("metadata.transformed_in"),
 //   				Value: jsii.String("CloudWatchLogs"),
@@ -35,11 +35,10 @@ import (
 //   })
 //
 //   // Create a transformer with these processors
-//   // Create a transformer with these processors
 //   logs.NewTransformer(this, jsii.String("Transformer"), &TransformerProps{
 //   	TransformerName: jsii.String("MyTransformer"),
 //   	LogGroup: logGroup,
-//   	TransformerConfig: []IProcessor{
+//   	TransformerConfig: &[]IProcessor{
 //   		jsonParser,
 //   		addKeysProcessor,
 //   	},

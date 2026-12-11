@@ -68,13 +68,13 @@ import (
 //   		},
 //   		ConnectionProperties: connectionProperties,
 //   		Description: jsii.String("description"),
-//   		MatchCriteria: []*string{
+//   		MatchCriteria: &[]*string{
 //   			jsii.String("matchCriteria"),
 //   		},
 //   		Name: jsii.String("name"),
 //   		PhysicalConnectionRequirements: &PhysicalConnectionRequirementsProperty{
 //   			AvailabilityZone: jsii.String("availabilityZone"),
-//   			SecurityGroupIdList: []*string{
+//   			SecurityGroupIdList: &[]*string{
 //   				jsii.String("securityGroupIdList"),
 //   			},
 //   			SubnetId: jsii.String("subnetId"),
@@ -82,7 +82,7 @@ import (
 //   		PythonProperties: pythonProperties,
 //   		SparkProperties: sparkProperties,
 //   		ValidateCredentials: jsii.Boolean(false),
-//   		ValidateForComputeEnvironments: []*string{
+//   		ValidateForComputeEnvironments: &[]*string{
 //   			jsii.String("validateForComputeEnvironments"),
 //   		},
 //   	},

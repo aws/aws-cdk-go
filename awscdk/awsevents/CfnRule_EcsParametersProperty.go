@@ -12,7 +12,7 @@ package awsevents
 //   	TaskDefinitionArn: jsii.String("taskDefinitionArn"),
 //
 //   	// the properties below are optional
-//   	CapacityProviderStrategy: []interface{}{
+//   	CapacityProviderStrategy: &[]interface{}{
 //   		&CapacityProviderStrategyItemProperty{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -27,24 +27,24 @@ package awsevents
 //   	LaunchType: jsii.String("launchType"),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		AwsVpcConfiguration: &AwsVpcConfigurationProperty{
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //
 //   			// the properties below are optional
 //   			AssignPublicIp: jsii.String("assignPublicIp"),
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
 //   		},
 //   	},
-//   	PlacementConstraints: []interface{}{
+//   	PlacementConstraints: &[]interface{}{
 //   		&PlacementConstraintProperty{
 //   			Expression: jsii.String("expression"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	PlacementStrategies: []interface{}{
+//   	PlacementStrategies: &[]interface{}{
 //   		&PlacementStrategyProperty{
 //   			Field: jsii.String("field"),
 //   			Type: jsii.String("type"),
@@ -53,7 +53,7 @@ package awsevents
 //   	PlatformVersion: jsii.String("platformVersion"),
 //   	PropagateTags: jsii.String("propagateTags"),
 //   	ReferenceId: jsii.String("referenceId"),
-//   	TagList: []interface{}{
+//   	TagList: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

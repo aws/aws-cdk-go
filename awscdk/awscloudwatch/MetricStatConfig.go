@@ -26,7 +26,7 @@ import (
 //   	// the properties below are optional
 //   	Account: jsii.String("account"),
 //   	AccountOverride: jsii.String("accountOverride"),
-//   	Dimensions: []Dimension{
+//   	Dimensions: &[]Dimension{
 //   		&Dimension{
 //   			Name: jsii.String("name"),
 //   			Value: value,

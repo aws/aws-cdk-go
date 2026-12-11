@@ -17,19 +17,19 @@ import (
 // Example:
 //   topic := sns.NewTopic(this, jsii.String("Topic"))
 //   topicPolicy := sns.NewTopicPolicy(this, jsii.String("TopicPolicy"), &TopicPolicyProps{
-//   	Topics: []ITopic{
+//   	Topics: &[]ITopic{
 //   		topic,
 //   	},
 //   })
 //
 //   topicPolicy.Document.AddStatements(iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("sns:Subscribe"),
 //   	},
-//   	Principals: []IPrincipal{
+//   	Principals: &[]IPrincipal{
 //   		iam.NewAnyPrincipal(),
 //   	},
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		topic.topicArn,
 //   	},
 //   }))

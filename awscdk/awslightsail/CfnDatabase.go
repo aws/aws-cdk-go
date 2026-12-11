@@ -33,7 +33,7 @@ import (
 //   	PreferredBackupWindow: jsii.String("preferredBackupWindow"),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
 //   	PubliclyAccessible: jsii.Boolean(false),
-//   	RelationalDatabaseParameters: []interface{}{
+//   	RelationalDatabaseParameters: &[]interface{}{
 //   		&RelationalDatabaseParameterProperty{
 //   			AllowedValues: jsii.String("allowedValues"),
 //   			ApplyMethod: jsii.String("applyMethod"),
@@ -46,7 +46,7 @@ import (
 //   		},
 //   	},
 //   	RotateMasterUserPassword: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

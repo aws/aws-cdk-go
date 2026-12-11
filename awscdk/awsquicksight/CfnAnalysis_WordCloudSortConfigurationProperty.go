@@ -13,7 +13,7 @@ package awsquicksight
 //   		ItemsLimit: jsii.Number(123),
 //   		OtherCategories: jsii.String("otherCategories"),
 //   	},
-//   	CategorySort: []interface{}{
+//   	CategorySort: &[]interface{}{
 //   		&FieldSortOptionsProperty{
 //   			ColumnSort: &ColumnSortProperty{
 //   				Direction: jsii.String("direction"),

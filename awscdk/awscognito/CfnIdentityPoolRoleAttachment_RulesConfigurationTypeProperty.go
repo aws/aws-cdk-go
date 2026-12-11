@@ -9,7 +9,7 @@ package awscognito
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   rulesConfigurationTypeProperty := &RulesConfigurationTypeProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&MappingRuleProperty{
 //   			Claim: jsii.String("claim"),
 //   			MatchType: jsii.String("matchType"),

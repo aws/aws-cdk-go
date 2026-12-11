@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SpotFleet.
-// Experimental.
 type ISpotFleetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SpotFleet resource.
-	// Experimental.
 	SpotFleetRef() *SpotFleetReference
 }
 

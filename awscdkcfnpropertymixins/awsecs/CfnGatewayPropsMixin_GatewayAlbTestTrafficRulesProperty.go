@@ -11,7 +11,7 @@ package awsecs
 //   gatewayAlbTestTrafficRulesProperty := &GatewayAlbTestTrafficRulesProperty{
 //   	Header: &GatewayTestTrafficHeaderProperty{
 //   		Name: jsii.String("name"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

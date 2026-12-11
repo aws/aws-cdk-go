@@ -12,7 +12,7 @@ package awssagemaker
 //   	Strategy: jsii.String("strategy"),
 //
 //   	// the properties below are optional
-//   	AbsoluteBorrowLimits: []interface{}{
+//   	AbsoluteBorrowLimits: &[]interface{}{
 //   		&ComputeQuotaResourceConfigProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //

@@ -23,7 +23,7 @@ import (
 //   	 // optional, default: true if `webhookFilters` were provided, false otherwise
 //   	WebhookTriggersBatchBuild: jsii.Boolean(true),
 //   	 // optional, default is false
-//   	WebhookFilters: []FilterGroup{
+//   	WebhookFilters: &[]FilterGroup{
 //   		codebuild.FilterGroup_InEventOf(codebuild.EventAction_PUSH).AndBranchIs(jsii.String("main")).AndCommitMessageIs(jsii.String("the commit message")),
 //   		codebuild.FilterGroup_*InEventOf(codebuild.EventAction_RELEASED).*AndBranchIs(jsii.String("main")),
 //   	},

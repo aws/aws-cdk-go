@@ -9,16 +9,16 @@ package previewawsecsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   networkBindingDetails := &NetworkBindingDetails{
-//   	BindIp: []*string{
+//   	BindIp: &[]*string{
 //   		jsii.String("bindIp"),
 //   	},
-//   	ContainerPort: []*string{
+//   	ContainerPort: &[]*string{
 //   		jsii.String("containerPort"),
 //   	},
-//   	HostPort: []*string{
+//   	HostPort: &[]*string{
 //   		jsii.String("hostPort"),
 //   	},
-//   	Protocol: []*string{
+//   	Protocol: &[]*string{
 //   		jsii.String("protocol"),
 //   	},
 //   }

@@ -9,13 +9,13 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   kubernetesUserDetails := &KubernetesUserDetails{
-//   	Groups: []*string{
+//   	Groups: &[]*string{
 //   		jsii.String("groups"),
 //   	},
-//   	Uid: []*string{
+//   	Uid: &[]*string{
 //   		jsii.String("uid"),
 //   	},
-//   	Username: []*string{
+//   	Username: &[]*string{
 //   		jsii.String("username"),
 //   	},
 //   }

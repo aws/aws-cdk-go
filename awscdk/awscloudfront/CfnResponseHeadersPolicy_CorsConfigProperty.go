@@ -15,17 +15,17 @@ package awscloudfront
 //   corsConfigProperty := &CorsConfigProperty{
 //   	AccessControlAllowCredentials: jsii.Boolean(false),
 //   	AccessControlAllowHeaders: &AccessControlAllowHeadersProperty{
-//   		Items: []*string{
+//   		Items: &[]*string{
 //   			jsii.String("items"),
 //   		},
 //   	},
 //   	AccessControlAllowMethods: &AccessControlAllowMethodsProperty{
-//   		Items: []*string{
+//   		Items: &[]*string{
 //   			jsii.String("items"),
 //   		},
 //   	},
 //   	AccessControlAllowOrigins: &AccessControlAllowOriginsProperty{
-//   		Items: []*string{
+//   		Items: &[]*string{
 //   			jsii.String("items"),
 //   		},
 //   	},
@@ -33,7 +33,7 @@ package awscloudfront
 //
 //   	// the properties below are optional
 //   	AccessControlExposeHeaders: &AccessControlExposeHeadersProperty{
-//   		Items: []*string{
+//   		Items: &[]*string{
 //   			jsii.String("items"),
 //   		},
 //   	},

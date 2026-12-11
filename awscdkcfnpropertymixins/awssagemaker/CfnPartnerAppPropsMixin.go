@@ -24,7 +24,7 @@ import (
 //
 //   cfnPartnerAppPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnPartnerAppPropsMixin(&CfnPartnerAppMixinProps{
 //   	ApplicationConfig: &PartnerAppConfigProperty{
-//   		AdminUsers: []*string{
+//   		AdminUsers: &[]*string{
 //   			jsii.String("adminUsers"),
 //   		},
 //   		Arguments: map[string]*string{
@@ -42,7 +42,7 @@ import (
 //   		MaintenanceWindowStart: jsii.String("maintenanceWindowStart"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

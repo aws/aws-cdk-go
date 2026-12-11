@@ -34,7 +34,7 @@ package awsec2
 //   	Version: eks.KubernetesVersion_V1_37(),
 //   	Vpc: vpc,
 //   	IpFamily: eks.IpFamily_IP_V6,
-//   	VpcSubnets: []SubnetSelection{
+//   	VpcSubnets: &[]SubnetSelection{
 //   		&SubnetSelection{
 //   			Subnets: vpc.*PublicSubnets,
 //   		},

@@ -27,7 +27,7 @@ import (
 //   			Credentials: &MicrosoftPurviewCredentialsProperty{
 //   				SecretArn: jsii.String("secretArn"),
 //   			},
-//   			LabelActionMappings: []interface{}{
+//   			LabelActionMappings: &[]interface{}{
 //   				&LabelActionMappingProperty{
 //   					Action: jsii.String("action"),
 //   					LabelId: jsii.String("labelId"),
@@ -42,7 +42,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AwsAccountId: jsii.String("awsAccountId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

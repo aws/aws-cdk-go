@@ -24,7 +24,7 @@ import (
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
 //   	OptOutListName: jsii.String("optOutListName"),
 //   	SelfManagedOptOutsEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -36,7 +36,7 @@ import (
 //   	TwoWayMediaS3BucketName: jsii.String("twoWayMediaS3BucketName"),
 //   	TwoWayMediaS3KeyPrefix: jsii.String("twoWayMediaS3KeyPrefix"),
 //   	TwoWayMediaS3Role: jsii.String("twoWayMediaS3Role"),
-//   	TwoWayRcsEventsEnabled: []*string{
+//   	TwoWayRcsEventsEnabled: &[]*string{
 //   		jsii.String("twoWayRcsEventsEnabled"),
 //   	},
 //   })

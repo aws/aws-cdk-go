@@ -25,7 +25,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRegexPatternSet := awscdk.Aws_wafv2.NewCfnRegexPatternSet(this, jsii.String("MyCfnRegexPatternSet"), &CfnRegexPatternSetProps{
-//   	RegularExpressionList: []*string{
+//   	RegularExpressionList: &[]*string{
 //   		jsii.String("regularExpressionList"),
 //   	},
 //   	Scope: jsii.String("scope"),
@@ -33,7 +33,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

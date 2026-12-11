@@ -13,7 +13,7 @@ package awsgreengrass
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   coreDefinitionVersionProperty := &CoreDefinitionVersionProperty{
-//   	Cores: []interface{}{
+//   	Cores: &[]interface{}{
 //   		&CoreProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			Id: jsii.String("id"),

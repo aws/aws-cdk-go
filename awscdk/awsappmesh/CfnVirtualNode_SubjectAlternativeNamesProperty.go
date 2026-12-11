@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   subjectAlternativeNamesProperty := &SubjectAlternativeNamesProperty{
 //   	Match: &SubjectAlternativeNameMatchersProperty{
-//   		Exact: []*string{
+//   		Exact: &[]*string{
 //   			jsii.String("exact"),
 //   		},
 //   	},

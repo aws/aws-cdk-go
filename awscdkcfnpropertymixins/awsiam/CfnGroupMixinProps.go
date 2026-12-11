@@ -12,11 +12,11 @@ package awsiam
 //
 //   cfnGroupMixinProps := &CfnGroupMixinProps{
 //   	GroupName: jsii.String("groupName"),
-//   	ManagedPolicyArns: []interface{}{
+//   	ManagedPolicyArns: &[]interface{}{
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	Path: jsii.String("path"),
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&PolicyProperty{
 //   			PolicyDocument: policyDocument,
 //   			PolicyName: jsii.String("policyName"),

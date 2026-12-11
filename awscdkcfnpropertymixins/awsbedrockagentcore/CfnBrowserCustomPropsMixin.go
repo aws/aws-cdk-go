@@ -28,7 +28,7 @@ import (
 //   	BrowserSigning: &BrowserSigningProperty{
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateLocation: &CertificateLocationProperty{
 //   				SecretArn: jsii.String("secretArn"),
@@ -36,7 +36,7 @@ import (
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	EnterprisePolicies: []interface{}{
+//   	EnterprisePolicies: &[]interface{}{
 //   		&BrowserEnterprisePolicyProperty{
 //   			Location: &S3LocationProperty{
 //   				Bucket: jsii.String("bucket"),
@@ -50,10 +50,10 @@ import (
 //   	NetworkConfiguration: &BrowserNetworkConfigurationProperty{
 //   		NetworkMode: jsii.String("networkMode"),
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},

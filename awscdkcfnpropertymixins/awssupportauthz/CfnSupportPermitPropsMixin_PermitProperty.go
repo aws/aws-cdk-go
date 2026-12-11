@@ -13,12 +13,12 @@ package awssupportauthz
 //
 //   permitProperty := &PermitProperty{
 //   	Actions: &ActionSetProperty{
-//   		Actions: []*string{
+//   		Actions: &[]*string{
 //   			jsii.String("actions"),
 //   		},
 //   		AllActions: allActions,
 //   	},
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			AllowAfter: jsii.String("allowAfter"),
 //   			AllowBefore: jsii.String("allowBefore"),
@@ -26,7 +26,7 @@ package awssupportauthz
 //   	},
 //   	Resources: &ResourceSetProperty{
 //   		AllResourcesInRegion: allResourcesInRegion,
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
 //   	},

@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnResourceGroup := awscdk.Aws_inspector.NewCfnResourceGroup(this, jsii.String("MyCfnResourceGroup"), &CfnResourceGroupProps{
-//   	ResourceGroupTags: []interface{}{
+//   	ResourceGroupTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

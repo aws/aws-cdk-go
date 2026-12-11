@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FHIRDatastore.
-// Experimental.
 type IFHIRDatastoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FHIRDatastore resource.
-	// Experimental.
 	FhirDatastoreRef() *FHIRDatastoreReference
 }
 

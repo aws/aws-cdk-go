@@ -23,14 +23,14 @@ import (
 //   	TimeUnit: jsii.String("timeUnit"),
 //
 //   	// the properties below are optional
-//   	AdditionalArtifacts: []*string{
+//   	AdditionalArtifacts: &[]*string{
 //   		jsii.String("additionalArtifacts"),
 //   	},
-//   	AdditionalSchemaElements: []*string{
+//   	AdditionalSchemaElements: &[]*string{
 //   		jsii.String("additionalSchemaElements"),
 //   	},
 //   	BillingViewArn: jsii.String("billingViewArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

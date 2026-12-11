@@ -12,322 +12,322 @@ package previewawsguarddutyevents
 //   var unusual interface{}
 //
 //   additionalInfo := &AdditionalInfo{
-//   	AdditionalScannedPorts: []interface{}{
+//   	AdditionalScannedPorts: &[]interface{}{
 //   		additionalScannedPorts,
 //   	},
 //   	Anomalies: &Anomalies{
-//   		AnomalousApIs: []*string{
+//   		AnomalousApIs: &[]*string{
 //   			jsii.String("anomalousApIs"),
 //   		},
 //   	},
-//   	ApiCalls: []AdditionalInfoItem{
+//   	ApiCalls: &[]AdditionalInfoItem{
 //   		&AdditionalInfoItem{
-//   			Count: []*string{
+//   			Count: &[]*string{
 //   				jsii.String("count"),
 //   			},
-//   			FirstSeen: []*string{
+//   			FirstSeen: &[]*string{
 //   				jsii.String("firstSeen"),
 //   			},
-//   			LastSeen: []*string{
+//   			LastSeen: &[]*string{
 //   				jsii.String("lastSeen"),
 //   			},
-//   			Name: []*string{
+//   			Name: &[]*string{
 //   				jsii.String("name"),
 //   			},
 //   		},
 //   	},
-//   	Domain: []*string{
+//   	Domain: &[]*string{
 //   		jsii.String("domain"),
 //   	},
-//   	InBytes: []*string{
+//   	InBytes: &[]*string{
 //   		jsii.String("inBytes"),
 //   	},
-//   	LocalPort: []*string{
+//   	LocalPort: &[]*string{
 //   		jsii.String("localPort"),
 //   	},
 //   	NewPolicy: &NewPolicy{
-//   		AllowUsersToChangePassword: []*string{
+//   		AllowUsersToChangePassword: &[]*string{
 //   			jsii.String("allowUsersToChangePassword"),
 //   		},
-//   		HardExpiry: []*string{
+//   		HardExpiry: &[]*string{
 //   			jsii.String("hardExpiry"),
 //   		},
-//   		MaxPasswordAge: []*string{
+//   		MaxPasswordAge: &[]*string{
 //   			jsii.String("maxPasswordAge"),
 //   		},
-//   		MinimumPasswordLength: []*string{
+//   		MinimumPasswordLength: &[]*string{
 //   			jsii.String("minimumPasswordLength"),
 //   		},
-//   		PasswordReusePrevention: []*string{
+//   		PasswordReusePrevention: &[]*string{
 //   			jsii.String("passwordReusePrevention"),
 //   		},
-//   		RequireLowercaseCharacters: []*string{
+//   		RequireLowercaseCharacters: &[]*string{
 //   			jsii.String("requireLowercaseCharacters"),
 //   		},
-//   		RequireNumbers: []*string{
+//   		RequireNumbers: &[]*string{
 //   			jsii.String("requireNumbers"),
 //   		},
-//   		RequireSymbols: []*string{
+//   		RequireSymbols: &[]*string{
 //   			jsii.String("requireSymbols"),
 //   		},
-//   		RequireUppercaseCharacters: []*string{
+//   		RequireUppercaseCharacters: &[]*string{
 //   			jsii.String("requireUppercaseCharacters"),
 //   		},
 //   	},
 //   	OldPolicy: &OldPolicy{
-//   		AllowUsersToChangePassword: []*string{
+//   		AllowUsersToChangePassword: &[]*string{
 //   			jsii.String("allowUsersToChangePassword"),
 //   		},
-//   		HardExpiry: []*string{
+//   		HardExpiry: &[]*string{
 //   			jsii.String("hardExpiry"),
 //   		},
-//   		MaxPasswordAge: []*string{
+//   		MaxPasswordAge: &[]*string{
 //   			jsii.String("maxPasswordAge"),
 //   		},
-//   		MinimumPasswordLength: []*string{
+//   		MinimumPasswordLength: &[]*string{
 //   			jsii.String("minimumPasswordLength"),
 //   		},
-//   		PasswordReusePrevention: []*string{
+//   		PasswordReusePrevention: &[]*string{
 //   			jsii.String("passwordReusePrevention"),
 //   		},
-//   		RequireLowercaseCharacters: []*string{
+//   		RequireLowercaseCharacters: &[]*string{
 //   			jsii.String("requireLowercaseCharacters"),
 //   		},
-//   		RequireNumbers: []*string{
+//   		RequireNumbers: &[]*string{
 //   			jsii.String("requireNumbers"),
 //   		},
-//   		RequireSymbols: []*string{
+//   		RequireSymbols: &[]*string{
 //   			jsii.String("requireSymbols"),
 //   		},
-//   		RequireUppercaseCharacters: []*string{
+//   		RequireUppercaseCharacters: &[]*string{
 //   			jsii.String("requireUppercaseCharacters"),
 //   		},
 //   	},
-//   	OutBytes: []*string{
+//   	OutBytes: &[]*string{
 //   		jsii.String("outBytes"),
 //   	},
-//   	PortsScannedSample: []*f64{
+//   	PortsScannedSample: &[]*f64{
 //   		jsii.Number(123),
 //   	},
 //   	ProfiledBehavior: &ProfiledBehavior{
-//   		FrequentProfiledApIsAccountProfiling: []*string{
+//   		FrequentProfiledApIsAccountProfiling: &[]*string{
 //   			jsii.String("frequentProfiledApIsAccountProfiling"),
 //   		},
-//   		FrequentProfiledApIsUserIdentityProfiling: []*string{
+//   		FrequentProfiledApIsUserIdentityProfiling: &[]*string{
 //   			jsii.String("frequentProfiledApIsUserIdentityProfiling"),
 //   		},
-//   		FrequentProfiledAsNsAccountProfiling: []*string{
+//   		FrequentProfiledAsNsAccountProfiling: &[]*string{
 //   			jsii.String("frequentProfiledAsNsAccountProfiling"),
 //   		},
-//   		FrequentProfiledAsNsBucketProfiling: []*string{
+//   		FrequentProfiledAsNsBucketProfiling: &[]*string{
 //   			jsii.String("frequentProfiledAsNsBucketProfiling"),
 //   		},
-//   		FrequentProfiledAsNsUserIdentityProfiling: []*string{
+//   		FrequentProfiledAsNsUserIdentityProfiling: &[]*string{
 //   			jsii.String("frequentProfiledAsNsUserIdentityProfiling"),
 //   		},
-//   		FrequentProfiledBucketsAccountProfiling: []*string{
+//   		FrequentProfiledBucketsAccountProfiling: &[]*string{
 //   			jsii.String("frequentProfiledBucketsAccountProfiling"),
 //   		},
-//   		FrequentProfiledBucketsUserIdentityProfiling: []*string{
+//   		FrequentProfiledBucketsUserIdentityProfiling: &[]*string{
 //   			jsii.String("frequentProfiledBucketsUserIdentityProfiling"),
 //   		},
-//   		FrequentProfiledUserAgentsAccountProfiling: []*string{
+//   		FrequentProfiledUserAgentsAccountProfiling: &[]*string{
 //   			jsii.String("frequentProfiledUserAgentsAccountProfiling"),
 //   		},
-//   		FrequentProfiledUserAgentsUserIdentityProfiling: []*string{
+//   		FrequentProfiledUserAgentsUserIdentityProfiling: &[]*string{
 //   			jsii.String("frequentProfiledUserAgentsUserIdentityProfiling"),
 //   		},
-//   		FrequentProfiledUserNamesAccountProfiling: []*string{
+//   		FrequentProfiledUserNamesAccountProfiling: &[]*string{
 //   			jsii.String("frequentProfiledUserNamesAccountProfiling"),
 //   		},
-//   		FrequentProfiledUserNamesBucketProfiling: []*string{
+//   		FrequentProfiledUserNamesBucketProfiling: &[]*string{
 //   			jsii.String("frequentProfiledUserNamesBucketProfiling"),
 //   		},
-//   		FrequentProfiledUserTypesAccountProfiling: []*string{
+//   		FrequentProfiledUserTypesAccountProfiling: &[]*string{
 //   			jsii.String("frequentProfiledUserTypesAccountProfiling"),
 //   		},
-//   		InfrequentProfiledApIsAccountProfiling: []*string{
+//   		InfrequentProfiledApIsAccountProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledApIsAccountProfiling"),
 //   		},
-//   		InfrequentProfiledApIsUserIdentityProfiling: []*string{
+//   		InfrequentProfiledApIsUserIdentityProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledApIsUserIdentityProfiling"),
 //   		},
-//   		InfrequentProfiledAsNsAccountProfiling: []*string{
+//   		InfrequentProfiledAsNsAccountProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledAsNsAccountProfiling"),
 //   		},
-//   		InfrequentProfiledAsNsBucketProfiling: []*string{
+//   		InfrequentProfiledAsNsBucketProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledAsNsBucketProfiling"),
 //   		},
-//   		InfrequentProfiledAsNsUserIdentityProfiling: []*string{
+//   		InfrequentProfiledAsNsUserIdentityProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledAsNsUserIdentityProfiling"),
 //   		},
-//   		InfrequentProfiledBucketsAccountProfiling: []*string{
+//   		InfrequentProfiledBucketsAccountProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledBucketsAccountProfiling"),
 //   		},
-//   		InfrequentProfiledBucketsUserIdentityProfiling: []*string{
+//   		InfrequentProfiledBucketsUserIdentityProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledBucketsUserIdentityProfiling"),
 //   		},
-//   		InfrequentProfiledUserAgentsAccountProfiling: []*string{
+//   		InfrequentProfiledUserAgentsAccountProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledUserAgentsAccountProfiling"),
 //   		},
-//   		InfrequentProfiledUserAgentsUserIdentityProfiling: []*string{
+//   		InfrequentProfiledUserAgentsUserIdentityProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledUserAgentsUserIdentityProfiling"),
 //   		},
-//   		InfrequentProfiledUserNamesAccountProfiling: []*string{
+//   		InfrequentProfiledUserNamesAccountProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledUserNamesAccountProfiling"),
 //   		},
-//   		InfrequentProfiledUserNamesBucketProfiling: []*string{
+//   		InfrequentProfiledUserNamesBucketProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledUserNamesBucketProfiling"),
 //   		},
-//   		InfrequentProfiledUserTypesAccountProfiling: []*string{
+//   		InfrequentProfiledUserTypesAccountProfiling: &[]*string{
 //   			jsii.String("infrequentProfiledUserTypesAccountProfiling"),
 //   		},
-//   		NumberOfHistoricalDailyAvgApIsBucketProfiling: []*string{
+//   		NumberOfHistoricalDailyAvgApIsBucketProfiling: &[]*string{
 //   			jsii.String("numberOfHistoricalDailyAvgApIsBucketProfiling"),
 //   		},
-//   		NumberOfHistoricalDailyAvgApIsBucketUserIdentityProfiling: []*string{
+//   		NumberOfHistoricalDailyAvgApIsBucketUserIdentityProfiling: &[]*string{
 //   			jsii.String("numberOfHistoricalDailyAvgApIsBucketUserIdentityProfiling"),
 //   		},
-//   		NumberOfHistoricalDailyAvgApIsUserIdentityProfiling: []*string{
+//   		NumberOfHistoricalDailyAvgApIsUserIdentityProfiling: &[]*string{
 //   			jsii.String("numberOfHistoricalDailyAvgApIsUserIdentityProfiling"),
 //   		},
-//   		NumberOfHistoricalDailyMaxApIsBucketProfiling: []*string{
+//   		NumberOfHistoricalDailyMaxApIsBucketProfiling: &[]*string{
 //   			jsii.String("numberOfHistoricalDailyMaxApIsBucketProfiling"),
 //   		},
-//   		NumberOfHistoricalDailyMaxApIsBucketUserIdentityProfiling: []*string{
+//   		NumberOfHistoricalDailyMaxApIsBucketUserIdentityProfiling: &[]*string{
 //   			jsii.String("numberOfHistoricalDailyMaxApIsBucketUserIdentityProfiling"),
 //   		},
-//   		NumberOfHistoricalDailyMaxApIsUserIdentityProfiling: []*string{
+//   		NumberOfHistoricalDailyMaxApIsUserIdentityProfiling: &[]*string{
 //   			jsii.String("numberOfHistoricalDailyMaxApIsUserIdentityProfiling"),
 //   		},
-//   		RareProfiledApIsAccountProfiling: []*string{
+//   		RareProfiledApIsAccountProfiling: &[]*string{
 //   			jsii.String("rareProfiledApIsAccountProfiling"),
 //   		},
-//   		RareProfiledApIsUserIdentityProfiling: []*string{
+//   		RareProfiledApIsUserIdentityProfiling: &[]*string{
 //   			jsii.String("rareProfiledApIsUserIdentityProfiling"),
 //   		},
-//   		RareProfiledAsNsAccountProfiling: []*string{
+//   		RareProfiledAsNsAccountProfiling: &[]*string{
 //   			jsii.String("rareProfiledAsNsAccountProfiling"),
 //   		},
-//   		RareProfiledAsNsBucketProfiling: []*string{
+//   		RareProfiledAsNsBucketProfiling: &[]*string{
 //   			jsii.String("rareProfiledAsNsBucketProfiling"),
 //   		},
-//   		RareProfiledAsNsUserIdentityProfiling: []*string{
+//   		RareProfiledAsNsUserIdentityProfiling: &[]*string{
 //   			jsii.String("rareProfiledAsNsUserIdentityProfiling"),
 //   		},
-//   		RareProfiledBucketsAccountProfiling: []*string{
+//   		RareProfiledBucketsAccountProfiling: &[]*string{
 //   			jsii.String("rareProfiledBucketsAccountProfiling"),
 //   		},
-//   		RareProfiledBucketsUserIdentityProfiling: []*string{
+//   		RareProfiledBucketsUserIdentityProfiling: &[]*string{
 //   			jsii.String("rareProfiledBucketsUserIdentityProfiling"),
 //   		},
-//   		RareProfiledUserAgentsAccountProfiling: []*string{
+//   		RareProfiledUserAgentsAccountProfiling: &[]*string{
 //   			jsii.String("rareProfiledUserAgentsAccountProfiling"),
 //   		},
-//   		RareProfiledUserAgentsUserIdentityProfiling: []*string{
+//   		RareProfiledUserAgentsUserIdentityProfiling: &[]*string{
 //   			jsii.String("rareProfiledUserAgentsUserIdentityProfiling"),
 //   		},
-//   		RareProfiledUserNamesAccountProfiling: []*string{
+//   		RareProfiledUserNamesAccountProfiling: &[]*string{
 //   			jsii.String("rareProfiledUserNamesAccountProfiling"),
 //   		},
-//   		RareProfiledUserNamesBucketProfiling: []*string{
+//   		RareProfiledUserNamesBucketProfiling: &[]*string{
 //   			jsii.String("rareProfiledUserNamesBucketProfiling"),
 //   		},
-//   		RareProfiledUserTypesAccountProfiling: []*string{
+//   		RareProfiledUserTypesAccountProfiling: &[]*string{
 //   			jsii.String("rareProfiledUserTypesAccountProfiling"),
 //   		},
 //   	},
-//   	RecentCredentials: []AdditionalInfoItem1{
+//   	RecentCredentials: &[]AdditionalInfoItem1{
 //   		&AdditionalInfoItem1{
-//   			AccessKeyId: []*string{
+//   			AccessKeyId: &[]*string{
 //   				jsii.String("accessKeyId"),
 //   			},
-//   			IpAddressV4: []*string{
+//   			IpAddressV4: &[]*string{
 //   				jsii.String("ipAddressV4"),
 //   			},
-//   			PrincipalId: []*string{
+//   			PrincipalId: &[]*string{
 //   				jsii.String("principalId"),
 //   			},
 //   		},
 //   	},
-//   	Sample: []*string{
+//   	Sample: &[]*string{
 //   		jsii.String("sample"),
 //   	},
-//   	ScannedPort: []*string{
+//   	ScannedPort: &[]*string{
 //   		jsii.String("scannedPort"),
 //   	},
-//   	ThreatListName: []*string{
+//   	ThreatListName: &[]*string{
 //   		jsii.String("threatListName"),
 //   	},
-//   	ThreatName: []*string{
+//   	ThreatName: &[]*string{
 //   		jsii.String("threatName"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   	Unusual: unusual,
 //   	UnusualBehavior: &UnusualBehavior{
-//   		IsUnusualUserIdentity: []*string{
+//   		IsUnusualUserIdentity: &[]*string{
 //   			jsii.String("isUnusualUserIdentity"),
 //   		},
-//   		NumberOfPast24HoursApIsBucketProfiling: []*string{
+//   		NumberOfPast24HoursApIsBucketProfiling: &[]*string{
 //   			jsii.String("numberOfPast24HoursApIsBucketProfiling"),
 //   		},
-//   		NumberOfPast24HoursApIsBucketUserIdentityProfiling: []*string{
+//   		NumberOfPast24HoursApIsBucketUserIdentityProfiling: &[]*string{
 //   			jsii.String("numberOfPast24HoursApIsBucketUserIdentityProfiling"),
 //   		},
-//   		NumberOfPast24HoursApIsUserIdentityProfiling: []*string{
+//   		NumberOfPast24HoursApIsUserIdentityProfiling: &[]*string{
 //   			jsii.String("numberOfPast24HoursApIsUserIdentityProfiling"),
 //   		},
-//   		UnusualApIsAccountProfiling: []*string{
+//   		UnusualApIsAccountProfiling: &[]*string{
 //   			jsii.String("unusualApIsAccountProfiling"),
 //   		},
-//   		UnusualApIsUserIdentityProfiling: []*string{
+//   		UnusualApIsUserIdentityProfiling: &[]*string{
 //   			jsii.String("unusualApIsUserIdentityProfiling"),
 //   		},
-//   		UnusualAsNsAccountProfiling: []*string{
+//   		UnusualAsNsAccountProfiling: &[]*string{
 //   			jsii.String("unusualAsNsAccountProfiling"),
 //   		},
-//   		UnusualAsNsBucketProfiling: []*string{
+//   		UnusualAsNsBucketProfiling: &[]*string{
 //   			jsii.String("unusualAsNsBucketProfiling"),
 //   		},
-//   		UnusualAsNsUserIdentityProfiling: []*string{
+//   		UnusualAsNsUserIdentityProfiling: &[]*string{
 //   			jsii.String("unusualAsNsUserIdentityProfiling"),
 //   		},
-//   		UnusualBucketsAccountProfiling: []*string{
+//   		UnusualBucketsAccountProfiling: &[]*string{
 //   			jsii.String("unusualBucketsAccountProfiling"),
 //   		},
-//   		UnusualBucketsUserIdentityProfiling: []*string{
+//   		UnusualBucketsUserIdentityProfiling: &[]*string{
 //   			jsii.String("unusualBucketsUserIdentityProfiling"),
 //   		},
-//   		UnusualUserAgentsAccountProfiling: []*string{
+//   		UnusualUserAgentsAccountProfiling: &[]*string{
 //   			jsii.String("unusualUserAgentsAccountProfiling"),
 //   		},
-//   		UnusualUserAgentsUserIdentityProfiling: []*string{
+//   		UnusualUserAgentsUserIdentityProfiling: &[]*string{
 //   			jsii.String("unusualUserAgentsUserIdentityProfiling"),
 //   		},
-//   		UnusualUserNamesAccountProfiling: []*string{
+//   		UnusualUserNamesAccountProfiling: &[]*string{
 //   			jsii.String("unusualUserNamesAccountProfiling"),
 //   		},
-//   		UnusualUserNamesBucketProfiling: []*string{
+//   		UnusualUserNamesBucketProfiling: &[]*string{
 //   			jsii.String("unusualUserNamesBucketProfiling"),
 //   		},
-//   		UnusualUserTypesAccountProfiling: []*string{
+//   		UnusualUserTypesAccountProfiling: &[]*string{
 //   			jsii.String("unusualUserTypesAccountProfiling"),
 //   		},
 //   	},
-//   	UnusualProtocol: []*string{
+//   	UnusualProtocol: &[]*string{
 //   		jsii.String("unusualProtocol"),
 //   	},
 //   	UserAgent: &UserAgent{
-//   		FullUserAgent: []*string{
+//   		FullUserAgent: &[]*string{
 //   			jsii.String("fullUserAgent"),
 //   		},
-//   		UserAgentCategory: []*string{
+//   		UserAgentCategory: &[]*string{
 //   			jsii.String("userAgentCategory"),
 //   		},
 //   	},
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

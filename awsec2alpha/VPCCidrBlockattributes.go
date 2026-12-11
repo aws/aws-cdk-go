@@ -13,7 +13,7 @@ package awsec2alpha
 //   	CidrBlock: jsii.String("cidrBlock"),
 //   	CidrBlockName: jsii.String("cidrBlockName"),
 //   	Ipv4IpamPoolId: jsii.String("ipv4IpamPoolId"),
-//   	Ipv4IpamProvisionedCidrs: []*string{
+//   	Ipv4IpamProvisionedCidrs: &[]*string{
 //   		jsii.String("ipv4IpamProvisionedCidrs"),
 //   	},
 //   	Ipv4NetmaskLength: jsii.Number(123),

@@ -17,7 +17,7 @@ import (
 //   	ArchiveName: jsii.String("MyCustomEventBusArchive"),
 //   	Description: jsii.String("MyCustomerEventBus Archive"),
 //   	EventPattern: &EventPattern{
-//   		Account: []*string{
+//   		Account: &[]*string{
 //   			awscdk.*stack_Of(this).Account,
 //   		},
 //   	},

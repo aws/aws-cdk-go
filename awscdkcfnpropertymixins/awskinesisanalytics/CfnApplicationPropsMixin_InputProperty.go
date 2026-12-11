@@ -21,7 +21,7 @@ package awskinesisanalytics
 //   		},
 //   	},
 //   	InputSchema: &InputSchemaProperty{
-//   		RecordColumns: []interface{}{
+//   		RecordColumns: &[]interface{}{
 //   			&RecordColumnProperty{
 //   				Mapping: jsii.String("mapping"),
 //   				Name: jsii.String("name"),

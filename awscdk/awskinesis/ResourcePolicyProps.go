@@ -16,15 +16,15 @@ import (
 //   // create a custom policy document
 //   policyDocument := iam.NewPolicyDocument(&PolicyDocumentProps{
 //   	AssignSids: jsii.Boolean(true),
-//   	Statements: []PolicyStatement{
+//   	Statements: &[]PolicyStatement{
 //   		iam.NewPolicyStatement(&PolicyStatementProps{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("kinesis:GetRecords"),
 //   			},
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				stream.streamArn,
 //   			},
-//   			Principals: []IPrincipal{
+//   			Principals: &[]IPrincipal{
 //   				iam.NewAnyPrincipal(),
 //   			},
 //   		}),
@@ -32,13 +32,11 @@ import (
 //   })
 //
 //   // create a stream resource policy manually
-//   // create a stream resource policy manually
 //   kinesis.NewResourcePolicy(this, jsii.String("ResourcePolicy"), &ResourcePolicyProps{
 //   	Stream: Stream,
 //   	PolicyDocument: PolicyDocument,
 //   })
 //
-//   // create a stream consumer resource policy manually
 //   // create a stream consumer resource policy manually
 //   kinesis.NewResourcePolicy(this, jsii.String("ResourcePolicy"), &ResourcePolicyProps{
 //   	StreamConsumer: StreamConsumer,

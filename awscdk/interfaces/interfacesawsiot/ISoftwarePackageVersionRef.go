@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SoftwarePackageVersion.
-// Experimental.
 type ISoftwarePackageVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SoftwarePackageVersion resource.
-	// Experimental.
 	SoftwarePackageVersionRef() *SoftwarePackageVersionReference
 }
 

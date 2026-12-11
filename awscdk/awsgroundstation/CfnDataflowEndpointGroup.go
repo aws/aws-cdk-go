@@ -23,7 +23,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnDataflowEndpointGroup := awscdk.Aws_groundstation.NewCfnDataflowEndpointGroup(this, jsii.String("MyCfnDataflowEndpointGroup"), &CfnDataflowEndpointGroupProps{
-//   	EndpointDetails: []interface{}{
+//   	EndpointDetails: &[]interface{}{
 //   		&EndpointDetailsProperty{
 //   			AwsGroundStationAgentEndpoint: &AwsGroundStationAgentEndpointProperty{
 //   				AgentStatus: jsii.String("agentStatus"),
@@ -57,10 +57,10 @@ import (
 //   			},
 //   			SecurityDetails: &SecurityDetailsProperty{
 //   				RoleArn: jsii.String("roleArn"),
-//   				SecurityGroupIds: []*string{
+//   				SecurityGroupIds: &[]*string{
 //   					jsii.String("securityGroupIds"),
 //   				},
-//   				SubnetIds: []*string{
+//   				SubnetIds: &[]*string{
 //   					jsii.String("subnetIds"),
 //   				},
 //   			},
@@ -70,7 +70,7 @@ import (
 //   	// the properties below are optional
 //   	ContactPostPassDurationSeconds: jsii.Number(123),
 //   	ContactPrePassDurationSeconds: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

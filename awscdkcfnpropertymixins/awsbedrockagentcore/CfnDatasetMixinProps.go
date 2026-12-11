@@ -20,7 +20,7 @@ import (
 //   	SchemaType: jsii.String("schemaType"),
 //   	Source: &DataSourceTypeProperty{
 //   		InlineExamples: &InlineExamplesSourceProperty{
-//   			Examples: []interface{}{
+//   			Examples: &[]interface{}{
 //   				examples,
 //   			},
 //   		},
@@ -28,7 +28,7 @@ import (
 //   			S3Uri: jsii.String("s3Uri"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -53,11 +53,12 @@ type CfnDatasetMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-dataset.html#cfn-bedrockagentcore-dataset-kmskeyarn
 	//
 	KmsKeyArn *string `field:"optional" json:"kmsKeyArn" yaml:"kmsKeyArn"`
-	// Versioned schema type governing the structure of examples.
+	// Deprecated.
 	//
-	// Immutable after creation.
+	// This property is ignored by the service; whether an example is predefined or simulated is inferred from its fields. Versioned schema type governing the structure of examples.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-dataset.html#cfn-bedrockagentcore-dataset-schematype
 	//
+	// Deprecated: this property has been deprecated.
 	SchemaType *string `field:"optional" json:"schemaType" yaml:"schemaType"`
 	// Source of initial examples.
 	//

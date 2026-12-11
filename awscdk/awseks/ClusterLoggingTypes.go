@@ -10,7 +10,7 @@ package awseks
 //   cluster := eks.NewCluster(this, jsii.String("Cluster"), &ClusterProps{
 //   	// ...
 //   	Version: eks.KubernetesVersion_V1_37(),
-//   	ClusterLogging: []ClusterLoggingTypes{
+//   	ClusterLogging: &[]ClusterLoggingTypes{
 //   		eks.ClusterLoggingTypes_API,
 //   		eks.ClusterLoggingTypes_AUTHENTICATOR,
 //   		eks.ClusterLoggingTypes_SCHEDULER,

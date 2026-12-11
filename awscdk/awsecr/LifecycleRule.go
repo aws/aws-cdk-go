@@ -10,7 +10,7 @@ import (
 //   var repository Repository
 //
 //   repository.AddLifecycleRule(&LifecycleRule{
-//   	TagPrefixList: []*string{
+//   	TagPrefixList: &[]*string{
 //   		jsii.String("prod"),
 //   	},
 //   	MaxImageCount: jsii.Number(9999),

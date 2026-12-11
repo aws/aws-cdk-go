@@ -19,7 +19,7 @@ import (
 //
 //   topicRule := iot.NewTopicRule(this, jsii.String("TopicRule"), &TopicRuleProps{
 //   	Sql: iot.IotSql_FromStringAsVer20160323(jsii.String("SELECT * FROM 'device/+/data'")),
-//   	Actions: []IAction{
+//   	Actions: &[]IAction{
 //   		actions.NewDynamoDBv2PutItemAction(table),
 //   	},
 //   })

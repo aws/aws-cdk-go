@@ -12,67 +12,67 @@ package awslex
 //   	Expression: jsii.String("expression"),
 //   	SlotSpecifications: map[string]interface{}{
 //   		"slotSpecificationsKey": &SpecificationsProperty{
-//   			"valueElicitationSetting": &SubSlotValueElicitationSettingProperty{
-//   				"defaultValueSpecification": &SlotDefaultValueSpecificationProperty{
-//   					"defaultValueList": []interface{}{
+//   			ValueElicitationSetting: &SubSlotValueElicitationSettingProperty{
+//   				DefaultValueSpecification: &SlotDefaultValueSpecificationProperty{
+//   					DefaultValueList: &[]interface{}{
 //   						&SlotDefaultValueProperty{
-//   							"defaultValue": jsii.String("defaultValue"),
+//   							DefaultValue: jsii.String("defaultValue"),
 //   						},
 //   					},
 //   				},
-//   				"promptSpecification": &PromptSpecificationProperty{
-//   					"maxRetries": jsii.Number(123),
-//   					"messageGroupsList": []interface{}{
+//   				PromptSpecification: &PromptSpecificationProperty{
+//   					MaxRetries: jsii.Number(123),
+//   					MessageGroupsList: &[]interface{}{
 //   						&MessageGroupProperty{
-//   							"message": &MessageProperty{
-//   								"customPayload": &CustomPayloadProperty{
-//   									"value": jsii.String("value"),
+//   							Message: &MessageProperty{
+//   								CustomPayload: &CustomPayloadProperty{
+//   									Value: jsii.String("value"),
 //   								},
-//   								"imageResponseCard": &ImageResponseCardProperty{
-//   									"title": jsii.String("title"),
+//   								ImageResponseCard: &ImageResponseCardProperty{
+//   									Title: jsii.String("title"),
 //
 //   									// the properties below are optional
-//   									"buttons": []interface{}{
+//   									Buttons: &[]interface{}{
 //   										&ButtonProperty{
-//   											"text": jsii.String("text"),
-//   											"value": jsii.String("value"),
+//   											Text: jsii.String("text"),
+//   											Value: jsii.String("value"),
 //   										},
 //   									},
-//   									"imageUrl": jsii.String("imageUrl"),
-//   									"subtitle": jsii.String("subtitle"),
+//   									ImageUrl: jsii.String("imageUrl"),
+//   									Subtitle: jsii.String("subtitle"),
 //   								},
-//   								"plainTextMessage": &PlainTextMessageProperty{
-//   									"value": jsii.String("value"),
+//   								PlainTextMessage: &PlainTextMessageProperty{
+//   									Value: jsii.String("value"),
 //   								},
-//   								"ssmlMessage": &SSMLMessageProperty{
-//   									"value": jsii.String("value"),
+//   								SsmlMessage: &SSMLMessageProperty{
+//   									Value: jsii.String("value"),
 //   								},
 //   							},
 //
 //   							// the properties below are optional
-//   							"variations": []interface{}{
+//   							Variations: &[]interface{}{
 //   								&MessageProperty{
-//   									"customPayload": &CustomPayloadProperty{
-//   										"value": jsii.String("value"),
+//   									CustomPayload: &CustomPayloadProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"imageResponseCard": &ImageResponseCardProperty{
-//   										"title": jsii.String("title"),
+//   									ImageResponseCard: &ImageResponseCardProperty{
+//   										Title: jsii.String("title"),
 //
 //   										// the properties below are optional
-//   										"buttons": []interface{}{
+//   										Buttons: &[]interface{}{
 //   											&ButtonProperty{
-//   												"text": jsii.String("text"),
-//   												"value": jsii.String("value"),
+//   												Text: jsii.String("text"),
+//   												Value: jsii.String("value"),
 //   											},
 //   										},
-//   										"imageUrl": jsii.String("imageUrl"),
-//   										"subtitle": jsii.String("subtitle"),
+//   										ImageUrl: jsii.String("imageUrl"),
+//   										Subtitle: jsii.String("subtitle"),
 //   									},
-//   									"plainTextMessage": &PlainTextMessageProperty{
-//   										"value": jsii.String("value"),
+//   									PlainTextMessage: &PlainTextMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"ssmlMessage": &SSMLMessageProperty{
-//   										"value": jsii.String("value"),
+//   									SsmlMessage: &SSMLMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
 //   								},
 //   							},
@@ -80,96 +80,96 @@ package awslex
 //   					},
 //
 //   					// the properties below are optional
-//   					"allowInterrupt": jsii.Boolean(false),
-//   					"messageSelectionStrategy": jsii.String("messageSelectionStrategy"),
-//   					"promptAttemptsSpecification": map[string]interface{}{
+//   					AllowInterrupt: jsii.Boolean(false),
+//   					MessageSelectionStrategy: jsii.String("messageSelectionStrategy"),
+//   					PromptAttemptsSpecification: map[string]interface{}{
 //   						"promptAttemptsSpecificationKey": &PromptAttemptSpecificationProperty{
-//   							"allowedInputTypes": &AllowedInputTypesProperty{
-//   								"allowAudioInput": jsii.Boolean(false),
-//   								"allowDtmfInput": jsii.Boolean(false),
+//   							AllowedInputTypes: &AllowedInputTypesProperty{
+//   								AllowAudioInput: jsii.Boolean(false),
+//   								AllowDtmfInput: jsii.Boolean(false),
 //   							},
 //
 //   							// the properties below are optional
-//   							"allowInterrupt": jsii.Boolean(false),
-//   							"audioAndDtmfInputSpecification": &AudioAndDTMFInputSpecificationProperty{
-//   								"startTimeoutMs": jsii.Number(123),
+//   							AllowInterrupt: jsii.Boolean(false),
+//   							AudioAndDtmfInputSpecification: &AudioAndDTMFInputSpecificationProperty{
+//   								StartTimeoutMs: jsii.Number(123),
 //
 //   								// the properties below are optional
-//   								"audioSpecification": &AudioSpecificationProperty{
-//   									"endTimeoutMs": jsii.Number(123),
-//   									"maxLengthMs": jsii.Number(123),
+//   								AudioSpecification: &AudioSpecificationProperty{
+//   									EndTimeoutMs: jsii.Number(123),
+//   									MaxLengthMs: jsii.Number(123),
 //   								},
-//   								"dtmfSpecification": &DTMFSpecificationProperty{
-//   									"deletionCharacter": jsii.String("deletionCharacter"),
-//   									"endCharacter": jsii.String("endCharacter"),
-//   									"endTimeoutMs": jsii.Number(123),
-//   									"maxLength": jsii.Number(123),
+//   								DtmfSpecification: &DTMFSpecificationProperty{
+//   									DeletionCharacter: jsii.String("deletionCharacter"),
+//   									EndCharacter: jsii.String("endCharacter"),
+//   									EndTimeoutMs: jsii.Number(123),
+//   									MaxLength: jsii.Number(123),
 //   								},
 //   							},
-//   							"textInputSpecification": &TextInputSpecificationProperty{
-//   								"startTimeoutMs": jsii.Number(123),
+//   							TextInputSpecification: &TextInputSpecificationProperty{
+//   								StartTimeoutMs: jsii.Number(123),
 //   							},
 //   						},
 //   					},
 //   				},
-//   				"sampleUtterances": []interface{}{
+//   				SampleUtterances: &[]interface{}{
 //   					&SampleUtteranceProperty{
-//   						"utterance": jsii.String("utterance"),
+//   						Utterance: jsii.String("utterance"),
 //   					},
 //   				},
-//   				"waitAndContinueSpecification": &WaitAndContinueSpecificationProperty{
-//   					"continueResponse": &ResponseSpecificationProperty{
-//   						"messageGroupsList": []interface{}{
+//   				WaitAndContinueSpecification: &WaitAndContinueSpecificationProperty{
+//   					ContinueResponse: &ResponseSpecificationProperty{
+//   						MessageGroupsList: &[]interface{}{
 //   							&MessageGroupProperty{
-//   								"message": &MessageProperty{
-//   									"customPayload": &CustomPayloadProperty{
-//   										"value": jsii.String("value"),
+//   								Message: &MessageProperty{
+//   									CustomPayload: &CustomPayloadProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"imageResponseCard": &ImageResponseCardProperty{
-//   										"title": jsii.String("title"),
+//   									ImageResponseCard: &ImageResponseCardProperty{
+//   										Title: jsii.String("title"),
 //
 //   										// the properties below are optional
-//   										"buttons": []interface{}{
+//   										Buttons: &[]interface{}{
 //   											&ButtonProperty{
-//   												"text": jsii.String("text"),
-//   												"value": jsii.String("value"),
+//   												Text: jsii.String("text"),
+//   												Value: jsii.String("value"),
 //   											},
 //   										},
-//   										"imageUrl": jsii.String("imageUrl"),
-//   										"subtitle": jsii.String("subtitle"),
+//   										ImageUrl: jsii.String("imageUrl"),
+//   										Subtitle: jsii.String("subtitle"),
 //   									},
-//   									"plainTextMessage": &PlainTextMessageProperty{
-//   										"value": jsii.String("value"),
+//   									PlainTextMessage: &PlainTextMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"ssmlMessage": &SSMLMessageProperty{
-//   										"value": jsii.String("value"),
+//   									SsmlMessage: &SSMLMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
 //   								},
 //
 //   								// the properties below are optional
-//   								"variations": []interface{}{
+//   								Variations: &[]interface{}{
 //   									&MessageProperty{
-//   										"customPayload": &CustomPayloadProperty{
-//   											"value": jsii.String("value"),
+//   										CustomPayload: &CustomPayloadProperty{
+//   											Value: jsii.String("value"),
 //   										},
-//   										"imageResponseCard": &ImageResponseCardProperty{
-//   											"title": jsii.String("title"),
+//   										ImageResponseCard: &ImageResponseCardProperty{
+//   											Title: jsii.String("title"),
 //
 //   											// the properties below are optional
-//   											"buttons": []interface{}{
+//   											Buttons: &[]interface{}{
 //   												&ButtonProperty{
-//   													"text": jsii.String("text"),
-//   													"value": jsii.String("value"),
+//   													Text: jsii.String("text"),
+//   													Value: jsii.String("value"),
 //   												},
 //   											},
-//   											"imageUrl": jsii.String("imageUrl"),
-//   											"subtitle": jsii.String("subtitle"),
+//   											ImageUrl: jsii.String("imageUrl"),
+//   											Subtitle: jsii.String("subtitle"),
 //   										},
-//   										"plainTextMessage": &PlainTextMessageProperty{
-//   											"value": jsii.String("value"),
+//   										PlainTextMessage: &PlainTextMessageProperty{
+//   											Value: jsii.String("value"),
 //   										},
-//   										"ssmlMessage": &SSMLMessageProperty{
-//   											"value": jsii.String("value"),
+//   										SsmlMessage: &SSMLMessageProperty{
+//   											Value: jsii.String("value"),
 //   										},
 //   									},
 //   								},
@@ -177,124 +177,124 @@ package awslex
 //   						},
 //
 //   						// the properties below are optional
-//   						"allowInterrupt": jsii.Boolean(false),
+//   						AllowInterrupt: jsii.Boolean(false),
 //   					},
-//   					"isActive": jsii.Boolean(false),
-//   					"stillWaitingResponse": &StillWaitingResponseSpecificationProperty{
-//   						"frequencyInSeconds": jsii.Number(123),
-//   						"messageGroupsList": []interface{}{
+//   					IsActive: jsii.Boolean(false),
+//   					StillWaitingResponse: &StillWaitingResponseSpecificationProperty{
+//   						FrequencyInSeconds: jsii.Number(123),
+//   						MessageGroupsList: &[]interface{}{
 //   							&MessageGroupProperty{
-//   								"message": &MessageProperty{
-//   									"customPayload": &CustomPayloadProperty{
-//   										"value": jsii.String("value"),
+//   								Message: &MessageProperty{
+//   									CustomPayload: &CustomPayloadProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"imageResponseCard": &ImageResponseCardProperty{
-//   										"title": jsii.String("title"),
+//   									ImageResponseCard: &ImageResponseCardProperty{
+//   										Title: jsii.String("title"),
 //
 //   										// the properties below are optional
-//   										"buttons": []interface{}{
+//   										Buttons: &[]interface{}{
 //   											&ButtonProperty{
-//   												"text": jsii.String("text"),
-//   												"value": jsii.String("value"),
+//   												Text: jsii.String("text"),
+//   												Value: jsii.String("value"),
 //   											},
 //   										},
-//   										"imageUrl": jsii.String("imageUrl"),
-//   										"subtitle": jsii.String("subtitle"),
+//   										ImageUrl: jsii.String("imageUrl"),
+//   										Subtitle: jsii.String("subtitle"),
 //   									},
-//   									"plainTextMessage": &PlainTextMessageProperty{
-//   										"value": jsii.String("value"),
+//   									PlainTextMessage: &PlainTextMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"ssmlMessage": &SSMLMessageProperty{
-//   										"value": jsii.String("value"),
+//   									SsmlMessage: &SSMLMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
 //   								},
 //
 //   								// the properties below are optional
-//   								"variations": []interface{}{
+//   								Variations: &[]interface{}{
 //   									&MessageProperty{
-//   										"customPayload": &CustomPayloadProperty{
-//   											"value": jsii.String("value"),
+//   										CustomPayload: &CustomPayloadProperty{
+//   											Value: jsii.String("value"),
 //   										},
-//   										"imageResponseCard": &ImageResponseCardProperty{
-//   											"title": jsii.String("title"),
+//   										ImageResponseCard: &ImageResponseCardProperty{
+//   											Title: jsii.String("title"),
 //
 //   											// the properties below are optional
-//   											"buttons": []interface{}{
+//   											Buttons: &[]interface{}{
 //   												&ButtonProperty{
-//   													"text": jsii.String("text"),
-//   													"value": jsii.String("value"),
+//   													Text: jsii.String("text"),
+//   													Value: jsii.String("value"),
 //   												},
 //   											},
-//   											"imageUrl": jsii.String("imageUrl"),
-//   											"subtitle": jsii.String("subtitle"),
+//   											ImageUrl: jsii.String("imageUrl"),
+//   											Subtitle: jsii.String("subtitle"),
 //   										},
-//   										"plainTextMessage": &PlainTextMessageProperty{
-//   											"value": jsii.String("value"),
+//   										PlainTextMessage: &PlainTextMessageProperty{
+//   											Value: jsii.String("value"),
 //   										},
-//   										"ssmlMessage": &SSMLMessageProperty{
-//   											"value": jsii.String("value"),
+//   										SsmlMessage: &SSMLMessageProperty{
+//   											Value: jsii.String("value"),
 //   										},
 //   									},
 //   								},
 //   							},
 //   						},
-//   						"timeoutInSeconds": jsii.Number(123),
+//   						TimeoutInSeconds: jsii.Number(123),
 //
 //   						// the properties below are optional
-//   						"allowInterrupt": jsii.Boolean(false),
+//   						AllowInterrupt: jsii.Boolean(false),
 //   					},
-//   					"waitingResponse": &ResponseSpecificationProperty{
-//   						"messageGroupsList": []interface{}{
+//   					WaitingResponse: &ResponseSpecificationProperty{
+//   						MessageGroupsList: &[]interface{}{
 //   							&MessageGroupProperty{
-//   								"message": &MessageProperty{
-//   									"customPayload": &CustomPayloadProperty{
-//   										"value": jsii.String("value"),
+//   								Message: &MessageProperty{
+//   									CustomPayload: &CustomPayloadProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"imageResponseCard": &ImageResponseCardProperty{
-//   										"title": jsii.String("title"),
+//   									ImageResponseCard: &ImageResponseCardProperty{
+//   										Title: jsii.String("title"),
 //
 //   										// the properties below are optional
-//   										"buttons": []interface{}{
+//   										Buttons: &[]interface{}{
 //   											&ButtonProperty{
-//   												"text": jsii.String("text"),
-//   												"value": jsii.String("value"),
+//   												Text: jsii.String("text"),
+//   												Value: jsii.String("value"),
 //   											},
 //   										},
-//   										"imageUrl": jsii.String("imageUrl"),
-//   										"subtitle": jsii.String("subtitle"),
+//   										ImageUrl: jsii.String("imageUrl"),
+//   										Subtitle: jsii.String("subtitle"),
 //   									},
-//   									"plainTextMessage": &PlainTextMessageProperty{
-//   										"value": jsii.String("value"),
+//   									PlainTextMessage: &PlainTextMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
-//   									"ssmlMessage": &SSMLMessageProperty{
-//   										"value": jsii.String("value"),
+//   									SsmlMessage: &SSMLMessageProperty{
+//   										Value: jsii.String("value"),
 //   									},
 //   								},
 //
 //   								// the properties below are optional
-//   								"variations": []interface{}{
+//   								Variations: &[]interface{}{
 //   									&MessageProperty{
-//   										"customPayload": &CustomPayloadProperty{
-//   											"value": jsii.String("value"),
+//   										CustomPayload: &CustomPayloadProperty{
+//   											Value: jsii.String("value"),
 //   										},
-//   										"imageResponseCard": &ImageResponseCardProperty{
-//   											"title": jsii.String("title"),
+//   										ImageResponseCard: &ImageResponseCardProperty{
+//   											Title: jsii.String("title"),
 //
 //   											// the properties below are optional
-//   											"buttons": []interface{}{
+//   											Buttons: &[]interface{}{
 //   												&ButtonProperty{
-//   													"text": jsii.String("text"),
-//   													"value": jsii.String("value"),
+//   													Text: jsii.String("text"),
+//   													Value: jsii.String("value"),
 //   												},
 //   											},
-//   											"imageUrl": jsii.String("imageUrl"),
-//   											"subtitle": jsii.String("subtitle"),
+//   											ImageUrl: jsii.String("imageUrl"),
+//   											Subtitle: jsii.String("subtitle"),
 //   										},
-//   										"plainTextMessage": &PlainTextMessageProperty{
-//   											"value": jsii.String("value"),
+//   										PlainTextMessage: &PlainTextMessageProperty{
+//   											Value: jsii.String("value"),
 //   										},
-//   										"ssmlMessage": &SSMLMessageProperty{
-//   											"value": jsii.String("value"),
+//   										SsmlMessage: &SSMLMessageProperty{
+//   											Value: jsii.String("value"),
 //   										},
 //   									},
 //   								},
@@ -302,14 +302,14 @@ package awslex
 //   						},
 //
 //   						// the properties below are optional
-//   						"allowInterrupt": jsii.Boolean(false),
+//   						AllowInterrupt: jsii.Boolean(false),
 //   					},
 //   				},
 //   			},
 //
 //   			// the properties below are optional
-//   			"slotTypeId": jsii.String("slotTypeId"),
-//   			"slotTypeName": jsii.String("slotTypeName"),
+//   			SlotTypeId: jsii.String("slotTypeId"),
+//   			SlotTypeName: jsii.String("slotTypeName"),
 //   		},
 //   	},
 //   }

@@ -12,41 +12,41 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerEndpointStateChangeProps := &SageMakerEndpointStateChangeProps{
-//   	CreationTime: []*string{
+//   	CreationTime: &[]*string{
 //   		jsii.String("creationTime"),
 //   	},
-//   	EndpointArn: []*string{
+//   	EndpointArn: &[]*string{
 //   		jsii.String("endpointArn"),
 //   	},
-//   	EndpointConfigName: []*string{
+//   	EndpointConfigName: &[]*string{
 //   		jsii.String("endpointConfigName"),
 //   	},
-//   	EndpointName: []*string{
+//   	EndpointName: &[]*string{
 //   		jsii.String("endpointName"),
 //   	},
-//   	EndpointStatus: []*string{
+//   	EndpointStatus: &[]*string{
 //   		jsii.String("endpointStatus"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	LastModifiedTime: []*string{
+//   	LastModifiedTime: &[]*string{
 //   		jsii.String("lastModifiedTime"),
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

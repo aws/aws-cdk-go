@@ -9,7 +9,7 @@ package awsinvoicing
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   procurementPortalPreferenceSelectorProperty := &ProcurementPortalPreferenceSelectorProperty{
-//   	InvoiceUnitArns: []*string{
+//   	InvoiceUnitArns: &[]*string{
 //   		jsii.String("invoiceUnitArns"),
 //   	},
 //   }

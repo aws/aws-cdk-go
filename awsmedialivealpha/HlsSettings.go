@@ -18,12 +18,12 @@ import (
 //
 //   medialive.OutputGroupConfiguration_Hls(&HlsOutputGroupProps{
 //   	Name: jsii.String("hls"),
-//   	Destinations: []OutputDestination{
+//   	Destinations: &[]OutputDestination{
 //   		medialive.OutputDestination_ToBucket(bucket, jsii.String("live/stream")),
 //   	},
-//   	Outputs: []HlsOutputDefinition{
+//   	Outputs: &[]HlsOutputDefinition{
 //   		&HlsOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				video,
 //   			},
 //   			OutputName: jsii.String("video"),
@@ -35,7 +35,7 @@ import (
 //   			}),
 //   		},
 //   		&HlsOutputDefinition{
-//   			Encodes: []EncodeConfiguration{
+//   			Encodes: &[]EncodeConfiguration{
 //   				audio,
 //   			},
 //   			OutputName: jsii.String("audio"),

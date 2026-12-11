@@ -11,7 +11,7 @@ package awsmediaconnect
 //   cfnBridgeProps := &CfnBridgeProps{
 //   	Name: jsii.String("name"),
 //   	PlacementArn: jsii.String("placementArn"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&BridgeSourceProperty{
 //   			FlowSource: &BridgeFlowSourceProperty{
 //   				FlowArn: jsii.String("flowArn"),
@@ -45,7 +45,7 @@ package awsmediaconnect
 //   		MaxBitrate: jsii.Number(123),
 //   		MaxOutputs: jsii.Number(123),
 //   	},
-//   	Outputs: []interface{}{
+//   	Outputs: &[]interface{}{
 //   		&BridgeOutputProperty{
 //   			NetworkOutput: &BridgeNetworkOutputProperty{
 //   				IpAddress: jsii.String("ipAddress"),

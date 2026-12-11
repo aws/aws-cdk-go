@@ -17,7 +17,7 @@ import (
 //   		VpcId: jsii.String("vpcId"),
 //   	},
 //   	ServiceArn: jsii.String("serviceArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

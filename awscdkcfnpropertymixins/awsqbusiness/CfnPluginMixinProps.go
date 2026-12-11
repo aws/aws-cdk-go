@@ -42,7 +42,7 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	ServerUrl: jsii.String("serverUrl"),
 //   	State: jsii.String("state"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

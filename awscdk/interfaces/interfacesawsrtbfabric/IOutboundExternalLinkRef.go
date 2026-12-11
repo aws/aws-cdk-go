@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OutboundExternalLink.
-// Experimental.
 type IOutboundExternalLinkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OutboundExternalLink resource.
-	// Experimental.
 	OutboundExternalLinkRef() *OutboundExternalLinkReference
 }
 

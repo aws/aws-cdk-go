@@ -25,7 +25,7 @@ import (
 //   cfnDataflowEndpointGroupV2 := awscdk.Aws_groundstation.NewCfnDataflowEndpointGroupV2(this, jsii.String("MyCfnDataflowEndpointGroupV2"), &CfnDataflowEndpointGroupV2Props{
 //   	ContactPostPassDurationSeconds: jsii.Number(123),
 //   	ContactPrePassDurationSeconds: jsii.Number(123),
-//   	Endpoints: []interface{}{
+//   	Endpoints: &[]interface{}{
 //   		&CreateEndpointDetailsProperty{
 //   			DownlinkAwsGroundStationAgentEndpoint: &DownlinkAwsGroundStationAgentEndpointProperty{
 //   				DataflowDetails: &DownlinkDataflowDetailsProperty{
@@ -85,7 +85,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

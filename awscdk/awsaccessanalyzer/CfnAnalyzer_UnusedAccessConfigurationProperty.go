@@ -10,13 +10,13 @@ package awsaccessanalyzer
 //
 //   unusedAccessConfigurationProperty := &UnusedAccessConfigurationProperty{
 //   	AnalysisRule: &AnalysisRuleProperty{
-//   		Exclusions: []interface{}{
+//   		Exclusions: &[]interface{}{
 //   			&AnalysisRuleCriteriaProperty{
-//   				AccountIds: []*string{
+//   				AccountIds: &[]*string{
 //   					jsii.String("accountIds"),
 //   				},
-//   				ResourceTags: []interface{}{
-//   					[]interface{}{
+//   				ResourceTags: &[]interface{}{
+//   					&[]interface{}{
 //   						&CfnTag{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),

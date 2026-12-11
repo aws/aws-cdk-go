@@ -31,9 +31,9 @@ func validateFilterRule_IsEqualParameters(item interface{}) error {
 		return fmt.Errorf("parameter item is required, but nil was provided")
 	}
 	switch item.(type) {
-	case *string:
+	case *bool:
 		// ok
-	case string:
+	case bool:
 		// ok
 	case *float64:
 		// ok
@@ -79,12 +79,12 @@ func validateFilterRule_IsEqualParameters(item interface{}) error {
 		// ok
 	case uint64:
 		// ok
-	case *bool:
+	case *string:
 		// ok
-	case bool:
+	case string:
 		// ok
 	default:
-		return fmt.Errorf("parameter item must be one of the allowed types: *string, *float64, *bool; received %#v (a %T)", item, item)
+		return fmt.Errorf("parameter item must be one of the allowed types: *bool, *float64, *string; received %#v (a %T)", item, item)
 	}
 
 	return nil

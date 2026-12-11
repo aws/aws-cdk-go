@@ -33,7 +33,7 @@ import (
 //   			ClientId: jsii.String("clientId"),
 //   			TenantId: jsii.String("tenantId"),
 //   			WebIdentityRoleArn: jsii.String("webIdentityRoleArn"),
-//   			WebIdentityTokenAudiences: []*string{
+//   			WebIdentityTokenAudiences: &[]*string{
 //   				jsii.String("webIdentityTokenAudiences"),
 //   			},
 //   		},
@@ -99,7 +99,7 @@ import (
 //   					// the properties below are optional
 //   					ClientName: jsii.String("clientName"),
 //   					ExchangeParameters: exchangeParameters,
-//   					Scopes: []*string{
+//   					Scopes: &[]*string{
 //   						jsii.String("scopes"),
 //   					},
 //   				},
@@ -134,13 +134,13 @@ import (
 //   					Region: jsii.String("region"),
 //
 //   					// the properties below are optional
-//   					AlertPolicyIds: []*string{
+//   					AlertPolicyIds: &[]*string{
 //   						jsii.String("alertPolicyIds"),
 //   					},
-//   					ApplicationIds: []*string{
+//   					ApplicationIds: &[]*string{
 //   						jsii.String("applicationIds"),
 //   					},
-//   					EntityGuids: []*string{
+//   					EntityGuids: &[]*string{
 //   						jsii.String("entityGuids"),
 //   					},
 //   				},
@@ -191,7 +191,7 @@ import (
 //   					ExchangeParameters: exchangeParameters,
 //   				},
 //   			},
-//   			Scopes: []*string{
+//   			Scopes: &[]*string{
 //   				jsii.String("scopes"),
 //   			},
 //   		},
@@ -211,7 +211,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

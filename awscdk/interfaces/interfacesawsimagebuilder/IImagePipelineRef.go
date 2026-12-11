@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ImagePipeline.
-// Experimental.
 type IImagePipelineRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ImagePipeline resource.
-	// Experimental.
 	ImagePipelineRef() *ImagePipelineReference
 }
 

@@ -480,7 +480,7 @@ import (
 //   		ZendeskAction: jsii.String("zendeskAction"),
 //   	},
 //   	CustomPermissionsName: jsii.String("customPermissionsName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

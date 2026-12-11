@@ -9,15 +9,17 @@ import (
 // Example:
 //   var cluster Cluster
 //
+//   role := iam.NewRole(this, jsii.String("EventsRole"), &RoleProps{
+//   	AssumedBy: iam.NewServicePrincipal(jsii.String("events.amazonaws.com")),
+//   })
 //   scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("ScheduledFargateTask"), &ScheduledFargateTaskProps{
 //   	Cluster: Cluster,
 //   	ScheduledFargateTaskImageOptions: &ScheduledFargateTaskImageOptions{
 //   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-//   		ContainerName: jsii.String("customContainerName"),
 //   		MemoryLimitMiB: jsii.Number(512),
 //   	},
 //   	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
-//   	PlatformVersion: ecs.FargatePlatformVersion_LATEST,
+//   	Role: Role,
 //   })
 //
 type ScheduledFargateTaskImageOptions struct {

@@ -36,7 +36,7 @@ import (
 //   					VersionId: jsii.String("versionId"),
 //   				},
 //   			},
-//   			EntryPoint: []*string{
+//   			EntryPoint: &[]*string{
 //   				jsii.String("entryPoint"),
 //   			},
 //   			Runtime: jsii.String("runtime"),
@@ -48,32 +48,32 @@ import (
 //   	AgentRuntimeName: jsii.String("agentRuntimeName"),
 //   	AuthorizerConfiguration: &AuthorizerConfigurationProperty{
 //   		CustomJwtAuthorizer: &CustomJWTAuthorizerConfigurationProperty{
-//   			AllowedAudience: []*string{
+//   			AllowedAudience: &[]*string{
 //   				jsii.String("allowedAudience"),
 //   			},
-//   			AllowedClients: []*string{
+//   			AllowedClients: &[]*string{
 //   				jsii.String("allowedClients"),
 //   			},
-//   			AllowedScopes: []*string{
+//   			AllowedScopes: &[]*string{
 //   				jsii.String("allowedScopes"),
 //   			},
 //   			AllowedWorkloadConfiguration: &AllowedWorkloadConfigurationProperty{
-//   				HostingEnvironments: []interface{}{
+//   				HostingEnvironments: &[]interface{}{
 //   					&HostingEnvironmentProperty{
 //   						Arn: jsii.String("arn"),
 //   					},
 //   				},
-//   				WorkloadIdentities: []*string{
+//   				WorkloadIdentities: &[]*string{
 //   					jsii.String("workloadIdentities"),
 //   				},
 //   			},
-//   			CustomClaims: []interface{}{
+//   			CustomClaims: &[]interface{}{
 //   				&CustomClaimValidationTypeProperty{
 //   					AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
 //   						ClaimMatchOperator: jsii.String("claimMatchOperator"),
 //   						ClaimMatchValue: &ClaimMatchValueTypeProperty{
 //   							MatchValueString: jsii.String("matchValueString"),
-//   							MatchValueStringList: []*string{
+//   							MatchValueStringList: &[]*string{
 //   								jsii.String("matchValueStringList"),
 //   							},
 //   						},
@@ -87,10 +87,10 @@ import (
 //   				ManagedVpcResource: &ManagedVpcResourceProperty{
 //   					EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   					RoutingDomain: jsii.String("routingDomain"),
-//   					SecurityGroupIds: []*string{
+//   					SecurityGroupIds: &[]*string{
 //   						jsii.String("securityGroupIds"),
 //   					},
-//   					SubnetIds: []*string{
+//   					SubnetIds: &[]*string{
 //   						jsii.String("subnetIds"),
 //   					},
 //   					Tags: map[string]*string{
@@ -102,17 +102,17 @@ import (
 //   					ResourceConfigurationIdentifier: jsii.String("resourceConfigurationIdentifier"),
 //   				},
 //   			},
-//   			PrivateEndpointOverrides: []interface{}{
+//   			PrivateEndpointOverrides: &[]interface{}{
 //   				&PrivateEndpointOverrideProperty{
 //   					Domain: jsii.String("domain"),
 //   					PrivateEndpoint: &PrivateEndpointProperty{
 //   						ManagedVpcResource: &ManagedVpcResourceProperty{
 //   							EndpointIpAddressType: jsii.String("endpointIpAddressType"),
 //   							RoutingDomain: jsii.String("routingDomain"),
-//   							SecurityGroupIds: []*string{
+//   							SecurityGroupIds: &[]*string{
 //   								jsii.String("securityGroupIds"),
 //   							},
-//   							SubnetIds: []*string{
+//   							SubnetIds: &[]*string{
 //   								jsii.String("subnetIds"),
 //   							},
 //   							Tags: map[string]*string{
@@ -135,7 +135,7 @@ import (
 //   	EnvironmentVariables: map[string]*string{
 //   		"environmentVariablesKey": jsii.String("environmentVariables"),
 //   	},
-//   	FilesystemConfigurations: []interface{}{
+//   	FilesystemConfigurations: &[]interface{}{
 //   		&FilesystemConfigurationProperty{
 //   			CapacityProviderVolume: &CapacityProviderVolumeConfigurationProperty{
 //   				MountPath: jsii.String("mountPath"),
@@ -144,6 +144,13 @@ import (
 //   			EfsAccessPoint: &EfsAccessPointConfigurationProperty{
 //   				AccessPointArn: jsii.String("accessPointArn"),
 //   				MountPath: jsii.String("mountPath"),
+//   			},
+//   			S3BucketMount: &S3BucketMountConfigurationProperty{
+//   				Bucket: jsii.String("bucket"),
+//   				MountPath: jsii.String("mountPath"),
+//   				Prefix: jsii.String("prefix"),
+//   				S3BucketOwner: jsii.String("s3BucketOwner"),
+//   				S3BucketRegion: jsii.String("s3BucketRegion"),
 //   			},
 //   			S3FilesAccessPoint: &S3FilesAccessPointConfigurationProperty{
 //   				AccessPointArn: jsii.String("accessPointArn"),
@@ -173,10 +180,10 @@ import (
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		NetworkMode: jsii.String("networkMode"),
 //   		NetworkModeConfig: &VpcConfigProperty{
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
@@ -184,11 +191,11 @@ import (
 //   	PlatformVersion: jsii.String("platformVersion"),
 //   	ProtocolConfiguration: jsii.String("protocolConfiguration"),
 //   	RequestHeaderConfiguration: &RequestHeaderConfigurationProperty{
-//   		RequestHeaderAllowlist: []*string{
+//   		RequestHeaderAllowlist: &[]*string{
 //   			jsii.String("requestHeaderAllowlist"),
 //   		},
 //   	},
-//   	ResourceConfigurations: []interface{}{
+//   	ResourceConfigurations: &[]interface{}{
 //   		&ResourceConfigurationProperty{
 //   			MinimumMemoryInMiB: jsii.Number(123),
 //   		},

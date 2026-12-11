@@ -22,7 +22,7 @@ import (
 //
 //   cfnPrivateVirtualInterfacePropsMixin := awscdkcfnpropertymixins.Aws_directconnect.NewCfnPrivateVirtualInterfacePropsMixin(&CfnPrivateVirtualInterfaceMixinProps{
 //   	AllocatePrivateVirtualInterfaceRoleArn: jsii.String("allocatePrivateVirtualInterfaceRoleArn"),
-//   	BgpPeers: []interface{}{
+//   	BgpPeers: &[]interface{}{
 //   		&BgpPeerProperty{
 //   			AddressFamily: jsii.String("addressFamily"),
 //   			AmazonAddress: jsii.String("amazonAddress"),
@@ -37,7 +37,7 @@ import (
 //   	EnableSiteLink: jsii.Boolean(false),
 //   	Mtu: jsii.Number(123),
 //   	RateLimit: jsii.String("rateLimit"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

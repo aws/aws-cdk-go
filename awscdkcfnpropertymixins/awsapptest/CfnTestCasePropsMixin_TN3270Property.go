@@ -9,7 +9,7 @@ package awsapptest
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   tN3270Property := &TN3270Property{
-//   	ExportDataSetNames: []*string{
+//   	ExportDataSetNames: &[]*string{
 //   		jsii.String("exportDataSetNames"),
 //   	},
 //   	Script: &ScriptProperty{

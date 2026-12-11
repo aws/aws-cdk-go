@@ -10,10 +10,10 @@ package previewawssagemakerevents
 //
 //   dataSource := &DataSource{
 //   	S3DataSource: &S3DataSource{
-//   		S3DataType: []*string{
+//   		S3DataType: &[]*string{
 //   			jsii.String("s3DataType"),
 //   		},
-//   		S3Uri: []*string{
+//   		S3Uri: &[]*string{
 //   			jsii.String("s3Uri"),
 //   		},
 //   	},

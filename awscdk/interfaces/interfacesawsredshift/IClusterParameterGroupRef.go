@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClusterParameterGroup.
-// Experimental.
 type IClusterParameterGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClusterParameterGroup resource.
-	// Experimental.
 	ClusterParameterGroupRef() *ClusterParameterGroupReference
 }
 

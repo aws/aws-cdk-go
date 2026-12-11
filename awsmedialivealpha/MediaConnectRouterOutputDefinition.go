@@ -12,7 +12,7 @@ package awsmedialivealpha
 //   var m2tsSettings M2tsSettings
 //
 //   mediaConnectRouterOutputDefinition := &MediaConnectRouterOutputDefinition{
-//   	Encodes: []EncodeConfiguration{
+//   	Encodes: &[]EncodeConfiguration{
 //   		encodeConfiguration,
 //   	},
 //   	OutputName: jsii.String("outputName"),

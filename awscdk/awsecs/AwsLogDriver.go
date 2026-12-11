@@ -34,10 +34,10 @@ import (
 //   	Cluster: Cluster,
 //   	TaskDefinition: TaskDefinition,
 //   	TaskCount: jsii.Number(1),
-//   	ContainerOverrides: []ContainerOverride{
+//   	ContainerOverrides: &[]ContainerOverride{
 //   		&ContainerOverride{
 //   			ContainerName: jsii.String("TheContainer"),
-//   			Environment: []TaskEnvironmentVariable{
+//   			Environment: &[]TaskEnvironmentVariable{
 //   				&TaskEnvironmentVariable{
 //   					Name: jsii.String("I_WAS_TRIGGERED"),
 //   					Value: jsii.String("From CloudWatch Events"),

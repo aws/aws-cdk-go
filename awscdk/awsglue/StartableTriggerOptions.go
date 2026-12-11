@@ -11,7 +11,7 @@ package awsglue
 //   var action Action
 //
 //   startableTriggerOptions := &StartableTriggerOptions{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		action,
 //   	},
 //

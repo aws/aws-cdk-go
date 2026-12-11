@@ -21,11 +21,17 @@ import (
 //   	},
 //   	IndexName: jsii.String("indexName"),
 //   	MetadataConfiguration: &MetadataConfigurationProperty{
-//   		NonFilterableMetadataKeys: []*string{
+//   		NonFilterableMetadataKeys: &[]*string{
 //   			jsii.String("nonFilterableMetadataKeys"),
 //   		},
+//   		TextSearchConfigurations: &[]interface{}{
+//   			&TextSearchConfigurationProperty{
+//   				Language: jsii.String("language"),
+//   				MetadataKey: jsii.String("metadataKey"),
+//   			},
+//   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -31,10 +31,10 @@ package awsappflow
 //   		Zendesk: jsii.String("zendesk"),
 //   	},
 //   	DestinationField: jsii.String("destinationField"),
-//   	SourceFields: []*string{
+//   	SourceFields: &[]*string{
 //   		jsii.String("sourceFields"),
 //   	},
-//   	TaskProperties: []interface{}{
+//   	TaskProperties: &[]interface{}{
 //   		&TaskPropertiesObjectProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

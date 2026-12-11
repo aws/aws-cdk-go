@@ -21,7 +21,7 @@ import (
 //   			ObjectKey: jsii.String("folder"),
 //   		},
 //   	},
-//   	ExecutionParameters: []*string{
+//   	ExecutionParameters: &[]*string{
 //   		jsii.String("param1"),
 //   		jsii.String("param2"),
 //   	},

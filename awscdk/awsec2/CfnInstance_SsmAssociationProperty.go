@@ -14,10 +14,10 @@ package awsec2
 //   	DocumentName: jsii.String("documentName"),
 //
 //   	// the properties below are optional
-//   	AssociationParameters: []interface{}{
+//   	AssociationParameters: &[]interface{}{
 //   		&AssociationParameterProperty{
 //   			Key: jsii.String("key"),
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

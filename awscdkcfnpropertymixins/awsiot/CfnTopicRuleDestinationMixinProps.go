@@ -22,10 +22,10 @@ package awsiot
 //   	Status: jsii.String("status"),
 //   	VpcProperties: &VpcDestinationPropertiesProperty{
 //   		RoleArn: jsii.String("roleArn"),
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

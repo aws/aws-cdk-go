@@ -21,10 +21,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnApplication := awscdk.Aws_kinesisanalytics.NewCfnApplication(this, jsii.String("MyCfnApplication"), &CfnApplicationProps{
-//   	Inputs: []interface{}{
+//   	Inputs: &[]interface{}{
 //   		&InputProperty{
 //   			InputSchema: &InputSchemaProperty{
-//   				RecordColumns: []interface{}{
+//   				RecordColumns: &[]interface{}{
 //   					&RecordColumnProperty{
 //   						Name: jsii.String("name"),
 //   						SqlType: jsii.String("sqlType"),

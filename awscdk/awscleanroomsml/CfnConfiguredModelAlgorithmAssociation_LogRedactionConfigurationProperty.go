@@ -7,13 +7,13 @@ package awscleanroomsml
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   logRedactionConfigurationProperty := &LogRedactionConfigurationProperty{
-//   	EntitiesToRedact: []*string{
+//   	EntitiesToRedact: &[]*string{
 //   		jsii.String("entitiesToRedact"),
 //   	},
 //
 //   	// the properties below are optional
 //   	CustomEntityConfig: &CustomEntityConfigProperty{
-//   		CustomDataIdentifiers: []*string{
+//   		CustomDataIdentifiers: &[]*string{
 //   			jsii.String("customDataIdentifiers"),
 //   		},
 //   	},

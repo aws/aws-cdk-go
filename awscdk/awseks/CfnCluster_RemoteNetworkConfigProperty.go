@@ -11,16 +11,16 @@ package awseks
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   remoteNetworkConfigProperty := &RemoteNetworkConfigProperty{
-//   	RemoteNodeNetworks: []interface{}{
+//   	RemoteNodeNetworks: &[]interface{}{
 //   		&RemoteNodeNetworkProperty{
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   		},
 //   	},
-//   	RemotePodNetworks: []interface{}{
+//   	RemotePodNetworks: &[]interface{}{
 //   		&RemotePodNetworkProperty{
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   		},

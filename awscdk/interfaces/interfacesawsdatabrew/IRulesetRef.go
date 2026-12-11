@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Ruleset.
-// Experimental.
 type IRulesetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Ruleset resource.
-	// Experimental.
 	RulesetRef() *RulesetReference
 }
 

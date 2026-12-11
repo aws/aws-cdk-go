@@ -18,7 +18,7 @@ package awscognitoidentitypool
 //   	// the properties below are optional
 //   	MappingKey: jsii.String("mappingKey"),
 //   	ResolveAmbiguousRoles: jsii.Boolean(false),
-//   	Rules: []RoleMappingRule{
+//   	Rules: &[]RoleMappingRule{
 //   		&RoleMappingRule{
 //   			Claim: jsii.String("claim"),
 //   			ClaimValue: jsii.String("claimValue"),

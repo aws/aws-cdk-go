@@ -26,7 +26,7 @@ import (
 //   			StatusCode: jsii.Number(123),
 //   		},
 //   		Forward: &ForwardProperty{
-//   			TargetGroups: []interface{}{
+//   			TargetGroups: &[]interface{}{
 //   				&WeightedTargetGroupProperty{
 //   					TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
 //
@@ -38,7 +38,7 @@ import (
 //   	},
 //   	Match: &MatchProperty{
 //   		HttpMatch: &HttpMatchProperty{
-//   			HeaderMatches: []interface{}{
+//   			HeaderMatches: &[]interface{}{
 //   				&HeaderMatchProperty{
 //   					Match: &HeaderMatchTypeProperty{
 //   						Contains: jsii.String("contains"),
@@ -69,7 +69,7 @@ import (
 //   	ListenerIdentifier: jsii.String("listenerIdentifier"),
 //   	Name: jsii.String("name"),
 //   	ServiceIdentifier: jsii.String("serviceIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

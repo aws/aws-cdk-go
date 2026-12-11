@@ -11,7 +11,7 @@ package awsawsexternalanthropic
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataResidencyProperty := &DataResidencyProperty{
-//   	AllowedInferenceGeos: []*string{
+//   	AllowedInferenceGeos: &[]*string{
 //   		jsii.String("allowedInferenceGeos"),
 //   	},
 //   	DefaultInferenceGeo: jsii.String("defaultInferenceGeo"),

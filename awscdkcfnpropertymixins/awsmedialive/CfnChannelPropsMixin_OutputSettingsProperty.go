@@ -80,7 +80,7 @@ package awsmedialive
 //   		Extension: jsii.String("extension"),
 //   		NameModifier: jsii.String("nameModifier"),
 //   	},
-//   	CmafIngestOutputSettings: &CmafIngestFrameCaptureOutputSettingsProperty{
+//   	CmafIngestOutputSettings: &CmafIngestOutputSettingsProperty{
 //   		NameModifier: jsii.String("nameModifier"),
 //   	},
 //   	FrameCaptureOutputSettings: &FrameCaptureOutputSettingsProperty{
@@ -212,7 +212,7 @@ package awsmedialive
 //   			AudioRenditionSets: jsii.String("audioRenditionSets"),
 //   			HlsAutoSelect: jsii.String("hlsAutoSelect"),
 //   			HlsDefault: jsii.String("hlsDefault"),
-//   			OutputUsage: []*string{
+//   			OutputUsage: &[]*string{
 //   				jsii.String("outputUsage"),
 //   			},
 //   		},

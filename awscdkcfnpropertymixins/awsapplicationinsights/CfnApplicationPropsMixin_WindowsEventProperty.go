@@ -9,7 +9,7 @@ package awsapplicationinsights
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   windowsEventProperty := &WindowsEventProperty{
-//   	EventLevels: []*string{
+//   	EventLevels: &[]*string{
 //   		jsii.String("eventLevels"),
 //   	},
 //   	EventName: jsii.String("eventName"),

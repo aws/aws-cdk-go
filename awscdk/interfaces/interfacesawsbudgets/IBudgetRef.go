@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Budget.
-// Experimental.
 type IBudgetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Budget resource.
-	// Experimental.
 	BudgetRef() *BudgetReference
 }
 

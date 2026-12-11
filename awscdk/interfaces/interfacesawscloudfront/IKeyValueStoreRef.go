@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a KeyValueStore.
-// Experimental.
 type IKeyValueStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a KeyValueStore resource.
-	// Experimental.
 	KeyValueStoreRef() *KeyValueStoreReference
 }
 

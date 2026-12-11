@@ -25,11 +25,11 @@ import (
 //   var tableWildcard interface{}
 //
 //   cfnTagAssociationPropsMixin := awscdkcfnpropertymixins.Aws_lakeformation.NewCfnTagAssociationPropsMixin(&CfnTagAssociationMixinProps{
-//   	LfTags: []interface{}{
+//   	LfTags: &[]interface{}{
 //   		&LFTagPairProperty{
 //   			CatalogId: jsii.String("catalogId"),
 //   			TagKey: jsii.String("tagKey"),
-//   			TagValues: []*string{
+//   			TagValues: &[]*string{
 //   				jsii.String("tagValues"),
 //   			},
 //   		},
@@ -48,7 +48,7 @@ import (
 //   		},
 //   		TableWithColumns: &TableWithColumnsResourceProperty{
 //   			CatalogId: jsii.String("catalogId"),
-//   			ColumnNames: []*string{
+//   			ColumnNames: &[]*string{
 //   				jsii.String("columnNames"),
 //   			},
 //   			DatabaseName: jsii.String("databaseName"),

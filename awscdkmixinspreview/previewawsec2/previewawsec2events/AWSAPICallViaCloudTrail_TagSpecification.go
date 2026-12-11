@@ -9,17 +9,17 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   tagSpecification := &TagSpecification{
-//   	ResourceType: []*string{
+//   	ResourceType: &[]*string{
 //   		jsii.String("resourceType"),
 //   	},
 //   	Tag: &TagType{
-//   		Key: []*string{
+//   		Key: &[]*string{
 //   			jsii.String("key"),
 //   		},
-//   		Tag: []*string{
+//   		Tag: &[]*string{
 //   			jsii.String("tag"),
 //   		},
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},

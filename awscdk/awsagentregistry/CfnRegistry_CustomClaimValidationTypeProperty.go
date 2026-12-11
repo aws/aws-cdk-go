@@ -13,7 +13,7 @@ package awsagentregistry
 //   		ClaimMatchOperator: jsii.String("claimMatchOperator"),
 //   		ClaimMatchValue: &ClaimMatchValueTypeProperty{
 //   			MatchValueString: jsii.String("matchValueString"),
-//   			MatchValueStringList: []*string{
+//   			MatchValueStringList: &[]*string{
 //   				jsii.String("matchValueStringList"),
 //   			},
 //   		},

@@ -11,7 +11,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   metricMathAnomalyDetectorProperty := &MetricMathAnomalyDetectorProperty{
-//   	MetricDataQueries: []interface{}{
+//   	MetricDataQueries: &[]interface{}{
 //   		&MetricDataQueryProperty{
 //   			AccountId: jsii.String("accountId"),
 //   			Expression: jsii.String("expression"),
@@ -19,7 +19,7 @@ package awscloudwatch
 //   			Label: jsii.String("label"),
 //   			MetricStat: &MetricStatProperty{
 //   				Metric: &MetricProperty{
-//   					Dimensions: []interface{}{
+//   					Dimensions: &[]interface{}{
 //   						&DimensionProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),

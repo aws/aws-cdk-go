@@ -20,20 +20,20 @@ package awswisdom
 //   		AnswerRecommendationAiAgentConfiguration: &AnswerRecommendationAIAgentConfigurationProperty{
 //   			AnswerGenerationAiGuardrailId: jsii.String("answerGenerationAiGuardrailId"),
 //   			AnswerGenerationAiPromptId: jsii.String("answerGenerationAiPromptId"),
-//   			AssociationConfigurations: []interface{}{
+//   			AssociationConfigurations: &[]interface{}{
 //   				&AssociationConfigurationProperty{
 //   					AssociationConfigurationData: &AssociationConfigurationDataProperty{
 //   						KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
 //   							ContentTagFilter: &TagFilterProperty{
-//   								AndConditions: []interface{}{
+//   								AndConditions: &[]interface{}{
 //   									&TagConditionProperty{
 //   										Key: jsii.String("key"),
 //   										Value: jsii.String("value"),
 //   									},
 //   								},
-//   								OrConditions: []interface{}{
+//   								OrConditions: &[]interface{}{
 //   									&OrConditionProperty{
-//   										AndConditions: []interface{}{
+//   										AndConditions: &[]interface{}{
 //   											&TagConditionProperty{
 //   												Key: jsii.String("key"),
 //   												Value: jsii.String("value"),
@@ -68,20 +68,20 @@ package awswisdom
 //   			Locale: jsii.String("locale"),
 //   		},
 //   		EmailGenerativeAnswerAiAgentConfiguration: &EmailGenerativeAnswerAIAgentConfigurationProperty{
-//   			AssociationConfigurations: []interface{}{
+//   			AssociationConfigurations: &[]interface{}{
 //   				&AssociationConfigurationProperty{
 //   					AssociationConfigurationData: &AssociationConfigurationDataProperty{
 //   						KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
 //   							ContentTagFilter: &TagFilterProperty{
-//   								AndConditions: []interface{}{
+//   								AndConditions: &[]interface{}{
 //   									&TagConditionProperty{
 //   										Key: jsii.String("key"),
 //   										Value: jsii.String("value"),
 //   									},
 //   								},
-//   								OrConditions: []interface{}{
+//   								OrConditions: &[]interface{}{
 //   									&OrConditionProperty{
-//   										AndConditions: []interface{}{
+//   										AndConditions: &[]interface{}{
 //   											&TagConditionProperty{
 //   												Key: jsii.String("key"),
 //   												Value: jsii.String("value"),
@@ -115,20 +115,20 @@ package awswisdom
 //   			Locale: jsii.String("locale"),
 //   		},
 //   		EmailResponseAiAgentConfiguration: &EmailResponseAIAgentConfigurationProperty{
-//   			AssociationConfigurations: []interface{}{
+//   			AssociationConfigurations: &[]interface{}{
 //   				&AssociationConfigurationProperty{
 //   					AssociationConfigurationData: &AssociationConfigurationDataProperty{
 //   						KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
 //   							ContentTagFilter: &TagFilterProperty{
-//   								AndConditions: []interface{}{
+//   								AndConditions: &[]interface{}{
 //   									&TagConditionProperty{
 //   										Key: jsii.String("key"),
 //   										Value: jsii.String("value"),
 //   									},
 //   								},
-//   								OrConditions: []interface{}{
+//   								OrConditions: &[]interface{}{
 //   									&OrConditionProperty{
-//   										AndConditions: []interface{}{
+//   										AndConditions: &[]interface{}{
 //   											&TagConditionProperty{
 //   												Key: jsii.String("key"),
 //   												Value: jsii.String("value"),
@@ -160,20 +160,20 @@ package awswisdom
 //   		ManualSearchAiAgentConfiguration: &ManualSearchAIAgentConfigurationProperty{
 //   			AnswerGenerationAiGuardrailId: jsii.String("answerGenerationAiGuardrailId"),
 //   			AnswerGenerationAiPromptId: jsii.String("answerGenerationAiPromptId"),
-//   			AssociationConfigurations: []interface{}{
+//   			AssociationConfigurations: &[]interface{}{
 //   				&AssociationConfigurationProperty{
 //   					AssociationConfigurationData: &AssociationConfigurationDataProperty{
 //   						KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
 //   							ContentTagFilter: &TagFilterProperty{
-//   								AndConditions: []interface{}{
+//   								AndConditions: &[]interface{}{
 //   									&TagConditionProperty{
 //   										Key: jsii.String("key"),
 //   										Value: jsii.String("value"),
 //   									},
 //   								},
-//   								OrConditions: []interface{}{
+//   								OrConditions: &[]interface{}{
 //   									&OrConditionProperty{
-//   										AndConditions: []interface{}{
+//   										AndConditions: &[]interface{}{
 //   											&TagConditionProperty{
 //   												Key: jsii.String("key"),
 //   												Value: jsii.String("value"),
@@ -207,11 +207,11 @@ package awswisdom
 //   		},
 //   		OrchestrationAiAgentConfiguration: &OrchestrationAIAgentConfigurationProperty{
 //   			ConnectInstanceArn: jsii.String("connectInstanceArn"),
-//   			InputSchemas: []interface{}{
+//   			InputSchemas: &[]interface{}{
 //   				inputSchemas,
 //   			},
 //   			Locale: jsii.String("locale"),
-//   			MultiAgentConfigurations: []interface{}{
+//   			MultiAgentConfigurations: &[]interface{}{
 //   				&MultiAgentConfigurationProperty{
 //   					DelegateAgentConfiguration: &DelegateAgentConfigurationProperty{
 //   						AgentTarget: &AgentTargetProperty{
@@ -219,7 +219,7 @@ package awswisdom
 //   							ApplicationId: jsii.String("applicationId"),
 //   						},
 //   						Instruction: &MultiAgentInstructionProperty{
-//   							Examples: []*string{
+//   							Examples: &[]*string{
 //   								jsii.String("examples"),
 //   							},
 //   							Instruction: jsii.String("instruction"),
@@ -233,7 +233,7 @@ package awswisdom
 //   						AudioStreamingEnabled: jsii.Boolean(false),
 //   						ImmediateHandoff: jsii.Boolean(false),
 //   						Instruction: &MultiAgentInstructionProperty{
-//   							Examples: []*string{
+//   							Examples: &[]*string{
 //   								jsii.String("examples"),
 //   							},
 //   							Instruction: jsii.String("instruction"),
@@ -243,21 +243,21 @@ package awswisdom
 //   			},
 //   			OrchestrationAiGuardrailId: jsii.String("orchestrationAiGuardrailId"),
 //   			OrchestrationAiPromptId: jsii.String("orchestrationAiPromptId"),
-//   			OutputSchemas: []interface{}{
+//   			OutputSchemas: &[]interface{}{
 //   				outputSchemas,
 //   			},
-//   			ToolConfigurations: []interface{}{
+//   			ToolConfigurations: &[]interface{}{
 //   				&ToolConfigurationProperty{
 //   					Annotations: annotations,
 //   					Description: jsii.String("description"),
 //   					InputSchema: inputSchema,
 //   					Instruction: &ToolInstructionProperty{
-//   						Examples: []*string{
+//   						Examples: &[]*string{
 //   							jsii.String("examples"),
 //   						},
 //   						Instruction: jsii.String("instruction"),
 //   					},
-//   					OutputFilters: []interface{}{
+//   					OutputFilters: &[]interface{}{
 //   						&ToolOutputFilterProperty{
 //   							JsonPath: jsii.String("jsonPath"),
 //   							OutputConfiguration: &ToolOutputConfigurationProperty{
@@ -267,7 +267,7 @@ package awswisdom
 //   						},
 //   					},
 //   					OutputSchema: outputSchema,
-//   					OverrideInputValues: []interface{}{
+//   					OverrideInputValues: &[]interface{}{
 //   						&ToolOverrideInputValueProperty{
 //   							JsonPath: jsii.String("jsonPath"),
 //   							Value: &ToolOverrideInputValueConfigurationProperty{
@@ -289,20 +289,20 @@ package awswisdom
 //   			},
 //   		},
 //   		SelfServiceAiAgentConfiguration: &SelfServiceAIAgentConfigurationProperty{
-//   			AssociationConfigurations: []interface{}{
+//   			AssociationConfigurations: &[]interface{}{
 //   				&AssociationConfigurationProperty{
 //   					AssociationConfigurationData: &AssociationConfigurationDataProperty{
 //   						KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
 //   							ContentTagFilter: &TagFilterProperty{
-//   								AndConditions: []interface{}{
+//   								AndConditions: &[]interface{}{
 //   									&TagConditionProperty{
 //   										Key: jsii.String("key"),
 //   										Value: jsii.String("value"),
 //   									},
 //   								},
-//   								OrConditions: []interface{}{
+//   								OrConditions: &[]interface{}{
 //   									&OrConditionProperty{
-//   										AndConditions: []interface{}{
+//   										AndConditions: &[]interface{}{
 //   											&TagConditionProperty{
 //   												Key: jsii.String("key"),
 //   												Value: jsii.String("value"),

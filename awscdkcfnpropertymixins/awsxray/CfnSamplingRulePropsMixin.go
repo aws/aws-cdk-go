@@ -94,7 +94,7 @@ import (
 //   		ServiceType: jsii.String("serviceType"),
 //   		UrlPath: jsii.String("urlPath"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

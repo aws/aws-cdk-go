@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRoutingRulePropsMixin := awscdkcfnpropertymixins.Aws_apigatewayv2.NewCfnRoutingRulePropsMixin(&CfnRoutingRuleMixinProps{
-//   	Actions: []interface{}{
+//   	Actions: &[]interface{}{
 //   		&ActionProperty{
 //   			InvokeApi: &ActionInvokeApiProperty{
 //   				ApiId: jsii.String("apiId"),
@@ -32,15 +32,15 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			MatchBasePaths: &MatchBasePathsProperty{
-//   				AnyOf: []*string{
+//   				AnyOf: &[]*string{
 //   					jsii.String("anyOf"),
 //   				},
 //   			},
 //   			MatchHeaders: &MatchHeadersProperty{
-//   				AnyOf: []interface{}{
+//   				AnyOf: &[]interface{}{
 //   					&MatchHeaderValueProperty{
 //   						Header: jsii.String("header"),
 //   						ValueGlob: jsii.String("valueGlob"),

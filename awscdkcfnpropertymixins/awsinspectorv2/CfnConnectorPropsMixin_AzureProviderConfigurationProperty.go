@@ -9,13 +9,13 @@ package awsinspectorv2
 //   azureProviderConfigurationProperty := &AzureProviderConfigurationProperty{
 //   	AutoInstallVmScanner: jsii.Boolean(false),
 //   	AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   	AzureRegions: []*string{
+//   	AzureRegions: &[]*string{
 //   		jsii.String("azureRegions"),
 //   	},
 //   	ScopeConfiguration: &AzureScopeConfigurationMapProperty{
 //   		ContainerImageScanning: &ScopeConfigurationProperty{
 //   			ScopeType: jsii.String("scopeType"),
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   			State: jsii.String("state"),
@@ -23,7 +23,7 @@ package awsinspectorv2
 //   		},
 //   		ServerlessScanning: &ScopeConfigurationProperty{
 //   			ScopeType: jsii.String("scopeType"),
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   			State: jsii.String("state"),
@@ -31,7 +31,7 @@ package awsinspectorv2
 //   		},
 //   		VmScanning: &ScopeConfigurationProperty{
 //   			ScopeType: jsii.String("scopeType"),
-//   			ScopeValues: []*string{
+//   			ScopeValues: &[]*string{
 //   				jsii.String("scopeValues"),
 //   			},
 //   			State: jsii.String("state"),

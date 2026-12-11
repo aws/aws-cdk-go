@@ -16,7 +16,7 @@ import (
 // Example:
 //   infrastructureConfiguration := imagebuilder.NewInfrastructureConfiguration(this, jsii.String("Infrastructure"), &InfrastructureConfigurationProps{
 //   	InfrastructureConfigurationName: jsii.String("production-infrastructure"),
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		ec2.InstanceType_*Of(ec2.InstanceClass_COMPUTE7_INTEL, ec2.InstanceSize_LARGE),
 //   	},
 //   	Vpc: vpc,
@@ -28,7 +28,7 @@ import (
 //   distributionConfiguration := imagebuilder.NewDistributionConfiguration(this, jsii.String("Distribution"))
 //   distributionConfiguration.AddAmiDistributions(&AmiDistribution{
 //   	AmiName: jsii.String("production-ami-{{ imagebuilder:buildDate }}"),
-//   	AmiTargetAccountIds: []*string{
+//   	AmiTargetAccountIds: &[]*string{
 //   		jsii.String("123456789012"),
 //   		jsii.String("098765432109"),
 //   	},

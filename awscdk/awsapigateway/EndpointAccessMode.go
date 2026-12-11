@@ -13,7 +13,6 @@ package awsapigateway
 //
 //
 //   // For regional or private APIs with enhanced security policy
-//   // For regional or private APIs with enhanced security policy
 //   apigateway.NewDomainName(this, jsii.String("custom-domain-tls13"), &DomainNameProps{
 //   	DomainName: jsii.String("example.com"),
 //   	Certificate: acmCertificateForExampleCom,
@@ -22,7 +21,6 @@ package awsapigateway
 //   	EndpointAccessMode: apigateway.EndpointAccessMode_STRICT,
 //   })
 //
-//   // For edge-optimized APIs with enhanced security policy
 //   // For edge-optimized APIs with enhanced security policy
 //   apigateway.NewDomainName(this, jsii.String("custom-domain-edge-tls13"), &DomainNameProps{
 //   	DomainName: jsii.String("example.com"),

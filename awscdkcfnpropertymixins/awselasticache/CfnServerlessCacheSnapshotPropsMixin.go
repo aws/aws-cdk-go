@@ -26,7 +26,7 @@ import (
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	ServerlessCacheName: jsii.String("serverlessCacheName"),
 //   	ServerlessCacheSnapshotName: jsii.String("serverlessCacheSnapshotName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

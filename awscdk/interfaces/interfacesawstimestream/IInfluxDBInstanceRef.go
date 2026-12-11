@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InfluxDBInstance.
-// Experimental.
 type IInfluxDBInstanceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InfluxDBInstance resource.
-	// Experimental.
 	InfluxDbInstanceRef() *InfluxDBInstanceReference
 }
 

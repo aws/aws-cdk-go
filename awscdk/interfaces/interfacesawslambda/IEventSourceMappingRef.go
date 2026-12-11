@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EventSourceMapping.
-// Experimental.
 type IEventSourceMappingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EventSourceMapping resource.
-	// Experimental.
 	EventSourceMappingRef() *EventSourceMappingReference
 }
 

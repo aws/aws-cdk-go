@@ -19,21 +19,21 @@ import (
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TrainingContainerConfig: &ContainerConfigProperty{
-//   		Arguments: []*string{
+//   		Arguments: &[]*string{
 //   			jsii.String("arguments"),
 //   		},
-//   		Entrypoint: []*string{
+//   		Entrypoint: &[]*string{
 //   			jsii.String("entrypoint"),
 //   		},
 //   		ImageUri: jsii.String("imageUri"),
-//   		MetricDefinitions: []interface{}{
+//   		MetricDefinitions: &[]interface{}{
 //   			&MetricDefinitionProperty{
 //   				Name: jsii.String("name"),
 //   				Regex: jsii.String("regex"),

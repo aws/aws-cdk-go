@@ -15,14 +15,14 @@ package awslambda
 //   kafkaSchemaRegistryConfig := &KafkaSchemaRegistryConfig{
 //   	EventRecordFormat: eventRecordFormat,
 //   	SchemaRegistryUri: jsii.String("schemaRegistryUri"),
-//   	SchemaValidationConfigs: []KafkaSchemaValidationConfig{
+//   	SchemaValidationConfigs: &[]KafkaSchemaValidationConfig{
 //   		&KafkaSchemaValidationConfig{
 //   			Attribute: kafkaSchemaValidationAttribute,
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	AccessConfigs: []KafkaSchemaRegistryAccessConfig{
+//   	AccessConfigs: &[]KafkaSchemaRegistryAccessConfig{
 //   		&KafkaSchemaRegistryAccessConfig{
 //   			Type: kafkaSchemaRegistryAccessConfigType,
 //   			Uri: jsii.String("uri"),

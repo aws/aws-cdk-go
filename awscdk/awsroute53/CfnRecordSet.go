@@ -34,6 +34,10 @@ import (
 //   		// the properties below are optional
 //   		EvaluateTargetHealth: jsii.Boolean(false),
 //   	},
+//   	AzAffinity: &AZAffinityProperty{
+//   		LocationId: jsii.String("locationId"),
+//   		LocationType: jsii.String("locationType"),
+//   	},
 //   	CidrRoutingConfig: &CidrRoutingConfigProperty{
 //   		CollectionId: jsii.String("collectionId"),
 //   		LocationName: jsii.String("locationName"),
@@ -50,7 +54,7 @@ import (
 //   	HostedZoneName: jsii.String("hostedZoneName"),
 //   	MultiValueAnswer: jsii.Boolean(false),
 //   	Region: jsii.String("region"),
-//   	ResourceRecords: []*string{
+//   	ResourceRecords: &[]*string{
 //   		jsii.String("resourceRecords"),
 //   	},
 //   	SetIdentifier: jsii.String("setIdentifier"),
@@ -67,6 +71,8 @@ type CfnRecordSet interface {
 	// *Alias resource record sets only:* Information about the AWS resource, such as a CloudFront distribution or an Amazon S3 bucket, that you want to route traffic to.
 	AliasTarget() interface{}
 	SetAliasTarget(val interface{})
+	AzAffinity() interface{}
+	SetAzAffinity(val interface{})
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -336,6 +342,16 @@ func (j *jsiiProxy_CfnRecordSet) AliasTarget() interface{} {
 	_jsii_.Get(
 		j,
 		"aliasTarget",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnRecordSet) AzAffinity() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"azAffinity",
 		&returns,
 	)
 	return returns
@@ -658,6 +674,17 @@ func (j *jsiiProxy_CfnRecordSet)SetAliasTarget(val interface{}) {
 	_jsii_.Set(
 		j,
 		"aliasTarget",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnRecordSet)SetAzAffinity(val interface{}) {
+	if err := j.validateSetAzAffinityParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"azAffinity",
 		val,
 	)
 }

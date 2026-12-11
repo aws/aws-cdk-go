@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SubnetCidrBlock.
-// Experimental.
 type ISubnetCidrBlockRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SubnetCidrBlock resource.
-	// Experimental.
 	SubnetCidrBlockRef() *SubnetCidrBlockReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GuardHook.
-// Experimental.
 type IGuardHookRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GuardHook resource.
-	// Experimental.
 	GuardHookRef() *GuardHookReference
 }
 

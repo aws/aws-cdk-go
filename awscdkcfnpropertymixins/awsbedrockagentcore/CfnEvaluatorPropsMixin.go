@@ -39,7 +39,7 @@ import (
 //   					AdditionalModelRequestFields: additionalModelRequestFields,
 //   					InferenceConfig: &InferenceConfigurationProperty{
 //   						MaxTokens: jsii.Number(123),
-//   						StopSequences: []*string{
+//   						StopSequences: &[]*string{
 //   							jsii.String("stopSequences"),
 //   						},
 //   						Temperature: jsii.Number(123),
@@ -65,7 +65,7 @@ import (
 //   					AdditionalModelRequestFields: additionalModelRequestFields,
 //   					InferenceConfig: &InferenceConfigurationProperty{
 //   						MaxTokens: jsii.Number(123),
-//   						StopSequences: []*string{
+//   						StopSequences: &[]*string{
 //   							jsii.String("stopSequences"),
 //   						},
 //   						Temperature: jsii.Number(123),
@@ -84,24 +84,24 @@ import (
 //   				},
 //   			},
 //   			RatingScale: &RatingScaleProperty{
-//   				Categorical: []interface{}{
+//   				Categorical: &[]interface{}{
 //   					&CategoricalScaleDefinitionProperty{
 //   						Definition: jsii.String("definition"),
 //   						Label: jsii.String("label"),
 //   					},
 //   				},
-//   				MultiDimensional: []interface{}{
+//   				MultiDimensional: &[]interface{}{
 //   					&EvaluationDimensionProperty{
 //   						DimensionInstruction: jsii.String("dimensionInstruction"),
 //   						DimensionName: jsii.String("dimensionName"),
 //   						DimensionRatingScale: &DimensionRatingScaleProperty{
-//   							Categorical: []interface{}{
+//   							Categorical: &[]interface{}{
 //   								&CategoricalScaleDefinitionProperty{
 //   									Definition: jsii.String("definition"),
 //   									Label: jsii.String("label"),
 //   								},
 //   							},
-//   							Numerical: []interface{}{
+//   							Numerical: &[]interface{}{
 //   								&NumericalScaleDefinitionProperty{
 //   									Definition: jsii.String("definition"),
 //   									Label: jsii.String("label"),
@@ -111,7 +111,7 @@ import (
 //   						},
 //   					},
 //   				},
-//   				Numerical: []interface{}{
+//   				Numerical: &[]interface{}{
 //   					&NumericalScaleDefinitionProperty{
 //   						Definition: jsii.String("definition"),
 //   						Label: jsii.String("label"),
@@ -124,7 +124,7 @@ import (
 //   	EvaluatorName: jsii.String("evaluatorName"),
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	Level: jsii.String("level"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

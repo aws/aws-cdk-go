@@ -37,7 +37,7 @@ import (
 //   			NetworkConfiguration: &GatewayElbNetworkConfigurationProperty{
 //   				InboundSecurityGroup: jsii.String("inboundSecurityGroup"),
 //   				IpAddressType: jsii.String("ipAddressType"),
-//   				Subnets: []*string{
+//   				Subnets: &[]*string{
 //   					jsii.String("subnets"),
 //   				},
 //   			},
@@ -47,7 +47,7 @@ import (
 //   			TestTrafficRules: &GatewayAlbTestTrafficRulesProperty{
 //   				Header: &GatewayTestTrafficHeaderProperty{
 //   					Name: jsii.String("name"),
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
@@ -61,7 +61,7 @@ import (
 //   	// the properties below are optional
 //   	DeletionProtection: jsii.Boolean(false),
 //   	PropagateTags: jsii.String("propagateTags"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

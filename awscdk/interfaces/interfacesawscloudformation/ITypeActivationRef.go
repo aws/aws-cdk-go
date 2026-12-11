@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TypeActivation.
-// Experimental.
 type ITypeActivationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TypeActivation resource.
-	// Experimental.
 	TypeActivationRef() *TypeActivationReference
 }
 

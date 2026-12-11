@@ -9,7 +9,7 @@ package previewawsglueevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   responseElements := &ResponseElements{
-//   	JobRunId: []*string{
+//   	JobRunId: &[]*string{
 //   		jsii.String("jobRunId"),
 //   	},
 //   }

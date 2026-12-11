@@ -21,9 +21,9 @@ import (
 //
 //   regionalNatGatewayProvider := awscdk.Aws_ec2.NewRegionalNatGatewayProvider(&RegionalNatGatewayProviderProps{
 //   	AllocationId: jsii.String("allocationId"),
-//   	AvailabilityZoneAddresses: []AvailabilityZoneAddress{
+//   	AvailabilityZoneAddresses: &[]AvailabilityZoneAddress{
 //   		&AvailabilityZoneAddress{
-//   			AllocationIds: []*string{
+//   			AllocationIds: &[]*string{
 //   				jsii.String("allocationIds"),
 //   			},
 //

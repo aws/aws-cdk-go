@@ -10,7 +10,7 @@ package awsappmesh
 //
 //   grpcRouteProperty := &GrpcRouteProperty{
 //   	Action: &GrpcRouteActionProperty{
-//   		WeightedTargets: []interface{}{
+//   		WeightedTargets: &[]interface{}{
 //   			&WeightedTargetProperty{
 //   				VirtualNode: jsii.String("virtualNode"),
 //   				Weight: jsii.Number(123),
@@ -21,7 +21,7 @@ package awsappmesh
 //   		},
 //   	},
 //   	Match: &GrpcRouteMatchProperty{
-//   		Metadata: []interface{}{
+//   		Metadata: &[]interface{}{
 //   			&GrpcRouteMetadataProperty{
 //   				Name: jsii.String("name"),
 //
@@ -53,13 +53,13 @@ package awsappmesh
 //   		},
 //
 //   		// the properties below are optional
-//   		GrpcRetryEvents: []*string{
+//   		GrpcRetryEvents: &[]*string{
 //   			jsii.String("grpcRetryEvents"),
 //   		},
-//   		HttpRetryEvents: []*string{
+//   		HttpRetryEvents: &[]*string{
 //   			jsii.String("httpRetryEvents"),
 //   		},
-//   		TcpRetryEvents: []*string{
+//   		TcpRetryEvents: &[]*string{
 //   			jsii.String("tcpRetryEvents"),
 //   		},
 //   	},

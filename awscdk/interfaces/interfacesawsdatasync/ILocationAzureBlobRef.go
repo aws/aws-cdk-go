@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LocationAzureBlob.
-// Experimental.
 type ILocationAzureBlobRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LocationAzureBlob resource.
-	// Experimental.
 	LocationAzureBlobRef() *LocationAzureBlobReference
 }
 

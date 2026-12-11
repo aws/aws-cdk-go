@@ -10,13 +10,13 @@ package awsdevopsagent
 //
 //   capabilityConfigurationProperty := &CapabilityConfigurationProperty{
 //   	Enabled: jsii.Boolean(false),
-//   	TriggerFilterGroups: []interface{}{
+//   	TriggerFilterGroups: &[]interface{}{
 //   		&TriggerFilterGroupProperty{
-//   			Events: []*string{
+//   			Events: &[]*string{
 //   				jsii.String("events"),
 //   			},
 //   			TargetBranches: &PatternFilterProperty{
-//   				Patterns: []*string{
+//   				Patterns: &[]*string{
 //   					jsii.String("patterns"),
 //   				},
 //   			},

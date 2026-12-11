@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InAppTemplate.
-// Experimental.
 type IInAppTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InAppTemplate resource.
-	// Experimental.
 	InAppTemplateRef() *InAppTemplateReference
 }
 

@@ -11,7 +11,7 @@ package awskendra
 //   webCrawlerConfigurationProperty := &WebCrawlerConfigurationProperty{
 //   	Urls: &WebCrawlerUrlsProperty{
 //   		SeedUrlConfiguration: &WebCrawlerSeedUrlConfigurationProperty{
-//   			SeedUrls: []*string{
+//   			SeedUrls: &[]*string{
 //   				jsii.String("seedUrls"),
 //   			},
 //
@@ -19,7 +19,7 @@ package awskendra
 //   			WebCrawlerMode: jsii.String("webCrawlerMode"),
 //   		},
 //   		SiteMapsConfiguration: &WebCrawlerSiteMapsConfigurationProperty{
-//   			SiteMaps: []*string{
+//   			SiteMaps: &[]*string{
 //   				jsii.String("siteMaps"),
 //   			},
 //   		},
@@ -27,7 +27,7 @@ package awskendra
 //
 //   	// the properties below are optional
 //   	AuthenticationConfiguration: &WebCrawlerAuthenticationConfigurationProperty{
-//   		BasicAuthentication: []interface{}{
+//   		BasicAuthentication: &[]interface{}{
 //   			&WebCrawlerBasicAuthenticationProperty{
 //   				Credentials: jsii.String("credentials"),
 //   				Host: jsii.String("host"),
@@ -46,10 +46,10 @@ package awskendra
 //   		// the properties below are optional
 //   		Credentials: jsii.String("credentials"),
 //   	},
-//   	UrlExclusionPatterns: []*string{
+//   	UrlExclusionPatterns: &[]*string{
 //   		jsii.String("urlExclusionPatterns"),
 //   	},
-//   	UrlInclusionPatterns: []*string{
+//   	UrlInclusionPatterns: &[]*string{
 //   		jsii.String("urlInclusionPatterns"),
 //   	},
 //   }

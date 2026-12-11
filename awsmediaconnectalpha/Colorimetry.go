@@ -18,7 +18,7 @@ import (
 //   efaInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 //   	VpcInterfaceName: jsii.String("efa-interface"),
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		sg1,
 //   	},
 //   	Subnet: subnet,
@@ -28,7 +28,7 @@ import (
 //   enaInterface := awsmediaconnectalpha.VpcInterface_Define(&VpcInterfaceDefineProps{
 //   	VpcInterfaceName: jsii.String("ena-interface"),
 //   	Role: role,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		sg2,
 //   	},
 //   	Subnet: subnet,
@@ -52,21 +52,21 @@ import (
 //   flow := awsmediaconnectalpha.NewFlow(stack, jsii.String("MyJpegXsFlow"), &FlowProps{
 //   	FlowSize: awsmediaconnectalpha.FlowSize_LARGE_4X(),
 //   	 // Required for JPEG XS
-//   	VpcInterfaces: []VpcInterfaceConfig{
+//   	VpcInterfaces: &[]VpcInterfaceConfig{
 //   		efaInterface,
 //   		enaInterface,
 //   	},
-//   	MediaStreams: []MediaStream{
+//   	MediaStreams: &[]MediaStream{
 //   		videoStream,
 //   	},
 //   	Source: awsmediaconnectalpha.SourceConfiguration_JpegXs(&SourceJpegXs{
 //   		FlowSourceName: jsii.String("jpegxs-source"),
 //   		MaxSyncBuffer: jsii.Number(100),
-//   		MediaStreamSourceConfigurations: []MediaStreamSourceConfigurationJpegXs{
+//   		MediaStreamSourceConfigurations: &[]MediaStreamSourceConfigurationJpegXs{
 //   			&MediaStreamSourceConfigurationJpegXs{
 //   				Encoding: awsmediaconnectalpha.Encoding_JXSV(),
 //   				Port: jsii.Number(5000),
-//   				InputInterface: []VpcInterfaceConfig{
+//   				InputInterface: &[]VpcInterfaceConfig{
 //   					efaInterface,
 //   					enaInterface,
 //   				},

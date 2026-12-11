@@ -13,7 +13,7 @@ import (
 //
 //   cfnSMBFileShareMixinProps := &CfnSMBFileShareMixinProps{
 //   	AccessBasedEnumeration: jsii.Boolean(false),
-//   	AdminUserList: []*string{
+//   	AdminUserList: &[]*string{
 //   		jsii.String("adminUserList"),
 //   	},
 //   	AuditDestinationArn: jsii.String("auditDestinationArn"),
@@ -28,7 +28,7 @@ import (
 //   	FileShareName: jsii.String("fileShareName"),
 //   	GatewayArn: jsii.String("gatewayArn"),
 //   	GuessMimeTypeEnabled: jsii.Boolean(false),
-//   	InvalidUserList: []*string{
+//   	InvalidUserList: &[]*string{
 //   		jsii.String("invalidUserList"),
 //   	},
 //   	KmsEncrypted: jsii.Boolean(false),
@@ -41,13 +41,13 @@ import (
 //   	RequesterPays: jsii.Boolean(false),
 //   	Role: jsii.String("role"),
 //   	SmbaclEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	ValidUserList: []*string{
+//   	ValidUserList: &[]*string{
 //   		jsii.String("validUserList"),
 //   	},
 //   	VpcEndpointDnsName: jsii.String("vpcEndpointDnsName"),

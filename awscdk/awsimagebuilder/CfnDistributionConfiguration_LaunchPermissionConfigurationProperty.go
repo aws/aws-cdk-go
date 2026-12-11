@@ -11,16 +11,16 @@ package awsimagebuilder
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   launchPermissionConfigurationProperty := &LaunchPermissionConfigurationProperty{
-//   	OrganizationalUnitArns: []*string{
+//   	OrganizationalUnitArns: &[]*string{
 //   		jsii.String("organizationalUnitArns"),
 //   	},
-//   	OrganizationArns: []*string{
+//   	OrganizationArns: &[]*string{
 //   		jsii.String("organizationArns"),
 //   	},
-//   	UserGroups: []*string{
+//   	UserGroups: &[]*string{
 //   		jsii.String("userGroups"),
 //   	},
-//   	UserIds: []*string{
+//   	UserIds: &[]*string{
 //   		jsii.String("userIds"),
 //   	},
 //   }

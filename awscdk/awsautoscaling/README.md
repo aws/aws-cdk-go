@@ -88,7 +88,7 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 			OnDemandPercentageAboveBaseCapacity: jsii.Number(50),
 		},
 		LaunchTemplate: launchTemplate1,
-		LaunchTemplateOverrides: []LaunchTemplateOverrides{
+		LaunchTemplateOverrides: &[]LaunchTemplateOverrides{
 			&LaunchTemplateOverrides{
 				InstanceType: ec2.NewInstanceType(jsii.String("t3.micro")),
 			},
@@ -115,7 +115,7 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 	Vpc: Vpc,
 	MixedInstancesPolicy: &MixedInstancesPolicy{
 		LaunchTemplate: launchTemplate1,
-		LaunchTemplateOverrides: []LaunchTemplateOverrides{
+		LaunchTemplateOverrides: &[]LaunchTemplateOverrides{
 			&LaunchTemplateOverrides{
 				InstanceRequirements: &InstanceRequirementsProperty{
 					VCpuCount: &VCpuCountRequestProperty{
@@ -125,7 +125,7 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 					MemoryMiB: &MemoryMiBRequestProperty{
 						Min: jsii.Number(16384),
 					},
-					CpuManufacturers: []*string{
+					CpuManufacturers: &[]*string{
 						jsii.String("intel"),
 					},
 				},
@@ -247,7 +247,7 @@ workerUtilizationMetric := cloudwatch.NewMetric(&MetricProps{
 
 autoScalingGroup.scaleOnMetric(jsii.String("ScaleToCPU"), &BasicStepScalingPolicyProps{
 	Metric: workerUtilizationMetric,
-	ScalingSteps: []ScalingInterval{
+	ScalingSteps: &[]ScalingInterval{
 		&ScalingInterval{
 			Upper: jsii.Number(10),
 			Change: -jsii.Number(1),
@@ -397,7 +397,7 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 	MachineImage: ec2.MachineImage_LatestAmazonLinux2(),
 	HealthChecks: autoscaling.HealthChecks_WithAdditionalChecks(&AdditionalHealthChecksOptions{
 		GracePeriod: awscdk.Duration_Seconds(jsii.Number(100)),
-		AdditionalTypes: []AdditionalHealthCheckType{
+		AdditionalTypes: &[]AdditionalHealthCheckType{
 			autoscaling.AdditionalHealthCheckType_EBS,
 			autoscaling.AdditionalHealthCheckType_ELB,
 			autoscaling.AdditionalHealthCheckType_VPC_LATTICE,
@@ -459,7 +459,7 @@ autoScalingGroup := autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &A
 	Vpc: Vpc,
 	InstanceType: InstanceType,
 	MachineImage: MachineImage,
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("gp3-volume"),
 			Volume: autoscaling.BlockDeviceVolume_Ebs(jsii.Number(15), &EbsDeviceOptions{
@@ -596,12 +596,12 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 		MinHealthyPercentage: jsii.Number(90),
 		MaxHealthyPercentage: jsii.Number(100),
 		InstanceWarmup: awscdk.Duration_Seconds(jsii.Number(300)),
-		CheckpointPercentages: []*f64{
+		CheckpointPercentages: &[]*f64{
 			jsii.Number(50),
 			jsii.Number(100),
 		},
 		CheckpointDelay: awscdk.Duration_Minutes(jsii.Number(10)),
-		Alarms: []IAlarmRef{
+		Alarms: &[]IAlarmRef{
 			alarm,
 		},
 	}),
@@ -652,7 +652,6 @@ var machineImage IMachineImage
 
 
 // Enable monitoring of all group metrics
-// Enable monitoring of all group metrics
 autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps{
 	Vpc: Vpc,
 	InstanceType: InstanceType,
@@ -660,13 +659,12 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 
 	// ...
 
-	GroupMetrics: []GroupMetrics{
+	GroupMetrics: &[]GroupMetrics{
 		autoscaling.GroupMetrics_All(),
 	},
 })
 
 // Enable monitoring for a subset of group metrics
-// Enable monitoring for a subset of group metrics
 autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps{
 	Vpc: Vpc,
 	InstanceType: InstanceType,
@@ -674,7 +672,7 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 
 	// ...
 
-	GroupMetrics: []GroupMetrics{
+	GroupMetrics: &[]GroupMetrics{
 		autoscaling.NewGroupMetrics(autoscaling.GroupMetric_MIN_SIZE(), autoscaling.GroupMetric_MAX_SIZE()),
 	},
 })
@@ -712,7 +710,7 @@ autoscaling.NewAutoScalingGroup(this, jsii.String("ASG"), &AutoScalingGroupProps
 
 	// ...
 
-	TerminationPolicies: []TerminationPolicy{
+	TerminationPolicies: &[]TerminationPolicy{
 		autoscaling.TerminationPolicy_CUSTOM_LAMBDA_FUNCTION,
 		autoscaling.TerminationPolicy_OLDEST_INSTANCE,
 		autoscaling.TerminationPolicy_DEFAULT,

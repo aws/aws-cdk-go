@@ -9,7 +9,7 @@ package awsbatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   consumableResourcePropertiesProperty := &ConsumableResourcePropertiesProperty{
-//   	ConsumableResourceList: []interface{}{
+//   	ConsumableResourceList: &[]interface{}{
 //   		&ConsumableResourceRequirementProperty{
 //   			ConsumableResource: jsii.String("consumableResource"),
 //   			Quantity: jsii.Number(123),

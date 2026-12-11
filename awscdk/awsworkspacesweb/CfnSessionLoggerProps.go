@@ -16,7 +16,7 @@ import (
 //   cfnSessionLoggerProps := &CfnSessionLoggerProps{
 //   	EventFilter: &EventFilterProperty{
 //   		All: all,
-//   		Include: []*string{
+//   		Include: &[]*string{
 //   			jsii.String("include"),
 //   		},
 //   	},
@@ -38,7 +38,7 @@ import (
 //   	},
 //   	CustomerManagedKey: jsii.String("customerManagedKey"),
 //   	DisplayName: jsii.String("displayName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

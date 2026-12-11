@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   geoSpatialColumnGroupProperty := &GeoSpatialColumnGroupProperty{
-//   	Columns: []*string{
+//   	Columns: &[]*string{
 //   		jsii.String("columns"),
 //   	},
 //   	CountryCode: jsii.String("countryCode"),

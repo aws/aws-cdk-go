@@ -29,7 +29,7 @@ import (
 //   		SourceArn: jsii.String("sourceArn"),
 //   		SourceType: jsii.String("sourceType"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

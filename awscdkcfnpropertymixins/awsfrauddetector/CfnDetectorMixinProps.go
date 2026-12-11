@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnDetectorMixinProps := &CfnDetectorMixinProps{
-//   	AssociatedModels: []interface{}{
+//   	AssociatedModels: &[]interface{}{
 //   		&ModelProperty{
 //   			Arn: jsii.String("arn"),
 //   		},
@@ -24,7 +24,7 @@ import (
 //   		Arn: jsii.String("arn"),
 //   		CreatedTime: jsii.String("createdTime"),
 //   		Description: jsii.String("description"),
-//   		EntityTypes: []interface{}{
+//   		EntityTypes: &[]interface{}{
 //   			&EntityTypeProperty{
 //   				Arn: jsii.String("arn"),
 //   				CreatedTime: jsii.String("createdTime"),
@@ -32,7 +32,7 @@ import (
 //   				Inline: jsii.Boolean(false),
 //   				LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   				Name: jsii.String("name"),
-//   				Tags: []CfnTag{
+//   				Tags: &[]CfnTag{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -40,7 +40,7 @@ import (
 //   				},
 //   			},
 //   		},
-//   		EventVariables: []interface{}{
+//   		EventVariables: &[]interface{}{
 //   			&EventVariableProperty{
 //   				Arn: jsii.String("arn"),
 //   				CreatedTime: jsii.String("createdTime"),
@@ -51,7 +51,7 @@ import (
 //   				Inline: jsii.Boolean(false),
 //   				LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   				Name: jsii.String("name"),
-//   				Tags: []CfnTag{
+//   				Tags: &[]CfnTag{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -61,7 +61,7 @@ import (
 //   			},
 //   		},
 //   		Inline: jsii.Boolean(false),
-//   		Labels: []interface{}{
+//   		Labels: &[]interface{}{
 //   			&LabelProperty{
 //   				Arn: jsii.String("arn"),
 //   				CreatedTime: jsii.String("createdTime"),
@@ -69,7 +69,7 @@ import (
 //   				Inline: jsii.Boolean(false),
 //   				LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   				Name: jsii.String("name"),
-//   				Tags: []CfnTag{
+//   				Tags: &[]CfnTag{
 //   					&CfnTag{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),
@@ -79,7 +79,7 @@ import (
 //   		},
 //   		LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   		Name: jsii.String("name"),
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -87,7 +87,7 @@ import (
 //   		},
 //   	},
 //   	RuleExecutionMode: jsii.String("ruleExecutionMode"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			Arn: jsii.String("arn"),
 //   			CreatedTime: jsii.String("createdTime"),
@@ -96,7 +96,7 @@ import (
 //   			Expression: jsii.String("expression"),
 //   			Language: jsii.String("language"),
 //   			LastUpdatedTime: jsii.String("lastUpdatedTime"),
-//   			Outcomes: []interface{}{
+//   			Outcomes: &[]interface{}{
 //   				&OutcomeProperty{
 //   					Arn: jsii.String("arn"),
 //   					CreatedTime: jsii.String("createdTime"),
@@ -104,7 +104,7 @@ import (
 //   					Inline: jsii.Boolean(false),
 //   					LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   					Name: jsii.String("name"),
-//   					Tags: []CfnTag{
+//   					Tags: &[]CfnTag{
 //   						&CfnTag{
 //   							Key: jsii.String("key"),
 //   							Value: jsii.String("value"),
@@ -114,7 +114,7 @@ import (
 //   			},
 //   			RuleId: jsii.String("ruleId"),
 //   			RuleVersion: jsii.String("ruleVersion"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -122,7 +122,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

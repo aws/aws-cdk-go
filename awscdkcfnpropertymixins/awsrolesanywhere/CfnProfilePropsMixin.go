@@ -22,10 +22,10 @@ import (
 //
 //   cfnProfilePropsMixin := awscdkcfnpropertymixins.Aws_rolesanywhere.NewCfnProfilePropsMixin(&CfnProfileMixinProps{
 //   	AcceptRoleSessionName: jsii.Boolean(false),
-//   	AttributeMappings: []interface{}{
+//   	AttributeMappings: &[]interface{}{
 //   		&AttributeMappingProperty{
 //   			CertificateField: jsii.String("certificateField"),
-//   			MappingRules: []interface{}{
+//   			MappingRules: &[]interface{}{
 //   				&MappingRuleProperty{
 //   					Specifier: jsii.String("specifier"),
 //   				},
@@ -34,16 +34,16 @@ import (
 //   	},
 //   	DurationSeconds: jsii.Number(123),
 //   	Enabled: jsii.Boolean(false),
-//   	ManagedPolicyArns: []*string{
+//   	ManagedPolicyArns: &[]*string{
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	RequireInstanceProperties: jsii.Boolean(false),
-//   	RoleArns: []interface{}{
+//   	RoleArns: &[]interface{}{
 //   		jsii.String("roleArns"),
 //   	},
 //   	SessionPolicy: jsii.String("sessionPolicy"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

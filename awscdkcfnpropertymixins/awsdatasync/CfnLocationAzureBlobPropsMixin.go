@@ -25,7 +25,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnLocationAzureBlobPropsMixin := awscdkcfnpropertymixins.Aws_datasync.NewCfnLocationAzureBlobPropsMixin(&CfnLocationAzureBlobMixinProps{
-//   	AgentArns: []*string{
+//   	AgentArns: &[]*string{
 //   		jsii.String("agentArns"),
 //   	},
 //   	AzureAccessTier: jsii.String("azureAccessTier"),
@@ -51,7 +51,7 @@ import (
 //   		},
 //   	},
 //   	Subdirectory: jsii.String("subdirectory"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

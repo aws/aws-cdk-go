@@ -10,7 +10,7 @@ package awssam
 //
 //   cfnApplicationMixinProps := &CfnApplicationMixinProps{
 //   	Location: jsii.String("location"),
-//   	NotificationArns: []*string{
+//   	NotificationArns: &[]*string{
 //   		jsii.String("notificationArns"),
 //   	},
 //   	Parameters: map[string]*string{

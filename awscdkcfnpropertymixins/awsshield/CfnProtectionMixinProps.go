@@ -22,12 +22,12 @@ import (
 //   		},
 //   		Status: jsii.String("status"),
 //   	},
-//   	HealthCheckArns: []*string{
+//   	HealthCheckArns: &[]*string{
 //   		jsii.String("healthCheckArns"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	ResourceArn: jsii.String("resourceArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

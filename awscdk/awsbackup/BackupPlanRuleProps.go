@@ -12,9 +12,9 @@ import (
 //   var plan BackupPlan
 //
 //   plan.AddRule(backup.NewBackupPlanRule(&BackupPlanRuleProps{
-//   	IndexActions: []BackupPlanIndexActionProps{
+//   	IndexActions: &[]BackupPlanIndexActionProps{
 //   		&BackupPlanIndexActionProps{
-//   			ResourceTypes: []IndexActionResourceType{
+//   			ResourceTypes: &[]IndexActionResourceType{
 //   				backup.IndexActionResourceType_S3(),
 //   			},
 //   		},

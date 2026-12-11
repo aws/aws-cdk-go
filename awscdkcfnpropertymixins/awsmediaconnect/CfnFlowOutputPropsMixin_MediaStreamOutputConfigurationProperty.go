@@ -9,7 +9,7 @@ package awsmediaconnect
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   mediaStreamOutputConfigurationProperty := &MediaStreamOutputConfigurationProperty{
-//   	DestinationConfigurations: []interface{}{
+//   	DestinationConfigurations: &[]interface{}{
 //   		&DestinationConfigurationProperty{
 //   			DestinationIp: jsii.String("destinationIp"),
 //   			DestinationPort: jsii.Number(123),

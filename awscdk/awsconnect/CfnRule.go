@@ -24,10 +24,10 @@ import (
 //
 //   cfnRule := awscdk.Aws_connect.NewCfnRule(this, jsii.String("MyCfnRule"), &CfnRuleProps{
 //   	Actions: &ActionsProperty{
-//   		AssignContactCategoryActions: []interface{}{
+//   		AssignContactCategoryActions: &[]interface{}{
 //   			assignContactCategoryActions,
 //   		},
-//   		AssignSlaActions: []interface{}{
+//   		AssignSlaActions: &[]interface{}{
 //   			&AssignSlaActionProperty{
 //   				CaseSlaConfiguration: &CaseSlaConfigurationProperty{
 //   					Name: jsii.String("name"),
@@ -36,7 +36,7 @@ import (
 //
 //   					// the properties below are optional
 //   					FieldId: jsii.String("fieldId"),
-//   					TargetFieldValues: []interface{}{
+//   					TargetFieldValues: &[]interface{}{
 //   						&SlaTargetFieldValueProperty{
 //   							StringValue: jsii.String("stringValue"),
 //   						},
@@ -45,9 +45,9 @@ import (
 //   				SlaAssignmentType: jsii.String("slaAssignmentType"),
 //   			},
 //   		},
-//   		CreateCaseActions: []interface{}{
+//   		CreateCaseActions: &[]interface{}{
 //   			&CreateCaseActionProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&FieldProperty{
 //   						Id: jsii.String("id"),
 //   						Value: &FieldValueProperty{
@@ -61,15 +61,15 @@ import (
 //   				TemplateId: jsii.String("templateId"),
 //   			},
 //   		},
-//   		EndAssociatedTasksActions: []interface{}{
+//   		EndAssociatedTasksActions: &[]interface{}{
 //   			endAssociatedTasksActions,
 //   		},
-//   		EventBridgeActions: []interface{}{
+//   		EventBridgeActions: &[]interface{}{
 //   			&EventBridgeActionProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		SendInAppNotificationActions: []interface{}{
+//   		SendInAppNotificationActions: &[]interface{}{
 //   			&SendInAppNotificationActionProperty{
 //   				Content: &NotificationContentProperty{
 //   					DeDe: jsii.String("deDe"),
@@ -85,7 +85,7 @@ import (
 //   					ZhTw: jsii.String("zhTw"),
 //   				},
 //   				Recipient: &InAppNotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -95,7 +95,7 @@ import (
 //
 //   				// the properties below are optional
 //   				Exclusion: &InAppNotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -105,13 +105,13 @@ import (
 //   				Priority: jsii.String("priority"),
 //   			},
 //   		},
-//   		SendNotificationActions: []interface{}{
+//   		SendNotificationActions: &[]interface{}{
 //   			&SendNotificationActionProperty{
 //   				Content: jsii.String("content"),
 //   				ContentType: jsii.String("contentType"),
 //   				DeliveryMethod: jsii.String("deliveryMethod"),
 //   				Recipient: &NotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -121,7 +121,7 @@ import (
 //
 //   				// the properties below are optional
 //   				Exclusion: &NotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -131,12 +131,12 @@ import (
 //   				Subject: jsii.String("subject"),
 //   			},
 //   		},
-//   		SubmitAutoEvaluationActions: []interface{}{
+//   		SubmitAutoEvaluationActions: &[]interface{}{
 //   			&SubmitAutoEvaluationActionProperty{
 //   				EvaluationFormArn: jsii.String("evaluationFormArn"),
 //   			},
 //   		},
-//   		TaskActions: []interface{}{
+//   		TaskActions: &[]interface{}{
 //   			&TaskActionProperty{
 //   				ContactFlowArn: jsii.String("contactFlowArn"),
 //   				Name: jsii.String("name"),
@@ -145,15 +145,15 @@ import (
 //   				Description: jsii.String("description"),
 //   				References: map[string]interface{}{
 //   					"referencesKey": &ReferenceProperty{
-//   						"type": jsii.String("type"),
-//   						"value": jsii.String("value"),
+//   						Type: jsii.String("type"),
+//   						Value: jsii.String("value"),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		UpdateCaseActions: []interface{}{
+//   		UpdateCaseActions: &[]interface{}{
 //   			&UpdateCaseActionProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&FieldProperty{
 //   						Id: jsii.String("id"),
 //   						Value: &FieldValueProperty{
@@ -179,7 +179,18 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	PreEvaluationFilters: &PreEvaluationFiltersProperty{
+//   		AndConditions: &[]interface{}{
+//   			&PreEvaluationFilterProperty{
+//   				FilterKey: jsii.String("filterKey"),
+//   				FilterType: jsii.String("filterType"),
+//   				FilterValue: jsii.String("filterValue"),
+//   				Operator: jsii.String("operator"),
+//   				ResourceType: jsii.String("resourceType"),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -199,6 +210,7 @@ type CfnRule interface {
 	SetActions(val interface{})
 	// The Amazon Resource Name (ARN) of the rule.
 	AttrRuleArn() *string
+	AttrRuleCapabilityTiers() *[]*string
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -231,6 +243,8 @@ type CfnRule interface {
 	SetName(val *string)
 	// The tree node.
 	Node() constructs.Node
+	PreEvaluationFilters() interface{}
+	SetPreEvaluationFilters(val interface{})
 	// The publish status of the rule.
 	PublishStatus() *string
 	SetPublishStatus(val *string)
@@ -457,6 +471,16 @@ func (j *jsiiProxy_CfnRule) AttrRuleArn() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnRule) AttrRuleCapabilityTiers() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"attrRuleCapabilityTiers",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnRule) CfnOptions() awscdk.ICfnResourceOptions {
 	var returns awscdk.ICfnResourceOptions
 	_jsii_.Get(
@@ -562,6 +586,16 @@ func (j *jsiiProxy_CfnRule) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnRule) PreEvaluationFilters() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"preEvaluationFilters",
 		&returns,
 	)
 	return returns
@@ -727,6 +761,17 @@ func (j *jsiiProxy_CfnRule)SetName(val *string) {
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnRule)SetPreEvaluationFilters(val interface{}) {
+	if err := j.validateSetPreEvaluationFiltersParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"preEvaluationFilters",
 		val,
 	)
 }

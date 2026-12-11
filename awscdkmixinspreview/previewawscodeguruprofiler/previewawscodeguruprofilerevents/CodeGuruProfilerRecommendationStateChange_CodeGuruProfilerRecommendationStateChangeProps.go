@@ -12,68 +12,68 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   codeGuruProfilerRecommendationStateChangeProps := &CodeGuruProfilerRecommendationStateChangeProps{
-//   	ComputeInstanceArns: []*string{
+//   	ComputeInstanceArns: &[]*string{
 //   		jsii.String("computeInstanceArns"),
 //   	},
-//   	DeduplicationId: []*string{
+//   	DeduplicationId: &[]*string{
 //   		jsii.String("deduplicationId"),
 //   	},
-//   	EventEndTime: []*string{
+//   	EventEndTime: &[]*string{
 //   		jsii.String("eventEndTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	EventStartTime: []*string{
+//   	EventStartTime: &[]*string{
 //   		jsii.String("eventStartTime"),
 //   	},
-//   	ExpiresOn: []*string{
+//   	ExpiresOn: &[]*string{
 //   		jsii.String("expiresOn"),
 //   	},
 //   	Recommendation: &Recommendation{
 //   		Description: &Description{
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   		Name: &Name{
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   		Reason: &Reason{
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   		ResolutionSteps: &ResolutionSteps{
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	Schema: []*string{
+//   	Schema: &[]*string{
 //   		jsii.String("schema"),
 //   	},
-//   	Severity: []*string{
+//   	Severity: &[]*string{
 //   		jsii.String("severity"),
 //   	},
-//   	SourceUrl: []*string{
+//   	SourceUrl: &[]*string{
 //   		jsii.String("sourceUrl"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   	Title: &Title{
-//   		Value: []*string{
+//   		Value: &[]*string{
 //   			jsii.String("value"),
 //   		},
 //   	},

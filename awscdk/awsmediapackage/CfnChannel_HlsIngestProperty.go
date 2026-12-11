@@ -9,7 +9,7 @@ package awsmediapackage
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   hlsIngestProperty := &HlsIngestProperty{
-//   	IngestEndpoints: []interface{}{
+//   	IngestEndpoints: &[]interface{}{
 //   		&IngestEndpointProperty{
 //   			Id: jsii.String("id"),
 //   			Password: jsii.String("password"),

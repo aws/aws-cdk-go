@@ -8,7 +8,7 @@ package awsec2alpha
 // Example:
 //   stack := awscdk.Newstack()
 //   ipam := awsec2alpha.NewIpam(this, jsii.String("Ipam"), &IpamProps{
-//   	OperatingRegions: []*string{
+//   	OperatingRegions: &[]*string{
 //   		jsii.String("us-west-1"),
 //   	},
 //   })
@@ -31,7 +31,7 @@ package awsec2alpha
 //
 //   awsec2alpha.NewVpcV2(this, jsii.String("Vpc"), &VpcV2Props{
 //   	PrimaryAddressBlock: awsec2alpha.IpAddresses_Ipv4(jsii.String("10.0.0.0/24")),
-//   	SecondaryAddressBlocks: []IIpAddresses{
+//   	SecondaryAddressBlocks: &[]IIpAddresses{
 //   		awsec2alpha.IpAddresses_AmazonProvidedIpv6(&SecondaryAddressProps{
 //   			CidrBlockName: jsii.String("AmazonIpv6"),
 //   		}),

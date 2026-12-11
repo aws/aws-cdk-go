@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApplicationOutput.
-// Experimental.
 type IApplicationOutputRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApplicationOutput resource.
-	// Experimental.
 	ApplicationOutputRef() *ApplicationOutputReference
 }
 

@@ -11,17 +11,17 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   explicitHierarchyProperty := &ExplicitHierarchyProperty{
-//   	Columns: []interface{}{
+//   	Columns: &[]interface{}{
 //   		&ColumnIdentifierProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   			TopicIdentifier: jsii.String("topicIdentifier"),
 //   		},
 //   	},
-//   	DrillDownFilters: []interface{}{
+//   	DrillDownFilters: &[]interface{}{
 //   		&DrillDownFilterProperty{
 //   			CategoryFilter: &CategoryDrillDownFilterProperty{
-//   				CategoryValues: []*string{
+//   				CategoryValues: &[]*string{
 //   					jsii.String("categoryValues"),
 //   				},
 //   				Column: &ColumnIdentifierProperty{

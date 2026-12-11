@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkInterfacePermission.
-// Experimental.
 type INetworkInterfacePermissionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkInterfacePermission resource.
-	// Experimental.
 	NetworkInterfacePermissionRef() *NetworkInterfacePermissionReference
 }
 

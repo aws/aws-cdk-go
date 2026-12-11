@@ -24,7 +24,7 @@ import (
 //   	UserData: userData,
 //
 //   	// the properties below are optional
-//   	ConfigSets: []*string{
+//   	ConfigSets: &[]*string{
 //   		jsii.String("configSets"),
 //   	},
 //   	EmbedFingerprint: jsii.Boolean(false),

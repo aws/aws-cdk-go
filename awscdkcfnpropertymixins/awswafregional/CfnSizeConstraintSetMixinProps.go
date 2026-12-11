@@ -10,7 +10,7 @@ package awswafregional
 //
 //   cfnSizeConstraintSetMixinProps := &CfnSizeConstraintSetMixinProps{
 //   	Name: jsii.String("name"),
-//   	SizeConstraints: []interface{}{
+//   	SizeConstraints: &[]interface{}{
 //   		&SizeConstraintProperty{
 //   			ComparisonOperator: jsii.String("comparisonOperator"),
 //   			FieldToMatch: &FieldToMatchProperty{

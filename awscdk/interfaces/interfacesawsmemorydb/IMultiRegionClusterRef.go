@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MultiRegionCluster.
-// Experimental.
 type IMultiRegionClusterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MultiRegionCluster resource.
-	// Experimental.
 	MultiRegionClusterRef() *MultiRegionClusterReference
 }
 

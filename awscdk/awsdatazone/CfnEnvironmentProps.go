@@ -22,10 +22,10 @@ package awsdatazone
 //   	EnvironmentConfigurationId: jsii.String("environmentConfigurationId"),
 //   	EnvironmentProfileIdentifier: jsii.String("environmentProfileIdentifier"),
 //   	EnvironmentRoleArn: jsii.String("environmentRoleArn"),
-//   	GlossaryTerms: []*string{
+//   	GlossaryTerms: &[]*string{
 //   		jsii.String("glossaryTerms"),
 //   	},
-//   	UserParameters: []interface{}{
+//   	UserParameters: &[]interface{}{
 //   		&EnvironmentParameterProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

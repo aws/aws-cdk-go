@@ -20,28 +20,28 @@ import (
 //   	GlobalNodeGroupCount: jsii.Number(123),
 //   	GlobalReplicationGroupDescription: jsii.String("globalReplicationGroupDescription"),
 //   	GlobalReplicationGroupIdSuffix: jsii.String("globalReplicationGroupIdSuffix"),
-//   	Members: []interface{}{
+//   	Members: &[]interface{}{
 //   		&GlobalReplicationGroupMemberProperty{
 //   			ReplicationGroupId: jsii.String("replicationGroupId"),
 //   			ReplicationGroupRegion: jsii.String("replicationGroupRegion"),
 //   			Role: jsii.String("role"),
 //   		},
 //   	},
-//   	RegionalConfigurations: []interface{}{
+//   	RegionalConfigurations: &[]interface{}{
 //   		&RegionalConfigurationProperty{
 //   			ReplicationGroupId: jsii.String("replicationGroupId"),
 //   			ReplicationGroupRegion: jsii.String("replicationGroupRegion"),
-//   			ReshardingConfigurations: []interface{}{
+//   			ReshardingConfigurations: &[]interface{}{
 //   				&ReshardingConfigurationProperty{
 //   					NodeGroupId: jsii.String("nodeGroupId"),
-//   					PreferredAvailabilityZones: []*string{
+//   					PreferredAvailabilityZones: &[]*string{
 //   						jsii.String("preferredAvailabilityZones"),
 //   					},
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

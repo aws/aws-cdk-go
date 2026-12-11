@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a InstanceSnapshot.
-// Experimental.
 type IInstanceSnapshotRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a InstanceSnapshot resource.
-	// Experimental.
 	InstanceSnapshotRef() *InstanceSnapshotReference
 }
 

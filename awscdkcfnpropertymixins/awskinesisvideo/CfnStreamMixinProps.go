@@ -20,7 +20,7 @@ import (
 //   	StreamStorageConfiguration: &StreamStorageConfigurationProperty{
 //   		DefaultStorageTier: jsii.String("defaultStorageTier"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

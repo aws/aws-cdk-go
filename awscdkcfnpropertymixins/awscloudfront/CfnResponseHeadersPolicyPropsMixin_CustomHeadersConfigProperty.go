@@ -11,7 +11,7 @@ package awscloudfront
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   customHeadersConfigProperty := &CustomHeadersConfigProperty{
-//   	Items: []interface{}{
+//   	Items: &[]interface{}{
 //   		&CustomHeaderProperty{
 //   			Header: jsii.String("header"),
 //   			Override: jsii.Boolean(false),

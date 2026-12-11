@@ -22,13 +22,13 @@ func (s *jsiiProxy_SourceWithDeadLetterTarget) validateBindParameters(pipe IPipe
 
 func (s *jsiiProxy_SourceWithDeadLetterTarget) validateGetDeadLetterTargetArnParameters(deadLetterTarget interface{}) error {
 	switch deadLetterTarget.(type) {
-	case awssqs.IQueue:
-		// ok
 	case awssns.ITopic:
+		// ok
+	case awssqs.IQueue:
 		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(deadLetterTarget) {
-			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssqs.IQueue, awssns.ITopic; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
+			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssns.ITopic, awssqs.IQueue; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
 		}
 	}
 
@@ -41,13 +41,13 @@ func (s *jsiiProxy_SourceWithDeadLetterTarget) validateGrantPushParameters(grant
 	}
 
 	switch deadLetterTarget.(type) {
-	case awssqs.IQueue:
-		// ok
 	case awssns.ITopic:
+		// ok
+	case awssqs.IQueue:
 		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(deadLetterTarget) {
-			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssqs.IQueue, awssns.ITopic; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
+			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssns.ITopic, awssqs.IQueue; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
 		}
 	}
 
@@ -76,13 +76,13 @@ func validateNewSourceWithDeadLetterTargetParameters(sourceArn *string, deadLett
 	}
 
 	switch deadLetterTarget.(type) {
-	case awssqs.IQueue:
-		// ok
 	case awssns.ITopic:
+		// ok
+	case awssqs.IQueue:
 		// ok
 	default:
 		if !_jsii_.IsAnonymousProxy(deadLetterTarget) {
-			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssqs.IQueue, awssns.ITopic; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
+			return fmt.Errorf("parameter deadLetterTarget must be one of the allowed types: awssns.ITopic, awssqs.IQueue; received %#v (a %T)", deadLetterTarget, deadLetterTarget)
 		}
 	}
 

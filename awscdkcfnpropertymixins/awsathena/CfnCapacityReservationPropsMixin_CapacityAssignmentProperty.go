@@ -9,7 +9,7 @@ package awsathena
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   capacityAssignmentProperty := &CapacityAssignmentProperty{
-//   	WorkgroupNames: []*string{
+//   	WorkgroupNames: &[]*string{
 //   		jsii.String("workgroupNames"),
 //   	},
 //   }

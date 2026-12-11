@@ -15,7 +15,7 @@ package awsgreengrass
 //
 //   	// the properties below are optional
 //   	InitialVersion: &CoreDefinitionVersionProperty{
-//   		Cores: []interface{}{
+//   		Cores: &[]interface{}{
 //   			&CoreProperty{
 //   				CertificateArn: jsii.String("certificateArn"),
 //   				Id: jsii.String("id"),

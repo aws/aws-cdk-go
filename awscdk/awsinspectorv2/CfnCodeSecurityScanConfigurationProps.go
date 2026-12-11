@@ -10,13 +10,13 @@ package awsinspectorv2
 //
 //   cfnCodeSecurityScanConfigurationProps := &CfnCodeSecurityScanConfigurationProps{
 //   	Configuration: &CodeSecurityScanConfigurationProperty{
-//   		RuleSetCategories: []*string{
+//   		RuleSetCategories: &[]*string{
 //   			jsii.String("ruleSetCategories"),
 //   		},
 //
 //   		// the properties below are optional
 //   		ContinuousIntegrationScanConfiguration: &ContinuousIntegrationScanConfigurationProperty{
-//   			SupportedEvents: []*string{
+//   			SupportedEvents: &[]*string{
 //   				jsii.String("supportedEvents"),
 //   			},
 //   		},

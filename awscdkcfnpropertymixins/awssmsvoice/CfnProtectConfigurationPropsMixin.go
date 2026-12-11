@@ -24,19 +24,19 @@ import (
 //
 //   cfnProtectConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_smsvoice.NewCfnProtectConfigurationPropsMixin(&CfnProtectConfigurationMixinProps{
 //   	CountryRuleSet: &CountryRuleSetProperty{
-//   		Mms: []interface{}{
+//   		Mms: &[]interface{}{
 //   			&CountryRuleProperty{
 //   				CountryCode: jsii.String("countryCode"),
 //   				ProtectStatus: jsii.String("protectStatus"),
 //   			},
 //   		},
-//   		Sms: []interface{}{
+//   		Sms: &[]interface{}{
 //   			&CountryRuleProperty{
 //   				CountryCode: jsii.String("countryCode"),
 //   				ProtectStatus: jsii.String("protectStatus"),
 //   			},
 //   		},
-//   		Voice: []interface{}{
+//   		Voice: &[]interface{}{
 //   			&CountryRuleProperty{
 //   				CountryCode: jsii.String("countryCode"),
 //   				ProtectStatus: jsii.String("protectStatus"),
@@ -44,7 +44,7 @@ import (
 //   		},
 //   	},
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

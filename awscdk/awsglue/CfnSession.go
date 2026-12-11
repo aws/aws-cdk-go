@@ -30,7 +30,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Connections: &ConnectionsListProperty{
-//   		Connections: []*string{
+//   		Connections: &[]*string{
 //   			jsii.String("connections"),
 //   		},
 //   	},
@@ -44,7 +44,7 @@ import (
 //   	NumberOfWorkers: jsii.Number(123),
 //   	RequestOrigin: jsii.String("requestOrigin"),
 //   	SecurityConfiguration: jsii.String("securityConfiguration"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

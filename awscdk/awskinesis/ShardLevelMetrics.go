@@ -5,7 +5,7 @@ package awskinesis
 //
 // Example:
 //   stream := kinesis.NewStream(this, jsii.String("MyStream"), &StreamProps{
-//   	ShardLevelMetrics: []ShardLevelMetrics{
+//   	ShardLevelMetrics: &[]ShardLevelMetrics{
 //   		kinesis.ShardLevelMetrics_ALL,
 //   	},
 //   })

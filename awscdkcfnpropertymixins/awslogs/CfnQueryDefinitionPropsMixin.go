@@ -23,11 +23,11 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnQueryDefinitionPropsMixin := awscdkcfnpropertymixins.Aws_logs.NewCfnQueryDefinitionPropsMixin(&CfnQueryDefinitionMixinProps{
-//   	LogGroupNames: []interface{}{
+//   	LogGroupNames: &[]interface{}{
 //   		jsii.String("logGroupNames"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&QueryParameterProperty{
 //   			DefaultValue: jsii.String("defaultValue"),
 //   			Description: jsii.String("description"),

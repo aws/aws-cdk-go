@@ -20,7 +20,7 @@ import (
 //   	UserPool: userPoolRef,
 //
 //   	// the properties below are optional
-//   	Scopes: []ResourceServerScope{
+//   	Scopes: &[]ResourceServerScope{
 //   		resourceServerScope,
 //   	},
 //   	UserPoolResourceServerName: jsii.String("userPoolResourceServerName"),

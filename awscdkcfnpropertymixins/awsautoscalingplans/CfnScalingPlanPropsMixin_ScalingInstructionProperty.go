@@ -16,7 +16,7 @@ package awsautoscalingplans
 //
 //   scalingInstructionProperty := &ScalingInstructionProperty{
 //   	CustomizedLoadMetricSpecification: &CustomizedLoadMetricSpecificationProperty{
-//   		Dimensions: []interface{}{
+//   		Dimensions: &[]interface{}{
 //   			&MetricDimensionProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -42,10 +42,10 @@ package awsautoscalingplans
 //   	ScalingPolicyUpdateBehavior: jsii.String("scalingPolicyUpdateBehavior"),
 //   	ScheduledActionBufferTime: jsii.Number(123),
 //   	ServiceNamespace: jsii.String("serviceNamespace"),
-//   	TargetTrackingConfigurations: []interface{}{
+//   	TargetTrackingConfigurations: &[]interface{}{
 //   		&TargetTrackingConfigurationProperty{
 //   			CustomizedScalingMetricSpecification: &CustomizedScalingMetricSpecificationProperty{
-//   				Dimensions: []interface{}{
+//   				Dimensions: &[]interface{}{
 //   					&MetricDimensionProperty{
 //   						Name: jsii.String("name"),
 //   						Value: jsii.String("value"),

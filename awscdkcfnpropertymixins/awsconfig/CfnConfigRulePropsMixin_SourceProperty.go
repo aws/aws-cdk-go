@@ -15,7 +15,7 @@ package awsconfig
 //   		PolicyText: jsii.String("policyText"),
 //   	},
 //   	Owner: jsii.String("owner"),
-//   	SourceDetails: []interface{}{
+//   	SourceDetails: &[]interface{}{
 //   		&SourceDetailProperty{
 //   			EventSource: jsii.String("eventSource"),
 //   			MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),

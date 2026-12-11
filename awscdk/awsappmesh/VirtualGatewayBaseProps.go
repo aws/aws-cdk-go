@@ -10,7 +10,7 @@ package awsappmesh
 //   gateway := mesh.addVirtualGateway(jsii.String("gateway"), &VirtualGatewayBaseProps{
 //   	AccessLog: appmesh.AccessLog_FromFilePath(jsii.String("/dev/stdout")),
 //   	VirtualGatewayName: jsii.String("virtualGateway"),
-//   	Listeners: []VirtualGatewayListener{
+//   	Listeners: &[]VirtualGatewayListener{
 //   		appmesh.VirtualGatewayListener_Http(&HttpGatewayListenerOptions{
 //   			Port: jsii.Number(443),
 //   			HealthCheck: appmesh.HealthCheck_Http(&HttpHealthCheckOptions{

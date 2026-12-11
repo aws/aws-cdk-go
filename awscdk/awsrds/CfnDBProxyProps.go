@@ -12,12 +12,12 @@ package awsrds
 //   	DbProxyName: jsii.String("dbProxyName"),
 //   	EngineFamily: jsii.String("engineFamily"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	VpcSubnetIds: []interface{}{
+//   	VpcSubnetIds: &[]interface{}{
 //   		jsii.String("vpcSubnetIds"),
 //   	},
 //
 //   	// the properties below are optional
-//   	Auth: []interface{}{
+//   	Auth: &[]interface{}{
 //   		&AuthFormatProperty{
 //   			AuthScheme: jsii.String("authScheme"),
 //   			ClientPasswordAuthType: jsii.String("clientPasswordAuthType"),
@@ -31,14 +31,14 @@ package awsrds
 //   	EndpointNetworkType: jsii.String("endpointNetworkType"),
 //   	IdleClientTimeout: jsii.Number(123),
 //   	RequireTls: jsii.Boolean(false),
-//   	Tags: []TagFormatProperty{
+//   	Tags: &[]TagFormatProperty{
 //   		&TagFormatProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TargetConnectionNetworkType: jsii.String("targetConnectionNetworkType"),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
 //   }

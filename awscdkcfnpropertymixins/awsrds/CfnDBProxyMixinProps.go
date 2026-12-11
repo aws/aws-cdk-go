@@ -9,7 +9,7 @@ package awsrds
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnDBProxyMixinProps := &CfnDBProxyMixinProps{
-//   	Auth: []interface{}{
+//   	Auth: &[]interface{}{
 //   		&AuthFormatProperty{
 //   			AuthScheme: jsii.String("authScheme"),
 //   			ClientPasswordAuthType: jsii.String("clientPasswordAuthType"),
@@ -26,17 +26,17 @@ package awsrds
 //   	IdleClientTimeout: jsii.Number(123),
 //   	RequireTls: jsii.Boolean(false),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []TagFormatProperty{
+//   	Tags: &[]TagFormatProperty{
 //   		&TagFormatProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	TargetConnectionNetworkType: jsii.String("targetConnectionNetworkType"),
-//   	VpcSecurityGroupIds: []interface{}{
+//   	VpcSecurityGroupIds: &[]interface{}{
 //   		jsii.String("vpcSecurityGroupIds"),
 //   	},
-//   	VpcSubnetIds: []interface{}{
+//   	VpcSubnetIds: &[]interface{}{
 //   		jsii.String("vpcSubnetIds"),
 //   	},
 //   }

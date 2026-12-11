@@ -13,7 +13,7 @@ import (
 //
 //   cfnKeyPairMixinProps := &CfnKeyPairMixinProps{
 //   	KeyPairName: jsii.String("keyPairName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

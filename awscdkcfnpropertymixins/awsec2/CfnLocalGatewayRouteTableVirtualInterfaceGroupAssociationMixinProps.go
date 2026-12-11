@@ -14,7 +14,7 @@ import (
 //   cfnLocalGatewayRouteTableVirtualInterfaceGroupAssociationMixinProps := &CfnLocalGatewayRouteTableVirtualInterfaceGroupAssociationMixinProps{
 //   	LocalGatewayRouteTableId: jsii.String("localGatewayRouteTableId"),
 //   	LocalGatewayVirtualInterfaceGroupId: jsii.String("localGatewayVirtualInterfaceGroupId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

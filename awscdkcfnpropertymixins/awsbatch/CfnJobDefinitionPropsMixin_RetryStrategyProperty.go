@@ -12,7 +12,7 @@ package awsbatch
 //
 //   retryStrategyProperty := &RetryStrategyProperty{
 //   	Attempts: jsii.Number(123),
-//   	EvaluateOnExit: []interface{}{
+//   	EvaluateOnExit: &[]interface{}{
 //   		&EvaluateOnExitProperty{
 //   			Action: jsii.String("action"),
 //   			OnExitCode: jsii.String("onExitCode"),

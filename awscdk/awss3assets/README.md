@@ -109,7 +109,7 @@ asset := assets.NewAsset(this, jsii.String("BundledAsset"), &AssetProps{
 	Bundling: &BundlingOptions{
 		Image: awscdk.DockerImage_FromBuild(path.join(__dirname, jsii.String("alpine-markdown"))),
 		 // Build an image
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("sh"),
 			jsii.String("-c"),
 			jsii.String(`
@@ -160,11 +160,11 @@ awscdk.NewAsset(this, jsii.String("BundledAsset"), &AssetProps{
 		Local: newMyBundle(),
 		// Docker bundling fallback
 		Image: cdk.DockerImage_FromRegistry(jsii.String("alpine")),
-		Entrypoint: []*string{
+		Entrypoint: &[]*string{
 			jsii.String("/bin/sh"),
 			jsii.String("-c"),
 		},
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("bundle"),
 		},
 	},
@@ -189,7 +189,7 @@ asset := awscdk.NewAsset(this, jsii.String("BundledAsset"), &AssetProps{
 	Path: jsii.String("/path/to/asset"),
 	Bundling: &BundlingOptions{
 		Image: cdk.DockerImage_FromRegistry(jsii.String("alpine")),
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("command-that-produces-an-archive.sh"),
 		},
 		OutputType: cdk.BundlingOutput_NOT_ARCHIVED,
@@ -215,7 +215,7 @@ asset := awscdk.NewAsset(this, jsii.String("BundledAsset"), &AssetProps{
 	Path: jsii.String("/path/to/asset"),
 	Bundling: &BundlingOptions{
 		Image: lambda.Runtime_PYTHON_3_9().BundlingImage,
-		Command: []*string{
+		Command: &[]*string{
 			jsii.String("bash"),
 			jsii.String("-c"),
 			jsii.String("pip install -r requirements.txt -t /asset-output && cp -au * /asset-output"),

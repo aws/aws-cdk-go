@@ -25,7 +25,7 @@ import (
 //   cfnInferenceComponentPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnInferenceComponentPropsMixin(&CfnInferenceComponentMixinProps{
 //   	DeploymentConfig: &InferenceComponentDeploymentConfigProperty{
 //   		AutoRollbackConfiguration: &AutoRollbackConfigurationProperty{
-//   			Alarms: []interface{}{
+//   			Alarms: &[]interface{}{
 //   				&AlarmProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   				},
@@ -51,7 +51,7 @@ import (
 //   		CopyCount: jsii.Number(123),
 //   		CurrentCopyCount: jsii.Number(123),
 //   		DesiredCopyCount: jsii.Number(123),
-//   		PlacementStatus: []interface{}{
+//   		PlacementStatus: &[]interface{}{
 //   			&InferenceComponentPlacementStatusProperty{
 //   				CurrentCopyCount: jsii.Number(123),
 //   				InstanceType: jsii.String("instanceType"),
@@ -69,7 +69,7 @@ import (
 //   		Container: &InferenceComponentContainerSpecificationProperty{
 //   			ArtifactUrl: jsii.String("artifactUrl"),
 //   			ContainerMetricsConfig: &ContainerMetricsConfigProperty{
-//   				MetricsEndpoints: []interface{}{
+//   				MetricsEndpoints: &[]interface{}{
 //   					&MetricsEndpointProperty{
 //   						MetricPublishFrequencyInSeconds: jsii.Number(123),
 //   						MetricsEndpointPath: jsii.String("metricsEndpointPath"),
@@ -105,7 +105,7 @@ import (
 //   			ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
 //   		},
 //   	},
-//   	Specifications: []interface{}{
+//   	Specifications: &[]interface{}{
 //   		&InferenceComponentSpecificationForInstanceTypeProperty{
 //   			ComputeResourceRequirements: &InferenceComponentComputeResourceRequirementsProperty{
 //   				MaxMemoryRequiredInMb: jsii.Number(123),
@@ -116,7 +116,7 @@ import (
 //   			Container: &InferenceComponentContainerSpecificationForInstanceTypeProperty{
 //   				ArtifactUrl: jsii.String("artifactUrl"),
 //   				ContainerMetricsConfig: &ContainerMetricsConfigProperty{
-//   					MetricsEndpoints: []interface{}{
+//   					MetricsEndpoints: &[]interface{}{
 //   						&MetricsEndpointProperty{
 //   							MetricPublishFrequencyInSeconds: jsii.Number(123),
 //   							MetricsEndpointPath: jsii.String("metricsEndpointPath"),
@@ -149,7 +149,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

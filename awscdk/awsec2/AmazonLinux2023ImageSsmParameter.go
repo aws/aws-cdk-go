@@ -24,7 +24,6 @@ import (
 //
 //   // or
 //
-//   // or
 //   ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 //   	Vpc: Vpc,
 //   	InstanceType: ec2.InstanceType_*Of(ec2.InstanceClass_C7G, ec2.InstanceSize_LARGE),

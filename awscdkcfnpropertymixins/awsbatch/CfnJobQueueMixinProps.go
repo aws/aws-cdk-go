@@ -9,7 +9,7 @@ package awsbatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnJobQueueMixinProps := &CfnJobQueueMixinProps{
-//   	ComputeEnvironmentOrder: []interface{}{
+//   	ComputeEnvironmentOrder: &[]interface{}{
 //   		&ComputeEnvironmentOrderProperty{
 //   			ComputeEnvironment: jsii.String("computeEnvironment"),
 //   			Order: jsii.Number(123),
@@ -17,7 +17,7 @@ package awsbatch
 //   	},
 //   	JobQueueName: jsii.String("jobQueueName"),
 //   	JobQueueType: jsii.String("jobQueueType"),
-//   	JobStateTimeLimitActions: []interface{}{
+//   	JobStateTimeLimitActions: &[]interface{}{
 //   		&JobStateTimeLimitActionProperty{
 //   			Action: jsii.String("action"),
 //   			MaxTimeSeconds: jsii.Number(123),
@@ -27,7 +27,7 @@ package awsbatch
 //   	},
 //   	Priority: jsii.Number(123),
 //   	SchedulingPolicyArn: jsii.String("schedulingPolicyArn"),
-//   	ServiceEnvironmentOrder: []interface{}{
+//   	ServiceEnvironmentOrder: &[]interface{}{
 //   		&ServiceEnvironmentOrderProperty{
 //   			Order: jsii.Number(123),
 //   			ServiceEnvironment: jsii.String("serviceEnvironment"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TaskTemplate.
-// Experimental.
 type ITaskTemplateRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TaskTemplate resource.
-	// Experimental.
 	TaskTemplateRef() *TaskTemplateReference
 }
 

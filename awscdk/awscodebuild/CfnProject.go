@@ -47,11 +47,11 @@ import (
 //   			ComputeType: jsii.String("computeType"),
 //
 //   			// the properties below are optional
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
 //   		},
-//   		EnvironmentVariables: []interface{}{
+//   		EnvironmentVariables: &[]interface{}{
 //   			&EnvironmentVariableProperty{
 //   				Name: jsii.String("name"),
 //   				Value: jsii.String("value"),
@@ -104,10 +104,10 @@ import (
 //   		BatchReportMode: jsii.String("batchReportMode"),
 //   		CombineArtifacts: jsii.Boolean(false),
 //   		Restrictions: &BatchRestrictionsProperty{
-//   			ComputeTypesAllowed: []*string{
+//   			ComputeTypesAllowed: &[]*string{
 //   				jsii.String("computeTypesAllowed"),
 //   			},
-//   			FleetsAllowed: []*string{
+//   			FleetsAllowed: &[]*string{
 //   				jsii.String("fleetsAllowed"),
 //   			},
 //   			MaximumBuildsAllowed: jsii.Number(123),
@@ -121,14 +121,14 @@ import (
 //   		// the properties below are optional
 //   		CacheNamespace: jsii.String("cacheNamespace"),
 //   		Location: jsii.String("location"),
-//   		Modes: []*string{
+//   		Modes: &[]*string{
 //   			jsii.String("modes"),
 //   		},
 //   	},
 //   	ConcurrentBuildLimit: jsii.Number(123),
 //   	Description: jsii.String("description"),
 //   	EncryptionKey: jsii.String("encryptionKey"),
-//   	FileSystemLocations: []interface{}{
+//   	FileSystemLocations: &[]interface{}{
 //   		&ProjectFileSystemLocationProperty{
 //   			Identifier: jsii.String("identifier"),
 //   			Location: jsii.String("location"),
@@ -158,7 +158,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	QueuedTimeoutInMinutes: jsii.Number(123),
 //   	ResourceAccessRole: jsii.String("resourceAccessRole"),
-//   	SecondaryArtifacts: []interface{}{
+//   	SecondaryArtifacts: &[]interface{}{
 //   		&ArtifactsProperty{
 //   			Type: jsii.String("type"),
 //
@@ -173,7 +173,7 @@ import (
 //   			Path: jsii.String("path"),
 //   		},
 //   	},
-//   	SecondarySources: []interface{}{
+//   	SecondarySources: &[]interface{}{
 //   		&SourceProperty{
 //   			Type: jsii.String("type"),
 //
@@ -199,7 +199,7 @@ import (
 //   			SourceIdentifier: jsii.String("sourceIdentifier"),
 //   		},
 //   	},
-//   	SecondarySourceVersions: []interface{}{
+//   	SecondarySourceVersions: &[]interface{}{
 //   		&ProjectSourceVersionProperty{
 //   			SourceIdentifier: jsii.String("sourceIdentifier"),
 //
@@ -208,7 +208,7 @@ import (
 //   		},
 //   	},
 //   	SourceVersion: jsii.String("sourceVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -217,8 +217,8 @@ import (
 //   	TimeoutInMinutes: jsii.Number(123),
 //   	Triggers: &ProjectTriggersProperty{
 //   		BuildType: jsii.String("buildType"),
-//   		FilterGroups: []interface{}{
-//   			[]interface{}{
+//   		FilterGroups: &[]interface{}{
+//   			&[]interface{}{
 //   				&WebhookFilterProperty{
 //   					Pattern: jsii.String("pattern"),
 //   					Type: jsii.String("type"),
@@ -232,7 +232,7 @@ import (
 //   			RequiresCommentApproval: jsii.String("requiresCommentApproval"),
 //
 //   			// the properties below are optional
-//   			ApproverRoles: []*string{
+//   			ApproverRoles: &[]*string{
 //   				jsii.String("approverRoles"),
 //   			},
 //   		},
@@ -247,10 +247,10 @@ import (
 //   	},
 //   	Visibility: jsii.String("visibility"),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

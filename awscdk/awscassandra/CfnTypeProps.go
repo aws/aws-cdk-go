@@ -9,7 +9,7 @@ package awscassandra
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnTypeProps := &CfnTypeProps{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			FieldType: jsii.String("fieldType"),

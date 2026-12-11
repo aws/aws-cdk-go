@@ -13,14 +13,14 @@ package awslex
 //   	StartResponse: &FulfillmentStartResponseSpecificationProperty{
 //   		AllowInterrupt: jsii.Boolean(false),
 //   		DelayInSeconds: jsii.Number(123),
-//   		MessageGroups: []interface{}{
+//   		MessageGroups: &[]interface{}{
 //   			&MessageGroupProperty{
 //   				Message: &MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
 //   						Value: jsii.String("value"),
 //   					},
 //   					ImageResponseCard: &ImageResponseCardProperty{
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),
@@ -37,13 +37,13 @@ package awslex
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				Variations: []interface{}{
+//   				Variations: &[]interface{}{
 //   					&MessageProperty{
 //   						CustomPayload: &CustomPayloadProperty{
 //   							Value: jsii.String("value"),
 //   						},
 //   						ImageResponseCard: &ImageResponseCardProperty{
-//   							Buttons: []interface{}{
+//   							Buttons: &[]interface{}{
 //   								&ButtonProperty{
 //   									Text: jsii.String("text"),
 //   									Value: jsii.String("value"),
@@ -68,14 +68,14 @@ package awslex
 //   	UpdateResponse: &FulfillmentUpdateResponseSpecificationProperty{
 //   		AllowInterrupt: jsii.Boolean(false),
 //   		FrequencyInSeconds: jsii.Number(123),
-//   		MessageGroups: []interface{}{
+//   		MessageGroups: &[]interface{}{
 //   			&MessageGroupProperty{
 //   				Message: &MessageProperty{
 //   					CustomPayload: &CustomPayloadProperty{
 //   						Value: jsii.String("value"),
 //   					},
 //   					ImageResponseCard: &ImageResponseCardProperty{
-//   						Buttons: []interface{}{
+//   						Buttons: &[]interface{}{
 //   							&ButtonProperty{
 //   								Text: jsii.String("text"),
 //   								Value: jsii.String("value"),
@@ -92,13 +92,13 @@ package awslex
 //   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				Variations: []interface{}{
+//   				Variations: &[]interface{}{
 //   					&MessageProperty{
 //   						CustomPayload: &CustomPayloadProperty{
 //   							Value: jsii.String("value"),
 //   						},
 //   						ImageResponseCard: &ImageResponseCardProperty{
-//   							Buttons: []interface{}{
+//   							Buttons: &[]interface{}{
 //   								&ButtonProperty{
 //   									Text: jsii.String("text"),
 //   									Value: jsii.String("value"),

@@ -25,7 +25,7 @@ import (
 //   	MinProvisionedTps: jsii.Number(123),
 //   	Name: jsii.String("name"),
 //   	SolutionVersionArn: jsii.String("solutionVersionArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

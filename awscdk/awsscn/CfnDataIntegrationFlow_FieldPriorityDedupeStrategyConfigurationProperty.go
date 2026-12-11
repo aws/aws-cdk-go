@@ -9,7 +9,7 @@ package awsscn
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   fieldPriorityDedupeStrategyConfigurationProperty := &FieldPriorityDedupeStrategyConfigurationProperty{
-//   	Fields: []interface{}{
+//   	Fields: &[]interface{}{
 //   		&FieldPriorityDedupeFieldProperty{
 //   			Name: jsii.String("name"),
 //   			SortOrder: jsii.String("sortOrder"),

@@ -15,10 +15,10 @@ import (
 //   	Content: &LayoutContentProperty{
 //   		Basic: &BasicLayoutProperty{
 //   			MoreInfo: &LayoutSectionsProperty{
-//   				Sections: []interface{}{
+//   				Sections: &[]interface{}{
 //   					&SectionProperty{
 //   						FieldGroup: &FieldGroupProperty{
-//   							Fields: []interface{}{
+//   							Fields: &[]interface{}{
 //   								&FieldItemProperty{
 //   									Id: jsii.String("id"),
 //   								},
@@ -29,10 +29,10 @@ import (
 //   				},
 //   			},
 //   			TopPanel: &LayoutSectionsProperty{
-//   				Sections: []interface{}{
+//   				Sections: &[]interface{}{
 //   					&SectionProperty{
 //   						FieldGroup: &FieldGroupProperty{
-//   							Fields: []interface{}{
+//   							Fields: &[]interface{}{
 //   								&FieldItemProperty{
 //   									Id: jsii.String("id"),
 //   								},
@@ -46,7 +46,7 @@ import (
 //   	},
 //   	DomainId: jsii.String("domainId"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

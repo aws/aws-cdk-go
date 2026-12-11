@@ -28,7 +28,7 @@ import (
 //   var policyDocument interface{}
 //
 //   cfnTablePropsMixin := awscdkcfnpropertymixins.Aws_dynamodb.NewCfnTablePropsMixin(&CfnTableMixinProps{
-//   	AttributeDefinitions: []interface{}{
+//   	AttributeDefinitions: &[]interface{}{
 //   		&AttributeDefinitionProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			AttributeType: jsii.String("attributeType"),
@@ -40,14 +40,14 @@ import (
 //   		Mode: jsii.String("mode"),
 //   	},
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
-//   	GlobalSecondaryIndexes: []interface{}{
+//   	GlobalSecondaryIndexes: &[]interface{}{
 //   		&GlobalSecondaryIndexProperty{
 //   			ContributorInsightsSpecification: &ContributorInsightsSpecificationProperty{
 //   				Enabled: jsii.Boolean(false),
 //   				Mode: jsii.String("mode"),
 //   			},
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
@@ -58,7 +58,7 @@ import (
 //   				MaxWriteRequestUnits: jsii.Number(123),
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -79,7 +79,7 @@ import (
 //   		InputFormatOptions: &InputFormatOptionsProperty{
 //   			Csv: &CsvProperty{
 //   				Delimiter: jsii.String("delimiter"),
-//   				HeaderList: []*string{
+//   				HeaderList: &[]*string{
 //   					jsii.String("headerList"),
 //   				},
 //   			},
@@ -90,7 +90,7 @@ import (
 //   			S3KeyPrefix: jsii.String("s3KeyPrefix"),
 //   		},
 //   	},
-//   	KeySchema: []interface{}{
+//   	KeySchema: &[]interface{}{
 //   		&KeySchemaProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			KeyType: jsii.String("keyType"),
@@ -100,17 +100,17 @@ import (
 //   		ApproximateCreationDateTimePrecision: jsii.String("approximateCreationDateTimePrecision"),
 //   		StreamArn: jsii.String("streamArn"),
 //   	},
-//   	LocalSecondaryIndexes: []interface{}{
+//   	LocalSecondaryIndexes: &[]interface{}{
 //   		&LocalSecondaryIndexProperty{
 //   			IndexName: jsii.String("indexName"),
-//   			KeySchema: []interface{}{
+//   			KeySchema: &[]interface{}{
 //   				&KeySchemaProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					KeyType: jsii.String("keyType"),
 //   				},
 //   			},
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
@@ -142,7 +142,7 @@ import (
 //   			PolicyDocument: policyDocument,
 //   		},
 //   		StreamViewType: jsii.String("streamViewType"),
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -151,7 +151,7 @@ import (
 //   	},
 //   	TableClass: jsii.String("tableClass"),
 //   	TableName: jsii.String("tableName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -161,18 +161,18 @@ import (
 //   		AttributeName: jsii.String("attributeName"),
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	VectorIndexes: []interface{}{
+//   	VectorIndexes: &[]interface{}{
 //   		&VectorIndexProperty{
 //   			Dimensions: jsii.Number(123),
 //   			DistanceFunction: jsii.String("distanceFunction"),
 //   			IndexName: jsii.String("indexName"),
 //   			Projection: &ProjectionProperty{
-//   				NonKeyAttributes: []*string{
+//   				NonKeyAttributes: &[]*string{
 //   					jsii.String("nonKeyAttributes"),
 //   				},
 //   				ProjectionType: jsii.String("projectionType"),
 //   			},
-//   			SearchSchema: []interface{}{
+//   			SearchSchema: &[]interface{}{
 //   				&SearchSchemaElementProperty{
 //   					AttributeName: jsii.String("attributeName"),
 //   					SearchSchemaElementType: jsii.String("searchSchemaElementType"),

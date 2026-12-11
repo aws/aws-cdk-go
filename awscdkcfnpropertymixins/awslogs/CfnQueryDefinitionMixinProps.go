@@ -9,11 +9,11 @@ package awslogs
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnQueryDefinitionMixinProps := &CfnQueryDefinitionMixinProps{
-//   	LogGroupNames: []interface{}{
+//   	LogGroupNames: &[]interface{}{
 //   		jsii.String("logGroupNames"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Parameters: []interface{}{
+//   	Parameters: &[]interface{}{
 //   		&QueryParameterProperty{
 //   			DefaultValue: jsii.String("defaultValue"),
 //   			Description: jsii.String("description"),

@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnWALWorkspace := awscdk.Aws_emr.NewCfnWALWorkspace(this, jsii.String("MyCfnWALWorkspace"), &CfnWALWorkspaceProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

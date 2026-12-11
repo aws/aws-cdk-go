@@ -25,15 +25,15 @@ import (
 //
 //   	// the properties below are optional
 //   	Enabled: jsii.Boolean(false),
-//   	EventCategories: []*string{
+//   	EventCategories: &[]*string{
 //   		jsii.String("eventCategories"),
 //   	},
-//   	SourceIds: []interface{}{
+//   	SourceIds: &[]interface{}{
 //   		jsii.String("sourceIds"),
 //   	},
 //   	SourceType: jsii.String("sourceType"),
 //   	SubscriptionName: jsii.String("subscriptionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

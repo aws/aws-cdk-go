@@ -23,7 +23,7 @@ import (
 //   var attributes interface{}
 //
 //   cfnLoadBalancer := awscdk.Aws_elasticloadbalancing.NewCfnLoadBalancer(this, jsii.String("MyCfnLoadBalancer"), &CfnLoadBalancerProps{
-//   	Listeners: []interface{}{
+//   	Listeners: &[]interface{}{
 //   		&ListenersProperty{
 //   			InstancePort: jsii.String("instancePort"),
 //   			LoadBalancerPort: jsii.String("loadBalancerPort"),
@@ -31,7 +31,7 @@ import (
 //
 //   			// the properties below are optional
 //   			InstanceProtocol: jsii.String("instanceProtocol"),
-//   			PolicyNames: []*string{
+//   			PolicyNames: &[]*string{
 //   				jsii.String("policyNames"),
 //   			},
 //   			SslCertificateId: jsii.String("sslCertificateId"),
@@ -47,13 +47,13 @@ import (
 //   		EmitInterval: jsii.Number(123),
 //   		S3BucketPrefix: jsii.String("s3BucketPrefix"),
 //   	},
-//   	AppCookieStickinessPolicy: []interface{}{
+//   	AppCookieStickinessPolicy: &[]interface{}{
 //   		&AppCookieStickinessPolicyProperty{
 //   			CookieName: jsii.String("cookieName"),
 //   			PolicyName: jsii.String("policyName"),
 //   		},
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	ConnectionDrainingPolicy: &ConnectionDrainingPolicyProperty{
@@ -73,41 +73,41 @@ import (
 //   		Timeout: jsii.String("timeout"),
 //   		UnhealthyThreshold: jsii.String("unhealthyThreshold"),
 //   	},
-//   	Instances: []interface{}{
+//   	Instances: &[]interface{}{
 //   		jsii.String("instances"),
 //   	},
-//   	LbCookieStickinessPolicy: []interface{}{
+//   	LbCookieStickinessPolicy: &[]interface{}{
 //   		&LBCookieStickinessPolicyProperty{
 //   			CookieExpirationPeriod: jsii.String("cookieExpirationPeriod"),
 //   			PolicyName: jsii.String("policyName"),
 //   		},
 //   	},
 //   	LoadBalancerName: jsii.String("loadBalancerName"),
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&PoliciesProperty{
-//   			Attributes: []interface{}{
+//   			Attributes: &[]interface{}{
 //   				attributes,
 //   			},
 //   			PolicyName: jsii.String("policyName"),
 //   			PolicyType: jsii.String("policyType"),
 //
 //   			// the properties below are optional
-//   			InstancePorts: []*string{
+//   			InstancePorts: &[]*string{
 //   				jsii.String("instancePorts"),
 //   			},
-//   			LoadBalancerPorts: []*string{
+//   			LoadBalancerPorts: &[]*string{
 //   				jsii.String("loadBalancerPorts"),
 //   			},
 //   		},
 //   	},
 //   	Scheme: jsii.String("scheme"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
-//   	Subnets: []interface{}{
+//   	Subnets: &[]interface{}{
 //   		jsii.String("subnets"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

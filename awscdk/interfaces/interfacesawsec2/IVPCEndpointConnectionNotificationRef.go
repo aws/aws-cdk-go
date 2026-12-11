@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a VPCEndpointConnectionNotification.
-// Experimental.
 type IVPCEndpointConnectionNotificationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a VPCEndpointConnectionNotification resource.
-	// Experimental.
 	VpcEndpointConnectionNotificationRef() *VPCEndpointConnectionNotificationReference
 }
 

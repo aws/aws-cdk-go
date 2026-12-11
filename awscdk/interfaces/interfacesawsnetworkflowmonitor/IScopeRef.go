@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Scope.
-// Experimental.
 type IScopeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Scope resource.
-	// Experimental.
 	ScopeRef() *ScopeReference
 }
 

@@ -12,7 +12,7 @@ package awsredshift
 //   	Account: jsii.String("account"),
 //   	ClusterIdentifier: jsii.String("clusterIdentifier"),
 //   	Force: jsii.Boolean(false),
-//   	VpcIds: []interface{}{
+//   	VpcIds: &[]interface{}{
 //   		jsii.String("vpcIds"),
 //   	},
 //   }

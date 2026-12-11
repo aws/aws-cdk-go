@@ -15,7 +15,7 @@ import (
 //   variant1 := bedrock.PromptVariant_Text(&TextPromptVariantProps{
 //   	VariantName: jsii.String("variant1"),
 //   	Model: claudeModel,
-//   	PromptVariables: []*string{
+//   	PromptVariables: &[]*string{
 //   		jsii.String("topic"),
 //   	},
 //   	PromptText: jsii.String("This is my first text prompt. Please summarize our conversation on: {{topic}}."),
@@ -30,7 +30,7 @@ import (
 //   	PromptName: jsii.String("prompt1"),
 //   	Description: jsii.String("my first prompt"),
 //   	DefaultVariant: variant1,
-//   	Variants: []IPromptVariant{
+//   	Variants: &[]IPromptVariant{
 //   		variant1,
 //   	},
 //   	KmsKey: cmk,
@@ -108,9 +108,11 @@ type KeyProps struct {
 	PendingWindow awscdk.Duration `field:"optional" json:"pendingWindow" yaml:"pendingWindow"`
 	// Custom policy document to attach to the KMS key.
 	//
-	// NOTE - If the `@aws-cdk/aws-kms:defaultKeyPolicies` feature flag is set (the default for new projects),
-	// this policy will *override* the default key policy and become the only key policy for the key. If the
-	// feature flag is not set, this policy will be appended to the default key policy.
+	// By default, the key will have a policy that grants the account root full administrative permissions.
+	//
+	// This policy will *override* that default key policy and become the only key policy for the key. Be sure
+	// to add the necessary permissions for the account root or other administrators to manage the key if
+	// you configure a custom key policy.
 	// Default: - A policy document with permissions for the account root to
 	// administer the key will be created.
 	//

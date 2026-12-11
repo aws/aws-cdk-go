@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReplicationSet.
-// Experimental.
 type IReplicationSetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReplicationSet resource.
-	// Experimental.
 	ReplicationSetRef() *ReplicationSetReference
 }
 

@@ -9,7 +9,7 @@ package awscustomerprofiles
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   matchingRuleProperty := &MatchingRuleProperty{
-//   	Rule: []*string{
+//   	Rule: &[]*string{
 //   		jsii.String("rule"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awsglobalacceleratorendpoints
 //
 //
 //   listener.AddEndpointGroup(jsii.String("Group"), &EndpointGroupOptions{
-//   	Endpoints: []IEndpoint{
+//   	Endpoints: &[]IEndpoint{
 //   		ga_endpoints.NewInstanceEndpoint(instance, &InstanceEndpointProps{
 //   			Weight: jsii.Number(128),
 //   			PreserveClientIp: jsii.Boolean(true),

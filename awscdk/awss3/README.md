@@ -91,7 +91,7 @@ Explicitly block uploads encrypted with SSE-C:
 
 ```go
 bucket := s3.NewBucket(this, jsii.String("MySsecBlockedBucket"), &BucketProps{
-	BlockedEncryptionTypes: []BlockedEncryptionType{
+	BlockedEncryptionTypes: &[]BlockedEncryptionType{
 		s3.BlockedEncryptionType_SSE_C(),
 	},
 })
@@ -101,7 +101,7 @@ Allow uploads with all encryption types:
 
 ```go
 bucket := s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
-	BlockedEncryptionTypes: []BlockedEncryptionType{
+	BlockedEncryptionTypes: &[]BlockedEncryptionType{
 		s3.BlockedEncryptionType_NONE(),
 	},
 })
@@ -116,13 +116,13 @@ A bucket policy will be automatically created for the bucket upon the first call
 bucket := s3.NewBucket(this, jsii.String("MyBucket"))
 result := bucket.AddToResourcePolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		bucket.ArnForObjects(jsii.String("file.txt")),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
 }))
@@ -137,13 +137,13 @@ bucket := s3.Bucket_FromBucketName(this, jsii.String("existingBucket"), jsii.Str
 // No policy statement will be added to the resource
 result := bucket.AddToResourcePolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		bucket.ArnForObjects(jsii.String("file.txt")),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
 }))
@@ -157,13 +157,13 @@ statements to it. We recommend that you always check the result of the call:
 bucket := s3.NewBucket(this, jsii.String("MyBucket"))
 result := bucket.AddToResourcePolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:GetObject"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		bucket.ArnForObjects(jsii.String("file.txt")),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
 }))
@@ -716,14 +716,14 @@ accessLogsBucket := s3.NewBucket(this, jsii.String("AccessLogsBucket"), &BucketP
 
 accessLogsBucket.AddToResourcePolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3:*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		accessLogsBucket.bucketArn,
 		accessLogsBucket.ArnForObjects(jsii.String("*")),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAnyPrincipal(),
 	},
 }))
@@ -785,7 +785,7 @@ You can configure multiple inventory lists for a bucket. You can configure what 
 inventoryBucket := s3.NewBucket(this, jsii.String("InventoryBucket"))
 
 dataBucket := s3.NewBucket(this, jsii.String("DataBucket"), &BucketProps{
-	Inventories: []Inventory{
+	Inventories: &[]Inventory{
 		&Inventory{
 			Frequency: s3.InventoryFrequency_DAILY,
 			IncludeObjectVersions: s3.InventoryObjectVersion_CURRENT,
@@ -845,7 +845,7 @@ Alternatively, you can also define multiple `websiteRoutingRules`, to define com
 
 ```go
 bucket := s3.NewBucket(this, jsii.String("MyRedirectedBucket"), &BucketProps{
-	WebsiteRoutingRules: []RoutingRule{
+	WebsiteRoutingRules: &[]RoutingRule{
 		&RoutingRule{
 			HostName: jsii.String("www.example.com"),
 			HttpRedirectCode: jsii.String("302"),
@@ -976,13 +976,13 @@ bucket.TransferAccelerationUrlForObject(jsii.String("objectname"))
 
 ```go
 s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
-	IntelligentTieringConfigurations: []IntelligentTieringConfiguration{
+	IntelligentTieringConfigurations: &[]IntelligentTieringConfiguration{
 		&IntelligentTieringConfiguration{
 			Name: jsii.String("foo"),
 			Prefix: jsii.String("folder/name"),
 			ArchiveAccessTierTime: awscdk.Duration_Days(jsii.Number(90)),
 			DeepArchiveAccessTierTime: awscdk.Duration_*Days(jsii.Number(180)),
-			Tags: []Tag{
+			Tags: &[]Tag{
 				&Tag{
 					Key: jsii.String("tagname"),
 					Value: jsii.String("tagvalue"),
@@ -999,7 +999,7 @@ s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
 
 ```go
 bucket := s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
-	LifecycleRules: []LifecycleRule{
+	LifecycleRules: &[]LifecycleRule{
 		&LifecycleRule{
 			AbortIncompleteMultipartUploadAfter: awscdk.Duration_Minutes(jsii.Number(30)),
 			Enabled: jsii.Boolean(false),
@@ -1011,7 +1011,7 @@ bucket := s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
 
 			// the properties below are optional
 			NoncurrentVersionsToRetain: jsii.Number(123),
-			NoncurrentVersionTransitions: []NoncurrentVersionTransition{
+			NoncurrentVersionTransitions: &[]NoncurrentVersionTransition{
 				&NoncurrentVersionTransition{
 					StorageClass: s3.StorageClass_GLACIER(),
 					TransitionAfter: awscdk.Duration_*Days(jsii.Number(30)),
@@ -1023,7 +1023,7 @@ bucket := s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
 			ObjectSizeGreaterThan: jsii.Number(500),
 			Prefix: jsii.String("prefix"),
 			ObjectSizeLessThan: jsii.Number(10000),
-			Transitions: []Transition{
+			Transitions: &[]Transition{
 				&Transition{
 					StorageClass: s3.StorageClass_GLACIER(),
 
@@ -1051,9 +1051,9 @@ property. Custom filters always take precedence over the default transition beha
 ```go
 s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
 	TransitionDefaultMinimumObjectSize: s3.TransitionDefaultMinimumObjectSize_VARIES_BY_STORAGE_CLASS,
-	LifecycleRules: []LifecycleRule{
+	LifecycleRules: &[]LifecycleRule{
 		&LifecycleRule{
-			Transitions: []Transition{
+			Transitions: &[]Transition{
 				&Transition{
 					StorageClass: s3.StorageClass_DEEP_ARCHIVE(),
 					TransitionAfter: awscdk.Duration_Days(jsii.Number(30)),
@@ -1063,7 +1063,7 @@ s3.NewBucket(this, jsii.String("MyBucket"), &BucketProps{
 		&LifecycleRule{
 			ObjectSizeLessThan: jsii.Number(300000),
 			ObjectSizeGreaterThan: jsii.Number(200000),
-			Transitions: []Transition{
+			Transitions: &[]Transition{
 				&Transition{
 					StorageClass: s3.StorageClass_ONE_ZONE_INFREQUENT_ACCESS(),
 					TransitionAfter: awscdk.Duration_*Days(jsii.Number(30)),
@@ -1096,12 +1096,10 @@ These can be specified by providing `objectLockDefaultRetention`:
 
 ```go
 // Configure for governance mode with a duration of 7 years
-// Configure for governance mode with a duration of 7 years
 s3.NewBucket(this, jsii.String("Bucket1"), &BucketProps{
 	ObjectLockDefaultRetention: s3.ObjectLockRetention_Governance(awscdk.Duration_Days(jsii.Number(7 * 365))),
 })
 
-// Configure for compliance mode with a duration of 1 year
 // Configure for compliance mode with a duration of 1 year
 s3.NewBucket(this, jsii.String("Bucket2"), &BucketProps{
 	ObjectLockDefaultRetention: s3.ObjectLockRetention_Compliance(awscdk.Duration_*Days(jsii.Number(365))),
@@ -1132,7 +1130,7 @@ sourceBucket := s3.NewBucket(this, jsii.String("SourceBucket"), &BucketProps{
 	EncryptionKey: EncryptionKey,
 	// Optional. If not specified, a new role will be created.
 	ReplicationRole: ReplicationRole,
-	ReplicationRules: []ReplicationRule{
+	ReplicationRules: &[]ReplicationRule{
 		&ReplicationRule{
 			// The destination bucket for the replication rule.
 			Destination: destinationBucket1,
@@ -1171,7 +1169,7 @@ sourceBucket := s3.NewBucket(this, jsii.String("SourceBucket"), &BucketProps{
 				// The prefix filter for the rule.
 				Prefix: jsii.String("prefix"),
 				// The tag filter for the rule.
-				Tags: []Tag{
+				Tags: &[]Tag{
 					&Tag{
 						Key: jsii.String("tagKey"),
 						Value: jsii.String("tagValue"),
@@ -1187,7 +1185,7 @@ sourceBucket := s3.NewBucket(this, jsii.String("SourceBucket"), &BucketProps{
 sourceBucket.GrantReplicationPermission(replicationRole, &GrantReplicationPermissionProps{
 	// Optional. Specify the KMS key to use for decrypting objects in the source bucket.
 	SourceDecryptionKey: encryptionKey,
-	Destinations: []GrantReplicationPermissionDestinationProps{
+	Destinations: &[]GrantReplicationPermissionDestinationProps{
 		&GrantReplicationPermissionDestinationProps{
 			Bucket: destinationBucket1,
 		},
@@ -1215,7 +1213,7 @@ var sourceAccountId string
 
 sourceBucket := s3.NewBucket(this, jsii.String("SourceBucket"), &BucketProps{
 	Versioned: jsii.Boolean(true),
-	ReplicationRules: []ReplicationRule{
+	ReplicationRules: &[]ReplicationRule{
 		&ReplicationRule{
 			Destination: destinationBucket,
 			Priority: jsii.Number(1),
@@ -1291,13 +1289,13 @@ s3.NewCfnBucketPolicy(this, jsii.String("Policy"), &CfnBucketPolicyProps{
 	PolicyDocument: iam.NewPolicyDocument(),
 }).With(#error#.NewBucketPolicyStatements([]PolicyStatement{
 	iam.NewPolicyStatement(&PolicyStatementProps{
-		Actions: []*string{
+		Actions: &[]*string{
 			jsii.String("s3:GetObject"),
 		},
-		Resources: []*string{
+		Resources: &[]*string{
 			jsii.String("*"),
 		},
-		Principals: []IPrincipal{
+		Principals: &[]IPrincipal{
 			iam.NewAnyPrincipal(),
 		},
 	}),

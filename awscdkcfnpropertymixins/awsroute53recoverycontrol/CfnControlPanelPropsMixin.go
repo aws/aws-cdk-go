@@ -25,7 +25,7 @@ import (
 //   cfnControlPanelPropsMixin := awscdkcfnpropertymixins.Aws_route53recoverycontrol.NewCfnControlPanelPropsMixin(&CfnControlPanelMixinProps{
 //   	ClusterArn: jsii.String("clusterArn"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

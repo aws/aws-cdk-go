@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ApprovedOrigin.
-// Experimental.
 type IApprovedOriginRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ApprovedOrigin resource.
-	// Experimental.
 	ApprovedOriginRef() *ApprovedOriginReference
 }
 

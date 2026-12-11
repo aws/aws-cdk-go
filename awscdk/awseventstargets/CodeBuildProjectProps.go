@@ -31,7 +31,7 @@ import (
 //   	Target: targets.NewCodeBuildProject(project, &CodeBuildProjectProps{
 //   		DeadLetterQueue: deadLetterQueue,
 //   	}),
-//   	Branches: []*string{
+//   	Branches: &[]*string{
 //   		jsii.String("master"),
 //   	},
 //   })

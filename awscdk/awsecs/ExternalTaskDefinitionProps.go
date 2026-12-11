@@ -22,7 +22,7 @@ import (
 //   	NetworkMode: awscdk.Aws_ecs.NetworkMode_NONE,
 //   	ProxyConfiguration: proxyConfiguration,
 //   	TaskRole: role,
-//   	Volumes: []Volume{
+//   	Volumes: &[]Volume{
 //   		&Volume{
 //   			Name: jsii.String("name"),
 //

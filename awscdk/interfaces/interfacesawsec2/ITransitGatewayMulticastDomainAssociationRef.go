@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TransitGatewayMulticastDomainAssociation.
-// Experimental.
 type ITransitGatewayMulticastDomainAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TransitGatewayMulticastDomainAssociation resource.
-	// Experimental.
 	TransitGatewayMulticastDomainAssociationRef() *TransitGatewayMulticastDomainAssociationReference
 }
 

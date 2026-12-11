@@ -9,7 +9,7 @@ package previewawscodeguruprofilerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   description := &Description{
-//   	Value: []*string{
+//   	Value: &[]*string{
 //   		jsii.String("value"),
 //   	},
 //   }

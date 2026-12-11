@@ -9,16 +9,16 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   targetCapacitySpecification := &TargetCapacitySpecification{
-//   	DefaultTargetCapacityType: []*string{
+//   	DefaultTargetCapacityType: &[]*string{
 //   		jsii.String("defaultTargetCapacityType"),
 //   	},
-//   	OnDemandTargetCapacity: []*string{
+//   	OnDemandTargetCapacity: &[]*string{
 //   		jsii.String("onDemandTargetCapacity"),
 //   	},
-//   	SpotTargetCapacity: []*string{
+//   	SpotTargetCapacity: &[]*string{
 //   		jsii.String("spotTargetCapacity"),
 //   	},
-//   	TotalTargetCapacity: []*string{
+//   	TotalTargetCapacity: &[]*string{
 //   		jsii.String("totalTargetCapacity"),
 //   	},
 //   }

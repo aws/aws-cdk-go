@@ -10,16 +10,16 @@ package awsquicksight
 //
 //   customValuesConfigurationProperty := &CustomValuesConfigurationProperty{
 //   	CustomValues: &CustomParameterValuesProperty{
-//   		DateTimeValues: []*string{
+//   		DateTimeValues: &[]*string{
 //   			jsii.String("dateTimeValues"),
 //   		},
-//   		DecimalValues: []interface{}{
+//   		DecimalValues: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		IntegerValues: []interface{}{
+//   		IntegerValues: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
-//   		StringValues: []*string{
+//   		StringValues: &[]*string{
 //   			jsii.String("stringValues"),
 //   		},
 //   	},

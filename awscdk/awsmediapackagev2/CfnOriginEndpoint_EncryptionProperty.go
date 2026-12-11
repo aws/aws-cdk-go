@@ -15,7 +15,7 @@ package awsmediapackagev2
 //   		TsEncryptionMethod: jsii.String("tsEncryptionMethod"),
 //   	},
 //   	SpekeKeyProvider: &SpekeKeyProviderProperty{
-//   		DrmSystems: []*string{
+//   		DrmSystems: &[]*string{
 //   			jsii.String("drmSystems"),
 //   		},
 //   		EncryptionContractConfiguration: &EncryptionContractConfigurationProperty{

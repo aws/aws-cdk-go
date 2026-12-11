@@ -25,11 +25,26 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	AccessEndpoints: []interface{}{
+//   	AccessEndpoints: &[]interface{}{
 //   		&AccessEndpointProperty{
 //   			EndpointType: jsii.String("endpointType"),
 //   			VpceId: jsii.String("vpceId"),
 //   		},
+//   	},
+//   	AgentAccessConfig: &AgentAccessConfigProperty{
+//   		ScreenImageFormat: jsii.String("screenImageFormat"),
+//   		ScreenResolution: jsii.String("screenResolution"),
+//   		Settings: &[]interface{}{
+//   			&AgentAccessSettingProperty{
+//   				AgentAction: jsii.String("agentAction"),
+//   				Permission: jsii.String("permission"),
+//   			},
+//   		},
+//
+//   		// the properties below are optional
+//   		S3BucketArn: jsii.String("s3BucketArn"),
+//   		ScreenshotsUploadEnabled: jsii.Boolean(false),
+//   		UserControlMode: jsii.String("userControlMode"),
 //   	},
 //   	AppstreamAgentVersion: jsii.String("appstreamAgentVersion"),
 //   	Description: jsii.String("description"),
@@ -46,23 +61,23 @@ import (
 //   	RootVolumeConfig: &VolumeConfigProperty{
 //   		VolumeSizeInGb: jsii.Number(123),
 //   	},
-//   	SoftwaresToInstall: []*string{
+//   	SoftwaresToInstall: &[]*string{
 //   		jsii.String("softwaresToInstall"),
 //   	},
-//   	SoftwaresToUninstall: []*string{
+//   	SoftwaresToUninstall: &[]*string{
 //   		jsii.String("softwaresToUninstall"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
@@ -78,6 +93,9 @@ type CfnImageBuilder interface {
 	// The list of virtual private cloud (VPC) interface endpoint objects.
 	AccessEndpoints() interface{}
 	SetAccessEndpoints(val interface{})
+	// The configuration for agent access on an image builder.
+	AgentAccessConfig() interface{}
+	SetAgentAccessConfig(val interface{})
 	// The version of the WorkSpaces Applications agent to use for this image builder.
 	AppstreamAgentVersion() *string
 	SetAppstreamAgentVersion(val *string)
@@ -351,6 +369,16 @@ func (j *jsiiProxy_CfnImageBuilder) AccessEndpoints() interface{} {
 	_jsii_.Get(
 		j,
 		"accessEndpoints",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnImageBuilder) AgentAccessConfig() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"agentAccessConfig",
 		&returns,
 	)
 	return returns
@@ -703,6 +731,17 @@ func (j *jsiiProxy_CfnImageBuilder)SetAccessEndpoints(val interface{}) {
 	_jsii_.Set(
 		j,
 		"accessEndpoints",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnImageBuilder)SetAgentAccessConfig(val interface{}) {
+	if err := j.validateSetAgentAccessConfigParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"agentAccessConfig",
 		val,
 	)
 }

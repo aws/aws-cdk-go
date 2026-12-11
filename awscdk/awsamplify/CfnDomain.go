@@ -21,7 +21,7 @@ import (
 //   cfnDomain := awscdk.Aws_amplify.NewCfnDomain(this, jsii.String("MyCfnDomain"), &CfnDomainProps{
 //   	AppId: jsii.String("appId"),
 //   	DomainName: jsii.String("domainName"),
-//   	SubDomainSettings: []interface{}{
+//   	SubDomainSettings: &[]interface{}{
 //   		&SubDomainSettingProperty{
 //   			BranchName: jsii.String("branchName"),
 //   			Prefix: jsii.String("prefix"),
@@ -29,7 +29,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	AutoSubDomainCreationPatterns: []*string{
+//   	AutoSubDomainCreationPatterns: &[]*string{
 //   		jsii.String("autoSubDomainCreationPatterns"),
 //   	},
 //   	AutoSubDomainIamRole: jsii.String("autoSubDomainIamRole"),

@@ -28,12 +28,12 @@ import (
 //
 //   cfnEnvironmentPropsMixin := awscdkcfnpropertymixins.Aws_evs.NewCfnEnvironmentPropsMixin(&CfnEnvironmentMixinProps{
 //   	ConnectivityInfo: &ConnectivityInfoProperty{
-//   		PrivateRouteServerPeerings: []*string{
+//   		PrivateRouteServerPeerings: &[]*string{
 //   			jsii.String("privateRouteServerPeerings"),
 //   		},
 //   	},
 //   	EnvironmentName: jsii.String("environmentName"),
-//   	Hosts: []interface{}{
+//   	Hosts: &[]interface{}{
 //   		&HostInfoForCreateProperty{
 //   			DedicatedHostId: jsii.String("dedicatedHostId"),
 //   			HostName: jsii.String("hostName"),
@@ -82,13 +82,13 @@ import (
 //   		VsanKey: jsii.String("vsanKey"),
 //   	},
 //   	ServiceAccessSecurityGroups: &ServiceAccessSecurityGroupsProperty{
-//   		SecurityGroups: []*string{
+//   		SecurityGroups: &[]*string{
 //   			jsii.String("securityGroups"),
 //   		},
 //   	},
 //   	ServiceAccessSubnetId: jsii.String("serviceAccessSubnetId"),
 //   	SiteId: jsii.String("siteId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVpcOriginPropsMixin := awscdkcfnpropertymixins.Aws_cloudfront.NewCfnVpcOriginPropsMixin(&CfnVpcOriginMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -34,7 +34,7 @@ import (
 //   		IpAddressType: jsii.String("ipAddressType"),
 //   		Name: jsii.String("name"),
 //   		OriginProtocolPolicy: jsii.String("originProtocolPolicy"),
-//   		OriginSslProtocols: []*string{
+//   		OriginSslProtocols: &[]*string{
 //   			jsii.String("originSslProtocols"),
 //   		},
 //   	},

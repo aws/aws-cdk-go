@@ -12,10 +12,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnReportDefinitionMixinProps := &CfnReportDefinitionMixinProps{
-//   	AdditionalArtifacts: []*string{
+//   	AdditionalArtifacts: &[]*string{
 //   		jsii.String("additionalArtifacts"),
 //   	},
-//   	AdditionalSchemaElements: []*string{
+//   	AdditionalSchemaElements: &[]*string{
 //   		jsii.String("additionalSchemaElements"),
 //   	},
 //   	BillingViewArn: jsii.String("billingViewArn"),
@@ -27,7 +27,7 @@ import (
 //   	S3Bucket: jsii.String("s3Bucket"),
 //   	S3Prefix: jsii.String("s3Prefix"),
 //   	S3Region: jsii.String("s3Region"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

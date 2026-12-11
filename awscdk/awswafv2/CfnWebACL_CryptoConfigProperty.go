@@ -9,10 +9,10 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cryptoConfigProperty := &CryptoConfigProperty{
-//   	PaymentNetworks: []interface{}{
+//   	PaymentNetworks: &[]interface{}{
 //   		&PaymentNetworkProperty{
 //   			Chain: jsii.String("chain"),
-//   			Prices: []interface{}{
+//   			Prices: &[]interface{}{
 //   				&PriceProperty{
 //   					Amount: jsii.String("amount"),
 //   					Currency: jsii.String("currency"),

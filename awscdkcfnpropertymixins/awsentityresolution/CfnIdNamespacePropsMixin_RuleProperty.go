@@ -9,7 +9,7 @@ package awsentityresolution
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   ruleProperty := &RuleProperty{
-//   	MatchingKeys: []*string{
+//   	MatchingKeys: &[]*string{
 //   		jsii.String("matchingKeys"),
 //   	},
 //   	RuleName: jsii.String("ruleName"),

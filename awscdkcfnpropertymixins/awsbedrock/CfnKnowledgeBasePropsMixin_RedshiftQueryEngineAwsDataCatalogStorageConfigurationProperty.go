@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   redshiftQueryEngineAwsDataCatalogStorageConfigurationProperty := &RedshiftQueryEngineAwsDataCatalogStorageConfigurationProperty{
-//   	TableNames: []*string{
+//   	TableNames: &[]*string{
 //   		jsii.String("tableNames"),
 //   	},
 //   }

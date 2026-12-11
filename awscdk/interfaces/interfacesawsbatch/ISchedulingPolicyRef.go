@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SchedulingPolicy.
-// Experimental.
 type ISchedulingPolicyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SchedulingPolicy resource.
-	// Experimental.
 	SchedulingPolicyRef() *SchedulingPolicyReference
 }
 

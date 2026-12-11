@@ -29,13 +29,13 @@ import (
 //   cfnAgent := awscdk.Aws_datasync.NewCfnAgent(this, jsii.String("MyCfnAgent"), &CfnAgentProps{
 //   	ActivationKey: jsii.String("activationKey"),
 //   	AgentName: jsii.String("agentName"),
-//   	SecurityGroupArns: []*string{
+//   	SecurityGroupArns: &[]*string{
 //   		jsii.String("securityGroupArns"),
 //   	},
-//   	SubnetArns: []*string{
+//   	SubnetArns: &[]*string{
 //   		jsii.String("subnetArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

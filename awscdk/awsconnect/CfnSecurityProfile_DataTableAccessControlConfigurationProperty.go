@@ -10,11 +10,11 @@ package awsconnect
 //
 //   dataTableAccessControlConfigurationProperty := &DataTableAccessControlConfigurationProperty{
 //   	PrimaryAttributeAccessControlConfiguration: &PrimaryAttributeAccessControlConfigurationItemProperty{
-//   		PrimaryAttributeValues: []interface{}{
+//   		PrimaryAttributeValues: &[]interface{}{
 //   			&PrimaryAttributeValueProperty{
 //   				AccessType: jsii.String("accessType"),
 //   				AttributeName: jsii.String("attributeName"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},

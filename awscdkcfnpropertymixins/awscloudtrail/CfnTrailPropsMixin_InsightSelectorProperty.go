@@ -9,7 +9,7 @@ package awscloudtrail
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   insightSelectorProperty := &InsightSelectorProperty{
-//   	EventCategories: []*string{
+//   	EventCategories: &[]*string{
 //   		jsii.String("eventCategories"),
 //   	},
 //   	InsightType: jsii.String("insightType"),

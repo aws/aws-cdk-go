@@ -64,10 +64,9 @@ import (
 //   }
 //
 //   // option 1: use a construct
-//   // option 1: use a construct
 //   eks.NewKubernetesManifest(this, jsii.String("hello-kub"), &KubernetesManifestProps{
 //   	Cluster: Cluster,
-//   	Manifest: []map[string]interface{}{
+//   	Manifest: &[]map[string]interface{}{
 //   		deployment,
 //   		service,
 //   	},

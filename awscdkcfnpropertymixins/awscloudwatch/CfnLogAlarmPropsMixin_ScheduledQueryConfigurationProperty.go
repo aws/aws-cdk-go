@@ -13,7 +13,7 @@ import (
 //
 //   scheduledQueryConfigurationProperty := &ScheduledQueryConfigurationProperty{
 //   	AggregationExpression: jsii.String("aggregationExpression"),
-//   	LogGroupIdentifiers: []*string{
+//   	LogGroupIdentifiers: &[]*string{
 //   		jsii.String("logGroupIdentifiers"),
 //   	},
 //   	QueryString: jsii.String("queryString"),
@@ -23,7 +23,7 @@ import (
 //   		StartTimeOffset: jsii.Number(123),
 //   	},
 //   	ScheduledQueryRoleArn: jsii.String("scheduledQueryRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

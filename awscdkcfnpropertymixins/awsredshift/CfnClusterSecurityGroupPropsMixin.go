@@ -24,7 +24,7 @@ import (
 //
 //   cfnClusterSecurityGroupPropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnClusterSecurityGroupPropsMixin(&CfnClusterSecurityGroupMixinProps{
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

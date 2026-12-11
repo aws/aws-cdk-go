@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a MigrationProject.
-// Experimental.
 type IMigrationProjectRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a MigrationProject resource.
-	// Experimental.
 	MigrationProjectRef() *MigrationProjectReference
 }
 

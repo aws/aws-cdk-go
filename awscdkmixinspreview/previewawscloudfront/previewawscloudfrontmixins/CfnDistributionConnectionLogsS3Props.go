@@ -15,7 +15,7 @@ import (
 //   cfnDistributionConnectionLogsS3Props := &CfnDistributionConnectionLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnDistributionConnectionLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnDistributionConnectionLogsRecordFields{
+//   	RecordFields: &[]CfnDistributionConnectionLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnDistributionConnectionLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

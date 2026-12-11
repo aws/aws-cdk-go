@@ -27,7 +27,7 @@ import (
 //   	Name: jsii.String("name"),
 //   	ResetOrderNumber: jsii.Boolean(false),
 //   	State: jsii.String("state"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -25,7 +25,7 @@ import (
 //   endpoint := channel.addOriginEndpoint(jsii.String("MyEndpoint"), &OriginEndpointOptions{
 //   	OriginEndpointName: jsii.String("my-endpoint"),
 //   	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Hls(&HlsManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   		}),

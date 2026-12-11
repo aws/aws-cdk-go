@@ -11,7 +11,7 @@ package awsssm
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   awsOrganizationsSourceProperty := &AwsOrganizationsSourceProperty{
-//   	OrganizationalUnits: []*string{
+//   	OrganizationalUnits: &[]*string{
 //   		jsii.String("organizationalUnits"),
 //   	},
 //   	OrganizationSourceType: jsii.String("organizationSourceType"),

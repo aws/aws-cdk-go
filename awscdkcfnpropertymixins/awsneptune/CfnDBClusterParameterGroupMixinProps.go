@@ -18,7 +18,7 @@ import (
 //   	Family: jsii.String("family"),
 //   	Name: jsii.String("name"),
 //   	Parameters: parameters,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

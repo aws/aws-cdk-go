@@ -10,7 +10,7 @@ package awscustomerprofiles
 //
 //   eventTriggerLimitsProperty := &EventTriggerLimitsProperty{
 //   	EventExpiration: jsii.Number(123),
-//   	Periods: []interface{}{
+//   	Periods: &[]interface{}{
 //   		&PeriodProperty{
 //   			Unit: jsii.String("unit"),
 //   			Value: jsii.Number(123),

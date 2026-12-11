@@ -11,7 +11,7 @@ package awskendra
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   confluenceAttachmentConfigurationProperty := &ConfluenceAttachmentConfigurationProperty{
-//   	AttachmentFieldMappings: []interface{}{
+//   	AttachmentFieldMappings: &[]interface{}{
 //   		&ConfluenceAttachmentToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),

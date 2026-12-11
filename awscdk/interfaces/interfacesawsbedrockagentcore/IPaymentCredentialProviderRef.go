@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PaymentCredentialProvider.
-// Experimental.
 type IPaymentCredentialProviderRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PaymentCredentialProvider resource.
-	// Experimental.
 	PaymentCredentialProviderRef() *PaymentCredentialProviderReference
 }
 

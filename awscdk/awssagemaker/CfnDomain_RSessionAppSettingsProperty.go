@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   rSessionAppSettingsProperty := &RSessionAppSettingsProperty{
-//   	CustomImages: []interface{}{
+//   	CustomImages: &[]interface{}{
 //   		&CustomImageProperty{
 //   			AppImageConfigName: jsii.String("appImageConfigName"),
 //   			ImageName: jsii.String("imageName"),

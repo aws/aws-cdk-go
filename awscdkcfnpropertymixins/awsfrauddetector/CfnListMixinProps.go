@@ -13,11 +13,11 @@ import (
 //
 //   cfnListMixinProps := &CfnListMixinProps{
 //   	Description: jsii.String("description"),
-//   	Elements: []*string{
+//   	Elements: &[]*string{
 //   		jsii.String("elements"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

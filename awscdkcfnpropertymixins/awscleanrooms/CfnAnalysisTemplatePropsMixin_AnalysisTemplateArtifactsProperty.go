@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   analysisTemplateArtifactsProperty := &AnalysisTemplateArtifactsProperty{
-//   	AdditionalArtifacts: []interface{}{
+//   	AdditionalArtifacts: &[]interface{}{
 //   		&AnalysisTemplateArtifactProperty{
 //   			Location: &S3LocationProperty{
 //   				Bucket: jsii.String("bucket"),

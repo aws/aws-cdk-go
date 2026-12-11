@@ -9,7 +9,7 @@ package awsmediaconnect
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   publicDestinationEndpointNetworkingConfigurationProperty := &PublicDestinationEndpointNetworkingConfigurationProperty{
-//   	DestinationAllowRules: []interface{}{
+//   	DestinationAllowRules: &[]interface{}{
 //   		&PublicDestinationEndpointNetworkingConfigurationAllowRuleProperty{
 //   			Cidr: jsii.String("cidr"),
 //   		},

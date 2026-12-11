@@ -12,83 +12,83 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerTransformJobStateChangeProps := &SageMakerTransformJobStateChangeProps{
-//   	CreationTime: []*string{
+//   	CreationTime: &[]*string{
 //   		jsii.String("creationTime"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ModelName: []*string{
+//   	ModelName: &[]*string{
 //   		jsii.String("modelName"),
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},
 //   	},
-//   	TransformEndTime: []*string{
+//   	TransformEndTime: &[]*string{
 //   		jsii.String("transformEndTime"),
 //   	},
 //   	TransformInput: &TransformInput{
-//   		CompressionType: []*string{
+//   		CompressionType: &[]*string{
 //   			jsii.String("compressionType"),
 //   		},
-//   		ContentType: []*string{
+//   		ContentType: &[]*string{
 //   			jsii.String("contentType"),
 //   		},
 //   		DataSource: &DataSource{
 //   			S3DataSource: &S3DataSource{
-//   				S3DataType: []*string{
+//   				S3DataType: &[]*string{
 //   					jsii.String("s3DataType"),
 //   				},
-//   				S3Uri: []*string{
+//   				S3Uri: &[]*string{
 //   					jsii.String("s3Uri"),
 //   				},
 //   			},
 //   		},
-//   		SplitType: []*string{
+//   		SplitType: &[]*string{
 //   			jsii.String("splitType"),
 //   		},
 //   	},
-//   	TransformJobArn: []*string{
+//   	TransformJobArn: &[]*string{
 //   		jsii.String("transformJobArn"),
 //   	},
-//   	TransformJobName: []*string{
+//   	TransformJobName: &[]*string{
 //   		jsii.String("transformJobName"),
 //   	},
-//   	TransformJobStatus: []*string{
+//   	TransformJobStatus: &[]*string{
 //   		jsii.String("transformJobStatus"),
 //   	},
 //   	TransformOutput: &TransformOutput{
-//   		AssembleWith: []*string{
+//   		AssembleWith: &[]*string{
 //   			jsii.String("assembleWith"),
 //   		},
-//   		S3OutputPath: []*string{
+//   		S3OutputPath: &[]*string{
 //   			jsii.String("s3OutputPath"),
 //   		},
 //   	},
 //   	TransformResources: &TransformResources{
-//   		InstanceCount: []*string{
+//   		InstanceCount: &[]*string{
 //   			jsii.String("instanceCount"),
 //   		},
-//   		InstanceType: []*string{
+//   		InstanceType: &[]*string{
 //   			jsii.String("instanceType"),
 //   		},
 //   	},
-//   	TransformStartTime: []*string{
+//   	TransformStartTime: &[]*string{
 //   		jsii.String("transformStartTime"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awsappmesh
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   tlsValidationContextAcmTrustProperty := &TlsValidationContextAcmTrustProperty{
-//   	CertificateAuthorityArns: []*string{
+//   	CertificateAuthorityArns: &[]*string{
 //   		jsii.String("certificateAuthorityArns"),
 //   	},
 //   }

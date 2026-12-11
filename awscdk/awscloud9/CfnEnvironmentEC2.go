@@ -28,14 +28,14 @@ import (
 //   	InstanceType: jsii.String("instanceType"),
 //   	Name: jsii.String("name"),
 //   	OwnerArn: jsii.String("ownerArn"),
-//   	Repositories: []interface{}{
+//   	Repositories: &[]interface{}{
 //   		&RepositoryProperty{
 //   			PathComponent: jsii.String("pathComponent"),
 //   			RepositoryUrl: jsii.String("repositoryUrl"),
 //   		},
 //   	},
 //   	SubnetId: jsii.String("subnetId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

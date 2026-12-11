@@ -14,16 +14,16 @@ import (
 //
 //   application.shareApplication(jsii.String("MyShareId"), &ShareOptions{
 //   	Name: jsii.String("MyShare"),
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("123456789012"),
 //   	},
-//   	OrganizationArns: []*string{
+//   	OrganizationArns: &[]*string{
 //   		jsii.String("arn:aws:organizations::123456789012:organization/o-my-org-id"),
 //   	},
-//   	Roles: []IRole{
+//   	Roles: &[]IRole{
 //   		myRole,
 //   	},
-//   	Users: []IUser{
+//   	Users: &[]IUser{
 //   		myUser,
 //   	},
 //   })

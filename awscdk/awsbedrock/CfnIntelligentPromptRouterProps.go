@@ -15,7 +15,7 @@ import (
 //   	FallbackModel: &PromptRouterTargetModelProperty{
 //   		ModelArn: jsii.String("modelArn"),
 //   	},
-//   	Models: []interface{}{
+//   	Models: &[]interface{}{
 //   		&PromptRouterTargetModelProperty{
 //   			ModelArn: jsii.String("modelArn"),
 //   		},
@@ -27,7 +27,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

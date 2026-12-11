@@ -37,7 +37,7 @@ import (
 //   	NetworkSettingsArn: jsii.String("networkSettingsArn"),
 //   	PortalCustomDomain: jsii.String("portalCustomDomain"),
 //   	SessionLoggerArn: jsii.String("sessionLoggerArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

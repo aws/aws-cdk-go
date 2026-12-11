@@ -19,7 +19,7 @@ import (
 //
 //   stepScalingPolicyProps := &StepScalingPolicyProps{
 //   	Metric: metric,
-//   	ScalingSteps: []ScalingInterval{
+//   	ScalingSteps: &[]ScalingInterval{
 //   		&ScalingInterval{
 //   			Change: jsii.Number(123),
 //

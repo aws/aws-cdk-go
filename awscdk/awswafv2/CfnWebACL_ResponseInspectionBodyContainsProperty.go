@@ -13,10 +13,10 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   responseInspectionBodyContainsProperty := &ResponseInspectionBodyContainsProperty{
-//   	FailureStrings: []*string{
+//   	FailureStrings: &[]*string{
 //   		jsii.String("failureStrings"),
 //   	},
-//   	SuccessStrings: []*string{
+//   	SuccessStrings: &[]*string{
 //   		jsii.String("successStrings"),
 //   	},
 //   }

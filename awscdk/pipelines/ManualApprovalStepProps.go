@@ -14,16 +14,16 @@ import (
 //   topic := sns.NewTopic(this, jsii.String("ChangeApprovalTopic"))
 //
 //   pipeline.AddStage(preprod, &AddStageOpts{
-//   	Post: []Step{
+//   	Post: &[]Step{
 //   		pipelines.NewShellStep(jsii.String("Validate Endpoint"), &ShellStepProps{
-//   			Commands: []*string{
+//   			Commands: &[]*string{
 //   				jsii.String("curl -Ssf https://my.webservice.com/"),
 //   			},
 //   		}),
 //   	},
 //   })
 //   pipeline.AddStage(prod, &AddStageOpts{
-//   	Pre: []Step{
+//   	Pre: &[]Step{
 //   		pipelines.NewManualApprovalStep(jsii.String("PromoteToProd"), &ManualApprovalStepProps{
 //   			//All options below are optional
 //   			Comment: jsii.String("Please validate changes"),

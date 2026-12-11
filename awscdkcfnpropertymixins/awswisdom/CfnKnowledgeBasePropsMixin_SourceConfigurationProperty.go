@@ -11,7 +11,7 @@ package awswisdom
 //   sourceConfigurationProperty := &SourceConfigurationProperty{
 //   	AppIntegrations: &AppIntegrationsConfigurationProperty{
 //   		AppIntegrationArn: jsii.String("appIntegrationArn"),
-//   		ObjectFields: []*string{
+//   		ObjectFields: &[]*string{
 //   			jsii.String("objectFields"),
 //   		},
 //   	},
@@ -20,15 +20,15 @@ package awswisdom
 //   			CrawlerLimits: &CrawlerLimitsProperty{
 //   				RateLimit: jsii.Number(123),
 //   			},
-//   			ExclusionFilters: []*string{
+//   			ExclusionFilters: &[]*string{
 //   				jsii.String("exclusionFilters"),
 //   			},
-//   			InclusionFilters: []*string{
+//   			InclusionFilters: &[]*string{
 //   				jsii.String("inclusionFilters"),
 //   			},
 //   			Scope: jsii.String("scope"),
 //   			UrlConfiguration: &UrlConfigurationProperty{
-//   				SeedUrls: []interface{}{
+//   				SeedUrls: &[]interface{}{
 //   					&SeedUrlProperty{
 //   						Url: jsii.String("url"),
 //   					},

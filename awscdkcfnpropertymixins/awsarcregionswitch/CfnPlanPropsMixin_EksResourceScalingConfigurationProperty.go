@@ -10,7 +10,7 @@ package awsarcregionswitch
 //
 //   eksResourceScalingConfigurationProperty := &EksResourceScalingConfigurationProperty{
 //   	CapacityMonitoringApproach: jsii.String("capacityMonitoringApproach"),
-//   	EksClusters: []interface{}{
+//   	EksClusters: &[]interface{}{
 //   		&EksClusterProperty{
 //   			ClusterArn: jsii.String("clusterArn"),
 //   			CrossAccountRole: jsii.String("crossAccountRole"),
@@ -21,13 +21,13 @@ package awsarcregionswitch
 //   		ApiVersion: jsii.String("apiVersion"),
 //   		Kind: jsii.String("kind"),
 //   	},
-//   	ScalingResources: []interface{}{
+//   	ScalingResources: &[]interface{}{
 //   		map[string]interface{}{
 //   			"scalingResourcesKey": map[string]interface{}{
 //   				"scalingResourcesKey": &KubernetesScalingResourceProperty{
-//   					"hpaName": jsii.String("hpaName"),
-//   					"name": jsii.String("name"),
-//   					"namespace": jsii.String("namespace"),
+//   					HpaName: jsii.String("hpaName"),
+//   					Name: jsii.String("name"),
+//   					Namespace: jsii.String("namespace"),
 //   				},
 //   			},
 //   		},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Master.
-// Experimental.
 type IMasterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Master resource.
-	// Experimental.
 	MasterRef() *MasterReference
 }
 

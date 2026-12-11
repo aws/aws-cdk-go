@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Api.
-// Experimental.
 type IApiRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Api resource.
-	// Experimental.
 	ApiRef() *ApiReference
 }
 

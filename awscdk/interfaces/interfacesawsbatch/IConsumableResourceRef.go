@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConsumableResource.
-// Experimental.
 type IConsumableResourceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConsumableResource resource.
-	// Experimental.
 	ConsumableResourceRef() *ConsumableResourceReference
 }
 

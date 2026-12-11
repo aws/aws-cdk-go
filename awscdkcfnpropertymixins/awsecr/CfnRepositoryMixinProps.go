@@ -23,7 +23,7 @@ import (
 //   		ScanOnPush: jsii.Boolean(false),
 //   	},
 //   	ImageTagMutability: jsii.String("imageTagMutability"),
-//   	ImageTagMutabilityExclusionFilters: []interface{}{
+//   	ImageTagMutabilityExclusionFilters: &[]interface{}{
 //   		&ImageTagMutabilityExclusionFilterProperty{
 //   			ImageTagMutabilityExclusionFilterType: jsii.String("imageTagMutabilityExclusionFilterType"),
 //   			ImageTagMutabilityExclusionFilterValue: jsii.String("imageTagMutabilityExclusionFilterValue"),
@@ -35,7 +35,7 @@ import (
 //   	},
 //   	RepositoryName: jsii.String("repositoryName"),
 //   	RepositoryPolicyText: repositoryPolicyText,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

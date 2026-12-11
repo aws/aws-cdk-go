@@ -11,10 +11,10 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   metricStreamStatisticsConfigurationProperty := &MetricStreamStatisticsConfigurationProperty{
-//   	AdditionalStatistics: []*string{
+//   	AdditionalStatistics: &[]*string{
 //   		jsii.String("additionalStatistics"),
 //   	},
-//   	IncludeMetrics: []interface{}{
+//   	IncludeMetrics: &[]interface{}{
 //   		&MetricStreamStatisticsMetricProperty{
 //   			MetricName: jsii.String("metricName"),
 //   			Namespace: jsii.String("namespace"),

@@ -11,221 +11,221 @@ package awsquicksight
 //   dataPrepConfigurationProperty := &DataPrepConfigurationProperty{
 //   	DestinationTableMap: map[string]interface{}{
 //   		"destinationTableMapKey": &DestinationTableProperty{
-//   			"alias": jsii.String("alias"),
-//   			"source": &DestinationTableSourceProperty{
-//   				"transformOperationId": jsii.String("transformOperationId"),
+//   			Alias: jsii.String("alias"),
+//   			Source: &DestinationTableSourceProperty{
+//   				TransformOperationId: jsii.String("transformOperationId"),
 //   			},
 //   		},
 //   	},
 //   	SourceTableMap: map[string]interface{}{
 //   		"sourceTableMapKey": &SourceTableProperty{
-//   			"dataSet": &ParentDataSetProperty{
-//   				"dataSetArn": jsii.String("dataSetArn"),
-//   				"inputColumns": []interface{}{
+//   			DataSet: &ParentDataSetProperty{
+//   				DataSetArn: jsii.String("dataSetArn"),
+//   				InputColumns: &[]interface{}{
 //   					&InputColumnProperty{
-//   						"name": jsii.String("name"),
-//   						"type": jsii.String("type"),
+//   						Name: jsii.String("name"),
+//   						Type: jsii.String("type"),
 //
 //   						// the properties below are optional
-//   						"id": jsii.String("id"),
-//   						"subType": jsii.String("subType"),
+//   						Id: jsii.String("id"),
+//   						SubType: jsii.String("subType"),
 //   					},
 //   				},
 //   			},
-//   			"physicalTableId": jsii.String("physicalTableId"),
+//   			PhysicalTableId: jsii.String("physicalTableId"),
 //   		},
 //   	},
 //   	TransformStepMap: map[string]interface{}{
 //   		"transformStepMapKey": &TransformStepProperty{
-//   			"aggregateStep": &AggregateOperationProperty{
-//   				"aggregations": []interface{}{
+//   			AggregateStep: &AggregateOperationProperty{
+//   				Aggregations: &[]interface{}{
 //   					&AggregationProperty{
-//   						"aggregationFunction": &DataPrepAggregationFunctionProperty{
-//   							"listAggregation": &DataPrepListAggregationFunctionProperty{
-//   								"distinct": jsii.Boolean(false),
-//   								"separator": jsii.String("separator"),
+//   						AggregationFunction: &DataPrepAggregationFunctionProperty{
+//   							ListAggregation: &DataPrepListAggregationFunctionProperty{
+//   								Distinct: jsii.Boolean(false),
+//   								Separator: jsii.String("separator"),
 //
 //   								// the properties below are optional
-//   								"inputColumnName": jsii.String("inputColumnName"),
+//   								InputColumnName: jsii.String("inputColumnName"),
 //   							},
-//   							"percentileAggregation": &DataPrepPercentileAggregationFunctionProperty{
-//   								"percentileValue": jsii.Number(123),
+//   							PercentileAggregation: &DataPrepPercentileAggregationFunctionProperty{
+//   								PercentileValue: jsii.Number(123),
 //
 //   								// the properties below are optional
-//   								"inputColumnName": jsii.String("inputColumnName"),
+//   								InputColumnName: jsii.String("inputColumnName"),
 //   							},
-//   							"simpleAggregation": &DataPrepSimpleAggregationFunctionProperty{
-//   								"functionType": jsii.String("functionType"),
+//   							SimpleAggregation: &DataPrepSimpleAggregationFunctionProperty{
+//   								FunctionType: jsii.String("functionType"),
 //
 //   								// the properties below are optional
-//   								"inputColumnName": jsii.String("inputColumnName"),
+//   								InputColumnName: jsii.String("inputColumnName"),
 //   							},
 //   						},
-//   						"newColumnId": jsii.String("newColumnId"),
-//   						"newColumnName": jsii.String("newColumnName"),
+//   						NewColumnId: jsii.String("newColumnId"),
+//   						NewColumnName: jsii.String("newColumnName"),
 //   					},
 //   				},
-//   				"alias": jsii.String("alias"),
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Alias: jsii.String("alias"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //
 //   				// the properties below are optional
-//   				"groupByColumnNames": []*string{
+//   				GroupByColumnNames: &[]*string{
 //   					jsii.String("groupByColumnNames"),
 //   				},
 //   			},
-//   			"appendStep": &AppendOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"appendedColumns": []interface{}{
+//   			AppendStep: &AppendOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				AppendedColumns: &[]interface{}{
 //   					&AppendedColumnProperty{
-//   						"columnName": jsii.String("columnName"),
-//   						"newColumnId": jsii.String("newColumnId"),
+//   						ColumnName: jsii.String("columnName"),
+//   						NewColumnId: jsii.String("newColumnId"),
 //   					},
 //   				},
 //
 //   				// the properties below are optional
-//   				"firstSource": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				FirstSource: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
-//   				"secondSource": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				SecondSource: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"castColumnTypesStep": &CastColumnTypesOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"castColumnTypeOperations": []interface{}{
+//   			CastColumnTypesStep: &CastColumnTypesOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				CastColumnTypeOperations: &[]interface{}{
 //   					&CastColumnTypeOperationProperty{
-//   						"columnName": jsii.String("columnName"),
-//   						"newColumnType": jsii.String("newColumnType"),
+//   						ColumnName: jsii.String("columnName"),
+//   						NewColumnType: jsii.String("newColumnType"),
 //
 //   						// the properties below are optional
-//   						"format": jsii.String("format"),
-//   						"subType": jsii.String("subType"),
+//   						Format: jsii.String("format"),
+//   						SubType: jsii.String("subType"),
 //   					},
 //   				},
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"createColumnsStep": &CreateColumnsOperationProperty{
-//   				"columns": []interface{}{
+//   			CreateColumnsStep: &CreateColumnsOperationProperty{
+//   				Columns: &[]interface{}{
 //   					&CalculatedColumnProperty{
-//   						"columnId": jsii.String("columnId"),
-//   						"columnName": jsii.String("columnName"),
-//   						"expression": jsii.String("expression"),
+//   						ColumnId: jsii.String("columnId"),
+//   						ColumnName: jsii.String("columnName"),
+//   						Expression: jsii.String("expression"),
 //   					},
 //   				},
 //
 //   				// the properties below are optional
-//   				"alias": jsii.String("alias"),
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Alias: jsii.String("alias"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"filtersStep": &FiltersOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"filterOperations": []interface{}{
+//   			FiltersStep: &FiltersOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				FilterOperations: &[]interface{}{
 //   					&FilterOperationProperty{
-//   						"conditionExpression": jsii.String("conditionExpression"),
-//   						"dateFilterCondition": &DataSetDateFilterConditionProperty{
-//   							"columnName": jsii.String("columnName"),
-//   							"comparisonFilterCondition": &DataSetDateComparisonFilterConditionProperty{
-//   								"operator": jsii.String("operator"),
+//   						ConditionExpression: jsii.String("conditionExpression"),
+//   						DateFilterCondition: &DataSetDateFilterConditionProperty{
+//   							ColumnName: jsii.String("columnName"),
+//   							ComparisonFilterCondition: &DataSetDateComparisonFilterConditionProperty{
+//   								Operator: jsii.String("operator"),
 //
 //   								// the properties below are optional
-//   								"value": &DataSetDateFilterValueProperty{
-//   									"staticValue": jsii.String("staticValue"),
+//   								Value: &DataSetDateFilterValueProperty{
+//   									StaticValue: jsii.String("staticValue"),
 //   								},
 //   							},
-//   							"rangeFilterCondition": &DataSetDateRangeFilterConditionProperty{
-//   								"includeMaximum": jsii.Boolean(false),
-//   								"includeMinimum": jsii.Boolean(false),
-//   								"rangeMaximum": &DataSetDateFilterValueProperty{
-//   									"staticValue": jsii.String("staticValue"),
+//   							RangeFilterCondition: &DataSetDateRangeFilterConditionProperty{
+//   								IncludeMaximum: jsii.Boolean(false),
+//   								IncludeMinimum: jsii.Boolean(false),
+//   								RangeMaximum: &DataSetDateFilterValueProperty{
+//   									StaticValue: jsii.String("staticValue"),
 //   								},
-//   								"rangeMinimum": &DataSetDateFilterValueProperty{
-//   									"staticValue": jsii.String("staticValue"),
+//   								RangeMinimum: &DataSetDateFilterValueProperty{
+//   									StaticValue: jsii.String("staticValue"),
 //   								},
 //   							},
 //   						},
-//   						"numericFilterCondition": &DataSetNumericFilterConditionProperty{
-//   							"columnName": jsii.String("columnName"),
-//   							"comparisonFilterCondition": &DataSetNumericComparisonFilterConditionProperty{
-//   								"operator": jsii.String("operator"),
+//   						NumericFilterCondition: &DataSetNumericFilterConditionProperty{
+//   							ColumnName: jsii.String("columnName"),
+//   							ComparisonFilterCondition: &DataSetNumericComparisonFilterConditionProperty{
+//   								Operator: jsii.String("operator"),
 //
 //   								// the properties below are optional
-//   								"value": &DataSetNumericFilterValueProperty{
-//   									"staticValue": jsii.Number(123),
+//   								Value: &DataSetNumericFilterValueProperty{
+//   									StaticValue: jsii.Number(123),
 //   								},
 //   							},
-//   							"rangeFilterCondition": &DataSetNumericRangeFilterConditionProperty{
-//   								"includeMaximum": jsii.Boolean(false),
-//   								"includeMinimum": jsii.Boolean(false),
-//   								"rangeMaximum": &DataSetNumericFilterValueProperty{
-//   									"staticValue": jsii.Number(123),
+//   							RangeFilterCondition: &DataSetNumericRangeFilterConditionProperty{
+//   								IncludeMaximum: jsii.Boolean(false),
+//   								IncludeMinimum: jsii.Boolean(false),
+//   								RangeMaximum: &DataSetNumericFilterValueProperty{
+//   									StaticValue: jsii.Number(123),
 //   								},
-//   								"rangeMinimum": &DataSetNumericFilterValueProperty{
-//   									"staticValue": jsii.Number(123),
+//   								RangeMinimum: &DataSetNumericFilterValueProperty{
+//   									StaticValue: jsii.Number(123),
 //   								},
 //   							},
 //   						},
-//   						"stringFilterCondition": &DataSetStringFilterConditionProperty{
-//   							"columnName": jsii.String("columnName"),
-//   							"comparisonFilterCondition": &DataSetStringComparisonFilterConditionProperty{
-//   								"operator": jsii.String("operator"),
+//   						StringFilterCondition: &DataSetStringFilterConditionProperty{
+//   							ColumnName: jsii.String("columnName"),
+//   							ComparisonFilterCondition: &DataSetStringComparisonFilterConditionProperty{
+//   								Operator: jsii.String("operator"),
 //
 //   								// the properties below are optional
-//   								"value": &DataSetStringFilterValueProperty{
-//   									"staticValue": jsii.String("staticValue"),
+//   								Value: &DataSetStringFilterValueProperty{
+//   									StaticValue: jsii.String("staticValue"),
 //   								},
 //   							},
-//   							"listFilterCondition": &DataSetStringListFilterConditionProperty{
-//   								"operator": jsii.String("operator"),
+//   							ListFilterCondition: &DataSetStringListFilterConditionProperty{
+//   								Operator: jsii.String("operator"),
 //
 //   								// the properties below are optional
-//   								"values": &DataSetStringListFilterValueProperty{
-//   									"staticValues": []*string{
+//   								Values: &DataSetStringListFilterValueProperty{
+//   									StaticValues: &[]*string{
 //   										jsii.String("staticValues"),
 //   									},
 //   								},
@@ -233,195 +233,195 @@ package awsquicksight
 //   						},
 //   					},
 //   				},
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"importTableStep": &ImportTableOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"source": &ImportTableOperationSourceProperty{
-//   					"sourceTableId": jsii.String("sourceTableId"),
+//   			ImportTableStep: &ImportTableOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				Source: &ImportTableOperationSourceProperty{
+//   					SourceTableId: jsii.String("sourceTableId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"joinStep": &JoinOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"leftOperand": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   			JoinStep: &JoinOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				LeftOperand: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
-//   				"onClause": jsii.String("onClause"),
-//   				"rightOperand": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				OnClause: jsii.String("onClause"),
+//   				RightOperand: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
-//   				"type": jsii.String("type"),
+//   				Type: jsii.String("type"),
 //
 //   				// the properties below are optional
-//   				"leftOperandProperties": &JoinOperandPropertiesProperty{
-//   					"outputColumnNameOverrides": []interface{}{
+//   				LeftOperandProperties: &JoinOperandPropertiesProperty{
+//   					OutputColumnNameOverrides: &[]interface{}{
 //   						&OutputColumnNameOverrideProperty{
-//   							"outputColumnName": jsii.String("outputColumnName"),
+//   							OutputColumnName: jsii.String("outputColumnName"),
 //
 //   							// the properties below are optional
-//   							"sourceColumnName": jsii.String("sourceColumnName"),
+//   							SourceColumnName: jsii.String("sourceColumnName"),
 //   						},
 //   					},
 //   				},
-//   				"rightOperandProperties": &JoinOperandPropertiesProperty{
-//   					"outputColumnNameOverrides": []interface{}{
+//   				RightOperandProperties: &JoinOperandPropertiesProperty{
+//   					OutputColumnNameOverrides: &[]interface{}{
 //   						&OutputColumnNameOverrideProperty{
-//   							"outputColumnName": jsii.String("outputColumnName"),
+//   							OutputColumnName: jsii.String("outputColumnName"),
 //
 //   							// the properties below are optional
-//   							"sourceColumnName": jsii.String("sourceColumnName"),
+//   							SourceColumnName: jsii.String("sourceColumnName"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"pivotStep": &PivotOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"pivotConfiguration": &PivotConfigurationProperty{
-//   					"pivotedLabels": []interface{}{
+//   			PivotStep: &PivotOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				PivotConfiguration: &PivotConfigurationProperty{
+//   					PivotedLabels: &[]interface{}{
 //   						&PivotedLabelProperty{
-//   							"labelName": jsii.String("labelName"),
-//   							"newColumnId": jsii.String("newColumnId"),
-//   							"newColumnName": jsii.String("newColumnName"),
+//   							LabelName: jsii.String("labelName"),
+//   							NewColumnId: jsii.String("newColumnId"),
+//   							NewColumnName: jsii.String("newColumnName"),
 //   						},
 //   					},
 //
 //   					// the properties below are optional
-//   					"labelColumnName": jsii.String("labelColumnName"),
+//   					LabelColumnName: jsii.String("labelColumnName"),
 //   				},
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
-//   				"valueColumnConfiguration": &ValueColumnConfigurationProperty{
-//   					"aggregationFunction": &DataPrepAggregationFunctionProperty{
-//   						"listAggregation": &DataPrepListAggregationFunctionProperty{
-//   							"distinct": jsii.Boolean(false),
-//   							"separator": jsii.String("separator"),
+//   				ValueColumnConfiguration: &ValueColumnConfigurationProperty{
+//   					AggregationFunction: &DataPrepAggregationFunctionProperty{
+//   						ListAggregation: &DataPrepListAggregationFunctionProperty{
+//   							Distinct: jsii.Boolean(false),
+//   							Separator: jsii.String("separator"),
 //
 //   							// the properties below are optional
-//   							"inputColumnName": jsii.String("inputColumnName"),
+//   							InputColumnName: jsii.String("inputColumnName"),
 //   						},
-//   						"percentileAggregation": &DataPrepPercentileAggregationFunctionProperty{
-//   							"percentileValue": jsii.Number(123),
+//   						PercentileAggregation: &DataPrepPercentileAggregationFunctionProperty{
+//   							PercentileValue: jsii.Number(123),
 //
 //   							// the properties below are optional
-//   							"inputColumnName": jsii.String("inputColumnName"),
+//   							InputColumnName: jsii.String("inputColumnName"),
 //   						},
-//   						"simpleAggregation": &DataPrepSimpleAggregationFunctionProperty{
-//   							"functionType": jsii.String("functionType"),
+//   						SimpleAggregation: &DataPrepSimpleAggregationFunctionProperty{
+//   							FunctionType: jsii.String("functionType"),
 //
 //   							// the properties below are optional
-//   							"inputColumnName": jsii.String("inputColumnName"),
+//   							InputColumnName: jsii.String("inputColumnName"),
 //   						},
 //   					},
 //   				},
 //
 //   				// the properties below are optional
-//   				"groupByColumnNames": []*string{
+//   				GroupByColumnNames: &[]*string{
 //   					jsii.String("groupByColumnNames"),
 //   				},
 //   			},
-//   			"projectStep": &ProjectOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"projectedColumns": []*string{
+//   			ProjectStep: &ProjectOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				ProjectedColumns: &[]*string{
 //   					jsii.String("projectedColumns"),
 //   				},
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"renameColumnsStep": &RenameColumnsOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"renameColumnOperations": []interface{}{
+//   			RenameColumnsStep: &RenameColumnsOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				RenameColumnOperations: &[]interface{}{
 //   					&RenameColumnOperationProperty{
-//   						"columnName": jsii.String("columnName"),
-//   						"newColumnName": jsii.String("newColumnName"),
+//   						ColumnName: jsii.String("columnName"),
+//   						NewColumnName: jsii.String("newColumnName"),
 //   					},
 //   				},
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
 //   			},
-//   			"unpivotStep": &UnpivotOperationProperty{
-//   				"alias": jsii.String("alias"),
-//   				"columnsToUnpivot": []interface{}{
+//   			UnpivotStep: &UnpivotOperationProperty{
+//   				Alias: jsii.String("alias"),
+//   				ColumnsToUnpivot: &[]interface{}{
 //   					&ColumnToUnpivotProperty{
-//   						"columnName": jsii.String("columnName"),
-//   						"newValue": jsii.String("newValue"),
+//   						ColumnName: jsii.String("columnName"),
+//   						NewValue: jsii.String("newValue"),
 //   					},
 //   				},
-//   				"source": &TransformOperationSourceProperty{
-//   					"transformOperationId": jsii.String("transformOperationId"),
+//   				Source: &TransformOperationSourceProperty{
+//   					TransformOperationId: jsii.String("transformOperationId"),
 //
 //   					// the properties below are optional
-//   					"columnIdMappings": []interface{}{
+//   					ColumnIdMappings: &[]interface{}{
 //   						&DataSetColumnIdMappingProperty{
-//   							"sourceColumnId": jsii.String("sourceColumnId"),
-//   							"targetColumnId": jsii.String("targetColumnId"),
+//   							SourceColumnId: jsii.String("sourceColumnId"),
+//   							TargetColumnId: jsii.String("targetColumnId"),
 //   						},
 //   					},
 //   				},
-//   				"unpivotedLabelColumnId": jsii.String("unpivotedLabelColumnId"),
-//   				"unpivotedLabelColumnName": jsii.String("unpivotedLabelColumnName"),
-//   				"unpivotedValueColumnId": jsii.String("unpivotedValueColumnId"),
-//   				"unpivotedValueColumnName": jsii.String("unpivotedValueColumnName"),
+//   				UnpivotedLabelColumnId: jsii.String("unpivotedLabelColumnId"),
+//   				UnpivotedLabelColumnName: jsii.String("unpivotedLabelColumnName"),
+//   				UnpivotedValueColumnId: jsii.String("unpivotedValueColumnId"),
+//   				UnpivotedValueColumnName: jsii.String("unpivotedValueColumnName"),
 //   			},
 //   		},
 //   	},

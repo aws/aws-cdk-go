@@ -9,12 +9,12 @@ package awsiotevents
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   onInputProperty := &OnInputProperty{
-//   	Events: []interface{}{
+//   	Events: &[]interface{}{
 //   		&EventProperty{
 //   			EventName: jsii.String("eventName"),
 //
 //   			// the properties below are optional
-//   			Actions: []interface{}{
+//   			Actions: &[]interface{}{
 //   				&ActionProperty{
 //   					ClearTimer: &ClearTimerProperty{
 //   						TimerName: jsii.String("timerName"),
@@ -145,14 +145,14 @@ package awsiotevents
 //   			Condition: jsii.String("condition"),
 //   		},
 //   	},
-//   	TransitionEvents: []interface{}{
+//   	TransitionEvents: &[]interface{}{
 //   		&TransitionEventProperty{
 //   			Condition: jsii.String("condition"),
 //   			EventName: jsii.String("eventName"),
 //   			NextState: jsii.String("nextState"),
 //
 //   			// the properties below are optional
-//   			Actions: []interface{}{
+//   			Actions: &[]interface{}{
 //   				&ActionProperty{
 //   					ClearTimer: &ClearTimerProperty{
 //   						TimerName: jsii.String("timerName"),

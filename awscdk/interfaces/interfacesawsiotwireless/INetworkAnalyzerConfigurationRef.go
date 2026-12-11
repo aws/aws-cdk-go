@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkAnalyzerConfiguration.
-// Experimental.
 type INetworkAnalyzerConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkAnalyzerConfiguration resource.
-	// Experimental.
 	NetworkAnalyzerConfigurationRef() *NetworkAnalyzerConfigurationReference
 }
 

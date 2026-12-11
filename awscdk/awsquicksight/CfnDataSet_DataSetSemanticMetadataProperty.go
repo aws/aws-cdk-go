@@ -7,7 +7,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataSetSemanticMetadataProperty := &DataSetSemanticMetadataProperty{
-//   	CustomInstructions: []interface{}{
+//   	CustomInstructions: &[]interface{}{
 //   		&CustomInstructionProperty{
 //   			InlineCustomInstruction: &InlineCustomInstructionProperty{
 //   				InstructionText: jsii.String("instructionText"),

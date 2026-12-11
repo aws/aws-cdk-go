@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WirelessDevice.
-// Experimental.
 type IWirelessDeviceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WirelessDevice resource.
-	// Experimental.
 	WirelessDeviceRef() *WirelessDeviceReference
 }
 

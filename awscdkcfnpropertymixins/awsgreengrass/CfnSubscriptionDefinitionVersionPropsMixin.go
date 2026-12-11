@@ -28,7 +28,7 @@ import (
 //
 //   cfnSubscriptionDefinitionVersionPropsMixin := awscdkcfnpropertymixins.Aws_greengrass.NewCfnSubscriptionDefinitionVersionPropsMixin(&CfnSubscriptionDefinitionVersionMixinProps{
 //   	SubscriptionDefinitionId: jsii.String("subscriptionDefinitionId"),
-//   	Subscriptions: []interface{}{
+//   	Subscriptions: &[]interface{}{
 //   		&SubscriptionProperty{
 //   			Id: jsii.String("id"),
 //   			Source: jsii.String("source"),

@@ -26,7 +26,7 @@ import (
 //   	// the properties below are optional
 //   	HttpPort: jsii.Number(123),
 //   	HttpsPort: jsii.Number(123),
-//   	OriginSslProtocols: []OriginSslPolicy{
+//   	OriginSslProtocols: &[]OriginSslPolicy{
 //   		awscdk.*Aws_cloudfront.OriginSslPolicy_SSL_V3,
 //   	},
 //   	ProtocolPolicy: awscdk.*Aws_cloudfront.OriginProtocolPolicy_HTTP_ONLY,

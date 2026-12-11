@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ContextStoreAssociation.
-// Experimental.
 type IContextStoreAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ContextStoreAssociation resource.
-	// Experimental.
 	ContextStoreAssociationRef() *ContextStoreAssociationReference
 }
 

@@ -11,23 +11,23 @@ package awsamplifyuibuilder
 //   var predicateProperty_ PredicateProperty
 //
 //   componentDataConfigurationProperty := &ComponentDataConfigurationProperty{
-//   	Identifiers: []*string{
+//   	Identifiers: &[]*string{
 //   		jsii.String("identifiers"),
 //   	},
 //   	Model: jsii.String("model"),
 //   	Predicate: &PredicateProperty{
-//   		And: []interface{}{
+//   		And: &[]interface{}{
 //   			predicateProperty_,
 //   		},
 //   		Field: jsii.String("field"),
 //   		Operand: jsii.String("operand"),
 //   		OperandType: jsii.String("operandType"),
 //   		Operator: jsii.String("operator"),
-//   		Or: []interface{}{
+//   		Or: &[]interface{}{
 //   			predicateProperty_,
 //   		},
 //   	},
-//   	Sort: []interface{}{
+//   	Sort: &[]interface{}{
 //   		&SortPropertyProperty{
 //   			Direction: jsii.String("direction"),
 //   			Field: jsii.String("field"),

@@ -7,11 +7,11 @@ package awsssm
 //   distributionConfiguration := imagebuilder.NewDistributionConfiguration(this, jsii.String("DistributionConfiguration"), &DistributionConfigurationProps{
 //   	DistributionConfigurationName: jsii.String("test-distribution-configuration"),
 //   	Description: jsii.String("A Distribution Configuration"),
-//   	AmiDistributions: []AmiDistribution{
+//   	AmiDistributions: &[]AmiDistribution{
 //   		&AmiDistribution{
 //   			// Distribute AMI to us-east-2 and publish the AMI ID to an SSM parameter
 //   			Region: jsii.String("us-east-2"),
-//   			SsmParameters: []SSMParameterConfigurations{
+//   			SsmParameters: &[]SSMParameterConfigurations{
 //   				&SSMParameterConfigurations{
 //   					Parameter: ssm.StringParameter_FromStringParameterAttributes(this, jsii.String("CrossRegionParameter"), &StringParameterAttributes{
 //   						ParameterName: jsii.String("/imagebuilder/ami"),
@@ -31,13 +31,13 @@ package awsssm
 //   		AliasName: jsii.String("alias/distribution-encryption-key"),
 //   	}),
 //   	// Copy the AMI to different accounts
-//   	AmiTargetAccountIds: []*string{
+//   	AmiTargetAccountIds: &[]*string{
 //   		jsii.String("123456789012"),
 //   		jsii.String("098765432109"),
 //   	},
 //   	// Add launch permissions on the AMI
 //   	AmiLaunchPermission: &AmiLaunchPermission{
-//   		OrganizationArns: []*string{
+//   		OrganizationArns: &[]*string{
 //   			this.FormatArn(&ArnComponents{
 //   				Region: jsii.String(""),
 //   				Service: jsii.String("organizations"),
@@ -45,7 +45,7 @@ package awsssm
 //   				ResourceName: jsii.String("o-1234567abc"),
 //   			}),
 //   		},
-//   		OrganizationalUnitArns: []*string{
+//   		OrganizationalUnitArns: &[]*string{
 //   			this.*FormatArn(&ArnComponents{
 //   				Region: jsii.String(""),
 //   				Service: jsii.String("organizations"),
@@ -54,7 +54,7 @@ package awsssm
 //   			}),
 //   		},
 //   		IsPublicUserGroup: jsii.Boolean(true),
-//   		AccountIds: []*string{
+//   		AccountIds: &[]*string{
 //   			jsii.String("234567890123"),
 //   		},
 //   	},
@@ -64,7 +64,7 @@ package awsssm
 //   		"Version": jsii.String("{{ imagebuilder:buildVersion }}"),
 //   	},
 //   	// Optional - publish the distributed AMI ID to an SSM parameter
-//   	SsmParameters: []SSMParameterConfigurations{
+//   	SsmParameters: &[]SSMParameterConfigurations{
 //   		&SSMParameterConfigurations{
 //   			Parameter: ssm.StringParameter_*FromStringParameterAttributes(this, jsii.String("Parameter"), &StringParameterAttributes{
 //   				ParameterName: jsii.String("/imagebuilder/ami"),
@@ -81,7 +81,7 @@ package awsssm
 //   		},
 //   	},
 //   	// Optional - create a new launch template version with the distributed AMI ID
-//   	LaunchTemplates: []LaunchTemplateConfiguration{
+//   	LaunchTemplates: &[]LaunchTemplateConfiguration{
 //   		&LaunchTemplateConfiguration{
 //   			LaunchTemplate: ec2.LaunchTemplate_FromLaunchTemplateAttributes(this, jsii.String("LaunchTemplate"), &LaunchTemplateAttributes{
 //   				LaunchTemplateId: jsii.String("lt-1234"),
@@ -97,7 +97,7 @@ package awsssm
 //   		},
 //   	},
 //   	// Optional - enable Fast Launch on an imported launch template
-//   	FastLaunchConfigurations: []FastLaunchConfiguration{
+//   	FastLaunchConfigurations: &[]FastLaunchConfiguration{
 //   		&FastLaunchConfiguration{
 //   			Enabled: jsii.Boolean(true),
 //   			LaunchTemplate: ec2.LaunchTemplate_*FromLaunchTemplateAttributes(this, jsii.String("FastLaunchLT"), &LaunchTemplateAttributes{
@@ -108,7 +108,7 @@ package awsssm
 //   		},
 //   	},
 //   	// Optional - license configurations to apply to the AMI
-//   	LicenseConfigurationArns: []*string{
+//   	LicenseConfigurationArns: &[]*string{
 //   		jsii.String("arn:aws:license-manager:us-west-2:123456789012:license-configuration:lic-abcdefghijklmnopqrstuvwxyz"),
 //   	},
 //   })

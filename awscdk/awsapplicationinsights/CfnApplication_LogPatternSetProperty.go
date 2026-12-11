@@ -9,7 +9,7 @@ package awsapplicationinsights
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   logPatternSetProperty := &LogPatternSetProperty{
-//   	LogPatterns: []interface{}{
+//   	LogPatterns: &[]interface{}{
 //   		&LogPatternProperty{
 //   			Pattern: jsii.String("pattern"),
 //   			PatternName: jsii.String("patternName"),

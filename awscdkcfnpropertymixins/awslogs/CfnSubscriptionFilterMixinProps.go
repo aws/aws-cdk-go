@@ -12,7 +12,7 @@ package awslogs
 //   	ApplyOnTransformedLogs: jsii.Boolean(false),
 //   	DestinationArn: jsii.String("destinationArn"),
 //   	Distribution: jsii.String("distribution"),
-//   	EmitSystemFields: []*string{
+//   	EmitSystemFields: &[]*string{
 //   		jsii.String("emitSystemFields"),
 //   	},
 //   	FieldSelectionCriteria: jsii.String("fieldSelectionCriteria"),

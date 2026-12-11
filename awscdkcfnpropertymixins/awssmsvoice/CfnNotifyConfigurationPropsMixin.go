@@ -24,14 +24,14 @@ import (
 //   	DefaultTemplateId: jsii.String("defaultTemplateId"),
 //   	DeletionProtectionEnabled: jsii.Boolean(false),
 //   	DisplayName: jsii.String("displayName"),
-//   	EnabledChannels: []*string{
+//   	EnabledChannels: &[]*string{
 //   		jsii.String("enabledChannels"),
 //   	},
-//   	EnabledCountries: []*string{
+//   	EnabledCountries: &[]*string{
 //   		jsii.String("enabledCountries"),
 //   	},
 //   	PoolId: jsii.String("poolId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

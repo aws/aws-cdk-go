@@ -9,10 +9,10 @@ package previewawsvoiceidevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   authenticationAudioProgress := &AuthenticationAudioProgress{
-//   	AudioAggregationEndedAt: []*string{
+//   	AudioAggregationEndedAt: &[]*string{
 //   		jsii.String("audioAggregationEndedAt"),
 //   	},
-//   	AudioAggregationStartedAt: []*string{
+//   	AudioAggregationStartedAt: &[]*string{
 //   		jsii.String("audioAggregationStartedAt"),
 //   	},
 //   }

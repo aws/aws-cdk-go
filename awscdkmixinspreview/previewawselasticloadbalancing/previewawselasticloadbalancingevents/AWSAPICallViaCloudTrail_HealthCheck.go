@@ -9,19 +9,19 @@ package previewawselasticloadbalancingevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   healthCheck := &HealthCheck{
-//   	HealthyThreshold: []*string{
+//   	HealthyThreshold: &[]*string{
 //   		jsii.String("healthyThreshold"),
 //   	},
-//   	Interval: []*string{
+//   	Interval: &[]*string{
 //   		jsii.String("interval"),
 //   	},
-//   	Target: []*string{
+//   	Target: &[]*string{
 //   		jsii.String("target"),
 //   	},
-//   	Timeout: []*string{
+//   	Timeout: &[]*string{
 //   		jsii.String("timeout"),
 //   	},
-//   	UnhealthyThreshold: []*string{
+//   	UnhealthyThreshold: &[]*string{
 //   		jsii.String("unhealthyThreshold"),
 //   	},
 //   }

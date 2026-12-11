@@ -25,7 +25,7 @@ import (
 //   cfnAutomatedReasoningPolicyVersionPropsMixin := awscdkcfnpropertymixins.Aws_bedrock.NewCfnAutomatedReasoningPolicyVersionPropsMixin(&CfnAutomatedReasoningPolicyVersionMixinProps{
 //   	LastUpdatedDefinitionHash: jsii.String("lastUpdatedDefinitionHash"),
 //   	PolicyArn: jsii.String("policyArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -24,14 +24,11 @@ import (
 //
 //   // Example 4: Raw Cedar policy
 //   // For advanced Cedar features not supported by the builder
-//   // Example 4: Raw Cedar policy
-//   // For advanced Cedar features not supported by the builder
 //   awsbedrockagentcorealpha.NewPolicy(this, jsii.String("CustomPolicy"), &PolicyProps{
 //   	PolicyEngine: engine,
 //   	Definition: jsii.String("permit(principal, action, resource) when { context.custom > 10 };"),
 //   })
 //
-//   // Or using fromCedar():
 //   // Or using fromCedar():
 //   awsbedrockagentcorealpha.NewPolicy(this, jsii.String("ImportedPolicy"), &PolicyProps{
 //   	PolicyEngine: engine,

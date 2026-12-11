@@ -16,400 +16,400 @@ package awsamplifyuibuilder
 //   	Name: jsii.String("name"),
 //   	Properties: map[string]interface{}{
 //   		"propertiesKey": &ComponentPropertyProperty{
-//   			"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   				"property": jsii.String("property"),
+//   			BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   				Property: jsii.String("property"),
 //
 //   				// the properties below are optional
-//   				"field": jsii.String("field"),
+//   				Field: jsii.String("field"),
 //   			},
-//   			"bindings": map[string]interface{}{
+//   			Bindings: map[string]interface{}{
 //   				"bindingsKey": &FormBindingElementProperty{
-//   					"element": jsii.String("element"),
-//   					"property": jsii.String("property"),
+//   					Element: jsii.String("element"),
+//   					Property: jsii.String("property"),
 //   				},
 //   			},
-//   			"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   				"property": jsii.String("property"),
+//   			CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   				Property: jsii.String("property"),
 //
 //   				// the properties below are optional
-//   				"field": jsii.String("field"),
+//   				Field: jsii.String("field"),
 //   			},
-//   			"componentName": jsii.String("componentName"),
-//   			"concat": []interface{}{
+//   			ComponentName: jsii.String("componentName"),
+//   			Concat: &[]interface{}{
 //   				componentPropertyProperty_,
 //   			},
-//   			"condition": &ComponentConditionPropertyProperty{
-//   				"else": componentPropertyProperty_,
-//   				"field": jsii.String("field"),
-//   				"operand": jsii.String("operand"),
-//   				"operandType": jsii.String("operandType"),
-//   				"operator": jsii.String("operator"),
-//   				"property": jsii.String("property"),
-//   				"then": componentPropertyProperty_,
+//   			Condition: &ComponentConditionPropertyProperty{
+//   				Else: componentPropertyProperty_,
+//   				Field: jsii.String("field"),
+//   				Operand: jsii.String("operand"),
+//   				OperandType: jsii.String("operandType"),
+//   				Operator: jsii.String("operator"),
+//   				Property: jsii.String("property"),
+//   				Then: componentPropertyProperty_,
 //   			},
-//   			"configured": jsii.Boolean(false),
-//   			"defaultValue": jsii.String("defaultValue"),
-//   			"event": jsii.String("event"),
-//   			"importedValue": jsii.String("importedValue"),
-//   			"model": jsii.String("model"),
-//   			"property": jsii.String("property"),
-//   			"type": jsii.String("type"),
-//   			"userAttribute": jsii.String("userAttribute"),
-//   			"value": jsii.String("value"),
+//   			Configured: jsii.Boolean(false),
+//   			DefaultValue: jsii.String("defaultValue"),
+//   			Event: jsii.String("event"),
+//   			ImportedValue: jsii.String("importedValue"),
+//   			Model: jsii.String("model"),
+//   			Property: jsii.String("property"),
+//   			Type: jsii.String("type"),
+//   			UserAttribute: jsii.String("userAttribute"),
+//   			Value: jsii.String("value"),
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	Children: []interface{}{
+//   	Children: &[]interface{}{
 //   		componentChildProperty_,
 //   	},
 //   	Events: map[string]interface{}{
 //   		"eventsKey": &ComponentEventProperty{
-//   			"action": jsii.String("action"),
-//   			"bindingEvent": jsii.String("bindingEvent"),
-//   			"parameters": &ActionParametersProperty{
-//   				"anchor": &ComponentPropertyProperty{
-//   					"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   			Action: jsii.String("action"),
+//   			BindingEvent: jsii.String("bindingEvent"),
+//   			Parameters: &ActionParametersProperty{
+//   				Anchor: &ComponentPropertyProperty{
+//   					BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"bindings": map[string]interface{}{
+//   					Bindings: map[string]interface{}{
 //   						"bindingsKey": &FormBindingElementProperty{
-//   							"element": jsii.String("element"),
-//   							"property": jsii.String("property"),
+//   							Element: jsii.String("element"),
+//   							Property: jsii.String("property"),
 //   						},
 //   					},
-//   					"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   					CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"componentName": jsii.String("componentName"),
-//   					"concat": []interface{}{
+//   					ComponentName: jsii.String("componentName"),
+//   					Concat: &[]interface{}{
 //   						componentPropertyProperty_,
 //   					},
-//   					"condition": &ComponentConditionPropertyProperty{
-//   						"else": componentPropertyProperty_,
-//   						"field": jsii.String("field"),
-//   						"operand": jsii.String("operand"),
-//   						"operandType": jsii.String("operandType"),
-//   						"operator": jsii.String("operator"),
-//   						"property": jsii.String("property"),
-//   						"then": componentPropertyProperty_,
+//   					Condition: &ComponentConditionPropertyProperty{
+//   						Else: componentPropertyProperty_,
+//   						Field: jsii.String("field"),
+//   						Operand: jsii.String("operand"),
+//   						OperandType: jsii.String("operandType"),
+//   						Operator: jsii.String("operator"),
+//   						Property: jsii.String("property"),
+//   						Then: componentPropertyProperty_,
 //   					},
-//   					"configured": jsii.Boolean(false),
-//   					"defaultValue": jsii.String("defaultValue"),
-//   					"event": jsii.String("event"),
-//   					"importedValue": jsii.String("importedValue"),
-//   					"model": jsii.String("model"),
-//   					"property": jsii.String("property"),
-//   					"type": jsii.String("type"),
-//   					"userAttribute": jsii.String("userAttribute"),
-//   					"value": jsii.String("value"),
+//   					Configured: jsii.Boolean(false),
+//   					DefaultValue: jsii.String("defaultValue"),
+//   					Event: jsii.String("event"),
+//   					ImportedValue: jsii.String("importedValue"),
+//   					Model: jsii.String("model"),
+//   					Property: jsii.String("property"),
+//   					Type: jsii.String("type"),
+//   					UserAttribute: jsii.String("userAttribute"),
+//   					Value: jsii.String("value"),
 //   				},
-//   				"fields": map[string]interface{}{
+//   				Fields: map[string]interface{}{
 //   					"fieldsKey": &ComponentPropertyProperty{
-//   						"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   							"property": jsii.String("property"),
+//   						BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   							Property: jsii.String("property"),
 //
 //   							// the properties below are optional
-//   							"field": jsii.String("field"),
+//   							Field: jsii.String("field"),
 //   						},
-//   						"bindings": map[string]interface{}{
+//   						Bindings: map[string]interface{}{
 //   							"bindingsKey": &FormBindingElementProperty{
-//   								"element": jsii.String("element"),
-//   								"property": jsii.String("property"),
+//   								Element: jsii.String("element"),
+//   								Property: jsii.String("property"),
 //   							},
 //   						},
-//   						"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   							"property": jsii.String("property"),
+//   						CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   							Property: jsii.String("property"),
 //
 //   							// the properties below are optional
-//   							"field": jsii.String("field"),
+//   							Field: jsii.String("field"),
 //   						},
-//   						"componentName": jsii.String("componentName"),
-//   						"concat": []interface{}{
+//   						ComponentName: jsii.String("componentName"),
+//   						Concat: &[]interface{}{
 //   							componentPropertyProperty_,
 //   						},
-//   						"condition": &ComponentConditionPropertyProperty{
-//   							"else": componentPropertyProperty_,
-//   							"field": jsii.String("field"),
-//   							"operand": jsii.String("operand"),
-//   							"operandType": jsii.String("operandType"),
-//   							"operator": jsii.String("operator"),
-//   							"property": jsii.String("property"),
-//   							"then": componentPropertyProperty_,
+//   						Condition: &ComponentConditionPropertyProperty{
+//   							Else: componentPropertyProperty_,
+//   							Field: jsii.String("field"),
+//   							Operand: jsii.String("operand"),
+//   							OperandType: jsii.String("operandType"),
+//   							Operator: jsii.String("operator"),
+//   							Property: jsii.String("property"),
+//   							Then: componentPropertyProperty_,
 //   						},
-//   						"configured": jsii.Boolean(false),
-//   						"defaultValue": jsii.String("defaultValue"),
-//   						"event": jsii.String("event"),
-//   						"importedValue": jsii.String("importedValue"),
-//   						"model": jsii.String("model"),
-//   						"property": jsii.String("property"),
-//   						"type": jsii.String("type"),
-//   						"userAttribute": jsii.String("userAttribute"),
-//   						"value": jsii.String("value"),
+//   						Configured: jsii.Boolean(false),
+//   						DefaultValue: jsii.String("defaultValue"),
+//   						Event: jsii.String("event"),
+//   						ImportedValue: jsii.String("importedValue"),
+//   						Model: jsii.String("model"),
+//   						Property: jsii.String("property"),
+//   						Type: jsii.String("type"),
+//   						UserAttribute: jsii.String("userAttribute"),
+//   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				"global": &ComponentPropertyProperty{
-//   					"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   				Global: &ComponentPropertyProperty{
+//   					BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"bindings": map[string]interface{}{
+//   					Bindings: map[string]interface{}{
 //   						"bindingsKey": &FormBindingElementProperty{
-//   							"element": jsii.String("element"),
-//   							"property": jsii.String("property"),
+//   							Element: jsii.String("element"),
+//   							Property: jsii.String("property"),
 //   						},
 //   					},
-//   					"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   					CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"componentName": jsii.String("componentName"),
-//   					"concat": []interface{}{
+//   					ComponentName: jsii.String("componentName"),
+//   					Concat: &[]interface{}{
 //   						componentPropertyProperty_,
 //   					},
-//   					"condition": &ComponentConditionPropertyProperty{
-//   						"else": componentPropertyProperty_,
-//   						"field": jsii.String("field"),
-//   						"operand": jsii.String("operand"),
-//   						"operandType": jsii.String("operandType"),
-//   						"operator": jsii.String("operator"),
-//   						"property": jsii.String("property"),
-//   						"then": componentPropertyProperty_,
+//   					Condition: &ComponentConditionPropertyProperty{
+//   						Else: componentPropertyProperty_,
+//   						Field: jsii.String("field"),
+//   						Operand: jsii.String("operand"),
+//   						OperandType: jsii.String("operandType"),
+//   						Operator: jsii.String("operator"),
+//   						Property: jsii.String("property"),
+//   						Then: componentPropertyProperty_,
 //   					},
-//   					"configured": jsii.Boolean(false),
-//   					"defaultValue": jsii.String("defaultValue"),
-//   					"event": jsii.String("event"),
-//   					"importedValue": jsii.String("importedValue"),
-//   					"model": jsii.String("model"),
-//   					"property": jsii.String("property"),
-//   					"type": jsii.String("type"),
-//   					"userAttribute": jsii.String("userAttribute"),
-//   					"value": jsii.String("value"),
+//   					Configured: jsii.Boolean(false),
+//   					DefaultValue: jsii.String("defaultValue"),
+//   					Event: jsii.String("event"),
+//   					ImportedValue: jsii.String("importedValue"),
+//   					Model: jsii.String("model"),
+//   					Property: jsii.String("property"),
+//   					Type: jsii.String("type"),
+//   					UserAttribute: jsii.String("userAttribute"),
+//   					Value: jsii.String("value"),
 //   				},
-//   				"id": &ComponentPropertyProperty{
-//   					"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   				Id: &ComponentPropertyProperty{
+//   					BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"bindings": map[string]interface{}{
+//   					Bindings: map[string]interface{}{
 //   						"bindingsKey": &FormBindingElementProperty{
-//   							"element": jsii.String("element"),
-//   							"property": jsii.String("property"),
+//   							Element: jsii.String("element"),
+//   							Property: jsii.String("property"),
 //   						},
 //   					},
-//   					"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   					CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"componentName": jsii.String("componentName"),
-//   					"concat": []interface{}{
+//   					ComponentName: jsii.String("componentName"),
+//   					Concat: &[]interface{}{
 //   						componentPropertyProperty_,
 //   					},
-//   					"condition": &ComponentConditionPropertyProperty{
-//   						"else": componentPropertyProperty_,
-//   						"field": jsii.String("field"),
-//   						"operand": jsii.String("operand"),
-//   						"operandType": jsii.String("operandType"),
-//   						"operator": jsii.String("operator"),
-//   						"property": jsii.String("property"),
-//   						"then": componentPropertyProperty_,
+//   					Condition: &ComponentConditionPropertyProperty{
+//   						Else: componentPropertyProperty_,
+//   						Field: jsii.String("field"),
+//   						Operand: jsii.String("operand"),
+//   						OperandType: jsii.String("operandType"),
+//   						Operator: jsii.String("operator"),
+//   						Property: jsii.String("property"),
+//   						Then: componentPropertyProperty_,
 //   					},
-//   					"configured": jsii.Boolean(false),
-//   					"defaultValue": jsii.String("defaultValue"),
-//   					"event": jsii.String("event"),
-//   					"importedValue": jsii.String("importedValue"),
-//   					"model": jsii.String("model"),
-//   					"property": jsii.String("property"),
-//   					"type": jsii.String("type"),
-//   					"userAttribute": jsii.String("userAttribute"),
-//   					"value": jsii.String("value"),
+//   					Configured: jsii.Boolean(false),
+//   					DefaultValue: jsii.String("defaultValue"),
+//   					Event: jsii.String("event"),
+//   					ImportedValue: jsii.String("importedValue"),
+//   					Model: jsii.String("model"),
+//   					Property: jsii.String("property"),
+//   					Type: jsii.String("type"),
+//   					UserAttribute: jsii.String("userAttribute"),
+//   					Value: jsii.String("value"),
 //   				},
-//   				"model": jsii.String("model"),
-//   				"state": &MutationActionSetStateParameterProperty{
-//   					"componentName": jsii.String("componentName"),
-//   					"property": jsii.String("property"),
-//   					"set": &ComponentPropertyProperty{
-//   						"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   							"property": jsii.String("property"),
+//   				Model: jsii.String("model"),
+//   				State: &MutationActionSetStateParameterProperty{
+//   					ComponentName: jsii.String("componentName"),
+//   					Property: jsii.String("property"),
+//   					Set: &ComponentPropertyProperty{
+//   						BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   							Property: jsii.String("property"),
 //
 //   							// the properties below are optional
-//   							"field": jsii.String("field"),
+//   							Field: jsii.String("field"),
 //   						},
-//   						"bindings": map[string]interface{}{
+//   						Bindings: map[string]interface{}{
 //   							"bindingsKey": &FormBindingElementProperty{
-//   								"element": jsii.String("element"),
-//   								"property": jsii.String("property"),
+//   								Element: jsii.String("element"),
+//   								Property: jsii.String("property"),
 //   							},
 //   						},
-//   						"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   							"property": jsii.String("property"),
+//   						CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   							Property: jsii.String("property"),
 //
 //   							// the properties below are optional
-//   							"field": jsii.String("field"),
+//   							Field: jsii.String("field"),
 //   						},
-//   						"componentName": jsii.String("componentName"),
-//   						"concat": []interface{}{
+//   						ComponentName: jsii.String("componentName"),
+//   						Concat: &[]interface{}{
 //   							componentPropertyProperty_,
 //   						},
-//   						"condition": &ComponentConditionPropertyProperty{
-//   							"else": componentPropertyProperty_,
-//   							"field": jsii.String("field"),
-//   							"operand": jsii.String("operand"),
-//   							"operandType": jsii.String("operandType"),
-//   							"operator": jsii.String("operator"),
-//   							"property": jsii.String("property"),
-//   							"then": componentPropertyProperty_,
+//   						Condition: &ComponentConditionPropertyProperty{
+//   							Else: componentPropertyProperty_,
+//   							Field: jsii.String("field"),
+//   							Operand: jsii.String("operand"),
+//   							OperandType: jsii.String("operandType"),
+//   							Operator: jsii.String("operator"),
+//   							Property: jsii.String("property"),
+//   							Then: componentPropertyProperty_,
 //   						},
-//   						"configured": jsii.Boolean(false),
-//   						"defaultValue": jsii.String("defaultValue"),
-//   						"event": jsii.String("event"),
-//   						"importedValue": jsii.String("importedValue"),
-//   						"model": jsii.String("model"),
-//   						"property": jsii.String("property"),
-//   						"type": jsii.String("type"),
-//   						"userAttribute": jsii.String("userAttribute"),
-//   						"value": jsii.String("value"),
+//   						Configured: jsii.Boolean(false),
+//   						DefaultValue: jsii.String("defaultValue"),
+//   						Event: jsii.String("event"),
+//   						ImportedValue: jsii.String("importedValue"),
+//   						Model: jsii.String("model"),
+//   						Property: jsii.String("property"),
+//   						Type: jsii.String("type"),
+//   						UserAttribute: jsii.String("userAttribute"),
+//   						Value: jsii.String("value"),
 //   					},
 //   				},
-//   				"target": &ComponentPropertyProperty{
-//   					"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   				Target: &ComponentPropertyProperty{
+//   					BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"bindings": map[string]interface{}{
+//   					Bindings: map[string]interface{}{
 //   						"bindingsKey": &FormBindingElementProperty{
-//   							"element": jsii.String("element"),
-//   							"property": jsii.String("property"),
+//   							Element: jsii.String("element"),
+//   							Property: jsii.String("property"),
 //   						},
 //   					},
-//   					"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   					CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"componentName": jsii.String("componentName"),
-//   					"concat": []interface{}{
+//   					ComponentName: jsii.String("componentName"),
+//   					Concat: &[]interface{}{
 //   						componentPropertyProperty_,
 //   					},
-//   					"condition": &ComponentConditionPropertyProperty{
-//   						"else": componentPropertyProperty_,
-//   						"field": jsii.String("field"),
-//   						"operand": jsii.String("operand"),
-//   						"operandType": jsii.String("operandType"),
-//   						"operator": jsii.String("operator"),
-//   						"property": jsii.String("property"),
-//   						"then": componentPropertyProperty_,
+//   					Condition: &ComponentConditionPropertyProperty{
+//   						Else: componentPropertyProperty_,
+//   						Field: jsii.String("field"),
+//   						Operand: jsii.String("operand"),
+//   						OperandType: jsii.String("operandType"),
+//   						Operator: jsii.String("operator"),
+//   						Property: jsii.String("property"),
+//   						Then: componentPropertyProperty_,
 //   					},
-//   					"configured": jsii.Boolean(false),
-//   					"defaultValue": jsii.String("defaultValue"),
-//   					"event": jsii.String("event"),
-//   					"importedValue": jsii.String("importedValue"),
-//   					"model": jsii.String("model"),
-//   					"property": jsii.String("property"),
-//   					"type": jsii.String("type"),
-//   					"userAttribute": jsii.String("userAttribute"),
-//   					"value": jsii.String("value"),
+//   					Configured: jsii.Boolean(false),
+//   					DefaultValue: jsii.String("defaultValue"),
+//   					Event: jsii.String("event"),
+//   					ImportedValue: jsii.String("importedValue"),
+//   					Model: jsii.String("model"),
+//   					Property: jsii.String("property"),
+//   					Type: jsii.String("type"),
+//   					UserAttribute: jsii.String("userAttribute"),
+//   					Value: jsii.String("value"),
 //   				},
-//   				"type": &ComponentPropertyProperty{
-//   					"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   				Type: &ComponentPropertyProperty{
+//   					BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"bindings": map[string]interface{}{
+//   					Bindings: map[string]interface{}{
 //   						"bindingsKey": &FormBindingElementProperty{
-//   							"element": jsii.String("element"),
-//   							"property": jsii.String("property"),
+//   							Element: jsii.String("element"),
+//   							Property: jsii.String("property"),
 //   						},
 //   					},
-//   					"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   					CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"componentName": jsii.String("componentName"),
-//   					"concat": []interface{}{
+//   					ComponentName: jsii.String("componentName"),
+//   					Concat: &[]interface{}{
 //   						componentPropertyProperty_,
 //   					},
-//   					"condition": &ComponentConditionPropertyProperty{
-//   						"else": componentPropertyProperty_,
-//   						"field": jsii.String("field"),
-//   						"operand": jsii.String("operand"),
-//   						"operandType": jsii.String("operandType"),
-//   						"operator": jsii.String("operator"),
-//   						"property": jsii.String("property"),
-//   						"then": componentPropertyProperty_,
+//   					Condition: &ComponentConditionPropertyProperty{
+//   						Else: componentPropertyProperty_,
+//   						Field: jsii.String("field"),
+//   						Operand: jsii.String("operand"),
+//   						OperandType: jsii.String("operandType"),
+//   						Operator: jsii.String("operator"),
+//   						Property: jsii.String("property"),
+//   						Then: componentPropertyProperty_,
 //   					},
-//   					"configured": jsii.Boolean(false),
-//   					"defaultValue": jsii.String("defaultValue"),
-//   					"event": jsii.String("event"),
-//   					"importedValue": jsii.String("importedValue"),
-//   					"model": jsii.String("model"),
-//   					"property": jsii.String("property"),
-//   					"type": jsii.String("type"),
-//   					"userAttribute": jsii.String("userAttribute"),
-//   					"value": jsii.String("value"),
+//   					Configured: jsii.Boolean(false),
+//   					DefaultValue: jsii.String("defaultValue"),
+//   					Event: jsii.String("event"),
+//   					ImportedValue: jsii.String("importedValue"),
+//   					Model: jsii.String("model"),
+//   					Property: jsii.String("property"),
+//   					Type: jsii.String("type"),
+//   					UserAttribute: jsii.String("userAttribute"),
+//   					Value: jsii.String("value"),
 //   				},
-//   				"url": &ComponentPropertyProperty{
-//   					"bindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   				Url: &ComponentPropertyProperty{
+//   					BindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"bindings": map[string]interface{}{
+//   					Bindings: map[string]interface{}{
 //   						"bindingsKey": &FormBindingElementProperty{
-//   							"element": jsii.String("element"),
-//   							"property": jsii.String("property"),
+//   							Element: jsii.String("element"),
+//   							Property: jsii.String("property"),
 //   						},
 //   					},
-//   					"collectionBindingProperties": &ComponentPropertyBindingPropertiesProperty{
-//   						"property": jsii.String("property"),
+//   					CollectionBindingProperties: &ComponentPropertyBindingPropertiesProperty{
+//   						Property: jsii.String("property"),
 //
 //   						// the properties below are optional
-//   						"field": jsii.String("field"),
+//   						Field: jsii.String("field"),
 //   					},
-//   					"componentName": jsii.String("componentName"),
-//   					"concat": []interface{}{
+//   					ComponentName: jsii.String("componentName"),
+//   					Concat: &[]interface{}{
 //   						componentPropertyProperty_,
 //   					},
-//   					"condition": &ComponentConditionPropertyProperty{
-//   						"else": componentPropertyProperty_,
-//   						"field": jsii.String("field"),
-//   						"operand": jsii.String("operand"),
-//   						"operandType": jsii.String("operandType"),
-//   						"operator": jsii.String("operator"),
-//   						"property": jsii.String("property"),
-//   						"then": componentPropertyProperty_,
+//   					Condition: &ComponentConditionPropertyProperty{
+//   						Else: componentPropertyProperty_,
+//   						Field: jsii.String("field"),
+//   						Operand: jsii.String("operand"),
+//   						OperandType: jsii.String("operandType"),
+//   						Operator: jsii.String("operator"),
+//   						Property: jsii.String("property"),
+//   						Then: componentPropertyProperty_,
 //   					},
-//   					"configured": jsii.Boolean(false),
-//   					"defaultValue": jsii.String("defaultValue"),
-//   					"event": jsii.String("event"),
-//   					"importedValue": jsii.String("importedValue"),
-//   					"model": jsii.String("model"),
-//   					"property": jsii.String("property"),
-//   					"type": jsii.String("type"),
-//   					"userAttribute": jsii.String("userAttribute"),
-//   					"value": jsii.String("value"),
+//   					Configured: jsii.Boolean(false),
+//   					DefaultValue: jsii.String("defaultValue"),
+//   					Event: jsii.String("event"),
+//   					ImportedValue: jsii.String("importedValue"),
+//   					Model: jsii.String("model"),
+//   					Property: jsii.String("property"),
+//   					Type: jsii.String("type"),
+//   					UserAttribute: jsii.String("userAttribute"),
+//   					Value: jsii.String("value"),
 //   				},
 //   			},
 //   		},

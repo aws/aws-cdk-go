@@ -12,35 +12,35 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   sageMakerModelPackageStateChangeProps := &SageMakerModelPackageStateChangeProps{
-//   	CertifyForMarketplace: []*string{
+//   	CertifyForMarketplace: &[]*string{
 //   		jsii.String("certifyForMarketplace"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ModelPackageArn: []*string{
+//   	ModelPackageArn: &[]*string{
 //   		jsii.String("modelPackageArn"),
 //   	},
-//   	ModelPackageDescription: []*string{
+//   	ModelPackageDescription: &[]*string{
 //   		jsii.String("modelPackageDescription"),
 //   	},
-//   	ModelPackageName: []*string{
+//   	ModelPackageName: &[]*string{
 //   		jsii.String("modelPackageName"),
 //   	},
-//   	Tags: []Tags{
+//   	Tags: &[]Tags{
 //   		&Tags{
-//   			Key: []*string{
+//   			Key: &[]*string{
 //   				jsii.String("key"),
 //   			},
-//   			Value: []*string{
+//   			Value: &[]*string{
 //   				jsii.String("value"),
 //   			},
 //   		},

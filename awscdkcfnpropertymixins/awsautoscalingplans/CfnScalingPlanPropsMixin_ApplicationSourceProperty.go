@@ -10,10 +10,10 @@ package awsautoscalingplans
 //
 //   applicationSourceProperty := &ApplicationSourceProperty{
 //   	CloudFormationStackArn: jsii.String("cloudFormationStackArn"),
-//   	TagFilters: []interface{}{
+//   	TagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

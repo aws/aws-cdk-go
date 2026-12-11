@@ -12,7 +12,7 @@ package awsssm
 //
 //   notificationConfigProperty := &NotificationConfigProperty{
 //   	NotificationArn: jsii.String("notificationArn"),
-//   	NotificationEvents: []*string{
+//   	NotificationEvents: &[]*string{
 //   		jsii.String("notificationEvents"),
 //   	},
 //   	NotificationType: jsii.String("notificationType"),

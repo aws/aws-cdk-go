@@ -13,12 +13,12 @@ package awsentityresolution
 //   	StatementId: jsii.String("statementId"),
 //
 //   	// the properties below are optional
-//   	Action: []*string{
+//   	Action: &[]*string{
 //   		jsii.String("action"),
 //   	},
 //   	Condition: jsii.String("condition"),
 //   	Effect: jsii.String("effect"),
-//   	Principal: []*string{
+//   	Principal: &[]*string{
 //   		jsii.String("principal"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package awscdk
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnAutoScalingInstanceRefreshAlarmSpecification := &CfnAutoScalingInstanceRefreshAlarmSpecification{
-//   	Alarms: []*string{
+//   	Alarms: &[]*string{
 //   		jsii.String("alarms"),
 //   	},
 //   }

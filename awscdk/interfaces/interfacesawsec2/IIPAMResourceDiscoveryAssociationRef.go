@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IPAMResourceDiscoveryAssociation.
-// Experimental.
 type IIPAMResourceDiscoveryAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IPAMResourceDiscoveryAssociation resource.
-	// Experimental.
 	IpamResourceDiscoveryAssociationRef() *IPAMResourceDiscoveryAssociationReference
 }
 

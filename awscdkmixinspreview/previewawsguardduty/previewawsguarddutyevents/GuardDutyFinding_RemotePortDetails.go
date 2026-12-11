@@ -9,10 +9,10 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   remotePortDetails := &RemotePortDetails{
-//   	Port: []*string{
+//   	Port: &[]*string{
 //   		jsii.String("port"),
 //   	},
-//   	PortName: []*string{
+//   	PortName: &[]*string{
 //   		jsii.String("portName"),
 //   	},
 //   }

@@ -17,30 +17,30 @@ package awscodedeploy
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   loadBalancerInfoProperty := &LoadBalancerInfoProperty{
-//   	ElbInfoList: []interface{}{
+//   	ElbInfoList: &[]interface{}{
 //   		&ELBInfoProperty{
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	TargetGroupInfoList: []interface{}{
+//   	TargetGroupInfoList: &[]interface{}{
 //   		&TargetGroupInfoProperty{
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	TargetGroupPairInfoList: []interface{}{
+//   	TargetGroupPairInfoList: &[]interface{}{
 //   		&TargetGroupPairInfoProperty{
 //   			ProdTrafficRoute: &TrafficRouteProperty{
-//   				ListenerArns: []*string{
+//   				ListenerArns: &[]*string{
 //   					jsii.String("listenerArns"),
 //   				},
 //   			},
-//   			TargetGroups: []interface{}{
+//   			TargetGroups: &[]interface{}{
 //   				&TargetGroupInfoProperty{
 //   					Name: jsii.String("name"),
 //   				},
 //   			},
 //   			TestTrafficRoute: &TrafficRouteProperty{
-//   				ListenerArns: []*string{
+//   				ListenerArns: &[]*string{
 //   					jsii.String("listenerArns"),
 //   				},
 //   			},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ComputeNodeGroup.
-// Experimental.
 type IComputeNodeGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ComputeNodeGroup resource.
-	// Experimental.
 	ComputeNodeGroupRef() *ComputeNodeGroupReference
 }
 

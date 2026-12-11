@@ -21,7 +21,7 @@ package awstranscribe
 //   		Last: jsii.Number(123),
 //   		StartPercentage: jsii.Number(123),
 //   	},
-//   	Sentiments: []*string{
+//   	Sentiments: &[]*string{
 //   		jsii.String("sentiments"),
 //   	},
 //   }

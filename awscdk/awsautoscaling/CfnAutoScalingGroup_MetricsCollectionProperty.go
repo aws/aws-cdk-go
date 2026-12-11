@@ -14,7 +14,7 @@ package awsautoscaling
 //   	Granularity: jsii.String("granularity"),
 //
 //   	// the properties below are optional
-//   	Metrics: []*string{
+//   	Metrics: &[]*string{
 //   		jsii.String("metrics"),
 //   	},
 //   }

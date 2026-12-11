@@ -18,7 +18,7 @@ package awsbedrock
 //   			Uri: jsii.String("uri"),
 //   		},
 //   	},
-//   	Transformations: []interface{}{
+//   	Transformations: &[]interface{}{
 //   		&TransformationProperty{
 //   			StepToApply: jsii.String("stepToApply"),
 //   			TransformationFunction: &TransformationFunctionProperty{

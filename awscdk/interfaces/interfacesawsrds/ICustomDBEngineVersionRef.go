@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomDBEngineVersion.
-// Experimental.
 type ICustomDBEngineVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomDBEngineVersion resource.
-	// Experimental.
 	CustomDbEngineVersionRef() *CustomDBEngineVersionReference
 }
 

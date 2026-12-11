@@ -10,13 +10,13 @@ package awsquicksight
 //
 //   topicColumnProperty := &TopicColumnProperty{
 //   	Aggregation: jsii.String("aggregation"),
-//   	AllowedAggregations: []*string{
+//   	AllowedAggregations: &[]*string{
 //   		jsii.String("allowedAggregations"),
 //   	},
-//   	CellValueSynonyms: []interface{}{
+//   	CellValueSynonyms: &[]interface{}{
 //   		&CellValueSynonymProperty{
 //   			CellValue: jsii.String("cellValue"),
-//   			Synonyms: []*string{
+//   			Synonyms: &[]*string{
 //   				jsii.String("synonyms"),
 //   			},
 //   		},
@@ -25,11 +25,11 @@ package awsquicksight
 //   	ColumnDescription: jsii.String("columnDescription"),
 //   	ColumnFriendlyName: jsii.String("columnFriendlyName"),
 //   	ColumnName: jsii.String("columnName"),
-//   	ColumnSynonyms: []*string{
+//   	ColumnSynonyms: &[]*string{
 //   		jsii.String("columnSynonyms"),
 //   	},
 //   	ComparativeOrder: &ComparativeOrderProperty{
-//   		SpecifedOrder: []*string{
+//   		SpecifedOrder: &[]*string{
 //   			jsii.String("specifedOrder"),
 //   		},
 //   		TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),
@@ -59,17 +59,17 @@ package awsquicksight
 //   	IsIncludedInTopic: jsii.Boolean(false),
 //   	NeverAggregateInFilter: jsii.Boolean(false),
 //   	NonAdditive: jsii.Boolean(false),
-//   	NotAllowedAggregations: []*string{
+//   	NotAllowedAggregations: &[]*string{
 //   		jsii.String("notAllowedAggregations"),
 //   	},
 //   	SemanticType: &SemanticTypeProperty{
 //   		FalseyCellValue: jsii.String("falseyCellValue"),
-//   		FalseyCellValueSynonyms: []*string{
+//   		FalseyCellValueSynonyms: &[]*string{
 //   			jsii.String("falseyCellValueSynonyms"),
 //   		},
 //   		SubTypeName: jsii.String("subTypeName"),
 //   		TruthyCellValue: jsii.String("truthyCellValue"),
-//   		TruthyCellValueSynonyms: []*string{
+//   		TruthyCellValueSynonyms: &[]*string{
 //   			jsii.String("truthyCellValueSynonyms"),
 //   		},
 //   		TypeName: jsii.String("typeName"),

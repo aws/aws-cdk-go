@@ -11,7 +11,7 @@ package awsroute53recoverycontrol
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   assertionRuleProperty := &AssertionRuleProperty{
-//   	AssertedControls: []*string{
+//   	AssertedControls: &[]*string{
 //   		jsii.String("assertedControls"),
 //   	},
 //   	WaitPeriodMs: jsii.Number(123),

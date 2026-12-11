@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReceiptFilter.
-// Experimental.
 type IReceiptFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReceiptFilter resource.
-	// Experimental.
 	ReceiptFilterRef() *ReceiptFilterReference
 }
 

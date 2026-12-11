@@ -14,7 +14,7 @@ import (
 //   	Expression: jsii.String("1 - (ruleEvaluationsPassed / ruleEvaluationsFailed)"),
 //   	UsingMetrics: map[string]IMetric{
 //   		"ruleEvaluationsPassed": matchmakingRuleSet.metricRuleEvaluationsPassed(&MetricOptions{
-//   			"statistic": cloudwatch.Statistic_SUM,
+//   			Statistic: cloudwatch.Statistic_SUM,
 //   		}),
 //   		"ruleEvaluationsFailed": matchmakingRuleSet.metric(jsii.String("ruleEvaluationsFailed")),
 //   	},

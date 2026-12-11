@@ -15,11 +15,11 @@ package awsbedrockalpha
 //   	// the properties below are optional
 //   	Parameters: map[string]FunctionParameterProps{
 //   		"parametersKey": &FunctionParameterProps{
-//   			"type": bedrock_alpha.ParameterType_STRING,
+//   			Type: bedrock_alpha.ParameterType_STRING,
 //
 //   			// the properties below are optional
-//   			"description": jsii.String("description"),
-//   			"required": jsii.Boolean(false),
+//   			Description: jsii.String("description"),
+//   			Required: jsii.Boolean(false),
 //   		},
 //   	},
 //   	RequireConfirmation: bedrock_alpha.RequireConfirmation_ENABLED,

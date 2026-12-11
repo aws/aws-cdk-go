@@ -23,13 +23,13 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnScopePropsMixin := awscdkcfnpropertymixins.Aws_networkflowmonitor.NewCfnScopePropsMixin(&CfnScopeMixinProps{
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Targets: []interface{}{
+//   	Targets: &[]interface{}{
 //   		&TargetResourceProperty{
 //   			Region: jsii.String("region"),
 //   			TargetIdentifier: &TargetIdentifierProperty{

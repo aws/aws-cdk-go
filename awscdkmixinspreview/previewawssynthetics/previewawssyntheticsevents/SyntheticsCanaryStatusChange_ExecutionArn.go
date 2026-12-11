@@ -9,10 +9,10 @@ package previewawssyntheticsevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   executionArn := &ExecutionArn{
-//   	CurrentValue: []*string{
+//   	CurrentValue: &[]*string{
 //   		jsii.String("currentValue"),
 //   	},
-//   	PreviousValue: []*string{
+//   	PreviousValue: &[]*string{
 //   		jsii.String("previousValue"),
 //   	},
 //   }

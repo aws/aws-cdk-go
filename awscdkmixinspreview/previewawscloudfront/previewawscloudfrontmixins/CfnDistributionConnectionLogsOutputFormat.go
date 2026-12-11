@@ -25,7 +25,7 @@ import (
 //   // Configure log delivery using the mixin
 //   distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().ToLogGroup(logGroup, &CfnDistributionConnectionLogsLogGroupProps{
 //   	OutputFormat: cloudfrontMixins.CfnDistributionConnectionLogsOutputFormat.LogGroup_JSON,
-//   	RecordFields: []CfnDistributionConnectionLogsRecordFields{
+//   	RecordFields: &[]CfnDistributionConnectionLogsRecordFields{
 //   		cloudfrontMixins.CfnDistributionConnectionLogsRecordFields_CONNECTIONSTATUS,
 //   		cloudfrontMixins.CfnDistributionConnectionLogsRecordFields_CLIENTIP,
 //   		cloudfrontMixins.CfnDistributionConnectionLogsRecordFields_SERVERIP,

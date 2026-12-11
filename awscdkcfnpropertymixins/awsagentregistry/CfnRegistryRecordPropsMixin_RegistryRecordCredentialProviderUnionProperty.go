@@ -22,7 +22,7 @@ package awsagentregistry
 //   		},
 //   		GrantType: jsii.String("grantType"),
 //   		ProviderArn: jsii.String("providerArn"),
-//   		Scopes: []*string{
+//   		Scopes: &[]*string{
 //   			jsii.String("scopes"),
 //   		},
 //   	},

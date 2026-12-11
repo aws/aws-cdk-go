@@ -23,20 +23,20 @@ import (
 //   		ProvisionedProductStatusMessage: jsii.String("provisionedProductStatusMessage"),
 //   	},
 //   	ServiceCatalogProvisioningDetails: serviceCatalogProvisioningDetails,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TemplateProviderDetails: []interface{}{
+//   	TemplateProviderDetails: &[]interface{}{
 //   		&TemplateProviderDetailProperty{
 //   			CfnTemplateProviderDetail: &CfnTemplateProviderDetailProperty{
 //   				TemplateName: jsii.String("templateName"),
 //   				TemplateUrl: jsii.String("templateUrl"),
 //
 //   				// the properties below are optional
-//   				Parameters: []interface{}{
+//   				Parameters: &[]interface{}{
 //   					&CfnStackParameterProperty{
 //   						Key: jsii.String("key"),
 //   						Value: jsii.String("value"),

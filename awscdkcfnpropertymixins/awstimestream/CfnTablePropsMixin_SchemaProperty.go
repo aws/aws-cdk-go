@@ -9,7 +9,7 @@ package awstimestream
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   schemaProperty := &SchemaProperty{
-//   	CompositePartitionKey: []interface{}{
+//   	CompositePartitionKey: &[]interface{}{
 //   		&PartitionKeyProperty{
 //   			EnforcementInRecord: jsii.String("enforcementInRecord"),
 //   			Name: jsii.String("name"),

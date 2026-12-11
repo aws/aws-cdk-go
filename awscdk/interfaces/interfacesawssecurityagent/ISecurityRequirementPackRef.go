@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SecurityRequirementPack.
-// Experimental.
 type ISecurityRequirementPackRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SecurityRequirementPack resource.
-	// Experimental.
 	SecurityRequirementPackRef() *SecurityRequirementPackReference
 }
 

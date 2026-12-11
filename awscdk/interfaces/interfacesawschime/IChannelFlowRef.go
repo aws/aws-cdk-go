@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ChannelFlow.
-// Experimental.
 type IChannelFlowRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ChannelFlow resource.
-	// Experimental.
 	ChannelFlowRef() *ChannelFlowReference
 }
 

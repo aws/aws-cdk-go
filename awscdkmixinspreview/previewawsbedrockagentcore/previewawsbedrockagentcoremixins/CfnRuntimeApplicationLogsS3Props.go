@@ -15,7 +15,7 @@ import (
 //   cfnRuntimeApplicationLogsS3Props := &CfnRuntimeApplicationLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnRuntimeApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnRuntimeApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnRuntimeApplicationLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnRuntimeApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

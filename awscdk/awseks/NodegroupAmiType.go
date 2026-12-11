@@ -15,7 +15,7 @@ package awseks
 //
 //   // Pin existing node groups to AL2 explicitly before enabling the flag.
 //   cluster.AddNodegroupCapacity(jsii.String("workers"), &NodegroupOptions{
-//   	InstanceTypes: []InstanceType{
+//   	InstanceTypes: &[]InstanceType{
 //   		ec2.NewInstanceType(jsii.String("m5.large")),
 //   	},
 //   	AmiType: eks.NodegroupAmiType_AL2_X86_64,

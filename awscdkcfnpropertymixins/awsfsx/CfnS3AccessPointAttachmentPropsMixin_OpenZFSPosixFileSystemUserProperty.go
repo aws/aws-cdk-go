@@ -10,7 +10,7 @@ package awsfsx
 //
 //   openZFSPosixFileSystemUserProperty := &OpenZFSPosixFileSystemUserProperty{
 //   	Gid: jsii.Number(123),
-//   	SecondaryGids: []interface{}{
+//   	SecondaryGids: &[]interface{}{
 //   		&FileSystemGIDProperty{
 //   			Gid: jsii.Number(123),
 //   		},

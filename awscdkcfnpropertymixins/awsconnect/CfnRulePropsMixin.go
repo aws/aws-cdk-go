@@ -25,15 +25,15 @@ import (
 //
 //   cfnRulePropsMixin := awscdkcfnpropertymixins.Aws_connect.NewCfnRulePropsMixin(&CfnRuleMixinProps{
 //   	Actions: &ActionsProperty{
-//   		AssignContactCategoryActions: []interface{}{
+//   		AssignContactCategoryActions: &[]interface{}{
 //   			assignContactCategoryActions,
 //   		},
-//   		AssignSlaActions: []interface{}{
+//   		AssignSlaActions: &[]interface{}{
 //   			&AssignSlaActionProperty{
 //   				CaseSlaConfiguration: &CaseSlaConfigurationProperty{
 //   					FieldId: jsii.String("fieldId"),
 //   					Name: jsii.String("name"),
-//   					TargetFieldValues: []interface{}{
+//   					TargetFieldValues: &[]interface{}{
 //   						&SlaTargetFieldValueProperty{
 //   							StringValue: jsii.String("stringValue"),
 //   						},
@@ -44,9 +44,9 @@ import (
 //   				SlaAssignmentType: jsii.String("slaAssignmentType"),
 //   			},
 //   		},
-//   		CreateCaseActions: []interface{}{
+//   		CreateCaseActions: &[]interface{}{
 //   			&CreateCaseActionProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&FieldProperty{
 //   						Id: jsii.String("id"),
 //   						Value: &FieldValueProperty{
@@ -60,15 +60,15 @@ import (
 //   				TemplateId: jsii.String("templateId"),
 //   			},
 //   		},
-//   		EndAssociatedTasksActions: []interface{}{
+//   		EndAssociatedTasksActions: &[]interface{}{
 //   			endAssociatedTasksActions,
 //   		},
-//   		EventBridgeActions: []interface{}{
+//   		EventBridgeActions: &[]interface{}{
 //   			&EventBridgeActionProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
-//   		SendInAppNotificationActions: []interface{}{
+//   		SendInAppNotificationActions: &[]interface{}{
 //   			&SendInAppNotificationActionProperty{
 //   				Content: &NotificationContentProperty{
 //   					DeDe: jsii.String("deDe"),
@@ -84,7 +84,7 @@ import (
 //   					ZhTw: jsii.String("zhTw"),
 //   				},
 //   				Exclusion: &InAppNotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -93,7 +93,7 @@ import (
 //   				},
 //   				Priority: jsii.String("priority"),
 //   				Recipient: &InAppNotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -102,13 +102,13 @@ import (
 //   				},
 //   			},
 //   		},
-//   		SendNotificationActions: []interface{}{
+//   		SendNotificationActions: &[]interface{}{
 //   			&SendNotificationActionProperty{
 //   				Content: jsii.String("content"),
 //   				ContentType: jsii.String("contentType"),
 //   				DeliveryMethod: jsii.String("deliveryMethod"),
 //   				Exclusion: &NotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -116,7 +116,7 @@ import (
 //   					},
 //   				},
 //   				Recipient: &NotificationRecipientTypeProperty{
-//   					UserArns: []*string{
+//   					UserArns: &[]*string{
 //   						jsii.String("userArns"),
 //   					},
 //   					UserTags: map[string]*string{
@@ -126,27 +126,27 @@ import (
 //   				Subject: jsii.String("subject"),
 //   			},
 //   		},
-//   		SubmitAutoEvaluationActions: []interface{}{
+//   		SubmitAutoEvaluationActions: &[]interface{}{
 //   			&SubmitAutoEvaluationActionProperty{
 //   				EvaluationFormArn: jsii.String("evaluationFormArn"),
 //   			},
 //   		},
-//   		TaskActions: []interface{}{
+//   		TaskActions: &[]interface{}{
 //   			&TaskActionProperty{
 //   				ContactFlowArn: jsii.String("contactFlowArn"),
 //   				Description: jsii.String("description"),
 //   				Name: jsii.String("name"),
 //   				References: map[string]interface{}{
 //   					"referencesKey": &ReferenceProperty{
-//   						"type": jsii.String("type"),
-//   						"value": jsii.String("value"),
+//   						Type: jsii.String("type"),
+//   						Value: jsii.String("value"),
 //   					},
 //   				},
 //   			},
 //   		},
-//   		UpdateCaseActions: []interface{}{
+//   		UpdateCaseActions: &[]interface{}{
 //   			&UpdateCaseActionProperty{
-//   				Fields: []interface{}{
+//   				Fields: &[]interface{}{
 //   					&FieldProperty{
 //   						Id: jsii.String("id"),
 //   						Value: &FieldValueProperty{
@@ -163,8 +163,19 @@ import (
 //   	Function: jsii.String("function"),
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Name: jsii.String("name"),
+//   	PreEvaluationFilters: &PreEvaluationFiltersProperty{
+//   		AndConditions: &[]interface{}{
+//   			&PreEvaluationFilterProperty{
+//   				FilterKey: jsii.String("filterKey"),
+//   				FilterType: jsii.String("filterType"),
+//   				FilterValue: jsii.String("filterValue"),
+//   				Operator: jsii.String("operator"),
+//   				ResourceType: jsii.String("resourceType"),
+//   			},
+//   		},
+//   	},
 //   	PublishStatus: jsii.String("publishStatus"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -31,7 +31,7 @@ import (
 //   cfnLoggingConfiguration := awscdk.Aws_networkfirewall.NewCfnLoggingConfiguration(this, jsii.String("MyCfnLoggingConfiguration"), &CfnLoggingConfigurationProps{
 //   	FirewallArn: jsii.String("firewallArn"),
 //   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		LogDestinationConfigs: []interface{}{
+//   		LogDestinationConfigs: &[]interface{}{
 //   			&LogDestinationConfigProperty{
 //   				LogDestination: map[string]*string{
 //   					"logDestinationKey": jsii.String("logDestination"),

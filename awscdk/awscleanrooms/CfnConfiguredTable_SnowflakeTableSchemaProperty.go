@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   snowflakeTableSchemaProperty := &SnowflakeTableSchemaProperty{
-//   	V1: []interface{}{
+//   	V1: &[]interface{}{
 //   		&SnowflakeTableSchemaV1Property{
 //   			ColumnName: jsii.String("columnName"),
 //   			ColumnType: jsii.String("columnType"),

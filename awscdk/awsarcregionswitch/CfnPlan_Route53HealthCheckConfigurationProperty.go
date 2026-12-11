@@ -15,7 +15,7 @@ package awsarcregionswitch
 //   	// the properties below are optional
 //   	CrossAccountRole: jsii.String("crossAccountRole"),
 //   	ExternalId: jsii.String("externalId"),
-//   	RecordSets: []interface{}{
+//   	RecordSets: &[]interface{}{
 //   		&Route53ResourceRecordSetProperty{
 //   			RecordSetIdentifier: jsii.String("recordSetIdentifier"),
 //   			Region: jsii.String("region"),

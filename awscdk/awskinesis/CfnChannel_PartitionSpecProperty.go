@@ -11,7 +11,7 @@ package awskinesis
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   partitionSpecProperty := &PartitionSpecProperty{
-//   	PartitionFields: []interface{}{
+//   	PartitionFields: &[]interface{}{
 //   		&PartitionFieldProperty{
 //   			SourceName: jsii.String("sourceName"),
 //   			Transform: jsii.String("transform"),

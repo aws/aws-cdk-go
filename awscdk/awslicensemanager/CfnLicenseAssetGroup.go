@@ -19,10 +19,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnLicenseAssetGroup := awscdk.Aws_licensemanager.NewCfnLicenseAssetGroup(this, jsii.String("MyCfnLicenseAssetGroup"), &CfnLicenseAssetGroupProps{
-//   	AssociatedLicenseAssetRulesetArns: []*string{
+//   	AssociatedLicenseAssetRulesetArns: &[]*string{
 //   		jsii.String("associatedLicenseAssetRulesetArns"),
 //   	},
-//   	LicenseAssetGroupConfigurations: []interface{}{
+//   	LicenseAssetGroupConfigurations: &[]interface{}{
 //   		&LicenseAssetGroupConfigurationProperty{
 //   			UsageDimension: jsii.String("usageDimension"),
 //   		},
@@ -31,13 +31,13 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Properties: []interface{}{
+//   	Properties: &[]interface{}{
 //   		&LicenseAssetGroupPropertyProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

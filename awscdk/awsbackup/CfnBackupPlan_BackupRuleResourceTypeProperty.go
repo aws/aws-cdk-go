@@ -14,7 +14,7 @@ package awsbackup
 //
 //   	// the properties below are optional
 //   	CompletionWindowMinutes: jsii.Number(123),
-//   	CopyActions: []interface{}{
+//   	CopyActions: &[]interface{}{
 //   		&CopyActionResourceTypeProperty{
 //   			DestinationBackupVaultArn: jsii.String("destinationBackupVaultArn"),
 //
@@ -27,9 +27,9 @@ package awsbackup
 //   		},
 //   	},
 //   	EnableContinuousBackup: jsii.Boolean(false),
-//   	IndexActions: []interface{}{
+//   	IndexActions: &[]interface{}{
 //   		&IndexActionsResourceTypeProperty{
-//   			ResourceTypes: []*string{
+//   			ResourceTypes: &[]*string{
 //   				jsii.String("resourceTypes"),
 //   			},
 //   		},
@@ -42,7 +42,7 @@ package awsbackup
 //   	RecoveryPointTags: map[string]*string{
 //   		"recoveryPointTagsKey": jsii.String("recoveryPointTags"),
 //   	},
-//   	ScanActions: []interface{}{
+//   	ScanActions: &[]interface{}{
 //   		&ScanActionResourceTypeProperty{
 //   			MalwareScanner: jsii.String("malwareScanner"),
 //   			ScanMode: jsii.String("scanMode"),

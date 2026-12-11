@@ -11,7 +11,7 @@ package awsdevopsagent
 //   pagerDutyConfigurationProperty := &PagerDutyConfigurationProperty{
 //   	CustomerEmail: jsii.String("customerEmail"),
 //   	EnableWebhookUpdates: jsii.Boolean(false),
-//   	Services: []*string{
+//   	Services: &[]*string{
 //   		jsii.String("services"),
 //   	},
 //   }

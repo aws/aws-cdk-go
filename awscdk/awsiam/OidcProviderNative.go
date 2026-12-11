@@ -22,11 +22,11 @@ import (
 // Example:
 //   nativeProvider := iam.NewOidcProviderNative(this, jsii.String("MyProvider"), &OidcProviderNativeProps{
 //   	Url: jsii.String("https://openid/connect"),
-//   	ClientIds: []*string{
+//   	ClientIds: &[]*string{
 //   		jsii.String("myclient1"),
 //   		jsii.String("myclient2"),
 //   	},
-//   	Thumbprints: []*string{
+//   	Thumbprints: &[]*string{
 //   		jsii.String("aa00aa1122aa00aa1122aa00aa1122aa00aa1122"),
 //   	},
 //   })

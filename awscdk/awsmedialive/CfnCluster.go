@@ -24,14 +24,14 @@ import (
 //   	Name: jsii.String("name"),
 //   	NetworkSettings: &ClusterNetworkSettingsProperty{
 //   		DefaultRoute: jsii.String("defaultRoute"),
-//   		InterfaceMappings: []interface{}{
+//   		InterfaceMappings: &[]interface{}{
 //   			&InterfaceMappingProperty{
 //   				LogicalInterfaceName: jsii.String("logicalInterfaceName"),
 //   				NetworkId: jsii.String("networkId"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

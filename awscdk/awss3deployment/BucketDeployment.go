@@ -17,7 +17,7 @@ import (
 //
 //
 //   deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployFiles"), &BucketDeploymentProps{
-//   	Sources: []ISource{
+//   	Sources: &[]ISource{
 //   		s3deploy.Source_Asset(path.join(__dirname, jsii.String("source-files"))),
 //   	},
 //   	DestinationBucket: DestinationBucket,
@@ -25,12 +25,12 @@ import (
 //
 //   deployment.HandlerRole.AddToPolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("kms:Decrypt"),
 //   		jsii.String("kms:DescribeKey"),
 //   	},
 //   	Effect: iam.Effect_ALLOW,
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("<encryption key ARN>"),
 //   	},
 //   }))
@@ -84,7 +84,7 @@ type BucketDeployment interface {
 	//   var websiteBucket IBucket
 	//
 	//   deployment := s3deploy.NewBucketDeployment(this, jsii.String("Deployment"), &BucketDeploymentProps{
-	//   	Sources: []ISource{
+	//   	Sources: &[]ISource{
 	//   		s3deploy.Source_Asset(jsii.String("./website-dist")),
 	//   	},
 	//   	DestinationBucket: websiteBucket,

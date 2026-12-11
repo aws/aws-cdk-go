@@ -9,7 +9,7 @@ package awspcaconnectorad
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   privateKeyAttributesV2Property := &PrivateKeyAttributesV2Property{
-//   	CryptoProviders: []*string{
+//   	CryptoProviders: &[]*string{
 //   		jsii.String("cryptoProviders"),
 //   	},
 //   	KeySpec: jsii.String("keySpec"),

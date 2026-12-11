@@ -20,7 +20,7 @@ import (
 //
 //   cfnInstance := awscdk.Aws_opsworks.NewCfnInstance(this, jsii.String("MyCfnInstance"), &CfnInstanceProps{
 //   	InstanceType: jsii.String("instanceType"),
-//   	LayerIds: []*string{
+//   	LayerIds: &[]*string{
 //   		jsii.String("layerIds"),
 //   	},
 //   	StackId: jsii.String("stackId"),
@@ -31,7 +31,7 @@ import (
 //   	Architecture: jsii.String("architecture"),
 //   	AutoScalingType: jsii.String("autoScalingType"),
 //   	AvailabilityZone: jsii.String("availabilityZone"),
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EbsBlockDeviceProperty{
@@ -46,7 +46,7 @@ import (
 //   		},
 //   	},
 //   	EbsOptimized: jsii.Boolean(false),
-//   	ElasticIps: []*string{
+//   	ElasticIps: &[]*string{
 //   		jsii.String("elasticIps"),
 //   	},
 //   	Hostname: jsii.String("hostname"),
@@ -80,7 +80,7 @@ import (
 //   		},
 //   	},
 //   	VirtualizationType: jsii.String("virtualizationType"),
-//   	Volumes: []*string{
+//   	Volumes: &[]*string{
 //   		jsii.String("volumes"),
 //   	},
 //   })

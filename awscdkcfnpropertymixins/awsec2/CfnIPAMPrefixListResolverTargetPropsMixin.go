@@ -25,7 +25,7 @@ import (
 //   	IpamPrefixListResolverId: jsii.String("ipamPrefixListResolverId"),
 //   	PrefixListId: jsii.String("prefixListId"),
 //   	PrefixListRegion: jsii.String("prefixListRegion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

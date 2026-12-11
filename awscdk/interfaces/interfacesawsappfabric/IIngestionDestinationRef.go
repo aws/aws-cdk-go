@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IngestionDestination.
-// Experimental.
 type IIngestionDestinationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IngestionDestination resource.
-	// Experimental.
 	IngestionDestinationRef() *IngestionDestinationReference
 }
 

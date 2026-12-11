@@ -12,16 +12,16 @@ package awsbackup
 //   	ReportTemplate: jsii.String("reportTemplate"),
 //
 //   	// the properties below are optional
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("accounts"),
 //   	},
-//   	FrameworkArns: []*string{
+//   	FrameworkArns: &[]*string{
 //   		jsii.String("frameworkArns"),
 //   	},
-//   	OrganizationUnits: []*string{
+//   	OrganizationUnits: &[]*string{
 //   		jsii.String("organizationUnits"),
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   }

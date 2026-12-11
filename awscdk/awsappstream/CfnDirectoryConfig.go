@@ -20,7 +20,7 @@ import (
 //
 //   cfnDirectoryConfig := awscdk.Aws_appstream.NewCfnDirectoryConfig(this, jsii.String("MyCfnDirectoryConfig"), &CfnDirectoryConfigProps{
 //   	DirectoryName: jsii.String("directoryName"),
-//   	OrganizationalUnitDistinguishedNames: []*string{
+//   	OrganizationalUnitDistinguishedNames: &[]*string{
 //   		jsii.String("organizationalUnitDistinguishedNames"),
 //   	},
 //   	ServiceAccountCredentials: &ServiceAccountCredentialsProperty{

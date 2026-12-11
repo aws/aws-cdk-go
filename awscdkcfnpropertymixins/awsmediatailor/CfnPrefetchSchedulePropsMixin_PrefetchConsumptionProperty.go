@@ -7,7 +7,7 @@ package awsmediatailor
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   prefetchConsumptionProperty := &PrefetchConsumptionProperty{
-//   	AvailMatchingCriteria: []interface{}{
+//   	AvailMatchingCriteria: &[]interface{}{
 //   		&AvailMatchingCriteriaProperty{
 //   			DynamicVariable: jsii.String("dynamicVariable"),
 //   			Operator: jsii.String("operator"),

@@ -12,7 +12,7 @@ package awssagemaker
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	NotificationConfig: &AsyncInferenceNotificationConfigProperty{
 //   		ErrorTopic: jsii.String("errorTopic"),
-//   		IncludeInferenceResponseIn: []*string{
+//   		IncludeInferenceResponseIn: &[]*string{
 //   			jsii.String("includeInferenceResponseIn"),
 //   		},
 //   		SuccessTopic: jsii.String("successTopic"),

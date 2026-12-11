@@ -10,7 +10,7 @@ package awsrolesanywhere
 //
 //   attributeMappingProperty := &AttributeMappingProperty{
 //   	CertificateField: jsii.String("certificateField"),
-//   	MappingRules: []interface{}{
+//   	MappingRules: &[]interface{}{
 //   		&MappingRuleProperty{
 //   			Specifier: jsii.String("specifier"),
 //   		},

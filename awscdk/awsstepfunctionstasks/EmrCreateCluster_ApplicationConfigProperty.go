@@ -20,7 +20,7 @@ package awsstepfunctionstasks
 //   	AdditionalInfo: map[string]*string{
 //   		"additionalInfoKey": jsii.String("additionalInfo"),
 //   	},
-//   	Args: []*string{
+//   	Args: &[]*string{
 //   		jsii.String("args"),
 //   	},
 //   	Version: jsii.String("version"),

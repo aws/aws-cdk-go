@@ -9,9 +9,9 @@ package awsmedialivealpha
 //   import medialive_alpha "github.com/aws/aws-cdk-go/awsmedialivealpha"
 //
 //   remixSettings := &RemixSettings{
-//   	ChannelMappings: []AudioChannelMapping{
+//   	ChannelMappings: &[]AudioChannelMapping{
 //   		&AudioChannelMapping{
-//   			InputChannelLevels: []InputChannelLevel{
+//   			InputChannelLevels: &[]InputChannelLevel{
 //   				&InputChannelLevel{
 //   					InputChannel: jsii.Number(123),
 //

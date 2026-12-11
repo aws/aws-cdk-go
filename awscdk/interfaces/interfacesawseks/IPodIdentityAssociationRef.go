@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PodIdentityAssociation.
-// Experimental.
 type IPodIdentityAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PodIdentityAssociation resource.
-	// Experimental.
 	PodIdentityAssociationRef() *PodIdentityAssociationReference
 }
 

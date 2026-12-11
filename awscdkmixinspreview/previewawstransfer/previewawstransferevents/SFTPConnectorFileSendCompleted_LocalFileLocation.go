@@ -9,13 +9,13 @@ package previewawstransferevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   localFileLocation := &LocalFileLocation{
-//   	Bucket: []*string{
+//   	Bucket: &[]*string{
 //   		jsii.String("bucket"),
 //   	},
-//   	Domain: []*string{
+//   	Domain: &[]*string{
 //   		jsii.String("domain"),
 //   	},
-//   	Key: []*string{
+//   	Key: &[]*string{
 //   		jsii.String("key"),
 //   	},
 //   }

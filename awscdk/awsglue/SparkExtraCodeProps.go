@@ -11,14 +11,14 @@ package awsglue
 //   var code Code
 //
 //   sparkExtraCodeProps := &SparkExtraCodeProps{
-//   	ExtraFiles: []Code{
+//   	ExtraFiles: &[]Code{
 //   		code,
 //   	},
-//   	ExtraJars: []Code{
+//   	ExtraJars: &[]Code{
 //   		code,
 //   	},
 //   	ExtraJarsFirst: jsii.Boolean(false),
-//   	ExtraPythonFiles: []Code{
+//   	ExtraPythonFiles: &[]Code{
 //   		code,
 //   	},
 //   }

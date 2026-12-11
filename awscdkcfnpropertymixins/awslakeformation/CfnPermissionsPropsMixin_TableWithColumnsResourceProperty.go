@@ -12,11 +12,11 @@ package awslakeformation
 //
 //   tableWithColumnsResourceProperty := &TableWithColumnsResourceProperty{
 //   	CatalogId: jsii.String("catalogId"),
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
 //   	ColumnWildcard: &ColumnWildcardProperty{
-//   		ExcludedColumnNames: []*string{
+//   		ExcludedColumnNames: &[]*string{
 //   			jsii.String("excludedColumnNames"),
 //   		},
 //   	},

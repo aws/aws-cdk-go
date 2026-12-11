@@ -15,7 +15,7 @@ import (
 
 // Base class for creating a VPC (Virtual Private Cloud) in AWS.
 //
-// For more information, see the {@link https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_ec2.Vpc.html AWS CDK Documentation on VPCs}.
+// For more information, see the {@link https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_ec2.Vpc.html | AWS CDK Documentation on VPCs}.
 // Experimental.
 type VpcV2Base interface {
 	awscdk.Resource

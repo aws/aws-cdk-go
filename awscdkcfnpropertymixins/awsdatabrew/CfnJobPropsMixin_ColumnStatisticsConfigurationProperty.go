@@ -11,17 +11,17 @@ package awsdatabrew
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   columnStatisticsConfigurationProperty := &ColumnStatisticsConfigurationProperty{
-//   	Selectors: []interface{}{
+//   	Selectors: &[]interface{}{
 //   		&ColumnSelectorProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),
 //   		},
 //   	},
 //   	Statistics: &StatisticsConfigurationProperty{
-//   		IncludedStatistics: []*string{
+//   		IncludedStatistics: &[]*string{
 //   			jsii.String("includedStatistics"),
 //   		},
-//   		Overrides: []interface{}{
+//   		Overrides: &[]interface{}{
 //   			&StatisticOverrideProperty{
 //   				Parameters: map[string]*string{
 //   					"parametersKey": jsii.String("parameters"),

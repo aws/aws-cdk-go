@@ -13,7 +13,7 @@ package awsemr
 //   bootstrapActionConfigProperty := &BootstrapActionConfigProperty{
 //   	Name: jsii.String("name"),
 //   	ScriptBootstrapAction: &ScriptBootstrapActionConfigProperty{
-//   		Args: []*string{
+//   		Args: &[]*string{
 //   			jsii.String("args"),
 //   		},
 //   		Path: jsii.String("path"),

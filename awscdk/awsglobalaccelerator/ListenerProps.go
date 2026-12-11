@@ -16,7 +16,7 @@ import (
 //
 //   listenerProps := &ListenerProps{
 //   	Accelerator: acceleratorRef,
-//   	PortRanges: []PortRange{
+//   	PortRanges: &[]PortRange{
 //   		&PortRange{
 //   			FromPort: jsii.Number(123),
 //

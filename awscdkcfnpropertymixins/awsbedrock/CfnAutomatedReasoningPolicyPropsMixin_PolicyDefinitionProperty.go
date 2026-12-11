@@ -9,18 +9,18 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   policyDefinitionProperty := &PolicyDefinitionProperty{
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&PolicyDefinitionRuleProperty{
 //   			AlternateExpression: jsii.String("alternateExpression"),
 //   			Expression: jsii.String("expression"),
 //   			Id: jsii.String("id"),
 //   		},
 //   	},
-//   	Types: []interface{}{
+//   	Types: &[]interface{}{
 //   		&PolicyDefinitionTypeProperty{
 //   			Description: jsii.String("description"),
 //   			Name: jsii.String("name"),
-//   			Values: []interface{}{
+//   			Values: &[]interface{}{
 //   				&PolicyDefinitionTypeValueProperty{
 //   					Description: jsii.String("description"),
 //   					Value: jsii.String("value"),
@@ -28,7 +28,7 @@ package awsbedrock
 //   			},
 //   		},
 //   	},
-//   	Variables: []interface{}{
+//   	Variables: &[]interface{}{
 //   		&PolicyDefinitionVariableProperty{
 //   			Description: jsii.String("description"),
 //   			Name: jsii.String("name"),

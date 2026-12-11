@@ -17,13 +17,23 @@ import (
 //   	PeerRegion: jsii.String("peerRegion"),
 //   	PeerRoleArn: jsii.String("peerRoleArn"),
 //   	PeerVpcId: jsii.String("peerVpcId"),
-//   	Tags: []CfnTag{
+//   	PeerVpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
+//   	},
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcId: jsii.String("vpcId"),
+//   	VpcPeeringConnectionOptions: &VpcPeeringConnectionOptionsProperty{
+//   		AllowDnsResolutionFromRemoteVpc: jsii.Boolean(false),
+//   		AllowMultipathResilience: jsii.Boolean(false),
+//   		MultipathResilienceMode: jsii.String("multipathResilienceMode"),
+//   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html
@@ -59,6 +69,9 @@ type CfnVPCPeeringConnectionMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-peervpcid
 	//
 	PeerVpcId interface{} `field:"optional" json:"peerVpcId" yaml:"peerVpcId"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-peervpcpeeringconnectionoptions
+	//
+	PeerVpcPeeringConnectionOptions interface{} `field:"optional" json:"peerVpcPeeringConnectionOptions" yaml:"peerVpcPeeringConnectionOptions"`
 	// Any tags assigned to the resource.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-tags
 	//
@@ -67,5 +80,8 @@ type CfnVPCPeeringConnectionMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-vpcid
 	//
 	VpcId interface{} `field:"optional" json:"vpcId" yaml:"vpcId"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-vpcpeeringconnectionoptions
+	//
+	VpcPeeringConnectionOptions interface{} `field:"optional" json:"vpcPeeringConnectionOptions" yaml:"vpcPeeringConnectionOptions"`
 }
 

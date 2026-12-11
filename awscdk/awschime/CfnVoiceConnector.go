@@ -25,7 +25,7 @@ import (
 //   	// the properties below are optional
 //   	AwsRegion: jsii.String("awsRegion"),
 //   	NetworkType: jsii.String("networkType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

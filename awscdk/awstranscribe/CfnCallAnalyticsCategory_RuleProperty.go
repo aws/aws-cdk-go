@@ -41,7 +41,7 @@ package awstranscribe
 //   		Threshold: jsii.Number(123),
 //   	},
 //   	SentimentFilter: &SentimentFilterProperty{
-//   		Sentiments: []*string{
+//   		Sentiments: &[]*string{
 //   			jsii.String("sentiments"),
 //   		},
 //
@@ -62,7 +62,7 @@ package awstranscribe
 //   		},
 //   	},
 //   	TranscriptFilter: &TranscriptFilterProperty{
-//   		Targets: []*string{
+//   		Targets: &[]*string{
 //   			jsii.String("targets"),
 //   		},
 //   		TranscriptFilterType: jsii.String("transcriptFilterType"),

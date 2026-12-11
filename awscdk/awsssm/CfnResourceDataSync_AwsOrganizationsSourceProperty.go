@@ -14,7 +14,7 @@ package awsssm
 //   	OrganizationSourceType: jsii.String("organizationSourceType"),
 //
 //   	// the properties below are optional
-//   	OrganizationalUnits: []*string{
+//   	OrganizationalUnits: &[]*string{
 //   		jsii.String("organizationalUnits"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a BillingView.
-// Experimental.
 type IBillingViewRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a BillingView resource.
-	// Experimental.
 	BillingViewRef() *BillingViewReference
 }
 

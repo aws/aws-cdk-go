@@ -11,13 +11,13 @@ package awsdatabrew
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   profileConfigurationProperty := &ProfileConfigurationProperty{
-//   	ColumnStatisticsConfigurations: []interface{}{
+//   	ColumnStatisticsConfigurations: &[]interface{}{
 //   		&ColumnStatisticsConfigurationProperty{
 //   			Statistics: &StatisticsConfigurationProperty{
-//   				IncludedStatistics: []*string{
+//   				IncludedStatistics: &[]*string{
 //   					jsii.String("includedStatistics"),
 //   				},
-//   				Overrides: []interface{}{
+//   				Overrides: &[]interface{}{
 //   					&StatisticOverrideProperty{
 //   						Parameters: map[string]*string{
 //   							"parametersKey": jsii.String("parameters"),
@@ -28,7 +28,7 @@ package awsdatabrew
 //   			},
 //
 //   			// the properties below are optional
-//   			Selectors: []interface{}{
+//   			Selectors: &[]interface{}{
 //   				&ColumnSelectorProperty{
 //   					Name: jsii.String("name"),
 //   					Regex: jsii.String("regex"),
@@ -37,10 +37,10 @@ package awsdatabrew
 //   		},
 //   	},
 //   	DatasetStatisticsConfiguration: &StatisticsConfigurationProperty{
-//   		IncludedStatistics: []*string{
+//   		IncludedStatistics: &[]*string{
 //   			jsii.String("includedStatistics"),
 //   		},
-//   		Overrides: []interface{}{
+//   		Overrides: &[]interface{}{
 //   			&StatisticOverrideProperty{
 //   				Parameters: map[string]*string{
 //   					"parametersKey": jsii.String("parameters"),
@@ -50,18 +50,18 @@ package awsdatabrew
 //   		},
 //   	},
 //   	EntityDetectorConfiguration: &EntityDetectorConfigurationProperty{
-//   		EntityTypes: []*string{
+//   		EntityTypes: &[]*string{
 //   			jsii.String("entityTypes"),
 //   		},
 //
 //   		// the properties below are optional
 //   		AllowedStatistics: &AllowedStatisticsProperty{
-//   			Statistics: []*string{
+//   			Statistics: &[]*string{
 //   				jsii.String("statistics"),
 //   			},
 //   		},
 //   	},
-//   	ProfileColumns: []interface{}{
+//   	ProfileColumns: &[]interface{}{
 //   		&ColumnSelectorProperty{
 //   			Name: jsii.String("name"),
 //   			Regex: jsii.String("regex"),

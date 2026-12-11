@@ -57,12 +57,12 @@ package awsmsk
 //   		RootCaCertificate: jsii.String("rootCaCertificate"),
 //   	},
 //   	VpcConfig: &KafkaClusterClientVpcConfigProperty{
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //
 //   		// the properties below are optional
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   	},

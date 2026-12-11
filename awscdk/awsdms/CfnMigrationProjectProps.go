@@ -20,7 +20,7 @@ import (
 //   		S3BucketPath: jsii.String("s3BucketPath"),
 //   		S3BucketRoleArn: jsii.String("s3BucketRoleArn"),
 //   	},
-//   	SourceDataProviderDescriptors: []interface{}{
+//   	SourceDataProviderDescriptors: &[]interface{}{
 //   		&DataProviderDescriptorProperty{
 //   			DataProviderArn: jsii.String("dataProviderArn"),
 //   			DataProviderIdentifier: jsii.String("dataProviderIdentifier"),
@@ -29,13 +29,13 @@ import (
 //   			SecretsManagerSecretId: jsii.String("secretsManagerSecretId"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	TargetDataProviderDescriptors: []interface{}{
+//   	TargetDataProviderDescriptors: &[]interface{}{
 //   		&DataProviderDescriptorProperty{
 //   			DataProviderArn: jsii.String("dataProviderArn"),
 //   			DataProviderIdentifier: jsii.String("dataProviderIdentifier"),

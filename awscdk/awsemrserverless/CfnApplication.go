@@ -42,7 +42,7 @@ import (
 //   	ImageConfiguration: &ImageConfigurationInputProperty{
 //   		ImageUri: jsii.String("imageUri"),
 //   	},
-//   	InitialCapacity: []interface{}{
+//   	InitialCapacity: &[]interface{}{
 //   		&InitialCapacityConfigKeyValuePairProperty{
 //   			Key: jsii.String("key"),
 //   			Value: &InitialCapacityConfigProperty{
@@ -76,10 +76,10 @@ import (
 //   			EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   			LogGroupName: jsii.String("logGroupName"),
 //   			LogStreamNamePrefix: jsii.String("logStreamNamePrefix"),
-//   			LogTypeMap: []interface{}{
+//   			LogTypeMap: &[]interface{}{
 //   				&LogTypeMapKeyValuePairProperty{
 //   					Key: jsii.String("key"),
-//   					Value: []*string{
+//   					Value: &[]*string{
 //   						jsii.String("value"),
 //   					},
 //   				},
@@ -99,19 +99,19 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
-//   	RuntimeConfiguration: []interface{}{
+//   	RuntimeConfiguration: &[]interface{}{
 //   		&ConfigurationObjectProperty{
 //   			Classification: jsii.String("classification"),
 //
 //   			// the properties below are optional
-//   			Configurations: []interface{}{
+//   			Configurations: &[]interface{}{
 //   				configurationObjectProperty_,
 //   			},
 //   			Properties: map[string]*string{
@@ -123,7 +123,7 @@ import (
 //   		MaxConcurrentRuns: jsii.Number(123),
 //   		QueueTimeoutMinutes: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -131,8 +131,8 @@ import (
 //   	},
 //   	WorkerTypeSpecifications: map[string]interface{}{
 //   		"workerTypeSpecificationsKey": &WorkerTypeSpecificationInputProperty{
-//   			"imageConfiguration": &ImageConfigurationInputProperty{
-//   				"imageUri": jsii.String("imageUri"),
+//   			ImageConfiguration: &ImageConfigurationInputProperty{
+//   				ImageUri: jsii.String("imageUri"),
 //   			},
 //   		},
 //   	},

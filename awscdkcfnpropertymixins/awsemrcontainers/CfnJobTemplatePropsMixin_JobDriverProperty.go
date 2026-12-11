@@ -17,7 +17,7 @@ package awsemrcontainers
 //   	},
 //   	SparkSubmitJobDriver: &SparkSubmitJobDriverProperty{
 //   		EntryPoint: jsii.String("entryPoint"),
-//   		EntryPointArguments: []*string{
+//   		EntryPointArguments: &[]*string{
 //   			jsii.String("entryPointArguments"),
 //   		},
 //   		SparkSubmitParameters: jsii.String("sparkSubmitParameters"),

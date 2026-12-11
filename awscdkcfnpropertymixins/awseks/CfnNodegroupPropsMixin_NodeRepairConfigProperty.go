@@ -14,7 +14,7 @@ package awseks
 //   	MaxParallelNodesRepairedPercentage: jsii.Number(123),
 //   	MaxUnhealthyNodeThresholdCount: jsii.Number(123),
 //   	MaxUnhealthyNodeThresholdPercentage: jsii.Number(123),
-//   	NodeRepairConfigOverrides: []interface{}{
+//   	NodeRepairConfigOverrides: &[]interface{}{
 //   		&NodeRepairConfigOverridesProperty{
 //   			MinRepairWaitTimeMins: jsii.Number(123),
 //   			NodeMonitoringCondition: jsii.String("nodeMonitoringCondition"),

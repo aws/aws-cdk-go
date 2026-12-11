@@ -9,7 +9,7 @@ package awsmsk
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   brokerNodeGroupInfoProperty := &BrokerNodeGroupInfoProperty{
-//   	ClientSubnets: []*string{
+//   	ClientSubnets: &[]*string{
 //   		jsii.String("clientSubnets"),
 //   	},
 //   	InstanceType: jsii.String("instanceType"),
@@ -37,7 +37,7 @@ package awsmsk
 //   			},
 //   		},
 //   	},
-//   	SecurityGroups: []*string{
+//   	SecurityGroups: &[]*string{
 //   		jsii.String("securityGroups"),
 //   	},
 //   	StorageInfo: &StorageInfoProperty{

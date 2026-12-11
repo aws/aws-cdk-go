@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   filterListConfigurationProperty := &FilterListConfigurationProperty{
-//   	CategoryValues: []*string{
+//   	CategoryValues: &[]*string{
 //   		jsii.String("categoryValues"),
 //   	},
 //   	MatchOperator: jsii.String("matchOperator"),

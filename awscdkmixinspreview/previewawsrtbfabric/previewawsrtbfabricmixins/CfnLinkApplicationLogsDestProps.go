@@ -7,7 +7,7 @@ package previewawsrtbfabricmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnLinkApplicationLogsDestProps := &CfnLinkApplicationLogsDestProps{
-//   	RecordFields: []CfnLinkApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnLinkApplicationLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnLinkApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

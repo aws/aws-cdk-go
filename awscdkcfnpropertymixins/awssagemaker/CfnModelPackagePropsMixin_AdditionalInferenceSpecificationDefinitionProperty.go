@@ -13,7 +13,7 @@ package awssagemaker
 //   var modelInput interface{}
 //
 //   additionalInferenceSpecificationDefinitionProperty := &AdditionalInferenceSpecificationDefinitionProperty{
-//   	Containers: []interface{}{
+//   	Containers: &[]interface{}{
 //   		&ModelPackageContainerDefinitionProperty{
 //   			ContainerHostname: jsii.String("containerHostname"),
 //   			Environment: map[string]*string{
@@ -40,16 +40,16 @@ package awssagemaker
 //   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	SupportedContentTypes: []*string{
+//   	SupportedContentTypes: &[]*string{
 //   		jsii.String("supportedContentTypes"),
 //   	},
-//   	SupportedRealtimeInferenceInstanceTypes: []*string{
+//   	SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   		jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   	},
-//   	SupportedResponseMimeTypes: []*string{
+//   	SupportedResponseMimeTypes: &[]*string{
 //   		jsii.String("supportedResponseMimeTypes"),
 //   	},
-//   	SupportedTransformInstanceTypes: []*string{
+//   	SupportedTransformInstanceTypes: &[]*string{
 //   		jsii.String("supportedTransformInstanceTypes"),
 //   	},
 //   }

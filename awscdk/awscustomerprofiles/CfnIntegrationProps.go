@@ -15,7 +15,7 @@ import (
 //   	DomainName: jsii.String("domainName"),
 //
 //   	// the properties below are optional
-//   	EventTriggerNames: []*string{
+//   	EventTriggerNames: &[]*string{
 //   		jsii.String("eventTriggerNames"),
 //   	},
 //   	FlowDefinition: &FlowDefinitionProperty{
@@ -54,9 +54,9 @@ import (
 //   				DatetimeTypeFieldName: jsii.String("datetimeTypeFieldName"),
 //   			},
 //   		},
-//   		Tasks: []interface{}{
+//   		Tasks: &[]interface{}{
 //   			&TaskProperty{
-//   				SourceFields: []*string{
+//   				SourceFields: &[]*string{
 //   					jsii.String("sourceFields"),
 //   				},
 //   				TaskType: jsii.String("taskType"),
@@ -70,7 +70,7 @@ import (
 //   					Zendesk: jsii.String("zendesk"),
 //   				},
 //   				DestinationField: jsii.String("destinationField"),
-//   				TaskProperties: []interface{}{
+//   				TaskProperties: &[]interface{}{
 //   					&TaskPropertiesMapProperty{
 //   						OperatorPropertyKey: jsii.String("operatorPropertyKey"),
 //   						Property: jsii.String("property"),
@@ -101,14 +101,14 @@ import (
 //   		Description: jsii.String("description"),
 //   	},
 //   	ObjectTypeName: jsii.String("objectTypeName"),
-//   	ObjectTypeNames: []interface{}{
+//   	ObjectTypeNames: &[]interface{}{
 //   		&ObjectTypeMappingProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Scope: jsii.String("scope"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

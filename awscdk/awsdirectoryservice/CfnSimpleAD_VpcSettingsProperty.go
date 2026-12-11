@@ -9,7 +9,7 @@ package awsdirectoryservice
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcSettingsProperty := &VpcSettingsProperty{
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	VpcId: jsii.String("vpcId"),

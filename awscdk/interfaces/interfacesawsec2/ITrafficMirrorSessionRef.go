@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a TrafficMirrorSession.
-// Experimental.
 type ITrafficMirrorSessionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a TrafficMirrorSession resource.
-	// Experimental.
 	TrafficMirrorSessionRef() *TrafficMirrorSessionReference
 }
 

@@ -18,7 +18,7 @@ package awsecs
 //   		 // clear text, not for sensitive data
 //   		"STAGE": jsii.String("prod"),
 //   	},
-//   	EnvironmentFiles: []EnvironmentFile{
+//   	EnvironmentFiles: &[]EnvironmentFile{
 //   		ecs.EnvironmentFile_FromAsset(jsii.String("./demo-env-file.env")),
 //   		ecs.EnvironmentFile_FromBucket(s3Bucket, jsii.String("assets/demo-env-file.env")),
 //   	},
@@ -28,7 +28,7 @@ package awsecs
 //   		"DB_PASSWORD": ecs.Secret_fromSecretsManager(dbSecret, jsii.String("password")),
 //   		 // Reference a specific JSON field, (requires platform version 1.4.0 or later for Fargate tasks)
 //   		"API_KEY": ecs.Secret_fromSecretsManagerVersion(secret, &SecretVersionInfo{
-//   			"versionId": jsii.String("12345"),
+//   			VersionId: jsii.String("12345"),
 //   		}, jsii.String("apiKey")),
 //   		 // Reference a specific version of the secret by its version id or version stage (requires platform version 1.4.0 or later for Fargate tasks)
 //   		"PARAMETER": ecs.Secret_fromSsmParameter(parameter),

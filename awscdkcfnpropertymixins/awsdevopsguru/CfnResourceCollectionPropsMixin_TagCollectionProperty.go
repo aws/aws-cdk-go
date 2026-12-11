@@ -21,7 +21,7 @@ package awsdevopsguru
 //
 //   tagCollectionProperty := &TagCollectionProperty{
 //   	AppBoundaryKey: jsii.String("appBoundaryKey"),
-//   	TagValues: []*string{
+//   	TagValues: &[]*string{
 //   		jsii.String("tagValues"),
 //   	},
 //   }

@@ -13,7 +13,7 @@ import (
 //
 //   cfnDataAutomationProjectMixinProps := &CfnDataAutomationProjectMixinProps{
 //   	CustomOutputConfiguration: &CustomOutputConfigurationProperty{
-//   		Blueprints: []interface{}{
+//   		Blueprints: &[]interface{}{
 //   			&BlueprintItemProperty{
 //   				BlueprintArn: jsii.String("blueprintArn"),
 //   				BlueprintStage: jsii.String("blueprintStage"),
@@ -30,7 +30,7 @@ import (
 //   			LanguageConfiguration: &AudioLanguageConfigurationProperty{
 //   				GenerativeOutputLanguage: jsii.String("generativeOutputLanguage"),
 //   				IdentifyMultipleLanguages: jsii.Boolean(false),
-//   				InputLanguages: []*string{
+//   				InputLanguages: &[]*string{
 //   					jsii.String("inputLanguages"),
 //   				},
 //   			},
@@ -39,11 +39,11 @@ import (
 //   			},
 //   			SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   				DetectionMode: jsii.String("detectionMode"),
-//   				DetectionScope: []*string{
+//   				DetectionScope: &[]*string{
 //   					jsii.String("detectionScope"),
 //   				},
 //   				PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   					PiiEntityTypes: []*string{
+//   					PiiEntityTypes: &[]*string{
 //   						jsii.String("piiEntityTypes"),
 //   					},
 //   					RedactionMaskMode: jsii.String("redactionMaskMode"),
@@ -56,11 +56,11 @@ import (
 //   			},
 //   			SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   				DetectionMode: jsii.String("detectionMode"),
-//   				DetectionScope: []*string{
+//   				DetectionScope: &[]*string{
 //   					jsii.String("detectionScope"),
 //   				},
 //   				PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   					PiiEntityTypes: []*string{
+//   					PiiEntityTypes: &[]*string{
 //   						jsii.String("piiEntityTypes"),
 //   					},
 //   					RedactionMaskMode: jsii.String("redactionMaskMode"),
@@ -76,11 +76,11 @@ import (
 //   			},
 //   			SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   				DetectionMode: jsii.String("detectionMode"),
-//   				DetectionScope: []*string{
+//   				DetectionScope: &[]*string{
 //   					jsii.String("detectionScope"),
 //   				},
 //   				PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   					PiiEntityTypes: []*string{
+//   					PiiEntityTypes: &[]*string{
 //   						jsii.String("piiEntityTypes"),
 //   					},
 //   					RedactionMaskMode: jsii.String("redactionMaskMode"),
@@ -99,11 +99,11 @@ import (
 //   			},
 //   			SensitiveDataConfiguration: &SensitiveDataConfigurationProperty{
 //   				DetectionMode: jsii.String("detectionMode"),
-//   				DetectionScope: []*string{
+//   				DetectionScope: &[]*string{
 //   					jsii.String("detectionScope"),
 //   				},
 //   				PiiEntitiesConfiguration: &PIIEntitiesConfigurationProperty{
-//   					PiiEntityTypes: []*string{
+//   					PiiEntityTypes: &[]*string{
 //   						jsii.String("piiEntityTypes"),
 //   					},
 //   					RedactionMaskMode: jsii.String("redactionMaskMode"),
@@ -129,14 +129,14 @@ import (
 //   							},
 //   						},
 //   					},
-//   					Types: []*string{
+//   					Types: &[]*string{
 //   						jsii.String("types"),
 //   					},
 //   				},
 //   			},
 //   			GenerativeField: &AudioStandardGenerativeFieldProperty{
 //   				State: jsii.String("state"),
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -147,7 +147,7 @@ import (
 //   					State: jsii.String("state"),
 //   				},
 //   				Granularity: &DocumentExtractionGranularityProperty{
-//   					Types: []*string{
+//   					Types: &[]*string{
 //   						jsii.String("types"),
 //   					},
 //   				},
@@ -160,7 +160,7 @@ import (
 //   					State: jsii.String("state"),
 //   				},
 //   				TextFormat: &DocumentOutputTextFormatProperty{
-//   					Types: []*string{
+//   					Types: &[]*string{
 //   						jsii.String("types"),
 //   					},
 //   				},
@@ -173,14 +173,14 @@ import (
 //   				},
 //   				Category: &ImageExtractionCategoryProperty{
 //   					State: jsii.String("state"),
-//   					Types: []*string{
+//   					Types: &[]*string{
 //   						jsii.String("types"),
 //   					},
 //   				},
 //   			},
 //   			GenerativeField: &ImageStandardGenerativeFieldProperty{
 //   				State: jsii.String("state"),
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
@@ -192,20 +192,20 @@ import (
 //   				},
 //   				Category: &VideoExtractionCategoryProperty{
 //   					State: jsii.String("state"),
-//   					Types: []*string{
+//   					Types: &[]*string{
 //   						jsii.String("types"),
 //   					},
 //   				},
 //   			},
 //   			GenerativeField: &VideoStandardGenerativeFieldProperty{
 //   				State: jsii.String("state"),
-//   				Types: []*string{
+//   				Types: &[]*string{
 //   					jsii.String("types"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

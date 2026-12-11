@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ChannelAssociation.
-// Experimental.
 type IChannelAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ChannelAssociation resource.
-	// Experimental.
 	ChannelAssociationRef() *ChannelAssociationReference
 }
 

@@ -23,7 +23,7 @@ import (
 //   cfnSubnetGroupPropsMixin := awscdkcfnpropertymixins.Aws_dax.NewCfnSubnetGroupPropsMixin(&CfnSubnetGroupMixinProps{
 //   	Description: jsii.String("description"),
 //   	SubnetGroupName: jsii.String("subnetGroupName"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

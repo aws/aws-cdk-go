@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OptionGroup.
-// Experimental.
 type IOptionGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OptionGroup resource.
-	// Experimental.
 	OptionGroupRef() *OptionGroupReference
 }
 

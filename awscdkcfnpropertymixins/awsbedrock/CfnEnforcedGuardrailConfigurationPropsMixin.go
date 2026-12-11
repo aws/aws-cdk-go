@@ -24,10 +24,10 @@ import (
 //   	GuardrailIdentifier: jsii.String("guardrailIdentifier"),
 //   	GuardrailVersion: jsii.String("guardrailVersion"),
 //   	ModelEnforcement: &ModelEnforcementProperty{
-//   		ExcludedModels: []*string{
+//   		ExcludedModels: &[]*string{
 //   			jsii.String("excludedModels"),
 //   		},
-//   		IncludedModels: []*string{
+//   		IncludedModels: &[]*string{
 //   			jsii.String("includedModels"),
 //   		},
 //   	},

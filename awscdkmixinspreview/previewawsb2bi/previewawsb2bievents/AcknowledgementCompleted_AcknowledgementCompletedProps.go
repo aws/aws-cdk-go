@@ -12,64 +12,64 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   acknowledgementCompletedProps := &AcknowledgementCompletedProps{
-//   	AckErrorCodeDetected: []*string{
+//   	AckErrorCodeDetected: &[]*string{
 //   		jsii.String("ackErrorCodeDetected"),
 //   	},
 //   	AckFileS3Attributes: &AckFileS3Attributes{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		ObjectKey: []*string{
+//   		ObjectKey: &[]*string{
 //   			jsii.String("objectKey"),
 //   		},
-//   		ObjectSizeBytes: []*string{
+//   		ObjectSizeBytes: &[]*string{
 //   			jsii.String("objectSizeBytes"),
 //   		},
 //   	},
-//   	AckX12Type: []*string{
+//   	AckX12Type: &[]*string{
 //   		jsii.String("ackX12Type"),
 //   	},
-//   	AckX12Version: []*string{
+//   	AckX12Version: &[]*string{
 //   		jsii.String("ackX12Version"),
 //   	},
-//   	EndTimestamp: []*string{
+//   	EndTimestamp: &[]*string{
 //   		jsii.String("endTimestamp"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
 //   	InputFileS3Attributes: &InputFileS3Attributes{
-//   		Bucket: []*string{
+//   		Bucket: &[]*string{
 //   			jsii.String("bucket"),
 //   		},
-//   		ObjectKey: []*string{
+//   		ObjectKey: &[]*string{
 //   			jsii.String("objectKey"),
 //   		},
-//   		ObjectSizeBytes: []*string{
+//   		ObjectSizeBytes: &[]*string{
 //   			jsii.String("objectSizeBytes"),
 //   		},
 //   	},
-//   	InputX12TransactionSet: []*string{
+//   	InputX12TransactionSet: &[]*string{
 //   		jsii.String("inputX12TransactionSet"),
 //   	},
-//   	InputX12Version: []*string{
+//   	InputX12Version: &[]*string{
 //   		jsii.String("inputX12Version"),
 //   	},
-//   	StartTimestamp: []*string{
+//   	StartTimestamp: &[]*string{
 //   		jsii.String("startTimestamp"),
 //   	},
-//   	TradingPartnerId: []*string{
+//   	TradingPartnerId: &[]*string{
 //   		jsii.String("tradingPartnerId"),
 //   	},
-//   	TransformerJobId: []*string{
+//   	TransformerJobId: &[]*string{
 //   		jsii.String("transformerJobId"),
 //   	},
 //   }

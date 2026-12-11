@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   wordPolicyConfigProperty := &WordPolicyConfigProperty{
-//   	ManagedWordListsConfig: []interface{}{
+//   	ManagedWordListsConfig: &[]interface{}{
 //   		&ManagedWordsConfigProperty{
 //   			InputAction: jsii.String("inputAction"),
 //   			InputEnabled: jsii.Boolean(false),
@@ -18,7 +18,7 @@ package awsbedrock
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	WordsConfig: []interface{}{
+//   	WordsConfig: &[]interface{}{
 //   		&WordConfigProperty{
 //   			InputAction: jsii.String("inputAction"),
 //   			InputEnabled: jsii.Boolean(false),

@@ -47,11 +47,23 @@ import (
 //   	DelegationSetId: jsii.String("delegationSetId"),
 //   	HostedZoneConfig: &HostedZoneConfigProperty{
 //   		Comment: jsii.String("comment"),
+//   		HostedZoneTier: jsii.String("hostedZoneTier"),
 //   	},
 //   	HostedZoneFeatures: &HostedZoneFeaturesProperty{
+//   		ChangeGuardrails: &[]interface{}{
+//   			&ChangeGuardrailProperty{
+//   				Name: jsii.String("name"),
+//   				Status: jsii.String("status"),
+//   			},
+//   		},
+//   		ChangeHistory: &ChangeHistoryProperty{
+//   			RetentionStartsAt: jsii.String("retentionStartsAt"),
+//   			Status: jsii.String("status"),
+//   		},
 //   		EnableAcceleratedRecovery: jsii.Boolean(false),
+//   		EnablePublicDnsFallback: jsii.Boolean(false),
 //   	},
-//   	HostedZoneTags: []HostedZoneTagProperty{
+//   	HostedZoneTags: &[]HostedZoneTagProperty{
 //   		&HostedZoneTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -61,7 +73,7 @@ import (
 //   	QueryLoggingConfig: &QueryLoggingConfigProperty{
 //   		CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
 //   	},
-//   	Vpcs: []interface{}{
+//   	Vpcs: &[]interface{}{
 //   		&VPCProperty{
 //   			VpcId: jsii.String("vpcId"),
 //   			VpcRegion: jsii.String("vpcRegion"),
@@ -76,6 +88,7 @@ type CfnHostedZone interface {
 	awscdk.IInspectable
 	interfacesawsroute53.IHostedZoneRef
 	awscdk.ITaggable
+	AttrHostedZoneFeaturesChangeHistory() awscdk.IResolvable
 	// The ID that Amazon Route 53 assigned to the hosted zone when you created it.
 	AttrId() *string
 	// Returns the set of name servers for the specific hosted zone. For example: `ns1.example.com` .
@@ -320,6 +333,16 @@ type jsiiProxy_CfnHostedZone struct {
 	internal.Type__awscdkIInspectable
 	internal.Type__interfacesawsroute53IHostedZoneRef
 	internal.Type__awscdkITaggable
+}
+
+func (j *jsiiProxy_CfnHostedZone) AttrHostedZoneFeaturesChangeHistory() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrHostedZoneFeaturesChangeHistory",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_CfnHostedZone) AttrId() *string {

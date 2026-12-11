@@ -22,7 +22,7 @@ package awss3
 //   			OutputSchemaVersion: jsii.String("outputSchemaVersion"),
 //   		},
 //   	},
-//   	TagFilters: []interface{}{
+//   	TagFilters: &[]interface{}{
 //   		&TagFilterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

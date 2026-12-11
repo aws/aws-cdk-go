@@ -7,17 +7,17 @@ package awscleanroomsml
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   logsConfigurationPolicyProperty := &LogsConfigurationPolicyProperty{
-//   	AllowedAccountIds: []*string{
+//   	AllowedAccountIds: &[]*string{
 //   		jsii.String("allowedAccountIds"),
 //   	},
 //   	FilterPattern: jsii.String("filterPattern"),
 //   	LogRedactionConfiguration: &LogRedactionConfigurationProperty{
 //   		CustomEntityConfig: &CustomEntityConfigProperty{
-//   			CustomDataIdentifiers: []*string{
+//   			CustomDataIdentifiers: &[]*string{
 //   				jsii.String("customDataIdentifiers"),
 //   			},
 //   		},
-//   		EntitiesToRedact: []*string{
+//   		EntitiesToRedact: &[]*string{
 //   			jsii.String("entitiesToRedact"),
 //   		},
 //   	},

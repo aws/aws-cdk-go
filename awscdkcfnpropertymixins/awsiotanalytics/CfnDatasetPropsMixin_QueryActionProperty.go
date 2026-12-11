@@ -9,7 +9,7 @@ package awsiotanalytics
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   queryActionProperty := &QueryActionProperty{
-//   	Filters: []interface{}{
+//   	Filters: &[]interface{}{
 //   		&FilterProperty{
 //   			DeltaTime: &DeltaTimeProperty{
 //   				OffsetSeconds: jsii.Number(123),

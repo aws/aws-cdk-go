@@ -9,10 +9,10 @@ package awskinesisanalytics
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcConfigurationProperty := &VpcConfigurationProperty{
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
 //   }

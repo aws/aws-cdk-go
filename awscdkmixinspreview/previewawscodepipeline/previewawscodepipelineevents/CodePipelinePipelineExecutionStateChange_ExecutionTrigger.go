@@ -9,10 +9,10 @@ package previewawscodepipelineevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   executionTrigger := &ExecutionTrigger{
-//   	TriggerDetail: []*string{
+//   	TriggerDetail: &[]*string{
 //   		jsii.String("triggerDetail"),
 //   	},
-//   	TriggerType: []*string{
+//   	TriggerType: &[]*string{
 //   		jsii.String("triggerType"),
 //   	},
 //   }

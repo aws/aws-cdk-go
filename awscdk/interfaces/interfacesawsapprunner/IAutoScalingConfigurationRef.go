@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AutoScalingConfiguration.
-// Experimental.
 type IAutoScalingConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AutoScalingConfiguration resource.
-	// Experimental.
 	AutoScalingConfigurationRef() *AutoScalingConfigurationReference
 }
 

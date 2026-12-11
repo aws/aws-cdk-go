@@ -13,7 +13,7 @@ package awsecs
 //
 //   	// the properties below are optional
 //   	ContainerPath: jsii.String("containerPath"),
-//   	MountOptions: []*string{
+//   	MountOptions: &[]*string{
 //   		jsii.String("mountOptions"),
 //   	},
 //   }

@@ -22,7 +22,7 @@ package awsbedrock
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	Tools: []interface{}{
+//   	Tools: &[]interface{}{
 //   		&ToolProperty{
 //   			CachePoint: &CachePointBlockProperty{
 //   				Type: jsii.String("type"),

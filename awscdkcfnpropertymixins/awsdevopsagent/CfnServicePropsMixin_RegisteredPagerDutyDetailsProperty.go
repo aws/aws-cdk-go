@@ -9,7 +9,7 @@ package awsdevopsagent
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   registeredPagerDutyDetailsProperty := &RegisteredPagerDutyDetailsProperty{
-//   	Scopes: []*string{
+//   	Scopes: &[]*string{
 //   		jsii.String("scopes"),
 //   	},
 //   }

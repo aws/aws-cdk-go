@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Script.
-// Experimental.
 type IScriptRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Script resource.
-	// Experimental.
 	ScriptRef() *ScriptReference
 }
 

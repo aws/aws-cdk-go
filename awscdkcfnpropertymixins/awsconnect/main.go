@@ -916,6 +916,14 @@ func init() {
 		reflect.TypeOf((*CfnRulePropsMixin_NotificationRecipientTypeProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_connect.CfnRulePropsMixin.PreEvaluationFilterProperty",
+		reflect.TypeOf((*CfnRulePropsMixin_PreEvaluationFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_connect.CfnRulePropsMixin.PreEvaluationFiltersProperty",
+		reflect.TypeOf((*CfnRulePropsMixin_PreEvaluationFiltersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_connect.CfnRulePropsMixin.ReferenceProperty",
 		reflect.TypeOf((*CfnRulePropsMixin_ReferenceProperty)(nil)).Elem(),
 	)

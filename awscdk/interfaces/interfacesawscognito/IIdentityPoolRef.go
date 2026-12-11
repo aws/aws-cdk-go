@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdentityPool.
-// Experimental.
 type IIdentityPoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdentityPool resource.
-	// Experimental.
 	IdentityPoolRef() *IdentityPoolReference
 }
 

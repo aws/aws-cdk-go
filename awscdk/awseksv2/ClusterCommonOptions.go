@@ -50,7 +50,7 @@ import (
 //   		RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 //   		Repository: jsii.String("repository"),
 //   	},
-//   	ClusterLogging: []ClusterLoggingTypes{
+//   	ClusterLogging: &[]ClusterLoggingTypes{
 //   		awscdk.Aws_eks_v2.ClusterLoggingTypes_API,
 //   	},
 //   	ClusterName: jsii.String("clusterName"),
@@ -67,28 +67,28 @@ import (
 //   			"environmentKey": jsii.String("environment"),
 //   		},
 //   		Memory: size,
-//   		PrivateSubnets: []ISubnet{
+//   		PrivateSubnets: &[]ISubnet{
 //   			subnet,
 //   		},
 //   		RemovalPolicy: cdk.RemovalPolicy_DESTROY,
 //   		Role: role,
 //   		SecurityGroup: securityGroup,
-//   		SecurityGroups: []ISecurityGroup{
+//   		SecurityGroups: &[]ISecurityGroup{
 //   			securityGroup,
 //   		},
 //   	},
 //   	MastersRole: role,
 //   	Prune: jsii.Boolean(false),
-//   	RemoteNodeNetworks: []RemoteNodeNetwork{
+//   	RemoteNodeNetworks: &[]RemoteNodeNetwork{
 //   		&RemoteNodeNetwork{
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   		},
 //   	},
-//   	RemotePodNetworks: []RemotePodNetwork{
+//   	RemotePodNetworks: &[]RemotePodNetwork{
 //   		&RemotePodNetwork{
-//   			Cidrs: []*string{
+//   			Cidrs: &[]*string{
 //   				jsii.String("cidrs"),
 //   			},
 //   		},
@@ -102,17 +102,17 @@ import (
 //   		"tagsKey": jsii.String("tags"),
 //   	},
 //   	Vpc: vpc,
-//   	VpcSubnets: []SubnetSelection{
+//   	VpcSubnets: &[]SubnetSelection{
 //   		&SubnetSelection{
-//   			AvailabilityZones: []*string{
+//   			AvailabilityZones: &[]*string{
 //   				jsii.String("availabilityZones"),
 //   			},
 //   			OnePerAz: jsii.Boolean(false),
-//   			SubnetFilters: []SubnetFilter{
+//   			SubnetFilters: &[]SubnetFilter{
 //   				subnetFilter,
 //   			},
 //   			SubnetGroupName: jsii.String("subnetGroupName"),
-//   			Subnets: []ISubnet{
+//   			Subnets: &[]ISubnet{
 //   				subnet,
 //   			},
 //   			SubnetType: awscdk.Aws_ec2.SubnetType_PRIVATE_ISOLATED,

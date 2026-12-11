@@ -21,7 +21,7 @@ import (
 // Example:
 //   agentcore.NewWorkloadIdentity(this, jsii.String("MyWorkloadIdentity"), &WorkloadIdentityProps{
 //   	WorkloadIdentityName: jsii.String("customer-support-agent-prod"),
-//   	AllowedResourceOauth2ReturnUrls: []*string{
+//   	AllowedResourceOauth2ReturnUrls: &[]*string{
 //   		jsii.String("https://app.example.com/oauth/callback"),
 //   	},
 //   	Tags: map[string]*string{

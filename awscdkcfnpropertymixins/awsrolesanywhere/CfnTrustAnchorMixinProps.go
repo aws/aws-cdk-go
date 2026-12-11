@@ -15,7 +15,7 @@ import (
 //   	CrlDpRevocationEnabled: jsii.Boolean(false),
 //   	Enabled: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	NotificationSettings: []interface{}{
+//   	NotificationSettings: &[]interface{}{
 //   		&NotificationSettingProperty{
 //   			Channel: jsii.String("channel"),
 //   			Enabled: jsii.Boolean(false),
@@ -30,7 +30,7 @@ import (
 //   		},
 //   		SourceType: jsii.String("sourceType"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

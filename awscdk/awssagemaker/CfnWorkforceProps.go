@@ -37,21 +37,21 @@ import (
 //   		Scope: jsii.String("scope"),
 //   	},
 //   	SourceIpConfig: &SourceIpConfigProperty{
-//   		Cidrs: []*string{
+//   		Cidrs: &[]*string{
 //   			jsii.String("cidrs"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	WorkforceVpcConfig: &WorkforceVpcConfigRequestProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

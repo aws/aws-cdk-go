@@ -5,7 +5,6 @@ package awsconfig
 //
 // Example:
 //   // https://docs.aws.amazon.com/config/latest/developerguide/access-keys-rotated.html
-//   // https://docs.aws.amazon.com/config/latest/developerguide/access-keys-rotated.html
 //   config.NewManagedRule(this, jsii.String("AccessKeysRotated"), &ManagedRuleProps{
 //   	Identifier: config.ManagedRuleIdentifiers_ACCESS_KEYS_ROTATED(),
 //   	InputParameters: map[string]interface{}{

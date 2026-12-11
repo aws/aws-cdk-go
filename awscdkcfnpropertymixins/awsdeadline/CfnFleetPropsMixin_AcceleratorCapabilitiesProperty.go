@@ -20,7 +20,7 @@ package awsdeadline
 //   		Max: jsii.Number(123),
 //   		Min: jsii.Number(123),
 //   	},
-//   	Selections: []interface{}{
+//   	Selections: &[]interface{}{
 //   		&AcceleratorSelectionProperty{
 //   			Name: jsii.String("name"),
 //   			Runtime: jsii.String("runtime"),

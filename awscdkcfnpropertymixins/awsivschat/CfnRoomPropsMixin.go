@@ -23,7 +23,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnRoomPropsMixin := awscdkcfnpropertymixins.Aws_ivschat.NewCfnRoomPropsMixin(&CfnRoomMixinProps{
-//   	LoggingConfigurationIdentifiers: []interface{}{
+//   	LoggingConfigurationIdentifiers: &[]interface{}{
 //   		jsii.String("loggingConfigurationIdentifiers"),
 //   	},
 //   	MaximumMessageLength: jsii.Number(123),
@@ -33,7 +33,7 @@ import (
 //   		Uri: jsii.String("uri"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

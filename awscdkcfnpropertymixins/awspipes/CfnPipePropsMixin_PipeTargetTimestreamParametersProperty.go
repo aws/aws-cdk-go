@@ -9,7 +9,7 @@ package awspipes
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   pipeTargetTimestreamParametersProperty := &PipeTargetTimestreamParametersProperty{
-//   	DimensionMappings: []interface{}{
+//   	DimensionMappings: &[]interface{}{
 //   		&DimensionMappingProperty{
 //   			DimensionName: jsii.String("dimensionName"),
 //   			DimensionValue: jsii.String("dimensionValue"),
@@ -17,9 +17,9 @@ package awspipes
 //   		},
 //   	},
 //   	EpochTimeUnit: jsii.String("epochTimeUnit"),
-//   	MultiMeasureMappings: []interface{}{
+//   	MultiMeasureMappings: &[]interface{}{
 //   		&MultiMeasureMappingProperty{
-//   			MultiMeasureAttributeMappings: []interface{}{
+//   			MultiMeasureAttributeMappings: &[]interface{}{
 //   				&MultiMeasureAttributeMappingProperty{
 //   					MeasureValue: jsii.String("measureValue"),
 //   					MeasureValueType: jsii.String("measureValueType"),
@@ -29,7 +29,7 @@ package awspipes
 //   			MultiMeasureName: jsii.String("multiMeasureName"),
 //   		},
 //   	},
-//   	SingleMeasureMappings: []interface{}{
+//   	SingleMeasureMappings: &[]interface{}{
 //   		&SingleMeasureMappingProperty{
 //   			MeasureName: jsii.String("measureName"),
 //   			MeasureValue: jsii.String("measureValue"),

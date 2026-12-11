@@ -9,13 +9,13 @@ package awsconfig
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   accountAggregationSourceProperty := &AccountAggregationSourceProperty{
-//   	AccountIds: []*string{
+//   	AccountIds: &[]*string{
 //   		jsii.String("accountIds"),
 //   	},
 //
 //   	// the properties below are optional
 //   	AllAwsRegions: jsii.Boolean(false),
-//   	AwsRegions: []*string{
+//   	AwsRegions: &[]*string{
 //   		jsii.String("awsRegions"),
 //   	},
 //   }

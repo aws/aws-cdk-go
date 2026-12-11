@@ -9,7 +9,7 @@ package awslookoutmetrics
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   metricSetProperty := &MetricSetProperty{
-//   	MetricList: []interface{}{
+//   	MetricList: &[]interface{}{
 //   		&MetricProperty{
 //   			AggregationFunction: jsii.String("aggregationFunction"),
 //   			MetricName: jsii.String("metricName"),
@@ -36,10 +36,10 @@ package awslookoutmetrics
 //   			SecretManagerArn: jsii.String("secretManagerArn"),
 //   			TableName: jsii.String("tableName"),
 //   			VpcConfiguration: &VpcConfigurationProperty{
-//   				SecurityGroupIdList: []*string{
+//   				SecurityGroupIdList: &[]*string{
 //   					jsii.String("securityGroupIdList"),
 //   				},
-//   				SubnetIdList: []*string{
+//   				SubnetIdList: &[]*string{
 //   					jsii.String("subnetIdList"),
 //   				},
 //   			},
@@ -53,10 +53,10 @@ package awslookoutmetrics
 //   			SecretManagerArn: jsii.String("secretManagerArn"),
 //   			TableName: jsii.String("tableName"),
 //   			VpcConfiguration: &VpcConfigurationProperty{
-//   				SecurityGroupIdList: []*string{
+//   				SecurityGroupIdList: &[]*string{
 //   					jsii.String("securityGroupIdList"),
 //   				},
-//   				SubnetIdList: []*string{
+//   				SubnetIdList: &[]*string{
 //   					jsii.String("subnetIdList"),
 //   				},
 //   			},
@@ -68,7 +68,7 @@ package awslookoutmetrics
 //   					ContainsHeader: jsii.Boolean(false),
 //   					Delimiter: jsii.String("delimiter"),
 //   					FileCompression: jsii.String("fileCompression"),
-//   					HeaderList: []*string{
+//   					HeaderList: &[]*string{
 //   						jsii.String("headerList"),
 //   					},
 //   					QuoteSymbol: jsii.String("quoteSymbol"),
@@ -81,17 +81,17 @@ package awslookoutmetrics
 //   			RoleArn: jsii.String("roleArn"),
 //
 //   			// the properties below are optional
-//   			HistoricalDataPathList: []*string{
+//   			HistoricalDataPathList: &[]*string{
 //   				jsii.String("historicalDataPathList"),
 //   			},
-//   			TemplatedPathList: []*string{
+//   			TemplatedPathList: &[]*string{
 //   				jsii.String("templatedPathList"),
 //   			},
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	DimensionList: []*string{
+//   	DimensionList: &[]*string{
 //   		jsii.String("dimensionList"),
 //   	},
 //   	MetricSetDescription: jsii.String("metricSetDescription"),

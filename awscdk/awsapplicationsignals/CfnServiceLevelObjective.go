@@ -60,13 +60,13 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	BurnRateConfigurations: []interface{}{
+//   	BurnRateConfigurations: &[]interface{}{
 //   		&BurnRateConfigurationProperty{
 //   			LookBackWindowMinutes: jsii.Number(123),
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	ExclusionWindows: []interface{}{
+//   	ExclusionWindows: &[]interface{}{
 //   		&ExclusionWindowProperty{
 //   			Window: &WindowProperty{
 //   				Duration: jsii.Number(123),
@@ -107,7 +107,7 @@ import (
 //   				},
 //
 //   				// the properties below are optional
-//   				CompositeSliComponents: []interface{}{
+//   				CompositeSliComponents: &[]interface{}{
 //   					&CompositeSliComponentProperty{
 //   						OperationName: jsii.String("operationName"),
 //   					},
@@ -135,7 +135,7 @@ import (
 //   			},
 //   			MetricType: jsii.String("metricType"),
 //   			MonitoredRequestCountMetric: &MonitoredRequestCountMetricProperty{
-//   				BadCountMetric: []interface{}{
+//   				BadCountMetric: &[]interface{}{
 //   					&MetricDataQueryProperty{
 //   						Id: jsii.String("id"),
 //
@@ -144,7 +144,7 @@ import (
 //   						Expression: jsii.String("expression"),
 //   						MetricStat: &MetricStatProperty{
 //   							Metric: &MetricProperty{
-//   								Dimensions: []interface{}{
+//   								Dimensions: &[]interface{}{
 //   									&DimensionProperty{
 //   										Name: jsii.String("name"),
 //   										Value: jsii.String("value"),
@@ -162,7 +162,7 @@ import (
 //   						ReturnData: jsii.Boolean(false),
 //   					},
 //   				},
-//   				GoodCountMetric: []interface{}{
+//   				GoodCountMetric: &[]interface{}{
 //   					&MetricDataQueryProperty{
 //   						Id: jsii.String("id"),
 //
@@ -171,7 +171,7 @@ import (
 //   						Expression: jsii.String("expression"),
 //   						MetricStat: &MetricStatProperty{
 //   							Metric: &MetricProperty{
-//   								Dimensions: []interface{}{
+//   								Dimensions: &[]interface{}{
 //   									&DimensionProperty{
 //   										Name: jsii.String("name"),
 //   										Value: jsii.String("value"),
@@ -191,7 +191,7 @@ import (
 //   				},
 //   			},
 //   			OperationName: jsii.String("operationName"),
-//   			TotalRequestCountMetric: []interface{}{
+//   			TotalRequestCountMetric: &[]interface{}{
 //   				&MetricDataQueryProperty{
 //   					Id: jsii.String("id"),
 //
@@ -200,7 +200,7 @@ import (
 //   					Expression: jsii.String("expression"),
 //   					MetricStat: &MetricStatProperty{
 //   						Metric: &MetricProperty{
-//   							Dimensions: []interface{}{
+//   							Dimensions: &[]interface{}{
 //   								&DimensionProperty{
 //   									Name: jsii.String("name"),
 //   									Value: jsii.String("value"),
@@ -237,7 +237,7 @@ import (
 //   				},
 //
 //   				// the properties below are optional
-//   				CompositeSliComponents: []interface{}{
+//   				CompositeSliComponents: &[]interface{}{
 //   					&CompositeSliComponentProperty{
 //   						OperationName: jsii.String("operationName"),
 //   					},
@@ -252,7 +252,7 @@ import (
 //   			KeyAttributes: map[string]*string{
 //   				"keyAttributesKey": jsii.String("keyAttributes"),
 //   			},
-//   			MetricDataQueries: []interface{}{
+//   			MetricDataQueries: &[]interface{}{
 //   				&MetricDataQueryProperty{
 //   					Id: jsii.String("id"),
 //
@@ -261,7 +261,7 @@ import (
 //   					Expression: jsii.String("expression"),
 //   					MetricStat: &MetricStatProperty{
 //   						Metric: &MetricProperty{
-//   							Dimensions: []interface{}{
+//   							Dimensions: &[]interface{}{
 //   								&DimensionProperty{
 //   									Name: jsii.String("name"),
 //   									Value: jsii.String("value"),
@@ -296,7 +296,7 @@ import (
 //   			Statistic: jsii.String("statistic"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -13,7 +13,7 @@ package awss3files
 //   	FileSystemId: jsii.String("fileSystemId"),
 //   	PosixUser: &PosixUserProperty{
 //   		Gid: jsii.String("gid"),
-//   		SecondaryGids: []*string{
+//   		SecondaryGids: &[]*string{
 //   			jsii.String("secondaryGids"),
 //   		},
 //   		Uid: jsii.String("uid"),
@@ -26,7 +26,7 @@ package awss3files
 //   		},
 //   		Path: jsii.String("path"),
 //   	},
-//   	Tags: []AccessPointTagProperty{
+//   	Tags: &[]AccessPointTagProperty{
 //   		&AccessPointTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

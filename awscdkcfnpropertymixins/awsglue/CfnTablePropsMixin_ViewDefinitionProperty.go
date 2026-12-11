@@ -11,7 +11,7 @@ package awsglue
 //   viewDefinitionProperty := &ViewDefinitionProperty{
 //   	Definer: jsii.String("definer"),
 //   	IsProtected: jsii.Boolean(false),
-//   	Representations: []interface{}{
+//   	Representations: &[]interface{}{
 //   		&ViewRepresentationProperty{
 //   			Dialect: jsii.String("dialect"),
 //   			DialectVersion: jsii.String("dialectVersion"),
@@ -20,7 +20,7 @@ package awsglue
 //   			ViewOriginalText: jsii.String("viewOriginalText"),
 //   		},
 //   	},
-//   	SubObjects: []*string{
+//   	SubObjects: &[]*string{
 //   		jsii.String("subObjects"),
 //   	},
 //   }

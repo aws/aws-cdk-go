@@ -25,11 +25,11 @@ package awsbedrock
 //   	Description: jsii.String("description"),
 //   	Parameters: map[string]interface{}{
 //   		"parametersKey": &ParameterDetailProperty{
-//   			"type": jsii.String("type"),
+//   			Type: jsii.String("type"),
 //
 //   			// the properties below are optional
-//   			"description": jsii.String("description"),
-//   			"required": jsii.Boolean(false),
+//   			Description: jsii.String("description"),
+//   			Required: jsii.Boolean(false),
 //   		},
 //   	},
 //   	RequireConfirmation: jsii.String("requireConfirmation"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CustomDataIdentifier.
-// Experimental.
 type ICustomDataIdentifierRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CustomDataIdentifier resource.
-	// Experimental.
 	CustomDataIdentifierRef() *CustomDataIdentifierReference
 }
 

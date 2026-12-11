@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ModelExplainabilityJobDefinition.
-// Experimental.
 type IModelExplainabilityJobDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ModelExplainabilityJobDefinition resource.
-	// Experimental.
 	ModelExplainabilityJobDefinitionRef() *ModelExplainabilityJobDefinitionReference
 }
 

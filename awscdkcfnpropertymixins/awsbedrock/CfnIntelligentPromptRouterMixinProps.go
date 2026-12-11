@@ -16,7 +16,7 @@ import (
 //   	FallbackModel: &PromptRouterTargetModelProperty{
 //   		ModelArn: jsii.String("modelArn"),
 //   	},
-//   	Models: []interface{}{
+//   	Models: &[]interface{}{
 //   		&PromptRouterTargetModelProperty{
 //   			ModelArn: jsii.String("modelArn"),
 //   		},
@@ -25,7 +25,7 @@ import (
 //   	RoutingCriteria: &RoutingCriteriaProperty{
 //   		ResponseQualityDifference: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

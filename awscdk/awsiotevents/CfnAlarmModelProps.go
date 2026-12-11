@@ -31,7 +31,7 @@ import (
 //   		},
 //   	},
 //   	AlarmEventActions: &AlarmEventActionsProperty{
-//   		AlarmActions: []interface{}{
+//   		AlarmActions: &[]interface{}{
 //   			&AlarmActionProperty{
 //   				DynamoDb: &DynamoDBProperty{
 //   					HashKeyField: jsii.String("hashKeyField"),
@@ -145,7 +145,7 @@ import (
 //   	AlarmModelName: jsii.String("alarmModelName"),
 //   	Key: jsii.String("key"),
 //   	Severity: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

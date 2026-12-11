@@ -24,10 +24,10 @@ import (
 //   	ScheduledQueryRoleArn: jsii.String("scheduledQueryRoleArn"),
 //
 //   	// the properties below are optional
-//   	LogGroupIdentifiers: []*string{
+//   	LogGroupIdentifiers: &[]*string{
 //   		jsii.String("logGroupIdentifiers"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

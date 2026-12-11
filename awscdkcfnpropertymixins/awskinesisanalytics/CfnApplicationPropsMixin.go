@@ -26,7 +26,7 @@ import (
 //   	ApplicationCode: jsii.String("applicationCode"),
 //   	ApplicationDescription: jsii.String("applicationDescription"),
 //   	ApplicationName: jsii.String("applicationName"),
-//   	Inputs: []interface{}{
+//   	Inputs: &[]interface{}{
 //   		&InputProperty{
 //   			InputParallelism: &InputParallelismProperty{
 //   				Count: jsii.Number(123),
@@ -38,7 +38,7 @@ import (
 //   				},
 //   			},
 //   			InputSchema: &InputSchemaProperty{
-//   				RecordColumns: []interface{}{
+//   				RecordColumns: &[]interface{}{
 //   					&RecordColumnProperty{
 //   						Mapping: jsii.String("mapping"),
 //   						Name: jsii.String("name"),

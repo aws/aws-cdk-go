@@ -16,7 +16,7 @@ import (
 //   	ConnectionFunctionCode: jsii.String("connectionFunctionCode"),
 //   	ConnectionFunctionConfig: &ConnectionFunctionConfigProperty{
 //   		Comment: jsii.String("comment"),
-//   		KeyValueStoreAssociations: []interface{}{
+//   		KeyValueStoreAssociations: &[]interface{}{
 //   			&KeyValueStoreAssociationProperty{
 //   				KeyValueStoreArn: jsii.String("keyValueStoreArn"),
 //   			},
@@ -24,7 +24,7 @@ import (
 //   		Runtime: jsii.String("runtime"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

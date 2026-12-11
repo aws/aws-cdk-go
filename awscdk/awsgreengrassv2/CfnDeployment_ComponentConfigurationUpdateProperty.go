@@ -12,7 +12,7 @@ package awsgreengrassv2
 //
 //   componentConfigurationUpdateProperty := &ComponentConfigurationUpdateProperty{
 //   	Merge: jsii.String("merge"),
-//   	Reset: []*string{
+//   	Reset: &[]*string{
 //   		jsii.String("reset"),
 //   	},
 //   }

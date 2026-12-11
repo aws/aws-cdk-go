@@ -20,20 +20,20 @@ package awscloudfront
 //   	Comment: jsii.String("comment"),
 //   	CookiesConfig: &CookiesConfigProperty{
 //   		CookieBehavior: jsii.String("cookieBehavior"),
-//   		Cookies: []*string{
+//   		Cookies: &[]*string{
 //   			jsii.String("cookies"),
 //   		},
 //   	},
 //   	HeadersConfig: &HeadersConfigProperty{
 //   		HeaderBehavior: jsii.String("headerBehavior"),
-//   		Headers: []*string{
+//   		Headers: &[]*string{
 //   			jsii.String("headers"),
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
 //   	QueryStringsConfig: &QueryStringsConfigProperty{
 //   		QueryStringBehavior: jsii.String("queryStringBehavior"),
-//   		QueryStrings: []*string{
+//   		QueryStrings: &[]*string{
 //   			jsii.String("queryStrings"),
 //   		},
 //   	},

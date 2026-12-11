@@ -15,7 +15,7 @@ import (
 //   	Description: jsii.String("description"),
 //   	Id: jsii.String("id"),
 //   	SignalCatalogArn: jsii.String("signalCatalogArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

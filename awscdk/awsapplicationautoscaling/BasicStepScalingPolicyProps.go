@@ -12,7 +12,7 @@ import (
 //
 //   capacity.scaleOnMetric(jsii.String("ScaleToCPU"), &BasicStepScalingPolicyProps{
 //   	Metric: cpuUtilization,
-//   	ScalingSteps: []ScalingInterval{
+//   	ScalingSteps: &[]ScalingInterval{
 //   		&ScalingInterval{
 //   			Upper: jsii.Number(10),
 //   			Change: -jsii.Number(1),

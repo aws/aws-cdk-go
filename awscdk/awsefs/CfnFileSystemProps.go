@@ -21,14 +21,14 @@ package awsefs
 //   	FileSystemProtection: &FileSystemProtectionProperty{
 //   		ReplicationOverwriteProtection: jsii.String("replicationOverwriteProtection"),
 //   	},
-//   	FileSystemTags: []ElasticFileSystemTagProperty{
+//   	FileSystemTags: &[]ElasticFileSystemTagProperty{
 //   		&ElasticFileSystemTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LifecyclePolicies: []interface{}{
+//   	LifecyclePolicies: &[]interface{}{
 //   		&LifecyclePolicyProperty{
 //   			TransitionToArchive: jsii.String("transitionToArchive"),
 //   			TransitionToIa: jsii.String("transitionToIa"),
@@ -38,7 +38,7 @@ package awsefs
 //   	PerformanceMode: jsii.String("performanceMode"),
 //   	ProvisionedThroughputInMibps: jsii.Number(123),
 //   	ReplicationConfiguration: &ReplicationConfigurationProperty{
-//   		Destinations: []interface{}{
+//   		Destinations: &[]interface{}{
 //   			&ReplicationDestinationProperty{
 //   				AvailabilityZoneName: jsii.String("availabilityZoneName"),
 //   				FileSystemId: jsii.String("fileSystemId"),

@@ -9,6 +9,17 @@ package awsnetworksecuritymanager
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   policyConfigurationProperty := &PolicyConfigurationProperty{
+//   	IgwFirewallConfig: &IgwFirewallConfigProperty{
+//   		DefaultSubnetConnectivity: jsii.String("defaultSubnetConnectivity"),
+//   		SubnetConnectivityOverrides: &[]interface{}{
+//   			&SubnetConnectivityOverrideProperty{
+//   				ConnectivityType: jsii.String("connectivityType"),
+//   				Scopes: &[]*string{
+//   					jsii.String("scopes"),
+//   				},
+//   			},
+//   		},
+//   	},
 //   	RemediationEnabled: jsii.Boolean(false),
 //   	ResourcesCleanUp: jsii.Boolean(false),
 //   	WafConfig: &WafConfigProperty{
@@ -20,6 +31,12 @@ package awsnetworksecuritymanager
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networksecuritymanager-policy-policyconfiguration.html
 //
 type CfnPolicyPropsMixin_PolicyConfigurationProperty struct {
+	// Internet gateway firewall policy settings.
+	//
+	// Populated only for IGW_FIREWALL firewall type policies.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networksecuritymanager-policy-policyconfiguration.html#cfn-networksecuritymanager-policy-policyconfiguration-igwfirewallconfig
+	//
+	IgwFirewallConfig interface{} `field:"optional" json:"igwFirewallConfig" yaml:"igwFirewallConfig"`
 	// Controls automatic remediation of non-compliant resources.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-networksecuritymanager-policy-policyconfiguration.html#cfn-networksecuritymanager-policy-policyconfiguration-remediationenabled
 	//

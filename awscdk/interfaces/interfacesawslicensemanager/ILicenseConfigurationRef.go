@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LicenseConfiguration.
-// Experimental.
 type ILicenseConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LicenseConfiguration resource.
-	// Experimental.
 	LicenseConfigurationRef() *LicenseConfigurationReference
 }
 

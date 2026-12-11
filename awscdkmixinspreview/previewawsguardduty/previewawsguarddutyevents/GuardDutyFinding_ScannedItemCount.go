@@ -9,13 +9,13 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   scannedItemCount := &ScannedItemCount{
-//   	Files: []*string{
+//   	Files: &[]*string{
 //   		jsii.String("files"),
 //   	},
-//   	TotalGb: []*string{
+//   	TotalGb: &[]*string{
 //   		jsii.String("totalGb"),
 //   	},
-//   	Volumes: []*string{
+//   	Volumes: &[]*string{
 //   		jsii.String("volumes"),
 //   	},
 //   }

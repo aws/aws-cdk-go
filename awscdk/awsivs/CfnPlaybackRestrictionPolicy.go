@@ -21,15 +21,15 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnPlaybackRestrictionPolicy := awscdk.Aws_ivs.NewCfnPlaybackRestrictionPolicy(this, jsii.String("MyCfnPlaybackRestrictionPolicy"), &CfnPlaybackRestrictionPolicyProps{
-//   	AllowedCountries: []*string{
+//   	AllowedCountries: &[]*string{
 //   		jsii.String("allowedCountries"),
 //   	},
-//   	AllowedOrigins: []*string{
+//   	AllowedOrigins: &[]*string{
 //   		jsii.String("allowedOrigins"),
 //   	},
 //   	EnableStrictOriginEnforcement: jsii.Boolean(false),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,37 +9,37 @@ package awsbcm
 //   var costAndUsageExpressionProperty_ CostAndUsageExpressionProperty
 //
 //   costAndUsageExpressionProperty := &CostAndUsageExpressionProperty{
-//   	And: []interface{}{
+//   	And: &[]interface{}{
 //   		costAndUsageExpressionProperty_,
 //   	},
 //   	CostCategories: &CostCategoryValuesProperty{
 //   		Key: jsii.String("key"),
-//   		MatchOptions: []*string{
+//   		MatchOptions: &[]*string{
 //   			jsii.String("matchOptions"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	Dimensions: &DimensionValuesProperty{
 //   		Key: jsii.String("key"),
-//   		MatchOptions: []*string{
+//   		MatchOptions: &[]*string{
 //   			jsii.String("matchOptions"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	Not: costAndUsageExpressionProperty_,
-//   	Or: []interface{}{
+//   	Or: &[]interface{}{
 //   		costAndUsageExpressionProperty_,
 //   	},
 //   	Tags: &TagValuesProperty{
 //   		Key: jsii.String("key"),
-//   		MatchOptions: []*string{
+//   		MatchOptions: &[]*string{
 //   			jsii.String("matchOptions"),
 //   		},
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},

@@ -34,7 +34,7 @@ import (
 //   		SourceType: jsii.String("sourceType"),
 //   		SourceUri: jsii.String("sourceUri"),
 //   	},
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

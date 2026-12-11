@@ -9,10 +9,10 @@ package awsappstream
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   urlRedirectionConfigProperty := &UrlRedirectionConfigProperty{
-//   	AllowedUrls: []*string{
+//   	AllowedUrls: &[]*string{
 //   		jsii.String("allowedUrls"),
 //   	},
-//   	DeniedUrls: []*string{
+//   	DeniedUrls: &[]*string{
 //   		jsii.String("deniedUrls"),
 //   	},
 //   	Enabled: jsii.Boolean(false),

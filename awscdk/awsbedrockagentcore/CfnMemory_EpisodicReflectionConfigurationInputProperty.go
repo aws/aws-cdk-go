@@ -8,7 +8,7 @@ package awsbedrockagentcore
 //
 //   episodicReflectionConfigurationInputProperty := &EpisodicReflectionConfigurationInputProperty{
 //   	MemoryRecordSchema: &MemoryRecordSchemaProperty{
-//   		MetadataSchema: []interface{}{
+//   		MetadataSchema: &[]interface{}{
 //   			&MetadataSchemaEntryProperty{
 //   				Key: jsii.String("key"),
 //
@@ -25,13 +25,13 @@ package awsbedrockagentcore
 //   								MinValue: jsii.Number(123),
 //   							},
 //   							StringListValidation: &StringListValidationProperty{
-//   								AllowedValues: []*string{
+//   								AllowedValues: &[]*string{
 //   									jsii.String("allowedValues"),
 //   								},
 //   								MaxItems: jsii.Number(123),
 //   							},
 //   							StringValidation: &StringValidationProperty{
-//   								AllowedValues: []*string{
+//   								AllowedValues: &[]*string{
 //   									jsii.String("allowedValues"),
 //   								},
 //   							},
@@ -43,10 +43,10 @@ package awsbedrockagentcore
 //   			},
 //   		},
 //   	},
-//   	Namespaces: []*string{
+//   	Namespaces: &[]*string{
 //   		jsii.String("namespaces"),
 //   	},
-//   	NamespaceTemplates: []*string{
+//   	NamespaceTemplates: &[]*string{
 //   		jsii.String("namespaceTemplates"),
 //   	},
 //   }

@@ -17,7 +17,8 @@ import (
 //   	// the properties below are optional
 //   	ScopeConfiguration: jsii.String("scopeConfiguration"),
 //   	ScopeDescription: jsii.String("scopeDescription"),
-//   	Tags: []CfnTag{
+//   	SpecializedScopeType: jsii.String("specializedScopeType"),
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -40,6 +41,12 @@ type CfnScopeProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networksecuritymanager-scope.html#cfn-networksecuritymanager-scope-scopedescription
 	//
 	ScopeDescription *string `field:"optional" json:"scopeDescription" yaml:"scopeDescription"`
+	// Marks the scope as built for one specific use.
+	//
+	// Omit for a standard scope. A specialized scope cannot be associated with a deployment. Cannot be changed after creation.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networksecuritymanager-scope.html#cfn-networksecuritymanager-scope-specializedscopetype
+	//
+	SpecializedScopeType *string `field:"optional" json:"specializedScopeType" yaml:"specializedScopeType"`
 	// The tags associated with the scope.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networksecuritymanager-scope.html#cfn-networksecuritymanager-scope-tags
 	//

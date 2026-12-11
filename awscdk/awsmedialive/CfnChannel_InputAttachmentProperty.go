@@ -13,7 +13,7 @@ package awsmedialive
 //   inputAttachmentProperty := &InputAttachmentProperty{
 //   	AutomaticInputFailoverSettings: &AutomaticInputFailoverSettingsProperty{
 //   		ErrorClearTimeMsec: jsii.Number(123),
-//   		FailoverConditions: []interface{}{
+//   		FailoverConditions: &[]interface{}{
 //   			&FailoverConditionProperty{
 //   				FailoverConditionSettings: &FailoverConditionSettingsProperty{
 //   					AudioSilenceSettings: &AudioSilenceFailoverSettingsProperty{
@@ -36,7 +36,7 @@ package awsmedialive
 //   	InputAttachmentName: jsii.String("inputAttachmentName"),
 //   	InputId: jsii.String("inputId"),
 //   	InputSettings: &InputSettingsProperty{
-//   		AudioSelectors: []interface{}{
+//   		AudioSelectors: &[]interface{}{
 //   			&AudioSelectorProperty{
 //   				Name: jsii.String("name"),
 //   				SelectorSettings: &AudioSelectorSettingsProperty{
@@ -50,7 +50,7 @@ package awsmedialive
 //   					},
 //   					AudioPidSelection: &AudioPidSelectionProperty{
 //   						Pid: jsii.Number(123),
-//   						Pids: []interface{}{
+//   						Pids: &[]interface{}{
 //   							&AudioPidProperty{
 //   								DolbyEDecode: &AudioDolbyEDecodeProperty{
 //   									ProgramSelection: jsii.String("programSelection"),
@@ -67,9 +67,9 @@ package awsmedialive
 //   									Channels: jsii.Number(123),
 //   									GainDb: jsii.Number(123),
 //   									RemixSettings: &RemixSettingsProperty{
-//   										ChannelMappings: []interface{}{
+//   										ChannelMappings: &[]interface{}{
 //   											&AudioChannelMappingProperty{
-//   												InputChannelLevels: []interface{}{
+//   												InputChannelLevels: &[]interface{}{
 //   													&InputChannelLevelProperty{
 //   														Gain: jsii.Number(123),
 //   														InputChannel: jsii.Number(123),
@@ -89,7 +89,7 @@ package awsmedialive
 //   						DolbyEDecode: &AudioDolbyEDecodeProperty{
 //   							ProgramSelection: jsii.String("programSelection"),
 //   						},
-//   						Tracks: []interface{}{
+//   						Tracks: &[]interface{}{
 //   							&AudioTrackProperty{
 //   								PremixSettings: &AudioPreMixerSettingsProperty{
 //   									AudioNormalizationSettings: &AudioNormalizationSettingsProperty{
@@ -102,9 +102,9 @@ package awsmedialive
 //   									Channels: jsii.Number(123),
 //   									GainDb: jsii.Number(123),
 //   									RemixSettings: &RemixSettingsProperty{
-//   										ChannelMappings: []interface{}{
+//   										ChannelMappings: &[]interface{}{
 //   											&AudioChannelMappingProperty{
-//   												InputChannelLevels: []interface{}{
+//   												InputChannelLevels: &[]interface{}{
 //   													&InputChannelLevelProperty{
 //   														Gain: jsii.Number(123),
 //   														InputChannel: jsii.Number(123),
@@ -124,7 +124,7 @@ package awsmedialive
 //   				},
 //   			},
 //   		},
-//   		CaptionSelectors: []interface{}{
+//   		CaptionSelectors: &[]interface{}{
 //   			&CaptionSelectorProperty{
 //   				LanguageCode: jsii.String("languageCode"),
 //   				Name: jsii.String("name"),
@@ -207,7 +207,7 @@ package awsmedialive
 //   			},
 //   		},
 //   	},
-//   	LogicalInterfaceNames: []*string{
+//   	LogicalInterfaceNames: &[]*string{
 //   		jsii.String("logicalInterfaceNames"),
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Extension.
-// Experimental.
 type IExtensionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Extension resource.
-	// Experimental.
 	ExtensionRef() *ExtensionReference
 }
 

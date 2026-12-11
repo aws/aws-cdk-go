@@ -34,7 +34,7 @@ import (
 //
 //   eks.NewFargateProfile(this, jsii.String("MyProfile"), &FargateProfileProps{
 //   	Cluster: Cluster,
-//   	Selectors: []Selector{
+//   	Selectors: &[]Selector{
 //   		&Selector{
 //   			Namespace: jsii.String("default"),
 //   		},

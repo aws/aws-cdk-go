@@ -10,7 +10,7 @@ package awslightsail
 //
 //   hardwareProperty := &HardwareProperty{
 //   	CpuCount: jsii.Number(123),
-//   	Disks: []interface{}{
+//   	Disks: &[]interface{}{
 //   		&DiskProperty{
 //   			AttachedTo: jsii.String("attachedTo"),
 //   			AttachmentState: jsii.String("attachmentState"),

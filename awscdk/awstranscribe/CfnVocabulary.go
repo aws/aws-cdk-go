@@ -24,10 +24,10 @@ import (
 //
 //   	// the properties below are optional
 //   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
-//   	Phrases: []*string{
+//   	Phrases: &[]*string{
 //   		jsii.String("phrases"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

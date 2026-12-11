@@ -37,7 +37,7 @@ import (
 //   var vpc Vpc
 //
 //   applicationLoadBalancedServiceBaseProps := &ApplicationLoadBalancedServiceBaseProps{
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -91,7 +91,7 @@ import (
 //   		Image: containerImage,
 //
 //   		// the properties below are optional
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
 //   		ContainerName: jsii.String("containerName"),
@@ -100,7 +100,7 @@ import (
 //   			"dockerLabelsKey": jsii.String("dockerLabels"),
 //   		},
 //   		EnableLogging: jsii.Boolean(false),
-//   		EntryPoint: []*string{
+//   		EntryPoint: &[]*string{
 //   			jsii.String("entryPoint"),
 //   		},
 //   		Environment: map[string]*string{

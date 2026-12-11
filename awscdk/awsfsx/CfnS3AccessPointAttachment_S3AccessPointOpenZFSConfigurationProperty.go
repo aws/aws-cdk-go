@@ -15,7 +15,7 @@ package awsfsx
 //   			Uid: jsii.Number(123),
 //
 //   			// the properties below are optional
-//   			SecondaryGids: []interface{}{
+//   			SecondaryGids: &[]interface{}{
 //   				&FileSystemGIDProperty{
 //   					Gid: jsii.Number(123),
 //   				},

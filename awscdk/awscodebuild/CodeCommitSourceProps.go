@@ -13,13 +13,13 @@ import (
 //
 //
 //   project := codebuild.NewProject(this, jsii.String("MyProject"), &ProjectProps{
-//   	SecondarySources: []ISource{
+//   	SecondarySources: &[]ISource{
 //   		codebuild.Source_CodeCommit(&CodeCommitSourceProps{
 //   			Identifier: jsii.String("source2"),
 //   			Repository: repo,
 //   		}),
 //   	},
-//   	SecondaryArtifacts: []IArtifacts{
+//   	SecondaryArtifacts: &[]IArtifacts{
 //   		codebuild.Artifacts_S3(&S3ArtifactsProps{
 //   			Identifier: jsii.String("artifact2"),
 //   			Bucket: bucket,

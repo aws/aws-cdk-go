@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkspacesPool.
-// Experimental.
 type IWorkspacesPoolRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkspacesPool resource.
-	// Experimental.
 	WorkspacesPoolRef() *WorkspacesPoolReference
 }
 

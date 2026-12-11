@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Node.
-// Experimental.
 type INodeRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Node resource.
-	// Experimental.
 	NodeRef() *NodeReference
 }
 

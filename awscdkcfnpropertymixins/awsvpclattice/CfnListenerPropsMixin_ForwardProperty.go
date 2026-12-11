@@ -11,7 +11,7 @@ package awsvpclattice
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   forwardProperty := &ForwardProperty{
-//   	TargetGroups: []interface{}{
+//   	TargetGroups: &[]interface{}{
 //   		&WeightedTargetGroupProperty{
 //   			TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
 //   			Weight: jsii.Number(123),

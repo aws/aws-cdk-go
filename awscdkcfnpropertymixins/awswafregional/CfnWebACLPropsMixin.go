@@ -34,7 +34,7 @@ import (
 //   	},
 //   	MetricName: jsii.String("metricName"),
 //   	Name: jsii.String("name"),
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&RuleProperty{
 //   			Action: &ActionProperty{
 //   				Type: jsii.String("type"),

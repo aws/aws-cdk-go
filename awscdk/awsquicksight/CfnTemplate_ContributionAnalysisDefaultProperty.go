@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   contributionAnalysisDefaultProperty := &ContributionAnalysisDefaultProperty{
-//   	ContributorDimensions: []interface{}{
+//   	ContributorDimensions: &[]interface{}{
 //   		&ColumnIdentifierProperty{
 //   			ColumnName: jsii.String("columnName"),
 //

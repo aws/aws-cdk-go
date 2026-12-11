@@ -11,7 +11,7 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   namespaceKeyValidationProperty := &NamespaceKeyValidationProperty{
-//   	AllowedValues: []*string{
+//   	AllowedValues: &[]*string{
 //   		jsii.String("allowedValues"),
 //   	},
 //   	RegexPattern: jsii.String("regexPattern"),

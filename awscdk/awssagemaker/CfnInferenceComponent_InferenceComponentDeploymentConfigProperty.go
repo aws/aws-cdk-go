@@ -12,7 +12,7 @@ package awssagemaker
 //
 //   inferenceComponentDeploymentConfigProperty := &InferenceComponentDeploymentConfigProperty{
 //   	AutoRollbackConfiguration: &AutoRollbackConfigurationProperty{
-//   		Alarms: []interface{}{
+//   		Alarms: &[]interface{}{
 //   			&AlarmProperty{
 //   				AlarmName: jsii.String("alarmName"),
 //   			},

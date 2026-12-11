@@ -9,13 +9,13 @@ package previewawsbatchevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   mountPoint := &MountPoint{
-//   	ContainerPath: []*string{
+//   	ContainerPath: &[]*string{
 //   		jsii.String("containerPath"),
 //   	},
-//   	ReadOnly: []*string{
+//   	ReadOnly: &[]*string{
 //   		jsii.String("readOnly"),
 //   	},
-//   	SourceVolume: []*string{
+//   	SourceVolume: &[]*string{
 //   		jsii.String("sourceVolume"),
 //   	},
 //   }

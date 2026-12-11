@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RegistrationAttachment.
-// Experimental.
 type IRegistrationAttachmentRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RegistrationAttachment resource.
-	// Experimental.
 	RegistrationAttachmentRef() *RegistrationAttachmentReference
 }
 

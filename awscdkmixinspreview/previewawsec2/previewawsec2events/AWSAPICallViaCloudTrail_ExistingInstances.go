@@ -9,22 +9,22 @@ package previewawsec2events
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   existingInstances := &ExistingInstances{
-//   	AvailabilityZone: []*string{
+//   	AvailabilityZone: &[]*string{
 //   		jsii.String("availabilityZone"),
 //   	},
-//   	Count: []*string{
+//   	Count: &[]*string{
 //   		jsii.String("count"),
 //   	},
-//   	InstanceType: []*string{
+//   	InstanceType: &[]*string{
 //   		jsii.String("instanceType"),
 //   	},
-//   	MarketOption: []*string{
+//   	MarketOption: &[]*string{
 //   		jsii.String("marketOption"),
 //   	},
-//   	OperatingSystem: []*string{
+//   	OperatingSystem: &[]*string{
 //   		jsii.String("operatingSystem"),
 //   	},
-//   	Tag: []*string{
+//   	Tag: &[]*string{
 //   		jsii.String("tag"),
 //   	},
 //   }

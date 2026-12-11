@@ -12,7 +12,7 @@ package awsautoscalingplans
 //   	Key: jsii.String("key"),
 //
 //   	// the properties below are optional
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

@@ -16,10 +16,10 @@ import (
 //   	ProfileType: jsii.String("profileType"),
 //
 //   	// the properties below are optional
-//   	CertificateIds: []*string{
+//   	CertificateIds: &[]*string{
 //   		jsii.String("certificateIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

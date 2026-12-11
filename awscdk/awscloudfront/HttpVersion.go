@@ -7,7 +7,6 @@ package awscloudfront
 //
 // Example:
 //   // Configure a distribution to use HTTP/2 and HTTP/3
-//   // Configure a distribution to use HTTP/2 and HTTP/3
 //   cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
 //   	DefaultBehavior: &BehaviorOptions{
 //   		Origin: origins.NewHttpOrigin(jsii.String("www.example.com")),

@@ -13,16 +13,16 @@ package awscodepipeline
 //   var configuration interface{}
 //
 //   failureConditionsProperty := &FailureConditionsProperty{
-//   	Conditions: []interface{}{
+//   	Conditions: &[]interface{}{
 //   		&ConditionProperty{
 //   			Result: jsii.String("result"),
-//   			Rules: []interface{}{
+//   			Rules: &[]interface{}{
 //   				&RuleDeclarationProperty{
-//   					Commands: []*string{
+//   					Commands: &[]*string{
 //   						jsii.String("commands"),
 //   					},
 //   					Configuration: configuration,
-//   					InputArtifacts: []interface{}{
+//   					InputArtifacts: &[]interface{}{
 //   						&InputArtifactProperty{
 //   							Name: jsii.String("name"),
 //   						},

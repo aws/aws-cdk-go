@@ -29,7 +29,7 @@ import (
 //   	EnablePerformanceMode: jsii.Boolean(false),
 //   	EnablePullRequestPreview: jsii.Boolean(false),
 //   	EnableSkewProtection: jsii.Boolean(false),
-//   	EnvironmentVariables: []interface{}{
+//   	EnvironmentVariables: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -38,7 +38,7 @@ import (
 //   	Framework: jsii.String("framework"),
 //   	PullRequestEnvironmentName: jsii.String("pullRequestEnvironmentName"),
 //   	Stage: jsii.String("stage"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

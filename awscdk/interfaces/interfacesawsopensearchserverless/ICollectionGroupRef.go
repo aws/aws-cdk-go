@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CollectionGroup.
-// Experimental.
 type ICollectionGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CollectionGroup resource.
-	// Experimental.
 	CollectionGroupRef() *CollectionGroupReference
 }
 

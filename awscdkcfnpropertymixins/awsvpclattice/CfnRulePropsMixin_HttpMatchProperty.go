@@ -9,7 +9,7 @@ package awsvpclattice
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   httpMatchProperty := &HttpMatchProperty{
-//   	HeaderMatches: []interface{}{
+//   	HeaderMatches: &[]interface{}{
 //   		&HeaderMatchProperty{
 //   			CaseSensitive: jsii.Boolean(false),
 //   			Match: &HeaderMatchTypeProperty{

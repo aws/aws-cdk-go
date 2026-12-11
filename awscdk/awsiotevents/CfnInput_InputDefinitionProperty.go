@@ -9,7 +9,7 @@ package awsiotevents
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   inputDefinitionProperty := &InputDefinitionProperty{
-//   	Attributes: []interface{}{
+//   	Attributes: &[]interface{}{
 //   		&AttributeProperty{
 //   			JsonPath: jsii.String("jsonPath"),
 //   		},

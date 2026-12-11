@@ -13,9 +13,9 @@ import (
 //
 //   cfnAssessmentFrameworkMixinProps := &CfnAssessmentFrameworkMixinProps{
 //   	ComplianceType: jsii.String("complianceType"),
-//   	ControlSets: []interface{}{
+//   	ControlSets: &[]interface{}{
 //   		&ControlSetProperty{
-//   			Controls: []interface{}{
+//   			Controls: &[]interface{}{
 //   				&ControlSetControlProperty{
 //   					Id: jsii.String("id"),
 //   				},
@@ -25,7 +25,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

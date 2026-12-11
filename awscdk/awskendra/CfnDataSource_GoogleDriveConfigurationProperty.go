@@ -12,19 +12,19 @@ package awskendra
 //   	SecretArn: jsii.String("secretArn"),
 //
 //   	// the properties below are optional
-//   	ExcludeMimeTypes: []*string{
+//   	ExcludeMimeTypes: &[]*string{
 //   		jsii.String("excludeMimeTypes"),
 //   	},
-//   	ExcludeSharedDrives: []*string{
+//   	ExcludeSharedDrives: &[]*string{
 //   		jsii.String("excludeSharedDrives"),
 //   	},
-//   	ExcludeUserAccounts: []*string{
+//   	ExcludeUserAccounts: &[]*string{
 //   		jsii.String("excludeUserAccounts"),
 //   	},
-//   	ExclusionPatterns: []*string{
+//   	ExclusionPatterns: &[]*string{
 //   		jsii.String("exclusionPatterns"),
 //   	},
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
@@ -33,7 +33,7 @@ package awskendra
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   		},
 //   	},
-//   	InclusionPatterns: []*string{
+//   	InclusionPatterns: &[]*string{
 //   		jsii.String("inclusionPatterns"),
 //   	},
 //   }

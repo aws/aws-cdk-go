@@ -14,7 +14,7 @@ package awsquicksight
 //   			OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
 //   		},
 //   	},
-//   	Elements: []interface{}{
+//   	Elements: &[]interface{}{
 //   		&FreeFormLayoutElementProperty{
 //   			BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
 //   				Color: jsii.String("color"),
@@ -30,7 +30,7 @@ package awsquicksight
 //   			LoadingAnimation: &LoadingAnimationProperty{
 //   				Visibility: jsii.String("visibility"),
 //   			},
-//   			RenderingRules: []interface{}{
+//   			RenderingRules: &[]interface{}{
 //   				&SheetElementRenderingRuleProperty{
 //   					ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
 //   						Visibility: jsii.String("visibility"),
@@ -48,10 +48,10 @@ package awsquicksight
 //   			YAxisLocation: jsii.String("yAxisLocation"),
 //   		},
 //   	},
-//   	Groups: []interface{}{
+//   	Groups: &[]interface{}{
 //   		&SheetLayoutGroupProperty{
 //   			Id: jsii.String("id"),
-//   			Members: []interface{}{
+//   			Members: &[]interface{}{
 //   				&SheetLayoutGroupMemberProperty{
 //   					Id: jsii.String("id"),
 //   					Type: jsii.String("type"),

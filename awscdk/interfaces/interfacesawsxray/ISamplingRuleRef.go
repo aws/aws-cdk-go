@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SamplingRule.
-// Experimental.
 type ISamplingRuleRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SamplingRule resource.
-	// Experimental.
 	SamplingRuleRef() *SamplingRuleReference
 }
 

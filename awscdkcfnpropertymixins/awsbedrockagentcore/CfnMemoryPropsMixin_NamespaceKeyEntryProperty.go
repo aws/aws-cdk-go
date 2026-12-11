@@ -11,7 +11,7 @@ package awsbedrockagentcore
 //   namespaceKeyEntryProperty := &NamespaceKeyEntryProperty{
 //   	Key: jsii.String("key"),
 //   	Validation: &NamespaceKeyValidationProperty{
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		RegexPattern: jsii.String("regexPattern"),

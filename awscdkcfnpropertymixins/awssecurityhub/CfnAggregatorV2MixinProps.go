@@ -9,7 +9,7 @@ package awssecurityhub
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnAggregatorV2MixinProps := &CfnAggregatorV2MixinProps{
-//   	LinkedRegions: []*string{
+//   	LinkedRegions: &[]*string{
 //   		jsii.String("linkedRegions"),
 //   	},
 //   	RegionLinkingMode: jsii.String("regionLinkingMode"),

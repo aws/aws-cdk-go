@@ -19,7 +19,7 @@ package awsapigateway
 //   		ValidateRequestBody: jsii.Boolean(true),
 //   		ValidateRequestParameters: jsii.Boolean(false),
 //   	},
-//   	MethodResponses: []MethodResponse{
+//   	MethodResponses: &[]MethodResponse{
 //   		&MethodResponse{
 //   			// Successful response from the integration
 //   			StatusCode: jsii.String("200"),

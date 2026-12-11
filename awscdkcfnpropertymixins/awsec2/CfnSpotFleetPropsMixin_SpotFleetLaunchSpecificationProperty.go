@@ -11,7 +11,7 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   spotFleetLaunchSpecificationProperty := &SpotFleetLaunchSpecificationProperty{
-//   	BlockDeviceMappings: []interface{}{
+//   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
 //   			Ebs: &EbsBlockDeviceProperty{
@@ -36,20 +36,20 @@ package awsec2
 //   			Max: jsii.Number(123),
 //   			Min: jsii.Number(123),
 //   		},
-//   		AcceleratorManufacturers: []*string{
+//   		AcceleratorManufacturers: &[]*string{
 //   			jsii.String("acceleratorManufacturers"),
 //   		},
-//   		AcceleratorNames: []*string{
+//   		AcceleratorNames: &[]*string{
 //   			jsii.String("acceleratorNames"),
 //   		},
 //   		AcceleratorTotalMemoryMiB: &AcceleratorTotalMemoryMiBRequestProperty{
 //   			Max: jsii.Number(123),
 //   			Min: jsii.Number(123),
 //   		},
-//   		AcceleratorTypes: []*string{
+//   		AcceleratorTypes: &[]*string{
 //   			jsii.String("acceleratorTypes"),
 //   		},
-//   		AllowedInstanceTypes: []*string{
+//   		AllowedInstanceTypes: &[]*string{
 //   			jsii.String("allowedInstanceTypes"),
 //   		},
 //   		BareMetal: jsii.String("bareMetal"),
@@ -59,7 +59,7 @@ package awsec2
 //   		},
 //   		BaselinePerformanceFactors: &BaselinePerformanceFactorsRequestProperty{
 //   			Cpu: &CpuPerformanceFactorRequestProperty{
-//   				References: []interface{}{
+//   				References: &[]interface{}{
 //   					&PerformanceFactorReferenceRequestProperty{
 //   						InstanceFamily: jsii.String("instanceFamily"),
 //   					},
@@ -67,17 +67,17 @@ package awsec2
 //   			},
 //   		},
 //   		BurstablePerformance: jsii.String("burstablePerformance"),
-//   		CpuManufacturers: []*string{
+//   		CpuManufacturers: &[]*string{
 //   			jsii.String("cpuManufacturers"),
 //   		},
-//   		ExcludedInstanceTypes: []*string{
+//   		ExcludedInstanceTypes: &[]*string{
 //   			jsii.String("excludedInstanceTypes"),
 //   		},
-//   		InstanceGenerations: []*string{
+//   		InstanceGenerations: &[]*string{
 //   			jsii.String("instanceGenerations"),
 //   		},
 //   		LocalStorage: jsii.String("localStorage"),
-//   		LocalStorageTypes: []*string{
+//   		LocalStorageTypes: &[]*string{
 //   			jsii.String("localStorageTypes"),
 //   		},
 //   		MaxSpotPriceAsPercentageOfOptimalOnDemandPrice: jsii.Number(123),
@@ -116,23 +116,23 @@ package awsec2
 //   	Monitoring: &SpotFleetMonitoringProperty{
 //   		Enabled: jsii.Boolean(false),
 //   	},
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		&InstanceNetworkInterfaceSpecificationProperty{
 //   			AssociatePublicIpAddress: jsii.Boolean(false),
 //   			DeleteOnTermination: jsii.Boolean(false),
 //   			Description: jsii.String("description"),
 //   			DeviceIndex: jsii.Number(123),
-//   			Groups: []*string{
+//   			Groups: &[]*string{
 //   				jsii.String("groups"),
 //   			},
 //   			Ipv6AddressCount: jsii.Number(123),
-//   			Ipv6Addresses: []interface{}{
+//   			Ipv6Addresses: &[]interface{}{
 //   				&InstanceIpv6AddressProperty{
 //   					Ipv6Address: jsii.String("ipv6Address"),
 //   				},
 //   			},
 //   			NetworkInterfaceId: jsii.String("networkInterfaceId"),
-//   			PrivateIpAddresses: []interface{}{
+//   			PrivateIpAddresses: &[]interface{}{
 //   				&PrivateIpAddressSpecificationProperty{
 //   					Primary: jsii.Boolean(false),
 //   					PrivateIpAddress: jsii.String("privateIpAddress"),
@@ -149,17 +149,17 @@ package awsec2
 //   		Tenancy: jsii.String("tenancy"),
 //   	},
 //   	RamdiskId: jsii.String("ramdiskId"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		&GroupIdentifierProperty{
 //   			GroupId: jsii.String("groupId"),
 //   		},
 //   	},
 //   	SpotPrice: jsii.String("spotPrice"),
 //   	SubnetId: jsii.String("subnetId"),
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&SpotFleetTagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

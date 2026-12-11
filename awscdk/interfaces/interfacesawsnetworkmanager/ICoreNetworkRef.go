@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CoreNetwork.
-// Experimental.
 type ICoreNetworkRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CoreNetwork resource.
-	// Experimental.
 	CoreNetworkRef() *CoreNetworkReference
 }
 

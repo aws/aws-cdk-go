@@ -21,7 +21,7 @@ import (
 //   	EncryptionKey: EncryptionKey,
 //   	// Optional. If not specified, a new role will be created.
 //   	ReplicationRole: ReplicationRole,
-//   	ReplicationRules: []ReplicationRule{
+//   	ReplicationRules: &[]ReplicationRule{
 //   		&ReplicationRule{
 //   			// The destination bucket for the replication rule.
 //   			Destination: destinationBucket1,
@@ -60,7 +60,7 @@ import (
 //   				// The prefix filter for the rule.
 //   				Prefix: jsii.String("prefix"),
 //   				// The tag filter for the rule.
-//   				Tags: []Tag{
+//   				Tags: &[]Tag{
 //   					&Tag{
 //   						Key: jsii.String("tagKey"),
 //   						Value: jsii.String("tagValue"),
@@ -76,7 +76,7 @@ import (
 //   sourceBucket.GrantReplicationPermission(replicationRole, &GrantReplicationPermissionProps{
 //   	// Optional. Specify the KMS key to use for decrypting objects in the source bucket.
 //   	SourceDecryptionKey: encryptionKey,
-//   	Destinations: []GrantReplicationPermissionDestinationProps{
+//   	Destinations: &[]GrantReplicationPermissionDestinationProps{
 //   		&GrantReplicationPermissionDestinationProps{
 //   			Bucket: destinationBucket1,
 //   		},

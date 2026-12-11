@@ -15,11 +15,11 @@ package awsconfig
 //   	InputParameters: jsii.String("inputParameters"),
 //   	LambdaFunctionArn: jsii.String("lambdaFunctionArn"),
 //   	MaximumExecutionFrequency: jsii.String("maximumExecutionFrequency"),
-//   	OrganizationConfigRuleTriggerTypes: []*string{
+//   	OrganizationConfigRuleTriggerTypes: &[]*string{
 //   		jsii.String("organizationConfigRuleTriggerTypes"),
 //   	},
 //   	ResourceIdScope: jsii.String("resourceIdScope"),
-//   	ResourceTypesScope: []*string{
+//   	ResourceTypesScope: &[]*string{
 //   		jsii.String("resourceTypesScope"),
 //   	},
 //   	TagKeyScope: jsii.String("tagKeyScope"),

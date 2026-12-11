@@ -11,11 +11,11 @@ package awslakeformation
 //   var allRowsWildcard interface{}
 //
 //   cfnDataCellsFilterMixinProps := &CfnDataCellsFilterMixinProps{
-//   	ColumnNames: []*string{
+//   	ColumnNames: &[]*string{
 //   		jsii.String("columnNames"),
 //   	},
 //   	ColumnWildcard: &ColumnWildcardProperty{
-//   		ExcludedColumnNames: []*string{
+//   		ExcludedColumnNames: &[]*string{
 //   			jsii.String("excludedColumnNames"),
 //   		},
 //   	},

@@ -9,17 +9,17 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   appMeshProxyConfigurationProps := &AppMeshProxyConfigurationProps{
-//   	AppPorts: []*f64{
+//   	AppPorts: &[]*f64{
 //   		jsii.Number(123),
 //   	},
 //   	ProxyEgressPort: jsii.Number(123),
 //   	ProxyIngressPort: jsii.Number(123),
 //
 //   	// the properties below are optional
-//   	EgressIgnoredIPs: []*string{
+//   	EgressIgnoredIPs: &[]*string{
 //   		jsii.String("egressIgnoredIPs"),
 //   	},
-//   	EgressIgnoredPorts: []*f64{
+//   	EgressIgnoredPorts: &[]*f64{
 //   		jsii.Number(123),
 //   	},
 //   	IgnoredGID: jsii.Number(123),

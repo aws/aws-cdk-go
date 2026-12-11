@@ -27,7 +27,7 @@ import (
 //   	RuleBody: jsii.String("ruleBody"),
 //   	RuleName: jsii.String("ruleName"),
 //   	RuleState: jsii.String("ruleState"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

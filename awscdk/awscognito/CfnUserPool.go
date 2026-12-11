@@ -26,7 +26,7 @@ import (
 //
 //   cfnUserPool := awscdk.Aws_cognito.NewCfnUserPool(this, jsii.String("MyCfnUserPool"), &CfnUserPoolProps{
 //   	AccountRecoverySetting: &AccountRecoverySettingProperty{
-//   		RecoveryMechanisms: []interface{}{
+//   		RecoveryMechanisms: &[]interface{}{
 //   			&RecoveryOptionProperty{
 //   				Name: jsii.String("name"),
 //   				Priority: jsii.Number(123),
@@ -42,11 +42,24 @@ import (
 //   		},
 //   		UnusedAccountValidityDays: jsii.Number(123),
 //   	},
-//   	AliasAttributes: []*string{
+//   	AliasAttributes: &[]*string{
 //   		jsii.String("aliasAttributes"),
 //   	},
-//   	AutoVerifiedAttributes: []*string{
+//   	AutoVerifiedAttributes: &[]*string{
 //   		jsii.String("autoVerifiedAttributes"),
+//   	},
+//   	DcrConfiguration: &DcrConfigurationProperty{
+//   		AllowedScopes: &[]*string{
+//   			jsii.String("allowedScopes"),
+//   		},
+//   		AuthenticatedGrantTypes: &[]*string{
+//   			jsii.String("authenticatedGrantTypes"),
+//   		},
+//   		EnableStatus: jsii.String("enableStatus"),
+//   		OpenDcrEnabled: jsii.Boolean(false),
+//   		OpenDcrGrantTypes: &[]*string{
+//   			jsii.String("openDcrGrantTypes"),
+//   		},
 //   	},
 //   	DeletionProtection: jsii.String("deletionProtection"),
 //   	DeviceConfiguration: &DeviceConfigurationProperty{
@@ -64,7 +77,7 @@ import (
 //   	},
 //   	EmailVerificationMessage: jsii.String("emailVerificationMessage"),
 //   	EmailVerificationSubject: jsii.String("emailVerificationSubject"),
-//   	EnabledMfas: []*string{
+//   	EnabledMfas: &[]*string{
 //   		jsii.String("enabledMfas"),
 //   	},
 //   	IssuerConfiguration: &IssuerConfigurationProperty{
@@ -115,12 +128,12 @@ import (
 //   			TemporaryPasswordValidityDays: jsii.Number(123),
 //   		},
 //   		SignInPolicy: &SignInPolicyProperty{
-//   			AllowedFirstAuthFactors: []*string{
+//   			AllowedFirstAuthFactors: &[]*string{
 //   				jsii.String("allowedFirstAuthFactors"),
 //   			},
 //   		},
 //   	},
-//   	Schema: []interface{}{
+//   	Schema: &[]interface{}{
 //   		&SchemaAttributeProperty{
 //   			AttributeDataType: jsii.String("attributeDataType"),
 //   			DeveloperOnlyAttribute: jsii.Boolean(false),
@@ -156,11 +169,11 @@ import (
 //   	},
 //   	SmsVerificationMessage: jsii.String("smsVerificationMessage"),
 //   	UserAttributeUpdateSettings: &UserAttributeUpdateSettingsProperty{
-//   		AttributesRequireVerificationBeforeUpdate: []*string{
+//   		AttributesRequireVerificationBeforeUpdate: &[]*string{
 //   			jsii.String("attributesRequireVerificationBeforeUpdate"),
 //   		},
 //   	},
-//   	UsernameAttributes: []*string{
+//   	UsernameAttributes: &[]*string{
 //   		jsii.String("usernameAttributes"),
 //   	},
 //   	UsernameConfiguration: &UsernameConfigurationProperty{
@@ -225,6 +238,8 @@ type CfnUserPool interface {
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	DcrConfiguration() interface{}
+	SetDcrConfiguration(val interface{})
 	// When active, `DeletionProtection` prevents accidental deletion of your user pool.
 	DeletionProtection() *string
 	SetDeletionProtection(val *string)
@@ -639,6 +654,16 @@ func (j *jsiiProxy_CfnUserPool) CreationStack() *[]*string {
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnUserPool) DcrConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"dcrConfiguration",
 		&returns,
 	)
 	return returns
@@ -1078,6 +1103,17 @@ func (j *jsiiProxy_CfnUserPool)SetAutoVerifiedAttributes(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"autoVerifiedAttributes",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnUserPool)SetDcrConfiguration(val interface{}) {
+	if err := j.validateSetDcrConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"dcrConfiguration",
 		val,
 	)
 }

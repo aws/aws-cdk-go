@@ -13,7 +13,7 @@ package awslex
 //   var sentimentAnalysisSettings interface{}
 //
 //   testBotAliasSettingsProperty := &TestBotAliasSettingsProperty{
-//   	BotAliasLocaleSettings: []interface{}{
+//   	BotAliasLocaleSettings: &[]interface{}{
 //   		&BotAliasLocaleSettingsItemProperty{
 //   			BotAliasLocaleSetting: &BotAliasLocaleSettingsProperty{
 //   				CodeHookSpecification: &CodeHookSpecificationProperty{
@@ -28,7 +28,7 @@ package awslex
 //   		},
 //   	},
 //   	ConversationLogSettings: &ConversationLogSettingsProperty{
-//   		AudioLogSettings: []interface{}{
+//   		AudioLogSettings: &[]interface{}{
 //   			&AudioLogSettingProperty{
 //   				Destination: &AudioLogDestinationProperty{
 //   					S3Bucket: &S3BucketLogDestinationProperty{
@@ -40,7 +40,7 @@ package awslex
 //   				Enabled: jsii.Boolean(false),
 //   			},
 //   		},
-//   		TextLogSettings: []interface{}{
+//   		TextLogSettings: &[]interface{}{
 //   			&TextLogSettingProperty{
 //   				Destination: &TextLogDestinationProperty{
 //   					CloudWatch: &CloudWatchLogGroupLogDestinationProperty{

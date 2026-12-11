@@ -28,10 +28,10 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
-//   	RevisionWeights: []interface{}{
+//   	RevisionWeights: &[]interface{}{
 //   		&RevisionWeightProperty{
 //   			RevisionId: jsii.String("revisionId"),
 //   			Weight: jsii.Number(123),

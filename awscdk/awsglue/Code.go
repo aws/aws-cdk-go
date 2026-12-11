@@ -29,7 +29,7 @@ import (
 //   // Create a workflow and add a trigger that runs the job
 //   workflow := glue.NewWorkflow(stack, jsii.String("Workflow"))
 //   workflow.AddOnDemandTrigger(jsii.String("OnDemandTrigger"), &OnDemandTriggerOptions{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		glue.Action_Job(job),
 //   	},
 //   })

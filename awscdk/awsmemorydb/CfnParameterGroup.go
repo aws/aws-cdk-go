@@ -29,7 +29,7 @@ import (
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	Parameters: parameters,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -25,7 +25,7 @@ import (
 //   cfnRoutePropsMixin := awscdkcfnpropertymixins.Aws_apigatewayv2.NewCfnRoutePropsMixin(&CfnRouteMixinProps{
 //   	ApiId: jsii.String("apiId"),
 //   	ApiKeyRequired: jsii.Boolean(false),
-//   	AuthorizationScopes: []*string{
+//   	AuthorizationScopes: &[]*string{
 //   		jsii.String("authorizationScopes"),
 //   	},
 //   	AuthorizationType: jsii.String("authorizationType"),

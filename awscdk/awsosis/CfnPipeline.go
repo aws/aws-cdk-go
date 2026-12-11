@@ -43,19 +43,19 @@ import (
 //   	ResourcePolicy: &ResourcePolicyProperty{
 //   		Policy: policy,
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcOptions: &VpcOptionsProperty{
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //
 //   		// the properties below are optional
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
 //   		VpcAttachmentOptions: &VpcAttachmentOptionsProperty{

@@ -12,14 +12,14 @@ package awscleanrooms
 //
 //   analysisRuleCustomProperty := &AnalysisRuleCustomProperty{
 //   	AdditionalAnalyses: jsii.String("additionalAnalyses"),
-//   	AggregationThresholds: []interface{}{
+//   	AggregationThresholds: &[]interface{}{
 //   		&AggregationThresholdProperty{
 //   			AllowedAggregateExpressionType: jsii.String("allowedAggregateExpressionType"),
-//   			IdentityColumns: []*string{
+//   			IdentityColumns: &[]*string{
 //   				jsii.String("identityColumns"),
 //   			},
 //   			MinimumIdentityCount: jsii.Number(123),
-//   			OutputColumnThresholds: []interface{}{
+//   			OutputColumnThresholds: &[]interface{}{
 //   				&OutputColumnThresholdProperty{
 //   					MinimumIdentityCount: jsii.Number(123),
 //   					OutputColumnName: jsii.String("outputColumnName"),
@@ -28,28 +28,28 @@ package awscleanrooms
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	AllowedAnalyses: []*string{
+//   	AllowedAnalyses: &[]*string{
 //   		jsii.String("allowedAnalyses"),
 //   	},
-//   	AllowedAnalysisProviders: []*string{
+//   	AllowedAnalysisProviders: &[]*string{
 //   		jsii.String("allowedAnalysisProviders"),
 //   	},
 //   	ComparisonControls: &ComparisonControlsProperty{
-//   		AllowedColumnComparisonColumns: []*string{
+//   		AllowedColumnComparisonColumns: &[]*string{
 //   			jsii.String("allowedColumnComparisonColumns"),
 //   		},
-//   		AllowedLiteralComparisonColumns: []*string{
+//   		AllowedLiteralComparisonColumns: &[]*string{
 //   			jsii.String("allowedLiteralComparisonColumns"),
 //   		},
 //   	},
 //   	DifferentialPrivacy: &DifferentialPrivacyProperty{
-//   		Columns: []interface{}{
+//   		Columns: &[]interface{}{
 //   			&DifferentialPrivacyColumnProperty{
 //   				Name: jsii.String("name"),
 //   			},
 //   		},
 //   	},
-//   	DisallowedOutputColumns: []*string{
+//   	DisallowedOutputColumns: &[]*string{
 //   		jsii.String("disallowedOutputColumns"),
 //   	},
 //   }

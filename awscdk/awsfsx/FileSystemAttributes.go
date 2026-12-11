@@ -15,11 +15,11 @@ import (
 //   })
 //
 //   vpc := ec2.Vpc_FromVpcAttributes(this, jsii.String("Vpc"), &VpcAttributes{
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("us-west-2a"),
 //   		jsii.String("us-west-2b"),
 //   	},
-//   	PublicSubnetIds: []*string{
+//   	PublicSubnetIds: &[]*string{
 //   		jsii.String("{US-WEST-2A-SUBNET-ID}"),
 //   		jsii.String("{US-WEST-2B-SUBNET-ID}"),
 //   	},

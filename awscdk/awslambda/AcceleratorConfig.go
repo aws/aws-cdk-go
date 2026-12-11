@@ -14,10 +14,10 @@ package awslambda
 //
 //   gpuCapacityProvider := lambda.NewCapacityProvider(this, jsii.String("GpuCapacityProvider"), &CapacityProviderProps{
 //   	Subnets: vpc.PrivateSubnets,
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
-//   	Architectures: []Architecture{
+//   	Architectures: &[]Architecture{
 //   		lambda.Architecture_X86_64(),
 //   	},
 //   	InstanceTypeFilter: lambda.InstanceTypeFilter_Allow([]InstanceType{

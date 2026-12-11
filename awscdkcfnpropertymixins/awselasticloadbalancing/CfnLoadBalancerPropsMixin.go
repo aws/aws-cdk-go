@@ -30,13 +30,13 @@ import (
 //   		S3BucketName: jsii.String("s3BucketName"),
 //   		S3BucketPrefix: jsii.String("s3BucketPrefix"),
 //   	},
-//   	AppCookieStickinessPolicy: []interface{}{
+//   	AppCookieStickinessPolicy: &[]interface{}{
 //   		&AppCookieStickinessPolicyProperty{
 //   			CookieName: jsii.String("cookieName"),
 //   			PolicyName: jsii.String("policyName"),
 //   		},
 //   	},
-//   	AvailabilityZones: []*string{
+//   	AvailabilityZones: &[]*string{
 //   		jsii.String("availabilityZones"),
 //   	},
 //   	ConnectionDrainingPolicy: &ConnectionDrainingPolicyProperty{
@@ -54,21 +54,21 @@ import (
 //   		Timeout: jsii.String("timeout"),
 //   		UnhealthyThreshold: jsii.String("unhealthyThreshold"),
 //   	},
-//   	Instances: []interface{}{
+//   	Instances: &[]interface{}{
 //   		jsii.String("instances"),
 //   	},
-//   	LbCookieStickinessPolicy: []interface{}{
+//   	LbCookieStickinessPolicy: &[]interface{}{
 //   		&LBCookieStickinessPolicyProperty{
 //   			CookieExpirationPeriod: jsii.String("cookieExpirationPeriod"),
 //   			PolicyName: jsii.String("policyName"),
 //   		},
 //   	},
-//   	Listeners: []interface{}{
+//   	Listeners: &[]interface{}{
 //   		&ListenersProperty{
 //   			InstancePort: jsii.String("instancePort"),
 //   			InstanceProtocol: jsii.String("instanceProtocol"),
 //   			LoadBalancerPort: jsii.String("loadBalancerPort"),
-//   			PolicyNames: []*string{
+//   			PolicyNames: &[]*string{
 //   				jsii.String("policyNames"),
 //   			},
 //   			Protocol: jsii.String("protocol"),
@@ -76,15 +76,15 @@ import (
 //   		},
 //   	},
 //   	LoadBalancerName: jsii.String("loadBalancerName"),
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&PoliciesProperty{
-//   			Attributes: []interface{}{
+//   			Attributes: &[]interface{}{
 //   				attributes,
 //   			},
-//   			InstancePorts: []*string{
+//   			InstancePorts: &[]*string{
 //   				jsii.String("instancePorts"),
 //   			},
-//   			LoadBalancerPorts: []*string{
+//   			LoadBalancerPorts: &[]*string{
 //   				jsii.String("loadBalancerPorts"),
 //   			},
 //   			PolicyName: jsii.String("policyName"),
@@ -92,13 +92,13 @@ import (
 //   		},
 //   	},
 //   	Scheme: jsii.String("scheme"),
-//   	SecurityGroups: []interface{}{
+//   	SecurityGroups: &[]interface{}{
 //   		jsii.String("securityGroups"),
 //   	},
-//   	Subnets: []interface{}{
+//   	Subnets: &[]interface{}{
 //   		jsii.String("subnets"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

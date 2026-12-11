@@ -28,7 +28,7 @@ import (
 //   	SourceVersion: jsii.String("sourceVersion"),
 //
 //   	// the properties below are optional
-//   	Accounts: []*string{
+//   	Accounts: &[]*string{
 //   		jsii.String("accounts"),
 //   	},
 //   })

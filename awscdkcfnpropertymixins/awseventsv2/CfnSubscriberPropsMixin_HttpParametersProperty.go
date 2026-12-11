@@ -13,7 +13,7 @@ package awseventsv2
 //   		"headerParametersKey": jsii.String("headerParameters"),
 //   	},
 //   	InvocationTimeoutSeconds: jsii.String("invocationTimeoutSeconds"),
-//   	PathParameterValues: []*string{
+//   	PathParameterValues: &[]*string{
 //   		jsii.String("pathParameterValues"),
 //   	},
 //   	QueryStringParameters: map[string]*string{

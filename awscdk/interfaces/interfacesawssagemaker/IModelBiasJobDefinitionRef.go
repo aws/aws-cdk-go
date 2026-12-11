@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ModelBiasJobDefinition.
-// Experimental.
 type IModelBiasJobDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ModelBiasJobDefinition resource.
-	// Experimental.
 	ModelBiasJobDefinitionRef() *ModelBiasJobDefinitionReference
 }
 

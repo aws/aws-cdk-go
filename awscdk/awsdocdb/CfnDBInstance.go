@@ -32,7 +32,7 @@ import (
 //   	DbInstanceIdentifier: jsii.String("dbInstanceIdentifier"),
 //   	EnablePerformanceInsights: jsii.Boolean(false),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -51,7 +51,6 @@ type CfnDBInstance interface {
 	//
 	// For example: `sample-cluster.cluster-abcdefghijkl.us-east-1.docdb.amazonaws.com` .
 	AttrEndpoint() *string
-	AttrId() *string
 	// The port number on which the database accepts connections, such as `27017` .
 	AttrPort() *string
 	// This parameter does not apply to Amazon DocumentDB.
@@ -311,16 +310,6 @@ func (j *jsiiProxy_CfnDBInstance) AttrEndpoint() *string {
 	_jsii_.Get(
 		j,
 		"attrEndpoint",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_CfnDBInstance) AttrId() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"attrId",
 		&returns,
 	)
 	return returns
@@ -702,43 +691,6 @@ func (j *jsiiProxy_CfnDBInstance)SetTagsRaw(val *[]*awscdk.CfnTag) {
 		"tagsRaw",
 		val,
 	)
-}
-
-func CfnDBInstance_ArnForDBInstance(resource interfacesawsdocdb.IDBInstanceRef) *string {
-	_init_.Initialize()
-
-	if err := validateCfnDBInstance_ArnForDBInstanceParameters(resource); err != nil {
-		panic(err)
-	}
-	var returns *string
-
-	_jsii_.StaticInvoke(
-		"aws-cdk-lib.aws_docdb.CfnDBInstance",
-		"arnForDBInstance",
-		[]interface{}{resource},
-		&returns,
-	)
-
-	return returns
-}
-
-// Creates a new IDBInstanceRef from a dbInstanceId.
-func CfnDBInstance_FromDBInstanceId(scope constructs.Construct, id *string, dbInstanceId *string) interfacesawsdocdb.IDBInstanceRef {
-	_init_.Initialize()
-
-	if err := validateCfnDBInstance_FromDBInstanceIdParameters(scope, id, dbInstanceId); err != nil {
-		panic(err)
-	}
-	var returns interfacesawsdocdb.IDBInstanceRef
-
-	_jsii_.StaticInvoke(
-		"aws-cdk-lib.aws_docdb.CfnDBInstance",
-		"fromDBInstanceId",
-		[]interface{}{scope, id, dbInstanceId},
-		&returns,
-	)
-
-	return returns
 }
 
 // Checks whether the given object is a CfnDBInstance.

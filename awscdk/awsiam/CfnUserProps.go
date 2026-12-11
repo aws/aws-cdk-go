@@ -14,7 +14,7 @@ import (
 //   var policyDocument interface{}
 //
 //   cfnUserProps := &CfnUserProps{
-//   	Groups: []interface{}{
+//   	Groups: &[]interface{}{
 //   		jsii.String("groups"),
 //   	},
 //   	LoginProfile: &LoginProfileProperty{
@@ -23,18 +23,18 @@ import (
 //   		// the properties below are optional
 //   		PasswordResetRequired: jsii.Boolean(false),
 //   	},
-//   	ManagedPolicyArns: []interface{}{
+//   	ManagedPolicyArns: &[]interface{}{
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	Path: jsii.String("path"),
 //   	PermissionsBoundary: jsii.String("permissionsBoundary"),
-//   	Policies: []interface{}{
+//   	Policies: &[]interface{}{
 //   		&PolicyProperty{
 //   			PolicyDocument: policyDocument,
 //   			PolicyName: jsii.String("policyName"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -14,7 +14,7 @@ import (
 //   var polygonRegionsOfInterest interface{}
 //
 //   cfnStreamProcessorMixinProps := &CfnStreamProcessorMixinProps{
-//   	BoundingBoxRegionsOfInterest: []interface{}{
+//   	BoundingBoxRegionsOfInterest: &[]interface{}{
 //   		&BoundingBoxProperty{
 //   			Height: jsii.Number(123),
 //   			Left: jsii.Number(123),
@@ -23,7 +23,7 @@ import (
 //   		},
 //   	},
 //   	ConnectedHomeSettings: &ConnectedHomeSettingsProperty{
-//   		Labels: []*string{
+//   		Labels: &[]*string{
 //   			jsii.String("labels"),
 //   		},
 //   		MinConfidence: jsii.Number(123),
@@ -52,7 +52,7 @@ import (
 //   		BucketName: jsii.String("bucketName"),
 //   		ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

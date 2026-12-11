@@ -12,39 +12,39 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   managedBlockchainInvitationStatusChangeProps := &ManagedBlockchainInvitationStatusChangeProps{
-//   	AcceptedAt: []*string{
+//   	AcceptedAt: &[]*string{
 //   		jsii.String("acceptedAt"),
 //   	},
-//   	CreatedAt: []*string{
+//   	CreatedAt: &[]*string{
 //   		jsii.String("createdAt"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExpiresAt: []*string{
+//   	ExpiresAt: &[]*string{
 //   		jsii.String("expiresAt"),
 //   	},
-//   	InvitationId: []*string{
+//   	InvitationId: &[]*string{
 //   		jsii.String("invitationId"),
 //   	},
-//   	Message: []*string{
+//   	Message: &[]*string{
 //   		jsii.String("message"),
 //   	},
-//   	NetworkId: []*string{
+//   	NetworkId: &[]*string{
 //   		jsii.String("networkId"),
 //   	},
-//   	RejectedAt: []*string{
+//   	RejectedAt: &[]*string{
 //   		jsii.String("rejectedAt"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

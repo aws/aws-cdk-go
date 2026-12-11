@@ -10,7 +10,7 @@ package awsquicksight
 //   	Credentials: &MicrosoftPurviewCredentialsProperty{
 //   		SecretArn: jsii.String("secretArn"),
 //   	},
-//   	LabelActionMappings: []interface{}{
+//   	LabelActionMappings: &[]interface{}{
 //   		&LabelActionMappingProperty{
 //   			Action: jsii.String("action"),
 //   			LabelId: jsii.String("labelId"),

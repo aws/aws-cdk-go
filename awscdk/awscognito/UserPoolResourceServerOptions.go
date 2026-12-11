@@ -17,7 +17,7 @@ package awscognito
 //
 //   userServer := pool.addResourceServer(jsii.String("ResourceServer"), &UserPoolResourceServerOptions{
 //   	Identifier: jsii.String("users"),
-//   	Scopes: []ResourceServerScope{
+//   	Scopes: &[]ResourceServerScope{
 //   		readOnlyScope,
 //   		fullAccessScope,
 //   	},
@@ -27,7 +27,7 @@ package awscognito
 //   	// ...
 //   	OAuth: &OAuthSettings{
 //   		// ...
-//   		Scopes: []OAuthScope{
+//   		Scopes: &[]OAuthScope{
 //   			cognito.OAuthScope_ResourceServer(userServer, readOnlyScope),
 //   		},
 //   	},
@@ -37,7 +37,7 @@ package awscognito
 //   	// ...
 //   	OAuth: &OAuthSettings{
 //   		// ...
-//   		Scopes: []OAuthScope{
+//   		Scopes: &[]OAuthScope{
 //   			cognito.OAuthScope_*ResourceServer(userServer, fullAccessScope),
 //   		},
 //   	},

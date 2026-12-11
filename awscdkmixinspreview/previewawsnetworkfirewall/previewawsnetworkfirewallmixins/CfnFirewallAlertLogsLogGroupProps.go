@@ -8,7 +8,7 @@ package previewawsnetworkfirewallmixins
 //
 //   cfnFirewallAlertLogsLogGroupProps := &CfnFirewallAlertLogsLogGroupProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnFirewallAlertLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: []CfnFirewallAlertLogsRecordFields{
+//   	RecordFields: &[]CfnFirewallAlertLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnFirewallAlertLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StorageLens.
-// Experimental.
 type IStorageLensRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StorageLens resource.
-	// Experimental.
 	StorageLensRef() *StorageLensReference
 }
 

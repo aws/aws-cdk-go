@@ -13,12 +13,15 @@ package awsglue
 //   	FunctionName: jsii.String("functionName"),
 //
 //   	// the properties below are optional
+//   	ArtifactLocation: jsii.String("artifactLocation"),
 //   	ClassName: jsii.String("className"),
 //   	FunctionType: jsii.String("functionType"),
+//   	GovernanceMode: jsii.String("governanceMode"),
 //   	OwnerName: jsii.String("ownerName"),
 //   	OwnerType: jsii.String("ownerType"),
-//   	ResourceUris: []interface{}{
+//   	ResourceUris: &[]interface{}{
 //   		&ResourceUriProperty{
+//   			LastModified: jsii.String("lastModified"),
 //   			ResourceType: jsii.String("resourceType"),
 //   			Uri: jsii.String("uri"),
 //   		},
@@ -36,6 +39,12 @@ type CfnUserDefinedFunctionProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-glue-userdefinedfunction.html#cfn-glue-userdefinedfunction-functionname
 	//
 	FunctionName *string `field:"required" json:"functionName" yaml:"functionName"`
+	// The registered Amazon S3 location that contains the function artifacts.
+	//
+	// Required when GovernanceMode is LAKE_FORMATION.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-glue-userdefinedfunction.html#cfn-glue-userdefinedfunction-artifactlocation
+	//
+	ArtifactLocation *string `field:"optional" json:"artifactLocation" yaml:"artifactLocation"`
 	// The Java class that contains the function code.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-glue-userdefinedfunction.html#cfn-glue-userdefinedfunction-classname
 	//
@@ -44,6 +53,12 @@ type CfnUserDefinedFunctionProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-glue-userdefinedfunction.html#cfn-glue-userdefinedfunction-functiontype
 	//
 	FunctionType *string `field:"optional" json:"functionType" yaml:"functionType"`
+	// How access to the function is governed.
+	//
+	// The mode cannot be changed after creation.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-glue-userdefinedfunction.html#cfn-glue-userdefinedfunction-governancemode
+	//
+	GovernanceMode *string `field:"optional" json:"governanceMode" yaml:"governanceMode"`
 	// The owner of the function.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-glue-userdefinedfunction.html#cfn-glue-userdefinedfunction-ownername
 	//

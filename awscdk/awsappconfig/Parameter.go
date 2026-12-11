@@ -12,15 +12,15 @@ import (
 //
 //
 //   appconfig.NewExtension(this, jsii.String("MyExtension"), &ExtensionProps{
-//   	Actions: []Action{
+//   	Actions: &[]Action{
 //   		appconfig.NewAction(&ActionProps{
-//   			ActionPoints: []ActionPoint{
+//   			ActionPoints: &[]ActionPoint{
 //   				appconfig.ActionPoint_ON_DEPLOYMENT_START,
 //   			},
 //   			EventDestination: appconfig.NewLambdaDestination(fn),
 //   		}),
 //   	},
-//   	Parameters: []Parameter{
+//   	Parameters: &[]Parameter{
 //   		appconfig.Parameter_Required(jsii.String("testParam"), jsii.String("true")),
 //   		appconfig.Parameter_NotRequired(jsii.String("testNotRequiredParam")),
 //   	},

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Method.
-// Experimental.
 type IMethodRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Method resource.
-	// Experimental.
 	MethodRef() *MethodReference
 }
 

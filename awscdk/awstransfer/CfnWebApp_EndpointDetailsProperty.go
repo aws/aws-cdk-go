@@ -9,10 +9,10 @@ package awstransfer
 //   endpointDetailsProperty := &EndpointDetailsProperty{
 //   	Vpc: &VpcProperty{
 //   		IpAddressType: jsii.String("ipAddressType"),
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   		VpcId: jsii.String("vpcId"),

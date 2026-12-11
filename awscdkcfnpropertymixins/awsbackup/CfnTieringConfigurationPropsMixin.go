@@ -22,9 +22,9 @@ import (
 //
 //   cfnTieringConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_backup.NewCfnTieringConfigurationPropsMixin(&CfnTieringConfigurationMixinProps{
 //   	BackupVaultName: jsii.String("backupVaultName"),
-//   	ResourceSelection: []interface{}{
+//   	ResourceSelection: &[]interface{}{
 //   		&ResourceSelectionProperty{
-//   			Resources: []*string{
+//   			Resources: &[]*string{
 //   				jsii.String("resources"),
 //   			},
 //   			ResourceType: jsii.String("resourceType"),

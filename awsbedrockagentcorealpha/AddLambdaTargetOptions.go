@@ -21,7 +21,7 @@ import (
 //   	ToolSchema: toolSchema,
 //
 //   	// the properties below are optional
-//   	CredentialProviderConfigurations: []ICredentialProviderConfig{
+//   	CredentialProviderConfigurations: &[]ICredentialProviderConfig{
 //   		credentialProviderConfig,
 //   	},
 //   	Description: jsii.String("description"),

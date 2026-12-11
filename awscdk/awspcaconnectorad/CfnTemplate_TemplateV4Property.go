@@ -42,7 +42,7 @@ package awspcaconnectorad
 //
 //   		// the properties below are optional
 //   		ApplicationPolicies: &ApplicationPoliciesProperty{
-//   			Policies: []interface{}{
+//   			Policies: &[]interface{}{
 //   				&ApplicationPolicyProperty{
 //   					PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   					PolicyType: jsii.String("policyType"),
@@ -63,7 +63,7 @@ package awspcaconnectorad
 //
 //   		// the properties below are optional
 //   		Algorithm: jsii.String("algorithm"),
-//   		CryptoProviders: []*string{
+//   		CryptoProviders: &[]*string{
 //   			jsii.String("cryptoProviders"),
 //   		},
 //   		KeyUsageProperty: &KeyUsagePropertyProperty{
@@ -100,7 +100,7 @@ package awspcaconnectorad
 //
 //   	// the properties below are optional
 //   	HashAlgorithm: jsii.String("hashAlgorithm"),
-//   	SupersededTemplates: []*string{
+//   	SupersededTemplates: &[]*string{
 //   		jsii.String("supersededTemplates"),
 //   	},
 //   }

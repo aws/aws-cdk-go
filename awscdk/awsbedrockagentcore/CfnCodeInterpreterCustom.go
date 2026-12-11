@@ -31,17 +31,17 @@ import (
 //
 //   		// the properties below are optional
 //   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroups: []*string{
+//   			SecurityGroups: &[]*string{
 //   				jsii.String("securityGroups"),
 //   			},
-//   			Subnets: []*string{
+//   			Subnets: &[]*string{
 //   				jsii.String("subnets"),
 //   			},
 //   		},
 //   	},
 //
 //   	// the properties below are optional
-//   	Certificates: []interface{}{
+//   	Certificates: &[]interface{}{
 //   		&CertificateProperty{
 //   			CertificateLocation: &CertificateLocationProperty{
 //   				SecretArn: jsii.String("secretArn"),

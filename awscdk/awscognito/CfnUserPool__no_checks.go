@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnUserPool) validateSetAdminCreateUserConfigParameters(val i
 	return nil
 }
 
+func (j *jsiiProxy_CfnUserPool) validateSetDcrConfigurationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnUserPool) validateSetDeviceConfigurationParameters(val interface{}) error {
 	return nil
 }

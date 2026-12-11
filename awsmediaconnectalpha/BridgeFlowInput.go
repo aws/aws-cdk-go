@@ -25,13 +25,13 @@ package awsmediaconnectalpha
 //   		VpcInterface: &VpcInterfaceConfig{
 //   			Name: jsii.String("name"),
 //   			Role: role,
-//   			SecurityGroups: []ISecurityGroup{
+//   			SecurityGroups: &[]ISecurityGroup{
 //   				securityGroup,
 //   			},
 //   			Subnet: subnet,
 //
 //   			// the properties below are optional
-//   			NetworkInterfaceIds: []*string{
+//   			NetworkInterfaceIds: &[]*string{
 //   				jsii.String("networkInterfaceIds"),
 //   			},
 //   			NetworkInterfaceType: networkInterface,

@@ -13,7 +13,7 @@ package awsbatch
 //   deviceProperty := &DeviceProperty{
 //   	ContainerPath: jsii.String("containerPath"),
 //   	HostPath: jsii.String("hostPath"),
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
 //   }

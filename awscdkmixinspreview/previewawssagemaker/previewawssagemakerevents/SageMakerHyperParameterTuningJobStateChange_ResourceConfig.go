@@ -9,16 +9,16 @@ package previewawssagemakerevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   resourceConfig := &ResourceConfig{
-//   	InstanceCount: []*string{
+//   	InstanceCount: &[]*string{
 //   		jsii.String("instanceCount"),
 //   	},
-//   	InstanceType: []*string{
+//   	InstanceType: &[]*string{
 //   		jsii.String("instanceType"),
 //   	},
-//   	VolumeKmsKeyId: []*string{
+//   	VolumeKmsKeyId: &[]*string{
 //   		jsii.String("volumeKmsKeyId"),
 //   	},
-//   	VolumeSizeInGb: []*string{
+//   	VolumeSizeInGb: &[]*string{
 //   		jsii.String("volumeSizeInGb"),
 //   	},
 //   }

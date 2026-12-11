@@ -42,18 +42,18 @@ import (
 //   var sourceBucket Bucket
 //
 //   viewerCertificate := cloudfront.ViewerCertificate_FromIamCertificate(jsii.String("MYIAMROLEIDENTIFIER"), &ViewerCertificateOptions{
-//   	Aliases: []*string{
+//   	Aliases: &[]*string{
 //   		jsii.String("MYALIAS"),
 //   	},
 //   })
 //
 //   cloudfront.NewCloudFrontWebDistribution(this, jsii.String("MyCfWebDistribution"), &CloudFrontWebDistributionProps{
-//   	OriginConfigs: []SourceConfiguration{
+//   	OriginConfigs: &[]SourceConfiguration{
 //   		&SourceConfiguration{
 //   			S3OriginSource: &S3OriginConfig{
 //   				S3BucketSource: sourceBucket,
 //   			},
-//   			Behaviors: []Behavior{
+//   			Behaviors: &[]Behavior{
 //   				&Behavior{
 //   					IsDefaultBehavior: jsii.Boolean(true),
 //   				},

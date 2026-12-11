@@ -25,7 +25,7 @@ import (
 //   cfnVirtualRouter := awscdk.Aws_appmesh.NewCfnVirtualRouter(this, jsii.String("MyCfnVirtualRouter"), &CfnVirtualRouterProps{
 //   	MeshName: jsii.String("meshName"),
 //   	Spec: &VirtualRouterSpecProperty{
-//   		Listeners: []interface{}{
+//   		Listeners: &[]interface{}{
 //   			&VirtualRouterListenerProperty{
 //   				PortMapping: &PortMappingProperty{
 //   					Port: jsii.Number(123),
@@ -37,7 +37,7 @@ import (
 //
 //   	// the properties below are optional
 //   	MeshOwner: jsii.String("meshOwner"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

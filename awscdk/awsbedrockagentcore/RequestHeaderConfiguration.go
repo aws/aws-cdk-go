@@ -14,7 +14,7 @@ package awsbedrockagentcore
 //   	RuntimeName: jsii.String("test_runtime"),
 //   	AgentRuntimeArtifact: agentRuntimeArtifact,
 //   	RequestHeaderConfiguration: &RequestHeaderConfiguration{
-//   		AllowlistedHeaders: []*string{
+//   		AllowlistedHeaders: &[]*string{
 //   			jsii.String("X-Amzn-Bedrock-AgentCore-Runtime-Custom-H1"),
 //   		},
 //   	},

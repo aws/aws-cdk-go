@@ -27,7 +27,7 @@ import (
 //   	CommitMessage: jsii.String("commitMessage"),
 //   	Components: map[string]interface{}{
 //   		"componentsKey": &ComponentConfigurationProperty{
-//   			"configuration": configuration,
+//   			Configuration: configuration,
 //   		},
 //   	},
 //   	CreatedBy: &VersionCreatedBySourceProperty{
@@ -36,7 +36,7 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

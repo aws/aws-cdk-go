@@ -24,16 +24,16 @@ import (
 //   	ApiName: jsii.String("Api"),
 //   	OwnerContact: jsii.String("OwnerContact"),
 //   	AuthorizationConfig: &EventApiAuthConfig{
-//   		AuthProviders: []AppSyncAuthProvider{
+//   		AuthProviders: &[]AppSyncAuthProvider{
 //   			apiKeyProvider,
 //   		},
-//   		ConnectionAuthModeTypes: []AppSyncAuthorizationType{
+//   		ConnectionAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
-//   		DefaultPublishAuthModeTypes: []AppSyncAuthorizationType{
+//   		DefaultPublishAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
-//   		DefaultSubscribeAuthModeTypes: []AppSyncAuthorizationType{
+//   		DefaultSubscribeAuthModeTypes: &[]AppSyncAuthorizationType{
 //   			appsync.AppSyncAuthorizationType_API_KEY,
 //   		},
 //   	},
@@ -46,7 +46,6 @@ import (
 //
 //   api.AddChannelNamespace(jsii.String("default"))
 //
-//   // You can get custom HTTP/Realtime endpoint
 //   // You can get custom HTTP/Realtime endpoint
 //   awscdk.NewCfnOutput(this, jsii.String("AWS AppSync Events HTTP endpoint"), &CfnOutputProps{
 //   	Value: api.customHttpEndpoint,

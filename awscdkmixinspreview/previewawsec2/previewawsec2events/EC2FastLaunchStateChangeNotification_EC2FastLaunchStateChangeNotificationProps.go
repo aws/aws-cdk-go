@@ -13,26 +13,26 @@ import (
 //
 //   eC2FastLaunchStateChangeNotificationProps := &EC2FastLaunchStateChangeNotificationProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ImageId: []*string{
+//   	ImageId: &[]*string{
 //   		jsii.String("imageId"),
 //   	},
-//   	ResourceType: []*string{
+//   	ResourceType: &[]*string{
 //   		jsii.String("resourceType"),
 //   	},
-//   	State: []*string{
+//   	State: &[]*string{
 //   		jsii.String("state"),
 //   	},
-//   	StateTransitionReason: []*string{
+//   	StateTransitionReason: &[]*string{
 //   		jsii.String("stateTransitionReason"),
 //   	},
 //   }

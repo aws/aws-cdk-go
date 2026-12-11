@@ -11,13 +11,13 @@ package awsomics
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   containerRegistryMapProperty := &ContainerRegistryMapProperty{
-//   	ImageMappings: []interface{}{
+//   	ImageMappings: &[]interface{}{
 //   		&ImageMappingProperty{
 //   			DestinationImage: jsii.String("destinationImage"),
 //   			SourceImage: jsii.String("sourceImage"),
 //   		},
 //   	},
-//   	RegistryMappings: []interface{}{
+//   	RegistryMappings: &[]interface{}{
 //   		&RegistryMappingProperty{
 //   			EcrAccountId: jsii.String("ecrAccountId"),
 //   			EcrRepositoryPrefix: jsii.String("ecrRepositoryPrefix"),

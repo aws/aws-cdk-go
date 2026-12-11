@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a WorkspaceIpGroup.
-// Experimental.
 type IWorkspaceIpGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a WorkspaceIpGroup resource.
-	// Experimental.
 	WorkspaceIpGroupRef() *WorkspaceIpGroupReference
 }
 

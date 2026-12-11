@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnServiceAction := awscdk.Aws_servicecatalog.NewCfnServiceAction(this, jsii.String("MyCfnServiceAction"), &CfnServiceActionProps{
-//   	Definition: []interface{}{
+//   	Definition: &[]interface{}{
 //   		&DefinitionParameterProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

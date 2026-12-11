@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Subnet.
-// Experimental.
 type ISubnetRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Subnet resource.
-	// Experimental.
 	SubnetRef() *SubnetReference
 }
 

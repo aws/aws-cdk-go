@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnQueueMixinProps := &CfnQueueMixinProps{
-//   	AdditionalEmailAddresses: []interface{}{
+//   	AdditionalEmailAddresses: &[]interface{}{
 //   		&EmailAddressProperty{
 //   			EmailAddressArn: jsii.String("emailAddressArn"),
 //   		},
@@ -30,11 +30,11 @@ import (
 //   	OutboundEmailConfig: &OutboundEmailConfigProperty{
 //   		OutboundEmailAddressId: jsii.String("outboundEmailAddressId"),
 //   	},
-//   	QuickConnectArns: []*string{
+//   	QuickConnectArns: &[]*string{
 //   		jsii.String("quickConnectArns"),
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

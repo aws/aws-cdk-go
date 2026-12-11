@@ -13,11 +13,11 @@ package awscodepipeline
 //   var configuration interface{}
 //
 //   ruleDeclarationProperty := &RuleDeclarationProperty{
-//   	Commands: []*string{
+//   	Commands: &[]*string{
 //   		jsii.String("commands"),
 //   	},
 //   	Configuration: configuration,
-//   	InputArtifacts: []interface{}{
+//   	InputArtifacts: &[]interface{}{
 //   		&InputArtifactProperty{
 //   			Name: jsii.String("name"),
 //   		},

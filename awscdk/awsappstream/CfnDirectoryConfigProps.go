@@ -10,7 +10,7 @@ package awsappstream
 //
 //   cfnDirectoryConfigProps := &CfnDirectoryConfigProps{
 //   	DirectoryName: jsii.String("directoryName"),
-//   	OrganizationalUnitDistinguishedNames: []*string{
+//   	OrganizationalUnitDistinguishedNames: &[]*string{
 //   		jsii.String("organizationalUnitDistinguishedNames"),
 //   	},
 //   	ServiceAccountCredentials: &ServiceAccountCredentialsProperty{

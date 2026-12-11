@@ -25,7 +25,7 @@ package awscdk
 //   	DockerBuildSsh: jsii.String("dockerBuildSsh"),
 //   	DockerBuildTarget: jsii.String("dockerBuildTarget"),
 //   	DockerCacheDisabled: jsii.Boolean(false),
-//   	DockerCacheFrom: []DockerCacheOption{
+//   	DockerCacheFrom: &[]DockerCacheOption{
 //   		&DockerCacheOption{
 //   			Type: jsii.String("type"),
 //
@@ -44,10 +44,10 @@ package awscdk
 //   		},
 //   	},
 //   	DockerFile: jsii.String("dockerFile"),
-//   	DockerOutputs: []*string{
+//   	DockerOutputs: &[]*string{
 //   		jsii.String("dockerOutputs"),
 //   	},
-//   	Executable: []*string{
+//   	Executable: &[]*string{
 //   		jsii.String("executable"),
 //   	},
 //   	NetworkMode: jsii.String("networkMode"),

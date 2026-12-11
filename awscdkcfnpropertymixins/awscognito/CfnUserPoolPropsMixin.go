@@ -27,7 +27,7 @@ import (
 //
 //   cfnUserPoolPropsMixin := awscdkcfnpropertymixins.Aws_cognito.NewCfnUserPoolPropsMixin(&CfnUserPoolMixinProps{
 //   	AccountRecoverySetting: &AccountRecoverySettingProperty{
-//   		RecoveryMechanisms: []interface{}{
+//   		RecoveryMechanisms: &[]interface{}{
 //   			&RecoveryOptionProperty{
 //   				Name: jsii.String("name"),
 //   				Priority: jsii.Number(123),
@@ -43,11 +43,24 @@ import (
 //   		},
 //   		UnusedAccountValidityDays: jsii.Number(123),
 //   	},
-//   	AliasAttributes: []*string{
+//   	AliasAttributes: &[]*string{
 //   		jsii.String("aliasAttributes"),
 //   	},
-//   	AutoVerifiedAttributes: []*string{
+//   	AutoVerifiedAttributes: &[]*string{
 //   		jsii.String("autoVerifiedAttributes"),
+//   	},
+//   	DcrConfiguration: &DcrConfigurationProperty{
+//   		AllowedScopes: &[]*string{
+//   			jsii.String("allowedScopes"),
+//   		},
+//   		AuthenticatedGrantTypes: &[]*string{
+//   			jsii.String("authenticatedGrantTypes"),
+//   		},
+//   		EnableStatus: jsii.String("enableStatus"),
+//   		OpenDcrEnabled: jsii.Boolean(false),
+//   		OpenDcrGrantTypes: &[]*string{
+//   			jsii.String("openDcrGrantTypes"),
+//   		},
 //   	},
 //   	DeletionProtection: jsii.String("deletionProtection"),
 //   	DeviceConfiguration: &DeviceConfigurationProperty{
@@ -65,7 +78,7 @@ import (
 //   	},
 //   	EmailVerificationMessage: jsii.String("emailVerificationMessage"),
 //   	EmailVerificationSubject: jsii.String("emailVerificationSubject"),
-//   	EnabledMfas: []*string{
+//   	EnabledMfas: &[]*string{
 //   		jsii.String("enabledMfas"),
 //   	},
 //   	IssuerConfiguration: &IssuerConfigurationProperty{
@@ -116,12 +129,12 @@ import (
 //   			TemporaryPasswordValidityDays: jsii.Number(123),
 //   		},
 //   		SignInPolicy: &SignInPolicyProperty{
-//   			AllowedFirstAuthFactors: []*string{
+//   			AllowedFirstAuthFactors: &[]*string{
 //   				jsii.String("allowedFirstAuthFactors"),
 //   			},
 //   		},
 //   	},
-//   	Schema: []interface{}{
+//   	Schema: &[]interface{}{
 //   		&SchemaAttributeProperty{
 //   			AttributeDataType: jsii.String("attributeDataType"),
 //   			DeveloperOnlyAttribute: jsii.Boolean(false),
@@ -155,11 +168,11 @@ import (
 //   	},
 //   	SmsVerificationMessage: jsii.String("smsVerificationMessage"),
 //   	UserAttributeUpdateSettings: &UserAttributeUpdateSettingsProperty{
-//   		AttributesRequireVerificationBeforeUpdate: []*string{
+//   		AttributesRequireVerificationBeforeUpdate: &[]*string{
 //   			jsii.String("attributesRequireVerificationBeforeUpdate"),
 //   		},
 //   	},
-//   	UsernameAttributes: []*string{
+//   	UsernameAttributes: &[]*string{
 //   		jsii.String("usernameAttributes"),
 //   	},
 //   	UsernameConfiguration: &UsernameConfigurationProperty{

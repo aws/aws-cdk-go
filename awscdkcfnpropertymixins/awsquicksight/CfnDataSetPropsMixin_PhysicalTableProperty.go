@@ -12,7 +12,7 @@ package awsquicksight
 //
 //   physicalTableProperty := &PhysicalTableProperty{
 //   	CustomSql: &CustomSqlProperty{
-//   		Columns: []interface{}{
+//   		Columns: &[]interface{}{
 //   			&InputColumnProperty{
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),
@@ -27,7 +27,7 @@ package awsquicksight
 //   	RelationalTable: &RelationalTableProperty{
 //   		Catalog: jsii.String("catalog"),
 //   		DataSourceArn: jsii.String("dataSourceArn"),
-//   		InputColumns: []interface{}{
+//   		InputColumns: &[]interface{}{
 //   			&InputColumnProperty{
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),
@@ -40,7 +40,7 @@ package awsquicksight
 //   	},
 //   	S3Source: &S3SourceProperty{
 //   		DataSourceArn: jsii.String("dataSourceArn"),
-//   		InputColumns: []interface{}{
+//   		InputColumns: &[]interface{}{
 //   			&InputColumnProperty{
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),
@@ -58,7 +58,7 @@ package awsquicksight
 //   	},
 //   	SaaSTable: &SaaSTableProperty{
 //   		DataSourceArn: jsii.String("dataSourceArn"),
-//   		InputColumns: []interface{}{
+//   		InputColumns: &[]interface{}{
 //   			&InputColumnProperty{
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),
@@ -66,7 +66,7 @@ package awsquicksight
 //   				Type: jsii.String("type"),
 //   			},
 //   		},
-//   		TablePath: []interface{}{
+//   		TablePath: &[]interface{}{
 //   			&TablePathElementProperty{
 //   				Id: jsii.String("id"),
 //   				Name: jsii.String("name"),

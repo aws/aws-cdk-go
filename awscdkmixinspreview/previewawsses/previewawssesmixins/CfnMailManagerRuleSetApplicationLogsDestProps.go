@@ -7,7 +7,7 @@ package previewawssesmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnMailManagerRuleSetApplicationLogsDestProps := &CfnMailManagerRuleSetApplicationLogsDestProps{
-//   	RecordFields: []CfnMailManagerRuleSetApplicationLogsRecordFields{
+//   	RecordFields: &[]CfnMailManagerRuleSetApplicationLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnMailManagerRuleSetApplicationLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

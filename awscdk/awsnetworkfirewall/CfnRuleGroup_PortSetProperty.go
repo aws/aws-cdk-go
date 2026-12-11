@@ -9,7 +9,7 @@ package awsnetworkfirewall
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   portSetProperty := &PortSetProperty{
-//   	Definition: []*string{
+//   	Definition: &[]*string{
 //   		jsii.String("definition"),
 //   	},
 //   }

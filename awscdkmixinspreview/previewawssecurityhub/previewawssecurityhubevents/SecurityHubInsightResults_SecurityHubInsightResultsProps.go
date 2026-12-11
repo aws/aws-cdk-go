@@ -12,35 +12,35 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   securityHubInsightResultsProps := &SecurityHubInsightResultsProps{
-//   	ActionDescription: []*string{
+//   	ActionDescription: &[]*string{
 //   		jsii.String("actionDescription"),
 //   	},
-//   	ActionName: []*string{
+//   	ActionName: &[]*string{
 //   		jsii.String("actionName"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	InsightArn: []*string{
+//   	InsightArn: &[]*string{
 //   		jsii.String("insightArn"),
 //   	},
-//   	InsightName: []*string{
+//   	InsightName: &[]*string{
 //   		jsii.String("insightName"),
 //   	},
-//   	InsightResults: []map[string]*string{
+//   	InsightResults: &[]map[string]*string{
 //   		map[string]*string{
 //   			"insightResultsKey": jsii.String("insightResults"),
 //   		},
 //   	},
-//   	ResultType: []*string{
+//   	ResultType: &[]*string{
 //   		jsii.String("resultType"),
 //   	},
 //   }

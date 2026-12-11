@@ -18,16 +18,16 @@ package awslambda
 //   	AuthType: awscdk.Aws_lambda.FunctionUrlAuthType_AWS_IAM,
 //   	Cors: &FunctionUrlCorsOptions{
 //   		AllowCredentials: jsii.Boolean(false),
-//   		AllowedHeaders: []*string{
+//   		AllowedHeaders: &[]*string{
 //   			jsii.String("allowedHeaders"),
 //   		},
-//   		AllowedMethods: []HttpMethod{
+//   		AllowedMethods: &[]HttpMethod{
 //   			awscdk.*Aws_lambda.HttpMethod_GET,
 //   		},
-//   		AllowedOrigins: []*string{
+//   		AllowedOrigins: &[]*string{
 //   			jsii.String("allowedOrigins"),
 //   		},
-//   		ExposedHeaders: []*string{
+//   		ExposedHeaders: &[]*string{
 //   			jsii.String("exposedHeaders"),
 //   		},
 //   		MaxAge: cdk.Duration_Minutes(jsii.Number(30)),

@@ -10,7 +10,7 @@ import (
 //   dockerHubSecret := secretsmanager.Secret_FromSecretCompleteArn(this, jsii.String("DHSecret"), jsii.String("arn:aws:..."))
 //   // Only the image asset publishing actions will be granted read access to the secret.
 //   creds := pipelines.DockerCredential_DockerHub(dockerHubSecret, &ExternalDockerCredentialOptions{
-//   	Usages: []DockerCredentialUsage{
+//   	Usages: &[]DockerCredentialUsage{
 //   		pipelines.DockerCredentialUsage_ASSET_PUBLISHING,
 //   	},
 //   })

@@ -54,10 +54,10 @@ You can provide Stages when creating the Pipeline:
 ```go
 // Provide a Stage when creating a pipeline
 pipeline := codepipeline.NewPipeline(this, jsii.String("MyFirstPipeline"), &PipelineProps{
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 			},
 		},
 	},
@@ -72,7 +72,7 @@ var pipeline Pipeline
 
 sourceStage := pipeline.AddStage(&StageOptions{
 	StageName: jsii.String("Source"),
-	Actions: []IAction{
+	Actions: &[]IAction{
 	},
 })
 ```
@@ -135,7 +135,6 @@ To make your own custom CodePipeline Action requires registering the action prov
 
 ```go
 // Make a custom CodePipeline Action
-// Make a custom CodePipeline Action
 codepipeline.NewCustomActionRegistration(this, jsii.String("GenericGitSourceProviderResource"), &CustomActionRegistrationProps{
 	Category: codepipeline.ActionCategory_SOURCE,
 	ArtifactBounds: &ActionArtifactBounds{
@@ -148,7 +147,7 @@ codepipeline.NewCustomActionRegistration(this, jsii.String("GenericGitSourceProv
 	Version: jsii.String("1"),
 	EntityUrl: jsii.String("https://docs.aws.amazon.com/codepipeline/latest/userguide/actions-create-custom-action.html"),
 	ExecutionUrl: jsii.String("https://docs.aws.amazon.com/codepipeline/latest/userguide/actions-create-custom-action.html"),
-	ActionProperties: []CustomActionProperty{
+	ActionProperties: &[]CustomActionProperty{
 		&CustomActionProperty{
 			Name: jsii.String("Branch"),
 			Required: jsii.Boolean(true),
@@ -301,9 +300,9 @@ pipeline := codepipeline.NewPipeline(this, jsii.String("MyFirstPipeline"), &Pipe
 	CrossRegionReplicationBuckets: map[string]IBucket{
 		// note that a physical name of the replication Bucket must be known at synthesis time
 		"us-west-1": s3.Bucket_fromBucketAttributes(this, jsii.String("UsWest1ReplicationBucket"), &BucketAttributes{
-			"bucketName": jsii.String("amzn-s3-demo-bucket"),
+			BucketName: jsii.String("amzn-s3-demo-bucket"),
 			// optional KMS key
-			"encryptionKey": kms.Key_fromKeyArn(this, jsii.String("UsWest1ReplicationKey"), jsii.String("arn:aws:kms:us-west-1:123456789012:key/1234-5678-9012")),
+			EncryptionKey: kms.Key_FromKeyArn(this, jsii.String("UsWest1ReplicationKey"), jsii.String("arn:aws:kms:us-west-1:123456789012:key/1234-5678-9012")),
 		}),
 	},
 })
@@ -332,7 +331,6 @@ replicationBucket := s3.NewBucket(replicationStack, jsii.String("ReplicationBuck
 	EncryptionKey: key,
 })
 
-// later...
 // later...
 codepipeline.NewPipeline(replicationStack, jsii.String("Pipeline"), &PipelineProps{
 	CrossRegionReplicationBuckets: map[string]IBucket{
@@ -421,7 +419,6 @@ these are accessed through static properties of the `GlobalVariables` class:
 
 ```go
 // OtherAction is some action type that produces variables, like EcrSourceAction
-// OtherAction is some action type that produces variables, like EcrSourceAction
 newOtherAction(&otherActionProps{
 	// ...
 	config: codepipeline.GlobalVariables_ExecutionId(),
@@ -438,16 +435,16 @@ var deployBucket Bucket
 
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Deploy"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				codepipeline_actions.NewS3DeployAction(&S3DeployActionProps{
 					ActionName: jsii.String("DeployAction"),
 					// can reference the variables
@@ -492,19 +489,19 @@ variable := codepipeline.NewVariable(&VariableProps{
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Variables: []Variable{
+	Variables: &[]Variable{
 		variable,
 	},
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Deploy"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				codepipeline_actions.NewS3DeployAction(&S3DeployActionProps{
 					ActionName: jsii.String("DeployAction"),
 					// can reference the variables
@@ -618,32 +615,32 @@ var buildAction CodeBuildAction
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 		},
 	},
-	Triggers: []TriggerProps{
+	Triggers: &[]TriggerProps{
 		&TriggerProps{
 			ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 			GitConfiguration: &GitConfiguration{
 				SourceAction: *SourceAction,
-				PushFilter: []GitPushFilter{
+				PushFilter: &[]GitPushFilter{
 					&GitPushFilter{
-						TagsExcludes: []*string{
+						TagsExcludes: &[]*string{
 							jsii.String("exclude1"),
 							jsii.String("exclude2"),
 						},
-						TagsIncludes: []*string{
+						TagsIncludes: &[]*string{
 							jsii.String("include*"),
 						},
 					},
@@ -664,32 +661,32 @@ var buildAction CodeBuildAction
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 		},
 	},
-	Triggers: []TriggerProps{
+	Triggers: &[]TriggerProps{
 		&TriggerProps{
 			ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 			GitConfiguration: &GitConfiguration{
 				SourceAction: *SourceAction,
-				PushFilter: []GitPushFilter{
+				PushFilter: &[]GitPushFilter{
 					&GitPushFilter{
-						BranchesExcludes: []*string{
+						BranchesExcludes: &[]*string{
 							jsii.String("exclude1"),
 							jsii.String("exclude2"),
 						},
-						BranchesIncludes: []*string{
+						BranchesIncludes: &[]*string{
 							jsii.String("include*"),
 						},
 					},
@@ -710,40 +707,40 @@ var buildAction CodeBuildAction
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 		},
 	},
-	Triggers: []TriggerProps{
+	Triggers: &[]TriggerProps{
 		&TriggerProps{
 			ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 			GitConfiguration: &GitConfiguration{
 				SourceAction: *SourceAction,
-				PushFilter: []GitPushFilter{
+				PushFilter: &[]GitPushFilter{
 					&GitPushFilter{
-						BranchesExcludes: []*string{
+						BranchesExcludes: &[]*string{
 							jsii.String("exclude1"),
 							jsii.String("exclude2"),
 						},
-						BranchesIncludes: []*string{
+						BranchesIncludes: &[]*string{
 							jsii.String("include1"),
 							jsii.String("include2"),
 						},
-						FilePathsExcludes: []*string{
+						FilePathsExcludes: &[]*string{
 							jsii.String("/path/to/exclude1"),
 							jsii.String("/path/to/exclude2"),
 						},
-						FilePathsIncludes: []*string{
+						FilePathsIncludes: &[]*string{
 							jsii.String("/path/to/include1"),
 							jsii.String("/path/to/include1"),
 						},
@@ -770,32 +767,32 @@ var buildAction CodeBuildAction
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 		},
 	},
-	Triggers: []TriggerProps{
+	Triggers: &[]TriggerProps{
 		&TriggerProps{
 			ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 			GitConfiguration: &GitConfiguration{
 				SourceAction: *SourceAction,
-				PullRequestFilter: []GitPullRequestFilter{
+				PullRequestFilter: &[]GitPullRequestFilter{
 					&GitPullRequestFilter{
-						BranchesExcludes: []*string{
+						BranchesExcludes: &[]*string{
 							jsii.String("exclude1"),
 							jsii.String("exclude2"),
 						},
-						BranchesIncludes: []*string{
+						BranchesIncludes: &[]*string{
 							jsii.String("include*"),
 						},
 					},
@@ -816,40 +813,40 @@ var buildAction CodeBuildAction
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 		},
 	},
-	Triggers: []TriggerProps{
+	Triggers: &[]TriggerProps{
 		&TriggerProps{
 			ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 			GitConfiguration: &GitConfiguration{
 				SourceAction: *SourceAction,
-				PullRequestFilter: []GitPullRequestFilter{
+				PullRequestFilter: &[]GitPullRequestFilter{
 					&GitPullRequestFilter{
-						BranchesExcludes: []*string{
+						BranchesExcludes: &[]*string{
 							jsii.String("exclude1"),
 							jsii.String("exclude2"),
 						},
-						BranchesIncludes: []*string{
+						BranchesIncludes: &[]*string{
 							jsii.String("include1"),
 							jsii.String("include2"),
 						},
-						FilePathsExcludes: []*string{
+						FilePathsExcludes: &[]*string{
 							jsii.String("/path/to/exclude1"),
 							jsii.String("/path/to/exclude2"),
 						},
-						FilePathsIncludes: []*string{
+						FilePathsIncludes: &[]*string{
 							jsii.String("/path/to/include1"),
 							jsii.String("/path/to/include1"),
 						},
@@ -870,36 +867,36 @@ var buildAction CodeBuildAction
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 		},
 	},
-	Triggers: []TriggerProps{
+	Triggers: &[]TriggerProps{
 		&TriggerProps{
 			ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 			GitConfiguration: &GitConfiguration{
 				SourceAction: *SourceAction,
-				PullRequestFilter: []GitPullRequestFilter{
+				PullRequestFilter: &[]GitPullRequestFilter{
 					&GitPullRequestFilter{
-						BranchesExcludes: []*string{
+						BranchesExcludes: &[]*string{
 							jsii.String("exclude1"),
 							jsii.String("exclude2"),
 						},
-						BranchesIncludes: []*string{
+						BranchesIncludes: &[]*string{
 							jsii.String("include1"),
 							jsii.String("include2"),
 						},
-						Events: []GitPullRequestEvent{
+						Events: &[]GitPullRequestEvent{
 							codepipeline.GitPullRequestEvent_OPEN,
 							codepipeline.GitPullRequestEvent_CLOSED,
 						},
@@ -924,13 +921,13 @@ pipeline.AddTrigger(&TriggerProps{
 	ProviderType: codepipeline.ProviderType_CODE_STAR_SOURCE_CONNECTION,
 	GitConfiguration: &GitConfiguration{
 		SourceAction: *SourceAction,
-		PushFilter: []GitPushFilter{
+		PushFilter: &[]GitPushFilter{
 			&GitPushFilter{
-				TagsExcludes: []*string{
+				TagsExcludes: &[]*string{
 					jsii.String("exclude1"),
 					jsii.String("exclude2"),
 				},
-				TagsIncludes: []*string{
+				TagsIncludes: &[]*string{
 					jsii.String("include*"),
 				},
 			},
@@ -973,23 +970,23 @@ var buildAction CodeBuildAction
 
 codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 	PipelineType: codepipeline.PipelineType_V2,
-	Stages: []StageProps{
+	Stages: &[]StageProps{
 		&StageProps{
 			StageName: jsii.String("Source"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				sourceAction,
 			},
 		},
 		&StageProps{
 			StageName: jsii.String("Build"),
-			Actions: []IAction{
+			Actions: &[]IAction{
 				buildAction,
 			},
 			// BeforeEntry condition - checks before entering the stage
 			BeforeEntry: &Conditions{
-				Conditions: []Condition{
+				Conditions: &[]Condition{
 					&Condition{
-						Rules: []Rule{
+						Rules: &[]Rule{
 							codepipeline.NewRule(&RuleProps{
 								Name: jsii.String("LambdaCheck"),
 								Provider: jsii.String("LambdaInvoke"),
@@ -1005,10 +1002,10 @@ codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 			},
 			// OnSuccess condition - checks after successful stage completion
 			OnSuccess: &Conditions{
-				Conditions: []Condition{
+				Conditions: &[]Condition{
 					&Condition{
 						Result: codepipeline.Result_FAIL,
-						Rules: []Rule{
+						Rules: &[]Rule{
 							codepipeline.NewRule(&RuleProps{
 								Name: jsii.String("CloudWatchCheck"),
 								Provider: jsii.String("LambdaInvoke"),
@@ -1026,10 +1023,10 @@ codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 			},
 			// OnFailure condition - handles stage failure
 			OnFailure: &FailureConditions{
-				Conditions: []Condition{
+				Conditions: &[]Condition{
 					&Condition{
 						Result: codepipeline.Result_ROLLBACK,
-						Rules: []Rule{
+						Rules: &[]Rule{
 							codepipeline.NewRule(&RuleProps{
 								Name: jsii.String("RollBackOnFailure"),
 								Provider: jsii.String("LambdaInvoke"),

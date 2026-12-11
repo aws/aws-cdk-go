@@ -9,7 +9,7 @@ package previewawsglueevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   notificationCondition := &NotificationCondition{
-//   	NotifyDelayAfter: []*string{
+//   	NotifyDelayAfter: &[]*string{
 //   		jsii.String("notifyDelayAfter"),
 //   	},
 //   }

@@ -26,12 +26,12 @@ import (
 //   	AutonomousDataStorageSizeInTBs: jsii.Number(123),
 //   	CloudExadataInfrastructureId: jsii.String("cloudExadataInfrastructureId"),
 //   	CpuCoreCountPerNode: jsii.Number(123),
-//   	DbServers: []*string{
+//   	DbServers: &[]*string{
 //   		jsii.String("dbServers"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	IamRoles: []interface{}{
+//   	IamRoles: &[]interface{}{
 //   		&IamRoleProperty{
 //   			AwsIntegration: jsii.String("awsIntegration"),
 //   			IamRoleArn: jsii.String("iamRoleArn"),
@@ -41,18 +41,18 @@ import (
 //   	IsMtlsEnabledVmCluster: jsii.Boolean(false),
 //   	LicenseModel: jsii.String("licenseModel"),
 //   	MaintenanceWindow: &MaintenanceWindowProperty{
-//   		DaysOfWeek: []*string{
+//   		DaysOfWeek: &[]*string{
 //   			jsii.String("daysOfWeek"),
 //   		},
-//   		HoursOfDay: []interface{}{
+//   		HoursOfDay: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   		LeadTimeInWeeks: jsii.Number(123),
-//   		Months: []*string{
+//   		Months: &[]*string{
 //   			jsii.String("months"),
 //   		},
 //   		Preference: jsii.String("preference"),
-//   		WeeksOfMonth: []interface{}{
+//   		WeeksOfMonth: &[]interface{}{
 //   			jsii.Number(123),
 //   		},
 //   	},
@@ -60,7 +60,7 @@ import (
 //   	OdbNetworkId: jsii.String("odbNetworkId"),
 //   	ScanListenerPortNonTls: jsii.Number(123),
 //   	ScanListenerPortTls: jsii.Number(123),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

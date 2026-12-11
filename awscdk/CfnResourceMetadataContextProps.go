@@ -9,7 +9,7 @@ package awscdk
 //
 //   awscdk.CfnResourceMetadataContext_Of(queue).Set(&CfnResourceMetadataContextProps{
 //   	Why: jsii.String("buffers order events for asynchronous processing"),
-//   	Must: []*string{
+//   	Must: &[]*string{
 //   		jsii.String("VisibilityTimeout must be at least six times the consumer timeout"),
 //   	},
 //   })

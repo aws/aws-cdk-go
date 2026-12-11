@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   imageCustomActionProperty := &ImageCustomActionProperty{
-//   	ActionOperations: []interface{}{
+//   	ActionOperations: &[]interface{}{
 //   		&ImageCustomActionOperationProperty{
 //   			NavigationOperation: &CustomActionNavigationOperationProperty{
 //   				LocalNavigationConfiguration: &LocalNavigationConfigurationProperty{
@@ -17,22 +17,22 @@ package awsquicksight
 //   				},
 //   			},
 //   			SetParametersOperation: &CustomActionSetParametersOperationProperty{
-//   				ParameterValueConfigurations: []interface{}{
+//   				ParameterValueConfigurations: &[]interface{}{
 //   					&SetParameterValueConfigurationProperty{
 //   						DestinationParameterName: jsii.String("destinationParameterName"),
 //   						Value: &DestinationParameterValueConfigurationProperty{
 //   							CustomValuesConfiguration: &CustomValuesConfigurationProperty{
 //   								CustomValues: &CustomParameterValuesProperty{
-//   									DateTimeValues: []*string{
+//   									DateTimeValues: &[]*string{
 //   										jsii.String("dateTimeValues"),
 //   									},
-//   									DecimalValues: []interface{}{
+//   									DecimalValues: &[]interface{}{
 //   										jsii.Number(123),
 //   									},
-//   									IntegerValues: []interface{}{
+//   									IntegerValues: &[]interface{}{
 //   										jsii.Number(123),
 //   									},
-//   									StringValues: []*string{
+//   									StringValues: &[]*string{
 //   										jsii.String("stringValues"),
 //   									},
 //   								},

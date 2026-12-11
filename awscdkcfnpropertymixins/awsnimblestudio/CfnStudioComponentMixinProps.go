@@ -11,7 +11,7 @@ package awsnimblestudio
 //   cfnStudioComponentMixinProps := &CfnStudioComponentMixinProps{
 //   	Configuration: &StudioComponentConfigurationProperty{
 //   		ActiveDirectoryConfiguration: &ActiveDirectoryConfigurationProperty{
-//   			ComputerAttributes: []interface{}{
+//   			ComputerAttributes: &[]interface{}{
 //   				&ActiveDirectoryComputerAttributeProperty{
 //   					Name: jsii.String("name"),
 //   					Value: jsii.String("value"),
@@ -36,10 +36,10 @@ package awsnimblestudio
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	Ec2SecurityGroupIds: []*string{
+//   	Ec2SecurityGroupIds: &[]*string{
 //   		jsii.String("ec2SecurityGroupIds"),
 //   	},
-//   	InitializationScripts: []interface{}{
+//   	InitializationScripts: &[]interface{}{
 //   		&StudioComponentInitializationScriptProperty{
 //   			LaunchProfileProtocolVersion: jsii.String("launchProfileProtocolVersion"),
 //   			Platform: jsii.String("platform"),
@@ -48,7 +48,7 @@ package awsnimblestudio
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	ScriptParameters: []interface{}{
+//   	ScriptParameters: &[]interface{}{
 //   		&ScriptParameterKeyValueProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

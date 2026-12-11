@@ -10,7 +10,7 @@ package awsivs
 //
 //   participantThumbnailConfigurationProperty := &ParticipantThumbnailConfigurationProperty{
 //   	RecordingMode: jsii.String("recordingMode"),
-//   	Storage: []*string{
+//   	Storage: &[]*string{
 //   		jsii.String("storage"),
 //   	},
 //   	TargetIntervalSeconds: jsii.Number(123),

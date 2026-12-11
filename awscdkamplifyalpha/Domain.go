@@ -22,7 +22,7 @@ import (
 //   domain := amplifyApp.AddDomain(jsii.String("example.com"), &DomainOptions{
 //   	EnableAutoSubdomain: jsii.Boolean(true),
 //   	 // in case subdomains should be auto registered for branches
-//   	AutoSubdomainCreationPatterns: []*string{
+//   	AutoSubdomainCreationPatterns: &[]*string{
 //   		jsii.String("*"),
 //   		jsii.String("pr*"),
 //   	},

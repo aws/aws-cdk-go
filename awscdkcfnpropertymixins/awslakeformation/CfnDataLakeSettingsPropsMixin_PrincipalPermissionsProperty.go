@@ -9,7 +9,7 @@ package awslakeformation
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   principalPermissionsProperty := &PrincipalPermissionsProperty{
-//   	Permissions: []*string{
+//   	Permissions: &[]*string{
 //   		jsii.String("permissions"),
 //   	},
 //   	Principal: &DataLakePrincipalProperty{

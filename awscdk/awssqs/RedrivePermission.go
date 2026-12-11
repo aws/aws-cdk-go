@@ -10,7 +10,7 @@ package awssqs
 //   // Only the sourceQueue can specify this queue as the dead-letter queue.
 //   queue1 := sqs.NewQueue(this, jsii.String("Queue2"), &QueueProps{
 //   	RedriveAllowPolicy: &RedriveAllowPolicy{
-//   		SourceQueues: []IQueue{
+//   		SourceQueues: &[]IQueue{
 //   			sourceQueue,
 //   		},
 //   	},

@@ -9,22 +9,22 @@ package previewawscodebuildevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   buildPhase := &BuildPhase{
-//   	DurationInSeconds: []*string{
+//   	DurationInSeconds: &[]*string{
 //   		jsii.String("durationInSeconds"),
 //   	},
-//   	EndTime: []*string{
+//   	EndTime: &[]*string{
 //   		jsii.String("endTime"),
 //   	},
-//   	PhaseContext: []*string{
+//   	PhaseContext: &[]*string{
 //   		jsii.String("phaseContext"),
 //   	},
-//   	PhaseStatus: []*string{
+//   	PhaseStatus: &[]*string{
 //   		jsii.String("phaseStatus"),
 //   	},
-//   	PhaseType: []*string{
+//   	PhaseType: &[]*string{
 //   		jsii.String("phaseType"),
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
 //   }

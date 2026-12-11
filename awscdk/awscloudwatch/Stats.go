@@ -16,11 +16,11 @@ import (
 //   dashboard.AddWidgets(cloudwatch.NewGraphWidget(&GraphWidgetProps{
 //   	Title: jsii.String("Executions vs error rate"),
 //
-//   	Left: []IMetric{
+//   	Left: &[]IMetric{
 //   		executionCountMetric,
 //   	},
 //
-//   	Right: []IMetric{
+//   	Right: &[]IMetric{
 //   		errorCountMetric.With(&MetricOptions{
 //   			Statistic: cloudwatch.Stats_AVERAGE(),
 //   			Label: jsii.String("Error rate"),

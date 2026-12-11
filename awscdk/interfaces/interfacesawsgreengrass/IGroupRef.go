@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Group.
-// Experimental.
 type IGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Group resource.
-	// Experimental.
 	GroupRef() *GroupReference
 }
 

@@ -25,7 +25,7 @@ import (
 //   	RuleId: jsii.String("ruleId"),
 //
 //   	// the properties below are optional
-//   	Tags: []TagItemProperty{
+//   	Tags: &[]TagItemProperty{
 //   		&TagItemProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

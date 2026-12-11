@@ -25,7 +25,7 @@ import (
 //   cfnEC2FleetPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnEC2FleetPropsMixin(&CfnEC2FleetMixinProps{
 //   	Context: jsii.String("context"),
 //   	ExcessCapacityTerminationPolicy: jsii.String("excessCapacityTerminationPolicy"),
-//   	LaunchTemplateConfigs: []interface{}{
+//   	LaunchTemplateConfigs: &[]interface{}{
 //   		&FleetLaunchTemplateConfigRequestProperty{
 //   			LaunchTemplateSpecification: &FleetLaunchTemplateSpecificationRequestProperty{
 //   				LaunchTemplateId: jsii.String("launchTemplateId"),
@@ -33,11 +33,11 @@ import (
 //   				LaunchTemplateSpecificationUserData: jsii.String("launchTemplateSpecificationUserData"),
 //   				Version: jsii.String("version"),
 //   			},
-//   			Overrides: []interface{}{
+//   			Overrides: &[]interface{}{
 //   				&FleetLaunchTemplateOverridesRequestProperty{
 //   					AvailabilityZone: jsii.String("availabilityZone"),
 //   					AvailabilityZoneId: jsii.String("availabilityZoneId"),
-//   					BlockDeviceMappings: []interface{}{
+//   					BlockDeviceMappings: &[]interface{}{
 //   						&BlockDeviceMappingProperty{
 //   							DeviceName: jsii.String("deviceName"),
 //   							Ebs: &EbsBlockDeviceProperty{
@@ -47,7 +47,7 @@ import (
 //   								KmsKeyId: jsii.String("kmsKeyId"),
 //   								MultiAvailabilityZoneConfiguration: &MultiAvailabilityZoneConfigurationProperty{
 //   									ConfigurationType: jsii.String("configurationType"),
-//   									StandbyAvailabilityZones: []interface{}{
+//   									StandbyAvailabilityZones: &[]interface{}{
 //   										&StandbyAvailabilityZoneProperty{
 //   											AvailabilityZone: jsii.String("availabilityZone"),
 //   											AvailabilityZoneId: jsii.String("availabilityZoneId"),
@@ -71,20 +71,20 @@ import (
 //   							Max: jsii.Number(123),
 //   							Min: jsii.Number(123),
 //   						},
-//   						AcceleratorManufacturers: []*string{
+//   						AcceleratorManufacturers: &[]*string{
 //   							jsii.String("acceleratorManufacturers"),
 //   						},
-//   						AcceleratorNames: []*string{
+//   						AcceleratorNames: &[]*string{
 //   							jsii.String("acceleratorNames"),
 //   						},
 //   						AcceleratorTotalMemoryMiB: &AcceleratorTotalMemoryMiBRequestProperty{
 //   							Max: jsii.Number(123),
 //   							Min: jsii.Number(123),
 //   						},
-//   						AcceleratorTypes: []*string{
+//   						AcceleratorTypes: &[]*string{
 //   							jsii.String("acceleratorTypes"),
 //   						},
-//   						AllowedInstanceTypes: []*string{
+//   						AllowedInstanceTypes: &[]*string{
 //   							jsii.String("allowedInstanceTypes"),
 //   						},
 //   						BareMetal: jsii.String("bareMetal"),
@@ -94,7 +94,7 @@ import (
 //   						},
 //   						BaselinePerformanceFactors: &BaselinePerformanceFactorsRequestProperty{
 //   							Cpu: &CpuPerformanceFactorRequestProperty{
-//   								References: []interface{}{
+//   								References: &[]interface{}{
 //   									&PerformanceFactorReferenceRequestProperty{
 //   										InstanceFamily: jsii.String("instanceFamily"),
 //   									},
@@ -102,17 +102,17 @@ import (
 //   							},
 //   						},
 //   						BurstablePerformance: jsii.String("burstablePerformance"),
-//   						CpuManufacturers: []*string{
+//   						CpuManufacturers: &[]*string{
 //   							jsii.String("cpuManufacturers"),
 //   						},
-//   						ExcludedInstanceTypes: []*string{
+//   						ExcludedInstanceTypes: &[]*string{
 //   							jsii.String("excludedInstanceTypes"),
 //   						},
-//   						InstanceGenerations: []*string{
+//   						InstanceGenerations: &[]*string{
 //   							jsii.String("instanceGenerations"),
 //   						},
 //   						LocalStorage: jsii.String("localStorage"),
-//   						LocalStorageTypes: []*string{
+//   						LocalStorageTypes: &[]*string{
 //   							jsii.String("localStorageTypes"),
 //   						},
 //   						MaxSpotPriceAsPercentageOfOptimalOnDemandPrice: jsii.Number(123),
@@ -153,18 +153,18 @@ import (
 //   						HttpPutResponseHopLimit: jsii.Number(123),
 //   						HttpTokens: jsii.String("httpTokens"),
 //   					},
-//   					NetworkInterfaces: []interface{}{
+//   					NetworkInterfaces: &[]interface{}{
 //   						&NetworkInterfaceSpecificationRequestProperty{
 //   							AssociatePublicIpAddress: jsii.Boolean(false),
 //   							DeleteOnTermination: jsii.Boolean(false),
 //   							Description: jsii.String("description"),
 //   							DeviceIndex: jsii.Number(123),
-//   							Groups: []*string{
+//   							Groups: &[]*string{
 //   								jsii.String("groups"),
 //   							},
 //   							InterfaceType: jsii.String("interfaceType"),
 //   							Ipv6AddressCount: jsii.Number(123),
-//   							Ipv6Addresses: []interface{}{
+//   							Ipv6Addresses: &[]interface{}{
 //   								&Ipv6AddressRequestProperty{
 //   									Ipv6Address: jsii.String("ipv6Address"),
 //   								},
@@ -172,7 +172,7 @@ import (
 //   							NetworkCardIndex: jsii.Number(123),
 //   							NetworkInterfaceId: jsii.String("networkInterfaceId"),
 //   							PrivateIpAddress: jsii.String("privateIpAddress"),
-//   							PrivateIpAddresses: []interface{}{
+//   							PrivateIpAddresses: &[]interface{}{
 //   								&PrivateIpAddressSpecificationRequestProperty{
 //   									Primary: jsii.Boolean(false),
 //   									PrivateIpAddress: jsii.String("privateIpAddress"),
@@ -213,18 +213,18 @@ import (
 //   	ReservedCapacityOptions: &ReservedCapacityOptionsRequestProperty{
 //   		AllocationStrategy: jsii.String("allocationStrategy"),
 //   		CapacityReservationTarget: &CapacityReservationTargetRequestProperty{
-//   			CapacityReservationIds: []*string{
+//   			CapacityReservationIds: &[]*string{
 //   				jsii.String("capacityReservationIds"),
 //   			},
-//   			CapacityReservationResourceGroupArns: []*string{
+//   			CapacityReservationResourceGroupArns: &[]*string{
 //   				jsii.String("capacityReservationResourceGroupArns"),
 //   			},
 //   		},
-//   		ReservationTypes: []*string{
+//   		ReservationTypes: &[]*string{
 //   			jsii.String("reservationTypes"),
 //   		},
 //   		ReservedCapacityFallbackOptions: &ReservedCapacityFallbackOptionsRequestProperty{
-//   			MarketTypes: []*string{
+//   			MarketTypes: &[]*string{
 //   				jsii.String("marketTypes"),
 //   			},
 //   		},
@@ -244,10 +244,10 @@ import (
 //   		SingleAvailabilityZone: jsii.Boolean(false),
 //   		SingleInstanceType: jsii.Boolean(false),
 //   	},
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&TagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

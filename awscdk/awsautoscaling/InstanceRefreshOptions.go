@@ -24,12 +24,12 @@ import (
 //   		MinHealthyPercentage: jsii.Number(90),
 //   		MaxHealthyPercentage: jsii.Number(100),
 //   		InstanceWarmup: awscdk.Duration_Seconds(jsii.Number(300)),
-//   		CheckpointPercentages: []*f64{
+//   		CheckpointPercentages: &[]*f64{
 //   			jsii.Number(50),
 //   			jsii.Number(100),
 //   		},
 //   		CheckpointDelay: awscdk.Duration_Minutes(jsii.Number(10)),
-//   		Alarms: []IAlarmRef{
+//   		Alarms: &[]IAlarmRef{
 //   			alarm,
 //   		},
 //   	}),

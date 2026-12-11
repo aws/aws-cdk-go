@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IdNamespaceAssociation.
-// Experimental.
 type IIdNamespaceAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IdNamespaceAssociation resource.
-	// Experimental.
 	IdNamespaceAssociationRef() *IdNamespaceAssociationReference
 }
 

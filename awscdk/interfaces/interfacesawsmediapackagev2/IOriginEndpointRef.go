@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a OriginEndpoint.
-// Experimental.
 type IOriginEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a OriginEndpoint resource.
-	// Experimental.
 	OriginEndpointRef() *OriginEndpointReference
 }
 

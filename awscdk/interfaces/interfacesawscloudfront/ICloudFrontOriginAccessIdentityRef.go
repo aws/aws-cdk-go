@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CloudFrontOriginAccessIdentity.
-// Experimental.
 type ICloudFrontOriginAccessIdentityRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CloudFrontOriginAccessIdentity resource.
-	// Experimental.
 	CloudFrontOriginAccessIdentityRef() *CloudFrontOriginAccessIdentityReference
 }
 

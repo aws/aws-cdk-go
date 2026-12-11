@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PlaybackConfiguration.
-// Experimental.
 type IPlaybackConfigurationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PlaybackConfiguration resource.
-	// Experimental.
 	PlaybackConfigurationRef() *PlaybackConfigurationReference
 }
 

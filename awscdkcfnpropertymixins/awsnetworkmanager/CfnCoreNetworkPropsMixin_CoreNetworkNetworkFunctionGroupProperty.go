@@ -9,15 +9,15 @@ package awsnetworkmanager
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   coreNetworkNetworkFunctionGroupProperty := &CoreNetworkNetworkFunctionGroupProperty{
-//   	EdgeLocations: []*string{
+//   	EdgeLocations: &[]*string{
 //   		jsii.String("edgeLocations"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	Segments: &SegmentsProperty{
-//   		SendTo: []*string{
+//   		SendTo: &[]*string{
 //   			jsii.String("sendTo"),
 //   		},
-//   		SendVia: []*string{
+//   		SendVia: &[]*string{
 //   			jsii.String("sendVia"),
 //   		},
 //   	},

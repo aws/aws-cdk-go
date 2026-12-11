@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Firewall.
-// Experimental.
 type IFirewallRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Firewall resource.
-	// Experimental.
 	FirewallRef() *FirewallReference
 }
 

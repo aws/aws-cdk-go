@@ -15,7 +15,7 @@ import (
 //   	IdcDisplayName: jsii.String("idcDisplayName"),
 //   	IdcInstanceArn: jsii.String("idcInstanceArn"),
 //   	Qev2IdcApplicationName: jsii.String("qev2IdcApplicationName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

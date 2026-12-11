@@ -19,7 +19,7 @@ package awsstepfunctionstasks
 //   	Classification: classification,
 //
 //   	// the properties below are optional
-//   	NestedConfig: []ApplicationConfiguration{
+//   	NestedConfig: &[]ApplicationConfiguration{
 //   		applicationConfiguration_,
 //   	},
 //   	Properties: map[string]*string{

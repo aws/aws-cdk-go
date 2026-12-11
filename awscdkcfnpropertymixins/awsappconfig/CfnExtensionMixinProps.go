@@ -20,12 +20,12 @@ import (
 //   	Name: jsii.String("name"),
 //   	Parameters: map[string]interface{}{
 //   		"parametersKey": &ParameterProperty{
-//   			"description": jsii.String("description"),
-//   			"dynamic": jsii.Boolean(false),
-//   			"required": jsii.Boolean(false),
+//   			Description: jsii.String("description"),
+//   			Dynamic: jsii.Boolean(false),
+//   			Required: jsii.Boolean(false),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

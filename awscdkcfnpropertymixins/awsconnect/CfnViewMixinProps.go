@@ -14,13 +14,13 @@ import (
 //   var template interface{}
 //
 //   cfnViewMixinProps := &CfnViewMixinProps{
-//   	Actions: []*string{
+//   	Actions: &[]*string{
 //   		jsii.String("actions"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

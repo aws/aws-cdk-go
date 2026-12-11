@@ -13,19 +13,19 @@ package awsarczonalshift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   practiceRunConfigurationProperty := &PracticeRunConfigurationProperty{
-//   	BlockedDates: []*string{
+//   	BlockedDates: &[]*string{
 //   		jsii.String("blockedDates"),
 //   	},
-//   	BlockedWindows: []*string{
+//   	BlockedWindows: &[]*string{
 //   		jsii.String("blockedWindows"),
 //   	},
-//   	BlockingAlarms: []interface{}{
+//   	BlockingAlarms: &[]interface{}{
 //   		&ControlConditionProperty{
 //   			AlarmIdentifier: jsii.String("alarmIdentifier"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	OutcomeAlarms: []interface{}{
+//   	OutcomeAlarms: &[]interface{}{
 //   		&ControlConditionProperty{
 //   			AlarmIdentifier: jsii.String("alarmIdentifier"),
 //   			Type: jsii.String("type"),

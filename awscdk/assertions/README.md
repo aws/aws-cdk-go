@@ -559,7 +559,7 @@ template.HasResourceProperties(jsii.String("Foo::Bar"), map[string]interface{}{
 	"Waldo": []interface{}{
 		jsii.String("Qix"),
 		waldoCapture,
-	}.([]interface{}),
+	},
 })
 
 fredCapture.AsArray() // returns ["Flob", "Cat"]

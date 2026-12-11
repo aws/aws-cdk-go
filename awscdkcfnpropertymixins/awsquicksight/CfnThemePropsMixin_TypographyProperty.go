@@ -45,7 +45,7 @@ package awsquicksight
 //   			Name: jsii.String("name"),
 //   		},
 //   	},
-//   	FontFamilies: []interface{}{
+//   	FontFamilies: &[]interface{}{
 //   		&FontProperty{
 //   			FontFamily: jsii.String("fontFamily"),
 //   		},

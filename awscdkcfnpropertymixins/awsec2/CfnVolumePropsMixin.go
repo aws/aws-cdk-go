@@ -48,7 +48,7 @@ import (
 //   	Size: jsii.Number(123),
 //   	SnapshotId: jsii.String("snapshotId"),
 //   	SourceVolumeId: jsii.String("sourceVolumeId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

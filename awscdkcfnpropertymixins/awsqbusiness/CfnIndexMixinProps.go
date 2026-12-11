@@ -18,14 +18,14 @@ import (
 //   	},
 //   	Description: jsii.String("description"),
 //   	DisplayName: jsii.String("displayName"),
-//   	DocumentAttributeConfigurations: []interface{}{
+//   	DocumentAttributeConfigurations: &[]interface{}{
 //   		&DocumentAttributeConfigurationProperty{
 //   			Name: jsii.String("name"),
 //   			Search: jsii.String("search"),
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

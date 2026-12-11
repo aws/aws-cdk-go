@@ -10,10 +10,10 @@ package awsmsk
 //
 //   consumerGroupReplicationProperty := &ConsumerGroupReplicationProperty{
 //   	ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
-//   	ConsumerGroupsToExclude: []*string{
+//   	ConsumerGroupsToExclude: &[]*string{
 //   		jsii.String("consumerGroupsToExclude"),
 //   	},
-//   	ConsumerGroupsToReplicate: []*string{
+//   	ConsumerGroupsToReplicate: &[]*string{
 //   		jsii.String("consumerGroupsToReplicate"),
 //   	},
 //   	DetectAndCopyNewConsumerGroups: jsii.Boolean(false),

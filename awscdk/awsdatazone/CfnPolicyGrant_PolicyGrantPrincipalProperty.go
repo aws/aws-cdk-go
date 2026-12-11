@@ -33,6 +33,7 @@ package awsdatazone
 //   			},
 //   		},
 //   		ProjectIdentifier: jsii.String("projectIdentifier"),
+//   		UserCreatedDesignationId: jsii.String("userCreatedDesignationId"),
 //   	},
 //   	User: &UserPolicyGrantPrincipalProperty{
 //   		AllUsersGrantFilter: allUsersGrantFilter,

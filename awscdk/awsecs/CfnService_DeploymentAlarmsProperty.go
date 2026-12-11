@@ -15,7 +15,7 @@ package awsecs
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   deploymentAlarmsProperty := &DeploymentAlarmsProperty{
-//   	AlarmNames: []*string{
+//   	AlarmNames: &[]*string{
 //   		jsii.String("alarmNames"),
 //   	},
 //   	Enable: jsii.Boolean(false),

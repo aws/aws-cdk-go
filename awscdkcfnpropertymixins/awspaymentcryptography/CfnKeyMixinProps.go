@@ -33,10 +33,10 @@ import (
 //   	},
 //   	KeyCheckValueAlgorithm: jsii.String("keyCheckValueAlgorithm"),
 //   	Policy: jsii.String("policy"),
-//   	ReplicationRegions: []*string{
+//   	ReplicationRegions: &[]*string{
 //   		jsii.String("replicationRegions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

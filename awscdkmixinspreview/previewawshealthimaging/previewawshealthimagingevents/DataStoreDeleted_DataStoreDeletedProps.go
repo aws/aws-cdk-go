@@ -12,27 +12,27 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   dataStoreDeletedProps := &DataStoreDeletedProps{
-//   	DatastoreId: []*string{
+//   	DatastoreId: &[]*string{
 //   		jsii.String("datastoreId"),
 //   	},
-//   	DatastoreName: []*string{
+//   	DatastoreName: &[]*string{
 //   		jsii.String("datastoreName"),
 //   	},
-//   	DatastoreStatus: []*string{
+//   	DatastoreStatus: &[]*string{
 //   		jsii.String("datastoreStatus"),
 //   	},
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ImagingVersion: []*string{
+//   	ImagingVersion: &[]*string{
 //   		jsii.String("imagingVersion"),
 //   	},
 //   }

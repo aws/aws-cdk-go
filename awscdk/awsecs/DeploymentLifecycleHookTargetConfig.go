@@ -15,7 +15,7 @@ import (
 //   var role Role
 //
 //   deploymentLifecycleHookTargetConfig := &DeploymentLifecycleHookTargetConfig{
-//   	LifecycleStages: []DeploymentLifecycleStage{
+//   	LifecycleStages: &[]DeploymentLifecycleStage{
 //   		awscdk.Aws_ecs.DeploymentLifecycleStage_RECONCILE_SERVICE,
 //   	},
 //   	TargetArn: jsii.String("targetArn"),

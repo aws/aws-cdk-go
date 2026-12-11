@@ -17,7 +17,7 @@ import (
 //   ruleSet := ses.NewReceiptRuleSet(this, jsii.String("RuleSet"))
 //
 //   awsRule := ruleSet.addRule(jsii.String("Aws"), &ReceiptRuleOptions{
-//   	Recipients: []*string{
+//   	Recipients: &[]*string{
 //   		jsii.String("aws.com"),
 //   	},
 //   })

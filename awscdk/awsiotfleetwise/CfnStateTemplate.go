@@ -27,19 +27,19 @@ import (
 //   cfnStateTemplate := awscdk.Aws_iotfleetwise.NewCfnStateTemplate(this, jsii.String("MyCfnStateTemplate"), &CfnStateTemplateProps{
 //   	Name: jsii.String("name"),
 //   	SignalCatalogArn: jsii.String("signalCatalogArn"),
-//   	StateTemplateProperties: []*string{
+//   	StateTemplateProperties: &[]*string{
 //   		jsii.String("stateTemplateProperties"),
 //   	},
 //
 //   	// the properties below are optional
-//   	DataExtraDimensions: []*string{
+//   	DataExtraDimensions: &[]*string{
 //   		jsii.String("dataExtraDimensions"),
 //   	},
 //   	Description: jsii.String("description"),
-//   	MetadataExtraDimensions: []*string{
+//   	MetadataExtraDimensions: &[]*string{
 //   		jsii.String("metadataExtraDimensions"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

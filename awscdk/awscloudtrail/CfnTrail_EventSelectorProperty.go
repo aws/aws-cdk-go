@@ -15,17 +15,17 @@ package awscloudtrail
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   eventSelectorProperty := &EventSelectorProperty{
-//   	DataResources: []interface{}{
+//   	DataResources: &[]interface{}{
 //   		&DataResourceProperty{
 //   			Type: jsii.String("type"),
 //
 //   			// the properties below are optional
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
-//   	ExcludeManagementEventSources: []*string{
+//   	ExcludeManagementEventSources: &[]*string{
 //   		jsii.String("excludeManagementEventSources"),
 //   	},
 //   	IncludeManagementEvents: jsii.Boolean(false),

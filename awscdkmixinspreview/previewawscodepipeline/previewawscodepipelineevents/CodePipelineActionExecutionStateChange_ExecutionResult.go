@@ -9,13 +9,13 @@ package previewawscodepipelineevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   executionResult := &ExecutionResult{
-//   	ExternalExecutionId: []*string{
+//   	ExternalExecutionId: &[]*string{
 //   		jsii.String("externalExecutionId"),
 //   	},
-//   	ExternalExecutionSummary: []*string{
+//   	ExternalExecutionSummary: &[]*string{
 //   		jsii.String("externalExecutionSummary"),
 //   	},
-//   	ExternalExecutionUrl: []*string{
+//   	ExternalExecutionUrl: &[]*string{
 //   		jsii.String("externalExecutionUrl"),
 //   	},
 //   }

@@ -27,7 +27,7 @@ import (
 //   var vpc Vpc
 //
 //   queueProcessingServiceBaseProps := &QueueProcessingServiceBaseProps{
-//   	CapacityProviderStrategies: []CapacityProviderStrategy{
+//   	CapacityProviderStrategies: &[]CapacityProviderStrategy{
 //   		&CapacityProviderStrategy{
 //   			CapacityProvider: jsii.String("capacityProvider"),
 //
@@ -41,7 +41,7 @@ import (
 //   		Rollback: jsii.Boolean(false),
 //   	},
 //   	Cluster: cluster,
-//   	Command: []*string{
+//   	Command: &[]*string{
 //   		jsii.String("command"),
 //   	},
 //   	Cooldown: cdk.Duration_Minutes(jsii.Number(30)),
@@ -67,7 +67,7 @@ import (
 //   	PropagateTags: awscdk.*Aws_ecs.PropagatedTagSource_SERVICE,
 //   	Queue: queue,
 //   	RetentionPeriod: cdk.Duration_*Minutes(jsii.Number(30)),
-//   	ScalingSteps: []ScalingInterval{
+//   	ScalingSteps: &[]ScalingInterval{
 //   		&ScalingInterval{
 //   			Change: jsii.Number(123),
 //

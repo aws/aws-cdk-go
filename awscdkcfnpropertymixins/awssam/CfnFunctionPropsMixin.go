@@ -22,7 +22,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnFunctionPropsMixin := awscdkcfnpropertymixins.Aws_sam.NewCfnFunctionPropsMixin(&CfnFunctionMixinProps{
-//   	Architectures: []*string{
+//   	Architectures: &[]*string{
 //   		jsii.String("architectures"),
 //   	},
 //   	AssumeRolePolicyDocument: assumeRolePolicyDocument,
@@ -35,7 +35,7 @@ import (
 //   		Type: jsii.String("type"),
 //   	},
 //   	DeploymentPreference: &DeploymentPreferenceProperty{
-//   		Alarms: []*string{
+//   		Alarms: &[]*string{
 //   			jsii.String("alarms"),
 //   		},
 //   		Enabled: jsii.Boolean(false),
@@ -71,13 +71,13 @@ import (
 //   	},
 //   	Events: map[string]interface{}{
 //   		"eventsKey": &EventSourceProperty{
-//   			"properties": &AlexaSkillEventProperty{
-//   				"skillId": jsii.String("skillId"),
+//   			Properties: &AlexaSkillEventProperty{
+//   				SkillId: jsii.String("skillId"),
 //   			},
-//   			"type": jsii.String("type"),
+//   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	FileSystemConfigs: []interface{}{
+//   	FileSystemConfigs: &[]interface{}{
 //   		&FileSystemConfigProperty{
 //   			Arn: jsii.String("arn"),
 //   			LocalMountPath: jsii.String("localMountPath"),
@@ -91,10 +91,10 @@ import (
 //   	},
 //   	Handler: jsii.String("handler"),
 //   	ImageConfig: &ImageConfigProperty{
-//   		Command: []*string{
+//   		Command: &[]*string{
 //   			jsii.String("command"),
 //   		},
-//   		EntryPoint: []*string{
+//   		EntryPoint: &[]*string{
 //   			jsii.String("entryPoint"),
 //   		},
 //   		WorkingDirectory: jsii.String("workingDirectory"),
@@ -102,7 +102,7 @@ import (
 //   	ImageUri: jsii.String("imageUri"),
 //   	InlineCode: jsii.String("inlineCode"),
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	Layers: []*string{
+//   	Layers: &[]*string{
 //   		jsii.String("layers"),
 //   	},
 //   	MemorySize: jsii.Number(123),
@@ -122,10 +122,10 @@ import (
 //   	Tracing: jsii.String("tracing"),
 //   	VersionDescription: jsii.String("versionDescription"),
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

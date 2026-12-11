@@ -7,7 +7,7 @@ package awstranscribe
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   sentimentFilterProperty := &SentimentFilterProperty{
-//   	Sentiments: []*string{
+//   	Sentiments: &[]*string{
 //   		jsii.String("sentiments"),
 //   	},
 //

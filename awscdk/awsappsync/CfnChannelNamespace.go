@@ -51,17 +51,17 @@ import (
 //   			},
 //   		},
 //   	},
-//   	PublishAuthModes: []interface{}{
+//   	PublishAuthModes: &[]interface{}{
 //   		&AuthModeProperty{
 //   			AuthType: jsii.String("authType"),
 //   		},
 //   	},
-//   	SubscribeAuthModes: []interface{}{
+//   	SubscribeAuthModes: &[]interface{}{
 //   		&AuthModeProperty{
 //   			AuthType: jsii.String("authType"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DataTable.
-// Experimental.
 type IDataTableRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DataTable resource.
-	// Experimental.
 	DataTableRef() *DataTableReference
 }
 

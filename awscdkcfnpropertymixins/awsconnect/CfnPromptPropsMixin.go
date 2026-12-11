@@ -25,7 +25,7 @@ import (
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Name: jsii.String("name"),
 //   	S3Uri: jsii.String("s3Uri"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

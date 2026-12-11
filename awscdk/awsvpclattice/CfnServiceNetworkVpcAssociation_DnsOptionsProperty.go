@@ -10,7 +10,7 @@ package awsvpclattice
 //
 //   dnsOptionsProperty := &DnsOptionsProperty{
 //   	PrivateDnsPreference: jsii.String("privateDnsPreference"),
-//   	PrivateDnsSpecifiedDomains: []*string{
+//   	PrivateDnsSpecifiedDomains: &[]*string{
 //   		jsii.String("privateDnsSpecifiedDomains"),
 //   	},
 //   }

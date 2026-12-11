@@ -23,7 +23,7 @@ import (
 //   cfnOutcomePropsMixin := awscdkcfnpropertymixins.Aws_frauddetector.NewCfnOutcomePropsMixin(&CfnOutcomeMixinProps{
 //   	Description: jsii.String("description"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

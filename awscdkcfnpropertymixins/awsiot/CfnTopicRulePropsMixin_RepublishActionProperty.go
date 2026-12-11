@@ -15,7 +15,7 @@ package awsiot
 //   		MessageExpiry: jsii.String("messageExpiry"),
 //   		PayloadFormatIndicator: jsii.String("payloadFormatIndicator"),
 //   		ResponseTopic: jsii.String("responseTopic"),
-//   		UserProperties: []interface{}{
+//   		UserProperties: &[]interface{}{
 //   			&UserPropertyProperty{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),

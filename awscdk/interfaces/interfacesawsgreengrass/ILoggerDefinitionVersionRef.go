@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LoggerDefinitionVersion.
-// Experimental.
 type ILoggerDefinitionVersionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LoggerDefinitionVersion resource.
-	// Experimental.
 	LoggerDefinitionVersionRef() *LoggerDefinitionVersionReference
 }
 

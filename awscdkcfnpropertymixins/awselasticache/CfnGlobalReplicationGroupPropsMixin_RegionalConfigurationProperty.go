@@ -11,10 +11,10 @@ package awselasticache
 //   regionalConfigurationProperty := &RegionalConfigurationProperty{
 //   	ReplicationGroupId: jsii.String("replicationGroupId"),
 //   	ReplicationGroupRegion: jsii.String("replicationGroupRegion"),
-//   	ReshardingConfigurations: []interface{}{
+//   	ReshardingConfigurations: &[]interface{}{
 //   		&ReshardingConfigurationProperty{
 //   			NodeGroupId: jsii.String("nodeGroupId"),
-//   			PreferredAvailabilityZones: []*string{
+//   			PreferredAvailabilityZones: &[]*string{
 //   				jsii.String("preferredAvailabilityZones"),
 //   			},
 //   		},

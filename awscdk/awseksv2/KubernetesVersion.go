@@ -15,7 +15,7 @@ import (
 //
 //   // Add a Fargate Profile for specific workloads (e.g., default namespace)
 //   cluster.AddFargateProfile(jsii.String("FargateProfile"), &FargateProfileOptions{
-//   	Selectors: []Selector{
+//   	Selectors: &[]Selector{
 //   		&Selector{
 //   			Namespace: jsii.String("default"),
 //   		},

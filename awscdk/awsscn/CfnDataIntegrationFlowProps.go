@@ -14,7 +14,7 @@ import (
 //   cfnDataIntegrationFlowProps := &CfnDataIntegrationFlowProps{
 //   	InstanceId: jsii.String("instanceId"),
 //   	Name: jsii.String("name"),
-//   	Sources: []interface{}{
+//   	Sources: &[]interface{}{
 //   		&DataIntegrationFlowSourceProperty{
 //   			SourceName: jsii.String("sourceName"),
 //   			SourceType: jsii.String("sourceType"),
@@ -31,7 +31,7 @@ import (
 //
 //   						// the properties below are optional
 //   						FieldPriority: &FieldPriorityDedupeStrategyConfigurationProperty{
-//   							Fields: []interface{}{
+//   							Fields: &[]interface{}{
 //   								&FieldPriorityDedupeFieldProperty{
 //   									Name: jsii.String("name"),
 //   									SortOrder: jsii.String("sortOrder"),
@@ -68,7 +68,7 @@ import (
 //
 //   					// the properties below are optional
 //   					FieldPriority: &FieldPriorityDedupeStrategyConfigurationProperty{
-//   						Fields: []interface{}{
+//   						Fields: &[]interface{}{
 //   							&FieldPriorityDedupeFieldProperty{
 //   								Name: jsii.String("name"),
 //   								SortOrder: jsii.String("sortOrder"),
@@ -90,7 +90,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

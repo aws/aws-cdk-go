@@ -25,7 +25,7 @@ package awsecs
 //   	TaskDefinition: TaskDefinition,
 //   	MinHealthyPercent: jsii.Number(100),
 //   	ServiceConnectConfiguration: &ServiceConnectProps{
-//   		Services: []ServiceConnectService{
+//   		Services: &[]ServiceConnectService{
 //   			&ServiceConnectService{
 //   				PortMappingName: jsii.String("api"),
 //   				DnsName: jsii.String("http-api"),

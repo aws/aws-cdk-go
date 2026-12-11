@@ -23,18 +23,18 @@ import (
 //   cfnVPCConnectionPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnVPCConnectionPropsMixin(&CfnVPCConnectionMixinProps{
 //   	AvailabilityStatus: jsii.String("availabilityStatus"),
 //   	AwsAccountId: jsii.String("awsAccountId"),
-//   	DnsResolvers: []*string{
+//   	DnsResolvers: &[]*string{
 //   		jsii.String("dnsResolvers"),
 //   	},
 //   	Name: jsii.String("name"),
 //   	RoleArn: jsii.String("roleArn"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

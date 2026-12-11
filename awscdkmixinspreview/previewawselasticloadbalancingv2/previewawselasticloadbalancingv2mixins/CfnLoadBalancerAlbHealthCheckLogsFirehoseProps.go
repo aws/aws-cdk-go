@@ -8,7 +8,7 @@ package previewawselasticloadbalancingv2mixins
 //
 //   cfnLoadBalancerAlbHealthCheckLogsFirehoseProps := &CfnLoadBalancerAlbHealthCheckLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnLoadBalancerAlbHealthCheckLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnLoadBalancerAlbHealthCheckLogsRecordFields{
+//   	RecordFields: &[]CfnLoadBalancerAlbHealthCheckLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnLoadBalancerAlbHealthCheckLogsRecordFields_TYPE,
 //   	},
 //   }

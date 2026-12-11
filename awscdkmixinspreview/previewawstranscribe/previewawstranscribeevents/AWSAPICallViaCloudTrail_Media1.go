@@ -9,7 +9,7 @@ package previewawstranscribeevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   media1 := &Media1{
-//   	MediaFileUri: []*string{
+//   	MediaFileUri: &[]*string{
 //   		jsii.String("mediaFileUri"),
 //   	},
 //   }

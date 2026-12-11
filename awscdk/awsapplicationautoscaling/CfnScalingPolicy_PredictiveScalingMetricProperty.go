@@ -9,7 +9,7 @@ package awsapplicationautoscaling
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   predictiveScalingMetricProperty := &PredictiveScalingMetricProperty{
-//   	Dimensions: []interface{}{
+//   	Dimensions: &[]interface{}{
 //   		&PredictiveScalingMetricDimensionProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),

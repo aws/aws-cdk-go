@@ -20,7 +20,7 @@ package cloudassemblyschema
 //   		"assumeRoleAdditionalOptionsKey": assumeRoleAdditionalOptions,
 //   	},
 //   	LoadBalancerArn: jsii.String("loadBalancerArn"),
-//   	LoadBalancerTags: []Tag{
+//   	LoadBalancerTags: &[]Tag{
 //   		&Tag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -23,11 +23,24 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnImageBuilderPropsMixin := awscdkcfnpropertymixins.Aws_appstream.NewCfnImageBuilderPropsMixin(&CfnImageBuilderMixinProps{
-//   	AccessEndpoints: []interface{}{
+//   	AccessEndpoints: &[]interface{}{
 //   		&AccessEndpointProperty{
 //   			EndpointType: jsii.String("endpointType"),
 //   			VpceId: jsii.String("vpceId"),
 //   		},
+//   	},
+//   	AgentAccessConfig: &AgentAccessConfigProperty{
+//   		S3BucketArn: jsii.String("s3BucketArn"),
+//   		ScreenImageFormat: jsii.String("screenImageFormat"),
+//   		ScreenResolution: jsii.String("screenResolution"),
+//   		ScreenshotsUploadEnabled: jsii.Boolean(false),
+//   		Settings: &[]interface{}{
+//   			&AgentAccessSettingProperty{
+//   				AgentAction: jsii.String("agentAction"),
+//   				Permission: jsii.String("permission"),
+//   			},
+//   		},
+//   		UserControlMode: jsii.String("userControlMode"),
 //   	},
 //   	AppstreamAgentVersion: jsii.String("appstreamAgentVersion"),
 //   	Description: jsii.String("description"),
@@ -46,23 +59,23 @@ import (
 //   	RootVolumeConfig: &VolumeConfigProperty{
 //   		VolumeSizeInGb: jsii.Number(123),
 //   	},
-//   	SoftwaresToInstall: []*string{
+//   	SoftwaresToInstall: &[]*string{
 //   		jsii.String("softwaresToInstall"),
 //   	},
-//   	SoftwaresToUninstall: []*string{
+//   	SoftwaresToUninstall: &[]*string{
 //   		jsii.String("softwaresToUninstall"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		SubnetIds: []*string{
+//   		SubnetIds: &[]*string{
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},

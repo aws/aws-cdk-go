@@ -44,12 +44,12 @@ import (
 //   			CrawlerConfiguration: &ConfluenceCrawlerConfigurationProperty{
 //   				FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   								ObjectType: jsii.String("objectType"),
@@ -99,7 +99,7 @@ import (
 //   		S3Configuration: &S3DataSourceConfigurationProperty{
 //   			BucketArn: jsii.String("bucketArn"),
 //   			BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
-//   			InclusionPrefixes: []*string{
+//   			InclusionPrefixes: &[]*string{
 //   				jsii.String("inclusionPrefixes"),
 //   			},
 //   		},
@@ -107,12 +107,12 @@ import (
 //   			CrawlerConfiguration: &SalesforceCrawlerConfigurationProperty{
 //   				FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   								ObjectType: jsii.String("objectType"),
@@ -132,12 +132,12 @@ import (
 //   			CrawlerConfiguration: &SharePointCrawlerConfigurationProperty{
 //   				FilterConfiguration: &CrawlFilterConfigurationProperty{
 //   					PatternObjectFilter: &PatternObjectFilterConfigurationProperty{
-//   						Filters: []interface{}{
+//   						Filters: &[]interface{}{
 //   							&PatternObjectFilterProperty{
-//   								ExclusionFilters: []*string{
+//   								ExclusionFilters: &[]*string{
 //   									jsii.String("exclusionFilters"),
 //   								},
-//   								InclusionFilters: []*string{
+//   								InclusionFilters: &[]*string{
 //   									jsii.String("inclusionFilters"),
 //   								},
 //   								ObjectType: jsii.String("objectType"),
@@ -152,7 +152,7 @@ import (
 //   				CredentialsSecretArn: jsii.String("credentialsSecretArn"),
 //   				Domain: jsii.String("domain"),
 //   				HostType: jsii.String("hostType"),
-//   				SiteUrls: []*string{
+//   				SiteUrls: &[]*string{
 //   					jsii.String("siteUrls"),
 //   				},
 //   				TenantId: jsii.String("tenantId"),
@@ -165,10 +165,10 @@ import (
 //   					MaxPages: jsii.Number(123),
 //   					RateLimit: jsii.Number(123),
 //   				},
-//   				ExclusionFilters: []*string{
+//   				ExclusionFilters: &[]*string{
 //   					jsii.String("exclusionFilters"),
 //   				},
-//   				InclusionFilters: []*string{
+//   				InclusionFilters: &[]*string{
 //   					jsii.String("inclusionFilters"),
 //   				},
 //   				Scope: jsii.String("scope"),
@@ -177,7 +177,7 @@ import (
 //   			},
 //   			SourceConfiguration: &WebSourceConfigurationProperty{
 //   				UrlConfiguration: &UrlConfigurationProperty{
-//   					SeedUrls: []interface{}{
+//   					SeedUrls: &[]interface{}{
 //   						&SeedUrlProperty{
 //   							Url: jsii.String("url"),
 //   						},
@@ -200,7 +200,7 @@ import (
 //   				OverlapPercentage: jsii.Number(123),
 //   			},
 //   			HierarchicalChunkingConfiguration: &HierarchicalChunkingConfigurationProperty{
-//   				LevelConfigurations: []interface{}{
+//   				LevelConfigurations: &[]interface{}{
 //   					&HierarchicalChunkingLevelConfigurationProperty{
 //   						MaxTokens: jsii.Number(123),
 //   					},
@@ -228,7 +228,7 @@ import (
 //   					Uri: jsii.String("uri"),
 //   				},
 //   			},
-//   			Transformations: []interface{}{
+//   			Transformations: &[]interface{}{
 //   				&TransformationProperty{
 //   					StepToApply: jsii.String("stepToApply"),
 //   					TransformationFunction: &TransformationFunctionProperty{

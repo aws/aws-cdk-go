@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a EndpointAuthorization.
-// Experimental.
 type IEndpointAuthorizationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a EndpointAuthorization resource.
-	// Experimental.
 	EndpointAuthorizationRef() *EndpointAuthorizationReference
 }
 

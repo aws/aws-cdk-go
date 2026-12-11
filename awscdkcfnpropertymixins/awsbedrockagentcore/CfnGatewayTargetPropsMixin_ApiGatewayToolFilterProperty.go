@@ -8,7 +8,7 @@ package awsbedrockagentcore
 //
 //   apiGatewayToolFilterProperty := &ApiGatewayToolFilterProperty{
 //   	FilterPath: jsii.String("filterPath"),
-//   	Methods: []*string{
+//   	Methods: &[]*string{
 //   		jsii.String("methods"),
 //   	},
 //   }

@@ -7,20 +7,21 @@ package awsmedialive
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   mediaPackageV2GroupSettingsProperty := &MediaPackageV2GroupSettingsProperty{
-//   	AdditionalDestinations: []interface{}{
+//   	AdditionalDestinations: &[]interface{}{
 //   		&AdditionalDestinationsProperty{
 //   			Destination: &OutputLocationRefProperty{
 //   				DestinationRefId: jsii.String("destinationRefId"),
 //   			},
 //   		},
 //   	},
-//   	CaptionLanguageMappings: []interface{}{
+//   	CaptionLanguageMappings: &[]interface{}{
 //   		&CaptionLanguageMappingProperty{
 //   			CaptionChannel: jsii.Number(123),
 //   			LanguageCode: jsii.String("languageCode"),
 //   			LanguageDescription: jsii.String("languageDescription"),
 //   		},
 //   	},
+//   	CaptionLanguageSetting: jsii.String("captionLanguageSetting"),
 //   	Id3Behavior: jsii.String("id3Behavior"),
 //   	KlvBehavior: jsii.String("klvBehavior"),
 //   	NielsenId3Behavior: jsii.String("nielsenId3Behavior"),
@@ -32,7 +33,7 @@ package awsmedialive
 //   	TimedMetadataPassthrough: jsii.String("timedMetadataPassthrough"),
 //   	WatermarkingSettings: &MediaPackageV2WatermarkingSettingsProperty{
 //   		MediaPackageV2AbWatermarkerIrdetoSettings: &CmafIngestMediaPackageV2AbWatermarkerIrdetoSettingsProperty{
-//   			AdditionalDestinationsAlternateDestinations: []interface{}{
+//   			AdditionalDestinationsAlternateDestinations: &[]interface{}{
 //   				&OutputLocationRefProperty{
 //   					DestinationRefId: jsii.String("destinationRefId"),
 //   				},
@@ -63,6 +64,9 @@ type CfnChannel_MediaPackageV2GroupSettingsProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-mediapackagev2groupsettings.html#cfn-medialive-channel-mediapackagev2groupsettings-captionlanguagemappings
 	//
 	CaptionLanguageMappings interface{} `field:"optional" json:"captionLanguageMappings" yaml:"captionLanguageMappings"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-mediapackagev2groupsettings.html#cfn-medialive-channel-mediapackagev2groupsettings-captionlanguagesetting
+	//
+	CaptionLanguageSetting *string `field:"optional" json:"captionLanguageSetting" yaml:"captionLanguageSetting"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-mediapackagev2groupsettings.html#cfn-medialive-channel-mediapackagev2groupsettings-id3behavior
 	//
 	Id3Behavior *string `field:"optional" json:"id3Behavior" yaml:"id3Behavior"`

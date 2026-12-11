@@ -39,12 +39,12 @@ import (
 //   	PortalType: jsii.String("portalType"),
 //   	PortalTypeConfiguration: map[string]interface{}{
 //   		"portalTypeConfigurationKey": &PortalTypeEntryProperty{
-//   			"portalTools": []*string{
+//   			PortalTools: &[]*string{
 //   				jsii.String("portalTools"),
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

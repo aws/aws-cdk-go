@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   histogramAggregatedFieldWellsProperty := &HistogramAggregatedFieldWellsProperty{
-//   	Values: []interface{}{
+//   	Values: &[]interface{}{
 //   		&MeasureFieldProperty{
 //   			CalculatedMeasureField: &CalculatedMeasureFieldProperty{
 //   				Expression: jsii.String("expression"),

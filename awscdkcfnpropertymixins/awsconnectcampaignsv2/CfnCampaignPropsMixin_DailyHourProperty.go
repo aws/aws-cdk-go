@@ -10,7 +10,7 @@ package awsconnectcampaignsv2
 //
 //   dailyHourProperty := &DailyHourProperty{
 //   	Key: jsii.String("key"),
-//   	Value: []interface{}{
+//   	Value: &[]interface{}{
 //   		&TimeRangeProperty{
 //   			EndTime: jsii.String("endTime"),
 //   			StartTime: jsii.String("startTime"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Device.
-// Experimental.
 type IDeviceRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Device resource.
-	// Experimental.
 	DeviceRef() *DeviceReference
 }
 

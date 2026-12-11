@@ -16,36 +16,37 @@ package awsnetworkfirewall
 //   		RevokedStatusAction: jsii.String("revokedStatusAction"),
 //   		UnknownStatusAction: jsii.String("unknownStatusAction"),
 //   	},
-//   	Scopes: []interface{}{
+//   	Scopes: &[]interface{}{
 //   		&ServerCertificateScopeProperty{
-//   			DestinationPorts: []interface{}{
+//   			DeploymentMode: jsii.String("deploymentMode"),
+//   			DestinationPorts: &[]interface{}{
 //   				&PortRangeProperty{
 //   					FromPort: jsii.Number(123),
 //   					ToPort: jsii.Number(123),
 //   				},
 //   			},
-//   			Destinations: []interface{}{
+//   			Destinations: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
-//   			Protocols: []interface{}{
+//   			Protocols: &[]interface{}{
 //   				jsii.Number(123),
 //   			},
-//   			SourcePorts: []interface{}{
+//   			SourcePorts: &[]interface{}{
 //   				&PortRangeProperty{
 //   					FromPort: jsii.Number(123),
 //   					ToPort: jsii.Number(123),
 //   				},
 //   			},
-//   			Sources: []interface{}{
+//   			Sources: &[]interface{}{
 //   				&AddressProperty{
 //   					AddressDefinition: jsii.String("addressDefinition"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	ServerCertificates: []interface{}{
+//   	ServerCertificates: &[]interface{}{
 //   		&ServerCertificateProperty{
 //   			ResourceArn: jsii.String("resourceArn"),
 //   		},

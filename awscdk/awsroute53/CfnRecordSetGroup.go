@@ -22,7 +22,7 @@ import (
 //   	Comment: jsii.String("comment"),
 //   	HostedZoneId: jsii.String("hostedZoneId"),
 //   	HostedZoneName: jsii.String("hostedZoneName"),
-//   	RecordSets: []interface{}{
+//   	RecordSets: &[]interface{}{
 //   		&RecordSetProperty{
 //   			Name: jsii.String("name"),
 //   			Type: jsii.String("type"),
@@ -59,7 +59,7 @@ import (
 //   			HostedZoneName: jsii.String("hostedZoneName"),
 //   			MultiValueAnswer: jsii.Boolean(false),
 //   			Region: jsii.String("region"),
-//   			ResourceRecords: []*string{
+//   			ResourceRecords: &[]*string{
 //   				jsii.String("resourceRecords"),
 //   			},
 //   			SetIdentifier: jsii.String("setIdentifier"),

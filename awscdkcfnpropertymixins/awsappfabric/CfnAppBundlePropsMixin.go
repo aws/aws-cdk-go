@@ -22,7 +22,7 @@ import (
 //
 //   cfnAppBundlePropsMixin := awscdkcfnpropertymixins.Aws_appfabric.NewCfnAppBundlePropsMixin(&CfnAppBundleMixinProps{
 //   	CustomerManagedKeyIdentifier: jsii.String("customerManagedKeyIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

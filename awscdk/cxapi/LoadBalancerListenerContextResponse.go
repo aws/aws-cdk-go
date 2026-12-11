@@ -11,7 +11,7 @@ package cxapi
 //   loadBalancerListenerContextResponse := &LoadBalancerListenerContextResponse{
 //   	ListenerArn: jsii.String("listenerArn"),
 //   	ListenerPort: jsii.Number(123),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   }

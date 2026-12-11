@@ -17,7 +17,7 @@ import (
 //   	Rule: &TemplateRule{
 //   		RuleName: jsii.String("testInstanceType"),
 //   		Condition: awscdk.Fn_ConditionEquals(awscdk.Fn_Ref(jsii.String("Environment")), jsii.String("test")),
-//   		Assertions: []TemplateRuleAssertion{
+//   		Assertions: &[]TemplateRuleAssertion{
 //   			&TemplateRuleAssertion{
 //   				Assert: awscdk.Fn_ConditionContains([]*string{
 //   					jsii.String("t2.micro"),

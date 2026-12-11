@@ -11,20 +11,20 @@ package awsbatch
 //   var options interface{}
 //
 //   ecsPropertiesProperty := &EcsPropertiesProperty{
-//   	TaskProperties: []interface{}{
+//   	TaskProperties: &[]interface{}{
 //   		&EcsTaskPropertiesProperty{
-//   			Containers: []interface{}{
+//   			Containers: &[]interface{}{
 //   				&TaskContainerPropertiesProperty{
-//   					Command: []*string{
+//   					Command: &[]*string{
 //   						jsii.String("command"),
 //   					},
-//   					DependsOn: []interface{}{
+//   					DependsOn: &[]interface{}{
 //   						&TaskContainerDependencyProperty{
 //   							Condition: jsii.String("condition"),
 //   							ContainerName: jsii.String("containerName"),
 //   						},
 //   					},
-//   					Environment: []interface{}{
+//   					Environment: &[]interface{}{
 //   						&EnvironmentProperty{
 //   							Name: jsii.String("name"),
 //   							Value: jsii.String("value"),
@@ -39,11 +39,11 @@ package awsbatch
 //   					},
 //   					Image: jsii.String("image"),
 //   					LinuxParameters: &LinuxParametersProperty{
-//   						Devices: []interface{}{
+//   						Devices: &[]interface{}{
 //   							&DeviceProperty{
 //   								ContainerPath: jsii.String("containerPath"),
 //   								HostPath: jsii.String("hostPath"),
-//   								Permissions: []*string{
+//   								Permissions: &[]*string{
 //   									jsii.String("permissions"),
 //   								},
 //   							},
@@ -52,10 +52,10 @@ package awsbatch
 //   						MaxSwap: jsii.Number(123),
 //   						SharedMemorySize: jsii.Number(123),
 //   						Swappiness: jsii.Number(123),
-//   						Tmpfs: []interface{}{
+//   						Tmpfs: &[]interface{}{
 //   							&TmpfsProperty{
 //   								ContainerPath: jsii.String("containerPath"),
-//   								MountOptions: []*string{
+//   								MountOptions: &[]*string{
 //   									jsii.String("mountOptions"),
 //   								},
 //   								Size: jsii.Number(123),
@@ -65,14 +65,14 @@ package awsbatch
 //   					LogConfiguration: &LogConfigurationProperty{
 //   						LogDriver: jsii.String("logDriver"),
 //   						Options: options,
-//   						SecretOptions: []interface{}{
+//   						SecretOptions: &[]interface{}{
 //   							&SecretProperty{
 //   								Name: jsii.String("name"),
 //   								ValueFrom: jsii.String("valueFrom"),
 //   							},
 //   						},
 //   					},
-//   					MountPoints: []interface{}{
+//   					MountPoints: &[]interface{}{
 //   						&MountPointProperty{
 //   							ContainerPath: jsii.String("containerPath"),
 //   							ReadOnly: jsii.Boolean(false),
@@ -85,13 +85,13 @@ package awsbatch
 //   					RepositoryCredentials: &RepositoryCredentialsProperty{
 //   						CredentialsParameter: jsii.String("credentialsParameter"),
 //   					},
-//   					ResourceRequirements: []interface{}{
+//   					ResourceRequirements: &[]interface{}{
 //   						&ResourceRequirementProperty{
 //   							Type: jsii.String("type"),
 //   							Value: jsii.String("value"),
 //   						},
 //   					},
-//   					Secrets: []interface{}{
+//   					Secrets: &[]interface{}{
 //   						&SecretProperty{
 //   							Name: jsii.String("name"),
 //   							ValueFrom: jsii.String("valueFrom"),
@@ -99,7 +99,7 @@ package awsbatch
 //   					},
 //   					StartTimeout: jsii.Number(123),
 //   					StopTimeout: jsii.Number(123),
-//   					Ulimits: []interface{}{
+//   					Ulimits: &[]interface{}{
 //   						&UlimitProperty{
 //   							HardLimit: jsii.Number(123),
 //   							Name: jsii.String("name"),
@@ -126,7 +126,7 @@ package awsbatch
 //   				OperatingSystemFamily: jsii.String("operatingSystemFamily"),
 //   			},
 //   			TaskRoleArn: jsii.String("taskRoleArn"),
-//   			Volumes: []interface{}{
+//   			Volumes: &[]interface{}{
 //   				&VolumesProperty{
 //   					EfsVolumeConfiguration: &EfsVolumeConfigurationProperty{
 //   						AuthorizationConfig: &AuthorizationConfigProperty{

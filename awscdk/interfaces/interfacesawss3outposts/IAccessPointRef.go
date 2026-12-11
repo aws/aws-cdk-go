@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessPoint.
-// Experimental.
 type IAccessPointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessPoint resource.
-	// Experimental.
 	AccessPointRef() *AccessPointReference
 }
 

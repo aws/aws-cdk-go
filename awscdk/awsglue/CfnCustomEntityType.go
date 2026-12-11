@@ -23,7 +23,7 @@ import (
 //   var tags interface{}
 //
 //   cfnCustomEntityType := awscdk.Aws_glue.NewCfnCustomEntityType(this, jsii.String("MyCfnCustomEntityType"), &CfnCustomEntityTypeProps{
-//   	ContextWords: []*string{
+//   	ContextWords: &[]*string{
 //   		jsii.String("contextWords"),
 //   	},
 //   	Name: jsii.String("name"),

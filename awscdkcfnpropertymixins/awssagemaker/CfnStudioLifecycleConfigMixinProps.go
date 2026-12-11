@@ -15,7 +15,7 @@ import (
 //   	StudioLifecycleConfigAppType: jsii.String("studioLifecycleConfigAppType"),
 //   	StudioLifecycleConfigContent: jsii.String("studioLifecycleConfigContent"),
 //   	StudioLifecycleConfigName: jsii.String("studioLifecycleConfigName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -287,7 +287,7 @@ cluster := eks.NewCluster(this, jsii.String("HelloEKS"), &ClusterProps{
 })
 
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	MinSize: jsii.Number(4),
@@ -301,10 +301,10 @@ To set node taints, you can set `taints` option.
 var cluster Cluster
 
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
-	Taints: []TaintSpec{
+	Taints: &[]TaintSpec{
 		&TaintSpec{
 			Effect: eks.TaintEffect_NO_SCHEDULE,
 			Key: jsii.String("foo"),
@@ -322,7 +322,7 @@ var cluster Cluster
 
 // X86_64 based AMI managed node group
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	 // NOTE: if amiType is x86_64-based image, the instance types here must be x86_64-based.
@@ -331,7 +331,7 @@ cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions
 
 // ARM_64 based AMI managed node group
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m6g.medium")),
 	},
 	 // NOTE: if amiType is ARM-based image, the instance types here must be ARM-based.
@@ -347,7 +347,7 @@ To define the maximum number of instances which can be simultaneously replaced i
 var cluster Cluster
 
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	MaxSize: jsii.Number(5),
@@ -359,7 +359,7 @@ cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions
 var cluster Cluster
 
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	MaxUnavailablePercentage: jsii.Number(33),
@@ -403,7 +403,7 @@ var cluster Cluster
 
 // Pin existing node groups to AL2 explicitly before enabling the flag.
 cluster.AddNodegroupCapacity(jsii.String("workers"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	AmiType: eks.NodegroupAmiType_AL2_X86_64,
@@ -423,12 +423,12 @@ import "github.com/cdklabs/awscdk-kubectl-go/kubectlv37"
 
 
 ipv6Management := iam.NewPolicyDocument(&PolicyDocumentProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Resources: []*string{
+			Resources: &[]*string{
 				jsii.String("arn:aws:ec2:*:*:network-interface/*"),
 			},
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("ec2:AssignIpv6Addresses"),
 				jsii.String("ec2:UnassignIpv6Addresses"),
 			},
@@ -439,7 +439,7 @@ ipv6Management := iam.NewPolicyDocument(&PolicyDocumentProps{
 eksClusterNodeGroupRole := iam.NewRole(this, jsii.String("eksClusterNodeGroupRole"), &RoleProps{
 	RoleName: jsii.String("eksClusterNodeGroupRole"),
 	AssumedBy: iam.NewServicePrincipal(jsii.String("ec2.amazonaws.com")),
-	ManagedPolicies: []IManagedPolicy{
+	ManagedPolicies: &[]IManagedPolicy{
 		iam.ManagedPolicy_FromAwsManagedPolicyName(jsii.String("AmazonEKSWorkerNodePolicy")),
 		iam.ManagedPolicy_*FromAwsManagedPolicyName(jsii.String("AmazonEC2ContainerRegistryReadOnly")),
 		iam.ManagedPolicy_*FromAwsManagedPolicyName(jsii.String("AmazonEKS_CNI_Policy")),
@@ -456,7 +456,7 @@ cluster := eks.NewCluster(this, jsii.String("HelloEKS"), &ClusterProps{
 })
 
 cluster.AddNodegroupCapacity(jsii.String("custom-node-group"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m5.large")),
 	},
 	MinSize: jsii.Number(2),
@@ -476,7 +476,7 @@ Spot Instances, we recommend that you configure a Spot managed node group to use
 var cluster Cluster
 
 cluster.AddNodegroupCapacity(jsii.String("extra-ng-spot"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("c5.large")),
 		ec2.NewInstanceType(jsii.String("c5a.large")),
 		ec2.NewInstanceType(jsii.String("c5d.large")),
@@ -577,11 +577,11 @@ cluster := eks.NewCluster(this, jsii.String("cluster-to-rename"), &ClusterProps{
 
 // allow the cluster admin role to delete the cluster 'foo'
 cluster.AdminRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("eks:DeleteCluster"),
 		jsii.String("eks:DescribeCluster"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		awscdk.*stack_Of(this).FormatArn(&ArnComponents{
 			Service: jsii.String("eks"),
 			Resource: jsii.String("cluster"),
@@ -612,7 +612,7 @@ that will match all pods from the "default" namespace:
 var cluster Cluster
 
 cluster.AddFargateProfile(jsii.String("MyProfile"), &FargateProfileOptions{
-	Selectors: []Selector{
+	Selectors: &[]Selector{
 		&Selector{
 			Namespace: jsii.String("default"),
 		},
@@ -627,7 +627,7 @@ var cluster Cluster
 
 eks.NewFargateProfile(this, jsii.String("MyProfile"), &FargateProfileProps{
 	Cluster: Cluster,
-	Selectors: []Selector{
+	Selectors: &[]Selector{
 		&Selector{
 			Namespace: jsii.String("default"),
 		},
@@ -826,7 +826,7 @@ var cluster Cluster
 
 cluster.AddNodegroupCapacity(jsii.String("BottlerocketNvidiaNG"), &NodegroupOptions{
 	AmiType: eks.NodegroupAmiType_BOTTLEROCKET_X86_64_NVIDIA,
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("g4dn.xlarge")),
 	},
 })
@@ -1042,7 +1042,7 @@ var vpc Vpc
 eks.NewCluster(this, jsii.String("HelloEKS"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
 	Vpc: Vpc,
-	VpcSubnets: []SubnetSelection{
+	VpcSubnets: &[]SubnetSelection{
 		&SubnetSelection{
 			SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 		},
@@ -1146,7 +1146,7 @@ cluster := eks.NewCluster(this, jsii.String("hello-eks"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
 	Vpc: vpc,
 	IpFamily: eks.IpFamily_IP_V6,
-	VpcSubnets: []SubnetSelection{
+	VpcSubnets: &[]SubnetSelection{
 		&SubnetSelection{
 			Subnets: vpc.*PublicSubnets,
 		},
@@ -1292,7 +1292,7 @@ var cluster Cluster
 
 // add a managed ARM64 nodegroup
 cluster.AddNodegroupCapacity(jsii.String("extra-ng-arm"), &NodegroupOptions{
-	InstanceTypes: []InstanceType{
+	InstanceTypes: &[]InstanceType{
 		ec2.NewInstanceType(jsii.String("m6g.medium")),
 	},
 	MinSize: jsii.Number(2),
@@ -1409,16 +1409,16 @@ import "github.com/cdklabs/awscdk-kubectl-go/kubectlv37"
 eks.NewCluster(this, jsii.String("Cluster"), &ClusterProps{
 	Version: eks.KubernetesVersion_V1_37(),
 	KubectlLayer: kubectlv37.NewKubectlV37Layer(this, jsii.String("KubectlLayer")),
-	RemoteNodeNetworks: []RemoteNodeNetwork{
+	RemoteNodeNetworks: &[]RemoteNodeNetwork{
 		&RemoteNodeNetwork{
-			Cidrs: []*string{
+			Cidrs: &[]*string{
 				jsii.String("10.0.0.0/16"),
 			},
 		},
 	},
-	RemotePodNetworks: []RemotePodNetwork{
+	RemotePodNetworks: &[]RemotePodNetwork{
 		&RemotePodNetwork{
-			Cidrs: []*string{
+			Cidrs: &[]*string{
 				jsii.String("192.168.0.0/16"),
 			},
 		},
@@ -1452,7 +1452,7 @@ var cluster Cluster
 
 adminUser := iam.NewUser(this, jsii.String("Admin"))
 cluster.awsAuth.AddUserMapping(adminUser, &AwsAuthMapping{
-	Groups: []*string{
+	Groups: &[]*string{
 		jsii.String("system:masters"),
 	},
 })
@@ -1481,12 +1481,12 @@ var vpc Vpc
 cluster.awsAuth.AddMastersRole(your_current_role)
 
 your_current_role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("eks:AccessKubernetesApi"),
 		jsii.String("eks:Describe*"),
 		jsii.String("eks:List*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		cluster.clusterArn,
 	},
 }))
@@ -1510,12 +1510,12 @@ cluster := eks.NewCluster(this, jsii.String("EksCluster"), &ClusterProps{
 })
 
 mastersRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("eks:AccessKubernetesApi"),
 		jsii.String("eks:Describe*"),
 		jsii.String("eks:List*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		cluster.clusterArn,
 	},
 }))
@@ -1530,12 +1530,12 @@ consoleReadOnlyRole := iam.NewRole(this, jsii.String("ConsoleReadOnlyRole"), &Ro
 	AssumedBy: iam.NewArnPrincipal(jsii.String("arn_for_trusted_principal")),
 })
 consoleReadOnlyRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("eks:AccessKubernetesApi"),
 		jsii.String("eks:Describe*"),
 		jsii.String("eks:List*"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		cluster.clusterArn,
 	},
 }))
@@ -1599,7 +1599,7 @@ eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSClusterAdminPolicy")
 // AmazonEKSAdminPolicy with `namespace` scope
 eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSAdminPolicy"), &AccessPolicyNameOptions{
 	AccessScopeType: eks.AccessScopeType_NAMESPACE,
-	Namespaces: []*string{
+	Namespaces: &[]*string{
 		jsii.String("foo"),
 		jsii.String("bar"),
 	},
@@ -1644,7 +1644,7 @@ cluster.GrantAccess(jsii.String("clusterAdminAccess"), clusterAdminRole.roleArn,
 cluster.GrantAccess(jsii.String("eksAdminRoleAccess"), eksAdminRole.roleArn, []IAccessPolicy{
 	eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSAdminPolicy"), &AccessPolicyNameOptions{
 		AccessScopeType: eks.AccessScopeType_NAMESPACE,
-		Namespaces: []*string{
+		Namespaces: &[]*string{
 			jsii.String("foo"),
 			jsii.String("bar"),
 		},
@@ -1655,7 +1655,7 @@ cluster.GrantAccess(jsii.String("eksAdminRoleAccess"), eksAdminRole.roleArn, []I
 cluster.GrantAccess(jsii.String("eksAdminViewRoleAccess"), eksAdminViewRole.roleArn, []IAccessPolicy{
 	eks.AccessPolicy_FromAccessPolicyName(jsii.String("AmazonEKSAdminViewPolicy"), &AccessPolicyNameOptions{
 		AccessScopeType: eks.AccessScopeType_NAMESPACE,
-		Namespaces: []*string{
+		Namespaces: &[]*string{
 			jsii.String("foo"),
 			jsii.String("bar"),
 		},
@@ -1759,7 +1759,6 @@ mypod := cluster.addManifest(jsii.String("mypod"), map[string]interface{}{
 // create the resource after the service account.
 mypod.Node.AddDependency(serviceAccount)
 
-// print the IAM role arn for this service account
 // print the IAM role arn for this service account
 awscdk.NewCfnOutput(this, jsii.String("ServiceAccountIamRole"), &CfnOutputProps{
 	Value: serviceAccount.Role.RoleArn,
@@ -2008,10 +2007,9 @@ service := map[string]interface{}{
 }
 
 // option 1: use a construct
-// option 1: use a construct
 eks.NewKubernetesManifest(this, jsii.String("hello-kub"), &KubernetesManifestProps{
 	Cluster: Cluster,
-	Manifest: []map[string]interface{}{
+	Manifest: &[]map[string]interface{}{
 		deployment,
 		service,
 	},
@@ -2123,7 +2121,7 @@ var cluster Cluster
 
 eks.NewKubernetesManifest(this, jsii.String("HelloAppWithoutValidation"), &KubernetesManifestProps{
 	Cluster: Cluster,
-	Manifest: []map[string]interface{}{
+	Manifest: &[]map[string]interface{}{
 		map[string]interface{}{
 			"foo": jsii.String("bar"),
 		},
@@ -2146,7 +2144,6 @@ The following example will install the [NGINX Ingress Controller](https://kubern
 ```go
 var cluster Cluster
 
-// option 1: use a construct
 // option 1: use a construct
 eks.NewHelmChart(this, jsii.String("NginxIngress"), &HelmChartProps{
 	Cluster: Cluster,
@@ -2233,7 +2230,6 @@ Helm chart can come with Custom Resource Definitions (CRDs) defined that by defa
 var cluster Cluster
 
 // option 1: use a construct
-// option 1: use a construct
 eks.NewHelmChart(this, jsii.String("NginxIngress"), &HelmChartProps{
 	Cluster: Cluster,
 	Chart: jsii.String("nginx-ingress"),
@@ -2251,7 +2247,6 @@ Also replace the `${VARS}` with appropriate values.
 ```go
 var cluster Cluster
 
-// option 1: use a construct
 // option 1: use a construct
 eks.NewHelmChart(this, jsii.String("MyOCIChart"), &HelmChartProps{
 	Cluster: Cluster,
@@ -2341,7 +2336,7 @@ func NewMyChart(scope Construct, id *string, props MyChartProps) *MyChart {
 	cdk8s.NewChart_Override(this, scope, id)
 
 	kplus.NewPod(this, jsii.String("Pod"), &PodProps{
-		Containers: []ContainerProps{
+		Containers: &[]ContainerProps{
 			&ContainerProps{
 				Image: jsii.String("my-image"),
 				EnvVariables: map[string]EnvValue{
@@ -2402,7 +2397,7 @@ func NewLoadBalancedWebService(scope Construct, id *string, props LoadBalancedWe
 
 	deployment := kplus.NewDeployment(chart, jsii.String("Deployment"), &DeploymentProps{
 		Replicas: props.replicas,
-		Containers: []ContainerProps{
+		Containers: &[]ContainerProps{
 			kplus.NewContainer(&ContainerProps{
 				Image: props.image,
 			}),
@@ -2410,7 +2405,7 @@ func NewLoadBalancedWebService(scope Construct, id *string, props LoadBalancedWe
 	})
 
 	deployment.ExposeViaService(&DeploymentExposeViaServiceOptions{
-		Ports: []ServicePort{
+		Ports: &[]ServicePort{
 			&ServicePort{
 				Port: props.port,
 			},
@@ -2584,7 +2579,7 @@ import "github.com/cdklabs/awscdk-kubectl-go/kubectlv37"
 cluster := eks.NewCluster(this, jsii.String("Cluster"), &ClusterProps{
 	// ...
 	Version: eks.KubernetesVersion_V1_37(),
-	ClusterLogging: []ClusterLoggingTypes{
+	ClusterLogging: &[]ClusterLoggingTypes{
 		eks.ClusterLoggingTypes_API,
 		eks.ClusterLoggingTypes_AUTHENTICATOR,
 		eks.ClusterLoggingTypes_SCHEDULER,

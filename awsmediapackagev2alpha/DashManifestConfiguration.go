@@ -13,14 +13,14 @@ import (
 //   awsmediapackagev2alpha.NewOriginEndpoint(this, jsii.String("Endpoint"), &OriginEndpointProps{
 //   	Channel: Channel,
 //   	Segment: awsmediapackagev2alpha.Segment_Cmaf(),
-//   	Manifests: []Manifest{
+//   	Manifests: &[]Manifest{
 //   		awsmediapackagev2alpha.Manifest_Dash(&DashManifestConfiguration{
 //   			ManifestName: jsii.String("index"),
 //   			ManifestWindow: awscdk.Duration_Seconds(jsii.Number(60)),
 //   			MinBufferTime: awscdk.Duration_*Seconds(jsii.Number(30)),
 //   			MinUpdatePeriod: awscdk.Duration_*Seconds(jsii.Number(10)),
 //   			SegmentTemplateFormat: awsmediapackagev2alpha.SegmentTemplateFormat_NUMBER_WITH_TIMELINE,
-//   			PeriodTriggers: []DashPeriodTriggers{
+//   			PeriodTriggers: &[]DashPeriodTriggers{
 //   				awsmediapackagev2alpha.DashPeriodTriggers_AVAILS,
 //   				awsmediapackagev2alpha.DashPeriodTriggers_DRM_KEY_ROTATION,
 //   			},

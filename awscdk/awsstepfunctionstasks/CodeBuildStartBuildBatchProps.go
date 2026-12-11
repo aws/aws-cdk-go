@@ -34,8 +34,8 @@ import (
 //   	IntegrationPattern: sfn.IntegrationPattern_REQUEST_RESPONSE,
 //   	EnvironmentVariablesOverride: map[string]BuildEnvironmentVariable{
 //   		"test": &BuildEnvironmentVariable{
-//   			"type": codebuild.BuildEnvironmentVariableType_PLAINTEXT,
-//   			"value": jsii.String("testValue"),
+//   			Type: codebuild.BuildEnvironmentVariableType_PLAINTEXT,
+//   			Value: jsii.String("testValue"),
 //   		},
 //   	},
 //   })

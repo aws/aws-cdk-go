@@ -15,7 +15,7 @@ import (
 //   cfnRouteServerPeerEventLogsS3Props := &CfnRouteServerPeerEventLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnRouteServerPeerEventLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnRouteServerPeerEventLogsRecordFields{
+//   	RecordFields: &[]CfnRouteServerPeerEventLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnRouteServerPeerEventLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

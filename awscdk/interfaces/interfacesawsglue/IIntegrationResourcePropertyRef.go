@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a IntegrationResourceProperty.
-// Experimental.
 type IIntegrationResourcePropertyRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a IntegrationResourceProperty resource.
-	// Experimental.
 	IntegrationResourcePropertyRef() *IntegrationResourcePropertyReference
 }
 

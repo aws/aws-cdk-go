@@ -9,7 +9,7 @@ package awsdeadline
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   vpcConfigurationProperty := &VpcConfigurationProperty{
-//   	ResourceConfigurationArns: []*string{
+//   	ResourceConfigurationArns: &[]*string{
 //   		jsii.String("resourceConfigurationArns"),
 //   	},
 //   }

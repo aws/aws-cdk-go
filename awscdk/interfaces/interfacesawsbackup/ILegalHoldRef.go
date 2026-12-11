@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a LegalHold.
-// Experimental.
 type ILegalHoldRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a LegalHold resource.
-	// Experimental.
 	LegalHoldRef() *LegalHoldReference
 }
 

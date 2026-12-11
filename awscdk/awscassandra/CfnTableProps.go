@@ -13,7 +13,7 @@ import (
 //
 //   cfnTableProps := &CfnTableProps{
 //   	KeyspaceName: jsii.String("keyspaceName"),
-//   	PartitionKeyColumns: []interface{}{
+//   	PartitionKeyColumns: &[]interface{}{
 //   		&ColumnProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			ColumnType: jsii.String("columnType"),
@@ -66,7 +66,7 @@ import (
 //   		Status: jsii.String("status"),
 //
 //   		// the properties below are optional
-//   		Tags: []CfnTag{
+//   		Tags: &[]CfnTag{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -75,7 +75,7 @@ import (
 //   		ViewType: jsii.String("viewType"),
 //   	},
 //   	ClientSideTimestampsEnabled: jsii.Boolean(false),
-//   	ClusteringKeyColumns: []interface{}{
+//   	ClusteringKeyColumns: &[]interface{}{
 //   		&ClusteringKeyColumnProperty{
 //   			Column: &ColumnProperty{
 //   				ColumnName: jsii.String("columnName"),
@@ -94,13 +94,13 @@ import (
 //   		KmsKeyIdentifier: jsii.String("kmsKeyIdentifier"),
 //   	},
 //   	PointInTimeRecoveryEnabled: jsii.Boolean(false),
-//   	RegularColumns: []interface{}{
+//   	RegularColumns: &[]interface{}{
 //   		&ColumnProperty{
 //   			ColumnName: jsii.String("columnName"),
 //   			ColumnType: jsii.String("columnType"),
 //   		},
 //   	},
-//   	ReplicaSpecifications: []interface{}{
+//   	ReplicaSpecifications: &[]interface{}{
 //   		&ReplicaSpecificationProperty{
 //   			Region: jsii.String("region"),
 //
@@ -124,7 +124,7 @@ import (
 //   		},
 //   	},
 //   	TableName: jsii.String("tableName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

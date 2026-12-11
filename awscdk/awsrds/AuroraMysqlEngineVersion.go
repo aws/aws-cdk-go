@@ -19,7 +19,7 @@ import (
 //   	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer"), &ProvisionedClusterInstanceProps{
 //   		CaCertificate: rds.CaCertificate_RDS_CA_RSA2048_G1(),
 //   	}),
-//   	Readers: []IClusterInstance{
+//   	Readers: &[]IClusterInstance{
 //   		rds.ClusterInstance_ServerlessV2(jsii.String("reader"), &ServerlessV2ClusterInstanceProps{
 //   			CaCertificate: rds.CaCertificate_Of(jsii.String("custom-ca")),
 //   		}),

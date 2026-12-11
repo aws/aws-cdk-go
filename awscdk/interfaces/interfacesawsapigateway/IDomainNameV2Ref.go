@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DomainNameV2.
-// Experimental.
 type IDomainNameV2Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DomainNameV2 resource.
-	// Experimental.
 	DomainNameV2Ref() *DomainNameV2Reference
 }
 

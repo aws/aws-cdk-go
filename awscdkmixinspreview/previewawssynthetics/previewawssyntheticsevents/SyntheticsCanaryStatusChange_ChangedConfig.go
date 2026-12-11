@@ -10,18 +10,18 @@ package previewawssyntheticsevents
 //
 //   changedConfig := &ChangedConfig{
 //   	ExecutionArn: &ExecutionArn{
-//   		CurrentValue: []*string{
+//   		CurrentValue: &[]*string{
 //   			jsii.String("currentValue"),
 //   		},
-//   		PreviousValue: []*string{
+//   		PreviousValue: &[]*string{
 //   			jsii.String("previousValue"),
 //   		},
 //   	},
 //   	TestCodeLayerVersionArn: &TestCodeLayerVersionArn{
-//   		CurrentValue: []*string{
+//   		CurrentValue: &[]*string{
 //   			jsii.String("currentValue"),
 //   		},
-//   		PreviousValue: []*string{
+//   		PreviousValue: &[]*string{
 //   			jsii.String("previousValue"),
 //   		},
 //   	},

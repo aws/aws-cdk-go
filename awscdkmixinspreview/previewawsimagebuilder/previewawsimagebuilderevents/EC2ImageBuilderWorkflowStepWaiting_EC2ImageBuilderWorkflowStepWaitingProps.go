@@ -13,23 +13,23 @@ import (
 //
 //   eC2ImageBuilderWorkflowStepWaitingProps := &EC2ImageBuilderWorkflowStepWaitingProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	WorkflowExecutionId: []*string{
+//   	WorkflowExecutionId: &[]*string{
 //   		jsii.String("workflowExecutionId"),
 //   	},
-//   	WorkflowStepExecutionId: []*string{
+//   	WorkflowStepExecutionId: &[]*string{
 //   		jsii.String("workflowStepExecutionId"),
 //   	},
-//   	WorkflowStepName: []*string{
+//   	WorkflowStepName: &[]*string{
 //   		jsii.String("workflowStepName"),
 //   	},
 //   }

@@ -9,7 +9,7 @@ package previewawsdevopsguruevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cloudFormation := &CloudFormation{
-//   	StackNames: []*string{
+//   	StackNames: &[]*string{
 //   		jsii.String("stackNames"),
 //   	},
 //   }

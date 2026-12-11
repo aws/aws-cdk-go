@@ -12,7 +12,7 @@ package awsbedrockagentcore
 //
 //   		// the properties below are optional
 //   		Fallback: &FallbackProperty{
-//   			TargetFallback: []interface{}{
+//   			TargetFallback: &[]interface{}{
 //   				&FallbackTargetProperty{
 //   					TargetName: jsii.String("targetName"),
 //
@@ -20,10 +20,10 @@ package awsbedrockagentcore
 //   					FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   					Model: jsii.String("model"),
 //   					TriggerOn: &FallbackTriggersProperty{
-//   						Errors: []*string{
+//   						Errors: &[]*string{
 //   							jsii.String("errors"),
 //   						},
-//   						StatusCodes: []*string{
+//   						StatusCodes: &[]*string{
 //   							jsii.String("statusCodes"),
 //   						},
 //   					},
@@ -36,10 +36,10 @@ package awsbedrockagentcore
 //   			},
 //   			FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   			TriggerOn: &FallbackTriggersProperty{
-//   				Errors: []*string{
+//   				Errors: &[]*string{
 //   					jsii.String("errors"),
 //   				},
-//   				StatusCodes: []*string{
+//   				StatusCodes: &[]*string{
 //   					jsii.String("statusCodes"),
 //   				},
 //   			},
@@ -47,7 +47,7 @@ package awsbedrockagentcore
 //   		Model: jsii.String("model"),
 //   	},
 //   	WeightedRoute: &WeightedRouteProperty{
-//   		TrafficSplit: []interface{}{
+//   		TrafficSplit: &[]interface{}{
 //   			&TargetTrafficSplitEntryProperty{
 //   				Name: jsii.String("name"),
 //   				TargetName: jsii.String("targetName"),
@@ -56,7 +56,7 @@ package awsbedrockagentcore
 //   				// the properties below are optional
 //   				Description: jsii.String("description"),
 //   				Fallback: &FallbackProperty{
-//   					TargetFallback: []interface{}{
+//   					TargetFallback: &[]interface{}{
 //   						&FallbackTargetProperty{
 //   							TargetName: jsii.String("targetName"),
 //
@@ -64,10 +64,10 @@ package awsbedrockagentcore
 //   							FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   							Model: jsii.String("model"),
 //   							TriggerOn: &FallbackTriggersProperty{
-//   								Errors: []*string{
+//   								Errors: &[]*string{
 //   									jsii.String("errors"),
 //   								},
-//   								StatusCodes: []*string{
+//   								StatusCodes: &[]*string{
 //   									jsii.String("statusCodes"),
 //   								},
 //   							},
@@ -80,10 +80,10 @@ package awsbedrockagentcore
 //   					},
 //   					FirstByteTimeoutMilliseconds: jsii.Number(123),
 //   					TriggerOn: &FallbackTriggersProperty{
-//   						Errors: []*string{
+//   						Errors: &[]*string{
 //   							jsii.String("errors"),
 //   						},
-//   						StatusCodes: []*string{
+//   						StatusCodes: &[]*string{
 //   							jsii.String("statusCodes"),
 //   						},
 //   					},

@@ -13,10 +13,10 @@ import (
 //
 //   cfnTrafficMirrorFilterProps := &CfnTrafficMirrorFilterProps{
 //   	Description: jsii.String("description"),
-//   	NetworkServices: []*string{
+//   	NetworkServices: &[]*string{
 //   		jsii.String("networkServices"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

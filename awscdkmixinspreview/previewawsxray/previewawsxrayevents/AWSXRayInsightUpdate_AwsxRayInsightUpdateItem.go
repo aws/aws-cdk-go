@@ -12,16 +12,16 @@ package previewawsxrayevents
 //
 //   awsxRayInsightUpdateItem := &AwsxRayInsightUpdateItem{
 //   	ServiceId: &ServiceId{
-//   		AccountId: []*string{
+//   		AccountId: &[]*string{
 //   			jsii.String("accountId"),
 //   		},
-//   		Name: []*string{
+//   		Name: &[]*string{
 //   			jsii.String("name"),
 //   		},
-//   		Names: []interface{}{
+//   		Names: &[]interface{}{
 //   			names,
 //   		},
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},

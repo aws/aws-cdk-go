@@ -12,7 +12,7 @@ package awswafv2
 //
 //   rateLimitCookieProperty := &RateLimitCookieProperty{
 //   	Name: jsii.String("name"),
-//   	TextTransformations: []interface{}{
+//   	TextTransformations: &[]interface{}{
 //   		&TextTransformationProperty{
 //   			Priority: jsii.Number(123),
 //   			Type: jsii.String("type"),

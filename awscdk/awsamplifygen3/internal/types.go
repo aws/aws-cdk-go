@@ -1,0 +1,14 @@
+package internal
+import (
+	"github.com/aws/aws-cdk-go/awscdk/v2"
+	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces/interfacesawsamplifygen3"
+)
+type Type__awscdkCfnResource = awscdk.CfnResource
+type Type__awscdkIInspectable = awscdk.IInspectable
+type Type__interfacesawsamplifygen3IAppRef = interfacesawsamplifygen3.IAppRef
+type Type__awscdkITaggableV2 = awscdk.ITaggableV2
+type Type__interfacesawsamplifygen3IDomainAssociationRef = interfacesawsamplifygen3.IDomainAssociationRef
+type Type__interfacesawsamplifygen3IEnvironmentRef = interfacesawsamplifygen3.IEnvironmentRef
+type Type__interfacesawsamplifygen3IIntegrationConfigurationRef = interfacesawsamplifygen3.IIntegrationConfigurationRef
+type Type__interfacesawsamplifygen3IIntegrationConnectionRef = interfacesawsamplifygen3.IIntegrationConnectionRef
+type Type__interfacesawsamplifygen3INetworkConnectorRef = interfacesawsamplifygen3.INetworkConnectorRef

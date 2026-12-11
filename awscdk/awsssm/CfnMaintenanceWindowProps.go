@@ -24,7 +24,7 @@ import (
 //   	ScheduleOffset: jsii.Number(123),
 //   	ScheduleTimezone: jsii.String("scheduleTimezone"),
 //   	StartDate: jsii.String("startDate"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

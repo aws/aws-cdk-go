@@ -10,7 +10,7 @@ package awstransfer
 //
 //   as2ConfigProperty := &As2ConfigProperty{
 //   	AsyncMdnConfig: &ConnectorAsyncMdnConfigProperty{
-//   		ServerIds: []*string{
+//   		ServerIds: &[]*string{
 //   			jsii.String("serverIds"),
 //   		},
 //   		Url: jsii.String("url"),

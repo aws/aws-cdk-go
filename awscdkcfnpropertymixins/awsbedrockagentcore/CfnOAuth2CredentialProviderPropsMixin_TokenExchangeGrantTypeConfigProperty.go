@@ -10,7 +10,7 @@ package awsbedrockagentcore
 //
 //   tokenExchangeGrantTypeConfigProperty := &TokenExchangeGrantTypeConfigProperty{
 //   	ActorTokenContent: jsii.String("actorTokenContent"),
-//   	ActorTokenScopes: []*string{
+//   	ActorTokenScopes: &[]*string{
 //   		jsii.String("actorTokenScopes"),
 //   	},
 //   }

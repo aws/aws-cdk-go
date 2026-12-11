@@ -592,6 +592,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "cfnResourceType", GoGetter: "CfnResourceType"},
 			_jsii_.MemberProperty{JsiiProperty: "corsConfiguration", GoGetter: "CorsConfiguration"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "defaultStorageClass", GoGetter: "DefaultStorageClass"},
 			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
 			_jsii_.MemberMethod{JsiiMethod: "getAtt", GoMethod: "GetAtt"},
 			_jsii_.MemberMethod{JsiiMethod: "getMetadata", GoMethod: "GetMetadata"},
@@ -1196,6 +1197,18 @@ func init() {
 		reflect.TypeOf((*CfnStorageLens_CloudWatchMetricsProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3.CfnStorageLens.CostAndUsageReportsPrefixLevelProperty",
+		reflect.TypeOf((*CfnStorageLens_CostAndUsageReportsPrefixLevelProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3.CfnStorageLens.CostAndUsageReportsPublishProperty",
+		reflect.TypeOf((*CfnStorageLens_CostAndUsageReportsPublishProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3.CfnStorageLens.CostAndUsageReportsSelectionCriteriaProperty",
+		reflect.TypeOf((*CfnStorageLens_CostAndUsageReportsSelectionCriteriaProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_s3.CfnStorageLens.DataExportProperty",
 		reflect.TypeOf((*CfnStorageLens_DataExportProperty)(nil)).Elem(),
 	)
@@ -1206,6 +1219,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_s3.CfnStorageLens.EncryptionProperty",
 		reflect.TypeOf((*CfnStorageLens_EncryptionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3.CfnStorageLens.IntAccessTiersProperty",
+		reflect.TypeOf((*CfnStorageLens_IntAccessTiersProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_s3.CfnStorageLens.PrefixLevelProperty",

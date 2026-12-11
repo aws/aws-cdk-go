@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ResolverQueryLoggingConfig.
-// Experimental.
 type IResolverQueryLoggingConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ResolverQueryLoggingConfig resource.
-	// Experimental.
 	ResolverQueryLoggingConfigRef() *ResolverQueryLoggingConfigReference
 }
 

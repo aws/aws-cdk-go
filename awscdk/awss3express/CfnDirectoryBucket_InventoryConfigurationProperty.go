@@ -23,7 +23,7 @@ package awss3express
 //   	ScheduleFrequency: jsii.String("scheduleFrequency"),
 //
 //   	// the properties below are optional
-//   	OptionalFields: []*string{
+//   	OptionalFields: &[]*string{
 //   		jsii.String("optionalFields"),
 //   	},
 //   	Prefix: jsii.String("prefix"),

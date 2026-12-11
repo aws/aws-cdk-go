@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   contextualGroundingPolicyConfigProperty := &ContextualGroundingPolicyConfigProperty{
-//   	FiltersConfig: []interface{}{
+//   	FiltersConfig: &[]interface{}{
 //   		&ContextualGroundingFilterConfigProperty{
 //   			Threshold: jsii.Number(123),
 //   			Type: jsii.String("type"),

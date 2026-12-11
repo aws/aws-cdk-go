@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   freeFormLayoutConfigurationProperty := &FreeFormLayoutConfigurationProperty{
-//   	Elements: []interface{}{
+//   	Elements: &[]interface{}{
 //   		&FreeFormLayoutElementProperty{
 //   			ElementId: jsii.String("elementId"),
 //   			ElementType: jsii.String("elementType"),
@@ -33,7 +33,7 @@ package awsquicksight
 //   				Visibility: jsii.String("visibility"),
 //   			},
 //   			Padding: jsii.String("padding"),
-//   			RenderingRules: []interface{}{
+//   			RenderingRules: &[]interface{}{
 //   				&SheetElementRenderingRuleProperty{
 //   					ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
 //   						Visibility: jsii.String("visibility"),
@@ -56,10 +56,10 @@ package awsquicksight
 //   			OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
 //   		},
 //   	},
-//   	Groups: []interface{}{
+//   	Groups: &[]interface{}{
 //   		&SheetLayoutGroupProperty{
 //   			Id: jsii.String("id"),
-//   			Members: []interface{}{
+//   			Members: &[]interface{}{
 //   				&SheetLayoutGroupMemberProperty{
 //   					Id: jsii.String("id"),
 //   					Type: jsii.String("type"),

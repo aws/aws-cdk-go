@@ -8,7 +8,7 @@ package previewawsmediatailormixins
 //
 //   cfnPlaybackConfigurationManifestServiceLogsFirehoseProps := &CfnPlaybackConfigurationManifestServiceLogsFirehoseProps{
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnPlaybackConfigurationManifestServiceLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: []CfnPlaybackConfigurationManifestServiceLogsRecordFields{
+//   	RecordFields: &[]CfnPlaybackConfigurationManifestServiceLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnPlaybackConfigurationManifestServiceLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

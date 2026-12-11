@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a NetworkInsightsAccessScopeAnalysis.
-// Experimental.
 type INetworkInsightsAccessScopeAnalysisRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a NetworkInsightsAccessScopeAnalysis resource.
-	// Experimental.
 	NetworkInsightsAccessScopeAnalysisRef() *NetworkInsightsAccessScopeAnalysisReference
 }
 

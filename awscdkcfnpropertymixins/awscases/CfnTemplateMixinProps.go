@@ -18,19 +18,19 @@ import (
 //   		DefaultLayout: jsii.String("defaultLayout"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	RequiredFields: []interface{}{
+//   	RequiredFields: &[]interface{}{
 //   		&RequiredFieldProperty{
 //   			FieldId: jsii.String("fieldId"),
 //   		},
 //   	},
-//   	Rules: []interface{}{
+//   	Rules: &[]interface{}{
 //   		&TemplateRuleProperty{
 //   			CaseRuleId: jsii.String("caseRuleId"),
 //   			FieldId: jsii.String("fieldId"),
 //   		},
 //   	},
 //   	Status: jsii.String("status"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

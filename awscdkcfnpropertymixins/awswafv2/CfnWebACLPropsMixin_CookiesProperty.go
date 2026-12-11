@@ -19,10 +19,10 @@ package awswafv2
 //   cookiesProperty := &CookiesProperty{
 //   	MatchPattern: &CookieMatchPatternProperty{
 //   		All: all,
-//   		ExcludedCookies: []*string{
+//   		ExcludedCookies: &[]*string{
 //   			jsii.String("excludedCookies"),
 //   		},
-//   		IncludedCookies: []*string{
+//   		IncludedCookies: &[]*string{
 //   			jsii.String("includedCookies"),
 //   		},
 //   	},

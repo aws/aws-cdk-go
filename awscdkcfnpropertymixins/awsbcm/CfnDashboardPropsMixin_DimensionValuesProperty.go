@@ -8,10 +8,10 @@ package awsbcm
 //
 //   dimensionValuesProperty := &DimensionValuesProperty{
 //   	Key: jsii.String("key"),
-//   	MatchOptions: []*string{
+//   	MatchOptions: &[]*string{
 //   		jsii.String("matchOptions"),
 //   	},
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

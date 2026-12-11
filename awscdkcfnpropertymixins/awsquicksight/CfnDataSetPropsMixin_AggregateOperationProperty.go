@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   aggregateOperationProperty := &AggregateOperationProperty{
-//   	Aggregations: []interface{}{
+//   	Aggregations: &[]interface{}{
 //   		&AggregationProperty{
 //   			AggregationFunction: &DataPrepAggregationFunctionProperty{
 //   				ListAggregation: &DataPrepListAggregationFunctionProperty{
@@ -31,11 +31,11 @@ package awsquicksight
 //   		},
 //   	},
 //   	Alias: jsii.String("alias"),
-//   	GroupByColumnNames: []*string{
+//   	GroupByColumnNames: &[]*string{
 //   		jsii.String("groupByColumnNames"),
 //   	},
 //   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: []interface{}{
+//   		ColumnIdMappings: &[]interface{}{
 //   			&DataSetColumnIdMappingProperty{
 //   				SourceColumnId: jsii.String("sourceColumnId"),
 //   				TargetColumnId: jsii.String("targetColumnId"),

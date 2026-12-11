@@ -15,14 +15,14 @@ package awswafv2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataProtectionConfigProperty := &DataProtectionConfigProperty{
-//   	DataProtections: []interface{}{
+//   	DataProtections: &[]interface{}{
 //   		&DataProtectProperty{
 //   			Action: jsii.String("action"),
 //   			Field: &FieldToProtectProperty{
 //   				FieldType: jsii.String("fieldType"),
 //
 //   				// the properties below are optional
-//   				FieldKeys: []*string{
+//   				FieldKeys: &[]*string{
 //   					jsii.String("fieldKeys"),
 //   				},
 //   			},

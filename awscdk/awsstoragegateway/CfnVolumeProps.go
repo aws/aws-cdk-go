@@ -22,7 +22,7 @@ import (
 //   	KmsKey: jsii.String("kmsKey"),
 //   	SnapshotId: jsii.String("snapshotId"),
 //   	SourceVolumeArn: jsii.String("sourceVolumeArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

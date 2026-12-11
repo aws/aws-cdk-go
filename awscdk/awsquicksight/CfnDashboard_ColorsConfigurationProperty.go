@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   colorsConfigurationProperty := &ColorsConfigurationProperty{
-//   	CustomColors: []interface{}{
+//   	CustomColors: &[]interface{}{
 //   		&CustomColorProperty{
 //   			Color: jsii.String("color"),
 //

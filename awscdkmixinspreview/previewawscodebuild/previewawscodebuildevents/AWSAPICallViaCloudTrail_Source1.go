@@ -10,31 +10,31 @@ package previewawscodebuildevents
 //
 //   source1 := &Source1{
 //   	Auth: &Auth{
-//   		Type: []*string{
+//   		Type: &[]*string{
 //   			jsii.String("type"),
 //   		},
 //   	},
-//   	Buildspec: []*string{
+//   	Buildspec: &[]*string{
 //   		jsii.String("buildspec"),
 //   	},
-//   	GitCloneDepth: []*string{
+//   	GitCloneDepth: &[]*string{
 //   		jsii.String("gitCloneDepth"),
 //   	},
 //   	GitSubmodulesConfig: &GitSubmodulesConfig{
-//   		FetchSubmodules: []*string{
+//   		FetchSubmodules: &[]*string{
 //   			jsii.String("fetchSubmodules"),
 //   		},
 //   	},
-//   	InsecureSsl: []*string{
+//   	InsecureSsl: &[]*string{
 //   		jsii.String("insecureSsl"),
 //   	},
-//   	Location: []*string{
+//   	Location: &[]*string{
 //   		jsii.String("location"),
 //   	},
-//   	ReportBuildStatus: []*string{
+//   	ReportBuildStatus: &[]*string{
 //   		jsii.String("reportBuildStatus"),
 //   	},
-//   	Type: []*string{
+//   	Type: &[]*string{
 //   		jsii.String("type"),
 //   	},
 //   }

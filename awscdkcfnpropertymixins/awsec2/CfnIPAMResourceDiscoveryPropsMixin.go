@@ -22,17 +22,17 @@ import (
 //
 //   cfnIPAMResourceDiscoveryPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnIPAMResourceDiscoveryPropsMixin(&CfnIPAMResourceDiscoveryMixinProps{
 //   	Description: jsii.String("description"),
-//   	OperatingRegions: []interface{}{
+//   	OperatingRegions: &[]interface{}{
 //   		&IpamOperatingRegionProperty{
 //   			RegionName: jsii.String("regionName"),
 //   		},
 //   	},
-//   	OrganizationalUnitExclusions: []interface{}{
+//   	OrganizationalUnitExclusions: &[]interface{}{
 //   		&IpamResourceDiscoveryOrganizationalUnitExclusionProperty{
 //   			OrganizationsEntityPath: jsii.String("organizationsEntityPath"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

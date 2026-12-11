@@ -9,7 +9,7 @@ package awssecurityhub
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnStandardMixinProps := &CfnStandardMixinProps{
-//   	DisabledStandardsControls: []interface{}{
+//   	DisabledStandardsControls: &[]interface{}{
 //   		&StandardsControlProperty{
 //   			Reason: jsii.String("reason"),
 //   			StandardsControlArn: jsii.String("standardsControlArn"),

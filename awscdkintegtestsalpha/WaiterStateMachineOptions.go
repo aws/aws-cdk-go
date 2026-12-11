@@ -60,7 +60,7 @@ import (
 //   deliveryStream := firehose.NewDeliveryStream(stack, jsii.String("DeliveryStream"), &DeliveryStreamProps{
 //   	Destination: firehose.NewS3Bucket(bucket, &S3BucketProps{
 //   		LoggingConfig: firehose.NewEnableLogging(logGroup),
-//   		Processors: []IDataProcessor{
+//   		Processors: &[]IDataProcessor{
 //   			processor,
 //   		},
 //   		Compression: firehose.Compression_GZIP(),
@@ -94,10 +94,10 @@ import (
 //   })
 //
 //   testCase := awscdkintegtestsalpha.NewIntegTest(app, jsii.String("integ-tests"), &IntegTestProps{
-//   	TestCases: []Stack{
+//   	TestCases: &[]Stack{
 //   		stack,
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("us-east-1"),
 //   	},
 //   })
@@ -131,6 +131,8 @@ import (
 //   		},
 //   	})
 //   }
+//
+//   app.Synth()
 //
 // Experimental.
 type WaiterStateMachineOptions struct {

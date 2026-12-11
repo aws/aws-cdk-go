@@ -41,10 +41,10 @@ import (
 //   	IntegrationPattern: awscdk.Aws_stepfunctions.IntegrationPattern_REQUEST_RESPONSE,
 //   	MessageAttributes: map[string]MessageAttribute{
 //   		"messageAttributesKey": &MessageAttribute{
-//   			"value": value,
+//   			Value: value,
 //
 //   			// the properties below are optional
-//   			"dataType": awscdk.aws_stepfunctions_tasks.MessageAttributeDataType_STRING,
+//   			DataType: awscdk.Aws_stepfunctions_tasks.MessageAttributeDataType_STRING,
 //   		},
 //   	},
 //   	MessageDeduplicationId: jsii.String("messageDeduplicationId"),

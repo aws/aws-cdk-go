@@ -7,16 +7,16 @@ package awsarcregionswitch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   route53HealthChecksProperty := &Route53HealthChecksProperty{
-//   	HealthCheckIds: []*string{
+//   	HealthCheckIds: &[]*string{
 //   		jsii.String("healthCheckIds"),
 //   	},
-//   	HostedZoneIds: []*string{
+//   	HostedZoneIds: &[]*string{
 //   		jsii.String("hostedZoneIds"),
 //   	},
-//   	RecordNames: []*string{
+//   	RecordNames: &[]*string{
 //   		jsii.String("recordNames"),
 //   	},
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //   }

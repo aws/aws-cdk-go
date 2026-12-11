@@ -9,15 +9,15 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   tableFieldOptionsProperty := &TableFieldOptionsProperty{
-//   	Order: []*string{
+//   	Order: &[]*string{
 //   		jsii.String("order"),
 //   	},
 //   	PinnedFieldOptions: &TablePinnedFieldOptionsProperty{
-//   		PinnedLeftFields: []*string{
+//   		PinnedLeftFields: &[]*string{
 //   			jsii.String("pinnedLeftFields"),
 //   		},
 //   	},
-//   	SelectedFieldOptions: []interface{}{
+//   	SelectedFieldOptions: &[]interface{}{
 //   		&TableFieldOptionProperty{
 //   			CustomLabel: jsii.String("customLabel"),
 //   			FieldId: jsii.String("fieldId"),
@@ -56,7 +56,7 @@ package awsquicksight
 //   			Width: jsii.String("width"),
 //   		},
 //   	},
-//   	TransposedTableOptions: []interface{}{
+//   	TransposedTableOptions: &[]interface{}{
 //   		&TransposedTableOptionProperty{
 //   			ColumnIndex: jsii.Number(123),
 //   			ColumnType: jsii.String("columnType"),

@@ -29,8 +29,31 @@ import (
 //   	AuthType: jsii.String("authType"),
 //   	IdentitySource: jsii.String("identitySource"),
 //   	IdentityValidationExpression: jsii.String("identityValidationExpression"),
+//   	JwtConfiguration: &JwtConfigurationProperty{
+//   		DefaultAlgorithms: &[]*string{
+//   			jsii.String("defaultAlgorithms"),
+//   		},
+//   		Issuers: &[]interface{}{
+//   			&JwtIssuerProperty{
+//   				AdditionalClaims: &[]interface{}{
+//   					&JwtAdditionalClaimProperty{
+//   						ClaimName: jsii.String("claimName"),
+//   						ExpectedValues: &[]*string{
+//   							jsii.String("expectedValues"),
+//   						},
+//   						Format: jsii.String("format"),
+//   						Required: jsii.Boolean(false),
+//   					},
+//   				},
+//   				Audiences: &[]*string{
+//   					jsii.String("audiences"),
+//   				},
+//   				Issuer: jsii.String("issuer"),
+//   			},
+//   		},
+//   	},
 //   	Name: jsii.String("name"),
-//   	ProviderArns: []interface{}{
+//   	ProviderArns: &[]interface{}{
 //   		jsii.String("providerArns"),
 //   	},
 //   	RestApiId: jsii.String("restApiId"),

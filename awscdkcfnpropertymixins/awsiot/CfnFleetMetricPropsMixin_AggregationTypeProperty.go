@@ -10,7 +10,7 @@ package awsiot
 //
 //   aggregationTypeProperty := &AggregationTypeProperty{
 //   	Name: jsii.String("name"),
-//   	Values: []*string{
+//   	Values: &[]*string{
 //   		jsii.String("values"),
 //   	},
 //   }

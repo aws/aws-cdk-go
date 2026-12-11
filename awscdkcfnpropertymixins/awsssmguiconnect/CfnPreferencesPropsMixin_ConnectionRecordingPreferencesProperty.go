@@ -13,7 +13,7 @@ package awsssmguiconnect
 //   connectionRecordingPreferencesProperty := &ConnectionRecordingPreferencesProperty{
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	RecordingDestinations: &RecordingDestinationsProperty{
-//   		S3Buckets: []interface{}{
+//   		S3Buckets: &[]interface{}{
 //   			&S3BucketProperty{
 //   				BucketName: jsii.String("bucketName"),
 //   				BucketOwner: jsii.String("bucketOwner"),

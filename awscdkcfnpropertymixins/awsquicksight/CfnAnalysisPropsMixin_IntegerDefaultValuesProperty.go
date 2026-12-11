@@ -26,7 +26,7 @@ package awsquicksight
 //   			TopicIdentifier: jsii.String("topicIdentifier"),
 //   		},
 //   	},
-//   	StaticValues: []interface{}{
+//   	StaticValues: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

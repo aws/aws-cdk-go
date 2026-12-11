@@ -13,7 +13,7 @@ package awsgreengrass
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   loggerDefinitionVersionProperty := &LoggerDefinitionVersionProperty{
-//   	Loggers: []interface{}{
+//   	Loggers: &[]interface{}{
 //   		&LoggerProperty{
 //   			Component: jsii.String("component"),
 //   			Id: jsii.String("id"),

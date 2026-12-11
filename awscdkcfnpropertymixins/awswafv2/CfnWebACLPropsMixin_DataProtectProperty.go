@@ -11,7 +11,7 @@ package awswafv2
 //   	ExcludeRateBasedDetails: jsii.Boolean(false),
 //   	ExcludeRuleMatchDetails: jsii.Boolean(false),
 //   	Field: &FieldToProtectProperty{
-//   		FieldKeys: []*string{
+//   		FieldKeys: &[]*string{
 //   			jsii.String("fieldKeys"),
 //   		},
 //   		FieldType: jsii.String("fieldType"),

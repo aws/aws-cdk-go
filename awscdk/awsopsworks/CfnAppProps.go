@@ -25,7 +25,7 @@ package awsopsworks
 //   	Attributes: map[string]*string{
 //   		"attributesKey": jsii.String("attributes"),
 //   	},
-//   	DataSources: []interface{}{
+//   	DataSources: &[]interface{}{
 //   		&DataSourceProperty{
 //   			Arn: jsii.String("arn"),
 //   			DatabaseName: jsii.String("databaseName"),
@@ -33,11 +33,11 @@ package awsopsworks
 //   		},
 //   	},
 //   	Description: jsii.String("description"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   	EnableSsl: jsii.Boolean(false),
-//   	Environment: []interface{}{
+//   	Environment: &[]interface{}{
 //   		&EnvironmentVariableProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

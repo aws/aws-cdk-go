@@ -33,7 +33,7 @@ import (
 //   		Runtime: jsii.String("runtime"),
 //
 //   		// the properties below are optional
-//   		KeyValueStoreAssociations: []interface{}{
+//   		KeyValueStoreAssociations: &[]interface{}{
 //   			&KeyValueStoreAssociationProperty{
 //   				KeyValueStoreArn: jsii.String("keyValueStoreArn"),
 //   			},
@@ -46,7 +46,7 @@ import (
 //   	FunctionMetadata: &FunctionMetadataProperty{
 //   		FunctionArn: jsii.String("functionArn"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

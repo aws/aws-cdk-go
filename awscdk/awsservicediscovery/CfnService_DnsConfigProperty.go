@@ -9,7 +9,7 @@ package awsservicediscovery
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dnsConfigProperty := &DnsConfigProperty{
-//   	DnsRecords: []interface{}{
+//   	DnsRecords: &[]interface{}{
 //   		&DnsRecordProperty{
 //   			Ttl: jsii.Number(123),
 //   			Type: jsii.String("type"),

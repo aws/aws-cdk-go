@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AnnotationStore.
-// Experimental.
 type IAnnotationStoreRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AnnotationStore resource.
-	// Experimental.
 	AnnotationStoreRef() *AnnotationStoreReference
 }
 

@@ -28,7 +28,7 @@ import (
 //   	Script: code,
 //
 //   	// the properties below are optional
-//   	Connections: []IConnection{
+//   	Connections: &[]IConnection{
 //   		connection,
 //   	},
 //   	ContinuousLogging: &ContinuousLoggingProps{

@@ -8,10 +8,10 @@ package awsnimblestudio
 //
 //   streamConfigurationProperty := &StreamConfigurationProperty{
 //   	ClipboardMode: jsii.String("clipboardMode"),
-//   	Ec2InstanceTypes: []*string{
+//   	Ec2InstanceTypes: &[]*string{
 //   		jsii.String("ec2InstanceTypes"),
 //   	},
-//   	StreamingImageIds: []*string{
+//   	StreamingImageIds: &[]*string{
 //   		jsii.String("streamingImageIds"),
 //   	},
 //
@@ -25,7 +25,7 @@ package awsnimblestudio
 //   	},
 //   	SessionPersistenceMode: jsii.String("sessionPersistenceMode"),
 //   	SessionStorage: &StreamConfigurationSessionStorageProperty{
-//   		Mode: []*string{
+//   		Mode: &[]*string{
 //   			jsii.String("mode"),
 //   		},
 //

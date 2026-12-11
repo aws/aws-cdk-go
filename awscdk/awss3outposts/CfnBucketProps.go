@@ -19,7 +19,7 @@ import (
 //
 //   	// the properties below are optional
 //   	LifecycleConfiguration: &LifecycleConfigurationProperty{
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RuleProperty{
 //   				Status: jsii.String("status"),
 //
@@ -34,7 +34,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

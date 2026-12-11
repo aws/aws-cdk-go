@@ -13,16 +13,16 @@ import (
 //
 //   evaluation := agentcore.NewOnlineEvaluationConfig(this, jsii.String("MixedEvaluation"), &OnlineEvaluationConfigProps{
 //   	OnlineEvaluationConfigName: jsii.String("mixed_evaluation"),
-//   	Evaluators: []EvaluatorSelector{
+//   	Evaluators: &[]EvaluatorSelector{
 //   		agentcore.EvaluatorSelector_Builtin(agentcore.BuiltinEvaluator_HELPFULNESS()),
 //   		agentcore.EvaluatorSelector_*Builtin(agentcore.BuiltinEvaluator_CORRECTNESS()),
 //   		agentcore.EvaluatorSelector_Custom(customEvaluator),
 //   	},
 //   	DataSource: agentcore.DataSourceConfig_FromCloudWatchLogs(&CloudWatchLogsDataSourceConfig{
-//   		LogGroupNames: []*string{
+//   		LogGroupNames: &[]*string{
 //   			jsii.String("/aws/bedrock-agentcore/my-agent"),
 //   		},
-//   		ServiceNames: []*string{
+//   		ServiceNames: &[]*string{
 //   			jsii.String("my-agent.default"),
 //   		},
 //   	}),

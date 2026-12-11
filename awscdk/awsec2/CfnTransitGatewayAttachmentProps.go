@@ -14,7 +14,7 @@ import (
 //   var options interface{}
 //
 //   cfnTransitGatewayAttachmentProps := &CfnTransitGatewayAttachmentProps{
-//   	SubnetIds: []interface{}{
+//   	SubnetIds: &[]interface{}{
 //   		jsii.String("subnetIds"),
 //   	},
 //   	TransitGatewayId: jsii.String("transitGatewayId"),
@@ -22,7 +22,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Options: options,
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -47,7 +47,7 @@ import (
 //   		Logging: awscdk.Aws_ecs.ExecuteCommandLogging_NONE,
 //   	},
 //   	HasEc2Capacity: jsii.Boolean(false),
-//   	SecurityGroups: []ISecurityGroup{
+//   	SecurityGroups: &[]ISecurityGroup{
 //   		securityGroup,
 //   	},
 //   }

@@ -13,7 +13,7 @@ import (
 //
 //   cfnMailManagerAddonSubscriptionMixinProps := &CfnMailManagerAddonSubscriptionMixinProps{
 //   	AddonName: jsii.String("addonName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

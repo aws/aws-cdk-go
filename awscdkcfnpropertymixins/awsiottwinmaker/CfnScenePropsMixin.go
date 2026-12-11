@@ -21,7 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnScenePropsMixin := awscdkcfnpropertymixins.Aws_iottwinmaker.NewCfnScenePropsMixin(&CfnSceneMixinProps{
-//   	Capabilities: []*string{
+//   	Capabilities: &[]*string{
 //   		jsii.String("capabilities"),
 //   	},
 //   	ContentLocation: jsii.String("contentLocation"),

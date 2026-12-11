@@ -9,7 +9,7 @@ package awscleanrooms
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   parametersProperty := &ParametersProperty{
-//   	BudgetParameters: []interface{}{
+//   	BudgetParameters: &[]interface{}{
 //   		&BudgetParameterProperty{
 //   			AutoRefresh: jsii.String("autoRefresh"),
 //   			Budget: jsii.Number(123),

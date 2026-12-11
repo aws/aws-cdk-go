@@ -11,28 +11,28 @@ package previewawsecsevents
 //   var networkInterfaces interface{}
 //
 //   responseElementsItemItem1 := &ResponseElementsItemItem1{
-//   	ContainerArn: []*string{
+//   	ContainerArn: &[]*string{
 //   		jsii.String("containerArn"),
 //   	},
-//   	Cpu: []*string{
+//   	Cpu: &[]*string{
 //   		jsii.String("cpu"),
 //   	},
-//   	Image: []*string{
+//   	Image: &[]*string{
 //   		jsii.String("image"),
 //   	},
-//   	LastStatus: []*string{
+//   	LastStatus: &[]*string{
 //   		jsii.String("lastStatus"),
 //   	},
-//   	Memory: []*string{
+//   	Memory: &[]*string{
 //   		jsii.String("memory"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	NetworkInterfaces: []interface{}{
+//   	NetworkInterfaces: &[]interface{}{
 //   		networkInterfaces,
 //   	},
-//   	TaskArn: []*string{
+//   	TaskArn: &[]*string{
 //   		jsii.String("taskArn"),
 //   	},
 //   }

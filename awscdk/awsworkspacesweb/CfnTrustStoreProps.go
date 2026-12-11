@@ -12,12 +12,12 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnTrustStoreProps := &CfnTrustStoreProps{
-//   	CertificateList: []*string{
+//   	CertificateList: &[]*string{
 //   		jsii.String("certificateList"),
 //   	},
 //
 //   	// the properties below are optional
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

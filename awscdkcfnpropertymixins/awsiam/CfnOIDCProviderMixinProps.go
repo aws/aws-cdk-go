@@ -12,16 +12,16 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnOIDCProviderMixinProps := &CfnOIDCProviderMixinProps{
-//   	ClientIdList: []*string{
+//   	ClientIdList: &[]*string{
 //   		jsii.String("clientIdList"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	ThumbprintList: []*string{
+//   	ThumbprintList: &[]*string{
 //   		jsii.String("thumbprintList"),
 //   	},
 //   	Url: jsii.String("url"),

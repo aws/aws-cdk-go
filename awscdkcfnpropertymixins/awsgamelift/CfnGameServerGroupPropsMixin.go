@@ -46,7 +46,7 @@ import (
 //   	DeleteOption: jsii.String("deleteOption"),
 //   	GameServerGroupName: jsii.String("gameServerGroupName"),
 //   	GameServerProtectionPolicy: jsii.String("gameServerProtectionPolicy"),
-//   	InstanceDefinitions: []interface{}{
+//   	InstanceDefinitions: &[]interface{}{
 //   		&InstanceDefinitionProperty{
 //   			InstanceType: jsii.String("instanceType"),
 //   			WeightedCapacity: jsii.String("weightedCapacity"),
@@ -60,13 +60,13 @@ import (
 //   	MaxSize: jsii.Number(123),
 //   	MinSize: jsii.Number(123),
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VpcSubnets: []*string{
+//   	VpcSubnets: &[]*string{
 //   		jsii.String("vpcSubnets"),
 //   	},
 //   }, &CfnPropertyMixinOptions{

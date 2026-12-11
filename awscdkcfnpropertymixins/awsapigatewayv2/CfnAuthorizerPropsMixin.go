@@ -30,12 +30,12 @@ import (
 //   	AuthorizerType: jsii.String("authorizerType"),
 //   	AuthorizerUri: jsii.String("authorizerUri"),
 //   	EnableSimpleResponses: jsii.Boolean(false),
-//   	IdentitySource: []*string{
+//   	IdentitySource: &[]*string{
 //   		jsii.String("identitySource"),
 //   	},
 //   	IdentityValidationExpression: jsii.String("identityValidationExpression"),
 //   	JwtConfiguration: &JWTConfigurationProperty{
-//   		Audience: []*string{
+//   		Audience: &[]*string{
 //   			jsii.String("audience"),
 //   		},
 //   		Issuer: jsii.String("issuer"),

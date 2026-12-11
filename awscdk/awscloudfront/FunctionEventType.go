@@ -13,7 +13,7 @@ package awscloudfront
 //   cloudfront.NewDistribution(this, jsii.String("distro"), &DistributionProps{
 //   	DefaultBehavior: &BehaviorOptions{
 //   		Origin: origins.NewS3Origin(s3Bucket),
-//   		FunctionAssociations: []FunctionAssociation{
+//   		FunctionAssociations: &[]FunctionAssociation{
 //   			&FunctionAssociation{
 //   				Function: cfFunction,
 //   				EventType: cloudfront.FunctionEventType_VIEWER_REQUEST,

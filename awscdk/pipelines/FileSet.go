@@ -44,7 +44,7 @@ import (
 //   		ProjectName: jsii.String("MyJenkinsProject"),
 //
 //   		// Translate the FileSet into a codepipeline.Artifact
-//   		Inputs: []Artifact{
+//   		Inputs: &[]Artifact{
 //   			options.Artifacts.ToCodePipeline(this.input),
 //   		},
 //   	}))

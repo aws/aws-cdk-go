@@ -19,7 +19,7 @@ package awsagentregistry
 //   	DataSchemaVersion: jsii.String("dataSchemaVersion"),
 //   	Source: &DescriptorSourceProperty{
 //   		FromUrl: &DescriptorSourceFromUrlProperty{
-//   			CredentialProviderConfigurations: []interface{}{
+//   			CredentialProviderConfigurations: &[]interface{}{
 //   				&RegistryRecordCredentialProviderConfigurationProperty{
 //   					CredentialProvider: &RegistryRecordCredentialProviderUnionProperty{
 //   						IamCredentialProvider: &RegistryRecordIamCredentialProviderProperty{
@@ -33,7 +33,7 @@ package awsagentregistry
 //   							},
 //   							GrantType: jsii.String("grantType"),
 //   							ProviderArn: jsii.String("providerArn"),
-//   							Scopes: []*string{
+//   							Scopes: &[]*string{
 //   								jsii.String("scopes"),
 //   							},
 //   						},

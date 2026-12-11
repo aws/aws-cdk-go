@@ -9,36 +9,36 @@ package previewawsmediapackageevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   harvestJob := &HarvestJob{
-//   	Arn: []*string{
+//   	Arn: &[]*string{
 //   		jsii.String("arn"),
 //   	},
-//   	CreatedAt: []*string{
+//   	CreatedAt: &[]*string{
 //   		jsii.String("createdAt"),
 //   	},
-//   	EndTime: []*string{
+//   	EndTime: &[]*string{
 //   		jsii.String("endTime"),
 //   	},
-//   	Id: []*string{
+//   	Id: &[]*string{
 //   		jsii.String("id"),
 //   	},
-//   	OriginEndpointId: []*string{
+//   	OriginEndpointId: &[]*string{
 //   		jsii.String("originEndpointId"),
 //   	},
 //   	S3Destination: &S3Destination{
-//   		BucketName: []*string{
+//   		BucketName: &[]*string{
 //   			jsii.String("bucketName"),
 //   		},
-//   		ManifestKey: []*string{
+//   		ManifestKey: &[]*string{
 //   			jsii.String("manifestKey"),
 //   		},
-//   		RoleArn: []*string{
+//   		RoleArn: &[]*string{
 //   			jsii.String("roleArn"),
 //   		},
 //   	},
-//   	StartTime: []*string{
+//   	StartTime: &[]*string{
 //   		jsii.String("startTime"),
 //   	},
-//   	Status: []*string{
+//   	Status: &[]*string{
 //   		jsii.String("status"),
 //   	},
 //   }

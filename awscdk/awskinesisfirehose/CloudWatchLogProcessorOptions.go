@@ -7,7 +7,7 @@ package awskinesisfirehose
 //   var bucket Bucket
 //
 //   s3Destination := firehose.NewS3Bucket(bucket, &S3BucketProps{
-//   	Processors: []IDataProcessor{
+//   	Processors: &[]IDataProcessor{
 //   		firehose.NewDecompressionProcessor(),
 //   		firehose.NewCloudWatchLogProcessor(&CloudWatchLogProcessorOptions{
 //   			DataMessageExtraction: jsii.Boolean(true),

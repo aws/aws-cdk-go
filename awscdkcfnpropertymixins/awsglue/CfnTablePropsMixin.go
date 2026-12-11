@@ -33,7 +33,7 @@ import (
 //   			IcebergTableInput: &IcebergTableInputProperty{
 //   				Location: jsii.String("location"),
 //   				PartitionSpec: &IcebergPartitionSpecProperty{
-//   					Fields: []interface{}{
+//   					Fields: &[]interface{}{
 //   						&IcebergPartitionFieldProperty{
 //   							FieldId: jsii.Number(123),
 //   							Name: jsii.String("name"),
@@ -47,7 +47,7 @@ import (
 //   					"propertiesKey": jsii.String("properties"),
 //   				},
 //   				Schema: &IcebergSchemaProperty{
-//   					Fields: []interface{}{
+//   					Fields: &[]interface{}{
 //   						&IcebergStructFieldProperty{
 //   							Doc: jsii.String("doc"),
 //   							Id: jsii.Number(123),
@@ -56,14 +56,14 @@ import (
 //   							Type: jsii.String("type"),
 //   						},
 //   					},
-//   					IdentifierFieldIds: []interface{}{
+//   					IdentifierFieldIds: &[]interface{}{
 //   						jsii.Number(123),
 //   					},
 //   					SchemaId: jsii.Number(123),
 //   					Type: jsii.String("type"),
 //   				},
 //   				WriteOrder: &IcebergSortOrderProperty{
-//   					Fields: []interface{}{
+//   					Fields: &[]interface{}{
 //   						&IcebergSortFieldProperty{
 //   							Direction: jsii.String("direction"),
 //   							NullOrder: jsii.String("nullOrder"),
@@ -83,7 +83,7 @@ import (
 //   		Name: jsii.String("name"),
 //   		Owner: jsii.String("owner"),
 //   		Parameters: parameters,
-//   		PartitionKeys: []interface{}{
+//   		PartitionKeys: &[]interface{}{
 //   			&ColumnProperty{
 //   				Comment: jsii.String("comment"),
 //   				Name: jsii.String("name"),
@@ -92,10 +92,10 @@ import (
 //   		},
 //   		Retention: jsii.Number(123),
 //   		StorageDescriptor: &StorageDescriptorProperty{
-//   			BucketColumns: []*string{
+//   			BucketColumns: &[]*string{
 //   				jsii.String("bucketColumns"),
 //   			},
-//   			Columns: []interface{}{
+//   			Columns: &[]interface{}{
 //   				&ColumnProperty{
 //   					Comment: jsii.String("comment"),
 //   					Name: jsii.String("name"),
@@ -123,15 +123,15 @@ import (
 //   				SerializationLibrary: jsii.String("serializationLibrary"),
 //   			},
 //   			SkewedInfo: &SkewedInfoProperty{
-//   				SkewedColumnNames: []*string{
+//   				SkewedColumnNames: &[]*string{
 //   					jsii.String("skewedColumnNames"),
 //   				},
 //   				SkewedColumnValueLocationMaps: skewedColumnValueLocationMaps,
-//   				SkewedColumnValues: []*string{
+//   				SkewedColumnValues: &[]*string{
 //   					jsii.String("skewedColumnValues"),
 //   				},
 //   			},
-//   			SortColumns: []interface{}{
+//   			SortColumns: &[]interface{}{
 //   				&OrderProperty{
 //   					Column: jsii.String("column"),
 //   					SortOrder: jsii.Number(123),
@@ -149,7 +149,7 @@ import (
 //   		ViewDefinition: &ViewDefinitionProperty{
 //   			Definer: jsii.String("definer"),
 //   			IsProtected: jsii.Boolean(false),
-//   			Representations: []interface{}{
+//   			Representations: &[]interface{}{
 //   				&ViewRepresentationProperty{
 //   					Dialect: jsii.String("dialect"),
 //   					DialectVersion: jsii.String("dialectVersion"),
@@ -158,7 +158,7 @@ import (
 //   					ViewOriginalText: jsii.String("viewOriginalText"),
 //   				},
 //   			},
-//   			SubObjects: []*string{
+//   			SubObjects: &[]*string{
 //   				jsii.String("subObjects"),
 //   			},
 //   		},

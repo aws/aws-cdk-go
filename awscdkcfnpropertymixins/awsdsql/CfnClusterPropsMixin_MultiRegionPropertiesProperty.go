@@ -9,7 +9,7 @@ package awsdsql
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   multiRegionPropertiesProperty := &MultiRegionPropertiesProperty{
-//   	Clusters: []*string{
+//   	Clusters: &[]*string{
 //   		jsii.String("clusters"),
 //   	},
 //   	WitnessRegion: jsii.String("witnessRegion"),

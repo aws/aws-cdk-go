@@ -7,7 +7,7 @@ package awsbackup
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   resourceSelectionProperty := &ResourceSelectionProperty{
-//   	Resources: []*string{
+//   	Resources: &[]*string{
 //   		jsii.String("resources"),
 //   	},
 //   	ResourceType: jsii.String("resourceType"),

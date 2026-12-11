@@ -12,12 +12,12 @@ package awsapigatewayv2
 //
 //   conditionProperty := &ConditionProperty{
 //   	MatchBasePaths: &MatchBasePathsProperty{
-//   		AnyOf: []*string{
+//   		AnyOf: &[]*string{
 //   			jsii.String("anyOf"),
 //   		},
 //   	},
 //   	MatchHeaders: &MatchHeadersProperty{
-//   		AnyOf: []interface{}{
+//   		AnyOf: &[]interface{}{
 //   			&MatchHeaderValueProperty{
 //   				Header: jsii.String("header"),
 //   				ValueGlob: jsii.String("valueGlob"),

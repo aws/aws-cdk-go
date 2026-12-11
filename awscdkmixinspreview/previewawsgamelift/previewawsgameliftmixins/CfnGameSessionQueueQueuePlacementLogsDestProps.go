@@ -7,7 +7,7 @@ package previewawsgameliftmixins
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   cfnGameSessionQueueQueuePlacementLogsDestProps := &CfnGameSessionQueueQueuePlacementLogsDestProps{
-//   	RecordFields: []CfnGameSessionQueueQueuePlacementLogsRecordFields{
+//   	RecordFields: &[]CfnGameSessionQueueQueuePlacementLogsRecordFields{
 //   		awscdkmixinspreview.Mixins.CfnGameSessionQueueQueuePlacementLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

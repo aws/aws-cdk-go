@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ClientVpnEndpoint.
-// Experimental.
 type IClientVpnEndpointRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ClientVpnEndpoint resource.
-	// Experimental.
 	ClientVpnEndpointRef() *ClientVpnEndpointReference
 }
 

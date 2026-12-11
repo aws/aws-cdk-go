@@ -13,18 +13,18 @@ import (
 //
 //   cfnDHCPOptionsMixinProps := &CfnDHCPOptionsMixinProps{
 //   	DomainName: jsii.String("domainName"),
-//   	DomainNameServers: []*string{
+//   	DomainNameServers: &[]*string{
 //   		jsii.String("domainNameServers"),
 //   	},
 //   	Ipv6AddressPreferredLeaseTime: jsii.Number(123),
-//   	NetbiosNameServers: []*string{
+//   	NetbiosNameServers: &[]*string{
 //   		jsii.String("netbiosNameServers"),
 //   	},
 //   	NetbiosNodeType: jsii.Number(123),
-//   	NtpServers: []*string{
+//   	NtpServers: &[]*string{
 //   		jsii.String("ntpServers"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

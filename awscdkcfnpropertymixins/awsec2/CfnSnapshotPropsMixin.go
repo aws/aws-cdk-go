@@ -22,7 +22,7 @@ import (
 //
 //   cfnSnapshotPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnSnapshotPropsMixin(&CfnSnapshotMixinProps{
 //   	Description: jsii.String("description"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

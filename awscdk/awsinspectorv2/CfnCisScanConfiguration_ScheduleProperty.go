@@ -28,7 +28,7 @@ package awsinspectorv2
 //   	},
 //   	OneTime: oneTime,
 //   	Weekly: &WeeklyScheduleProperty{
-//   		Days: []*string{
+//   		Days: &[]*string{
 //   			jsii.String("days"),
 //   		},
 //   		StartTime: &TimeProperty{

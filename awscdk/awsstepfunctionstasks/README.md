@@ -280,7 +280,7 @@ getObject := tasks.NewCallAwsService(this, jsii.String("GetObject"), &CallAwsSer
 		"Bucket": myBucket.bucketName,
 		"Key": sfn.JsonPath_stringAt(jsii.String("$.key")),
 	},
-	IamResources: []*string{
+	IamResources: &[]*string{
 		myBucket.ArnForObjects(jsii.String("*")),
 	},
 })
@@ -298,7 +298,7 @@ action name does not match with the API service/action name:
 listBuckets := tasks.NewCallAwsService(this, jsii.String("ListBuckets"), &CallAwsServiceProps{
 	Service: jsii.String("s3"),
 	Action: jsii.String("listBuckets"),
-	IamResources: []*string{
+	IamResources: &[]*string{
 		jsii.String("*"),
 	},
 	IamAction: jsii.String("s3:ListAllMyBuckets"),
@@ -313,15 +313,15 @@ to be executed:
 detectLabels := tasks.NewCallAwsService(this, jsii.String("DetectLabels"), &CallAwsServiceProps{
 	Service: jsii.String("rekognition"),
 	Action: jsii.String("detectLabels"),
-	IamResources: []*string{
+	IamResources: &[]*string{
 		jsii.String("*"),
 	},
-	AdditionalIamStatements: []PolicyStatement{
+	AdditionalIamStatements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("s3:getObject"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				jsii.String("arn:aws:s3:::amzn-s3-demo-bucket/*"),
 			},
 		}),
@@ -344,7 +344,7 @@ getObject := tasks.NewCallAwsServiceCrossRegion(this, jsii.String("GetObject"), 
 		"Bucket": myBucket.bucketName,
 		"Key": sfn.JsonPath_stringAt(jsii.String("$.key")),
 	},
-	IamResources: []*string{
+	IamResources: &[]*string{
 		myBucket.ArnForObjects(jsii.String("*")),
 	},
 })
@@ -353,6 +353,16 @@ getObject := tasks.NewCallAwsServiceCrossRegion(this, jsii.String("GetObject"), 
 Other properties such as `additionalIamStatements` can be used in the same way as the `CallAwsService` task.
 
 Note that when you use `integrationPattern.WAIT_FOR_TASK_TOKEN`, the output path changes under `Payload` property.
+
+Each `CallAwsServiceCrossRegion` task is backed by its own Lambda function and execution role. The role holds
+only the permissions of that task (`iamResources`, `iamAction` and `additionalIamStatements`), and only the
+state machine containing the task can invoke the function. The function also rejects calls to any service or
+action other than the `service` and `action` of the task, unless that value is resolved from the state at runtime.
+A stack therefore has one Lambda function and one role per `CallAwsServiceCrossRegion` task.
+
+If you set the `@aws-cdk/aws-stepfunctions-tasks:callAwsServiceCrossRegionDedicatedFunction` feature flag
+to `false`, all tasks in a stack share one Lambda function instead, including tasks in different state machines.
+The role of that function then holds the permissions of every task.
 
 ## Athena
 
@@ -377,7 +387,7 @@ startQueryExecutionJob := tasks.NewAthenaStartQueryExecution(this, jsii.String("
 			ObjectKey: jsii.String("folder"),
 		},
 	},
-	ExecutionParameters: []*string{
+	ExecutionParameters: &[]*string{
 		jsii.String("param1"),
 		jsii.String("param2"),
 	},
@@ -401,7 +411,7 @@ startQueryExecutionJob := tasks.NewAthenaStartQueryExecution(this, jsii.String("
 			ObjectKey: jsii.String("folder"),
 		},
 	},
-	ExecutionParameters: []*string{
+	ExecutionParameters: &[]*string{
 		jsii.String("param1"),
 		jsii.String("param2"),
 	},
@@ -590,7 +600,7 @@ task := tasks.NewBedrockCreateModelCustomizationJob(this, jsii.String("CreateMod
 	CustomModelKmsKey: kmsKey,
 	CustomModelName: jsii.String("MyCustomModel"),
 	 // required
-	CustomModelTags: []CustomModelTag{
+	CustomModelTags: &[]CustomModelTag{
 		&CustomModelTag{
 			Key: jsii.String("key1"),
 			Value: jsii.String("value1"),
@@ -601,7 +611,7 @@ task := tasks.NewBedrockCreateModelCustomizationJob(this, jsii.String("CreateMod
 	},
 	JobName: jsii.String("MyCustomizationJob"),
 	 // required
-	JobTags: []CustomModelTag{
+	JobTags: &[]CustomModelTag{
 		&CustomModelTag{
 			Key: jsii.String("key2"),
 			Value: jsii.String("value2"),
@@ -618,7 +628,7 @@ task := tasks.NewBedrockCreateModelCustomizationJob(this, jsii.String("CreateMod
 	},
 	 // required
 	// If you don't provide validation data, you have to specify `Evaluation percentage` hyperparameter.
-	ValidationData: []ValidationBucketConfiguration{
+	ValidationData: &[]ValidationBucketConfiguration{
 		&ValidationBucketConfiguration{
 			Bucket: validationBucket,
 			Path: jsii.String("validation-data/data.json"),
@@ -627,7 +637,7 @@ task := tasks.NewBedrockCreateModelCustomizationJob(this, jsii.String("CreateMod
 	VpcConfig: map[string][]ISecurityGroup{
 		"securityGroups": []ISecurityGroup{
 			ec2.NewSecurityGroup(this, jsii.String("SecurityGroup"), &SecurityGroupProps{
-				"vpc": vpc,
+				Vpc: *Vpc,
 			}),
 		},
 		"subnets": vpc.privateSubnets,
@@ -666,8 +676,8 @@ task := tasks.NewCodeBuildStartBuild(this, jsii.String("Task"), &CodeBuildStartB
 	IntegrationPattern: sfn.IntegrationPattern_RUN_JOB,
 	EnvironmentVariablesOverride: map[string]BuildEnvironmentVariable{
 		"ZONE": &BuildEnvironmentVariable{
-			"type": codebuild.BuildEnvironmentVariableType_PLAINTEXT,
-			"value": sfn.JsonPath_stringAt(jsii.String("$.envVariables.zone")),
+			Type: codebuild.BuildEnvironmentVariableType_PLAINTEXT,
+			Value: sfn.JsonPath_StringAt(jsii.String("$.envVariables.zone")),
 		},
 	},
 })
@@ -703,8 +713,8 @@ task := tasks.NewCodeBuildStartBuildBatch(this, jsii.String("buildBatchTask"), &
 	IntegrationPattern: sfn.IntegrationPattern_REQUEST_RESPONSE,
 	EnvironmentVariablesOverride: map[string]BuildEnvironmentVariable{
 		"test": &BuildEnvironmentVariable{
-			"type": codebuild.BuildEnvironmentVariableType_PLAINTEXT,
-			"value": jsii.String("testValue"),
+			Type: codebuild.BuildEnvironmentVariableType_PLAINTEXT,
+			Value: jsii.String("testValue"),
 		},
 	},
 })
@@ -839,12 +849,12 @@ runTask := tasks.NewEcsRunTask(this, jsii.String("Run"), &EcsRunTaskProps{
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	LaunchTarget: tasks.NewEcsEc2LaunchTarget(&EcsEc2LaunchTargetOptions{
-		PlacementStrategies: []PlacementStrategy{
+		PlacementStrategies: &[]PlacementStrategy{
 			ecs.PlacementStrategy_SpreadAcrossInstances(),
 			ecs.PlacementStrategy_PackedByCpu(),
 			ecs.PlacementStrategy_Randomly(),
 		},
-		PlacementConstraints: []PlacementConstraint{
+		PlacementConstraints: &[]PlacementConstraint{
 			ecs.PlacementConstraint_MemberOf(jsii.String("blieptuut")),
 		},
 	}),
@@ -893,10 +903,10 @@ runTask := tasks.NewEcsRunTask(this, jsii.String("RunFargate"), &EcsRunTaskProps
 	Cluster: Cluster,
 	TaskDefinition: TaskDefinition,
 	AssignPublicIp: jsii.Boolean(true),
-	ContainerOverrides: []ContainerOverride{
+	ContainerOverrides: &[]ContainerOverride{
 		&ContainerOverride{
 			ContainerDefinition: *ContainerDefinition,
-			Environment: []TaskEnvironmentVariable{
+			Environment: &[]TaskEnvironmentVariable{
 				&TaskEnvironmentVariable{
 					Name: jsii.String("SOME_KEY"),
 					Value: sfn.JsonPath_StringAt(jsii.String("$.SomeKey")),
@@ -1057,10 +1067,10 @@ autoScalingRole := iam.NewRole(this, jsii.String("AutoScalingRole"), &RoleProps{
 autoScalingRole.AssumeRolePolicy.AddStatements(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewServicePrincipal(jsii.String("application-autoscaling.amazonaws.com")),
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("sts:AssumeRole"),
 	},
 }))
@@ -1080,7 +1090,7 @@ You can use the launch specification for On-Demand and Spot instances in the fle
 ```go
 tasks.NewEmrCreateCluster(this, jsii.String("OnDemandSpecification"), &EmrCreateClusterProps{
 	Instances: &InstancesConfigProperty{
-		InstanceFleets: []InstanceFleetConfigProperty{
+		InstanceFleets: &[]InstanceFleetConfigProperty{
 			&InstanceFleetConfigProperty{
 				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_MASTER,
 				LaunchSpecifications: &InstanceFleetProvisioningSpecificationsProperty{
@@ -1097,7 +1107,7 @@ tasks.NewEmrCreateCluster(this, jsii.String("OnDemandSpecification"), &EmrCreate
 
 tasks.NewEmrCreateCluster(this, jsii.String("SpotSpecification"), &EmrCreateClusterProps{
 	Instances: &InstancesConfigProperty{
-		InstanceFleets: []InstanceFleetConfigProperty{
+		InstanceFleets: &[]InstanceFleetConfigProperty{
 			&InstanceFleetConfigProperty{
 				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_MASTER,
 				LaunchSpecifications: &InstanceFleetProvisioningSpecificationsProperty{
@@ -1120,10 +1130,10 @@ You can use the prioritized allocation strategy to specify instance type priorit
 ```go
 tasks.NewEmrCreateCluster(this, jsii.String("PrioritizedAllocation"), &EmrCreateClusterProps{
 	Instances: &InstancesConfigProperty{
-		InstanceFleets: []InstanceFleetConfigProperty{
+		InstanceFleets: &[]InstanceFleetConfigProperty{
 			&InstanceFleetConfigProperty{
 				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_CORE,
-				InstanceTypeConfigs: []InstanceTypeConfigProperty{
+				InstanceTypeConfigs: &[]InstanceTypeConfigProperty{
 					&InstanceTypeConfigProperty{
 						InstanceType: jsii.String("m5.large"),
 						Priority: jsii.Number(0),
@@ -1193,10 +1203,10 @@ you can specify the `managedScalingPolicy` property.
 ```go
 tasks.NewEmrCreateCluster(this, jsii.String("CreateCluster"), &EmrCreateClusterProps{
 	Instances: &InstancesConfigProperty{
-		InstanceFleets: []InstanceFleetConfigProperty{
+		InstanceFleets: &[]InstanceFleetConfigProperty{
 			&InstanceFleetConfigProperty{
 				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_CORE,
-				InstanceTypeConfigs: []InstanceTypeConfigProperty{
+				InstanceTypeConfigs: &[]InstanceTypeConfigProperty{
 					&InstanceTypeConfigProperty{
 						InstanceType: jsii.String("m5.xlarge"),
 					},
@@ -1205,7 +1215,7 @@ tasks.NewEmrCreateCluster(this, jsii.String("CreateCluster"), &EmrCreateClusterP
 			},
 			&InstanceFleetConfigProperty{
 				InstanceFleetType: tasks.EmrCreateCluster.InstanceRoleType_MASTER,
-				InstanceTypeConfigs: []InstanceTypeConfigProperty{
+				InstanceTypeConfigs: &[]InstanceTypeConfigProperty{
 					&InstanceTypeConfigProperty{
 						InstanceType: jsii.String("m5.xlarge"),
 					},
@@ -1309,19 +1319,19 @@ executionRole := iam.NewRole(this, jsii.String("Role"), &RoleProps{
 executionRole.AssumeRolePolicy.AddStatements(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		task.clusterRole,
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("sts:SetSourceIdentity"),
 	},
 }),
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		task.clusterRole,
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("sts:TagSession"),
 	},
 	Conditions: map[string]interface{}{
@@ -1479,7 +1489,7 @@ tasks.NewEmrContainersStartJobRun(this, jsii.String("EMR Containers Start Job Ru
 			EntryPoint: sfn.TaskInput_FromText(jsii.String("local:///usr/lib/spark/examples/src/main/python/pi.py")),
 		},
 	},
-	ApplicationConfig: []ApplicationConfiguration{
+	ApplicationConfig: &[]ApplicationConfiguration{
 		&ApplicationConfiguration{
 			Classification: tasks.Classification_SPARK_DEFAULTS(),
 			Properties: map[string]*string{
@@ -1606,7 +1616,7 @@ myEventBus := events.NewEventBus(this, jsii.String("EventBus"), &EventBusProps{
 })
 
 tasks.NewEventBridgePutEvents(this, jsii.String("Send an event to EventBridge"), &EventBridgePutEventsProps{
-	Entries: []EventBridgePutEventsEntry{
+	Entries: &[]EventBridgePutEventsEntry{
 		&EventBridgePutEventsEntry{
 			Detail: sfn.TaskInput_FromObject(map[string]interface{}{
 				"Message": jsii.String("Hello from Step Functions!"),
@@ -1646,10 +1656,10 @@ schedulerRole := iam.NewRole(this, jsii.String("SchedulerRole"), &RoleProps{
 // To send the message to the queue
 // This policy changes depending on the type of target.
 schedulerRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("sqs:SendMessage"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		targetQueue.queueArn,
 	},
 }))
@@ -1747,12 +1757,10 @@ var myCrawler CfnCrawler
 
 
 // You can get the crawler name from `crawler.ref`
-// You can get the crawler name from `crawler.ref`
 tasks.NewGlueStartCrawlerRun(this, jsii.String("Task1"), &GlueStartCrawlerRunProps{
 	CrawlerName: myCrawler.ref,
 })
 
-// Of course, you can also specify the crawler name directly.
 // Of course, you can also specify the crawler name directly.
 tasks.NewGlueStartCrawlerRun(this, jsii.String("Task2"), &GlueStartCrawlerRunProps{
 	CrawlerName: jsii.String("my-crawler-job"),
@@ -1846,7 +1854,6 @@ tasks.NewLambdaInvoke(this, jsii.String("Invoke with empty object as payload"), 
 	}),
 })
 
-// use the output of fn as input
 // use the output of fn as input
 tasks.NewLambdaInvoke(this, jsii.String("Invoke with payload field in the state input"), &LambdaInvokeProps{
 	LambdaFunction: fn,
@@ -2010,7 +2017,7 @@ tasks.NewSageMakerCreateTrainingJob(this, jsii.String("TrainSagemaker"), &SageMa
 		AlgorithmName: jsii.String("BlazingText"),
 		TrainingInputMode: tasks.InputMode_FILE,
 	},
-	InputDataConfig: []Channel{
+	InputDataConfig: &[]Channel{
 		&Channel{
 			ChannelName: jsii.String("train"),
 			DataSource: &DataSource{
@@ -2091,7 +2098,7 @@ You can call the [`CreateEndpointConfig`](https://docs.aws.amazon.com/sagemaker/
 ```go
 tasks.NewSageMakerCreateEndpointConfig(this, jsii.String("SagemakerEndpointConfig"), &SageMakerCreateEndpointConfigProps{
 	EndpointConfigName: jsii.String("MyEndpointConfig"),
-	ProductionVariants: []ProductionVariant{
+	ProductionVariants: &[]ProductionVariant{
 		&ProductionVariant{
 			InitialInstanceCount: jsii.Number(2),
 			InstanceType: ec2.InstanceType_Of(ec2.InstanceClass_M5, ec2.InstanceSize_XLARGE),
@@ -2146,18 +2153,18 @@ task1 := tasks.NewSnsPublish(this, jsii.String("Publish1"), &SnsPublishProps{
 	Message: sfn.TaskInput_FromDataAt(jsii.String("$.state.message")),
 	MessageAttributes: map[string]MessageAttribute{
 		"place": &MessageAttribute{
-			"value": sfn.JsonPath_stringAt(jsii.String("$.place")),
+			Value: sfn.JsonPath_StringAt(jsii.String("$.place")),
 		},
 		"pic": &MessageAttribute{
 			// BINARY must be explicitly set
-			"dataType": tasks.MessageAttributeDataType_BINARY,
-			"value": sfn.JsonPath_stringAt(jsii.String("$.pic")),
+			DataType: tasks.MessageAttributeDataType_BINARY,
+			Value: sfn.JsonPath_*StringAt(jsii.String("$.pic")),
 		},
 		"people": &MessageAttribute{
-			"value": jsii.Number(4),
+			Value: jsii.Number(4),
 		},
 		"handles": &MessageAttribute{
-			"value": []interface{}{
+			Value: &[]interface{}{
 				jsii.String("@kslater"),
 				jsii.String("@jjf"),
 				nil,
@@ -2173,7 +2180,7 @@ task2 := tasks.NewSnsPublish(this, jsii.String("Publish2"), &SnsPublishProps{
 	Topic: Topic,
 	Message: sfn.TaskInput_FromObject(map[string]interface{}{
 		"field1": jsii.String("somedata"),
-		"field2": sfn.JsonPath_stringAt(jsii.String("$.field2")),
+		"field2": sfn.JsonPath_*StringAt(jsii.String("$.field2")),
 	}),
 })
 ```
@@ -2205,7 +2212,6 @@ task := tasks.NewStepFunctionsStartExecution(this, jsii.String("ChildTask"), &St
 	Name: jsii.String("MyExecutionName"),
 })
 
-// Define a second state machine with the Task state above
 // Define a second state machine with the Task state above
 sfn.NewStateMachine(this, jsii.String("ParentStateMachine"), &StateMachineProps{
 	Definition: task,

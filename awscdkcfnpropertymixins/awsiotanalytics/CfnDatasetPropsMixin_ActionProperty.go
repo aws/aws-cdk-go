@@ -17,7 +17,7 @@ package awsiotanalytics
 //   			ComputeType: jsii.String("computeType"),
 //   			VolumeSizeInGb: jsii.Number(123),
 //   		},
-//   		Variables: []interface{}{
+//   		Variables: &[]interface{}{
 //   			&VariableProperty{
 //   				DatasetContentVersionValue: &DatasetContentVersionValueProperty{
 //   					DatasetName: jsii.String("datasetName"),
@@ -32,7 +32,7 @@ package awsiotanalytics
 //   		},
 //   	},
 //   	QueryAction: &QueryActionProperty{
-//   		Filters: []interface{}{
+//   		Filters: &[]interface{}{
 //   			&FilterProperty{
 //   				DeltaTime: &DeltaTimeProperty{
 //   					OffsetSeconds: jsii.Number(123),

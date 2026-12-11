@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a QueueLimitAssociation.
-// Experimental.
 type IQueueLimitAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a QueueLimitAssociation resource.
-	// Experimental.
 	QueueLimitAssociationRef() *QueueLimitAssociationReference
 }
 

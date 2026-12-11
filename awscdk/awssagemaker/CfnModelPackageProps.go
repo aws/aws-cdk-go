@@ -14,9 +14,9 @@ import (
 //   var modelInput interface{}
 //
 //   cfnModelPackageProps := &CfnModelPackageProps{
-//   	AdditionalInferenceSpecifications: []interface{}{
+//   	AdditionalInferenceSpecifications: &[]interface{}{
 //   		&AdditionalInferenceSpecificationDefinitionProperty{
-//   			Containers: []interface{}{
+//   			Containers: &[]interface{}{
 //   				&ModelPackageContainerDefinitionProperty{
 //   					Image: jsii.String("image"),
 //
@@ -49,23 +49,23 @@ import (
 //
 //   			// the properties below are optional
 //   			Description: jsii.String("description"),
-//   			SupportedContentTypes: []*string{
+//   			SupportedContentTypes: &[]*string{
 //   				jsii.String("supportedContentTypes"),
 //   			},
-//   			SupportedRealtimeInferenceInstanceTypes: []*string{
+//   			SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   				jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   			},
-//   			SupportedResponseMimeTypes: []*string{
+//   			SupportedResponseMimeTypes: &[]*string{
 //   				jsii.String("supportedResponseMimeTypes"),
 //   			},
-//   			SupportedTransformInstanceTypes: []*string{
+//   			SupportedTransformInstanceTypes: &[]*string{
 //   				jsii.String("supportedTransformInstanceTypes"),
 //   			},
 //   		},
 //   	},
-//   	AdditionalInferenceSpecificationsToAdd: []interface{}{
+//   	AdditionalInferenceSpecificationsToAdd: &[]interface{}{
 //   		&AdditionalInferenceSpecificationDefinitionProperty{
-//   			Containers: []interface{}{
+//   			Containers: &[]interface{}{
 //   				&ModelPackageContainerDefinitionProperty{
 //   					Image: jsii.String("image"),
 //
@@ -98,16 +98,16 @@ import (
 //
 //   			// the properties below are optional
 //   			Description: jsii.String("description"),
-//   			SupportedContentTypes: []*string{
+//   			SupportedContentTypes: &[]*string{
 //   				jsii.String("supportedContentTypes"),
 //   			},
-//   			SupportedRealtimeInferenceInstanceTypes: []*string{
+//   			SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   				jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   			},
-//   			SupportedResponseMimeTypes: []*string{
+//   			SupportedResponseMimeTypes: &[]*string{
 //   				jsii.String("supportedResponseMimeTypes"),
 //   			},
-//   			SupportedTransformInstanceTypes: []*string{
+//   			SupportedTransformInstanceTypes: &[]*string{
 //   				jsii.String("supportedTransformInstanceTypes"),
 //   			},
 //   		},
@@ -193,7 +193,7 @@ import (
 //   		},
 //   	},
 //   	InferenceSpecification: &InferenceSpecificationProperty{
-//   		Containers: []interface{}{
+//   		Containers: &[]interface{}{
 //   			&ModelPackageContainerDefinitionProperty{
 //   				Image: jsii.String("image"),
 //
@@ -222,18 +222,18 @@ import (
 //   				NearestModelName: jsii.String("nearestModelName"),
 //   			},
 //   		},
-//   		SupportedContentTypes: []*string{
+//   		SupportedContentTypes: &[]*string{
 //   			jsii.String("supportedContentTypes"),
 //   		},
-//   		SupportedResponseMimeTypes: []*string{
+//   		SupportedResponseMimeTypes: &[]*string{
 //   			jsii.String("supportedResponseMimeTypes"),
 //   		},
 //
 //   		// the properties below are optional
-//   		SupportedRealtimeInferenceInstanceTypes: []*string{
+//   		SupportedRealtimeInferenceInstanceTypes: &[]*string{
 //   			jsii.String("supportedRealtimeInferenceInstanceTypes"),
 //   		},
-//   		SupportedTransformInstanceTypes: []*string{
+//   		SupportedTransformInstanceTypes: &[]*string{
 //   			jsii.String("supportedTransformInstanceTypes"),
 //   		},
 //   	},
@@ -319,7 +319,7 @@ import (
 //   	ModelPackageGroupName: jsii.String("modelPackageGroupName"),
 //   	ModelPackageName: jsii.String("modelPackageName"),
 //   	ModelPackageStatusDetails: &ModelPackageStatusDetailsProperty{
-//   		ValidationStatuses: []interface{}{
+//   		ValidationStatuses: &[]interface{}{
 //   			&ModelPackageStatusItemProperty{
 //   				Name: jsii.String("name"),
 //   				Status: jsii.String("status"),
@@ -336,7 +336,7 @@ import (
 //   	},
 //   	SkipModelValidation: jsii.String("skipModelValidation"),
 //   	SourceAlgorithmSpecification: &SourceAlgorithmSpecificationProperty{
-//   		SourceAlgorithms: []interface{}{
+//   		SourceAlgorithms: &[]interface{}{
 //   			&SourceAlgorithmProperty{
 //   				AlgorithmName: jsii.String("algorithmName"),
 //
@@ -346,7 +346,7 @@ import (
 //   		},
 //   	},
 //   	SourceUri: jsii.String("sourceUri"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -354,7 +354,7 @@ import (
 //   	},
 //   	Task: jsii.String("task"),
 //   	ValidationSpecification: &ValidationSpecificationProperty{
-//   		ValidationProfiles: []interface{}{
+//   		ValidationProfiles: &[]interface{}{
 //   			&ValidationProfileProperty{
 //   				ProfileName: jsii.String("profileName"),
 //   				TransformJobDefinition: &TransformJobDefinitionProperty{

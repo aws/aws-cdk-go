@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StreamConsumer.
-// Experimental.
 type IStreamConsumerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StreamConsumer resource.
-	// Experimental.
 	StreamConsumerRef() *StreamConsumerReference
 }
 

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SignalCatalog.
-// Experimental.
 type ISignalCatalogRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SignalCatalog resource.
-	// Experimental.
 	SignalCatalogRef() *SignalCatalogReference
 }
 

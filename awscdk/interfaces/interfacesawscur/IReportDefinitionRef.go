@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ReportDefinition.
-// Experimental.
 type IReportDefinitionRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ReportDefinition resource.
-	// Experimental.
 	ReportDefinitionRef() *ReportDefinitionReference
 }
 

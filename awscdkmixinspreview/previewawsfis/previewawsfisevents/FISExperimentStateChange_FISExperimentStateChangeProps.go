@@ -13,32 +13,32 @@ import (
 //
 //   fISExperimentStateChangeProps := &FISExperimentStateChangeProps{
 //   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: []*string{
+//   		Region: &[]*string{
 //   			jsii.String("region"),
 //   		},
-//   		Resources: []*string{
+//   		Resources: &[]*string{
 //   			jsii.String("resources"),
 //   		},
-//   		Version: []*string{
+//   		Version: &[]*string{
 //   			jsii.String("version"),
 //   		},
 //   	},
-//   	ExperimentId: []*string{
+//   	ExperimentId: &[]*string{
 //   		jsii.String("experimentId"),
 //   	},
 //   	NewState: &NewState{
-//   		Reason: []*string{
+//   		Reason: &[]*string{
 //   			jsii.String("reason"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
 //   	},
 //   	OldState: &OldState{
-//   		Reason: []*string{
+//   		Reason: &[]*string{
 //   			jsii.String("reason"),
 //   		},
-//   		Status: []*string{
+//   		Status: &[]*string{
 //   			jsii.String("status"),
 //   		},
 //   	},

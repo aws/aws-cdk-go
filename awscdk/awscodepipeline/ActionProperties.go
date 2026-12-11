@@ -29,16 +29,16 @@ import (
 //
 //   	// the properties below are optional
 //   	Account: jsii.String("account"),
-//   	Commands: []*string{
+//   	Commands: &[]*string{
 //   		jsii.String("commands"),
 //   	},
-//   	Inputs: []Artifact{
+//   	Inputs: &[]Artifact{
 //   		artifact,
 //   	},
-//   	Outputs: []Artifact{
+//   	Outputs: &[]Artifact{
 //   		artifact,
 //   	},
-//   	OutputVariables: []*string{
+//   	OutputVariables: &[]*string{
 //   		jsii.String("outputVariables"),
 //   	},
 //   	Owner: jsii.String("owner"),

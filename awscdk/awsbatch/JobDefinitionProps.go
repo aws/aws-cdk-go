@@ -21,7 +21,7 @@ import (
 //   		"parametersKey": parameters,
 //   	},
 //   	RetryAttempts: jsii.Number(123),
-//   	RetryStrategies: []RetryStrategy{
+//   	RetryStrategies: &[]RetryStrategy{
 //   		retryStrategy,
 //   	},
 //   	SchedulingPriority: jsii.Number(123),

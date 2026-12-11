@@ -45,14 +45,14 @@ import (
 //   var uriPath interface{}
 //
 //   cfnLoggingConfiguration := awscdk.Aws_wafv2.NewCfnLoggingConfiguration(this, jsii.String("MyCfnLoggingConfiguration"), &CfnLoggingConfigurationProps{
-//   	LogDestinationConfigs: []interface{}{
+//   	LogDestinationConfigs: &[]interface{}{
 //   		jsii.String("logDestinationConfigs"),
 //   	},
 //   	ResourceArn: jsii.String("resourceArn"),
 //
 //   	// the properties below are optional
 //   	LoggingFilter: loggingFilter,
-//   	RedactedFields: []interface{}{
+//   	RedactedFields: &[]interface{}{
 //   		&FieldToMatchProperty{
 //   			JsonBody: jsonBody,
 //   			Method: method,

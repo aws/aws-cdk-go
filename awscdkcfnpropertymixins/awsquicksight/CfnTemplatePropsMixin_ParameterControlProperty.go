@@ -44,7 +44,7 @@ package awsquicksight
 //   	},
 //   	Dropdown: &ParameterDropDownControlProperty{
 //   		CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   			SourceControls: []interface{}{
+//   			SourceControls: &[]interface{}{
 //   				&CascadingControlSourceProperty{
 //   					ColumnToMatch: &ColumnIdentifierProperty{
 //   						ColumnName: jsii.String("columnName"),
@@ -89,7 +89,7 @@ package awsquicksight
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   				TopicIdentifier: jsii.String("topicIdentifier"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -99,7 +99,7 @@ package awsquicksight
 //   	},
 //   	List: &ParameterListControlProperty{
 //   		CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   			SourceControls: []interface{}{
+//   			SourceControls: &[]interface{}{
 //   				&CascadingControlSourceProperty{
 //   					ColumnToMatch: &ColumnIdentifierProperty{
 //   						ColumnName: jsii.String("columnName"),
@@ -146,7 +146,7 @@ package awsquicksight
 //   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
 //   				TopicIdentifier: jsii.String("topicIdentifier"),
 //   			},
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

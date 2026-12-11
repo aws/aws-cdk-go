@@ -9,32 +9,38 @@ package awswellarchitected
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnWorkloadMixinProps := &CfnWorkloadMixinProps{
-//   	AccountIds: []*string{
+//   	AccountIds: &[]*string{
 //   		jsii.String("accountIds"),
 //   	},
 //   	ArchitecturalDesign: jsii.String("architecturalDesign"),
-//   	AwsRegions: []*string{
+//   	AwsRegions: &[]*string{
 //   		jsii.String("awsRegions"),
 //   	},
 //   	Description: jsii.String("description"),
 //   	DiscoveryConfig: &DiscoveryConfigProperty{
 //   		TrustedAdvisorIntegrationStatus: jsii.String("trustedAdvisorIntegrationStatus"),
-//   		WorkloadResourceDefinition: []*string{
+//   		WorkloadResourceDefinition: &[]*string{
 //   			jsii.String("workloadResourceDefinition"),
 //   		},
 //   	},
 //   	Environment: jsii.String("environment"),
 //   	Industry: jsii.String("industry"),
 //   	IndustryType: jsii.String("industryType"),
-//   	Lenses: []*string{
+//   	Lenses: &[]*string{
 //   		jsii.String("lenses"),
 //   	},
-//   	NonAwsRegions: []*string{
+//   	NonAwsRegions: &[]*string{
 //   		jsii.String("nonAwsRegions"),
 //   	},
 //   	Notes: jsii.String("notes"),
+//   	PillarPriorities: &[]*string{
+//   		jsii.String("pillarPriorities"),
+//   	},
+//   	ProfileArns: &[]*string{
+//   		jsii.String("profileArns"),
+//   	},
 //   	ReviewOwner: jsii.String("reviewOwner"),
-//   	Tags: []TagsItemsProperty{
+//   	Tags: &[]TagsItemsProperty{
 //   		&TagsItemsProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
@@ -90,6 +96,16 @@ type CfnWorkloadMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-workload.html#cfn-wellarchitected-workload-notes
 	//
 	Notes *string `field:"optional" json:"notes" yaml:"notes"`
+	// The priorities of the pillars, which are used to order items in the improvement plan.
+	//
+	// Each pillar is represented by its pillar ID.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-workload.html#cfn-wellarchitected-workload-pillarpriorities
+	//
+	PillarPriorities *[]*string `field:"optional" json:"pillarPriorities" yaml:"pillarPriorities"`
+	// The list of profile ARNs associated with the workload.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-workload.html#cfn-wellarchitected-workload-profilearns
+	//
+	ProfileArns *[]*string `field:"optional" json:"profileArns" yaml:"profileArns"`
 	// The review owner of the workload.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-workload.html#cfn-wellarchitected-workload-reviewowner
 	//

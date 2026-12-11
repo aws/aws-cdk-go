@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a AccessProfile.
-// Experimental.
 type IAccessProfileRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a AccessProfile resource.
-	// Experimental.
 	AccessProfileRef() *AccessProfileReference
 }
 

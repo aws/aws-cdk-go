@@ -14,14 +14,14 @@ import (
 //   cfnRouterNetworkInterfaceMixinProps := &CfnRouterNetworkInterfaceMixinProps{
 //   	Configuration: &RouterNetworkInterfaceConfigurationProperty{
 //   		Public: &PublicRouterNetworkInterfaceConfigurationProperty{
-//   			AllowRules: []interface{}{
+//   			AllowRules: &[]interface{}{
 //   				&PublicRouterNetworkInterfaceRuleProperty{
 //   					Cidr: jsii.String("cidr"),
 //   				},
 //   			},
 //   		},
 //   		Vpc: &VpcRouterNetworkInterfaceConfigurationProperty{
-//   			SecurityGroupIds: []*string{
+//   			SecurityGroupIds: &[]*string{
 //   				jsii.String("securityGroupIds"),
 //   			},
 //   			SubnetId: jsii.String("subnetId"),
@@ -29,7 +29,7 @@ import (
 //   	},
 //   	Name: jsii.String("name"),
 //   	RegionName: jsii.String("regionName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

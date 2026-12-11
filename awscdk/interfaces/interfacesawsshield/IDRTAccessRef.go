@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a DRTAccess.
-// Experimental.
 type IDRTAccessRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a DRTAccess resource.
-	// Experimental.
 	DrtAccessRef() *DRTAccessReference
 }
 

@@ -12,10 +12,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnMediaInsightsPipelineConfigurationMixinProps := &CfnMediaInsightsPipelineConfigurationMixinProps{
-//   	Elements: []interface{}{
+//   	Elements: &[]interface{}{
 //   		&MediaInsightsPipelineConfigurationElementProperty{
 //   			AmazonTranscribeCallAnalyticsProcessorConfiguration: &AmazonTranscribeCallAnalyticsProcessorConfigurationProperty{
-//   				CallAnalyticsStreamCategories: []*string{
+//   				CallAnalyticsStreamCategories: &[]*string{
 //   					jsii.String("callAnalyticsStreamCategories"),
 //   				},
 //   				ContentIdentificationType: jsii.String("contentIdentificationType"),
@@ -69,13 +69,13 @@ import (
 //   	MediaInsightsPipelineConfigurationName: jsii.String("mediaInsightsPipelineConfigurationName"),
 //   	RealTimeAlertConfiguration: &RealTimeAlertConfigurationProperty{
 //   		Disabled: jsii.Boolean(false),
-//   		Rules: []interface{}{
+//   		Rules: &[]interface{}{
 //   			&RealTimeAlertRuleProperty{
 //   				IssueDetectionConfiguration: &IssueDetectionConfigurationProperty{
 //   					RuleName: jsii.String("ruleName"),
 //   				},
 //   				KeywordMatchConfiguration: &KeywordMatchConfigurationProperty{
-//   					Keywords: []*string{
+//   					Keywords: &[]*string{
 //   						jsii.String("keywords"),
 //   					},
 //   					Negate: jsii.Boolean(false),
@@ -91,7 +91,7 @@ import (
 //   		},
 //   	},
 //   	ResourceAccessRoleArn: jsii.String("resourceAccessRoleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

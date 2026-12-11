@@ -29,13 +29,13 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	InlineRedactionConfiguration: &InlineRedactionConfigurationProperty{
 //   		GlobalConfidenceLevel: jsii.Number(123),
-//   		GlobalEnforcedUrls: []*string{
+//   		GlobalEnforcedUrls: &[]*string{
 //   			jsii.String("globalEnforcedUrls"),
 //   		},
-//   		GlobalExemptUrls: []*string{
+//   		GlobalExemptUrls: &[]*string{
 //   			jsii.String("globalExemptUrls"),
 //   		},
-//   		InlineRedactionPatterns: []interface{}{
+//   		InlineRedactionPatterns: &[]interface{}{
 //   			&InlineRedactionPatternProperty{
 //   				BuiltInPatternId: jsii.String("builtInPatternId"),
 //   				ConfidenceLevel: jsii.Number(123),
@@ -45,10 +45,10 @@ import (
 //   					PatternName: jsii.String("patternName"),
 //   					PatternRegex: jsii.String("patternRegex"),
 //   				},
-//   				EnforcedUrls: []*string{
+//   				EnforcedUrls: &[]*string{
 //   					jsii.String("enforcedUrls"),
 //   				},
-//   				ExemptUrls: []*string{
+//   				ExemptUrls: &[]*string{
 //   					jsii.String("exemptUrls"),
 //   				},
 //   				RedactionPlaceHolder: &RedactionPlaceHolderProperty{
@@ -58,7 +58,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

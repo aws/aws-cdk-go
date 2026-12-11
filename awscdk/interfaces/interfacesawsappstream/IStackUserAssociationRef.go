@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StackUserAssociation.
-// Experimental.
 type IStackUserAssociationRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StackUserAssociation resource.
-	// Experimental.
 	StackUserAssociationRef() *StackUserAssociationReference
 }
 

@@ -9,29 +9,29 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   threatDetectedByNameItem := &ThreatDetectedByNameItem{
-//   	FilePaths: []ThreatDetectedByNameItemItem{
+//   	FilePaths: &[]ThreatDetectedByNameItemItem{
 //   		&ThreatDetectedByNameItemItem{
-//   			FileName: []*string{
+//   			FileName: &[]*string{
 //   				jsii.String("fileName"),
 //   			},
-//   			FilePath: []*string{
+//   			FilePath: &[]*string{
 //   				jsii.String("filePath"),
 //   			},
-//   			Hash: []*string{
+//   			Hash: &[]*string{
 //   				jsii.String("hash"),
 //   			},
-//   			VolumeArn: []*string{
+//   			VolumeArn: &[]*string{
 //   				jsii.String("volumeArn"),
 //   			},
 //   		},
 //   	},
-//   	ItemCount: []*string{
+//   	ItemCount: &[]*string{
 //   		jsii.String("itemCount"),
 //   	},
-//   	Name: []*string{
+//   	Name: &[]*string{
 //   		jsii.String("name"),
 //   	},
-//   	Severity: []*string{
+//   	Severity: &[]*string{
 //   		jsii.String("severity"),
 //   	},
 //   }

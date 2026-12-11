@@ -27,7 +27,7 @@ import (
 //
 //   cfnXssMatchSet := awscdk.Aws_waf.NewCfnXssMatchSet(this, jsii.String("MyCfnXssMatchSet"), &CfnXssMatchSetProps{
 //   	Name: jsii.String("name"),
-//   	XssMatchTuples: []interface{}{
+//   	XssMatchTuples: &[]interface{}{
 //   		&XssMatchTupleProperty{
 //   			FieldToMatch: &FieldToMatchProperty{
 //   				Type: jsii.String("type"),

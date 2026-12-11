@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   sensitiveInformationPolicyConfigProperty := &SensitiveInformationPolicyConfigProperty{
-//   	PiiEntitiesConfig: []interface{}{
+//   	PiiEntitiesConfig: &[]interface{}{
 //   		&PiiEntityConfigProperty{
 //   			Action: jsii.String("action"),
 //   			InputAction: jsii.String("inputAction"),
@@ -19,7 +19,7 @@ package awsbedrock
 //   			Type: jsii.String("type"),
 //   		},
 //   	},
-//   	RegexesConfig: []interface{}{
+//   	RegexesConfig: &[]interface{}{
 //   		&RegexConfigProperty{
 //   			Action: jsii.String("action"),
 //   			Description: jsii.String("description"),

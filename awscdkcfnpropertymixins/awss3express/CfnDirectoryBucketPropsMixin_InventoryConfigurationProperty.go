@@ -18,7 +18,7 @@ package awss3express
 //   	Enabled: jsii.Boolean(false),
 //   	Id: jsii.String("id"),
 //   	IncludedObjectVersions: jsii.String("includedObjectVersions"),
-//   	OptionalFields: []*string{
+//   	OptionalFields: &[]*string{
 //   		jsii.String("optionalFields"),
 //   	},
 //   	Prefix: jsii.String("prefix"),

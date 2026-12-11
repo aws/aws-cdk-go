@@ -9,7 +9,7 @@ package awsrtbfabric
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   autoScalingGroupsConfigurationProperty := &AutoScalingGroupsConfigurationProperty{
-//   	AutoScalingGroupNameList: []*string{
+//   	AutoScalingGroupNameList: &[]*string{
 //   		jsii.String("autoScalingGroupNameList"),
 //   	},
 //   	HealthCheckConfig: &HealthCheckConfigProperty{

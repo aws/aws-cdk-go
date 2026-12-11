@@ -28,28 +28,28 @@ import (
 //   	KeyName: jsii.String("keyName"),
 //   	NoExpiry: jsii.Boolean(false),
 //   	Restrictions: &ApiKeyRestrictionsProperty{
-//   		AllowActions: []*string{
+//   		AllowActions: &[]*string{
 //   			jsii.String("allowActions"),
 //   		},
-//   		AllowAndroidApps: []interface{}{
+//   		AllowAndroidApps: &[]interface{}{
 //   			&AndroidAppProperty{
 //   				CertificateFingerprint: jsii.String("certificateFingerprint"),
 //   				Package: jsii.String("package"),
 //   			},
 //   		},
-//   		AllowAppleApps: []interface{}{
+//   		AllowAppleApps: &[]interface{}{
 //   			&AppleAppProperty{
 //   				BundleId: jsii.String("bundleId"),
 //   			},
 //   		},
-//   		AllowReferers: []*string{
+//   		AllowReferers: &[]*string{
 //   			jsii.String("allowReferers"),
 //   		},
-//   		AllowResources: []*string{
+//   		AllowResources: &[]*string{
 //   			jsii.String("allowResources"),
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

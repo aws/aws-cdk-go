@@ -12,7 +12,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnUserMixinProps := &CfnUserMixinProps{
-//   	AfterContactWorkConfigs: []interface{}{
+//   	AfterContactWorkConfigs: &[]interface{}{
 //   		&AfterContactWorkConfigPerChannelProperty{
 //   			AfterContactWorkConfig: &AfterContactWorkConfigProperty{
 //   				AfterContactWorkMode: jsii.String("afterContactWorkMode"),
@@ -25,7 +25,7 @@ import (
 //   			Channel: jsii.String("channel"),
 //   		},
 //   	},
-//   	AutoAcceptConfigs: []interface{}{
+//   	AutoAcceptConfigs: &[]interface{}{
 //   		&AutoAcceptConfigProperty{
 //   			AgentFirstCallbackAutoAccept: jsii.Boolean(false),
 //   			AutoAccept: jsii.Boolean(false),
@@ -43,7 +43,7 @@ import (
 //   	},
 //   	InstanceArn: jsii.String("instanceArn"),
 //   	Password: jsii.String("password"),
-//   	PersistentConnectionConfigs: []interface{}{
+//   	PersistentConnectionConfigs: &[]interface{}{
 //   		&PersistentConnectionConfigProperty{
 //   			Channel: jsii.String("channel"),
 //   			PersistentConnection: jsii.Boolean(false),
@@ -56,7 +56,7 @@ import (
 //   		PersistentConnection: jsii.Boolean(false),
 //   		PhoneType: jsii.String("phoneType"),
 //   	},
-//   	PhoneNumberConfigs: []interface{}{
+//   	PhoneNumberConfigs: &[]interface{}{
 //   		&PhoneNumberConfigProperty{
 //   			Channel: jsii.String("channel"),
 //   			PhoneNumber: jsii.String("phoneNumber"),
@@ -64,24 +64,24 @@ import (
 //   		},
 //   	},
 //   	RoutingProfileArn: jsii.String("routingProfileArn"),
-//   	SecurityProfileArns: []*string{
+//   	SecurityProfileArns: &[]*string{
 //   		jsii.String("securityProfileArns"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
 //   	Username: jsii.String("username"),
-//   	UserProficiencies: []interface{}{
+//   	UserProficiencies: &[]interface{}{
 //   		&UserProficiencyProperty{
 //   			AttributeName: jsii.String("attributeName"),
 //   			AttributeValue: jsii.String("attributeValue"),
 //   			Level: jsii.Number(123),
 //   		},
 //   	},
-//   	VoiceEnhancementConfigs: []interface{}{
+//   	VoiceEnhancementConfigs: &[]interface{}{
 //   		&VoiceEnhancementConfigProperty{
 //   			Channel: jsii.String("channel"),
 //   			VoiceEnhancementMode: jsii.String("voiceEnhancementMode"),

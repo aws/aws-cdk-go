@@ -10,7 +10,7 @@ package awsgreengrass
 //
 //   cfnCoreDefinitionVersionProps := &CfnCoreDefinitionVersionProps{
 //   	CoreDefinitionId: jsii.String("coreDefinitionId"),
-//   	Cores: []interface{}{
+//   	Cores: &[]interface{}{
 //   		&CoreProperty{
 //   			CertificateArn: jsii.String("certificateArn"),
 //   			Id: jsii.String("id"),

@@ -24,11 +24,11 @@ import (
 //
 //   cfnFirewallDomainListPropsMixin := awscdkcfnpropertymixins.Aws_route53resolver.NewCfnFirewallDomainListPropsMixin(&CfnFirewallDomainListMixinProps{
 //   	DomainFileUrl: jsii.String("domainFileUrl"),
-//   	Domains: []*string{
+//   	Domains: &[]*string{
 //   		jsii.String("domains"),
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

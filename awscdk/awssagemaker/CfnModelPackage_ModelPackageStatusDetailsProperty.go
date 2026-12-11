@@ -9,7 +9,7 @@ package awssagemaker
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   modelPackageStatusDetailsProperty := &ModelPackageStatusDetailsProperty{
-//   	ValidationStatuses: []interface{}{
+//   	ValidationStatuses: &[]interface{}{
 //   		&ModelPackageStatusItemProperty{
 //   			Name: jsii.String("name"),
 //   			Status: jsii.String("status"),

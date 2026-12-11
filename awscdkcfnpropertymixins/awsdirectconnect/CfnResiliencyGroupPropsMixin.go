@@ -21,12 +21,12 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnResiliencyGroupPropsMixin := awscdkcfnpropertymixins.Aws_directconnect.NewCfnResiliencyGroupPropsMixin(&CfnResiliencyGroupMixinProps{
-//   	ConnectionArns: []interface{}{
+//   	ConnectionArns: &[]interface{}{
 //   		jsii.String("connectionArns"),
 //   	},
 //   	IntendedResiliencyModel: jsii.String("intendedResiliencyModel"),
 //   	ResiliencyGroupName: jsii.String("resiliencyGroupName"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

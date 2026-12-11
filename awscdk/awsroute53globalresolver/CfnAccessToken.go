@@ -25,7 +25,7 @@ import (
 //   	ClientToken: jsii.String("clientToken"),
 //   	ExpiresAt: jsii.String("expiresAt"),
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

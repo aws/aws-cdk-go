@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Preferences.
-// Experimental.
 type IPreferencesRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Preferences resource.
-	// Experimental.
 	PreferencesRef() *PreferencesReference
 }
 

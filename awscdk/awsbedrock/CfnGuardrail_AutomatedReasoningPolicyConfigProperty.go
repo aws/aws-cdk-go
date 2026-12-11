@@ -9,7 +9,7 @@ package awsbedrock
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   automatedReasoningPolicyConfigProperty := &AutomatedReasoningPolicyConfigProperty{
-//   	Policies: []*string{
+//   	Policies: &[]*string{
 //   		jsii.String("policies"),
 //   	},
 //

@@ -19,7 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnRepositoryCreationTemplate := awscdk.Aws_ecr.NewCfnRepositoryCreationTemplate(this, jsii.String("MyCfnRepositoryCreationTemplate"), &CfnRepositoryCreationTemplateProps{
-//   	AppliedFor: []*string{
+//   	AppliedFor: &[]*string{
 //   		jsii.String("appliedFor"),
 //   	},
 //   	Prefix: jsii.String("prefix"),
@@ -34,7 +34,7 @@ import (
 //   		KmsKey: jsii.String("kmsKey"),
 //   	},
 //   	ImageTagMutability: jsii.String("imageTagMutability"),
-//   	ImageTagMutabilityExclusionFilters: []interface{}{
+//   	ImageTagMutabilityExclusionFilters: &[]interface{}{
 //   		&ImageTagMutabilityExclusionFilterProperty{
 //   			ImageTagMutabilityExclusionFilterType: jsii.String("imageTagMutabilityExclusionFilterType"),
 //   			ImageTagMutabilityExclusionFilterValue: jsii.String("imageTagMutabilityExclusionFilterValue"),
@@ -42,7 +42,7 @@ import (
 //   	},
 //   	LifecyclePolicy: jsii.String("lifecyclePolicy"),
 //   	RepositoryPolicy: jsii.String("repositoryPolicy"),
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

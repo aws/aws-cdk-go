@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServicePrincipalName.
-// Experimental.
 type IServicePrincipalNameRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServicePrincipalName resource.
-	// Experimental.
 	ServicePrincipalNameRef() *ServicePrincipalNameReference
 }
 

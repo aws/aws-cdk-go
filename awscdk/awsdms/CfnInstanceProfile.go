@@ -27,13 +27,13 @@ import (
 //   	NetworkType: jsii.String("networkType"),
 //   	PubliclyAccessible: jsii.Boolean(false),
 //   	SubnetGroupIdentifier: jsii.String("subnetGroupIdentifier"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),
 //   		},
 //   	},
-//   	VpcSecurityGroups: []*string{
+//   	VpcSecurityGroups: &[]*string{
 //   		jsii.String("vpcSecurityGroups"),
 //   	},
 //   })

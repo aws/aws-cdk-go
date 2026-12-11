@@ -10,7 +10,7 @@ package awslightsail
 //
 //   hardwareProperty := &HardwareProperty{
 //   	CpuCount: jsii.Number(123),
-//   	Disks: []interface{}{
+//   	Disks: &[]interface{}{
 //   		&DiskProperty{
 //   			DiskName: jsii.String("diskName"),
 //   			Path: jsii.String("path"),

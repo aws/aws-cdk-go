@@ -63,7 +63,7 @@ import (
 //   			ReportingMode: jsii.String("reportingMode"),
 //
 //   			// the properties below are optional
-//   			AdditionalEventTypes: []*string{
+//   			AdditionalEventTypes: &[]*string{
 //   				jsii.String("additionalEventTypes"),
 //   			},
 //   		},
@@ -105,18 +105,18 @@ import (
 //
 //   		// the properties below are optional
 //   		AdsInteractionLog: &AdsInteractionLogProperty{
-//   			ExcludeEventTypes: []*string{
+//   			ExcludeEventTypes: &[]*string{
 //   				jsii.String("excludeEventTypes"),
 //   			},
-//   			PublishOptInEventTypes: []*string{
+//   			PublishOptInEventTypes: &[]*string{
 //   				jsii.String("publishOptInEventTypes"),
 //   			},
 //   		},
-//   		EnabledLoggingStrategies: []*string{
+//   		EnabledLoggingStrategies: &[]*string{
 //   			jsii.String("enabledLoggingStrategies"),
 //   		},
 //   		ManifestServiceInteractionLog: &ManifestServiceInteractionLogProperty{
-//   			ExcludeEventTypes: []*string{
+//   			ExcludeEventTypes: &[]*string{
 //   				jsii.String("excludeEventTypes"),
 //   			},
 //   		},
@@ -128,7 +128,7 @@ import (
 //   	},
 //   	PersonalizationThresholdSeconds: jsii.Number(123),
 //   	SlateAdUrl: jsii.String("slateAdUrl"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a StreamingImage.
-// Experimental.
 type IStreamingImageRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a StreamingImage resource.
-	// Experimental.
 	StreamingImageRef() *StreamingImageReference
 }
 

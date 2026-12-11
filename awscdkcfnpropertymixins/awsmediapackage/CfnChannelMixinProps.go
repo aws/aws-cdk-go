@@ -17,7 +17,7 @@ import (
 //   		LogGroupName: jsii.String("logGroupName"),
 //   	},
 //   	HlsIngest: &HlsIngestProperty{
-//   		IngestEndpoints: []interface{}{
+//   		IngestEndpoints: &[]interface{}{
 //   			&IngestEndpointProperty{
 //   				Id: jsii.String("id"),
 //   				Password: jsii.String("password"),
@@ -30,7 +30,7 @@ import (
 //   	IngressAccessLogs: &LogConfigurationProperty{
 //   		LogGroupName: jsii.String("logGroupName"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

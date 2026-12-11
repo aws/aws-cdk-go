@@ -9,16 +9,16 @@ package previewawsguarddutyevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   blockPublicAccess := &BlockPublicAccess{
-//   	BlockPublicAcls: []*string{
+//   	BlockPublicAcls: &[]*string{
 //   		jsii.String("blockPublicAcls"),
 //   	},
-//   	BlockPublicPolicy: []*string{
+//   	BlockPublicPolicy: &[]*string{
 //   		jsii.String("blockPublicPolicy"),
 //   	},
-//   	IgnorePublicAcls: []*string{
+//   	IgnorePublicAcls: &[]*string{
 //   		jsii.String("ignorePublicAcls"),
 //   	},
-//   	RestrictPublicBuckets: []*string{
+//   	RestrictPublicBuckets: &[]*string{
 //   		jsii.String("restrictPublicBuckets"),
 //   	},
 //   }

@@ -19,20 +19,20 @@ package awsapigateway
 //
 //   	// the properties below are optional
 //   	DefaultCorsPreflightOptions: &CorsOptions{
-//   		AllowOrigins: []*string{
+//   		AllowOrigins: &[]*string{
 //   			jsii.String("allowOrigins"),
 //   		},
 //
 //   		// the properties below are optional
 //   		AllowCredentials: jsii.Boolean(false),
-//   		AllowHeaders: []*string{
+//   		AllowHeaders: &[]*string{
 //   			jsii.String("allowHeaders"),
 //   		},
-//   		AllowMethods: []*string{
+//   		AllowMethods: &[]*string{
 //   			jsii.String("allowMethods"),
 //   		},
 //   		DisableCache: jsii.Boolean(false),
-//   		ExposeHeaders: []*string{
+//   		ExposeHeaders: &[]*string{
 //   			jsii.String("exposeHeaders"),
 //   		},
 //   		MaxAge: cdk.Duration_Minutes(jsii.Number(30)),
@@ -41,12 +41,12 @@ package awsapigateway
 //   	DefaultIntegration: integration,
 //   	DefaultMethodOptions: &MethodOptions{
 //   		ApiKeyRequired: jsii.Boolean(false),
-//   		AuthorizationScopes: []*string{
+//   		AuthorizationScopes: &[]*string{
 //   			jsii.String("authorizationScopes"),
 //   		},
 //   		AuthorizationType: awscdk.Aws_apigateway.AuthorizationType_NONE,
 //   		Authorizer: authorizer,
-//   		MethodResponses: []MethodResponse{
+//   		MethodResponses: &[]MethodResponse{
 //   			&MethodResponse{
 //   				StatusCode: jsii.String("statusCode"),
 //

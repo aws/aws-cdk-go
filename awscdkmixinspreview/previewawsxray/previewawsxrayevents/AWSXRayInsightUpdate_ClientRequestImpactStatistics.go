@@ -9,13 +9,13 @@ package previewawsxrayevents
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
 //   clientRequestImpactStatistics := &ClientRequestImpactStatistics{
-//   	FaultCount: []*string{
+//   	FaultCount: &[]*string{
 //   		jsii.String("faultCount"),
 //   	},
-//   	OkCount: []*string{
+//   	OkCount: &[]*string{
 //   		jsii.String("okCount"),
 //   	},
-//   	TotalCount: []*string{
+//   	TotalCount: &[]*string{
 //   		jsii.String("totalCount"),
 //   	},
 //   }

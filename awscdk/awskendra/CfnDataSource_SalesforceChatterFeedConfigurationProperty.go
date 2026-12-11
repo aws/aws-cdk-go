@@ -15,7 +15,7 @@ package awskendra
 //
 //   	// the properties below are optional
 //   	DocumentTitleFieldName: jsii.String("documentTitleFieldName"),
-//   	FieldMappings: []interface{}{
+//   	FieldMappings: &[]interface{}{
 //   		&DataSourceToIndexFieldMappingProperty{
 //   			DataSourceFieldName: jsii.String("dataSourceFieldName"),
 //   			IndexFieldName: jsii.String("indexFieldName"),
@@ -24,7 +24,7 @@ package awskendra
 //   			DateFieldFormat: jsii.String("dateFieldFormat"),
 //   		},
 //   	},
-//   	IncludeFilterTypes: []*string{
+//   	IncludeFilterTypes: &[]*string{
 //   		jsii.String("includeFilterTypes"),
 //   	},
 //   }

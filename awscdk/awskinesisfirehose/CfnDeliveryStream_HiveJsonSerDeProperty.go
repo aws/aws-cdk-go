@@ -11,7 +11,7 @@ package awskinesisfirehose
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   hiveJsonSerDeProperty := &HiveJsonSerDeProperty{
-//   	TimestampFormats: []*string{
+//   	TimestampFormats: &[]*string{
 //   		jsii.String("timestampFormats"),
 //   	},
 //   }

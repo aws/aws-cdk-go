@@ -14,13 +14,13 @@ import (
 //   cfnStorageLensGroupMixinProps := &CfnStorageLensGroupMixinProps{
 //   	Filter: &FilterProperty{
 //   		And: &AndProperty{
-//   			MatchAnyPrefix: []*string{
+//   			MatchAnyPrefix: &[]*string{
 //   				jsii.String("matchAnyPrefix"),
 //   			},
-//   			MatchAnySuffix: []*string{
+//   			MatchAnySuffix: &[]*string{
 //   				jsii.String("matchAnySuffix"),
 //   			},
-//   			MatchAnyTag: []interface{}{
+//   			MatchAnyTag: &[]interface{}{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -35,13 +35,13 @@ import (
 //   				BytesLessThan: jsii.Number(123),
 //   			},
 //   		},
-//   		MatchAnyPrefix: []*string{
+//   		MatchAnyPrefix: &[]*string{
 //   			jsii.String("matchAnyPrefix"),
 //   		},
-//   		MatchAnySuffix: []*string{
+//   		MatchAnySuffix: &[]*string{
 //   			jsii.String("matchAnySuffix"),
 //   		},
-//   		MatchAnyTag: []interface{}{
+//   		MatchAnyTag: &[]interface{}{
 //   			&CfnTag{
 //   				Key: jsii.String("key"),
 //   				Value: jsii.String("value"),
@@ -56,13 +56,13 @@ import (
 //   			BytesLessThan: jsii.Number(123),
 //   		},
 //   		Or: &OrProperty{
-//   			MatchAnyPrefix: []*string{
+//   			MatchAnyPrefix: &[]*string{
 //   				jsii.String("matchAnyPrefix"),
 //   			},
-//   			MatchAnySuffix: []*string{
+//   			MatchAnySuffix: &[]*string{
 //   				jsii.String("matchAnySuffix"),
 //   			},
-//   			MatchAnyTag: []interface{}{
+//   			MatchAnyTag: &[]interface{}{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -79,7 +79,7 @@ import (
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

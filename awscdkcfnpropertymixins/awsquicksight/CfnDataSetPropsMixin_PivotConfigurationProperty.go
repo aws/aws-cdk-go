@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   pivotConfigurationProperty := &PivotConfigurationProperty{
 //   	LabelColumnName: jsii.String("labelColumnName"),
-//   	PivotedLabels: []interface{}{
+//   	PivotedLabels: &[]interface{}{
 //   		&PivotedLabelProperty{
 //   			LabelName: jsii.String("labelName"),
 //   			NewColumnId: jsii.String("newColumnId"),

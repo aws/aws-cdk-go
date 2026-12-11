@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a GlobalReplicationGroup.
-// Experimental.
 type IGlobalReplicationGroupRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a GlobalReplicationGroup resource.
-	// Experimental.
 	GlobalReplicationGroupRef() *GlobalReplicationGroupReference
 }
 

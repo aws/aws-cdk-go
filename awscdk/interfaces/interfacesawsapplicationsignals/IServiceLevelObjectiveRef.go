@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ServiceLevelObjective.
-// Experimental.
 type IServiceLevelObjectiveRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ServiceLevelObjective resource.
-	// Experimental.
 	ServiceLevelObjectiveRef() *ServiceLevelObjectiveReference
 }
 

@@ -11,7 +11,7 @@ package awsgamelift
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   filterConfigurationProperty := &FilterConfigurationProperty{
-//   	AllowedLocations: []*string{
+//   	AllowedLocations: &[]*string{
 //   		jsii.String("allowedLocations"),
 //   	},
 //   }

@@ -20,7 +20,7 @@ import (
 //   	DbShardGroupIdentifier: jsii.String("dbShardGroupIdentifier"),
 //   	MinAcu: jsii.Number(123),
 //   	PubliclyAccessible: jsii.Boolean(false),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

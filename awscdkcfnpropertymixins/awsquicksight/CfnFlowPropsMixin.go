@@ -26,9 +26,9 @@ import (
 //   	Description: jsii.String("description"),
 //   	FlowDefinition: flowDefinition,
 //   	Name: jsii.String("name"),
-//   	Permissions: []interface{}{
+//   	Permissions: &[]interface{}{
 //   		&PermissionProperty{
-//   			Actions: []*string{
+//   			Actions: &[]*string{
 //   				jsii.String("actions"),
 //   			},
 //   			Principal: jsii.String("principal"),

@@ -11,22 +11,22 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   resourceScopeProperty := &ResourceScopeProperty{
-//   	ResourceArns: []*string{
+//   	ResourceArns: &[]*string{
 //   		jsii.String("resourceArns"),
 //   	},
 //   	ResourceType: jsii.String("resourceType"),
-//   	RowScopeGroups: []interface{}{
-//   		[]interface{}{
+//   	RowScopeGroups: &[]interface{}{
+//   		&[]interface{}{
 //   			&RowScopeProperty{
 //   				Field: jsii.String("field"),
 //   				Operator: jsii.String("operator"),
-//   				Values: []*string{
+//   				Values: &[]*string{
 //   					jsii.String("values"),
 //   				},
 //   			},
 //   		},
 //   	},
-//   	SignalTypes: []*string{
+//   	SignalTypes: &[]*string{
 //   		jsii.String("signalTypes"),
 //   	},
 //   	Tags: map[string]*string{

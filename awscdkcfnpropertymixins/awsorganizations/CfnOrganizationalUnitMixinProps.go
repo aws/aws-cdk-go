@@ -14,7 +14,7 @@ import (
 //   cfnOrganizationalUnitMixinProps := &CfnOrganizationalUnitMixinProps{
 //   	Name: jsii.String("name"),
 //   	ParentId: jsii.String("parentId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a HubV2.
-// Experimental.
 type IHubV2Ref interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a HubV2 resource.
-	// Experimental.
 	HubV2Ref() *HubV2Reference
 }
 

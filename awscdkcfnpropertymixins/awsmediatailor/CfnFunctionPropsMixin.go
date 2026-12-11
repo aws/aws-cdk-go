@@ -42,7 +42,7 @@ import (
 //   		Url: jsii.String("url"),
 //   	},
 //   	ConcurrentExecutorConfiguration: &ConcurrentExecutorConfigurationProperty{
-//   		FunctionList: []interface{}{
+//   		FunctionList: &[]interface{}{
 //   			&FunctionRefProperty{
 //   				Alias: jsii.String("alias"),
 //   				FunctionId: jsii.String("functionId"),
@@ -84,7 +84,7 @@ import (
 //   		Url: jsii.String("url"),
 //   	},
 //   	SequentialExecutorConfiguration: &SequentialExecutorConfigurationProperty{
-//   		FunctionList: []interface{}{
+//   		FunctionList: &[]interface{}{
 //   			&FunctionRefProperty{
 //   				Alias: jsii.String("alias"),
 //   				FunctionId: jsii.String("functionId"),
@@ -97,7 +97,7 @@ import (
 //   		Runtime: jsii.String("runtime"),
 //   		TimeoutMilliseconds: jsii.Number(123),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

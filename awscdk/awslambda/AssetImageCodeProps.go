@@ -30,7 +30,7 @@ import (
 //   	},
 //   	BuildSsh: jsii.String("buildSsh"),
 //   	CacheDisabled: jsii.Boolean(false),
-//   	CacheFrom: []DockerCacheOption{
+//   	CacheFrom: &[]DockerCacheOption{
 //   		&DockerCacheOption{
 //   			Type: jsii.String("type"),
 //
@@ -48,14 +48,14 @@ import (
 //   			"paramsKey": jsii.String("params"),
 //   		},
 //   	},
-//   	Cmd: []*string{
+//   	Cmd: &[]*string{
 //   		jsii.String("cmd"),
 //   	},
 //   	DisplayName: jsii.String("displayName"),
-//   	Entrypoint: []*string{
+//   	Entrypoint: &[]*string{
 //   		jsii.String("entrypoint"),
 //   	},
-//   	Exclude: []*string{
+//   	Exclude: &[]*string{
 //   		jsii.String("exclude"),
 //   	},
 //   	ExtraHash: jsii.String("extraHash"),
@@ -76,7 +76,7 @@ import (
 //   		Target: jsii.Boolean(false),
 //   	},
 //   	NetworkMode: networkMode,
-//   	Outputs: []*string{
+//   	Outputs: &[]*string{
 //   		jsii.String("outputs"),
 //   	},
 //   	Platform: platform,

@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnSchemaMapping := awscdk.Aws_entityresolution.NewCfnSchemaMapping(this, jsii.String("MyCfnSchemaMapping"), &CfnSchemaMappingProps{
-//   	MappedInputFields: []interface{}{
+//   	MappedInputFields: &[]interface{}{
 //   		&SchemaInputAttributeProperty{
 //   			FieldName: jsii.String("fieldName"),
 //   			Type: jsii.String("type"),
@@ -37,7 +37,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -22,7 +22,7 @@ package awssagemaker
 //
 //   		// the properties below are optional
 //   		DeploymentConfig: &DeploymentConfigProperty{
-//   			AutoRollbackConfiguration: []interface{}{
+//   			AutoRollbackConfiguration: &[]interface{}{
 //   				&AlarmDetailsProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   				},
@@ -53,11 +53,11 @@ package awssagemaker
 //   	ImageId: jsii.String("imageId"),
 //   	ImageReleaseVersion: jsii.String("imageReleaseVersion"),
 //   	InstanceRequirements: &InstanceRequirementsProperty{
-//   		InstanceTypes: []*string{
+//   		InstanceTypes: &[]*string{
 //   			jsii.String("instanceTypes"),
 //   		},
 //   	},
-//   	InstanceStorageConfigs: []interface{}{
+//   	InstanceStorageConfigs: &[]interface{}{
 //   		&ClusterInstanceStorageConfigProperty{
 //   			EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
 //   				RootVolume: jsii.Boolean(false),
@@ -84,7 +84,7 @@ package awssagemaker
 //   		Labels: map[string]*string{
 //   			"labelsKey": jsii.String("labels"),
 //   		},
-//   		Taints: []interface{}{
+//   		Taints: &[]interface{}{
 //   			&ClusterKubernetesTaintProperty{
 //   				Effect: jsii.String("effect"),
 //   				Key: jsii.String("key"),
@@ -103,14 +103,14 @@ package awssagemaker
 //   	NetworkInterface: &ClusterNetworkInterfaceProperty{
 //   		InterfaceType: jsii.String("interfaceType"),
 //   	},
-//   	OnStartDeepHealthChecks: []*string{
+//   	OnStartDeepHealthChecks: &[]*string{
 //   		jsii.String("onStartDeepHealthChecks"),
 //   	},
 //   	OverrideVpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: []*string{
+//   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
 //   		},
-//   		Subnets: []*string{
+//   		Subnets: &[]*string{
 //   			jsii.String("subnets"),
 //   		},
 //   	},
@@ -119,7 +119,7 @@ package awssagemaker
 //
 //   		// the properties below are optional
 //   		DeploymentConfig: &DeploymentConfigProperty{
-//   			AutoRollbackConfiguration: []interface{}{
+//   			AutoRollbackConfiguration: &[]interface{}{
 //   				&AlarmDetailsProperty{
 //   					AlarmName: jsii.String("alarmName"),
 //   				},
@@ -143,7 +143,7 @@ package awssagemaker
 //   		NodeType: jsii.String("nodeType"),
 //
 //   		// the properties below are optional
-//   		PartitionNames: []*string{
+//   		PartitionNames: &[]*string{
 //   			jsii.String("partitionNames"),
 //   		},
 //   	},

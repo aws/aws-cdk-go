@@ -11,7 +11,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   decimalDatasetParameterDefaultValuesProperty := &DecimalDatasetParameterDefaultValuesProperty{
-//   	StaticValues: []interface{}{
+//   	StaticValues: &[]interface{}{
 //   		jsii.Number(123),
 //   	},
 //   }

@@ -20,7 +20,7 @@ import (
 //   	CustomPrivateKey: jsii.String("customPrivateKey"),
 //   	DisableAutomatedBackup: jsii.Boolean(false),
 //   	Engine: jsii.String("engine"),
-//   	EngineAttributes: []interface{}{
+//   	EngineAttributes: &[]interface{}{
 //   		&EngineAttributeProperty{
 //   			Name: jsii.String("name"),
 //   			Value: jsii.String("value"),
@@ -33,14 +33,14 @@ import (
 //   	KeyPair: jsii.String("keyPair"),
 //   	PreferredBackupWindow: jsii.String("preferredBackupWindow"),
 //   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
-//   	SecurityGroupIds: []*string{
+//   	SecurityGroupIds: &[]*string{
 //   		jsii.String("securityGroupIds"),
 //   	},
 //   	ServiceRoleArn: jsii.String("serviceRoleArn"),
-//   	SubnetIds: []*string{
+//   	SubnetIds: &[]*string{
 //   		jsii.String("subnetIds"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

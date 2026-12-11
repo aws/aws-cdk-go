@@ -26,7 +26,7 @@ import (
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
-//   	IdMappingWorkflowProperties: []interface{}{
+//   	IdMappingWorkflowProperties: &[]interface{}{
 //   		&IdNamespaceIdMappingWorkflowPropertiesProperty{
 //   			IdMappingType: jsii.String("idMappingType"),
 //
@@ -41,15 +41,15 @@ import (
 //   			},
 //   			RuleBasedProperties: &NamespaceRuleBasedPropertiesProperty{
 //   				AttributeMatchingModel: jsii.String("attributeMatchingModel"),
-//   				RecordMatchingModels: []*string{
+//   				RecordMatchingModels: &[]*string{
 //   					jsii.String("recordMatchingModels"),
 //   				},
-//   				RuleDefinitionTypes: []*string{
+//   				RuleDefinitionTypes: &[]*string{
 //   					jsii.String("ruleDefinitionTypes"),
 //   				},
-//   				Rules: []interface{}{
+//   				Rules: &[]interface{}{
 //   					&RuleProperty{
-//   						MatchingKeys: []*string{
+//   						MatchingKeys: &[]*string{
 //   							jsii.String("matchingKeys"),
 //   						},
 //   						RuleName: jsii.String("ruleName"),
@@ -58,7 +58,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	InputSourceConfig: []interface{}{
+//   	InputSourceConfig: &[]interface{}{
 //   		&IdNamespaceInputSourceProperty{
 //   			InputSourceArn: jsii.String("inputSourceArn"),
 //
@@ -67,7 +67,7 @@ import (
 //   		},
 //   	},
 //   	RoleArn: jsii.String("roleArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

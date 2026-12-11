@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a RegistryRecord.
-// Experimental.
 type IRegistryRecordRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a RegistryRecord resource.
-	// Experimental.
 	RegistryRecordRef() *RegistryRecordReference
 }
 

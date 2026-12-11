@@ -13,7 +13,7 @@ package awsefs
 //   	Uid: jsii.String("uid"),
 //
 //   	// the properties below are optional
-//   	SecondaryGids: []*string{
+//   	SecondaryGids: &[]*string{
 //   		jsii.String("secondaryGids"),
 //   	},
 //   }

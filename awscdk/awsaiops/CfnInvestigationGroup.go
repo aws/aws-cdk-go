@@ -38,15 +38,15 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
-//   	ChatbotNotificationChannels: []interface{}{
+//   	ChatbotNotificationChannels: &[]interface{}{
 //   		&ChatbotNotificationChannelProperty{
-//   			ChatConfigurationArns: []*string{
+//   			ChatConfigurationArns: &[]*string{
 //   				jsii.String("chatConfigurationArns"),
 //   			},
 //   			SnsTopicArn: jsii.String("snsTopicArn"),
 //   		},
 //   	},
-//   	CrossAccountConfigurations: []interface{}{
+//   	CrossAccountConfigurations: &[]interface{}{
 //   		&CrossAccountConfigurationProperty{
 //   			SourceRoleArn: jsii.String("sourceRoleArn"),
 //   		},
@@ -59,10 +59,10 @@ import (
 //   	IsCloudTrailEventHistoryEnabled: jsii.Boolean(false),
 //   	RetentionInDays: jsii.Number(123),
 //   	RoleArn: jsii.String("roleArn"),
-//   	TagKeyBoundaries: []*string{
+//   	TagKeyBoundaries: &[]*string{
 //   		jsii.String("tagKeyBoundaries"),
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

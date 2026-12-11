@@ -10,7 +10,7 @@ package awsquicksight
 //
 //   cellValueSynonymProperty := &CellValueSynonymProperty{
 //   	CellValue: jsii.String("cellValue"),
-//   	Synonyms: []*string{
+//   	Synonyms: &[]*string{
 //   		jsii.String("synonyms"),
 //   	},
 //   }

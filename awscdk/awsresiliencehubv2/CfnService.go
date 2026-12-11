@@ -20,22 +20,22 @@ import (
 //
 //   cfnService := awscdk.Aws_resiliencehubv2.NewCfnService(this, jsii.String("MyCfnService"), &CfnServiceProps{
 //   	Name: jsii.String("name"),
-//   	Regions: []*string{
+//   	Regions: &[]*string{
 //   		jsii.String("regions"),
 //   	},
 //
 //   	// the properties below are optional
-//   	Assertions: []interface{}{
+//   	Assertions: &[]interface{}{
 //   		&AssertionDefinitionProperty{
 //   			Text: jsii.String("text"),
 //   		},
 //   	},
-//   	AssociatedSystems: []interface{}{
+//   	AssociatedSystems: &[]interface{}{
 //   		&AssociatedSystemProperty{
 //   			SystemArn: jsii.String("systemArn"),
 //
 //   			// the properties below are optional
-//   			UserJourneyIds: []*string{
+//   			UserJourneyIds: &[]*string{
 //   				jsii.String("userJourneyIds"),
 //   			},
 //   		},
@@ -45,26 +45,26 @@ import (
 //   	DevOpsAgentConfiguration: &DevOpsAgentConfigurationProperty{
 //   		AgentSpaceArn: jsii.String("agentSpaceArn"),
 //   	},
-//   	InputSources: []interface{}{
+//   	InputSources: &[]interface{}{
 //   		&InputSourceDefinitionProperty{
 //   			ResourceConfiguration: &ResourceConfigurationProperty{
 //   				CfnStackArn: jsii.String("cfnStackArn"),
 //   				DesignFileS3Url: jsii.String("designFileS3Url"),
 //   				Eks: &EksSourceProperty{
 //   					ClusterArn: jsii.String("clusterArn"),
-//   					Namespaces: []*string{
+//   					Namespaces: &[]*string{
 //   						jsii.String("namespaces"),
 //   					},
 //
 //   					// the properties below are optional
 //   					LabelSelector: &EksLabelSelectorProperty{
-//   						MatchExpressions: []interface{}{
+//   						MatchExpressions: &[]interface{}{
 //   							&EksLabelSelectorRequirementProperty{
 //   								Key: jsii.String("key"),
 //   								Operator: jsii.String("operator"),
 //
 //   								// the properties below are optional
-//   								Values: []*string{
+//   								Values: &[]*string{
 //   									jsii.String("values"),
 //   								},
 //   							},
@@ -74,10 +74,10 @@ import (
 //   						},
 //   					},
 //   				},
-//   				ResourceTags: []interface{}{
+//   				ResourceTags: &[]interface{}{
 //   					&ResourceTagProperty{
 //   						Key: jsii.String("key"),
-//   						Values: []*string{
+//   						Values: &[]*string{
 //   							jsii.String("values"),
 //   						},
 //   					},
@@ -91,7 +91,7 @@ import (
 //   		InvokerRoleName: jsii.String("invokerRoleName"),
 //
 //   		// the properties below are optional
-//   		CrossAccountRoleArns: []interface{}{
+//   		CrossAccountRoleArns: &[]interface{}{
 //   			&CrossAccountRoleConfigurationProperty{
 //   				CrossAccountRoleArn: jsii.String("crossAccountRoleArn"),
 //
@@ -102,7 +102,7 @@ import (
 //   	},
 //   	PolicyArn: jsii.String("policyArn"),
 //   	ReportConfiguration: &ServiceReportConfigurationProperty{
-//   		ReportOutput: []interface{}{
+//   		ReportOutput: &[]interface{}{
 //   			&ReportOutputConfigurationProperty{
 //   				S3: &S3ReportOutputConfigurationProperty{
 //   					BucketOwner: jsii.String("bucketOwner"),
@@ -111,7 +111,7 @@ import (
 //   			},
 //   		},
 //   	},
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

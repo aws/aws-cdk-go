@@ -9,7 +9,7 @@ package awswisdom
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   aIGuardrailContextualGroundingPolicyConfigProperty := &AIGuardrailContextualGroundingPolicyConfigProperty{
-//   	FiltersConfig: []interface{}{
+//   	FiltersConfig: &[]interface{}{
 //   		&GuardrailContextualGroundingFilterConfigProperty{
 //   			Threshold: jsii.Number(123),
 //   			Type: jsii.String("type"),

@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a CodeSigningConfig.
-// Experimental.
 type ICodeSigningConfigRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a CodeSigningConfig resource.
-	// Experimental.
 	CodeSigningConfigRef() *CodeSigningConfigReference
 }
 

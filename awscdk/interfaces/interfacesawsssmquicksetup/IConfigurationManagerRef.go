@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a ConfigurationManager.
-// Experimental.
 type IConfigurationManagerRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a ConfigurationManager resource.
-	// Experimental.
 	ConfigurationManagerRef() *ConfigurationManagerReference
 }
 

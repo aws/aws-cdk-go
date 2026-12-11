@@ -11,58 +11,58 @@ package awscustomerprofiles
 //   profileAttributesProperty := &ProfileAttributesProperty{
 //   	AccountNumber: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	AdditionalInformation: &ExtraLengthValueProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	Address: &AddressDimensionProperty{
 //   		City: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Country: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		County: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		PostalCode: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Province: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		State: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
 //   	Attributes: map[string]interface{}{
 //   		"attributesKey": &AttributeDimensionProperty{
-//   			"dimensionType": jsii.String("dimensionType"),
-//   			"values": []*string{
+//   			DimensionType: jsii.String("dimensionType"),
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
@@ -70,203 +70,203 @@ package awscustomerprofiles
 //   	BillingAddress: &AddressDimensionProperty{
 //   		City: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Country: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		County: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		PostalCode: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Province: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		State: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
 //   	BirthDate: &DateDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	BusinessEmailAddress: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	BusinessName: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	BusinessPhoneNumber: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	EmailAddress: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	FirstName: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	GenderString: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	HomePhoneNumber: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	LastName: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	MailingAddress: &AddressDimensionProperty{
 //   		City: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Country: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		County: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		PostalCode: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Province: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		State: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   	},
 //   	MiddleName: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	MobilePhoneNumber: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	PartyTypeString: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	PersonalEmailAddress: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	PhoneNumber: &ProfileDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	ProfileType: &ProfileTypeDimensionProperty{
 //   		DimensionType: jsii.String("dimensionType"),
-//   		Values: []*string{
+//   		Values: &[]*string{
 //   			jsii.String("values"),
 //   		},
 //   	},
 //   	ShippingAddress: &AddressDimensionProperty{
 //   		City: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Country: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		County: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		PostalCode: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		Province: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},
 //   		State: &ProfileDimensionProperty{
 //   			DimensionType: jsii.String("dimensionType"),
-//   			Values: []*string{
+//   			Values: &[]*string{
 //   				jsii.String("values"),
 //   			},
 //   		},

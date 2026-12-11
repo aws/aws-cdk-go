@@ -18,7 +18,7 @@ import (
 //   		PolicyDocument: policyDocument,
 //   	},
 //   	StreamViewType: jsii.String("streamViewType"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

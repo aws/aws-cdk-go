@@ -19,7 +19,7 @@ import (
 //   	Expression: jsii.String("expression"),
 //   	Language: jsii.String("language"),
 //   	LastUpdatedTime: jsii.String("lastUpdatedTime"),
-//   	Outcomes: []interface{}{
+//   	Outcomes: &[]interface{}{
 //   		&OutcomeProperty{
 //   			Arn: jsii.String("arn"),
 //   			CreatedTime: jsii.String("createdTime"),
@@ -27,7 +27,7 @@ import (
 //   			Inline: jsii.Boolean(false),
 //   			LastUpdatedTime: jsii.String("lastUpdatedTime"),
 //   			Name: jsii.String("name"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),
@@ -37,7 +37,7 @@ import (
 //   	},
 //   	RuleId: jsii.String("ruleId"),
 //   	RuleVersion: jsii.String("ruleVersion"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

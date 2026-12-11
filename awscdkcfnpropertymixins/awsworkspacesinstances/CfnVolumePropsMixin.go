@@ -27,10 +27,10 @@ import (
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	SizeInGb: jsii.Number(123),
 //   	SnapshotId: jsii.String("snapshotId"),
-//   	TagSpecifications: []interface{}{
+//   	TagSpecifications: &[]interface{}{
 //   		&TagSpecificationProperty{
 //   			ResourceType: jsii.String("resourceType"),
-//   			Tags: []CfnTag{
+//   			Tags: &[]CfnTag{
 //   				&CfnTag{
 //   					Key: jsii.String("key"),
 //   					Value: jsii.String("value"),

@@ -11,12 +11,12 @@ package awsbedrockagentcore
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   allowedWorkloadConfigurationProperty := &AllowedWorkloadConfigurationProperty{
-//   	HostingEnvironments: []interface{}{
+//   	HostingEnvironments: &[]interface{}{
 //   		&HostingEnvironmentProperty{
 //   			Arn: jsii.String("arn"),
 //   		},
 //   	},
-//   	WorkloadIdentities: []*string{
+//   	WorkloadIdentities: &[]*string{
 //   		jsii.String("workloadIdentities"),
 //   	},
 //   }

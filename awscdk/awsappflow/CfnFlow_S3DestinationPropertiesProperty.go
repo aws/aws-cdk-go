@@ -20,7 +20,7 @@ package awsappflow
 //   		},
 //   		FileType: jsii.String("fileType"),
 //   		PrefixConfig: &PrefixConfigProperty{
-//   			PathPrefixHierarchy: []*string{
+//   			PathPrefixHierarchy: &[]*string{
 //   				jsii.String("pathPrefixHierarchy"),
 //   			},
 //   			PrefixFormat: jsii.String("prefixFormat"),

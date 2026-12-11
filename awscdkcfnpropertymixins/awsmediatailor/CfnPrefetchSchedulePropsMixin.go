@@ -22,7 +22,7 @@ import (
 //
 //   cfnPrefetchSchedulePropsMixin := awscdkcfnpropertymixins.Aws_mediatailor.NewCfnPrefetchSchedulePropsMixin(&CfnPrefetchScheduleMixinProps{
 //   	Consumption: &PrefetchConsumptionProperty{
-//   		AvailMatchingCriteria: []interface{}{
+//   		AvailMatchingCriteria: &[]interface{}{
 //   			&AvailMatchingCriteriaProperty{
 //   				DynamicVariable: jsii.String("dynamicVariable"),
 //   				Operator: jsii.String("operator"),
@@ -36,7 +36,7 @@ import (
 //   	RecurringPrefetchConfiguration: &RecurringPrefetchConfigurationProperty{
 //   		EndTime: jsii.String("endTime"),
 //   		RecurringConsumption: &RecurringConsumptionProperty{
-//   			AvailMatchingCriteria: []interface{}{
+//   			AvailMatchingCriteria: &[]interface{}{
 //   				&AvailMatchingCriteriaProperty{
 //   					DynamicVariable: jsii.String("dynamicVariable"),
 //   					Operator: jsii.String("operator"),
@@ -77,7 +77,7 @@ import (
 //   	},
 //   	ScheduleType: jsii.String("scheduleType"),
 //   	StreamId: jsii.String("streamId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

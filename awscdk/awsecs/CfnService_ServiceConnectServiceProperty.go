@@ -14,7 +14,7 @@ package awsecs
 //   	PortName: jsii.String("portName"),
 //
 //   	// the properties below are optional
-//   	ClientAliases: []interface{}{
+//   	ClientAliases: &[]interface{}{
 //   		&ServiceConnectClientAliasProperty{
 //   			Port: jsii.Number(123),
 //

@@ -24,7 +24,7 @@ package awsfms
 //   					ForceRemediateForLastEntries: jsii.Boolean(false),
 //
 //   					// the properties below are optional
-//   					FirstEntries: []interface{}{
+//   					FirstEntries: &[]interface{}{
 //   						&NetworkAclEntryProperty{
 //   							Egress: jsii.Boolean(false),
 //   							Protocol: jsii.String("protocol"),
@@ -43,7 +43,7 @@ package awsfms
 //   							},
 //   						},
 //   					},
-//   					LastEntries: []interface{}{
+//   					LastEntries: &[]interface{}{
 //   						&NetworkAclEntryProperty{
 //   							Egress: jsii.Boolean(false),
 //   							Protocol: jsii.String("protocol"),
@@ -93,11 +93,11 @@ package awsfms
 //   	},
 //   	PolicyDescription: jsii.String("policyDescription"),
 //   	ResourcesCleanUp: jsii.Boolean(false),
-//   	ResourceSetIds: []*string{
+//   	ResourceSetIds: &[]*string{
 //   		jsii.String("resourceSetIds"),
 //   	},
 //   	ResourceTagLogicalOperator: jsii.String("resourceTagLogicalOperator"),
-//   	ResourceTags: []interface{}{
+//   	ResourceTags: &[]interface{}{
 //   		&ResourceTagProperty{
 //   			Key: jsii.String("key"),
 //
@@ -106,10 +106,10 @@ package awsfms
 //   		},
 //   	},
 //   	ResourceType: jsii.String("resourceType"),
-//   	ResourceTypeList: []*string{
+//   	ResourceTypeList: &[]*string{
 //   		jsii.String("resourceTypeList"),
 //   	},
-//   	Tags: []PolicyTagProperty{
+//   	Tags: &[]PolicyTagProperty{
 //   		&PolicyTagProperty{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

@@ -10,7 +10,7 @@ package awsbedrockagentcore
 //   	DefaultDomain: jsii.String("defaultDomain"),
 //
 //   	// the properties below are optional
-//   	AlternateDomains: []*string{
+//   	AlternateDomains: &[]*string{
 //   		jsii.String("alternateDomains"),
 //   	},
 //   }

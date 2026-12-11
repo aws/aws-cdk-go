@@ -9,14 +9,14 @@ package awsglue
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   connectionPropertiesConfigurationProperty := &ConnectionPropertiesConfigurationProperty{
-//   	AdditionalRequestParameters: []interface{}{
+//   	AdditionalRequestParameters: &[]interface{}{
 //   		&ConnectorPropertyProperty{
 //   			Name: jsii.String("name"),
 //   			PropertyType: jsii.String("propertyType"),
 //   			Required: jsii.Boolean(false),
 //
 //   			// the properties below are optional
-//   			AllowedValues: []*string{
+//   			AllowedValues: &[]*string{
 //   				jsii.String("allowedValues"),
 //   			},
 //   			DefaultValue: jsii.String("defaultValue"),
@@ -30,7 +30,7 @@ package awsglue
 //   		Required: jsii.Boolean(false),
 //
 //   		// the properties below are optional
-//   		AllowedValues: []*string{
+//   		AllowedValues: &[]*string{
 //   			jsii.String("allowedValues"),
 //   		},
 //   		DefaultValue: jsii.String("defaultValue"),

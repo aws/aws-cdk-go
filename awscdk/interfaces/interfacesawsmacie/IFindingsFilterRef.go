@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a FindingsFilter.
-// Experimental.
 type IFindingsFilterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a FindingsFilter resource.
-	// Experimental.
 	FindingsFilterRef() *FindingsFilterReference
 }
 

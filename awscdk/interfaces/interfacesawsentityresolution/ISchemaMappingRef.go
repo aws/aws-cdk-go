@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a SchemaMapping.
-// Experimental.
 type ISchemaMappingRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a SchemaMapping resource.
-	// Experimental.
 	SchemaMappingRef() *SchemaMappingReference
 }
 

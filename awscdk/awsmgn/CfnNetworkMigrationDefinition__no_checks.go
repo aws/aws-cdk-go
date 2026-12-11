@@ -104,6 +104,10 @@ func validateCfnNetworkMigrationDefinition_IsConstructParameters(x interface{}) 
 	return nil
 }
 
+func (j *jsiiProxy_CfnNetworkMigrationDefinition) validateSetCidrMappingsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnNetworkMigrationDefinition) validateSetNameParameters(val *string) error {
 	return nil
 }

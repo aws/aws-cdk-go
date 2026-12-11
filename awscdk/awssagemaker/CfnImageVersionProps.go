@@ -14,7 +14,7 @@ package awssagemaker
 //
 //   	// the properties below are optional
 //   	Alias: jsii.String("alias"),
-//   	Aliases: []*string{
+//   	Aliases: &[]*string{
 //   		jsii.String("aliases"),
 //   	},
 //   	Horovod: jsii.Boolean(false),

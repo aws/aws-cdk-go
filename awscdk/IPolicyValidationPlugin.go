@@ -18,16 +18,16 @@ import (
 //   	// Using hard-coded values here for better clarity:
 //   	return &PolicyValidationPluginReport{
 //   		Success: jsii.Boolean(false),
-//   		Violations: []PolicyViolation{
+//   		Violations: &[]PolicyViolation{
 //   			&PolicyViolation{
 //   				RuleName: jsii.String("CKV_AWS_117"),
 //   				Description: jsii.String("Ensure that AWS Lambda function is configured inside a VPC"),
 //   				Fix: jsii.String("https://docs.bridgecrew.io/docs/ensure-that-aws-lambda-function-is-configured-inside-a-vpc-1"),
-//   				ViolatingResources: []PolicyViolatingResource{
+//   				ViolatingResources: &[]PolicyViolatingResource{
 //   					&PolicyViolatingResource{
 //   						ResourceLogicalId: jsii.String("MyFunction3BAA72D1"),
 //   						TemplatePath: jsii.String("/home/johndoe/myapp/cdk.out/MyService.template.json"),
-//   						Locations: []*string{
+//   						Locations: &[]*string{
 //   							jsii.String("Properties/VpcConfig"),
 //   						},
 //   					},

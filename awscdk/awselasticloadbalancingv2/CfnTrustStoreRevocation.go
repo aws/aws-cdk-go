@@ -21,7 +21,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnTrustStoreRevocation := awscdk.Aws_elasticloadbalancingv2.NewCfnTrustStoreRevocation(this, jsii.String("MyCfnTrustStoreRevocation"), &CfnTrustStoreRevocationProps{
-//   	RevocationContents: []interface{}{
+//   	RevocationContents: &[]interface{}{
 //   		&RevocationContentProperty{
 //   			RevocationType: jsii.String("revocationType"),
 //   			S3Bucket: jsii.String("s3Bucket"),

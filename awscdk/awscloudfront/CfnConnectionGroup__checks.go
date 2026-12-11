@@ -280,6 +280,30 @@ func (j *jsiiProxy_CfnConnectionGroup) validateSetTagsParameters(val *[]*awscdk.
 	return nil
 }
 
+func (j *jsiiProxy_CfnConnectionGroup) validateSetViewerFallbackParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnConnectionGroup_ViewerFallbackProperty:
+		val := val.(*CfnConnectionGroup_ViewerFallbackProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnConnectionGroup_ViewerFallbackProperty:
+		val_ := val.(CfnConnectionGroup_ViewerFallbackProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnConnectionGroup_ViewerFallbackProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func validateNewCfnConnectionGroupParameters(scope constructs.Construct, id *string, props *CfnConnectionGroupProps) error {
 	if scope == nil {
 		return fmt.Errorf("parameter scope is required, but nil was provided")

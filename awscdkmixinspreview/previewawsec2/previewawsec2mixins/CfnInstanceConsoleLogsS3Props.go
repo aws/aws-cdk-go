@@ -15,7 +15,7 @@ import (
 //   cfnInstanceConsoleLogsS3Props := &CfnInstanceConsoleLogsS3Props{
 //   	EncryptionKey: keyRef,
 //   	OutputFormat: awscdkmixinspreview.Mixins.CfnInstanceConsoleLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: []CfnInstanceConsoleLogsRecordFields{
+//   	RecordFields: &[]CfnInstanceConsoleLogsRecordFields{
 //   		awscdkmixinspreview.*Mixins.CfnInstanceConsoleLogsRecordFields_TIMESTAMP,
 //   	},
 //   }

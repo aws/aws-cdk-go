@@ -23,11 +23,11 @@ import (
 //
 //   	// the properties below are optional
 //   	AlpnPolicy: awscdk.Aws_elasticloadbalancingv2.AlpnPolicy_HTTP1_ONLY,
-//   	Certificates: []IListenerCertificate{
+//   	Certificates: &[]IListenerCertificate{
 //   		listenerCertificate,
 //   	},
 //   	DefaultAction: networkListenerAction,
-//   	DefaultTargetGroups: []INetworkTargetGroup{
+//   	DefaultTargetGroups: &[]INetworkTargetGroup{
 //   		networkTargetGroup,
 //   	},
 //   	Protocol: awscdk.*Aws_elasticloadbalancingv2.Protocol_HTTP,

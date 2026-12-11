@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a Adapter.
-// Experimental.
 type IAdapterRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a Adapter resource.
-	// Experimental.
 	AdapterRef() *AdapterReference
 }
 

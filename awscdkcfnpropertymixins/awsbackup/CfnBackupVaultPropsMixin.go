@@ -40,7 +40,7 @@ import (
 //   		MinRetentionDays: jsii.Number(123),
 //   	},
 //   	Notifications: &NotificationObjectTypeProperty{
-//   		BackupVaultEvents: []*string{
+//   		BackupVaultEvents: &[]*string{
 //   			jsii.String("backupVaultEvents"),
 //   		},
 //   		SnsTopicArn: jsii.String("snsTopicArn"),

@@ -9,7 +9,7 @@ package awsquicksight
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   topBottomFilterProperty := &TopBottomFilterProperty{
-//   	AggregationSortConfigurations: []interface{}{
+//   	AggregationSortConfigurations: &[]interface{}{
 //   		&AggregationSortConfigurationProperty{
 //   			AggregationFunction: &AggregationFunctionProperty{
 //   				AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
@@ -99,7 +99,7 @@ package awsquicksight
 //   					},
 //   				},
 //   				SelectableValues: &FilterSelectableValuesProperty{
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},
@@ -136,7 +136,7 @@ package awsquicksight
 //   					},
 //   				},
 //   				SelectableValues: &FilterSelectableValuesProperty{
-//   					Values: []*string{
+//   					Values: &[]*string{
 //   						jsii.String("values"),
 //   					},
 //   				},

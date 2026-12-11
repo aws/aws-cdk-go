@@ -66,11 +66,11 @@ package awsdatazone
 //   			Name: jsii.String("name"),
 //   			PhysicalConnectionRequirements: &PhysicalConnectionRequirementsProperty{
 //   				AvailabilityZone: jsii.String("availabilityZone"),
-//   				SecurityGroupIdList: []*string{
+//   				SecurityGroupIdList: &[]*string{
 //   					jsii.String("securityGroupIdList"),
 //   				},
 //   				SubnetId: jsii.String("subnetId"),
-//   				SubnetIdList: []*string{
+//   				SubnetIdList: &[]*string{
 //   					jsii.String("subnetIdList"),
 //   				},
 //   			},
@@ -81,7 +81,7 @@ package awsdatazone
 //   				"sparkPropertiesKey": jsii.String("sparkProperties"),
 //   			},
 //   			ValidateCredentials: jsii.Boolean(false),
-//   			ValidateForComputeEnvironments: []*string{
+//   			ValidateForComputeEnvironments: &[]*string{
 //   				jsii.String("validateForComputeEnvironments"),
 //   			},
 //   		},

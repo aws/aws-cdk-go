@@ -9,12 +9,10 @@ import (
 )
 
 // Indicates that this resource can be referenced as a PhoneNumber.
-// Experimental.
 type IPhoneNumberRef interface {
 	constructs.IConstruct
 	interfaces.IEnvironmentAware
 	// A reference to a PhoneNumber resource.
-	// Experimental.
 	PhoneNumberRef() *PhoneNumberReference
 }
 

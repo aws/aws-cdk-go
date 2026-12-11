@@ -29,7 +29,7 @@ package awspcaconnectorad
 //   	Extensions: &ExtensionsV4Property{
 //   		ApplicationPolicies: &ApplicationPoliciesProperty{
 //   			Critical: jsii.Boolean(false),
-//   			Policies: []interface{}{
+//   			Policies: &[]interface{}{
 //   				&ApplicationPolicyProperty{
 //   					PolicyObjectIdentifier: jsii.String("policyObjectIdentifier"),
 //   					PolicyType: jsii.String("policyType"),
@@ -54,7 +54,7 @@ package awspcaconnectorad
 //   	HashAlgorithm: jsii.String("hashAlgorithm"),
 //   	PrivateKeyAttributes: &PrivateKeyAttributesV4Property{
 //   		Algorithm: jsii.String("algorithm"),
-//   		CryptoProviders: []*string{
+//   		CryptoProviders: &[]*string{
 //   			jsii.String("cryptoProviders"),
 //   		},
 //   		KeySpec: jsii.String("keySpec"),
@@ -88,7 +88,7 @@ package awspcaconnectorad
 //   		SanRequireSpn: jsii.Boolean(false),
 //   		SanRequireUpn: jsii.Boolean(false),
 //   	},
-//   	SupersededTemplates: []*string{
+//   	SupersededTemplates: &[]*string{
 //   		jsii.String("supersededTemplates"),
 //   	},
 //   }

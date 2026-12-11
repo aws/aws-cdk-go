@@ -127,7 +127,7 @@ ec2.NewInterfaceVpcEndpoint(this, jsii.String("VPC Endpoint"), &InterfaceVpcEndp
 	Service: ec2.NewInterfaceVpcEndpointService(jsii.String("com.amazonaws.vpce.us-east-1.vpce-svc-uuddlrlrbastrtsvc"), jsii.Number(443)),
 	Subnets: &SubnetSelection{
 		SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
-		AvailabilityZones: []*string{
+		AvailabilityZones: &[]*string{
 			jsii.String("us-east-1a"),
 			jsii.String("us-east-1c"),
 		},
@@ -147,7 +147,7 @@ ec2.NewInterfaceVpcEndpoint(this, jsii.String("VPC Endpoint"), &InterfaceVpcEndp
 	Vpc: Vpc,
 	Service: ec2.NewInterfaceVpcEndpointService(jsii.String("com.amazonaws.vpce.us-east-1.vpce-svc-uuddlrlrbastrtsvc"), jsii.Number(443)),
 	Subnets: &SubnetSelection{
-		Subnets: []ISubnet{
+		Subnets: &[]ISubnet{
 			subnet1,
 			subnet2,
 		},
@@ -197,12 +197,12 @@ and Region where you deploy:
 
 ```go
 vpc := ec2.NewVpc(this, jsii.String("VpcWithExplicitAzs"), &VpcProps{
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 		jsii.String("us-east-1b"),
 	},
 	NatGateways: jsii.Number(0),
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			Name: jsii.String("Application"),
 			SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
@@ -212,7 +212,7 @@ vpc := ec2.NewVpc(this, jsii.String("VpcWithExplicitAzs"), &VpcProps{
 
 selectedSubnets := vpc.selectSubnets(&SubnetSelection{
 	SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 	},
 })
@@ -228,8 +228,6 @@ unresolved at synthesis time.
 Unlike zonal NAT gateways, a regional NAT gateway does not require public subnets and is created at the VPC level.
 
 ```go
-// Basic usage
-// Creates a single Regional NAT Gateway for the VPC and automatically allocate Elastic IPs
 // Basic usage
 // Creates a single Regional NAT Gateway for the VPC and automatically allocate Elastic IPs
 ec2.NewVpc(this, jsii.String("Vpc"), &VpcProps{
@@ -262,20 +260,20 @@ eip1 := ec2.NewCfnEIP(this, jsii.String("NatEip1"))
 eip2 := ec2.NewCfnEIP(this, jsii.String("NatEip2"))
 
 ec2.NewVpc(this, jsii.String("Vpc"), &VpcProps{
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 		jsii.String("us-east-1b"),
 	},
 	NatGatewayProvider: ec2.NatProvider_RegionalGateway(&RegionalNatGatewayProviderProps{
-		AvailabilityZoneAddresses: []AvailabilityZoneAddress{
+		AvailabilityZoneAddresses: &[]AvailabilityZoneAddress{
 			&AvailabilityZoneAddress{
-				AllocationIds: []*string{
+				AllocationIds: &[]*string{
 					eip1.attrAllocationId,
 				},
 				AvailabilityZone: jsii.String("us-east-1a"),
 			},
 			&AvailabilityZoneAddress{
-				AllocationIds: []*string{
+				AllocationIds: &[]*string{
 					eip2.attrAllocationId,
 				},
 				AvailabilityZone: jsii.String("us-east-1b"),
@@ -504,7 +502,7 @@ pool := ec2.NewCfnIPAMPool(this, jsii.String("SubnetPool"), &CfnIPAMPoolProps{
 		ResourceRegion: this.*Region,
 		ResourceType: jsii.String("vpc"),
 	},
-	ProvisionedCidrs: []interface{}{
+	ProvisionedCidrs: &[]interface{}{
 		&ProvisionedCidrProperty{
 			Cidr: vpc.VpcCidrBlock,
 		},
@@ -590,7 +588,7 @@ vpc := ec2.NewVpc(this, jsii.String("TheVPC"), &VpcProps{
 	// 'subnetConfiguration' specifies the "subnet groups" to create.
 	// Every subnet group will have a subnet for each AZ, so this
 	// configuration will create `3 groups × 3 AZs = 9` subnets.
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			// 'subnetType' controls Internet access, as described above.
 			SubnetType: ec2.SubnetType_PUBLIC,
@@ -654,7 +652,7 @@ Here is a break down of IPv4 and IPv6 specific `subnetConfiguration` properties 
 vpc := ec2.NewVpc(this, jsii.String("TheVPC"), &VpcProps{
 	IpProtocol: ec2.IpProtocol_DUAL_STACK,
 
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			// general properties
 			Name: jsii.String("Public"),
@@ -708,7 +706,7 @@ property:
 ```go
 vpc := ec2.NewVpc(this, jsii.String("VPC"), &VpcProps{
 	CreateInternetGateway: jsii.Boolean(false),
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			SubnetType: ec2.SubnetType_PUBLIC,
 			Name: jsii.String("Public"),
@@ -726,7 +724,7 @@ connection - you can do so like this:
 
 ```go
 vpc := ec2.NewVpc(this, jsii.String("VPC"), &VpcProps{
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			SubnetType: ec2.SubnetType_PUBLIC,
 			Name: jsii.String("Public"),
@@ -760,7 +758,7 @@ below:
 ```go
 vpc := ec2.NewVpc(this, jsii.String("TheVPC"), &VpcProps{
 	NatGateways: jsii.Number(1),
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			CidrMask: jsii.Number(26),
 			Name: jsii.String("Public"),
@@ -831,7 +829,6 @@ func newStack2(scope App, id *string, props stack2Props) *stack2 {
 	cdk.NewStack_Override(this, scope, id, props)
 
 	// Pass the VPC to a construct that needs it
-	// Pass the VPC to a construct that needs it
 	newConstructThatTakesAVpc(this, jsii.String("Construct"), &constructThatTakesAVpcProps{
 		vpc: props.vpc,
 	})
@@ -897,13 +894,13 @@ Using `Vpc.fromVpcAttributes()` looks like this:
 ```go
 vpc := ec2.Vpc_FromVpcAttributes(this, jsii.String("VPC"), &VpcAttributes{
 	VpcId: jsii.String("vpc-1234"),
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 		jsii.String("us-east-1b"),
 	},
 
 	// Either pass literals for all IDs
-	PublicSubnetIds: []*string{
+	PublicSubnetIds: &[]*string{
 		jsii.String("s-12345"),
 		jsii.String("s-67890"),
 	},
@@ -926,27 +923,27 @@ Public subnet group example (for private or isolated subnet groups, use the prop
 ```go
 vpc := ec2.Vpc_FromVpcAttributes(this, jsii.String("VPC"), &VpcAttributes{
 	VpcId: jsii.String("vpc-1234"),
-	AvailabilityZones: []*string{
+	AvailabilityZones: &[]*string{
 		jsii.String("us-east-1a"),
 		jsii.String("us-east-1b"),
 		jsii.String("us-east-1c"),
 	},
-	PublicSubnetIds: []*string{
+	PublicSubnetIds: &[]*string{
 		jsii.String("s-12345"),
 		jsii.String("s-34567"),
 		jsii.String("s-56789"),
 	},
-	PublicSubnetNames: []*string{
+	PublicSubnetNames: &[]*string{
 		jsii.String("Subnet A"),
 		jsii.String("Subnet B"),
 		jsii.String("Subnet C"),
 	},
-	PublicSubnetRouteTableIds: []*string{
+	PublicSubnetRouteTableIds: &[]*string{
 		jsii.String("rt-12345"),
 		jsii.String("rt-34567"),
 		jsii.String("rt-56789"),
 	},
-	PublicSubnetIpv4CidrBlocks: []*string{
+	PublicSubnetIpv4CidrBlocks: &[]*string{
 		jsii.String("10.0.0.0/24"),
 		jsii.String("10.0.1.0/24"),
 		jsii.String("10.0.2.0/24"),
@@ -1275,7 +1272,7 @@ ssm := ec2.MachineImage_FromSsmParameter(jsii.String("/my/ami"), &SsmParameterIm
 // in the 'name' field:
 natAmi := ec2.MachineImage_Lookup(&LookupMachineImageProps{
 	Name: jsii.String("amzn-ami-vpc-nat-*"),
-	Owners: []*string{
+	Owners: &[]*string{
 		jsii.String("amazon"),
 	},
 })
@@ -1328,20 +1325,20 @@ vpc := ec2.NewVpc(this, jsii.String("MyVpc"), &VpcProps{
 	VpnConnections: map[string]VpnConnectionOptions{
 		"dynamic": &VpnConnectionOptions{
 			 // Dynamic routing (BGP)
-			"ip": jsii.String("1.2.3.4"),
-			"tunnelOptions": []VpnTunnelOption{
+			Ip: jsii.String("1.2.3.4"),
+			TunnelOptions: &[]VpnTunnelOption{
 				&VpnTunnelOption{
-					"preSharedKeySecret": awscdk.SecretValue_unsafePlainText(jsii.String("secretkey1234")),
+					PreSharedKeySecret: awscdk.SecretValue_UnsafePlainText(jsii.String("secretkey1234")),
 				},
 				&VpnTunnelOption{
-					"preSharedKeySecret": awscdk.SecretValue_unsafePlainText(jsii.String("secretkey5678")),
+					PreSharedKeySecret: awscdk.SecretValue_*UnsafePlainText(jsii.String("secretkey5678")),
 				},
 			},
 		},
 		"static": &VpnConnectionOptions{
 			 // Static routing
-			"ip": jsii.String("4.5.6.7"),
-			"staticRoutes": []*string{
+			Ip: jsii.String("4.5.6.7"),
+			StaticRoutes: &[]*string{
 				jsii.String("192.168.10.0/24"),
 				jsii.String("192.168.20.0/24"),
 			},
@@ -1394,7 +1391,7 @@ Endpoints are virtual devices. They are horizontally scaled, redundant, and high
 vpc := ec2.NewVpc(this, jsii.String("MyVpc"), &VpcProps{
 	GatewayEndpoints: map[string]GatewayVpcEndpointOptions{
 		"S3": &GatewayVpcEndpointOptions{
-			"service": ec2.GatewayVpcEndpointAwsService_S3(),
+			Service: ec2.GatewayVpcEndpointAwsService_S3(),
 		},
 	},
 })
@@ -1408,14 +1405,14 @@ dynamoDbEndpoint := vpc.addGatewayEndpoint(jsii.String("DynamoDbEndpoint"), &Gat
 dynamoDbEndpoint.AddToPolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	 // Restrict to listing and describing tables
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAnyPrincipal(),
 	},
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("dynamodb:DescribeTable"),
 		jsii.String("dynamodb:ListTables"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		jsii.String("*"),
 	},
 }))
@@ -1439,7 +1436,7 @@ ec2.NewInterfaceVpcEndpoint(this, jsii.String("VPC Endpoint"), &InterfaceVpcEndp
 	// Choose which availability zones to place the VPC endpoint in, based on
 	// available AZs
 	Subnets: &SubnetSelection{
-		AvailabilityZones: []*string{
+		AvailabilityZones: &[]*string{
 			jsii.String("us-east-1a"),
 			jsii.String("us-east-1c"),
 		},
@@ -1552,12 +1549,12 @@ var networkLoadBalancer2 NetworkLoadBalancer
 
 
 ec2.NewVpcEndpointService(this, jsii.String("EndpointService"), &VpcEndpointServiceProps{
-	VpcEndpointServiceLoadBalancers: []IVpcEndpointServiceLoadBalancer{
+	VpcEndpointServiceLoadBalancers: &[]IVpcEndpointServiceLoadBalancer{
 		networkLoadBalancer1,
 		networkLoadBalancer2,
 	},
 	AcceptanceRequired: jsii.Boolean(true),
-	AllowedPrincipals: []ArnPrincipal{
+	AllowedPrincipals: &[]ArnPrincipal{
 		iam.NewArnPrincipal(jsii.String("arn:aws:iam::123456789012:root")),
 	},
 	ContributorInsights: jsii.Boolean(true),
@@ -1572,10 +1569,10 @@ var networkLoadBalancer NetworkLoadBalancer
 
 
 ec2.NewVpcEndpointService(this, jsii.String("EndpointService"), &VpcEndpointServiceProps{
-	VpcEndpointServiceLoadBalancers: []IVpcEndpointServiceLoadBalancer{
+	VpcEndpointServiceLoadBalancers: &[]IVpcEndpointServiceLoadBalancer{
 		networkLoadBalancer,
 	},
-	AllowedPrincipals: []ArnPrincipal{
+	AllowedPrincipals: &[]ArnPrincipal{
 		iam.NewArnPrincipal(jsii.String("ec2.amazonaws.com")),
 	},
 })
@@ -1588,11 +1585,11 @@ var networkLoadBalancer NetworkLoadBalancer
 
 
 ec2.NewVpcEndpointService(this, jsii.String("EndpointService"), &VpcEndpointServiceProps{
-	VpcEndpointServiceLoadBalancers: []IVpcEndpointServiceLoadBalancer{
+	VpcEndpointServiceLoadBalancers: &[]IVpcEndpointServiceLoadBalancer{
 		networkLoadBalancer,
 	},
 	// Support both IPv4 and IPv6 connections to the endpoint service
-	SupportedIpAddressTypes: []IpAddressType{
+	SupportedIpAddressTypes: &[]IpAddressType{
 		ec2.IpAddressType_IPV4,
 		ec2.IpAddressType_IPV6,
 	},
@@ -1606,11 +1603,11 @@ var networkLoadBalancer NetworkLoadBalancer
 
 
 ec2.NewVpcEndpointService(this, jsii.String("EndpointService"), &VpcEndpointServiceProps{
-	VpcEndpointServiceLoadBalancers: []IVpcEndpointServiceLoadBalancer{
+	VpcEndpointServiceLoadBalancers: &[]IVpcEndpointServiceLoadBalancer{
 		networkLoadBalancer,
 	},
 	// Allow service consumers from these regions only
-	AllowedRegions: []*string{
+	AllowedRegions: &[]*string{
 		jsii.String("us-east-1"),
 		jsii.String("eu-west-1"),
 	},
@@ -1742,14 +1739,12 @@ var instanceType InstanceType
 
 
 // Amazon Linux 2
-// Amazon Linux 2
 ec2.NewInstance(this, jsii.String("Instance2"), &InstanceProps{
 	Vpc: Vpc,
 	InstanceType: InstanceType,
 	MachineImage: ec2.MachineImage_LatestAmazonLinux2(),
 })
 
-// Amazon Linux 2 with kernel 5.x
 // Amazon Linux 2 with kernel 5.x
 ec2.NewInstance(this, jsii.String("Instance3"), &InstanceProps{
 	Vpc: Vpc,
@@ -1760,14 +1755,12 @@ ec2.NewInstance(this, jsii.String("Instance3"), &InstanceProps{
 })
 
 // Amazon Linux 2023
-// Amazon Linux 2023
 ec2.NewInstance(this, jsii.String("Instance4"), &InstanceProps{
 	Vpc: Vpc,
 	InstanceType: InstanceType,
 	MachineImage: ec2.MachineImage_LatestAmazonLinux2023(),
 })
 
-// Graviton 3 Processor
 // Graviton 3 Processor
 ec2.NewInstance(this, jsii.String("Instance5"), &InstanceProps{
 	Vpc: Vpc,
@@ -1821,7 +1814,6 @@ ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 })
 
 // or
-// or
 ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 	Vpc: Vpc,
 	InstanceType: ec2.InstanceType_*Of(ec2.InstanceClass_C7G, ec2.InstanceSize_LARGE),
@@ -1829,7 +1821,6 @@ ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 	MachineImage: ec2.NewAmazonLinux2023ImageSsmParameter(),
 })
 
-// or
 // or
 ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 	Vpc: Vpc,
@@ -1842,7 +1833,6 @@ ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 	}),
 })
 
-// or
 // or
 ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 	Vpc: Vpc,
@@ -1911,7 +1901,6 @@ ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 
 // or
 
-// or
 ec2.NewInstance(this, jsii.String("LatestAl2023"), &InstanceProps{
 	Vpc: Vpc,
 	InstanceType: ec2.InstanceType_*Of(ec2.InstanceClass_C7G, ec2.InstanceSize_LARGE),
@@ -1973,7 +1962,7 @@ ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 	}),
 	InitOptions: &ApplyCloudFormationInitOptions{
 		// Optional, which configsets to activate (['default'] by default)
-		ConfigSets: []*string{
+		ConfigSets: &[]*string{
 			jsii.String("default"),
 		},
 
@@ -2035,11 +2024,11 @@ var myBucket Bucket
 handle := ec2.NewInitServiceRestartHandle()
 
 ec2.CloudFormationInit_FromElements(ec2.InitFile_FromString(jsii.String("/etc/nginx/nginx.conf"), jsii.String("..."), &InitFileOptions{
-	ServiceRestartHandles: []InitServiceRestartHandle{
+	ServiceRestartHandles: &[]InitServiceRestartHandle{
 		handle,
 	},
 }), ec2.InitSource_FromS3Object(jsii.String("/var/www/html"), myBucket, jsii.String("html.zip"), &InitSourceOptions{
-	ServiceRestartHandles: []InitServiceRestartHandle{
+	ServiceRestartHandles: &[]InitServiceRestartHandle{
 		handle,
 	},
 }), ec2.InitService_Enable(jsii.String("nginx"), &InitServiceOptions{
@@ -2059,7 +2048,7 @@ ec2.NewInitConfig([]InitElement{
 		EnvironmentVariables: map[string]*string{
 			"MY_VAR": jsii.String("MY_VAR"),
 		},
-		EnvironmentFiles: []*string{
+		EnvironmentFiles: &[]*string{
 			jsii.String("/myvars.env"),
 		},
 	}),
@@ -2100,7 +2089,7 @@ EBS volume for the bastion host can be encrypted like:
 ```go
 host := ec2.NewBastionHostLinux(this, jsii.String("BastionHost"), &BastionHostLinuxProps{
 	Vpc: Vpc,
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/sdh"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(10), &EbsDeviceOptions{
@@ -2163,7 +2152,7 @@ ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 
 	// ...
 
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/sda1"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(50)),
@@ -2195,7 +2184,7 @@ ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 
 	// ...
 
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/sda1"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(50), &EbsDeviceOptions{
@@ -2222,7 +2211,7 @@ ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 
 	// ...
 
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/sda1"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(100), &EbsDeviceOptions{
@@ -2251,7 +2240,7 @@ ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 	InstanceType: InstanceType,
 	MachineImage: MachineImage,
 	EbsOptimized: jsii.Boolean(true),
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/xvda"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(8)),
@@ -2390,7 +2379,6 @@ var machineImage IMachineImage
 
 
 // Example 1: Enforce IMDSv2 with comprehensive options
-// Example 1: Enforce IMDSv2 with comprehensive options
 ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 	Vpc: Vpc,
 	InstanceType: InstanceType,
@@ -2402,7 +2390,6 @@ ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 	InstanceMetadataTags: jsii.Boolean(true),
 })
 
-// Example 2: Enforce IMDSv2 with minimal configuration
 // Example 2: Enforce IMDSv2 with minimal configuration
 ec2.NewInstance(this, jsii.String("SecureInstance"), &InstanceProps{
 	Vpc: Vpc,
@@ -2453,7 +2440,7 @@ vpc := ec2.NewVpc(this, jsii.String("VPC"), &VpcProps{
 	Cidr: jsii.String("10.0.0.0/16"),
 	NatGateways: jsii.Number(0),
 	MaxAzs: jsii.Number(3),
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			Name: jsii.String("public-subnet-1"),
 			SubnetType: ec2.SubnetType_PUBLIC,
@@ -2547,7 +2534,7 @@ Instances can be given IPv6 IPs by launching them into a subnet of a dual stack 
 ```go
 vpc := ec2.NewVpc(this, jsii.String("Ip6VpcDualStack"), &VpcProps{
 	IpProtocol: ec2.IpProtocol_DUAL_STACK,
-	SubnetConfiguration: []SubnetConfiguration{
+	SubnetConfiguration: &[]SubnetConfiguration{
 		&SubnetConfiguration{
 			Name: jsii.String("Public"),
 			SubnetType: ec2.SubnetType_PUBLIC,
@@ -2700,7 +2687,7 @@ instance := ec2.NewInstance(this, jsii.String("Instance"), &InstanceProps{
 	MachineImage: ec2.NewAmazonLinuxImage(),
 	Vpc: vpc,
 	HibernationEnabled: jsii.Boolean(true),
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("/dev/xvda"),
 			Volume: ec2.BlockDeviceVolume_Ebs(jsii.Number(30), &EbsDeviceOptions{
@@ -2789,7 +2776,7 @@ You can also custom format flow logs.
 vpc := ec2.NewVpc(this, jsii.String("Vpc"))
 
 vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
-	LogFormat: []LogFormat{
+	LogFormat: &[]LogFormat{
 		ec2.LogFormat_DST_PORT(),
 		ec2.LogFormat_SRC_PORT(),
 	},
@@ -2797,7 +2784,7 @@ vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
 
 // If you just want to add a field to the default field
 vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
-	LogFormat: []LogFormat{
+	LogFormat: &[]LogFormat{
 		ec2.LogFormat_VERSION(),
 		ec2.LogFormat_ALL_DEFAULT_FIELDS(),
 	},
@@ -2805,7 +2792,7 @@ vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
 
 // If AWS CDK does not support the new fields
 vpc.addFlowLog(jsii.String("FlowLog"), &FlowLogOptions{
-	LogFormat: []LogFormat{
+	LogFormat: &[]LogFormat{
 		ec2.LogFormat_SRC_PORT(),
 		ec2.LogFormat_Custom(jsii.String("${new-field}")),
 	},
@@ -2964,7 +2951,7 @@ multipartUserData.AddPart(ec2.MultipartBody_FromUserData(setupCommands))
 
 ec2.NewLaunchTemplate(this, jsii.String(""), &LaunchTemplateProps{
 	UserData: multipartUserData,
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 	},
 })
 ```
@@ -3089,7 +3076,7 @@ To specify the EBS Provisioned Rate for Volume Initialization for a snapshot-bac
 
 ```go
 launchTemplate := ec2.NewLaunchTemplate(this, jsii.String("LaunchTemplate"), &LaunchTemplateProps{
-	BlockDevices: []BlockDevice{
+	BlockDevices: &[]BlockDevice{
 		&BlockDevice{
 			DeviceName: jsii.String("deviceName"),
 			Volume: ec2.BlockDeviceVolume_EbsFromSnapshot(jsii.String("snap-1234567890abcdef0"), &EbsDeviceSnapshotOptions{
@@ -3206,7 +3193,7 @@ ec2.NewPrefixList(this, jsii.String("EmptyPrefixList"), &PrefixListProps{
 
 ```go
 ec2.NewPrefixList(this, jsii.String("PrefixList"), &PrefixListProps{
-	Entries: []EntryProperty{
+	Entries: &[]EntryProperty{
 		&EntryProperty{
 			Cidr: jsii.String("10.0.0.1/32"),
 		},

@@ -27,7 +27,7 @@ import (
 //
 //   cfnAccessGrantsInstancePropsMixin := awscdkcfnpropertymixins.Aws_s3.NewCfnAccessGrantsInstancePropsMixin(&CfnAccessGrantsInstanceMixinProps{
 //   	IdentityCenterArn: jsii.String("identityCenterArn"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

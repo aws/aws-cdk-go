@@ -44,7 +44,7 @@ package awsroute53
 //   	HostedZoneName: jsii.String("hostedZoneName"),
 //   	MultiValueAnswer: jsii.Boolean(false),
 //   	Region: jsii.String("region"),
-//   	ResourceRecords: []*string{
+//   	ResourceRecords: &[]*string{
 //   		jsii.String("resourceRecords"),
 //   	},
 //   	SetIdentifier: jsii.String("setIdentifier"),

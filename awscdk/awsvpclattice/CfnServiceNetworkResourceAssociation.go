@@ -24,7 +24,7 @@ import (
 //   	PrivateDnsEnabled: jsii.Boolean(false),
 //   	ResourceConfigurationId: jsii.String("resourceConfigurationId"),
 //   	ServiceNetworkId: jsii.String("serviceNetworkId"),
-//   	Tags: []CfnTag{
+//   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
 //   			Value: jsii.String("value"),

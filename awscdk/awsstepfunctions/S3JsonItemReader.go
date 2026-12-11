@@ -48,6 +48,10 @@ type S3JsonItemReader interface {
 	BucketNamePath() *string
 	InputType() *string
 	// S3 key of a file with a list to iterate over.
+	//
+	// In a JSONPath workflow, this can be a literal key or a path encoded with
+	// `JsonPath.stringAt()`. In a JSONata workflow, this can be a literal key or a
+	// JSONata expression.
 	Key() *string
 	// Limits the number of items passed to the Distributed Map state.
 	// Default: - No maxItems.
