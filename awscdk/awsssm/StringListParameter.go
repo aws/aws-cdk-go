@@ -59,8 +59,8 @@ type StringListParameter interface {
 	Stack() awscdk.Stack
 	// The parameter value.
 	//
-	// Value must not nest another parameter. Do not use {{}} in the value. Values in the array
-	// cannot contain commas (``,``).
+	// Value must not nest another parameter. Do not use `{{}}` in the value. Values in the array
+	// cannot contain commas (`,`).
 	StringListValue() *[]*string
 	// Override the cross-stack reference strength for this resource.
 	//

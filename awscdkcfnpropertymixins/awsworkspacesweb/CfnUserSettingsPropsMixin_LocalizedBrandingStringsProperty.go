@@ -6,18 +6,17 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   localizedBrandingStringsProperty := &LocalizedBrandingStringsProperty{
-//   	BrowserTabTitle: jsii.String("browserTabTitle"),
-//   	ContactButtonText: jsii.String("contactButtonText"),
-//   	ContactLink: jsii.String("contactLink"),
-//   	LoadingText: jsii.String("loadingText"),
-//   	LoginButtonText: jsii.String("loginButtonText"),
-//   	LoginDescription: jsii.String("loginDescription"),
-//   	LoginTitle: jsii.String("loginTitle"),
-//   	WelcomeText: jsii.String("welcomeText"),
-//   }
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   const localizedBrandingStringsProperty: workspacesweb.CfnUserSettingsPropsMixin.LocalizedBrandingStringsProperty = {
+//     browserTabTitle: 'browserTabTitle',
+//     contactButtonText: 'contactButtonText',
+//     contactLink: 'contactLink',
+//     loadingText: 'loadingText',
+//     loginButtonText: 'loginButtonText',
+//     loginDescription: 'loginDescription',
+//     loginTitle: 'loginTitle',
+//     welcomeText: 'welcomeText',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-usersettings-localizedbrandingstrings.html
 //

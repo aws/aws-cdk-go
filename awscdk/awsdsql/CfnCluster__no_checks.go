@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnCluster) validateSetMultiRegionPropertiesParameters(val in
 	return nil
 }
 
+func (j *jsiiProxy_CfnCluster) validateSetSourceParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnCluster) validateSetTagsParameters(val *[]*awscdk.CfnTag) error {
 	return nil
 }

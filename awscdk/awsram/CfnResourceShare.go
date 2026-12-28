@@ -30,6 +30,21 @@ import (
 //   	PermissionArns: &[]*string{
 //   		jsii.String("permissionArns"),
 //   	},
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionArnTemplateParametersProperty{
+//   			PermissionArn: jsii.String("permissionArn"),
+//
+//   			// the properties below are optional
+//   			PermissionTemplateParameters: &[]interface{}{
+//   				&PermissionTemplateParameterProperty{
+//   					Name: jsii.String("name"),
+//   					Values: &[]*string{
+//   						jsii.String("values"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
 //   	Principals: &[]*string{
 //   		jsii.String("principals"),
 //   	},
@@ -106,6 +121,9 @@ type CfnResourceShare interface {
 	// Specifies the [Amazon Resource Names (ARNs)](https://docs.aws.amazon.com//general/latest/gr/aws-arns-and-namespaces.html) of the AWS RAM permission to associate with the resource share. If you do not specify an ARN for the permission, AWS RAM automatically attaches the default version of the permission for each resource type. You can associate only one permission with each resource type included in the resource share.
 	PermissionArns() *[]*string
 	SetPermissionArns(val *[]*string)
+	// Specifies the permission template parameters for managed permissions associated with the resource share.
+	PermissionTemplateParameters() interface{}
+	SetPermissionTemplateParameters(val interface{})
 	// Specifies the principals to associate with the resource share.
 	//
 	// The possible values are:.
@@ -490,6 +508,16 @@ func (j *jsiiProxy_CfnResourceShare) PermissionArns() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnResourceShare) PermissionTemplateParameters() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"permissionTemplateParameters",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnResourceShare) Principals() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -656,6 +684,17 @@ func (j *jsiiProxy_CfnResourceShare)SetPermissionArns(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"permissionArns",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnResourceShare)SetPermissionTemplateParameters(val interface{}) {
+	if err := j.validateSetPermissionTemplateParametersParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"permissionTemplateParameters",
 		val,
 	)
 }

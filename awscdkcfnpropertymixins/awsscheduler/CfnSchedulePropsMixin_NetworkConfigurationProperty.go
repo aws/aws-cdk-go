@@ -6,19 +6,14 @@ package awsscheduler
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   networkConfigurationProperty := &NetworkConfigurationProperty{
-//   	AwsvpcConfiguration: &AwsVpcConfigurationProperty{
-//   		AssignPublicIp: jsii.String("assignPublicIp"),
-//   		SecurityGroups: &[]*string{
-//   			jsii.String("securityGroups"),
-//   		},
-//   		Subnets: &[]*string{
-//   			jsii.String("subnets"),
-//   		},
-//   	},
-//   }
+//   import { aws_scheduler as scheduler } from '@aws-cdk/cfn-property-mixins';
+//   const networkConfigurationProperty: scheduler.CfnSchedulePropsMixin.NetworkConfigurationProperty = {
+//     awsvpcConfiguration: {
+//       assignPublicIp: 'assignPublicIp',
+//       securityGroups: ['securityGroups'],
+//       subnets: ['subnets'],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-networkconfiguration.html
 //

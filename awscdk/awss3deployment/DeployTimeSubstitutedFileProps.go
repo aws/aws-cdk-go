@@ -34,7 +34,7 @@ type DeployTimeSubstitutedFileProps struct {
 	//
 	// Placeholders in the user's local file must be specified with double curly
 	// brackets and spaces. For example, if you use the key 'xxxx' in the file,
-	// it must be written as: {{ xxxx }} to be recognized by the construct as a
+	// it must be written as: `{{ xxxx }}` to be recognized by the construct as a
 	// substitution.
 	Substitutions *map[string]*string `field:"required" json:"substitutions" yaml:"substitutions"`
 	// The object key in the destination bucket where the processed file would be written to.

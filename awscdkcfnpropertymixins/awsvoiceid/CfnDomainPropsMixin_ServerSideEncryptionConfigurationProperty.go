@@ -10,11 +10,10 @@ package awsvoiceid
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   serverSideEncryptionConfigurationProperty := &ServerSideEncryptionConfigurationProperty{
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   }
+//   import { aws_voiceid as voiceid } from '@aws-cdk/cfn-property-mixins';
+//   const serverSideEncryptionConfigurationProperty: voiceid.CfnDomainPropsMixin.ServerSideEncryptionConfigurationProperty = {
+//     kmsKeyId: 'kmsKeyId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-voiceid-domain-serversideencryptionconfiguration.html
 //

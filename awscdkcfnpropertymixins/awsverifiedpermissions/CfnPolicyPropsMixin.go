@@ -36,34 +36,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnPolicyPropsMixin := awscdkcfnpropertymixins.Aws_verifiedpermissions.NewCfnPolicyPropsMixin(&CfnPolicyMixinProps{
-//   	Definition: &PolicyDefinitionProperty{
-//   		Static: &StaticPolicyDefinitionProperty{
-//   			Description: jsii.String("description"),
-//   			Statement: jsii.String("statement"),
-//   		},
-//   		TemplateLinked: &TemplateLinkedPolicyDefinitionProperty{
-//   			PolicyTemplateId: jsii.String("policyTemplateId"),
-//   			Principal: &EntityIdentifierProperty{
-//   				EntityId: jsii.String("entityId"),
-//   				EntityType: jsii.String("entityType"),
-//   			},
-//   			Resource: &EntityIdentifierProperty{
-//   				EntityId: jsii.String("entityId"),
-//   				EntityType: jsii.String("entityType"),
-//   			},
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	PolicyStoreId: jsii.String("policyStoreId"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnPolicyPropsMixin = new verifiedpermissions.CfnPolicyPropsMixin({
+//     definition: {
+//       static: {
+//         description: 'description',
+//         statement: 'statement',
+//       },
+//       templateLinked: {
+//         policyTemplateId: 'policyTemplateId',
+//         principal: {
+//           entityId: 'entityId',
+//           entityType: 'entityType',
+//         },
+//         resource: {
+//           entityId: 'entityId',
+//           entityType: 'entityType',
+//         },
+//       },
+//     },
+//     name: 'name',
+//     policyStoreId: 'policyStoreId',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-verifiedpermissions-policy.html
 //

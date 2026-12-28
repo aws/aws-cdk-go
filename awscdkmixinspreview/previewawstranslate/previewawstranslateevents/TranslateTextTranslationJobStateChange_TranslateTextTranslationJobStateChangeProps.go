@@ -9,36 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   translateTextTranslationJobStateChangeProps := &TranslateTextTranslationJobStateChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	LatestUpdateAttemptAt: &[]*string{
-//   		jsii.String("latestUpdateAttemptAt"),
-//   	},
-//   	LatestUpdateAttemptStatus: &[]*string{
-//   		jsii.String("latestUpdateAttemptStatus"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Operation: &[]*string{
-//   		jsii.String("operation"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as translate_events } from '@aws-cdk/mixins-preview/aws-translate';
+//   const translateTextTranslationJobStateChangeProps: translate_events.TranslateTextTranslationJobStateChange.TranslateTextTranslationJobStateChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     latestUpdateAttemptAt: ['latestUpdateAttemptAt'],
+//     latestUpdateAttemptStatus: ['latestUpdateAttemptStatus'],
+//     name: ['name'],
+//     operation: ['operation'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type TranslateTextTranslationJobStateChange_TranslateTextTranslationJobStateChangeProps struct {

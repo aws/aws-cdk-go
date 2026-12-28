@@ -10,25 +10,22 @@ package awsrum
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   metricDestinationProperty := &MetricDestinationProperty{
-//   	Destination: jsii.String("destination"),
-//   	DestinationArn: jsii.String("destinationArn"),
-//   	IamRoleArn: jsii.String("iamRoleArn"),
-//   	MetricDefinitions: &[]interface{}{
-//   		&MetricDefinitionProperty{
-//   			DimensionKeys: map[string]*string{
-//   				"dimensionKeysKey": jsii.String("dimensionKeys"),
-//   			},
-//   			EventPattern: jsii.String("eventPattern"),
-//   			Name: jsii.String("name"),
-//   			Namespace: jsii.String("namespace"),
-//   			UnitLabel: jsii.String("unitLabel"),
-//   			ValueKey: jsii.String("valueKey"),
-//   		},
-//   	},
-//   }
+//   import { aws_rum as rum } from '@aws-cdk/cfn-property-mixins';
+//   const metricDestinationProperty: rum.CfnAppMonitorPropsMixin.MetricDestinationProperty = {
+//     destination: 'destination',
+//     destinationArn: 'destinationArn',
+//     iamRoleArn: 'iamRoleArn',
+//     metricDefinitions: [{
+//       dimensionKeys: {
+//         dimensionKeysKey: 'dimensionKeys',
+//       },
+//       eventPattern: 'eventPattern',
+//       name: 'name',
+//       namespace: 'namespace',
+//       unitLabel: 'unitLabel',
+//       valueKey: 'valueKey',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rum-appmonitor-metricdestination.html
 //

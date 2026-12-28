@@ -44,6 +44,18 @@ import (
 //   	ClientIdList: &[]*string{
 //   		jsii.String("clientIdList"),
 //   	},
+//   	ContextProvider: &ContextProviderProperty{
+//   		KeyDefinitionList: &[]interface{}{
+//   			&ContextProviderKeyDefinitionProperty{
+//   				SourceKey: jsii.String("sourceKey"),
+//   				TargetKey: jsii.String("targetKey"),
+//   			},
+//   		},
+//   		SubjectSourceKey: jsii.String("subjectSourceKey"),
+//   		SubjectTypeSourceKey: jsii.String("subjectTypeSourceKey"),
+//   		SubjectTypeValue: jsii.String("subjectTypeValue"),
+//   	},
+//   	IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),

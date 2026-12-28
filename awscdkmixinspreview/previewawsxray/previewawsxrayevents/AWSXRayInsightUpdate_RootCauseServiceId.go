@@ -6,24 +6,15 @@ package previewawsxrayevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as xray_events } from '@aws-cdk/mixins-preview/aws-xray';
 //
-//   var names interface{}
-//
-//   rootCauseServiceId := &RootCauseServiceId{
-//   	AccountId: &[]*string{
-//   		jsii.String("accountId"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Names: &[]interface{}{
-//   		names,
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   declare const names: any;
+//   const rootCauseServiceId: xray_events.AWSXRayInsightUpdate.RootCauseServiceId = {
+//     accountId: ['accountId'],
+//     name: ['name'],
+//     names: [names],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type AWSXRayInsightUpdate_RootCauseServiceId struct {

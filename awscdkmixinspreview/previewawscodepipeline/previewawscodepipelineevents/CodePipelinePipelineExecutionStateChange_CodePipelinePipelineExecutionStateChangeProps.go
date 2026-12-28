@@ -9,41 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codePipelinePipelineExecutionStateChangeProps := &CodePipelinePipelineExecutionStateChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ExecutionId: &[]*string{
-//   		jsii.String("executionId"),
-//   	},
-//   	ExecutionTrigger: &ExecutionTrigger{
-//   		TriggerDetail: &[]*string{
-//   			jsii.String("triggerDetail"),
-//   		},
-//   		TriggerType: &[]*string{
-//   			jsii.String("triggerType"),
-//   		},
-//   	},
-//   	Pipeline: &[]*string{
-//   		jsii.String("pipeline"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
+//   const codePipelinePipelineExecutionStateChangeProps: codepipeline_events.CodePipelinePipelineExecutionStateChange.CodePipelinePipelineExecutionStateChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     executionId: ['executionId'],
+//     executionTrigger: {
+//       triggerDetail: ['triggerDetail'],
+//       triggerType: ['triggerType'],
+//     },
+//     pipeline: ['pipeline'],
+//     state: ['state'],
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type CodePipelinePipelineExecutionStateChange_CodePipelinePipelineExecutionStateChangeProps struct {

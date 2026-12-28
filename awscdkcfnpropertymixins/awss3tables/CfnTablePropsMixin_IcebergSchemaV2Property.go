@@ -8,26 +8,21 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
 //
-//   var type interface{}
-//
-//   icebergSchemaV2Property := &IcebergSchemaV2Property{
-//   	IdentifierFieldIds: &[]interface{}{
-//   		jsii.Number(123),
-//   	},
-//   	SchemaId: jsii.Number(123),
-//   	SchemaV2FieldList: &[]interface{}{
-//   		&SchemaV2FieldProperty{
-//   			Doc: jsii.String("doc"),
-//   			Id: jsii.Number(123),
-//   			Name: jsii.String("name"),
-//   			Required: jsii.Boolean(false),
-//   			Type: type,
-//   		},
-//   	},
-//   	SchemaV2FieldType: jsii.String("schemaV2FieldType"),
-//   }
+//   declare const type: any;
+//   const icebergSchemaV2Property: s3tables.CfnTablePropsMixin.IcebergSchemaV2Property = {
+//     identifierFieldIds: [123],
+//     schemaId: 123,
+//     schemaV2FieldList: [{
+//       doc: 'doc',
+//       id: 123,
+//       name: 'name',
+//       required: false,
+//       type: type,
+//     }],
+//     schemaV2FieldType: 'schemaV2FieldType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-table-icebergschemav2.html
 //

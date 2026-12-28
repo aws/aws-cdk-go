@@ -6,20 +6,17 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cascadingControlConfigurationProperty := &CascadingControlConfigurationProperty{
-//   	SourceControls: &[]interface{}{
-//   		&CascadingControlSourceProperty{
-//   			ColumnToMatch: &ColumnIdentifierProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   				TopicIdentifier: jsii.String("topicIdentifier"),
-//   			},
-//   			SourceSheetControlId: jsii.String("sourceSheetControlId"),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const cascadingControlConfigurationProperty: quicksight.CfnTemplatePropsMixin.CascadingControlConfigurationProperty = {
+//     sourceControls: [{
+//       columnToMatch: {
+//         columnName: 'columnName',
+//         dataSetIdentifier: 'dataSetIdentifier',
+//         topicIdentifier: 'topicIdentifier',
+//       },
+//       sourceSheetControlId: 'sourceSheetControlId',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-cascadingcontrolconfiguration.html
 //

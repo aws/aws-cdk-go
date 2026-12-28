@@ -6,23 +6,22 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   scheduledActionTypeProperty := &ScheduledActionTypeProperty{
-//   	PauseCluster: &PauseClusterMessageProperty{
-//   		ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   	},
-//   	ResizeCluster: &ResizeClusterMessageProperty{
-//   		Classic: jsii.Boolean(false),
-//   		ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   		ClusterType: jsii.String("clusterType"),
-//   		NodeType: jsii.String("nodeType"),
-//   		NumberOfNodes: jsii.Number(123),
-//   	},
-//   	ResumeCluster: &ResumeClusterMessageProperty{
-//   		ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   	},
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const scheduledActionTypeProperty: redshift.CfnScheduledActionPropsMixin.ScheduledActionTypeProperty = {
+//     pauseCluster: {
+//       clusterIdentifier: 'clusterIdentifier',
+//     },
+//     resizeCluster: {
+//       classic: false,
+//       clusterIdentifier: 'clusterIdentifier',
+//       clusterType: 'clusterType',
+//       nodeType: 'nodeType',
+//       numberOfNodes: 123,
+//     },
+//     resumeCluster: {
+//       clusterIdentifier: 'clusterIdentifier',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-scheduledaction-scheduledactiontype.html
 //

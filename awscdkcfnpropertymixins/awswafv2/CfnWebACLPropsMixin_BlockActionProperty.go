@@ -8,20 +8,17 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   blockActionProperty := &BlockActionProperty{
-//   	CustomResponse: &CustomResponseProperty{
-//   		CustomResponseBodyKey: jsii.String("customResponseBodyKey"),
-//   		ResponseCode: jsii.Number(123),
-//   		ResponseHeaders: &[]interface{}{
-//   			&CustomHTTPHeaderProperty{
-//   				Name: jsii.String("name"),
-//   				Value: jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const blockActionProperty: wafv2.CfnWebACLPropsMixin.BlockActionProperty = {
+//     customResponse: {
+//       customResponseBodyKey: 'customResponseBodyKey',
+//       responseCode: 123,
+//       responseHeaders: [{
+//         name: 'name',
+//         value: 'value',
+//       }],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-blockaction.html
 //

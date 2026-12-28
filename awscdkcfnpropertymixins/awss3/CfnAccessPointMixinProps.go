@@ -9,31 +9,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policy interface{}
-//
-//   cfnAccessPointMixinProps := &CfnAccessPointMixinProps{
-//   	Bucket: jsii.String("bucket"),
-//   	BucketAccountId: jsii.String("bucketAccountId"),
-//   	Name: jsii.String("name"),
-//   	Policy: policy,
-//   	PublicAccessBlockConfiguration: &PublicAccessBlockConfigurationProperty{
-//   		BlockPublicAcls: jsii.Boolean(false),
-//   		BlockPublicPolicy: jsii.Boolean(false),
-//   		IgnorePublicAcls: jsii.Boolean(false),
-//   		RestrictPublicBuckets: jsii.Boolean(false),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcConfiguration: &VpcConfigurationProperty{
-//   		VpcId: jsii.String("vpcId"),
-//   	},
-//   }
+//   declare const policy: any;
+//   const cfnAccessPointMixinProps: s3.CfnAccessPointMixinProps = {
+//     bucket: 'bucket',
+//     bucketAccountId: 'bucketAccountId',
+//     name: 'name',
+//     policy: policy,
+//     publicAccessBlockConfiguration: {
+//       blockPublicAcls: false,
+//       blockPublicPolicy: false,
+//       ignorePublicAcls: false,
+//       restrictPublicBuckets: false,
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcConfiguration: {
+//       vpcId: 'vpcId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-accesspoint.html
 //

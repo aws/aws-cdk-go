@@ -8,14 +8,13 @@ package awsrolesanywhere
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   notificationSettingProperty := &NotificationSettingProperty{
-//   	Channel: jsii.String("channel"),
-//   	Enabled: jsii.Boolean(false),
-//   	Event: jsii.String("event"),
-//   	Threshold: jsii.Number(123),
-//   }
+//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
+//   const notificationSettingProperty: rolesanywhere.CfnTrustAnchorPropsMixin.NotificationSettingProperty = {
+//     channel: 'channel',
+//     enabled: false,
+//     event: 'event',
+//     threshold: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rolesanywhere-trustanchor-notificationsetting.html
 //

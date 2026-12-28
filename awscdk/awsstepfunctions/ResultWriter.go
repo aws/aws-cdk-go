@@ -25,21 +25,21 @@ import (
 //   	Prefix: jsii.String("prefix"),
 //   })
 //
-// Deprecated: use {@link ResultWriterV2 } instead.
+// Deprecated: use {@link ResultWriterV2} instead.
 type ResultWriter interface {
 	// S3 Bucket in which to save Map Run results.
-	// Deprecated: use {@link ResultWriterV2 } instead.
+	// Deprecated: use {@link ResultWriterV2} instead.
 	Bucket() awss3.IBucket
 	// S3 prefix in which to save Map Run results.
 	// Default: - No prefix.
 	//
-	// Deprecated: use {@link ResultWriterV2 } instead.
+	// Deprecated: use {@link ResultWriterV2} instead.
 	Prefix() *string
 	// Compile policy statements to provide relevent permissions to the state machine.
-	// Deprecated: use {@link ResultWriterV2 } instead.
+	// Deprecated: use {@link ResultWriterV2} instead.
 	ProvidePolicyStatements() *[]awsiam.PolicyStatement
 	// Render ResultWriter in ASL JSON format.
-	// Deprecated: use {@link ResultWriterV2 } instead.
+	// Deprecated: use {@link ResultWriterV2} instead.
 	Render(queryLanguage QueryLanguage) interface{}
 }
 
@@ -69,7 +69,7 @@ func (j *jsiiProxy_ResultWriter) Prefix() *string {
 }
 
 
-// Deprecated: use {@link ResultWriterV2 } instead.
+// Deprecated: use {@link ResultWriterV2} instead.
 func NewResultWriter(props *ResultWriterProps) ResultWriter {
 	_init_.Initialize()
 
@@ -87,7 +87,7 @@ func NewResultWriter(props *ResultWriterProps) ResultWriter {
 	return &j
 }
 
-// Deprecated: use {@link ResultWriterV2 } instead.
+// Deprecated: use {@link ResultWriterV2} instead.
 func NewResultWriter_Override(r ResultWriter, props *ResultWriterProps) {
 	_init_.Initialize()
 

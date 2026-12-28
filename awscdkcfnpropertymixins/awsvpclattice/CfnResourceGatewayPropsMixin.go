@@ -17,32 +17,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnResourceGatewayPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnResourceGatewayPropsMixin(&CfnResourceGatewayMixinProps{
-//   	IpAddressType: jsii.String("ipAddressType"),
-//   	Ipv4AddressesPerEni: jsii.Number(123),
-//   	Name: jsii.String("name"),
-//   	ResourceConfigDnsResolution: jsii.String("resourceConfigDnsResolution"),
-//   	SecurityGroupIds: &[]interface{}{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetIds: &[]interface{}{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcIdentifier: jsii.String("vpcIdentifier"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnResourceGatewayPropsMixin = new vpclattice.CfnResourceGatewayPropsMixin({
+//     ipAddressType: 'ipAddressType',
+//     ipv4AddressesPerEni: 123,
+//     name: 'name',
+//     resourceConfigDnsResolution: 'resourceConfigDnsResolution',
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetIds: ['subnetIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcIdentifier: 'vpcIdentifier',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-resourcegateway.html
 //

@@ -6,16 +6,11 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   containerItem := &ContainerItem{
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Value: &[]*string{
-//   		jsii.String("value"),
-//   	},
-//   }
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
+//   const containerItem: batch_events.BatchJobStateChange.ContainerItem = {
+//     name: ['name'],
+//     value: ['value'],
+//   };
 //
 // Experimental.
 type BatchJobStateChange_ContainerItem struct {

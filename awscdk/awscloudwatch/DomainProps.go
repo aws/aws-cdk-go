@@ -28,13 +28,14 @@ type DomainProps struct {
 	// Users can also reach the domain at `https://<domain-name>.cloudwatch-omni.global.app.aws`.
 	// Updatable in place.
 	DomainName *string `field:"required" json:"domainName" yaml:"domainName"`
-	// How users sign in to the domain.
+	// How users sign in to the domain. One or two providers.
 	//
-	// One or two providers.
+	// A list that includes `IdentityProvider.IDC` requires `identityCenterInstance`.
 	IdentityProviders *[]IdentityProvider `field:"required" json:"identityProviders" yaml:"identityProviders"`
 	// The IAM Identity Center instance users sign in through.
 	//
-	// Required when `identityProviders` includes `IdentityProvider.IDC`.
+	// Required when `identityProviders` includes `IdentityProvider.IDC`. Without `IdentityProvider.IDC`, users
+	// cannot sign in through the instance, and synthesis adds a warning.
 	// Default: - no Identity Center instance.
 	//
 	IdentityCenterInstance IdentityCenterInstance `field:"optional" json:"identityCenterInstance" yaml:"identityCenterInstance"`

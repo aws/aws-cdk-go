@@ -6,36 +6,19 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   deleteLaunchTemplateResponse := &DeleteLaunchTemplateResponse{
-//   	LaunchTemplate: &LaunchTemplate1{
-//   		CreatedBy: &[]*string{
-//   			jsii.String("createdBy"),
-//   		},
-//   		CreateTime: &[]*string{
-//   			jsii.String("createTime"),
-//   		},
-//   		DefaultVersionNumber: &[]*string{
-//   			jsii.String("defaultVersionNumber"),
-//   		},
-//   		LatestVersionNumber: &[]*string{
-//   			jsii.String("latestVersionNumber"),
-//   		},
-//   		LaunchTemplateId: &[]*string{
-//   			jsii.String("launchTemplateId"),
-//   		},
-//   		LaunchTemplateName: &[]*string{
-//   			jsii.String("launchTemplateName"),
-//   		},
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	Xmlns: &[]*string{
-//   		jsii.String("xmlns"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const deleteLaunchTemplateResponse: ec2_events.AWSAPICallViaCloudTrail.DeleteLaunchTemplateResponse = {
+//     launchTemplate: {
+//       createdBy: ['createdBy'],
+//       createTime: ['createTime'],
+//       defaultVersionNumber: ['defaultVersionNumber'],
+//       latestVersionNumber: ['latestVersionNumber'],
+//       launchTemplateId: ['launchTemplateId'],
+//       launchTemplateName: ['launchTemplateName'],
+//     },
+//     requestId: ['requestId'],
+//     xmlns: ['xmlns'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_DeleteLaunchTemplateResponse struct {

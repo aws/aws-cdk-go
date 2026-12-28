@@ -33,6 +33,20 @@ import (
 //   			},
 //   		},
 //   	},
+//   	AcrConfiguration: &AcrConfigurationProperty{
+//   		Level1: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level2: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level3: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level4: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   	},
 //   	AdminCreateUserConfig: &AdminCreateUserConfigProperty{
 //   		AllowAdminCreateUserOnly: jsii.Boolean(false),
 //   		InviteMessageTemplate: &InviteMessageTemplateProperty{
@@ -211,6 +225,8 @@ type CfnUserPool interface {
 	// The available verified method a user can use to recover their password when they call `ForgotPassword` .
 	AccountRecoverySetting() interface{}
 	SetAccountRecoverySetting(val interface{})
+	AcrConfiguration() interface{}
+	SetAcrConfiguration(val interface{})
 	// The settings for administrator creation of users in a user pool.
 	AdminCreateUserConfig() interface{}
 	SetAdminCreateUserConfig(val interface{})
@@ -534,6 +550,16 @@ func (j *jsiiProxy_CfnUserPool) AccountRecoverySetting() interface{} {
 	_jsii_.Get(
 		j,
 		"accountRecoverySetting",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnUserPool) AcrConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"acrConfiguration",
 		&returns,
 	)
 	return returns
@@ -1076,6 +1102,17 @@ func (j *jsiiProxy_CfnUserPool)SetAccountRecoverySetting(val interface{}) {
 	_jsii_.Set(
 		j,
 		"accountRecoverySetting",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnUserPool)SetAcrConfiguration(val interface{}) {
+	if err := j.validateSetAcrConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"acrConfiguration",
 		val,
 	)
 }

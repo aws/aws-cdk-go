@@ -6,18 +6,13 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sftpConfigProperty := &SftpConfigProperty{
-//   	MaxConcurrentConnections: jsii.Number(123),
-//   	OrderedUserSecretVersionStages: &[]*string{
-//   		jsii.String("orderedUserSecretVersionStages"),
-//   	},
-//   	TrustedHostKeys: &[]*string{
-//   		jsii.String("trustedHostKeys"),
-//   	},
-//   	UserSecretId: jsii.String("userSecretId"),
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const sftpConfigProperty: transfer.CfnConnectorPropsMixin.SftpConfigProperty = {
+//     maxConcurrentConnections: 123,
+//     orderedUserSecretVersionStages: ['orderedUserSecretVersionStages'],
+//     trustedHostKeys: ['trustedHostKeys'],
+//     userSecretId: 'userSecretId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-connector-sftpconfig.html
 //

@@ -31,7 +31,7 @@ type GatewayTargetSmithyProps struct {
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// The name of the gateway target The name must be unique within the gateway Pattern: ^([0-9a-zA-Z][-]?){1,100}$.
+	// The name of the gateway target The name must be unique within the gateway Pattern: `^([0-9a-zA-Z][-]?){1,100}$`.
 	// Default: - auto generate.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.

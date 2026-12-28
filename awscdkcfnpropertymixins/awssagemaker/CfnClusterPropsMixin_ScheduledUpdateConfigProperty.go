@@ -6,29 +6,26 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   scheduledUpdateConfigProperty := &ScheduledUpdateConfigProperty{
-//   	DeploymentConfig: &DeploymentConfigProperty{
-//   		AutoRollbackConfiguration: &[]interface{}{
-//   			&AlarmDetailsProperty{
-//   				AlarmName: jsii.String("alarmName"),
-//   			},
-//   		},
-//   		RollingUpdatePolicy: &RollingUpdatePolicyProperty{
-//   			MaximumBatchSize: &CapacitySizeConfigProperty{
-//   				Type: jsii.String("type"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			RollbackMaximumBatchSize: &CapacitySizeConfigProperty{
-//   				Type: jsii.String("type"),
-//   				Value: jsii.Number(123),
-//   			},
-//   		},
-//   		WaitIntervalInSeconds: jsii.Number(123),
-//   	},
-//   	ScheduleExpression: jsii.String("scheduleExpression"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const scheduledUpdateConfigProperty: sagemaker.CfnClusterPropsMixin.ScheduledUpdateConfigProperty = {
+//     deploymentConfig: {
+//       autoRollbackConfiguration: [{
+//         alarmName: 'alarmName',
+//       }],
+//       rollingUpdatePolicy: {
+//         maximumBatchSize: {
+//           type: 'type',
+//           value: 123,
+//         },
+//         rollbackMaximumBatchSize: {
+//           type: 'type',
+//           value: 123,
+//         },
+//       },
+//       waitIntervalInSeconds: 123,
+//     },
+//     scheduleExpression: 'scheduleExpression',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-scheduledupdateconfig.html
 //

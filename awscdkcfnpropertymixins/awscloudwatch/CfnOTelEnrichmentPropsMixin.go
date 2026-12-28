@@ -21,6 +21,7 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnOTelEnrichmentPropsMixin := awscdkcfnpropertymixins.Aws_cloudwatch.NewCfnOTelEnrichmentPropsMixin(&CfnOTelEnrichmentMixinProps{
+//   	EnableTagEnrichment: jsii.Boolean(false),
 //   	ExcludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
 //   			MetricNames: &[]*string{

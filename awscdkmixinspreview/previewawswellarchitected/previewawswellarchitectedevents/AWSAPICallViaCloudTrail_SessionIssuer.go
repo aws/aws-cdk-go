@@ -6,25 +6,14 @@ package previewawswellarchitectedevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sessionIssuer := &SessionIssuer{
-//   	AccountId: &[]*string{
-//   		jsii.String("accountId"),
-//   	},
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	PrincipalId: &[]*string{
-//   		jsii.String("principalId"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   	UserName: &[]*string{
-//   		jsii.String("userName"),
-//   	},
-//   }
+//   import { events as wellarchitected_events } from '@aws-cdk/mixins-preview/aws-wellarchitected';
+//   const sessionIssuer: wellarchitected_events.AWSAPICallViaCloudTrail.SessionIssuer = {
+//     accountId: ['accountId'],
+//     arn: ['arn'],
+//     principalId: ['principalId'],
+//     type: ['type'],
+//     userName: ['userName'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_SessionIssuer struct {

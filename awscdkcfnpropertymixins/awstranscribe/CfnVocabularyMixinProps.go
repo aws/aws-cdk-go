@@ -9,23 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnVocabularyMixinProps := &CfnVocabularyMixinProps{
-//   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
-//   	LanguageCode: jsii.String("languageCode"),
-//   	Phrases: &[]*string{
-//   		jsii.String("phrases"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VocabularyFileUri: jsii.String("vocabularyFileUri"),
-//   	VocabularyName: jsii.String("vocabularyName"),
-//   }
+//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
+//   const cfnVocabularyMixinProps: transcribe.CfnVocabularyMixinProps = {
+//     dataAccessRoleArn: 'dataAccessRoleArn',
+//     languageCode: 'languageCode',
+//     phrases: ['phrases'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vocabularyFileUri: 'vocabularyFileUri',
+//     vocabularyName: 'vocabularyName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transcribe-vocabulary.html
 //

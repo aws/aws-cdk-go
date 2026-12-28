@@ -19,30 +19,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServicePropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnServicePropsMixin(&CfnServiceMixinProps{
-//   	AuthType: jsii.String("authType"),
-//   	CertificateArn: jsii.String("certificateArn"),
-//   	CustomDomainName: jsii.String("customDomainName"),
-//   	DnsEntry: &DnsEntryProperty{
-//   		DomainName: jsii.String("domainName"),
-//   		HostedZoneId: jsii.String("hostedZoneId"),
-//   	},
-//   	IdleTimeoutSeconds: jsii.Number(123),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServicePropsMixin = new vpclattice.CfnServicePropsMixin({
+//     authType: 'authType',
+//     certificateArn: 'certificateArn',
+//     customDomainName: 'customDomainName',
+//     dnsEntry: {
+//       domainName: 'domainName',
+//       hostedZoneId: 'hostedZoneId',
+//     },
+//     idleTimeoutSeconds: 123,
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-service.html
 //

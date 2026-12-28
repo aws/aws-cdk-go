@@ -6,16 +6,11 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   accessControlList := &AccessControlList{
-//   	AllowsPublicReadAccess: &[]*string{
-//   		jsii.String("allowsPublicReadAccess"),
-//   	},
-//   	AllowsPublicWriteAccess: &[]*string{
-//   		jsii.String("allowsPublicWriteAccess"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const accessControlList: guardduty_events.GuardDutyFinding.AccessControlList = {
+//     allowsPublicReadAccess: ['allowsPublicReadAccess'],
+//     allowsPublicWriteAccess: ['allowsPublicWriteAccess'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_AccessControlList struct {

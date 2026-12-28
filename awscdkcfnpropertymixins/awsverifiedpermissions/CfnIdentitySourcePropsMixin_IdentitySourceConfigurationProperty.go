@@ -10,41 +10,34 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   identitySourceConfigurationProperty := &IdentitySourceConfigurationProperty{
-//   	CognitoUserPoolConfiguration: &CognitoUserPoolConfigurationProperty{
-//   		ClientIds: &[]*string{
-//   			jsii.String("clientIds"),
-//   		},
-//   		GroupConfiguration: &CognitoGroupConfigurationProperty{
-//   			GroupEntityType: jsii.String("groupEntityType"),
-//   		},
-//   		UserPoolArn: jsii.String("userPoolArn"),
-//   	},
-//   	OpenIdConnectConfiguration: &OpenIdConnectConfigurationProperty{
-//   		EntityIdPrefix: jsii.String("entityIdPrefix"),
-//   		GroupConfiguration: &OpenIdConnectGroupConfigurationProperty{
-//   			GroupClaim: jsii.String("groupClaim"),
-//   			GroupEntityType: jsii.String("groupEntityType"),
-//   		},
-//   		Issuer: jsii.String("issuer"),
-//   		TokenSelection: &OpenIdConnectTokenSelectionProperty{
-//   			AccessTokenOnly: &OpenIdConnectAccessTokenConfigurationProperty{
-//   				Audiences: &[]*string{
-//   					jsii.String("audiences"),
-//   				},
-//   				PrincipalIdClaim: jsii.String("principalIdClaim"),
-//   			},
-//   			IdentityTokenOnly: &OpenIdConnectIdentityTokenConfigurationProperty{
-//   				ClientIds: &[]*string{
-//   					jsii.String("clientIds"),
-//   				},
-//   				PrincipalIdClaim: jsii.String("principalIdClaim"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   const identitySourceConfigurationProperty: verifiedpermissions.CfnIdentitySourcePropsMixin.IdentitySourceConfigurationProperty = {
+//     cognitoUserPoolConfiguration: {
+//       clientIds: ['clientIds'],
+//       groupConfiguration: {
+//         groupEntityType: 'groupEntityType',
+//       },
+//       userPoolArn: 'userPoolArn',
+//     },
+//     openIdConnectConfiguration: {
+//       entityIdPrefix: 'entityIdPrefix',
+//       groupConfiguration: {
+//         groupClaim: 'groupClaim',
+//         groupEntityType: 'groupEntityType',
+//       },
+//       issuer: 'issuer',
+//       tokenSelection: {
+//         accessTokenOnly: {
+//           audiences: ['audiences'],
+//           principalIdClaim: 'principalIdClaim',
+//         },
+//         identityTokenOnly: {
+//           clientIds: ['clientIds'],
+//           principalIdClaim: 'principalIdClaim',
+//         },
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-identitysource-identitysourceconfiguration.html
 //

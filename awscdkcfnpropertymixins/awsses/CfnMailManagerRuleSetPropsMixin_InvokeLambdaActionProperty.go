@@ -4,15 +4,14 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   invokeLambdaActionProperty := &InvokeLambdaActionProperty{
-//   	ActionFailurePolicy: jsii.String("actionFailurePolicy"),
-//   	FunctionArn: jsii.String("functionArn"),
-//   	InvocationType: jsii.String("invocationType"),
-//   	RetryTimeMinutes: jsii.Number(123),
-//   	RoleArn: jsii.String("roleArn"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const invokeLambdaActionProperty: ses.CfnMailManagerRuleSetPropsMixin.InvokeLambdaActionProperty = {
+//     actionFailurePolicy: 'actionFailurePolicy',
+//     functionArn: 'functionArn',
+//     invocationType: 'invocationType',
+//     retryTimeMinutes: 123,
+//     roleArn: 'roleArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagerruleset-invokelambdaaction.html
 //

@@ -6,55 +6,28 @@ package previewawsglueevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   userIdentity := &UserIdentity{
-//   	AccessKeyId: &[]*string{
-//   		jsii.String("accessKeyId"),
-//   	},
-//   	AccountId: &[]*string{
-//   		jsii.String("accountId"),
-//   	},
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	InvokedBy: &[]*string{
-//   		jsii.String("invokedBy"),
-//   	},
-//   	PrincipalId: &[]*string{
-//   		jsii.String("principalId"),
-//   	},
-//   	SessionContext: &SessionContext{
-//   		Attributes: &Attributes{
-//   			CreationDate: &[]*string{
-//   				jsii.String("creationDate"),
-//   			},
-//   			MfaAuthenticated: &[]*string{
-//   				jsii.String("mfaAuthenticated"),
-//   			},
-//   		},
-//   		SessionIssuer: &SessionIssuer{
-//   			AccountId: &[]*string{
-//   				jsii.String("accountId"),
-//   			},
-//   			Arn: &[]*string{
-//   				jsii.String("arn"),
-//   			},
-//   			PrincipalId: &[]*string{
-//   				jsii.String("principalId"),
-//   			},
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   			UserName: &[]*string{
-//   				jsii.String("userName"),
-//   			},
-//   		},
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
+//   const userIdentity: glue_events.AWSAPICallViaCloudTrail.UserIdentity = {
+//     accessKeyId: ['accessKeyId'],
+//     accountId: ['accountId'],
+//     arn: ['arn'],
+//     invokedBy: ['invokedBy'],
+//     principalId: ['principalId'],
+//     sessionContext: {
+//       attributes: {
+//         creationDate: ['creationDate'],
+//         mfaAuthenticated: ['mfaAuthenticated'],
+//       },
+//       sessionIssuer: {
+//         accountId: ['accountId'],
+//         arn: ['arn'],
+//         principalId: ['principalId'],
+//         type: ['type'],
+//         userName: ['userName'],
+//       },
+//     },
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_UserIdentity struct {

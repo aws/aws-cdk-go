@@ -6,79 +6,62 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   topicColumnProperty := &TopicColumnProperty{
-//   	Aggregation: jsii.String("aggregation"),
-//   	AllowedAggregations: &[]*string{
-//   		jsii.String("allowedAggregations"),
-//   	},
-//   	CellValueSynonyms: &[]interface{}{
-//   		&CellValueSynonymProperty{
-//   			CellValue: jsii.String("cellValue"),
-//   			Synonyms: &[]*string{
-//   				jsii.String("synonyms"),
-//   			},
-//   		},
-//   	},
-//   	ColumnDataRole: jsii.String("columnDataRole"),
-//   	ColumnDescription: jsii.String("columnDescription"),
-//   	ColumnFriendlyName: jsii.String("columnFriendlyName"),
-//   	ColumnName: jsii.String("columnName"),
-//   	ColumnSynonyms: &[]*string{
-//   		jsii.String("columnSynonyms"),
-//   	},
-//   	ComparativeOrder: &ComparativeOrderProperty{
-//   		SpecifedOrder: &[]*string{
-//   			jsii.String("specifedOrder"),
-//   		},
-//   		TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),
-//   		UseOrdering: jsii.String("useOrdering"),
-//   	},
-//   	DefaultFormatting: &DefaultFormattingProperty{
-//   		DisplayFormat: jsii.String("displayFormat"),
-//   		DisplayFormatOptions: &DisplayFormatOptionsProperty{
-//   			BlankCellFormat: jsii.String("blankCellFormat"),
-//   			CurrencySymbol: jsii.String("currencySymbol"),
-//   			DateFormat: jsii.String("dateFormat"),
-//   			DecimalSeparator: jsii.String("decimalSeparator"),
-//   			FractionDigits: jsii.Number(123),
-//   			GroupingSeparator: jsii.String("groupingSeparator"),
-//   			NegativeFormat: &NegativeFormatProperty{
-//   				Prefix: jsii.String("prefix"),
-//   				Suffix: jsii.String("suffix"),
-//   			},
-//   			Prefix: jsii.String("prefix"),
-//   			Suffix: jsii.String("suffix"),
-//   			UnitScaler: jsii.String("unitScaler"),
-//   			UseBlankCellFormat: jsii.Boolean(false),
-//   			UseGrouping: jsii.Boolean(false),
-//   		},
-//   	},
-//   	DisableIndexing: jsii.Boolean(false),
-//   	IsIncludedInTopic: jsii.Boolean(false),
-//   	NeverAggregateInFilter: jsii.Boolean(false),
-//   	NonAdditive: jsii.Boolean(false),
-//   	NotAllowedAggregations: &[]*string{
-//   		jsii.String("notAllowedAggregations"),
-//   	},
-//   	SemanticType: &SemanticTypeProperty{
-//   		FalseyCellValue: jsii.String("falseyCellValue"),
-//   		FalseyCellValueSynonyms: &[]*string{
-//   			jsii.String("falseyCellValueSynonyms"),
-//   		},
-//   		SubTypeName: jsii.String("subTypeName"),
-//   		TruthyCellValue: jsii.String("truthyCellValue"),
-//   		TruthyCellValueSynonyms: &[]*string{
-//   			jsii.String("truthyCellValueSynonyms"),
-//   		},
-//   		TypeName: jsii.String("typeName"),
-//   		TypeParameters: map[string]*string{
-//   			"typeParametersKey": jsii.String("typeParameters"),
-//   		},
-//   	},
-//   	TimeGranularity: jsii.String("timeGranularity"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const topicColumnProperty: quicksight.CfnTopicPropsMixin.TopicColumnProperty = {
+//     aggregation: 'aggregation',
+//     allowedAggregations: ['allowedAggregations'],
+//     cellValueSynonyms: [{
+//       cellValue: 'cellValue',
+//       synonyms: ['synonyms'],
+//     }],
+//     columnDataRole: 'columnDataRole',
+//     columnDescription: 'columnDescription',
+//     columnFriendlyName: 'columnFriendlyName',
+//     columnName: 'columnName',
+//     columnSynonyms: ['columnSynonyms'],
+//     comparativeOrder: {
+//       specifedOrder: ['specifedOrder'],
+//       treatUndefinedSpecifiedValues: 'treatUndefinedSpecifiedValues',
+//       useOrdering: 'useOrdering',
+//     },
+//     defaultFormatting: {
+//       displayFormat: 'displayFormat',
+//       displayFormatOptions: {
+//         blankCellFormat: 'blankCellFormat',
+//         currencySymbol: 'currencySymbol',
+//         dateFormat: 'dateFormat',
+//         decimalSeparator: 'decimalSeparator',
+//         fractionDigits: 123,
+//         groupingSeparator: 'groupingSeparator',
+//         negativeFormat: {
+//           prefix: 'prefix',
+//           suffix: 'suffix',
+//         },
+//         prefix: 'prefix',
+//         suffix: 'suffix',
+//         unitScaler: 'unitScaler',
+//         useBlankCellFormat: false,
+//         useGrouping: false,
+//       },
+//     },
+//     disableIndexing: false,
+//     isIncludedInTopic: false,
+//     neverAggregateInFilter: false,
+//     nonAdditive: false,
+//     notAllowedAggregations: ['notAllowedAggregations'],
+//     semanticType: {
+//       falseyCellValue: 'falseyCellValue',
+//       falseyCellValueSynonyms: ['falseyCellValueSynonyms'],
+//       subTypeName: 'subTypeName',
+//       truthyCellValue: 'truthyCellValue',
+//       truthyCellValueSynonyms: ['truthyCellValueSynonyms'],
+//       typeName: 'typeName',
+//       typeParameters: {
+//         typeParametersKey: 'typeParameters',
+//       },
+//     },
+//     timeGranularity: 'timeGranularity',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-topiccolumn.html
 //

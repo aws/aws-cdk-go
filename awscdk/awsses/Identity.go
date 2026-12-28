@@ -90,7 +90,7 @@ func Identity_Domain(domain *string) Identity {
 // Verify an email address.
 //
 // To complete the verification process look for an email from
-// no-reply-aws@amazon.com, open it and click the link.
+// `no-reply-aws@amazon.com`, open it and click the link.
 func Identity_Email(email *string) Identity {
 	_init_.Initialize()
 

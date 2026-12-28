@@ -22,6 +22,9 @@ import (
 //   	MembershipIdentifier: jsii.String("membershipIdentifier"),
 //   	Name: jsii.String("name"),
 //   	PopulationAnalysisConfiguration: &PopulationAnalysisConfigurationProperty{
+//   		JobParameters: &PopulationAnalysisJobParametersProperty{
+//   			AnalysisTemplateArn: jsii.String("analysisTemplateArn"),
+//   		},
 //   		SqlParameters: &PopulationAnalysisSqlParametersProperty{
 //   			AnalysisTemplateArn: jsii.String("analysisTemplateArn"),
 //   			QueryString: jsii.String("queryString"),

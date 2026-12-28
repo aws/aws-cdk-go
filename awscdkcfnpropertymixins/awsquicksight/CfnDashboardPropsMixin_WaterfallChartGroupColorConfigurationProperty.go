@@ -6,13 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   waterfallChartGroupColorConfigurationProperty := &WaterfallChartGroupColorConfigurationProperty{
-//   	NegativeBarColor: jsii.String("negativeBarColor"),
-//   	PositiveBarColor: jsii.String("positiveBarColor"),
-//   	TotalBarColor: jsii.String("totalBarColor"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const waterfallChartGroupColorConfigurationProperty: quicksight.CfnDashboardPropsMixin.WaterfallChartGroupColorConfigurationProperty = {
+//     negativeBarColor: 'negativeBarColor',
+//     positiveBarColor: 'positiveBarColor',
+//     totalBarColor: 'totalBarColor',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-waterfallchartgroupcolorconfiguration.html
 //

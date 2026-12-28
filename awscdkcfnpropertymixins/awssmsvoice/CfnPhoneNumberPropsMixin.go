@@ -19,49 +19,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnPhoneNumberPropsMixin := awscdkcfnpropertymixins.Aws_smsvoice.NewCfnPhoneNumberPropsMixin(&CfnPhoneNumberMixinProps{
-//   	DeletionProtectionEnabled: jsii.Boolean(false),
-//   	IsoCountryCode: jsii.String("isoCountryCode"),
-//   	MandatoryKeywords: &MandatoryKeywordsProperty{
-//   		Help: &MandatoryKeywordProperty{
-//   			Message: jsii.String("message"),
-//   		},
-//   		Stop: &MandatoryKeywordProperty{
-//   			Message: jsii.String("message"),
-//   		},
-//   	},
-//   	NumberCapabilities: &[]*string{
-//   		jsii.String("numberCapabilities"),
-//   	},
-//   	NumberType: jsii.String("numberType"),
-//   	OptionalKeywords: &[]interface{}{
-//   		&OptionalKeywordProperty{
-//   			Action: jsii.String("action"),
-//   			Keyword: jsii.String("keyword"),
-//   			Message: jsii.String("message"),
-//   		},
-//   	},
-//   	OptOutListName: jsii.String("optOutListName"),
-//   	SelfManagedOptOutsEnabled: jsii.Boolean(false),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TwoWay: &TwoWayProperty{
-//   		ChannelArn: jsii.String("channelArn"),
-//   		ChannelRole: jsii.String("channelRole"),
-//   		Enabled: jsii.Boolean(false),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnPhoneNumberPropsMixin = new smsvoice.CfnPhoneNumberPropsMixin({
+//     deletionProtectionEnabled: false,
+//     isoCountryCode: 'isoCountryCode',
+//     mandatoryKeywords: {
+//       help: {
+//         message: 'message',
+//       },
+//       stop: {
+//         message: 'message',
+//       },
+//     },
+//     numberCapabilities: ['numberCapabilities'],
+//     numberType: 'numberType',
+//     optionalKeywords: [{
+//       action: 'action',
+//       keyword: 'keyword',
+//       message: 'message',
+//     }],
+//     optOutListName: 'optOutListName',
+//     selfManagedOptOutsEnabled: false,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     twoWay: {
+//       channelArn: 'channelArn',
+//       channelRole: 'channelRole',
+//       enabled: false,
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-smsvoice-phonenumber.html
 //

@@ -6,18 +6,13 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   networkConfiguration := &NetworkConfiguration{
-//   	AwsvpcConfiguration: &AwsvpcConfiguration{
-//   		AssignPublicIp: &[]*string{
-//   			jsii.String("assignPublicIp"),
-//   		},
-//   		Subnets: &[]*string{
-//   			jsii.String("subnets"),
-//   		},
-//   	},
-//   }
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
+//   const networkConfiguration: ecs_events.AWSAPICallViaCloudTrail.NetworkConfiguration = {
+//     awsvpcConfiguration: {
+//       assignPublicIp: ['assignPublicIp'],
+//       subnets: ['subnets'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_NetworkConfiguration struct {

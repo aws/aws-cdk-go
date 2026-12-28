@@ -15,22 +15,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnEndpointAccessPropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnEndpointAccessPropsMixin(&CfnEndpointAccessMixinProps{
-//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   	EndpointName: jsii.String("endpointName"),
-//   	ResourceOwner: jsii.String("resourceOwner"),
-//   	SubnetGroupName: jsii.String("subnetGroupName"),
-//   	VpcSecurityGroupIds: &[]interface{}{
-//   		jsii.String("vpcSecurityGroupIds"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnEndpointAccessPropsMixin = new redshift.CfnEndpointAccessPropsMixin({
+//     clusterIdentifier: 'clusterIdentifier',
+//     endpointName: 'endpointName',
+//     resourceOwner: 'resourceOwner',
+//     subnetGroupName: 'subnetGroupName',
+//     vpcSecurityGroupIds: ['vpcSecurityGroupIds'],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-endpointaccess.html
 //

@@ -47,6 +47,8 @@ type OnlineEvaluationBaseProps struct {
 	// Must start with a letter and can be up to 48 characters long.
 	OnlineEvaluationConfigName *string `field:"required" json:"onlineEvaluationConfigName" yaml:"onlineEvaluationConfigName"`
 	// The description of the online evaluation configuration.
+	//
+	// Can be up to 200 characters long.
 	// Default: - No description.
 	//
 	Description *string `field:"optional" json:"description" yaml:"description"`
@@ -66,10 +68,14 @@ type OnlineEvaluationBaseProps struct {
 	//
 	ExecutionStatus ExecutionStatus `field:"optional" json:"executionStatus" yaml:"executionStatus"`
 	// The list of filters that determine which agent traces should be evaluated.
+	//
+	// Can contain up to 5 items.
 	// Default: - No filters (evaluate all sampled traces).
 	//
 	Filters *[]*FilterConfig `field:"optional" json:"filters" yaml:"filters"`
 	// The percentage of agent traces to sample for evaluation.
+	//
+	// Must be between 0.01 and 100.
 	// Default: 10.
 	//
 	SamplingPercentage *float64 `field:"optional" json:"samplingPercentage" yaml:"samplingPercentage"`

@@ -130,7 +130,6 @@ type CfnDomain interface {
 	AttrArn() *string
 	// The domain-specific endpoint that's used for requests to the OpenSearch APIs, such as `search-mystack-elasti-1ab2cdefghij-ab1c2deckoyb3hofw7wpqa3cm.us-west-1.es.amazonaws.com` .
 	AttrDomainEndpoint() *string
-	AttrId() *string
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -434,16 +433,6 @@ func (j *jsiiProxy_CfnDomain) AttrDomainEndpoint() *string {
 	_jsii_.Get(
 		j,
 		"attrDomainEndpoint",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_CfnDomain) AttrId() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"attrId",
 		&returns,
 	)
 	return returns

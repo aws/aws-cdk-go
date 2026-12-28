@@ -9,118 +9,53 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	ApiVersion: &[]*string{
-//   		jsii.String("apiVersion"),
-//   	},
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	ErrorCode: &[]*string{
-//   		jsii.String("errorCode"),
-//   	},
-//   	ErrorMessage: &[]*string{
-//   		jsii.String("errorMessage"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RequestParameters: &RequestParameters{
-//   		LogGroupName: &[]*string{
-//   			jsii.String("logGroupName"),
-//   		},
-//   		LogStreamName: &[]*string{
-//   			jsii.String("logStreamName"),
-//   		},
-//   	},
-//   	ResponseElements: &[]*string{
-//   		jsii.String("responseElements"),
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: &[]*string{
-//   			jsii.String("accessKeyId"),
-//   		},
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Arn: &[]*string{
-//   			jsii.String("arn"),
-//   		},
-//   		InvokedBy: &[]*string{
-//   			jsii.String("invokedBy"),
-//   		},
-//   		PrincipalId: &[]*string{
-//   			jsii.String("principalId"),
-//   		},
-//   		SessionContext: &SessionContext{
-//   			Attributes: &Attributes{
-//   				CreationDate: &[]*string{
-//   					jsii.String("creationDate"),
-//   				},
-//   				MfaAuthenticated: &[]*string{
-//   					jsii.String("mfaAuthenticated"),
-//   				},
-//   			},
-//   			SessionIssuer: &SessionIssuer{
-//   				AccountId: &[]*string{
-//   					jsii.String("accountId"),
-//   				},
-//   				Arn: &[]*string{
-//   					jsii.String("arn"),
-//   				},
-//   				PrincipalId: &[]*string{
-//   					jsii.String("principalId"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				UserName: &[]*string{
-//   					jsii.String("userName"),
-//   				},
-//   			},
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   }
+//   import { events as logs_events } from '@aws-cdk/mixins-preview/aws-logs';
+//   const aWSAPICallViaCloudTrailProps: logs_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
+//     apiVersion: ['apiVersion'],
+//     awsRegion: ['awsRegion'],
+//     errorCode: ['errorCode'],
+//     errorMessage: ['errorMessage'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     requestId: ['requestId'],
+//     requestParameters: {
+//       logGroupName: ['logGroupName'],
+//       logStreamName: ['logStreamName'],
+//     },
+//     responseElements: ['responseElements'],
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accessKeyId: ['accessKeyId'],
+//       accountId: ['accountId'],
+//       arn: ['arn'],
+//       invokedBy: ['invokedBy'],
+//       principalId: ['principalId'],
+//       sessionContext: {
+//         attributes: {
+//           creationDate: ['creationDate'],
+//           mfaAuthenticated: ['mfaAuthenticated'],
+//         },
+//         sessionIssuer: {
+//           accountId: ['accountId'],
+//           arn: ['arn'],
+//           principalId: ['principalId'],
+//           type: ['type'],
+//           userName: ['userName'],
+//         },
+//       },
+//       type: ['type'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

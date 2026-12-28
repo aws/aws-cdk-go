@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnVolume) validateSetMultiAttachEnabledParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_CfnVolume) validateSetMultiAvailabilityZoneConfigurationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnVolume) validateSetTagsRawParameters(val *[]*awscdk.CfnTag) error {
 	return nil
 }

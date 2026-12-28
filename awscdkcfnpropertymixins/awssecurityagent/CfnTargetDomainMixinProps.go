@@ -9,18 +9,15 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTargetDomainMixinProps := &CfnTargetDomainMixinProps{
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TargetDomainName: jsii.String("targetDomainName"),
-//   	VerificationMethod: jsii.String("verificationMethod"),
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTargetDomainMixinProps: securityagent.CfnTargetDomainMixinProps = {
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targetDomainName: 'targetDomainName',
+//     verificationMethod: 'verificationMethod',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-targetdomain.html
 //

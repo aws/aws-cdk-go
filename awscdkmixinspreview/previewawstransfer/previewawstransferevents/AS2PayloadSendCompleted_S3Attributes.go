@@ -6,28 +6,15 @@ package previewawstransferevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   s3Attributes := &S3Attributes{
-//   	FileBucket: &[]*string{
-//   		jsii.String("fileBucket"),
-//   	},
-//   	FileKey: &[]*string{
-//   		jsii.String("fileKey"),
-//   	},
-//   	JsonBucket: &[]*string{
-//   		jsii.String("jsonBucket"),
-//   	},
-//   	JsonKey: &[]*string{
-//   		jsii.String("jsonKey"),
-//   	},
-//   	MdnBucket: &[]*string{
-//   		jsii.String("mdnBucket"),
-//   	},
-//   	MdnKey: &[]*string{
-//   		jsii.String("mdnKey"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const s3Attributes: transfer_events.AS2PayloadSendCompleted.S3Attributes = {
+//     fileBucket: ['fileBucket'],
+//     fileKey: ['fileKey'],
+//     jsonBucket: ['jsonBucket'],
+//     jsonKey: ['jsonKey'],
+//     mdnBucket: ['mdnBucket'],
+//     mdnKey: ['mdnKey'],
+//   };
 //
 // Experimental.
 type AS2PayloadSendCompleted_S3Attributes struct {

@@ -12,21 +12,22 @@ package awssecretsmanager
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   hostedRotationLambdaProperty := &HostedRotationLambdaProperty{
-//   	ExcludeCharacters: jsii.String("excludeCharacters"),
-//   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	MasterSecretArn: jsii.String("masterSecretArn"),
-//   	MasterSecretKmsKeyArn: jsii.String("masterSecretKmsKeyArn"),
-//   	RotationLambdaName: jsii.String("rotationLambdaName"),
-//   	RotationType: jsii.String("rotationType"),
-//   	Runtime: jsii.String("runtime"),
-//   	SuperuserSecretArn: jsii.String("superuserSecretArn"),
-//   	SuperuserSecretKmsKeyArn: jsii.String("superuserSecretKmsKeyArn"),
-//   	VpcSecurityGroupIds: jsii.String("vpcSecurityGroupIds"),
-//   	VpcSubnetIds: jsii.String("vpcSubnetIds"),
-//   }
+//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
+//   const hostedRotationLambdaProperty: secretsmanager.CfnRotationSchedulePropsMixin.HostedRotationLambdaProperty = {
+//     excludeCharacters: 'excludeCharacters',
+//     kmsKeyArn: 'kmsKeyArn',
+//     masterSecretArn: 'masterSecretArn',
+//     masterSecretKmsKeyArn: 'masterSecretKmsKeyArn',
+//     permissionsBoundaryArn: 'permissionsBoundaryArn',
+//     roleArn: 'roleArn',
+//     rotationLambdaName: 'rotationLambdaName',
+//     rotationType: 'rotationType',
+//     runtime: 'runtime',
+//     superuserSecretArn: 'superuserSecretArn',
+//     superuserSecretKmsKeyArn: 'superuserSecretKmsKeyArn',
+//     vpcSecurityGroupIds: 'vpcSecurityGroupIds',
+//     vpcSubnetIds: 'vpcSubnetIds',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html
 //
@@ -57,6 +58,16 @@ type CfnRotationSchedulePropsMixin_HostedRotationLambdaProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-mastersecretkmskeyarn
 	//
 	MasterSecretKmsKeyArn *string `field:"optional" json:"masterSecretKmsKeyArn" yaml:"masterSecretKmsKeyArn"`
+	// The ARN of an IAM managed policy to use as the permissions boundary for the execution role that CloudFormation creates for the Lambda rotation function.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-permissionsboundaryarn
+	//
+	PermissionsBoundaryArn *string `field:"optional" json:"permissionsBoundaryArn" yaml:"permissionsBoundaryArn"`
+	// The ARN of an IAM role to use as this function's execution role.
+	//
+	// If a role isn't specified, one is created for you automatically. This parameter cannot be used together with PermissionsBoundaryArn.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-rolearn
+	//
+	RoleArn *string `field:"optional" json:"roleArn" yaml:"roleArn"`
 	// The name of the Lambda rotation function.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-rotationlambdaname
 	//

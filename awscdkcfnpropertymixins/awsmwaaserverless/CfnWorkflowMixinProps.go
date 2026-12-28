@@ -6,49 +6,44 @@ package awsmwaaserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnWorkflowMixinProps := &CfnWorkflowMixinProps{
-//   	Code: &CodeProperty{
-//   		S3Location: &CodeS3LocationProperty{
-//   			Bucket: jsii.String("bucket"),
-//   			ObjectKey: jsii.String("objectKey"),
-//   			VersionId: jsii.String("versionId"),
-//   		},
-//   	},
-//   	DefinitionS3Location: &S3LocationProperty{
-//   		Bucket: jsii.String("bucket"),
-//   		ObjectKey: jsii.String("objectKey"),
-//   		VersionId: jsii.String("versionId"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	Environment: &EnvironmentProperty{
-//   		Variables: map[string]*string{
-//   			"variablesKey": jsii.String("variables"),
-//   		},
-//   	},
-//   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		LogGroupName: jsii.String("logGroupName"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		SubnetIds: &[]*string{
-//   			jsii.String("subnetIds"),
-//   		},
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	TriggerMode: jsii.String("triggerMode"),
-//   }
+//   import { aws_mwaaserverless as mwaaserverless } from '@aws-cdk/cfn-property-mixins';
+//   const cfnWorkflowMixinProps: mwaaserverless.CfnWorkflowMixinProps = {
+//     code: {
+//       s3Location: {
+//         bucket: 'bucket',
+//         objectKey: 'objectKey',
+//         versionId: 'versionId',
+//       },
+//     },
+//     definitionS3Location: {
+//       bucket: 'bucket',
+//       objectKey: 'objectKey',
+//       versionId: 'versionId',
+//     },
+//     description: 'description',
+//     encryptionConfiguration: {
+//       kmsKeyId: 'kmsKeyId',
+//       type: 'type',
+//     },
+//     environment: {
+//       variables: {
+//         variablesKey: 'variables',
+//       },
+//     },
+//     loggingConfiguration: {
+//       logGroupName: 'logGroupName',
+//     },
+//     name: 'name',
+//     networkConfiguration: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnetIds: ['subnetIds'],
+//     },
+//     roleArn: 'roleArn',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     triggerMode: 'triggerMode',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaaserverless-workflow.html
 //

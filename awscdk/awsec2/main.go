@@ -2804,6 +2804,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "attrState", GoGetter: "AttrState"},
 			_jsii_.MemberProperty{JsiiProperty: "attrVpcId", GoGetter: "AttrVpcId"},
 			_jsii_.MemberProperty{JsiiProperty: "availabilityZone", GoGetter: "AvailabilityZone"},
+			_jsii_.MemberProperty{JsiiProperty: "availabilityZoneId", GoGetter: "AvailabilityZoneId"},
 			_jsii_.MemberProperty{JsiiProperty: "blockDeviceMappings", GoGetter: "BlockDeviceMappings"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnOptions", GoGetter: "CfnOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnProperties", GoGetter: "CfnProperties"},
@@ -8491,15 +8492,22 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "addPropertyDeletionOverride", GoMethod: "AddPropertyDeletionOverride"},
 			_jsii_.MemberMethod{JsiiMethod: "addPropertyOverride", GoMethod: "AddPropertyOverride"},
 			_jsii_.MemberMethod{JsiiMethod: "addResourceDependency", GoMethod: "AddResourceDependency"},
+			_jsii_.MemberProperty{JsiiProperty: "apiGatewayV2ExclusionInput", GoGetter: "ApiGatewayV2ExclusionInput"},
 			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusions", GoGetter: "AttrResourceExclusions"},
+			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsApiGatewayV2", GoGetter: "AttrResourceExclusionsApiGatewayV2"},
+			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsApiGatewayV2State", GoGetter: "AttrResourceExclusionsApiGatewayV2State"},
+			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsApiGatewayV2StateMessage", GoGetter: "AttrResourceExclusionsApiGatewayV2StateMessage"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsEgressOnlyInternetGateway", GoGetter: "AttrResourceExclusionsEgressOnlyInternetGateway"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsEgressOnlyInternetGatewayState", GoGetter: "AttrResourceExclusionsEgressOnlyInternetGatewayState"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsEgressOnlyInternetGatewayStateMessage", GoGetter: "AttrResourceExclusionsEgressOnlyInternetGatewayStateMessage"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsElasticFileSystem", GoGetter: "AttrResourceExclusionsElasticFileSystem"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsElasticFileSystemState", GoGetter: "AttrResourceExclusionsElasticFileSystemState"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsElasticFileSystemStateMessage", GoGetter: "AttrResourceExclusionsElasticFileSystemStateMessage"},
+			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsGlobalAccelerator", GoGetter: "AttrResourceExclusionsGlobalAccelerator"},
+			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsGlobalAcceleratorState", GoGetter: "AttrResourceExclusionsGlobalAcceleratorState"},
+			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsGlobalAcceleratorStateMessage", GoGetter: "AttrResourceExclusionsGlobalAcceleratorStateMessage"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsInternetGateway", GoGetter: "AttrResourceExclusionsInternetGateway"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsInternetGatewayState", GoGetter: "AttrResourceExclusionsInternetGatewayState"},
 			_jsii_.MemberProperty{JsiiProperty: "attrResourceExclusionsInternetGatewayStateMessage", GoGetter: "AttrResourceExclusionsInternetGatewayStateMessage"},
@@ -8533,6 +8541,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
 			_jsii_.MemberMethod{JsiiMethod: "getAtt", GoMethod: "GetAtt"},
 			_jsii_.MemberMethod{JsiiMethod: "getMetadata", GoMethod: "GetMetadata"},
+			_jsii_.MemberProperty{JsiiProperty: "globalAcceleratorExclusionInput", GoGetter: "GlobalAcceleratorExclusionInput"},
 			_jsii_.MemberMethod{JsiiMethod: "inspect", GoMethod: "Inspect"},
 			_jsii_.MemberProperty{JsiiProperty: "internetGatewayExclusionInput", GoGetter: "InternetGatewayExclusionInput"},
 			_jsii_.MemberProperty{JsiiProperty: "lambdaExclusionInput", GoGetter: "LambdaExclusionInput"},
@@ -9712,6 +9721,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "kmsKeyId", GoGetter: "KmsKeyId"},
 			_jsii_.MemberProperty{JsiiProperty: "logicalId", GoGetter: "LogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "multiAttachEnabled", GoGetter: "MultiAttachEnabled"},
+			_jsii_.MemberProperty{JsiiProperty: "multiAvailabilityZoneConfiguration", GoGetter: "MultiAvailabilityZoneConfiguration"},
 			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
 			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
 			_jsii_.MemberProperty{JsiiProperty: "outpostArn", GoGetter: "OutpostArn"},
@@ -9730,6 +9740,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "tagsRaw", GoGetter: "TagsRaw"},
 			_jsii_.MemberProperty{JsiiProperty: "throughput", GoGetter: "Throughput"},
 			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberProperty{JsiiProperty: "trimOnAttach", GoGetter: "TrimOnAttach"},
 			_jsii_.MemberProperty{JsiiProperty: "updatedProperites", GoGetter: "UpdatedProperites"},
 			_jsii_.MemberProperty{JsiiProperty: "updatedProperties", GoGetter: "UpdatedProperties"},
 			_jsii_.MemberMethod{JsiiMethod: "validateProperties", GoMethod: "ValidateProperties"},
@@ -9746,6 +9757,14 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__awscdkITaggable)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ec2.CfnVolume.MultiAvailabilityZoneConfigurationProperty",
+		reflect.TypeOf((*CfnVolume_MultiAvailabilityZoneConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ec2.CfnVolume.StandbyAvailabilityZoneProperty",
+		reflect.TypeOf((*CfnVolume_StandbyAvailabilityZoneProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_ec2.CfnVolumeAttachment",

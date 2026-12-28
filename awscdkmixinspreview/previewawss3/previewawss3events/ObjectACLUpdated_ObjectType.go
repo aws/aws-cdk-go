@@ -6,19 +6,12 @@ package previewawss3events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   objectType := &ObjectType{
-//   	Etag: &[]*string{
-//   		jsii.String("etag"),
-//   	},
-//   	Key: &[]*string{
-//   		jsii.String("key"),
-//   	},
-//   	VersionId: &[]*string{
-//   		jsii.String("versionId"),
-//   	},
-//   }
+//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
+//   const objectType: s3_events.ObjectACLUpdated.ObjectType = {
+//     etag: ['etag'],
+//     key: ['key'],
+//     versionId: ['versionId'],
+//   };
 //
 // Experimental.
 type ObjectACLUpdated_ObjectType struct {

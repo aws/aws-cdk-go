@@ -29,6 +29,22 @@ import (
 //   cfnSAMLProvider := awscdk.Aws_iam.NewCfnSAMLProvider(this, jsii.String("MyCfnSAMLProvider"), &CfnSAMLProviderProps{
 //   	AddPrivateKey: jsii.String("addPrivateKey"),
 //   	AssertionEncryptionMode: jsii.String("assertionEncryptionMode"),
+//   	ContextProvider: &ContextProviderProperty{
+//   		SubjectSourceKey: jsii.String("subjectSourceKey"),
+//
+//   		// the properties below are optional
+//   		KeyDefinitionList: &[]interface{}{
+//   			&ContextProviderKeyDefinitionProperty{
+//   				SourceKey: jsii.String("sourceKey"),
+//
+//   				// the properties below are optional
+//   				TargetKey: jsii.String("targetKey"),
+//   			},
+//   		},
+//   		SubjectTypeSourceKey: jsii.String("subjectTypeSourceKey"),
+//   		SubjectTypeValue: jsii.String("subjectTypeValue"),
+//   	},
+//   	IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   	Name: jsii.String("name"),
 //   	PrivateKeyList: &[]interface{}{
 //   		&SAMLPrivateKeyProperty{
@@ -61,6 +77,10 @@ type CfnSAMLProvider interface {
 	SetAssertionEncryptionMode(val *string)
 	// Returns the Amazon Resource Name (ARN) for the specified `AWS::IAM::SAMLProvider` resource.
 	AttrArn() *string
+	// The Amazon Resource Name (ARN) of the identity store associated with the IAM Identity Center instance.
+	//
+	// This is derived and read-only.
+	AttrIdentityStoreArn() *string
 	// The unique identifier assigned to the SAML provider.
 	AttrSamlProviderUuid() *string
 	// Options for this resource, such as condition, update policy etc.
@@ -69,11 +89,17 @@ type CfnSAMLProvider interface {
 	CfnPropertyNames() *map[string]*string
 	// AWS resource type.
 	CfnResourceType() *string
+	// The context provider configuration for the SAML provider (Trusted Context Injection).
+	ContextProvider() interface{}
+	SetContextProvider(val interface{})
 	// Returns: the stack trace of the point where this Resource was created from, sourced
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
 	Env() *interfaces.ResourceEnvironment
+	// The Amazon Resource Name (ARN) of the IAM Identity Center instance to associate with the SAML provider.
+	IdentityCenterInstanceArn() *string
+	SetIdentityCenterInstanceArn(val *string)
 	// The logical ID for this CloudFormation stack element.
 	//
 	// The logical ID of the element
@@ -328,6 +354,16 @@ func (j *jsiiProxy_CfnSAMLProvider) AttrArn() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnSAMLProvider) AttrIdentityStoreArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrIdentityStoreArn",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnSAMLProvider) AttrSamlProviderUuid() *string {
 	var returns *string
 	_jsii_.Get(
@@ -378,6 +414,16 @@ func (j *jsiiProxy_CfnSAMLProvider) CfnResourceType() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnSAMLProvider) ContextProvider() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"contextProvider",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnSAMLProvider) CreationStack() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -393,6 +439,16 @@ func (j *jsiiProxy_CfnSAMLProvider) Env() *interfaces.ResourceEnvironment {
 	_jsii_.Get(
 		j,
 		"env",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnSAMLProvider) IdentityCenterInstanceArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"identityCenterInstanceArn",
 		&returns,
 	)
 	return returns
@@ -570,6 +626,25 @@ func (j *jsiiProxy_CfnSAMLProvider)SetAssertionEncryptionMode(val *string) {
 	_jsii_.Set(
 		j,
 		"assertionEncryptionMode",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnSAMLProvider)SetContextProvider(val interface{}) {
+	if err := j.validateSetContextProviderParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"contextProvider",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnSAMLProvider)SetIdentityCenterInstanceArn(val *string) {
+	_jsii_.Set(
+		j,
+		"identityCenterInstanceArn",
 		val,
 	)
 }

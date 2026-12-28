@@ -15,8 +15,8 @@ import (
 // L2 construct for `AWS::BedrockAgentCore::ApiKeyCredentialProvider`.
 //
 // Use this to register an API key identity in AgentCore Token Vault. To attach the identity to a
-// gateway target, use {@link GatewayCredentialProvider.fromApiKeyIdentity } with this construct, or
-// {@link ApiKeyCredentialProvider.bindForGatewayApiKeyTarget} with {@link GatewayCredentialProvider.fromApiKeyIdentityArn }.
+// gateway target, use {@link GatewayCredentialProvider.fromApiKeyIdentity} with this construct, or
+// {@link ApiKeyCredentialProvider.bindForGatewayApiKeyTarget} with {@link GatewayCredentialProvider.fromApiKeyIdentityArn}.
 //
 // Example:
 //   gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{
@@ -109,7 +109,7 @@ type ApiKeyCredentialProvider interface {
 	// The resource can be deleted (`RemovalPolicy.DESTROY`), or left in your AWS
 	// account for data recovery and cleanup later (`RemovalPolicy.RETAIN`).
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
-	// ARNs for {@link GatewayCredentialProvider.fromApiKeyIdentity } / {@link GatewayCredentialProvider.fromApiKeyIdentityArn }.
+	// ARNs for {@link GatewayCredentialProvider.fromApiKeyIdentity} / {@link GatewayCredentialProvider.fromApiKeyIdentityArn}.
 	BindForGatewayApiKeyTarget() *GatewayApiKeyIdentityBinding
 	GeneratePhysicalName() *string
 	// Returns an environment-sensitive token that should be used for the resource's "ARN" attribute (e.g. `bucket.bucketArn`).

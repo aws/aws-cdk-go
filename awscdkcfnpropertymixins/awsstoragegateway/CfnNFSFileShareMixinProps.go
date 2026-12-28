@@ -9,45 +9,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnNFSFileShareMixinProps := &CfnNFSFileShareMixinProps{
-//   	AuditDestinationArn: jsii.String("auditDestinationArn"),
-//   	BucketRegion: jsii.String("bucketRegion"),
-//   	CacheAttributes: &CacheAttributesProperty{
-//   		CacheStaleTimeoutInSeconds: jsii.Number(123),
-//   	},
-//   	ClientList: &[]*string{
-//   		jsii.String("clientList"),
-//   	},
-//   	DefaultStorageClass: jsii.String("defaultStorageClass"),
-//   	EncryptionType: jsii.String("encryptionType"),
-//   	FileShareName: jsii.String("fileShareName"),
-//   	GatewayArn: jsii.String("gatewayArn"),
-//   	GuessMimeTypeEnabled: jsii.Boolean(false),
-//   	KmsEncrypted: jsii.Boolean(false),
-//   	KmsKey: jsii.String("kmsKey"),
-//   	LocationArn: jsii.String("locationArn"),
-//   	NfsFileShareDefaults: &NFSFileShareDefaultsProperty{
-//   		DirectoryMode: jsii.String("directoryMode"),
-//   		FileMode: jsii.String("fileMode"),
-//   		GroupId: jsii.Number(123),
-//   		OwnerId: jsii.Number(123),
-//   	},
-//   	NotificationPolicy: jsii.String("notificationPolicy"),
-//   	ObjectAcl: jsii.String("objectAcl"),
-//   	ReadOnly: jsii.Boolean(false),
-//   	RequesterPays: jsii.Boolean(false),
-//   	Role: jsii.String("role"),
-//   	Squash: jsii.String("squash"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcEndpointDnsName: jsii.String("vpcEndpointDnsName"),
-//   }
+//   import { aws_storagegateway as storagegateway } from '@aws-cdk/cfn-property-mixins';
+//   const cfnNFSFileShareMixinProps: storagegateway.CfnNFSFileShareMixinProps = {
+//     auditDestinationArn: 'auditDestinationArn',
+//     bucketRegion: 'bucketRegion',
+//     cacheAttributes: {
+//       cacheStaleTimeoutInSeconds: 123,
+//     },
+//     clientList: ['clientList'],
+//     defaultStorageClass: 'defaultStorageClass',
+//     encryptionType: 'encryptionType',
+//     fileShareName: 'fileShareName',
+//     gatewayArn: 'gatewayArn',
+//     guessMimeTypeEnabled: false,
+//     kmsEncrypted: false,
+//     kmsKey: 'kmsKey',
+//     locationArn: 'locationArn',
+//     nfsFileShareDefaults: {
+//       directoryMode: 'directoryMode',
+//       fileMode: 'fileMode',
+//       groupId: 123,
+//       ownerId: 123,
+//     },
+//     notificationPolicy: 'notificationPolicy',
+//     objectAcl: 'objectAcl',
+//     readOnly: false,
+//     requesterPays: false,
+//     role: 'role',
+//     squash: 'squash',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcEndpointDnsName: 'vpcEndpointDnsName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-storagegateway-nfsfileshare.html
 //

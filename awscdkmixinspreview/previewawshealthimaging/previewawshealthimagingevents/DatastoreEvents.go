@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as healthimaging_events } from '@aws-cdk/mixins-preview/aws-healthimaging';
+//   import { aws_healthimaging as interfaces_healthimaging } from 'aws-cdk-lib/interfaces';
 //
-//   var datastoreRef IDatastoreRef
-//
-//   datastoreEvents := awscdkmixinspreview.Events.DatastoreEvents_FromDatastore(datastoreRef)
+//   declare const datastoreRef: interfaces_healthimaging.IDatastoreRef;
+//   const datastoreEvents = healthimaging_events.DatastoreEvents.fromDatastore(datastoreRef);
 //
 // Experimental.
 type DatastoreEvents interface {

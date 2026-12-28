@@ -5,7 +5,7 @@ import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
 )
 
-// ****************************************************************************                        DEF - Action Group Class ***************************************************************************.
+// **************************************************************************** DEF - Action Group Class ***************************************************************************.
 //
 // Example:
 //   bucket := s3.Bucket_FromBucketName(this, jsii.String("ExistingBucket"), jsii.String("my-schema-bucket"))

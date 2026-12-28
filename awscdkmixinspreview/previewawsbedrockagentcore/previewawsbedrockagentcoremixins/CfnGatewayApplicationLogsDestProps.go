@@ -4,13 +4,10 @@ package previewawsbedrockagentcoremixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnGatewayApplicationLogsDestProps := &CfnGatewayApplicationLogsDestProps{
-//   	RecordFields: &[]CfnGatewayApplicationLogsRecordFields{
-//   		awscdkmixinspreview.Mixins.CfnGatewayApplicationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
+//   const cfnGatewayApplicationLogsDestProps: bedrockagentcore_mixins.CfnGatewayApplicationLogsDestProps = {
+//     recordFields: [bedrockagentcore_mixins.CfnGatewayApplicationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnGatewayApplicationLogsDestProps struct {

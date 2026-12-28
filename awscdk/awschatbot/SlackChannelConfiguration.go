@@ -58,7 +58,7 @@ type SlackChannelConfiguration interface {
 	PhysicalName() *string
 	// The permission role of Slack channel configuration.
 	Role() awsiam.IRole
-	// The ARN of the Slack channel configuration In the form of arn:aws:chatbot:{region}:{account}:chat-configuration/slack-channel/{slackChannelName}.
+	// The ARN of the Slack channel configuration In the form of `arn:aws:chatbot:{region}:{account}:chat-configuration/slack-channel/{slackChannelName}`.
 	SlackChannelConfigurationArn() *string
 	// The name of Slack channel configuration.
 	SlackChannelConfigurationName() *string

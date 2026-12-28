@@ -6,55 +6,44 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   workgroupProperty := &WorkgroupProperty{
-//   	BaseCapacity: jsii.Number(123),
-//   	ConfigParameters: &[]interface{}{
-//   		&ConfigParameterProperty{
-//   			ParameterKey: jsii.String("parameterKey"),
-//   			ParameterValue: jsii.String("parameterValue"),
-//   		},
-//   	},
-//   	CreationDate: jsii.String("creationDate"),
-//   	Endpoint: &EndpointProperty{
-//   		Address: jsii.String("address"),
-//   		Port: jsii.Number(123),
-//   		VpcEndpoints: &[]interface{}{
-//   			&VpcEndpointProperty{
-//   				NetworkInterfaces: &[]interface{}{
-//   					&NetworkInterfaceProperty{
-//   						AvailabilityZone: jsii.String("availabilityZone"),
-//   						NetworkInterfaceId: jsii.String("networkInterfaceId"),
-//   						PrivateIpAddress: jsii.String("privateIpAddress"),
-//   						SubnetId: jsii.String("subnetId"),
-//   					},
-//   				},
-//   				VpcEndpointId: jsii.String("vpcEndpointId"),
-//   				VpcId: jsii.String("vpcId"),
-//   			},
-//   		},
-//   	},
-//   	EnhancedVpcRouting: jsii.Boolean(false),
-//   	MaxCapacity: jsii.Number(123),
-//   	NamespaceName: jsii.String("namespaceName"),
-//   	PricePerformanceTarget: &PerformanceTargetProperty{
-//   		Level: jsii.Number(123),
-//   		Status: jsii.String("status"),
-//   	},
-//   	PubliclyAccessible: jsii.Boolean(false),
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	Status: jsii.String("status"),
-//   	SubnetIds: &[]*string{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	TrackName: jsii.String("trackName"),
-//   	WorkgroupArn: jsii.String("workgroupArn"),
-//   	WorkgroupId: jsii.String("workgroupId"),
-//   	WorkgroupName: jsii.String("workgroupName"),
-//   }
+//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
+//   const workgroupProperty: redshiftserverless.CfnWorkgroupPropsMixin.WorkgroupProperty = {
+//     baseCapacity: 123,
+//     configParameters: [{
+//       parameterKey: 'parameterKey',
+//       parameterValue: 'parameterValue',
+//     }],
+//     creationDate: 'creationDate',
+//     endpoint: {
+//       address: 'address',
+//       port: 123,
+//       vpcEndpoints: [{
+//         networkInterfaces: [{
+//           availabilityZone: 'availabilityZone',
+//           networkInterfaceId: 'networkInterfaceId',
+//           privateIpAddress: 'privateIpAddress',
+//           subnetId: 'subnetId',
+//         }],
+//         vpcEndpointId: 'vpcEndpointId',
+//         vpcId: 'vpcId',
+//       }],
+//     },
+//     enhancedVpcRouting: false,
+//     maxCapacity: 123,
+//     namespaceName: 'namespaceName',
+//     pricePerformanceTarget: {
+//       level: 123,
+//       status: 'status',
+//     },
+//     publiclyAccessible: false,
+//     securityGroupIds: ['securityGroupIds'],
+//     status: 'status',
+//     subnetIds: ['subnetIds'],
+//     trackName: 'trackName',
+//     workgroupArn: 'workgroupArn',
+//     workgroupId: 'workgroupId',
+//     workgroupName: 'workgroupName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshiftserverless-workgroup-workgroup.html
 //

@@ -48,6 +48,14 @@ func init() {
 		reflect.TypeOf((*CfnClusterPropsMixin_ErrorInfoProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnClusterPropsMixin.JobSubmitPluginProperty",
+		reflect.TypeOf((*CfnClusterPropsMixin_JobSubmitPluginProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnClusterPropsMixin.JobSubmitScriptSourceProperty",
+		reflect.TypeOf((*CfnClusterPropsMixin_JobSubmitScriptSourceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnClusterPropsMixin.JwtAuthProperty",
 		reflect.TypeOf((*CfnClusterPropsMixin_JwtAuthProperty)(nil)).Elem(),
 	)
@@ -104,12 +112,28 @@ func init() {
 		reflect.TypeOf((*CfnComputeNodeGroupPropsMixin_CustomLaunchTemplateProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnComputeNodeGroupPropsMixin.DeepHealthCheckOnStartProperty",
+		reflect.TypeOf((*CfnComputeNodeGroupPropsMixin_DeepHealthCheckOnStartProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnComputeNodeGroupPropsMixin.DeepHealthChecksProperty",
+		reflect.TypeOf((*CfnComputeNodeGroupPropsMixin_DeepHealthChecksProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnComputeNodeGroupPropsMixin.ErrorInfoProperty",
 		reflect.TypeOf((*CfnComputeNodeGroupPropsMixin_ErrorInfoProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnComputeNodeGroupPropsMixin.HealthMonitoringProperty",
+		reflect.TypeOf((*CfnComputeNodeGroupPropsMixin_HealthMonitoringProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnComputeNodeGroupPropsMixin.InstanceConfigProperty",
 		reflect.TypeOf((*CfnComputeNodeGroupPropsMixin_InstanceConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnComputeNodeGroupPropsMixin.InstanceHealthChecksProperty",
+		reflect.TypeOf((*CfnComputeNodeGroupPropsMixin_InstanceHealthChecksProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_pcs.CfnComputeNodeGroupPropsMixin.NodeLifecycleActionsProperty",

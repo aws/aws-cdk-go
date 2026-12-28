@@ -41,10 +41,9 @@ package awsautoscaling
 //   })
 //
 type InstancesDistribution struct {
-	// Indicates how to allocate instance types to fulfill On-Demand capacity.
+	// The allocation strategy to apply to your On-Demand Instances when they are launched.
+	// See: https://docs.aws.amazon.com/autoscaling/ec2/APIReference/API_InstancesDistribution.html
 	//
-	// The only valid value is prioritized,
-	// which is also the default value.
 	// Default: OnDemandAllocationStrategy.PRIORITIZED
 	//
 	OnDemandAllocationStrategy OnDemandAllocationStrategy `field:"optional" json:"onDemandAllocationStrategy" yaml:"onDemandAllocationStrategy"`

@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnFirewallAlertLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnFirewallAlertLogsOutputFormat()
+//   import { mixins as networkfirewall_mixins } from '@aws-cdk/mixins-preview/aws-networkfirewall';
+//   const cfnFirewallAlertLogsOutputFormat = new networkfirewall_mixins.CfnFirewallAlertLogsOutputFormat();
 //
 // Experimental.
 type CfnFirewallAlertLogsOutputFormat interface {

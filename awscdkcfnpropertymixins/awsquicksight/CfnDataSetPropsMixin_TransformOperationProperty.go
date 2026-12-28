@@ -8,147 +8,124 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   transformOperationProperty := &TransformOperationProperty{
-//   	CastColumnTypeOperation: &CastColumnTypeOperationProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		Format: jsii.String("format"),
-//   		NewColumnType: jsii.String("newColumnType"),
-//   		SubType: jsii.String("subType"),
-//   	},
-//   	CreateColumnsOperation: &CreateColumnsOperationProperty{
-//   		Alias: jsii.String("alias"),
-//   		Columns: &[]interface{}{
-//   			&CalculatedColumnProperty{
-//   				ColumnId: jsii.String("columnId"),
-//   				ColumnName: jsii.String("columnName"),
-//   				Expression: jsii.String("expression"),
-//   			},
-//   		},
-//   		Source: &TransformOperationSourceProperty{
-//   			ColumnIdMappings: &[]interface{}{
-//   				&DataSetColumnIdMappingProperty{
-//   					SourceColumnId: jsii.String("sourceColumnId"),
-//   					TargetColumnId: jsii.String("targetColumnId"),
-//   				},
-//   			},
-//   			TransformOperationId: jsii.String("transformOperationId"),
-//   		},
-//   	},
-//   	FilterOperation: &FilterOperationProperty{
-//   		ConditionExpression: jsii.String("conditionExpression"),
-//   		DateFilterCondition: &DataSetDateFilterConditionProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			ComparisonFilterCondition: &DataSetDateComparisonFilterConditionProperty{
-//   				Operator: jsii.String("operator"),
-//   				Value: &DataSetDateFilterValueProperty{
-//   					StaticValue: jsii.String("staticValue"),
-//   				},
-//   			},
-//   			RangeFilterCondition: &DataSetDateRangeFilterConditionProperty{
-//   				IncludeMaximum: jsii.Boolean(false),
-//   				IncludeMinimum: jsii.Boolean(false),
-//   				RangeMaximum: &DataSetDateFilterValueProperty{
-//   					StaticValue: jsii.String("staticValue"),
-//   				},
-//   				RangeMinimum: &DataSetDateFilterValueProperty{
-//   					StaticValue: jsii.String("staticValue"),
-//   				},
-//   			},
-//   		},
-//   		NumericFilterCondition: &DataSetNumericFilterConditionProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			ComparisonFilterCondition: &DataSetNumericComparisonFilterConditionProperty{
-//   				Operator: jsii.String("operator"),
-//   				Value: &DataSetNumericFilterValueProperty{
-//   					StaticValue: jsii.Number(123),
-//   				},
-//   			},
-//   			RangeFilterCondition: &DataSetNumericRangeFilterConditionProperty{
-//   				IncludeMaximum: jsii.Boolean(false),
-//   				IncludeMinimum: jsii.Boolean(false),
-//   				RangeMaximum: &DataSetNumericFilterValueProperty{
-//   					StaticValue: jsii.Number(123),
-//   				},
-//   				RangeMinimum: &DataSetNumericFilterValueProperty{
-//   					StaticValue: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   		StringFilterCondition: &DataSetStringFilterConditionProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			ComparisonFilterCondition: &DataSetStringComparisonFilterConditionProperty{
-//   				Operator: jsii.String("operator"),
-//   				Value: &DataSetStringFilterValueProperty{
-//   					StaticValue: jsii.String("staticValue"),
-//   				},
-//   			},
-//   			ListFilterCondition: &DataSetStringListFilterConditionProperty{
-//   				Operator: jsii.String("operator"),
-//   				Values: &DataSetStringListFilterValueProperty{
-//   					StaticValues: &[]*string{
-//   						jsii.String("staticValues"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   	OverrideDatasetParameterOperation: &OverrideDatasetParameterOperationProperty{
-//   		NewDefaultValues: &NewDefaultValuesProperty{
-//   			DateTimeStaticValues: &[]*string{
-//   				jsii.String("dateTimeStaticValues"),
-//   			},
-//   			DecimalStaticValues: &[]interface{}{
-//   				jsii.Number(123),
-//   			},
-//   			IntegerStaticValues: &[]interface{}{
-//   				jsii.Number(123),
-//   			},
-//   			StringStaticValues: &[]*string{
-//   				jsii.String("stringStaticValues"),
-//   			},
-//   		},
-//   		NewParameterName: jsii.String("newParameterName"),
-//   		ParameterName: jsii.String("parameterName"),
-//   	},
-//   	ProjectOperation: &ProjectOperationProperty{
-//   		Alias: jsii.String("alias"),
-//   		ProjectedColumns: &[]*string{
-//   			jsii.String("projectedColumns"),
-//   		},
-//   		Source: &TransformOperationSourceProperty{
-//   			ColumnIdMappings: &[]interface{}{
-//   				&DataSetColumnIdMappingProperty{
-//   					SourceColumnId: jsii.String("sourceColumnId"),
-//   					TargetColumnId: jsii.String("targetColumnId"),
-//   				},
-//   			},
-//   			TransformOperationId: jsii.String("transformOperationId"),
-//   		},
-//   	},
-//   	RenameColumnOperation: &RenameColumnOperationProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		NewColumnName: jsii.String("newColumnName"),
-//   	},
-//   	TagColumnOperation: &TagColumnOperationProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		Tags: &[]ColumnTagProperty{
-//   			&ColumnTagProperty{
-//   				ColumnDescription: &ColumnDescriptionProperty{
-//   					Text: jsii.String("text"),
-//   				},
-//   				ColumnGeographicRole: jsii.String("columnGeographicRole"),
-//   			},
-//   		},
-//   	},
-//   	UntagColumnOperation: &UntagColumnOperationProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		TagNames: &[]*string{
-//   			jsii.String("tagNames"),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const transformOperationProperty: quicksight.CfnDataSetPropsMixin.TransformOperationProperty = {
+//     castColumnTypeOperation: {
+//       columnName: 'columnName',
+//       format: 'format',
+//       newColumnType: 'newColumnType',
+//       subType: 'subType',
+//     },
+//     createColumnsOperation: {
+//       alias: 'alias',
+//       columns: [{
+//         columnId: 'columnId',
+//         columnName: 'columnName',
+//         expression: 'expression',
+//       }],
+//       source: {
+//         columnIdMappings: [{
+//           sourceColumnId: 'sourceColumnId',
+//           targetColumnId: 'targetColumnId',
+//         }],
+//         transformOperationId: 'transformOperationId',
+//       },
+//     },
+//     filterOperation: {
+//       conditionExpression: 'conditionExpression',
+//       dateFilterCondition: {
+//         columnName: 'columnName',
+//         comparisonFilterCondition: {
+//           operator: 'operator',
+//           value: {
+//             staticValue: 'staticValue',
+//           },
+//         },
+//         rangeFilterCondition: {
+//           includeMaximum: false,
+//           includeMinimum: false,
+//           rangeMaximum: {
+//             staticValue: 'staticValue',
+//           },
+//           rangeMinimum: {
+//             staticValue: 'staticValue',
+//           },
+//         },
+//       },
+//       numericFilterCondition: {
+//         columnName: 'columnName',
+//         comparisonFilterCondition: {
+//           operator: 'operator',
+//           value: {
+//             staticValue: 123,
+//           },
+//         },
+//         rangeFilterCondition: {
+//           includeMaximum: false,
+//           includeMinimum: false,
+//           rangeMaximum: {
+//             staticValue: 123,
+//           },
+//           rangeMinimum: {
+//             staticValue: 123,
+//           },
+//         },
+//       },
+//       stringFilterCondition: {
+//         columnName: 'columnName',
+//         comparisonFilterCondition: {
+//           operator: 'operator',
+//           value: {
+//             staticValue: 'staticValue',
+//           },
+//         },
+//         listFilterCondition: {
+//           operator: 'operator',
+//           values: {
+//             staticValues: ['staticValues'],
+//           },
+//         },
+//       },
+//     },
+//     overrideDatasetParameterOperation: {
+//       newDefaultValues: {
+//         dateTimeStaticValues: ['dateTimeStaticValues'],
+//         decimalStaticValues: [123],
+//         integerStaticValues: [123],
+//         stringStaticValues: ['stringStaticValues'],
+//       },
+//       newParameterName: 'newParameterName',
+//       parameterName: 'parameterName',
+//     },
+//     projectOperation: {
+//       alias: 'alias',
+//       projectedColumns: ['projectedColumns'],
+//       source: {
+//         columnIdMappings: [{
+//           sourceColumnId: 'sourceColumnId',
+//           targetColumnId: 'targetColumnId',
+//         }],
+//         transformOperationId: 'transformOperationId',
+//       },
+//     },
+//     renameColumnOperation: {
+//       columnName: 'columnName',
+//       newColumnName: 'newColumnName',
+//     },
+//     tagColumnOperation: {
+//       columnName: 'columnName',
+//       tags: [{
+//         columnDescription: {
+//           text: 'text',
+//         },
+//         columnGeographicRole: 'columnGeographicRole',
+//       }],
+//     },
+//     untagColumnOperation: {
+//       columnName: 'columnName',
+//       tagNames: ['tagNames'],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-transformoperation.html
 //

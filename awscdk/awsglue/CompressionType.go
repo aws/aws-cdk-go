@@ -23,7 +23,7 @@ package awsglue
 //   	DataFormat: glue.DataFormat_JSON(),
 //   })
 //
-// See: https://docs.aws.amazon.com/redshift/latest/dg/r_CREATE_EXTERNAL_TABLE.html#r_CREATE_EXTERNAL_TABLE-parameters - under _"TABLE PROPERTIES"_ > _"compression_type"_
+// See: https://docs.aws.amazon.com/redshift/latest/dg/r_CREATE_EXTERNAL_TABLE.html#r_CREATE_EXTERNAL_TABLE-parameters - under _"TABLE PROPERTIES"_ `>` _"compression_type"_
 //
 type CompressionType string
 

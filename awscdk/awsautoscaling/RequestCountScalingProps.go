@@ -11,7 +11,7 @@ import (
 //
 //
 //   autoScalingGroup.scaleOnRequestCount(jsii.String("LimitRPS"), &RequestCountScalingProps{
-//   	TargetRequestsPerSecond: jsii.Number(1000),
+//   	TargetRequestsPerMinute: jsii.Number(60000),
 //   })
 //
 type RequestCountScalingProps struct {
@@ -33,7 +33,7 @@ type RequestCountScalingProps struct {
 	//
 	EstimatedInstanceWarmup awscdk.Duration `field:"optional" json:"estimatedInstanceWarmup" yaml:"estimatedInstanceWarmup"`
 	// Target average requests/minute on each instance.
-	// Default: - Specify exactly one of 'targetRequestsPerMinute' and 'targetRequestsPerSecond'.
+	// Default: - this property is required.
 	//
 	TargetRequestsPerMinute *float64 `field:"optional" json:"targetRequestsPerMinute" yaml:"targetRequestsPerMinute"`
 }

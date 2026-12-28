@@ -76,6 +76,7 @@ type CfnApplicationProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appintegrations-application.html#cfn-appintegrations-application-namespace
 	//
 	Namespace *string `field:"required" json:"namespace" yaml:"namespace"`
+	// The configuration settings for the application.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appintegrations-application.html#cfn-appintegrations-application-applicationconfig
 	//
 	ApplicationConfig interface{} `field:"optional" json:"applicationConfig" yaml:"applicationConfig"`
@@ -83,6 +84,7 @@ type CfnApplicationProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appintegrations-application.html#cfn-appintegrations-application-applicationtype
 	//
 	ApplicationType *string `field:"optional" json:"applicationType" yaml:"applicationType"`
+	// The authentication settings that Connect Customer uses to call an external application endpoint.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appintegrations-application.html#cfn-appintegrations-application-authconfig
 	//
 	AuthConfig interface{} `field:"optional" json:"authConfig" yaml:"authConfig"`
@@ -90,10 +92,11 @@ type CfnApplicationProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appintegrations-application.html#cfn-appintegrations-application-description
 	//
 	Description *string `field:"optional" json:"description" yaml:"description"`
+	// The iframe configuration for the application.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appintegrations-application.html#cfn-appintegrations-application-iframeconfig
 	//
 	IframeConfig interface{} `field:"optional" json:"iframeConfig" yaml:"iframeConfig"`
-	// The initialization timeout in milliseconds.
+	// The maximum time in milliseconds allowed to establish a connection with the workspace.
 	//
 	// Required when IsService is true.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-appintegrations-application.html#cfn-appintegrations-application-initializationtimeout

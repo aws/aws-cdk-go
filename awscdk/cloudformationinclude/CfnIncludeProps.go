@@ -4,13 +4,11 @@ package cloudformationinclude
 // Construction properties of `CfnInclude`.
 //
 // Example:
-//   parentTemplate := cfn_inc.NewCfnInclude(this, jsii.String("ParentStack"), &CfnIncludeProps{
-//   	TemplateFile: jsii.String("path/to/my-parent-template.json"),
-//   	LoadNestedStacks: map[string]CfnIncludeProps{
-//   		"ChildStack": &CfnIncludeProps{
-//   			TemplateFile: jsii.String("path/to/my-nested-template.json"),
-//   		},
-//   	},
+//   import cfn_inc "github.com/aws/aws-cdk-go/awscdk"
+//
+//
+//   cfnTemplate := cfn_inc.NewCfnInclude(this, jsii.String("Template"), &CfnIncludeProps{
+//   	TemplateFile: jsii.String("my-template.json"),
 //   })
 //
 type CfnIncludeProps struct {

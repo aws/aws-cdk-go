@@ -8,46 +8,45 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   metadataConfigurationProperty := &MetadataConfigurationProperty{
-//   	AnnotationTableConfiguration: &AnnotationTableConfigurationProperty{
-//   		ConfigurationState: jsii.String("configurationState"),
-//   		EncryptionConfiguration: &MetadataTableEncryptionConfigurationProperty{
-//   			KmsKeyArn: jsii.String("kmsKeyArn"),
-//   			SseAlgorithm: jsii.String("sseAlgorithm"),
-//   		},
-//   		Role: jsii.String("role"),
-//   		TableArn: jsii.String("tableArn"),
-//   		TableName: jsii.String("tableName"),
-//   	},
-//   	Destination: &MetadataDestinationProperty{
-//   		TableBucketArn: jsii.String("tableBucketArn"),
-//   		TableBucketType: jsii.String("tableBucketType"),
-//   		TableNamespace: jsii.String("tableNamespace"),
-//   	},
-//   	InventoryTableConfiguration: &InventoryTableConfigurationProperty{
-//   		ConfigurationState: jsii.String("configurationState"),
-//   		EncryptionConfiguration: &MetadataTableEncryptionConfigurationProperty{
-//   			KmsKeyArn: jsii.String("kmsKeyArn"),
-//   			SseAlgorithm: jsii.String("sseAlgorithm"),
-//   		},
-//   		TableArn: jsii.String("tableArn"),
-//   		TableName: jsii.String("tableName"),
-//   	},
-//   	JournalTableConfiguration: &JournalTableConfigurationProperty{
-//   		EncryptionConfiguration: &MetadataTableEncryptionConfigurationProperty{
-//   			KmsKeyArn: jsii.String("kmsKeyArn"),
-//   			SseAlgorithm: jsii.String("sseAlgorithm"),
-//   		},
-//   		RecordExpiration: &RecordExpirationProperty{
-//   			Days: jsii.Number(123),
-//   			Expiration: jsii.String("expiration"),
-//   		},
-//   		TableArn: jsii.String("tableArn"),
-//   		TableName: jsii.String("tableName"),
-//   	},
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const metadataConfigurationProperty: s3.CfnBucketPropsMixin.MetadataConfigurationProperty = {
+//     annotationTableConfiguration: {
+//       configurationState: 'configurationState',
+//       encryptionConfiguration: {
+//         kmsKeyArn: 'kmsKeyArn',
+//         sseAlgorithm: 'sseAlgorithm',
+//       },
+//       role: 'role',
+//       tableArn: 'tableArn',
+//       tableName: 'tableName',
+//     },
+//     destination: {
+//       tableBucketArn: 'tableBucketArn',
+//       tableBucketType: 'tableBucketType',
+//       tableNamespace: 'tableNamespace',
+//     },
+//     inventoryTableConfiguration: {
+//       configurationState: 'configurationState',
+//       encryptionConfiguration: {
+//         kmsKeyArn: 'kmsKeyArn',
+//         sseAlgorithm: 'sseAlgorithm',
+//       },
+//       tableArn: 'tableArn',
+//       tableName: 'tableName',
+//     },
+//     journalTableConfiguration: {
+//       encryptionConfiguration: {
+//         kmsKeyArn: 'kmsKeyArn',
+//         sseAlgorithm: 'sseAlgorithm',
+//       },
+//       recordExpiration: {
+//         days: 123,
+//         expiration: 'expiration',
+//       },
+//       tableArn: 'tableArn',
+//       tableName: 'tableName',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-metadataconfiguration.html
 //

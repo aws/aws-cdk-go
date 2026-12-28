@@ -6,12 +6,11 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTagOptionAssociationMixinProps := &CfnTagOptionAssociationMixinProps{
-//   	ResourceId: jsii.String("resourceId"),
-//   	TagOptionId: jsii.String("tagOptionId"),
-//   }
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTagOptionAssociationMixinProps: servicecatalog.CfnTagOptionAssociationMixinProps = {
+//     resourceId: 'resourceId',
+//     tagOptionId: 'tagOptionId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-tagoptionassociation.html
 //

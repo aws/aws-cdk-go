@@ -6,16 +6,11 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   launchTemplate := &LaunchTemplate{
-//   	LaunchTemplateId: &[]*string{
-//   		jsii.String("launchTemplateId"),
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const launchTemplate: ec2_events.AWSAPICallViaCloudTrail.LaunchTemplate = {
+//     launchTemplateId: ['launchTemplateId'],
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_LaunchTemplate struct {

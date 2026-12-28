@@ -420,6 +420,14 @@ func init() {
 		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_AddHeaderActionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.AgentCoreHarnessReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_AgentCoreHarnessReplyEngineProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.AgentCoreRuntimeReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_AgentCoreRuntimeReplyEngineProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.AnalysisProperty",
 		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_AnalysisProperty)(nil)).Elem(),
 	)
@@ -444,12 +452,24 @@ func init() {
 		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_InvokeLambdaActionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.LambdaReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_LambdaReplyEngineProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.RelayActionProperty",
 		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_RelayActionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.ReplaceRecipientActionProperty",
 		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_ReplaceRecipientActionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.ReplyActionProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_ReplyActionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.ReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSetPropsMixin_ReplyEngineProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_ses.CfnMailManagerRuleSetPropsMixin.RuleActionProperty",

@@ -22,47 +22,9 @@ import (
 //   var tags interface{}
 //
 //   cfnEnvironment := awscdk.Aws_mwaa.NewCfnEnvironment(this, jsii.String("MyCfnEnvironment"), &CfnEnvironmentProps{
-//   	Name: jsii.String("name"),
-//
-//   	// the properties below are optional
-//   	AirflowConfigurationOptions: airflowConfigurationOptions,
-//   	AirflowVersion: jsii.String("airflowVersion"),
 //   	DagS3Path: jsii.String("dagS3Path"),
-//   	EndpointManagement: jsii.String("endpointManagement"),
-//   	EnvironmentClass: jsii.String("environmentClass"),
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
-//   	KmsKey: jsii.String("kmsKey"),
-//   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		DagProcessingLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		SchedulerLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		TaskLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		WebserverLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		WorkerLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   	},
-//   	MaxWebservers: jsii.Number(123),
-//   	MaxWorkers: jsii.Number(123),
-//   	MinWebservers: jsii.Number(123),
-//   	MinWorkers: jsii.Number(123),
+//   	Name: jsii.String("name"),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
@@ -71,15 +33,73 @@ import (
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
+//   	SourceBucketArn: jsii.String("sourceBucketArn"),
+//
+//   	// the properties below are optional
+//   	AirflowConfigurationOptions: airflowConfigurationOptions,
+//   	AirflowVersion: jsii.String("airflowVersion"),
+//   	EndpointManagement: jsii.String("endpointManagement"),
+//   	EnvironmentClass: jsii.String("environmentClass"),
+//   	IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   		IdentityStoreId: jsii.String("identityStoreId"),
+//   		StartUrl: jsii.String("startUrl"),
+//   	},
+//   	KmsKey: jsii.String("kmsKey"),
+//   	LoggingConfiguration: &LoggingConfigurationProperty{
+//   		DagProcessingLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		SchedulerLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		TaskLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		WebserverLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		WorkerLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   	},
+//   	MaxWebservers: jsii.Number(123),
+//   	MaxWorkers: jsii.Number(123),
+//   	MinWebservers: jsii.Number(123),
+//   	MinWorkers: jsii.Number(123),
 //   	PluginsS3ObjectVersion: jsii.String("pluginsS3ObjectVersion"),
 //   	PluginsS3Path: jsii.String("pluginsS3Path"),
 //   	RequirementsS3ObjectVersion: jsii.String("requirementsS3ObjectVersion"),
 //   	RequirementsS3Path: jsii.String("requirementsS3Path"),
 //   	Schedulers: jsii.Number(123),
-//   	SourceBucketArn: jsii.String("sourceBucketArn"),
 //   	StartupScriptS3ObjectVersion: jsii.String("startupScriptS3ObjectVersion"),
 //   	StartupScriptS3Path: jsii.String("startupScriptS3Path"),
 //   	Tags: tags,
+//   	Teams: map[string]interface{}{
+//   		"teamsKey": &TeamConfigProperty{
+//   			DagS3Path: jsii.String("dagS3Path"),
+//   			SourceBucketArn: jsii.String("sourceBucketArn"),
+//   		},
+//   	},
 //   	WebserverAccessMode: jsii.String("webserverAccessMode"),
 //   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
 //   	WorkerReplacementStrategy: jsii.String("workerReplacementStrategy"),
@@ -143,6 +163,9 @@ type CfnEnvironment interface {
 	// The Amazon Resource Name (ARN) of the execution role in IAM that allows MWAA to access AWS resources in your environment.
 	ExecutionRoleArn() *string
 	SetExecutionRoleArn(val *string)
+	// The AWS IAM Identity Center (IdC) configuration for the environment.
+	IdentityCenterConfiguration() interface{}
+	SetIdentityCenterConfiguration(val interface{})
 	// The AWS Key Management Service (KMS) key to encrypt and decrypt the data in your environment.
 	KmsKey() *string
 	SetKmsKey(val *string)
@@ -223,6 +246,9 @@ type CfnEnvironment interface {
 	// For example, `"Environment": "Staging"` . To learn more, see [Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html) .
 	TagsRaw() interface{}
 	SetTagsRaw(val interface{})
+	// A map of team names to their configuration, for multi-team environments (1 to 20 teams).
+	Teams() interface{}
+	SetTeams(val interface{})
 	// Deprecated.
 	// Deprecated: use `updatedProperties`
 	//
@@ -646,6 +672,16 @@ func (j *jsiiProxy_CfnEnvironment) ExecutionRoleArn() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnEnvironment) IdentityCenterConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"identityCenterConfiguration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnEnvironment) KmsKey() *string {
 	var returns *string
 	_jsii_.Get(
@@ -866,6 +902,16 @@ func (j *jsiiProxy_CfnEnvironment) TagsRaw() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CfnEnvironment) Teams() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"teams",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnEnvironment) UpdatedProperites() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -966,6 +1012,9 @@ func (j *jsiiProxy_CfnEnvironment)SetAirflowVersion(val *string) {
 }
 
 func (j *jsiiProxy_CfnEnvironment)SetDagS3Path(val *string) {
+	if err := j.validateSetDagS3PathParameters(val); err != nil {
+		panic(err)
+	}
 	_jsii_.Set(
 		j,
 		"dagS3Path",
@@ -990,9 +1039,23 @@ func (j *jsiiProxy_CfnEnvironment)SetEnvironmentClass(val *string) {
 }
 
 func (j *jsiiProxy_CfnEnvironment)SetExecutionRoleArn(val *string) {
+	if err := j.validateSetExecutionRoleArnParameters(val); err != nil {
+		panic(err)
+	}
 	_jsii_.Set(
 		j,
 		"executionRoleArn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnEnvironment)SetIdentityCenterConfiguration(val interface{}) {
+	if err := j.validateSetIdentityCenterConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"identityCenterConfiguration",
 		val,
 	)
 }
@@ -1111,6 +1174,9 @@ func (j *jsiiProxy_CfnEnvironment)SetSchedulers(val *float64) {
 }
 
 func (j *jsiiProxy_CfnEnvironment)SetSourceBucketArn(val *string) {
+	if err := j.validateSetSourceBucketArnParameters(val); err != nil {
+		panic(err)
+	}
 	_jsii_.Set(
 		j,
 		"sourceBucketArn",
@@ -1141,6 +1207,17 @@ func (j *jsiiProxy_CfnEnvironment)SetTagsRaw(val interface{}) {
 	_jsii_.Set(
 		j,
 		"tagsRaw",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnEnvironment)SetTeams(val interface{}) {
+	if err := j.validateSetTeamsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"teams",
 		val,
 	)
 }

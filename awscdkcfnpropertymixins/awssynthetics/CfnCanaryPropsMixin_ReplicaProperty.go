@@ -9,36 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   replicaProperty := &ReplicaProperty{
-//   	CanaryState: jsii.String("canaryState"),
-//   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	LastModified: jsii.Number(123),
-//   	Location: jsii.String("location"),
-//   	ReplicationStatus: &ReplicaReplicationStatusProperty{
-//   		State: jsii.String("state"),
-//   	},
-//   	ResourcesToReplicateTags: &[]*string{
-//   		jsii.String("resourcesToReplicateTags"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcConfig: &VPCConfigProperty{
-//   		Ipv6AllowedForDualStack: jsii.Boolean(false),
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		SubnetIds: &[]interface{}{
-//   			jsii.String("subnetIds"),
-//   		},
-//   		VpcId: jsii.String("vpcId"),
-//   	},
-//   }
+//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
+//   const replicaProperty: synthetics.CfnCanaryPropsMixin.ReplicaProperty = {
+//     canaryState: 'canaryState',
+//     kmsKeyArn: 'kmsKeyArn',
+//     lastModified: 123,
+//     location: 'location',
+//     replicationStatus: {
+//       state: 'state',
+//     },
+//     resourcesToReplicateTags: ['resourcesToReplicateTags'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcConfig: {
+//       ipv6AllowedForDualStack: false,
+//       securityGroupIds: ['securityGroupIds'],
+//       subnetIds: ['subnetIds'],
+//       vpcId: 'vpcId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-synthetics-canary-replica.html
 //

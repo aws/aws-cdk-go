@@ -6,27 +6,16 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
 //
-//   var networkInterfaces interface{}
-//
-//   container1 := &Container1{
-//   	ContainerInstanceArn: &[]*string{
-//   		jsii.String("containerInstanceArn"),
-//   	},
-//   	ExitCode: &[]*string{
-//   		jsii.String("exitCode"),
-//   	},
-//   	LogStreamName: &[]*string{
-//   		jsii.String("logStreamName"),
-//   	},
-//   	NetworkInterfaces: &[]interface{}{
-//   		networkInterfaces,
-//   	},
-//   	TaskArn: &[]*string{
-//   		jsii.String("taskArn"),
-//   	},
-//   }
+//   declare const networkInterfaces: any;
+//   const container1: batch_events.BatchJobStateChange.Container1 = {
+//     containerInstanceArn: ['containerInstanceArn'],
+//     exitCode: ['exitCode'],
+//     logStreamName: ['logStreamName'],
+//     networkInterfaces: [networkInterfaces],
+//     taskArn: ['taskArn'],
+//   };
 //
 // Experimental.
 type BatchJobStateChange_Container1 struct {

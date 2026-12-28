@@ -6,23 +6,18 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnStackSetConstraintMixinProps := &CfnStackSetConstraintMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	AccountList: &[]*string{
-//   		jsii.String("accountList"),
-//   	},
-//   	AdminRole: jsii.String("adminRole"),
-//   	Description: jsii.String("description"),
-//   	ExecutionRole: jsii.String("executionRole"),
-//   	PortfolioId: jsii.String("portfolioId"),
-//   	ProductId: jsii.String("productId"),
-//   	RegionList: &[]*string{
-//   		jsii.String("regionList"),
-//   	},
-//   	StackInstanceControl: jsii.String("stackInstanceControl"),
-//   }
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   const cfnStackSetConstraintMixinProps: servicecatalog.CfnStackSetConstraintMixinProps = {
+//     acceptLanguage: 'acceptLanguage',
+//     accountList: ['accountList'],
+//     adminRole: 'adminRole',
+//     description: 'description',
+//     executionRole: 'executionRole',
+//     portfolioId: 'portfolioId',
+//     productId: 'productId',
+//     regionList: ['regionList'],
+//     stackInstanceControl: 'stackInstanceControl',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-stacksetconstraint.html
 //

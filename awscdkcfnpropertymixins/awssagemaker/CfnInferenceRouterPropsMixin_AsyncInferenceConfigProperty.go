@@ -8,22 +8,21 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   asyncInferenceConfigProperty := &AsyncInferenceConfigProperty{
-//   	ClientConfig: &AsyncInferenceClientConfigProperty{
-//   		MaxTimeInBacklogSeconds: jsii.Number(123),
-//   	},
-//   	OutputConfig: &AsyncInferenceOutputConfigProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		NotificationConfig: &AsyncInferenceNotificationConfigProperty{
-//   			ErrorTopic: jsii.String("errorTopic"),
-//   			SuccessTopic: jsii.String("successTopic"),
-//   		},
-//   		S3FailurePath: jsii.String("s3FailurePath"),
-//   		S3OutputPath: jsii.String("s3OutputPath"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const asyncInferenceConfigProperty: sagemaker.CfnInferenceRouterPropsMixin.AsyncInferenceConfigProperty = {
+//     clientConfig: {
+//       maxTimeInBacklogSeconds: 123,
+//     },
+//     outputConfig: {
+//       kmsKeyId: 'kmsKeyId',
+//       notificationConfig: {
+//         errorTopic: 'errorTopic',
+//         successTopic: 'successTopic',
+//       },
+//       s3FailurePath: 's3FailurePath',
+//       s3OutputPath: 's3OutputPath',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencerouter-asyncinferenceconfig.html
 //

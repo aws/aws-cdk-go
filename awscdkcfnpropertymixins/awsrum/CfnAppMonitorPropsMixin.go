@@ -19,79 +19,62 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rum as rum } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAppMonitorPropsMixin := awscdkcfnpropertymixins.Aws_rum.NewCfnAppMonitorPropsMixin(&CfnAppMonitorMixinProps{
-//   	AppMonitorConfiguration: &AppMonitorConfigurationProperty{
-//   		AllowCookies: jsii.Boolean(false),
-//   		EnableXRay: jsii.Boolean(false),
-//   		ExcludedPages: &[]*string{
-//   			jsii.String("excludedPages"),
-//   		},
-//   		FavoritePages: &[]*string{
-//   			jsii.String("favoritePages"),
-//   		},
-//   		GuestRoleArn: jsii.String("guestRoleArn"),
-//   		IdentityPoolId: jsii.String("identityPoolId"),
-//   		IncludedPages: &[]*string{
-//   			jsii.String("includedPages"),
-//   		},
-//   		MetricDestinations: &[]interface{}{
-//   			&MetricDestinationProperty{
-//   				Destination: jsii.String("destination"),
-//   				DestinationArn: jsii.String("destinationArn"),
-//   				IamRoleArn: jsii.String("iamRoleArn"),
-//   				MetricDefinitions: &[]interface{}{
-//   					&MetricDefinitionProperty{
-//   						DimensionKeys: map[string]*string{
-//   							"dimensionKeysKey": jsii.String("dimensionKeys"),
-//   						},
-//   						EventPattern: jsii.String("eventPattern"),
-//   						Name: jsii.String("name"),
-//   						Namespace: jsii.String("namespace"),
-//   						UnitLabel: jsii.String("unitLabel"),
-//   						ValueKey: jsii.String("valueKey"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		SessionSampleRate: jsii.Number(123),
-//   		Telemetries: &[]*string{
-//   			jsii.String("telemetries"),
-//   		},
-//   	},
-//   	CustomEvents: &CustomEventsProperty{
-//   		Status: jsii.String("status"),
-//   	},
-//   	CwLogEnabled: jsii.Boolean(false),
-//   	DeobfuscationConfiguration: &DeobfuscationConfigurationProperty{
-//   		JavaScriptSourceMaps: &JavaScriptSourceMapsProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   			Status: jsii.String("status"),
-//   		},
-//   	},
-//   	Domain: jsii.String("domain"),
-//   	DomainList: &[]*string{
-//   		jsii.String("domainList"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	Platform: jsii.String("platform"),
-//   	ResourcePolicy: &ResourcePolicyProperty{
-//   		PolicyDocument: jsii.String("policyDocument"),
-//   		PolicyRevisionId: jsii.String("policyRevisionId"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAppMonitorPropsMixin = new rum.CfnAppMonitorPropsMixin({
+//     appMonitorConfiguration: {
+//       allowCookies: false,
+//       enableXRay: false,
+//       excludedPages: ['excludedPages'],
+//       favoritePages: ['favoritePages'],
+//       guestRoleArn: 'guestRoleArn',
+//       identityPoolId: 'identityPoolId',
+//       includedPages: ['includedPages'],
+//       metricDestinations: [{
+//         destination: 'destination',
+//         destinationArn: 'destinationArn',
+//         iamRoleArn: 'iamRoleArn',
+//         metricDefinitions: [{
+//           dimensionKeys: {
+//             dimensionKeysKey: 'dimensionKeys',
+//           },
+//           eventPattern: 'eventPattern',
+//           name: 'name',
+//           namespace: 'namespace',
+//           unitLabel: 'unitLabel',
+//           valueKey: 'valueKey',
+//         }],
+//       }],
+//       sessionSampleRate: 123,
+//       telemetries: ['telemetries'],
+//     },
+//     customEvents: {
+//       status: 'status',
+//     },
+//     cwLogEnabled: false,
+//     deobfuscationConfiguration: {
+//       javaScriptSourceMaps: {
+//         s3Uri: 's3Uri',
+//         status: 'status',
+//       },
+//     },
+//     domain: 'domain',
+//     domainList: ['domainList'],
+//     name: 'name',
+//     platform: 'platform',
+//     resourcePolicy: {
+//       policyDocument: 'policyDocument',
+//       policyRevisionId: 'policyRevisionId',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rum-appmonitor.html
 //

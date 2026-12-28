@@ -42,6 +42,22 @@ import (
 //   		TemplateId: jsii.String("templateId"),
 //   		Version: jsii.String("version"),
 //   	},
+//   	InstanceHealthChecks: &InstanceHealthChecksProperty{
+//   		DeepHealthChecks: &DeepHealthChecksProperty{
+//   			OnStart: &DeepHealthCheckOnStartProperty{
+//   				Profile: jsii.String("profile"),
+//
+//   				// the properties below are optional
+//   				RepairAction: jsii.String("repairAction"),
+//   			},
+//   		},
+//   		HealthMonitoring: &HealthMonitoringProperty{
+//   			Mode: jsii.String("mode"),
+//
+//   			// the properties below are optional
+//   			RepairAction: jsii.String("repairAction"),
+//   		},
+//   	},
 //   	LaunchTemplateMode: jsii.String("launchTemplateMode"),
 //   	Name: jsii.String("name"),
 //   	NodeLifecycleActions: &NodeLifecycleActionsProperty{
@@ -163,6 +179,9 @@ type CfnComputeNodeGroup interface {
 	// A list of EC2 instance configurations that AWS PCS can provision in the compute node group.
 	InstanceConfigs() interface{}
 	SetInstanceConfigs(val interface{})
+	// Health checks that AWS PCS runs on the compute node group's instances.
+	InstanceHealthChecks() interface{}
+	SetInstanceHealthChecks(val interface{})
 	// How AWS PCS gets the launch template for the compute node group.
 	LaunchTemplateMode() *string
 	SetLaunchTemplateMode(val *string)
@@ -571,6 +590,16 @@ func (j *jsiiProxy_CfnComputeNodeGroup) InstanceConfigs() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CfnComputeNodeGroup) InstanceHealthChecks() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"instanceHealthChecks",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnComputeNodeGroup) LaunchTemplateMode() *string {
 	var returns *string
 	_jsii_.Get(
@@ -819,6 +848,17 @@ func (j *jsiiProxy_CfnComputeNodeGroup)SetInstanceConfigs(val interface{}) {
 	_jsii_.Set(
 		j,
 		"instanceConfigs",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnComputeNodeGroup)SetInstanceHealthChecks(val interface{}) {
+	if err := j.validateSetInstanceHealthChecksParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"instanceHealthChecks",
 		val,
 	)
 }

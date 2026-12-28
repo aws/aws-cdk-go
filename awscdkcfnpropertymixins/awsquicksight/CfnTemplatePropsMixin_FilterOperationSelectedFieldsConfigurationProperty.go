@@ -8,21 +8,16 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   filterOperationSelectedFieldsConfigurationProperty := &FilterOperationSelectedFieldsConfigurationProperty{
-//   	SelectedColumns: &[]interface{}{
-//   		&ColumnIdentifierProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   			TopicIdentifier: jsii.String("topicIdentifier"),
-//   		},
-//   	},
-//   	SelectedFieldOptions: jsii.String("selectedFieldOptions"),
-//   	SelectedFields: &[]*string{
-//   		jsii.String("selectedFields"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const filterOperationSelectedFieldsConfigurationProperty: quicksight.CfnTemplatePropsMixin.FilterOperationSelectedFieldsConfigurationProperty = {
+//     selectedColumns: [{
+//       columnName: 'columnName',
+//       dataSetIdentifier: 'dataSetIdentifier',
+//       topicIdentifier: 'topicIdentifier',
+//     }],
+//     selectedFieldOptions: 'selectedFieldOptions',
+//     selectedFields: ['selectedFields'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-filteroperationselectedfieldsconfiguration.html
 //

@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnProtectionFlowLogs := awscdkmixinspreview.Mixins.NewCfnProtectionFlowLogs()
+//   import { mixins as shield_mixins } from '@aws-cdk/mixins-preview/aws-shield';
+//   const cfnProtectionFlowLogs = new shield_mixins.CfnProtectionFlowLogs();
 //
 type CfnProtectionFlowLogs interface {
 	// Delivers logs to a pre-created delivery destination.

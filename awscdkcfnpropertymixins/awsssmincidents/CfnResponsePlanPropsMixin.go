@@ -15,85 +15,64 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_ssmincidents as ssmincidents } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnResponsePlanPropsMixin := awscdkcfnpropertymixins.Aws_ssmincidents.NewCfnResponsePlanPropsMixin(&CfnResponsePlanMixinProps{
-//   	Actions: &[]interface{}{
-//   		&ActionProperty{
-//   			SsmAutomation: &SsmAutomationProperty{
-//   				DocumentName: jsii.String("documentName"),
-//   				DocumentVersion: jsii.String("documentVersion"),
-//   				DynamicParameters: &[]interface{}{
-//   					&DynamicSsmParameterProperty{
-//   						Key: jsii.String("key"),
-//   						Value: &DynamicSsmParameterValueProperty{
-//   							Variable: jsii.String("variable"),
-//   						},
-//   					},
-//   				},
-//   				Parameters: &[]interface{}{
-//   					&SsmParameterProperty{
-//   						Key: jsii.String("key"),
-//   						Values: &[]*string{
-//   							jsii.String("values"),
-//   						},
-//   					},
-//   				},
-//   				RoleArn: jsii.String("roleArn"),
-//   				TargetAccount: jsii.String("targetAccount"),
-//   			},
-//   		},
-//   	},
-//   	ChatChannel: &ChatChannelProperty{
-//   		ChatbotSns: &[]*string{
-//   			jsii.String("chatbotSns"),
-//   		},
-//   	},
-//   	DisplayName: jsii.String("displayName"),
-//   	Engagements: &[]*string{
-//   		jsii.String("engagements"),
-//   	},
-//   	IncidentTemplate: &IncidentTemplateProperty{
-//   		DedupeString: jsii.String("dedupeString"),
-//   		Impact: jsii.Number(123),
-//   		IncidentTags: &[]interface{}{
-//   			&CfnTag{
-//   				Key: jsii.String("key"),
-//   				Value: jsii.String("value"),
-//   			},
-//   		},
-//   		NotificationTargets: &[]interface{}{
-//   			&NotificationTargetItemProperty{
-//   				SnsTopicArn: jsii.String("snsTopicArn"),
-//   			},
-//   		},
-//   		Summary: jsii.String("summary"),
-//   		Title: jsii.String("title"),
-//   	},
-//   	Integrations: &[]interface{}{
-//   		&IntegrationProperty{
-//   			PagerDutyConfiguration: &PagerDutyConfigurationProperty{
-//   				Name: jsii.String("name"),
-//   				PagerDutyIncidentConfiguration: &PagerDutyIncidentConfigurationProperty{
-//   					ServiceId: jsii.String("serviceId"),
-//   				},
-//   				SecretId: jsii.String("secretId"),
-//   			},
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnResponsePlanPropsMixin = new ssmincidents.CfnResponsePlanPropsMixin({
+//     actions: [{
+//       ssmAutomation: {
+//         documentName: 'documentName',
+//         documentVersion: 'documentVersion',
+//         dynamicParameters: [{
+//           key: 'key',
+//           value: {
+//             variable: 'variable',
+//           },
+//         }],
+//         parameters: [{
+//           key: 'key',
+//           values: ['values'],
+//         }],
+//         roleArn: 'roleArn',
+//         targetAccount: 'targetAccount',
+//       },
+//     }],
+//     chatChannel: {
+//       chatbotSns: ['chatbotSns'],
+//     },
+//     displayName: 'displayName',
+//     engagements: ['engagements'],
+//     incidentTemplate: {
+//       dedupeString: 'dedupeString',
+//       impact: 123,
+//       incidentTags: [{
+//         key: 'key',
+//         value: 'value',
+//       }],
+//       notificationTargets: [{
+//         snsTopicArn: 'snsTopicArn',
+//       }],
+//       summary: 'summary',
+//       title: 'title',
+//     },
+//     integrations: [{
+//       pagerDutyConfiguration: {
+//         name: 'name',
+//         pagerDutyIncidentConfiguration: {
+//           serviceId: 'serviceId',
+//         },
+//         secretId: 'secretId',
+//       },
+//     }],
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmincidents-responseplan.html
 //

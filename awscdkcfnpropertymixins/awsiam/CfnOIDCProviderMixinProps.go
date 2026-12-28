@@ -15,6 +15,18 @@ import (
 //   	ClientIdList: &[]*string{
 //   		jsii.String("clientIdList"),
 //   	},
+//   	ContextProvider: &ContextProviderProperty{
+//   		KeyDefinitionList: &[]interface{}{
+//   			&ContextProviderKeyDefinitionProperty{
+//   				SourceKey: jsii.String("sourceKey"),
+//   				TargetKey: jsii.String("targetKey"),
+//   			},
+//   		},
+//   		SubjectSourceKey: jsii.String("subjectSourceKey"),
+//   		SubjectTypeSourceKey: jsii.String("subjectTypeSourceKey"),
+//   		SubjectTypeValue: jsii.String("subjectTypeValue"),
+//   	},
+//   	IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -36,6 +48,14 @@ type CfnOIDCProviderMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-oidcprovider.html#cfn-iam-oidcprovider-clientidlist
 	//
 	ClientIdList *[]*string `field:"optional" json:"clientIdList" yaml:"clientIdList"`
+	// Configuration that maps claims from an OIDC identity provider token into trusted context.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-oidcprovider.html#cfn-iam-oidcprovider-contextprovider
+	//
+	ContextProvider interface{} `field:"optional" json:"contextProvider" yaml:"contextProvider"`
+	// The Amazon Resource Name (ARN) of the IAM Identity Center instance to associate with the OIDC provider.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-oidcprovider.html#cfn-iam-oidcprovider-identitycenterinstancearn
+	//
+	IdentityCenterInstanceArn *string `field:"optional" json:"identityCenterInstanceArn" yaml:"identityCenterInstanceArn"`
 	// A list of tags that are attached to the specified IAM OIDC provider.
 	//
 	// The returned list of tags is sorted by tag key. For more information about tagging, see [Tagging IAM resources](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_tags.html) in the *IAM User Guide* .

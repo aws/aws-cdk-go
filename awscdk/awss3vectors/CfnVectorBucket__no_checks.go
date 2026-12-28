@@ -108,6 +108,10 @@ func (j *jsiiProxy_CfnVectorBucket) validateSetEncryptionConfigurationParameters
 	return nil
 }
 
+func (j *jsiiProxy_CfnVectorBucket) validateSetLoggingConfigurationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnVectorBucket) validateSetTagsParameters(val *[]*awscdk.CfnTag) error {
 	return nil
 }

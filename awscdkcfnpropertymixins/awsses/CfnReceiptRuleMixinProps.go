@@ -6,64 +6,59 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnReceiptRuleMixinProps := &CfnReceiptRuleMixinProps{
-//   	After: jsii.String("after"),
-//   	Rule: &RuleProperty{
-//   		Actions: &[]interface{}{
-//   			&ActionProperty{
-//   				AddHeaderAction: &AddHeaderActionProperty{
-//   					HeaderName: jsii.String("headerName"),
-//   					HeaderValue: jsii.String("headerValue"),
-//   				},
-//   				BounceAction: &BounceActionProperty{
-//   					Message: jsii.String("message"),
-//   					Sender: jsii.String("sender"),
-//   					SmtpReplyCode: jsii.String("smtpReplyCode"),
-//   					StatusCode: jsii.String("statusCode"),
-//   					TopicArn: jsii.String("topicArn"),
-//   				},
-//   				ConnectAction: &ConnectActionProperty{
-//   					IamRoleArn: jsii.String("iamRoleArn"),
-//   					InstanceArn: jsii.String("instanceArn"),
-//   				},
-//   				LambdaAction: &LambdaActionProperty{
-//   					FunctionArn: jsii.String("functionArn"),
-//   					InvocationType: jsii.String("invocationType"),
-//   					TopicArn: jsii.String("topicArn"),
-//   				},
-//   				S3Action: &S3ActionProperty{
-//   					BucketName: jsii.String("bucketName"),
-//   					IamRoleArn: jsii.String("iamRoleArn"),
-//   					KmsKeyArn: jsii.String("kmsKeyArn"),
-//   					ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
-//   					TopicArn: jsii.String("topicArn"),
-//   				},
-//   				SnsAction: &SNSActionProperty{
-//   					Encoding: jsii.String("encoding"),
-//   					TopicArn: jsii.String("topicArn"),
-//   				},
-//   				StopAction: &StopActionProperty{
-//   					Scope: jsii.String("scope"),
-//   					TopicArn: jsii.String("topicArn"),
-//   				},
-//   				WorkmailAction: &WorkmailActionProperty{
-//   					OrganizationArn: jsii.String("organizationArn"),
-//   					TopicArn: jsii.String("topicArn"),
-//   				},
-//   			},
-//   		},
-//   		Enabled: jsii.Boolean(false),
-//   		Name: jsii.String("name"),
-//   		Recipients: &[]*string{
-//   			jsii.String("recipients"),
-//   		},
-//   		ScanEnabled: jsii.Boolean(false),
-//   		TlsPolicy: jsii.String("tlsPolicy"),
-//   	},
-//   	RuleSetName: jsii.String("ruleSetName"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cfnReceiptRuleMixinProps: ses.CfnReceiptRuleMixinProps = {
+//     after: 'after',
+//     rule: {
+//       actions: [{
+//         addHeaderAction: {
+//           headerName: 'headerName',
+//           headerValue: 'headerValue',
+//         },
+//         bounceAction: {
+//           message: 'message',
+//           sender: 'sender',
+//           smtpReplyCode: 'smtpReplyCode',
+//           statusCode: 'statusCode',
+//           topicArn: 'topicArn',
+//         },
+//         connectAction: {
+//           iamRoleArn: 'iamRoleArn',
+//           instanceArn: 'instanceArn',
+//         },
+//         lambdaAction: {
+//           functionArn: 'functionArn',
+//           invocationType: 'invocationType',
+//           topicArn: 'topicArn',
+//         },
+//         s3Action: {
+//           bucketName: 'bucketName',
+//           iamRoleArn: 'iamRoleArn',
+//           kmsKeyArn: 'kmsKeyArn',
+//           objectKeyPrefix: 'objectKeyPrefix',
+//           topicArn: 'topicArn',
+//         },
+//         snsAction: {
+//           encoding: 'encoding',
+//           topicArn: 'topicArn',
+//         },
+//         stopAction: {
+//           scope: 'scope',
+//           topicArn: 'topicArn',
+//         },
+//         workmailAction: {
+//           organizationArn: 'organizationArn',
+//           topicArn: 'topicArn',
+//         },
+//       }],
+//       enabled: false,
+//       name: 'name',
+//       recipients: ['recipients'],
+//       scanEnabled: false,
+//       tlsPolicy: 'tlsPolicy',
+//     },
+//     ruleSetName: 'ruleSetName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-receiptrule.html
 //

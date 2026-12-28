@@ -8,16 +8,11 @@ package awsmwaa
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   networkConfigurationProperty := &NetworkConfigurationProperty{
-//   	SecurityGroupIds: &[]interface{}{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetIds: &[]interface{}{
-//   		jsii.String("subnetIds"),
-//   	},
-//   }
+//   import { aws_mwaa as mwaa } from '@aws-cdk/cfn-property-mixins';
+//   const networkConfigurationProperty: mwaa.CfnEnvironmentPropsMixin.NetworkConfigurationProperty = {
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetIds: ['subnetIds'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mwaa-environment-networkconfiguration.html
 //

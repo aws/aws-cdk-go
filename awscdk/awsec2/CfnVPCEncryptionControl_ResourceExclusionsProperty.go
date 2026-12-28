@@ -9,11 +9,19 @@ package awsec2
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   resourceExclusionsProperty := &ResourceExclusionsProperty{
+//   	ApiGatewayV2: &VpcEncryptionControlExclusionProperty{
+//   		State: jsii.String("state"),
+//   		StateMessage: jsii.String("stateMessage"),
+//   	},
 //   	EgressOnlyInternetGateway: &VpcEncryptionControlExclusionProperty{
 //   		State: jsii.String("state"),
 //   		StateMessage: jsii.String("stateMessage"),
 //   	},
 //   	ElasticFileSystem: &VpcEncryptionControlExclusionProperty{
+//   		State: jsii.String("state"),
+//   		StateMessage: jsii.String("stateMessage"),
+//   	},
+//   	GlobalAccelerator: &VpcEncryptionControlExclusionProperty{
 //   		State: jsii.String("state"),
 //   		StateMessage: jsii.String("stateMessage"),
 //   	},
@@ -46,6 +54,9 @@ package awsec2
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html
 //
 type CfnVPCEncryptionControl_ResourceExclusionsProperty struct {
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-apigatewayv2
+	//
+	ApiGatewayV2 interface{} `field:"optional" json:"apiGatewayV2" yaml:"apiGatewayV2"`
 	// Specifies whether to exclude egress-only internet gateway traffic from encryption enforcement.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-egressonlyinternetgateway
 	//
@@ -54,6 +65,9 @@ type CfnVPCEncryptionControl_ResourceExclusionsProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-elasticfilesystem
 	//
 	ElasticFileSystem interface{} `field:"optional" json:"elasticFileSystem" yaml:"elasticFileSystem"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-globalaccelerator
+	//
+	GlobalAccelerator interface{} `field:"optional" json:"globalAccelerator" yaml:"globalAccelerator"`
 	// Specifies whether to exclude internet gateway traffic from encryption enforcement.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-internetgateway
 	//

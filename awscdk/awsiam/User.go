@@ -75,6 +75,10 @@ type User interface {
 	// Adds this user to a group.
 	AddToGroup(group IGroup)
 	// Add to the policy of this principal.
+	//
+	// Returns: true if the statement was added, false if the principal in
+	// question does not have a policy document to add the statement to.
+	// Deprecated: Use `addToPrincipalPolicy` instead.
 	AddToPolicy(statement PolicyStatement) *bool
 	// Adds an IAM statement to the default policy.
 	//

@@ -75,6 +75,9 @@ type DockerServerOptions struct {
 	// See the `DockerServerComputeType` enum for the possible values.
 	ComputeType DockerServerComputeType `field:"required" json:"computeType" yaml:"computeType"`
 	// A list of maximum 5 security groups.
+	//
+	// Security groups configured for Docker servers should allow ingress network traffic
+	// from the VPC configured in the project. They should allow ingress on port 9876.
 	// Default: - no security group.
 	//
 	SecurityGroups *[]awsec2.ISecurityGroup `field:"optional" json:"securityGroups" yaml:"securityGroups"`

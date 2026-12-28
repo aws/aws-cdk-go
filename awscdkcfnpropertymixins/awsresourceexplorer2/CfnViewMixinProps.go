@@ -6,23 +6,20 @@ package awsresourceexplorer2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnViewMixinProps := &CfnViewMixinProps{
-//   	Filters: &FiltersProperty{
-//   		FilterString: jsii.String("filterString"),
-//   	},
-//   	IncludedProperties: &[]interface{}{
-//   		&IncludedPropertyProperty{
-//   			Name: jsii.String("name"),
-//   		},
-//   	},
-//   	Scope: jsii.String("scope"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	ViewName: jsii.String("viewName"),
-//   }
+//   import { aws_resourceexplorer2 as resourceexplorer2 } from '@aws-cdk/cfn-property-mixins';
+//   const cfnViewMixinProps: resourceexplorer2.CfnViewMixinProps = {
+//     filters: {
+//       filterString: 'filterString',
+//     },
+//     includedProperties: [{
+//       name: 'name',
+//     }],
+//     scope: 'scope',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     viewName: 'viewName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resourceexplorer2-view.html
 //

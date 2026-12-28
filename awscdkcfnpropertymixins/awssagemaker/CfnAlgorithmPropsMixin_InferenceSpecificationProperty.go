@@ -4,39 +4,28 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   inferenceSpecificationProperty := &InferenceSpecificationProperty{
-//   	Containers: &[]interface{}{
-//   		&ModelPackageContainerDefinitionProperty{
-//   			ContainerHostname: jsii.String("containerHostname"),
-//   			Environment: map[string]*string{
-//   				"environmentKey": jsii.String("environment"),
-//   			},
-//   			Framework: jsii.String("framework"),
-//   			FrameworkVersion: jsii.String("frameworkVersion"),
-//   			Image: jsii.String("image"),
-//   			ImageDigest: jsii.String("imageDigest"),
-//   			IsCheckpoint: jsii.Boolean(false),
-//   			ModelInput: &ModelInputProperty{
-//   				DataInputConfig: jsii.String("dataInputConfig"),
-//   			},
-//   			NearestModelName: jsii.String("nearestModelName"),
-//   		},
-//   	},
-//   	SupportedContentTypes: &[]*string{
-//   		jsii.String("supportedContentTypes"),
-//   	},
-//   	SupportedRealtimeInferenceInstanceTypes: &[]*string{
-//   		jsii.String("supportedRealtimeInferenceInstanceTypes"),
-//   	},
-//   	SupportedResponseMimeTypes: &[]*string{
-//   		jsii.String("supportedResponseMimeTypes"),
-//   	},
-//   	SupportedTransformInstanceTypes: &[]*string{
-//   		jsii.String("supportedTransformInstanceTypes"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const inferenceSpecificationProperty: sagemaker.CfnAlgorithmPropsMixin.InferenceSpecificationProperty = {
+//     containers: [{
+//       containerHostname: 'containerHostname',
+//       environment: {
+//         environmentKey: 'environment',
+//       },
+//       framework: 'framework',
+//       frameworkVersion: 'frameworkVersion',
+//       image: 'image',
+//       imageDigest: 'imageDigest',
+//       isCheckpoint: false,
+//       modelInput: {
+//         dataInputConfig: 'dataInputConfig',
+//       },
+//       nearestModelName: 'nearestModelName',
+//     }],
+//     supportedContentTypes: ['supportedContentTypes'],
+//     supportedRealtimeInferenceInstanceTypes: ['supportedRealtimeInferenceInstanceTypes'],
+//     supportedResponseMimeTypes: ['supportedResponseMimeTypes'],
+//     supportedTransformInstanceTypes: ['supportedTransformInstanceTypes'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-algorithm-inferencespecification.html
 //

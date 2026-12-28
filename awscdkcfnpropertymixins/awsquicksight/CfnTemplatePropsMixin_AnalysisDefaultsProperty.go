@@ -6,46 +6,45 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   analysisDefaultsProperty := &AnalysisDefaultsProperty{
-//   	DefaultNewSheetConfiguration: &DefaultNewSheetConfigurationProperty{
-//   		InteractiveLayoutConfiguration: &DefaultInteractiveLayoutConfigurationProperty{
-//   			FreeForm: &DefaultFreeFormLayoutConfigurationProperty{
-//   				CanvasSizeOptions: &FreeFormLayoutCanvasSizeOptionsProperty{
-//   					ScreenCanvasSizeOptions: &FreeFormLayoutScreenCanvasSizeOptionsProperty{
-//   						OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
-//   					},
-//   				},
-//   			},
-//   			Grid: &DefaultGridLayoutConfigurationProperty{
-//   				CanvasSizeOptions: &GridLayoutCanvasSizeOptionsProperty{
-//   					ScreenCanvasSizeOptions: &GridLayoutScreenCanvasSizeOptionsProperty{
-//   						OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
-//   						ResizeOption: jsii.String("resizeOption"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		PaginatedLayoutConfiguration: &DefaultPaginatedLayoutConfigurationProperty{
-//   			SectionBased: &DefaultSectionBasedLayoutConfigurationProperty{
-//   				CanvasSizeOptions: &SectionBasedLayoutCanvasSizeOptionsProperty{
-//   					PaperCanvasSizeOptions: &SectionBasedLayoutPaperCanvasSizeOptionsProperty{
-//   						PaperMargin: &SpacingProperty{
-//   							Bottom: jsii.String("bottom"),
-//   							Left: jsii.String("left"),
-//   							Right: jsii.String("right"),
-//   							Top: jsii.String("top"),
-//   						},
-//   						PaperOrientation: jsii.String("paperOrientation"),
-//   						PaperSize: jsii.String("paperSize"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		SheetContentType: jsii.String("sheetContentType"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const analysisDefaultsProperty: quicksight.CfnTemplatePropsMixin.AnalysisDefaultsProperty = {
+//     defaultNewSheetConfiguration: {
+//       interactiveLayoutConfiguration: {
+//         freeForm: {
+//           canvasSizeOptions: {
+//             screenCanvasSizeOptions: {
+//               optimizedViewPortWidth: 'optimizedViewPortWidth',
+//             },
+//           },
+//         },
+//         grid: {
+//           canvasSizeOptions: {
+//             screenCanvasSizeOptions: {
+//               optimizedViewPortWidth: 'optimizedViewPortWidth',
+//               resizeOption: 'resizeOption',
+//             },
+//           },
+//         },
+//       },
+//       paginatedLayoutConfiguration: {
+//         sectionBased: {
+//           canvasSizeOptions: {
+//             paperCanvasSizeOptions: {
+//               paperMargin: {
+//                 bottom: 'bottom',
+//                 left: 'left',
+//                 right: 'right',
+//                 top: 'top',
+//               },
+//               paperOrientation: 'paperOrientation',
+//               paperSize: 'paperSize',
+//             },
+//           },
+//         },
+//       },
+//       sheetContentType: 'sheetContentType',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-analysisdefaults.html
 //

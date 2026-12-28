@@ -6,24 +6,15 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   kubernetesWorkloadDetailsItem := &KubernetesWorkloadDetailsItem{
-//   	Image: &[]*string{
-//   		jsii.String("image"),
-//   	},
-//   	ImagePrefix: &[]*string{
-//   		jsii.String("imagePrefix"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	SecurityContext: &SecurityContext{
-//   		Privileged: &[]*string{
-//   			jsii.String("privileged"),
-//   		},
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const kubernetesWorkloadDetailsItem: guardduty_events.GuardDutyFinding.KubernetesWorkloadDetailsItem = {
+//     image: ['image'],
+//     imagePrefix: ['imagePrefix'],
+//     name: ['name'],
+//     securityContext: {
+//       privileged: ['privileged'],
+//     },
+//   };
 //
 // Experimental.
 type GuardDutyFinding_KubernetesWorkloadDetailsItem struct {

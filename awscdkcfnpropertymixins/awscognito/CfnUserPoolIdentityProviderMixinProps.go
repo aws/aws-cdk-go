@@ -12,6 +12,12 @@ package awscognito
 //   var providerDetails interface{}
 //
 //   cfnUserPoolIdentityProviderMixinProps := &CfnUserPoolIdentityProviderMixinProps{
+//   	AcrMapping: &AcrMappingProperty{
+//   		Level1: jsii.String("level1"),
+//   		Level2: jsii.String("level2"),
+//   		Level3: jsii.String("level3"),
+//   		Level4: jsii.String("level4"),
+//   	},
 //   	AttributeMapping: attributeMapping,
 //   	IdpIdentifiers: &[]*string{
 //   		jsii.String("idpIdentifiers"),
@@ -25,6 +31,9 @@ package awscognito
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolidentityprovider.html
 //
 type CfnUserPoolIdentityProviderMixinProps struct {
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolidentityprovider.html#cfn-cognito-userpoolidentityprovider-acrmapping
+	//
+	AcrMapping interface{} `field:"optional" json:"acrMapping" yaml:"acrMapping"`
 	// A mapping of IdP attributes to standard and custom user pool attributes.
 	//
 	// Specify a user pool attribute as the key of the key-value pair, and the IdP attribute claim name as the value.

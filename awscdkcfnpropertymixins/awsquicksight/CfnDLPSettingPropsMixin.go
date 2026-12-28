@@ -15,42 +15,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDLPSettingPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnDLPSettingPropsMixin(&CfnDLPSettingMixinProps{
-//   	AwsAccountId: jsii.String("awsAccountId"),
-//   	DlpSettingId: jsii.String("dlpSettingId"),
-//   	Enabled: jsii.Boolean(false),
-//   	Name: jsii.String("name"),
-//   	ProviderConfig: &ProviderConfigProperty{
-//   		MicrosoftPurview: &MicrosoftPurviewProviderConfigProperty{
-//   			Credentials: &MicrosoftPurviewCredentialsProperty{
-//   				SecretArn: jsii.String("secretArn"),
-//   			},
-//   			LabelActionMappings: &[]interface{}{
-//   				&LabelActionMappingProperty{
-//   					Action: jsii.String("action"),
-//   					LabelId: jsii.String("labelId"),
-//   					LabelName: jsii.String("labelName"),
-//   				},
-//   			},
-//   			UnmappedAction: jsii.String("unmappedAction"),
-//   		},
-//   	},
-//   	ProviderOutageAction: jsii.String("providerOutageAction"),
-//   	ProviderType: jsii.String("providerType"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDLPSettingPropsMixin = new quicksight.CfnDLPSettingPropsMixin({
+//     awsAccountId: 'awsAccountId',
+//     dlpSettingId: 'dlpSettingId',
+//     enabled: false,
+//     name: 'name',
+//     providerConfig: {
+//       microsoftPurview: {
+//         credentials: {
+//           secretArn: 'secretArn',
+//         },
+//         labelActionMappings: [{
+//           action: 'action',
+//           labelId: 'labelId',
+//           labelName: 'labelName',
+//         }],
+//         unmappedAction: 'unmappedAction',
+//       },
+//     },
+//     providerOutageAction: 'providerOutageAction',
+//     providerType: 'providerType',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-dlpsetting.html
 //

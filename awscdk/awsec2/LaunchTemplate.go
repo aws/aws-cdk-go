@@ -43,6 +43,8 @@ type LaunchTemplate interface {
 	ILaunchTemplate
 	awsiam.IGrantable
 	// Allows specifying security group connections for the instance.
+	//
+	// Only available if you provide a securityGroup when constructing the LaunchTemplate.
 	Connections() Connections
 	// The default version for the launch template.
 	DefaultVersionNumber() *string
@@ -57,6 +59,8 @@ type LaunchTemplate interface {
 	// different than the stack they were imported into.
 	Env() *interfaces.ResourceEnvironment
 	// Principal to grant permissions to.
+	//
+	// Only available if you provide a role when constructing the LaunchTemplate.
 	GrantPrincipal() awsiam.IPrincipal
 	// The AMI ID of the image to use.
 	ImageId() *string

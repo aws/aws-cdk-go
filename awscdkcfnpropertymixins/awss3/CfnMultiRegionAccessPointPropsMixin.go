@@ -17,28 +17,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnMultiRegionAccessPointPropsMixin := awscdkcfnpropertymixins.Aws_s3.NewCfnMultiRegionAccessPointPropsMixin(&CfnMultiRegionAccessPointMixinProps{
-//   	Name: jsii.String("name"),
-//   	PublicAccessBlockConfiguration: &PublicAccessBlockConfigurationProperty{
-//   		BlockPublicAcls: jsii.Boolean(false),
-//   		BlockPublicPolicy: jsii.Boolean(false),
-//   		IgnorePublicAcls: jsii.Boolean(false),
-//   		RestrictPublicBuckets: jsii.Boolean(false),
-//   	},
-//   	Regions: &[]interface{}{
-//   		&RegionProperty{
-//   			Bucket: jsii.String("bucket"),
-//   			BucketAccountId: jsii.String("bucketAccountId"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnMultiRegionAccessPointPropsMixin = new s3.CfnMultiRegionAccessPointPropsMixin({
+//     name: 'name',
+//     publicAccessBlockConfiguration: {
+//       blockPublicAcls: false,
+//       blockPublicPolicy: false,
+//       ignorePublicAcls: false,
+//       restrictPublicBuckets: false,
+//     },
+//     regions: [{
+//       bucket: 'bucket',
+//       bucketAccountId: 'bucketAccountId',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-multiregionaccesspoint.html
 //

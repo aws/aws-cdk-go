@@ -21,97 +21,85 @@ import (
 // > Additionally, If you choose SSE-KMS encryption you must grant the S3 Tables maintenance principal access to your KMS key. For more information, see [Permissions requirements for S3 Tables SSE-KMS encryption](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-kms-permissions.html) .
 // - **Cloud Development Kit** - To use S3 Tables AWS CDK constructs, add the `@aws-cdk/aws-s3tables-alpha` dependency with one of the following options:
 //
-// - NPM: `npm i.
+// - NPM: `npm i @aws-cdk/aws-s3tables-alpha`
+// - Yarn: `yarn add @aws-cdk/aws-s3tables-alpha`.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//   var type interface{}
-//
-//   cfnTablePropsMixin := awscdkcfnpropertymixins.Aws_s3tables.NewCfnTablePropsMixin(&CfnTableMixinProps{
-//   	Compaction: &CompactionProperty{
-//   		Status: jsii.String("status"),
-//   		TargetFileSizeMb: jsii.Number(123),
-//   	},
-//   	IcebergMetadata: &IcebergMetadataProperty{
-//   		IcebergPartitionSpec: &IcebergPartitionSpecProperty{
-//   			Fields: &[]interface{}{
-//   				&IcebergPartitionFieldProperty{
-//   					FieldId: jsii.Number(123),
-//   					Name: jsii.String("name"),
-//   					SourceId: jsii.Number(123),
-//   					Transform: jsii.String("transform"),
-//   				},
-//   			},
-//   			SpecId: jsii.Number(123),
-//   		},
-//   		IcebergSchema: &IcebergSchemaProperty{
-//   			SchemaFieldList: &[]interface{}{
-//   				&SchemaFieldProperty{
-//   					Id: jsii.Number(123),
-//   					Name: jsii.String("name"),
-//   					Required: jsii.Boolean(false),
-//   					Type: jsii.String("type"),
-//   				},
-//   			},
-//   		},
-//   		IcebergSchemaV2: &IcebergSchemaV2Property{
-//   			IdentifierFieldIds: &[]interface{}{
-//   				jsii.Number(123),
-//   			},
-//   			SchemaId: jsii.Number(123),
-//   			SchemaV2FieldList: &[]interface{}{
-//   				&SchemaV2FieldProperty{
-//   					Doc: jsii.String("doc"),
-//   					Id: jsii.Number(123),
-//   					Name: jsii.String("name"),
-//   					Required: jsii.Boolean(false),
-//   					Type: type,
-//   				},
-//   			},
-//   			SchemaV2FieldType: jsii.String("schemaV2FieldType"),
-//   		},
-//   		IcebergSortOrder: &IcebergSortOrderProperty{
-//   			Fields: &[]interface{}{
-//   				&IcebergSortFieldProperty{
-//   					Direction: jsii.String("direction"),
-//   					NullOrder: jsii.String("nullOrder"),
-//   					SourceId: jsii.Number(123),
-//   					Transform: jsii.String("transform"),
-//   				},
-//   			},
-//   			OrderId: jsii.Number(123),
-//   		},
-//   		TableProperties: map[string]*string{
-//   			"tablePropertiesKey": jsii.String("tableProperties"),
-//   		},
-//   	},
-//   	Namespace: jsii.String("namespace"),
-//   	OpenTableFormat: jsii.String("openTableFormat"),
-//   	SnapshotManagement: &SnapshotManagementProperty{
-//   		MaxSnapshotAgeHours: jsii.Number(123),
-//   		MinSnapshotsToKeep: jsii.Number(123),
-//   		Status: jsii.String("status"),
-//   	},
-//   	StorageClassConfiguration: &StorageClassConfigurationProperty{
-//   		StorageClass: jsii.String("storageClass"),
-//   	},
-//   	TableBucketArn: jsii.String("tableBucketArn"),
-//   	TableName: jsii.String("tableName"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WithoutMetadata: jsii.String("withoutMetadata"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   declare const type: any;
+//   const cfnTablePropsMixin = new s3tables.CfnTablePropsMixin({
+//     compaction: {
+//       status: 'status',
+//       targetFileSizeMb: 123,
+//     },
+//     icebergMetadata: {
+//       icebergPartitionSpec: {
+//         fields: [{
+//           fieldId: 123,
+//           name: 'name',
+//           sourceId: 123,
+//           transform: 'transform',
+//         }],
+//         specId: 123,
+//       },
+//       icebergSchema: {
+//         schemaFieldList: [{
+//           id: 123,
+//           name: 'name',
+//           required: false,
+//           type: 'type',
+//         }],
+//       },
+//       icebergSchemaV2: {
+//         identifierFieldIds: [123],
+//         schemaId: 123,
+//         schemaV2FieldList: [{
+//           doc: 'doc',
+//           id: 123,
+//           name: 'name',
+//           required: false,
+//           type: type,
+//         }],
+//         schemaV2FieldType: 'schemaV2FieldType',
+//       },
+//       icebergSortOrder: {
+//         fields: [{
+//           direction: 'direction',
+//           nullOrder: 'nullOrder',
+//           sourceId: 123,
+//           transform: 'transform',
+//         }],
+//         orderId: 123,
+//       },
+//       tableProperties: {
+//         tablePropertiesKey: 'tableProperties',
+//       },
+//     },
+//     namespace: 'namespace',
+//     openTableFormat: 'openTableFormat',
+//     snapshotManagement: {
+//       maxSnapshotAgeHours: 123,
+//       minSnapshotsToKeep: 123,
+//       status: 'status',
+//     },
+//     storageClassConfiguration: {
+//       storageClass: 'storageClass',
+//     },
+//     tableBucketArn: 'tableBucketArn',
+//     tableName: 'tableName',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     withoutMetadata: 'withoutMetadata',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3tables-table.html
 //

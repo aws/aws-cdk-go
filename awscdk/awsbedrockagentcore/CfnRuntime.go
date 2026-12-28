@@ -73,6 +73,19 @@ import (
 //   					jsii.String("workloadIdentities"),
 //   				},
 //   			},
+//   			CertificateConfigurations: &[]interface{}{
+//   				&CertificateConfigurationProperty{
+//   					S3: &S3CertificateConfigurationProperty{
+//   						Uri: jsii.String("uri"),
+//
+//   						// the properties below are optional
+//   						BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
+//   					},
+//   					SecretsManager: &SecretsManagerCertificateConfigurationProperty{
+//   						SecretArn: jsii.String("secretArn"),
+//   					},
+//   				},
+//   			},
 //   			CustomClaims: &[]interface{}{
 //   				&CustomClaimValidationTypeProperty{
 //   					AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
@@ -139,6 +152,18 @@ import (
 //   	},
 //   	CapacityProviderConfiguration: &CapacityProviderConfigurationProperty{
 //   		CapacityProviderArn: jsii.String("capacityProviderArn"),
+//
+//   		// the properties below are optional
+//   		OperatingSystemConfiguration: &OperatingSystemConfigurationProperty{
+//   			Linux: &LinuxOperatingSystemConfigurationProperty{
+//   				PrivilegeMode: jsii.String("privilegeMode"),
+//   			},
+//   		},
+//   	},
+//   	CpuConfigurations: &[]interface{}{
+//   		&CpuConfigurationProperty{
+//   			Architecture: jsii.String("architecture"),
+//   		},
 //   	},
 //   	Description: jsii.String("description"),
 //   	EnvironmentVariables: map[string]*string{
@@ -218,6 +243,7 @@ import (
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
+//   	WorkloadIdentityTemplateArn: jsii.String("workloadIdentityTemplateArn"),
 //   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html
@@ -263,6 +289,9 @@ type CfnRuntime interface {
 	CfnPropertyNames() *map[string]*string
 	// AWS resource type.
 	CfnResourceType() *string
+	// List of CPU configurations for the agent runtime.
+	CpuConfigurations() interface{}
+	SetCpuConfigurations(val interface{})
 	// Returns: the stack trace of the point where this Resource was created from, sourced
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
@@ -339,6 +368,9 @@ type CfnRuntime interface {
 	// Resources that expose mutable properties should override this function to
 	// collect and return the properties object for this resource.
 	UpdatedProperties() *map[string]interface{}
+	// ARN of the IAM workload identity template that the runtime's workload identity is issued from.
+	WorkloadIdentityTemplateArn() *string
+	SetWorkloadIdentityTemplateArn(val *string)
 	// Syntactic sugar for `addOverride(path, undefined)`.
 	AddDeletionOverride(path *string)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
@@ -680,6 +712,16 @@ func (j *jsiiProxy_CfnRuntime) CfnResourceType() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnRuntime) CpuConfigurations() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"cpuConfigurations",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnRuntime) CreationStack() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -890,6 +932,16 @@ func (j *jsiiProxy_CfnRuntime) UpdatedProperties() *map[string]interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CfnRuntime) WorkloadIdentityTemplateArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"workloadIdentityTemplateArn",
+		&returns,
+	)
+	return returns
+}
+
 
 // Create a new `AWS::BedrockAgentCore::Runtime`.
 func NewCfnRuntime(scope constructs.Construct, id *string, props *CfnRuntimeProps) CfnRuntime {
@@ -960,6 +1012,17 @@ func (j *jsiiProxy_CfnRuntime)SetCapacityProviderConfiguration(val interface{}) 
 	_jsii_.Set(
 		j,
 		"capacityProviderConfiguration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnRuntime)SetCpuConfigurations(val interface{}) {
+	if err := j.validateSetCpuConfigurationsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"cpuConfigurations",
 		val,
 	)
 }
@@ -1080,6 +1143,14 @@ func (j *jsiiProxy_CfnRuntime)SetTags(val *map[string]*string) {
 	_jsii_.Set(
 		j,
 		"tags",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnRuntime)SetWorkloadIdentityTemplateArn(val *string) {
+	_jsii_.Set(
+		j,
+		"workloadIdentityTemplateArn",
 		val,
 	)
 }

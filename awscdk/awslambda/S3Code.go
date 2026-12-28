@@ -26,6 +26,8 @@ import (
 type S3Code interface {
 	Code
 	// Determines whether this Code is inline code or not.
+	// Deprecated: this value is ignored since inline is now determined based on the
+	// the `inlineCode` field of `CodeConfig` returned from `bind()`.
 	IsInline() *bool
 	// Called when the lambda or layer is initialized to allow this object to bind to the stack, add resources and have fun.
 	Bind(scope constructs.Construct) *CodeConfig

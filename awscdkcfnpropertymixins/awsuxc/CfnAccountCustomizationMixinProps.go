@@ -6,17 +6,12 @@ package awsuxc
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnAccountCustomizationMixinProps := &CfnAccountCustomizationMixinProps{
-//   	AccountColor: jsii.String("accountColor"),
-//   	VisibleRegions: &[]*string{
-//   		jsii.String("visibleRegions"),
-//   	},
-//   	VisibleServices: &[]*string{
-//   		jsii.String("visibleServices"),
-//   	},
-//   }
+//   import { aws_uxc as uxc } from '@aws-cdk/cfn-property-mixins';
+//   const cfnAccountCustomizationMixinProps: uxc.CfnAccountCustomizationMixinProps = {
+//     accountColor: 'accountColor',
+//     visibleRegions: ['visibleRegions'],
+//     visibleServices: ['visibleServices'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-uxc-accountcustomization.html
 //

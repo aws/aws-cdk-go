@@ -5,24 +5,41 @@ import (
 )
 
 // Example:
-//   // The code below shows an example of how to instantiate this type.
-//   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   var keyRef IKeyRef
 //
-//   cfnEventBusErrorLogsS3Props := &CfnEventBusErrorLogsS3Props{
-//   	EncryptionKey: keyRef,
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnEventBusErrorLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: &[]CfnEventBusErrorLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnEventBusErrorLogsRecordFields_TIMESTAMP,
+//   eventBus := events.NewEventBus(scope, jsii.String("EventBus"), &EventBusProps{
+//   	EventBusName: jsii.String("my-event-bus"),
+//   	LogConfig: &LogConfig{
+//   		IncludeDetail: events.IncludeDetail_NONE,
+//   		Level: events.Level_ERROR,
 //   	},
-//   }
+//   })
+//
+//   logsBucket := s3.NewBucket(scope, jsii.String("Bucket"))
+//
+//   eventBus.With(eventBusMixins.CfnEventBusLogsMixin_INFO_LOGS().ToS3(logsBucket))
+//
+//   // can also set up log delivery ot encrypted buckets
+//   key := kms.NewKey(scope, jsii.String("EncryptionKey"), &KeyProps{
+//   	Enabled: jsii.Boolean(true),
+//   })
+//
+//   encryptedBucket := s3.NewBucket(scope, jsii.String("EncryptedBucket"), &BucketProps{
+//   	EncryptionKey: key,
+//   })
+//
+//   // if no key is provided, the Mixin will attempt to find it using EncryptedResources.of()
+//   eventBus.With(eventBusMixins.CfnEventBusLogsMixin_ERROR_LOGS().ToS3(encryptedBucket, &CfnEventBusErrorLogsS3Props{
+//   	EncryptionKey: key,
+//   }))
 //
 // Experimental.
 type CfnEventBusErrorLogsS3Props struct {
-	// Encrpytion key for your delivery bucket.
+	// Encryption key for your delivery bucket.
+	//
+	// Will attempt to find encryption key if omitted.
 	// Experimental.
 	EncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// Format for log output, options are plain,json,w3c,parquet.

@@ -8,7 +8,7 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
-// Allows creating a domainA -> domainB redirect using CloudFront and S3.
+// Allows creating a domainA `->` domainB redirect using CloudFront and S3.
 //
 // You can specify multiple domains to be redirected.
 //

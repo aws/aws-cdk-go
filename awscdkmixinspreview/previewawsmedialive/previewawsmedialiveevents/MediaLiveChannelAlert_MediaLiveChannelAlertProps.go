@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   mediaLiveChannelAlertProps := &MediaLiveChannelAlertProps{
-//   	AlarmId: &[]*string{
-//   		jsii.String("alarmId"),
-//   	},
-//   	AlarmState: &[]*string{
-//   		jsii.String("alarmState"),
-//   	},
-//   	AlertType: &[]*string{
-//   		jsii.String("alertType"),
-//   	},
-//   	ChannelArn: &[]*string{
-//   		jsii.String("channelArn"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	Pipeline: &[]*string{
-//   		jsii.String("pipeline"),
-//   	},
-//   }
+//   import { events as medialive_events } from '@aws-cdk/mixins-preview/aws-medialive';
+//   const mediaLiveChannelAlertProps: medialive_events.MediaLiveChannelAlert.MediaLiveChannelAlertProps = {
+//     alarmId: ['alarmId'],
+//     alarmState: ['alarmState'],
+//     alertType: ['alertType'],
+//     channelArn: ['channelArn'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     message: ['message'],
+//     pipeline: ['pipeline'],
+//   };
 //
 // Experimental.
 type MediaLiveChannelAlert_MediaLiveChannelAlertProps struct {

@@ -8,15 +8,14 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   identityProviderDetailsProperty := &IdentityProviderDetailsProperty{
-//   	DirectoryId: jsii.String("directoryId"),
-//   	Function: jsii.String("function"),
-//   	InvocationRole: jsii.String("invocationRole"),
-//   	SftpAuthenticationMethods: jsii.String("sftpAuthenticationMethods"),
-//   	Url: jsii.String("url"),
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const identityProviderDetailsProperty: transfer.CfnServerPropsMixin.IdentityProviderDetailsProperty = {
+//     directoryId: 'directoryId',
+//     function: 'function',
+//     invocationRole: 'invocationRole',
+//     sftpAuthenticationMethods: 'sftpAuthenticationMethods',
+//     url: 'url',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-server-identityproviderdetails.html
 //

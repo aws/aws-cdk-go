@@ -9,7 +9,7 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/awssecretsmanager"
 )
 
-// Credentials to update the password for a ``DatabaseInstanceFromSnapshot``.
+// Credentials to update the password for a `DatabaseInstanceFromSnapshot`.
 //
 // Example:
 //   var vpc Vpc
@@ -45,7 +45,7 @@ type SnapshotCredentials interface {
 	// The characters to exclude from the generated password.
 	//
 	// Only used if `generatePassword` if true.
-	// Default: - the DatabaseSecret default exclude character set (" %+~`#$&*()|[]{}:;<>?!'/@\"\\")
+	// Default: - the DatabaseSecret default exclude character set (a space, a backtick and `%+~#$&*()|[]{}:;<>?!'/@"\`)
 	//
 	ExcludeCharacters() *string
 	// Whether a new password should be generated.
@@ -242,7 +242,7 @@ func SnapshotCredentials_FromPassword(password awscdk.SecretValue) SnapshotCrede
 
 // Update the snapshot login with an existing password from a Secret.
 //
-// The Secret must be a JSON string with a ``password`` field:
+// The Secret must be a JSON string with a `password` field:
 // ```
 // {
 //   ...

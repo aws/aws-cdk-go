@@ -17,21 +17,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAgentGoalPropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnAgentGoalPropsMixin(&CfnAgentGoalMixinProps{
-//   	Description: jsii.String("description"),
-//   	Pillars: &[]*string{
-//   		jsii.String("pillars"),
-//   	},
-//   	ProfileArn: jsii.String("profileArn"),
-//   	Title: jsii.String("title"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAgentGoalPropsMixin = new wellarchitected.CfnAgentGoalPropsMixin({
+//     description: 'description',
+//     pillars: ['pillars'],
+//     profileArn: 'profileArn',
+//     title: 'title',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentgoal.html
 //

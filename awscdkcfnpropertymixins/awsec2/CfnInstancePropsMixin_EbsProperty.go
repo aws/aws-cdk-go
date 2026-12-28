@@ -18,6 +18,7 @@ package awsec2
 //   	Iops: jsii.Number(123),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	SnapshotId: jsii.String("snapshotId"),
+//   	Throughput: jsii.Number(123),
 //   	VolumeSize: jsii.Number(123),
 //   	VolumeType: jsii.String("volumeType"),
 //   }
@@ -82,6 +83,12 @@ type CfnInstancePropsMixin_EbsProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-ebs.html#cfn-ec2-instance-ebs-snapshotid
 	//
 	SnapshotId *string `field:"optional" json:"snapshotId" yaml:"snapshotId"`
+	// The throughput that the volume supports, in MiB/s.
+	//
+	// This parameter is valid only for gp3 volumes. Valid Range: minimum value of 125, maximum value of 2000.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-ebs.html#cfn-ec2-instance-ebs-throughput
+	//
+	Throughput *float64 `field:"optional" json:"throughput" yaml:"throughput"`
 	// The size of the volume, in GiBs.
 	//
 	// You must specify either a snapshot ID or a volume size. If you specify a snapshot, the default is the snapshot size. You can specify a volume size that is equal to or larger than the snapshot size.

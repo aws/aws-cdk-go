@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   syntheticsCanaryTestRunSuccessful := awscdkmixinspreview.Events.NewSyntheticsCanaryTestRunSuccessful()
+//   import { events as synthetics_events } from '@aws-cdk/mixins-preview/aws-synthetics';
+//   const syntheticsCanaryTestRunSuccessful = new synthetics_events.SyntheticsCanaryTestRunSuccessful();
 //
 // Experimental.
 type SyntheticsCanaryTestRunSuccessful interface {

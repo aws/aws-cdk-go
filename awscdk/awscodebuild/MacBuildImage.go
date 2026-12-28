@@ -16,7 +16,7 @@ import (
 //
 // You can also specify a custom image using one of the static methods:
 //
-// - MacBuildImage.fromDockerRegistry(image[, { secretsManagerCredentials }])
+// - MacBuildImage.fromDockerRegistry(image[, `{ secretsManagerCredentials }`])
 // - MacBuildImage.fromEcrRepository(repo[, tag])
 // - MacBuildImage.fromAsset(parent, id, props)
 //

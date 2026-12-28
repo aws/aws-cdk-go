@@ -274,7 +274,7 @@ subnet := awsec2alpha.NewSubnetV2(this, jsii.String("Subnet"), &SubnetV2Props{
 	Vpc: myVpc,
 	AvailabilityZone: jsii.String("eu-west-2a"),
 	Ipv4CidrBlock: awsec2alpha.NewIpCidr(jsii.String("10.0.0.0/24")),
-	SubnetType: awscdk.SubnetType_PRIVATE,
+	SubnetType: awscdk.SubnetType_PRIVATE_WITH_EGRESS,
 })
 
 dynamoEndpoint := ec2.NewGatewayVpcEndpoint(this, jsii.String("DynamoEndpoint"), &GatewayVpcEndpointProps{
@@ -483,13 +483,13 @@ subnet := awsec2alpha.NewSubnetV2(this, jsii.String("Subnet"), &SubnetV2Props{
 	AvailabilityZone: jsii.String("eu-west-2a"),
 	Ipv4CidrBlock: awsec2alpha.NewIpCidr(jsii.String("10.0.0.0/24")),
 	Ipv6CidrBlock: awsec2alpha.NewIpCidr(jsii.String("2001:db8:1::/64")),
-	SubnetType: awscdk.SubnetType_PRIVATE,
+	SubnetType: awscdk.SubnetType_PRIVATE_WITH_EGRESS,
 })
 
 myVpc.AddEgressOnlyInternetGateway(&EgressOnlyInternetGatewayOptions{
 	Subnets: &[]SubnetSelection{
 		&SubnetSelection{
-			SubnetType: awscdk.SubnetType_PRIVATE,
+			SubnetType: awscdk.SubnetType_PRIVATE_WITH_EGRESS,
 		},
 	},
 	Destination: jsii.String("::/60"),

@@ -144,8 +144,20 @@ func init() {
 		reflect.TypeOf((*CfnFleetPropsMixin_MemoryMiBRangeProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnFleetPropsMixin.MultiRegionConfigurationProperty",
+		reflect.TypeOf((*CfnFleetPropsMixin_MultiRegionConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnFleetPropsMixin.PersistentVolumeConfigurationProperty",
 		reflect.TypeOf((*CfnFleetPropsMixin_PersistentVolumeConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnFleetPropsMixin.RegionConfigurationProperty",
+		reflect.TypeOf((*CfnFleetPropsMixin_RegionConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnFleetPropsMixin.RegionSelectionConfigurationProperty",
+		reflect.TypeOf((*CfnFleetPropsMixin_RegionSelectionConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnFleetPropsMixin.ServiceManagedEc2AutoScalingConfigurationProperty",
@@ -340,12 +352,20 @@ func init() {
 		reflect.TypeOf((*CfnQueuePropsMixin_JobRunAsUserProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnQueuePropsMixin.MultiRegionJobAttachmentSettingsProperty",
+		reflect.TypeOf((*CfnQueuePropsMixin_MultiRegionJobAttachmentSettingsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnQueuePropsMixin.PosixUserProperty",
 		reflect.TypeOf((*CfnQueuePropsMixin_PosixUserProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnQueuePropsMixin.PriorityBalancedSchedulingConfigurationProperty",
 		reflect.TypeOf((*CfnQueuePropsMixin_PriorityBalancedSchedulingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnQueuePropsMixin.RegionalJobAttachmentSettingProperty",
+		reflect.TypeOf((*CfnQueuePropsMixin_RegionalJobAttachmentSettingProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_deadline.CfnQueuePropsMixin.SchedulingConfigurationProperty",

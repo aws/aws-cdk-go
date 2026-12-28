@@ -63,7 +63,7 @@ type PythonLayerVersion interface {
 	// the same account where the layer is defined is always allowed and does not
 	// require calling this method. Note that the principal that creates the
 	// Lambda function using the layer (for example, a CloudFormation changeset
-	// execution role) also needs to have the ``lambda:GetLayerVersion``
+	// execution role) also needs to have the `lambda:GetLayerVersion`
 	// permission on the layer version.
 	// Experimental.
 	AddPermission(id *string, permission *awslambda.LayerVersionPermission)

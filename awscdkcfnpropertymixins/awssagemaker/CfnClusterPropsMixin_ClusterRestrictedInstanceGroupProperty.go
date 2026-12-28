@@ -6,52 +6,43 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   clusterRestrictedInstanceGroupProperty := &ClusterRestrictedInstanceGroupProperty{
-//   	CurrentCount: jsii.Number(123),
-//   	EnvironmentConfig: &EnvironmentConfigProperty{
-//   		FSxLustreConfig: &FSxLustreConfigProperty{
-//   			PerUnitStorageThroughput: jsii.Number(123),
-//   			SizeInGiB: jsii.Number(123),
-//   		},
-//   	},
-//   	ExecutionRole: jsii.String("executionRole"),
-//   	InstanceCount: jsii.Number(123),
-//   	InstanceGroupName: jsii.String("instanceGroupName"),
-//   	InstanceStorageConfigs: &[]interface{}{
-//   		&ClusterInstanceStorageConfigProperty{
-//   			EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
-//   				RootVolume: jsii.Boolean(false),
-//   				VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
-//   				VolumeSizeInGb: jsii.Number(123),
-//   			},
-//   			FsxLustreConfig: &ClusterFsxLustreConfigProperty{
-//   				DnsName: jsii.String("dnsName"),
-//   				MountName: jsii.String("mountName"),
-//   				MountPath: jsii.String("mountPath"),
-//   			},
-//   			FsxOpenZfsConfig: &ClusterFsxOpenZfsConfigProperty{
-//   				DnsName: jsii.String("dnsName"),
-//   				MountPath: jsii.String("mountPath"),
-//   			},
-//   		},
-//   	},
-//   	InstanceType: jsii.String("instanceType"),
-//   	OnStartDeepHealthChecks: &[]*string{
-//   		jsii.String("onStartDeepHealthChecks"),
-//   	},
-//   	OverrideVpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		Subnets: &[]*string{
-//   			jsii.String("subnets"),
-//   		},
-//   	},
-//   	ThreadsPerCore: jsii.Number(123),
-//   	TrainingPlanArn: jsii.String("trainingPlanArn"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const clusterRestrictedInstanceGroupProperty: sagemaker.CfnClusterPropsMixin.ClusterRestrictedInstanceGroupProperty = {
+//     currentCount: 123,
+//     environmentConfig: {
+//       fSxLustreConfig: {
+//         perUnitStorageThroughput: 123,
+//         sizeInGiB: 123,
+//       },
+//     },
+//     executionRole: 'executionRole',
+//     instanceCount: 123,
+//     instanceGroupName: 'instanceGroupName',
+//     instanceStorageConfigs: [{
+//       ebsVolumeConfig: {
+//         rootVolume: false,
+//         volumeKmsKeyId: 'volumeKmsKeyId',
+//         volumeSizeInGb: 123,
+//       },
+//       fsxLustreConfig: {
+//         dnsName: 'dnsName',
+//         mountName: 'mountName',
+//         mountPath: 'mountPath',
+//       },
+//       fsxOpenZfsConfig: {
+//         dnsName: 'dnsName',
+//         mountPath: 'mountPath',
+//       },
+//     }],
+//     instanceType: 'instanceType',
+//     onStartDeepHealthChecks: ['onStartDeepHealthChecks'],
+//     overrideVpcConfig: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnets: ['subnets'],
+//     },
+//     threadsPerCore: 123,
+//     trainingPlanArn: 'trainingPlanArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterrestrictedinstancegroup.html
 //

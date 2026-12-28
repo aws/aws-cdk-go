@@ -8,15 +8,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   topicNumericEqualityFilterProperty := &TopicNumericEqualityFilterProperty{
-//   	Aggregation: jsii.String("aggregation"),
-//   	Constant: &TopicSingularFilterConstantProperty{
-//   		ConstantType: jsii.String("constantType"),
-//   		SingularConstant: jsii.String("singularConstant"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const topicNumericEqualityFilterProperty: quicksight.CfnTopicPropsMixin.TopicNumericEqualityFilterProperty = {
+//     aggregation: 'aggregation',
+//     constant: {
+//       constantType: 'constantType',
+//       singularConstant: 'singularConstant',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-topicnumericequalityfilter.html
 //

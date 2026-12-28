@@ -8,14 +8,13 @@ package awsstoragegateway
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   nFSFileShareDefaultsProperty := &NFSFileShareDefaultsProperty{
-//   	DirectoryMode: jsii.String("directoryMode"),
-//   	FileMode: jsii.String("fileMode"),
-//   	GroupId: jsii.Number(123),
-//   	OwnerId: jsii.Number(123),
-//   }
+//   import { aws_storagegateway as storagegateway } from '@aws-cdk/cfn-property-mixins';
+//   const nFSFileShareDefaultsProperty: storagegateway.CfnNFSFileSharePropsMixin.NFSFileShareDefaultsProperty = {
+//     directoryMode: 'directoryMode',
+//     fileMode: 'fileMode',
+//     groupId: 123,
+//     ownerId: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-storagegateway-nfsfileshare-nfsfilesharedefaults.html
 //

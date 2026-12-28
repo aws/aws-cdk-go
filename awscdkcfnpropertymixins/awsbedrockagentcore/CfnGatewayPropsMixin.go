@@ -152,6 +152,7 @@ import (
 //   	WafConfiguration: &WafConfigurationProperty{
 //   		FailureMode: jsii.String("failureMode"),
 //   	},
+//   	WorkloadIdentityTemplateArn: jsii.String("workloadIdentityTemplateArn"),
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,
 //   })

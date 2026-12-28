@@ -6,12 +6,11 @@ package awsservicediscovery
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dnsRecordProperty := &DnsRecordProperty{
-//   	Ttl: jsii.Number(123),
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
+//   const dnsRecordProperty: servicediscovery.CfnServicePropsMixin.DnsRecordProperty = {
+//     ttl: 123,
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-servicediscovery-service-dnsrecord.html
 //

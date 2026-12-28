@@ -6,13 +6,10 @@ package previewawsconnectevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   agentInfo := &AgentInfo{
-//   	AgentArn: &[]*string{
-//   		jsii.String("agentArn"),
-//   	},
-//   }
+//   import { events as connect_events } from '@aws-cdk/mixins-preview/aws-connect';
+//   const agentInfo: connect_events.CodeConnectContact.AgentInfo = {
+//     agentArn: ['agentArn'],
+//   };
 //
 // Experimental.
 type CodeConnectContact_AgentInfo struct {

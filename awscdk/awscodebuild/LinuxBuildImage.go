@@ -16,7 +16,7 @@ import (
 //
 // You can also specify a custom image using one of the static methods:
 //
-// - LinuxBuildImage.fromDockerRegistry(image[, { secretsManagerCredentials }])
+// - LinuxBuildImage.fromDockerRegistry(image[, `{ secretsManagerCredentials }`])
 // - LinuxBuildImage.fromEcrRepository(repo[, tag])
 // - LinuxBuildImage.fromAsset(parent, id, props)
 //

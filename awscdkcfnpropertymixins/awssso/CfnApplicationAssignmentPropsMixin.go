@@ -15,18 +15,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnApplicationAssignmentPropsMixin := awscdkcfnpropertymixins.Aws_sso.NewCfnApplicationAssignmentPropsMixin(&CfnApplicationAssignmentMixinProps{
-//   	ApplicationArn: jsii.String("applicationArn"),
-//   	PrincipalId: jsii.String("principalId"),
-//   	PrincipalType: jsii.String("principalType"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnApplicationAssignmentPropsMixin = new sso.CfnApplicationAssignmentPropsMixin({
+//     applicationArn: 'applicationArn',
+//     principalId: 'principalId',
+//     principalType: 'principalType',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-applicationassignment.html
 //

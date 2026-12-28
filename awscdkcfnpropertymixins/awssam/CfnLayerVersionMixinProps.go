@@ -6,18 +6,15 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnLayerVersionMixinProps := &CfnLayerVersionMixinProps{
-//   	CompatibleRuntimes: &[]*string{
-//   		jsii.String("compatibleRuntimes"),
-//   	},
-//   	ContentUri: jsii.String("contentUri"),
-//   	Description: jsii.String("description"),
-//   	LayerName: jsii.String("layerName"),
-//   	LicenseInfo: jsii.String("licenseInfo"),
-//   	RetentionPolicy: jsii.String("retentionPolicy"),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const cfnLayerVersionMixinProps: sam.CfnLayerVersionMixinProps = {
+//     compatibleRuntimes: ['compatibleRuntimes'],
+//     contentUri: 'contentUri',
+//     description: 'description',
+//     layerName: 'layerName',
+//     licenseInfo: 'licenseInfo',
+//     retentionPolicy: 'retentionPolicy',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverless-layerversion.html
 //

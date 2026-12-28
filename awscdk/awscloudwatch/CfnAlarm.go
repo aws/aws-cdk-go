@@ -131,6 +131,7 @@ type CfnAlarm interface {
 	awscdk.IInspectable
 	interfacesawscloudwatch.IAlarmRef
 	awscdk.ITaggableV2
+	// Settings that change the content of the notifications and events that the alarm sends when its state changes.
 	ActionConfiguration() interface{}
 	SetActionConfiguration(val interface{})
 	// Indicates whether actions should be executed during any changes to the alarm state.

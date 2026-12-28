@@ -10,7 +10,7 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
-// Defines a {proxy+} greedy resource and an ANY method on a route.
+// Defines a `{proxy+}` greedy resource and an ANY method on a route.
 //
 // Example:
 //   var resource Resource
@@ -83,7 +83,7 @@ type ProxyResource interface {
 	AddCorsPreflight(options *CorsOptions) Method
 	// Defines a new method for this resource.
 	AddMethod(httpMethod *string, target Integration, options *MethodOptions) Method
-	// Adds a greedy proxy resource ("{proxy+}") and an ANY method to this route.
+	// Adds a greedy proxy resource `("{proxy+}")` and an ANY method to this route.
 	AddProxy(options *ProxyResourceOptions) ProxyResource
 	// Defines a new child resource where this resource is the parent.
 	AddResource(pathPart *string, options *ResourceOptions) Resource

@@ -10,19 +10,18 @@ package awss3express
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ruleProperty := &RuleProperty{
-//   	AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
-//   		DaysAfterInitiation: jsii.Number(123),
-//   	},
-//   	ExpirationInDays: jsii.Number(123),
-//   	Id: jsii.String("id"),
-//   	ObjectSizeGreaterThan: jsii.String("objectSizeGreaterThan"),
-//   	ObjectSizeLessThan: jsii.String("objectSizeLessThan"),
-//   	Prefix: jsii.String("prefix"),
-//   	Status: jsii.String("status"),
-//   }
+//   import { aws_s3express as s3express } from '@aws-cdk/cfn-property-mixins';
+//   const ruleProperty: s3express.CfnDirectoryBucketPropsMixin.RuleProperty = {
+//     abortIncompleteMultipartUpload: {
+//       daysAfterInitiation: 123,
+//     },
+//     expirationInDays: 123,
+//     id: 'id',
+//     objectSizeGreaterThan: 'objectSizeGreaterThan',
+//     objectSizeLessThan: 'objectSizeLessThan',
+//     prefix: 'prefix',
+//     status: 'status',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3express-directorybucket-rule.html
 //

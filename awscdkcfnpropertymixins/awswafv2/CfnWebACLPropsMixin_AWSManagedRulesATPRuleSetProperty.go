@@ -10,57 +10,40 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   aWSManagedRulesATPRuleSetProperty := &AWSManagedRulesATPRuleSetProperty{
-//   	EnableRegexInPath: jsii.Boolean(false),
-//   	LoginPath: jsii.String("loginPath"),
-//   	RequestInspection: &RequestInspectionProperty{
-//   		PasswordField: &FieldIdentifierProperty{
-//   			Identifier: jsii.String("identifier"),
-//   		},
-//   		PayloadType: jsii.String("payloadType"),
-//   		UsernameField: &FieldIdentifierProperty{
-//   			Identifier: jsii.String("identifier"),
-//   		},
-//   	},
-//   	ResponseInspection: &ResponseInspectionProperty{
-//   		BodyContains: &ResponseInspectionBodyContainsProperty{
-//   			FailureStrings: &[]*string{
-//   				jsii.String("failureStrings"),
-//   			},
-//   			SuccessStrings: &[]*string{
-//   				jsii.String("successStrings"),
-//   			},
-//   		},
-//   		Header: &ResponseInspectionHeaderProperty{
-//   			FailureValues: &[]*string{
-//   				jsii.String("failureValues"),
-//   			},
-//   			Name: jsii.String("name"),
-//   			SuccessValues: &[]*string{
-//   				jsii.String("successValues"),
-//   			},
-//   		},
-//   		Json: &ResponseInspectionJsonProperty{
-//   			FailureValues: &[]*string{
-//   				jsii.String("failureValues"),
-//   			},
-//   			Identifier: jsii.String("identifier"),
-//   			SuccessValues: &[]*string{
-//   				jsii.String("successValues"),
-//   			},
-//   		},
-//   		StatusCode: &ResponseInspectionStatusCodeProperty{
-//   			FailureCodes: &[]interface{}{
-//   				jsii.Number(123),
-//   			},
-//   			SuccessCodes: &[]interface{}{
-//   				jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const aWSManagedRulesATPRuleSetProperty: wafv2.CfnWebACLPropsMixin.AWSManagedRulesATPRuleSetProperty = {
+//     enableRegexInPath: false,
+//     loginPath: 'loginPath',
+//     requestInspection: {
+//       passwordField: {
+//         identifier: 'identifier',
+//       },
+//       payloadType: 'payloadType',
+//       usernameField: {
+//         identifier: 'identifier',
+//       },
+//     },
+//     responseInspection: {
+//       bodyContains: {
+//         failureStrings: ['failureStrings'],
+//         successStrings: ['successStrings'],
+//       },
+//       header: {
+//         failureValues: ['failureValues'],
+//         name: 'name',
+//         successValues: ['successValues'],
+//       },
+//       json: {
+//         failureValues: ['failureValues'],
+//         identifier: 'identifier',
+//         successValues: ['successValues'],
+//       },
+//       statusCode: {
+//         failureCodes: [123],
+//         successCodes: [123],
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-awsmanagedrulesatpruleset.html
 //

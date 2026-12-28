@@ -10,7 +10,7 @@ package awsiam
 //   })
 //
 //   // Add required permissions
-//   executionRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   executionRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("logs:DescribeLogGroups"),
 //   		jsii.String("logs:GetQueryResults"),

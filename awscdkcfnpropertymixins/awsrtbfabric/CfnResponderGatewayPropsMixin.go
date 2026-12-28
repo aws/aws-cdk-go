@@ -17,70 +17,57 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnResponderGatewayPropsMixin := awscdkcfnpropertymixins.Aws_rtbfabric.NewCfnResponderGatewayPropsMixin(&CfnResponderGatewayMixinProps{
-//   	AcmCertificateArn: jsii.String("acmCertificateArn"),
-//   	Description: jsii.String("description"),
-//   	DomainName: jsii.String("domainName"),
-//   	GatewayType: jsii.String("gatewayType"),
-//   	ListenerConfig: &ListenerConfigProperty{
-//   		Protocols: &[]*string{
-//   			jsii.String("protocols"),
-//   		},
-//   	},
-//   	ManagedEndpointConfiguration: &ManagedEndpointConfigurationProperty{
-//   		AutoScalingGroupsConfiguration: &AutoScalingGroupsConfigurationProperty{
-//   			AutoScalingGroupNameList: &[]*string{
-//   				jsii.String("autoScalingGroupNameList"),
-//   			},
-//   			HealthCheckConfig: &HealthCheckConfigProperty{
-//   				HealthyThresholdCount: jsii.Number(123),
-//   				IntervalSeconds: jsii.Number(123),
-//   				Path: jsii.String("path"),
-//   				Port: jsii.Number(123),
-//   				Protocol: jsii.String("protocol"),
-//   				StatusCodeMatcher: jsii.String("statusCodeMatcher"),
-//   				TimeoutMs: jsii.Number(123),
-//   				UnhealthyThresholdCount: jsii.Number(123),
-//   			},
-//   			RoleArn: jsii.String("roleArn"),
-//   		},
-//   		EksEndpointsConfiguration: &EksEndpointsConfigurationProperty{
-//   			ClusterApiServerCaCertificateChain: jsii.String("clusterApiServerCaCertificateChain"),
-//   			ClusterApiServerEndpointUri: jsii.String("clusterApiServerEndpointUri"),
-//   			ClusterName: jsii.String("clusterName"),
-//   			EndpointsResourceName: jsii.String("endpointsResourceName"),
-//   			EndpointsResourceNamespace: jsii.String("endpointsResourceNamespace"),
-//   			RoleArn: jsii.String("roleArn"),
-//   		},
-//   	},
-//   	Port: jsii.Number(123),
-//   	Protocol: jsii.String("protocol"),
-//   	SecurityGroupIds: &[]interface{}{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetIds: &[]interface{}{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrustStoreConfiguration: &TrustStoreConfigurationProperty{
-//   		CertificateAuthorityCertificates: &[]*string{
-//   			jsii.String("certificateAuthorityCertificates"),
-//   		},
-//   	},
-//   	VpcId: jsii.String("vpcId"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnResponderGatewayPropsMixin = new rtbfabric.CfnResponderGatewayPropsMixin({
+//     acmCertificateArn: 'acmCertificateArn',
+//     description: 'description',
+//     domainName: 'domainName',
+//     gatewayType: 'gatewayType',
+//     listenerConfig: {
+//       protocols: ['protocols'],
+//     },
+//     managedEndpointConfiguration: {
+//       autoScalingGroupsConfiguration: {
+//         autoScalingGroupNameList: ['autoScalingGroupNameList'],
+//         healthCheckConfig: {
+//           healthyThresholdCount: 123,
+//           intervalSeconds: 123,
+//           path: 'path',
+//           port: 123,
+//           protocol: 'protocol',
+//           statusCodeMatcher: 'statusCodeMatcher',
+//           timeoutMs: 123,
+//           unhealthyThresholdCount: 123,
+//         },
+//         roleArn: 'roleArn',
+//       },
+//       eksEndpointsConfiguration: {
+//         clusterApiServerCaCertificateChain: 'clusterApiServerCaCertificateChain',
+//         clusterApiServerEndpointUri: 'clusterApiServerEndpointUri',
+//         clusterName: 'clusterName',
+//         endpointsResourceName: 'endpointsResourceName',
+//         endpointsResourceNamespace: 'endpointsResourceNamespace',
+//         roleArn: 'roleArn',
+//       },
+//     },
+//     port: 123,
+//     protocol: 'protocol',
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetIds: ['subnetIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     trustStoreConfiguration: {
+//       certificateAuthorityCertificates: ['certificateAuthorityCertificates'],
+//     },
+//     vpcId: 'vpcId',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rtbfabric-respondergateway.html
 //

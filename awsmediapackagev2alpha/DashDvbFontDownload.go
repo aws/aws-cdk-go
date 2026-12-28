@@ -19,6 +19,8 @@ package awsmediapackagev2alpha
 // Experimental.
 type DashDvbFontDownload struct {
 	// The fontFamily name for subtitles, as described in EBU-TT-D Subtitling Distribution Format.
+	// See: https://tech.ebu.ch/publications/tech3380
+	//
 	// Default: - No font family specified.
 	//
 	// Experimental.
@@ -26,6 +28,8 @@ type DashDvbFontDownload struct {
 	// The mimeType of the resource that's at the font download URL.
 	//
 	// For information about font MIME types, see the MPEG-DASH Profile for Transport of ISO BMFF Based DVB Services over IP Based Networks document.
+	// See: https://dvb.org/wp-content/uploads/2021/06/A168r4_MPEG-DASH-Profile-for-Transport-of-ISO-BMFF-Based-DVB-Services_Draft-ts_103-285-v140_November_2021.pdf
+	//
 	// Default: - No MIME type specified.
 	//
 	// Experimental.

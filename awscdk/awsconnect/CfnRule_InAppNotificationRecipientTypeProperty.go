@@ -18,11 +18,9 @@ package awsconnect
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-inappnotificationrecipienttype.html
 //
 type CfnRule_InAppNotificationRecipientTypeProperty struct {
-	// The list of recipients by user arns.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-inappnotificationrecipienttype.html#cfn-connect-rule-inappnotificationrecipienttype-userarns
 	//
 	UserArns *[]*string `field:"optional" json:"userArns" yaml:"userArns"`
-	// The collection of recipients who are identified by user tags.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-inappnotificationrecipienttype.html#cfn-connect-rule-inappnotificationrecipienttype-usertags
 	//
 	UserTags interface{} `field:"optional" json:"userTags" yaml:"userTags"`

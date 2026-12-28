@@ -6,16 +6,11 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   localPortDetails1 := &LocalPortDetails1{
-//   	Port: &[]*string{
-//   		jsii.String("port"),
-//   	},
-//   	PortName: &[]*string{
-//   		jsii.String("portName"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const localPortDetails1: guardduty_events.GuardDutyFinding.LocalPortDetails1 = {
+//     port: ['port'],
+//     portName: ['portName'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_LocalPortDetails1 struct {

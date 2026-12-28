@@ -20,7 +20,7 @@ type ParameterOptions struct {
 	// A regular expression used to validate the parameter value.
 	//
 	// For example, for String types with values restricted to
-	// numbers, you can specify the following: ``^\d+$``.
+	// numbers, you can specify the following: `^\d+$`.
 	// Default: no validation is performed.
 	//
 	AllowedPattern *string `field:"optional" json:"allowedPattern" yaml:"allowedPattern"`

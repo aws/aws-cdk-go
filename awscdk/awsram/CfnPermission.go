@@ -28,6 +28,14 @@ import (
 //   	ResourceType: jsii.String("resourceType"),
 //
 //   	// the properties below are optional
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionTemplateParameterDeclarationProperty{
+//   			Description: jsii.String("description"),
+//   			Name: jsii.String("name"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	Status: jsii.String("status"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -82,6 +90,9 @@ type CfnPermission interface {
 	Node() constructs.Node
 	// A reference to a Permission resource.
 	PermissionRef() *interfacesawsram.PermissionReference
+	// The template parameters declared by the permission's policy template, each with a name, type, and description.
+	PermissionTemplateParameters() interface{}
+	SetPermissionTemplateParameters(val interface{})
 	// A string in JSON format string that contains the following elements of a resource-based policy:.
 	PolicyTemplate() interface{}
 	SetPolicyTemplate(val interface{})
@@ -97,6 +108,9 @@ type CfnPermission interface {
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
 	Stack() awscdk.Stack
+	// The status of the permission.
+	Status() *string
+	SetStatus(val *string)
 	// Tag Manager which manages the tags for this resource.
 	Tags() awscdk.TagManager
 	// Specifies a list of one or more tag key and value pairs to attach to the permission.
@@ -426,6 +440,16 @@ func (j *jsiiProxy_CfnPermission) PermissionRef() *interfacesawsram.PermissionRe
 	return returns
 }
 
+func (j *jsiiProxy_CfnPermission) PermissionTemplateParameters() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"permissionTemplateParameters",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnPermission) PolicyTemplate() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -461,6 +485,16 @@ func (j *jsiiProxy_CfnPermission) Stack() awscdk.Stack {
 	_jsii_.Get(
 		j,
 		"stack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnPermission) Status() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"status",
 		&returns,
 	)
 	return returns
@@ -547,6 +581,17 @@ func (j *jsiiProxy_CfnPermission)SetName(val *string) {
 	)
 }
 
+func (j *jsiiProxy_CfnPermission)SetPermissionTemplateParameters(val interface{}) {
+	if err := j.validateSetPermissionTemplateParametersParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"permissionTemplateParameters",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnPermission)SetPolicyTemplate(val interface{}) {
 	if err := j.validateSetPolicyTemplateParameters(val); err != nil {
 		panic(err)
@@ -565,6 +610,14 @@ func (j *jsiiProxy_CfnPermission)SetResourceType(val *string) {
 	_jsii_.Set(
 		j,
 		"resourceType",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnPermission)SetStatus(val *string) {
+	_jsii_.Set(
+		j,
+		"status",
 		val,
 	)
 }

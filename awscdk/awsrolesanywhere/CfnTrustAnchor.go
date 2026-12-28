@@ -29,6 +29,7 @@ import (
 //   	},
 //
 //   	// the properties below are optional
+//   	AliasName: jsii.String("aliasName"),
 //   	CrlDpRevocationEnabled: jsii.Boolean(false),
 //   	Enabled: jsii.Boolean(false),
 //   	NotificationSettings: &[]interface{}{
@@ -56,6 +57,10 @@ type CfnTrustAnchor interface {
 	awscdk.IInspectable
 	interfacesawsrolesanywhere.ITrustAnchorRef
 	awscdk.ITaggable
+	// The alias name of the trust anchor.
+	AliasName() *string
+	SetAliasName(val *string)
+	AttrAliasArn() *string
 	// The ARN of the trust anchor.
 	AttrTrustAnchorArn() *string
 	// The unique identifier of the trust anchor.
@@ -295,6 +300,26 @@ type jsiiProxy_CfnTrustAnchor struct {
 	internal.Type__awscdkIInspectable
 	internal.Type__interfacesawsrolesanywhereITrustAnchorRef
 	internal.Type__awscdkITaggable
+}
+
+func (j *jsiiProxy_CfnTrustAnchor) AliasName() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"aliasName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnTrustAnchor) AttrAliasArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrAliasArn",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_CfnTrustAnchor) AttrTrustAnchorArn() *string {
@@ -544,6 +569,14 @@ func NewCfnTrustAnchor_Override(c CfnTrustAnchor, scope constructs.Construct, id
 		"aws-cdk-lib.aws_rolesanywhere.CfnTrustAnchor",
 		[]interface{}{scope, id, props},
 		c,
+	)
+}
+
+func (j *jsiiProxy_CfnTrustAnchor)SetAliasName(val *string) {
+	_jsii_.Set(
+		j,
+		"aliasName",
+		val,
 	)
 }
 

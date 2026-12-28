@@ -6,16 +6,11 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   anomalyResource := &AnomalyResource{
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const anomalyResource: devopsguru_events.DevOpsGuruInsightClosed.AnomalyResource = {
+//     name: ['name'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type DevOpsGuruInsightClosed_AnomalyResource struct {

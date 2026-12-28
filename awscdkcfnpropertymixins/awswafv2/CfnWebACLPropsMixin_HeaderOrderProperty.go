@@ -6,11 +6,10 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   headerOrderProperty := &HeaderOrderProperty{
-//   	OversizeHandling: jsii.String("oversizeHandling"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const headerOrderProperty: wafv2.CfnWebACLPropsMixin.HeaderOrderProperty = {
+//     oversizeHandling: 'oversizeHandling',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-headerorder.html
 //

@@ -6,12 +6,11 @@ package awsscn
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   fieldPriorityDedupeFieldProperty := &FieldPriorityDedupeFieldProperty{
-//   	Name: jsii.String("name"),
-//   	SortOrder: jsii.String("sortOrder"),
-//   }
+//   import { aws_scn as scn } from '@aws-cdk/cfn-property-mixins';
+//   const fieldPriorityDedupeFieldProperty: scn.CfnDataIntegrationFlowPropsMixin.FieldPriorityDedupeFieldProperty = {
+//     name: 'name',
+//     sortOrder: 'sortOrder',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scn-dataintegrationflow-fieldprioritydedupefield.html
 //

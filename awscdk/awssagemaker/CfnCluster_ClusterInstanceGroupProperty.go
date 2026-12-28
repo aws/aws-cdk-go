@@ -41,6 +41,11 @@ package awssagemaker
 //   			},
 //   			WaitIntervalInSeconds: jsii.Number(123),
 //   		},
+//   		DrainPolicy: &DrainPolicyProperty{
+//   			DrainTimeoutInSeconds: jsii.Number(123),
+//   			OnDrainTimeout: jsii.String("onDrainTimeout"),
+//   		},
+//   		IdleWaitWindowInSeconds: jsii.Number(123),
 //   		PatchSchedule: &PatchScheduleProperty{
 //   			NextPatchDate: jsii.String("nextPatchDate"),
 //   		},
@@ -50,6 +55,26 @@ package awssagemaker
 //   		Spot: spot,
 //   	},
 //   	CurrentCount: jsii.Number(123),
+//   	DeploymentConfig: &DeploymentConfigProperty{
+//   		AutoRollbackConfiguration: &[]interface{}{
+//   			&AlarmDetailsProperty{
+//   				AlarmName: jsii.String("alarmName"),
+//   			},
+//   		},
+//   		RollingUpdatePolicy: &RollingUpdatePolicyProperty{
+//   			MaximumBatchSize: &CapacitySizeConfigProperty{
+//   				Type: jsii.String("type"),
+//   				Value: jsii.Number(123),
+//   			},
+//
+//   			// the properties below are optional
+//   			RollbackMaximumBatchSize: &CapacitySizeConfigProperty{
+//   				Type: jsii.String("type"),
+//   				Value: jsii.Number(123),
+//   			},
+//   		},
+//   		WaitIntervalInSeconds: jsii.Number(123),
+//   	},
 //   	ImageId: jsii.String("imageId"),
 //   	ImageReleaseVersion: jsii.String("imageReleaseVersion"),
 //   	InstanceRequirements: &InstanceRequirementsProperty{
@@ -180,6 +205,10 @@ type CfnCluster_ClusterInstanceGroupProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterinstancegroup.html#cfn-sagemaker-cluster-clusterinstancegroup-currentcount
 	//
 	CurrentCount *float64 `field:"optional" json:"currentCount" yaml:"currentCount"`
+	// The configuration to use when updating the AMI versions.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterinstancegroup.html#cfn-sagemaker-cluster-clusterinstancegroup-deploymentconfig
+	//
+	DeploymentConfig interface{} `field:"optional" json:"deploymentConfig" yaml:"deploymentConfig"`
 	// AMI Id to be used for launching EC2 instances - HyperPodPublicAmiId or CustomAmiId.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterinstancegroup.html#cfn-sagemaker-cluster-clusterinstancegroup-imageid
 	//

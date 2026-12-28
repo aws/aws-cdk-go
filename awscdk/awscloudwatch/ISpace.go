@@ -16,6 +16,13 @@ import (
 type ISpace interface {
 	awscdk.IResource
 	interfacesawscloudwatch.ISpaceRef
+	// Gives a principal a permission in this space, with an access grant defined as a child of the space.
+	//
+	// Throws when the domain ID of the space is not known, as for a space referenced with `Space.fromSpaceArn()`,
+	// unless `options.domain` gives it.
+	AddAccessGrant(id *string, options *AccessGrantOptions) AccessGrant
+	// Add a dashboard to this space.
+	AddOmniDashboard(id *string, options *OmniDashboardOptions) OmniDashboard
 	// The role that CloudWatch Omni assumes for the space's data access.
 	//
 	// Undefined for a referenced space.
@@ -54,6 +61,38 @@ type ISpace interface {
 type jsiiProxy_ISpace struct {
 	internal.Type__awscdkIResource
 	internal.Type__interfacesawscloudwatchISpaceRef
+}
+
+func (i *jsiiProxy_ISpace) AddAccessGrant(id *string, options *AccessGrantOptions) AccessGrant {
+	if err := i.validateAddAccessGrantParameters(id, options); err != nil {
+		panic(err)
+	}
+	var returns AccessGrant
+
+	_jsii_.Invoke(
+		i,
+		"addAccessGrant",
+		[]interface{}{id, options},
+		&returns,
+	)
+
+	return returns
+}
+
+func (i *jsiiProxy_ISpace) AddOmniDashboard(id *string, options *OmniDashboardOptions) OmniDashboard {
+	if err := i.validateAddOmniDashboardParameters(id, options); err != nil {
+		panic(err)
+	}
+	var returns OmniDashboard
+
+	_jsii_.Invoke(
+		i,
+		"addOmniDashboard",
+		[]interface{}{id, options},
+		&returns,
+	)
+
+	return returns
 }
 
 func (i *jsiiProxy_ISpace) ApplyRemovalPolicy(policy awscdk.RemovalPolicy) {

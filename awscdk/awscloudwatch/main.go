@@ -8,6 +8,120 @@ import (
 
 func init() {
 	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.AccessGrant",
+		reflect.TypeOf((*AccessGrant)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantAccountId", GoGetter: "AccessGrantAccountId"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantArn", GoGetter: "AccessGrantArn"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantCreatedAt", GoGetter: "AccessGrantCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantCreatedBy", GoGetter: "AccessGrantCreatedBy"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantId", GoGetter: "AccessGrantId"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantRef", GoGetter: "AccessGrantRef"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantType", GoGetter: "AccessGrantType"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantUpdatedAt", GoGetter: "AccessGrantUpdatedAt"},
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceArnAttribute", GoMethod: "GetResourceArnAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceNameAttribute", GoMethod: "GetResourceNameAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "permission", GoGetter: "Permission"},
+			_jsii_.MemberProperty{JsiiProperty: "physicalName", GoGetter: "PhysicalName"},
+			_jsii_.MemberProperty{JsiiProperty: "principal", GoGetter: "Principal"},
+			_jsii_.MemberProperty{JsiiProperty: "space", GoGetter: "Space"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_AccessGrant{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkResource)
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_IAccessGrant)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.AccessGrantCommonOptions",
+		reflect.TypeOf((*AccessGrantCommonOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.AccessGrantOptions",
+		reflect.TypeOf((*AccessGrantOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.AccessGrantPermission",
+		reflect.TypeOf((*AccessGrantPermission)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "permission", GoGetter: "Permission"},
+			_jsii_.MemberProperty{JsiiProperty: "scopedActions", GoGetter: "ScopedActions"},
+			_jsii_.MemberMethod{JsiiMethod: "withActionScopes", GoMethod: "WithActionScopes"},
+		},
+		func() interface{} {
+			return &jsiiProxy_AccessGrantPermission{}
+		},
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.AccessGrantPrincipal",
+		reflect.TypeOf((*AccessGrantPrincipal)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "principalAttributes", GoGetter: "PrincipalAttributes"},
+			_jsii_.MemberProperty{JsiiProperty: "principalId", GoGetter: "PrincipalId"},
+			_jsii_.MemberProperty{JsiiProperty: "principalType", GoGetter: "PrincipalType"},
+		},
+		func() interface{} {
+			return &jsiiProxy_AccessGrantPrincipal{}
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.AccessGrantProps",
+		reflect.TypeOf((*AccessGrantProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.AccessProfile",
+		reflect.TypeOf((*AccessProfile)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileArn", GoGetter: "AccessProfileArn"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileAssumeStatus", GoGetter: "AccessProfileAssumeStatus"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileCreatedAt", GoGetter: "AccessProfileCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileId", GoGetter: "AccessProfileId"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileRef", GoGetter: "AccessProfileRef"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileType", GoGetter: "AccessProfileType"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileUpdatedAt", GoGetter: "AccessProfileUpdatedAt"},
+			_jsii_.MemberMethod{JsiiMethod: "addAccessGrant", GoMethod: "AddAccessGrant"},
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceArnAttribute", GoMethod: "GetResourceArnAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceNameAttribute", GoMethod: "GetResourceNameAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "physicalName", GoGetter: "PhysicalName"},
+			_jsii_.MemberProperty{JsiiProperty: "space", GoGetter: "Space"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_AccessProfile{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkResource)
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_IAccessProfile)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.AccessProfileAttributes",
+		reflect.TypeOf((*AccessProfileAttributes)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.AccessProfileGrantOptions",
+		reflect.TypeOf((*AccessProfileGrantOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.AccessProfileProps",
+		reflect.TypeOf((*AccessProfileProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_cloudwatch.Alarm",
 		reflect.TypeOf((*Alarm)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -1704,6 +1818,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "cfnPropertyNames", GoGetter: "CfnPropertyNames"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnResourceType", GoGetter: "CfnResourceType"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "enableTagEnrichment", GoGetter: "EnableTagEnrichment"},
 			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
 			_jsii_.MemberProperty{JsiiProperty: "excludeFilters", GoGetter: "ExcludeFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "getAtt", GoMethod: "GetAtt"},
@@ -2186,6 +2301,10 @@ func init() {
 		"aws-cdk-lib.aws_cloudwatch.DashboardVariableOptions",
 		reflect.TypeOf((*DashboardVariableOptions)(nil)).Elem(),
 	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.DataScope",
+		reflect.TypeOf((*DataScope)(nil)).Elem(),
+	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_cloudwatch.DefaultValue",
 		reflect.TypeOf((*DefaultValue)(nil)).Elem(),
@@ -2226,6 +2345,99 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.jsiiProxy_IDomain)
 			return &j
 		},
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.DomainAccessGrantForOrganization",
+		reflect.TypeOf((*DomainAccessGrantForOrganization)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "domain", GoGetter: "Domain"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationArn", GoGetter: "DomainAccessGrantForOrganizationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationCreatedAt", GoGetter: "DomainAccessGrantForOrganizationCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationCreatedBy", GoGetter: "DomainAccessGrantForOrganizationCreatedBy"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationId", GoGetter: "DomainAccessGrantForOrganizationId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationRef", GoGetter: "DomainAccessGrantForOrganizationRef"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationType", GoGetter: "DomainAccessGrantForOrganizationType"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationUpdatedAt", GoGetter: "DomainAccessGrantForOrganizationUpdatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceArnAttribute", GoMethod: "GetResourceArnAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceNameAttribute", GoMethod: "GetResourceNameAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "physicalName", GoGetter: "PhysicalName"},
+			_jsii_.MemberProperty{JsiiProperty: "principal", GoGetter: "Principal"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_DomainAccessGrantForOrganization{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkResource)
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_IDomainAccessGrantForOrganization)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.DomainAccessGrantForOrganizationOptions",
+		reflect.TypeOf((*DomainAccessGrantForOrganizationOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.DomainAccessGrantForOrganizationPrincipal",
+		reflect.TypeOf((*DomainAccessGrantForOrganizationPrincipal)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "principalAttributes", GoGetter: "PrincipalAttributes"},
+			_jsii_.MemberProperty{JsiiProperty: "principalId", GoGetter: "PrincipalId"},
+			_jsii_.MemberProperty{JsiiProperty: "principalType", GoGetter: "PrincipalType"},
+		},
+		func() interface{} {
+			return &jsiiProxy_DomainAccessGrantForOrganizationPrincipal{}
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.DomainAccessGrantForOrganizationProps",
+		reflect.TypeOf((*DomainAccessGrantForOrganizationProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.DomainForOrganization",
+		reflect.TypeOf((*DomainForOrganization)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addAccessGrant", GoMethod: "AddAccessGrant"},
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessRole", GoGetter: "DomainAccessRole"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationArn", GoGetter: "DomainForOrganizationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationCreatedAt", GoGetter: "DomainForOrganizationCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationCustomEndpointUrls", GoGetter: "DomainForOrganizationCustomEndpointUrls"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationEndpointUrl", GoGetter: "DomainForOrganizationEndpointUrl"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationId", GoGetter: "DomainForOrganizationId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationIdentityCenterApplicationArn", GoGetter: "DomainForOrganizationIdentityCenterApplicationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationOrganizationId", GoGetter: "DomainForOrganizationOrganizationId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationOwnerAccountId", GoGetter: "DomainForOrganizationOwnerAccountId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationRef", GoGetter: "DomainForOrganizationRef"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationRegion", GoGetter: "DomainForOrganizationRegion"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationStatus", GoGetter: "DomainForOrganizationStatus"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationUpdatedAt", GoGetter: "DomainForOrganizationUpdatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceArnAttribute", GoMethod: "GetResourceArnAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceNameAttribute", GoMethod: "GetResourceNameAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "physicalName", GoGetter: "PhysicalName"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_DomainForOrganization{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkResource)
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_IDomainForOrganization)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.DomainForOrganizationProps",
+		reflect.TypeOf((*DomainForOrganizationProps)(nil)).Elem(),
 	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_cloudwatch.DomainIdentifier",
@@ -2314,6 +2526,57 @@ func init() {
 		reflect.TypeOf((*HorizontalAnnotation)(nil)).Elem(),
 	)
 	_jsii_.RegisterInterface(
+		"aws-cdk-lib.aws_cloudwatch.IAccessGrant",
+		reflect.TypeOf((*IAccessGrant)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantAccountId", GoGetter: "AccessGrantAccountId"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantArn", GoGetter: "AccessGrantArn"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantCreatedAt", GoGetter: "AccessGrantCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantCreatedBy", GoGetter: "AccessGrantCreatedBy"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantId", GoGetter: "AccessGrantId"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantRef", GoGetter: "AccessGrantRef"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantType", GoGetter: "AccessGrantType"},
+			_jsii_.MemberProperty{JsiiProperty: "accessGrantUpdatedAt", GoGetter: "AccessGrantUpdatedAt"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IAccessGrant{}
+			_jsii_.InitJsiiProxy(&j.Type__interfacesawscloudwatchIAccessGrantRef)
+			_jsii_.InitJsiiProxy(&j.Type__awscdkIResource)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
+		"aws-cdk-lib.aws_cloudwatch.IAccessProfile",
+		reflect.TypeOf((*IAccessProfile)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileArn", GoGetter: "AccessProfileArn"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileAssumeStatus", GoGetter: "AccessProfileAssumeStatus"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileCreatedAt", GoGetter: "AccessProfileCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileId", GoGetter: "AccessProfileId"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileRef", GoGetter: "AccessProfileRef"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileType", GoGetter: "AccessProfileType"},
+			_jsii_.MemberProperty{JsiiProperty: "accessProfileUpdatedAt", GoGetter: "AccessProfileUpdatedAt"},
+			_jsii_.MemberMethod{JsiiMethod: "addAccessGrant", GoMethod: "AddAccessGrant"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "space", GoGetter: "Space"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IAccessProfile{}
+			_jsii_.InitJsiiProxy(&j.Type__interfacesawscloudwatchIAccessProfileRef)
+			_jsii_.InitJsiiProxy(&j.Type__awscdkIResource)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
 		"aws-cdk-lib.aws_cloudwatch.IAlarm",
 		reflect.TypeOf((*IAlarm)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -2397,6 +2660,83 @@ func init() {
 		},
 	)
 	_jsii_.RegisterInterface(
+		"aws-cdk-lib.aws_cloudwatch.IDomainAccessGrantForOrganization",
+		reflect.TypeOf((*IDomainAccessGrantForOrganization)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationArn", GoGetter: "DomainAccessGrantForOrganizationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationCreatedAt", GoGetter: "DomainAccessGrantForOrganizationCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationCreatedBy", GoGetter: "DomainAccessGrantForOrganizationCreatedBy"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationId", GoGetter: "DomainAccessGrantForOrganizationId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationRef", GoGetter: "DomainAccessGrantForOrganizationRef"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationType", GoGetter: "DomainAccessGrantForOrganizationType"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessGrantForOrganizationUpdatedAt", GoGetter: "DomainAccessGrantForOrganizationUpdatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IDomainAccessGrantForOrganization{}
+			_jsii_.InitJsiiProxy(&j.Type__interfacesawscloudwatchIDomainAccessGrantForOrganizationRef)
+			_jsii_.InitJsiiProxy(&j.Type__awscdkIResource)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
+		"aws-cdk-lib.aws_cloudwatch.IDomainForOrganization",
+		reflect.TypeOf((*IDomainForOrganization)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addAccessGrant", GoMethod: "AddAccessGrant"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "domainAccessRole", GoGetter: "DomainAccessRole"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationArn", GoGetter: "DomainForOrganizationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationCreatedAt", GoGetter: "DomainForOrganizationCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationCustomEndpointUrls", GoGetter: "DomainForOrganizationCustomEndpointUrls"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationEndpointUrl", GoGetter: "DomainForOrganizationEndpointUrl"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationId", GoGetter: "DomainForOrganizationId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationIdentityCenterApplicationArn", GoGetter: "DomainForOrganizationIdentityCenterApplicationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationOrganizationId", GoGetter: "DomainForOrganizationOrganizationId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationOwnerAccountId", GoGetter: "DomainForOrganizationOwnerAccountId"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationRef", GoGetter: "DomainForOrganizationRef"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationRegion", GoGetter: "DomainForOrganizationRegion"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationStatus", GoGetter: "DomainForOrganizationStatus"},
+			_jsii_.MemberProperty{JsiiProperty: "domainForOrganizationUpdatedAt", GoGetter: "DomainForOrganizationUpdatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IDomainForOrganization{}
+			_jsii_.InitJsiiProxy(&j.Type__interfacesawscloudwatchIDomainForOrganizationRef)
+			_jsii_.InitJsiiProxy(&j.Type__awscdkIResource)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
+		"aws-cdk-lib.aws_cloudwatch.ILogAlarm",
+		reflect.TypeOf((*ILogAlarm)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "alarmArn", GoGetter: "AlarmArn"},
+			_jsii_.MemberProperty{JsiiProperty: "alarmName", GoGetter: "AlarmName"},
+			_jsii_.MemberProperty{JsiiProperty: "alarmRef", GoGetter: "AlarmRef"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "logAlarmRef", GoGetter: "LogAlarmRef"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberMethod{JsiiMethod: "renderAlarmRule", GoMethod: "RenderAlarmRule"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_ILogAlarm{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_IAlarm)
+			_jsii_.InitJsiiProxy(&j.Type__interfacesawscloudwatchILogAlarmRef)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
 		"aws-cdk-lib.aws_cloudwatch.IMetric",
 		reflect.TypeOf((*IMetric)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -2409,9 +2749,35 @@ func init() {
 		},
 	)
 	_jsii_.RegisterInterface(
+		"aws-cdk-lib.aws_cloudwatch.IOmniDashboard",
+		reflect.TypeOf((*IOmniDashboard)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardArn", GoGetter: "OmniDashboardArn"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardCreatedAt", GoGetter: "OmniDashboardCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardCreatedBy", GoGetter: "OmniDashboardCreatedBy"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardId", GoGetter: "OmniDashboardId"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardRef", GoGetter: "OmniDashboardRef"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardUpdatedAt", GoGetter: "OmniDashboardUpdatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "space", GoGetter: "Space"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IOmniDashboard{}
+			_jsii_.InitJsiiProxy(&j.Type__interfacesawscloudwatchIOmniDashboardRef)
+			_jsii_.InitJsiiProxy(&j.Type__awscdkIResource)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
 		"aws-cdk-lib.aws_cloudwatch.ISpace",
 		reflect.TypeOf((*ISpace)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addAccessGrant", GoMethod: "AddAccessGrant"},
+			_jsii_.MemberMethod{JsiiMethod: "addOmniDashboard", GoMethod: "AddOmniDashboard"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "dataAccessRole", GoGetter: "DataAccessRole"},
 			_jsii_.MemberProperty{JsiiProperty: "domainId", GoGetter: "DomainId"},
@@ -2471,6 +2837,10 @@ func init() {
 			return &jsiiProxy_IdentityCenterInstance{}
 		},
 	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.IdentityCenterUserPrincipalOptions",
+		reflect.TypeOf((*IdentityCenterUserPrincipalOptions)(nil)).Elem(),
+	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_cloudwatch.IdentityProvider",
 		reflect.TypeOf((*IdentityProvider)(nil)).Elem(),
@@ -2489,6 +2859,55 @@ func init() {
 			"RIGHT": LegendPosition_RIGHT,
 			"HIDDEN": LegendPosition_HIDDEN,
 		},
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.LogAlarm",
+		reflect.TypeOf((*LogAlarm)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "actionLogLineRole", GoGetter: "ActionLogLineRole"},
+			_jsii_.MemberMethod{JsiiMethod: "addAlarmAction", GoMethod: "AddAlarmAction"},
+			_jsii_.MemberMethod{JsiiMethod: "addAlarmMuteRule", GoMethod: "AddAlarmMuteRule"},
+			_jsii_.MemberMethod{JsiiMethod: "addInsufficientDataAction", GoMethod: "AddInsufficientDataAction"},
+			_jsii_.MemberMethod{JsiiMethod: "addOkAction", GoMethod: "AddOkAction"},
+			_jsii_.MemberProperty{JsiiProperty: "alarmActionArns", GoGetter: "AlarmActionArns"},
+			_jsii_.MemberProperty{JsiiProperty: "alarmArn", GoGetter: "AlarmArn"},
+			_jsii_.MemberProperty{JsiiProperty: "alarmName", GoGetter: "AlarmName"},
+			_jsii_.MemberProperty{JsiiProperty: "alarmRef", GoGetter: "AlarmRef"},
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceArnAttribute", GoMethod: "GetResourceArnAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceNameAttribute", GoMethod: "GetResourceNameAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "insufficientDataActionArns", GoGetter: "InsufficientDataActionArns"},
+			_jsii_.MemberProperty{JsiiProperty: "logAlarmRef", GoGetter: "LogAlarmRef"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "okActionArns", GoGetter: "OkActionArns"},
+			_jsii_.MemberProperty{JsiiProperty: "physicalName", GoGetter: "PhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "renderAlarmRule", GoMethod: "RenderAlarmRule"},
+			_jsii_.MemberProperty{JsiiProperty: "scheduledQueryRole", GoGetter: "ScheduledQueryRole"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_LogAlarm{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_AlarmBase)
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_ILogAlarm)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.LogAlarmActionLogLines",
+		reflect.TypeOf((*LogAlarmActionLogLines)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.LogAlarmProps",
+		reflect.TypeOf((*LogAlarmProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.LogAlarmWarmUp",
+		reflect.TypeOf((*LogAlarmWarmUp)(nil)).Elem(),
 	)
 	_jsii_.RegisterEnum(
 		"aws-cdk-lib.aws_cloudwatch.LogQueryLanguage",
@@ -2621,6 +3040,62 @@ func init() {
 		"aws-cdk-lib.aws_cloudwatch.MetricWidgetProps",
 		reflect.TypeOf((*MetricWidgetProps)(nil)).Elem(),
 	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.OmniDashboard",
+		reflect.TypeOf((*OmniDashboard)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
+			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceArnAttribute", GoMethod: "GetResourceArnAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getResourceNameAttribute", GoMethod: "GetResourceNameAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardArn", GoGetter: "OmniDashboardArn"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardCreatedAt", GoGetter: "OmniDashboardCreatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardCreatedBy", GoGetter: "OmniDashboardCreatedBy"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardId", GoGetter: "OmniDashboardId"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardRef", GoGetter: "OmniDashboardRef"},
+			_jsii_.MemberProperty{JsiiProperty: "omniDashboardUpdatedAt", GoGetter: "OmniDashboardUpdatedAt"},
+			_jsii_.MemberProperty{JsiiProperty: "physicalName", GoGetter: "PhysicalName"},
+			_jsii_.MemberProperty{JsiiProperty: "space", GoGetter: "Space"},
+			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OmniDashboard{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkResource)
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_IOmniDashboard)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.OmniDashboardAttributes",
+		reflect.TypeOf((*OmniDashboardAttributes)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.OmniDashboardBody",
+		reflect.TypeOf((*OmniDashboardBody)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "bind", GoMethod: "Bind"},
+		},
+		func() interface{} {
+			return &jsiiProxy_OmniDashboardBody{}
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.OmniDashboardBodyConfig",
+		reflect.TypeOf((*OmniDashboardBodyConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.OmniDashboardOptions",
+		reflect.TypeOf((*OmniDashboardOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.OmniDashboardProps",
+		reflect.TypeOf((*OmniDashboardProps)(nil)).Elem(),
+	)
 	_jsii_.RegisterEnum(
 		"aws-cdk-lib.aws_cloudwatch.PeriodOverride",
 		reflect.TypeOf((*PeriodOverride)(nil)).Elem(),
@@ -2666,6 +3141,10 @@ func init() {
 		"aws-cdk-lib.aws_cloudwatch.PromQLAlarmProps",
 		reflect.TypeOf((*PromQLAlarmProps)(nil)).Elem(),
 	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.ResourceScope",
+		reflect.TypeOf((*ResourceScope)(nil)).Elem(),
+	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_cloudwatch.Row",
 		reflect.TypeOf((*Row)(nil)).Elem(),
@@ -2683,6 +3162,14 @@ func init() {
 			return &j
 		},
 	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.RowScope",
+		reflect.TypeOf((*RowScope)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.RowScopeGroup",
+		reflect.TypeOf((*RowScopeGroup)(nil)).Elem(),
+	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_cloudwatch.ScheduleExpression",
 		reflect.TypeOf((*ScheduleExpression)(nil)).Elem(),
@@ -2692,6 +3179,20 @@ func init() {
 		},
 		func() interface{} {
 			return &jsiiProxy_ScheduleExpression{}
+		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cloudwatch.ScopedAction",
+		reflect.TypeOf((*ScopedAction)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.ScopedResourceType",
+		reflect.TypeOf((*ScopedResourceType)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "value", GoGetter: "Value"},
+		},
+		func() interface{} {
+			return &jsiiProxy_ScopedResourceType{}
 		},
 	)
 	_jsii_.RegisterStruct(
@@ -2739,6 +3240,16 @@ func init() {
 		},
 	)
 	_jsii_.RegisterClass(
+		"aws-cdk-lib.aws_cloudwatch.SignalType",
+		reflect.TypeOf((*SignalType)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "value", GoGetter: "Value"},
+		},
+		func() interface{} {
+			return &jsiiProxy_SignalType{}
+		},
+	)
+	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_cloudwatch.SingleValueWidget",
 		reflect.TypeOf((*SingleValueWidget)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -2766,6 +3277,8 @@ func init() {
 		"aws-cdk-lib.aws_cloudwatch.Space",
 		reflect.TypeOf((*Space)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addAccessGrant", GoMethod: "AddAccessGrant"},
+			_jsii_.MemberMethod{JsiiMethod: "addOmniDashboard", GoMethod: "AddOmniDashboard"},
 			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "dataAccessRole", GoGetter: "DataAccessRole"},

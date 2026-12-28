@@ -155,6 +155,15 @@ import (
 //   				StandbyWorkerCount: jsii.Number(123),
 //   				WorkerIdleDurationSeconds: jsii.Number(123),
 //   			},
+//   			MultiRegionConfiguration: &MultiRegionConfigurationProperty{
+//   				RegionSelection: &RegionSelectionConfigurationProperty{
+//   					Regions: &[]interface{}{
+//   						&RegionConfigurationProperty{
+//   							Region: jsii.String("region"),
+//   						},
+//   					},
+//   				},
+//   			},
 //   			PersistentVolumeConfiguration: &PersistentVolumeConfigurationProperty{
 //   				MountPath: jsii.String("mountPath"),
 //

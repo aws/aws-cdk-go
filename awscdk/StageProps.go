@@ -50,7 +50,7 @@ type StageProps struct {
 	//   awscdk.NewStage(app, jsii.String("Stage2"), &StageProps{
 	//   	Env: &Environment{
 	//   		Account: process.env.cDK_DEFAULT_ACCOUNT,
-	//   		Region: process.env.cDK_DEFAULT_REGION,
+	//   		Region: process.env.*cDK_DEFAULT_ACCOUNT,
 	//   	},
 	//   })
 	//

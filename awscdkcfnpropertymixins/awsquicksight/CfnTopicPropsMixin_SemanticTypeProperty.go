@@ -6,23 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   semanticTypeProperty := &SemanticTypeProperty{
-//   	FalseyCellValue: jsii.String("falseyCellValue"),
-//   	FalseyCellValueSynonyms: &[]*string{
-//   		jsii.String("falseyCellValueSynonyms"),
-//   	},
-//   	SubTypeName: jsii.String("subTypeName"),
-//   	TruthyCellValue: jsii.String("truthyCellValue"),
-//   	TruthyCellValueSynonyms: &[]*string{
-//   		jsii.String("truthyCellValueSynonyms"),
-//   	},
-//   	TypeName: jsii.String("typeName"),
-//   	TypeParameters: map[string]*string{
-//   		"typeParametersKey": jsii.String("typeParameters"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const semanticTypeProperty: quicksight.CfnTopicPropsMixin.SemanticTypeProperty = {
+//     falseyCellValue: 'falseyCellValue',
+//     falseyCellValueSynonyms: ['falseyCellValueSynonyms'],
+//     subTypeName: 'subTypeName',
+//     truthyCellValue: 'truthyCellValue',
+//     truthyCellValueSynonyms: ['truthyCellValueSynonyms'],
+//     typeName: 'typeName',
+//     typeParameters: {
+//       typeParametersKey: 'typeParameters',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-semantictype.html
 //

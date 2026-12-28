@@ -9,27 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   mGNSourceServerLaunchResultProps := &MGNSourceServerLaunchResultProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	JobId: &[]*string{
-//   		jsii.String("jobId"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as mgn_events } from '@aws-cdk/mixins-preview/aws-mgn';
+//   const mGNSourceServerLaunchResultProps: mgn_events.MGNSourceServerLaunchResult.MGNSourceServerLaunchResultProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     jobId: ['jobId'],
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type MGNSourceServerLaunchResult_MGNSourceServerLaunchResultProps struct {

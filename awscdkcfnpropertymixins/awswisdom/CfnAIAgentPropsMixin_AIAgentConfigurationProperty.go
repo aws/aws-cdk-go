@@ -6,330 +6,271 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
 //
-//   var annotations interface{}
-//   var inputSchema interface{}
-//   var inputSchemas interface{}
-//   var outputSchema interface{}
-//   var outputSchemas interface{}
-//
-//   aIAgentConfigurationProperty := &AIAgentConfigurationProperty{
-//   	AnswerRecommendationAiAgentConfiguration: &AnswerRecommendationAIAgentConfigurationProperty{
-//   		AnswerGenerationAiGuardrailId: jsii.String("answerGenerationAiGuardrailId"),
-//   		AnswerGenerationAiPromptId: jsii.String("answerGenerationAiPromptId"),
-//   		AssociationConfigurations: &[]interface{}{
-//   			&AssociationConfigurationProperty{
-//   				AssociationConfigurationData: &AssociationConfigurationDataProperty{
-//   					KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
-//   						ContentTagFilter: &TagFilterProperty{
-//   							AndConditions: &[]interface{}{
-//   								&TagConditionProperty{
-//   									Key: jsii.String("key"),
-//   									Value: jsii.String("value"),
-//   								},
-//   							},
-//   							OrConditions: &[]interface{}{
-//   								&OrConditionProperty{
-//   									AndConditions: &[]interface{}{
-//   										&TagConditionProperty{
-//   											Key: jsii.String("key"),
-//   											Value: jsii.String("value"),
-//   										},
-//   									},
-//   									TagCondition: &TagConditionProperty{
-//   										Key: jsii.String("key"),
-//   										Value: jsii.String("value"),
-//   									},
-//   								},
-//   							},
-//   							TagCondition: &TagConditionProperty{
-//   								Key: jsii.String("key"),
-//   								Value: jsii.String("value"),
-//   							},
-//   						},
-//   						MaxResults: jsii.Number(123),
-//   						OverrideKnowledgeBaseSearchType: jsii.String("overrideKnowledgeBaseSearchType"),
-//   					},
-//   				},
-//   				AssociationId: jsii.String("associationId"),
-//   				AssociationType: jsii.String("associationType"),
-//   			},
-//   		},
-//   		IntentLabelingGenerationAiPromptId: jsii.String("intentLabelingGenerationAiPromptId"),
-//   		Locale: jsii.String("locale"),
-//   		QueryReformulationAiPromptId: jsii.String("queryReformulationAiPromptId"),
-//   	},
-//   	CaseSummarizationAiAgentConfiguration: &CaseSummarizationAIAgentConfigurationProperty{
-//   		CaseSummarizationAiGuardrailId: jsii.String("caseSummarizationAiGuardrailId"),
-//   		CaseSummarizationAiPromptId: jsii.String("caseSummarizationAiPromptId"),
-//   		Locale: jsii.String("locale"),
-//   	},
-//   	EmailGenerativeAnswerAiAgentConfiguration: &EmailGenerativeAnswerAIAgentConfigurationProperty{
-//   		AssociationConfigurations: &[]interface{}{
-//   			&AssociationConfigurationProperty{
-//   				AssociationConfigurationData: &AssociationConfigurationDataProperty{
-//   					KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
-//   						ContentTagFilter: &TagFilterProperty{
-//   							AndConditions: &[]interface{}{
-//   								&TagConditionProperty{
-//   									Key: jsii.String("key"),
-//   									Value: jsii.String("value"),
-//   								},
-//   							},
-//   							OrConditions: &[]interface{}{
-//   								&OrConditionProperty{
-//   									AndConditions: &[]interface{}{
-//   										&TagConditionProperty{
-//   											Key: jsii.String("key"),
-//   											Value: jsii.String("value"),
-//   										},
-//   									},
-//   									TagCondition: &TagConditionProperty{
-//   										Key: jsii.String("key"),
-//   										Value: jsii.String("value"),
-//   									},
-//   								},
-//   							},
-//   							TagCondition: &TagConditionProperty{
-//   								Key: jsii.String("key"),
-//   								Value: jsii.String("value"),
-//   							},
-//   						},
-//   						MaxResults: jsii.Number(123),
-//   						OverrideKnowledgeBaseSearchType: jsii.String("overrideKnowledgeBaseSearchType"),
-//   					},
-//   				},
-//   				AssociationId: jsii.String("associationId"),
-//   				AssociationType: jsii.String("associationType"),
-//   			},
-//   		},
-//   		EmailGenerativeAnswerAiPromptId: jsii.String("emailGenerativeAnswerAiPromptId"),
-//   		EmailQueryReformulationAiPromptId: jsii.String("emailQueryReformulationAiPromptId"),
-//   		Locale: jsii.String("locale"),
-//   	},
-//   	EmailOverviewAiAgentConfiguration: &EmailOverviewAIAgentConfigurationProperty{
-//   		EmailOverviewAiPromptId: jsii.String("emailOverviewAiPromptId"),
-//   		Locale: jsii.String("locale"),
-//   	},
-//   	EmailResponseAiAgentConfiguration: &EmailResponseAIAgentConfigurationProperty{
-//   		AssociationConfigurations: &[]interface{}{
-//   			&AssociationConfigurationProperty{
-//   				AssociationConfigurationData: &AssociationConfigurationDataProperty{
-//   					KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
-//   						ContentTagFilter: &TagFilterProperty{
-//   							AndConditions: &[]interface{}{
-//   								&TagConditionProperty{
-//   									Key: jsii.String("key"),
-//   									Value: jsii.String("value"),
-//   								},
-//   							},
-//   							OrConditions: &[]interface{}{
-//   								&OrConditionProperty{
-//   									AndConditions: &[]interface{}{
-//   										&TagConditionProperty{
-//   											Key: jsii.String("key"),
-//   											Value: jsii.String("value"),
-//   										},
-//   									},
-//   									TagCondition: &TagConditionProperty{
-//   										Key: jsii.String("key"),
-//   										Value: jsii.String("value"),
-//   									},
-//   								},
-//   							},
-//   							TagCondition: &TagConditionProperty{
-//   								Key: jsii.String("key"),
-//   								Value: jsii.String("value"),
-//   							},
-//   						},
-//   						MaxResults: jsii.Number(123),
-//   						OverrideKnowledgeBaseSearchType: jsii.String("overrideKnowledgeBaseSearchType"),
-//   					},
-//   				},
-//   				AssociationId: jsii.String("associationId"),
-//   				AssociationType: jsii.String("associationType"),
-//   			},
-//   		},
-//   		EmailQueryReformulationAiPromptId: jsii.String("emailQueryReformulationAiPromptId"),
-//   		EmailResponseAiPromptId: jsii.String("emailResponseAiPromptId"),
-//   		Locale: jsii.String("locale"),
-//   	},
-//   	ManualSearchAiAgentConfiguration: &ManualSearchAIAgentConfigurationProperty{
-//   		AnswerGenerationAiGuardrailId: jsii.String("answerGenerationAiGuardrailId"),
-//   		AnswerGenerationAiPromptId: jsii.String("answerGenerationAiPromptId"),
-//   		AssociationConfigurations: &[]interface{}{
-//   			&AssociationConfigurationProperty{
-//   				AssociationConfigurationData: &AssociationConfigurationDataProperty{
-//   					KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
-//   						ContentTagFilter: &TagFilterProperty{
-//   							AndConditions: &[]interface{}{
-//   								&TagConditionProperty{
-//   									Key: jsii.String("key"),
-//   									Value: jsii.String("value"),
-//   								},
-//   							},
-//   							OrConditions: &[]interface{}{
-//   								&OrConditionProperty{
-//   									AndConditions: &[]interface{}{
-//   										&TagConditionProperty{
-//   											Key: jsii.String("key"),
-//   											Value: jsii.String("value"),
-//   										},
-//   									},
-//   									TagCondition: &TagConditionProperty{
-//   										Key: jsii.String("key"),
-//   										Value: jsii.String("value"),
-//   									},
-//   								},
-//   							},
-//   							TagCondition: &TagConditionProperty{
-//   								Key: jsii.String("key"),
-//   								Value: jsii.String("value"),
-//   							},
-//   						},
-//   						MaxResults: jsii.Number(123),
-//   						OverrideKnowledgeBaseSearchType: jsii.String("overrideKnowledgeBaseSearchType"),
-//   					},
-//   				},
-//   				AssociationId: jsii.String("associationId"),
-//   				AssociationType: jsii.String("associationType"),
-//   			},
-//   		},
-//   		Locale: jsii.String("locale"),
-//   	},
-//   	NoteTakingAiAgentConfiguration: &NoteTakingAIAgentConfigurationProperty{
-//   		Locale: jsii.String("locale"),
-//   		NoteTakingAiGuardrailId: jsii.String("noteTakingAiGuardrailId"),
-//   		NoteTakingAiPromptId: jsii.String("noteTakingAiPromptId"),
-//   	},
-//   	OrchestrationAiAgentConfiguration: &OrchestrationAIAgentConfigurationProperty{
-//   		ConnectInstanceArn: jsii.String("connectInstanceArn"),
-//   		InputSchemas: &[]interface{}{
-//   			inputSchemas,
-//   		},
-//   		Locale: jsii.String("locale"),
-//   		MultiAgentConfigurations: &[]interface{}{
-//   			&MultiAgentConfigurationProperty{
-//   				DelegateAgentConfiguration: &DelegateAgentConfigurationProperty{
-//   					AgentTarget: &AgentTargetProperty{
-//   						AiAgentId: jsii.String("aiAgentId"),
-//   						ApplicationId: jsii.String("applicationId"),
-//   					},
-//   					Instruction: &MultiAgentInstructionProperty{
-//   						Examples: &[]*string{
-//   							jsii.String("examples"),
-//   						},
-//   						Instruction: jsii.String("instruction"),
-//   					},
-//   				},
-//   				HandoffAgentConfiguration: &HandoffAgentConfigurationProperty{
-//   					AgentTarget: &AgentTargetProperty{
-//   						AiAgentId: jsii.String("aiAgentId"),
-//   						ApplicationId: jsii.String("applicationId"),
-//   					},
-//   					AudioStreamingEnabled: jsii.Boolean(false),
-//   					ImmediateHandoff: jsii.Boolean(false),
-//   					Instruction: &MultiAgentInstructionProperty{
-//   						Examples: &[]*string{
-//   							jsii.String("examples"),
-//   						},
-//   						Instruction: jsii.String("instruction"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		OrchestrationAiGuardrailId: jsii.String("orchestrationAiGuardrailId"),
-//   		OrchestrationAiPromptId: jsii.String("orchestrationAiPromptId"),
-//   		OutputSchemas: &[]interface{}{
-//   			outputSchemas,
-//   		},
-//   		ToolConfigurations: &[]interface{}{
-//   			&ToolConfigurationProperty{
-//   				Annotations: annotations,
-//   				Description: jsii.String("description"),
-//   				InputSchema: inputSchema,
-//   				Instruction: &ToolInstructionProperty{
-//   					Examples: &[]*string{
-//   						jsii.String("examples"),
-//   					},
-//   					Instruction: jsii.String("instruction"),
-//   				},
-//   				OutputFilters: &[]interface{}{
-//   					&ToolOutputFilterProperty{
-//   						JsonPath: jsii.String("jsonPath"),
-//   						OutputConfiguration: &ToolOutputConfigurationProperty{
-//   							OutputVariableNameOverride: jsii.String("outputVariableNameOverride"),
-//   							SessionDataNamespace: jsii.String("sessionDataNamespace"),
-//   						},
-//   					},
-//   				},
-//   				OutputSchema: outputSchema,
-//   				OverrideInputValues: &[]interface{}{
-//   					&ToolOverrideInputValueProperty{
-//   						JsonPath: jsii.String("jsonPath"),
-//   						Value: &ToolOverrideInputValueConfigurationProperty{
-//   							Constant: &ToolOverrideConstantInputValueProperty{
-//   								Type: jsii.String("type"),
-//   								Value: jsii.String("value"),
-//   							},
-//   						},
-//   					},
-//   				},
-//   				Title: jsii.String("title"),
-//   				ToolId: jsii.String("toolId"),
-//   				ToolName: jsii.String("toolName"),
-//   				ToolType: jsii.String("toolType"),
-//   				UserInteractionConfiguration: &UserInteractionConfigurationProperty{
-//   					IsUserConfirmationRequired: jsii.Boolean(false),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	SelfServiceAiAgentConfiguration: &SelfServiceAIAgentConfigurationProperty{
-//   		AssociationConfigurations: &[]interface{}{
-//   			&AssociationConfigurationProperty{
-//   				AssociationConfigurationData: &AssociationConfigurationDataProperty{
-//   					KnowledgeBaseAssociationConfigurationData: &KnowledgeBaseAssociationConfigurationDataProperty{
-//   						ContentTagFilter: &TagFilterProperty{
-//   							AndConditions: &[]interface{}{
-//   								&TagConditionProperty{
-//   									Key: jsii.String("key"),
-//   									Value: jsii.String("value"),
-//   								},
-//   							},
-//   							OrConditions: &[]interface{}{
-//   								&OrConditionProperty{
-//   									AndConditions: &[]interface{}{
-//   										&TagConditionProperty{
-//   											Key: jsii.String("key"),
-//   											Value: jsii.String("value"),
-//   										},
-//   									},
-//   									TagCondition: &TagConditionProperty{
-//   										Key: jsii.String("key"),
-//   										Value: jsii.String("value"),
-//   									},
-//   								},
-//   							},
-//   							TagCondition: &TagConditionProperty{
-//   								Key: jsii.String("key"),
-//   								Value: jsii.String("value"),
-//   							},
-//   						},
-//   						MaxResults: jsii.Number(123),
-//   						OverrideKnowledgeBaseSearchType: jsii.String("overrideKnowledgeBaseSearchType"),
-//   					},
-//   				},
-//   				AssociationId: jsii.String("associationId"),
-//   				AssociationType: jsii.String("associationType"),
-//   			},
-//   		},
-//   		SelfServiceAiGuardrailId: jsii.String("selfServiceAiGuardrailId"),
-//   		SelfServiceAnswerGenerationAiPromptId: jsii.String("selfServiceAnswerGenerationAiPromptId"),
-//   		SelfServicePreProcessingAiPromptId: jsii.String("selfServicePreProcessingAiPromptId"),
-//   	},
-//   }
+//   declare const annotations: any;
+//   declare const inputSchema: any;
+//   declare const inputSchemas: any;
+//   declare const outputSchema: any;
+//   declare const outputSchemas: any;
+//   const aIAgentConfigurationProperty: wisdom.CfnAIAgentPropsMixin.AIAgentConfigurationProperty = {
+//     answerRecommendationAiAgentConfiguration: {
+//       answerGenerationAiGuardrailId: 'answerGenerationAiGuardrailId',
+//       answerGenerationAiPromptId: 'answerGenerationAiPromptId',
+//       associationConfigurations: [{
+//         associationConfigurationData: {
+//           knowledgeBaseAssociationConfigurationData: {
+//             contentTagFilter: {
+//               andConditions: [{
+//                 key: 'key',
+//                 value: 'value',
+//               }],
+//               orConditions: [{
+//                 andConditions: [{
+//                   key: 'key',
+//                   value: 'value',
+//                 }],
+//                 tagCondition: {
+//                   key: 'key',
+//                   value: 'value',
+//                 },
+//               }],
+//               tagCondition: {
+//                 key: 'key',
+//                 value: 'value',
+//               },
+//             },
+//             maxResults: 123,
+//             overrideKnowledgeBaseSearchType: 'overrideKnowledgeBaseSearchType',
+//           },
+//         },
+//         associationId: 'associationId',
+//         associationType: 'associationType',
+//       }],
+//       intentLabelingGenerationAiPromptId: 'intentLabelingGenerationAiPromptId',
+//       locale: 'locale',
+//       queryReformulationAiPromptId: 'queryReformulationAiPromptId',
+//     },
+//     caseSummarizationAiAgentConfiguration: {
+//       caseSummarizationAiGuardrailId: 'caseSummarizationAiGuardrailId',
+//       caseSummarizationAiPromptId: 'caseSummarizationAiPromptId',
+//       locale: 'locale',
+//     },
+//     emailGenerativeAnswerAiAgentConfiguration: {
+//       associationConfigurations: [{
+//         associationConfigurationData: {
+//           knowledgeBaseAssociationConfigurationData: {
+//             contentTagFilter: {
+//               andConditions: [{
+//                 key: 'key',
+//                 value: 'value',
+//               }],
+//               orConditions: [{
+//                 andConditions: [{
+//                   key: 'key',
+//                   value: 'value',
+//                 }],
+//                 tagCondition: {
+//                   key: 'key',
+//                   value: 'value',
+//                 },
+//               }],
+//               tagCondition: {
+//                 key: 'key',
+//                 value: 'value',
+//               },
+//             },
+//             maxResults: 123,
+//             overrideKnowledgeBaseSearchType: 'overrideKnowledgeBaseSearchType',
+//           },
+//         },
+//         associationId: 'associationId',
+//         associationType: 'associationType',
+//       }],
+//       emailGenerativeAnswerAiPromptId: 'emailGenerativeAnswerAiPromptId',
+//       emailQueryReformulationAiPromptId: 'emailQueryReformulationAiPromptId',
+//       locale: 'locale',
+//     },
+//     emailOverviewAiAgentConfiguration: {
+//       emailOverviewAiPromptId: 'emailOverviewAiPromptId',
+//       locale: 'locale',
+//     },
+//     emailResponseAiAgentConfiguration: {
+//       associationConfigurations: [{
+//         associationConfigurationData: {
+//           knowledgeBaseAssociationConfigurationData: {
+//             contentTagFilter: {
+//               andConditions: [{
+//                 key: 'key',
+//                 value: 'value',
+//               }],
+//               orConditions: [{
+//                 andConditions: [{
+//                   key: 'key',
+//                   value: 'value',
+//                 }],
+//                 tagCondition: {
+//                   key: 'key',
+//                   value: 'value',
+//                 },
+//               }],
+//               tagCondition: {
+//                 key: 'key',
+//                 value: 'value',
+//               },
+//             },
+//             maxResults: 123,
+//             overrideKnowledgeBaseSearchType: 'overrideKnowledgeBaseSearchType',
+//           },
+//         },
+//         associationId: 'associationId',
+//         associationType: 'associationType',
+//       }],
+//       emailQueryReformulationAiPromptId: 'emailQueryReformulationAiPromptId',
+//       emailResponseAiPromptId: 'emailResponseAiPromptId',
+//       locale: 'locale',
+//     },
+//     manualSearchAiAgentConfiguration: {
+//       answerGenerationAiGuardrailId: 'answerGenerationAiGuardrailId',
+//       answerGenerationAiPromptId: 'answerGenerationAiPromptId',
+//       associationConfigurations: [{
+//         associationConfigurationData: {
+//           knowledgeBaseAssociationConfigurationData: {
+//             contentTagFilter: {
+//               andConditions: [{
+//                 key: 'key',
+//                 value: 'value',
+//               }],
+//               orConditions: [{
+//                 andConditions: [{
+//                   key: 'key',
+//                   value: 'value',
+//                 }],
+//                 tagCondition: {
+//                   key: 'key',
+//                   value: 'value',
+//                 },
+//               }],
+//               tagCondition: {
+//                 key: 'key',
+//                 value: 'value',
+//               },
+//             },
+//             maxResults: 123,
+//             overrideKnowledgeBaseSearchType: 'overrideKnowledgeBaseSearchType',
+//           },
+//         },
+//         associationId: 'associationId',
+//         associationType: 'associationType',
+//       }],
+//       locale: 'locale',
+//     },
+//     noteTakingAiAgentConfiguration: {
+//       locale: 'locale',
+//       noteTakingAiGuardrailId: 'noteTakingAiGuardrailId',
+//       noteTakingAiPromptId: 'noteTakingAiPromptId',
+//     },
+//     orchestrationAiAgentConfiguration: {
+//       connectInstanceArn: 'connectInstanceArn',
+//       inputSchemas: [inputSchemas],
+//       locale: 'locale',
+//       multiAgentConfigurations: [{
+//         delegateAgentConfiguration: {
+//           agentTarget: {
+//             aiAgentId: 'aiAgentId',
+//             applicationId: 'applicationId',
+//           },
+//           instruction: {
+//             examples: ['examples'],
+//             instruction: 'instruction',
+//           },
+//         },
+//         handoffAgentConfiguration: {
+//           agentTarget: {
+//             aiAgentId: 'aiAgentId',
+//             applicationId: 'applicationId',
+//           },
+//           audioStreamingEnabled: false,
+//           immediateHandoff: false,
+//           instruction: {
+//             examples: ['examples'],
+//             instruction: 'instruction',
+//           },
+//         },
+//       }],
+//       orchestrationAiGuardrailId: 'orchestrationAiGuardrailId',
+//       orchestrationAiPromptId: 'orchestrationAiPromptId',
+//       outputSchemas: [outputSchemas],
+//       toolConfigurations: [{
+//         annotations: annotations,
+//         description: 'description',
+//         inputSchema: inputSchema,
+//         instruction: {
+//           examples: ['examples'],
+//           instruction: 'instruction',
+//         },
+//         outputFilters: [{
+//           jsonPath: 'jsonPath',
+//           outputConfiguration: {
+//             outputVariableNameOverride: 'outputVariableNameOverride',
+//             sessionDataNamespace: 'sessionDataNamespace',
+//           },
+//         }],
+//         outputSchema: outputSchema,
+//         overrideInputValues: [{
+//           jsonPath: 'jsonPath',
+//           value: {
+//             constant: {
+//               type: 'type',
+//               value: 'value',
+//             },
+//           },
+//         }],
+//         title: 'title',
+//         toolId: 'toolId',
+//         toolName: 'toolName',
+//         toolType: 'toolType',
+//         userInteractionConfiguration: {
+//           isUserConfirmationRequired: false,
+//         },
+//       }],
+//     },
+//     selfServiceAiAgentConfiguration: {
+//       associationConfigurations: [{
+//         associationConfigurationData: {
+//           knowledgeBaseAssociationConfigurationData: {
+//             contentTagFilter: {
+//               andConditions: [{
+//                 key: 'key',
+//                 value: 'value',
+//               }],
+//               orConditions: [{
+//                 andConditions: [{
+//                   key: 'key',
+//                   value: 'value',
+//                 }],
+//                 tagCondition: {
+//                   key: 'key',
+//                   value: 'value',
+//                 },
+//               }],
+//               tagCondition: {
+//                 key: 'key',
+//                 value: 'value',
+//               },
+//             },
+//             maxResults: 123,
+//             overrideKnowledgeBaseSearchType: 'overrideKnowledgeBaseSearchType',
+//           },
+//         },
+//         associationId: 'associationId',
+//         associationType: 'associationType',
+//       }],
+//       selfServiceAiGuardrailId: 'selfServiceAiGuardrailId',
+//       selfServiceAnswerGenerationAiPromptId: 'selfServiceAnswerGenerationAiPromptId',
+//       selfServicePreProcessingAiPromptId: 'selfServicePreProcessingAiPromptId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-aiagentconfiguration.html
 //

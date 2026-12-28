@@ -9,51 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sFTPConnectorRemoteDeleteFailedProps := &SFTPConnectorRemoteDeleteFailedProps{
-//   	ConnectorId: &[]*string{
-//   		jsii.String("connectorId"),
-//   	},
-//   	DeleteId: &[]*string{
-//   		jsii.String("deleteId"),
-//   	},
-//   	DeletePath: &[]*string{
-//   		jsii.String("deletePath"),
-//   	},
-//   	EndTimestamp: &[]*string{
-//   		jsii.String("endTimestamp"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	FailureCode: &[]*string{
-//   		jsii.String("failureCode"),
-//   	},
-//   	FailureMessage: &[]*string{
-//   		jsii.String("failureMessage"),
-//   	},
-//   	Operation: &[]*string{
-//   		jsii.String("operation"),
-//   	},
-//   	StartTimestamp: &[]*string{
-//   		jsii.String("startTimestamp"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	Url: &[]*string{
-//   		jsii.String("url"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const sFTPConnectorRemoteDeleteFailedProps: transfer_events.SFTPConnectorRemoteDeleteFailed.SFTPConnectorRemoteDeleteFailedProps = {
+//     connectorId: ['connectorId'],
+//     deleteId: ['deleteId'],
+//     deletePath: ['deletePath'],
+//     endTimestamp: ['endTimestamp'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     failureCode: ['failureCode'],
+//     failureMessage: ['failureMessage'],
+//     operation: ['operation'],
+//     startTimestamp: ['startTimestamp'],
+//     statusCode: ['statusCode'],
+//     url: ['url'],
+//   };
 //
 // Experimental.
 type SFTPConnectorRemoteDeleteFailed_SFTPConnectorRemoteDeleteFailedProps struct {

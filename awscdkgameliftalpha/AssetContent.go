@@ -26,6 +26,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   assetContent := gamelift_alpha.NewAssetContent(jsii.String("path"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

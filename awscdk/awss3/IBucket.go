@@ -67,7 +67,7 @@ type IBucket interface {
 	AddToResourcePolicy(permission awsiam.PolicyStatement) *awsiam.AddToResourcePolicyResult
 	// Returns an ARN that represents all objects within the bucket that match the key pattern specified.
 	//
-	// To represent all keys, specify ``"*"``.
+	// To represent all keys, specify `"*"`.
 	ArnForObjects(keyPattern *string) *string
 	// Enables event bridge notification, causing all events below to be sent to EventBridge:.
 	//
@@ -99,8 +99,10 @@ type IBucket interface {
 	// as needed. For example, you can add a condition that will restrict access only
 	// to an IPv4 range like this:
 	//
-	//     const grant = bucket.grantPublicAccess();
-	//     grant.resourceStatement!.addCondition(‘IpAddress’, { “aws:SourceIp”: “54.240.143.0/24” });
+	// ```
+	// const grant = bucket.grantPublicAccess();
+	// grant.resourceStatement!.addCondition(‘IpAddress’, { “aws:SourceIp”: “54.240.143.0/24” });
+	// ```.
 	//
 	// Returns: The `iam.PolicyStatement` object, which can be used to apply e.g. conditions.
 	GrantPublicAccess(keyPrefix *string, allowedActions ...*string) awsiam.Grant
@@ -111,7 +113,7 @@ type IBucket interface {
 	GrantPut(identity awsiam.IGrantable, objectsKeyPattern interface{}) awsiam.Grant
 	// Grant the given IAM identity permissions to modify the ACLs of objects in the given Bucket.
 	//
-	// If your application has the '@aws-cdk/aws-s3:grantWriteWithoutAcl' feature flag set,
+	// If your application has the `'@aws-cdk/aws-s3:grantWriteWithoutAcl'` feature flag set,
 	// calling `grantWrite` or `grantReadWrite` no longer grants permissions to modify the ACLs of the objects;
 	// in this case, if you need to modify object ACLs, call this method explicitly.
 	GrantPutAcl(identity awsiam.IGrantable, objectsKeyPattern *string) awsiam.Grant

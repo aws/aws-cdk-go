@@ -30,12 +30,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   import { mixins as bedrock_mixins } from '@aws-cdk/mixins-preview/aws-bedrock';
 //
-//   var logsDelivery ILogsDelivery
-//
-//   cfnKnowledgeBaseLogsMixin := awscdkmixinspreview.Mixins.NewCfnKnowledgeBaseLogsMixin(jsii.String("logType"), logsDelivery)
+//   declare const logsDelivery: logs.ILogsDelivery;
+//   const cfnKnowledgeBaseLogsMixin = new bedrock_mixins.CfnKnowledgeBaseLogsMixin('logType', logsDelivery);
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrock-knowledgebase.html
 //
@@ -46,7 +45,7 @@ type CfnKnowledgeBaseLogsMixin interface {
 	LogType() *string
 	// Apply vended logs configuration to the construct.
 	ApplyTo(construct constructs.IConstruct)
-	// Check if this mixin supports the given construct (has vendedLogs property).
+	// Check if this mixin supports the given construct.
 	Supports(construct constructs.IConstruct) *bool
 }
 

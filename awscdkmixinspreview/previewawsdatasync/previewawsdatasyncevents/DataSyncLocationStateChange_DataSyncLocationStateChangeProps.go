@@ -9,24 +9,15 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dataSyncLocationStateChangeProps := &DataSyncLocationStateChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as datasync_events } from '@aws-cdk/mixins-preview/aws-datasync';
+//   const dataSyncLocationStateChangeProps: datasync_events.DataSyncLocationStateChange.DataSyncLocationStateChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type DataSyncLocationStateChange_DataSyncLocationStateChangeProps struct {

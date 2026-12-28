@@ -157,16 +157,36 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.CodeSecurityIntegrationVpcConfigurationProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegration_CodeSecurityIntegrationVpcConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.CreateDetailsProperty",
 		reflect.TypeOf((*CfnCodeSecurityIntegration_CreateDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.CreateGitHubEnterpriseIntegrationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegration_CreateGitHubEnterpriseIntegrationDetailProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.CreateGitLabSelfManagedIntegrationDetailProperty",
 		reflect.TypeOf((*CfnCodeSecurityIntegration_CreateGitLabSelfManagedIntegrationDetailProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.GitHubEnterpriseServerAppRegistrationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegration_GitHubEnterpriseServerAppRegistrationDetailProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.UpdateDetailsProperty",
 		reflect.TypeOf((*CfnCodeSecurityIntegration_UpdateDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.UpdateGitHubEnterpriseServerAppInstallationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegration_UpdateGitHubEnterpriseServerAppInstallationDetailProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.UpdateGitHubEnterpriseServerIntegrationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegration_UpdateGitHubEnterpriseServerIntegrationDetailProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnCodeSecurityIntegration.UpdateGitHubIntegrationDetailProperty",
@@ -446,6 +466,18 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnFilter.PortRangeFilterProperty",
 		reflect.TypeOf((*CfnFilter_PortRangeFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnFilter.PurlQualifierFilterProperty",
+		reflect.TypeOf((*CfnFilter_PurlQualifierFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnFilter.RuntimeReachabilityFilterProperty",
+		reflect.TypeOf((*CfnFilter_RuntimeReachabilityFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_inspectorv2.CfnFilter.RuntimeReachabilityReasonFilterProperty",
+		reflect.TypeOf((*CfnFilter_RuntimeReachabilityReasonFilterProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_inspectorv2.CfnFilter.StringFilterProperty",

@@ -9,23 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnNetworkSettingsMixinProps := &CfnNetworkSettingsMixinProps{
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetIds: &[]*string{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcId: jsii.String("vpcId"),
-//   }
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   const cfnNetworkSettingsMixinProps: workspacesweb.CfnNetworkSettingsMixinProps = {
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetIds: ['subnetIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcId: 'vpcId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-networksettings.html
 //

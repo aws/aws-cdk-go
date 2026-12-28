@@ -8,12 +8,11 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   kinesisFirehoseDestinationProperty := &KinesisFirehoseDestinationProperty{
-//   	DeliveryStreamArn: jsii.String("deliveryStreamArn"),
-//   	IamRoleArn: jsii.String("iamRoleArn"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const kinesisFirehoseDestinationProperty: ses.CfnConfigurationSetEventDestinationPropsMixin.KinesisFirehoseDestinationProperty = {
+//     deliveryStreamArn: 'deliveryStreamArn',
+//     iamRoleArn: 'iamRoleArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-configurationseteventdestination-kinesisfirehosedestination.html
 //

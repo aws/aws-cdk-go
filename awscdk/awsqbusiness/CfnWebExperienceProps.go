@@ -94,7 +94,7 @@ type CfnWebExperienceProps struct {
 	Subtitle *string `field:"optional" json:"subtitle" yaml:"subtitle"`
 	// A list of key-value pairs that identify or categorize your Amazon Q Business web experience.
 	//
-	// You can also use tags to help control access to the web experience. Tag keys and values can consist of Unicode letters, digits, white space, and any of the following symbols: _ . : / = + -
+	// You can also use tags to help control access to the web experience. Tag keys and values can consist of Unicode letters, digits, white space, and any of the following symbols: _ . : / = + - @.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-qbusiness-webexperience.html#cfn-qbusiness-webexperience-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`

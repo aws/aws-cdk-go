@@ -15,28 +15,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDnsViewPropsMixin := awscdkcfnpropertymixins.Aws_route53globalresolver.NewCfnDnsViewPropsMixin(&CfnDnsViewMixinProps{
-//   	ClientToken: jsii.String("clientToken"),
-//   	Description: jsii.String("description"),
-//   	DnssecValidation: jsii.String("dnssecValidation"),
-//   	EdnsClientSubnet: jsii.String("ednsClientSubnet"),
-//   	FirewallRulesFailOpen: jsii.String("firewallRulesFailOpen"),
-//   	GlobalResolverId: jsii.String("globalResolverId"),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDnsViewPropsMixin = new route53globalresolver.CfnDnsViewPropsMixin({
+//     clientToken: 'clientToken',
+//     description: 'description',
+//     dnssecValidation: 'dnssecValidation',
+//     ednsClientSubnet: 'ednsClientSubnet',
+//     firewallRulesFailOpen: 'firewallRulesFailOpen',
+//     globalResolverId: 'globalResolverId',
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-dnsview.html
 //

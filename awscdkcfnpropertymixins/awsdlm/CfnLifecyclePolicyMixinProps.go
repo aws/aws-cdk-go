@@ -14,6 +14,17 @@ import (
 //   cfnLifecyclePolicyMixinProps := &CfnLifecyclePolicyMixinProps{
 //   	CopyTags: jsii.Boolean(false),
 //   	CreateInterval: jsii.Number(123),
+//   	CrossRegionCopyConfiguration: &CrossRegionCopyConfigurationProperty{
+//   		CopyInterval: &CopyIntervalProperty{
+//   			Interval: jsii.Number(123),
+//   			IntervalUnit: jsii.String("intervalUnit"),
+//   		},
+//   		Destinations: &[]interface{}{
+//   			&CrossRegionCopyTargetProperty{
+//   				TargetRegion: jsii.String("targetRegion"),
+//   			},
+//   		},
+//   	},
 //   	CrossRegionCopyTargets: &[]interface{}{
 //   		&CrossRegionCopyTargetProperty{
 //   			TargetRegion: jsii.String("targetRegion"),
@@ -35,6 +46,7 @@ import (
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	ExtendDeletion: jsii.Boolean(false),
+//   	PolicyClass: jsii.String("policyClass"),
 //   	PolicyDetails: &PolicyDetailsProperty{
 //   		Actions: &[]interface{}{
 //   			&ActionProperty{
@@ -56,6 +68,17 @@ import (
 //   		},
 //   		CopyTags: jsii.Boolean(false),
 //   		CreateInterval: jsii.Number(123),
+//   		CrossRegionCopyConfiguration: &CrossRegionCopyConfigurationProperty{
+//   			CopyInterval: &CopyIntervalProperty{
+//   				Interval: jsii.Number(123),
+//   				IntervalUnit: jsii.String("intervalUnit"),
+//   			},
+//   			Destinations: &[]interface{}{
+//   				&CrossRegionCopyTargetProperty{
+//   					TargetRegion: jsii.String("targetRegion"),
+//   				},
+//   			},
+//   		},
 //   		CrossRegionCopyTargets: &[]interface{}{
 //   			&CrossRegionCopyTargetProperty{
 //   				TargetRegion: jsii.String("targetRegion"),
@@ -235,6 +258,12 @@ type CfnLifecyclePolicyMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dlm-lifecyclepolicy.html#cfn-dlm-lifecyclepolicy-createinterval
 	//
 	CreateInterval *float64 `field:"optional" json:"createInterval" yaml:"createInterval"`
+	// **[Multi-Availability Zone policies only]** Cross-Region copy configuration.
+	//
+	// Both `CopyInterval` and `Destinations` are required when set. Specify `{}` to disable cross-Region copying; omit to keep the current setting.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dlm-lifecyclepolicy.html#cfn-dlm-lifecyclepolicy-crossregioncopyconfiguration
+	//
+	CrossRegionCopyConfiguration interface{} `field:"optional" json:"crossRegionCopyConfiguration" yaml:"crossRegionCopyConfiguration"`
 	// *[Default policies only]* Specifies destination Regions for snapshot or AMI copies.
 	//
 	// You can specify up to 3 destination Regions. If you do not want to create cross-Region copies, omit this parameter.
@@ -279,6 +308,12 @@ type CfnLifecyclePolicyMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dlm-lifecyclepolicy.html#cfn-dlm-lifecyclepolicy-extenddeletion
 	//
 	ExtendDeletion interface{} `field:"optional" json:"extendDeletion" yaml:"extendDeletion"`
+	// The policy classification. Currently supported values:.
+	//
+	// * `MULTI_AVAILABILITY_ZONE_POLICY` — Creates a Multi-Availability Zone (Multi-AZ) policy that takes a snapshot every 15 minutes of each eligible Multi-AZ volume in the Region and retains only the most recent snapshot. Only one Multi-AZ policy can exist per Region. Cannot be combined with `PolicyDetails` or `DefaultPolicy`.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dlm-lifecyclepolicy.html#cfn-dlm-lifecyclepolicy-policyclass
+	//
+	PolicyClass *string `field:"optional" json:"policyClass" yaml:"policyClass"`
 	// The configuration details of the lifecycle policy.
 	//
 	// > If you create a default policy, you can specify the request parameters either in the request body, or in the PolicyDetails request structure, but not both.

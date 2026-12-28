@@ -8,12 +8,11 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   customResponseBodyProperty := &CustomResponseBodyProperty{
-//   	Content: jsii.String("content"),
-//   	ContentType: jsii.String("contentType"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const customResponseBodyProperty: wafv2.CfnRuleGroupPropsMixin.CustomResponseBodyProperty = {
+//     content: 'content',
+//     contentType: 'contentType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-customresponsebody.html
 //

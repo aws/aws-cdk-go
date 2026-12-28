@@ -38,7 +38,7 @@ package cloudassemblyschema
 //   					},
 //   				},
 //   			},
-//   			Properties: &AwsCloudFormationStackProperties{
+//   			Properties: &AssetManifestProperties{
 //   				File: jsii.String("file"),
 //
 //   				// the properties below are optional

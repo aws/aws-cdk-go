@@ -6,19 +6,12 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sageMakerTrainingJobStateChangeItem1 := &SageMakerTrainingJobStateChangeItem1{
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	StatusMessage: &[]*string{
-//   		jsii.String("statusMessage"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const sageMakerTrainingJobStateChangeItem1: sagemaker_events.SageMakerTrainingJobStateChange.SageMakerTrainingJobStateChangeItem1 = {
+//     startTime: ['startTime'],
+//     status: ['status'],
+//     statusMessage: ['statusMessage'],
+//   };
 //
 // Experimental.
 type SageMakerTrainingJobStateChange_SageMakerTrainingJobStateChangeItem1 struct {

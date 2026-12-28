@@ -6,16 +6,13 @@ package awsssmguiconnect
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   recordingDestinationsProperty := &RecordingDestinationsProperty{
-//   	S3Buckets: &[]interface{}{
-//   		&S3BucketProperty{
-//   			BucketName: jsii.String("bucketName"),
-//   			BucketOwner: jsii.String("bucketOwner"),
-//   		},
-//   	},
-//   }
+//   import { aws_ssmguiconnect as ssmguiconnect } from '@aws-cdk/cfn-property-mixins';
+//   const recordingDestinationsProperty: ssmguiconnect.CfnPreferencesPropsMixin.RecordingDestinationsProperty = {
+//     s3Buckets: [{
+//       bucketName: 'bucketName',
+//       bucketOwner: 'bucketOwner',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmguiconnect-preferences-recordingdestinations.html
 //

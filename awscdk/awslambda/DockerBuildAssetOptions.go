@@ -73,7 +73,7 @@ type DockerBuildAssetOptions struct {
 	//
 	CacheTo *awscdk.DockerCacheOption `field:"optional" json:"cacheTo" yaml:"cacheTo"`
 	// Name of the Dockerfile, must relative to the docker build path.
-	// Default: `Dockerfile`.
+	// Default: 'Dockerfile'.
 	//
 	File *string `field:"optional" json:"file" yaml:"file"`
 	// Docker [Networking options](https://docs.docker.com/reference/cli/docker/buildx/build/#network).

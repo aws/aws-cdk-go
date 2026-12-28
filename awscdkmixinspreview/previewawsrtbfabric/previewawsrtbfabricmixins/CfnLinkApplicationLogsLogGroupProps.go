@@ -4,14 +4,11 @@ package previewawsrtbfabricmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnLinkApplicationLogsLogGroupProps := &CfnLinkApplicationLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnLinkApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnLinkApplicationLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnLinkApplicationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as rtbfabric_mixins } from '@aws-cdk/mixins-preview/aws-rtbfabric';
+//   const cfnLinkApplicationLogsLogGroupProps: rtbfabric_mixins.CfnLinkApplicationLogsLogGroupProps = {
+//     outputFormat: rtbfabric_mixins.CfnLinkApplicationLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [rtbfabric_mixins.CfnLinkApplicationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnLinkApplicationLogsLogGroupProps struct {

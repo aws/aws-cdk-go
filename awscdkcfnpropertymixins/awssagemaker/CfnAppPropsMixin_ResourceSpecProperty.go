@@ -8,14 +8,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   resourceSpecProperty := &ResourceSpecProperty{
-//   	InstanceType: jsii.String("instanceType"),
-//   	LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
-//   	SageMakerImageArn: jsii.String("sageMakerImageArn"),
-//   	SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const resourceSpecProperty: sagemaker.CfnAppPropsMixin.ResourceSpecProperty = {
+//     instanceType: 'instanceType',
+//     lifecycleConfigArn: 'lifecycleConfigArn',
+//     sageMakerImageArn: 'sageMakerImageArn',
+//     sageMakerImageVersionArn: 'sageMakerImageVersionArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-app-resourcespec.html
 //

@@ -9,32 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnBrowserSettingsMixinProps := &CfnBrowserSettingsMixinProps{
-//   	AdditionalEncryptionContext: map[string]*string{
-//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
-//   	},
-//   	BrowserPolicy: jsii.String("browserPolicy"),
-//   	CustomerManagedKey: jsii.String("customerManagedKey"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WebContentFilteringPolicy: &WebContentFilteringPolicyProperty{
-//   		AllowedUrls: &[]*string{
-//   			jsii.String("allowedUrls"),
-//   		},
-//   		BlockedCategories: &[]*string{
-//   			jsii.String("blockedCategories"),
-//   		},
-//   		BlockedUrls: &[]*string{
-//   			jsii.String("blockedUrls"),
-//   		},
-//   	},
-//   }
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   const cfnBrowserSettingsMixinProps: workspacesweb.CfnBrowserSettingsMixinProps = {
+//     additionalEncryptionContext: {
+//       additionalEncryptionContextKey: 'additionalEncryptionContext',
+//     },
+//     browserPolicy: 'browserPolicy',
+//     customerManagedKey: 'customerManagedKey',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     webContentFilteringPolicy: {
+//       allowedUrls: ['allowedUrls'],
+//       blockedCategories: ['blockedCategories'],
+//       blockedUrls: ['blockedUrls'],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-browsersettings.html
 //

@@ -42,6 +42,8 @@ import (
 type AssetCode interface {
 	Code
 	// Determines whether this Code is inline code or not.
+	// Deprecated: this value is ignored since inline is now determined based on the
+	// the `inlineCode` field of `CodeConfig` returned from `bind()`.
 	IsInline() *bool
 	// The path to the asset file or directory.
 	Path() *string

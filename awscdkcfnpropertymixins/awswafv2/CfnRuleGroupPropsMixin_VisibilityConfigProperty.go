@@ -6,13 +6,12 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   visibilityConfigProperty := &VisibilityConfigProperty{
-//   	CloudWatchMetricsEnabled: jsii.Boolean(false),
-//   	MetricName: jsii.String("metricName"),
-//   	SampledRequestsEnabled: jsii.Boolean(false),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const visibilityConfigProperty: wafv2.CfnRuleGroupPropsMixin.VisibilityConfigProperty = {
+//     cloudWatchMetricsEnabled: false,
+//     metricName: 'metricName',
+//     sampledRequestsEnabled: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-visibilityconfig.html
 //

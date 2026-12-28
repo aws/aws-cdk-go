@@ -6,17 +6,14 @@ package awsssmcontacts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   shiftCoverageProperty := &ShiftCoverageProperty{
-//   	CoverageTimes: &[]interface{}{
-//   		&CoverageTimeProperty{
-//   			EndTime: jsii.String("endTime"),
-//   			StartTime: jsii.String("startTime"),
-//   		},
-//   	},
-//   	DayOfWeek: jsii.String("dayOfWeek"),
-//   }
+//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
+//   const shiftCoverageProperty: ssmcontacts.CfnRotationPropsMixin.ShiftCoverageProperty = {
+//     coverageTimes: [{
+//       endTime: 'endTime',
+//       startTime: 'startTime',
+//     }],
+//     dayOfWeek: 'dayOfWeek',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmcontacts-rotation-shiftcoverage.html
 //

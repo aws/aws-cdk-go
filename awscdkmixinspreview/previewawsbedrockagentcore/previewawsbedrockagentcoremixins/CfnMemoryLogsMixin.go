@@ -17,14 +17,16 @@ import (
 // See the *Properties* section below for descriptions of both the required and optional properties.
 //
 // Example:
-//   // The code below shows an example of how to instantiate this type.
-//   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import memoryMixins "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import agentcore "github.com/aws/aws-cdk-go/awscdk"
 //
-//   var logsDelivery ILogsDelivery
 //
-//   cfnMemoryLogsMixin := awscdkmixinspreview.Mixins.NewCfnMemoryLogsMixin(jsii.String("logType"), logsDelivery)
+//   memory := agentcore.NewCfnMemory(scope, jsii.String("Memory"), &CfnMemoryProps{
+//   	Name: jsii.String("agentcore_memory"),
+//   	EventExpiryDuration: jsii.Number(7),
+//   })
+//
+//   memory.With(memoryMixins.CfnMemoryLogsMixin_TRACES().ToXRay())
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-memory.html
 //
@@ -35,7 +37,7 @@ type CfnMemoryLogsMixin interface {
 	LogType() *string
 	// Apply vended logs configuration to the construct.
 	ApplyTo(construct constructs.IConstruct)
-	// Check if this mixin supports the given construct (has vendedLogs property).
+	// Check if this mixin supports the given construct.
 	Supports(construct constructs.IConstruct) *bool
 }
 

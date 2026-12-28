@@ -6,14 +6,11 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   locationProperty := &LocationProperty{
-//   	CidrList: &[]*string{
-//   		jsii.String("cidrList"),
-//   	},
-//   	LocationName: jsii.String("locationName"),
-//   }
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   const locationProperty: route53.CfnCidrCollectionPropsMixin.LocationProperty = {
+//     cidrList: ['cidrList'],
+//     locationName: 'locationName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-cidrcollection-location.html
 //

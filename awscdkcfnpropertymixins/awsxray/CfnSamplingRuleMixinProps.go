@@ -9,83 +9,80 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnSamplingRuleMixinProps := &CfnSamplingRuleMixinProps{
-//   	RuleName: jsii.String("ruleName"),
-//   	SamplingRule: &SamplingRuleProperty{
-//   		Attributes: map[string]*string{
-//   			"attributesKey": jsii.String("attributes"),
-//   		},
-//   		FixedRate: jsii.Number(123),
-//   		Host: jsii.String("host"),
-//   		HttpMethod: jsii.String("httpMethod"),
-//   		Priority: jsii.Number(123),
-//   		ReservoirSize: jsii.Number(123),
-//   		ResourceArn: jsii.String("resourceArn"),
-//   		RuleArn: jsii.String("ruleArn"),
-//   		RuleName: jsii.String("ruleName"),
-//   		SamplingRateBoost: &SamplingRateBoostProperty{
-//   			CooldownWindowMinutes: jsii.Number(123),
-//   			MaxRate: jsii.Number(123),
-//   		},
-//   		ServiceName: jsii.String("serviceName"),
-//   		ServiceType: jsii.String("serviceType"),
-//   		UrlPath: jsii.String("urlPath"),
-//   		Version: jsii.Number(123),
-//   	},
-//   	SamplingRuleRecord: &SamplingRuleRecordProperty{
-//   		CreatedAt: jsii.String("createdAt"),
-//   		ModifiedAt: jsii.String("modifiedAt"),
-//   		SamplingRule: &SamplingRuleProperty{
-//   			Attributes: map[string]*string{
-//   				"attributesKey": jsii.String("attributes"),
-//   			},
-//   			FixedRate: jsii.Number(123),
-//   			Host: jsii.String("host"),
-//   			HttpMethod: jsii.String("httpMethod"),
-//   			Priority: jsii.Number(123),
-//   			ReservoirSize: jsii.Number(123),
-//   			ResourceArn: jsii.String("resourceArn"),
-//   			RuleArn: jsii.String("ruleArn"),
-//   			RuleName: jsii.String("ruleName"),
-//   			SamplingRateBoost: &SamplingRateBoostProperty{
-//   				CooldownWindowMinutes: jsii.Number(123),
-//   				MaxRate: jsii.Number(123),
-//   			},
-//   			ServiceName: jsii.String("serviceName"),
-//   			ServiceType: jsii.String("serviceType"),
-//   			UrlPath: jsii.String("urlPath"),
-//   			Version: jsii.Number(123),
-//   		},
-//   	},
-//   	SamplingRuleUpdate: &SamplingRuleUpdateProperty{
-//   		Attributes: map[string]*string{
-//   			"attributesKey": jsii.String("attributes"),
-//   		},
-//   		FixedRate: jsii.Number(123),
-//   		Host: jsii.String("host"),
-//   		HttpMethod: jsii.String("httpMethod"),
-//   		Priority: jsii.Number(123),
-//   		ReservoirSize: jsii.Number(123),
-//   		ResourceArn: jsii.String("resourceArn"),
-//   		RuleArn: jsii.String("ruleArn"),
-//   		RuleName: jsii.String("ruleName"),
-//   		SamplingRateBoost: &SamplingRateBoostProperty{
-//   			CooldownWindowMinutes: jsii.Number(123),
-//   			MaxRate: jsii.Number(123),
-//   		},
-//   		ServiceName: jsii.String("serviceName"),
-//   		ServiceType: jsii.String("serviceType"),
-//   		UrlPath: jsii.String("urlPath"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_xray as xray } from '@aws-cdk/cfn-property-mixins';
+//   const cfnSamplingRuleMixinProps: xray.CfnSamplingRuleMixinProps = {
+//     ruleName: 'ruleName',
+//     samplingRule: {
+//       attributes: {
+//         attributesKey: 'attributes',
+//       },
+//       fixedRate: 123,
+//       host: 'host',
+//       httpMethod: 'httpMethod',
+//       priority: 123,
+//       reservoirSize: 123,
+//       resourceArn: 'resourceArn',
+//       ruleArn: 'ruleArn',
+//       ruleName: 'ruleName',
+//       samplingRateBoost: {
+//         cooldownWindowMinutes: 123,
+//         maxRate: 123,
+//       },
+//       serviceName: 'serviceName',
+//       serviceType: 'serviceType',
+//       urlPath: 'urlPath',
+//       version: 123,
+//     },
+//     samplingRuleRecord: {
+//       createdAt: 'createdAt',
+//       modifiedAt: 'modifiedAt',
+//       samplingRule: {
+//         attributes: {
+//           attributesKey: 'attributes',
+//         },
+//         fixedRate: 123,
+//         host: 'host',
+//         httpMethod: 'httpMethod',
+//         priority: 123,
+//         reservoirSize: 123,
+//         resourceArn: 'resourceArn',
+//         ruleArn: 'ruleArn',
+//         ruleName: 'ruleName',
+//         samplingRateBoost: {
+//           cooldownWindowMinutes: 123,
+//           maxRate: 123,
+//         },
+//         serviceName: 'serviceName',
+//         serviceType: 'serviceType',
+//         urlPath: 'urlPath',
+//         version: 123,
+//       },
+//     },
+//     samplingRuleUpdate: {
+//       attributes: {
+//         attributesKey: 'attributes',
+//       },
+//       fixedRate: 123,
+//       host: 'host',
+//       httpMethod: 'httpMethod',
+//       priority: 123,
+//       reservoirSize: 123,
+//       resourceArn: 'resourceArn',
+//       ruleArn: 'ruleArn',
+//       ruleName: 'ruleName',
+//       samplingRateBoost: {
+//         cooldownWindowMinutes: 123,
+//         maxRate: 123,
+//       },
+//       serviceName: 'serviceName',
+//       serviceType: 'serviceType',
+//       urlPath: 'urlPath',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-xray-samplingrule.html
 //

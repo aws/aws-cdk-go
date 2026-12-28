@@ -26,10 +26,10 @@ type AttributeAccessor interface {
 	// Equality comparison (==).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	EqualTo(value interface{}) ConditionBuilder
-	// Greater than comparison (>).
+	// Greater than comparison (`>`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	GreaterThan(value *float64) ConditionBuilder
-	// Greater than or equals comparison (>=).
+	// Greater than or equals comparison (`>=`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	GreaterThanOrEqualTo(value *float64) ConditionBuilder
 	// Check if attribute is in a set/list.
@@ -38,10 +38,10 @@ type AttributeAccessor interface {
 	// IP range check - tests if IP address is in CIDR range.
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	IsInRange(ipRange *string) ConditionBuilder
-	// Less than comparison (<).
+	// Less than comparison (`<`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	LessThan(value *float64) ConditionBuilder
-	// Less than or equals comparison (<=).
+	// Less than or equals comparison (`<=`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	LessThanOrEqualTo(value *float64) ConditionBuilder
 	// Inequality comparison (!=).

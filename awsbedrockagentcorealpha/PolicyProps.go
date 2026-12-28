@@ -34,7 +34,7 @@ type PolicyProps struct {
 	//
 	// Pass the raw Cedar statement as a string. For example:
 	// - "permit(principal, action, resource);"
-	// - "permit(principal in Group::\"Admins\", action == Action::\"InvokeModel\", resource) when { context.environment == \"production\" };"
+	// - "permit(principal in Group::\"Admins\", action == Action::\"InvokeModel\", resource) when `{ context.environment == \"production\" }`;"
 	//
 	// You must specify either `definition` or `statement`, but not both.
 	// Default: - Must provide either definition or statement.

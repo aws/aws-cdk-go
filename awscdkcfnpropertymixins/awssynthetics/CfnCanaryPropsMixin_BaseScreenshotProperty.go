@@ -6,14 +6,11 @@ package awssynthetics
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   baseScreenshotProperty := &BaseScreenshotProperty{
-//   	IgnoreCoordinates: &[]*string{
-//   		jsii.String("ignoreCoordinates"),
-//   	},
-//   	ScreenshotName: jsii.String("screenshotName"),
-//   }
+//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
+//   const baseScreenshotProperty: synthetics.CfnCanaryPropsMixin.BaseScreenshotProperty = {
+//     ignoreCoordinates: ['ignoreCoordinates'],
+//     screenshotName: 'screenshotName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-synthetics-canary-basescreenshot.html
 //

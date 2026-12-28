@@ -6,19 +6,16 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dateTimeDatasetParameterProperty := &DateTimeDatasetParameterProperty{
-//   	DefaultValues: &DateTimeDatasetParameterDefaultValuesProperty{
-//   		StaticValues: &[]*string{
-//   			jsii.String("staticValues"),
-//   		},
-//   	},
-//   	Id: jsii.String("id"),
-//   	Name: jsii.String("name"),
-//   	TimeGranularity: jsii.String("timeGranularity"),
-//   	ValueType: jsii.String("valueType"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dateTimeDatasetParameterProperty: quicksight.CfnDataSetPropsMixin.DateTimeDatasetParameterProperty = {
+//     defaultValues: {
+//       staticValues: ['staticValues'],
+//     },
+//     id: 'id',
+//     name: 'name',
+//     timeGranularity: 'timeGranularity',
+//     valueType: 'valueType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-datetimedatasetparameter.html
 //

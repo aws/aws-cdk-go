@@ -31,6 +31,7 @@ package cloudassemblyschema
 //   		},
 //   		Packaging: awscdk.Cloud_assembly_schema.FileAssetPackaging_FILE,
 //   		Path: jsii.String("path"),
+//   		Symlinks: awscdk.*Cloud_assembly_schema.FileAssetSymlinks_FOLLOW_ALL,
 //   	},
 //
 //   	// the properties below are optional

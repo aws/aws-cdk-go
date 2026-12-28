@@ -11,21 +11,22 @@ import (
 //   import events "github.com/aws/aws-cdk-go/awscdk"
 //
 //
-//   myEventBus := events.NewEventBus(this, jsii.String("EventBus"), &EventBusProps{
-//   	EventBusName: jsii.String("MyEventBus1"),
+//   eventBus := events.NewEventBus(this, jsii.String("EventBus"), &EventBusProps{
+//   	EventBusName: jsii.String("DomainEvents"),
 //   })
 //
-//   tasks.NewEventBridgePutEvents(this, jsii.String("Send an event to EventBridge"), &EventBridgePutEventsProps{
-//   	Entries: &[]EventBridgePutEventsEntry{
-//   		&EventBridgePutEventsEntry{
-//   			Detail: sfn.TaskInput_FromObject(map[string]interface{}{
-//   				"Message": jsii.String("Hello from Step Functions!"),
-//   			}),
-//   			EventBus: myEventBus,
-//   			DetailType: jsii.String("MessageFromStepFunctions"),
-//   			Source: jsii.String("step.functions"),
-//   		},
-//   	},
+//   eventEntry := &EventBridgePutEventsEntry{
+//   	EventBus: EventBus,
+//   	Source: jsii.String("PetService"),
+//   	Detail: awscdk.ScheduleTargetInput_FromObject(map[string]*string{
+//   		"Name": jsii.String("Fluffy"),
+//   	}),
+//   	DetailType: jsii.String("🐶"),
+//   }
+//
+//   awscdk.NewSchedule(this, jsii.String("Schedule"), &ScheduleProps{
+//   	Schedule: awscdk.ScheduleExpression_Rate(awscdk.Duration_Hours(jsii.Number(1))),
+//   	Target: targets.NewEventBridgePutEvents(eventEntry),
 //   })
 //
 type EventBusProps struct {
@@ -44,10 +45,14 @@ type EventBusProps struct {
 	//
 	Description *string `field:"optional" json:"description" yaml:"description"`
 	// The name of the event bus you are creating Note: If 'eventSourceName' is passed in, you cannot set this.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#cfn-events-eventbus-name
+	//
 	// Default: - automatically generated name.
 	//
 	EventBusName *string `field:"optional" json:"eventBusName" yaml:"eventBusName"`
 	// The partner event source to associate with this event bus resource Note: If 'eventBusName' is passed in, you cannot set this.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#cfn-events-eventbus-eventsourcename
+	//
 	// Default: - no partner event source.
 	//
 	EventSourceName *string `field:"optional" json:"eventSourceName" yaml:"eventSourceName"`

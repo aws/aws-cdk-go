@@ -8,16 +8,11 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   responseInspectionStatusCodeProperty := &ResponseInspectionStatusCodeProperty{
-//   	FailureCodes: &[]interface{}{
-//   		jsii.Number(123),
-//   	},
-//   	SuccessCodes: &[]interface{}{
-//   		jsii.Number(123),
-//   	},
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const responseInspectionStatusCodeProperty: wafv2.CfnWebACLPropsMixin.ResponseInspectionStatusCodeProperty = {
+//     failureCodes: [123],
+//     successCodes: [123],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-responseinspectionstatuscode.html
 //

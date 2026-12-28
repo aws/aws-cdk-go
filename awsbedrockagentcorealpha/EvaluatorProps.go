@@ -62,6 +62,8 @@ type EvaluatorProps struct {
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	Level EvaluationLevel `field:"required" json:"level" yaml:"level"`
 	// The description of the evaluator.
+	//
+	// Can be up to 200 characters long.
 	// Default: - No description.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.

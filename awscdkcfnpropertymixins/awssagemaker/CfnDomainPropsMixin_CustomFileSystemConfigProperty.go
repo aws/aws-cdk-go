@@ -8,22 +8,21 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   customFileSystemConfigProperty := &CustomFileSystemConfigProperty{
-//   	EfsFileSystemConfig: &EFSFileSystemConfigProperty{
-//   		FileSystemId: jsii.String("fileSystemId"),
-//   		FileSystemPath: jsii.String("fileSystemPath"),
-//   	},
-//   	FSxLustreFileSystemConfig: &FSxLustreFileSystemConfigProperty{
-//   		FileSystemId: jsii.String("fileSystemId"),
-//   		FileSystemPath: jsii.String("fileSystemPath"),
-//   	},
-//   	S3FileSystemConfig: &S3FileSystemConfigProperty{
-//   		MountPath: jsii.String("mountPath"),
-//   		S3Uri: jsii.String("s3Uri"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const customFileSystemConfigProperty: sagemaker.CfnDomainPropsMixin.CustomFileSystemConfigProperty = {
+//     efsFileSystemConfig: {
+//       fileSystemId: 'fileSystemId',
+//       fileSystemPath: 'fileSystemPath',
+//     },
+//     fSxLustreFileSystemConfig: {
+//       fileSystemId: 'fileSystemId',
+//       fileSystemPath: 'fileSystemPath',
+//     },
+//     s3FileSystemConfig: {
+//       mountPath: 'mountPath',
+//       s3Uri: 's3Uri',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-domain-customfilesystemconfig.html
 //

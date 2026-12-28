@@ -9,33 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   mediaPackageInputNotificationProps := &MediaPackageInputNotificationProps{
-//   	Event: &[]*string{
-//   		jsii.String("event"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ManifestUrls: &[]*string{
-//   		jsii.String("manifestUrls"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	PackagingConfigurationId: &[]*string{
-//   		jsii.String("packagingConfigurationId"),
-//   	},
-//   }
+//   import { events as mediapackage_events } from '@aws-cdk/mixins-preview/aws-mediapackage';
+//   const mediaPackageInputNotificationProps: mediapackage_events.MediaPackageInputNotification.MediaPackageInputNotificationProps = {
+//     event: ['event'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     manifestUrls: ['manifestUrls'],
+//     message: ['message'],
+//     packagingConfigurationId: ['packagingConfigurationId'],
+//   };
 //
 // Experimental.
 type MediaPackageInputNotification_MediaPackageInputNotificationProps struct {

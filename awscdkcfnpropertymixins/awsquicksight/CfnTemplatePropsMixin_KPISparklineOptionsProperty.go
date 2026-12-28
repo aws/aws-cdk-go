@@ -6,14 +6,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   kPISparklineOptionsProperty := &KPISparklineOptionsProperty{
-//   	Color: jsii.String("color"),
-//   	TooltipVisibility: jsii.String("tooltipVisibility"),
-//   	Type: jsii.String("type"),
-//   	Visibility: jsii.String("visibility"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const kPISparklineOptionsProperty: quicksight.CfnTemplatePropsMixin.KPISparklineOptionsProperty = {
+//     color: 'color',
+//     tooltipVisibility: 'tooltipVisibility',
+//     type: 'type',
+//     visibility: 'visibility',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-kpisparklineoptions.html
 //

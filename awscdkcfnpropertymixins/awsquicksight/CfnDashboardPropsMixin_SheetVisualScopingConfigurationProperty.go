@@ -6,15 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sheetVisualScopingConfigurationProperty := &SheetVisualScopingConfigurationProperty{
-//   	Scope: jsii.String("scope"),
-//   	SheetId: jsii.String("sheetId"),
-//   	VisualIds: &[]*string{
-//   		jsii.String("visualIds"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sheetVisualScopingConfigurationProperty: quicksight.CfnDashboardPropsMixin.SheetVisualScopingConfigurationProperty = {
+//     scope: 'scope',
+//     sheetId: 'sheetId',
+//     visualIds: ['visualIds'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-sheetvisualscopingconfiguration.html
 //

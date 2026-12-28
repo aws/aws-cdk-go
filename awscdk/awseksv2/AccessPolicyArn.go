@@ -21,7 +21,7 @@ import (
 type AccessPolicyArn interface {
 	// The Amazon Resource Name (ARN) of the access policy.
 	PolicyArn() *string
-	// - The name of the Amazon EKS access policy.
+	// The name of the Amazon EKS access policy.
 	//
 	// This is used to construct the policy ARN.
 	PolicyName() *string

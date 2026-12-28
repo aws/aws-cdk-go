@@ -114,6 +114,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "getAtt", GoMethod: "GetAtt"},
 			_jsii_.MemberMethod{JsiiMethod: "getMetadata", GoMethod: "GetMetadata"},
 			_jsii_.MemberMethod{JsiiMethod: "inspect", GoMethod: "Inspect"},
+			_jsii_.MemberProperty{JsiiProperty: "loggingConfiguration", GoGetter: "LoggingConfiguration"},
 			_jsii_.MemberProperty{JsiiProperty: "logicalId", GoGetter: "LogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
 			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
@@ -146,6 +147,18 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_s3vectors.CfnVectorBucket.EncryptionConfigurationProperty",
 		reflect.TypeOf((*CfnVectorBucket_EncryptionConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3vectors.CfnVectorBucket.LoggingConfigurationProperty",
+		reflect.TypeOf((*CfnVectorBucket_LoggingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3vectors.CfnVectorBucket.PartitionedPrefixProperty",
+		reflect.TypeOf((*CfnVectorBucket_PartitionedPrefixProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3vectors.CfnVectorBucket.TargetObjectKeyFormatProperty",
+		reflect.TypeOf((*CfnVectorBucket_TargetObjectKeyFormatProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_s3vectors.CfnVectorBucketPolicy",

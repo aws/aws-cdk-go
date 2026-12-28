@@ -4,14 +4,11 @@ package previewawssesmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnMailManagerIngressPointApplicationLogsLogGroupProps := &CfnMailManagerIngressPointApplicationLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerIngressPointApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnMailManagerIngressPointApplicationLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnMailManagerIngressPointApplicationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
+//   const cfnMailManagerIngressPointApplicationLogsLogGroupProps: ses_mixins.CfnMailManagerIngressPointApplicationLogsLogGroupProps = {
+//     outputFormat: ses_mixins.CfnMailManagerIngressPointApplicationLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [ses_mixins.CfnMailManagerIngressPointApplicationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnMailManagerIngressPointApplicationLogsLogGroupProps struct {

@@ -47,7 +47,7 @@ type IRepository interface {
 	OnImageScanCompleted(id *string, options *OnImageScanCompletedOptions) awsevents.Rule
 	// Returns the URI of the repository for a certain digest. Can be used in `docker push/pull`.
 	//
-	// ACCOUNT.dkr.ecr.REGION.amazonaws.com/REPOSITORY[@DIGEST]
+	// `ACCOUNT.dkr.ecr.REGION.amazonaws.com/REPOSITORY[@DIGEST]`
 	RepositoryUriForDigest(digest *string) *string
 	// Returns the URI of the repository for a certain tag. Can be used in `docker push/pull`.
 	//
@@ -58,7 +58,7 @@ type IRepository interface {
 	// Can be used in `docker push/pull`.
 	//
 	//    ACCOUNT.dkr.ecr.REGION.amazonaws.com/REPOSITORY[:TAG]
-	//    ACCOUNT.dkr.ecr.REGION.amazonaws.com/REPOSITORY[@DIGEST]
+	//    `ACCOUNT.dkr.ecr.REGION.amazonaws.com/REPOSITORY[@DIGEST]`
 	RepositoryUriForTagOrDigest(tagOrDigest *string) *string
 	// The URI of this repository's registry:.
 	//

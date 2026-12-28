@@ -6,174 +6,81 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParameters := &RequestParameters{
-//   	ChannelName: &[]*string{
-//   		jsii.String("channelName"),
-//   	},
-//   	ChannelStorage: &ChannelStorage{
-//   		CustomerManagedS3: &CustomerManagedS3{
-//   			Bucket: &[]*string{
-//   				jsii.String("bucket"),
-//   			},
-//   			KeyPrefix: &[]*string{
-//   				jsii.String("keyPrefix"),
-//   			},
-//   			RoleArn: &[]*string{
-//   				jsii.String("roleArn"),
-//   			},
-//   		},
-//   	},
-//   	DatasetName: &[]*string{
-//   		jsii.String("datasetName"),
-//   	},
-//   	DatastoreIndexName: &[]*string{
-//   		jsii.String("datastoreIndexName"),
-//   	},
-//   	DatastoreName: &[]*string{
-//   		jsii.String("datastoreName"),
-//   	},
-//   	DatastoreStorage: &ChannelStorage{
-//   		CustomerManagedS3: &CustomerManagedS3{
-//   			Bucket: &[]*string{
-//   				jsii.String("bucket"),
-//   			},
-//   			KeyPrefix: &[]*string{
-//   				jsii.String("keyPrefix"),
-//   			},
-//   			RoleArn: &[]*string{
-//   				jsii.String("roleArn"),
-//   			},
-//   		},
-//   	},
-//   	EndTime: &[]*string{
-//   		jsii.String("endTime"),
-//   	},
-//   	LoggingOptions: &LoggingOptions{
-//   		Enabled: &[]*string{
-//   			jsii.String("enabled"),
-//   		},
-//   	},
-//   	MaxMessages: &[]*string{
-//   		jsii.String("maxMessages"),
-//   	},
-//   	Payloads: &[]RequestParametersItem{
-//   		&RequestParametersItem{
-//   			Address: &[]*string{
-//   				jsii.String("address"),
-//   			},
-//   			BigEndian: &[]*string{
-//   				jsii.String("bigEndian"),
-//   			},
-//   			Capacity: &[]*string{
-//   				jsii.String("capacity"),
-//   			},
-//   			Hb: &[]*f64{
-//   				jsii.Number(123),
-//   			},
-//   			IsReadOnly: &[]*string{
-//   				jsii.String("isReadOnly"),
-//   			},
-//   			Limit: &[]*string{
-//   				jsii.String("limit"),
-//   			},
-//   			Mark: &[]*string{
-//   				jsii.String("mark"),
-//   			},
-//   			NativeByteOrder: &[]*string{
-//   				jsii.String("nativeByteOrder"),
-//   			},
-//   			Offset: &[]*string{
-//   				jsii.String("offset"),
-//   			},
-//   			Position: &[]*string{
-//   				jsii.String("position"),
-//   			},
-//   		},
-//   	},
-//   	PipelineActivity: &PipelineActivity{
-//   		Math: &MathType{
-//   			Attribute: &[]*string{
-//   				jsii.String("attribute"),
-//   			},
-//   			Math: &[]*string{
-//   				jsii.String("math"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   		},
-//   	},
-//   	PipelineName: &[]*string{
-//   		jsii.String("pipelineName"),
-//   	},
-//   	QueryAction: &QueryAction{
-//   		SqlQuery: &[]*string{
-//   			jsii.String("sqlQuery"),
-//   		},
-//   	},
-//   	ReprocessingId: &[]*string{
-//   		jsii.String("reprocessingId"),
-//   	},
-//   	ResourceArn: &[]*string{
-//   		jsii.String("resourceArn"),
-//   	},
-//   	RetentionPeriod: &RetentionPeriod{
-//   		NumberOfDays: &[]*string{
-//   			jsii.String("numberOfDays"),
-//   		},
-//   		Unlimited: &[]*string{
-//   			jsii.String("unlimited"),
-//   		},
-//   	},
-//   	Settings: &Settings{
-//   		Timeseries: &Timeseries{
-//   			DimensionAttributes: &[]TimeseriesItem{
-//   				&TimeseriesItem{
-//   					Attribute: &[]*string{
-//   						jsii.String("attribute"),
-//   					},
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   				},
-//   			},
-//   			MeasureAttributes: &[]TimeseriesItem{
-//   				&TimeseriesItem{
-//   					Attribute: &[]*string{
-//   						jsii.String("attribute"),
-//   					},
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   				},
-//   			},
-//   			TimestampAttribute: &[]*string{
-//   				jsii.String("timestampAttribute"),
-//   			},
-//   		},
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	TagKeys: &[]*string{
-//   		jsii.String("tagKeys"),
-//   	},
-//   	Tags: &[]RequestParametersItem1{
-//   		&RequestParametersItem1{
-//   			Key: &[]*string{
-//   				jsii.String("key"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	VersionId: &[]*string{
-//   		jsii.String("versionId"),
-//   	},
-//   }
+//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
+//   const requestParameters: iotanalytics_events.AWSAPICallViaCloudTrail.RequestParameters = {
+//     channelName: ['channelName'],
+//     channelStorage: {
+//       customerManagedS3: {
+//         bucket: ['bucket'],
+//         keyPrefix: ['keyPrefix'],
+//         roleArn: ['roleArn'],
+//       },
+//     },
+//     datasetName: ['datasetName'],
+//     datastoreIndexName: ['datastoreIndexName'],
+//     datastoreName: ['datastoreName'],
+//     datastoreStorage: {
+//       customerManagedS3: {
+//         bucket: ['bucket'],
+//         keyPrefix: ['keyPrefix'],
+//         roleArn: ['roleArn'],
+//       },
+//     },
+//     endTime: ['endTime'],
+//     loggingOptions: {
+//       enabled: ['enabled'],
+//     },
+//     maxMessages: ['maxMessages'],
+//     payloads: [{
+//       address: ['address'],
+//       bigEndian: ['bigEndian'],
+//       capacity: ['capacity'],
+//       hb: [123],
+//       isReadOnly: ['isReadOnly'],
+//       limit: ['limit'],
+//       mark: ['mark'],
+//       nativeByteOrder: ['nativeByteOrder'],
+//       offset: ['offset'],
+//       position: ['position'],
+//     }],
+//     pipelineActivity: {
+//       math: {
+//         attribute: ['attribute'],
+//         math: ['math'],
+//         name: ['name'],
+//       },
+//     },
+//     pipelineName: ['pipelineName'],
+//     queryAction: {
+//       sqlQuery: ['sqlQuery'],
+//     },
+//     reprocessingId: ['reprocessingId'],
+//     resourceArn: ['resourceArn'],
+//     retentionPeriod: {
+//       numberOfDays: ['numberOfDays'],
+//       unlimited: ['unlimited'],
+//     },
+//     settings: {
+//       timeseries: {
+//         dimensionAttributes: [{
+//           attribute: ['attribute'],
+//           name: ['name'],
+//         }],
+//         measureAttributes: [{
+//           attribute: ['attribute'],
+//           name: ['name'],
+//         }],
+//         timestampAttribute: ['timestampAttribute'],
+//       },
+//     },
+//     startTime: ['startTime'],
+//     tagKeys: ['tagKeys'],
+//     tags: [{
+//       key: ['key'],
+//       value: ['value'],
+//     }],
+//     versionId: ['versionId'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

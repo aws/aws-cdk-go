@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   storageGatewayRefreshCacheEvent := awscdkmixinspreview.Events.NewStorageGatewayRefreshCacheEvent()
+//   import { events as storagegateway_events } from '@aws-cdk/mixins-preview/aws-storagegateway';
+//   const storageGatewayRefreshCacheEvent = new storagegateway_events.StorageGatewayRefreshCacheEvent();
 //
 // Experimental.
 type StorageGatewayRefreshCacheEvent interface {

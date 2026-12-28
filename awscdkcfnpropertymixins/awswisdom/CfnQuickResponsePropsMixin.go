@@ -15,40 +15,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnQuickResponsePropsMixin := awscdkcfnpropertymixins.Aws_wisdom.NewCfnQuickResponsePropsMixin(&CfnQuickResponseMixinProps{
-//   	Channels: &[]*string{
-//   		jsii.String("channels"),
-//   	},
-//   	Content: &QuickResponseContentProviderProperty{
-//   		Content: jsii.String("content"),
-//   	},
-//   	ContentType: jsii.String("contentType"),
-//   	Description: jsii.String("description"),
-//   	GroupingConfiguration: &GroupingConfigurationProperty{
-//   		Criteria: jsii.String("criteria"),
-//   		Values: &[]*string{
-//   			jsii.String("values"),
-//   		},
-//   	},
-//   	IsActive: jsii.Boolean(false),
-//   	KnowledgeBaseArn: jsii.String("knowledgeBaseArn"),
-//   	Language: jsii.String("language"),
-//   	Name: jsii.String("name"),
-//   	ShortcutKey: jsii.String("shortcutKey"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnQuickResponsePropsMixin = new wisdom.CfnQuickResponsePropsMixin({
+//     channels: ['channels'],
+//     content: {
+//       content: 'content',
+//     },
+//     contentType: 'contentType',
+//     description: 'description',
+//     groupingConfiguration: {
+//       criteria: 'criteria',
+//       values: ['values'],
+//     },
+//     isActive: false,
+//     knowledgeBaseArn: 'knowledgeBaseArn',
+//     language: 'language',
+//     name: 'name',
+//     shortcutKey: 'shortcutKey',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-quickresponse.html
 //

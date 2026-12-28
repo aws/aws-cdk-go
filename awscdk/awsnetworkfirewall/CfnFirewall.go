@@ -170,14 +170,14 @@ type CfnFirewall interface {
 	// NAT gateways for Network Firewall to create and manage for a proxy-mode firewall, one per Availability Zone the firewall serves.
 	NatGatewayCreateMappings() interface{}
 	SetNatGatewayCreateMappings(val interface{})
-	// The NAT gateways that the firewall proxies egress traffic through when NoSourcePreservation is true.
+	// Deprecated.
 	// Deprecated: this property has been deprecated.
 	NatGatewayMappings() interface{}
 	// Deprecated: this property has been deprecated.
 	SetNatGatewayMappings(val interface{})
 	// The tree node.
 	Node() constructs.Node
-	// Indicates whether the firewall operates in proxy mode, where the source IP address of traffic is not preserved.
+	// Deprecated.
 	// Deprecated: this property has been deprecated.
 	NoSourcePreservation() interface{}
 	// Deprecated: this property has been deprecated.
@@ -224,7 +224,7 @@ type CfnFirewall interface {
 	// Resources that expose mutable properties should override this function to
 	// collect and return the properties object for this resource.
 	UpdatedProperties() *map[string]interface{}
-	// The VPC and subnets for a proxy-mode firewall's endpoint.
+	// The VPC and endpoint subnets for a proxy-mode firewall.
 	VpcEndpoint() interface{}
 	SetVpcEndpoint(val interface{})
 	// The unique identifier of the VPC where the firewall is in use.

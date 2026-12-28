@@ -6,13 +6,10 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   inputDataConfig := &InputDataConfig{
-//   	S3Uri: &[]*string{
-//   		jsii.String("s3Uri"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const inputDataConfig: voiceid_events.VoiceIdBatchSpeakerEnrollmentAction.InputDataConfig = {
+//     s3Uri: ['s3Uri'],
+//   };
 //
 // Experimental.
 type VoiceIdBatchSpeakerEnrollmentAction_InputDataConfig struct {

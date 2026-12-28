@@ -19,51 +19,46 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnTargetGroupPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnTargetGroupPropsMixin(&CfnTargetGroupMixinProps{
-//   	Config: &TargetGroupConfigProperty{
-//   		HealthCheck: &HealthCheckConfigProperty{
-//   			Enabled: jsii.Boolean(false),
-//   			HealthCheckIntervalSeconds: jsii.Number(123),
-//   			HealthCheckTimeoutSeconds: jsii.Number(123),
-//   			HealthyThresholdCount: jsii.Number(123),
-//   			Matcher: &MatcherProperty{
-//   				HttpCode: jsii.String("httpCode"),
-//   			},
-//   			Path: jsii.String("path"),
-//   			Port: jsii.Number(123),
-//   			Protocol: jsii.String("protocol"),
-//   			ProtocolVersion: jsii.String("protocolVersion"),
-//   			UnhealthyThresholdCount: jsii.Number(123),
-//   		},
-//   		IpAddressType: jsii.String("ipAddressType"),
-//   		LambdaEventStructureVersion: jsii.String("lambdaEventStructureVersion"),
-//   		Port: jsii.Number(123),
-//   		Protocol: jsii.String("protocol"),
-//   		ProtocolVersion: jsii.String("protocolVersion"),
-//   		VpcIdentifier: jsii.String("vpcIdentifier"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Targets: &[]interface{}{
-//   		&TargetProperty{
-//   			Id: jsii.String("id"),
-//   			Port: jsii.Number(123),
-//   		},
-//   	},
-//   	Type: jsii.String("type"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnTargetGroupPropsMixin = new vpclattice.CfnTargetGroupPropsMixin({
+//     config: {
+//       healthCheck: {
+//         enabled: false,
+//         healthCheckIntervalSeconds: 123,
+//         healthCheckTimeoutSeconds: 123,
+//         healthyThresholdCount: 123,
+//         matcher: {
+//           httpCode: 'httpCode',
+//         },
+//         path: 'path',
+//         port: 123,
+//         protocol: 'protocol',
+//         protocolVersion: 'protocolVersion',
+//         unhealthyThresholdCount: 123,
+//       },
+//       ipAddressType: 'ipAddressType',
+//       lambdaEventStructureVersion: 'lambdaEventStructureVersion',
+//       port: 123,
+//       protocol: 'protocol',
+//       protocolVersion: 'protocolVersion',
+//       vpcIdentifier: 'vpcIdentifier',
+//     },
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targets: [{
+//       id: 'id',
+//       port: 123,
+//     }],
+//     type: 'type',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-targetgroup.html
 //

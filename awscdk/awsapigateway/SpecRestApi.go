@@ -23,7 +23,7 @@ import (
 //   	Mode: apigateway.RestApiMode_MERGE,
 //   })
 //
-// See:  `RestApi` - such as the description -
+// See: `RestApi` - such as the description -
 // must be declared in the specification. All Resources and Methods need to be defined as
 // part of the OpenAPI specification file, and cannot be added via the CDK.
 //

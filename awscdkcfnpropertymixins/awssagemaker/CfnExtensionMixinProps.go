@@ -9,20 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnExtensionMixinProps := &CfnExtensionMixinProps{
-//   	ClusterArn: jsii.String("clusterArn"),
-//   	ConfigurationValues: jsii.String("configurationValues"),
-//   	ExtensionName: jsii.String("extensionName"),
-//   	ExtensionVersion: jsii.String("extensionVersion"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnExtensionMixinProps: sagemaker.CfnExtensionMixinProps = {
+//     clusterArn: 'clusterArn',
+//     configurationValues: 'configurationValues',
+//     extensionName: 'extensionName',
+//     extensionVersion: 'extensionVersion',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-extension.html
 //

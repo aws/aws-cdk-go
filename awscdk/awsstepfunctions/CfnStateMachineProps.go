@@ -122,7 +122,7 @@ type CfnStateMachineProps struct {
 	StateMachineType *string `field:"optional" json:"stateMachineType" yaml:"stateMachineType"`
 	// The list of tags to add to a resource.
 	//
-	// Tags may only contain Unicode letters, digits, white space, or these symbols: `_ . : / = + -
+	// Tags may only contain Unicode letters, digits, white space, or these symbols: `_ . : / = + - @` .
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-statemachine.html#cfn-stepfunctions-statemachine-tags
 	//
 	Tags *[]*CfnStateMachine_TagsEntryProperty `field:"optional" json:"tags" yaml:"tags"`

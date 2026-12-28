@@ -4,11 +4,10 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   modelInputProperty := &ModelInputProperty{
-//   	DataInputConfig: jsii.String("dataInputConfig"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const modelInputProperty: sagemaker.CfnAlgorithmPropsMixin.ModelInputProperty = {
+//     dataInputConfig: 'dataInputConfig',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-algorithm-modelinput.html
 //

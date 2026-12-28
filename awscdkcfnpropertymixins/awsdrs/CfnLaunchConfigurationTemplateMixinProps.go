@@ -21,6 +21,7 @@ import (
 //   		OsByol: jsii.Boolean(false),
 //   	},
 //   	PostLaunchEnabled: jsii.Boolean(false),
+//   	RecoveryMode: jsii.String("recoveryMode"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -61,6 +62,12 @@ type CfnLaunchConfigurationTemplateMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-drs-launchconfigurationtemplate.html#cfn-drs-launchconfigurationtemplate-postlaunchenabled
 	//
 	PostLaunchEnabled interface{} `field:"optional" json:"postLaunchEnabled" yaml:"postLaunchEnabled"`
+	// Recovery mode to use during launch.
+	//
+	// FAST skips conversion to reduce recovery time. OPTIMAL runs full conversion for maximum compatibility.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-drs-launchconfigurationtemplate.html#cfn-drs-launchconfigurationtemplate-recoverymode
+	//
+	RecoveryMode *string `field:"optional" json:"recoveryMode" yaml:"recoveryMode"`
 	// A set of tags associated with the Launch Configuration Template.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-drs-launchconfigurationtemplate.html#cfn-drs-launchconfigurationtemplate-tags
 	//

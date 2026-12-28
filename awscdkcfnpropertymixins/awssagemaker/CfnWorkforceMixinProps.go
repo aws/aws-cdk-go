@@ -9,50 +9,41 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnWorkforceMixinProps := &CfnWorkforceMixinProps{
-//   	CognitoConfig: &CognitoConfigProperty{
-//   		ClientId: jsii.String("clientId"),
-//   		UserPool: jsii.String("userPool"),
-//   	},
-//   	IpAddressType: jsii.String("ipAddressType"),
-//   	OidcConfig: &OidcConfigProperty{
-//   		AuthenticationRequestExtraParams: map[string]*string{
-//   			"authenticationRequestExtraParamsKey": jsii.String("authenticationRequestExtraParams"),
-//   		},
-//   		AuthorizationEndpoint: jsii.String("authorizationEndpoint"),
-//   		ClientId: jsii.String("clientId"),
-//   		ClientSecret: jsii.String("clientSecret"),
-//   		Issuer: jsii.String("issuer"),
-//   		JwksUri: jsii.String("jwksUri"),
-//   		LogoutEndpoint: jsii.String("logoutEndpoint"),
-//   		Scope: jsii.String("scope"),
-//   		TokenEndpoint: jsii.String("tokenEndpoint"),
-//   		UserInfoEndpoint: jsii.String("userInfoEndpoint"),
-//   	},
-//   	SourceIpConfig: &SourceIpConfigProperty{
-//   		Cidrs: &[]*string{
-//   			jsii.String("cidrs"),
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WorkforceName: jsii.String("workforceName"),
-//   	WorkforceVpcConfig: &WorkforceVpcConfigRequestProperty{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		Subnets: &[]*string{
-//   			jsii.String("subnets"),
-//   		},
-//   		VpcId: jsii.String("vpcId"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnWorkforceMixinProps: sagemaker.CfnWorkforceMixinProps = {
+//     cognitoConfig: {
+//       clientId: 'clientId',
+//       userPool: 'userPool',
+//     },
+//     ipAddressType: 'ipAddressType',
+//     oidcConfig: {
+//       authenticationRequestExtraParams: {
+//         authenticationRequestExtraParamsKey: 'authenticationRequestExtraParams',
+//       },
+//       authorizationEndpoint: 'authorizationEndpoint',
+//       clientId: 'clientId',
+//       clientSecret: 'clientSecret',
+//       issuer: 'issuer',
+//       jwksUri: 'jwksUri',
+//       logoutEndpoint: 'logoutEndpoint',
+//       scope: 'scope',
+//       tokenEndpoint: 'tokenEndpoint',
+//       userInfoEndpoint: 'userInfoEndpoint',
+//     },
+//     sourceIpConfig: {
+//       cidrs: ['cidrs'],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     workforceName: 'workforceName',
+//     workforceVpcConfig: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnets: ['subnets'],
+//       vpcId: 'vpcId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-workforce.html
 //

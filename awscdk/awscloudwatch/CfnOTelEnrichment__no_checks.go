@@ -100,6 +100,10 @@ func validateCfnOTelEnrichment_IsConstructParameters(x interface{}) error {
 	return nil
 }
 
+func (j *jsiiProxy_CfnOTelEnrichment) validateSetEnableTagEnrichmentParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnOTelEnrichment) validateSetExcludeFiltersParameters(val interface{}) error {
 	return nil
 }

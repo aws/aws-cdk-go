@@ -15,8 +15,8 @@ import (
 // L2 construct for `AWS::BedrockAgentCore::ApiKeyCredentialProvider`.
 //
 // Use this to register an API key identity in AgentCore Token Vault. To attach the identity to a
-// gateway target, use {@link GatewayCredentialProvider.fromApiKeyIdentity } with this construct, or
-// {@link ApiKeyCredentialProvider.bindForGatewayApiKeyTarget} with {@link GatewayCredentialProvider.fromApiKeyIdentityArn }.
+// gateway target, use {@link GatewayCredentialProvider.fromApiKeyIdentity} with this construct, or
+// {@link ApiKeyCredentialProvider.bindForGatewayApiKeyTarget} with {@link GatewayCredentialProvider.fromApiKeyIdentityArn}.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -109,7 +109,7 @@ type ApiKeyCredentialProvider interface {
 	// account for data recovery and cleanup later (`RemovalPolicy.RETAIN`).
 	// Deprecated.
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
-	// ARNs for {@link GatewayCredentialProvider.fromApiKeyIdentity } / {@link GatewayCredentialProvider.fromApiKeyIdentityArn }.
+	// ARNs for {@link GatewayCredentialProvider.fromApiKeyIdentity} / {@link GatewayCredentialProvider.fromApiKeyIdentityArn}.
 	// Deprecated.
 	BindForGatewayApiKeyTarget() *GatewayApiKeyIdentityBinding
 	// Deprecated.

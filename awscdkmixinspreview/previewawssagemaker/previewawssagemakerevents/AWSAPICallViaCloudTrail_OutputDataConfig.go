@@ -6,16 +6,11 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   outputDataConfig := &OutputDataConfig{
-//   	RemoveJobNameFromS3OutputPath: &[]*string{
-//   		jsii.String("removeJobNameFromS3OutputPath"),
-//   	},
-//   	S3OutputPath: &[]*string{
-//   		jsii.String("s3OutputPath"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const outputDataConfig: sagemaker_events.AWSAPICallViaCloudTrail.OutputDataConfig = {
+//     removeJobNameFromS3OutputPath: ['removeJobNameFromS3OutputPath'],
+//     s3OutputPath: ['s3OutputPath'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_OutputDataConfig struct {

@@ -6,14 +6,13 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnClusterSecurityGroupIngressMixinProps := &CfnClusterSecurityGroupIngressMixinProps{
-//   	Cidrip: jsii.String("cidrip"),
-//   	ClusterSecurityGroupName: jsii.String("clusterSecurityGroupName"),
-//   	Ec2SecurityGroupName: jsii.String("ec2SecurityGroupName"),
-//   	Ec2SecurityGroupOwnerId: jsii.String("ec2SecurityGroupOwnerId"),
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const cfnClusterSecurityGroupIngressMixinProps: redshift.CfnClusterSecurityGroupIngressMixinProps = {
+//     cidrip: 'cidrip',
+//     clusterSecurityGroupName: 'clusterSecurityGroupName',
+//     ec2SecurityGroupName: 'ec2SecurityGroupName',
+//     ec2SecurityGroupOwnerId: 'ec2SecurityGroupOwnerId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-clustersecuritygroupingress.html
 //

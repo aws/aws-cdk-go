@@ -64,12 +64,12 @@ type CustomOAuth2CredentialProviderProps struct {
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	ClientSecret awscdk.SecretValue `field:"required" json:"clientSecret" yaml:"clientSecret"`
 	// Authorization server metadata (issuer, authorization and token endpoints) when not using a discovery URL.
-	// Default: - not used when {@link discoveryUrl } is set.
+	// Default: - not used when {@link discoveryUrl} is set.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	AuthorizationServerMetadata *OAuth2AuthorizationServerMetadata `field:"optional" json:"authorizationServerMetadata" yaml:"authorizationServerMetadata"`
 	// OIDC/OAuth2 discovery document URL for dynamic integration with the identity provider.
-	// Default: - not used when {@link authorizationServerMetadata } is set.
+	// Default: - not used when {@link authorizationServerMetadata} is set.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	DiscoveryUrl *string `field:"optional" json:"discoveryUrl" yaml:"discoveryUrl"`

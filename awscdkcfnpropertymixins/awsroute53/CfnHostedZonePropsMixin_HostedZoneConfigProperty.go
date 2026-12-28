@@ -8,12 +8,11 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   hostedZoneConfigProperty := &HostedZoneConfigProperty{
-//   	Comment: jsii.String("comment"),
-//   	HostedZoneTier: jsii.String("hostedZoneTier"),
-//   }
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   const hostedZoneConfigProperty: route53.CfnHostedZonePropsMixin.HostedZoneConfigProperty = {
+//     comment: 'comment',
+//     hostedZoneTier: 'hostedZoneTier',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html
 //
@@ -22,6 +21,9 @@ type CfnHostedZonePropsMixin_HostedZoneConfigProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html#cfn-route53-hostedzone-hostedzoneconfig-comment
 	//
 	Comment *string `field:"optional" json:"comment" yaml:"comment"`
+	// The service tier of the hosted zone.
+	//
+	// Specify ``ADVANCED`` for the advanced tier; specify ``STANDARD`` or omit the property for the standard tier.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html#cfn-route53-hostedzone-hostedzoneconfig-hostedzonetier
 	//
 	HostedZoneTier *string `field:"optional" json:"hostedZoneTier" yaml:"hostedZoneTier"`

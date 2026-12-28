@@ -6,38 +6,21 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
 //
-//   var networkInterfaces interface{}
-//
-//   batchJobStateChangeItem := &BatchJobStateChangeItem{
-//   	Container: &Container1{
-//   		ContainerInstanceArn: &[]*string{
-//   			jsii.String("containerInstanceArn"),
-//   		},
-//   		ExitCode: &[]*string{
-//   			jsii.String("exitCode"),
-//   		},
-//   		LogStreamName: &[]*string{
-//   			jsii.String("logStreamName"),
-//   		},
-//   		NetworkInterfaces: &[]interface{}{
-//   			networkInterfaces,
-//   		},
-//   		TaskArn: &[]*string{
-//   			jsii.String("taskArn"),
-//   		},
-//   	},
-//   	StartedAt: &[]*string{
-//   		jsii.String("startedAt"),
-//   	},
-//   	StatusReason: &[]*string{
-//   		jsii.String("statusReason"),
-//   	},
-//   	StoppedAt: &[]*string{
-//   		jsii.String("stoppedAt"),
-//   	},
-//   }
+//   declare const networkInterfaces: any;
+//   const batchJobStateChangeItem: batch_events.BatchJobStateChange.BatchJobStateChangeItem = {
+//     container: {
+//       containerInstanceArn: ['containerInstanceArn'],
+//       exitCode: ['exitCode'],
+//       logStreamName: ['logStreamName'],
+//       networkInterfaces: [networkInterfaces],
+//       taskArn: ['taskArn'],
+//     },
+//     startedAt: ['startedAt'],
+//     statusReason: ['statusReason'],
+//     stoppedAt: ['stoppedAt'],
+//   };
 //
 // Experimental.
 type BatchJobStateChange_BatchJobStateChangeItem struct {

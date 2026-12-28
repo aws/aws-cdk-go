@@ -17,18 +17,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//   var policy interface{}
-//
-//   cfnAuthPolicyPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnAuthPolicyPropsMixin(&CfnAuthPolicyMixinProps{
-//   	Policy: policy,
-//   	ResourceIdentifier: jsii.String("resourceIdentifier"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   declare const policy: any;
+//   const cfnAuthPolicyPropsMixin = new vpclattice.CfnAuthPolicyPropsMixin({
+//     policy: policy,
+//     resourceIdentifier: 'resourceIdentifier',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-authpolicy.html
 //

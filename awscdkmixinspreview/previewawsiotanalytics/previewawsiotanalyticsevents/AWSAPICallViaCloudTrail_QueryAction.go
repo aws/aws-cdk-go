@@ -6,13 +6,10 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   queryAction := &QueryAction{
-//   	SqlQuery: &[]*string{
-//   		jsii.String("sqlQuery"),
-//   	},
-//   }
+//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
+//   const queryAction: iotanalytics_events.AWSAPICallViaCloudTrail.QueryAction = {
+//     sqlQuery: ['sqlQuery'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_QueryAction struct {

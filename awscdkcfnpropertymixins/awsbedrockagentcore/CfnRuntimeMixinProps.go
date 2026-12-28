@@ -49,6 +49,17 @@ package awsbedrockagentcore
 //   					jsii.String("workloadIdentities"),
 //   				},
 //   			},
+//   			CertificateConfigurations: &[]interface{}{
+//   				&CertificateConfigurationProperty{
+//   					S3: &S3CertificateConfigurationProperty{
+//   						BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
+//   						Uri: jsii.String("uri"),
+//   					},
+//   					SecretsManager: &SecretsManagerCertificateConfigurationProperty{
+//   						SecretArn: jsii.String("secretArn"),
+//   					},
+//   				},
+//   			},
 //   			CustomClaims: &[]interface{}{
 //   				&CustomClaimValidationTypeProperty{
 //   					AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
@@ -112,6 +123,16 @@ package awsbedrockagentcore
 //   	},
 //   	CapacityProviderConfiguration: &CapacityProviderConfigurationProperty{
 //   		CapacityProviderArn: jsii.String("capacityProviderArn"),
+//   		OperatingSystemConfiguration: &OperatingSystemConfigurationProperty{
+//   			Linux: &LinuxOperatingSystemConfigurationProperty{
+//   				PrivilegeMode: jsii.String("privilegeMode"),
+//   			},
+//   		},
+//   	},
+//   	CpuConfigurations: &[]interface{}{
+//   		&CpuConfigurationProperty{
+//   			Architecture: jsii.String("architecture"),
+//   		},
 //   	},
 //   	Description: jsii.String("description"),
 //   	EnvironmentVariables: map[string]*string{
@@ -186,6 +207,7 @@ package awsbedrockagentcore
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
+//   	WorkloadIdentityTemplateArn: jsii.String("workloadIdentityTemplateArn"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html
@@ -207,6 +229,10 @@ type CfnRuntimeMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-capacityproviderconfiguration
 	//
 	CapacityProviderConfiguration interface{} `field:"optional" json:"capacityProviderConfiguration" yaml:"capacityProviderConfiguration"`
+	// List of CPU configurations for the agent runtime.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-cpuconfigurations
+	//
+	CpuConfigurations interface{} `field:"optional" json:"cpuConfigurations" yaml:"cpuConfigurations"`
 	// The agent runtime description.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-description
 	//
@@ -256,5 +282,9 @@ type CfnRuntimeMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-tags
 	//
 	Tags *map[string]*string `field:"optional" json:"tags" yaml:"tags"`
+	// ARN of the IAM workload identity template that the runtime's workload identity is issued from.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-workloadidentitytemplatearn
+	//
+	WorkloadIdentityTemplateArn *string `field:"optional" json:"workloadIdentityTemplateArn" yaml:"workloadIdentityTemplateArn"`
 }
 

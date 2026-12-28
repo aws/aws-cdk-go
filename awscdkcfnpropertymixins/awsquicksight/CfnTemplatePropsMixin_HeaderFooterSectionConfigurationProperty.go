@@ -6,58 +6,53 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   headerFooterSectionConfigurationProperty := &HeaderFooterSectionConfigurationProperty{
-//   	Layout: &SectionLayoutConfigurationProperty{
-//   		FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   			Elements: &[]interface{}{
-//   				&FreeFormLayoutElementProperty{
-//   					BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					ElementId: jsii.String("elementId"),
-//   					ElementType: jsii.String("elementType"),
-//   					Height: jsii.String("height"),
-//   					LoadingAnimation: &LoadingAnimationProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					RenderingRules: &[]interface{}{
-//   						&SheetElementRenderingRuleProperty{
-//   							ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   							Expression: jsii.String("expression"),
-//   						},
-//   					},
-//   					SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					Visibility: jsii.String("visibility"),
-//   					Width: jsii.String("width"),
-//   					XAxisLocation: jsii.String("xAxisLocation"),
-//   					YAxisLocation: jsii.String("yAxisLocation"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	SectionId: jsii.String("sectionId"),
-//   	Style: &SectionStyleProperty{
-//   		Height: jsii.String("height"),
-//   		Padding: &SpacingProperty{
-//   			Bottom: jsii.String("bottom"),
-//   			Left: jsii.String("left"),
-//   			Right: jsii.String("right"),
-//   			Top: jsii.String("top"),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const headerFooterSectionConfigurationProperty: quicksight.CfnTemplatePropsMixin.HeaderFooterSectionConfigurationProperty = {
+//     layout: {
+//       freeFormLayout: {
+//         elements: [{
+//           backgroundStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//           },
+//           borderStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//           },
+//           elementId: 'elementId',
+//           elementType: 'elementType',
+//           height: 'height',
+//           loadingAnimation: {
+//             visibility: 'visibility',
+//           },
+//           renderingRules: [{
+//             configurationOverrides: {
+//               visibility: 'visibility',
+//             },
+//             expression: 'expression',
+//           }],
+//           selectedBorderStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//           },
+//           visibility: 'visibility',
+//           width: 'width',
+//           xAxisLocation: 'xAxisLocation',
+//           yAxisLocation: 'yAxisLocation',
+//         }],
+//       },
+//     },
+//     sectionId: 'sectionId',
+//     style: {
+//       height: 'height',
+//       padding: {
+//         bottom: 'bottom',
+//         left: 'left',
+//         right: 'right',
+//         top: 'top',
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-headerfootersectionconfiguration.html
 //

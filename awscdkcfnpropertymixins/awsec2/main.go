@@ -3639,4 +3639,12 @@ func init() {
 			return &j
 		},
 	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ec2.CfnVolumePropsMixin.MultiAvailabilityZoneConfigurationProperty",
+		reflect.TypeOf((*CfnVolumePropsMixin_MultiAvailabilityZoneConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ec2.CfnVolumePropsMixin.StandbyAvailabilityZoneProperty",
+		reflect.TypeOf((*CfnVolumePropsMixin_StandbyAvailabilityZoneProperty)(nil)).Elem(),
+	)
 }

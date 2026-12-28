@@ -6,35 +6,18 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eksClusterDetails := &EksClusterDetails{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	CreatedAt: &[]*string{
-//   		jsii.String("createdAt"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	Tags: &[]EcsClusterDetailsItem{
-//   		&EcsClusterDetailsItem{
-//   			Key: &[]*string{
-//   				jsii.String("key"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	VpcId: &[]*string{
-//   		jsii.String("vpcId"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const eksClusterDetails: guardduty_events.GuardDutyFinding.EksClusterDetails = {
+//     arn: ['arn'],
+//     createdAt: ['createdAt'],
+//     name: ['name'],
+//     status: ['status'],
+//     tags: [{
+//       key: ['key'],
+//       value: ['value'],
+//     }],
+//     vpcId: ['vpcId'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_EksClusterDetails struct {

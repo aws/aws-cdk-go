@@ -9,285 +9,130 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
 //
-//   var tags interface{}
-//
-//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	ErrorCode: &[]*string{
-//   		jsii.String("errorCode"),
-//   	},
-//   	ErrorMessage: &[]*string{
-//   		jsii.String("errorMessage"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RequestParameters: &RequestParameters{
-//   		AlgorithmSpecification: &AlgorithmSpecification{
-//   			TrainingImage: &[]*string{
-//   				jsii.String("trainingImage"),
-//   			},
-//   			TrainingInputMode: &[]*string{
-//   				jsii.String("trainingInputMode"),
-//   			},
-//   		},
-//   		EnableInterContainerTrafficEncryption: &[]*string{
-//   			jsii.String("enableInterContainerTrafficEncryption"),
-//   		},
-//   		EnableManagedSpotTraining: &[]*string{
-//   			jsii.String("enableManagedSpotTraining"),
-//   		},
-//   		EnableNetworkIsolation: &[]*string{
-//   			jsii.String("enableNetworkIsolation"),
-//   		},
-//   		EndpointConfigName: &[]*string{
-//   			jsii.String("endpointConfigName"),
-//   		},
-//   		EndpointName: &[]*string{
-//   			jsii.String("endpointName"),
-//   		},
-//   		ExecutionRoleArn: &[]*string{
-//   			jsii.String("executionRoleArn"),
-//   		},
-//   		HyperParameters: &HyperParameters{
-//   			EvalMetric: &[]*string{
-//   				jsii.String("evalMetric"),
-//   			},
-//   			NumRound: &[]*string{
-//   				jsii.String("numRound"),
-//   			},
-//   			Objective: &[]*string{
-//   				jsii.String("objective"),
-//   			},
-//   		},
-//   		InputDataConfig: &[]RequestParametersItem2{
-//   			&RequestParametersItem2{
-//   				ChannelName: &[]*string{
-//   					jsii.String("channelName"),
-//   				},
-//   				ContentType: &[]*string{
-//   					jsii.String("contentType"),
-//   				},
-//   				DataSource: &DataSource1{
-//   					S3DataSource: &S3DataSource1{
-//   						S3DataDistributionType: &[]*string{
-//   							jsii.String("s3DataDistributionType"),
-//   						},
-//   						S3DataType: &[]*string{
-//   							jsii.String("s3DataType"),
-//   						},
-//   						S3Uri: &[]*string{
-//   							jsii.String("s3Uri"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   		ModelName: &[]*string{
-//   			jsii.String("modelName"),
-//   		},
-//   		OutputDataConfig: &OutputDataConfig{
-//   			RemoveJobNameFromS3OutputPath: &[]*string{
-//   				jsii.String("removeJobNameFromS3OutputPath"),
-//   			},
-//   			S3OutputPath: &[]*string{
-//   				jsii.String("s3OutputPath"),
-//   			},
-//   		},
-//   		PrimaryContainer: &PrimaryContainer{
-//   			ContainerHostname: &[]*string{
-//   				jsii.String("containerHostname"),
-//   			},
-//   			Image: &[]*string{
-//   				jsii.String("image"),
-//   			},
-//   			ModelDataUrl: &[]*string{
-//   				jsii.String("modelDataUrl"),
-//   			},
-//   		},
-//   		ProductionVariants: &[]RequestParametersItem{
-//   			&RequestParametersItem{
-//   				InitialInstanceCount: &[]*string{
-//   					jsii.String("initialInstanceCount"),
-//   				},
-//   				InitialVariantWeight: &[]*string{
-//   					jsii.String("initialVariantWeight"),
-//   				},
-//   				InstanceType: &[]*string{
-//   					jsii.String("instanceType"),
-//   				},
-//   				ModelName: &[]*string{
-//   					jsii.String("modelName"),
-//   				},
-//   				VariantName: &[]*string{
-//   					jsii.String("variantName"),
-//   				},
-//   			},
-//   		},
-//   		ResourceConfig: &ResourceConfig{
-//   			InstanceCount: &[]*string{
-//   				jsii.String("instanceCount"),
-//   			},
-//   			InstanceType: &[]*string{
-//   				jsii.String("instanceType"),
-//   			},
-//   			VolumeSizeInGb: &[]*string{
-//   				jsii.String("volumeSizeInGb"),
-//   			},
-//   		},
-//   		RoleArn: &[]*string{
-//   			jsii.String("roleArn"),
-//   		},
-//   		StoppingCondition: &StoppingCondition{
-//   			MaxRuntimeInSeconds: &[]*string{
-//   				jsii.String("maxRuntimeInSeconds"),
-//   			},
-//   		},
-//   		Tags: &[]interface{}{
-//   			tags,
-//   		},
-//   		TrainingJobName: &[]*string{
-//   			jsii.String("trainingJobName"),
-//   		},
-//   		TransformInput: &TransformInput{
-//   			CompressionType: &[]*string{
-//   				jsii.String("compressionType"),
-//   			},
-//   			ContentType: &[]*string{
-//   				jsii.String("contentType"),
-//   			},
-//   			DataSource: &DataSource{
-//   				S3DataSource: &S3DataSource{
-//   					S3DataType: &[]*string{
-//   						jsii.String("s3DataType"),
-//   					},
-//   					S3Uri: &[]*string{
-//   						jsii.String("s3Uri"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		TransformJobName: &[]*string{
-//   			jsii.String("transformJobName"),
-//   		},
-//   		TransformOutput: &TransformOutput{
-//   			S3OutputPath: &[]*string{
-//   				jsii.String("s3OutputPath"),
-//   			},
-//   		},
-//   		TransformResources: &TransformResources{
-//   			InstanceCount: &[]*string{
-//   				jsii.String("instanceCount"),
-//   			},
-//   			InstanceType: &[]*string{
-//   				jsii.String("instanceType"),
-//   			},
-//   		},
-//   	},
-//   	ResponseElements: &ResponseElements{
-//   		EndpointConfigArn: &[]*string{
-//   			jsii.String("endpointConfigArn"),
-//   		},
-//   		ModelArn: &[]*string{
-//   			jsii.String("modelArn"),
-//   		},
-//   		TrainingJobArn: &[]*string{
-//   			jsii.String("trainingJobArn"),
-//   		},
-//   		TransformJobArn: &[]*string{
-//   			jsii.String("transformJobArn"),
-//   		},
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: &[]*string{
-//   			jsii.String("accessKeyId"),
-//   		},
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Arn: &[]*string{
-//   			jsii.String("arn"),
-//   		},
-//   		InvokedBy: &[]*string{
-//   			jsii.String("invokedBy"),
-//   		},
-//   		PrincipalId: &[]*string{
-//   			jsii.String("principalId"),
-//   		},
-//   		SessionContext: &SessionContext{
-//   			Attributes: &Attributes{
-//   				CreationDate: &[]*string{
-//   					jsii.String("creationDate"),
-//   				},
-//   				MfaAuthenticated: &[]*string{
-//   					jsii.String("mfaAuthenticated"),
-//   				},
-//   			},
-//   			SessionIssuer: &SessionIssuer{
-//   				AccountId: &[]*string{
-//   					jsii.String("accountId"),
-//   				},
-//   				Arn: &[]*string{
-//   					jsii.String("arn"),
-//   				},
-//   				PrincipalId: &[]*string{
-//   					jsii.String("principalId"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				UserName: &[]*string{
-//   					jsii.String("userName"),
-//   				},
-//   			},
-//   			WebIdFederationData: &[]*string{
-//   				jsii.String("webIdFederationData"),
-//   			},
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   }
+//   declare const tags: any;
+//   const aWSAPICallViaCloudTrailProps: sagemaker_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
+//     awsRegion: ['awsRegion'],
+//     errorCode: ['errorCode'],
+//     errorMessage: ['errorMessage'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     requestId: ['requestId'],
+//     requestParameters: {
+//       algorithmSpecification: {
+//         trainingImage: ['trainingImage'],
+//         trainingInputMode: ['trainingInputMode'],
+//       },
+//       enableInterContainerTrafficEncryption: ['enableInterContainerTrafficEncryption'],
+//       enableManagedSpotTraining: ['enableManagedSpotTraining'],
+//       enableNetworkIsolation: ['enableNetworkIsolation'],
+//       endpointConfigName: ['endpointConfigName'],
+//       endpointName: ['endpointName'],
+//       executionRoleArn: ['executionRoleArn'],
+//       hyperParameters: {
+//         evalMetric: ['evalMetric'],
+//         numRound: ['numRound'],
+//         objective: ['objective'],
+//       },
+//       inputDataConfig: [{
+//         channelName: ['channelName'],
+//         contentType: ['contentType'],
+//         dataSource: {
+//           s3DataSource: {
+//             s3DataDistributionType: ['s3DataDistributionType'],
+//             s3DataType: ['s3DataType'],
+//             s3Uri: ['s3Uri'],
+//           },
+//         },
+//       }],
+//       modelName: ['modelName'],
+//       outputDataConfig: {
+//         removeJobNameFromS3OutputPath: ['removeJobNameFromS3OutputPath'],
+//         s3OutputPath: ['s3OutputPath'],
+//       },
+//       primaryContainer: {
+//         containerHostname: ['containerHostname'],
+//         image: ['image'],
+//         modelDataUrl: ['modelDataUrl'],
+//       },
+//       productionVariants: [{
+//         initialInstanceCount: ['initialInstanceCount'],
+//         initialVariantWeight: ['initialVariantWeight'],
+//         instanceType: ['instanceType'],
+//         modelName: ['modelName'],
+//         variantName: ['variantName'],
+//       }],
+//       resourceConfig: {
+//         instanceCount: ['instanceCount'],
+//         instanceType: ['instanceType'],
+//         volumeSizeInGb: ['volumeSizeInGb'],
+//       },
+//       roleArn: ['roleArn'],
+//       stoppingCondition: {
+//         maxRuntimeInSeconds: ['maxRuntimeInSeconds'],
+//       },
+//       tags: [tags],
+//       trainingJobName: ['trainingJobName'],
+//       transformInput: {
+//         compressionType: ['compressionType'],
+//         contentType: ['contentType'],
+//         dataSource: {
+//           s3DataSource: {
+//             s3DataType: ['s3DataType'],
+//             s3Uri: ['s3Uri'],
+//           },
+//         },
+//       },
+//       transformJobName: ['transformJobName'],
+//       transformOutput: {
+//         s3OutputPath: ['s3OutputPath'],
+//       },
+//       transformResources: {
+//         instanceCount: ['instanceCount'],
+//         instanceType: ['instanceType'],
+//       },
+//     },
+//     responseElements: {
+//       endpointConfigArn: ['endpointConfigArn'],
+//       modelArn: ['modelArn'],
+//       trainingJobArn: ['trainingJobArn'],
+//       transformJobArn: ['transformJobArn'],
+//     },
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accessKeyId: ['accessKeyId'],
+//       accountId: ['accountId'],
+//       arn: ['arn'],
+//       invokedBy: ['invokedBy'],
+//       principalId: ['principalId'],
+//       sessionContext: {
+//         attributes: {
+//           creationDate: ['creationDate'],
+//           mfaAuthenticated: ['mfaAuthenticated'],
+//         },
+//         sessionIssuer: {
+//           accountId: ['accountId'],
+//           arn: ['arn'],
+//           principalId: ['principalId'],
+//           type: ['type'],
+//           userName: ['userName'],
+//         },
+//         webIdFederationData: ['webIdFederationData'],
+//       },
+//       type: ['type'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

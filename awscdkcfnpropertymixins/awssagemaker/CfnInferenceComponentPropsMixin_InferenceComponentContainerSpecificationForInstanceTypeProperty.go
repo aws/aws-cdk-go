@@ -8,23 +8,20 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   inferenceComponentContainerSpecificationForInstanceTypeProperty := &InferenceComponentContainerSpecificationForInstanceTypeProperty{
-//   	ArtifactUrl: jsii.String("artifactUrl"),
-//   	ContainerMetricsConfig: &ContainerMetricsConfigProperty{
-//   		MetricsEndpoints: &[]interface{}{
-//   			&MetricsEndpointProperty{
-//   				MetricPublishFrequencyInSeconds: jsii.Number(123),
-//   				MetricsEndpointPath: jsii.String("metricsEndpointPath"),
-//   			},
-//   		},
-//   	},
-//   	Environment: map[string]*string{
-//   		"environmentKey": jsii.String("environment"),
-//   	},
-//   	Image: jsii.String("image"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const inferenceComponentContainerSpecificationForInstanceTypeProperty: sagemaker.CfnInferenceComponentPropsMixin.InferenceComponentContainerSpecificationForInstanceTypeProperty = {
+//     artifactUrl: 'artifactUrl',
+//     containerMetricsConfig: {
+//       metricsEndpoints: [{
+//         metricPublishFrequencyInSeconds: 123,
+//         metricsEndpointPath: 'metricsEndpointPath',
+//       }],
+//     },
+//     environment: {
+//       environmentKey: 'environment',
+//     },
+//     image: 'image',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencecomponent-inferencecomponentcontainerspecificationforinstancetype.html
 //

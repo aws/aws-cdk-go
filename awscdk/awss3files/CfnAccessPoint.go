@@ -33,7 +33,7 @@ import (
 //   })
 //
 //   // S3 permissions: read/write access to the bucket and objects
-//   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("s3:ListBucket*"),
 //   	},
@@ -41,7 +41,7 @@ import (
 //   		bucket.bucketArn,
 //   	},
 //   }))
-//   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("s3:AbortMultipartUpload"),
 //   		jsii.String("s3:DeleteObject"),
@@ -56,7 +56,7 @@ import (
 //
 //   // EventBridge permissions: S3 Files creates rules prefixed "DO-NOT-DELETE-S3-Files"
 //   // to detect S3 object changes and trigger data synchronization.
-//   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("events:DeleteRule"),
 //   		jsii.String("events:DisableRule"),
@@ -74,7 +74,7 @@ import (
 //   		},
 //   	},
 //   }))
-//   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("events:DescribeRule"),
 //   		jsii.String("events:ListRuleNamesByTarget"),

@@ -6,22 +6,13 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   organization3 := &Organization3{
-//   	Asn: &[]*string{
-//   		jsii.String("asn"),
-//   	},
-//   	AsnOrg: &[]*string{
-//   		jsii.String("asnOrg"),
-//   	},
-//   	Isp: &[]*string{
-//   		jsii.String("isp"),
-//   	},
-//   	Org: &[]*string{
-//   		jsii.String("org"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const organization3: guardduty_events.GuardDutyFinding.Organization3 = {
+//     asn: ['asn'],
+//     asnOrg: ['asnOrg'],
+//     isp: ['isp'],
+//     org: ['org'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_Organization3 struct {

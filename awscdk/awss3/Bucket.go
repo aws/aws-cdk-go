@@ -106,7 +106,7 @@ type Bucket interface {
 	// Adds a bucket notification event destination.
 	//
 	// Example:
-	//      declare const myLambda: lambda.Function;
+	//   declare const myLambda: lambda.Function;
 	//      const bucket = new s3.Bucket(this, 'MyBucket');
 	//      const filter: s3.NotificationKeyFilter = { prefix: 'home/myusername/*' };
 	//      bucket.addEventNotification(s3.EventType.OBJECT_CREATED, new s3n.LambdaDestination(myLambda), filter);
@@ -175,7 +175,7 @@ type Bucket interface {
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
 	// Returns an ARN that represents all objects within the bucket that match the key pattern specified.
 	//
-	// To represent all keys, specify ``"*"``.
+	// To represent all keys, specify `"*"`.
 	//
 	// If you need to specify a keyPattern with multiple components, concatenate them into a single string, e.g.:
 	//
@@ -230,8 +230,10 @@ type Bucket interface {
 	// as needed. For example, you can add a condition that will restrict access only
 	// to an IPv4 range like this:
 	//
-	//     const grant = bucket.grantPublicAccess();
-	//     grant.resourceStatement!.addCondition(‘IpAddress’, { “aws:SourceIp”: “54.240.143.0/24” });
+	// ```
+	// const grant = bucket.grantPublicAccess();
+	// grant.resourceStatement!.addCondition(‘IpAddress’, { “aws:SourceIp”: “54.240.143.0/24” });
+	// ```
 	//
 	// Note that if this `IBucket` refers to an existing bucket, possibly not
 	// managed by CloudFormation, this method will have no effect, since it's

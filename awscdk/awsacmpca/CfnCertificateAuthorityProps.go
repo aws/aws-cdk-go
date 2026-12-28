@@ -70,6 +70,12 @@ type CfnCertificateAuthorityProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-acmpca-certificateauthority.html#cfn-acmpca-certificateauthority-revocationconfiguration
 	//
 	RevocationConfiguration interface{} `field:"optional" json:"revocationConfiguration" yaml:"revocationConfiguration"`
+	// The service affiliation of a service-affiliated certificate authority.
+	//
+	// A service-affiliated certificate authority issues certificates only for the single AWS service named by its affiliation, and requires UsageMode to be set to SERVICE_AFFILIATED at creation. A certificate authority whose affiliation requires multiple Regions (for example, IAM_WORKLOAD_IDENTITY) is created as a multi-Region primary; its Region replicas are created and managed outside CloudFormation, and while any replica exists the certificate authority cannot be deleted, so stack deletion fails until every replica is removed.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-acmpca-certificateauthority.html#cfn-acmpca-certificateauthority-serviceaffiliation
+	//
+	ServiceAffiliation interface{} `field:"optional" json:"serviceAffiliation" yaml:"serviceAffiliation"`
 	// Key-value pairs that will be attached to the new private CA.
 	//
 	// You can associate up to 50 tags with a private CA. For information using tags with IAM to manage permissions, see [Controlling Access Using IAM Tags](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_iam-tags.html) .

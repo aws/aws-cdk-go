@@ -23,33 +23,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServiceNetworkVpcAssociationPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnServiceNetworkVpcAssociationPropsMixin(&CfnServiceNetworkVpcAssociationMixinProps{
-//   	DnsOptions: &DnsOptionsProperty{
-//   		PrivateDnsPreference: jsii.String("privateDnsPreference"),
-//   		PrivateDnsSpecifiedDomains: &[]*string{
-//   			jsii.String("privateDnsSpecifiedDomains"),
-//   		},
-//   	},
-//   	PrivateDnsEnabled: jsii.Boolean(false),
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	ServiceNetworkIdentifier: jsii.String("serviceNetworkIdentifier"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcIdentifier: jsii.String("vpcIdentifier"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServiceNetworkVpcAssociationPropsMixin = new vpclattice.CfnServiceNetworkVpcAssociationPropsMixin({
+//     dnsOptions: {
+//       privateDnsPreference: 'privateDnsPreference',
+//       privateDnsSpecifiedDomains: ['privateDnsSpecifiedDomains'],
+//     },
+//     privateDnsEnabled: false,
+//     securityGroupIds: ['securityGroupIds'],
+//     serviceNetworkIdentifier: 'serviceNetworkIdentifier',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcIdentifier: 'vpcIdentifier',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-servicenetworkvpcassociation.html
 //

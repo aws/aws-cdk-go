@@ -4,13 +4,10 @@ package previewawswisdommixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnAssistantEventLogsDestProps := &CfnAssistantEventLogsDestProps{
-//   	RecordFields: &[]CfnAssistantEventLogsRecordFields{
-//   		awscdkmixinspreview.Mixins.CfnAssistantEventLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as wisdom_mixins } from '@aws-cdk/mixins-preview/aws-wisdom';
+//   const cfnAssistantEventLogsDestProps: wisdom_mixins.CfnAssistantEventLogsDestProps = {
+//     recordFields: [wisdom_mixins.CfnAssistantEventLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnAssistantEventLogsDestProps struct {

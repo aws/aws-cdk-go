@@ -124,6 +124,22 @@ func init() {
 		},
 	)
 	_jsii_.RegisterInterface(
+		"aws-cdk-lib.interfaces.aws_customerprofiles.IIntentDefinitionRef",
+		reflect.TypeOf((*IIntentDefinitionRef)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
+			_jsii_.MemberProperty{JsiiProperty: "intentDefinitionRef", GoGetter: "IntentDefinitionRef"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IIntentDefinitionRef{}
+			_jsii_.InitJsiiProxy(&j.Type__constructsIConstruct)
+			_jsii_.InitJsiiProxy(&j.Type__interfacesIEnvironmentAware)
+			return &j
+		},
+	)
+	_jsii_.RegisterInterface(
 		"aws-cdk-lib.interfaces.aws_customerprofiles.IObjectTypeRef",
 		reflect.TypeOf((*IObjectTypeRef)(nil)).Elem(),
 		[]_jsii_.Member{
@@ -206,6 +222,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.interfaces.aws_customerprofiles.IntegrationReference",
 		reflect.TypeOf((*IntegrationReference)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.interfaces.aws_customerprofiles.IntentDefinitionReference",
+		reflect.TypeOf((*IntentDefinitionReference)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.interfaces.aws_customerprofiles.ObjectTypeReference",

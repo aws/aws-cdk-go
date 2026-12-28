@@ -6,11 +6,10 @@ package awsscn
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3OptionsProperty := &S3OptionsProperty{
-//   	FileType: jsii.String("fileType"),
-//   }
+//   import { aws_scn as scn } from '@aws-cdk/cfn-property-mixins';
+//   const s3OptionsProperty: scn.CfnDataIntegrationFlowPropsMixin.S3OptionsProperty = {
+//     fileType: 'fileType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scn-dataintegrationflow-s3options.html
 //

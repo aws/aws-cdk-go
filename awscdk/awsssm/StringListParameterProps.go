@@ -28,7 +28,7 @@ type StringListParameterProps struct {
 	// A regular expression used to validate the parameter value.
 	//
 	// For example, for String types with values restricted to
-	// numbers, you can specify the following: ``^\d+$``.
+	// numbers, you can specify the following: `^\d+$`.
 	// Default: no validation is performed.
 	//
 	AllowedPattern *string `field:"optional" json:"allowedPattern" yaml:"allowedPattern"`
@@ -63,7 +63,7 @@ type StringListParameterProps struct {
 	Tier ParameterTier `field:"optional" json:"tier" yaml:"tier"`
 	// The values of the parameter.
 	//
-	// It may not reference another parameter and ``{{}}`` cannot be used in the value.
+	// It may not reference another parameter and `{{}}` cannot be used in the value.
 	StringListValue *[]*string `field:"required" json:"stringListValue" yaml:"stringListValue"`
 }
 

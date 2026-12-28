@@ -6,14 +6,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policyDocument interface{}
-//
-//   cfnEndpointPolicyMixinProps := &CfnEndpointPolicyMixinProps{
-//   	EndpointArn: jsii.String("endpointArn"),
-//   	PolicyDocument: policyDocument,
-//   }
+//   declare const policyDocument: any;
+//   const cfnEndpointPolicyMixinProps: sagemaker.CfnEndpointPolicyMixinProps = {
+//     endpointArn: 'endpointArn',
+//     policyDocument: policyDocument,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-endpointpolicy.html
 //

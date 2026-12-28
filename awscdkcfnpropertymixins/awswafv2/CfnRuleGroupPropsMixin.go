@@ -19,7 +19,8 @@ import (
 // When you create a rule group, you define an immutable capacity limit. If you update a rule group, you must stay within the capacity. This allows others to reuse the rule group with confidence in its capacity requirements.
 //
 // Example:
-//
+//   // The generated example for this type would exceed 500 lines,
+//   // and has been elided for readability.
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-rulegroup.html
 //

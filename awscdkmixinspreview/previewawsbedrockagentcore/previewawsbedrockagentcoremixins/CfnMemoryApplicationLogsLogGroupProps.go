@@ -4,14 +4,11 @@ package previewawsbedrockagentcoremixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnMemoryApplicationLogsLogGroupProps := &CfnMemoryApplicationLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMemoryApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnMemoryApplicationLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnMemoryApplicationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
+//   const cfnMemoryApplicationLogsLogGroupProps: bedrockagentcore_mixins.CfnMemoryApplicationLogsLogGroupProps = {
+//     outputFormat: bedrockagentcore_mixins.CfnMemoryApplicationLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [bedrockagentcore_mixins.CfnMemoryApplicationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnMemoryApplicationLogsLogGroupProps struct {

@@ -16,11 +16,10 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   requestBodyAssociatedResourceTypeConfigProperty := &RequestBodyAssociatedResourceTypeConfigProperty{
-//   	DefaultSizeInspectionLimit: jsii.String("defaultSizeInspectionLimit"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const requestBodyAssociatedResourceTypeConfigProperty: wafv2.CfnWebACLPropsMixin.RequestBodyAssociatedResourceTypeConfigProperty = {
+//     defaultSizeInspectionLimit: 'defaultSizeInspectionLimit',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-requestbodyassociatedresourcetypeconfig.html
 //

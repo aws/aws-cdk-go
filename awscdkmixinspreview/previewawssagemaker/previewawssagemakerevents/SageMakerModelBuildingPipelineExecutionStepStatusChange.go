@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sageMakerModelBuildingPipelineExecutionStepStatusChange := awscdkmixinspreview.Events.NewSageMakerModelBuildingPipelineExecutionStepStatusChange()
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const sageMakerModelBuildingPipelineExecutionStepStatusChange = new sagemaker_events.SageMakerModelBuildingPipelineExecutionStepStatusChange();
 //
 // Experimental.
 type SageMakerModelBuildingPipelineExecutionStepStatusChange interface {

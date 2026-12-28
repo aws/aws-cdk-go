@@ -47,7 +47,7 @@ import (
 type MultiUserHostedRotationOptions struct {
 	// A string of the characters that you don't want in the password.
 	// Default: the same exclude characters as the ones used for the
-	// secret or " %+~`#$&*()|[]{}:;<>?!'/@\"\\"
+	// secret or, if none, a space, a backtick and `%+~#$&*()|[]{}:;<>?!'/@"\`
 	//
 	ExcludeCharacters *string `field:"optional" json:"excludeCharacters" yaml:"excludeCharacters"`
 	// A name for the Lambda created to rotate the secret.

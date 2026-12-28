@@ -13,18 +13,17 @@ package awswaf
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   byteMatchTupleProperty := &ByteMatchTupleProperty{
-//   	FieldToMatch: &FieldToMatchProperty{
-//   		Data: jsii.String("data"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	PositionalConstraint: jsii.String("positionalConstraint"),
-//   	TargetString: jsii.String("targetString"),
-//   	TargetStringBase64: jsii.String("targetStringBase64"),
-//   	TextTransformation: jsii.String("textTransformation"),
-//   }
+//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
+//   const byteMatchTupleProperty: waf.CfnByteMatchSetPropsMixin.ByteMatchTupleProperty = {
+//     fieldToMatch: {
+//       data: 'data',
+//       type: 'type',
+//     },
+//     positionalConstraint: 'positionalConstraint',
+//     targetString: 'targetString',
+//     targetStringBase64: 'targetStringBase64',
+//     textTransformation: 'textTransformation',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waf-bytematchset-bytematchtuple.html
 //

@@ -6,31 +6,28 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
 //
-//   var tagRuleConfigurations interface{}
-//
-//   rowLevelPermissionConfigurationProperty := &RowLevelPermissionConfigurationProperty{
-//   	RowLevelPermissionDataSet: &RowLevelPermissionDataSetProperty{
-//   		Arn: jsii.String("arn"),
-//   		FormatVersion: jsii.String("formatVersion"),
-//   		Namespace: jsii.String("namespace"),
-//   		PermissionPolicy: jsii.String("permissionPolicy"),
-//   		Status: jsii.String("status"),
-//   	},
-//   	TagConfiguration: &RowLevelPermissionTagConfigurationProperty{
-//   		Status: jsii.String("status"),
-//   		TagRuleConfigurations: tagRuleConfigurations,
-//   		TagRules: &[]interface{}{
-//   			&RowLevelPermissionTagRuleProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				MatchAllValue: jsii.String("matchAllValue"),
-//   				TagKey: jsii.String("tagKey"),
-//   				TagMultiValueDelimiter: jsii.String("tagMultiValueDelimiter"),
-//   			},
-//   		},
-//   	},
-//   }
+//   declare const tagRuleConfigurations: any;
+//   const rowLevelPermissionConfigurationProperty: quicksight.CfnDataSetPropsMixin.RowLevelPermissionConfigurationProperty = {
+//     rowLevelPermissionDataSet: {
+//       arn: 'arn',
+//       formatVersion: 'formatVersion',
+//       namespace: 'namespace',
+//       permissionPolicy: 'permissionPolicy',
+//       status: 'status',
+//     },
+//     tagConfiguration: {
+//       status: 'status',
+//       tagRuleConfigurations: tagRuleConfigurations,
+//       tagRules: [{
+//         columnName: 'columnName',
+//         matchAllValue: 'matchAllValue',
+//         tagKey: 'tagKey',
+//         tagMultiValueDelimiter: 'tagMultiValueDelimiter',
+//       }],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-rowlevelpermissionconfiguration.html
 //

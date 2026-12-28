@@ -114,7 +114,7 @@ type Cluster interface {
 	// A list of usersnames to register with the cluster.
 	//
 	// The password will automatically be generated using Secrets
-	// Manager and the { username, password } JSON object stored in Secrets Manager as `AmazonMSK_username`.
+	// Manager and the `{ username, password }` JSON object stored in Secrets Manager as `AmazonMSK_username`.
 	//
 	// Must be using the SASL/SCRAM authentication mechanism.
 	// Experimental.

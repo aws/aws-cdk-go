@@ -8,20 +8,19 @@ import (
 // An IAM principal that represents an AWS service (i.e. `sqs.amazonaws.com`).
 //
 // Example:
-//   var cluster Cluster
+//   var vpc Vpc
 //
-//   role := iam.NewRole(this, jsii.String("EventsRole"), &RoleProps{
-//   	AssumedBy: iam.NewServicePrincipal(jsii.String("events.amazonaws.com")),
+//   cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseClusterProps{
+//   	Engine: rds.DatabaseClusterEngine_AuroraMysql(&AuroraMysqlClusterEngineProps{
+//   		Version: rds.AuroraMysqlEngineVersion_VER_3_03_0(),
+//   	}),
+//   	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer")),
+//   	Vpc: Vpc,
 //   })
-//   scheduledFargateTask := ecsPatterns.NewScheduledFargateTask(this, jsii.String("ScheduledFargateTask"), &ScheduledFargateTaskProps{
-//   	Cluster: Cluster,
-//   	ScheduledFargateTaskImageOptions: &ScheduledFargateTaskImageOptions{
-//   		Image: ecs.ContainerImage_FromRegistry(jsii.String("amazon/amazon-ecs-sample")),
-//   		MemoryLimitMiB: jsii.Number(512),
-//   	},
-//   	Schedule: appscaling.Schedule_Expression(jsii.String("rate(1 minute)")),
-//   	Role: Role,
+//   role := iam.NewRole(this, jsii.String("AppRole"), &RoleProps{
+//   	AssumedBy: iam.NewServicePrincipal(jsii.String("someservice.amazonaws.com")),
 //   })
+//   cluster.GrantConnect(role, jsii.String("somedbuser"))
 //
 type ServicePrincipal interface {
 	PrincipalBase
@@ -46,6 +45,10 @@ type ServicePrincipal interface {
 	// permissions to assume the given role.
 	AddToAssumeRolePolicy(document PolicyDocument)
 	// Add to the policy of this principal.
+	//
+	// Returns: true if the statement was added, false if the principal in
+	// question does not have a policy document to add the statement to.
+	// Deprecated: Use `addToPrincipalPolicy` instead.
 	AddToPolicy(statement PolicyStatement) *bool
 	// Add to the policy of this principal.
 	AddToPrincipalPolicy(statement PolicyStatement) *AddToPrincipalPolicyResult

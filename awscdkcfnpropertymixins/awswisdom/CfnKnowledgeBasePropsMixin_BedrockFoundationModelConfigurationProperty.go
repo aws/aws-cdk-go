@@ -6,14 +6,13 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   bedrockFoundationModelConfigurationProperty := &BedrockFoundationModelConfigurationProperty{
-//   	ModelArn: jsii.String("modelArn"),
-//   	ParsingPrompt: &ParsingPromptProperty{
-//   		ParsingPromptText: jsii.String("parsingPromptText"),
-//   	},
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const bedrockFoundationModelConfigurationProperty: wisdom.CfnKnowledgeBasePropsMixin.BedrockFoundationModelConfigurationProperty = {
+//     modelArn: 'modelArn',
+//     parsingPrompt: {
+//       parsingPromptText: 'parsingPromptText',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-knowledgebase-bedrockfoundationmodelconfiguration.html
 //

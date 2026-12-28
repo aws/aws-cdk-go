@@ -6,16 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   appLifecycleManagementProperty := &AppLifecycleManagementProperty{
-//   	IdleSettings: &IdleSettingsProperty{
-//   		IdleTimeoutInMinutes: jsii.Number(123),
-//   		LifecycleManagement: jsii.String("lifecycleManagement"),
-//   		MaxIdleTimeoutInMinutes: jsii.Number(123),
-//   		MinIdleTimeoutInMinutes: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const appLifecycleManagementProperty: sagemaker.CfnUserProfilePropsMixin.AppLifecycleManagementProperty = {
+//     idleSettings: {
+//       idleTimeoutInMinutes: 123,
+//       lifecycleManagement: 'lifecycleManagement',
+//       maxIdleTimeoutInMinutes: 123,
+//       minIdleTimeoutInMinutes: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-userprofile-applifecyclemanagement.html
 //

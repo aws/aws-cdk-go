@@ -6,11 +6,10 @@ package awsrum
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   customEventsProperty := &CustomEventsProperty{
-//   	Status: jsii.String("status"),
-//   }
+//   import { aws_rum as rum } from '@aws-cdk/cfn-property-mixins';
+//   const customEventsProperty: rum.CfnAppMonitorPropsMixin.CustomEventsProperty = {
+//     status: 'status',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rum-appmonitor-customevents.html
 //

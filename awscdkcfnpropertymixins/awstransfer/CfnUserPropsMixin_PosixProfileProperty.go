@@ -8,15 +8,12 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   posixProfileProperty := &PosixProfileProperty{
-//   	Gid: jsii.Number(123),
-//   	SecondaryGids: &[]interface{}{
-//   		jsii.Number(123),
-//   	},
-//   	Uid: jsii.Number(123),
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const posixProfileProperty: transfer.CfnUserPropsMixin.PosixProfileProperty = {
+//     gid: 123,
+//     secondaryGids: [123],
+//     uid: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-user-posixprofile.html
 //

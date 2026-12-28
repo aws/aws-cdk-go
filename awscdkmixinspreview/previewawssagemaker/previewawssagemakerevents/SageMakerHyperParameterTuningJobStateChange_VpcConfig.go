@@ -6,16 +6,11 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   vpcConfig := &VpcConfig{
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	Subnets: &[]*string{
-//   		jsii.String("subnets"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const vpcConfig: sagemaker_events.SageMakerHyperParameterTuningJobStateChange.VpcConfig = {
+//     securityGroupIds: ['securityGroupIds'],
+//     subnets: ['subnets'],
+//   };
 //
 // Experimental.
 type SageMakerHyperParameterTuningJobStateChange_VpcConfig struct {

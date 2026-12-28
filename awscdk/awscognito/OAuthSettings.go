@@ -64,7 +64,7 @@ type OAuthSettings struct {
 	//
 	DefaultRedirectUri *string `field:"optional" json:"defaultRedirectUri" yaml:"defaultRedirectUri"`
 	// OAuth flows that are allowed with this client.
-	// See:  - the 'Allowed OAuth Flows' section at https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-app-idp-settings.html
+	// See: - the 'Allowed OAuth Flows' section at https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-app-idp-settings.html
 	//
 	// Default: {authorizationCodeGrant:true,implicitCodeGrant:true}.
 	//

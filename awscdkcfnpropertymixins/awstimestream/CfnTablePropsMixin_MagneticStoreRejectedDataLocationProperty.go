@@ -6,16 +6,15 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   magneticStoreRejectedDataLocationProperty := &MagneticStoreRejectedDataLocationProperty{
-//   	S3Configuration: &S3ConfigurationProperty{
-//   		BucketName: jsii.String("bucketName"),
-//   		EncryptionOption: jsii.String("encryptionOption"),
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
-//   	},
-//   }
+//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   const magneticStoreRejectedDataLocationProperty: timestream.CfnTablePropsMixin.MagneticStoreRejectedDataLocationProperty = {
+//     s3Configuration: {
+//       bucketName: 'bucketName',
+//       encryptionOption: 'encryptionOption',
+//       kmsKeyId: 'kmsKeyId',
+//       objectKeyPrefix: 'objectKeyPrefix',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-table-magneticstorerejecteddatalocation.html
 //

@@ -18,12 +18,27 @@ import (
 //   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
+//   var iam interface{}
+//
 //   cfnPolicyEngine := awscdk.Aws_bedrockagentcore.NewCfnPolicyEngine(this, jsii.String("MyCfnPolicyEngine"), &CfnPolicyEngineProps{
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
+//   	PolicyInformationProviderConfiguration: map[string]interface{}{
+//   		"policyInformationProviderConfigurationKey": &PolicyInformationProviderConfigurationProperty{
+//   			CredentialProvider: &PolicyInformationProviderCredentialProviderProperty{
+//   				ApiKey: &ApiKeyCredentialProviderProperty{
+//   					Arn: jsii.String("arn"),
+//   				},
+//   				Iam: iam,
+//   			},
+//
+//   			// the properties below are optional
+//   			Url: jsii.String("url"),
+//   		},
+//   	},
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -86,6 +101,9 @@ type CfnPolicyEngine interface {
 	Node() constructs.Node
 	// A reference to a PolicyEngine resource.
 	PolicyEngineRef() *interfacesawsbedrockagentcore.PolicyEngineReference
+	// The policy information provider configurations on the policy engine, keyed by provider template id.
+	PolicyInformationProviderConfiguration() interface{}
+	SetPolicyInformationProviderConfiguration(val interface{})
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
 	//
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
@@ -472,6 +490,16 @@ func (j *jsiiProxy_CfnPolicyEngine) PolicyEngineRef() *interfacesawsbedrockagent
 	return returns
 }
 
+func (j *jsiiProxy_CfnPolicyEngine) PolicyInformationProviderConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"policyInformationProviderConfiguration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnPolicyEngine) Ref() *string {
 	var returns *string
 	_jsii_.Get(
@@ -575,6 +603,17 @@ func (j *jsiiProxy_CfnPolicyEngine)SetName(val *string) {
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnPolicyEngine)SetPolicyInformationProviderConfiguration(val interface{}) {
+	if err := j.validateSetPolicyInformationProviderConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"policyInformationProviderConfiguration",
 		val,
 	)
 }

@@ -33,7 +33,8 @@ import (
 // For more information, see [Shield Advanced automatic application layer DDoS mitigation](https://docs.aws.amazon.com/waf/latest/developerguide/ddos-automatic-app-layer-response.html) in the *AWS Shield Advanced developer guide* .
 //
 // Example:
-//
+//   // The generated example for this type would exceed 500 lines,
+//   // and has been elided for readability.
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-webacl.html
 //

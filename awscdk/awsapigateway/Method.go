@@ -53,11 +53,11 @@ type Method interface {
 	HttpMethod() *string
 	// Returns an execute-api ARN for this method:.
 	//
-	// arn:aws:execute-api:{region}:{account}:{restApiId}/{stage}/{method}/{path}
+	// `arn:aws:execute-api:{region}:{account}:{restApiId}/{stage}/{method}/{path}`
 	//
-	// NOTE: {stage} will refer to the `restApi.deploymentStage`, which will
+	// NOTE: `{stage}` will refer to the `restApi.deploymentStage`, which will
 	// automatically set if auto-deploy is enabled, or can be explicitly assigned.
-	// When not configured, {stage} will be set to '*', as a shorthand for 'all stages'.
+	// When not configured, `{stage}` will be set to '*', as a shorthand for 'all stages'.
 	MethodArn() *string
 	MethodId() *string
 	// The tree node.

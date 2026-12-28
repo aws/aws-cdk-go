@@ -9,19 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnInfluxDBBackupMixinProps := &CfnInfluxDBBackupMixinProps{
-//   	DbResourceId: jsii.String("dbResourceId"),
-//   	Name: jsii.String("name"),
-//   	RetentionDays: jsii.Number(123),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   const cfnInfluxDBBackupMixinProps: timestream.CfnInfluxDBBackupMixinProps = {
+//     dbResourceId: 'dbResourceId',
+//     name: 'name',
+//     retentionDays: 123,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-timestream-influxdbbackup.html
 //

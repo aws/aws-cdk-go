@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnMatchingWorkflowWorkflowLogs := awscdkmixinspreview.Mixins.NewCfnMatchingWorkflowWorkflowLogs()
+//   import { mixins as entityresolution_mixins } from '@aws-cdk/mixins-preview/aws-entityresolution';
+//   const cfnMatchingWorkflowWorkflowLogs = new entityresolution_mixins.CfnMatchingWorkflowWorkflowLogs();
 //
 type CfnMatchingWorkflowWorkflowLogs interface {
 	// Delivers logs to a pre-created delivery destination.

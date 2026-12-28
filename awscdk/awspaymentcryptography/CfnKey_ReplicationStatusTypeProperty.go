@@ -28,11 +28,9 @@ type CfnKey_ReplicationStatusTypeProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-paymentcryptography-key-replicationstatustype.html#cfn-paymentcryptography-key-replicationstatustype-status
 	//
 	Status *string `field:"required" json:"status" yaml:"status"`
-	// The ARN of the AWS KMS key that protects the replica in this region.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-paymentcryptography-key-replicationstatustype.html#cfn-paymentcryptography-key-replicationstatustype-kmsencryptionkeyarn
 	//
 	KmsEncryptionKeyArn *string `field:"optional" json:"kmsEncryptionKeyArn" yaml:"kmsEncryptionKeyArn"`
-	// The AWS KMS key requested for this region, when replication failed before its ARN was known.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-paymentcryptography-key-replicationstatustype.html#cfn-paymentcryptography-key-replicationstatustype-kmsencryptionkeyid
 	//
 	KmsEncryptionKeyId *string `field:"optional" json:"kmsEncryptionKeyId" yaml:"kmsEncryptionKeyId"`

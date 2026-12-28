@@ -22,9 +22,36 @@ import (
 //
 //   cfnCodeSecurityIntegrationPropsMixin := awscdkcfnpropertymixins.Aws_inspectorv2.NewCfnCodeSecurityIntegrationPropsMixin(&CfnCodeSecurityIntegrationMixinProps{
 //   	CreateIntegrationDetails: &CreateDetailsProperty{
+//   		GithubEnterprise: &CreateGitHubEnterpriseIntegrationDetailProperty{
+//   			InstanceUrl: jsii.String("instanceUrl"),
+//   			VpcConfiguration: &CodeSecurityIntegrationVpcConfigurationProperty{
+//   				CodeConnectionsHostArn: jsii.String("codeConnectionsHostArn"),
+//   				SecurityGroups: &[]*string{
+//   					jsii.String("securityGroups"),
+//   				},
+//   				SubnetIds: &[]*string{
+//   					jsii.String("subnetIds"),
+//   				},
+//   				TlsCertificate: jsii.String("tlsCertificate"),
+//   				VpcEndpointId: jsii.String("vpcEndpointId"),
+//   				VpcId: jsii.String("vpcId"),
+//   			},
+//   		},
 //   		GitlabSelfManaged: &CreateGitLabSelfManagedIntegrationDetailProperty{
 //   			AccessToken: jsii.String("accessToken"),
 //   			InstanceUrl: jsii.String("instanceUrl"),
+//   			VpcConfiguration: &CodeSecurityIntegrationVpcConfigurationProperty{
+//   				CodeConnectionsHostArn: jsii.String("codeConnectionsHostArn"),
+//   				SecurityGroups: &[]*string{
+//   					jsii.String("securityGroups"),
+//   				},
+//   				SubnetIds: &[]*string{
+//   					jsii.String("subnetIds"),
+//   				},
+//   				TlsCertificate: jsii.String("tlsCertificate"),
+//   				VpcEndpointId: jsii.String("vpcEndpointId"),
+//   				VpcId: jsii.String("vpcId"),
+//   			},
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
@@ -36,9 +63,21 @@ import (
 //   		Github: &UpdateGitHubIntegrationDetailProperty{
 //   			Code: jsii.String("code"),
 //   			InstallationId: jsii.String("installationId"),
+//   			StateToken: jsii.String("stateToken"),
+//   		},
+//   		GithubEnterpriseServer: &UpdateGitHubEnterpriseServerIntegrationDetailProperty{
+//   			AppInstallation: &UpdateGitHubEnterpriseServerAppInstallationDetailProperty{
+//   				Code: jsii.String("code"),
+//   				InstallationId: jsii.String("installationId"),
+//   				StateToken: jsii.String("stateToken"),
+//   			},
+//   			AppRegistration: &GitHubEnterpriseServerAppRegistrationDetailProperty{
+//   				ManifestCode: jsii.String("manifestCode"),
+//   			},
 //   		},
 //   		GitlabSelfManaged: &UpdateGitLabSelfManagedIntegrationDetailProperty{
 //   			AuthCode: jsii.String("authCode"),
+//   			StateToken: jsii.String("stateToken"),
 //   		},
 //   	},
 //   }, &CfnPropertyMixinOptions{

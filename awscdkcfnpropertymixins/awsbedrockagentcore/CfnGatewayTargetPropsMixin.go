@@ -62,6 +62,12 @@ import (
 //   						jsii.String("scopes"),
 //   					},
 //   				},
+//   				SvidCredentialProvider: &SvidCredentialProviderProperty{
+//   					Audiences: &[]*string{
+//   						jsii.String("audiences"),
+//   					},
+//   					SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   				},
 //   			},
 //   			CredentialProviderType: jsii.String("credentialProviderType"),
 //   		},

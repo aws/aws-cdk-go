@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   opsWorksDeploymentStateChangeProps := &OpsWorksDeploymentStateChangeProps{
-//   	Command: &[]*string{
-//   		jsii.String("command"),
-//   	},
-//   	DeploymentId: &[]*string{
-//   		jsii.String("deploymentId"),
-//   	},
-//   	Duration: &[]*string{
-//   		jsii.String("duration"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InstanceIds: &[]*string{
-//   		jsii.String("instanceIds"),
-//   	},
-//   	StackId: &[]*string{
-//   		jsii.String("stackId"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as opsworks_events } from '@aws-cdk/mixins-preview/aws-opsworks';
+//   const opsWorksDeploymentStateChangeProps: opsworks_events.OpsWorksDeploymentStateChange.OpsWorksDeploymentStateChangeProps = {
+//     command: ['command'],
+//     deploymentId: ['deploymentId'],
+//     duration: ['duration'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     instanceIds: ['instanceIds'],
+//     stackId: ['stackId'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type OpsWorksDeploymentStateChange_OpsWorksDeploymentStateChangeProps struct {

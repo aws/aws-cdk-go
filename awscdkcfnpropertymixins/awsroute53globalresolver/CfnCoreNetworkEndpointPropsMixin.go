@@ -17,36 +17,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnCoreNetworkEndpointPropsMixin := awscdkcfnpropertymixins.Aws_route53globalresolver.NewCfnCoreNetworkEndpointPropsMixin(&CfnCoreNetworkEndpointMixinProps{
-//   	ClientToken: jsii.String("clientToken"),
-//   	CoreNetworkArn: jsii.String("coreNetworkArn"),
-//   	GlobalResolverId: jsii.String("globalResolverId"),
-//   	IpAddresses: &[]interface{}{
-//   		&IpAddressProperty{
-//   			DnsLabel: jsii.String("dnsLabel"),
-//   			Ipv4Address: jsii.String("ipv4Address"),
-//   			Ipv6Address: jsii.String("ipv6Address"),
-//   			Regions: &[]*string{
-//   				jsii.String("regions"),
-//   			},
-//   			RegionScope: jsii.String("regionScope"),
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnCoreNetworkEndpointPropsMixin = new route53globalresolver.CfnCoreNetworkEndpointPropsMixin({
+//     clientToken: 'clientToken',
+//     coreNetworkArn: 'coreNetworkArn',
+//     globalResolverId: 'globalResolverId',
+//     ipAddresses: [{
+//       dnsLabel: 'dnsLabel',
+//       ipv4Address: 'ipv4Address',
+//       ipv6Address: 'ipv6Address',
+//       regions: ['regions'],
+//       regionScope: 'regionScope',
+//     }],
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-corenetworkendpoint.html
 //

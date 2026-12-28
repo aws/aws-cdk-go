@@ -16,8 +16,8 @@ import (
 //
 // Prefer the static factories (for example {@link OAuth2CredentialProvider.usingSlack}) so you only pass
 // the OAuth2 settings that apply to that vendor. To attach the identity to a gateway target, use
-// {@link GatewayCredentialProvider.fromOauthIdentity } with this construct, or
-// {@link OAuth2CredentialProvider.bindForGatewayOAuthTarget} with {@link GatewayCredentialProvider.fromOauthIdentityArn }.
+// {@link GatewayCredentialProvider.fromOauthIdentity} with this construct, or
+// {@link OAuth2CredentialProvider.bindForGatewayOAuthTarget} with {@link GatewayCredentialProvider.fromOauthIdentityArn}.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -321,7 +321,7 @@ type OAuth2CredentialProvider interface {
 	// account for data recovery and cleanup later (`RemovalPolicy.RETAIN`).
 	// Deprecated.
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
-	// ARNs and OAuth scopes for {@link GatewayCredentialProvider.fromOauthIdentity } / {@link GatewayCredentialProvider.fromOauthIdentityArn }.
+	// ARNs and OAuth scopes for {@link GatewayCredentialProvider.fromOauthIdentity} / {@link GatewayCredentialProvider.fromOauthIdentityArn}.
 	// Deprecated.
 	BindForGatewayOAuthTarget(scopes *[]*string, customParameters *map[string]*string) *GatewayOAuth2IdentityBinding
 	// Deprecated.

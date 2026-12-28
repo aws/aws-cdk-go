@@ -6,19 +6,18 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3BucketDestinationProperty := &S3BucketDestinationProperty{
-//   	AccountId: jsii.String("accountId"),
-//   	Arn: jsii.String("arn"),
-//   	Encryption: &EncryptionConfigurationProperty{
-//   		KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		SseAlgorithm: jsii.String("sseAlgorithm"),
-//   	},
-//   	Format: jsii.String("format"),
-//   	OutputSchemaVersion: jsii.String("outputSchemaVersion"),
-//   	Prefix: jsii.String("prefix"),
-//   }
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
+//   const s3BucketDestinationProperty: s3tables.CfnStorageLensPropsMixin.S3BucketDestinationProperty = {
+//     accountId: 'accountId',
+//     arn: 'arn',
+//     encryption: {
+//       kmsKeyArn: 'kmsKeyArn',
+//       sseAlgorithm: 'sseAlgorithm',
+//     },
+//     format: 'format',
+//     outputSchemaVersion: 'outputSchemaVersion',
+//     prefix: 'prefix',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-storagelens-s3bucketdestination.html
 //

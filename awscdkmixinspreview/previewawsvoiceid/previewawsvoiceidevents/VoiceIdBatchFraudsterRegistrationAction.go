@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   voiceIdBatchFraudsterRegistrationAction := awscdkmixinspreview.Events.NewVoiceIdBatchFraudsterRegistrationAction()
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const voiceIdBatchFraudsterRegistrationAction = new voiceid_events.VoiceIdBatchFraudsterRegistrationAction();
 //
 // Experimental.
 type VoiceIdBatchFraudsterRegistrationAction interface {

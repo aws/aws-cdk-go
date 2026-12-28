@@ -6,279 +6,142 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   action := &Action{
-//   	ActionType: &[]*string{
-//   		jsii.String("actionType"),
-//   	},
-//   	AwsApiCallAction: &AwsApiCallAction1{
-//   		AffectedResources: &AffectedResources1{
-//   			AwsCloudTrailTrail: &[]*string{
-//   				jsii.String("awsCloudTrailTrail"),
-//   			},
-//   			AwsEc2Instance: &[]*string{
-//   				jsii.String("awsEc2Instance"),
-//   			},
-//   			AwsS3Bucket: &[]*string{
-//   				jsii.String("awsS3Bucket"),
-//   			},
-//   		},
-//   		Api: &[]*string{
-//   			jsii.String("api"),
-//   		},
-//   		CallerType: &[]*string{
-//   			jsii.String("callerType"),
-//   		},
-//   		ErrorCode: &[]*string{
-//   			jsii.String("errorCode"),
-//   		},
-//   		RemoteAccountDetails: &RemoteAccountDetails{
-//   			AccountId: &[]*string{
-//   				jsii.String("accountId"),
-//   			},
-//   			Affiliated: &[]*string{
-//   				jsii.String("affiliated"),
-//   			},
-//   		},
-//   		RemoteIpDetails: &RemoteIpDetails1{
-//   			City: &City1{
-//   				CityName: &[]*string{
-//   					jsii.String("cityName"),
-//   				},
-//   			},
-//   			Country: &Country1{
-//   				CountryName: &[]*string{
-//   					jsii.String("countryName"),
-//   				},
-//   			},
-//   			GeoLocation: &GeoLocation{
-//   				Lat: &[]*string{
-//   					jsii.String("lat"),
-//   				},
-//   				Lon: &[]*string{
-//   					jsii.String("lon"),
-//   				},
-//   			},
-//   			IpAddressV4: &[]*string{
-//   				jsii.String("ipAddressV4"),
-//   			},
-//   			Organization: &Organization1{
-//   				Asn: &[]*string{
-//   					jsii.String("asn"),
-//   				},
-//   				AsnOrg: &[]*string{
-//   					jsii.String("asnOrg"),
-//   				},
-//   				Isp: &[]*string{
-//   					jsii.String("isp"),
-//   				},
-//   				Org: &[]*string{
-//   					jsii.String("org"),
-//   				},
-//   			},
-//   		},
-//   		ServiceName: &[]*string{
-//   			jsii.String("serviceName"),
-//   		},
-//   	},
-//   	DnsRequestAction: &DnsRequestAction{
-//   		Blocked: &[]*string{
-//   			jsii.String("blocked"),
-//   		},
-//   		Domain: &[]*string{
-//   			jsii.String("domain"),
-//   		},
-//   		Protocol: &[]*string{
-//   			jsii.String("protocol"),
-//   		},
-//   	},
-//   	KubernetesApiCallAction: &KubernetesApiCallAction{
-//   		Parameters: &[]*string{
-//   			jsii.String("parameters"),
-//   		},
-//   		RemoteIpDetails: &RemoteIpDetails2{
-//   			City: &City2{
-//   				CityName: &[]*string{
-//   					jsii.String("cityName"),
-//   				},
-//   			},
-//   			Country: &Country2{
-//   				CountryName: &[]*string{
-//   					jsii.String("countryName"),
-//   				},
-//   			},
-//   			GeoLocation: &GeoLocation{
-//   				Lat: &[]*string{
-//   					jsii.String("lat"),
-//   				},
-//   				Lon: &[]*string{
-//   					jsii.String("lon"),
-//   				},
-//   			},
-//   			IpAddressV4: &[]*string{
-//   				jsii.String("ipAddressV4"),
-//   			},
-//   			Organization: &Organization2{
-//   				Asn: &[]*string{
-//   					jsii.String("asn"),
-//   				},
-//   				AsnOrg: &[]*string{
-//   					jsii.String("asnOrg"),
-//   				},
-//   				Isp: &[]*string{
-//   					jsii.String("isp"),
-//   				},
-//   				Org: &[]*string{
-//   					jsii.String("org"),
-//   				},
-//   			},
-//   		},
-//   		RequestUri: &[]*string{
-//   			jsii.String("requestUri"),
-//   		},
-//   		SourceIPs: &[]*string{
-//   			jsii.String("sourceIPs"),
-//   		},
-//   		StatusCode: &[]*string{
-//   			jsii.String("statusCode"),
-//   		},
-//   		UserAgent: &[]*string{
-//   			jsii.String("userAgent"),
-//   		},
-//   		Verb: &[]*string{
-//   			jsii.String("verb"),
-//   		},
-//   	},
-//   	NetworkConnectionAction: &NetworkConnectionAction{
-//   		Blocked: &[]*string{
-//   			jsii.String("blocked"),
-//   		},
-//   		ConnectionDirection: &[]*string{
-//   			jsii.String("connectionDirection"),
-//   		},
-//   		LocalIpDetails: &LocalIpDetails{
-//   			IpAddressV4: &[]*string{
-//   				jsii.String("ipAddressV4"),
-//   			},
-//   		},
-//   		LocalPortDetails: &LocalPortDetails{
-//   			Port: &[]*string{
-//   				jsii.String("port"),
-//   			},
-//   			PortName: &[]*string{
-//   				jsii.String("portName"),
-//   			},
-//   		},
-//   		Protocol: &[]*string{
-//   			jsii.String("protocol"),
-//   		},
-//   		RemoteIpDetails: &RemoteIpDetails3{
-//   			City: &City3{
-//   				CityName: &[]*string{
-//   					jsii.String("cityName"),
-//   				},
-//   			},
-//   			Country: &Country3{
-//   				CountryName: &[]*string{
-//   					jsii.String("countryName"),
-//   				},
-//   			},
-//   			GeoLocation: &GeoLocation{
-//   				Lat: &[]*string{
-//   					jsii.String("lat"),
-//   				},
-//   				Lon: &[]*string{
-//   					jsii.String("lon"),
-//   				},
-//   			},
-//   			IpAddressV4: &[]*string{
-//   				jsii.String("ipAddressV4"),
-//   			},
-//   			Organization: &Organization3{
-//   				Asn: &[]*string{
-//   					jsii.String("asn"),
-//   				},
-//   				AsnOrg: &[]*string{
-//   					jsii.String("asnOrg"),
-//   				},
-//   				Isp: &[]*string{
-//   					jsii.String("isp"),
-//   				},
-//   				Org: &[]*string{
-//   					jsii.String("org"),
-//   				},
-//   			},
-//   		},
-//   		RemotePortDetails: &RemotePortDetails{
-//   			Port: &[]*string{
-//   				jsii.String("port"),
-//   			},
-//   			PortName: &[]*string{
-//   				jsii.String("portName"),
-//   			},
-//   		},
-//   	},
-//   	PortProbeAction: &PortProbeAction{
-//   		Blocked: &[]*string{
-//   			jsii.String("blocked"),
-//   		},
-//   		PortProbeDetails: &[]PortProbeActionItem{
-//   			&PortProbeActionItem{
-//   				LocalIpDetails: &LocalIpDetails1{
-//   					IpAddressV4: &[]*string{
-//   						jsii.String("ipAddressV4"),
-//   					},
-//   				},
-//   				LocalPortDetails: &LocalPortDetails1{
-//   					Port: &[]*string{
-//   						jsii.String("port"),
-//   					},
-//   					PortName: &[]*string{
-//   						jsii.String("portName"),
-//   					},
-//   				},
-//   				RemoteIpDetails: &RemoteIpDetails4{
-//   					City: &City4{
-//   						CityName: &[]*string{
-//   							jsii.String("cityName"),
-//   						},
-//   					},
-//   					Country: &Country4{
-//   						CountryName: &[]*string{
-//   							jsii.String("countryName"),
-//   						},
-//   					},
-//   					GeoLocation: &GeoLocation1{
-//   						Lat: &[]*string{
-//   							jsii.String("lat"),
-//   						},
-//   						Lon: &[]*string{
-//   							jsii.String("lon"),
-//   						},
-//   					},
-//   					IpAddressV4: &[]*string{
-//   						jsii.String("ipAddressV4"),
-//   					},
-//   					Organization: &Organization4{
-//   						Asn: &[]*string{
-//   							jsii.String("asn"),
-//   						},
-//   						AsnOrg: &[]*string{
-//   							jsii.String("asnOrg"),
-//   						},
-//   						Isp: &[]*string{
-//   							jsii.String("isp"),
-//   						},
-//   						Org: &[]*string{
-//   							jsii.String("org"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const action: guardduty_events.GuardDutyFinding.Action = {
+//     actionType: ['actionType'],
+//     awsApiCallAction: {
+//       affectedResources: {
+//         awsCloudTrailTrail: ['awsCloudTrailTrail'],
+//         awsEc2Instance: ['awsEc2Instance'],
+//         awsS3Bucket: ['awsS3Bucket'],
+//       },
+//       api: ['api'],
+//       callerType: ['callerType'],
+//       errorCode: ['errorCode'],
+//       remoteAccountDetails: {
+//         accountId: ['accountId'],
+//         affiliated: ['affiliated'],
+//       },
+//       remoteIpDetails: {
+//         city: {
+//           cityName: ['cityName'],
+//         },
+//         country: {
+//           countryName: ['countryName'],
+//         },
+//         geoLocation: {
+//           lat: ['lat'],
+//           lon: ['lon'],
+//         },
+//         ipAddressV4: ['ipAddressV4'],
+//         organization: {
+//           asn: ['asn'],
+//           asnOrg: ['asnOrg'],
+//           isp: ['isp'],
+//           org: ['org'],
+//         },
+//       },
+//       serviceName: ['serviceName'],
+//     },
+//     dnsRequestAction: {
+//       blocked: ['blocked'],
+//       domain: ['domain'],
+//       protocol: ['protocol'],
+//     },
+//     kubernetesApiCallAction: {
+//       parameters: ['parameters'],
+//       remoteIpDetails: {
+//         city: {
+//           cityName: ['cityName'],
+//         },
+//         country: {
+//           countryName: ['countryName'],
+//         },
+//         geoLocation: {
+//           lat: ['lat'],
+//           lon: ['lon'],
+//         },
+//         ipAddressV4: ['ipAddressV4'],
+//         organization: {
+//           asn: ['asn'],
+//           asnOrg: ['asnOrg'],
+//           isp: ['isp'],
+//           org: ['org'],
+//         },
+//       },
+//       requestUri: ['requestUri'],
+//       sourceIPs: ['sourceIPs'],
+//       statusCode: ['statusCode'],
+//       userAgent: ['userAgent'],
+//       verb: ['verb'],
+//     },
+//     networkConnectionAction: {
+//       blocked: ['blocked'],
+//       connectionDirection: ['connectionDirection'],
+//       localIpDetails: {
+//         ipAddressV4: ['ipAddressV4'],
+//       },
+//       localPortDetails: {
+//         port: ['port'],
+//         portName: ['portName'],
+//       },
+//       protocol: ['protocol'],
+//       remoteIpDetails: {
+//         city: {
+//           cityName: ['cityName'],
+//         },
+//         country: {
+//           countryName: ['countryName'],
+//         },
+//         geoLocation: {
+//           lat: ['lat'],
+//           lon: ['lon'],
+//         },
+//         ipAddressV4: ['ipAddressV4'],
+//         organization: {
+//           asn: ['asn'],
+//           asnOrg: ['asnOrg'],
+//           isp: ['isp'],
+//           org: ['org'],
+//         },
+//       },
+//       remotePortDetails: {
+//         port: ['port'],
+//         portName: ['portName'],
+//       },
+//     },
+//     portProbeAction: {
+//       blocked: ['blocked'],
+//       portProbeDetails: [{
+//         localIpDetails: {
+//           ipAddressV4: ['ipAddressV4'],
+//         },
+//         localPortDetails: {
+//           port: ['port'],
+//           portName: ['portName'],
+//         },
+//         remoteIpDetails: {
+//           city: {
+//             cityName: ['cityName'],
+//           },
+//           country: {
+//             countryName: ['countryName'],
+//           },
+//           geoLocation: {
+//             lat: ['lat'],
+//             lon: ['lon'],
+//           },
+//           ipAddressV4: ['ipAddressV4'],
+//           organization: {
+//             asn: ['asn'],
+//             asnOrg: ['asnOrg'],
+//             isp: ['isp'],
+//             org: ['org'],
+//           },
+//         },
+//       }],
+//     },
+//   };
 //
 // Experimental.
 type GuardDutyFinding_Action struct {

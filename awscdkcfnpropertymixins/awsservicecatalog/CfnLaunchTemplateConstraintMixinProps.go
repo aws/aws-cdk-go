@@ -6,15 +6,14 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnLaunchTemplateConstraintMixinProps := &CfnLaunchTemplateConstraintMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	Description: jsii.String("description"),
-//   	PortfolioId: jsii.String("portfolioId"),
-//   	ProductId: jsii.String("productId"),
-//   	Rules: jsii.String("rules"),
-//   }
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   const cfnLaunchTemplateConstraintMixinProps: servicecatalog.CfnLaunchTemplateConstraintMixinProps = {
+//     acceptLanguage: 'acceptLanguage',
+//     description: 'description',
+//     portfolioId: 'portfolioId',
+//     productId: 'productId',
+//     rules: 'rules',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-launchtemplateconstraint.html
 //

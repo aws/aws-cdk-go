@@ -9,37 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnFileSystemMixinProps := &CfnFileSystemMixinProps{
-//   	AcceptBucketWarning: jsii.Boolean(false),
-//   	Bucket: jsii.String("bucket"),
-//   	ClientToken: jsii.String("clientToken"),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Prefix: jsii.String("prefix"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	SynchronizationConfiguration: &SynchronizationConfigurationProperty{
-//   		ExpirationDataRules: &[]interface{}{
-//   			&ExpirationDataRuleProperty{
-//   				DaysAfterLastAccess: jsii.Number(123),
-//   			},
-//   		},
-//   		ImportDataRules: &[]interface{}{
-//   			&ImportDataRuleProperty{
-//   				Prefix: jsii.String("prefix"),
-//   				SizeLessThan: jsii.Number(123),
-//   				Trigger: jsii.String("trigger"),
-//   			},
-//   		},
-//   		LatestVersionNumber: jsii.Number(123),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
+//   const cfnFileSystemMixinProps: s3files.CfnFileSystemMixinProps = {
+//     acceptBucketWarning: false,
+//     bucket: 'bucket',
+//     clientToken: 'clientToken',
+//     kmsKeyId: 'kmsKeyId',
+//     prefix: 'prefix',
+//     roleArn: 'roleArn',
+//     synchronizationConfiguration: {
+//       expirationDataRules: [{
+//         daysAfterLastAccess: 123,
+//       }],
+//       importDataRules: [{
+//         prefix: 'prefix',
+//         sizeLessThan: 123,
+//         trigger: 'trigger',
+//       }],
+//       latestVersionNumber: 123,
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3files-filesystem.html
 //

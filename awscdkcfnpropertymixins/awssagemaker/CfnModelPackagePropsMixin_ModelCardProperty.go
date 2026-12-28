@@ -6,12 +6,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   modelCardProperty := &ModelCardProperty{
-//   	ModelCardContent: jsii.String("modelCardContent"),
-//   	ModelCardStatus: jsii.String("modelCardStatus"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const modelCardProperty: sagemaker.CfnModelPackagePropsMixin.ModelCardProperty = {
+//     modelCardContent: 'modelCardContent',
+//     modelCardStatus: 'modelCardStatus',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelpackage-modelcard.html
 //

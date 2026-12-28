@@ -30,6 +30,22 @@ package awspcs
 //   		TemplateId: jsii.String("templateId"),
 //   		Version: jsii.String("version"),
 //   	},
+//   	InstanceHealthChecks: &InstanceHealthChecksProperty{
+//   		DeepHealthChecks: &DeepHealthChecksProperty{
+//   			OnStart: &DeepHealthCheckOnStartProperty{
+//   				Profile: jsii.String("profile"),
+//
+//   				// the properties below are optional
+//   				RepairAction: jsii.String("repairAction"),
+//   			},
+//   		},
+//   		HealthMonitoring: &HealthMonitoringProperty{
+//   			Mode: jsii.String("mode"),
+//
+//   			// the properties below are optional
+//   			RepairAction: jsii.String("repairAction"),
+//   		},
+//   	},
 //   	LaunchTemplateMode: jsii.String("launchTemplateMode"),
 //   	Name: jsii.String("name"),
 //   	NodeLifecycleActions: &NodeLifecycleActionsProperty{
@@ -141,6 +157,10 @@ type CfnComputeNodeGroupProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pcs-computenodegroup.html#cfn-pcs-computenodegroup-customlaunchtemplate
 	//
 	CustomLaunchTemplate interface{} `field:"optional" json:"customLaunchTemplate" yaml:"customLaunchTemplate"`
+	// Health checks that AWS PCS runs on the compute node group's instances.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pcs-computenodegroup.html#cfn-pcs-computenodegroup-instancehealthchecks
+	//
+	InstanceHealthChecks interface{} `field:"optional" json:"instanceHealthChecks" yaml:"instanceHealthChecks"`
 	// How AWS PCS gets the launch template for the compute node group.
 	//
 	// CUSTOM uses CustomLaunchTemplate. MANAGED has AWS PCS generate and manage the launch template from the instance settings; omit CustomLaunchTemplate. Defaults to CUSTOM on create.

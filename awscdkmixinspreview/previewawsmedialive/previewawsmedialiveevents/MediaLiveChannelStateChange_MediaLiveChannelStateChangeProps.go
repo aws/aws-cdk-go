@@ -9,36 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   mediaLiveChannelStateChangeProps := &MediaLiveChannelStateChangeProps{
-//   	ChannelArn: &[]*string{
-//   		jsii.String("channelArn"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	Pipeline: &[]*string{
-//   		jsii.String("pipeline"),
-//   	},
-//   	PipelinesRunningCount: &[]*string{
-//   		jsii.String("pipelinesRunningCount"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as medialive_events } from '@aws-cdk/mixins-preview/aws-medialive';
+//   const mediaLiveChannelStateChangeProps: medialive_events.MediaLiveChannelStateChange.MediaLiveChannelStateChangeProps = {
+//     channelArn: ['channelArn'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     message: ['message'],
+//     pipeline: ['pipeline'],
+//     pipelinesRunningCount: ['pipelinesRunningCount'],
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type MediaLiveChannelStateChange_MediaLiveChannelStateChangeProps struct {

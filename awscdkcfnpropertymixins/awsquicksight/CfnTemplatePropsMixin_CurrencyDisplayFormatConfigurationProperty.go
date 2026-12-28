@@ -6,31 +6,30 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   currencyDisplayFormatConfigurationProperty := &CurrencyDisplayFormatConfigurationProperty{
-//   	DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   		DecimalPlaces: jsii.Number(123),
-//   	},
-//   	NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   		DisplayMode: jsii.String("displayMode"),
-//   	},
-//   	NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   		NullString: jsii.String("nullString"),
-//   	},
-//   	NumberScale: jsii.String("numberScale"),
-//   	Prefix: jsii.String("prefix"),
-//   	SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   		DecimalSeparator: jsii.String("decimalSeparator"),
-//   		ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   			GroupingStyle: jsii.String("groupingStyle"),
-//   			Symbol: jsii.String("symbol"),
-//   			Visibility: jsii.String("visibility"),
-//   		},
-//   	},
-//   	Suffix: jsii.String("suffix"),
-//   	Symbol: jsii.String("symbol"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const currencyDisplayFormatConfigurationProperty: quicksight.CfnTemplatePropsMixin.CurrencyDisplayFormatConfigurationProperty = {
+//     decimalPlacesConfiguration: {
+//       decimalPlaces: 123,
+//     },
+//     negativeValueConfiguration: {
+//       displayMode: 'displayMode',
+//     },
+//     nullValueFormatConfiguration: {
+//       nullString: 'nullString',
+//     },
+//     numberScale: 'numberScale',
+//     prefix: 'prefix',
+//     separatorConfiguration: {
+//       decimalSeparator: 'decimalSeparator',
+//       thousandsSeparator: {
+//         groupingStyle: 'groupingStyle',
+//         symbol: 'symbol',
+//         visibility: 'visibility',
+//       },
+//     },
+//     suffix: 'suffix',
+//     symbol: 'symbol',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-currencydisplayformatconfiguration.html
 //

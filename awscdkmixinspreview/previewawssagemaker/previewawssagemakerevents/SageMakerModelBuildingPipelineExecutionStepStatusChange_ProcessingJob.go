@@ -6,13 +6,10 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   processingJob := &ProcessingJob{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const processingJob: sagemaker_events.SageMakerModelBuildingPipelineExecutionStepStatusChange.ProcessingJob = {
+//     arn: ['arn'],
+//   };
 //
 // Experimental.
 type SageMakerModelBuildingPipelineExecutionStepStatusChange_ProcessingJob struct {

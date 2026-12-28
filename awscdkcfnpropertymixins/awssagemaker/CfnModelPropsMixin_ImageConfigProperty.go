@@ -6,14 +6,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   imageConfigProperty := &ImageConfigProperty{
-//   	RepositoryAccessMode: jsii.String("repositoryAccessMode"),
-//   	RepositoryAuthConfig: &RepositoryAuthConfigProperty{
-//   		RepositoryCredentialsProviderArn: jsii.String("repositoryCredentialsProviderArn"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const imageConfigProperty: sagemaker.CfnModelPropsMixin.ImageConfigProperty = {
+//     repositoryAccessMode: 'repositoryAccessMode',
+//     repositoryAuthConfig: {
+//       repositoryCredentialsProviderArn: 'repositoryCredentialsProviderArn',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-model-imageconfig.html
 //

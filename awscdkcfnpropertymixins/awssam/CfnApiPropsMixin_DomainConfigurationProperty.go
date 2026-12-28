@@ -4,29 +4,26 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   domainConfigurationProperty := &DomainConfigurationProperty{
-//   	BasePath: &[]*string{
-//   		jsii.String("basePath"),
-//   	},
-//   	CertificateArn: jsii.String("certificateArn"),
-//   	DomainName: jsii.String("domainName"),
-//   	EndpointConfiguration: jsii.String("endpointConfiguration"),
-//   	MutualTlsAuthentication: &MutualTlsAuthenticationProperty{
-//   		TruststoreUri: jsii.String("truststoreUri"),
-//   		TruststoreVersion: jsii.String("truststoreVersion"),
-//   	},
-//   	OwnershipVerificationCertificateArn: jsii.String("ownershipVerificationCertificateArn"),
-//   	Route53: &Route53ConfigurationProperty{
-//   		DistributedDomainName: jsii.String("distributedDomainName"),
-//   		EvaluateTargetHealth: jsii.Boolean(false),
-//   		HostedZoneId: jsii.String("hostedZoneId"),
-//   		HostedZoneName: jsii.String("hostedZoneName"),
-//   		IpV6: jsii.Boolean(false),
-//   	},
-//   	SecurityPolicy: jsii.String("securityPolicy"),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const domainConfigurationProperty: sam.CfnApiPropsMixin.DomainConfigurationProperty = {
+//     basePath: ['basePath'],
+//     certificateArn: 'certificateArn',
+//     domainName: 'domainName',
+//     endpointConfiguration: 'endpointConfiguration',
+//     mutualTlsAuthentication: {
+//       truststoreUri: 'truststoreUri',
+//       truststoreVersion: 'truststoreVersion',
+//     },
+//     ownershipVerificationCertificateArn: 'ownershipVerificationCertificateArn',
+//     route53: {
+//       distributedDomainName: 'distributedDomainName',
+//       evaluateTargetHealth: false,
+//       hostedZoneId: 'hostedZoneId',
+//       hostedZoneName: 'hostedZoneName',
+//       ipV6: false,
+//     },
+//     securityPolicy: 'securityPolicy',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-api-domainconfiguration.html
 //

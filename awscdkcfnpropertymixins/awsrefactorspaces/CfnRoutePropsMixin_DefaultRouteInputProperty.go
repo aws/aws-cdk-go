@@ -6,11 +6,10 @@ package awsrefactorspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   defaultRouteInputProperty := &DefaultRouteInputProperty{
-//   	ActivationState: jsii.String("activationState"),
-//   }
+//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
+//   const defaultRouteInputProperty: refactorspaces.CfnRoutePropsMixin.DefaultRouteInputProperty = {
+//     activationState: 'activationState',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-refactorspaces-route-defaultrouteinput.html
 //

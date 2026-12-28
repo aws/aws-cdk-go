@@ -74,7 +74,7 @@ type HttpApiProps struct {
 	IpAddressType IpAddressType `field:"optional" json:"ipAddressType" yaml:"ipAddressType"`
 	// Whether to set the default route selection expression for the API.
 	//
-	// When enabled, "${request.method} ${request.path}" is set as the default route selection expression.
+	// When enabled, "`${request.method}` `${request.path}`" is set as the default route selection expression.
 	// Default: false.
 	//
 	RouteSelectionExpression *bool `field:"optional" json:"routeSelectionExpression" yaml:"routeSelectionExpression"`

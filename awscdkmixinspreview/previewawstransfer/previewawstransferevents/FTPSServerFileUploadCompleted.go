@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fTPSServerFileUploadCompleted := awscdkmixinspreview.Events.NewFTPSServerFileUploadCompleted()
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const fTPSServerFileUploadCompleted = new transfer_events.FTPSServerFileUploadCompleted();
 //
 // Experimental.
 type FTPSServerFileUploadCompleted interface {

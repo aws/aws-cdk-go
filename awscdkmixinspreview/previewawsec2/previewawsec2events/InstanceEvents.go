@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   import { aws_ec2 as interfaces_ec2 } from 'aws-cdk-lib/interfaces';
 //
-//   var instanceRef IInstanceRef
-//
-//   instanceEvents := awscdkmixinspreview.Events.InstanceEvents_FromInstance(instanceRef)
+//   declare const instanceRef: interfaces_ec2.IInstanceRef;
+//   const instanceEvents = ec2_events.InstanceEvents.fromInstance(instanceRef);
 //
 // Experimental.
 type InstanceEvents interface {

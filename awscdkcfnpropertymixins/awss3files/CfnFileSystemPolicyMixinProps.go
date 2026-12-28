@@ -6,14 +6,13 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policy interface{}
-//
-//   cfnFileSystemPolicyMixinProps := &CfnFileSystemPolicyMixinProps{
-//   	FileSystemId: jsii.String("fileSystemId"),
-//   	Policy: policy,
-//   }
+//   declare const policy: any;
+//   const cfnFileSystemPolicyMixinProps: s3files.CfnFileSystemPolicyMixinProps = {
+//     fileSystemId: 'fileSystemId',
+//     policy: policy,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3files-filesystempolicy.html
 //

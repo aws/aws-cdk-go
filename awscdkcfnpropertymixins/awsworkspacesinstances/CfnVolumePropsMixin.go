@@ -15,34 +15,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnVolumePropsMixin := awscdkcfnpropertymixins.Aws_workspacesinstances.NewCfnVolumePropsMixin(&CfnVolumeMixinProps{
-//   	AvailabilityZone: jsii.String("availabilityZone"),
-//   	Encrypted: jsii.Boolean(false),
-//   	Iops: jsii.Number(123),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	SizeInGb: jsii.Number(123),
-//   	SnapshotId: jsii.String("snapshotId"),
-//   	TagSpecifications: &[]interface{}{
-//   		&TagSpecificationProperty{
-//   			ResourceType: jsii.String("resourceType"),
-//   			Tags: &[]CfnTag{
-//   				&CfnTag{
-//   					Key: jsii.String("key"),
-//   					Value: jsii.String("value"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Throughput: jsii.Number(123),
-//   	VolumeType: jsii.String("volumeType"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnVolumePropsMixin = new workspacesinstances.CfnVolumePropsMixin({
+//     availabilityZone: 'availabilityZone',
+//     encrypted: false,
+//     iops: 123,
+//     kmsKeyId: 'kmsKeyId',
+//     sizeInGb: 123,
+//     snapshotId: 'snapshotId',
+//     tagSpecifications: [{
+//       resourceType: 'resourceType',
+//       tags: [{
+//         key: 'key',
+//         value: 'value',
+//       }],
+//     }],
+//     throughput: 123,
+//     volumeType: 'volumeType',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesinstances-volume.html
 //

@@ -6,14 +6,13 @@ package awssmsvoice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policyDocument interface{}
-//
-//   cfnResourcePolicyMixinProps := &CfnResourcePolicyMixinProps{
-//   	PolicyDocument: policyDocument,
-//   	ResourceArn: jsii.String("resourceArn"),
-//   }
+//   declare const policyDocument: any;
+//   const cfnResourcePolicyMixinProps: smsvoice.CfnResourcePolicyMixinProps = {
+//     policyDocument: policyDocument,
+//     resourceArn: 'resourceArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-smsvoice-resourcepolicy.html
 //

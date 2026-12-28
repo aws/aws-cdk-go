@@ -9,19 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnQEV2IdcApplicationMixinProps := &CfnQEV2IdcApplicationMixinProps{
-//   	IdcDisplayName: jsii.String("idcDisplayName"),
-//   	IdcInstanceArn: jsii.String("idcInstanceArn"),
-//   	Qev2IdcApplicationName: jsii.String("qev2IdcApplicationName"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const cfnQEV2IdcApplicationMixinProps: redshift.CfnQEV2IdcApplicationMixinProps = {
+//     idcDisplayName: 'idcDisplayName',
+//     idcInstanceArn: 'idcInstanceArn',
+//     qev2IdcApplicationName: 'qev2IdcApplicationName',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-qev2idcapplication.html
 //

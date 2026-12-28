@@ -41,7 +41,7 @@ type CrossRegionInferenceProfile interface {
 	InferenceProfileArn() *string
 	// The unique identifier of the inference profile.
 	//
-	// Format: {geoRegion}.{modelId}
+	// Format: `{geoRegion}.{modelId}`
 	// Experimental.
 	InferenceProfileId() *string
 	// The underlying foundation model supporting cross-region inference.

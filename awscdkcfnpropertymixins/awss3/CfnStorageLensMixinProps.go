@@ -9,160 +9,145 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var sses3 interface{}
-//
-//   cfnStorageLensMixinProps := &CfnStorageLensMixinProps{
-//   	StorageLensConfiguration: &StorageLensConfigurationProperty{
-//   		AccountLevel: &AccountLevelProperty{
-//   			ActivityMetrics: &ActivityMetricsProperty{
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   			AdvancedCostOptimizationMetrics: &AdvancedCostOptimizationMetricsProperty{
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   			AdvancedDataProtectionMetrics: &AdvancedDataProtectionMetricsProperty{
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   			AdvancedPerformanceMetrics: &AdvancedPerformanceMetricsProperty{
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   			BucketLevel: &BucketLevelProperty{
-//   				ActivityMetrics: &ActivityMetricsProperty{
-//   					IsEnabled: jsii.Boolean(false),
-//   				},
-//   				AdvancedCostOptimizationMetrics: &AdvancedCostOptimizationMetricsProperty{
-//   					IsEnabled: jsii.Boolean(false),
-//   				},
-//   				AdvancedDataProtectionMetrics: &AdvancedDataProtectionMetricsProperty{
-//   					IsEnabled: jsii.Boolean(false),
-//   				},
-//   				AdvancedPerformanceMetrics: &AdvancedPerformanceMetricsProperty{
-//   					IsEnabled: jsii.Boolean(false),
-//   				},
-//   				DetailedStatusCodesMetrics: &DetailedStatusCodesMetricsProperty{
-//   					IsEnabled: jsii.Boolean(false),
-//   				},
-//   				PrefixLevel: &PrefixLevelProperty{
-//   					StorageMetrics: &PrefixLevelStorageMetricsProperty{
-//   						IsEnabled: jsii.Boolean(false),
-//   						SelectionCriteria: &SelectionCriteriaProperty{
-//   							Delimiter: jsii.String("delimiter"),
-//   							MaxDepth: jsii.Number(123),
-//   							MinStorageBytesPercentage: jsii.Number(123),
-//   						},
-//   					},
-//   				},
-//   			},
-//   			DetailedStatusCodesMetrics: &DetailedStatusCodesMetricsProperty{
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   			StorageLensGroupLevel: &StorageLensGroupLevelProperty{
-//   				StorageLensGroupSelectionCriteria: &StorageLensGroupSelectionCriteriaProperty{
-//   					Exclude: &[]*string{
-//   						jsii.String("exclude"),
-//   					},
-//   					Include: &[]*string{
-//   						jsii.String("include"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		AwsOrg: &AwsOrgProperty{
-//   			Arn: jsii.String("arn"),
-//   		},
-//   		CostAndUsageReportsPublish: &CostAndUsageReportsPublishProperty{
-//   			PrefixLevel: &CostAndUsageReportsPrefixLevelProperty{
-//   				IsEnabled: jsii.Boolean(false),
-//   				SelectionCriteria: &CostAndUsageReportsSelectionCriteriaProperty{
-//   					MaxDepth: jsii.Number(123),
-//   					MinDepth: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   		DataExport: &DataExportProperty{
-//   			CloudWatchMetrics: &CloudWatchMetricsProperty{
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   			S3BucketDestination: &S3BucketDestinationProperty{
-//   				AccountId: jsii.String("accountId"),
-//   				Arn: jsii.String("arn"),
-//   				Encryption: &EncryptionProperty{
-//   					Ssekms: &SSEKMSProperty{
-//   						KeyId: jsii.String("keyId"),
-//   					},
-//   					Sses3: sses3,
-//   				},
-//   				Format: jsii.String("format"),
-//   				OutputSchemaVersion: jsii.String("outputSchemaVersion"),
-//   				Prefix: jsii.String("prefix"),
-//   			},
-//   			StorageLensTableDestination: &StorageLensTableDestinationProperty{
-//   				Encryption: &EncryptionProperty{
-//   					Ssekms: &SSEKMSProperty{
-//   						KeyId: jsii.String("keyId"),
-//   					},
-//   					Sses3: sses3,
-//   				},
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   		},
-//   		Exclude: &BucketsAndRegionsProperty{
-//   			Buckets: &[]*string{
-//   				jsii.String("buckets"),
-//   			},
-//   			Regions: &[]*string{
-//   				jsii.String("regions"),
-//   			},
-//   		},
-//   		ExpandedPrefixesDataExport: &StorageLensExpandedPrefixesDataExportProperty{
-//   			S3BucketDestination: &S3BucketDestinationProperty{
-//   				AccountId: jsii.String("accountId"),
-//   				Arn: jsii.String("arn"),
-//   				Encryption: &EncryptionProperty{
-//   					Ssekms: &SSEKMSProperty{
-//   						KeyId: jsii.String("keyId"),
-//   					},
-//   					Sses3: sses3,
-//   				},
-//   				Format: jsii.String("format"),
-//   				OutputSchemaVersion: jsii.String("outputSchemaVersion"),
-//   				Prefix: jsii.String("prefix"),
-//   			},
-//   			StorageLensTableDestination: &StorageLensTableDestinationProperty{
-//   				Encryption: &EncryptionProperty{
-//   					Ssekms: &SSEKMSProperty{
-//   						KeyId: jsii.String("keyId"),
-//   					},
-//   					Sses3: sses3,
-//   				},
-//   				IsEnabled: jsii.Boolean(false),
-//   			},
-//   		},
-//   		Id: jsii.String("id"),
-//   		Include: &BucketsAndRegionsProperty{
-//   			Buckets: &[]*string{
-//   				jsii.String("buckets"),
-//   			},
-//   			Regions: &[]*string{
-//   				jsii.String("regions"),
-//   			},
-//   		},
-//   		IntAccessTiers: &IntAccessTiersProperty{
-//   			IsEnabled: jsii.Boolean(false),
-//   		},
-//   		IsEnabled: jsii.Boolean(false),
-//   		PrefixDelimiter: jsii.String("prefixDelimiter"),
-//   		StorageLensArn: jsii.String("storageLensArn"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   declare const sses3: any;
+//   const cfnStorageLensMixinProps: s3.CfnStorageLensMixinProps = {
+//     storageLensConfiguration: {
+//       accountLevel: {
+//         activityMetrics: {
+//           isEnabled: false,
+//         },
+//         advancedCostOptimizationMetrics: {
+//           isEnabled: false,
+//         },
+//         advancedDataProtectionMetrics: {
+//           isEnabled: false,
+//         },
+//         advancedPerformanceMetrics: {
+//           isEnabled: false,
+//         },
+//         bucketLevel: {
+//           activityMetrics: {
+//             isEnabled: false,
+//           },
+//           advancedCostOptimizationMetrics: {
+//             isEnabled: false,
+//           },
+//           advancedDataProtectionMetrics: {
+//             isEnabled: false,
+//           },
+//           advancedPerformanceMetrics: {
+//             isEnabled: false,
+//           },
+//           detailedStatusCodesMetrics: {
+//             isEnabled: false,
+//           },
+//           prefixLevel: {
+//             storageMetrics: {
+//               isEnabled: false,
+//               selectionCriteria: {
+//                 delimiter: 'delimiter',
+//                 maxDepth: 123,
+//                 minStorageBytesPercentage: 123,
+//               },
+//             },
+//           },
+//         },
+//         detailedStatusCodesMetrics: {
+//           isEnabled: false,
+//         },
+//         storageLensGroupLevel: {
+//           storageLensGroupSelectionCriteria: {
+//             exclude: ['exclude'],
+//             include: ['include'],
+//           },
+//         },
+//       },
+//       awsOrg: {
+//         arn: 'arn',
+//       },
+//       costAndUsageReportsPublish: {
+//         prefixLevel: {
+//           isEnabled: false,
+//           selectionCriteria: {
+//             maxDepth: 123,
+//             minDepth: 123,
+//           },
+//         },
+//       },
+//       dataExport: {
+//         cloudWatchMetrics: {
+//           isEnabled: false,
+//         },
+//         s3BucketDestination: {
+//           accountId: 'accountId',
+//           arn: 'arn',
+//           encryption: {
+//             ssekms: {
+//               keyId: 'keyId',
+//             },
+//             sses3: sses3,
+//           },
+//           format: 'format',
+//           outputSchemaVersion: 'outputSchemaVersion',
+//           prefix: 'prefix',
+//         },
+//         storageLensTableDestination: {
+//           encryption: {
+//             ssekms: {
+//               keyId: 'keyId',
+//             },
+//             sses3: sses3,
+//           },
+//           isEnabled: false,
+//         },
+//       },
+//       exclude: {
+//         buckets: ['buckets'],
+//         regions: ['regions'],
+//       },
+//       expandedPrefixesDataExport: {
+//         s3BucketDestination: {
+//           accountId: 'accountId',
+//           arn: 'arn',
+//           encryption: {
+//             ssekms: {
+//               keyId: 'keyId',
+//             },
+//             sses3: sses3,
+//           },
+//           format: 'format',
+//           outputSchemaVersion: 'outputSchemaVersion',
+//           prefix: 'prefix',
+//         },
+//         storageLensTableDestination: {
+//           encryption: {
+//             ssekms: {
+//               keyId: 'keyId',
+//             },
+//             sses3: sses3,
+//           },
+//           isEnabled: false,
+//         },
+//       },
+//       id: 'id',
+//       include: {
+//         buckets: ['buckets'],
+//         regions: ['regions'],
+//       },
+//       intAccessTiers: {
+//         isEnabled: false,
+//       },
+//       isEnabled: false,
+//       prefixDelimiter: 'prefixDelimiter',
+//       storageLensArn: 'storageLensArn',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-storagelens.html
 //

@@ -6,13 +6,12 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   clusterConfigurationProperty := &ClusterConfigurationProperty{
-//   	DedicatedCompactor: jsii.Boolean(false),
-//   	IngestQueryInstances: jsii.Number(123),
-//   	QueryOnlyInstances: jsii.Number(123),
-//   }
+//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   const clusterConfigurationProperty: timestream.CfnInfluxDBBackupPropsMixin.ClusterConfigurationProperty = {
+//     dedicatedCompactor: false,
+//     ingestQueryInstances: 123,
+//     queryOnlyInstances: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-influxdbbackup-clusterconfiguration.html
 //

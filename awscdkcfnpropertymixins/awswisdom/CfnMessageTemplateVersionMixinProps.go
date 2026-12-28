@@ -6,12 +6,11 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnMessageTemplateVersionMixinProps := &CfnMessageTemplateVersionMixinProps{
-//   	MessageTemplateArn: jsii.String("messageTemplateArn"),
-//   	MessageTemplateContentSha256: jsii.String("messageTemplateContentSha256"),
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const cfnMessageTemplateVersionMixinProps: wisdom.CfnMessageTemplateVersionMixinProps = {
+//     messageTemplateArn: 'messageTemplateArn',
+//     messageTemplateContentSha256: 'messageTemplateContentSha256',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-messagetemplateversion.html
 //

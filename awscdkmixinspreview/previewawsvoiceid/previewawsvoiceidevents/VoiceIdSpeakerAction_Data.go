@@ -6,19 +6,12 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   data := &Data{
-//   	EnrollmentSource: &[]*string{
-//   		jsii.String("enrollmentSource"),
-//   	},
-//   	EnrollmentSourceId: &[]*string{
-//   		jsii.String("enrollmentSourceId"),
-//   	},
-//   	EnrollmentStatus: &[]*string{
-//   		jsii.String("enrollmentStatus"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const data: voiceid_events.VoiceIdSpeakerAction.Data = {
+//     enrollmentSource: ['enrollmentSource'],
+//     enrollmentSourceId: ['enrollmentSourceId'],
+//     enrollmentStatus: ['enrollmentStatus'],
+//   };
 //
 // Experimental.
 type VoiceIdSpeakerAction_Data struct {

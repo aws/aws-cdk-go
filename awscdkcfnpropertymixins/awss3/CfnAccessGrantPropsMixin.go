@@ -24,32 +24,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAccessGrantPropsMixin := awscdkcfnpropertymixins.Aws_s3.NewCfnAccessGrantPropsMixin(&CfnAccessGrantMixinProps{
-//   	AccessGrantsLocationConfiguration: &AccessGrantsLocationConfigurationProperty{
-//   		S3SubPrefix: jsii.String("s3SubPrefix"),
-//   	},
-//   	AccessGrantsLocationId: jsii.String("accessGrantsLocationId"),
-//   	ApplicationArn: jsii.String("applicationArn"),
-//   	Grantee: &GranteeProperty{
-//   		GranteeIdentifier: jsii.String("granteeIdentifier"),
-//   		GranteeType: jsii.String("granteeType"),
-//   	},
-//   	Permission: jsii.String("permission"),
-//   	S3PrefixType: jsii.String("s3PrefixType"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAccessGrantPropsMixin = new s3.CfnAccessGrantPropsMixin({
+//     accessGrantsLocationConfiguration: {
+//       s3SubPrefix: 's3SubPrefix',
+//     },
+//     accessGrantsLocationId: 'accessGrantsLocationId',
+//     applicationArn: 'applicationArn',
+//     grantee: {
+//       granteeIdentifier: 'granteeIdentifier',
+//       granteeType: 'granteeType',
+//     },
+//     permission: 'permission',
+//     s3PrefixType: 's3PrefixType',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-accessgrant.html
 //

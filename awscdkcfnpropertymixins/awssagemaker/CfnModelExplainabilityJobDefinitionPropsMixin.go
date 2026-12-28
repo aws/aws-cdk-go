@@ -15,101 +15,92 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnModelExplainabilityJobDefinitionPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnModelExplainabilityJobDefinitionPropsMixin(&CfnModelExplainabilityJobDefinitionMixinProps{
-//   	EndpointName: jsii.String("endpointName"),
-//   	JobDefinitionName: jsii.String("jobDefinitionName"),
-//   	JobResources: &MonitoringResourcesProperty{
-//   		ClusterConfig: &ClusterConfigProperty{
-//   			InstanceCount: jsii.Number(123),
-//   			InstanceType: jsii.String("instanceType"),
-//   			VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
-//   			VolumeSizeInGb: jsii.Number(123),
-//   		},
-//   	},
-//   	ModelExplainabilityAppSpecification: &ModelExplainabilityAppSpecificationProperty{
-//   		ConfigUri: jsii.String("configUri"),
-//   		Environment: map[string]*string{
-//   			"environmentKey": jsii.String("environment"),
-//   		},
-//   		ImageUri: jsii.String("imageUri"),
-//   	},
-//   	ModelExplainabilityBaselineConfig: &ModelExplainabilityBaselineConfigProperty{
-//   		BaseliningJobName: jsii.String("baseliningJobName"),
-//   		ConstraintsResource: &ConstraintsResourceProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   		},
-//   	},
-//   	ModelExplainabilityJobInput: &ModelExplainabilityJobInputProperty{
-//   		BatchTransformInput: &BatchTransformInputProperty{
-//   			DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
-//   			DatasetFormat: &DatasetFormatProperty{
-//   				Csv: &CsvProperty{
-//   					Header: jsii.Boolean(false),
-//   				},
-//   				Json: &JsonProperty{
-//   					Line: jsii.Boolean(false),
-//   				},
-//   				Parquet: jsii.Boolean(false),
-//   			},
-//   			FeaturesAttribute: jsii.String("featuresAttribute"),
-//   			InferenceAttribute: jsii.String("inferenceAttribute"),
-//   			LocalPath: jsii.String("localPath"),
-//   			ProbabilityAttribute: jsii.String("probabilityAttribute"),
-//   			S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   			S3InputMode: jsii.String("s3InputMode"),
-//   		},
-//   		EndpointInput: &EndpointInputProperty{
-//   			EndpointName: jsii.String("endpointName"),
-//   			FeaturesAttribute: jsii.String("featuresAttribute"),
-//   			InferenceAttribute: jsii.String("inferenceAttribute"),
-//   			LocalPath: jsii.String("localPath"),
-//   			ProbabilityAttribute: jsii.String("probabilityAttribute"),
-//   			S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   			S3InputMode: jsii.String("s3InputMode"),
-//   		},
-//   	},
-//   	ModelExplainabilityJobOutputConfig: &MonitoringOutputConfigProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		MonitoringOutputs: &[]interface{}{
-//   			&MonitoringOutputProperty{
-//   				S3Output: &S3OutputProperty{
-//   					LocalPath: jsii.String("localPath"),
-//   					S3UploadMode: jsii.String("s3UploadMode"),
-//   					S3Uri: jsii.String("s3Uri"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	NetworkConfig: &NetworkConfigProperty{
-//   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
-//   		EnableNetworkIsolation: jsii.Boolean(false),
-//   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: &[]*string{
-//   				jsii.String("securityGroupIds"),
-//   			},
-//   			Subnets: &[]*string{
-//   				jsii.String("subnets"),
-//   			},
-//   		},
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	StoppingCondition: &StoppingConditionProperty{
-//   		MaxRuntimeInSeconds: jsii.Number(123),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnModelExplainabilityJobDefinitionPropsMixin = new sagemaker.CfnModelExplainabilityJobDefinitionPropsMixin({
+//     endpointName: 'endpointName',
+//     jobDefinitionName: 'jobDefinitionName',
+//     jobResources: {
+//       clusterConfig: {
+//         instanceCount: 123,
+//         instanceType: 'instanceType',
+//         volumeKmsKeyId: 'volumeKmsKeyId',
+//         volumeSizeInGb: 123,
+//       },
+//     },
+//     modelExplainabilityAppSpecification: {
+//       configUri: 'configUri',
+//       environment: {
+//         environmentKey: 'environment',
+//       },
+//       imageUri: 'imageUri',
+//     },
+//     modelExplainabilityBaselineConfig: {
+//       baseliningJobName: 'baseliningJobName',
+//       constraintsResource: {
+//         s3Uri: 's3Uri',
+//       },
+//     },
+//     modelExplainabilityJobInput: {
+//       batchTransformInput: {
+//         dataCapturedDestinationS3Uri: 'dataCapturedDestinationS3Uri',
+//         datasetFormat: {
+//           csv: {
+//             header: false,
+//           },
+//           json: {
+//             line: false,
+//           },
+//           parquet: false,
+//         },
+//         featuresAttribute: 'featuresAttribute',
+//         inferenceAttribute: 'inferenceAttribute',
+//         localPath: 'localPath',
+//         probabilityAttribute: 'probabilityAttribute',
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//       },
+//       endpointInput: {
+//         endpointName: 'endpointName',
+//         featuresAttribute: 'featuresAttribute',
+//         inferenceAttribute: 'inferenceAttribute',
+//         localPath: 'localPath',
+//         probabilityAttribute: 'probabilityAttribute',
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//       },
+//     },
+//     modelExplainabilityJobOutputConfig: {
+//       kmsKeyId: 'kmsKeyId',
+//       monitoringOutputs: [{
+//         s3Output: {
+//           localPath: 'localPath',
+//           s3UploadMode: 's3UploadMode',
+//           s3Uri: 's3Uri',
+//         },
+//       }],
+//     },
+//     networkConfig: {
+//       enableInterContainerTrafficEncryption: false,
+//       enableNetworkIsolation: false,
+//       vpcConfig: {
+//         securityGroupIds: ['securityGroupIds'],
+//         subnets: ['subnets'],
+//       },
+//     },
+//     roleArn: 'roleArn',
+//     stoppingCondition: {
+//       maxRuntimeInSeconds: 123,
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-modelexplainabilityjobdefinition.html
 //

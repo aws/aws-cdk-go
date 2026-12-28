@@ -4,14 +4,11 @@ package previewawseksmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnCapabilityEksCapabilityArgocdNotificationLogsFirehoseProps := &CfnCapabilityEksCapabilityArgocdNotificationLogsFirehoseProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: &[]CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
+//   const cfnCapabilityEksCapabilityArgocdNotificationLogsFirehoseProps: eks_mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsFirehoseProps = {
+//     outputFormat: eks_mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsOutputFormat.Firehose.PLAIN,
+//     recordFields: [eks_mixins.CfnCapabilityEksCapabilityArgocdNotificationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnCapabilityEksCapabilityArgocdNotificationLogsFirehoseProps struct {

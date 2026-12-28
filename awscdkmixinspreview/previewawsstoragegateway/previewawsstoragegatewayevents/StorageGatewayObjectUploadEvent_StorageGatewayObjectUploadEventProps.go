@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   storageGatewayObjectUploadEventProps := &StorageGatewayObjectUploadEventProps{
-//   	BucketName: &[]*string{
-//   		jsii.String("bucketName"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	ModificationTime: &[]*string{
-//   		jsii.String("modificationTime"),
-//   	},
-//   	ObjectKey: &[]*string{
-//   		jsii.String("objectKey"),
-//   	},
-//   	ObjectSize: &[]*string{
-//   		jsii.String("objectSize"),
-//   	},
-//   	Prefix: &[]*string{
-//   		jsii.String("prefix"),
-//   	},
-//   }
+//   import { events as storagegateway_events } from '@aws-cdk/mixins-preview/aws-storagegateway';
+//   const storageGatewayObjectUploadEventProps: storagegateway_events.StorageGatewayObjectUploadEvent.StorageGatewayObjectUploadEventProps = {
+//     bucketName: ['bucketName'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventType: ['eventType'],
+//     modificationTime: ['modificationTime'],
+//     objectKey: ['objectKey'],
+//     objectSize: ['objectSize'],
+//     prefix: ['prefix'],
+//   };
 //
 // Experimental.
 type StorageGatewayObjectUploadEvent_StorageGatewayObjectUploadEventProps struct {

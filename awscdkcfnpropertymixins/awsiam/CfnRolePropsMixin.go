@@ -31,6 +31,7 @@ import (
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	MaxSessionDuration: jsii.Number(123),
+//   	MaxSigninSessionDuration: jsii.Number(123),
 //   	Path: jsii.String("path"),
 //   	PermissionsBoundary: jsii.String("permissionsBoundary"),
 //   	Policies: &[]interface{}{

@@ -6,34 +6,17 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   comment := &Comment{
-//   	AuthorArn: &[]*string{
-//   		jsii.String("authorArn"),
-//   	},
-//   	ClientRequestToken: &[]*string{
-//   		jsii.String("clientRequestToken"),
-//   	},
-//   	CommentId: &[]*string{
-//   		jsii.String("commentId"),
-//   	},
-//   	Content: &[]*string{
-//   		jsii.String("content"),
-//   	},
-//   	CreationDate: &[]*string{
-//   		jsii.String("creationDate"),
-//   	},
-//   	Deleted: &[]*string{
-//   		jsii.String("deleted"),
-//   	},
-//   	InReplyTo: &[]*string{
-//   		jsii.String("inReplyTo"),
-//   	},
-//   	LastModifiedDate: &[]*string{
-//   		jsii.String("lastModifiedDate"),
-//   	},
-//   }
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   const comment: codecommit_events.AWSAPICallViaCloudTrail.Comment = {
+//     authorArn: ['authorArn'],
+//     clientRequestToken: ['clientRequestToken'],
+//     commentId: ['commentId'],
+//     content: ['content'],
+//     creationDate: ['creationDate'],
+//     deleted: ['deleted'],
+//     inReplyTo: ['inReplyTo'],
+//     lastModifiedDate: ['lastModifiedDate'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Comment struct {

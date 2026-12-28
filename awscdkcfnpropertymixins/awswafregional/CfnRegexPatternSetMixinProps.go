@@ -6,14 +6,11 @@ package awswafregional
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnRegexPatternSetMixinProps := &CfnRegexPatternSetMixinProps{
-//   	Name: jsii.String("name"),
-//   	RegexPatternStrings: &[]*string{
-//   		jsii.String("regexPatternStrings"),
-//   	},
-//   }
+//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
+//   const cfnRegexPatternSetMixinProps: wafregional.CfnRegexPatternSetMixinProps = {
+//     name: 'name',
+//     regexPatternStrings: ['regexPatternStrings'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafregional-regexpatternset.html
 //

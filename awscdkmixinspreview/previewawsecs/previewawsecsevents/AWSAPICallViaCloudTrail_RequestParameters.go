@@ -6,113 +6,52 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
 //
-//   var environment interface{}
-//   var networkBindings interface{}
-//   var resourceRequirements interface{}
-//
-//   requestParameters := &RequestParameters{
-//   	Cluster: &[]*string{
-//   		jsii.String("cluster"),
-//   	},
-//   	ContainerInstance: &[]*string{
-//   		jsii.String("containerInstance"),
-//   	},
-//   	Containers: &[]RequestParametersItem1{
-//   		&RequestParametersItem1{
-//   			ContainerName: &[]*string{
-//   				jsii.String("containerName"),
-//   			},
-//   			ExitCode: &[]*string{
-//   				jsii.String("exitCode"),
-//   			},
-//   			NetworkBindings: &[]interface{}{
-//   				networkBindings,
-//   			},
-//   			Status: &[]*string{
-//   				jsii.String("status"),
-//   			},
-//   		},
-//   	},
-//   	Count: &[]*string{
-//   		jsii.String("count"),
-//   	},
-//   	EnableEcsManagedTags: &[]*string{
-//   		jsii.String("enableEcsManagedTags"),
-//   	},
-//   	ExecutionStoppedAt: &[]*string{
-//   		jsii.String("executionStoppedAt"),
-//   	},
-//   	LaunchType: &[]*string{
-//   		jsii.String("launchType"),
-//   	},
-//   	NetworkConfiguration: &NetworkConfiguration{
-//   		AwsvpcConfiguration: &AwsvpcConfiguration{
-//   			AssignPublicIp: &[]*string{
-//   				jsii.String("assignPublicIp"),
-//   			},
-//   			Subnets: &[]*string{
-//   				jsii.String("subnets"),
-//   			},
-//   		},
-//   	},
-//   	Overrides: &Overrides{
-//   		ContainerOverrides: &[]OverridesItem{
-//   			&OverridesItem{
-//   				Command: &[]*string{
-//   					jsii.String("command"),
-//   				},
-//   				Cpu: &[]*string{
-//   					jsii.String("cpu"),
-//   				},
-//   				Environment: &[]interface{}{
-//   					environment,
-//   				},
-//   				Memory: &[]*string{
-//   					jsii.String("memory"),
-//   				},
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				ResourceRequirements: &[]interface{}{
-//   					resourceRequirements,
-//   				},
-//   			},
-//   		},
-//   	},
-//   	PlacementConstraints: &[]RequestParametersItem{
-//   		&RequestParametersItem{
-//   			Expression: &[]*string{
-//   				jsii.String("expression"),
-//   			},
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	PullStartedAt: &[]*string{
-//   		jsii.String("pullStartedAt"),
-//   	},
-//   	PullStoppedAt: &[]*string{
-//   		jsii.String("pullStoppedAt"),
-//   	},
-//   	Reason: &[]*string{
-//   		jsii.String("reason"),
-//   	},
-//   	StartedBy: &[]*string{
-//   		jsii.String("startedBy"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	Task: &[]*string{
-//   		jsii.String("task"),
-//   	},
-//   	TaskDefinition: &[]*string{
-//   		jsii.String("taskDefinition"),
-//   	},
-//   }
+//   declare const environment: any;
+//   declare const networkBindings: any;
+//   declare const resourceRequirements: any;
+//   const requestParameters: ecs_events.AWSAPICallViaCloudTrail.RequestParameters = {
+//     cluster: ['cluster'],
+//     containerInstance: ['containerInstance'],
+//     containers: [{
+//       containerName: ['containerName'],
+//       exitCode: ['exitCode'],
+//       networkBindings: [networkBindings],
+//       status: ['status'],
+//     }],
+//     count: ['count'],
+//     enableEcsManagedTags: ['enableEcsManagedTags'],
+//     executionStoppedAt: ['executionStoppedAt'],
+//     launchType: ['launchType'],
+//     networkConfiguration: {
+//       awsvpcConfiguration: {
+//         assignPublicIp: ['assignPublicIp'],
+//         subnets: ['subnets'],
+//       },
+//     },
+//     overrides: {
+//       containerOverrides: [{
+//         command: ['command'],
+//         cpu: ['cpu'],
+//         environment: [environment],
+//         memory: ['memory'],
+//         name: ['name'],
+//         resourceRequirements: [resourceRequirements],
+//       }],
+//     },
+//     placementConstraints: [{
+//       expression: ['expression'],
+//       type: ['type'],
+//     }],
+//     pullStartedAt: ['pullStartedAt'],
+//     pullStoppedAt: ['pullStoppedAt'],
+//     reason: ['reason'],
+//     startedBy: ['startedBy'],
+//     status: ['status'],
+//     task: ['task'],
+//     taskDefinition: ['taskDefinition'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

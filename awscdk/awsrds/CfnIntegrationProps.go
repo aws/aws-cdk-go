@@ -20,6 +20,7 @@ import (
 //   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
 //   	},
 //   	DataFilter: jsii.String("dataFilter"),
+//   	DataRules: jsii.String("dataRules"),
 //   	Description: jsii.String("description"),
 //   	IntegrationName: jsii.String("integrationName"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
@@ -56,6 +57,9 @@ type CfnIntegrationProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-integration.html#cfn-rds-integration-datafilter
 	//
 	DataFilter *string `field:"optional" json:"dataFilter" yaml:"dataFilter"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-integration.html#cfn-rds-integration-datarules
+	//
+	DataRules *string `field:"optional" json:"dataRules" yaml:"dataRules"`
 	// A description of the integration.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-integration.html#cfn-rds-integration-description
 	//

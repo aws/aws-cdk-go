@@ -15,26 +15,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnProfilePropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnProfilePropsMixin(&CfnProfileMixinProps{
-//   	As2Id: jsii.String("as2Id"),
-//   	CertificateIds: &[]*string{
-//   		jsii.String("certificateIds"),
-//   	},
-//   	ProfileType: jsii.String("profileType"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnProfilePropsMixin = new transfer.CfnProfilePropsMixin({
+//     as2Id: 'as2Id',
+//     certificateIds: ['certificateIds'],
+//     profileType: 'profileType',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-profile.html
 //

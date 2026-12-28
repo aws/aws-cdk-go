@@ -6,16 +6,11 @@ package previewawsimagebuilderevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   imageState := &ImageState{
-//   	Reason: &[]*string{
-//   		jsii.String("reason"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
+//   const imageState: imagebuilder_events.EC2ImageBuilderImageStateChange.ImageState = {
+//     reason: ['reason'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type EC2ImageBuilderImageStateChange_ImageState struct {

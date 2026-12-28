@@ -253,7 +253,7 @@ expect(result.foo).toEqual(map[string]*string{
 	"Value": jsii.String("Fred"),
 	"Description": jsii.String("FooFred"),
 })
-expect(result.bar).toEqual(map[string]*string{
+expect(result.foo).toEqual(map[string]*string{
 	"Value": jsii.String("Fred"),
 	"Description": jsii.String("BarFred"),
 })

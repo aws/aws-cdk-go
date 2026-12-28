@@ -9,38 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnResolverEndpointMixinProps := &CfnResolverEndpointMixinProps{
-//   	Direction: jsii.String("direction"),
-//   	Dns64Enabled: jsii.Boolean(false),
-//   	IpAddresses: &[]interface{}{
-//   		&IpAddressRequestProperty{
-//   			Ip: jsii.String("ip"),
-//   			Ipv6: jsii.String("ipv6"),
-//   			SubnetId: jsii.String("subnetId"),
-//   		},
-//   	},
-//   	Ipv6InternetAccessEnabled: jsii.Boolean(false),
-//   	Name: jsii.String("name"),
-//   	OutpostArn: jsii.String("outpostArn"),
-//   	PreferredInstanceType: jsii.String("preferredInstanceType"),
-//   	Protocols: &[]*string{
-//   		jsii.String("protocols"),
-//   	},
-//   	ResolverEndpointType: jsii.String("resolverEndpointType"),
-//   	RniEnhancedMetricsEnabled: jsii.Boolean(false),
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TargetNameServerMetricsEnabled: jsii.Boolean(false),
-//   }
+//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
+//   const cfnResolverEndpointMixinProps: route53resolver.CfnResolverEndpointMixinProps = {
+//     direction: 'direction',
+//     dns64Enabled: false,
+//     ipAddresses: [{
+//       ip: 'ip',
+//       ipv6: 'ipv6',
+//       subnetId: 'subnetId',
+//     }],
+//     ipv6InternetAccessEnabled: false,
+//     name: 'name',
+//     outpostArn: 'outpostArn',
+//     preferredInstanceType: 'preferredInstanceType',
+//     protocols: ['protocols'],
+//     resolverEndpointType: 'resolverEndpointType',
+//     rniEnhancedMetricsEnabled: false,
+//     securityGroupIds: ['securityGroupIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targetNameServerMetricsEnabled: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-resolverendpoint.html
 //

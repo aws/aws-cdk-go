@@ -63,7 +63,7 @@ type AnomalyDetectionAlarmProps struct {
 	// CloudWatch User Guide.
 	// See: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html#alarm-evaluation
 	//
-	// Default: ``evaluationPeriods``.
+	// Default: - the value of `evaluationPeriods`.
 	//
 	DatapointsToAlarm *float64 `field:"optional" json:"datapointsToAlarm" yaml:"datapointsToAlarm"`
 	// Specifies whether to evaluate the data and potentially change the alarm state if there are too few data points to be statistically significant.

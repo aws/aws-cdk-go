@@ -6,18 +6,17 @@ package awssupportapp
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnSlackChannelConfigurationMixinProps := &CfnSlackChannelConfigurationMixinProps{
-//   	ChannelId: jsii.String("channelId"),
-//   	ChannelName: jsii.String("channelName"),
-//   	ChannelRoleArn: jsii.String("channelRoleArn"),
-//   	NotifyOnAddCorrespondenceToCase: jsii.Boolean(false),
-//   	NotifyOnCaseSeverity: jsii.String("notifyOnCaseSeverity"),
-//   	NotifyOnCreateOrReopenCase: jsii.Boolean(false),
-//   	NotifyOnResolveCase: jsii.Boolean(false),
-//   	TeamId: jsii.String("teamId"),
-//   }
+//   import { aws_supportapp as supportapp } from '@aws-cdk/cfn-property-mixins';
+//   const cfnSlackChannelConfigurationMixinProps: supportapp.CfnSlackChannelConfigurationMixinProps = {
+//     channelId: 'channelId',
+//     channelName: 'channelName',
+//     channelRoleArn: 'channelRoleArn',
+//     notifyOnAddCorrespondenceToCase: false,
+//     notifyOnCaseSeverity: 'notifyOnCaseSeverity',
+//     notifyOnCreateOrReopenCase: false,
+//     notifyOnResolveCase: false,
+//     teamId: 'teamId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-supportapp-slackchannelconfiguration.html
 //

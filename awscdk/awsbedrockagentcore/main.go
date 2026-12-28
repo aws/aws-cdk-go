@@ -1270,6 +1270,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "validateProperties", GoMethod: "ValidateProperties"},
 			_jsii_.MemberProperty{JsiiProperty: "wafConfiguration", GoGetter: "WafConfiguration"},
 			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+			_jsii_.MemberProperty{JsiiProperty: "workloadIdentityTemplateArn", GoGetter: "WorkloadIdentityTemplateArn"},
 		},
 		func() interface{} {
 			j := jsiiProxy_CfnGateway{}
@@ -1858,6 +1859,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnGatewayTarget.StickinessConfigurationProperty",
 		reflect.TypeOf((*CfnGatewayTarget_StickinessConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnGatewayTarget.SvidCredentialProviderProperty",
+		reflect.TypeOf((*CfnGatewayTarget_SvidCredentialProviderProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnGatewayTarget.TargetConfigurationProperty",
@@ -3199,6 +3204,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
 			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "policyEngineRef", GoGetter: "PolicyEngineRef"},
+			_jsii_.MemberProperty{JsiiProperty: "policyInformationProviderConfiguration", GoGetter: "PolicyInformationProviderConfiguration"},
 			_jsii_.MemberProperty{JsiiProperty: "ref", GoGetter: "Ref"},
 			_jsii_.MemberMethod{JsiiMethod: "removeDependency", GoMethod: "RemoveDependency"},
 			_jsii_.MemberMethod{JsiiMethod: "removeResourceDependency", GoMethod: "RemoveResourceDependency"},
@@ -3221,6 +3227,18 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__awscdkITaggableV2)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPolicyEngine.ApiKeyCredentialProviderProperty",
+		reflect.TypeOf((*CfnPolicyEngine_ApiKeyCredentialProviderProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPolicyEngine.PolicyInformationProviderConfigurationProperty",
+		reflect.TypeOf((*CfnPolicyEngine_PolicyInformationProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnPolicyEngine.PolicyInformationProviderCredentialProviderProperty",
+		reflect.TypeOf((*CfnPolicyEngine_PolicyInformationProviderCredentialProviderProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnPolicyEngineProps",
@@ -3318,6 +3336,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "cfnPropertyName", GoMethod: "CfnPropertyName"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnPropertyNames", GoGetter: "CfnPropertyNames"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnResourceType", GoGetter: "CfnResourceType"},
+			_jsii_.MemberProperty{JsiiProperty: "cpuConfigurations", GoGetter: "CpuConfigurations"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
 			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
@@ -3352,6 +3371,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "updatedProperties", GoGetter: "UpdatedProperties"},
 			_jsii_.MemberMethod{JsiiMethod: "validateProperties", GoMethod: "ValidateProperties"},
 			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+			_jsii_.MemberProperty{JsiiProperty: "workloadIdentityTemplateArn", GoGetter: "WorkloadIdentityTemplateArn"},
 		},
 		func() interface{} {
 			j := jsiiProxy_CfnRuntime{}
@@ -3391,6 +3411,10 @@ func init() {
 		reflect.TypeOf((*CfnRuntime_CapacityProviderVolumeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnRuntime_CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.ClaimMatchValueTypeProperty",
 		reflect.TypeOf((*CfnRuntime_ClaimMatchValueTypeProperty)(nil)).Elem(),
 	)
@@ -3405,6 +3429,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.ContainerConfigurationProperty",
 		reflect.TypeOf((*CfnRuntime_ContainerConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.CpuConfigurationProperty",
+		reflect.TypeOf((*CfnRuntime_CpuConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.CustomClaimValidationTypeProperty",
@@ -3443,12 +3471,20 @@ func init() {
 		reflect.TypeOf((*CfnRuntime_LifecycleHookProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.LinuxOperatingSystemConfigurationProperty",
+		reflect.TypeOf((*CfnRuntime_LinuxOperatingSystemConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.ManagedVpcResourceProperty",
 		reflect.TypeOf((*CfnRuntime_ManagedVpcResourceProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.NetworkConfigurationProperty",
 		reflect.TypeOf((*CfnRuntime_NetworkConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.OperatingSystemConfigurationProperty",
+		reflect.TypeOf((*CfnRuntime_OperatingSystemConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.PrivateEndpointOverrideProperty",
@@ -3475,12 +3511,20 @@ func init() {
 		reflect.TypeOf((*CfnRuntime_S3BucketMountConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.S3CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnRuntime_S3CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.S3FilesAccessPointConfigurationProperty",
 		reflect.TypeOf((*CfnRuntime_S3FilesAccessPointConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.S3LocationProperty",
 		reflect.TypeOf((*CfnRuntime_S3LocationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.SecretsManagerCertificateConfigurationProperty",
+		reflect.TypeOf((*CfnRuntime_SecretsManagerCertificateConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_bedrockagentcore.CfnRuntime.SelfManagedLatticeResourceProperty",

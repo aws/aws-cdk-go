@@ -4,16 +4,13 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   identitySourceDetailsProperty := &IdentitySourceDetailsProperty{
-//   	ClientIds: &[]*string{
-//   		jsii.String("clientIds"),
-//   	},
-//   	DiscoveryUrl: jsii.String("discoveryUrl"),
-//   	OpenIdIssuer: jsii.String("openIdIssuer"),
-//   	UserPoolArn: jsii.String("userPoolArn"),
-//   }
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   const identitySourceDetailsProperty: verifiedpermissions.CfnIdentitySourcePropsMixin.IdentitySourceDetailsProperty = {
+//     clientIds: ['clientIds'],
+//     discoveryUrl: 'discoveryUrl',
+//     openIdIssuer: 'openIdIssuer',
+//     userPoolArn: 'userPoolArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-identitysource-identitysourcedetails.html
 //

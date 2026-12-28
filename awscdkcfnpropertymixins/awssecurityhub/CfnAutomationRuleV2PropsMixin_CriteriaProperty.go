@@ -6,68 +6,55 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   criteriaProperty := &CriteriaProperty{
-//   	OcsfFindingCriteria: &OcsfFindingFiltersProperty{
-//   		CompositeFilters: &[]interface{}{
-//   			&CompositeFilterProperty{
-//   				BooleanFilters: &[]interface{}{
-//   					&OcsfBooleanFilterProperty{
-//   						FieldName: jsii.String("fieldName"),
-//   						Filter: &BooleanFilterProperty{
-//   							Value: jsii.Boolean(false),
-//   						},
-//   					},
-//   				},
-//   				DateFilters: &[]interface{}{
-//   					&OcsfDateFilterProperty{
-//   						FieldName: jsii.String("fieldName"),
-//   						Filter: &DateFilterProperty{
-//   							DateRange: &DateRangeProperty{
-//   								Unit: jsii.String("unit"),
-//   								Value: jsii.Number(123),
-//   							},
-//   							End: jsii.String("end"),
-//   							Start: jsii.String("start"),
-//   						},
-//   					},
-//   				},
-//   				MapFilters: &[]interface{}{
-//   					&OcsfMapFilterProperty{
-//   						FieldName: jsii.String("fieldName"),
-//   						Filter: &MapFilterProperty{
-//   							Comparison: jsii.String("comparison"),
-//   							Key: jsii.String("key"),
-//   							Value: jsii.String("value"),
-//   						},
-//   					},
-//   				},
-//   				NumberFilters: &[]interface{}{
-//   					&OcsfNumberFilterProperty{
-//   						FieldName: jsii.String("fieldName"),
-//   						Filter: &NumberFilterProperty{
-//   							Eq: jsii.Number(123),
-//   							Gte: jsii.Number(123),
-//   							Lte: jsii.Number(123),
-//   						},
-//   					},
-//   				},
-//   				Operator: jsii.String("operator"),
-//   				StringFilters: &[]interface{}{
-//   					&OcsfStringFilterProperty{
-//   						FieldName: jsii.String("fieldName"),
-//   						Filter: &StringFilterProperty{
-//   							Comparison: jsii.String("comparison"),
-//   							Value: jsii.String("value"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   		CompositeOperator: jsii.String("compositeOperator"),
-//   	},
-//   }
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   const criteriaProperty: securityhub.CfnAutomationRuleV2PropsMixin.CriteriaProperty = {
+//     ocsfFindingCriteria: {
+//       compositeFilters: [{
+//         booleanFilters: [{
+//           fieldName: 'fieldName',
+//           filter: {
+//             value: false,
+//           },
+//         }],
+//         dateFilters: [{
+//           fieldName: 'fieldName',
+//           filter: {
+//             dateRange: {
+//               unit: 'unit',
+//               value: 123,
+//             },
+//             end: 'end',
+//             start: 'start',
+//           },
+//         }],
+//         mapFilters: [{
+//           fieldName: 'fieldName',
+//           filter: {
+//             comparison: 'comparison',
+//             key: 'key',
+//             value: 'value',
+//           },
+//         }],
+//         numberFilters: [{
+//           fieldName: 'fieldName',
+//           filter: {
+//             eq: 123,
+//             gte: 123,
+//             lte: 123,
+//           },
+//         }],
+//         operator: 'operator',
+//         stringFilters: [{
+//           fieldName: 'fieldName',
+//           filter: {
+//             comparison: 'comparison',
+//             value: 'value',
+//           },
+//         }],
+//       }],
+//       compositeOperator: 'compositeOperator',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrulev2-criteria.html
 //

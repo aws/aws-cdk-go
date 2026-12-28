@@ -8,14 +8,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   inferenceComponentComputeResourceRequirementsProperty := &InferenceComponentComputeResourceRequirementsProperty{
-//   	MaxMemoryRequiredInMb: jsii.Number(123),
-//   	MinMemoryRequiredInMb: jsii.Number(123),
-//   	NumberOfAcceleratorDevicesRequired: jsii.Number(123),
-//   	NumberOfCpuCoresRequired: jsii.Number(123),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const inferenceComponentComputeResourceRequirementsProperty: sagemaker.CfnInferenceComponentPropsMixin.InferenceComponentComputeResourceRequirementsProperty = {
+//     maxMemoryRequiredInMb: 123,
+//     minMemoryRequiredInMb: 123,
+//     numberOfAcceleratorDevicesRequired: 123,
+//     numberOfCpuCoresRequired: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencecomponent-inferencecomponentcomputeresourcerequirements.html
 //

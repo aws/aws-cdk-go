@@ -33,23 +33,23 @@ type URLEncodingFormat string
 const (
 	// Encode arrays using brackets.
 	//
-	// For example, {'array': ['a','b','c']} encodes to 'array[]=a&array[]=b&array[]=c'.
+	// For example, `{'array': ['a','b','c']}` encodes to 'array[]=a&array[]=b&array[]=c'.
 	URLEncodingFormat_BRACKETS URLEncodingFormat = "BRACKETS"
 	// Encode arrays using commas.
 	//
-	// For example, {'array': ['a','b','c']} encodes to 'array=a,b,c,d'.
+	// For example, `{'array': ['a','b','c']}` encodes to 'array=a,b,c,d'.
 	URLEncodingFormat_COMMAS URLEncodingFormat = "COMMAS"
 	// Apply the default URL encoding style (INDICES).
 	URLEncodingFormat_DEFAULT URLEncodingFormat = "DEFAULT"
 	// Encode arrays using the index value.
 	//
-	// For example, {'array': ['a','b','c']} encodes to 'array[0]=a&array[1]=b&array[2]=c'.
+	// For example, `{'array': ['a','b','c']}` encodes to 'array[0]=a&array[1]=b&array[2]=c'.
 	URLEncodingFormat_INDICES URLEncodingFormat = "INDICES"
 	// Do not apply URL encoding.
 	URLEncodingFormat_NONE URLEncodingFormat = "NONE"
 	// Repeat key for each item in the array.
 	//
-	// For example, {'array': ['a','b','c']} encodes to 'array[]=a&array[]=b&array[]=c'.
+	// For example, `{'array': ['a','b','c']}` encodes to 'array[]=a&array[]=b&array[]=c'.
 	URLEncodingFormat_REPEAT URLEncodingFormat = "REPEAT"
 )
 

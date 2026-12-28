@@ -6,17 +6,16 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   restrictedInstanceGroupsConfigProperty := &RestrictedInstanceGroupsConfigProperty{
-//   	SharedEnvironmentConfig: &SharedEnvironmentConfigProperty{
-//   		FSxLustreConfig: &FSxLustreConfigProperty{
-//   			PerUnitStorageThroughput: jsii.Number(123),
-//   			SizeInGiB: jsii.Number(123),
-//   		},
-//   		FSxLustreDeletionPolicy: jsii.String("fSxLustreDeletionPolicy"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const restrictedInstanceGroupsConfigProperty: sagemaker.CfnClusterPropsMixin.RestrictedInstanceGroupsConfigProperty = {
+//     sharedEnvironmentConfig: {
+//       fSxLustreConfig: {
+//         perUnitStorageThroughput: 123,
+//         sizeInGiB: 123,
+//       },
+//       fSxLustreDeletionPolicy: 'fSxLustreDeletionPolicy',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-restrictedinstancegroupsconfig.html
 //

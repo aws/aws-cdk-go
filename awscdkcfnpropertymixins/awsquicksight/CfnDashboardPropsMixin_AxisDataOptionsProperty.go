@@ -8,33 +8,32 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
 //
-//   var dataDriven interface{}
-//
-//   axisDataOptionsProperty := &AxisDataOptionsProperty{
-//   	DateAxisOptions: &DateAxisOptionsProperty{
-//   		MissingDateVisibility: jsii.String("missingDateVisibility"),
-//   	},
-//   	NumericAxisOptions: &NumericAxisOptionsProperty{
-//   		Range: &AxisDisplayRangeProperty{
-//   			DataDriven: dataDriven,
-//   			MinMax: &AxisDisplayMinMaxRangeProperty{
-//   				Maximum: jsii.Number(123),
-//   				Minimum: jsii.Number(123),
-//   			},
-//   		},
-//   		Scale: &AxisScaleProperty{
-//   			Linear: &AxisLinearScaleProperty{
-//   				StepCount: jsii.Number(123),
-//   				StepSize: jsii.Number(123),
-//   			},
-//   			Logarithmic: &AxisLogarithmicScaleProperty{
-//   				Base: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   }
+//   declare const dataDriven: any;
+//   const axisDataOptionsProperty: quicksight.CfnDashboardPropsMixin.AxisDataOptionsProperty = {
+//     dateAxisOptions: {
+//       missingDateVisibility: 'missingDateVisibility',
+//     },
+//     numericAxisOptions: {
+//       range: {
+//         dataDriven: dataDriven,
+//         minMax: {
+//           maximum: 123,
+//           minimum: 123,
+//         },
+//       },
+//       scale: {
+//         linear: {
+//           stepCount: 123,
+//           stepSize: 123,
+//         },
+//         logarithmic: {
+//           base: 123,
+//         },
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-axisdataoptions.html
 //

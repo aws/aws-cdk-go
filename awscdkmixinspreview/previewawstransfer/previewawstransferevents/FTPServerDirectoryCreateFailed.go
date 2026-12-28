@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fTPServerDirectoryCreateFailed := awscdkmixinspreview.Events.NewFTPServerDirectoryCreateFailed()
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const fTPServerDirectoryCreateFailed = new transfer_events.FTPServerDirectoryCreateFailed();
 //
 // Experimental.
 type FTPServerDirectoryCreateFailed interface {

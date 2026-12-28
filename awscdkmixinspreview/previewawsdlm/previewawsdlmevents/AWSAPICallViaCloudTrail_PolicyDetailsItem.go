@@ -6,50 +6,27 @@ package previewawsdlmevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   policyDetailsItem := &PolicyDetailsItem{
-//   	CopyTags: &[]*string{
-//   		jsii.String("copyTags"),
-//   	},
-//   	CreateRule: &CreateRule{
-//   		Interval: &[]*string{
-//   			jsii.String("interval"),
-//   		},
-//   		IntervalUnit: &[]*string{
-//   			jsii.String("intervalUnit"),
-//   		},
-//   		Times: &[]*string{
-//   			jsii.String("times"),
-//   		},
-//   	},
-//   	FastRestoreRule: &FastRestoreRule{
-//   		AvailabilityZones: &[]*string{
-//   			jsii.String("availabilityZones"),
-//   		},
-//   		Count: &[]*string{
-//   			jsii.String("count"),
-//   		},
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	RetainRule: &RetainRule{
-//   		Count: &[]*string{
-//   			jsii.String("count"),
-//   		},
-//   	},
-//   	TagsToAdd: &[]PolicyDetailsItemItem{
-//   		&PolicyDetailsItemItem{
-//   			Key: &[]*string{
-//   				jsii.String("key"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as dlm_events } from '@aws-cdk/mixins-preview/aws-dlm';
+//   const policyDetailsItem: dlm_events.AWSAPICallViaCloudTrail.PolicyDetailsItem = {
+//     copyTags: ['copyTags'],
+//     createRule: {
+//       interval: ['interval'],
+//       intervalUnit: ['intervalUnit'],
+//       times: ['times'],
+//     },
+//     fastRestoreRule: {
+//       availabilityZones: ['availabilityZones'],
+//       count: ['count'],
+//     },
+//     name: ['name'],
+//     retainRule: {
+//       count: ['count'],
+//     },
+//     tagsToAdd: [{
+//       key: ['key'],
+//       value: ['value'],
+//     }],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_PolicyDetailsItem struct {

@@ -6,14 +6,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dockerSettingsProperty := &DockerSettingsProperty{
-//   	EnableDockerAccess: jsii.String("enableDockerAccess"),
-//   	VpcOnlyTrustedAccounts: &[]*string{
-//   		jsii.String("vpcOnlyTrustedAccounts"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const dockerSettingsProperty: sagemaker.CfnDomainPropsMixin.DockerSettingsProperty = {
+//     enableDockerAccess: 'enableDockerAccess',
+//     vpcOnlyTrustedAccounts: ['vpcOnlyTrustedAccounts'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-domain-dockersettings.html
 //

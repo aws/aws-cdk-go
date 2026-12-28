@@ -6,18 +6,17 @@ package awsssmcontacts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   targetsProperty := &TargetsProperty{
-//   	ChannelTargetInfo: &ChannelTargetInfoProperty{
-//   		ChannelId: jsii.String("channelId"),
-//   		RetryIntervalInMinutes: jsii.Number(123),
-//   	},
-//   	ContactTargetInfo: &ContactTargetInfoProperty{
-//   		ContactId: jsii.String("contactId"),
-//   		IsEssential: jsii.Boolean(false),
-//   	},
-//   }
+//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
+//   const targetsProperty: ssmcontacts.CfnPlanPropsMixin.TargetsProperty = {
+//     channelTargetInfo: {
+//       channelId: 'channelId',
+//       retryIntervalInMinutes: 123,
+//     },
+//     contactTargetInfo: {
+//       contactId: 'contactId',
+//       isEssential: false,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmcontacts-plan-targets.html
 //

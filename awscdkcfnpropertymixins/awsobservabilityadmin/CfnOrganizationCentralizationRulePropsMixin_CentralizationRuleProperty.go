@@ -16,6 +16,7 @@ package awsobservabilityadmin
 //   				KmsKeyArn: jsii.String("kmsKeyArn"),
 //   				Region: jsii.String("region"),
 //   			},
+//   			LogGroupDeletionProtection: jsii.String("logGroupDeletionProtection"),
 //   			LogGroupNameConfiguration: &LogGroupNameConfigurationProperty{
 //   				LogGroupNamePattern: jsii.String("logGroupNamePattern"),
 //   			},
@@ -35,6 +36,11 @@ package awsobservabilityadmin
 //   				Region: jsii.String("region"),
 //   			},
 //   		},
+//   		DestinationProfilesConfiguration: &DestinationProfilesConfigurationProperty{
+//   			BackupConfiguration: &ProfilesBackupConfigurationProperty{
+//   				Region: jsii.String("region"),
+//   			},
+//   		},
 //   		Region: jsii.String("region"),
 //   	},
 //   	Source: &CentralizationRuleSourceProperty{
@@ -43,12 +49,16 @@ package awsobservabilityadmin
 //   		},
 //   		Scope: jsii.String("scope"),
 //   		SourceLogsConfiguration: &SourceLogsConfigurationProperty{
+//   			CentralizeWithDataProtection: jsii.String("centralizeWithDataProtection"),
 //   			DataSourceSelectionCriteria: jsii.String("dataSourceSelectionCriteria"),
 //   			EncryptedLogGroupStrategy: jsii.String("encryptedLogGroupStrategy"),
 //   			LogGroupSelectionCriteria: jsii.String("logGroupSelectionCriteria"),
 //   		},
 //   		SourceMetricsConfiguration: &SourceMetricsConfigurationProperty{
 //   			MetricsSelectionCriteria: jsii.String("metricsSelectionCriteria"),
+//   		},
+//   		SourceProfilesConfiguration: &SourceProfilesConfigurationProperty{
+//   			ProfilesSelectionCriteria: jsii.String("profilesSelectionCriteria"),
 //   		},
 //   	},
 //   }

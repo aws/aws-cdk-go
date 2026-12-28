@@ -6,35 +6,20 @@ package previewawscloudwatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   configurationItem := &ConfigurationItem{
-//   	Id: &[]*string{
-//   		jsii.String("id"),
-//   	},
-//   	MetricStat: &MetricStat{
-//   		Metric: &Metric{
-//   			Dimensions: &[]*string{
-//   				jsii.String("dimensions"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			Namespace: &[]*string{
-//   				jsii.String("namespace"),
-//   			},
-//   		},
-//   		Period: &[]*string{
-//   			jsii.String("period"),
-//   		},
-//   		Stat: &[]*string{
-//   			jsii.String("stat"),
-//   		},
-//   	},
-//   	ReturnData: &[]*string{
-//   		jsii.String("returnData"),
-//   	},
-//   }
+//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
+//   const configurationItem: cloudwatch_events.CloudWatchAlarmConfigurationChange.ConfigurationItem = {
+//     id: ['id'],
+//     metricStat: {
+//       metric: {
+//         dimensions: ['dimensions'],
+//         name: ['name'],
+//         namespace: ['namespace'],
+//       },
+//       period: ['period'],
+//       stat: ['stat'],
+//     },
+//     returnData: ['returnData'],
+//   };
 //
 // Experimental.
 type CloudWatchAlarmConfigurationChange_ConfigurationItem struct {

@@ -81,7 +81,7 @@ type DatabaseSecretProps struct {
 	//
 	EncryptionKey awskms.IKey `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// Characters to not include in the generated password.
-	// Default: " %+~`#$&*()|[]{}:;<>?!'/@\"\\"
+	// Default: a space, a backtick and `%+~#$&*()|[]{}:;<>?!'/@"\`
 	//
 	ExcludeCharacters *string `field:"optional" json:"excludeCharacters" yaml:"excludeCharacters"`
 	// The master secret which will be used to rotate this secret.

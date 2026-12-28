@@ -268,6 +268,46 @@ func (j *jsiiProxy_CfnEnvironment) validateSetAirflowConfigurationOptionsParamet
 	return nil
 }
 
+func (j *jsiiProxy_CfnEnvironment) validateSetDagS3PathParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_CfnEnvironment) validateSetExecutionRoleArnParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_CfnEnvironment) validateSetIdentityCenterConfigurationParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnEnvironment_IdentityCenterConfigurationProperty:
+		val := val.(*CfnEnvironment_IdentityCenterConfigurationProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnEnvironment_IdentityCenterConfigurationProperty:
+		val_ := val.(CfnEnvironment_IdentityCenterConfigurationProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnEnvironment_IdentityCenterConfigurationProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnEnvironment) validateSetLoggingConfigurationParameters(val interface{}) error {
 	switch val.(type) {
 	case awscdk.IResolvable:
@@ -301,6 +341,9 @@ func (j *jsiiProxy_CfnEnvironment) validateSetNameParameters(val *string) error 
 }
 
 func (j *jsiiProxy_CfnEnvironment) validateSetNetworkConfigurationParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
 	switch val.(type) {
 	case awscdk.IResolvable:
 		// ok
@@ -324,9 +367,77 @@ func (j *jsiiProxy_CfnEnvironment) validateSetNetworkConfigurationParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_CfnEnvironment) validateSetSourceBucketArnParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnEnvironment) validateSetTagsRawParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_CfnEnvironment) validateSetTeamsParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *map[string]interface{}:
+		val := val.(*map[string]interface{})
+		for idx_97dfc6, v := range *val {
+			switch v.(type) {
+			case awscdk.IResolvable:
+				// ok
+			case *CfnEnvironment_TeamConfigProperty:
+				v := v.(*CfnEnvironment_TeamConfigProperty)
+				if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter val[%#v]", idx_97dfc6) }); err != nil {
+					return err
+				}
+			case CfnEnvironment_TeamConfigProperty:
+				v_ := v.(CfnEnvironment_TeamConfigProperty)
+				v := &v_
+				if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter val[%#v]", idx_97dfc6) }); err != nil {
+					return err
+				}
+			default:
+				if !_jsii_.IsAnonymousProxy(v) {
+					return fmt.Errorf("parameter val[%#v] must be one of the allowed types: awscdk.IResolvable, *CfnEnvironment_TeamConfigProperty; received %#v (a %T)", idx_97dfc6, v, v)
+				}
+			}
+		}
+	case map[string]interface{}:
+		val_ := val.(map[string]interface{})
+		val := &val_
+		for idx_97dfc6, v := range *val {
+			switch v.(type) {
+			case awscdk.IResolvable:
+				// ok
+			case *CfnEnvironment_TeamConfigProperty:
+				v := v.(*CfnEnvironment_TeamConfigProperty)
+				if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter val[%#v]", idx_97dfc6) }); err != nil {
+					return err
+				}
+			case CfnEnvironment_TeamConfigProperty:
+				v_ := v.(CfnEnvironment_TeamConfigProperty)
+				v := &v_
+				if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter val[%#v]", idx_97dfc6) }); err != nil {
+					return err
+				}
+			default:
+				if !_jsii_.IsAnonymousProxy(v) {
+					return fmt.Errorf("parameter val[%#v] must be one of the allowed types: awscdk.IResolvable, *CfnEnvironment_TeamConfigProperty; received %#v (a %T)", idx_97dfc6, v, v)
+				}
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *map[string]interface{}; received %#v (a %T)", val, val)
+		}
 	}
 
 	return nil

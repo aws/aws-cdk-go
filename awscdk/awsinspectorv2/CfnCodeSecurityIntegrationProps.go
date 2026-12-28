@@ -10,9 +10,44 @@ package awsinspectorv2
 //
 //   cfnCodeSecurityIntegrationProps := &CfnCodeSecurityIntegrationProps{
 //   	CreateIntegrationDetails: &CreateDetailsProperty{
+//   		GithubEnterprise: &CreateGitHubEnterpriseIntegrationDetailProperty{
+//   			InstanceUrl: jsii.String("instanceUrl"),
+//
+//   			// the properties below are optional
+//   			VpcConfiguration: &CodeSecurityIntegrationVpcConfigurationProperty{
+//   				VpcEndpointId: jsii.String("vpcEndpointId"),
+//   				VpcId: jsii.String("vpcId"),
+//
+//   				// the properties below are optional
+//   				CodeConnectionsHostArn: jsii.String("codeConnectionsHostArn"),
+//   				SecurityGroups: &[]*string{
+//   					jsii.String("securityGroups"),
+//   				},
+//   				SubnetIds: &[]*string{
+//   					jsii.String("subnetIds"),
+//   				},
+//   				TlsCertificate: jsii.String("tlsCertificate"),
+//   			},
+//   		},
 //   		GitlabSelfManaged: &CreateGitLabSelfManagedIntegrationDetailProperty{
 //   			AccessToken: jsii.String("accessToken"),
 //   			InstanceUrl: jsii.String("instanceUrl"),
+//
+//   			// the properties below are optional
+//   			VpcConfiguration: &CodeSecurityIntegrationVpcConfigurationProperty{
+//   				VpcEndpointId: jsii.String("vpcEndpointId"),
+//   				VpcId: jsii.String("vpcId"),
+//
+//   				// the properties below are optional
+//   				CodeConnectionsHostArn: jsii.String("codeConnectionsHostArn"),
+//   				SecurityGroups: &[]*string{
+//   					jsii.String("securityGroups"),
+//   				},
+//   				SubnetIds: &[]*string{
+//   					jsii.String("subnetIds"),
+//   				},
+//   				TlsCertificate: jsii.String("tlsCertificate"),
+//   			},
 //   		},
 //   	},
 //   	Name: jsii.String("name"),
@@ -24,9 +59,27 @@ package awsinspectorv2
 //   		Github: &UpdateGitHubIntegrationDetailProperty{
 //   			Code: jsii.String("code"),
 //   			InstallationId: jsii.String("installationId"),
+//
+//   			// the properties below are optional
+//   			StateToken: jsii.String("stateToken"),
+//   		},
+//   		GithubEnterpriseServer: &UpdateGitHubEnterpriseServerIntegrationDetailProperty{
+//   			AppInstallation: &UpdateGitHubEnterpriseServerAppInstallationDetailProperty{
+//   				Code: jsii.String("code"),
+//   				InstallationId: jsii.String("installationId"),
+//
+//   				// the properties below are optional
+//   				StateToken: jsii.String("stateToken"),
+//   			},
+//   			AppRegistration: &GitHubEnterpriseServerAppRegistrationDetailProperty{
+//   				ManifestCode: jsii.String("manifestCode"),
+//   			},
 //   		},
 //   		GitlabSelfManaged: &UpdateGitLabSelfManagedIntegrationDetailProperty{
 //   			AuthCode: jsii.String("authCode"),
+//
+//   			// the properties below are optional
+//   			StateToken: jsii.String("stateToken"),
 //   		},
 //   	},
 //   }

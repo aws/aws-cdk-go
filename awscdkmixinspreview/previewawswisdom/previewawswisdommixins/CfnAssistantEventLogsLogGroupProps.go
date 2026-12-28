@@ -4,14 +4,11 @@ package previewawswisdommixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnAssistantEventLogsLogGroupProps := &CfnAssistantEventLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnAssistantEventLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnAssistantEventLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnAssistantEventLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as wisdom_mixins } from '@aws-cdk/mixins-preview/aws-wisdom';
+//   const cfnAssistantEventLogsLogGroupProps: wisdom_mixins.CfnAssistantEventLogsLogGroupProps = {
+//     outputFormat: wisdom_mixins.CfnAssistantEventLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [wisdom_mixins.CfnAssistantEventLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnAssistantEventLogsLogGroupProps struct {

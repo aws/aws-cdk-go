@@ -4,15 +4,14 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   toolOutputFilterProperty := &ToolOutputFilterProperty{
-//   	JsonPath: jsii.String("jsonPath"),
-//   	OutputConfiguration: &ToolOutputConfigurationProperty{
-//   		OutputVariableNameOverride: jsii.String("outputVariableNameOverride"),
-//   		SessionDataNamespace: jsii.String("sessionDataNamespace"),
-//   	},
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const toolOutputFilterProperty: wisdom.CfnAIAgentPropsMixin.ToolOutputFilterProperty = {
+//     jsonPath: 'jsonPath',
+//     outputConfiguration: {
+//       outputVariableNameOverride: 'outputVariableNameOverride',
+//       sessionDataNamespace: 'sessionDataNamespace',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-tooloutputfilter.html
 //

@@ -17,33 +17,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnApplicationPropsMixin := awscdkcfnpropertymixins.Aws_sso.NewCfnApplicationPropsMixin(&CfnApplicationMixinProps{
-//   	ApplicationProviderArn: jsii.String("applicationProviderArn"),
-//   	Description: jsii.String("description"),
-//   	InstanceArn: jsii.String("instanceArn"),
-//   	Name: jsii.String("name"),
-//   	PortalOptions: &PortalOptionsConfigurationProperty{
-//   		SignInOptions: &SignInOptionsProperty{
-//   			ApplicationUrl: jsii.String("applicationUrl"),
-//   			Origin: jsii.String("origin"),
-//   		},
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   	Status: jsii.String("status"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnApplicationPropsMixin = new sso.CfnApplicationPropsMixin({
+//     applicationProviderArn: 'applicationProviderArn',
+//     description: 'description',
+//     instanceArn: 'instanceArn',
+//     name: 'name',
+//     portalOptions: {
+//       signInOptions: {
+//         applicationUrl: 'applicationUrl',
+//         origin: 'origin',
+//       },
+//       visibility: 'visibility',
+//     },
+//     status: 'status',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-application.html
 //

@@ -6,21 +6,16 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   linkAttributesProperty := &LinkAttributesProperty{
-//   	CustomerProvidedId: jsii.String("customerProvidedId"),
-//   	ResponderErrorMasking: &[]interface{}{
-//   		&ResponderErrorMaskingForHttpCodeProperty{
-//   			Action: jsii.String("action"),
-//   			HttpCode: jsii.String("httpCode"),
-//   			LoggingTypes: &[]*string{
-//   				jsii.String("loggingTypes"),
-//   			},
-//   			ResponseLoggingPercentage: jsii.Number(123),
-//   		},
-//   	},
-//   }
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   const linkAttributesProperty: rtbfabric.CfnLinkPropsMixin.LinkAttributesProperty = {
+//     customerProvidedId: 'customerProvidedId',
+//     responderErrorMasking: [{
+//       action: 'action',
+//       httpCode: 'httpCode',
+//       loggingTypes: ['loggingTypes'],
+//       responseLoggingPercentage: 123,
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-link-linkattributes.html
 //

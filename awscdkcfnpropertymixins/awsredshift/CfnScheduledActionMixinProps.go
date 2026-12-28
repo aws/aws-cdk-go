@@ -6,32 +6,31 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnScheduledActionMixinProps := &CfnScheduledActionMixinProps{
-//   	Enable: jsii.Boolean(false),
-//   	EndTime: jsii.String("endTime"),
-//   	IamRole: jsii.String("iamRole"),
-//   	Schedule: jsii.String("schedule"),
-//   	ScheduledActionDescription: jsii.String("scheduledActionDescription"),
-//   	ScheduledActionName: jsii.String("scheduledActionName"),
-//   	StartTime: jsii.String("startTime"),
-//   	TargetAction: &ScheduledActionTypeProperty{
-//   		PauseCluster: &PauseClusterMessageProperty{
-//   			ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   		},
-//   		ResizeCluster: &ResizeClusterMessageProperty{
-//   			Classic: jsii.Boolean(false),
-//   			ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   			ClusterType: jsii.String("clusterType"),
-//   			NodeType: jsii.String("nodeType"),
-//   			NumberOfNodes: jsii.Number(123),
-//   		},
-//   		ResumeCluster: &ResumeClusterMessageProperty{
-//   			ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   		},
-//   	},
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const cfnScheduledActionMixinProps: redshift.CfnScheduledActionMixinProps = {
+//     enable: false,
+//     endTime: 'endTime',
+//     iamRole: 'iamRole',
+//     schedule: 'schedule',
+//     scheduledActionDescription: 'scheduledActionDescription',
+//     scheduledActionName: 'scheduledActionName',
+//     startTime: 'startTime',
+//     targetAction: {
+//       pauseCluster: {
+//         clusterIdentifier: 'clusterIdentifier',
+//       },
+//       resizeCluster: {
+//         classic: false,
+//         clusterIdentifier: 'clusterIdentifier',
+//         clusterType: 'clusterType',
+//         nodeType: 'nodeType',
+//         numberOfNodes: 123,
+//       },
+//       resumeCluster: {
+//         clusterIdentifier: 'clusterIdentifier',
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-scheduledaction.html
 //

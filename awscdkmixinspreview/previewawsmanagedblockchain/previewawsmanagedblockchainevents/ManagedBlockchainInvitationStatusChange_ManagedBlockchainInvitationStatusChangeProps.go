@@ -9,45 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   managedBlockchainInvitationStatusChangeProps := &ManagedBlockchainInvitationStatusChangeProps{
-//   	AcceptedAt: &[]*string{
-//   		jsii.String("acceptedAt"),
-//   	},
-//   	CreatedAt: &[]*string{
-//   		jsii.String("createdAt"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ExpiresAt: &[]*string{
-//   		jsii.String("expiresAt"),
-//   	},
-//   	InvitationId: &[]*string{
-//   		jsii.String("invitationId"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	NetworkId: &[]*string{
-//   		jsii.String("networkId"),
-//   	},
-//   	RejectedAt: &[]*string{
-//   		jsii.String("rejectedAt"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as managedblockchain_events } from '@aws-cdk/mixins-preview/aws-managedblockchain';
+//   const managedBlockchainInvitationStatusChangeProps: managedblockchain_events.ManagedBlockchainInvitationStatusChange.ManagedBlockchainInvitationStatusChangeProps = {
+//     acceptedAt: ['acceptedAt'],
+//     createdAt: ['createdAt'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     expiresAt: ['expiresAt'],
+//     invitationId: ['invitationId'],
+//     message: ['message'],
+//     networkId: ['networkId'],
+//     rejectedAt: ['rejectedAt'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type ManagedBlockchainInvitationStatusChange_ManagedBlockchainInvitationStatusChangeProps struct {

@@ -63,8 +63,8 @@ type TrackCustomMetricProps struct {
 	//
 	// The metric must represent utilization; that is, you will always get the following behavior:
 	//
-	// - metric > targetValue => scale out
-	// - metric < targetValue => scale in.
+	// - metric `>` targetValue `=>` scale out
+	// - metric `<` targetValue `=>` scale in.
 	Metric awscloudwatch.IMetric `field:"required" json:"metric" yaml:"metric"`
 	// The target value for the custom CloudWatch metric.
 	TargetValue *float64 `field:"required" json:"targetValue" yaml:"targetValue"`

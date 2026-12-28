@@ -6,15 +6,14 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3DestinationProperty := &S3DestinationProperty{
-//   	BucketName: jsii.String("bucketName"),
-//   	BucketPrefix: jsii.String("bucketPrefix"),
-//   	BucketRegion: jsii.String("bucketRegion"),
-//   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	SyncFormat: jsii.String("syncFormat"),
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const s3DestinationProperty: ssm.CfnResourceDataSyncPropsMixin.S3DestinationProperty = {
+//     bucketName: 'bucketName',
+//     bucketPrefix: 'bucketPrefix',
+//     bucketRegion: 'bucketRegion',
+//     kmsKeyArn: 'kmsKeyArn',
+//     syncFormat: 'syncFormat',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-resourcedatasync-s3destination.html
 //

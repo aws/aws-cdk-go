@@ -9,217 +9,188 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnEndpointConfigMixinProps := &CfnEndpointConfigMixinProps{
-//   	AsyncInferenceConfig: &AsyncInferenceConfigProperty{
-//   		ClientConfig: &AsyncInferenceClientConfigProperty{
-//   			MaxConcurrentInvocationsPerInstance: jsii.Number(123),
-//   		},
-//   		OutputConfig: &AsyncInferenceOutputConfigProperty{
-//   			KmsKeyId: jsii.String("kmsKeyId"),
-//   			NotificationConfig: &AsyncInferenceNotificationConfigProperty{
-//   				ErrorTopic: jsii.String("errorTopic"),
-//   				IncludeInferenceResponseIn: &[]*string{
-//   					jsii.String("includeInferenceResponseIn"),
-//   				},
-//   				SuccessTopic: jsii.String("successTopic"),
-//   			},
-//   			S3FailurePath: jsii.String("s3FailurePath"),
-//   			S3OutputPath: jsii.String("s3OutputPath"),
-//   		},
-//   	},
-//   	CrossRegionTrafficConfig: &CrossRegionTrafficConfigProperty{
-//   		MaxCrossRegionPercentPerEndpoint: jsii.Number(123),
-//   		MaxInvocationsPerSecondPerInstance: jsii.Number(123),
-//   	},
-//   	DataCaptureConfig: &DataCaptureConfigProperty{
-//   		CaptureContentTypeHeader: &CaptureContentTypeHeaderProperty{
-//   			CsvContentTypes: &[]*string{
-//   				jsii.String("csvContentTypes"),
-//   			},
-//   			JsonContentTypes: &[]*string{
-//   				jsii.String("jsonContentTypes"),
-//   			},
-//   		},
-//   		CaptureOptions: &[]interface{}{
-//   			&CaptureOptionProperty{
-//   				CaptureMode: jsii.String("captureMode"),
-//   			},
-//   		},
-//   		DestinationS3Uri: jsii.String("destinationS3Uri"),
-//   		EnableCapture: jsii.Boolean(false),
-//   		InitialSamplingPercentage: jsii.Number(123),
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   	},
-//   	EnableNetworkIsolation: jsii.Boolean(false),
-//   	EndpointConfigName: jsii.String("endpointConfigName"),
-//   	ExecutionRoleArn: jsii.String("executionRoleArn"),
-//   	ExplainerConfig: &ExplainerConfigProperty{
-//   		ClarifyExplainerConfig: &ClarifyExplainerConfigProperty{
-//   			EnableExplanations: jsii.String("enableExplanations"),
-//   			InferenceConfig: &ClarifyInferenceConfigProperty{
-//   				ContentTemplate: jsii.String("contentTemplate"),
-//   				FeatureHeaders: &[]*string{
-//   					jsii.String("featureHeaders"),
-//   				},
-//   				FeaturesAttribute: jsii.String("featuresAttribute"),
-//   				FeatureTypes: &[]*string{
-//   					jsii.String("featureTypes"),
-//   				},
-//   				LabelAttribute: jsii.String("labelAttribute"),
-//   				LabelHeaders: &[]*string{
-//   					jsii.String("labelHeaders"),
-//   				},
-//   				LabelIndex: jsii.Number(123),
-//   				MaxPayloadInMb: jsii.Number(123),
-//   				MaxRecordCount: jsii.Number(123),
-//   				ProbabilityAttribute: jsii.String("probabilityAttribute"),
-//   				ProbabilityIndex: jsii.Number(123),
-//   			},
-//   			ShapConfig: &ClarifyShapConfigProperty{
-//   				NumberOfSamples: jsii.Number(123),
-//   				Seed: jsii.Number(123),
-//   				ShapBaselineConfig: &ClarifyShapBaselineConfigProperty{
-//   					MimeType: jsii.String("mimeType"),
-//   					ShapBaseline: jsii.String("shapBaseline"),
-//   					ShapBaselineUri: jsii.String("shapBaselineUri"),
-//   				},
-//   				TextConfig: &ClarifyTextConfigProperty{
-//   					Granularity: jsii.String("granularity"),
-//   					Language: jsii.String("language"),
-//   				},
-//   				UseLogit: jsii.Boolean(false),
-//   			},
-//   		},
-//   	},
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	MetricsConfig: &MetricsConfigProperty{
-//   		EnableDetailedObservability: jsii.Boolean(false),
-//   		EnableEnhancedMetrics: jsii.Boolean(false),
-//   		MetricPublishFrequencyInSeconds: jsii.Number(123),
-//   	},
-//   	ProductionVariants: &[]interface{}{
-//   		&ProductionVariantProperty{
-//   			AcceleratorType: jsii.String("acceleratorType"),
-//   			CapacityReservationConfig: &CapacityReservationConfigProperty{
-//   				CapacityReservationPreference: jsii.String("capacityReservationPreference"),
-//   				MlReservationArn: jsii.String("mlReservationArn"),
-//   			},
-//   			ContainerStartupHealthCheckTimeoutInSeconds: jsii.Number(123),
-//   			CoreDumpConfig: &CoreDumpConfigProperty{
-//   				DestinationS3Uri: jsii.String("destinationS3Uri"),
-//   				KmsKeyId: jsii.String("kmsKeyId"),
-//   			},
-//   			EnableSsmAccess: jsii.Boolean(false),
-//   			InferenceAmiVersion: jsii.String("inferenceAmiVersion"),
-//   			InitialInstanceCount: jsii.Number(123),
-//   			InitialVariantWeight: jsii.Number(123),
-//   			InstancePools: &[]interface{}{
-//   				&InstancePoolProperty{
-//   					InstanceType: jsii.String("instanceType"),
-//   					ModelNameOverride: jsii.String("modelNameOverride"),
-//   					Priority: jsii.Number(123),
-//   				},
-//   			},
-//   			InstanceType: jsii.String("instanceType"),
-//   			ManagedInstanceScaling: &ManagedInstanceScalingProperty{
-//   				MaxInstanceCount: jsii.Number(123),
-//   				MinInstanceCount: jsii.Number(123),
-//   				ScaleInPolicy: &ScaleInPolicyProperty{
-//   					CooldownInMinutes: jsii.Number(123),
-//   					MaximumStepSize: jsii.Number(123),
-//   					Strategy: jsii.String("strategy"),
-//   				},
-//   				Status: jsii.String("status"),
-//   			},
-//   			ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
-//   			ModelName: jsii.String("modelName"),
-//   			RoutingConfig: &RoutingConfigProperty{
-//   				PrefixAwareRoutingConfig: &PrefixAwareRoutingConfigProperty{
-//   					ConcurrencyThreshold: jsii.Number(123),
-//   					PrefixLength: jsii.Number(123),
-//   				},
-//   				RoutingStrategy: jsii.String("routingStrategy"),
-//   			},
-//   			ServerlessConfig: &ServerlessConfigProperty{
-//   				MaxConcurrency: jsii.Number(123),
-//   				MemorySizeInMb: jsii.Number(123),
-//   				ProvisionedConcurrency: jsii.Number(123),
-//   			},
-//   			VariantInstanceProvisionTimeoutInSeconds: jsii.Number(123),
-//   			VariantName: jsii.String("variantName"),
-//   			VolumeSizeInGb: jsii.Number(123),
-//   		},
-//   	},
-//   	ShadowProductionVariants: &[]interface{}{
-//   		&ProductionVariantProperty{
-//   			AcceleratorType: jsii.String("acceleratorType"),
-//   			CapacityReservationConfig: &CapacityReservationConfigProperty{
-//   				CapacityReservationPreference: jsii.String("capacityReservationPreference"),
-//   				MlReservationArn: jsii.String("mlReservationArn"),
-//   			},
-//   			ContainerStartupHealthCheckTimeoutInSeconds: jsii.Number(123),
-//   			CoreDumpConfig: &CoreDumpConfigProperty{
-//   				DestinationS3Uri: jsii.String("destinationS3Uri"),
-//   				KmsKeyId: jsii.String("kmsKeyId"),
-//   			},
-//   			EnableSsmAccess: jsii.Boolean(false),
-//   			InferenceAmiVersion: jsii.String("inferenceAmiVersion"),
-//   			InitialInstanceCount: jsii.Number(123),
-//   			InitialVariantWeight: jsii.Number(123),
-//   			InstancePools: &[]interface{}{
-//   				&InstancePoolProperty{
-//   					InstanceType: jsii.String("instanceType"),
-//   					ModelNameOverride: jsii.String("modelNameOverride"),
-//   					Priority: jsii.Number(123),
-//   				},
-//   			},
-//   			InstanceType: jsii.String("instanceType"),
-//   			ManagedInstanceScaling: &ManagedInstanceScalingProperty{
-//   				MaxInstanceCount: jsii.Number(123),
-//   				MinInstanceCount: jsii.Number(123),
-//   				ScaleInPolicy: &ScaleInPolicyProperty{
-//   					CooldownInMinutes: jsii.Number(123),
-//   					MaximumStepSize: jsii.Number(123),
-//   					Strategy: jsii.String("strategy"),
-//   				},
-//   				Status: jsii.String("status"),
-//   			},
-//   			ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
-//   			ModelName: jsii.String("modelName"),
-//   			RoutingConfig: &RoutingConfigProperty{
-//   				PrefixAwareRoutingConfig: &PrefixAwareRoutingConfigProperty{
-//   					ConcurrencyThreshold: jsii.Number(123),
-//   					PrefixLength: jsii.Number(123),
-//   				},
-//   				RoutingStrategy: jsii.String("routingStrategy"),
-//   			},
-//   			ServerlessConfig: &ServerlessConfigProperty{
-//   				MaxConcurrency: jsii.Number(123),
-//   				MemorySizeInMb: jsii.Number(123),
-//   				ProvisionedConcurrency: jsii.Number(123),
-//   			},
-//   			VariantInstanceProvisionTimeoutInSeconds: jsii.Number(123),
-//   			VariantName: jsii.String("variantName"),
-//   			VolumeSizeInGb: jsii.Number(123),
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcConfig: &VpcConfigProperty{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		Subnets: &[]*string{
-//   			jsii.String("subnets"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnEndpointConfigMixinProps: sagemaker.CfnEndpointConfigMixinProps = {
+//     asyncInferenceConfig: {
+//       clientConfig: {
+//         maxConcurrentInvocationsPerInstance: 123,
+//       },
+//       outputConfig: {
+//         kmsKeyId: 'kmsKeyId',
+//         notificationConfig: {
+//           errorTopic: 'errorTopic',
+//           includeInferenceResponseIn: ['includeInferenceResponseIn'],
+//           successTopic: 'successTopic',
+//         },
+//         s3FailurePath: 's3FailurePath',
+//         s3OutputPath: 's3OutputPath',
+//       },
+//     },
+//     crossRegionTrafficConfig: {
+//       maxCrossRegionPercentPerEndpoint: 123,
+//       maxInvocationsPerSecondPerInstance: 123,
+//     },
+//     dataCaptureConfig: {
+//       captureContentTypeHeader: {
+//         csvContentTypes: ['csvContentTypes'],
+//         jsonContentTypes: ['jsonContentTypes'],
+//       },
+//       captureOptions: [{
+//         captureMode: 'captureMode',
+//       }],
+//       destinationS3Uri: 'destinationS3Uri',
+//       enableCapture: false,
+//       initialSamplingPercentage: 123,
+//       kmsKeyId: 'kmsKeyId',
+//     },
+//     enableNetworkIsolation: false,
+//     endpointConfigName: 'endpointConfigName',
+//     executionRoleArn: 'executionRoleArn',
+//     explainerConfig: {
+//       clarifyExplainerConfig: {
+//         enableExplanations: 'enableExplanations',
+//         inferenceConfig: {
+//           contentTemplate: 'contentTemplate',
+//           featureHeaders: ['featureHeaders'],
+//           featuresAttribute: 'featuresAttribute',
+//           featureTypes: ['featureTypes'],
+//           labelAttribute: 'labelAttribute',
+//           labelHeaders: ['labelHeaders'],
+//           labelIndex: 123,
+//           maxPayloadInMb: 123,
+//           maxRecordCount: 123,
+//           probabilityAttribute: 'probabilityAttribute',
+//           probabilityIndex: 123,
+//         },
+//         shapConfig: {
+//           numberOfSamples: 123,
+//           seed: 123,
+//           shapBaselineConfig: {
+//             mimeType: 'mimeType',
+//             shapBaseline: 'shapBaseline',
+//             shapBaselineUri: 'shapBaselineUri',
+//           },
+//           textConfig: {
+//             granularity: 'granularity',
+//             language: 'language',
+//           },
+//           useLogit: false,
+//         },
+//       },
+//     },
+//     kmsKeyId: 'kmsKeyId',
+//     metricsConfig: {
+//       enableDetailedObservability: false,
+//       enableEnhancedMetrics: false,
+//       metricPublishFrequencyInSeconds: 123,
+//     },
+//     productionVariants: [{
+//       acceleratorType: 'acceleratorType',
+//       capacityReservationConfig: {
+//         capacityReservationPreference: 'capacityReservationPreference',
+//         mlReservationArn: 'mlReservationArn',
+//       },
+//       containerStartupHealthCheckTimeoutInSeconds: 123,
+//       coreDumpConfig: {
+//         destinationS3Uri: 'destinationS3Uri',
+//         kmsKeyId: 'kmsKeyId',
+//       },
+//       enableSsmAccess: false,
+//       inferenceAmiVersion: 'inferenceAmiVersion',
+//       initialInstanceCount: 123,
+//       initialVariantWeight: 123,
+//       instancePools: [{
+//         instanceType: 'instanceType',
+//         modelNameOverride: 'modelNameOverride',
+//         priority: 123,
+//       }],
+//       instanceType: 'instanceType',
+//       managedInstanceScaling: {
+//         maxInstanceCount: 123,
+//         minInstanceCount: 123,
+//         scaleInPolicy: {
+//           cooldownInMinutes: 123,
+//           maximumStepSize: 123,
+//           strategy: 'strategy',
+//         },
+//         status: 'status',
+//       },
+//       modelDataDownloadTimeoutInSeconds: 123,
+//       modelName: 'modelName',
+//       routingConfig: {
+//         prefixAwareRoutingConfig: {
+//           concurrencyThreshold: 123,
+//           prefixLength: 123,
+//         },
+//         routingStrategy: 'routingStrategy',
+//       },
+//       serverlessConfig: {
+//         maxConcurrency: 123,
+//         memorySizeInMb: 123,
+//         provisionedConcurrency: 123,
+//       },
+//       variantInstanceProvisionTimeoutInSeconds: 123,
+//       variantName: 'variantName',
+//       volumeSizeInGb: 123,
+//     }],
+//     shadowProductionVariants: [{
+//       acceleratorType: 'acceleratorType',
+//       capacityReservationConfig: {
+//         capacityReservationPreference: 'capacityReservationPreference',
+//         mlReservationArn: 'mlReservationArn',
+//       },
+//       containerStartupHealthCheckTimeoutInSeconds: 123,
+//       coreDumpConfig: {
+//         destinationS3Uri: 'destinationS3Uri',
+//         kmsKeyId: 'kmsKeyId',
+//       },
+//       enableSsmAccess: false,
+//       inferenceAmiVersion: 'inferenceAmiVersion',
+//       initialInstanceCount: 123,
+//       initialVariantWeight: 123,
+//       instancePools: [{
+//         instanceType: 'instanceType',
+//         modelNameOverride: 'modelNameOverride',
+//         priority: 123,
+//       }],
+//       instanceType: 'instanceType',
+//       managedInstanceScaling: {
+//         maxInstanceCount: 123,
+//         minInstanceCount: 123,
+//         scaleInPolicy: {
+//           cooldownInMinutes: 123,
+//           maximumStepSize: 123,
+//           strategy: 'strategy',
+//         },
+//         status: 'status',
+//       },
+//       modelDataDownloadTimeoutInSeconds: 123,
+//       modelName: 'modelName',
+//       routingConfig: {
+//         prefixAwareRoutingConfig: {
+//           concurrencyThreshold: 123,
+//           prefixLength: 123,
+//         },
+//         routingStrategy: 'routingStrategy',
+//       },
+//       serverlessConfig: {
+//         maxConcurrency: 123,
+//         memorySizeInMb: 123,
+//         provisionedConcurrency: 123,
+//       },
+//       variantInstanceProvisionTimeoutInSeconds: 123,
+//       variantName: 'variantName',
+//       volumeSizeInGb: 123,
+//     }],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcConfig: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnets: ['subnets'],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-endpointconfig.html
 //

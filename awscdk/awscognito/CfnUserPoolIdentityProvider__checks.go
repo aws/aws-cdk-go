@@ -219,6 +219,30 @@ func validateCfnUserPoolIdentityProvider_IsConstructParameters(x interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_CfnUserPoolIdentityProvider) validateSetAcrMappingParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnUserPoolIdentityProvider_AcrMappingProperty:
+		val := val.(*CfnUserPoolIdentityProvider_AcrMappingProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnUserPoolIdentityProvider_AcrMappingProperty:
+		val_ := val.(CfnUserPoolIdentityProvider_AcrMappingProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnUserPoolIdentityProvider_AcrMappingProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnUserPoolIdentityProvider) validateSetAttributeMappingParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

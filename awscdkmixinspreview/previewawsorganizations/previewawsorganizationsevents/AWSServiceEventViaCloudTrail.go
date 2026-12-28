@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aWSServiceEventViaCloudTrail := awscdkmixinspreview.Events.NewAWSServiceEventViaCloudTrail()
+//   import { events as organizations_events } from '@aws-cdk/mixins-preview/aws-organizations';
+//   const aWSServiceEventViaCloudTrail = new organizations_events.AWSServiceEventViaCloudTrail();
 //
 // Experimental.
 type AWSServiceEventViaCloudTrail interface {

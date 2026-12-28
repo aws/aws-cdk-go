@@ -20,6 +20,7 @@ import (
 //
 //   var automatic interface{}
 //   var default_ interface{}
+//   var immediate interface{}
 //   var public_ interface{}
 //
 //   cfnRouterOutput := awscdk.Aws_mediaconnect.NewCfnRouterOutput(this, jsii.String("MyCfnRouterOutput"), &CfnRouterOutputProps{
@@ -148,6 +149,15 @@ import (
 //   	AvailabilityZone: jsii.String("availabilityZone"),
 //   	FabricConfiguration: &FabricConfigurationProperty{
 //   		RecoveryLatencyMode: jsii.String("recoveryLatencyMode"),
+//
+//   		// the properties below are optional
+//   		SwitchingConfiguration: &FabricSwitchingConfigurationProperty{
+//   			Immediate: immediate,
+//   			KeyFrame: &KeyFrameFabricSwitchingConfigurationProperty{
+//   				KeyFrameWaitMilliseconds: jsii.Number(123),
+//   			},
+//   		},
+//   		SwitchingMode: jsii.String("switchingMode"),
 //   	},
 //   	MaintenanceConfiguration: &MaintenanceConfigurationProperty{
 //   		Default: default_,

@@ -13,12 +13,10 @@ import (
 //   var domain Domain
 //
 //
-//   space := cloudwatch.NewSpace(this, jsii.String("Space"), &SpaceProps{
+//   cloudwatch.NewSpace(this, jsii.String("Space"), &SpaceProps{
 //   	Domain: cloudwatch.DomainIdentifier_FromDomain(domain),
 //   	SpaceName: jsii.String("observability"),
-//   	Tags: map[string]*string{
-//   		"Team": jsii.String("observability"),
-//   	},
+//   	DataAccessRole: iam.Role_FromRoleArn(this, jsii.String("DataAccessRole"), jsii.String("arn:aws:iam::123456789012:role/MySpaceDataAccessRole")),
 //   })
 //
 type SpaceProps struct {

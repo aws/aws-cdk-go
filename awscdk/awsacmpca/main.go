@@ -170,6 +170,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "renderProperties", GoMethod: "RenderProperties"},
 			_jsii_.MemberMethod{JsiiMethod: "replaceDependency", GoMethod: "ReplaceDependency"},
 			_jsii_.MemberProperty{JsiiProperty: "revocationConfiguration", GoGetter: "RevocationConfiguration"},
+			_jsii_.MemberProperty{JsiiProperty: "serviceAffiliation", GoGetter: "ServiceAffiliation"},
 			_jsii_.MemberMethod{JsiiMethod: "shouldSynthesize", GoMethod: "ShouldSynthesize"},
 			_jsii_.MemberProperty{JsiiProperty: "signingAlgorithm", GoGetter: "SigningAlgorithm"},
 			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
@@ -240,6 +241,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_acmpca.CfnCertificateAuthority.RevocationConfigurationProperty",
 		reflect.TypeOf((*CfnCertificateAuthority_RevocationConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_acmpca.CfnCertificateAuthority.ServiceAffiliationProperty",
+		reflect.TypeOf((*CfnCertificateAuthority_ServiceAffiliationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_acmpca.CfnCertificateAuthority.SubjectProperty",

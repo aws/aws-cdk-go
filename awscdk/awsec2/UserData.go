@@ -39,7 +39,7 @@ type UserData interface {
 	AddOnExitCommands(commands ...*string)
 	// Adds commands to download a file from S3.
 	//
-	// Returns: : The local path that the file will be downloaded to.
+	// Returns: The local path that the file will be downloaded to.
 	AddS3DownloadCommand(params *S3DownloadOptions) *string
 	// Adds a command which will send a cfn-signal when the user data script ends.
 	AddSignalOnExitCommand(resource awscdk.Resource)

@@ -6,31 +6,24 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   serviceIntegrationsUnionProperty := &ServiceIntegrationsUnionProperty{
-//   	LakeFormation: &[]interface{}{
-//   		&LakeFormationScopeUnionProperty{
-//   			LakeFormationQuery: &LakeFormationQueryProperty{
-//   				Authorization: jsii.String("authorization"),
-//   			},
-//   		},
-//   	},
-//   	Redshift: &[]interface{}{
-//   		&RedshiftScopeUnionProperty{
-//   			Connect: &ConnectProperty{
-//   				Authorization: jsii.String("authorization"),
-//   			},
-//   		},
-//   	},
-//   	S3AccessGrants: &[]interface{}{
-//   		&S3AccessGrantsScopeUnionProperty{
-//   			ReadWriteAccess: &ReadWriteAccessProperty{
-//   				Authorization: jsii.String("authorization"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const serviceIntegrationsUnionProperty: redshift.CfnRedshiftIdcApplicationPropsMixin.ServiceIntegrationsUnionProperty = {
+//     lakeFormation: [{
+//       lakeFormationQuery: {
+//         authorization: 'authorization',
+//       },
+//     }],
+//     redshift: [{
+//       connect: {
+//         authorization: 'authorization',
+//       },
+//     }],
+//     s3AccessGrants: [{
+//       readWriteAccess: {
+//         authorization: 'authorization',
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-redshiftidcapplication-serviceintegrationsunion.html
 //

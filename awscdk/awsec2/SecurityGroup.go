@@ -190,7 +190,7 @@ type SecurityGroup interface {
 	//   ║      ├─────"to B"───│  EgressA  │ ║
 	//   ║      │              └───────────┘ ║
 	//   ║      │              ┌───────────┐ ║
-	//   ║      └─────"to B"───│  EgressC  │ ║  <-- oops
+	//   ║      └─────"to B"───│  EgressC  │ ║  `<--` oops
 	//   ║                     └───────────┘ ║
 	// ╚═══════════════════════════════════╝.
 	DetermineRuleScope(peer IPeer, connection Port, fromTo *string, remoteRule *bool) *RuleScope

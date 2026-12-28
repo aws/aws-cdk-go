@@ -9,146 +9,69 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as xray_events } from '@aws-cdk/mixins-preview/aws-xray';
 //
-//   var names interface{}
-//
-//   aWSXRayInsightUpdateProps := &AWSXRayInsightUpdateProps{
-//   	Categories: &[]*string{
-//   		jsii.String("categories"),
-//   	},
-//   	ClientRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   		FaultCount: &[]*string{
-//   			jsii.String("faultCount"),
-//   		},
-//   		OkCount: &[]*string{
-//   			jsii.String("okCount"),
-//   		},
-//   		TotalCount: &[]*string{
-//   			jsii.String("totalCount"),
-//   		},
-//   	},
-//   	EndTime: &[]*string{
-//   		jsii.String("endTime"),
-//   	},
-//   	Event: &Event{
-//   		ClientRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   			FaultCount: &[]*string{
-//   				jsii.String("faultCount"),
-//   			},
-//   			OkCount: &[]*string{
-//   				jsii.String("okCount"),
-//   			},
-//   			TotalCount: &[]*string{
-//   				jsii.String("totalCount"),
-//   			},
-//   		},
-//   		EventTime: &[]*string{
-//   			jsii.String("eventTime"),
-//   		},
-//   		RootCauseServiceRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   			FaultCount: &[]*string{
-//   				jsii.String("faultCount"),
-//   			},
-//   			OkCount: &[]*string{
-//   				jsii.String("okCount"),
-//   			},
-//   			TotalCount: &[]*string{
-//   				jsii.String("totalCount"),
-//   			},
-//   		},
-//   		Summary: &[]*string{
-//   			jsii.String("summary"),
-//   		},
-//   		TopAnomalousServices: &[]AwsxRayInsightUpdateItem{
-//   			&AwsxRayInsightUpdateItem{
-//   				ServiceId: &ServiceId{
-//   					AccountId: &[]*string{
-//   						jsii.String("accountId"),
-//   					},
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   					Names: &[]interface{}{
-//   						names,
-//   					},
-//   					Type: &[]*string{
-//   						jsii.String("type"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	GroupName: &[]*string{
-//   		jsii.String("groupName"),
-//   	},
-//   	InsightId: &[]*string{
-//   		jsii.String("insightId"),
-//   	},
-//   	RootCauseServiceId: &RootCauseServiceId{
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Name: &[]*string{
-//   			jsii.String("name"),
-//   		},
-//   		Names: &[]interface{}{
-//   			names,
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	RootCauseServiceRequestImpactStatistics: &ClientRequestImpactStatistics{
-//   		FaultCount: &[]*string{
-//   			jsii.String("faultCount"),
-//   		},
-//   		OkCount: &[]*string{
-//   			jsii.String("okCount"),
-//   		},
-//   		TotalCount: &[]*string{
-//   			jsii.String("totalCount"),
-//   		},
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   	Summary: &[]*string{
-//   		jsii.String("summary"),
-//   	},
-//   	TopAnomalousServices: &[]AwsxRayInsightUpdateItem{
-//   		&AwsxRayInsightUpdateItem{
-//   			ServiceId: &ServiceId{
-//   				AccountId: &[]*string{
-//   					jsii.String("accountId"),
-//   				},
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				Names: &[]interface{}{
-//   					names,
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   declare const names: any;
+//   const aWSXRayInsightUpdateProps: xray_events.AWSXRayInsightUpdate.AWSXRayInsightUpdateProps = {
+//     categories: ['categories'],
+//     clientRequestImpactStatistics: {
+//       faultCount: ['faultCount'],
+//       okCount: ['okCount'],
+//       totalCount: ['totalCount'],
+//     },
+//     endTime: ['endTime'],
+//     event: {
+//       clientRequestImpactStatistics: {
+//         faultCount: ['faultCount'],
+//         okCount: ['okCount'],
+//         totalCount: ['totalCount'],
+//       },
+//       eventTime: ['eventTime'],
+//       rootCauseServiceRequestImpactStatistics: {
+//         faultCount: ['faultCount'],
+//         okCount: ['okCount'],
+//         totalCount: ['totalCount'],
+//       },
+//       summary: ['summary'],
+//       topAnomalousServices: [{
+//         serviceId: {
+//           accountId: ['accountId'],
+//           name: ['name'],
+//           names: [names],
+//           type: ['type'],
+//         },
+//       }],
+//     },
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     groupName: ['groupName'],
+//     insightId: ['insightId'],
+//     rootCauseServiceId: {
+//       accountId: ['accountId'],
+//       name: ['name'],
+//       names: [names],
+//       type: ['type'],
+//     },
+//     rootCauseServiceRequestImpactStatistics: {
+//       faultCount: ['faultCount'],
+//       okCount: ['okCount'],
+//       totalCount: ['totalCount'],
+//     },
+//     startTime: ['startTime'],
+//     state: ['state'],
+//     summary: ['summary'],
+//     topAnomalousServices: [{
+//       serviceId: {
+//         accountId: ['accountId'],
+//         name: ['name'],
+//         names: [names],
+//         type: ['type'],
+//       },
+//     }],
+//   };
 //
 // Experimental.
 type AWSXRayInsightUpdate_AWSXRayInsightUpdateProps struct {

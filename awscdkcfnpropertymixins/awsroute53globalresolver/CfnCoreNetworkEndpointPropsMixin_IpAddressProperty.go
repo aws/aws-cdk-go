@@ -8,17 +8,14 @@ package awsroute53globalresolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ipAddressProperty := &IpAddressProperty{
-//   	DnsLabel: jsii.String("dnsLabel"),
-//   	Ipv4Address: jsii.String("ipv4Address"),
-//   	Ipv6Address: jsii.String("ipv6Address"),
-//   	Regions: &[]*string{
-//   		jsii.String("regions"),
-//   	},
-//   	RegionScope: jsii.String("regionScope"),
-//   }
+//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
+//   const ipAddressProperty: route53globalresolver.CfnCoreNetworkEndpointPropsMixin.IpAddressProperty = {
+//     dnsLabel: 'dnsLabel',
+//     ipv4Address: 'ipv4Address',
+//     ipv6Address: 'ipv6Address',
+//     regions: ['regions'],
+//     regionScope: 'regionScope',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53globalresolver-corenetworkendpoint-ipaddress.html
 //

@@ -6,21 +6,14 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   metricQuery := &MetricQuery{
-//   	GroupBy: &GroupBy{
-//   		Dimensions: &[]*string{
-//   			jsii.String("dimensions"),
-//   		},
-//   		Group: &[]*string{
-//   			jsii.String("group"),
-//   		},
-//   	},
-//   	Metric: &[]*string{
-//   		jsii.String("metric"),
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const metricQuery: devopsguru_events.DevOpsGuruNewAnomalyAssociation.MetricQuery = {
+//     groupBy: {
+//       dimensions: ['dimensions'],
+//       group: ['group'],
+//     },
+//     metric: ['metric'],
+//   };
 //
 // Experimental.
 type DevOpsGuruNewAnomalyAssociation_MetricQuery struct {

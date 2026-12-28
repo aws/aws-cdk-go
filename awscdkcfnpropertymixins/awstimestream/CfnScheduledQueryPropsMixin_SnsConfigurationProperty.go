@@ -6,11 +6,10 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   snsConfigurationProperty := &SnsConfigurationProperty{
-//   	TopicArn: jsii.String("topicArn"),
-//   }
+//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   const snsConfigurationProperty: timestream.CfnScheduledQueryPropsMixin.SnsConfigurationProperty = {
+//     topicArn: 'topicArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-scheduledquery-snsconfiguration.html
 //

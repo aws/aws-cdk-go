@@ -9,22 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnCustomVerificationEmailTemplateMixinProps := &CfnCustomVerificationEmailTemplateMixinProps{
-//   	FailureRedirectionUrl: jsii.String("failureRedirectionUrl"),
-//   	FromEmailAddress: jsii.String("fromEmailAddress"),
-//   	SuccessRedirectionUrl: jsii.String("successRedirectionUrl"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TemplateContent: jsii.String("templateContent"),
-//   	TemplateName: jsii.String("templateName"),
-//   	TemplateSubject: jsii.String("templateSubject"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cfnCustomVerificationEmailTemplateMixinProps: ses.CfnCustomVerificationEmailTemplateMixinProps = {
+//     failureRedirectionUrl: 'failureRedirectionUrl',
+//     fromEmailAddress: 'fromEmailAddress',
+//     successRedirectionUrl: 'successRedirectionUrl',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     templateContent: 'templateContent',
+//     templateName: 'templateName',
+//     templateSubject: 'templateSubject',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-customverificationemailtemplate.html
 //

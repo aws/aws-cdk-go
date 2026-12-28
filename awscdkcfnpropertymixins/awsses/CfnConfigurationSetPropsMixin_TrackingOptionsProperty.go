@@ -12,12 +12,11 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   trackingOptionsProperty := &TrackingOptionsProperty{
-//   	CustomRedirectDomain: jsii.String("customRedirectDomain"),
-//   	HttpsPolicy: jsii.String("httpsPolicy"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const trackingOptionsProperty: ses.CfnConfigurationSetPropsMixin.TrackingOptionsProperty = {
+//     customRedirectDomain: 'customRedirectDomain',
+//     httpsPolicy: 'httpsPolicy',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-configurationset-trackingoptions.html
 //

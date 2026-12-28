@@ -8,38 +8,35 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   drillDownFilterProperty := &DrillDownFilterProperty{
-//   	CategoryFilter: &CategoryDrillDownFilterProperty{
-//   		CategoryValues: &[]*string{
-//   			jsii.String("categoryValues"),
-//   		},
-//   		Column: &ColumnIdentifierProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   			TopicIdentifier: jsii.String("topicIdentifier"),
-//   		},
-//   	},
-//   	NumericEqualityFilter: &NumericEqualityDrillDownFilterProperty{
-//   		Column: &ColumnIdentifierProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   			TopicIdentifier: jsii.String("topicIdentifier"),
-//   		},
-//   		Value: jsii.Number(123),
-//   	},
-//   	TimeRangeFilter: &TimeRangeDrillDownFilterProperty{
-//   		Column: &ColumnIdentifierProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   			TopicIdentifier: jsii.String("topicIdentifier"),
-//   		},
-//   		RangeMaximum: jsii.String("rangeMaximum"),
-//   		RangeMinimum: jsii.String("rangeMinimum"),
-//   		TimeGranularity: jsii.String("timeGranularity"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const drillDownFilterProperty: quicksight.CfnDashboardPropsMixin.DrillDownFilterProperty = {
+//     categoryFilter: {
+//       categoryValues: ['categoryValues'],
+//       column: {
+//         columnName: 'columnName',
+//         dataSetIdentifier: 'dataSetIdentifier',
+//         topicIdentifier: 'topicIdentifier',
+//       },
+//     },
+//     numericEqualityFilter: {
+//       column: {
+//         columnName: 'columnName',
+//         dataSetIdentifier: 'dataSetIdentifier',
+//         topicIdentifier: 'topicIdentifier',
+//       },
+//       value: 123,
+//     },
+//     timeRangeFilter: {
+//       column: {
+//         columnName: 'columnName',
+//         dataSetIdentifier: 'dataSetIdentifier',
+//         topicIdentifier: 'topicIdentifier',
+//       },
+//       rangeMaximum: 'rangeMaximum',
+//       rangeMinimum: 'rangeMinimum',
+//       timeGranularity: 'timeGranularity',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-drilldownfilter.html
 //

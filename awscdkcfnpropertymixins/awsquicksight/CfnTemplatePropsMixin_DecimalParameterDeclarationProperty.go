@@ -6,44 +6,39 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   decimalParameterDeclarationProperty := &DecimalParameterDeclarationProperty{
-//   	DefaultValues: &DecimalDefaultValuesProperty{
-//   		DynamicValue: &DynamicDefaultValueProperty{
-//   			DefaultValueColumn: &ColumnIdentifierProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   				TopicIdentifier: jsii.String("topicIdentifier"),
-//   			},
-//   			GroupNameColumn: &ColumnIdentifierProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   				TopicIdentifier: jsii.String("topicIdentifier"),
-//   			},
-//   			UserNameColumn: &ColumnIdentifierProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   				TopicIdentifier: jsii.String("topicIdentifier"),
-//   			},
-//   		},
-//   		StaticValues: &[]interface{}{
-//   			jsii.Number(123),
-//   		},
-//   	},
-//   	MappedDataSetParameters: &[]interface{}{
-//   		&MappedDataSetParameterProperty{
-//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   			DataSetParameterName: jsii.String("dataSetParameterName"),
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	ParameterValueType: jsii.String("parameterValueType"),
-//   	ValueWhenUnset: &DecimalValueWhenUnsetConfigurationProperty{
-//   		CustomValue: jsii.Number(123),
-//   		ValueWhenUnsetOption: jsii.String("valueWhenUnsetOption"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const decimalParameterDeclarationProperty: quicksight.CfnTemplatePropsMixin.DecimalParameterDeclarationProperty = {
+//     defaultValues: {
+//       dynamicValue: {
+//         defaultValueColumn: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         groupNameColumn: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         userNameColumn: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//       },
+//       staticValues: [123],
+//     },
+//     mappedDataSetParameters: [{
+//       dataSetIdentifier: 'dataSetIdentifier',
+//       dataSetParameterName: 'dataSetParameterName',
+//     }],
+//     name: 'name',
+//     parameterValueType: 'parameterValueType',
+//     valueWhenUnset: {
+//       customValue: 123,
+//       valueWhenUnsetOption: 'valueWhenUnsetOption',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-decimalparameterdeclaration.html
 //

@@ -99,7 +99,7 @@ type UserPoolProps struct {
 	Mfa Mfa `field:"optional" json:"mfa" yaml:"mfa"`
 	// The SMS message template sent during MFA verification.
 	//
-	// Use '{####}' in the template where Cognito should insert the verification code.
+	// Use `'{####}'` in the template where Cognito should insert the verification code.
 	// Default: 'Your authentication code is {####}.'
 	//
 	MfaMessage *string `field:"optional" json:"mfaMessage" yaml:"mfaMessage"`

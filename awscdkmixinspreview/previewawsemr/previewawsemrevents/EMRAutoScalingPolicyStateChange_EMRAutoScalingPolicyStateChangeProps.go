@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eMRAutoScalingPolicyStateChangeProps := &EMRAutoScalingPolicyStateChangeProps{
-//   	ClusterId: &[]*string{
-//   		jsii.String("clusterId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	ResourceId: &[]*string{
-//   		jsii.String("resourceId"),
-//   	},
-//   	ScalingResourceType: &[]*string{
-//   		jsii.String("scalingResourceType"),
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
+//   const eMRAutoScalingPolicyStateChangeProps: emr_events.EMRAutoScalingPolicyStateChange.EMRAutoScalingPolicyStateChangeProps = {
+//     clusterId: ['clusterId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     message: ['message'],
+//     resourceId: ['resourceId'],
+//     scalingResourceType: ['scalingResourceType'],
+//     severity: ['severity'],
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type EMRAutoScalingPolicyStateChange_EMRAutoScalingPolicyStateChangeProps struct {

@@ -6,26 +6,15 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   schemaChange := &SchemaChange{
-//   	Changes: &[]SchemaChangeItem{
-//   		&SchemaChangeItem{
-//   			Description: &[]*string{
-//   				jsii.String("description"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	SchemaChangeAt: &[]*string{
-//   		jsii.String("schemaChangeAt"),
-//   	},
-//   }
+//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
+//   const schemaChange: dataexchange_events.SchemaChangePlannedForDataSet.SchemaChange = {
+//     changes: [{
+//       description: ['description'],
+//       name: ['name'],
+//       type: ['type'],
+//     }],
+//     schemaChangeAt: ['schemaChangeAt'],
+//   };
 //
 // Experimental.
 type SchemaChangePlannedForDataSet_SchemaChange struct {

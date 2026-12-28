@@ -27,6 +27,7 @@ import (
 //   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
 //   	},
 //   	DataFilter: jsii.String("dataFilter"),
+//   	DataRules: jsii.String("dataRules"),
 //   	Description: jsii.String("description"),
 //   	IntegrationName: jsii.String("integrationName"),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
@@ -52,6 +53,15 @@ type CfnIntegration interface {
 	AttrCreateTime() *string
 	// The ARN of the integration.
 	AttrIntegrationArn() *string
+	AttrStatistics() awscdk.IResolvable
+	// The replication lag of the integration, in milliseconds.
+	AttrStatisticsReplicationLagMilliseconds() *float64
+	// The number of tables that have been dropped from replication.
+	AttrStatisticsTablesDropped() *float64
+	// The number of tables that are in an error state.
+	AttrStatisticsTablesErrored() *float64
+	// The number of tables that are replicating.
+	AttrStatisticsTablesReplicating() *float64
 	// Tag Manager which manages the tags for this resource.
 	CdkTagManager() awscdk.TagManager
 	// Options for this resource, such as condition, update policy etc.
@@ -67,6 +77,8 @@ type CfnIntegration interface {
 	// Data filters for the integration.
 	DataFilter() *string
 	SetDataFilter(val *string)
+	DataRules() *string
+	SetDataRules(val *string)
 	// A description of the integration.
 	Description() *string
 	SetDescription(val *string)
@@ -323,6 +335,56 @@ func (j *jsiiProxy_CfnIntegration) AttrIntegrationArn() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnIntegration) AttrStatistics() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrStatistics",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnIntegration) AttrStatisticsReplicationLagMilliseconds() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"attrStatisticsReplicationLagMilliseconds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnIntegration) AttrStatisticsTablesDropped() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"attrStatisticsTablesDropped",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnIntegration) AttrStatisticsTablesErrored() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"attrStatisticsTablesErrored",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnIntegration) AttrStatisticsTablesReplicating() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"attrStatisticsTablesReplicating",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnIntegration) CdkTagManager() awscdk.TagManager {
 	var returns awscdk.TagManager
 	_jsii_.Get(
@@ -388,6 +450,16 @@ func (j *jsiiProxy_CfnIntegration) DataFilter() *string {
 	_jsii_.Get(
 		j,
 		"dataFilter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnIntegration) DataRules() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"dataRules",
 		&returns,
 	)
 	return returns
@@ -578,6 +650,14 @@ func (j *jsiiProxy_CfnIntegration)SetDataFilter(val *string) {
 	_jsii_.Set(
 		j,
 		"dataFilter",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnIntegration)SetDataRules(val *string) {
+	_jsii_.Set(
+		j,
+		"dataRules",
 		val,
 	)
 }

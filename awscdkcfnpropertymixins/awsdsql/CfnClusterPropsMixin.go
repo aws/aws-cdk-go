@@ -62,6 +62,19 @@ import (
 //   		WitnessRegion: jsii.String("witnessRegion"),
 //   	},
 //   	PolicyDocument: jsii.String("policyDocument"),
+//   	RecoveryPeriodInDays: jsii.Number(123),
+//   	Source: &SourceProperty{
+//   		PointInTime: &PointInTimeSourceProperty{
+//   			SourceClusterIdentifier: jsii.String("sourceClusterIdentifier"),
+//   			Target: &PointInTimeTargetProperty{
+//   				Timespec: &TimespecProperty{
+//   					Nanoseconds: jsii.Number(123),
+//   					Seconds: jsii.Number(123),
+//   				},
+//   				Timestamp: jsii.String("timestamp"),
+//   			},
+//   		},
+//   	},
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),

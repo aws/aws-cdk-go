@@ -14,12 +14,16 @@ package awsobservabilityadmin
 //   	},
 //   	Scope: jsii.String("scope"),
 //   	SourceLogsConfiguration: &SourceLogsConfigurationProperty{
+//   		CentralizeWithDataProtection: jsii.String("centralizeWithDataProtection"),
 //   		DataSourceSelectionCriteria: jsii.String("dataSourceSelectionCriteria"),
 //   		EncryptedLogGroupStrategy: jsii.String("encryptedLogGroupStrategy"),
 //   		LogGroupSelectionCriteria: jsii.String("logGroupSelectionCriteria"),
 //   	},
 //   	SourceMetricsConfiguration: &SourceMetricsConfigurationProperty{
 //   		MetricsSelectionCriteria: jsii.String("metricsSelectionCriteria"),
+//   	},
+//   	SourceProfilesConfiguration: &SourceProfilesConfigurationProperty{
+//   		ProfilesSelectionCriteria: jsii.String("profilesSelectionCriteria"),
 //   	},
 //   }
 //
@@ -41,5 +45,8 @@ type CfnOrganizationCentralizationRulePropsMixin_CentralizationRuleSourcePropert
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-centralizationrulesource.html#cfn-observabilityadmin-organizationcentralizationrule-centralizationrulesource-sourcemetricsconfiguration
 	//
 	SourceMetricsConfiguration interface{} `field:"optional" json:"sourceMetricsConfiguration" yaml:"sourceMetricsConfiguration"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-centralizationrulesource.html#cfn-observabilityadmin-organizationcentralizationrule-centralizationrulesource-sourceprofilesconfiguration
+	//
+	SourceProfilesConfiguration interface{} `field:"optional" json:"sourceProfilesConfiguration" yaml:"sourceProfilesConfiguration"`
 }
 

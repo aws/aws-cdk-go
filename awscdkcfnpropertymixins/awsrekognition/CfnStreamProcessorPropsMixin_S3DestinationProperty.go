@@ -8,12 +8,11 @@ package awsrekognition
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3DestinationProperty := &S3DestinationProperty{
-//   	BucketName: jsii.String("bucketName"),
-//   	ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
-//   }
+//   import { aws_rekognition as rekognition } from '@aws-cdk/cfn-property-mixins';
+//   const s3DestinationProperty: rekognition.CfnStreamProcessorPropsMixin.S3DestinationProperty = {
+//     bucketName: 'bucketName',
+//     objectKeyPrefix: 'objectKeyPrefix',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rekognition-streamprocessor-s3destination.html
 //

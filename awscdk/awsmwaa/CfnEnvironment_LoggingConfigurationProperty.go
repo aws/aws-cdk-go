@@ -10,29 +10,39 @@ package awsmwaa
 //
 //   loggingConfigurationProperty := &LoggingConfigurationProperty{
 //   	DagProcessingLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   		Enabled: jsii.Boolean(false),
 //   		LogLevel: jsii.String("logLevel"),
+//
+//   		// the properties below are optional
+//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   	},
 //   	SchedulerLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   		Enabled: jsii.Boolean(false),
 //   		LogLevel: jsii.String("logLevel"),
+//
+//   		// the properties below are optional
+//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   	},
 //   	TaskLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   		Enabled: jsii.Boolean(false),
 //   		LogLevel: jsii.String("logLevel"),
+//
+//   		// the properties below are optional
+//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   	},
 //   	WebserverLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   		Enabled: jsii.Boolean(false),
 //   		LogLevel: jsii.String("logLevel"),
+//
+//   		// the properties below are optional
+//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   	},
 //   	WorkerLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   		Enabled: jsii.Boolean(false),
 //   		LogLevel: jsii.String("logLevel"),
+//
+//   		// the properties below are optional
+//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
 //   	},
 //   }
 //

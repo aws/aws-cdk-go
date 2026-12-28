@@ -8,13 +8,12 @@ package awsresiliencehub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   eventSubscriptionProperty := &EventSubscriptionProperty{
-//   	EventType: jsii.String("eventType"),
-//   	Name: jsii.String("name"),
-//   	SnsTopicArn: jsii.String("snsTopicArn"),
-//   }
+//   import { aws_resiliencehub as resiliencehub } from '@aws-cdk/cfn-property-mixins';
+//   const eventSubscriptionProperty: resiliencehub.CfnAppPropsMixin.EventSubscriptionProperty = {
+//     eventType: 'eventType',
+//     name: 'name',
+//     snsTopicArn: 'snsTopicArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehub-app-eventsubscription.html
 //

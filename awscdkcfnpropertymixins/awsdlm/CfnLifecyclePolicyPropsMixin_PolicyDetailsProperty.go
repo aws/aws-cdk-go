@@ -29,6 +29,17 @@ package awsdlm
 //   	},
 //   	CopyTags: jsii.Boolean(false),
 //   	CreateInterval: jsii.Number(123),
+//   	CrossRegionCopyConfiguration: &CrossRegionCopyConfigurationProperty{
+//   		CopyInterval: &CopyIntervalProperty{
+//   			Interval: jsii.Number(123),
+//   			IntervalUnit: jsii.String("intervalUnit"),
+//   		},
+//   		Destinations: &[]interface{}{
+//   			&CrossRegionCopyTargetProperty{
+//   				TargetRegion: jsii.String("targetRegion"),
+//   			},
+//   		},
+//   	},
 //   	CrossRegionCopyTargets: &[]interface{}{
 //   		&CrossRegionCopyTargetProperty{
 //   			TargetRegion: jsii.String("targetRegion"),
@@ -205,6 +216,12 @@ type CfnLifecyclePolicyPropsMixin_PolicyDetailsProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dlm-lifecyclepolicy-policydetails.html#cfn-dlm-lifecyclepolicy-policydetails-createinterval
 	//
 	CreateInterval *float64 `field:"optional" json:"createInterval" yaml:"createInterval"`
+	// **[Multi-Availability Zone policies only]** Cross-Region copy configuration.
+	//
+	// Both `CopyInterval` and `Destinations` are required when set. Specify `{}` to disable cross-Region copying; omit to keep the current setting.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dlm-lifecyclepolicy-policydetails.html#cfn-dlm-lifecyclepolicy-policydetails-crossregioncopyconfiguration
+	//
+	CrossRegionCopyConfiguration interface{} `field:"optional" json:"crossRegionCopyConfiguration" yaml:"crossRegionCopyConfiguration"`
 	// *[Default policies only]* Specifies destination Regions for snapshot or AMI copies.
 	//
 	// You can specify up to 3 destination Regions. If you do not want to create cross-Region copies, omit this parameter.

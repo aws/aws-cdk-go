@@ -3,7 +3,7 @@ package awsbedrockagentcorealpha
 
 // API key credential provider ARNs for gateway outbound auth (Token Vault identity).
 //
-// Pass this to {@link GatewayCredentialProvider.fromApiKeyIdentityArn } or to {@link ApiKeyCredentialProviderConfiguration}.
+// Pass this to {@link GatewayCredentialProvider.fromApiKeyIdentityArn} or to {@link ApiKeyCredentialProviderConfiguration}.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.

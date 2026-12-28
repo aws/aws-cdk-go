@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   devOpsGuruInsightClosed := awscdkmixinspreview.Events.NewDevOpsGuruInsightClosed()
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const devOpsGuruInsightClosed = new devopsguru_events.DevOpsGuruInsightClosed();
 //
 // Experimental.
 type DevOpsGuruInsightClosed interface {

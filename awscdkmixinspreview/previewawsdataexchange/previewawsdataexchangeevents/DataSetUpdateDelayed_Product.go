@@ -6,19 +6,12 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   product := &Product{
-//   	Id: &[]*string{
-//   		jsii.String("id"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	ProviderContact: &[]*string{
-//   		jsii.String("providerContact"),
-//   	},
-//   }
+//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
+//   const product: dataexchange_events.DataSetUpdateDelayed.Product = {
+//     id: ['id'],
+//     name: ['name'],
+//     providerContact: ['providerContact'],
+//   };
 //
 // Experimental.
 type DataSetUpdateDelayed_Product struct {

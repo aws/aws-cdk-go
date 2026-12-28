@@ -17,29 +17,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAgentOrganizationalProfilePropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnAgentOrganizationalProfilePropsMixin(&CfnAgentOrganizationalProfileMixinProps{
-//   	BusinessOverview: jsii.String("businessOverview"),
-//   	DeletionProtection: jsii.Boolean(false),
-//   	Description: jsii.String("description"),
-//   	DisplayName: jsii.String("displayName"),
-//   	Name: jsii.String("name"),
-//   	Pillars: &[]*string{
-//   		jsii.String("pillars"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAgentOrganizationalProfilePropsMixin = new wellarchitected.CfnAgentOrganizationalProfilePropsMixin({
+//     businessOverview: 'businessOverview',
+//     deletionProtection: false,
+//     description: 'description',
+//     displayName: 'displayName',
+//     name: 'name',
+//     pillars: ['pillars'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentorganizationalprofile.html
 //

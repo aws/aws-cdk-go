@@ -9,22 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDBShardGroupMixinProps := &CfnDBShardGroupMixinProps{
-//   	ComputeRedundancy: jsii.Number(123),
-//   	DbClusterIdentifier: jsii.String("dbClusterIdentifier"),
-//   	DbShardGroupIdentifier: jsii.String("dbShardGroupIdentifier"),
-//   	MaxAcu: jsii.Number(123),
-//   	MinAcu: jsii.Number(123),
-//   	PubliclyAccessible: jsii.Boolean(false),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDBShardGroupMixinProps: rds.CfnDBShardGroupMixinProps = {
+//     computeRedundancy: 123,
+//     dbClusterIdentifier: 'dbClusterIdentifier',
+//     dbShardGroupIdentifier: 'dbShardGroupIdentifier',
+//     maxAcu: 123,
+//     minAcu: 123,
+//     publiclyAccessible: false,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbshardgroup.html
 //

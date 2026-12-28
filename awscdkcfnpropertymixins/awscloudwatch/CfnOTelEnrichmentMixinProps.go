@@ -9,6 +9,7 @@ package awscloudwatch
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   cfnOTelEnrichmentMixinProps := &CfnOTelEnrichmentMixinProps{
+//   	EnableTagEnrichment: jsii.Boolean(false),
 //   	ExcludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
 //   			MetricNames: &[]*string{
@@ -30,6 +31,12 @@ package awscloudwatch
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-otelenrichment.html
 //
 type CfnOTelEnrichmentMixinProps struct {
+	// Specifies whether enriched metrics include resource tag labels.
+	//
+	// If true, enriched metrics include resource ARN and resource tag labels. If false, they include resource ARN labels but no resource tag labels. If you omit this property when you create the resource, the default is true. Removing this property from the template does not change the stored value; to change it, set it to true or false.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-otelenrichment.html#cfn-cloudwatch-otelenrichment-enabletagenrichment
+	//
+	EnableTagEnrichment interface{} `field:"optional" json:"enableTagEnrichment" yaml:"enableTagEnrichment"`
 	// Removes metrics from the include set.
 	//
 	// Absent or empty means nothing is removed. Evaluated after IncludeFilters, so ExcludeFilters always wins.

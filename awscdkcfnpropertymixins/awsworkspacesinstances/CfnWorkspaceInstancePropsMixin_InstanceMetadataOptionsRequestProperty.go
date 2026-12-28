@@ -4,15 +4,14 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   instanceMetadataOptionsRequestProperty := &InstanceMetadataOptionsRequestProperty{
-//   	HttpEndpoint: jsii.String("httpEndpoint"),
-//   	HttpProtocolIpv6: jsii.String("httpProtocolIpv6"),
-//   	HttpPutResponseHopLimit: jsii.Number(123),
-//   	HttpTokens: jsii.String("httpTokens"),
-//   	InstanceMetadataTags: jsii.String("instanceMetadataTags"),
-//   }
+//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
+//   const instanceMetadataOptionsRequestProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.InstanceMetadataOptionsRequestProperty = {
+//     httpEndpoint: 'httpEndpoint',
+//     httpProtocolIpv6: 'httpProtocolIpv6',
+//     httpPutResponseHopLimit: 123,
+//     httpTokens: 'httpTokens',
+//     instanceMetadataTags: 'instanceMetadataTags',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-instancemetadataoptionsrequest.html
 //

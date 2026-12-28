@@ -8,12 +8,11 @@ package awss3objectlambda
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   aliasProperty := &AliasProperty{
-//   	Status: jsii.String("status"),
-//   	Value: jsii.String("value"),
-//   }
+//   import { aws_s3objectlambda as s3objectlambda } from '@aws-cdk/cfn-property-mixins';
+//   const aliasProperty: s3objectlambda.CfnAccessPointPropsMixin.AliasProperty = {
+//     status: 'status',
+//     value: 'value',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3objectlambda-accesspoint-alias.html
 //

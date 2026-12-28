@@ -9,38 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnSafetyRuleMixinProps := &CfnSafetyRuleMixinProps{
-//   	AssertionRule: &AssertionRuleProperty{
-//   		AssertedControls: &[]interface{}{
-//   			jsii.String("assertedControls"),
-//   		},
-//   		WaitPeriodMs: jsii.Number(123),
-//   	},
-//   	ControlPanelArn: jsii.String("controlPanelArn"),
-//   	GatingRule: &GatingRuleProperty{
-//   		GatingControls: &[]*string{
-//   			jsii.String("gatingControls"),
-//   		},
-//   		TargetControls: &[]*string{
-//   			jsii.String("targetControls"),
-//   		},
-//   		WaitPeriodMs: jsii.Number(123),
-//   	},
-//   	Name: jsii.String("name"),
-//   	RuleConfig: &RuleConfigProperty{
-//   		Inverted: jsii.Boolean(false),
-//   		Threshold: jsii.Number(123),
-//   		Type: jsii.String("type"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_route53recoverycontrol as route53recoverycontrol } from '@aws-cdk/cfn-property-mixins';
+//   const cfnSafetyRuleMixinProps: route53recoverycontrol.CfnSafetyRuleMixinProps = {
+//     assertionRule: {
+//       assertedControls: ['assertedControls'],
+//       waitPeriodMs: 123,
+//     },
+//     controlPanelArn: 'controlPanelArn',
+//     gatingRule: {
+//       gatingControls: ['gatingControls'],
+//       targetControls: ['targetControls'],
+//       waitPeriodMs: 123,
+//     },
+//     name: 'name',
+//     ruleConfig: {
+//       inverted: false,
+//       threshold: 123,
+//       type: 'type',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53recoverycontrol-safetyrule.html
 //

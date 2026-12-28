@@ -9,20 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnImageMixinProps := &CfnImageMixinProps{
-//   	ImageDescription: jsii.String("imageDescription"),
-//   	ImageDisplayName: jsii.String("imageDisplayName"),
-//   	ImageName: jsii.String("imageName"),
-//   	ImageRoleArn: jsii.String("imageRoleArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnImageMixinProps: sagemaker.CfnImageMixinProps = {
+//     imageDescription: 'imageDescription',
+//     imageDisplayName: 'imageDisplayName',
+//     imageName: 'imageName',
+//     imageRoleArn: 'imageRoleArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-image.html
 //

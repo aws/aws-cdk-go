@@ -15,18 +15,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnHostedZoneAssociationPropsMixin := awscdkcfnpropertymixins.Aws_route53globalresolver.NewCfnHostedZoneAssociationPropsMixin(&CfnHostedZoneAssociationMixinProps{
-//   	HostedZoneId: jsii.String("hostedZoneId"),
-//   	Name: jsii.String("name"),
-//   	ResourceArn: jsii.String("resourceArn"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnHostedZoneAssociationPropsMixin = new route53globalresolver.CfnHostedZoneAssociationPropsMixin({
+//     hostedZoneId: 'hostedZoneId',
+//     name: 'name',
+//     resourceArn: 'resourceArn',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-hostedzoneassociation.html
 //

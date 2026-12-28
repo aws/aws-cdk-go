@@ -198,6 +198,9 @@ type CfnRuleMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connect-rule.html#cfn-connect-rule-name
 	//
 	Name *string `field:"optional" json:"name" yaml:"name"`
+	// The pre-evaluation filters for a rule, that restrict a rule to be applied to only certain resources based on the resource's attributes, such as tags assigned to a contact.
+	//
+	// The pre-evaluation filters are applied even before rule conditions are evaluated and are used to enforce tag-based-access-control while applying rules.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connect-rule.html#cfn-connect-rule-preevaluationfilters
 	//
 	PreEvaluationFilters interface{} `field:"optional" json:"preEvaluationFilters" yaml:"preEvaluationFilters"`

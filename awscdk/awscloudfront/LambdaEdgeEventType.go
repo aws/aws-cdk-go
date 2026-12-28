@@ -1,7 +1,7 @@
 package awscloudfront
 
 
-// The type of events that a Lambda@Edge function can be invoked in response to.
+// The type of events that a `Lambda@Edge` function can be invoked in response to.
 //
 // Example:
 //   var myBucket Bucket

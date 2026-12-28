@@ -9,59 +9,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnAgentSpaceMixinProps := &CfnAgentSpaceMixinProps{
-//   	AwsResources: &AWSResourcesProperty{
-//   		IamRoles: &[]*string{
-//   			jsii.String("iamRoles"),
-//   		},
-//   		LambdaFunctionArns: &[]*string{
-//   			jsii.String("lambdaFunctionArns"),
-//   		},
-//   		LogGroups: &[]*string{
-//   			jsii.String("logGroups"),
-//   		},
-//   		S3Buckets: &[]*string{
-//   			jsii.String("s3Buckets"),
-//   		},
-//   		SecretArns: &[]*string{
-//   			jsii.String("secretArns"),
-//   		},
-//   		Vpcs: &[]interface{}{
-//   			&VpcConfigProperty{
-//   				SecurityGroupArns: &[]*string{
-//   					jsii.String("securityGroupArns"),
-//   				},
-//   				SubnetArns: &[]*string{
-//   					jsii.String("subnetArns"),
-//   				},
-//   				VpcArn: jsii.String("vpcArn"),
-//   			},
-//   		},
-//   	},
-//   	CodeReviewSettings: &CodeReviewSettingsProperty{
-//   		ControlsScanning: jsii.Boolean(false),
-//   		GeneralPurposeScanning: jsii.Boolean(false),
-//   	},
-//   	Description: jsii.String("description"),
-//   	IntegratedResources: &[]interface{}{
-//   		&IntegratedResourceProperty{
-//   			Integration: jsii.String("integration"),
-//   		},
-//   	},
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TargetDomainIds: &[]*string{
-//   		jsii.String("targetDomainIds"),
-//   	},
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const cfnAgentSpaceMixinProps: securityagent.CfnAgentSpaceMixinProps = {
+//     awsResources: {
+//       iamRoles: ['iamRoles'],
+//       lambdaFunctionArns: ['lambdaFunctionArns'],
+//       logGroups: ['logGroups'],
+//       s3Buckets: ['s3Buckets'],
+//       secretArns: ['secretArns'],
+//       vpcs: [{
+//         securityGroupArns: ['securityGroupArns'],
+//         subnetArns: ['subnetArns'],
+//         vpcArn: 'vpcArn',
+//       }],
+//     },
+//     codeReviewSettings: {
+//       controlsScanning: false,
+//       generalPurposeScanning: false,
+//     },
+//     description: 'description',
+//     integratedResources: [{
+//       integration: 'integration',
+//     }],
+//     kmsKeyId: 'kmsKeyId',
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targetDomainIds: ['targetDomainIds'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-agentspace.html
 //

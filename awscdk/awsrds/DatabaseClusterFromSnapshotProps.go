@@ -11,7 +11,7 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces/interfacesawsrds"
 )
 
-// Properties for ``DatabaseClusterFromSnapshot``.
+// Properties for `DatabaseClusterFromSnapshot`.
 //
 // Example:
 //   var vpc Vpc

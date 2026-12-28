@@ -25,6 +25,17 @@ import (
 //   cfnLifecyclePolicyPropsMixin := awscdkcfnpropertymixins.Aws_dlm.NewCfnLifecyclePolicyPropsMixin(&CfnLifecyclePolicyMixinProps{
 //   	CopyTags: jsii.Boolean(false),
 //   	CreateInterval: jsii.Number(123),
+//   	CrossRegionCopyConfiguration: &CrossRegionCopyConfigurationProperty{
+//   		CopyInterval: &CopyIntervalProperty{
+//   			Interval: jsii.Number(123),
+//   			IntervalUnit: jsii.String("intervalUnit"),
+//   		},
+//   		Destinations: &[]interface{}{
+//   			&CrossRegionCopyTargetProperty{
+//   				TargetRegion: jsii.String("targetRegion"),
+//   			},
+//   		},
+//   	},
 //   	CrossRegionCopyTargets: &[]interface{}{
 //   		&CrossRegionCopyTargetProperty{
 //   			TargetRegion: jsii.String("targetRegion"),
@@ -46,6 +57,7 @@ import (
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	ExtendDeletion: jsii.Boolean(false),
+//   	PolicyClass: jsii.String("policyClass"),
 //   	PolicyDetails: &PolicyDetailsProperty{
 //   		Actions: &[]interface{}{
 //   			&ActionProperty{
@@ -67,6 +79,17 @@ import (
 //   		},
 //   		CopyTags: jsii.Boolean(false),
 //   		CreateInterval: jsii.Number(123),
+//   		CrossRegionCopyConfiguration: &CrossRegionCopyConfigurationProperty{
+//   			CopyInterval: &CopyIntervalProperty{
+//   				Interval: jsii.Number(123),
+//   				IntervalUnit: jsii.String("intervalUnit"),
+//   			},
+//   			Destinations: &[]interface{}{
+//   				&CrossRegionCopyTargetProperty{
+//   					TargetRegion: jsii.String("targetRegion"),
+//   				},
+//   			},
+//   		},
 //   		CrossRegionCopyTargets: &[]interface{}{
 //   			&CrossRegionCopyTargetProperty{
 //   				TargetRegion: jsii.String("targetRegion"),

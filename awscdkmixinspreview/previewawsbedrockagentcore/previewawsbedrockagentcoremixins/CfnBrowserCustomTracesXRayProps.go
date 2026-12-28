@@ -4,13 +4,10 @@ package previewawsbedrockagentcoremixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnBrowserCustomTracesXRayProps := &CfnBrowserCustomTracesXRayProps{
-//   	RecordFields: &[]CfnBrowserCustomTracesRecordFields{
-//   		awscdkmixinspreview.Mixins.CfnBrowserCustomTracesRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
+//   const cfnBrowserCustomTracesXRayProps: bedrockagentcore_mixins.CfnBrowserCustomTracesXRayProps = {
+//     recordFields: [bedrockagentcore_mixins.CfnBrowserCustomTracesRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnBrowserCustomTracesXRayProps struct {

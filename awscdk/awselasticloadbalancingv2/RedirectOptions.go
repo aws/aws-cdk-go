@@ -16,8 +16,8 @@ package awselasticloadbalancingv2
 // - `#{path}` (the leading "/" is removed)
 // - `#{query}`
 //
-// For example, you can change the path to "/new/#{path}", the hostname to
-// "example.#{host}", or the query to "#{query}&value=xyz".
+// For example, you can change the path to `"/new/#{path}"`, the hostname to
+// `"example.#{host}"`, or the query to `"#{query}&value=xyz"`.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -36,13 +36,13 @@ package awselasticloadbalancingv2
 type RedirectOptions struct {
 	// The hostname.
 	//
-	// This component is not percent-encoded. The hostname can contain #{host}.
+	// This component is not percent-encoded. The hostname can contain `#{host}`.
 	// Default: - No change.
 	//
 	Host *string `field:"optional" json:"host" yaml:"host"`
 	// The absolute path, starting with the leading "/".
 	//
-	// This component is not percent-encoded. The path can contain #{host}, #{path}, and #{port}.
+	// This component is not percent-encoded. The path can contain `#{host}`, `#{path}`, and `#{port}`.
 	// Default: - No change.
 	//
 	Path *string `field:"optional" json:"path" yaml:"path"`
@@ -54,13 +54,13 @@ type RedirectOptions struct {
 	Permanent *bool `field:"optional" json:"permanent" yaml:"permanent"`
 	// The port.
 	//
-	// You can specify a value from 1 to 65535 or #{port}.
+	// You can specify a value from 1 to 65535 or `#{port}`.
 	// Default: - No change.
 	//
 	Port *string `field:"optional" json:"port" yaml:"port"`
 	// The protocol.
 	//
-	// You can specify HTTP, HTTPS, or #{protocol}. You can redirect HTTP to HTTP, HTTP to HTTPS, and HTTPS to HTTPS. You cannot redirect HTTPS to HTTP.
+	// You can specify HTTP, HTTPS, or `#{protocol}`. You can redirect HTTP to HTTP, HTTP to HTTPS, and HTTPS to HTTPS. You cannot redirect HTTPS to HTTP.
 	// Default: - No change.
 	//
 	Protocol *string `field:"optional" json:"protocol" yaml:"protocol"`

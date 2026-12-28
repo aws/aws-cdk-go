@@ -44,7 +44,7 @@ type AppSyncRdsDataSourceProps struct {
 	Description *string `field:"optional" json:"description" yaml:"description"`
 	// The name of the data source.
 	//
-	// The only allowed pattern is: {[_A-Za-z][_0-9A-Za-z]*}.
+	// The only allowed pattern is: `{[_A-Za-z][_0-9A-Za-z]*}`.
 	// Any invalid characters will be automatically removed.
 	// Default: - id of data source.
 	//

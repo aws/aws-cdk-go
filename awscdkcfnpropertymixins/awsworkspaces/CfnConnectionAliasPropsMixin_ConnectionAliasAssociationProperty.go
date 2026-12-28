@@ -8,14 +8,13 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   connectionAliasAssociationProperty := &ConnectionAliasAssociationProperty{
-//   	AssociatedAccountId: jsii.String("associatedAccountId"),
-//   	AssociationStatus: jsii.String("associationStatus"),
-//   	ConnectionIdentifier: jsii.String("connectionIdentifier"),
-//   	ResourceId: jsii.String("resourceId"),
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const connectionAliasAssociationProperty: workspaces.CfnConnectionAliasPropsMixin.ConnectionAliasAssociationProperty = {
+//     associatedAccountId: 'associatedAccountId',
+//     associationStatus: 'associationStatus',
+//     connectionIdentifier: 'connectionIdentifier',
+//     resourceId: 'resourceId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-connectionalias-connectionaliasassociation.html
 //

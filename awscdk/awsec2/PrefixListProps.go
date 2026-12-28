@@ -22,6 +22,8 @@ type PrefixListProps struct {
 	//
 	Entries *[]*CfnPrefixList_EntryProperty `field:"optional" json:"entries" yaml:"entries"`
 	// The name of the prefix list.
+	//
+	// It is not recommended to use an explicit name.
 	// Default: None.
 	//
 	PrefixListName *string `field:"optional" json:"prefixListName" yaml:"prefixListName"`

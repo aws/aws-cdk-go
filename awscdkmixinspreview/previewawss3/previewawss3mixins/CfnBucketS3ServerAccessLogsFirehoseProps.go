@@ -4,14 +4,11 @@ package previewawss3mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnBucketS3ServerAccessLogsFirehoseProps := &CfnBucketS3ServerAccessLogsFirehoseProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnBucketS3ServerAccessLogsOutputFormat.Firehose_JSON,
-//   	RecordFields: &[]CfnBucketS3ServerAccessLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnBucketS3ServerAccessLogsRecordFields_SCHEMA_VERSION_ID,
-//   	},
-//   }
+//   import { mixins as s3_mixins } from '@aws-cdk/mixins-preview/aws-s3';
+//   const cfnBucketS3ServerAccessLogsFirehoseProps: s3_mixins.CfnBucketS3ServerAccessLogsFirehoseProps = {
+//     outputFormat: s3_mixins.CfnBucketS3ServerAccessLogsOutputFormat.Firehose.JSON,
+//     recordFields: [s3_mixins.CfnBucketS3ServerAccessLogsRecordFields.SCHEMA_VERSION_ID],
+//   };
 //
 // Experimental.
 type CfnBucketS3ServerAccessLogsFirehoseProps struct {

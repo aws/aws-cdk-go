@@ -6,13 +6,10 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   gitSubmodulesConfig := &GitSubmodulesConfig{
-//   	FetchSubmodules: &[]*string{
-//   		jsii.String("fetchSubmodules"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const gitSubmodulesConfig: codebuild_events.AWSAPICallViaCloudTrail.GitSubmodulesConfig = {
+//     fetchSubmodules: ['fetchSubmodules'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_GitSubmodulesConfig struct {

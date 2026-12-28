@@ -17,39 +17,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAgentProfilePropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnAgentProfilePropsMixin(&CfnAgentProfileMixinProps{
-//   	AggregationConfiguration: &[]interface{}{
-//   		&AggregationConfigurationProperty{
-//   			AccessRoleArn: jsii.String("accessRoleArn"),
-//   			AccountId: jsii.String("accountId"),
-//   			Regions: &[]*string{
-//   				jsii.String("regions"),
-//   			},
-//   		},
-//   	},
-//   	BusinessOverview: jsii.String("businessOverview"),
-//   	DeletionProtection: jsii.Boolean(false),
-//   	Description: jsii.String("description"),
-//   	DisplayName: jsii.String("displayName"),
-//   	ExecutionRoleArn: jsii.String("executionRoleArn"),
-//   	Name: jsii.String("name"),
-//   	Pillars: &[]*string{
-//   		jsii.String("pillars"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAgentProfilePropsMixin = new wellarchitected.CfnAgentProfilePropsMixin({
+//     aggregationConfiguration: [{
+//       accessRoleArn: 'accessRoleArn',
+//       accountId: 'accountId',
+//       regions: ['regions'],
+//     }],
+//     businessOverview: 'businessOverview',
+//     deletionProtection: false,
+//     description: 'description',
+//     displayName: 'displayName',
+//     executionRoleArn: 'executionRoleArn',
+//     name: 'name',
+//     pillars: ['pillars'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentprofile.html
 //

@@ -15,80 +15,63 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAIGuardrailPropsMixin := awscdkcfnpropertymixins.Aws_wisdom.NewCfnAIGuardrailPropsMixin(&CfnAIGuardrailMixinProps{
-//   	AssistantId: jsii.String("assistantId"),
-//   	BlockedInputMessaging: jsii.String("blockedInputMessaging"),
-//   	BlockedOutputsMessaging: jsii.String("blockedOutputsMessaging"),
-//   	ContentPolicyConfig: &AIGuardrailContentPolicyConfigProperty{
-//   		FiltersConfig: &[]interface{}{
-//   			&GuardrailContentFilterConfigProperty{
-//   				InputStrength: jsii.String("inputStrength"),
-//   				OutputStrength: jsii.String("outputStrength"),
-//   				Type: jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	ContextualGroundingPolicyConfig: &AIGuardrailContextualGroundingPolicyConfigProperty{
-//   		FiltersConfig: &[]interface{}{
-//   			&GuardrailContextualGroundingFilterConfigProperty{
-//   				Threshold: jsii.Number(123),
-//   				Type: jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	SensitiveInformationPolicyConfig: &AIGuardrailSensitiveInformationPolicyConfigProperty{
-//   		PiiEntitiesConfig: &[]interface{}{
-//   			&GuardrailPiiEntityConfigProperty{
-//   				Action: jsii.String("action"),
-//   				Type: jsii.String("type"),
-//   			},
-//   		},
-//   		RegexesConfig: &[]interface{}{
-//   			&GuardrailRegexConfigProperty{
-//   				Action: jsii.String("action"),
-//   				Description: jsii.String("description"),
-//   				Name: jsii.String("name"),
-//   				Pattern: jsii.String("pattern"),
-//   			},
-//   		},
-//   	},
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	TopicPolicyConfig: &AIGuardrailTopicPolicyConfigProperty{
-//   		TopicsConfig: &[]interface{}{
-//   			&GuardrailTopicConfigProperty{
-//   				Definition: jsii.String("definition"),
-//   				Examples: &[]*string{
-//   					jsii.String("examples"),
-//   				},
-//   				Name: jsii.String("name"),
-//   				Type: jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	WordPolicyConfig: &AIGuardrailWordPolicyConfigProperty{
-//   		ManagedWordListsConfig: &[]interface{}{
-//   			&GuardrailManagedWordsConfigProperty{
-//   				Type: jsii.String("type"),
-//   			},
-//   		},
-//   		WordsConfig: &[]interface{}{
-//   			&GuardrailWordConfigProperty{
-//   				Text: jsii.String("text"),
-//   			},
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAIGuardrailPropsMixin = new wisdom.CfnAIGuardrailPropsMixin({
+//     assistantId: 'assistantId',
+//     blockedInputMessaging: 'blockedInputMessaging',
+//     blockedOutputsMessaging: 'blockedOutputsMessaging',
+//     contentPolicyConfig: {
+//       filtersConfig: [{
+//         inputStrength: 'inputStrength',
+//         outputStrength: 'outputStrength',
+//         type: 'type',
+//       }],
+//     },
+//     contextualGroundingPolicyConfig: {
+//       filtersConfig: [{
+//         threshold: 123,
+//         type: 'type',
+//       }],
+//     },
+//     description: 'description',
+//     name: 'name',
+//     sensitiveInformationPolicyConfig: {
+//       piiEntitiesConfig: [{
+//         action: 'action',
+//         type: 'type',
+//       }],
+//       regexesConfig: [{
+//         action: 'action',
+//         description: 'description',
+//         name: 'name',
+//         pattern: 'pattern',
+//       }],
+//     },
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     topicPolicyConfig: {
+//       topicsConfig: [{
+//         definition: 'definition',
+//         examples: ['examples'],
+//         name: 'name',
+//         type: 'type',
+//       }],
+//     },
+//     wordPolicyConfig: {
+//       managedWordListsConfig: [{
+//         type: 'type',
+//       }],
+//       wordsConfig: [{
+//         text: 'text',
+//       }],
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-aiguardrail.html
 //

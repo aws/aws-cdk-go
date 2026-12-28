@@ -6,29 +6,16 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   vpcConfig := &VpcConfig{
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	Subnets: &[]VpcConfigItem{
-//   		&VpcConfigItem{
-//   			BuildFleetAz: &[]*string{
-//   				jsii.String("buildFleetAz"),
-//   			},
-//   			CustomerAz: &[]*string{
-//   				jsii.String("customerAz"),
-//   			},
-//   			SubnetId: &[]*string{
-//   				jsii.String("subnetId"),
-//   			},
-//   		},
-//   	},
-//   	VpcId: &[]*string{
-//   		jsii.String("vpcId"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const vpcConfig: codebuild_events.CodeBuildBuildPhaseChange.VpcConfig = {
+//     securityGroupIds: ['securityGroupIds'],
+//     subnets: [{
+//       buildFleetAz: ['buildFleetAz'],
+//       customerAz: ['customerAz'],
+//       subnetId: ['subnetId'],
+//     }],
+//     vpcId: ['vpcId'],
+//   };
 //
 // Experimental.
 type CodeBuildBuildPhaseChange_VpcConfig struct {

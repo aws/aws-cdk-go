@@ -6,22 +6,17 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnVpcConnectionMixinProps := &CfnVpcConnectionMixinProps{
-//   	Authentication: jsii.String("authentication"),
-//   	ClientSubnets: &[]*string{
-//   		jsii.String("clientSubnets"),
-//   	},
-//   	SecurityGroups: &[]*string{
-//   		jsii.String("securityGroups"),
-//   	},
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	TargetClusterArn: jsii.String("targetClusterArn"),
-//   	VpcId: jsii.String("vpcId"),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const cfnVpcConnectionMixinProps: msk.CfnVpcConnectionMixinProps = {
+//     authentication: 'authentication',
+//     clientSubnets: ['clientSubnets'],
+//     securityGroups: ['securityGroups'],
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     targetClusterArn: 'targetClusterArn',
+//     vpcId: 'vpcId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-vpcconnection.html
 //

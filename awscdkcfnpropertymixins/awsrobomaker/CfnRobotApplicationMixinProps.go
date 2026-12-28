@@ -6,27 +6,24 @@ package awsrobomaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnRobotApplicationMixinProps := &CfnRobotApplicationMixinProps{
-//   	CurrentRevisionId: jsii.String("currentRevisionId"),
-//   	Environment: jsii.String("environment"),
-//   	Name: jsii.String("name"),
-//   	RobotSoftwareSuite: &RobotSoftwareSuiteProperty{
-//   		Name: jsii.String("name"),
-//   		Version: jsii.String("version"),
-//   	},
-//   	Sources: &[]interface{}{
-//   		&SourceConfigProperty{
-//   			Architecture: jsii.String("architecture"),
-//   			S3Bucket: jsii.String("s3Bucket"),
-//   			S3Key: jsii.String("s3Key"),
-//   		},
-//   	},
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   }
+//   import { aws_robomaker as robomaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnRobotApplicationMixinProps: robomaker.CfnRobotApplicationMixinProps = {
+//     currentRevisionId: 'currentRevisionId',
+//     environment: 'environment',
+//     name: 'name',
+//     robotSoftwareSuite: {
+//       name: 'name',
+//       version: 'version',
+//     },
+//     sources: [{
+//       architecture: 'architecture',
+//       s3Bucket: 's3Bucket',
+//       s3Key: 's3Key',
+//     }],
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-robomaker-robotapplication.html
 //

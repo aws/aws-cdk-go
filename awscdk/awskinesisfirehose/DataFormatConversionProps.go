@@ -25,7 +25,7 @@ type DataFormatConversionProps struct {
 	// The schema configuration to use in converting the input format to output format.
 	SchemaConfiguration SchemaConfiguration `field:"required" json:"schemaConfiguration" yaml:"schemaConfiguration"`
 	// Whether data format conversion is enabled or not.
-	// Default: `true`.
+	// Default: true.
 	//
 	Enabled *bool `field:"optional" json:"enabled" yaml:"enabled"`
 }

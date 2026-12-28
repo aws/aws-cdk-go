@@ -6,15 +6,14 @@ package awssigner
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnProfilePermissionMixinProps := &CfnProfilePermissionMixinProps{
-//   	Action: jsii.String("action"),
-//   	Principal: jsii.String("principal"),
-//   	ProfileName: jsii.String("profileName"),
-//   	ProfileVersion: jsii.String("profileVersion"),
-//   	StatementId: jsii.String("statementId"),
-//   }
+//   import { aws_signer as signer } from '@aws-cdk/cfn-property-mixins';
+//   const cfnProfilePermissionMixinProps: signer.CfnProfilePermissionMixinProps = {
+//     action: 'action',
+//     principal: 'principal',
+//     profileName: 'profileName',
+//     profileVersion: 'profileVersion',
+//     statementId: 'statementId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-signer-profilepermission.html
 //

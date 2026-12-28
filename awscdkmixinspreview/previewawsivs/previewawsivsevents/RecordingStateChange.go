@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   recordingStateChange := awscdkmixinspreview.Events.NewRecordingStateChange()
+//   import { events as ivs_events } from '@aws-cdk/mixins-preview/aws-ivs';
+//   const recordingStateChange = new ivs_events.RecordingStateChange();
 //
 // Experimental.
 type RecordingStateChange interface {

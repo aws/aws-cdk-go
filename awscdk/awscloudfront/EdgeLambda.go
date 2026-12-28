@@ -4,7 +4,7 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/awslambda"
 )
 
-// Represents a Lambda function version and event type when using Lambda@Edge.
+// Represents a Lambda function version and event type when using `Lambda@Edge`.
 //
 // The type of the `AddBehaviorOptions.edgeLambdas` property.
 //
@@ -29,7 +29,7 @@ type EdgeLambda struct {
 	EventType LambdaEdgeEventType `field:"required" json:"eventType" yaml:"eventType"`
 	// The version of the Lambda function that will be invoked.
 	//
-	// **Note**: it's not possible to use the '$LATEST' function version for Lambda@Edge!
+	// **Note**: it's not possible to use the '$LATEST' function version for `Lambda@Edge`!
 	FunctionVersion awslambda.IVersion `field:"required" json:"functionVersion" yaml:"functionVersion"`
 	// Allows a Lambda function to have read access to the body content.
 	//

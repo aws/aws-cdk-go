@@ -21,15 +21,15 @@ import (
 //   	Prefix: jsii.String("prefix"),
 //   }
 //
-// Deprecated: use {@link ResultWriterV2Props } instead.
+// Deprecated: use {@link ResultWriterV2Props} instead.
 type ResultWriterProps struct {
 	// S3 Bucket in which to save Map Run results.
-	// Deprecated: use {@link ResultWriterV2Props } instead.
+	// Deprecated: use {@link ResultWriterV2Props} instead.
 	Bucket awss3.IBucket `field:"required" json:"bucket" yaml:"bucket"`
 	// S3 prefix in which to save Map Run results.
 	// Default: - No prefix.
 	//
-	// Deprecated: use {@link ResultWriterV2Props } instead.
+	// Deprecated: use {@link ResultWriterV2Props} instead.
 	Prefix *string `field:"optional" json:"prefix" yaml:"prefix"`
 }
 

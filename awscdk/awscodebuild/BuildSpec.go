@@ -131,7 +131,7 @@ func BuildSpec_FromObjectToYaml(value *map[string]interface{}) BuildSpec {
 
 // Use a file from the source as buildspec.
 //
-// Use this if you want to use a file different from 'buildspec.yml'`
+// Use this if you want to use a file different from `buildspec.yml`
 func BuildSpec_FromSourceFilename(filename *string) BuildSpec {
 	_init_.Initialize()
 

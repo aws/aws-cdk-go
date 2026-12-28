@@ -12,14 +12,11 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   targetProperty := &TargetProperty{
-//   	Key: jsii.String("key"),
-//   	Values: &[]*string{
-//   		jsii.String("values"),
-//   	},
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const targetProperty: ssm.CfnMaintenanceWindowTaskPropsMixin.TargetProperty = {
+//     key: 'key',
+//     values: ['values'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-maintenancewindowtask-target.html
 //

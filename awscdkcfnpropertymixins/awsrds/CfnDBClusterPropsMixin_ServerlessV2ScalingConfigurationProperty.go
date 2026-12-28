@@ -14,13 +14,12 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   serverlessV2ScalingConfigurationProperty := &ServerlessV2ScalingConfigurationProperty{
-//   	MaxCapacity: jsii.Number(123),
-//   	MinCapacity: jsii.Number(123),
-//   	SecondsUntilAutoPause: jsii.Number(123),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const serverlessV2ScalingConfigurationProperty: rds.CfnDBClusterPropsMixin.ServerlessV2ScalingConfigurationProperty = {
+//     maxCapacity: 123,
+//     minCapacity: 123,
+//     secondsUntilAutoPause: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbcluster-serverlessv2scalingconfiguration.html
 //

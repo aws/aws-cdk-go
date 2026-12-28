@@ -30,6 +30,8 @@ import (
 //   	jsii.String("m1.small"),
 //   }, myParameter.valueAsString), jsii.String("MyParameter has to be m1.small"))
 //
+// See: https://docs.aws.amazon.com/servicecatalog/latest/adminguide/reference-template_constraint_rules.html
+//
 type CfnRule interface {
 	CfnRefElement
 	// Returns: the stack trace of the point where this Resource was created from, sourced

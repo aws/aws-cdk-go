@@ -104,6 +104,10 @@ func (j *jsiiProxy_CfnPermissionAssociation) validateSetPermissionArnParameters(
 	return nil
 }
 
+func (j *jsiiProxy_CfnPermissionAssociation) validateSetPermissionTemplateParametersParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnPermissionAssociation) validateSetReplaceParameters(val interface{}) error {
 	return nil
 }

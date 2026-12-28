@@ -4,105 +4,96 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sAMPolicyTemplateProperty := &SAMPolicyTemplateProperty{
-//   	AmiDescribePolicy: &EmptySAMPTProperty{
-//   	},
-//   	AwsSecretsManagerGetSecretValuePolicy: &SecretArnSAMPTProperty{
-//   		SecretArn: jsii.String("secretArn"),
-//   	},
-//   	CloudFormationDescribeStacksPolicy: &EmptySAMPTProperty{
-//   	},
-//   	CloudWatchPutMetricPolicy: &EmptySAMPTProperty{
-//   	},
-//   	DynamoDbCrudPolicy: &TableSAMPTProperty{
-//   		TableName: jsii.String("tableName"),
-//   	},
-//   	DynamoDbReadPolicy: &TableSAMPTProperty{
-//   		TableName: jsii.String("tableName"),
-//   	},
-//   	DynamoDbStreamReadPolicy: &TableStreamSAMPTProperty{
-//   		StreamName: jsii.String("streamName"),
-//   		TableName: jsii.String("tableName"),
-//   	},
-//   	DynamoDbWritePolicy: &TableSAMPTProperty{
-//   		TableName: jsii.String("tableName"),
-//   	},
-//   	Ec2DescribePolicy: &EmptySAMPTProperty{
-//   	},
-//   	ElasticsearchHttpPostPolicy: &DomainSAMPTProperty{
-//   		DomainName: jsii.String("domainName"),
-//   	},
-//   	FilterLogEventsPolicy: &LogGroupSAMPTProperty{
-//   		LogGroupName: jsii.String("logGroupName"),
-//   	},
-//   	KinesisCrudPolicy: &StreamSAMPTProperty{
-//   		StreamName: jsii.String("streamName"),
-//   	},
-//   	KinesisStreamReadPolicy: &StreamSAMPTProperty{
-//   		StreamName: jsii.String("streamName"),
-//   	},
-//   	KmsDecryptPolicy: &KeySAMPTProperty{
-//   		KeyId: jsii.String("keyId"),
-//   	},
-//   	LambdaInvokePolicy: &FunctionSAMPTProperty{
-//   		FunctionName: jsii.String("functionName"),
-//   	},
-//   	RekognitionDetectOnlyPolicy: &EmptySAMPTProperty{
-//   	},
-//   	RekognitionLabelsPolicy: &EmptySAMPTProperty{
-//   	},
-//   	RekognitionNoDataAccessPolicy: &CollectionSAMPTProperty{
-//   		CollectionId: jsii.String("collectionId"),
-//   	},
-//   	RekognitionReadPolicy: &CollectionSAMPTProperty{
-//   		CollectionId: jsii.String("collectionId"),
-//   	},
-//   	RekognitionWriteOnlyAccessPolicy: &CollectionSAMPTProperty{
-//   		CollectionId: jsii.String("collectionId"),
-//   	},
-//   	S3CrudPolicy: &BucketSAMPTProperty{
-//   		BucketName: jsii.String("bucketName"),
-//   	},
-//   	S3ReadPolicy: &BucketSAMPTProperty{
-//   		BucketName: jsii.String("bucketName"),
-//   	},
-//   	S3WritePolicy: &BucketSAMPTProperty{
-//   		BucketName: jsii.String("bucketName"),
-//   	},
-//   	SesBulkTemplatedCrudPolicy: &IdentitySAMPTProperty{
-//   		IdentityName: jsii.String("identityName"),
-//   	},
-//   	SesCrudPolicy: &IdentitySAMPTProperty{
-//   		IdentityName: jsii.String("identityName"),
-//   	},
-//   	SesEmailTemplateCrudPolicy: &EmptySAMPTProperty{
-//   	},
-//   	SesSendBouncePolicy: &IdentitySAMPTProperty{
-//   		IdentityName: jsii.String("identityName"),
-//   	},
-//   	SnsCrudPolicy: &TopicSAMPTProperty{
-//   		TopicName: jsii.String("topicName"),
-//   	},
-//   	SnsPublishMessagePolicy: &TopicSAMPTProperty{
-//   		TopicName: jsii.String("topicName"),
-//   	},
-//   	SqsPollerPolicy: &QueueSAMPTProperty{
-//   		QueueName: jsii.String("queueName"),
-//   	},
-//   	SqsSendMessagePolicy: &QueueSAMPTProperty{
-//   		QueueName: jsii.String("queueName"),
-//   	},
-//   	SsmParameterReadPolicy: &ParameterNameSAMPTProperty{
-//   		ParameterName: jsii.String("parameterName"),
-//   	},
-//   	StepFunctionsExecutionPolicy: &StateMachineSAMPTProperty{
-//   		StateMachineName: jsii.String("stateMachineName"),
-//   	},
-//   	VpcAccessPolicy: &EmptySAMPTProperty{
-//   	},
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const sAMPolicyTemplateProperty: sam.CfnFunctionPropsMixin.SAMPolicyTemplateProperty = {
+//     amiDescribePolicy: { },
+//     awsSecretsManagerGetSecretValuePolicy: {
+//       secretArn: 'secretArn',
+//     },
+//     cloudFormationDescribeStacksPolicy: { },
+//     cloudWatchPutMetricPolicy: { },
+//     dynamoDbCrudPolicy: {
+//       tableName: 'tableName',
+//     },
+//     dynamoDbReadPolicy: {
+//       tableName: 'tableName',
+//     },
+//     dynamoDbStreamReadPolicy: {
+//       streamName: 'streamName',
+//       tableName: 'tableName',
+//     },
+//     dynamoDbWritePolicy: {
+//       tableName: 'tableName',
+//     },
+//     ec2DescribePolicy: { },
+//     elasticsearchHttpPostPolicy: {
+//       domainName: 'domainName',
+//     },
+//     filterLogEventsPolicy: {
+//       logGroupName: 'logGroupName',
+//     },
+//     kinesisCrudPolicy: {
+//       streamName: 'streamName',
+//     },
+//     kinesisStreamReadPolicy: {
+//       streamName: 'streamName',
+//     },
+//     kmsDecryptPolicy: {
+//       keyId: 'keyId',
+//     },
+//     lambdaInvokePolicy: {
+//       functionName: 'functionName',
+//     },
+//     rekognitionDetectOnlyPolicy: { },
+//     rekognitionLabelsPolicy: { },
+//     rekognitionNoDataAccessPolicy: {
+//       collectionId: 'collectionId',
+//     },
+//     rekognitionReadPolicy: {
+//       collectionId: 'collectionId',
+//     },
+//     rekognitionWriteOnlyAccessPolicy: {
+//       collectionId: 'collectionId',
+//     },
+//     s3CrudPolicy: {
+//       bucketName: 'bucketName',
+//     },
+//     s3ReadPolicy: {
+//       bucketName: 'bucketName',
+//     },
+//     s3WritePolicy: {
+//       bucketName: 'bucketName',
+//     },
+//     sesBulkTemplatedCrudPolicy: {
+//       identityName: 'identityName',
+//     },
+//     sesCrudPolicy: {
+//       identityName: 'identityName',
+//     },
+//     sesEmailTemplateCrudPolicy: { },
+//     sesSendBouncePolicy: {
+//       identityName: 'identityName',
+//     },
+//     snsCrudPolicy: {
+//       topicName: 'topicName',
+//     },
+//     snsPublishMessagePolicy: {
+//       topicName: 'topicName',
+//     },
+//     sqsPollerPolicy: {
+//       queueName: 'queueName',
+//     },
+//     sqsSendMessagePolicy: {
+//       queueName: 'queueName',
+//     },
+//     ssmParameterReadPolicy: {
+//       parameterName: 'parameterName',
+//     },
+//     stepFunctionsExecutionPolicy: {
+//       stateMachineName: 'stateMachineName',
+//     },
+//     vpcAccessPolicy: { },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-sampolicytemplate.html
 //

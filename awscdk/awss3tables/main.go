@@ -355,6 +355,10 @@ func init() {
 		reflect.TypeOf((*CfnTableBucket_ReplicationDestinationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_s3tables.CfnTableBucket.ReplicationMetricsProperty",
+		reflect.TypeOf((*CfnTableBucket_ReplicationMetricsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_s3tables.CfnTableBucket.ReplicationRuleProperty",
 		reflect.TypeOf((*CfnTableBucket_ReplicationRuleProperty)(nil)).Elem(),
 	)

@@ -9,20 +9,15 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnClusterSubnetGroupMixinProps := &CfnClusterSubnetGroupMixinProps{
-//   	Description: jsii.String("description"),
-//   	SubnetIds: &[]interface{}{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const cfnClusterSubnetGroupMixinProps: redshift.CfnClusterSubnetGroupMixinProps = {
+//     description: 'description',
+//     subnetIds: ['subnetIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-clustersubnetgroup.html
 //

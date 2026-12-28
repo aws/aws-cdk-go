@@ -85,7 +85,7 @@ type AppProps struct {
 	//
 	// This property is intended for internal and testing use.
 	// Default: - If this value is _not_ set, considers the environment variable `CDK_OUTDIR`.
-	//   If `CDK_OUTDIR` is not defined, uses a temp directory.
+	// If `CDK_OUTDIR` is not defined, uses a temp directory.
 	//
 	Outdir *string `field:"optional" json:"outdir" yaml:"outdir"`
 	// Produce a performance counter report if supported by the CLI.

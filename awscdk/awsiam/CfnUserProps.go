@@ -21,6 +21,7 @@ import (
 //   		Password: jsii.String("password"),
 //
 //   		// the properties below are optional
+//   		MaxSigninSessionDuration: jsii.Number(123),
 //   		PasswordResetRequired: jsii.Boolean(false),
 //   	},
 //   	ManagedPolicyArns: &[]interface{}{

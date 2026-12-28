@@ -50,6 +50,15 @@ import (
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		SseType: jsii.String("sseType"),
 //   	},
+//   	LoggingConfiguration: &LoggingConfigurationProperty{
+//   		TargetBucket: jsii.String("targetBucket"),
+//   		TargetObjectKeyFormat: &TargetObjectKeyFormatProperty{
+//   			PartitionedPrefix: &PartitionedPrefixProperty{
+//   				PartitionDateSource: jsii.String("partitionDateSource"),
+//   			},
+//   		},
+//   		TargetPrefix: jsii.String("targetPrefix"),
+//   	},
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -90,6 +99,9 @@ type CfnVectorBucket interface {
 	EncryptionConfiguration() interface{}
 	SetEncryptionConfiguration(val interface{})
 	Env() *interfaces.ResourceEnvironment
+	// Describes where logs are stored and the prefix that Amazon S3 assigns to all log object keys for a vector bucket.
+	LoggingConfiguration() interface{}
+	SetLoggingConfiguration(val interface{})
 	// The logical ID for this CloudFormation stack element.
 	//
 	// The logical ID of the element
@@ -403,6 +415,16 @@ func (j *jsiiProxy_CfnVectorBucket) Env() *interfaces.ResourceEnvironment {
 	return returns
 }
 
+func (j *jsiiProxy_CfnVectorBucket) LoggingConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"loggingConfiguration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnVectorBucket) LogicalId() *string {
 	var returns *string
 	_jsii_.Get(
@@ -530,6 +552,17 @@ func (j *jsiiProxy_CfnVectorBucket)SetEncryptionConfiguration(val interface{}) {
 	_jsii_.Set(
 		j,
 		"encryptionConfiguration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnVectorBucket)SetLoggingConfiguration(val interface{}) {
+	if err := j.validateSetLoggingConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"loggingConfiguration",
 		val,
 	)
 }

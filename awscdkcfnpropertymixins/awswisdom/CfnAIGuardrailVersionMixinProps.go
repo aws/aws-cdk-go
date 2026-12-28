@@ -6,13 +6,12 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnAIGuardrailVersionMixinProps := &CfnAIGuardrailVersionMixinProps{
-//   	AiGuardrailId: jsii.String("aiGuardrailId"),
-//   	AssistantId: jsii.String("assistantId"),
-//   	ModifiedTimeSeconds: jsii.Number(123),
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const cfnAIGuardrailVersionMixinProps: wisdom.CfnAIGuardrailVersionMixinProps = {
+//     aiGuardrailId: 'aiGuardrailId',
+//     assistantId: 'assistantId',
+//     modifiedTimeSeconds: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-aiguardrailversion.html
 //

@@ -21,23 +21,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53recoveryreadiness as route53recoveryreadiness } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnReadinessCheckPropsMixin := awscdkcfnpropertymixins.Aws_route53recoveryreadiness.NewCfnReadinessCheckPropsMixin(&CfnReadinessCheckMixinProps{
-//   	ReadinessCheckName: jsii.String("readinessCheckName"),
-//   	ResourceSetName: jsii.String("resourceSetName"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnReadinessCheckPropsMixin = new route53recoveryreadiness.CfnReadinessCheckPropsMixin({
+//     readinessCheckName: 'readinessCheckName',
+//     resourceSetName: 'resourceSetName',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53recoveryreadiness-readinesscheck.html
 //

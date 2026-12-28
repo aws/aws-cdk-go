@@ -6,37 +6,20 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   relatedAnomaly := &RelatedAnomaly{
-//   	AssociatedResourceArns: &[]*string{
-//   		jsii.String("associatedResourceArns"),
-//   	},
-//   	Resources: &[]AnomalyResource{
-//   		&AnomalyResource{
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	SourceDetails: &[]RelatedAnomalySourceDetail{
-//   		&RelatedAnomalySourceDetail{
-//   			CloudWatchMetrics: &[]CloudWatchDimension{
-//   				&CloudWatchDimension{
-//   					MetricName: &[]*string{
-//   						jsii.String("metricName"),
-//   					},
-//   					Namespace: &[]*string{
-//   						jsii.String("namespace"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const relatedAnomaly: devopsguru_events.DevOpsGuruNewRecommendationCreated.RelatedAnomaly = {
+//     associatedResourceArns: ['associatedResourceArns'],
+//     resources: [{
+//       name: ['name'],
+//       type: ['type'],
+//     }],
+//     sourceDetails: [{
+//       cloudWatchMetrics: [{
+//         metricName: ['metricName'],
+//         namespace: ['namespace'],
+//       }],
+//     }],
+//   };
 //
 // Experimental.
 type DevOpsGuruNewRecommendationCreated_RelatedAnomaly struct {

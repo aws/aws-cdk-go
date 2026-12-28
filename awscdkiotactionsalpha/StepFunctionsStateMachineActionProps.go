@@ -31,7 +31,7 @@ type StepFunctionsStateMachineActionProps struct {
 	// The name given to the state machine execution consists of this prefix followed by a UUID. Step Functions creates a unique name for each state machine execution if one is not provided.
 	// See: https://docs.aws.amazon.com/iot/latest/developerguide/stepfunctions-rule-action.html#stepfunctions-rule-action-parameters
 	//
-	// Default: : None - Step Functions creates a unique name for each state machine execution if one is not provided.
+	// Default: None - Step Functions creates a unique name for each state machine execution if one is not provided.
 	//
 	// Experimental.
 	ExecutionNamePrefix *string `field:"optional" json:"executionNamePrefix" yaml:"executionNamePrefix"`

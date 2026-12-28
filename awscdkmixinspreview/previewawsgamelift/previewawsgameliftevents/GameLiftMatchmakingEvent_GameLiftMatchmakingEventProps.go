@@ -9,99 +9,44 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   gameLiftMatchmakingEventProps := &GameLiftMatchmakingEventProps{
-//   	AcceptanceRequired: &[]*string{
-//   		jsii.String("acceptanceRequired"),
-//   	},
-//   	AcceptanceTimeout: &[]*string{
-//   		jsii.String("acceptanceTimeout"),
-//   	},
-//   	CustomEventData: &[]*string{
-//   		jsii.String("customEventData"),
-//   	},
-//   	EstimatedWaitMillis: &[]*string{
-//   		jsii.String("estimatedWaitMillis"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	GameSessionInfo: &GameSessionInfo{
-//   		GameSessionArn: &[]*string{
-//   			jsii.String("gameSessionArn"),
-//   		},
-//   		IpAddress: &[]*string{
-//   			jsii.String("ipAddress"),
-//   		},
-//   		Players: &[]GameSessionInfoItem{
-//   			&GameSessionInfoItem{
-//   				PlayerId: &[]*string{
-//   					jsii.String("playerId"),
-//   				},
-//   				Team: &[]*string{
-//   					jsii.String("team"),
-//   				},
-//   			},
-//   		},
-//   		Port: &[]*string{
-//   			jsii.String("port"),
-//   		},
-//   	},
-//   	MatchId: &[]*string{
-//   		jsii.String("matchId"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	Reason: &[]*string{
-//   		jsii.String("reason"),
-//   	},
-//   	RuleEvaluationMetrics: &[]RuleEvaluationMetrics{
-//   		&RuleEvaluationMetrics{
-//   			FailedCount: &[]*string{
-//   				jsii.String("failedCount"),
-//   			},
-//   			PassedCount: &[]*string{
-//   				jsii.String("passedCount"),
-//   			},
-//   			RuleName: &[]*string{
-//   				jsii.String("ruleName"),
-//   			},
-//   		},
-//   	},
-//   	Tickets: &[]Ticket{
-//   		&Ticket{
-//   			Players: &[]GameSessionInfoItem{
-//   				&GameSessionInfoItem{
-//   					PlayerId: &[]*string{
-//   						jsii.String("playerId"),
-//   					},
-//   					Team: &[]*string{
-//   						jsii.String("team"),
-//   					},
-//   				},
-//   			},
-//   			StartTime: &[]*string{
-//   				jsii.String("startTime"),
-//   			},
-//   			TicketId: &[]*string{
-//   				jsii.String("ticketId"),
-//   			},
-//   		},
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as gamelift_events } from '@aws-cdk/mixins-preview/aws-gamelift';
+//   const gameLiftMatchmakingEventProps: gamelift_events.GameLiftMatchmakingEvent.GameLiftMatchmakingEventProps = {
+//     acceptanceRequired: ['acceptanceRequired'],
+//     acceptanceTimeout: ['acceptanceTimeout'],
+//     customEventData: ['customEventData'],
+//     estimatedWaitMillis: ['estimatedWaitMillis'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     gameSessionInfo: {
+//       gameSessionArn: ['gameSessionArn'],
+//       ipAddress: ['ipAddress'],
+//       players: [{
+//         playerId: ['playerId'],
+//         team: ['team'],
+//       }],
+//       port: ['port'],
+//     },
+//     matchId: ['matchId'],
+//     message: ['message'],
+//     reason: ['reason'],
+//     ruleEvaluationMetrics: [{
+//       failedCount: ['failedCount'],
+//       passedCount: ['passedCount'],
+//       ruleName: ['ruleName'],
+//     }],
+//     tickets: [{
+//       players: [{
+//         playerId: ['playerId'],
+//         team: ['team'],
+//       }],
+//       startTime: ['startTime'],
+//       ticketId: ['ticketId'],
+//     }],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type GameLiftMatchmakingEvent_GameLiftMatchmakingEventProps struct {

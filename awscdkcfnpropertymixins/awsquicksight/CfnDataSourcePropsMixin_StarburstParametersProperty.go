@@ -6,24 +6,23 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   starburstParametersProperty := &StarburstParametersProperty{
-//   	AuthenticationType: jsii.String("authenticationType"),
-//   	Catalog: jsii.String("catalog"),
-//   	DatabaseAccessControlRole: jsii.String("databaseAccessControlRole"),
-//   	Host: jsii.String("host"),
-//   	OAuthParameters: &OAuthParametersProperty{
-//   		IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
-//   		IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
-//   			VpcConnectionArn: jsii.String("vpcConnectionArn"),
-//   		},
-//   		OAuthScope: jsii.String("oAuthScope"),
-//   		TokenProviderUrl: jsii.String("tokenProviderUrl"),
-//   	},
-//   	Port: jsii.Number(123),
-//   	ProductType: jsii.String("productType"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const starburstParametersProperty: quicksight.CfnDataSourcePropsMixin.StarburstParametersProperty = {
+//     authenticationType: 'authenticationType',
+//     catalog: 'catalog',
+//     databaseAccessControlRole: 'databaseAccessControlRole',
+//     host: 'host',
+//     oAuthParameters: {
+//       identityProviderResourceUri: 'identityProviderResourceUri',
+//       identityProviderVpcConnectionProperties: {
+//         vpcConnectionArn: 'vpcConnectionArn',
+//       },
+//       oAuthScope: 'oAuthScope',
+//       tokenProviderUrl: 'tokenProviderUrl',
+//     },
+//     port: 123,
+//     productType: 'productType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-datasource-starburstparameters.html
 //

@@ -15,44 +15,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//   var serviceCatalogProvisioningDetails interface{}
-//
-//   cfnProjectPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnProjectPropsMixin(&CfnProjectMixinProps{
-//   	ProjectDescription: jsii.String("projectDescription"),
-//   	ProjectName: jsii.String("projectName"),
-//   	ServiceCatalogProvisionedProductDetails: &ServiceCatalogProvisionedProductDetailsProperty{
-//   		ProvisionedProductId: jsii.String("provisionedProductId"),
-//   		ProvisionedProductStatusMessage: jsii.String("provisionedProductStatusMessage"),
-//   	},
-//   	ServiceCatalogProvisioningDetails: serviceCatalogProvisioningDetails,
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TemplateProviderDetails: &[]interface{}{
-//   		&TemplateProviderDetailProperty{
-//   			CfnTemplateProviderDetail: &CfnTemplateProviderDetailProperty{
-//   				Parameters: &[]interface{}{
-//   					&CfnStackParameterProperty{
-//   						Key: jsii.String("key"),
-//   						Value: jsii.String("value"),
-//   					},
-//   				},
-//   				RoleArn: jsii.String("roleArn"),
-//   				TemplateName: jsii.String("templateName"),
-//   				TemplateUrl: jsii.String("templateUrl"),
-//   			},
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   declare const serviceCatalogProvisioningDetails: any;
+//   const cfnProjectPropsMixin = new sagemaker.CfnProjectPropsMixin({
+//     projectDescription: 'projectDescription',
+//     projectName: 'projectName',
+//     serviceCatalogProvisionedProductDetails: {
+//       provisionedProductId: 'provisionedProductId',
+//       provisionedProductStatusMessage: 'provisionedProductStatusMessage',
+//     },
+//     serviceCatalogProvisioningDetails: serviceCatalogProvisioningDetails,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     templateProviderDetails: [{
+//       cfnTemplateProviderDetail: {
+//         parameters: [{
+//           key: 'key',
+//           value: 'value',
+//         }],
+//         roleArn: 'roleArn',
+//         templateName: 'templateName',
+//         templateUrl: 'templateUrl',
+//       },
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-project.html
 //

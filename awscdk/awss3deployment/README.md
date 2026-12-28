@@ -104,7 +104,7 @@ deployment := s3deploy.NewBucketDeployment(this, jsii.String("DeployFiles"), &Bu
 	DestinationBucket: DestinationBucket,
 })
 
-deployment.HandlerRole.AddToPolicy(
+deployment.HandlerRole.AddToPrincipalPolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("kms:Decrypt"),

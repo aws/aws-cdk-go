@@ -10,19 +10,14 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var all interface{}
-//
-//   cookieMatchPatternProperty := &CookieMatchPatternProperty{
-//   	All: all,
-//   	ExcludedCookies: &[]*string{
-//   		jsii.String("excludedCookies"),
-//   	},
-//   	IncludedCookies: &[]*string{
-//   		jsii.String("includedCookies"),
-//   	},
-//   }
+//   declare const all: any;
+//   const cookieMatchPatternProperty: wafv2.CfnWebACLPropsMixin.CookieMatchPatternProperty = {
+//     all: all,
+//     excludedCookies: ['excludedCookies'],
+//     includedCookies: ['includedCookies'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-cookiematchpattern.html
 //

@@ -22,6 +22,11 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "attrArn", GoGetter: "AttrArn"},
+			_jsii_.MemberProperty{JsiiProperty: "attrPolicyDetailsCrossRegionCopyConfiguration", GoGetter: "AttrPolicyDetailsCrossRegionCopyConfiguration"},
+			_jsii_.MemberProperty{JsiiProperty: "attrPolicyDetailsCrossRegionCopyConfigurationCopyInterval", GoGetter: "AttrPolicyDetailsCrossRegionCopyConfigurationCopyInterval"},
+			_jsii_.MemberProperty{JsiiProperty: "attrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalInterval", GoGetter: "AttrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalInterval"},
+			_jsii_.MemberProperty{JsiiProperty: "attrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalIntervalUnit", GoGetter: "AttrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalIntervalUnit"},
+			_jsii_.MemberProperty{JsiiProperty: "attrPolicyDetailsCrossRegionCopyConfigurationDestinations", GoGetter: "AttrPolicyDetailsCrossRegionCopyConfigurationDestinations"},
 			_jsii_.MemberProperty{JsiiProperty: "attrPolicyId", GoGetter: "AttrPolicyId"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnOptions", GoGetter: "CfnOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnProperties", GoGetter: "CfnProperties"},
@@ -31,6 +36,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "copyTags", GoGetter: "CopyTags"},
 			_jsii_.MemberProperty{JsiiProperty: "createInterval", GoGetter: "CreateInterval"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "crossRegionCopyConfiguration", GoGetter: "CrossRegionCopyConfiguration"},
 			_jsii_.MemberProperty{JsiiProperty: "crossRegionCopyTargets", GoGetter: "CrossRegionCopyTargets"},
 			_jsii_.MemberProperty{JsiiProperty: "defaultPolicy", GoGetter: "DefaultPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
@@ -46,6 +52,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
 			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
 			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
+			_jsii_.MemberProperty{JsiiProperty: "policyClass", GoGetter: "PolicyClass"},
 			_jsii_.MemberProperty{JsiiProperty: "policyDetails", GoGetter: "PolicyDetails"},
 			_jsii_.MemberProperty{JsiiProperty: "ref", GoGetter: "Ref"},
 			_jsii_.MemberMethod{JsiiMethod: "removeDependency", GoMethod: "RemoveDependency"},
@@ -86,12 +93,20 @@ func init() {
 		reflect.TypeOf((*CfnLifecyclePolicy_ArchiveRuleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_dlm.CfnLifecyclePolicy.CopyIntervalProperty",
+		reflect.TypeOf((*CfnLifecyclePolicy_CopyIntervalProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_dlm.CfnLifecyclePolicy.CreateRuleProperty",
 		reflect.TypeOf((*CfnLifecyclePolicy_CreateRuleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_dlm.CfnLifecyclePolicy.CrossRegionCopyActionProperty",
 		reflect.TypeOf((*CfnLifecyclePolicy_CrossRegionCopyActionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_dlm.CfnLifecyclePolicy.CrossRegionCopyConfigurationProperty",
+		reflect.TypeOf((*CfnLifecyclePolicy_CrossRegionCopyConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_dlm.CfnLifecyclePolicy.CrossRegionCopyDeprecateRuleProperty",

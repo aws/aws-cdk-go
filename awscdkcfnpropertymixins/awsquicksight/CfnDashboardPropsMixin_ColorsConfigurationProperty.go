@@ -6,17 +6,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   colorsConfigurationProperty := &ColorsConfigurationProperty{
-//   	CustomColors: &[]interface{}{
-//   		&CustomColorProperty{
-//   			Color: jsii.String("color"),
-//   			FieldValue: jsii.String("fieldValue"),
-//   			SpecialValue: jsii.String("specialValue"),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const colorsConfigurationProperty: quicksight.CfnDashboardPropsMixin.ColorsConfigurationProperty = {
+//     customColors: [{
+//       color: 'color',
+//       fieldValue: 'fieldValue',
+//       specialValue: 'specialValue',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-colorsconfiguration.html
 //

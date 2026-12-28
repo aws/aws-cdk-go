@@ -6,22 +6,17 @@ package awswellarchitected
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnReviewTemplateMixinProps := &CfnReviewTemplateMixinProps{
-//   	Description: jsii.String("description"),
-//   	Lenses: &[]*string{
-//   		jsii.String("lenses"),
-//   	},
-//   	Notes: jsii.String("notes"),
-//   	Tags: &[]TagsItemsProperty{
-//   		&TagsItemsProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TemplateName: jsii.String("templateName"),
-//   }
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   const cfnReviewTemplateMixinProps: wellarchitected.CfnReviewTemplateMixinProps = {
+//     description: 'description',
+//     lenses: ['lenses'],
+//     notes: 'notes',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     templateName: 'templateName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-reviewtemplate.html
 //

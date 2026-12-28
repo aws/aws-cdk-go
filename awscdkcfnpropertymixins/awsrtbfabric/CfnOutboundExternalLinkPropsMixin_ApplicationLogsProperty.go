@@ -4,14 +4,13 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   applicationLogsProperty := &ApplicationLogsProperty{
-//   	LinkApplicationLogSampling: &LinkApplicationLogSamplingProperty{
-//   		ErrorLog: jsii.Number(123),
-//   		FilterLog: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   const applicationLogsProperty: rtbfabric.CfnOutboundExternalLinkPropsMixin.ApplicationLogsProperty = {
+//     linkApplicationLogSampling: {
+//       errorLog: 123,
+//       filterLog: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-outboundexternallink-applicationlogs.html
 //

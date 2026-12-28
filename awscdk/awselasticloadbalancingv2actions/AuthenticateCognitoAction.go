@@ -253,8 +253,8 @@ func AuthenticateCognitoAction_Forward(targetGroups *[]awselasticloadbalancingv2
 // - `#{path}` (the leading "/" is removed)
 // - `#{query}`
 //
-// For example, you can change the path to "/new/#{path}", the hostname to
-// "example.#{host}", or the query to "#{query}&value=xyz".
+// For example, you can change the path to `"/new/#{path}"`, the hostname to
+// `"example.#{host}"`, or the query to `"#{query}&value=xyz"`.
 // See: https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-listeners.html#redirect-actions
 //
 func AuthenticateCognitoAction_Redirect(options *awselasticloadbalancingv2.RedirectOptions) awselasticloadbalancingv2.ListenerAction {

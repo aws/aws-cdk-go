@@ -17,13 +17,23 @@ import (
 // Example:
 //   import events "github.com/aws/aws-cdk-go/awscdk"
 //
-//   var myConfigurationSet ConfigurationSet
 //
+//   eventBus := events.NewEventBus(this, jsii.String("EventBus"), &EventBusProps{
+//   	EventBusName: jsii.String("DomainEvents"),
+//   })
 //
-//   bus := events.EventBus_FromEventBusName(this, jsii.String("EventBus"), jsii.String("default"))
+//   eventEntry := &EventBridgePutEventsEntry{
+//   	EventBus: EventBus,
+//   	Source: jsii.String("PetService"),
+//   	Detail: awscdk.ScheduleTargetInput_FromObject(map[string]*string{
+//   		"Name": jsii.String("Fluffy"),
+//   	}),
+//   	DetailType: jsii.String("🐶"),
+//   }
 //
-//   myConfigurationSet.AddEventDestination(jsii.String("ToEventBus"), &ConfigurationSetEventDestinationOptions{
-//   	Destination: ses.EventDestination_EventBus(bus),
+//   awscdk.NewSchedule(this, jsii.String("Schedule"), &ScheduleProps{
+//   	Schedule: awscdk.ScheduleExpression_Rate(awscdk.Duration_Hours(jsii.Number(1))),
+//   	Target: targets.NewEventBridgePutEvents(eventEntry),
 //   })
 //
 type EventBus interface {

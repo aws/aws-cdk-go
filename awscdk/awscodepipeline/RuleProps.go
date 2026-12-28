@@ -94,6 +94,8 @@ type RuleProps struct {
 	//
 	// All commands are supported except multi-line formats. While CodeBuild logs and permissions are used,
 	// you do not need to create any resources in CodeBuild.
+	//
+	// Using compute time for this action will incur separate charges in AWS CodeBuild.
 	// Default: - No commands.
 	//
 	Commands *[]*string `field:"optional" json:"commands" yaml:"commands"`

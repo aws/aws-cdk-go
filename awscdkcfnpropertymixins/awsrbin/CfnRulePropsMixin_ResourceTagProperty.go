@@ -6,12 +6,11 @@ package awsrbin
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   resourceTagProperty := &ResourceTagProperty{
-//   	ResourceTagKey: jsii.String("resourceTagKey"),
-//   	ResourceTagValue: jsii.String("resourceTagValue"),
-//   }
+//   import { aws_rbin as rbin } from '@aws-cdk/cfn-property-mixins';
+//   const resourceTagProperty: rbin.CfnRulePropsMixin.ResourceTagProperty = {
+//     resourceTagKey: 'resourceTagKey',
+//     resourceTagValue: 'resourceTagValue',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rbin-rule-resourcetag.html
 //

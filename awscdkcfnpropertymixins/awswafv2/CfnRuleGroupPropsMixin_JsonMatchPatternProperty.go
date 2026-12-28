@@ -8,16 +8,13 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var all interface{}
-//
-//   jsonMatchPatternProperty := &JsonMatchPatternProperty{
-//   	All: all,
-//   	IncludedPaths: &[]*string{
-//   		jsii.String("includedPaths"),
-//   	},
-//   }
+//   declare const all: any;
+//   const jsonMatchPatternProperty: wafv2.CfnRuleGroupPropsMixin.JsonMatchPatternProperty = {
+//     all: all,
+//     includedPaths: ['includedPaths'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-jsonmatchpattern.html
 //

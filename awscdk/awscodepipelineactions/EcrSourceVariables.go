@@ -17,7 +17,7 @@ package awscodepipelineactions
 //   }
 //
 type EcrSourceVariables struct {
-	// The digest of the current image, in the form '<digest type>:<digest value>'.
+	// The digest of the current image, in the form '`<digest type>`:`<digest value>`'.
 	ImageDigest *string `field:"required" json:"imageDigest" yaml:"imageDigest"`
 	// The Docker tag of the current image.
 	ImageTag *string `field:"required" json:"imageTag" yaml:"imageTag"`

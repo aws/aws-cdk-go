@@ -17,19 +17,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnKeySigningKeyPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnKeySigningKeyPropsMixin(&CfnKeySigningKeyMixinProps{
-//   	HostedZoneId: jsii.String("hostedZoneId"),
-//   	KeyManagementServiceArn: jsii.String("keyManagementServiceArn"),
-//   	Name: jsii.String("name"),
-//   	Status: jsii.String("status"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnKeySigningKeyPropsMixin = new route53.CfnKeySigningKeyPropsMixin({
+//     hostedZoneId: 'hostedZoneId',
+//     keyManagementServiceArn: 'keyManagementServiceArn',
+//     name: 'name',
+//     status: 'status',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-keysigningkey.html
 //

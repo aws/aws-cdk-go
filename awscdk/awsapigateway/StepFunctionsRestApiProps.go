@@ -18,20 +18,6 @@ import (
 //   })
 //
 type StepFunctionsRestApiProps struct {
-	// Adds a CORS preflight OPTIONS method to this resource and all child resources.
-	//
-	// You can add CORS at the resource-level using `addCorsPreflight`.
-	// Default: - CORS is disabled.
-	//
-	DefaultCorsPreflightOptions *CorsOptions `field:"optional" json:"defaultCorsPreflightOptions" yaml:"defaultCorsPreflightOptions"`
-	// An integration to use as a default for all methods created within this API unless an integration is specified.
-	// Default: - Inherited from parent.
-	//
-	DefaultIntegration Integration `field:"optional" json:"defaultIntegration" yaml:"defaultIntegration"`
-	// Method options to use as a default for all methods created within this API unless custom options are specified.
-	// Default: - Inherited from parent.
-	//
-	DefaultMethodOptions *MethodOptions `field:"optional" json:"defaultMethodOptions" yaml:"defaultMethodOptions"`
 	// Automatically configure an AWS CloudWatch role for API Gateway.
 	// Default: - false if `@aws-cdk/aws-apigateway:disableCloudWatchRole` is enabled, true otherwise.
 	//
@@ -128,6 +114,20 @@ type StepFunctionsRestApiProps struct {
 	// Default: false.
 	//
 	RetainDeployments *bool `field:"optional" json:"retainDeployments" yaml:"retainDeployments"`
+	// Adds a CORS preflight OPTIONS method to this resource and all child resources.
+	//
+	// You can add CORS at the resource-level using `addCorsPreflight`.
+	// Default: - CORS is disabled.
+	//
+	DefaultCorsPreflightOptions *CorsOptions `field:"optional" json:"defaultCorsPreflightOptions" yaml:"defaultCorsPreflightOptions"`
+	// An integration to use as a default for all methods created within this API unless an integration is specified.
+	// Default: - Inherited from parent.
+	//
+	DefaultIntegration Integration `field:"optional" json:"defaultIntegration" yaml:"defaultIntegration"`
+	// Method options to use as a default for all methods created within this API unless custom options are specified.
+	// Default: - Inherited from parent.
+	//
+	DefaultMethodOptions *MethodOptions `field:"optional" json:"defaultMethodOptions" yaml:"defaultMethodOptions"`
 	// The source of the API key for metering requests according to a usage plan.
 	// Default: - Metering is disabled.
 	//
@@ -168,12 +168,14 @@ type StepFunctionsRestApiProps struct {
 	//
 	// The execution input will include a new key `authorizer`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "authorizer": {
 	//     "key": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: false.
 	//
 	Authorizer *bool `field:"optional" json:"authorizer" yaml:"authorizer"`
@@ -181,13 +183,15 @@ type StepFunctionsRestApiProps struct {
 	//
 	// The execution input will include a new key `headers`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "headers": {
 	//      "header1": "value",
 	//      "header2": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: false.
 	//
 	Headers *bool `field:"optional" json:"headers" yaml:"headers"`
@@ -195,12 +199,14 @@ type StepFunctionsRestApiProps struct {
 	//
 	// The execution input will include a new key `path`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "path": {
 	//     "resourceName": "resourceValue"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: true.
 	//
 	Path *bool `field:"optional" json:"path" yaml:"path"`
@@ -208,12 +214,14 @@ type StepFunctionsRestApiProps struct {
 	//
 	// The execution input will include a new key `queryString`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "querystring": {
 	//     "key": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: true.
 	//
 	Querystring *bool `field:"optional" json:"querystring" yaml:"querystring"`
@@ -221,12 +229,14 @@ type StepFunctionsRestApiProps struct {
 	//
 	// The execution input will include a new key `requestContext`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "requestContext": {
 	//       "key": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: - all parameters within request context will be set as false.
 	//
 	RequestContext *RequestContext `field:"optional" json:"requestContext" yaml:"requestContext"`

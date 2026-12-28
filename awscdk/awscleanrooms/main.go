@@ -759,6 +759,10 @@ func init() {
 		reflect.TypeOf((*CfnIntermediateTable_PopulationAnalysisConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_cleanrooms.CfnIntermediateTable.PopulationAnalysisJobParametersProperty",
+		reflect.TypeOf((*CfnIntermediateTable_PopulationAnalysisJobParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_cleanrooms.CfnIntermediateTable.PopulationAnalysisSqlParametersProperty",
 		reflect.TypeOf((*CfnIntermediateTable_PopulationAnalysisSqlParametersProperty)(nil)).Elem(),
 	)

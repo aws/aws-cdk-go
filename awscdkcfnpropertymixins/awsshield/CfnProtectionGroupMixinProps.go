@@ -9,23 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnProtectionGroupMixinProps := &CfnProtectionGroupMixinProps{
-//   	Aggregation: jsii.String("aggregation"),
-//   	Members: &[]*string{
-//   		jsii.String("members"),
-//   	},
-//   	Pattern: jsii.String("pattern"),
-//   	ProtectionGroupId: jsii.String("protectionGroupId"),
-//   	ResourceType: jsii.String("resourceType"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
+//   const cfnProtectionGroupMixinProps: shield.CfnProtectionGroupMixinProps = {
+//     aggregation: 'aggregation',
+//     members: ['members'],
+//     pattern: 'pattern',
+//     protectionGroupId: 'protectionGroupId',
+//     resourceType: 'resourceType',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-shield-protectiongroup.html
 //

@@ -9,48 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sFTPConnectorDirectoryListingFailedProps := &SFTPConnectorDirectoryListingFailedProps{
-//   	ConnectorId: &[]*string{
-//   		jsii.String("connectorId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	FailureCode: &[]*string{
-//   		jsii.String("failureCode"),
-//   	},
-//   	FailureMessage: &[]*string{
-//   		jsii.String("failureMessage"),
-//   	},
-//   	ListingId: &[]*string{
-//   		jsii.String("listingId"),
-//   	},
-//   	MaxItems: &[]*string{
-//   		jsii.String("maxItems"),
-//   	},
-//   	OutputDirectoryPath: &[]*string{
-//   		jsii.String("outputDirectoryPath"),
-//   	},
-//   	RemoteDirectoryPath: &[]*string{
-//   		jsii.String("remoteDirectoryPath"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	Url: &[]*string{
-//   		jsii.String("url"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const sFTPConnectorDirectoryListingFailedProps: transfer_events.SFTPConnectorDirectoryListingFailed.SFTPConnectorDirectoryListingFailedProps = {
+//     connectorId: ['connectorId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     failureCode: ['failureCode'],
+//     failureMessage: ['failureMessage'],
+//     listingId: ['listingId'],
+//     maxItems: ['maxItems'],
+//     outputDirectoryPath: ['outputDirectoryPath'],
+//     remoteDirectoryPath: ['remoteDirectoryPath'],
+//     statusCode: ['statusCode'],
+//     url: ['url'],
+//   };
 //
 // Experimental.
 type SFTPConnectorDirectoryListingFailed_SFTPConnectorDirectoryListingFailedProps struct {

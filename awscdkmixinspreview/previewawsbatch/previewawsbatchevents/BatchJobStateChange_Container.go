@@ -6,105 +6,46 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   container := &Container{
-//   	Command: &[]*string{
-//   		jsii.String("command"),
-//   	},
-//   	ContainerInstanceArn: &[]*string{
-//   		jsii.String("containerInstanceArn"),
-//   	},
-//   	Environment: &[]ContainerItem{
-//   		&ContainerItem{
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	ExitCode: &[]*string{
-//   		jsii.String("exitCode"),
-//   	},
-//   	Image: &[]*string{
-//   		jsii.String("image"),
-//   	},
-//   	LogStreamName: &[]*string{
-//   		jsii.String("logStreamName"),
-//   	},
-//   	Memory: &[]*string{
-//   		jsii.String("memory"),
-//   	},
-//   	MountPoints: &[]MountPoint{
-//   		&MountPoint{
-//   			ContainerPath: &[]*string{
-//   				jsii.String("containerPath"),
-//   			},
-//   			ReadOnly: &[]*string{
-//   				jsii.String("readOnly"),
-//   			},
-//   			SourceVolume: &[]*string{
-//   				jsii.String("sourceVolume"),
-//   			},
-//   		},
-//   	},
-//   	NetworkInterfaces: &[]NetworkInterface{
-//   		&NetworkInterface{
-//   			AttachmentId: &[]*string{
-//   				jsii.String("attachmentId"),
-//   			},
-//   			Ipv6Address: &[]*string{
-//   				jsii.String("ipv6Address"),
-//   			},
-//   			PrivateIpv4Address: &[]*string{
-//   				jsii.String("privateIpv4Address"),
-//   			},
-//   		},
-//   	},
-//   	ResourceRequirements: &[]ResourceRequirement{
-//   		&ResourceRequirement{
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	TaskArn: &[]*string{
-//   		jsii.String("taskArn"),
-//   	},
-//   	Ulimits: &[]ULimit{
-//   		&ULimit{
-//   			HardLimit: &[]*string{
-//   				jsii.String("hardLimit"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			SoftLimit: &[]*string{
-//   				jsii.String("softLimit"),
-//   			},
-//   		},
-//   	},
-//   	Vcpus: &[]*string{
-//   		jsii.String("vcpus"),
-//   	},
-//   	Volumes: &[]Volumes{
-//   		&Volumes{
-//   			Host: &Host{
-//   				SourcePath: &[]*string{
-//   					jsii.String("sourcePath"),
-//   				},
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
+//   const container: batch_events.BatchJobStateChange.Container = {
+//     command: ['command'],
+//     containerInstanceArn: ['containerInstanceArn'],
+//     environment: [{
+//       name: ['name'],
+//       value: ['value'],
+//     }],
+//     exitCode: ['exitCode'],
+//     image: ['image'],
+//     logStreamName: ['logStreamName'],
+//     memory: ['memory'],
+//     mountPoints: [{
+//       containerPath: ['containerPath'],
+//       readOnly: ['readOnly'],
+//       sourceVolume: ['sourceVolume'],
+//     }],
+//     networkInterfaces: [{
+//       attachmentId: ['attachmentId'],
+//       ipv6Address: ['ipv6Address'],
+//       privateIpv4Address: ['privateIpv4Address'],
+//     }],
+//     resourceRequirements: [{
+//       type: ['type'],
+//       value: ['value'],
+//     }],
+//     taskArn: ['taskArn'],
+//     ulimits: [{
+//       hardLimit: ['hardLimit'],
+//       name: ['name'],
+//       softLimit: ['softLimit'],
+//     }],
+//     vcpus: ['vcpus'],
+//     volumes: [{
+//       host: {
+//         sourcePath: ['sourcePath'],
+//       },
+//       name: ['name'],
+//     }],
+//   };
 //
 // Experimental.
 type BatchJobStateChange_Container struct {

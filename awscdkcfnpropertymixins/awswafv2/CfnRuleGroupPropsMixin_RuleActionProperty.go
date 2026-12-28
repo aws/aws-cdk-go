@@ -8,24 +8,23 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var allow interface{}
-//   var block interface{}
-//   var captcha interface{}
-//   var challenge interface{}
-//   var count interface{}
-//
-//   ruleActionProperty := &RuleActionProperty{
-//   	Allow: allow,
-//   	Block: block,
-//   	Captcha: captcha,
-//   	Challenge: challenge,
-//   	Count: count,
-//   	Monetize: &MonetizeActionProperty{
-//   		PriceMultiplier: jsii.String("priceMultiplier"),
-//   	},
-//   }
+//   declare const allow: any;
+//   declare const block: any;
+//   declare const captcha: any;
+//   declare const challenge: any;
+//   declare const count: any;
+//   const ruleActionProperty: wafv2.CfnRuleGroupPropsMixin.RuleActionProperty = {
+//     allow: allow,
+//     block: block,
+//     captcha: captcha,
+//     challenge: challenge,
+//     count: count,
+//     monetize: {
+//       priceMultiplier: 'priceMultiplier',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-ruleaction.html
 //

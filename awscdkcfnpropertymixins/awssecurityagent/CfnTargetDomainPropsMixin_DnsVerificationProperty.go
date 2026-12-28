@@ -6,13 +6,12 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dnsVerificationProperty := &DnsVerificationProperty{
-//   	DnsRecordName: jsii.String("dnsRecordName"),
-//   	DnsRecordType: jsii.String("dnsRecordType"),
-//   	Token: jsii.String("token"),
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const dnsVerificationProperty: securityagent.CfnTargetDomainPropsMixin.DnsVerificationProperty = {
+//     dnsRecordName: 'dnsRecordName',
+//     dnsRecordType: 'dnsRecordType',
+//     token: 'token',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-targetdomain-dnsverification.html
 //

@@ -9,65 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2InstanceLaunchUnsuccessfulProps := &EC2InstanceLaunchUnsuccessfulProps{
-//   	ActivityId: &[]*string{
-//   		jsii.String("activityId"),
-//   	},
-//   	AutoScalingGroupName: &[]*string{
-//   		jsii.String("autoScalingGroupName"),
-//   	},
-//   	Cause: &[]*string{
-//   		jsii.String("cause"),
-//   	},
-//   	Description: &[]*string{
-//   		jsii.String("description"),
-//   	},
-//   	Destination: &[]*string{
-//   		jsii.String("destination"),
-//   	},
-//   	Details: &Details{
-//   		AvailabilityZone: &[]*string{
-//   			jsii.String("availabilityZone"),
-//   		},
-//   		SubnetId: &[]*string{
-//   			jsii.String("subnetId"),
-//   		},
-//   	},
-//   	Ec2InstanceId: &[]*string{
-//   		jsii.String("ec2InstanceId"),
-//   	},
-//   	EndTime: &[]*string{
-//   		jsii.String("endTime"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Origin: &[]*string{
-//   		jsii.String("origin"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	StatusMessage: &[]*string{
-//   		jsii.String("statusMessage"),
-//   	},
-//   }
+//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   const eC2InstanceLaunchUnsuccessfulProps: autoscaling_events.EC2InstanceLaunchUnsuccessful.EC2InstanceLaunchUnsuccessfulProps = {
+//     activityId: ['activityId'],
+//     autoScalingGroupName: ['autoScalingGroupName'],
+//     cause: ['cause'],
+//     description: ['description'],
+//     destination: ['destination'],
+//     details: {
+//       availabilityZone: ['availabilityZone'],
+//       subnetId: ['subnetId'],
+//     },
+//     ec2InstanceId: ['ec2InstanceId'],
+//     endTime: ['endTime'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     origin: ['origin'],
+//     requestId: ['requestId'],
+//     startTime: ['startTime'],
+//     statusCode: ['statusCode'],
+//     statusMessage: ['statusMessage'],
+//   };
 //
 // Experimental.
 type EC2InstanceLaunchUnsuccessful_EC2InstanceLaunchUnsuccessfulProps struct {

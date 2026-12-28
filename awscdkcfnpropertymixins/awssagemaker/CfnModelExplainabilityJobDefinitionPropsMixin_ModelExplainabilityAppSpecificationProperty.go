@@ -6,15 +6,14 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   modelExplainabilityAppSpecificationProperty := &ModelExplainabilityAppSpecificationProperty{
-//   	ConfigUri: jsii.String("configUri"),
-//   	Environment: map[string]*string{
-//   		"environmentKey": jsii.String("environment"),
-//   	},
-//   	ImageUri: jsii.String("imageUri"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const modelExplainabilityAppSpecificationProperty: sagemaker.CfnModelExplainabilityJobDefinitionPropsMixin.ModelExplainabilityAppSpecificationProperty = {
+//     configUri: 'configUri',
+//     environment: {
+//       environmentKey: 'environment',
+//     },
+//     imageUri: 'imageUri',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelexplainabilityjobdefinition-modelexplainabilityappspecification.html
 //

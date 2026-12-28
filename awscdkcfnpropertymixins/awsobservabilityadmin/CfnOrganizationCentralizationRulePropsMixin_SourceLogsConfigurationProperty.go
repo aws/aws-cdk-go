@@ -9,6 +9,7 @@ package awsobservabilityadmin
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   sourceLogsConfigurationProperty := &SourceLogsConfigurationProperty{
+//   	CentralizeWithDataProtection: jsii.String("centralizeWithDataProtection"),
 //   	DataSourceSelectionCriteria: jsii.String("dataSourceSelectionCriteria"),
 //   	EncryptedLogGroupStrategy: jsii.String("encryptedLogGroupStrategy"),
 //   	LogGroupSelectionCriteria: jsii.String("logGroupSelectionCriteria"),
@@ -17,6 +18,12 @@ package awsobservabilityadmin
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration.html
 //
 type CfnOrganizationCentralizationRulePropsMixin_SourceLogsConfigurationProperty struct {
+	// Specifies whether this centralization rule centralizes log events with data protection applied.
+	//
+	// When ENABLED, the rule centralizes the masked log events, and you can't unmask them in the destination account. When not specified or DISABLED, the rule centralizes the original log events. The setting applies only to log events centralized after you enable it.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration-centralizewithdataprotection
+	//
+	CentralizeWithDataProtection *string `field:"optional" json:"centralizeWithDataProtection" yaml:"centralizeWithDataProtection"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration-datasourceselectioncriteria
 	//
 	DataSourceSelectionCriteria *string `field:"optional" json:"dataSourceSelectionCriteria" yaml:"dataSourceSelectionCriteria"`

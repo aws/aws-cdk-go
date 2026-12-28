@@ -25,6 +25,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   assetCode := awscdk.Aws_synthetics.NewAssetCode(jsii.String("assetPath"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

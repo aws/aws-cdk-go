@@ -6,13 +6,10 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   voiceSpoofingRisk := &VoiceSpoofingRisk{
-//   	RiskScore: &[]*string{
-//   		jsii.String("riskScore"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const voiceSpoofingRisk: voiceid_events.VoiceIdEvaluateSessionAction.VoiceSpoofingRisk = {
+//     riskScore: ['riskScore'],
+//   };
 //
 // Experimental.
 type VoiceIdEvaluateSessionAction_VoiceSpoofingRisk struct {

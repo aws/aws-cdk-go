@@ -6,13 +6,12 @@ package awsxray
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnResourcePolicyMixinProps := &CfnResourcePolicyMixinProps{
-//   	BypassPolicyLockoutCheck: jsii.Boolean(false),
-//   	PolicyDocument: jsii.String("policyDocument"),
-//   	PolicyName: jsii.String("policyName"),
-//   }
+//   import { aws_xray as xray } from '@aws-cdk/cfn-property-mixins';
+//   const cfnResourcePolicyMixinProps: xray.CfnResourcePolicyMixinProps = {
+//     bypassPolicyLockoutCheck: false,
+//     policyDocument: 'policyDocument',
+//     policyName: 'policyName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-xray-resourcepolicy.html
 //

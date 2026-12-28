@@ -44,7 +44,7 @@ type S3LogDestinationProps struct {
 	// The format for the log records.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pipes-pipe-s3logdestination.html#cfn-pipes-pipe-s3logdestination-outputformat
 	//
-	// Default: `S3OutputFormat.JSON`
+	// Default: S3OutputFormat.JSON
 	//
 	// Experimental.
 	OutputFormat S3OutputFormat `field:"optional" json:"outputFormat" yaml:"outputFormat"`

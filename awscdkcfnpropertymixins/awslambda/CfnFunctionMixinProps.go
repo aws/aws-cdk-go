@@ -131,6 +131,9 @@ import (
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lambda-function.html
 //
 type CfnFunctionMixinProps struct {
+	// The accelerator resource settings for a Lambda execution environment, including the amount of accelerator memory to allocate.
+	//
+	// To use an accelerator, the function must also have a capacity provider configuration (``CapacityProviderConfig``) for Lambda Managed Instances.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lambda-function.html#cfn-lambda-function-acceleratorconfig
 	//
 	AcceleratorConfig interface{} `field:"optional" json:"acceleratorConfig" yaml:"acceleratorConfig"`

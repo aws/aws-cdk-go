@@ -12,13 +12,12 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   iPSetForwardedIPConfigurationProperty := map[string]*string{
-//   	"fallbackBehavior": jsii.String("fallbackBehavior"),
-//   	"headerName": jsii.String("headerName"),
-//   	"position": jsii.String("position"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const iPSetForwardedIPConfigurationProperty: wafv2.CfnRuleGroupPropsMixin.IPSetForwardedIPConfigurationProperty = {
+//     fallbackBehavior: 'fallbackBehavior',
+//     headerName: 'headerName',
+//     position: 'position',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-ipsetforwardedipconfiguration.html
 //

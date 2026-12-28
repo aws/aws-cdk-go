@@ -28,10 +28,10 @@ import (
 //
 // Experimental.
 type ClientAuthentication interface {
-	// - properties for SASL authentication.
+	// properties for SASL authentication.
 	// Experimental.
 	SaslProps() *SaslAuthProps
-	// - properties for TLS authentication.
+	// properties for TLS authentication.
 	// Experimental.
 	TlsProps() *TlsAuthProps
 }

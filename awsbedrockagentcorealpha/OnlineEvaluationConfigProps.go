@@ -54,6 +54,8 @@ type OnlineEvaluationConfigProps struct {
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	OnlineEvaluationConfigName *string `field:"required" json:"onlineEvaluationConfigName" yaml:"onlineEvaluationConfigName"`
 	// The description of the online evaluation configuration.
+	//
+	// Can be up to 200 characters long.
 	// Default: - No description.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
@@ -76,11 +78,15 @@ type OnlineEvaluationConfigProps struct {
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	ExecutionStatus ExecutionStatus `field:"optional" json:"executionStatus" yaml:"executionStatus"`
 	// The list of filters that determine which agent traces should be evaluated.
+	//
+	// Can contain up to 5 items.
 	// Default: - No filters (evaluate all sampled traces).
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	Filters *[]*FilterConfig `field:"optional" json:"filters" yaml:"filters"`
 	// The percentage of agent traces to sample for evaluation.
+	//
+	// Must be between 0.01 and 100.
 	// Default: 10.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
@@ -98,6 +104,8 @@ type OnlineEvaluationConfigProps struct {
 	// The list of evaluators to apply during online evaluation.
 	//
 	// Can include both built-in evaluators and custom evaluators.
+	//
+	// Must contain between 1 and 10 items.
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	Evaluators *[]EvaluatorReference `field:"required" json:"evaluators" yaml:"evaluators"`
 	// Tags for the online evaluation configuration.

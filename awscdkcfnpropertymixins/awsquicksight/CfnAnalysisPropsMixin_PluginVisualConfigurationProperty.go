@@ -6,7 +6,8 @@ package awsquicksight
 // This includes the field wells, sorting options, and persisted options of the plugin visual.
 //
 // Example:
-//
+//   // The generated example for this type would exceed 500 lines,
+//   // and has been elided for readability.
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-pluginvisualconfiguration.html
 //

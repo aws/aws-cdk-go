@@ -17,22 +17,22 @@ import (
 // - **Permissions** - You must have the `s3tables:CreateNamespace` permission to use this operation.
 // - **Cloud Development Kit** - To use S3 Tables AWS CDK constructs, add the `@aws-cdk/aws-s3tables-alpha` dependency with one of the following options:
 //
-// - NPM: `npm i.
+// - NPM: `npm i @aws-cdk/aws-s3tables-alpha`
+// - Yarn: `yarn add @aws-cdk/aws-s3tables-alpha`.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnNamespacePropsMixin := awscdkcfnpropertymixins.Aws_s3tables.NewCfnNamespacePropsMixin(&CfnNamespaceMixinProps{
-//   	Namespace: jsii.String("namespace"),
-//   	TableBucketArn: jsii.String("tableBucketArn"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnNamespacePropsMixin = new s3tables.CfnNamespacePropsMixin({
+//     namespace: 'namespace',
+//     tableBucketArn: 'tableBucketArn',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3tables-namespace.html
 //

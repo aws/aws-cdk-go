@@ -15,29 +15,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnFirewallRulePropsMixin := awscdkcfnpropertymixins.Aws_route53globalresolver.NewCfnFirewallRulePropsMixin(&CfnFirewallRuleMixinProps{
-//   	Action: jsii.String("action"),
-//   	BlockOverrideDnsType: jsii.String("blockOverrideDnsType"),
-//   	BlockOverrideDomain: jsii.String("blockOverrideDomain"),
-//   	BlockOverrideTtl: jsii.Number(123),
-//   	BlockResponse: jsii.String("blockResponse"),
-//   	ClientToken: jsii.String("clientToken"),
-//   	ConfidenceThreshold: jsii.String("confidenceThreshold"),
-//   	Description: jsii.String("description"),
-//   	DnsAdvancedProtection: jsii.String("dnsAdvancedProtection"),
-//   	DnsViewId: jsii.String("dnsViewId"),
-//   	FirewallDomainListId: jsii.String("firewallDomainListId"),
-//   	Name: jsii.String("name"),
-//   	Priority: jsii.Number(123),
-//   	QType: jsii.String("qType"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnFirewallRulePropsMixin = new route53globalresolver.CfnFirewallRulePropsMixin({
+//     action: 'action',
+//     blockOverrideDnsType: 'blockOverrideDnsType',
+//     blockOverrideDomain: 'blockOverrideDomain',
+//     blockOverrideTtl: 123,
+//     blockResponse: 'blockResponse',
+//     clientToken: 'clientToken',
+//     confidenceThreshold: 'confidenceThreshold',
+//     description: 'description',
+//     dnsAdvancedProtection: 'dnsAdvancedProtection',
+//     dnsViewId: 'dnsViewId',
+//     firewallDomainListId: 'firewallDomainListId',
+//     name: 'name',
+//     priority: 123,
+//     qType: 'qType',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-firewallrule.html
 //

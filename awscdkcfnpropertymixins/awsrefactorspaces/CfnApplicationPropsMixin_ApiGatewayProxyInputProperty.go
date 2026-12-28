@@ -6,12 +6,11 @@ package awsrefactorspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   apiGatewayProxyInputProperty := &ApiGatewayProxyInputProperty{
-//   	EndpointType: jsii.String("endpointType"),
-//   	StageName: jsii.String("stageName"),
-//   }
+//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
+//   const apiGatewayProxyInputProperty: refactorspaces.CfnApplicationPropsMixin.ApiGatewayProxyInputProperty = {
+//     endpointType: 'endpointType',
+//     stageName: 'stageName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-refactorspaces-application-apigatewayproxyinput.html
 //

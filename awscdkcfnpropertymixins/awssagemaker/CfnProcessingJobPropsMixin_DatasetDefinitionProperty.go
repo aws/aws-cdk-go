@@ -8,34 +8,33 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   datasetDefinitionProperty := &DatasetDefinitionProperty{
-//   	AthenaDatasetDefinition: &AthenaDatasetDefinitionProperty{
-//   		Catalog: jsii.String("catalog"),
-//   		Database: jsii.String("database"),
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		OutputCompression: jsii.String("outputCompression"),
-//   		OutputFormat: jsii.String("outputFormat"),
-//   		OutputS3Uri: jsii.String("outputS3Uri"),
-//   		QueryString: jsii.String("queryString"),
-//   		WorkGroup: jsii.String("workGroup"),
-//   	},
-//   	DataDistributionType: jsii.String("dataDistributionType"),
-//   	InputMode: jsii.String("inputMode"),
-//   	LocalPath: jsii.String("localPath"),
-//   	RedshiftDatasetDefinition: &RedshiftDatasetDefinitionProperty{
-//   		ClusterId: jsii.String("clusterId"),
-//   		ClusterRoleArn: jsii.String("clusterRoleArn"),
-//   		Database: jsii.String("database"),
-//   		DbUser: jsii.String("dbUser"),
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		OutputCompression: jsii.String("outputCompression"),
-//   		OutputFormat: jsii.String("outputFormat"),
-//   		OutputS3Uri: jsii.String("outputS3Uri"),
-//   		QueryString: jsii.String("queryString"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const datasetDefinitionProperty: sagemaker.CfnProcessingJobPropsMixin.DatasetDefinitionProperty = {
+//     athenaDatasetDefinition: {
+//       catalog: 'catalog',
+//       database: 'database',
+//       kmsKeyId: 'kmsKeyId',
+//       outputCompression: 'outputCompression',
+//       outputFormat: 'outputFormat',
+//       outputS3Uri: 'outputS3Uri',
+//       queryString: 'queryString',
+//       workGroup: 'workGroup',
+//     },
+//     dataDistributionType: 'dataDistributionType',
+//     inputMode: 'inputMode',
+//     localPath: 'localPath',
+//     redshiftDatasetDefinition: {
+//       clusterId: 'clusterId',
+//       clusterRoleArn: 'clusterRoleArn',
+//       database: 'database',
+//       dbUser: 'dbUser',
+//       kmsKeyId: 'kmsKeyId',
+//       outputCompression: 'outputCompression',
+//       outputFormat: 'outputFormat',
+//       outputS3Uri: 'outputS3Uri',
+//       queryString: 'queryString',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-processingjob-datasetdefinition.html
 //

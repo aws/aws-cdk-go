@@ -6,12 +6,11 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   kafkaClusterEncryptionInTransitProperty := &KafkaClusterEncryptionInTransitProperty{
-//   	EncryptionType: jsii.String("encryptionType"),
-//   	RootCaCertificate: jsii.String("rootCaCertificate"),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const kafkaClusterEncryptionInTransitProperty: msk.CfnReplicatorPropsMixin.KafkaClusterEncryptionInTransitProperty = {
+//     encryptionType: 'encryptionType',
+//     rootCaCertificate: 'rootCaCertificate',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-kafkaclusterencryptionintransit.html
 //

@@ -6,15 +6,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   incrementalRefreshProperty := &IncrementalRefreshProperty{
-//   	LookbackWindow: &LookbackWindowProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		Size: jsii.Number(123),
-//   		SizeUnit: jsii.String("sizeUnit"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const incrementalRefreshProperty: quicksight.CfnDataSetPropsMixin.IncrementalRefreshProperty = {
+//     lookbackWindow: {
+//       columnName: 'columnName',
+//       size: 123,
+//       sizeUnit: 'sizeUnit',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-incrementalrefresh.html
 //

@@ -62,7 +62,7 @@ type StringParameter interface {
 	Stack() awscdk.Stack
 	// The parameter value.
 	//
-	// Value must not nest another parameter. Do not use {{}} in the value.
+	// Value must not nest another parameter. Do not use `{{}}` in the value.
 	StringValue() *string
 	// Override the cross-stack reference strength for this resource.
 	//

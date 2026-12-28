@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2ImageBuilderImageStateChange := awscdkmixinspreview.Events.NewEC2ImageBuilderImageStateChange()
+//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
+//   const eC2ImageBuilderImageStateChange = new imagebuilder_events.EC2ImageBuilderImageStateChange();
 //
 // Experimental.
 type EC2ImageBuilderImageStateChange interface {

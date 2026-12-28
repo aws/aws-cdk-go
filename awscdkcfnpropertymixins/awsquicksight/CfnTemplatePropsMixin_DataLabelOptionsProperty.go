@@ -6,53 +6,50 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dataLabelOptionsProperty := &DataLabelOptionsProperty{
-//   	CategoryLabelVisibility: jsii.String("categoryLabelVisibility"),
-//   	DataLabelTypes: &[]interface{}{
-//   		&DataLabelTypeProperty{
-//   			DataPathLabelType: &DataPathLabelTypeProperty{
-//   				FieldId: jsii.String("fieldId"),
-//   				FieldValue: jsii.String("fieldValue"),
-//   				Visibility: jsii.String("visibility"),
-//   			},
-//   			FieldLabelType: &FieldLabelTypeProperty{
-//   				FieldId: jsii.String("fieldId"),
-//   				Visibility: jsii.String("visibility"),
-//   			},
-//   			MaximumLabelType: &MaximumLabelTypeProperty{
-//   				Visibility: jsii.String("visibility"),
-//   			},
-//   			MinimumLabelType: &MinimumLabelTypeProperty{
-//   				Visibility: jsii.String("visibility"),
-//   			},
-//   			RangeEndsLabelType: &RangeEndsLabelTypeProperty{
-//   				Visibility: jsii.String("visibility"),
-//   			},
-//   		},
-//   	},
-//   	LabelColor: jsii.String("labelColor"),
-//   	LabelContent: jsii.String("labelContent"),
-//   	LabelFontConfiguration: &FontConfigurationProperty{
-//   		FontColor: jsii.String("fontColor"),
-//   		FontDecoration: jsii.String("fontDecoration"),
-//   		FontFamily: jsii.String("fontFamily"),
-//   		FontSize: &FontSizeProperty{
-//   			Absolute: jsii.String("absolute"),
-//   			Relative: jsii.String("relative"),
-//   		},
-//   		FontStyle: jsii.String("fontStyle"),
-//   		FontWeight: &FontWeightProperty{
-//   			Name: jsii.String("name"),
-//   		},
-//   	},
-//   	MeasureLabelVisibility: jsii.String("measureLabelVisibility"),
-//   	Overlap: jsii.String("overlap"),
-//   	Position: jsii.String("position"),
-//   	TotalsVisibility: jsii.String("totalsVisibility"),
-//   	Visibility: jsii.String("visibility"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dataLabelOptionsProperty: quicksight.CfnTemplatePropsMixin.DataLabelOptionsProperty = {
+//     categoryLabelVisibility: 'categoryLabelVisibility',
+//     dataLabelTypes: [{
+//       dataPathLabelType: {
+//         fieldId: 'fieldId',
+//         fieldValue: 'fieldValue',
+//         visibility: 'visibility',
+//       },
+//       fieldLabelType: {
+//         fieldId: 'fieldId',
+//         visibility: 'visibility',
+//       },
+//       maximumLabelType: {
+//         visibility: 'visibility',
+//       },
+//       minimumLabelType: {
+//         visibility: 'visibility',
+//       },
+//       rangeEndsLabelType: {
+//         visibility: 'visibility',
+//       },
+//     }],
+//     labelColor: 'labelColor',
+//     labelContent: 'labelContent',
+//     labelFontConfiguration: {
+//       fontColor: 'fontColor',
+//       fontDecoration: 'fontDecoration',
+//       fontFamily: 'fontFamily',
+//       fontSize: {
+//         absolute: 'absolute',
+//         relative: 'relative',
+//       },
+//       fontStyle: 'fontStyle',
+//       fontWeight: {
+//         name: 'name',
+//       },
+//     },
+//     measureLabelVisibility: 'measureLabelVisibility',
+//     overlap: 'overlap',
+//     position: 'position',
+//     totalsVisibility: 'totalsVisibility',
+//     visibility: 'visibility',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-datalabeloptions.html
 //

@@ -104,6 +104,10 @@ func validateCfnSAMLProvider_IsConstructParameters(x interface{}) error {
 	return nil
 }
 
+func (j *jsiiProxy_CfnSAMLProvider) validateSetContextProviderParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnSAMLProvider) validateSetPrivateKeyListParameters(val interface{}) error {
 	return nil
 }

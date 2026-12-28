@@ -8,19 +8,18 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var sses3 interface{}
-//
-//   storageLensTableDestinationProperty := &StorageLensTableDestinationProperty{
-//   	Encryption: &EncryptionProperty{
-//   		Ssekms: &SSEKMSProperty{
-//   			KeyId: jsii.String("keyId"),
-//   		},
-//   		Sses3: sses3,
-//   	},
-//   	IsEnabled: jsii.Boolean(false),
-//   }
+//   declare const sses3: any;
+//   const storageLensTableDestinationProperty: s3.CfnStorageLensPropsMixin.StorageLensTableDestinationProperty = {
+//     encryption: {
+//       ssekms: {
+//         keyId: 'keyId',
+//       },
+//       sses3: sses3,
+//     },
+//     isEnabled: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-storagelenstabledestination.html
 //

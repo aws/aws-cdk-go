@@ -295,6 +295,30 @@ func (j *jsiiProxy_CfnVolume) validateSetMultiAttachEnabledParameters(val interf
 	return nil
 }
 
+func (j *jsiiProxy_CfnVolume) validateSetMultiAvailabilityZoneConfigurationParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnVolume_MultiAvailabilityZoneConfigurationProperty:
+		val := val.(*CfnVolume_MultiAvailabilityZoneConfigurationProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnVolume_MultiAvailabilityZoneConfigurationProperty:
+		val_ := val.(CfnVolume_MultiAvailabilityZoneConfigurationProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnVolume_MultiAvailabilityZoneConfigurationProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnVolume) validateSetTagsRawParameters(val *[]*awscdk.CfnTag) error {
 	for idx_97dfc6, v := range *val {
 		if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter val[%#v]", idx_97dfc6) }); err != nil {

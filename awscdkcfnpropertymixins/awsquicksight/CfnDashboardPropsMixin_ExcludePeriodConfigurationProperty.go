@@ -6,13 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   excludePeriodConfigurationProperty := &ExcludePeriodConfigurationProperty{
-//   	Amount: jsii.Number(123),
-//   	Granularity: jsii.String("granularity"),
-//   	Status: jsii.String("status"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const excludePeriodConfigurationProperty: quicksight.CfnDashboardPropsMixin.ExcludePeriodConfigurationProperty = {
+//     amount: 123,
+//     granularity: 'granularity',
+//     status: 'status',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-excludeperiodconfiguration.html
 //

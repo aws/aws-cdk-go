@@ -100,6 +100,10 @@ func validateCfnUserPoolIdentityProvider_IsConstructParameters(x interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_CfnUserPoolIdentityProvider) validateSetAcrMappingParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnUserPoolIdentityProvider) validateSetAttributeMappingParameters(val interface{}) error {
 	return nil
 }

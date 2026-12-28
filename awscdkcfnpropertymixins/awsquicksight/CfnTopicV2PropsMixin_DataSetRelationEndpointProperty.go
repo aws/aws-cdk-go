@@ -4,14 +4,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dataSetRelationEndpointProperty := &DataSetRelationEndpointProperty{
-//   	ColumnNames: &[]*string{
-//   		jsii.String("columnNames"),
-//   	},
-//   	DataSetArn: jsii.String("dataSetArn"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dataSetRelationEndpointProperty: quicksight.CfnTopicV2PropsMixin.DataSetRelationEndpointProperty = {
+//     columnNames: ['columnNames'],
+//     dataSetArn: 'dataSetArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topicv2-datasetrelationendpoint.html
 //

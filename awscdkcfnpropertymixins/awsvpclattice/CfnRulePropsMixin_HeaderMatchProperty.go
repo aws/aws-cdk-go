@@ -8,17 +8,16 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   headerMatchProperty := &HeaderMatchProperty{
-//   	CaseSensitive: jsii.Boolean(false),
-//   	Match: &HeaderMatchTypeProperty{
-//   		Contains: jsii.String("contains"),
-//   		Exact: jsii.String("exact"),
-//   		Prefix: jsii.String("prefix"),
-//   	},
-//   	Name: jsii.String("name"),
-//   }
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   const headerMatchProperty: vpclattice.CfnRulePropsMixin.HeaderMatchProperty = {
+//     caseSensitive: false,
+//     match: {
+//       contains: 'contains',
+//       exact: 'exact',
+//       prefix: 'prefix',
+//     },
+//     name: 'name',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-rule-headermatch.html
 //

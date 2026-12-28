@@ -188,7 +188,7 @@ func NewCloudAssembly_Override(c CloudAssembly, directory *string, loadOptions *
 // This function will normally be called automatically during Node process
 // exit and so you don't need to call this. However, some test environments do
 // not properly trigger Node's `exit` event. Notably: Jest does not trigger
-// the `exit` event (<https://github.com/jestjs/jest/issues/10927>).
+// the `exit` event (https://github.com/jestjs/jest/issues/10927).
 //
 // ## Cleaning up temporary directories in jest
 //

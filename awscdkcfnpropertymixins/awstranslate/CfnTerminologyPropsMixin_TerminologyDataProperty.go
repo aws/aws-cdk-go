@@ -6,13 +6,12 @@ package awstranslate
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   terminologyDataProperty := &TerminologyDataProperty{
-//   	Directionality: jsii.String("directionality"),
-//   	File: jsii.String("file"),
-//   	Format: jsii.String("format"),
-//   }
+//   import { aws_translate as translate } from '@aws-cdk/cfn-property-mixins';
+//   const terminologyDataProperty: translate.CfnTerminologyPropsMixin.TerminologyDataProperty = {
+//     directionality: 'directionality',
+//     file: 'file',
+//     format: 'format',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-translate-terminology-terminologydata.html
 //

@@ -6,12 +6,11 @@ package awsrobomaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   simulationSoftwareSuiteProperty := &SimulationSoftwareSuiteProperty{
-//   	Name: jsii.String("name"),
-//   	Version: jsii.String("version"),
-//   }
+//   import { aws_robomaker as robomaker } from '@aws-cdk/cfn-property-mixins';
+//   const simulationSoftwareSuiteProperty: robomaker.CfnSimulationApplicationPropsMixin.SimulationSoftwareSuiteProperty = {
+//     name: 'name',
+//     version: 'version',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-robomaker-simulationapplication-simulationsoftwaresuite.html
 //

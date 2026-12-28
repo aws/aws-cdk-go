@@ -4,12 +4,11 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cpuOptionsRequestProperty := &CpuOptionsRequestProperty{
-//   	CoreCount: jsii.Number(123),
-//   	ThreadsPerCore: jsii.Number(123),
-//   }
+//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
+//   const cpuOptionsRequestProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.CpuOptionsRequestProperty = {
+//     coreCount: 123,
+//     threadsPerCore: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-cpuoptionsrequest.html
 //

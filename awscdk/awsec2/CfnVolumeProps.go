@@ -19,6 +19,16 @@ import (
 //   	Iops: jsii.Number(123),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	MultiAttachEnabled: jsii.Boolean(false),
+//   	MultiAvailabilityZoneConfiguration: &MultiAvailabilityZoneConfigurationProperty{
+//   		ConfigurationType: jsii.String("configurationType"),
+//   		ForceDetachStandby: jsii.Boolean(false),
+//   		StandbyAvailabilityZones: &[]interface{}{
+//   			&StandbyAvailabilityZoneProperty{
+//   				AvailabilityZone: jsii.String("availabilityZone"),
+//   				AvailabilityZoneId: jsii.String("availabilityZoneId"),
+//   			},
+//   		},
+//   	},
 //   	OutpostArn: jsii.String("outpostArn"),
 //   	Size: jsii.Number(123),
 //   	SnapshotId: jsii.String("snapshotId"),
@@ -30,6 +40,7 @@ import (
 //   		},
 //   	},
 //   	Throughput: jsii.Number(123),
+//   	TrimOnAttach: jsii.String("trimOnAttach"),
 //   	VolumeInitializationRate: jsii.Number(123),
 //   	VolumeType: jsii.String("volumeType"),
 //   }
@@ -104,6 +115,9 @@ type CfnVolumeProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-multiattachenabled
 	//
 	MultiAttachEnabled interface{} `field:"optional" json:"multiAttachEnabled" yaml:"multiAttachEnabled"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-multiavailabilityzoneconfiguration
+	//
+	MultiAvailabilityZoneConfiguration interface{} `field:"optional" json:"multiAvailabilityZoneConfiguration" yaml:"multiAvailabilityZoneConfiguration"`
 	// The Amazon Resource Name (ARN) of the Outpost on which to create the volume.
 	//
 	// If you intend to use a volume with an instance running on an outpost, then you must create the volume on the same outpost as the instance. You can't use a volume created in an AWS Region with an instance on an AWS outpost, or the other way around.
@@ -150,6 +164,9 @@ type CfnVolumeProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-throughput
 	//
 	Throughput *float64 `field:"optional" json:"throughput" yaml:"throughput"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-trimonattach
+	//
+	TrimOnAttach *string `field:"optional" json:"trimOnAttach" yaml:"trimOnAttach"`
 	// Specifies the Amazon EBS Provisioned Rate for Volume Initialization (volume initialization rate), in MiB/s, at which to download the snapshot blocks from Amazon S3 to the volume.
 	//
 	// This is also known as *volume initialization* . Specifying a volume initialization rate ensures that the volume is initialized at a predictable and consistent rate after creation.

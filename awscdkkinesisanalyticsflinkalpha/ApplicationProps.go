@@ -66,7 +66,7 @@ type ApplicationProps struct {
 	//
 	// Use caution with Parallelism level metrics. Parallelism granularity logs
 	// metrics for each parallel thread and can quickly become expensive when
-	// parallelism is high (e.g. > 64).
+	// parallelism is high (e.g. `>` 64).
 	// Default: MetricsLevel.APPLICATION
 	//
 	// Experimental.

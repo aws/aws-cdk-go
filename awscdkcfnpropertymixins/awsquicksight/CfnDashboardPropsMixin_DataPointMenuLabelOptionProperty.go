@@ -6,11 +6,10 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dataPointMenuLabelOptionProperty := &DataPointMenuLabelOptionProperty{
-//   	AvailabilityStatus: jsii.String("availabilityStatus"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dataPointMenuLabelOptionProperty: quicksight.CfnDashboardPropsMixin.DataPointMenuLabelOptionProperty = {
+//     availabilityStatus: 'availabilityStatus',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-datapointmenulabeloption.html
 //

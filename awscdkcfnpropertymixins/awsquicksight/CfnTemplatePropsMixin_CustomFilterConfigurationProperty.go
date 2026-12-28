@@ -8,15 +8,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   customFilterConfigurationProperty := &CustomFilterConfigurationProperty{
-//   	CategoryValue: jsii.String("categoryValue"),
-//   	MatchOperator: jsii.String("matchOperator"),
-//   	NullOption: jsii.String("nullOption"),
-//   	ParameterName: jsii.String("parameterName"),
-//   	SelectAllOptions: jsii.String("selectAllOptions"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const customFilterConfigurationProperty: quicksight.CfnTemplatePropsMixin.CustomFilterConfigurationProperty = {
+//     categoryValue: 'categoryValue',
+//     matchOperator: 'matchOperator',
+//     nullOption: 'nullOption',
+//     parameterName: 'parameterName',
+//     selectAllOptions: 'selectAllOptions',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-customfilterconfiguration.html
 //

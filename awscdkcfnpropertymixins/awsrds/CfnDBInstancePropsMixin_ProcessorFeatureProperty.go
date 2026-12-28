@@ -6,12 +6,11 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   processorFeatureProperty := &ProcessorFeatureProperty{
-//   	Name: jsii.String("name"),
-//   	Value: jsii.String("value"),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const processorFeatureProperty: rds.CfnDBInstancePropsMixin.ProcessorFeatureProperty = {
+//     name: 'name',
+//     value: 'value',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbinstance-processorfeature.html
 //

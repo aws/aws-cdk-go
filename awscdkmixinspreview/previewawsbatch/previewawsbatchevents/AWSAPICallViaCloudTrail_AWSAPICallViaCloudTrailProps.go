@@ -9,132 +9,61 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	ReadOnly: &[]*string{
-//   		jsii.String("readOnly"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RequestParameters: &RequestParameters{
-//   		ContainerOverrides: &ContainerOverrides{
-//   			Environment: &[]ContainerOverridesItem{
-//   				&ContainerOverridesItem{
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   					Value: &[]*string{
-//   						jsii.String("value"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		JobDefinition: &[]*string{
-//   			jsii.String("jobDefinition"),
-//   		},
-//   		JobName: &[]*string{
-//   			jsii.String("jobName"),
-//   		},
-//   		JobQueue: &[]*string{
-//   			jsii.String("jobQueue"),
-//   		},
-//   	},
-//   	ResponseElements: &ResponseElements{
-//   		JobId: &[]*string{
-//   			jsii.String("jobId"),
-//   		},
-//   		JobName: &[]*string{
-//   			jsii.String("jobName"),
-//   		},
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: &[]*string{
-//   			jsii.String("accessKeyId"),
-//   		},
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Arn: &[]*string{
-//   			jsii.String("arn"),
-//   		},
-//   		InvokedBy: &[]*string{
-//   			jsii.String("invokedBy"),
-//   		},
-//   		PrincipalId: &[]*string{
-//   			jsii.String("principalId"),
-//   		},
-//   		SessionContext: &SessionContext{
-//   			Attributes: &Attributes{
-//   				CreationDate: &[]*string{
-//   					jsii.String("creationDate"),
-//   				},
-//   				MfaAuthenticated: &[]*string{
-//   					jsii.String("mfaAuthenticated"),
-//   				},
-//   			},
-//   			SessionIssuer: &SessionIssuer{
-//   				AccountId: &[]*string{
-//   					jsii.String("accountId"),
-//   				},
-//   				Arn: &[]*string{
-//   					jsii.String("arn"),
-//   				},
-//   				PrincipalId: &[]*string{
-//   					jsii.String("principalId"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				UserName: &[]*string{
-//   					jsii.String("userName"),
-//   				},
-//   			},
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   }
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
+//   const aWSAPICallViaCloudTrailProps: batch_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
+//     awsRegion: ['awsRegion'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     readOnly: ['readOnly'],
+//     requestId: ['requestId'],
+//     requestParameters: {
+//       containerOverrides: {
+//         environment: [{
+//           name: ['name'],
+//           value: ['value'],
+//         }],
+//       },
+//       jobDefinition: ['jobDefinition'],
+//       jobName: ['jobName'],
+//       jobQueue: ['jobQueue'],
+//     },
+//     responseElements: {
+//       jobId: ['jobId'],
+//       jobName: ['jobName'],
+//     },
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accessKeyId: ['accessKeyId'],
+//       accountId: ['accountId'],
+//       arn: ['arn'],
+//       invokedBy: ['invokedBy'],
+//       principalId: ['principalId'],
+//       sessionContext: {
+//         attributes: {
+//           creationDate: ['creationDate'],
+//           mfaAuthenticated: ['mfaAuthenticated'],
+//         },
+//         sessionIssuer: {
+//           accountId: ['accountId'],
+//           arn: ['arn'],
+//           principalId: ['principalId'],
+//           type: ['type'],
+//           userName: ['userName'],
+//         },
+//       },
+//       type: ['type'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

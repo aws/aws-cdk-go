@@ -83,4 +83,16 @@ func init() {
 		"@aws-cdk/cfn-property-mixins.aws_s3vectors.CfnVectorBucketPropsMixin.EncryptionConfigurationProperty",
 		reflect.TypeOf((*CfnVectorBucketPropsMixin_EncryptionConfigurationProperty)(nil)).Elem(),
 	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3vectors.CfnVectorBucketPropsMixin.LoggingConfigurationProperty",
+		reflect.TypeOf((*CfnVectorBucketPropsMixin_LoggingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3vectors.CfnVectorBucketPropsMixin.PartitionedPrefixProperty",
+		reflect.TypeOf((*CfnVectorBucketPropsMixin_PartitionedPrefixProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3vectors.CfnVectorBucketPropsMixin.TargetObjectKeyFormatProperty",
+		reflect.TypeOf((*CfnVectorBucketPropsMixin_TargetObjectKeyFormatProperty)(nil)).Elem(),
+	)
 }

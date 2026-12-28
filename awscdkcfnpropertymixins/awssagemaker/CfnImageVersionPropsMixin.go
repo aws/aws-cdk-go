@@ -23,28 +23,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnImageVersionPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnImageVersionPropsMixin(&CfnImageVersionMixinProps{
-//   	Alias: jsii.String("alias"),
-//   	Aliases: &[]*string{
-//   		jsii.String("aliases"),
-//   	},
-//   	BaseImage: jsii.String("baseImage"),
-//   	Horovod: jsii.Boolean(false),
-//   	ImageName: jsii.String("imageName"),
-//   	JobType: jsii.String("jobType"),
-//   	MlFramework: jsii.String("mlFramework"),
-//   	Processor: jsii.String("processor"),
-//   	ProgrammingLang: jsii.String("programmingLang"),
-//   	ReleaseNotes: jsii.String("releaseNotes"),
-//   	VendorGuidance: jsii.String("vendorGuidance"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnImageVersionPropsMixin = new sagemaker.CfnImageVersionPropsMixin({
+//     alias: 'alias',
+//     aliases: ['aliases'],
+//     baseImage: 'baseImage',
+//     horovod: false,
+//     imageName: 'imageName',
+//     jobType: 'jobType',
+//     mlFramework: 'mlFramework',
+//     processor: 'processor',
+//     programmingLang: 'programmingLang',
+//     releaseNotes: 'releaseNotes',
+//     vendorGuidance: 'vendorGuidance',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-imageversion.html
 //

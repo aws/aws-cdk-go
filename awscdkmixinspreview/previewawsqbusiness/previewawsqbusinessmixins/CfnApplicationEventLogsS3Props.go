@@ -7,22 +7,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { mixins as qbusiness_mixins } from '@aws-cdk/mixins-preview/aws-qbusiness';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
 //
-//   var keyRef IKeyRef
-//
-//   cfnApplicationEventLogsS3Props := &CfnApplicationEventLogsS3Props{
-//   	EncryptionKey: keyRef,
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnApplicationEventLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: &[]CfnApplicationEventLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnApplicationEventLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const cfnApplicationEventLogsS3Props: qbusiness_mixins.CfnApplicationEventLogsS3Props = {
+//     encryptionKey: keyRef,
+//     outputFormat: qbusiness_mixins.CfnApplicationEventLogsOutputFormat.S3.PLAIN,
+//     recordFields: [qbusiness_mixins.CfnApplicationEventLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnApplicationEventLogsS3Props struct {
-	// Encrpytion key for your delivery bucket.
+	// Encryption key for your delivery bucket.
+	//
+	// Will attempt to find encryption key if omitted.
 	// Experimental.
 	EncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// Format for log output, options are plain,json,w3c,parquet.

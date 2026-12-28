@@ -17,27 +17,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDevicePropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnDevicePropsMixin(&CfnDeviceMixinProps{
-//   	Device: &DeviceProperty{
-//   		Description: jsii.String("description"),
-//   		DeviceName: jsii.String("deviceName"),
-//   		IotThingName: jsii.String("iotThingName"),
-//   	},
-//   	DeviceFleetName: jsii.String("deviceFleetName"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDevicePropsMixin = new sagemaker.CfnDevicePropsMixin({
+//     device: {
+//       description: 'description',
+//       deviceName: 'deviceName',
+//       iotThingName: 'iotThingName',
+//     },
+//     deviceFleetName: 'deviceFleetName',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-device.html
 //

@@ -4,13 +4,10 @@ package previewawspcsmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnClusterPcsSchedulerAuditLogsDestProps := &CfnClusterPcsSchedulerAuditLogsDestProps{
-//   	RecordFields: &[]CfnClusterPcsSchedulerAuditLogsRecordFields{
-//   		awscdkmixinspreview.Mixins.CfnClusterPcsSchedulerAuditLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
+//   const cfnClusterPcsSchedulerAuditLogsDestProps: pcs_mixins.CfnClusterPcsSchedulerAuditLogsDestProps = {
+//     recordFields: [pcs_mixins.CfnClusterPcsSchedulerAuditLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnClusterPcsSchedulerAuditLogsDestProps struct {

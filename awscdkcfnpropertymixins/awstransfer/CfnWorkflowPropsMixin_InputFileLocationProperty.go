@@ -6,18 +6,17 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   inputFileLocationProperty := &InputFileLocationProperty{
-//   	EfsFileLocation: &EfsInputFileLocationProperty{
-//   		FileSystemId: jsii.String("fileSystemId"),
-//   		Path: jsii.String("path"),
-//   	},
-//   	S3FileLocation: &S3InputFileLocationProperty{
-//   		Bucket: jsii.String("bucket"),
-//   		Key: jsii.String("key"),
-//   	},
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const inputFileLocationProperty: transfer.CfnWorkflowPropsMixin.InputFileLocationProperty = {
+//     efsFileLocation: {
+//       fileSystemId: 'fileSystemId',
+//       path: 'path',
+//     },
+//     s3FileLocation: {
+//       bucket: 'bucket',
+//       key: 'key',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-workflow-inputfilelocation.html
 //

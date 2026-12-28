@@ -4,16 +4,15 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   eventSourceProperty := &EventSourceProperty{
-//   	Properties: &ApiEventProperty{
-//   		Method: jsii.String("method"),
-//   		Path: jsii.String("path"),
-//   		RestApiId: jsii.String("restApiId"),
-//   	},
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const eventSourceProperty: sam.CfnStateMachinePropsMixin.EventSourceProperty = {
+//     properties: {
+//       method: 'method',
+//       path: 'path',
+//       restApiId: 'restApiId',
+//     },
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-statemachine-eventsource.html
 //

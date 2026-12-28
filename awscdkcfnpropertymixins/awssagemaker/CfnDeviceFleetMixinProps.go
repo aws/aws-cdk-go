@@ -9,23 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDeviceFleetMixinProps := &CfnDeviceFleetMixinProps{
-//   	Description: jsii.String("description"),
-//   	DeviceFleetName: jsii.String("deviceFleetName"),
-//   	OutputConfig: &EdgeOutputConfigProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		S3OutputLocation: jsii.String("s3OutputLocation"),
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDeviceFleetMixinProps: sagemaker.CfnDeviceFleetMixinProps = {
+//     description: 'description',
+//     deviceFleetName: 'deviceFleetName',
+//     outputConfig: {
+//       kmsKeyId: 'kmsKeyId',
+//       s3OutputLocation: 's3OutputLocation',
+//     },
+//     roleArn: 'roleArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-devicefleet.html
 //

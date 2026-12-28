@@ -4,14 +4,11 @@ package previewawselementalinferencemixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnFeedApplicationLogsLogGroupProps := &CfnFeedApplicationLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnFeedApplicationLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnFeedApplicationLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnFeedApplicationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as elementalinference_mixins } from '@aws-cdk/mixins-preview/aws-elementalinference';
+//   const cfnFeedApplicationLogsLogGroupProps: elementalinference_mixins.CfnFeedApplicationLogsLogGroupProps = {
+//     outputFormat: elementalinference_mixins.CfnFeedApplicationLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [elementalinference_mixins.CfnFeedApplicationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnFeedApplicationLogsLogGroupProps struct {

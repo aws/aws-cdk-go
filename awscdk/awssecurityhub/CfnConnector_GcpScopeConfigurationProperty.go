@@ -18,11 +18,9 @@ package awssecurityhub
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connector-gcpscopeconfiguration.html
 //
 type CfnConnector_GcpScopeConfigurationProperty struct {
-	// The scope type for the GCP connector.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connector-gcpscopeconfiguration.html#cfn-securityhub-connector-gcpscopeconfiguration-scopetype
 	//
 	ScopeType *string `field:"required" json:"scopeType" yaml:"scopeType"`
-	// The list of scope values for the GCP connector.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connector-gcpscopeconfiguration.html#cfn-securityhub-connector-gcpscopeconfiguration-scopevalues
 	//
 	ScopeValues *[]*string `field:"optional" json:"scopeValues" yaml:"scopeValues"`

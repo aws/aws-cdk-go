@@ -16,6 +16,7 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
+//   	AliasName: jsii.String("aliasName"),
 //   	Enabled: jsii.Boolean(false),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
@@ -37,6 +38,12 @@ type CfnCRLProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html#cfn-rolesanywhere-crl-name
 	//
 	Name *string `field:"required" json:"name" yaml:"name"`
+	// The alias name of the CRL.
+	//
+	// It must be unique among the CRLs in the account and Region, and names starting with aws/ are reserved. While AliasName is set in the template it is sent on every update: if the alias was changed outside CloudFormation and another resource now uses this name, updates fail until the template or that resource changes. To move or swap an alias between resources in one stack, use DependsOn so the resource that releases the alias is updated first, or make the change in two stack updates.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html#cfn-rolesanywhere-crl-aliasname
+	//
+	AliasName *string `field:"optional" json:"aliasName" yaml:"aliasName"`
 	// Specifies whether the certificate revocation list (CRL) is enabled.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html#cfn-rolesanywhere-crl-enabled
 	//

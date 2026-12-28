@@ -25,6 +25,7 @@ import (
 //   cfnConnectionPropsMixin := awscdkcfnpropertymixins.Aws_codeconnections.NewCfnConnectionPropsMixin(&CfnConnectionMixinProps{
 //   	ConnectionName: jsii.String("connectionName"),
 //   	HostArn: jsii.String("hostArn"),
+//   	ProviderEndpoint: jsii.String("providerEndpoint"),
 //   	ProviderType: jsii.String("providerType"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{

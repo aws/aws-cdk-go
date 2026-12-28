@@ -91,8 +91,8 @@ type NatInstanceProps struct {
 	//
 	// Deprecated: - Cannot create a new security group before the VPC is created,
 	// and cannot create the VPC without the NAT provider.
-	// Set {@link defaultAllowedTraffic } to {@link NatTrafficDirection.NONE }
-	// and use {@link NatInstanceProviderV2.gatewayInstances } to retrieve
+	// Set {@link defaultAllowedTraffic} to {@link NatTrafficDirection.NONE}
+	// and use {@link NatInstanceProviderV2.gatewayInstances} to retrieve
 	// the instances on the fly and add security groups.
 	SecurityGroup ISecurityGroup `field:"optional" json:"securityGroup" yaml:"securityGroup"`
 	// Custom user data to run on the NAT instances.

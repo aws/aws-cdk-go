@@ -26,6 +26,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   s3ComponentData := imagebuilder_alpha.S3ComponentData_FromAsset(this, jsii.String("MyS3ComponentData"), jsii.String("path"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

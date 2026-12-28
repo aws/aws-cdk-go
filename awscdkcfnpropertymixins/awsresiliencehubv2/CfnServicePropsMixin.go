@@ -15,101 +15,74 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServicePropsMixin := awscdkcfnpropertymixins.Aws_resiliencehubv2.NewCfnServicePropsMixin(&CfnServiceMixinProps{
-//   	Assertions: &[]interface{}{
-//   		&AssertionDefinitionProperty{
-//   			Text: jsii.String("text"),
-//   		},
-//   	},
-//   	AssociatedSystems: &[]interface{}{
-//   		&AssociatedSystemProperty{
-//   			SystemArn: jsii.String("systemArn"),
-//   			UserJourneyIds: &[]*string{
-//   				jsii.String("userJourneyIds"),
-//   			},
-//   		},
-//   	},
-//   	DependencyDiscovery: jsii.String("dependencyDiscovery"),
-//   	Description: jsii.String("description"),
-//   	DevOpsAgentConfiguration: &DevOpsAgentConfigurationProperty{
-//   		AgentSpaceArn: jsii.String("agentSpaceArn"),
-//   	},
-//   	InputSources: &[]interface{}{
-//   		&InputSourceDefinitionProperty{
-//   			ResourceConfiguration: &ResourceConfigurationProperty{
-//   				CfnStackArn: jsii.String("cfnStackArn"),
-//   				DesignFileS3Url: jsii.String("designFileS3Url"),
-//   				Eks: &EksSourceProperty{
-//   					ClusterArn: jsii.String("clusterArn"),
-//   					LabelSelector: &EksLabelSelectorProperty{
-//   						MatchExpressions: &[]interface{}{
-//   							&EksLabelSelectorRequirementProperty{
-//   								Key: jsii.String("key"),
-//   								Operator: jsii.String("operator"),
-//   								Values: &[]*string{
-//   									jsii.String("values"),
-//   								},
-//   							},
-//   						},
-//   						MatchLabels: map[string]*string{
-//   							"matchLabelsKey": jsii.String("matchLabels"),
-//   						},
-//   					},
-//   					Namespaces: &[]*string{
-//   						jsii.String("namespaces"),
-//   					},
-//   				},
-//   				ResourceTags: &[]interface{}{
-//   					&ResourceTagProperty{
-//   						Key: jsii.String("key"),
-//   						Values: &[]*string{
-//   							jsii.String("values"),
-//   						},
-//   					},
-//   				},
-//   				TfStateFileUrl: jsii.String("tfStateFileUrl"),
-//   			},
-//   		},
-//   	},
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Name: jsii.String("name"),
-//   	PermissionModel: &PermissionModelProperty{
-//   		CrossAccountRoleArns: &[]interface{}{
-//   			&CrossAccountRoleConfigurationProperty{
-//   				CrossAccountRoleArn: jsii.String("crossAccountRoleArn"),
-//   				ExternalId: jsii.String("externalId"),
-//   			},
-//   		},
-//   		InvokerRoleName: jsii.String("invokerRoleName"),
-//   	},
-//   	PolicyArn: jsii.String("policyArn"),
-//   	Regions: &[]*string{
-//   		jsii.String("regions"),
-//   	},
-//   	ReportConfiguration: &ServiceReportConfigurationProperty{
-//   		ReportOutput: &[]interface{}{
-//   			&ReportOutputConfigurationProperty{
-//   				S3: &S3ReportOutputConfigurationProperty{
-//   					BucketOwner: jsii.String("bucketOwner"),
-//   					BucketPath: jsii.String("bucketPath"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServicePropsMixin = new resiliencehubv2.CfnServicePropsMixin({
+//     assertions: [{
+//       text: 'text',
+//     }],
+//     associatedSystems: [{
+//       systemArn: 'systemArn',
+//       userJourneyIds: ['userJourneyIds'],
+//     }],
+//     dependencyDiscovery: 'dependencyDiscovery',
+//     description: 'description',
+//     devOpsAgentConfiguration: {
+//       agentSpaceArn: 'agentSpaceArn',
+//     },
+//     inputSources: [{
+//       resourceConfiguration: {
+//         cfnStackArn: 'cfnStackArn',
+//         designFileS3Url: 'designFileS3Url',
+//         eks: {
+//           clusterArn: 'clusterArn',
+//           labelSelector: {
+//             matchExpressions: [{
+//               key: 'key',
+//               operator: 'operator',
+//               values: ['values'],
+//             }],
+//             matchLabels: {
+//               matchLabelsKey: 'matchLabels',
+//             },
+//           },
+//           namespaces: ['namespaces'],
+//         },
+//         resourceTags: [{
+//           key: 'key',
+//           values: ['values'],
+//         }],
+//         tfStateFileUrl: 'tfStateFileUrl',
+//       },
+//     }],
+//     kmsKeyId: 'kmsKeyId',
+//     name: 'name',
+//     permissionModel: {
+//       crossAccountRoleArns: [{
+//         crossAccountRoleArn: 'crossAccountRoleArn',
+//         externalId: 'externalId',
+//       }],
+//       invokerRoleName: 'invokerRoleName',
+//     },
+//     policyArn: 'policyArn',
+//     regions: ['regions'],
+//     reportConfiguration: {
+//       reportOutput: [{
+//         s3: {
+//           bucketOwner: 'bucketOwner',
+//           bucketPath: 'bucketPath',
+//         },
+//       }],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehubv2-service.html
 //

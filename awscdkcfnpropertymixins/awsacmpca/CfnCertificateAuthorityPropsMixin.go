@@ -103,6 +103,9 @@ import (
 //   			OcspCustomCname: jsii.String("ocspCustomCname"),
 //   		},
 //   	},
+//   	ServiceAffiliation: &ServiceAffiliationProperty{
+//   		ServiceAffiliationCode: jsii.String("serviceAffiliationCode"),
+//   	},
 //   	SigningAlgorithm: jsii.String("signingAlgorithm"),
 //   	Subject: &SubjectProperty{
 //   		CommonName: jsii.String("commonName"),

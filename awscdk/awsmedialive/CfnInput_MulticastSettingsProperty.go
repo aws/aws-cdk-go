@@ -16,6 +16,8 @@ package awsmedialive
 //   			Url: jsii.String("url"),
 //
 //   			// the properties below are optional
+//   			SecondarySourceIp: jsii.String("secondarySourceIp"),
+//   			SecondaryUrl: jsii.String("secondaryUrl"),
 //   			SourceIp: jsii.String("sourceIp"),
 //   		},
 //   	},

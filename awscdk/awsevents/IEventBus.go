@@ -23,12 +23,20 @@ type IEventBus interface {
 	// Grants an IAM Principal to send custom events to the eventBus so that they can be matched to rules.
 	GrantPutEventsTo(grantee awsiam.IGrantable, sid *string) awsiam.Grant
 	// The ARN of this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#Arn-fn::getatt
+	//
 	EventBusArn() *string
 	// The physical ID of this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#cfn-events-eventbus-name
+	//
 	EventBusName() *string
 	// The JSON policy of this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#Policy-fn::getatt
+	//
 	EventBusPolicy() *string
 	// The partner event source to associate with this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#cfn-events-eventbus-eventsourcename
+	//
 	EventSourceName() *string
 }
 

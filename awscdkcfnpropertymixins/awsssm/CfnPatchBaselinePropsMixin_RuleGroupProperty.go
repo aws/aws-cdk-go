@@ -8,28 +8,21 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ruleGroupProperty := &RuleGroupProperty{
-//   	PatchRules: &[]interface{}{
-//   		&RuleProperty{
-//   			ApproveAfterDays: jsii.Number(123),
-//   			ApproveUntilDate: jsii.String("approveUntilDate"),
-//   			ComplianceLevel: jsii.String("complianceLevel"),
-//   			EnableNonSecurity: jsii.Boolean(false),
-//   			PatchFilterGroup: &PatchFilterGroupProperty{
-//   				PatchFilters: &[]interface{}{
-//   					&PatchFilterProperty{
-//   						Key: jsii.String("key"),
-//   						Values: &[]*string{
-//   							jsii.String("values"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const ruleGroupProperty: ssm.CfnPatchBaselinePropsMixin.RuleGroupProperty = {
+//     patchRules: [{
+//       approveAfterDays: 123,
+//       approveUntilDate: 'approveUntilDate',
+//       complianceLevel: 'complianceLevel',
+//       enableNonSecurity: false,
+//       patchFilterGroup: {
+//         patchFilters: [{
+//           key: 'key',
+//           values: ['values'],
+//         }],
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-patchbaseline-rulegroup.html
 //

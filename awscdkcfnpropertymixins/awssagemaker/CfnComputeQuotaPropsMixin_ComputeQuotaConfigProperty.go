@@ -6,41 +6,36 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   computeQuotaConfigProperty := &ComputeQuotaConfigProperty{
-//   	ComputeQuotaResources: &[]interface{}{
-//   		&ComputeQuotaResourceConfigProperty{
-//   			AcceleratorPartition: &AcceleratorPartitionConfigProperty{
-//   				Count: jsii.Number(123),
-//   				Type: jsii.String("type"),
-//   			},
-//   			Accelerators: jsii.Number(123),
-//   			Count: jsii.Number(123),
-//   			InstanceType: jsii.String("instanceType"),
-//   			MemoryInGiB: jsii.Number(123),
-//   			VCpu: jsii.Number(123),
-//   		},
-//   	},
-//   	PreemptTeamTasks: jsii.String("preemptTeamTasks"),
-//   	ResourceSharingConfig: &ResourceSharingConfigProperty{
-//   		AbsoluteBorrowLimits: &[]interface{}{
-//   			&ComputeQuotaResourceConfigProperty{
-//   				AcceleratorPartition: &AcceleratorPartitionConfigProperty{
-//   					Count: jsii.Number(123),
-//   					Type: jsii.String("type"),
-//   				},
-//   				Accelerators: jsii.Number(123),
-//   				Count: jsii.Number(123),
-//   				InstanceType: jsii.String("instanceType"),
-//   				MemoryInGiB: jsii.Number(123),
-//   				VCpu: jsii.Number(123),
-//   			},
-//   		},
-//   		BorrowLimit: jsii.Number(123),
-//   		Strategy: jsii.String("strategy"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const computeQuotaConfigProperty: sagemaker.CfnComputeQuotaPropsMixin.ComputeQuotaConfigProperty = {
+//     computeQuotaResources: [{
+//       acceleratorPartition: {
+//         count: 123,
+//         type: 'type',
+//       },
+//       accelerators: 123,
+//       count: 123,
+//       instanceType: 'instanceType',
+//       memoryInGiB: 123,
+//       vCpu: 123,
+//     }],
+//     preemptTeamTasks: 'preemptTeamTasks',
+//     resourceSharingConfig: {
+//       absoluteBorrowLimits: [{
+//         acceleratorPartition: {
+//           count: 123,
+//           type: 'type',
+//         },
+//         accelerators: 123,
+//         count: 123,
+//         instanceType: 'instanceType',
+//         memoryInGiB: 123,
+//         vCpu: 123,
+//       }],
+//       borrowLimit: 123,
+//       strategy: 'strategy',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-computequota-computequotaconfig.html
 //

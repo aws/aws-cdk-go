@@ -9,30 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eMRConfigurationErrorProps := &EMRConfigurationErrorProps{
-//   	ClusterId: &[]*string{
-//   		jsii.String("clusterId"),
-//   	},
-//   	Description: &[]*string{
-//   		jsii.String("description"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   }
+//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
+//   const eMRConfigurationErrorProps: emr_events.EMRConfigurationError.EMRConfigurationErrorProps = {
+//     clusterId: ['clusterId'],
+//     description: ['description'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     severity: ['severity'],
+//   };
 //
 // Experimental.
 type EMRConfigurationError_EMRConfigurationErrorProps struct {

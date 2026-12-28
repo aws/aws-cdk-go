@@ -824,12 +824,20 @@ func init() {
 		reflect.TypeOf((*CfnRouterOutputPropsMixin_FabricConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_mediaconnect.CfnRouterOutputPropsMixin.FabricSwitchingConfigurationProperty",
+		reflect.TypeOf((*CfnRouterOutputPropsMixin_FabricSwitchingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_mediaconnect.CfnRouterOutputPropsMixin.FlowTransitEncryptionKeyConfigurationProperty",
 		reflect.TypeOf((*CfnRouterOutputPropsMixin_FlowTransitEncryptionKeyConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_mediaconnect.CfnRouterOutputPropsMixin.FlowTransitEncryptionProperty",
 		reflect.TypeOf((*CfnRouterOutputPropsMixin_FlowTransitEncryptionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_mediaconnect.CfnRouterOutputPropsMixin.KeyFrameFabricSwitchingConfigurationProperty",
+		reflect.TypeOf((*CfnRouterOutputPropsMixin_KeyFrameFabricSwitchingConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_mediaconnect.CfnRouterOutputPropsMixin.MaintenanceConfigurationProperty",

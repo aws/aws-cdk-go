@@ -1,6 +1,10 @@
 package awslambda
 
 
+// The accelerator resource settings for a Lambda execution environment, including the amount of accelerator memory to allocate.
+//
+// To use an accelerator, the function must also have a capacity provider configuration (``CapacityProviderConfig``) for Lambda Managed Instances.
+//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.

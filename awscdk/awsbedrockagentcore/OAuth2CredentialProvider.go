@@ -16,8 +16,8 @@ import (
 //
 // Prefer the static factories (for example {@link OAuth2CredentialProvider.usingSlack}) so you only pass
 // the OAuth2 settings that apply to that vendor. To attach the identity to a gateway target, use
-// {@link GatewayCredentialProvider.fromOauthIdentity } with this construct, or
-// {@link OAuth2CredentialProvider.bindForGatewayOAuthTarget} with {@link GatewayCredentialProvider.fromOauthIdentityArn }.
+// {@link GatewayCredentialProvider.fromOauthIdentity} with this construct, or
+// {@link OAuth2CredentialProvider.bindForGatewayOAuthTarget} with {@link GatewayCredentialProvider.fromOauthIdentityArn}.
 //
 // Example:
 //   agentcore.OAuth2CredentialProvider_UsingCustom(this, jsii.String("CustomOAuthMeta"), &CustomOAuth2CredentialProviderProps{
@@ -95,7 +95,7 @@ type OAuth2CredentialProvider interface {
 	// The resource can be deleted (`RemovalPolicy.DESTROY`), or left in your AWS
 	// account for data recovery and cleanup later (`RemovalPolicy.RETAIN`).
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
-	// ARNs and OAuth scopes for {@link GatewayCredentialProvider.fromOauthIdentity } / {@link GatewayCredentialProvider.fromOauthIdentityArn }.
+	// ARNs and OAuth scopes for {@link GatewayCredentialProvider.fromOauthIdentity} / {@link GatewayCredentialProvider.fromOauthIdentityArn}.
 	BindForGatewayOAuthTarget(scopes *[]*string, customParameters *map[string]*string) *GatewayOAuth2IdentityBinding
 	GeneratePhysicalName() *string
 	// Returns an environment-sensitive token that should be used for the resource's "ARN" attribute (e.g. `bucket.bucketArn`).

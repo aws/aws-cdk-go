@@ -6,28 +6,19 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnApprovalPolicyMixinProps := &CfnApprovalPolicyMixinProps{
-//   	Actions: &[]*string{
-//   		jsii.String("actions"),
-//   	},
-//   	ApplicableTo: &ApplicableToProperty{
-//   		GroupArns: &[]*string{
-//   			jsii.String("groupArns"),
-//   		},
-//   		Type: jsii.String("type"),
-//   	},
-//   	ApprovalGroups: &[]*string{
-//   		jsii.String("approvalGroups"),
-//   	},
-//   	AssetTypes: &[]*string{
-//   		jsii.String("assetTypes"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	PolicyId: jsii.String("policyId"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const cfnApprovalPolicyMixinProps: quicksight.CfnApprovalPolicyMixinProps = {
+//     actions: ['actions'],
+//     applicableTo: {
+//       groupArns: ['groupArns'],
+//       type: 'type',
+//     },
+//     approvalGroups: ['approvalGroups'],
+//     assetTypes: ['assetTypes'],
+//     description: 'description',
+//     name: 'name',
+//     policyId: 'policyId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-approvalpolicy.html
 //

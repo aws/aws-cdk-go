@@ -15,33 +15,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnOAuthClientApplicationPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnOAuthClientApplicationPropsMixin(&CfnOAuthClientApplicationMixinProps{
-//   	ClientId: jsii.String("clientId"),
-//   	ClientSecret: jsii.String("clientSecret"),
-//   	DataSourceType: jsii.String("dataSourceType"),
-//   	IdentityProviderVpcConnectionProperties: &IdentityProviderVpcConnectionPropertiesProperty{
-//   		VpcConnectionArn: jsii.String("vpcConnectionArn"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	OAuthAuthorizationEndpointUrl: jsii.String("oAuthAuthorizationEndpointUrl"),
-//   	OAuthClientApplicationId: jsii.String("oAuthClientApplicationId"),
-//   	OAuthClientAuthenticationType: jsii.String("oAuthClientAuthenticationType"),
-//   	OAuthScopes: jsii.String("oAuthScopes"),
-//   	OAuthTokenEndpointUrl: jsii.String("oAuthTokenEndpointUrl"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnOAuthClientApplicationPropsMixin = new quicksight.CfnOAuthClientApplicationPropsMixin({
+//     clientId: 'clientId',
+//     clientSecret: 'clientSecret',
+//     dataSourceType: 'dataSourceType',
+//     identityProviderVpcConnectionProperties: {
+//       vpcConnectionArn: 'vpcConnectionArn',
+//     },
+//     name: 'name',
+//     oAuthAuthorizationEndpointUrl: 'oAuthAuthorizationEndpointUrl',
+//     oAuthClientApplicationId: 'oAuthClientApplicationId',
+//     oAuthClientAuthenticationType: 'oAuthClientAuthenticationType',
+//     oAuthScopes: 'oAuthScopes',
+//     oAuthTokenEndpointUrl: 'oAuthTokenEndpointUrl',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-oauthclientapplication.html
 //

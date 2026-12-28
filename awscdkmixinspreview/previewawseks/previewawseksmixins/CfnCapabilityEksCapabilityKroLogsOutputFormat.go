@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnCapabilityEksCapabilityKroLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnCapabilityEksCapabilityKroLogsOutputFormat()
+//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
+//   const cfnCapabilityEksCapabilityKroLogsOutputFormat = new eks_mixins.CfnCapabilityEksCapabilityKroLogsOutputFormat();
 //
 // Experimental.
 type CfnCapabilityEksCapabilityKroLogsOutputFormat interface {

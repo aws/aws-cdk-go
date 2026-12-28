@@ -18,6 +18,7 @@ import (
 //   		jsii.String("groups"),
 //   	},
 //   	LoginProfile: &LoginProfileProperty{
+//   		MaxSigninSessionDuration: jsii.Number(123),
 //   		Password: jsii.String("password"),
 //   		PasswordResetRequired: jsii.Boolean(false),
 //   	},

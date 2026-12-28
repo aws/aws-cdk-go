@@ -6,13 +6,16 @@ package awsram
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnPermissionAssociationMixinProps := &CfnPermissionAssociationMixinProps{
-//   	PermissionArn: jsii.String("permissionArn"),
-//   	Replace: jsii.Boolean(false),
-//   	ResourceShareArn: jsii.String("resourceShareArn"),
-//   }
+//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
+//   const cfnPermissionAssociationMixinProps: ram.CfnPermissionAssociationMixinProps = {
+//     permissionArn: 'permissionArn',
+//     permissionTemplateParameters: [{
+//       name: 'name',
+//       values: ['values'],
+//     }],
+//     replace: false,
+//     resourceShareArn: 'resourceShareArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permissionassociation.html
 //
@@ -21,6 +24,10 @@ type CfnPermissionAssociationMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permissionassociation.html#cfn-ram-permissionassociation-permissionarn
 	//
 	PermissionArn *string `field:"optional" json:"permissionArn" yaml:"permissionArn"`
+	// Specifies the template parameter name and value inputs for a managed permission associated with the resource share.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permissionassociation.html#cfn-ram-permissionassociation-permissiontemplateparameters
+	//
+	PermissionTemplateParameters interface{} `field:"optional" json:"permissionTemplateParameters" yaml:"permissionTemplateParameters"`
 	// Specifies whether to replace the existing permission on the resource share.
 	//
 	// Use `true` to replace the current permission. Use `false` to add the permission when no permission is currently associated. The default value is `false`. Updating an existing association also requires `true`, because AWS RAM applies the change by re-associating the permission.

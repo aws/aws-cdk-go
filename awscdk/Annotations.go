@@ -74,7 +74,7 @@ type Annotations interface {
 	// If the environment variable `CDK_BLOCK_DEPRECATIONS` is set, this method
 	// will throw an error instead with the deprecation message.
 	AddDeprecation(api *string, message *string)
-	// Adds an { "error": <message> } metadata entry to this construct.
+	// Adds an `{ "error": <message> }` metadata entry to this construct.
 	//
 	// The toolkit will fail deployment of any stack that has errors reported against it.
 	// Prefer using `Validations.of(scope).addError()` instead.

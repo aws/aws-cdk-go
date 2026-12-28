@@ -6,11 +6,10 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   queryLoggingConfigProperty := &QueryLoggingConfigProperty{
-//   	CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
-//   }
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   const queryLoggingConfigProperty: route53.CfnHostedZonePropsMixin.QueryLoggingConfigProperty = {
+//     cloudWatchLogsLogGroupArn: 'cloudWatchLogsLogGroupArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-queryloggingconfig.html
 //

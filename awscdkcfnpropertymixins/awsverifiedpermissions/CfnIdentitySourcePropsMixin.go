@@ -27,50 +27,43 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnIdentitySourcePropsMixin := awscdkcfnpropertymixins.Aws_verifiedpermissions.NewCfnIdentitySourcePropsMixin(&CfnIdentitySourceMixinProps{
-//   	Configuration: &IdentitySourceConfigurationProperty{
-//   		CognitoUserPoolConfiguration: &CognitoUserPoolConfigurationProperty{
-//   			ClientIds: &[]*string{
-//   				jsii.String("clientIds"),
-//   			},
-//   			GroupConfiguration: &CognitoGroupConfigurationProperty{
-//   				GroupEntityType: jsii.String("groupEntityType"),
-//   			},
-//   			UserPoolArn: jsii.String("userPoolArn"),
-//   		},
-//   		OpenIdConnectConfiguration: &OpenIdConnectConfigurationProperty{
-//   			EntityIdPrefix: jsii.String("entityIdPrefix"),
-//   			GroupConfiguration: &OpenIdConnectGroupConfigurationProperty{
-//   				GroupClaim: jsii.String("groupClaim"),
-//   				GroupEntityType: jsii.String("groupEntityType"),
-//   			},
-//   			Issuer: jsii.String("issuer"),
-//   			TokenSelection: &OpenIdConnectTokenSelectionProperty{
-//   				AccessTokenOnly: &OpenIdConnectAccessTokenConfigurationProperty{
-//   					Audiences: &[]*string{
-//   						jsii.String("audiences"),
-//   					},
-//   					PrincipalIdClaim: jsii.String("principalIdClaim"),
-//   				},
-//   				IdentityTokenOnly: &OpenIdConnectIdentityTokenConfigurationProperty{
-//   					ClientIds: &[]*string{
-//   						jsii.String("clientIds"),
-//   					},
-//   					PrincipalIdClaim: jsii.String("principalIdClaim"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	PolicyStoreId: jsii.String("policyStoreId"),
-//   	PrincipalEntityType: jsii.String("principalEntityType"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnIdentitySourcePropsMixin = new verifiedpermissions.CfnIdentitySourcePropsMixin({
+//     configuration: {
+//       cognitoUserPoolConfiguration: {
+//         clientIds: ['clientIds'],
+//         groupConfiguration: {
+//           groupEntityType: 'groupEntityType',
+//         },
+//         userPoolArn: 'userPoolArn',
+//       },
+//       openIdConnectConfiguration: {
+//         entityIdPrefix: 'entityIdPrefix',
+//         groupConfiguration: {
+//           groupClaim: 'groupClaim',
+//           groupEntityType: 'groupEntityType',
+//         },
+//         issuer: 'issuer',
+//         tokenSelection: {
+//           accessTokenOnly: {
+//             audiences: ['audiences'],
+//             principalIdClaim: 'principalIdClaim',
+//           },
+//           identityTokenOnly: {
+//             clientIds: ['clientIds'],
+//             principalIdClaim: 'principalIdClaim',
+//           },
+//         },
+//       },
+//     },
+//     policyStoreId: 'policyStoreId',
+//     principalEntityType: 'principalEntityType',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-verifiedpermissions-identitysource.html
 //

@@ -23,6 +23,7 @@ import (
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
+//   	AliasName: jsii.String("aliasName"),
 //   	Enabled: jsii.Boolean(false),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
@@ -40,6 +41,10 @@ type CfnCRL interface {
 	awscdk.IInspectable
 	interfacesawsrolesanywhere.ICRLRef
 	awscdk.ITaggable
+	// The alias name of the CRL.
+	AliasName() *string
+	SetAliasName(val *string)
+	AttrAliasArn() *string
 	// The unique primary identifier of the Crl.
 	AttrCrlId() *string
 	// Options for this resource, such as condition, update policy etc.
@@ -277,6 +282,26 @@ type jsiiProxy_CfnCRL struct {
 	internal.Type__awscdkITaggable
 }
 
+func (j *jsiiProxy_CfnCRL) AliasName() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"aliasName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnCRL) AttrAliasArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrAliasArn",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnCRL) AttrCrlId() *string {
 	var returns *string
 	_jsii_.Get(
@@ -504,6 +529,14 @@ func NewCfnCRL_Override(c CfnCRL, scope constructs.Construct, id *string, props 
 		"aws-cdk-lib.aws_rolesanywhere.CfnCRL",
 		[]interface{}{scope, id, props},
 		c,
+	)
+}
+
+func (j *jsiiProxy_CfnCRL)SetAliasName(val *string) {
+	_jsii_.Set(
+		j,
+		"aliasName",
+		val,
 	)
 }
 

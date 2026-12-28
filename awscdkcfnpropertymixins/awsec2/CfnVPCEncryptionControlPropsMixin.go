@@ -23,8 +23,10 @@ import (
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnVPCEncryptionControlPropsMixin := awscdkcfnpropertymixins.Aws_ec2.NewCfnVPCEncryptionControlPropsMixin(&CfnVPCEncryptionControlMixinProps{
+//   	ApiGatewayV2ExclusionInput: jsii.String("apiGatewayV2ExclusionInput"),
 //   	EgressOnlyInternetGatewayExclusionInput: jsii.String("egressOnlyInternetGatewayExclusionInput"),
 //   	ElasticFileSystemExclusionInput: jsii.String("elasticFileSystemExclusionInput"),
+//   	GlobalAcceleratorExclusionInput: jsii.String("globalAcceleratorExclusionInput"),
 //   	InternetGatewayExclusionInput: jsii.String("internetGatewayExclusionInput"),
 //   	LambdaExclusionInput: jsii.String("lambdaExclusionInput"),
 //   	Mode: jsii.String("mode"),

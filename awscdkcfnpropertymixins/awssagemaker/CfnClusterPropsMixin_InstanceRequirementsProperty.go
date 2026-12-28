@@ -8,13 +8,10 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   instanceRequirementsProperty := &InstanceRequirementsProperty{
-//   	InstanceTypes: &[]*string{
-//   		jsii.String("instanceTypes"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const instanceRequirementsProperty: sagemaker.CfnClusterPropsMixin.InstanceRequirementsProperty = {
+//     instanceTypes: ['instanceTypes'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-instancerequirements.html
 //

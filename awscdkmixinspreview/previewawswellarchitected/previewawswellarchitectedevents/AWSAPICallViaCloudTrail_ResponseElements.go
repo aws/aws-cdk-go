@@ -6,16 +6,11 @@ package previewawswellarchitectedevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   responseElements := &ResponseElements{
-//   	LensArn: &[]*string{
-//   		jsii.String("lensArn"),
-//   	},
-//   	LensVersion: &[]*string{
-//   		jsii.String("lensVersion"),
-//   	},
-//   }
+//   import { events as wellarchitected_events } from '@aws-cdk/mixins-preview/aws-wellarchitected';
+//   const responseElements: wellarchitected_events.AWSAPICallViaCloudTrail.ResponseElements = {
+//     lensArn: ['lensArn'],
+//     lensVersion: ['lensVersion'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElements struct {

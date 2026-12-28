@@ -4,7 +4,8 @@ package awsquicksight
 // The properties for a single geospatial layer.
 //
 // Example:
-//
+//   // The generated example for this type would exceed 500 lines,
+//   // and has been elided for readability.
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-geospatiallayeritem.html
 //

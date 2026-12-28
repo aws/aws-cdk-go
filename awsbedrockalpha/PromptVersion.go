@@ -147,7 +147,7 @@ func (j *jsiiProxy_PromptVersion) VersionArn() *string {
 }
 
 
-// ****************************************************************************                           CONSTRUCTOR ***************************************************************************.
+// **************************************************************************** CONSTRUCTOR ***************************************************************************.
 // Experimental.
 func NewPromptVersion(scope constructs.Construct, id *string, props *PromptVersionProps) PromptVersion {
 	_init_.Initialize()
@@ -166,7 +166,7 @@ func NewPromptVersion(scope constructs.Construct, id *string, props *PromptVersi
 	return &j
 }
 
-// ****************************************************************************                           CONSTRUCTOR ***************************************************************************.
+// **************************************************************************** CONSTRUCTOR ***************************************************************************.
 // Experimental.
 func NewPromptVersion_Override(p PromptVersion, scope constructs.Construct, id *string, props *PromptVersionProps) {
 	_init_.Initialize()

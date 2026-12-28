@@ -6,95 +6,82 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   monitoringJobDefinitionProperty := &MonitoringJobDefinitionProperty{
-//   	BaselineConfig: &BaselineConfigProperty{
-//   		ConstraintsResource: &ConstraintsResourceProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   		},
-//   		StatisticsResource: &StatisticsResourceProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   		},
-//   	},
-//   	Environment: map[string]*string{
-//   		"environmentKey": jsii.String("environment"),
-//   	},
-//   	MonitoringAppSpecification: &MonitoringAppSpecificationProperty{
-//   		ContainerArguments: &[]*string{
-//   			jsii.String("containerArguments"),
-//   		},
-//   		ContainerEntrypoint: &[]*string{
-//   			jsii.String("containerEntrypoint"),
-//   		},
-//   		ImageUri: jsii.String("imageUri"),
-//   		PostAnalyticsProcessorSourceUri: jsii.String("postAnalyticsProcessorSourceUri"),
-//   		RecordPreprocessorSourceUri: jsii.String("recordPreprocessorSourceUri"),
-//   	},
-//   	MonitoringInputs: &[]interface{}{
-//   		&MonitoringInputProperty{
-//   			BatchTransformInput: &BatchTransformInputProperty{
-//   				DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
-//   				DatasetFormat: &DatasetFormatProperty{
-//   					Csv: &CsvProperty{
-//   						Header: jsii.Boolean(false),
-//   					},
-//   					Json: &JsonProperty{
-//   						Line: jsii.Boolean(false),
-//   					},
-//   					Parquet: jsii.Boolean(false),
-//   				},
-//   				ExcludeFeaturesAttribute: jsii.String("excludeFeaturesAttribute"),
-//   				LocalPath: jsii.String("localPath"),
-//   				S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   				S3InputMode: jsii.String("s3InputMode"),
-//   			},
-//   			EndpointInput: &EndpointInputProperty{
-//   				EndpointName: jsii.String("endpointName"),
-//   				ExcludeFeaturesAttribute: jsii.String("excludeFeaturesAttribute"),
-//   				LocalPath: jsii.String("localPath"),
-//   				S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   				S3InputMode: jsii.String("s3InputMode"),
-//   			},
-//   		},
-//   	},
-//   	MonitoringOutputConfig: &MonitoringOutputConfigProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		MonitoringOutputs: &[]interface{}{
-//   			&MonitoringOutputProperty{
-//   				S3Output: &S3OutputProperty{
-//   					LocalPath: jsii.String("localPath"),
-//   					S3UploadMode: jsii.String("s3UploadMode"),
-//   					S3Uri: jsii.String("s3Uri"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	MonitoringResources: &MonitoringResourcesProperty{
-//   		ClusterConfig: &ClusterConfigProperty{
-//   			InstanceCount: jsii.Number(123),
-//   			InstanceType: jsii.String("instanceType"),
-//   			VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
-//   			VolumeSizeInGb: jsii.Number(123),
-//   		},
-//   	},
-//   	NetworkConfig: &NetworkConfigProperty{
-//   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
-//   		EnableNetworkIsolation: jsii.Boolean(false),
-//   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: &[]*string{
-//   				jsii.String("securityGroupIds"),
-//   			},
-//   			Subnets: &[]*string{
-//   				jsii.String("subnets"),
-//   			},
-//   		},
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	StoppingCondition: &StoppingConditionProperty{
-//   		MaxRuntimeInSeconds: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const monitoringJobDefinitionProperty: sagemaker.CfnMonitoringSchedulePropsMixin.MonitoringJobDefinitionProperty = {
+//     baselineConfig: {
+//       constraintsResource: {
+//         s3Uri: 's3Uri',
+//       },
+//       statisticsResource: {
+//         s3Uri: 's3Uri',
+//       },
+//     },
+//     environment: {
+//       environmentKey: 'environment',
+//     },
+//     monitoringAppSpecification: {
+//       containerArguments: ['containerArguments'],
+//       containerEntrypoint: ['containerEntrypoint'],
+//       imageUri: 'imageUri',
+//       postAnalyticsProcessorSourceUri: 'postAnalyticsProcessorSourceUri',
+//       recordPreprocessorSourceUri: 'recordPreprocessorSourceUri',
+//     },
+//     monitoringInputs: [{
+//       batchTransformInput: {
+//         dataCapturedDestinationS3Uri: 'dataCapturedDestinationS3Uri',
+//         datasetFormat: {
+//           csv: {
+//             header: false,
+//           },
+//           json: {
+//             line: false,
+//           },
+//           parquet: false,
+//         },
+//         excludeFeaturesAttribute: 'excludeFeaturesAttribute',
+//         localPath: 'localPath',
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//       },
+//       endpointInput: {
+//         endpointName: 'endpointName',
+//         excludeFeaturesAttribute: 'excludeFeaturesAttribute',
+//         localPath: 'localPath',
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//       },
+//     }],
+//     monitoringOutputConfig: {
+//       kmsKeyId: 'kmsKeyId',
+//       monitoringOutputs: [{
+//         s3Output: {
+//           localPath: 'localPath',
+//           s3UploadMode: 's3UploadMode',
+//           s3Uri: 's3Uri',
+//         },
+//       }],
+//     },
+//     monitoringResources: {
+//       clusterConfig: {
+//         instanceCount: 123,
+//         instanceType: 'instanceType',
+//         volumeKmsKeyId: 'volumeKmsKeyId',
+//         volumeSizeInGb: 123,
+//       },
+//     },
+//     networkConfig: {
+//       enableInterContainerTrafficEncryption: false,
+//       enableNetworkIsolation: false,
+//       vpcConfig: {
+//         securityGroupIds: ['securityGroupIds'],
+//         subnets: ['subnets'],
+//       },
+//     },
+//     roleArn: 'roleArn',
+//     stoppingCondition: {
+//       maxRuntimeInSeconds: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-monitoringschedule-monitoringjobdefinition.html
 //

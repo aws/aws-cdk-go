@@ -6,86 +6,71 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sheetImageProperty := &SheetImageProperty{
-//   	Actions: &[]interface{}{
-//   		&ImageCustomActionProperty{
-//   			ActionOperations: &[]interface{}{
-//   				&ImageCustomActionOperationProperty{
-//   					NavigationOperation: &CustomActionNavigationOperationProperty{
-//   						LocalNavigationConfiguration: &LocalNavigationConfigurationProperty{
-//   							TargetSheetId: jsii.String("targetSheetId"),
-//   						},
-//   					},
-//   					SetParametersOperation: &CustomActionSetParametersOperationProperty{
-//   						ParameterValueConfigurations: &[]interface{}{
-//   							&SetParameterValueConfigurationProperty{
-//   								DestinationParameterName: jsii.String("destinationParameterName"),
-//   								Value: &DestinationParameterValueConfigurationProperty{
-//   									CustomValuesConfiguration: &CustomValuesConfigurationProperty{
-//   										CustomValues: &CustomParameterValuesProperty{
-//   											DateTimeValues: &[]*string{
-//   												jsii.String("dateTimeValues"),
-//   											},
-//   											DecimalValues: &[]interface{}{
-//   												jsii.Number(123),
-//   											},
-//   											IntegerValues: &[]interface{}{
-//   												jsii.Number(123),
-//   											},
-//   											StringValues: &[]*string{
-//   												jsii.String("stringValues"),
-//   											},
-//   										},
-//   										IncludeNullValue: jsii.Boolean(false),
-//   									},
-//   									SelectAllValueOptions: jsii.String("selectAllValueOptions"),
-//   									SourceColumn: &ColumnIdentifierProperty{
-//   										ColumnName: jsii.String("columnName"),
-//   										DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   										TopicIdentifier: jsii.String("topicIdentifier"),
-//   									},
-//   									SourceField: jsii.String("sourceField"),
-//   									SourceParameterName: jsii.String("sourceParameterName"),
-//   								},
-//   							},
-//   						},
-//   					},
-//   					UrlOperation: &CustomActionURLOperationProperty{
-//   						UrlTarget: jsii.String("urlTarget"),
-//   						UrlTemplate: jsii.String("urlTemplate"),
-//   					},
-//   				},
-//   			},
-//   			CustomActionId: jsii.String("customActionId"),
-//   			Name: jsii.String("name"),
-//   			Status: jsii.String("status"),
-//   			Trigger: jsii.String("trigger"),
-//   		},
-//   	},
-//   	ImageContentAltText: jsii.String("imageContentAltText"),
-//   	Interactions: &ImageInteractionOptionsProperty{
-//   		ImageMenuOption: &ImageMenuOptionProperty{
-//   			AvailabilityStatus: jsii.String("availabilityStatus"),
-//   		},
-//   	},
-//   	Scaling: &SheetImageScalingConfigurationProperty{
-//   		ScalingType: jsii.String("scalingType"),
-//   	},
-//   	SheetImageId: jsii.String("sheetImageId"),
-//   	Source: &SheetImageSourceProperty{
-//   		SheetImageStaticFileSource: &SheetImageStaticFileSourceProperty{
-//   			StaticFileId: jsii.String("staticFileId"),
-//   		},
-//   	},
-//   	Tooltip: &SheetImageTooltipConfigurationProperty{
-//   		TooltipText: &SheetImageTooltipTextProperty{
-//   			PlainText: jsii.String("plainText"),
-//   		},
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sheetImageProperty: quicksight.CfnAnalysisPropsMixin.SheetImageProperty = {
+//     actions: [{
+//       actionOperations: [{
+//         navigationOperation: {
+//           localNavigationConfiguration: {
+//             targetSheetId: 'targetSheetId',
+//           },
+//         },
+//         setParametersOperation: {
+//           parameterValueConfigurations: [{
+//             destinationParameterName: 'destinationParameterName',
+//             value: {
+//               customValuesConfiguration: {
+//                 customValues: {
+//                   dateTimeValues: ['dateTimeValues'],
+//                   decimalValues: [123],
+//                   integerValues: [123],
+//                   stringValues: ['stringValues'],
+//                 },
+//                 includeNullValue: false,
+//               },
+//               selectAllValueOptions: 'selectAllValueOptions',
+//               sourceColumn: {
+//                 columnName: 'columnName',
+//                 dataSetIdentifier: 'dataSetIdentifier',
+//                 topicIdentifier: 'topicIdentifier',
+//               },
+//               sourceField: 'sourceField',
+//               sourceParameterName: 'sourceParameterName',
+//             },
+//           }],
+//         },
+//         urlOperation: {
+//           urlTarget: 'urlTarget',
+//           urlTemplate: 'urlTemplate',
+//         },
+//       }],
+//       customActionId: 'customActionId',
+//       name: 'name',
+//       status: 'status',
+//       trigger: 'trigger',
+//     }],
+//     imageContentAltText: 'imageContentAltText',
+//     interactions: {
+//       imageMenuOption: {
+//         availabilityStatus: 'availabilityStatus',
+//       },
+//     },
+//     scaling: {
+//       scalingType: 'scalingType',
+//     },
+//     sheetImageId: 'sheetImageId',
+//     source: {
+//       sheetImageStaticFileSource: {
+//         staticFileId: 'staticFileId',
+//       },
+//     },
+//     tooltip: {
+//       tooltipText: {
+//         plainText: 'plainText',
+//       },
+//       visibility: 'visibility',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-sheetimage.html
 //

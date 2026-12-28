@@ -9,27 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2SpotInstanceInterruptionWarningProps := &EC2SpotInstanceInterruptionWarningProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InstanceAction: &[]*string{
-//   		jsii.String("instanceAction"),
-//   	},
-//   	InstanceId: &[]*string{
-//   		jsii.String("instanceId"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const eC2SpotInstanceInterruptionWarningProps: ec2_events.EC2SpotInstanceInterruptionWarning.EC2SpotInstanceInterruptionWarningProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     instanceAction: ['instanceAction'],
+//     instanceId: ['instanceId'],
+//   };
 //
 // Experimental.
 type EC2SpotInstanceInterruptionWarning_EC2SpotInstanceInterruptionWarningProps struct {

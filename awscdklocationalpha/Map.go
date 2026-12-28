@@ -109,6 +109,8 @@ type Map interface {
 	// Experimental.
 	Grant(grantee awsiam.IGrantable, actions ...*string) awsiam.Grant
 	// Grant the given identity permissions to rendering a map resource [disable-awslint:no-grants].
+	// See: https://docs.aws.amazon.com/location/latest/developerguide/security_iam_id-based-policy-examples.html#security_iam_id-based-policy-examples-get-map-tiles
+	//
 	// Experimental.
 	GrantRendering(grantee awsiam.IGrantable) awsiam.Grant
 	// Returns a string representation of this construct.

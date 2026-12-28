@@ -6,13 +6,10 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   deleteLaunchTemplateRequest := &DeleteLaunchTemplateRequest{
-//   	LaunchTemplateName: &[]*string{
-//   		jsii.String("launchTemplateName"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const deleteLaunchTemplateRequest: ec2_events.AWSAPICallViaCloudTrail.DeleteLaunchTemplateRequest = {
+//     launchTemplateName: ['launchTemplateName'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_DeleteLaunchTemplateRequest struct {

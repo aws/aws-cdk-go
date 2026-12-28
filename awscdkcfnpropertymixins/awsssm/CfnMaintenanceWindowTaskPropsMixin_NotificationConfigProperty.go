@@ -8,15 +8,12 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   notificationConfigProperty := &NotificationConfigProperty{
-//   	NotificationArn: jsii.String("notificationArn"),
-//   	NotificationEvents: &[]*string{
-//   		jsii.String("notificationEvents"),
-//   	},
-//   	NotificationType: jsii.String("notificationType"),
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const notificationConfigProperty: ssm.CfnMaintenanceWindowTaskPropsMixin.NotificationConfigProperty = {
+//     notificationArn: 'notificationArn',
+//     notificationEvents: ['notificationEvents'],
+//     notificationType: 'notificationType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-maintenancewindowtask-notificationconfig.html
 //

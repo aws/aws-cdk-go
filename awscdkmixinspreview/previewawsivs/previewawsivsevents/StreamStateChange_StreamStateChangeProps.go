@@ -9,30 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   streamStateChangeProps := &StreamStateChangeProps{
-//   	ChannelName: &[]*string{
-//   		jsii.String("channelName"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	StreamId: &[]*string{
-//   		jsii.String("streamId"),
-//   	},
-//   }
+//   import { events as ivs_events } from '@aws-cdk/mixins-preview/aws-ivs';
+//   const streamStateChangeProps: ivs_events.StreamStateChange.StreamStateChangeProps = {
+//     channelName: ['channelName'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     streamId: ['streamId'],
+//   };
 //
 // Experimental.
 type StreamStateChange_StreamStateChangeProps struct {

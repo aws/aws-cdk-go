@@ -6,12 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   outputColumnNameOverrideProperty := &OutputColumnNameOverrideProperty{
-//   	OutputColumnName: jsii.String("outputColumnName"),
-//   	SourceColumnName: jsii.String("sourceColumnName"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const outputColumnNameOverrideProperty: quicksight.CfnDataSetPropsMixin.OutputColumnNameOverrideProperty = {
+//     outputColumnName: 'outputColumnName',
+//     sourceColumnName: 'sourceColumnName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-outputcolumnnameoverride.html
 //

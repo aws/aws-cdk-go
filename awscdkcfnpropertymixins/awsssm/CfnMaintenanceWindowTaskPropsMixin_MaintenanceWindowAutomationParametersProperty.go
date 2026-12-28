@@ -10,14 +10,13 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
 //
-//   var parameters interface{}
-//
-//   maintenanceWindowAutomationParametersProperty := &MaintenanceWindowAutomationParametersProperty{
-//   	DocumentVersion: jsii.String("documentVersion"),
-//   	Parameters: parameters,
-//   }
+//   declare const parameters: any;
+//   const maintenanceWindowAutomationParametersProperty: ssm.CfnMaintenanceWindowTaskPropsMixin.MaintenanceWindowAutomationParametersProperty = {
+//     documentVersion: 'documentVersion',
+//     parameters: parameters,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-maintenancewindowtask-maintenancewindowautomationparameters.html
 //

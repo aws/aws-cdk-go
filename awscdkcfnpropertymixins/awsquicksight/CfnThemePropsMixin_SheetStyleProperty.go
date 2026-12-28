@@ -6,32 +6,31 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sheetStyleProperty := &SheetStyleProperty{
-//   	Background: &SheetBackgroundStyleProperty{
-//   		Color: jsii.String("color"),
-//   		Gradient: jsii.String("gradient"),
-//   	},
-//   	Tile: &TileStyleProperty{
-//   		BackgroundColor: jsii.String("backgroundColor"),
-//   		Border: &BorderStyleProperty{
-//   			Color: jsii.String("color"),
-//   			Show: jsii.Boolean(false),
-//   			Width: jsii.String("width"),
-//   		},
-//   		BorderRadius: jsii.String("borderRadius"),
-//   		Padding: jsii.String("padding"),
-//   	},
-//   	TileLayout: &TileLayoutStyleProperty{
-//   		Gutter: &GutterStyleProperty{
-//   			Show: jsii.Boolean(false),
-//   		},
-//   		Margin: &MarginStyleProperty{
-//   			Show: jsii.Boolean(false),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sheetStyleProperty: quicksight.CfnThemePropsMixin.SheetStyleProperty = {
+//     background: {
+//       color: 'color',
+//       gradient: 'gradient',
+//     },
+//     tile: {
+//       backgroundColor: 'backgroundColor',
+//       border: {
+//         color: 'color',
+//         show: false,
+//         width: 'width',
+//       },
+//       borderRadius: 'borderRadius',
+//       padding: 'padding',
+//     },
+//     tileLayout: {
+//       gutter: {
+//         show: false,
+//       },
+//       margin: {
+//         show: false,
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-theme-sheetstyle.html
 //

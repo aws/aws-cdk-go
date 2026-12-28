@@ -21,28 +21,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnIPSetPropsMixin := awscdkcfnpropertymixins.Aws_wafv2.NewCfnIPSetPropsMixin(&CfnIPSetMixinProps{
-//   	Addresses: &[]*string{
-//   		jsii.String("addresses"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	IpAddressVersion: jsii.String("ipAddressVersion"),
-//   	Name: jsii.String("name"),
-//   	Scope: jsii.String("scope"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnIPSetPropsMixin = new wafv2.CfnIPSetPropsMixin({
+//     addresses: ['addresses'],
+//     description: 'description',
+//     ipAddressVersion: 'ipAddressVersion',
+//     name: 'name',
+//     scope: 'scope',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-ipset.html
 //

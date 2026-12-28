@@ -1,6 +1,10 @@
 package awsconnect
 
 
+// A single pre-evaluation filter condition.
+//
+// Specifies a resource type, filter type, key, value, and operator to match against a resource attribute.
+//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
@@ -17,23 +21,35 @@ package awsconnect
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilter.html
 //
 type CfnRulePropsMixin_PreEvaluationFilterProperty struct {
-	// The key of the filter.
+	// The key of the attribute to filter on.
+	//
+	// For tag filters, this is the tag key.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilter.html#cfn-connect-rule-preevaluationfilter-filterkey
 	//
 	FilterKey *string `field:"optional" json:"filterKey" yaml:"filterKey"`
-	// The type of the filter.
+	// The type of filter to apply.
+	//
+	// Valid values: ``TAG``.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilter.html#cfn-connect-rule-preevaluationfilter-filtertype
 	//
 	FilterType *string `field:"optional" json:"filterType" yaml:"filterType"`
-	// The value of the filter.
+	// The value to match against.
+	//
+	// For tag filters, this is the tag value.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilter.html#cfn-connect-rule-preevaluationfilter-filtervalue
 	//
 	FilterValue *string `field:"optional" json:"filterValue" yaml:"filterValue"`
-	// The comparison operator for the filter.
+	// The comparison operator for the filter condition.
+	//
+	// Valid values: ``EQUALS``.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilter.html#cfn-connect-rule-preevaluationfilter-operator
 	//
 	Operator *string `field:"optional" json:"operator" yaml:"operator"`
-	// The type of resource the filter applies to.
+	// The type of resource to filter on.
+	//
+	// Valid values:
+	//   +  ``CONTACT`` - Filter on attributes of the contact, such as tags assigned to the contact.
+	//   +  ``CONTACT_EVALUATION`` - Filter on attributes of the contact evaluation, such as tags assigned to the contact evaluation, for rules triggered on the ``OnContactEvaluationSubmit`` event source.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilter.html#cfn-connect-rule-preevaluationfilter-resourcetype
 	//
 	ResourceType *string `field:"optional" json:"resourceType" yaml:"resourceType"`

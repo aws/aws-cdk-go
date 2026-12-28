@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnClusterAutoModeBlockStorageLogs := awscdkmixinspreview.Mixins.NewCfnClusterAutoModeBlockStorageLogs()
+//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
+//   const cfnClusterAutoModeBlockStorageLogs = new eks_mixins.CfnClusterAutoModeBlockStorageLogs();
 //
 type CfnClusterAutoModeBlockStorageLogs interface {
 	// Delivers logs to a pre-created delivery destination.

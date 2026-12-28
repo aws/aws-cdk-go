@@ -25,7 +25,7 @@ import (
 //   role := iam.NewRole(this, jsii.String("Role"), &RoleProps{
 //   	AssumedBy: iam.NewAnyPrincipal(),
 //   })
-//   role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("s3:*"),
 //   	},

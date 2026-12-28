@@ -19,77 +19,54 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnPatchBaselinePropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnPatchBaselinePropsMixin(&CfnPatchBaselineMixinProps{
-//   	ApprovalRules: &RuleGroupProperty{
-//   		PatchRules: &[]interface{}{
-//   			&RuleProperty{
-//   				ApproveAfterDays: jsii.Number(123),
-//   				ApproveUntilDate: jsii.String("approveUntilDate"),
-//   				ComplianceLevel: jsii.String("complianceLevel"),
-//   				EnableNonSecurity: jsii.Boolean(false),
-//   				PatchFilterGroup: &PatchFilterGroupProperty{
-//   					PatchFilters: &[]interface{}{
-//   						&PatchFilterProperty{
-//   							Key: jsii.String("key"),
-//   							Values: &[]*string{
-//   								jsii.String("values"),
-//   							},
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   	ApprovedPatches: &[]*string{
-//   		jsii.String("approvedPatches"),
-//   	},
-//   	ApprovedPatchesComplianceLevel: jsii.String("approvedPatchesComplianceLevel"),
-//   	ApprovedPatchesEnableNonSecurity: jsii.Boolean(false),
-//   	AvailableSecurityUpdatesComplianceStatus: jsii.String("availableSecurityUpdatesComplianceStatus"),
-//   	DefaultBaseline: jsii.Boolean(false),
-//   	Description: jsii.String("description"),
-//   	GlobalFilters: &PatchFilterGroupProperty{
-//   		PatchFilters: &[]interface{}{
-//   			&PatchFilterProperty{
-//   				Key: jsii.String("key"),
-//   				Values: &[]*string{
-//   					jsii.String("values"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	OperatingSystem: jsii.String("operatingSystem"),
-//   	PatchGroups: &[]*string{
-//   		jsii.String("patchGroups"),
-//   	},
-//   	RejectedPatches: &[]*string{
-//   		jsii.String("rejectedPatches"),
-//   	},
-//   	RejectedPatchesAction: jsii.String("rejectedPatchesAction"),
-//   	Sources: &[]interface{}{
-//   		&PatchSourceProperty{
-//   			Configuration: jsii.String("configuration"),
-//   			Name: jsii.String("name"),
-//   			Products: &[]*string{
-//   				jsii.String("products"),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnPatchBaselinePropsMixin = new ssm.CfnPatchBaselinePropsMixin({
+//     approvalRules: {
+//       patchRules: [{
+//         approveAfterDays: 123,
+//         approveUntilDate: 'approveUntilDate',
+//         complianceLevel: 'complianceLevel',
+//         enableNonSecurity: false,
+//         patchFilterGroup: {
+//           patchFilters: [{
+//             key: 'key',
+//             values: ['values'],
+//           }],
+//         },
+//       }],
+//     },
+//     approvedPatches: ['approvedPatches'],
+//     approvedPatchesComplianceLevel: 'approvedPatchesComplianceLevel',
+//     approvedPatchesEnableNonSecurity: false,
+//     availableSecurityUpdatesComplianceStatus: 'availableSecurityUpdatesComplianceStatus',
+//     defaultBaseline: false,
+//     description: 'description',
+//     globalFilters: {
+//       patchFilters: [{
+//         key: 'key',
+//         values: ['values'],
+//       }],
+//     },
+//     name: 'name',
+//     operatingSystem: 'operatingSystem',
+//     patchGroups: ['patchGroups'],
+//     rejectedPatches: ['rejectedPatches'],
+//     rejectedPatchesAction: 'rejectedPatchesAction',
+//     sources: [{
+//       configuration: 'configuration',
+//       name: 'name',
+//       products: ['products'],
+//     }],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-patchbaseline.html
 //

@@ -6,80 +6,71 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   pivotTableConditionalFormattingProperty := &PivotTableConditionalFormattingProperty{
-//   	ConditionalFormattingOptions: &[]interface{}{
-//   		&PivotTableConditionalFormattingOptionProperty{
-//   			Cell: &PivotTableCellConditionalFormattingProperty{
-//   				FieldId: jsii.String("fieldId"),
-//   				Scope: &PivotTableConditionalFormattingScopeProperty{
-//   					Role: jsii.String("role"),
-//   				},
-//   				Scopes: &[]interface{}{
-//   					&PivotTableConditionalFormattingScopeProperty{
-//   						Role: jsii.String("role"),
-//   					},
-//   				},
-//   				TextFormat: &TextConditionalFormatProperty{
-//   					BackgroundColor: &ConditionalFormattingColorProperty{
-//   						Gradient: &ConditionalFormattingGradientColorProperty{
-//   							Color: &GradientColorProperty{
-//   								Stops: &[]interface{}{
-//   									&GradientStopProperty{
-//   										Color: jsii.String("color"),
-//   										DataValue: jsii.Number(123),
-//   										GradientOffset: jsii.Number(123),
-//   									},
-//   								},
-//   							},
-//   							Expression: jsii.String("expression"),
-//   						},
-//   						Solid: &ConditionalFormattingSolidColorProperty{
-//   							Color: jsii.String("color"),
-//   							Expression: jsii.String("expression"),
-//   						},
-//   					},
-//   					Icon: &ConditionalFormattingIconProperty{
-//   						CustomCondition: &ConditionalFormattingCustomIconConditionProperty{
-//   							Color: jsii.String("color"),
-//   							DisplayConfiguration: &ConditionalFormattingIconDisplayConfigurationProperty{
-//   								IconDisplayOption: jsii.String("iconDisplayOption"),
-//   							},
-//   							Expression: jsii.String("expression"),
-//   							IconOptions: &ConditionalFormattingCustomIconOptionsProperty{
-//   								Icon: jsii.String("icon"),
-//   								UnicodeIcon: jsii.String("unicodeIcon"),
-//   							},
-//   						},
-//   						IconSet: &ConditionalFormattingIconSetProperty{
-//   							Expression: jsii.String("expression"),
-//   							IconSetType: jsii.String("iconSetType"),
-//   						},
-//   					},
-//   					TextColor: &ConditionalFormattingColorProperty{
-//   						Gradient: &ConditionalFormattingGradientColorProperty{
-//   							Color: &GradientColorProperty{
-//   								Stops: &[]interface{}{
-//   									&GradientStopProperty{
-//   										Color: jsii.String("color"),
-//   										DataValue: jsii.Number(123),
-//   										GradientOffset: jsii.Number(123),
-//   									},
-//   								},
-//   							},
-//   							Expression: jsii.String("expression"),
-//   						},
-//   						Solid: &ConditionalFormattingSolidColorProperty{
-//   							Color: jsii.String("color"),
-//   							Expression: jsii.String("expression"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const pivotTableConditionalFormattingProperty: quicksight.CfnAnalysisPropsMixin.PivotTableConditionalFormattingProperty = {
+//     conditionalFormattingOptions: [{
+//       cell: {
+//         fieldId: 'fieldId',
+//         scope: {
+//           role: 'role',
+//         },
+//         scopes: [{
+//           role: 'role',
+//         }],
+//         textFormat: {
+//           backgroundColor: {
+//             gradient: {
+//               color: {
+//                 stops: [{
+//                   color: 'color',
+//                   dataValue: 123,
+//                   gradientOffset: 123,
+//                 }],
+//               },
+//               expression: 'expression',
+//             },
+//             solid: {
+//               color: 'color',
+//               expression: 'expression',
+//             },
+//           },
+//           icon: {
+//             customCondition: {
+//               color: 'color',
+//               displayConfiguration: {
+//                 iconDisplayOption: 'iconDisplayOption',
+//               },
+//               expression: 'expression',
+//               iconOptions: {
+//                 icon: 'icon',
+//                 unicodeIcon: 'unicodeIcon',
+//               },
+//             },
+//             iconSet: {
+//               expression: 'expression',
+//               iconSetType: 'iconSetType',
+//             },
+//           },
+//           textColor: {
+//             gradient: {
+//               color: {
+//                 stops: [{
+//                   color: 'color',
+//                   dataValue: 123,
+//                   gradientOffset: 123,
+//                 }],
+//               },
+//               expression: 'expression',
+//             },
+//             solid: {
+//               color: 'color',
+//               expression: 'expression',
+//             },
+//           },
+//         },
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-pivottableconditionalformatting.html
 //

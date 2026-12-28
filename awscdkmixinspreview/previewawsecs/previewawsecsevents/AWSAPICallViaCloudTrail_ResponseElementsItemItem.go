@@ -6,29 +6,16 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   responseElementsItemItem := &ResponseElementsItemItem{
-//   	Details: &[]ResponseElementsItemItemItem{
-//   		&ResponseElementsItemItemItem{
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	Id: &[]*string{
-//   		jsii.String("id"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
+//   const responseElementsItemItem: ecs_events.AWSAPICallViaCloudTrail.ResponseElementsItemItem = {
+//     details: [{
+//       name: ['name'],
+//       value: ['value'],
+//     }],
+//     id: ['id'],
+//     status: ['status'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElementsItemItem struct {

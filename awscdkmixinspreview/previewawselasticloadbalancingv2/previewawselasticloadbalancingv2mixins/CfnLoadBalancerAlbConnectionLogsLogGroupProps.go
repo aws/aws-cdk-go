@@ -4,14 +4,11 @@ package previewawselasticloadbalancingv2mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnLoadBalancerAlbConnectionLogsLogGroupProps := &CfnLoadBalancerAlbConnectionLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnLoadBalancerAlbConnectionLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnLoadBalancerAlbConnectionLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnLoadBalancerAlbConnectionLogsRecordFields_TIME,
-//   	},
-//   }
+//   import { mixins as elasticloadbalancingv2_mixins } from '@aws-cdk/mixins-preview/aws-elasticloadbalancingv2';
+//   const cfnLoadBalancerAlbConnectionLogsLogGroupProps: elasticloadbalancingv2_mixins.CfnLoadBalancerAlbConnectionLogsLogGroupProps = {
+//     outputFormat: elasticloadbalancingv2_mixins.CfnLoadBalancerAlbConnectionLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [elasticloadbalancingv2_mixins.CfnLoadBalancerAlbConnectionLogsRecordFields.TIME],
+//   };
 //
 // Experimental.
 type CfnLoadBalancerAlbConnectionLogsLogGroupProps struct {

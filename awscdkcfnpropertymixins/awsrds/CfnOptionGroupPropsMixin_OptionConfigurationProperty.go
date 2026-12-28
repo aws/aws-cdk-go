@@ -6,25 +6,18 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   optionConfigurationProperty := &OptionConfigurationProperty{
-//   	DbSecurityGroupMemberships: &[]*string{
-//   		jsii.String("dbSecurityGroupMemberships"),
-//   	},
-//   	OptionName: jsii.String("optionName"),
-//   	OptionSettings: &[]interface{}{
-//   		&OptionSettingProperty{
-//   			Name: jsii.String("name"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	OptionVersion: jsii.String("optionVersion"),
-//   	Port: jsii.Number(123),
-//   	VpcSecurityGroupMemberships: &[]*string{
-//   		jsii.String("vpcSecurityGroupMemberships"),
-//   	},
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const optionConfigurationProperty: rds.CfnOptionGroupPropsMixin.OptionConfigurationProperty = {
+//     dbSecurityGroupMemberships: ['dbSecurityGroupMemberships'],
+//     optionName: 'optionName',
+//     optionSettings: [{
+//       name: 'name',
+//       value: 'value',
+//     }],
+//     optionVersion: 'optionVersion',
+//     port: 123,
+//     vpcSecurityGroupMemberships: ['vpcSecurityGroupMemberships'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-optiongroup-optionconfiguration.html
 //

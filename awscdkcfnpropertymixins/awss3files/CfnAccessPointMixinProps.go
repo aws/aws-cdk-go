@@ -6,33 +6,28 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnAccessPointMixinProps := &CfnAccessPointMixinProps{
-//   	ClientToken: jsii.String("clientToken"),
-//   	FileSystemId: jsii.String("fileSystemId"),
-//   	PosixUser: &PosixUserProperty{
-//   		Gid: jsii.String("gid"),
-//   		SecondaryGids: &[]*string{
-//   			jsii.String("secondaryGids"),
-//   		},
-//   		Uid: jsii.String("uid"),
-//   	},
-//   	RootDirectory: &RootDirectoryProperty{
-//   		CreationPermissions: &CreationPermissionsProperty{
-//   			OwnerGid: jsii.String("ownerGid"),
-//   			OwnerUid: jsii.String("ownerUid"),
-//   			Permissions: jsii.String("permissions"),
-//   		},
-//   		Path: jsii.String("path"),
-//   	},
-//   	Tags: &[]AccessPointTagProperty{
-//   		&AccessPointTagProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
+//   const cfnAccessPointMixinProps: s3files.CfnAccessPointMixinProps = {
+//     clientToken: 'clientToken',
+//     fileSystemId: 'fileSystemId',
+//     posixUser: {
+//       gid: 'gid',
+//       secondaryGids: ['secondaryGids'],
+//       uid: 'uid',
+//     },
+//     rootDirectory: {
+//       creationPermissions: {
+//         ownerGid: 'ownerGid',
+//         ownerUid: 'ownerUid',
+//         permissions: 'permissions',
+//       },
+//       path: 'path',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3files-accesspoint.html
 //

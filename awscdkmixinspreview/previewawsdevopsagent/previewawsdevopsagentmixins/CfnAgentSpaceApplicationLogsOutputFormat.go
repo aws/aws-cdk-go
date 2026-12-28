@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnAgentSpaceApplicationLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnAgentSpaceApplicationLogsOutputFormat()
+//   import { mixins as devopsagent_mixins } from '@aws-cdk/mixins-preview/aws-devopsagent';
+//   const cfnAgentSpaceApplicationLogsOutputFormat = new devopsagent_mixins.CfnAgentSpaceApplicationLogsOutputFormat();
 //
 // Experimental.
 type CfnAgentSpaceApplicationLogsOutputFormat interface {

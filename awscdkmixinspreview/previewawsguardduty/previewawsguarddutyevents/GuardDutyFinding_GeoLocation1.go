@@ -6,16 +6,11 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   geoLocation1 := &GeoLocation1{
-//   	Lat: &[]*string{
-//   		jsii.String("lat"),
-//   	},
-//   	Lon: &[]*string{
-//   		jsii.String("lon"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const geoLocation1: guardduty_events.GuardDutyFinding.GeoLocation1 = {
+//     lat: ['lat'],
+//     lon: ['lon'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_GeoLocation1 struct {

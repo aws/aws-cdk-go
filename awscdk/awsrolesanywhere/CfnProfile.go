@@ -26,6 +26,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AcceptRoleSessionName: jsii.Boolean(false),
+//   	AliasName: jsii.String("aliasName"),
 //   	AttributeMappings: &[]interface{}{
 //   		&AttributeMappingProperty{
 //   			CertificateField: jsii.String("certificateField"),
@@ -61,6 +62,10 @@ type CfnProfile interface {
 	// Used to determine if a custom role session name will be accepted in a temporary credential request.
 	AcceptRoleSessionName() interface{}
 	SetAcceptRoleSessionName(val interface{})
+	// The alias name of the profile.
+	AliasName() *string
+	SetAliasName(val *string)
+	AttrAliasArn() *string
 	// A mapping applied to the authenticating end-entity certificate.
 	AttributeMappings() interface{}
 	SetAttributeMappings(val interface{})
@@ -317,6 +322,26 @@ func (j *jsiiProxy_CfnProfile) AcceptRoleSessionName() interface{} {
 	_jsii_.Get(
 		j,
 		"acceptRoleSessionName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnProfile) AliasName() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"aliasName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnProfile) AttrAliasArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrAliasArn",
 		&returns,
 	)
 	return returns
@@ -609,6 +634,14 @@ func (j *jsiiProxy_CfnProfile)SetAcceptRoleSessionName(val interface{}) {
 	_jsii_.Set(
 		j,
 		"acceptRoleSessionName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnProfile)SetAliasName(val *string) {
+	_jsii_.Set(
+		j,
+		"aliasName",
 		val,
 	)
 }

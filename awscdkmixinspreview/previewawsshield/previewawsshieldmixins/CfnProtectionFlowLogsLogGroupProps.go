@@ -4,14 +4,11 @@ package previewawsshieldmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnProtectionFlowLogsLogGroupProps := &CfnProtectionFlowLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnProtectionFlowLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnProtectionFlowLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnProtectionFlowLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as shield_mixins } from '@aws-cdk/mixins-preview/aws-shield';
+//   const cfnProtectionFlowLogsLogGroupProps: shield_mixins.CfnProtectionFlowLogsLogGroupProps = {
+//     outputFormat: shield_mixins.CfnProtectionFlowLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [shield_mixins.CfnProtectionFlowLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnProtectionFlowLogsLogGroupProps struct {

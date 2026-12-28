@@ -41,14 +41,14 @@ instance2 := rds.NewDatabaseInstance(this, jsii.String("PostgresInstance2"), &Da
 ```
 
 If you need to use a pre-existing secret, the recommended way is to manually
-provision the secret in *AWS SecretsManager* and use the `Secret.fromSecretArn`
-or `Secret.fromSecretAttributes` method to make it available in your CDK Application:
+provision the secret in *AWS SecretsManager* and use the `Secret.fromSecretCompleteArn`,
+`Secret.fromSecretPartialArn` or `Secret.fromSecretAttributes` method to make it available in your CDK Application:
 
 ```go
 var encryptionKey Key
 
 secret := secretsmanager.Secret_FromSecretAttributes(this, jsii.String("ImportedSecret"), &SecretAttributes{
-	SecretArn: jsii.String("arn:aws:secretsmanager:<region>:<account-id-number>:secret:<secret-name>-<random-6-characters>"),
+	SecretCompleteArn: jsii.String("arn:aws:secretsmanager:<region>:<account-id-number>:secret:<secret-name>-<random-6-characters>"),
 	// If the secret is encrypted using a KMS-hosted CMK, either import or reference that key:
 	EncryptionKey: EncryptionKey,
 })

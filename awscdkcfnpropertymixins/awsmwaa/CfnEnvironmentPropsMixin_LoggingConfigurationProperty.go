@@ -6,35 +6,34 @@ package awsmwaa
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   loggingConfigurationProperty := &LoggingConfigurationProperty{
-//   	DagProcessingLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   		Enabled: jsii.Boolean(false),
-//   		LogLevel: jsii.String("logLevel"),
-//   	},
-//   	SchedulerLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   		Enabled: jsii.Boolean(false),
-//   		LogLevel: jsii.String("logLevel"),
-//   	},
-//   	TaskLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   		Enabled: jsii.Boolean(false),
-//   		LogLevel: jsii.String("logLevel"),
-//   	},
-//   	WebserverLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   		Enabled: jsii.Boolean(false),
-//   		LogLevel: jsii.String("logLevel"),
-//   	},
-//   	WorkerLogs: &ModuleLoggingConfigurationProperty{
-//   		CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   		Enabled: jsii.Boolean(false),
-//   		LogLevel: jsii.String("logLevel"),
-//   	},
-//   }
+//   import { aws_mwaa as mwaa } from '@aws-cdk/cfn-property-mixins';
+//   const loggingConfigurationProperty: mwaa.CfnEnvironmentPropsMixin.LoggingConfigurationProperty = {
+//     dagProcessingLogs: {
+//       cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//       enabled: false,
+//       logLevel: 'logLevel',
+//     },
+//     schedulerLogs: {
+//       cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//       enabled: false,
+//       logLevel: 'logLevel',
+//     },
+//     taskLogs: {
+//       cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//       enabled: false,
+//       logLevel: 'logLevel',
+//     },
+//     webserverLogs: {
+//       cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//       enabled: false,
+//       logLevel: 'logLevel',
+//     },
+//     workerLogs: {
+//       cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//       enabled: false,
+//       logLevel: 'logLevel',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mwaa-environment-loggingconfiguration.html
 //

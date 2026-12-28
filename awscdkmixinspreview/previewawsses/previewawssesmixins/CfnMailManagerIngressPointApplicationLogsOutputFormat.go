@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnMailManagerIngressPointApplicationLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnMailManagerIngressPointApplicationLogsOutputFormat()
+//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
+//   const cfnMailManagerIngressPointApplicationLogsOutputFormat = new ses_mixins.CfnMailManagerIngressPointApplicationLogsOutputFormat();
 //
 // Experimental.
 type CfnMailManagerIngressPointApplicationLogsOutputFormat interface {

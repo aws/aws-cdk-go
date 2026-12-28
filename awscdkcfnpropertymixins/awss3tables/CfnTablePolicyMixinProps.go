@@ -6,14 +6,13 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
 //
-//   var resourcePolicy interface{}
-//
-//   cfnTablePolicyMixinProps := &CfnTablePolicyMixinProps{
-//   	ResourcePolicy: resourcePolicy,
-//   	TableArn: jsii.String("tableArn"),
-//   }
+//   declare const resourcePolicy: any;
+//   const cfnTablePolicyMixinProps: s3tables.CfnTablePolicyMixinProps = {
+//     resourcePolicy: resourcePolicy,
+//     tableArn: 'tableArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3tables-tablepolicy.html
 //

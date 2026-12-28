@@ -6,12 +6,11 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   memberModeCountProperty := &MemberModeCountProperty{
-//   	Count: jsii.Number(123),
-//   	Mode: jsii.String("mode"),
-//   }
+//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   const memberModeCountProperty: timestream.CfnInfluxDBClusterPropsMixin.MemberModeCountProperty = {
+//     count: 123,
+//     mode: 'mode',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-influxdbcluster-membermodecount.html
 //

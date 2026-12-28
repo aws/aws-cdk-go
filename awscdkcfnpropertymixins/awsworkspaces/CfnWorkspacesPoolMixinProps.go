@@ -9,33 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnWorkspacesPoolMixinProps := &CfnWorkspacesPoolMixinProps{
-//   	ApplicationSettings: &ApplicationSettingsProperty{
-//   		SettingsGroup: jsii.String("settingsGroup"),
-//   		Status: jsii.String("status"),
-//   	},
-//   	BundleId: jsii.String("bundleId"),
-//   	Capacity: &CapacityProperty{
-//   		DesiredUserSessions: jsii.Number(123),
-//   	},
-//   	Description: jsii.String("description"),
-//   	DirectoryId: jsii.String("directoryId"),
-//   	PoolName: jsii.String("poolName"),
-//   	RunningMode: jsii.String("runningMode"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TimeoutSettings: &TimeoutSettingsProperty{
-//   		DisconnectTimeoutInSeconds: jsii.Number(123),
-//   		IdleDisconnectTimeoutInSeconds: jsii.Number(123),
-//   		MaxUserDurationInSeconds: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const cfnWorkspacesPoolMixinProps: workspaces.CfnWorkspacesPoolMixinProps = {
+//     applicationSettings: {
+//       settingsGroup: 'settingsGroup',
+//       status: 'status',
+//     },
+//     bundleId: 'bundleId',
+//     capacity: {
+//       desiredUserSessions: 123,
+//     },
+//     description: 'description',
+//     directoryId: 'directoryId',
+//     poolName: 'poolName',
+//     runningMode: 'runningMode',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     timeoutSettings: {
+//       disconnectTimeoutInSeconds: 123,
+//       idleDisconnectTimeoutInSeconds: 123,
+//       maxUserDurationInSeconds: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspaces-workspacespool.html
 //

@@ -6,27 +6,22 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   namespaceProperty := &NamespaceProperty{
-//   	AdminPasswordSecretArn: jsii.String("adminPasswordSecretArn"),
-//   	AdminPasswordSecretKmsKeyId: jsii.String("adminPasswordSecretKmsKeyId"),
-//   	AdminUsername: jsii.String("adminUsername"),
-//   	CreationDate: jsii.String("creationDate"),
-//   	DbName: jsii.String("dbName"),
-//   	DefaultIamRoleArn: jsii.String("defaultIamRoleArn"),
-//   	IamRoles: &[]*string{
-//   		jsii.String("iamRoles"),
-//   	},
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LogExports: &[]*string{
-//   		jsii.String("logExports"),
-//   	},
-//   	NamespaceArn: jsii.String("namespaceArn"),
-//   	NamespaceId: jsii.String("namespaceId"),
-//   	NamespaceName: jsii.String("namespaceName"),
-//   	Status: jsii.String("status"),
-//   }
+//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
+//   const namespaceProperty: redshiftserverless.CfnNamespacePropsMixin.NamespaceProperty = {
+//     adminPasswordSecretArn: 'adminPasswordSecretArn',
+//     adminPasswordSecretKmsKeyId: 'adminPasswordSecretKmsKeyId',
+//     adminUsername: 'adminUsername',
+//     creationDate: 'creationDate',
+//     dbName: 'dbName',
+//     defaultIamRoleArn: 'defaultIamRoleArn',
+//     iamRoles: ['iamRoles'],
+//     kmsKeyId: 'kmsKeyId',
+//     logExports: ['logExports'],
+//     namespaceArn: 'namespaceArn',
+//     namespaceId: 'namespaceId',
+//     namespaceName: 'namespaceName',
+//     status: 'status',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshiftserverless-namespace-namespace.html
 //

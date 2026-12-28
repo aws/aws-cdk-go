@@ -12,23 +12,18 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dataProtectionConfigProperty := &DataProtectionConfigProperty{
-//   	DataProtections: &[]interface{}{
-//   		&DataProtectProperty{
-//   			Action: jsii.String("action"),
-//   			ExcludeRateBasedDetails: jsii.Boolean(false),
-//   			ExcludeRuleMatchDetails: jsii.Boolean(false),
-//   			Field: &FieldToProtectProperty{
-//   				FieldKeys: &[]*string{
-//   					jsii.String("fieldKeys"),
-//   				},
-//   				FieldType: jsii.String("fieldType"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const dataProtectionConfigProperty: wafv2.CfnWebACLPropsMixin.DataProtectionConfigProperty = {
+//     dataProtections: [{
+//       action: 'action',
+//       excludeRateBasedDetails: false,
+//       excludeRuleMatchDetails: false,
+//       field: {
+//         fieldKeys: ['fieldKeys'],
+//         fieldType: 'fieldType',
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-dataprotectionconfig.html
 //

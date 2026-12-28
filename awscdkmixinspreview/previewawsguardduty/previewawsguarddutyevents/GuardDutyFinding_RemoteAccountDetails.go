@@ -6,16 +6,11 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   remoteAccountDetails := &RemoteAccountDetails{
-//   	AccountId: &[]*string{
-//   		jsii.String("accountId"),
-//   	},
-//   	Affiliated: &[]*string{
-//   		jsii.String("affiliated"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const remoteAccountDetails: guardduty_events.GuardDutyFinding.RemoteAccountDetails = {
+//     accountId: ['accountId'],
+//     affiliated: ['affiliated'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_RemoteAccountDetails struct {

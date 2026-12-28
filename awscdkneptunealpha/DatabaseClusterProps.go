@@ -82,7 +82,7 @@ type DatabaseClusterProps struct {
 	// Experimental.
 	DbClusterName *string `field:"optional" json:"dbClusterName" yaml:"dbClusterName"`
 	// Indicates whether the DB cluster should have deletion protection enabled.
-	// Default: - true if ``removalPolicy`` is RETAIN, false otherwise.
+	// Default: - true if `removalPolicy` is RETAIN, false otherwise.
 	//
 	// Experimental.
 	DeletionProtection *bool `field:"optional" json:"deletionProtection" yaml:"deletionProtection"`

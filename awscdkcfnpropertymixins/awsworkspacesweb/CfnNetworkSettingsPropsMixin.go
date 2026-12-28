@@ -21,28 +21,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnNetworkSettingsPropsMixin := awscdkcfnpropertymixins.Aws_workspacesweb.NewCfnNetworkSettingsPropsMixin(&CfnNetworkSettingsMixinProps{
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetIds: &[]*string{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcId: jsii.String("vpcId"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnNetworkSettingsPropsMixin = new workspacesweb.CfnNetworkSettingsPropsMixin({
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetIds: ['subnetIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcId: 'vpcId',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-networksettings.html
 //

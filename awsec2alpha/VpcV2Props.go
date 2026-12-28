@@ -62,7 +62,7 @@ type VpcV2Props struct {
 	//
 	// Can be  IPv4 or IPv6, two IPv4 ranges must follow RFC#1918 convention
 	// For more information,.
-	// See: https://docs.aws.amazon.com/vpc/latest/userguide/vpc-cidr-blocks.html#vpc-resize}.
+	// See: https://docs.aws.amazon.com/vpc/latest/userguide/vpc-cidr-blocks.html#vpc-resize.
 	//
 	// Default: - No secondary IP address.
 	//

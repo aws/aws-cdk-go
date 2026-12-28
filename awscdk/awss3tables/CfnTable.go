@@ -22,7 +22,8 @@ import (
 // > Additionally, If you choose SSE-KMS encryption you must grant the S3 Tables maintenance principal access to your KMS key. For more information, see [Permissions requirements for S3 Tables SSE-KMS encryption](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-kms-permissions.html) .
 // - **Cloud Development Kit** - To use S3 Tables AWS CDK constructs, add the `@aws-cdk/aws-s3tables-alpha` dependency with one of the following options:
 //
-// - NPM: `npm i.
+// - NPM: `npm i @aws-cdk/aws-s3tables-alpha`
+// - Yarn: `yarn add @aws-cdk/aws-s3tables-alpha`.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.

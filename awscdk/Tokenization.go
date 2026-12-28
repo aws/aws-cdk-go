@@ -159,7 +159,7 @@ func Tokenization_ReverseString(s *string) TokenizedStringFragments {
 
 // Stringify a number directly or lazily if it's a Token.
 //
-// If it is an object (i.e., { Ref: 'SomeLogicalId' }), return it as-is.
+// If it is an object (i.e., `{ Ref: 'SomeLogicalId' }`), return it as-is.
 func Tokenization_StringifyNumber(x *float64) *string {
 	_init_.Initialize()
 

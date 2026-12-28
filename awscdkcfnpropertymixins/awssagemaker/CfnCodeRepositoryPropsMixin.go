@@ -19,27 +19,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnCodeRepositoryPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnCodeRepositoryPropsMixin(&CfnCodeRepositoryMixinProps{
-//   	CodeRepositoryName: jsii.String("codeRepositoryName"),
-//   	GitConfig: &GitConfigProperty{
-//   		Branch: jsii.String("branch"),
-//   		RepositoryUrl: jsii.String("repositoryUrl"),
-//   		SecretArn: jsii.String("secretArn"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnCodeRepositoryPropsMixin = new sagemaker.CfnCodeRepositoryPropsMixin({
+//     codeRepositoryName: 'codeRepositoryName',
+//     gitConfig: {
+//       branch: 'branch',
+//       repositoryUrl: 'repositoryUrl',
+//       secretArn: 'secretArn',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-coderepository.html
 //

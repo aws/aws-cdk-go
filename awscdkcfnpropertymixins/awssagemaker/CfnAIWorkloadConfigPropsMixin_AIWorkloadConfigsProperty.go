@@ -6,13 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   aIWorkloadConfigsProperty := &AIWorkloadConfigsProperty{
-//   	WorkloadSpec: &WorkloadSpecProperty{
-//   		Inline: jsii.String("inline"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const aIWorkloadConfigsProperty: sagemaker.CfnAIWorkloadConfigPropsMixin.AIWorkloadConfigsProperty = {
+//     workloadSpec: {
+//       inline: 'inline',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-aiworkloadconfig-aiworkloadconfigs.html
 //

@@ -9,57 +9,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eMRInstanceGroupStateChangeProps := &EMRInstanceGroupStateChangeProps{
-//   	BidPrice: &[]*string{
-//   		jsii.String("bidPrice"),
-//   	},
-//   	BidPriceAsPercentageOfOnDemandPrice: &[]*string{
-//   		jsii.String("bidPriceAsPercentageOfOnDemandPrice"),
-//   	},
-//   	ClusterId: &[]*string{
-//   		jsii.String("clusterId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InstanceGroupId: &[]*string{
-//   		jsii.String("instanceGroupId"),
-//   	},
-//   	InstanceGroupType: &[]*string{
-//   		jsii.String("instanceGroupType"),
-//   	},
-//   	InstanceType: &[]*string{
-//   		jsii.String("instanceType"),
-//   	},
-//   	Market: &[]*string{
-//   		jsii.String("market"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	RequestedInstanceCount: &[]*string{
-//   		jsii.String("requestedInstanceCount"),
-//   	},
-//   	RunningInstanceCount: &[]*string{
-//   		jsii.String("runningInstanceCount"),
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
+//   const eMRInstanceGroupStateChangeProps: emr_events.EMRInstanceGroupStateChange.EMRInstanceGroupStateChangeProps = {
+//     bidPrice: ['bidPrice'],
+//     bidPriceAsPercentageOfOnDemandPrice: ['bidPriceAsPercentageOfOnDemandPrice'],
+//     clusterId: ['clusterId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     instanceGroupId: ['instanceGroupId'],
+//     instanceGroupType: ['instanceGroupType'],
+//     instanceType: ['instanceType'],
+//     market: ['market'],
+//     message: ['message'],
+//     requestedInstanceCount: ['requestedInstanceCount'],
+//     runningInstanceCount: ['runningInstanceCount'],
+//     severity: ['severity'],
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type EMRInstanceGroupStateChange_EMRInstanceGroupStateChangeProps struct {

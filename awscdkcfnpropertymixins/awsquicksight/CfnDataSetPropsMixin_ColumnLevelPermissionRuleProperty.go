@@ -8,16 +8,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   columnLevelPermissionRuleProperty := &ColumnLevelPermissionRuleProperty{
-//   	ColumnNames: &[]*string{
-//   		jsii.String("columnNames"),
-//   	},
-//   	Principals: &[]*string{
-//   		jsii.String("principals"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const columnLevelPermissionRuleProperty: quicksight.CfnDataSetPropsMixin.ColumnLevelPermissionRuleProperty = {
+//     columnNames: ['columnNames'],
+//     principals: ['principals'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-columnlevelpermissionrule.html
 //

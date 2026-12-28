@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   imageSetUpdating := awscdkmixinspreview.Events.NewImageSetUpdating()
+//   import { events as healthimaging_events } from '@aws-cdk/mixins-preview/aws-healthimaging';
+//   const imageSetUpdating = new healthimaging_events.ImageSetUpdating();
 //
 // Experimental.
 type ImageSetUpdating interface {

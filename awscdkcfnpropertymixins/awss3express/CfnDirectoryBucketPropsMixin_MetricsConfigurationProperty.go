@@ -6,13 +6,12 @@ package awss3express
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   metricsConfigurationProperty := &MetricsConfigurationProperty{
-//   	AccessPointArn: jsii.String("accessPointArn"),
-//   	Id: jsii.String("id"),
-//   	Prefix: jsii.String("prefix"),
-//   }
+//   import { aws_s3express as s3express } from '@aws-cdk/cfn-property-mixins';
+//   const metricsConfigurationProperty: s3express.CfnDirectoryBucketPropsMixin.MetricsConfigurationProperty = {
+//     accessPointArn: 'accessPointArn',
+//     id: 'id',
+//     prefix: 'prefix',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3express-directorybucket-metricsconfiguration.html
 //

@@ -176,7 +176,7 @@ type ScalaSparkFlexEtlJobProps struct {
 	//
 	WorkerConfiguration *WorkerConfiguration `field:"optional" json:"workerConfiguration" yaml:"workerConfiguration"`
 	// The fully qualified Scala class name that serves as the entry point for the job.
-	// See:  `--class` in https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-glue-arguments.html
+	// See: `--class` in https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-glue-arguments.html
 	//
 	ClassName *string `field:"required" json:"className" yaml:"className"`
 	// Additional files, such as configuration files that AWS Glue copies to the working directory of your script before executing it.
@@ -190,7 +190,7 @@ type ScalaSparkFlexEtlJobProps struct {
 	//
 	ExtraJars *[]Code `field:"optional" json:"extraJars" yaml:"extraJars"`
 	// Setting this value to true prioritizes the customer's extra JAR files in the classpath.
-	// See:  `--user-jars-first` in https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-glue-arguments.html
+	// See: `--user-jars-first` in https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-glue-arguments.html
 	//
 	// Default: false - priority is not given to user-provided jars.
 	//

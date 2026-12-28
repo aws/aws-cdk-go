@@ -25,6 +25,7 @@ import (
 //
 //   	// the properties below are optional
 //   	HostArn: jsii.String("hostArn"),
+//   	ProviderEndpoint: jsii.String("providerEndpoint"),
 //   	ProviderType: jsii.String("providerType"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
@@ -86,6 +87,9 @@ type CfnConnection interface {
 	LogicalId() *string
 	// The tree node.
 	Node() constructs.Node
+	// The URL of the GitHub Enterprise Cloud with data residency tenant, for example https://subdomain.ghe.com. Required when ProviderType is GitHubEnterpriseCloudDataResidency.
+	ProviderEndpoint() *string
+	SetProviderEndpoint(val *string)
 	// The name of the external provider where your third-party code repository is configured.
 	ProviderType() *string
 	SetProviderType(val *string)
@@ -435,6 +439,16 @@ func (j *jsiiProxy_CfnConnection) Node() constructs.Node {
 	return returns
 }
 
+func (j *jsiiProxy_CfnConnection) ProviderEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"providerEndpoint",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnConnection) ProviderType() *string {
 	var returns *string
 	_jsii_.Get(
@@ -540,6 +554,14 @@ func (j *jsiiProxy_CfnConnection)SetHostArn(val *string) {
 	_jsii_.Set(
 		j,
 		"hostArn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnConnection)SetProviderEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"providerEndpoint",
 		val,
 	)
 }

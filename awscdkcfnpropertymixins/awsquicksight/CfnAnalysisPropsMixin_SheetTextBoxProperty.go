@@ -6,12 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sheetTextBoxProperty := &SheetTextBoxProperty{
-//   	Content: jsii.String("content"),
-//   	SheetTextBoxId: jsii.String("sheetTextBoxId"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sheetTextBoxProperty: quicksight.CfnAnalysisPropsMixin.SheetTextBoxProperty = {
+//     content: 'content',
+//     sheetTextBoxId: 'sheetTextBoxId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-sheettextbox.html
 //

@@ -6,138 +6,135 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   tableOptionsProperty := &TableOptionsProperty{
-//   	CellStyle: &TableCellStyleProperty{
-//   		BackgroundColor: jsii.String("backgroundColor"),
-//   		Border: &GlobalTableBorderOptionsProperty{
-//   			SideSpecificBorder: &TableSideBorderOptionsProperty{
-//   				Bottom: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				InnerHorizontal: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				InnerVertical: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				Left: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				Right: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				Top: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   			},
-//   			UniformBorder: &TableBorderOptionsProperty{
-//   				Color: jsii.String("color"),
-//   				Style: jsii.String("style"),
-//   				Thickness: jsii.Number(123),
-//   			},
-//   		},
-//   		FontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   				Relative: jsii.String("relative"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		Height: jsii.Number(123),
-//   		HorizontalTextAlignment: jsii.String("horizontalTextAlignment"),
-//   		TextWrap: jsii.String("textWrap"),
-//   		VerticalTextAlignment: jsii.String("verticalTextAlignment"),
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   	HeaderStyle: &TableCellStyleProperty{
-//   		BackgroundColor: jsii.String("backgroundColor"),
-//   		Border: &GlobalTableBorderOptionsProperty{
-//   			SideSpecificBorder: &TableSideBorderOptionsProperty{
-//   				Bottom: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				InnerHorizontal: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				InnerVertical: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				Left: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				Right: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   				Top: &TableBorderOptionsProperty{
-//   					Color: jsii.String("color"),
-//   					Style: jsii.String("style"),
-//   					Thickness: jsii.Number(123),
-//   				},
-//   			},
-//   			UniformBorder: &TableBorderOptionsProperty{
-//   				Color: jsii.String("color"),
-//   				Style: jsii.String("style"),
-//   				Thickness: jsii.Number(123),
-//   			},
-//   		},
-//   		FontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   				Relative: jsii.String("relative"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		Height: jsii.Number(123),
-//   		HorizontalTextAlignment: jsii.String("horizontalTextAlignment"),
-//   		TextWrap: jsii.String("textWrap"),
-//   		VerticalTextAlignment: jsii.String("verticalTextAlignment"),
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   	Orientation: jsii.String("orientation"),
-//   	RowAlternateColorOptions: &RowAlternateColorOptionsProperty{
-//   		RowAlternateColors: &[]*string{
-//   			jsii.String("rowAlternateColors"),
-//   		},
-//   		Status: jsii.String("status"),
-//   		UsePrimaryBackgroundColor: jsii.String("usePrimaryBackgroundColor"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const tableOptionsProperty: quicksight.CfnDashboardPropsMixin.TableOptionsProperty = {
+//     cellStyle: {
+//       backgroundColor: 'backgroundColor',
+//       border: {
+//         sideSpecificBorder: {
+//           bottom: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           innerHorizontal: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           innerVertical: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           left: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           right: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           top: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//         },
+//         uniformBorder: {
+//           color: 'color',
+//           style: 'style',
+//           thickness: 123,
+//         },
+//       },
+//       fontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//           relative: 'relative',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       height: 123,
+//       horizontalTextAlignment: 'horizontalTextAlignment',
+//       textWrap: 'textWrap',
+//       verticalTextAlignment: 'verticalTextAlignment',
+//       visibility: 'visibility',
+//     },
+//     headerStyle: {
+//       backgroundColor: 'backgroundColor',
+//       border: {
+//         sideSpecificBorder: {
+//           bottom: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           innerHorizontal: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           innerVertical: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           left: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           right: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//           top: {
+//             color: 'color',
+//             style: 'style',
+//             thickness: 123,
+//           },
+//         },
+//         uniformBorder: {
+//           color: 'color',
+//           style: 'style',
+//           thickness: 123,
+//         },
+//       },
+//       fontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//           relative: 'relative',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       height: 123,
+//       horizontalTextAlignment: 'horizontalTextAlignment',
+//       textWrap: 'textWrap',
+//       verticalTextAlignment: 'verticalTextAlignment',
+//       visibility: 'visibility',
+//     },
+//     orientation: 'orientation',
+//     rowAlternateColorOptions: {
+//       rowAlternateColors: ['rowAlternateColors'],
+//       status: 'status',
+//       usePrimaryBackgroundColor: 'usePrimaryBackgroundColor',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-tableoptions.html
 //

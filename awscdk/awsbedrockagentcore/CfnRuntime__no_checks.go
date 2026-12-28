@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnRuntime) validateSetCapacityProviderConfigurationParameter
 	return nil
 }
 
+func (j *jsiiProxy_CfnRuntime) validateSetCpuConfigurationsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnRuntime) validateSetEnvironmentVariablesParameters(val interface{}) error {
 	return nil
 }

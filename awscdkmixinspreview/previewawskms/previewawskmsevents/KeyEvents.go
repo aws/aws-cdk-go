@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as kms_events } from '@aws-cdk/mixins-preview/aws-kms';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
 //
-//   var keyRef IKeyRef
-//
-//   keyEvents := awscdkmixinspreview.Events.KeyEvents_FromKey(keyRef)
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const keyEvents = kms_events.KeyEvents.fromKey(keyRef);
 //
 // Experimental.
 type KeyEvents interface {

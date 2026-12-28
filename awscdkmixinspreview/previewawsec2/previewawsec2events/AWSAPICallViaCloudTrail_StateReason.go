@@ -6,16 +6,11 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   stateReason := &StateReason{
-//   	Code: &[]*string{
-//   		jsii.String("code"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const stateReason: ec2_events.AWSAPICallViaCloudTrail.StateReason = {
+//     code: ['code'],
+//     message: ['message'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_StateReason struct {

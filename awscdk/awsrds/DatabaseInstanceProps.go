@@ -107,7 +107,7 @@ type DatabaseInstanceProps struct {
 	//
 	DeleteAutomatedBackups *bool `field:"optional" json:"deleteAutomatedBackups" yaml:"deleteAutomatedBackups"`
 	// Indicates whether the DB instance should have deletion protection enabled.
-	// Default: - true if ``removalPolicy`` is RETAIN, false otherwise.
+	// Default: - true if `removalPolicy` is RETAIN, false otherwise.
 	//
 	DeletionProtection *bool `field:"optional" json:"deletionProtection" yaml:"deletionProtection"`
 	// The Active Directory directory ID to create the DB instance in.
@@ -122,7 +122,7 @@ type DatabaseInstanceProps struct {
 	//
 	DomainRole interfacesawsiam.IRoleRef `field:"optional" json:"domainRole" yaml:"domainRole"`
 	// Whether to enable Performance Insights for the DB instance.
-	// Default: - false, unless ``performanceInsightRetention`` or ``performanceInsightEncryptionKey`` is set.
+	// Default: - false, unless `performanceInsightRetention` or `performanceInsightEncryptionKey` is set.
 	//
 	EnablePerformanceInsights *bool `field:"optional" json:"enablePerformanceInsights" yaml:"enablePerformanceInsights"`
 	// The life cycle type for this DB instance.

@@ -211,6 +211,17 @@ func LinuxLambdaBuildImage_AMAZON_LINUX_2023_NODE_24() IBuildImage {
 	return returns
 }
 
+func LinuxLambdaBuildImage_AMAZON_LINUX_2023_NODE_26() IBuildImage {
+	_init_.Initialize()
+	var returns IBuildImage
+	_jsii_.StaticGet(
+		"aws-cdk-lib.aws_codebuild.LinuxLambdaBuildImage",
+		"AMAZON_LINUX_2023_NODE_26",
+		&returns,
+	)
+	return returns
+}
+
 func LinuxLambdaBuildImage_AMAZON_LINUX_2023_PYTHON_3_12() IBuildImage {
 	_init_.Initialize()
 	var returns IBuildImage

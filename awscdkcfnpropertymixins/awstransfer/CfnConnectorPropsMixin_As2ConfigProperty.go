@@ -6,26 +6,23 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   as2ConfigProperty := &As2ConfigProperty{
-//   	AsyncMdnConfig: &ConnectorAsyncMdnConfigProperty{
-//   		ServerIds: &[]*string{
-//   			jsii.String("serverIds"),
-//   		},
-//   		Url: jsii.String("url"),
-//   	},
-//   	BasicAuthSecretId: jsii.String("basicAuthSecretId"),
-//   	Compression: jsii.String("compression"),
-//   	EncryptionAlgorithm: jsii.String("encryptionAlgorithm"),
-//   	LocalProfileId: jsii.String("localProfileId"),
-//   	MdnResponse: jsii.String("mdnResponse"),
-//   	MdnSigningAlgorithm: jsii.String("mdnSigningAlgorithm"),
-//   	MessageSubject: jsii.String("messageSubject"),
-//   	PartnerProfileId: jsii.String("partnerProfileId"),
-//   	PreserveContentType: jsii.String("preserveContentType"),
-//   	SigningAlgorithm: jsii.String("signingAlgorithm"),
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const as2ConfigProperty: transfer.CfnConnectorPropsMixin.As2ConfigProperty = {
+//     asyncMdnConfig: {
+//       serverIds: ['serverIds'],
+//       url: 'url',
+//     },
+//     basicAuthSecretId: 'basicAuthSecretId',
+//     compression: 'compression',
+//     encryptionAlgorithm: 'encryptionAlgorithm',
+//     localProfileId: 'localProfileId',
+//     mdnResponse: 'mdnResponse',
+//     mdnSigningAlgorithm: 'mdnSigningAlgorithm',
+//     messageSubject: 'messageSubject',
+//     partnerProfileId: 'partnerProfileId',
+//     preserveContentType: 'preserveContentType',
+//     signingAlgorithm: 'signingAlgorithm',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-connector-as2config.html
 //

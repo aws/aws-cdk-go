@@ -23,20 +23,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDBSecurityGroupIngressPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDBSecurityGroupIngressPropsMixin(&CfnDBSecurityGroupIngressMixinProps{
-//   	Cidrip: jsii.String("cidrip"),
-//   	DbSecurityGroupName: jsii.String("dbSecurityGroupName"),
-//   	Ec2SecurityGroupId: jsii.String("ec2SecurityGroupId"),
-//   	Ec2SecurityGroupName: jsii.String("ec2SecurityGroupName"),
-//   	Ec2SecurityGroupOwnerId: jsii.String("ec2SecurityGroupOwnerId"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDBSecurityGroupIngressPropsMixin = new rds.CfnDBSecurityGroupIngressPropsMixin({
+//     cidrip: 'cidrip',
+//     dbSecurityGroupName: 'dbSecurityGroupName',
+//     ec2SecurityGroupId: 'ec2SecurityGroupId',
+//     ec2SecurityGroupName: 'ec2SecurityGroupName',
+//     ec2SecurityGroupOwnerId: 'ec2SecurityGroupOwnerId',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbsecuritygroupingress.html
 //

@@ -11,8 +11,14 @@ package awscdk
 //   	Value: jsii.String("value"),
 //   }
 //
+// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resource-tags.html
+//
 type CfnTag struct {
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resource-tags.html#cfn-resource-tags-key
+	//
 	Key *string `field:"required" json:"key" yaml:"key"`
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resource-tags.html#cfn-resource-tags-value
+	//
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

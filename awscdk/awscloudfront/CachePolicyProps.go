@@ -49,7 +49,7 @@ type CachePolicyProps struct {
 	// The default amount of time for objects to stay in the CloudFront cache.
 	//
 	// Only used when the origin does not send Cache-Control or Expires headers with the object.
-	// Default: - The greater of 1 day and ``minTtl``.
+	// Default: - The greater of 1 day and `minTtl`.
 	//
 	DefaultTtl awscdk.Duration `field:"optional" json:"defaultTtl" yaml:"defaultTtl"`
 	// Whether to normalize and include the `Accept-Encoding` header in the cache key when the `Accept-Encoding` header is 'br'.
@@ -67,7 +67,7 @@ type CachePolicyProps struct {
 	// The maximum amount of time for objects to stay in the CloudFront cache.
 	//
 	// CloudFront uses this value only when the origin sends Cache-Control or Expires headers with the object.
-	// Default: - The greater of 1 year and ``defaultTtl``.
+	// Default: - The greater of 1 year and `defaultTtl`.
 	//
 	MaxTtl awscdk.Duration `field:"optional" json:"maxTtl" yaml:"maxTtl"`
 	// The minimum amount of time for objects to stay in the CloudFront cache.

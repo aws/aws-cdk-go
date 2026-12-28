@@ -15,7 +15,7 @@ package awscloudwatch
 //
 type SpacerProps struct {
 	// Height of the spacer.
-	// Default: : 1.
+	// Default: 1.
 	//
 	Height *float64 `field:"optional" json:"height" yaml:"height"`
 	// Width of the spacer.

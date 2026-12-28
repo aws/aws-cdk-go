@@ -19,6 +19,14 @@ import (
 //   	ResourceType: jsii.String("resourceType"),
 //
 //   	// the properties below are optional
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionTemplateParameterDeclarationProperty{
+//   			Description: jsii.String("description"),
+//   			Name: jsii.String("name"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	Status: jsii.String("status"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -52,6 +60,16 @@ type CfnPermissionProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-resourcetype
 	//
 	ResourceType *string `field:"required" json:"resourceType" yaml:"resourceType"`
+	// The template parameters declared by the permission's policy template, each with a name, type, and description.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-permissiontemplateparameters
+	//
+	PermissionTemplateParameters interface{} `field:"optional" json:"permissionTemplateParameters" yaml:"permissionTemplateParameters"`
+	// The status of the permission.
+	//
+	// Set DEPRECATED to stop the permission from being attached to new resource shares or receiving new versions; set ATTACHABLE to restore it. A permission is created ATTACHABLE, so Status can only be changed by a subsequent update.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-status
+	//
+	Status *string `field:"optional" json:"status" yaml:"status"`
 	// Specifies a list of one or more tag key and value pairs to attach to the permission.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-tags
 	//

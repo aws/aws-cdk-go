@@ -15,22 +15,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_uxc as uxc } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAccountCustomizationPropsMixin := awscdkcfnpropertymixins.Aws_uxc.NewCfnAccountCustomizationPropsMixin(&CfnAccountCustomizationMixinProps{
-//   	AccountColor: jsii.String("accountColor"),
-//   	VisibleRegions: &[]*string{
-//   		jsii.String("visibleRegions"),
-//   	},
-//   	VisibleServices: &[]*string{
-//   		jsii.String("visibleServices"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAccountCustomizationPropsMixin = new uxc.CfnAccountCustomizationPropsMixin({
+//     accountColor: 'accountColor',
+//     visibleRegions: ['visibleRegions'],
+//     visibleServices: ['visibleServices'],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-uxc-accountcustomization.html
 //

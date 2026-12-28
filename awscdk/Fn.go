@@ -35,7 +35,7 @@ type jsiiProxy_Fn struct {
 	_ byte // padding
 }
 
-// The intrinsic function ``Fn::Base64`` returns the Base64 representation of the input string.
+// The intrinsic function `Fn::Base64` returns the Base64 representation of the input string.
 //
 // This function is typically used to pass encoded data to
 // Amazon EC2 instances by way of the UserData property.
@@ -59,7 +59,7 @@ func Fn_Base64(data *string) *string {
 	return returns
 }
 
-// The intrinsic function ``Fn::Cidr`` returns the specified Cidr address block.
+// The intrinsic function `Fn::Cidr` returns the specified Cidr address block.
 //
 // Returns: a token represented as a string.
 func Fn_Cidr(ipBlock *string, count *float64, sizeMask *string) *[]*string {
@@ -82,7 +82,7 @@ func Fn_Cidr(ipBlock *string, count *float64, sizeMask *string) *[]*string {
 
 // Returns true if all the specified conditions evaluate to true, or returns false if any one of the conditions evaluates to false.
 //
-// ``Fn::And`` acts as
+// `Fn::And` acts as
 // an AND operator. The minimum number of conditions that you can include is
 // 1.
 //
@@ -197,7 +197,7 @@ func Fn_ConditionEquals(lhs interface{}, rhs interface{}) ICfnRuleConditionExpre
 // Returns one value if the specified condition evaluates to true and another value if the specified condition evaluates to false.
 //
 // Currently, AWS
-// CloudFormation supports the ``Fn::If`` intrinsic function in the metadata
+// CloudFormation supports the `Fn::If` intrinsic function in the metadata
 // attribute, update policy attribute, and property values in the Resources
 // section and Outputs sections of a template. You can use the AWS::NoValue
 // pseudo parameter as a return value to remove the corresponding property.
@@ -223,7 +223,7 @@ func Fn_ConditionIf(conditionId *string, valueIfTrue interface{}, valueIfFalse i
 
 // Returns true for a condition that evaluates to false or returns false for a condition that evaluates to true.
 //
-// ``Fn::Not`` acts as a NOT operator.
+// `Fn::Not` acts as a NOT operator.
 //
 // Returns: an FnCondition token.
 func Fn_ConditionNot(condition ICfnConditionExpression) ICfnRuleConditionExpression {
@@ -246,7 +246,7 @@ func Fn_ConditionNot(condition ICfnConditionExpression) ICfnRuleConditionExpress
 
 // Returns true if any one of the specified conditions evaluate to true, or returns false if all of the conditions evaluates to false.
 //
-// ``Fn::Or`` acts
+// `Fn::Or` acts
 // as an OR operator. The minimum number of conditions that you can include is
 // 1.
 //
@@ -271,7 +271,7 @@ func Fn_ConditionOr(conditions ...ICfnConditionExpression) ICfnRuleConditionExpr
 	return returns
 }
 
-// The intrinsic function ``Fn::FindInMap`` returns the value corresponding to keys in a two-level map that is declared in the Mappings section.
+// The intrinsic function `Fn::FindInMap` returns the value corresponding to keys in a two-level map that is declared in the Mappings section.
 //
 // Warning: do not use with lazy mappings as this function will not guarantee a lazy mapping to render in the template.
 // Prefer to use `CfnMapping.findInMap` in general.
@@ -295,7 +295,7 @@ func Fn_FindInMap(mapName *string, topLevelKey *string, secondLevelKey *string, 
 	return returns
 }
 
-// The ``Fn::GetAtt`` intrinsic function returns the value of an attribute from a resource in the template.
+// The `Fn::GetAtt` intrinsic function returns the value of an attribute from a resource in the template.
 //
 // Returns: an IResolvable object.
 func Fn_GetAtt(logicalNameOfResource *string, attributeName *string) IResolvable {
@@ -316,10 +316,10 @@ func Fn_GetAtt(logicalNameOfResource *string, attributeName *string) IResolvable
 	return returns
 }
 
-// The intrinsic function ``Fn::GetAZs`` returns an array that lists Availability Zones for a specified region.
+// The intrinsic function `Fn::GetAZs` returns an array that lists Availability Zones for a specified region.
 //
 // Because customers have access to
-// different Availability Zones, the intrinsic function ``Fn::GetAZs`` enables
+// different Availability Zones, the intrinsic function `Fn::GetAZs` enables
 // template authors to write templates that adapt to the calling user's
 // access. That way you don't have to hard-code a full list of Availability
 // Zones for a specified region.
@@ -365,8 +365,8 @@ func Fn_GetStackOutput(stackName *string, outputName *string, region *string, ro
 
 // Like `Fn.importValue`, but import a list with a known length.
 //
-// If you explicitly want a list with an unknown length, call `Fn.split(',',
-// Fn.importValue(exportName))`. See the documentation of `Fn.split` to read
+// If you explicitly want a list with an unknown length, call
+// `Fn.split(',', Fn.importValue(exportName))`. See the documentation of `Fn.split` to read
 // more about the limitations of using lists of unknown length.
 //
 // `Fn.importListValue(exportName, assumedLength)` is the same as
@@ -390,7 +390,7 @@ func Fn_ImportListValue(sharedValueToImport *string, assumedLength *float64, del
 	return returns
 }
 
-// The intrinsic function ``Fn::ImportValue`` returns the value of an output exported by another stack.
+// The intrinsic function `Fn::ImportValue` returns the value of an output exported by another stack.
 //
 // You typically use this function to create
 // cross-stack references. In the following example template snippets, Stack A
@@ -415,7 +415,7 @@ func Fn_ImportValue(sharedValueToImport *string) *string {
 	return returns
 }
 
-// The intrinsic function ``Fn::Join`` appends a set of values into a single value, separated by the specified delimiter.
+// The intrinsic function `Fn::Join` appends a set of values into a single value, separated by the specified delimiter.
 //
 // If a delimiter is the empty
 // string, the set of values are concatenated with no delimiter.
@@ -477,9 +477,9 @@ func Fn_ParseDomainName(url *string) *string {
 	return returns
 }
 
-// The ``Ref`` intrinsic function returns the value of the specified parameter or resource.
+// The `Ref` intrinsic function returns the value of the specified parameter or resource.
 //
-// Note that it doesn't validate the logicalName, it mainly serves parameter/resource reference defined in a ``CfnInclude`` template.
+// Note that it doesn't validate the logicalName, it mainly serves parameter/resource reference defined in a `CfnInclude` template.
 func Fn_Ref(logicalName *string) *string {
 	_init_.Initialize()
 
@@ -519,7 +519,7 @@ func Fn_RefAll(parameterType *string) *[]*string {
 	return returns
 }
 
-// The intrinsic function ``Fn::Select`` returns a single object from a list of objects by index.
+// The intrinsic function `Fn::Select` returns a single object from a list of objects by index.
 //
 // Returns: a token represented as a string.
 func Fn_Select(index *float64, array *[]*string) *string {
@@ -596,7 +596,7 @@ func Fn_Split(delimiter *string, source *string, assumedLength *float64) *[]*str
 	return returns
 }
 
-// The intrinsic function ``Fn::Sub`` substitutes variables in an input string with values that you specify.
+// The intrinsic function `Fn::Sub` substitutes variables in an input string with values that you specify.
 //
 // In your templates, you can use this function
 // to construct commands or outputs that include values that aren't available
@@ -640,7 +640,7 @@ func Fn_ToJsonString(object interface{}) *string {
 	return returns
 }
 
-// Creates a token representing the ``Fn::Transform`` expression.
+// Creates a token representing the `Fn::Transform` expression.
 //
 // Returns: a token representing the transform expression.
 // See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-transform.html

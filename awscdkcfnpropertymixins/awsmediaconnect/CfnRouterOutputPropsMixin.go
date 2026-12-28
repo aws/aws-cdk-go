@@ -20,6 +20,7 @@ import (
 //
 //   var automatic interface{}
 //   var default_ interface{}
+//   var immediate interface{}
 //   var mergeStrategy IMergeStrategy
 //   var public_ interface{}
 //
@@ -119,6 +120,13 @@ import (
 //   	},
 //   	FabricConfiguration: &FabricConfigurationProperty{
 //   		RecoveryLatencyMode: jsii.String("recoveryLatencyMode"),
+//   		SwitchingConfiguration: &FabricSwitchingConfigurationProperty{
+//   			Immediate: immediate,
+//   			KeyFrame: &KeyFrameFabricSwitchingConfigurationProperty{
+//   				KeyFrameWaitMilliseconds: jsii.Number(123),
+//   			},
+//   		},
+//   		SwitchingMode: jsii.String("switchingMode"),
 //   	},
 //   	MaintenanceConfiguration: &MaintenanceConfigurationProperty{
 //   		Default: default_,

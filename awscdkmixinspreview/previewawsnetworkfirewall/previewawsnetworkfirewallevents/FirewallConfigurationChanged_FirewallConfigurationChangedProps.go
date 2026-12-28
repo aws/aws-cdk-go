@@ -9,51 +9,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   firewallConfigurationChangedProps := &FirewallConfigurationChangedProps{
-//   	Data: &[]DataItem{
-//   		&DataItem{
-//   			AvailabilityZone: &[]*string{
-//   				jsii.String("availabilityZone"),
-//   			},
-//   			ConfigurationResourceArn: &[]*string{
-//   				jsii.String("configurationResourceArn"),
-//   			},
-//   			CurrentConfigurationSyncStatus: &[]*string{
-//   				jsii.String("currentConfigurationSyncStatus"),
-//   			},
-//   			CurrentConfigurationUpdateToken: &[]*string{
-//   				jsii.String("currentConfigurationUpdateToken"),
-//   			},
-//   			PreviousConfigurationSyncStatus: &[]*string{
-//   				jsii.String("previousConfigurationSyncStatus"),
-//   			},
-//   			PreviousConfigurationUpdateToken: &[]*string{
-//   				jsii.String("previousConfigurationUpdateToken"),
-//   			},
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Metadata: &Metadata{
-//   		StateChangeId: &[]*string{
-//   			jsii.String("stateChangeId"),
-//   		},
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as networkfirewall_events } from '@aws-cdk/mixins-preview/aws-networkfirewall';
+//   const firewallConfigurationChangedProps: networkfirewall_events.FirewallConfigurationChanged.FirewallConfigurationChangedProps = {
+//     data: [{
+//       availabilityZone: ['availabilityZone'],
+//       configurationResourceArn: ['configurationResourceArn'],
+//       currentConfigurationSyncStatus: ['currentConfigurationSyncStatus'],
+//       currentConfigurationUpdateToken: ['currentConfigurationUpdateToken'],
+//       previousConfigurationSyncStatus: ['previousConfigurationSyncStatus'],
+//       previousConfigurationUpdateToken: ['previousConfigurationUpdateToken'],
+//     }],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     metadata: {
+//       stateChangeId: ['stateChangeId'],
+//     },
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type FirewallConfigurationChanged_FirewallConfigurationChangedProps struct {

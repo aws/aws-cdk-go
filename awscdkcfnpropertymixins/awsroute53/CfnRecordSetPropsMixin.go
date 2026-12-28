@@ -19,48 +19,45 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnRecordSetPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnRecordSetPropsMixin(&CfnRecordSetMixinProps{
-//   	AliasTarget: &AliasTargetProperty{
-//   		DnsName: jsii.String("dnsName"),
-//   		EvaluateTargetHealth: jsii.Boolean(false),
-//   		HostedZoneId: jsii.String("hostedZoneId"),
-//   	},
-//   	AzAffinity: &AZAffinityProperty{
-//   		LocationId: jsii.String("locationId"),
-//   		LocationType: jsii.String("locationType"),
-//   	},
-//   	CidrRoutingConfig: &CidrRoutingConfigProperty{
-//   		CollectionId: jsii.String("collectionId"),
-//   		LocationName: jsii.String("locationName"),
-//   	},
-//   	Comment: jsii.String("comment"),
-//   	Failover: jsii.String("failover"),
-//   	GeoLocation: &GeoLocationProperty{
-//   		ContinentCode: jsii.String("continentCode"),
-//   		CountryCode: jsii.String("countryCode"),
-//   		SubdivisionCode: jsii.String("subdivisionCode"),
-//   	},
-//   	HealthCheckId: jsii.String("healthCheckId"),
-//   	HostedZoneId: jsii.String("hostedZoneId"),
-//   	HostedZoneName: jsii.String("hostedZoneName"),
-//   	MultiValueAnswer: jsii.Boolean(false),
-//   	Name: jsii.String("name"),
-//   	Region: jsii.String("region"),
-//   	ResourceRecords: &[]*string{
-//   		jsii.String("resourceRecords"),
-//   	},
-//   	SetIdentifier: jsii.String("setIdentifier"),
-//   	Ttl: jsii.String("ttl"),
-//   	Type: jsii.String("type"),
-//   	Weight: jsii.Number(123),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnRecordSetPropsMixin = new route53.CfnRecordSetPropsMixin({
+//     aliasTarget: {
+//       dnsName: 'dnsName',
+//       evaluateTargetHealth: false,
+//       hostedZoneId: 'hostedZoneId',
+//     },
+//     azAffinity: {
+//       locationId: 'locationId',
+//       locationType: 'locationType',
+//     },
+//     cidrRoutingConfig: {
+//       collectionId: 'collectionId',
+//       locationName: 'locationName',
+//     },
+//     comment: 'comment',
+//     failover: 'failover',
+//     geoLocation: {
+//       continentCode: 'continentCode',
+//       countryCode: 'countryCode',
+//       subdivisionCode: 'subdivisionCode',
+//     },
+//     healthCheckId: 'healthCheckId',
+//     hostedZoneId: 'hostedZoneId',
+//     hostedZoneName: 'hostedZoneName',
+//     multiValueAnswer: false,
+//     name: 'name',
+//     region: 'region',
+//     resourceRecords: ['resourceRecords'],
+//     setIdentifier: 'setIdentifier',
+//     ttl: 'ttl',
+//     type: 'type',
+//     weight: 123,
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-recordset.html
 //

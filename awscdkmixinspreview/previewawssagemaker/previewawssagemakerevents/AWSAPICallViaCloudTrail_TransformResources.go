@@ -6,16 +6,11 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   transformResources := &TransformResources{
-//   	InstanceCount: &[]*string{
-//   		jsii.String("instanceCount"),
-//   	},
-//   	InstanceType: &[]*string{
-//   		jsii.String("instanceType"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const transformResources: sagemaker_events.AWSAPICallViaCloudTrail.TransformResources = {
+//     instanceCount: ['instanceCount'],
+//     instanceType: ['instanceType'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_TransformResources struct {

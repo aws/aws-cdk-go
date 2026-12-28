@@ -92,8 +92,8 @@ type ICluster interface {
 	//
 	// When
 	// this is enabled (default), prune labels will be allocated and injected to
-	// each resource. These labels will then be used when issuing the `kubectl
-	// apply` operation with the `--prune` switch.
+	// each resource. These labels will then be used when issuing the
+	// `kubectl apply` operation with the `--prune` switch.
 	Prune() *bool
 	// The VPC in which this Cluster was created.
 	Vpc() awsec2.IVpc

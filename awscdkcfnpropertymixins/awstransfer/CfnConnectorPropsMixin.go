@@ -19,45 +19,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var as2Config interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnConnectorPropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnConnectorPropsMixin(&CfnConnectorMixinProps{
-//   	AccessRole: jsii.String("accessRole"),
-//   	As2Config: as2Config,
-//   	EgressConfig: &ConnectorEgressConfigProperty{
-//   		VpcLattice: &ConnectorVpcLatticeEgressConfigProperty{
-//   			PortNumber: jsii.Number(123),
-//   			ResourceConfigurationArn: jsii.String("resourceConfigurationArn"),
-//   		},
-//   	},
-//   	EgressType: jsii.String("egressType"),
-//   	IpAddressType: jsii.String("ipAddressType"),
-//   	LoggingRole: jsii.String("loggingRole"),
-//   	SecurityPolicyName: jsii.String("securityPolicyName"),
-//   	SftpConfig: &SftpConfigProperty{
-//   		MaxConcurrentConnections: jsii.Number(123),
-//   		OrderedUserSecretVersionStages: &[]*string{
-//   			jsii.String("orderedUserSecretVersionStages"),
-//   		},
-//   		TrustedHostKeys: &[]*string{
-//   			jsii.String("trustedHostKeys"),
-//   		},
-//   		UserSecretId: jsii.String("userSecretId"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Url: jsii.String("url"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const as2Config: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnConnectorPropsMixin = new transfer.CfnConnectorPropsMixin({
+//     accessRole: 'accessRole',
+//     as2Config: as2Config,
+//     egressConfig: {
+//       vpcLattice: {
+//         portNumber: 123,
+//         resourceConfigurationArn: 'resourceConfigurationArn',
+//       },
+//     },
+//     egressType: 'egressType',
+//     ipAddressType: 'ipAddressType',
+//     loggingRole: 'loggingRole',
+//     securityPolicyName: 'securityPolicyName',
+//     sftpConfig: {
+//       maxConcurrentConnections: 123,
+//       orderedUserSecretVersionStages: ['orderedUserSecretVersionStages'],
+//       trustedHostKeys: ['trustedHostKeys'],
+//       userSecretId: 'userSecretId',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     url: 'url',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-connector.html
 //

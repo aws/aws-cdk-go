@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sageMakerNotebookLifecycleConfigStateChange := awscdkmixinspreview.Events.NewSageMakerNotebookLifecycleConfigStateChange()
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const sageMakerNotebookLifecycleConfigStateChange = new sagemaker_events.SageMakerNotebookLifecycleConfigStateChange();
 //
 // Experimental.
 type SageMakerNotebookLifecycleConfigStateChange interface {

@@ -24,52 +24,21 @@ guide](https://docs.aws.amazon.com/kinesisanalytics/latest/java/).
 To create a new Flink application, use the `Application` construct:
 
 ```go
-import path "github.com/aws-samples/dummy/path"
-import integ "github.com/aws/aws-cdk-go/awscdkintegtestsalpha"
-import "github.com/aws/aws-cdk-go/awscdk"
-import cloudwatch "github.com/aws/aws-cdk-go/awscdk"
-import "github.com/aws/aws-cdk-go/awscdkkinesisanalyticsflinkalpha"
-
-app := core.NewApp()
-stack := core.NewStack(app, jsii.String("FlinkAppTest"))
-
-flinkRuntimes := []Runtime{
-	flink.Runtime_FLINK_1_15(),
-	flink.Runtime_FLINK_1_18(),
-	flink.Runtime_FLINK_1_19(),
-	flink.Runtime_FLINK_1_20(),
-	flink.Runtime_FLINK_2_2(),
-}
-
-flinkRuntimes.forEach((runtime) => {
-  const flinkApp = new flink.Application(stack, `App-${runtime.value}`, {
-    code: flink.ApplicationCode.fromAsset(path.join(__dirname, 'code-asset')),
-    runtime: runtime,
-  });
-
-  new cloudwatch.Alarm(stack, `Alarm-${runtime.value}`, {
-    metric: flinkApp.metricFullRestarts(),
-    evaluationPeriods: 1,
-    threshold: 3,
-  });
+flinkApp := flink.NewApplication(this, jsii.String("Application"), &ApplicationProps{
+	Code: flink.ApplicationCode_FromAsset(path.join(__dirname, jsii.String("code-asset"))),
+	Runtime: flink.Runtime_FLINK_2_2(),
 })
-
-integ.NewIntegTest(app, jsii.String("ApplicationTest"), &IntegTestProps{
-	TestCases: &[]Stack{
-		stack,
-	},
-})
-
-app.Synth()
 ```
 
 The `code` property can use `fromAsset` as shown above to reference a local jar
 file in s3 or `fromBucket` to reference a file in s3.
 
 ```go
-flink.NewApplication(stack, jsii.String("App"), &ApplicationProps{
-	Code: flink.ApplicationCode_FromBucket(bucket, fileKey),
-	Runtime: flink.Runtime_FLINK_1_19(),
+var bucket Bucket
+
+flink.NewApplication(this, jsii.String("App"), &ApplicationProps{
+	Code: flink.ApplicationCode_FromBucket(bucket, jsii.String("my-app.jar")),
+	Runtime: flink.Runtime_FLINK_2_2(),
 })
 ```
 

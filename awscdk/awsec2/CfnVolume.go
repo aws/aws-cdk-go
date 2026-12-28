@@ -42,6 +42,16 @@ import (
 //   	Iops: jsii.Number(123),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	MultiAttachEnabled: jsii.Boolean(false),
+//   	MultiAvailabilityZoneConfiguration: &MultiAvailabilityZoneConfigurationProperty{
+//   		ConfigurationType: jsii.String("configurationType"),
+//   		ForceDetachStandby: jsii.Boolean(false),
+//   		StandbyAvailabilityZones: &[]interface{}{
+//   			&StandbyAvailabilityZoneProperty{
+//   				AvailabilityZone: jsii.String("availabilityZone"),
+//   				AvailabilityZoneId: jsii.String("availabilityZoneId"),
+//   			},
+//   		},
+//   	},
 //   	OutpostArn: jsii.String("outpostArn"),
 //   	Size: jsii.Number(123),
 //   	SnapshotId: jsii.String("snapshotId"),
@@ -53,6 +63,7 @@ import (
 //   		},
 //   	},
 //   	Throughput: jsii.Number(123),
+//   	TrimOnAttach: jsii.String("trimOnAttach"),
 //   	VolumeInitializationRate: jsii.Number(123),
 //   	VolumeType: jsii.String("volumeType"),
 //   })
@@ -112,6 +123,8 @@ type CfnVolume interface {
 	// Indicates whether Amazon EBS Multi-Attach is enabled.
 	MultiAttachEnabled() interface{}
 	SetMultiAttachEnabled(val interface{})
+	MultiAvailabilityZoneConfiguration() interface{}
+	SetMultiAvailabilityZoneConfiguration(val interface{})
 	// The tree node.
 	Node() constructs.Node
 	// The Amazon Resource Name (ARN) of the Outpost on which to create the volume.
@@ -143,6 +156,8 @@ type CfnVolume interface {
 	// The throughput to provision for a volume, with a maximum of 1,000 MiB/s.
 	Throughput() *float64
 	SetThroughput(val *float64)
+	TrimOnAttach() *string
+	SetTrimOnAttach(val *string)
 	// Deprecated.
 	// Deprecated: use `updatedProperties`
 	//
@@ -487,6 +502,16 @@ func (j *jsiiProxy_CfnVolume) MultiAttachEnabled() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CfnVolume) MultiAvailabilityZoneConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"multiAvailabilityZoneConfiguration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnVolume) Node() constructs.Node {
 	var returns constructs.Node
 	_jsii_.Get(
@@ -582,6 +607,16 @@ func (j *jsiiProxy_CfnVolume) Throughput() *float64 {
 	_jsii_.Get(
 		j,
 		"throughput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVolume) TrimOnAttach() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"trimOnAttach",
 		&returns,
 	)
 	return returns
@@ -732,6 +767,17 @@ func (j *jsiiProxy_CfnVolume)SetMultiAttachEnabled(val interface{}) {
 	)
 }
 
+func (j *jsiiProxy_CfnVolume)SetMultiAvailabilityZoneConfiguration(val interface{}) {
+	if err := j.validateSetMultiAvailabilityZoneConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"multiAvailabilityZoneConfiguration",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnVolume)SetOutpostArn(val *string) {
 	_jsii_.Set(
 		j,
@@ -779,6 +825,14 @@ func (j *jsiiProxy_CfnVolume)SetThroughput(val *float64) {
 	_jsii_.Set(
 		j,
 		"throughput",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnVolume)SetTrimOnAttach(val *string) {
+	_jsii_.Set(
+		j,
+		"trimOnAttach",
 		val,
 	)
 }

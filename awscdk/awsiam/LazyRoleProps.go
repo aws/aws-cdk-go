@@ -58,7 +58,7 @@ type LazyRoleProps struct {
 	// A list of named policies to inline into this role.
 	//
 	// These policies will be
-	// created with the role, whereas those added by ``addToPolicy`` are added
+	// created with the role, whereas those added by `addToPolicy` are added
 	// using a separate CloudFormation resource (allowing a way around circular
 	// dependencies that could otherwise be introduced).
 	// Default: - No policy is inlined in the Role resource.
@@ -85,6 +85,8 @@ type LazyRoleProps struct {
 	// security credentials are valid for one hour by default. This applies when
 	// you use the AssumeRole* API operations or the assume-role* CLI operations
 	// but does not apply when you use those operations to create a console URL.
+	// See: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use.html
+	//
 	// Default: Duration.hours(1)
 	//
 	MaxSessionDuration awscdk.Duration `field:"optional" json:"maxSessionDuration" yaml:"maxSessionDuration"`
@@ -102,6 +104,10 @@ type LazyRoleProps struct {
 	// an IAM entity. An entity's permissions boundary allows it to perform only
 	// the actions that are allowed by both its identity-based policies and its
 	// permissions boundaries.
+	//
+	// See {@link https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-role.html#cfn-iam-role-permissionsboundary}
+	// See: https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html
+	//
 	// Default: - No permissions boundary.
 	//
 	PermissionsBoundary IManagedPolicy `field:"optional" json:"permissionsBoundary" yaml:"permissionsBoundary"`

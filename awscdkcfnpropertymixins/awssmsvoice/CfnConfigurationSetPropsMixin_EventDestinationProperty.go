@@ -8,26 +8,23 @@ package awssmsvoice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   eventDestinationProperty := &EventDestinationProperty{
-//   	CloudWatchLogsDestination: &CloudWatchLogsDestinationProperty{
-//   		IamRoleArn: jsii.String("iamRoleArn"),
-//   		LogGroupArn: jsii.String("logGroupArn"),
-//   	},
-//   	Enabled: jsii.Boolean(false),
-//   	EventDestinationName: jsii.String("eventDestinationName"),
-//   	KinesisFirehoseDestination: &KinesisFirehoseDestinationProperty{
-//   		DeliveryStreamArn: jsii.String("deliveryStreamArn"),
-//   		IamRoleArn: jsii.String("iamRoleArn"),
-//   	},
-//   	MatchingEventTypes: &[]*string{
-//   		jsii.String("matchingEventTypes"),
-//   	},
-//   	SnsDestination: &SnsDestinationProperty{
-//   		TopicArn: jsii.String("topicArn"),
-//   	},
-//   }
+//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
+//   const eventDestinationProperty: smsvoice.CfnConfigurationSetPropsMixin.EventDestinationProperty = {
+//     cloudWatchLogsDestination: {
+//       iamRoleArn: 'iamRoleArn',
+//       logGroupArn: 'logGroupArn',
+//     },
+//     enabled: false,
+//     eventDestinationName: 'eventDestinationName',
+//     kinesisFirehoseDestination: {
+//       deliveryStreamArn: 'deliveryStreamArn',
+//       iamRoleArn: 'iamRoleArn',
+//     },
+//     matchingEventTypes: ['matchingEventTypes'],
+//     snsDestination: {
+//       topicArn: 'topicArn',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-smsvoice-configurationset-eventdestination.html
 //

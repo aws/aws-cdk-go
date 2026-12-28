@@ -14,14 +14,15 @@ import (
 
 // XRay delivery destination for XRay traces.
 //
+// Including creating or adding to an XRay resource policy which grants permissions needed for Log Delivery.
+//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   xRayDeliveryDestination := awscdkmixinspreview.Aws_logs.NewXRayDeliveryDestination(this, jsii.String("MyXRayDeliveryDestination"), &XRayDeliveryDestinationProps{
-//   	SourceResource: jsii.String("sourceResource"),
-//   })
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   const xRayDeliveryDestination = new logs.XRayDeliveryDestination(this, 'MyXRayDeliveryDestination', {
+//     sourceResource: 'sourceResource',
+//   });
 //
 // Experimental.
 type XRayDeliveryDestination interface {

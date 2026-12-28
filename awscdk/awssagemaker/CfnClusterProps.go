@@ -54,6 +54,11 @@ import (
 //   					},
 //   					WaitIntervalInSeconds: jsii.Number(123),
 //   				},
+//   				DrainPolicy: &DrainPolicyProperty{
+//   					DrainTimeoutInSeconds: jsii.Number(123),
+//   					OnDrainTimeout: jsii.String("onDrainTimeout"),
+//   				},
+//   				IdleWaitWindowInSeconds: jsii.Number(123),
 //   				PatchSchedule: &PatchScheduleProperty{
 //   					NextPatchDate: jsii.String("nextPatchDate"),
 //   				},
@@ -63,6 +68,26 @@ import (
 //   				Spot: spot,
 //   			},
 //   			CurrentCount: jsii.Number(123),
+//   			DeploymentConfig: &DeploymentConfigProperty{
+//   				AutoRollbackConfiguration: &[]interface{}{
+//   					&AlarmDetailsProperty{
+//   						AlarmName: jsii.String("alarmName"),
+//   					},
+//   				},
+//   				RollingUpdatePolicy: &RollingUpdatePolicyProperty{
+//   					MaximumBatchSize: &CapacitySizeConfigProperty{
+//   						Type: jsii.String("type"),
+//   						Value: jsii.Number(123),
+//   					},
+//
+//   					// the properties below are optional
+//   					RollbackMaximumBatchSize: &CapacitySizeConfigProperty{
+//   						Type: jsii.String("type"),
+//   						Value: jsii.Number(123),
+//   					},
+//   				},
+//   				WaitIntervalInSeconds: jsii.Number(123),
+//   			},
 //   			ImageId: jsii.String("imageId"),
 //   			ImageReleaseVersion: jsii.String("imageReleaseVersion"),
 //   			InstanceRequirements: &InstanceRequirementsProperty{

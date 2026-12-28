@@ -26,6 +26,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   s3WorkflowData := imagebuilder_alpha.S3WorkflowData_FromAsset(this, jsii.String("MyS3WorkflowData"), jsii.String("path"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

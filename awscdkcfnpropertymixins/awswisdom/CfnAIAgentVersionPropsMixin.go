@@ -15,18 +15,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAIAgentVersionPropsMixin := awscdkcfnpropertymixins.Aws_wisdom.NewCfnAIAgentVersionPropsMixin(&CfnAIAgentVersionMixinProps{
-//   	AiAgentId: jsii.String("aiAgentId"),
-//   	AssistantId: jsii.String("assistantId"),
-//   	ModifiedTimeSeconds: jsii.Number(123),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAIAgentVersionPropsMixin = new wisdom.CfnAIAgentVersionPropsMixin({
+//     aiAgentId: 'aiAgentId',
+//     assistantId: 'assistantId',
+//     modifiedTimeSeconds: 123,
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-aiagentversion.html
 //

@@ -15,52 +15,45 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnInfluxDBClusterPropsMixin := awscdkcfnpropertymixins.Aws_timestream.NewCfnInfluxDBClusterPropsMixin(&CfnInfluxDBClusterMixinProps{
-//   	AllocatedStorage: jsii.Number(123),
-//   	Bucket: jsii.String("bucket"),
-//   	DbInstanceType: jsii.String("dbInstanceType"),
-//   	DbParameterGroupIdentifier: jsii.String("dbParameterGroupIdentifier"),
-//   	DbStorageType: jsii.String("dbStorageType"),
-//   	DeploymentType: jsii.String("deploymentType"),
-//   	FailoverMode: jsii.String("failoverMode"),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LogDeliveryConfiguration: &LogDeliveryConfigurationProperty{
-//   		S3Configuration: &S3ConfigurationProperty{
-//   			BucketName: jsii.String("bucketName"),
-//   			Enabled: jsii.Boolean(false),
-//   		},
-//   	},
-//   	MaintenanceSchedule: &MaintenanceScheduleProperty{
-//   		PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
-//   		Timezone: jsii.String("timezone"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	NetworkType: jsii.String("networkType"),
-//   	Organization: jsii.String("organization"),
-//   	Password: jsii.String("password"),
-//   	Port: jsii.Number(123),
-//   	PubliclyAccessible: jsii.Boolean(false),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Username: jsii.String("username"),
-//   	VpcSecurityGroupIds: &[]*string{
-//   		jsii.String("vpcSecurityGroupIds"),
-//   	},
-//   	VpcSubnetIds: &[]*string{
-//   		jsii.String("vpcSubnetIds"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnInfluxDBClusterPropsMixin = new timestream.CfnInfluxDBClusterPropsMixin({
+//     allocatedStorage: 123,
+//     bucket: 'bucket',
+//     dbInstanceType: 'dbInstanceType',
+//     dbParameterGroupIdentifier: 'dbParameterGroupIdentifier',
+//     dbStorageType: 'dbStorageType',
+//     deploymentType: 'deploymentType',
+//     failoverMode: 'failoverMode',
+//     kmsKeyId: 'kmsKeyId',
+//     logDeliveryConfiguration: {
+//       s3Configuration: {
+//         bucketName: 'bucketName',
+//         enabled: false,
+//       },
+//     },
+//     maintenanceSchedule: {
+//       preferredMaintenanceWindow: 'preferredMaintenanceWindow',
+//       timezone: 'timezone',
+//     },
+//     name: 'name',
+//     networkType: 'networkType',
+//     organization: 'organization',
+//     password: 'password',
+//     port: 123,
+//     publiclyAccessible: false,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     username: 'username',
+//     vpcSecurityGroupIds: ['vpcSecurityGroupIds'],
+//     vpcSubnetIds: ['vpcSubnetIds'],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-timestream-influxdbcluster.html
 //

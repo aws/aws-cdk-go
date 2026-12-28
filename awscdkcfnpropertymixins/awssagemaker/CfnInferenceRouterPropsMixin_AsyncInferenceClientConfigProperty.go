@@ -6,11 +6,10 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   asyncInferenceClientConfigProperty := &AsyncInferenceClientConfigProperty{
-//   	MaxTimeInBacklogSeconds: jsii.Number(123),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const asyncInferenceClientConfigProperty: sagemaker.CfnInferenceRouterPropsMixin.AsyncInferenceClientConfigProperty = {
+//     maxTimeInBacklogSeconds: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencerouter-asyncinferenceclientconfig.html
 //

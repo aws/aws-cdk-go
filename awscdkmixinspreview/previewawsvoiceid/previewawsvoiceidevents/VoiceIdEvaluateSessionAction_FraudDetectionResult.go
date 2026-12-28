@@ -6,48 +6,27 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fraudDetectionResult := &FraudDetectionResult{
-//   	AudioAggregationEndedAt: &[]*string{
-//   		jsii.String("audioAggregationEndedAt"),
-//   	},
-//   	AudioAggregationStartedAt: &[]*string{
-//   		jsii.String("audioAggregationStartedAt"),
-//   	},
-//   	Configuration: &ConfigurationFraud{
-//   		RiskThreshold: &[]*string{
-//   			jsii.String("riskThreshold"),
-//   		},
-//   		WatchlistId: &[]*string{
-//   			jsii.String("watchlistId"),
-//   		},
-//   	},
-//   	Decision: &[]*string{
-//   		jsii.String("decision"),
-//   	},
-//   	FraudDetectionResultId: &[]*string{
-//   		jsii.String("fraudDetectionResultId"),
-//   	},
-//   	Reasons: &[]*string{
-//   		jsii.String("reasons"),
-//   	},
-//   	RiskDetails: &RiskDetails{
-//   		KnownFraudsterRisk: &KnownFraudsterRisk{
-//   			GeneratedFraudsterId: &[]*string{
-//   				jsii.String("generatedFraudsterId"),
-//   			},
-//   			RiskScore: &[]*string{
-//   				jsii.String("riskScore"),
-//   			},
-//   		},
-//   		VoiceSpoofingRisk: &VoiceSpoofingRisk{
-//   			RiskScore: &[]*string{
-//   				jsii.String("riskScore"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const fraudDetectionResult: voiceid_events.VoiceIdEvaluateSessionAction.FraudDetectionResult = {
+//     audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//     audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//     configuration: {
+//       riskThreshold: ['riskThreshold'],
+//       watchlistId: ['watchlistId'],
+//     },
+//     decision: ['decision'],
+//     fraudDetectionResultId: ['fraudDetectionResultId'],
+//     reasons: ['reasons'],
+//     riskDetails: {
+//       knownFraudsterRisk: {
+//         generatedFraudsterId: ['generatedFraudsterId'],
+//         riskScore: ['riskScore'],
+//       },
+//       voiceSpoofingRisk: {
+//         riskScore: ['riskScore'],
+//       },
+//     },
+//   };
 //
 // Experimental.
 type VoiceIdEvaluateSessionAction_FraudDetectionResult struct {

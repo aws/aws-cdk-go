@@ -9,38 +9,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTrustAnchorMixinProps := &CfnTrustAnchorMixinProps{
-//   	CrlDpRevocationEnabled: jsii.Boolean(false),
-//   	Enabled: jsii.Boolean(false),
-//   	Name: jsii.String("name"),
-//   	NotificationSettings: &[]interface{}{
-//   		&NotificationSettingProperty{
-//   			Channel: jsii.String("channel"),
-//   			Enabled: jsii.Boolean(false),
-//   			Event: jsii.String("event"),
-//   			Threshold: jsii.Number(123),
-//   		},
-//   	},
-//   	Source: &SourceProperty{
-//   		SourceData: &SourceDataProperty{
-//   			AcmPcaArn: jsii.String("acmPcaArn"),
-//   			X509CertificateData: jsii.String("x509CertificateData"),
-//   		},
-//   		SourceType: jsii.String("sourceType"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTrustAnchorMixinProps: rolesanywhere.CfnTrustAnchorMixinProps = {
+//     aliasName: 'aliasName',
+//     crlDpRevocationEnabled: false,
+//     enabled: false,
+//     name: 'name',
+//     notificationSettings: [{
+//       channel: 'channel',
+//       enabled: false,
+//       event: 'event',
+//       threshold: 123,
+//     }],
+//     source: {
+//       sourceData: {
+//         acmPcaArn: 'acmPcaArn',
+//         x509CertificateData: 'x509CertificateData',
+//       },
+//       sourceType: 'sourceType',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html
 //
 type CfnTrustAnchorMixinProps struct {
+	// The alias name of the trust anchor.
+	//
+	// It must be unique among the trust anchors in the account and Region, and names starting with aws/ are reserved. While AliasName is set in the template it is sent on every update: if the alias was changed outside CloudFormation and another resource now uses this name, updates fail until the template or that resource changes. To move or swap an alias between resources in one stack, use DependsOn so the resource that releases the alias is updated first, or make the change in two stack updates.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html#cfn-rolesanywhere-trustanchor-aliasname
+	//
+	AliasName *string `field:"optional" json:"aliasName" yaml:"aliasName"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html#cfn-rolesanywhere-trustanchor-crldprevocationenabled
 	//
 	CrlDpRevocationEnabled interface{} `field:"optional" json:"crlDpRevocationEnabled" yaml:"crlDpRevocationEnabled"`

@@ -6,19 +6,16 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnExperimentMixinProps := &CfnExperimentMixinProps{
-//   	Description: jsii.String("description"),
-//   	DisplayName: jsii.String("displayName"),
-//   	ExperimentName: jsii.String("experimentName"),
-//   	Tags: &[]TagsItemsProperty{
-//   		&TagsItemsProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnExperimentMixinProps: sagemaker.CfnExperimentMixinProps = {
+//     description: 'description',
+//     displayName: 'displayName',
+//     experimentName: 'experimentName',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-experiment.html
 //

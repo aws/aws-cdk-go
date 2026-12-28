@@ -6,155 +6,70 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   additionalInformation := &AdditionalInformation{
-//   	Artifact: &Artifact{
-//   		Location: &[]*string{
-//   			jsii.String("location"),
-//   		},
-//   		Md5Sum: &[]*string{
-//   			jsii.String("md5Sum"),
-//   		},
-//   		Sha256Sum: &[]*string{
-//   			jsii.String("sha256Sum"),
-//   		},
-//   	},
-//   	BuildComplete: &[]*string{
-//   		jsii.String("buildComplete"),
-//   	},
-//   	BuildStartTime: &[]*string{
-//   		jsii.String("buildStartTime"),
-//   	},
-//   	Cache: &Cache{
-//   		Location: &[]*string{
-//   			jsii.String("location"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	Environment: &Environment{
-//   		ComputeType: &[]*string{
-//   			jsii.String("computeType"),
-//   		},
-//   		EnvironmentVariables: &[]EnvironmentItem{
-//   			&EnvironmentItem{
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				Value: &[]*string{
-//   					jsii.String("value"),
-//   				},
-//   			},
-//   		},
-//   		Image: &[]*string{
-//   			jsii.String("image"),
-//   		},
-//   		ImagePullCredentialsType: &[]*string{
-//   			jsii.String("imagePullCredentialsType"),
-//   		},
-//   		PrivilegedMode: &[]*string{
-//   			jsii.String("privilegedMode"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	Initiator: &[]*string{
-//   		jsii.String("initiator"),
-//   	},
-//   	Logs: &Logs{
-//   		DeepLink: &[]*string{
-//   			jsii.String("deepLink"),
-//   		},
-//   		GroupName: &[]*string{
-//   			jsii.String("groupName"),
-//   		},
-//   		StreamName: &[]*string{
-//   			jsii.String("streamName"),
-//   		},
-//   	},
-//   	NetworkInterface: &NetworkInterface{
-//   		EniId: &[]*string{
-//   			jsii.String("eniId"),
-//   		},
-//   		SubnetId: &[]*string{
-//   			jsii.String("subnetId"),
-//   		},
-//   	},
-//   	Phases: &[]AdditionalInformationItem{
-//   		&AdditionalInformationItem{
-//   			DurationInSeconds: &[]*string{
-//   				jsii.String("durationInSeconds"),
-//   			},
-//   			EndTime: &[]*string{
-//   				jsii.String("endTime"),
-//   			},
-//   			PhaseContext: &[]*string{
-//   				jsii.String("phaseContext"),
-//   			},
-//   			PhaseStatus: &[]*string{
-//   				jsii.String("phaseStatus"),
-//   			},
-//   			PhaseType: &[]*string{
-//   				jsii.String("phaseType"),
-//   			},
-//   			StartTime: &[]*string{
-//   				jsii.String("startTime"),
-//   			},
-//   		},
-//   	},
-//   	QueuedTimeoutInMinutes: &[]*string{
-//   		jsii.String("queuedTimeoutInMinutes"),
-//   	},
-//   	Source: &Source{
-//   		Auth: &Auth{
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   		},
-//   		Buildspec: &[]*string{
-//   			jsii.String("buildspec"),
-//   		},
-//   		Location: &[]*string{
-//   			jsii.String("location"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	SourceVersion: &[]*string{
-//   		jsii.String("sourceVersion"),
-//   	},
-//   	TimeoutInMinutes: &[]*string{
-//   		jsii.String("timeoutInMinutes"),
-//   	},
-//   	VpcConfig: &VpcConfig{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		Subnets: &[]VpcConfigItem{
-//   			&VpcConfigItem{
-//   				BuildFleetAz: &[]*string{
-//   					jsii.String("buildFleetAz"),
-//   				},
-//   				CustomerAz: &[]*string{
-//   					jsii.String("customerAz"),
-//   				},
-//   				SubnetId: &[]*string{
-//   					jsii.String("subnetId"),
-//   				},
-//   			},
-//   		},
-//   		VpcId: &[]*string{
-//   			jsii.String("vpcId"),
-//   		},
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const additionalInformation: codebuild_events.CodeBuildBuildPhaseChange.AdditionalInformation = {
+//     artifact: {
+//       location: ['location'],
+//       md5Sum: ['md5Sum'],
+//       sha256Sum: ['sha256Sum'],
+//     },
+//     buildComplete: ['buildComplete'],
+//     buildStartTime: ['buildStartTime'],
+//     cache: {
+//       location: ['location'],
+//       type: ['type'],
+//     },
+//     environment: {
+//       computeType: ['computeType'],
+//       environmentVariables: [{
+//         name: ['name'],
+//         type: ['type'],
+//         value: ['value'],
+//       }],
+//       image: ['image'],
+//       imagePullCredentialsType: ['imagePullCredentialsType'],
+//       privilegedMode: ['privilegedMode'],
+//       type: ['type'],
+//     },
+//     initiator: ['initiator'],
+//     logs: {
+//       deepLink: ['deepLink'],
+//       groupName: ['groupName'],
+//       streamName: ['streamName'],
+//     },
+//     networkInterface: {
+//       eniId: ['eniId'],
+//       subnetId: ['subnetId'],
+//     },
+//     phases: [{
+//       durationInSeconds: ['durationInSeconds'],
+//       endTime: ['endTime'],
+//       phaseContext: ['phaseContext'],
+//       phaseStatus: ['phaseStatus'],
+//       phaseType: ['phaseType'],
+//       startTime: ['startTime'],
+//     }],
+//     queuedTimeoutInMinutes: ['queuedTimeoutInMinutes'],
+//     source: {
+//       auth: {
+//         type: ['type'],
+//       },
+//       buildspec: ['buildspec'],
+//       location: ['location'],
+//       type: ['type'],
+//     },
+//     sourceVersion: ['sourceVersion'],
+//     timeoutInMinutes: ['timeoutInMinutes'],
+//     vpcConfig: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnets: [{
+//         buildFleetAz: ['buildFleetAz'],
+//         customerAz: ['customerAz'],
+//         subnetId: ['subnetId'],
+//       }],
+//       vpcId: ['vpcId'],
+//     },
+//   };
 //
 // Experimental.
 type CodeBuildBuildPhaseChange_AdditionalInformation struct {

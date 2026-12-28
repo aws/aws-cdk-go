@@ -91,6 +91,14 @@ func init() {
 		reflect.TypeOf((*CfnCluster_ErrorInfoProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_pcs.CfnCluster.JobSubmitPluginProperty",
+		reflect.TypeOf((*CfnCluster_JobSubmitPluginProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_pcs.CfnCluster.JobSubmitScriptSourceProperty",
+		reflect.TypeOf((*CfnCluster_JobSubmitScriptSourceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_pcs.CfnCluster.JwtAuthProperty",
 		reflect.TypeOf((*CfnCluster_JwtAuthProperty)(nil)).Elem(),
 	)
@@ -161,6 +169,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "iamInstanceProfileArn", GoGetter: "IamInstanceProfileArn"},
 			_jsii_.MemberMethod{JsiiMethod: "inspect", GoMethod: "Inspect"},
 			_jsii_.MemberProperty{JsiiProperty: "instanceConfigs", GoGetter: "InstanceConfigs"},
+			_jsii_.MemberProperty{JsiiProperty: "instanceHealthChecks", GoGetter: "InstanceHealthChecks"},
 			_jsii_.MemberProperty{JsiiProperty: "launchTemplateMode", GoGetter: "LaunchTemplateMode"},
 			_jsii_.MemberProperty{JsiiProperty: "logicalId", GoGetter: "LogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
@@ -203,12 +212,28 @@ func init() {
 		reflect.TypeOf((*CfnComputeNodeGroup_CustomLaunchTemplateProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_pcs.CfnComputeNodeGroup.DeepHealthCheckOnStartProperty",
+		reflect.TypeOf((*CfnComputeNodeGroup_DeepHealthCheckOnStartProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_pcs.CfnComputeNodeGroup.DeepHealthChecksProperty",
+		reflect.TypeOf((*CfnComputeNodeGroup_DeepHealthChecksProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_pcs.CfnComputeNodeGroup.ErrorInfoProperty",
 		reflect.TypeOf((*CfnComputeNodeGroup_ErrorInfoProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_pcs.CfnComputeNodeGroup.HealthMonitoringProperty",
+		reflect.TypeOf((*CfnComputeNodeGroup_HealthMonitoringProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_pcs.CfnComputeNodeGroup.InstanceConfigProperty",
 		reflect.TypeOf((*CfnComputeNodeGroup_InstanceConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_pcs.CfnComputeNodeGroup.InstanceHealthChecksProperty",
+		reflect.TypeOf((*CfnComputeNodeGroup_InstanceHealthChecksProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_pcs.CfnComputeNodeGroup.NodeLifecycleActionsProperty",

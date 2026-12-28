@@ -6,45 +6,42 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   deploymentConfigProperty := &DeploymentConfigProperty{
-//   	AutoRollbackConfiguration: &AutoRollbackConfigProperty{
-//   		Alarms: &[]interface{}{
-//   			&AlarmProperty{
-//   				AlarmName: jsii.String("alarmName"),
-//   			},
-//   		},
-//   	},
-//   	BlueGreenUpdatePolicy: &BlueGreenUpdatePolicyProperty{
-//   		MaximumExecutionTimeoutInSeconds: jsii.Number(123),
-//   		TerminationWaitInSeconds: jsii.Number(123),
-//   		TrafficRoutingConfiguration: &TrafficRoutingConfigProperty{
-//   			CanarySize: &CapacitySizeProperty{
-//   				Type: jsii.String("type"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			LinearStepSize: &CapacitySizeProperty{
-//   				Type: jsii.String("type"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			Type: jsii.String("type"),
-//   			WaitIntervalInSeconds: jsii.Number(123),
-//   		},
-//   	},
-//   	RollingUpdatePolicy: &RollingUpdatePolicyProperty{
-//   		MaximumBatchSize: &CapacitySizeProperty{
-//   			Type: jsii.String("type"),
-//   			Value: jsii.Number(123),
-//   		},
-//   		MaximumExecutionTimeoutInSeconds: jsii.Number(123),
-//   		RollbackMaximumBatchSize: &CapacitySizeProperty{
-//   			Type: jsii.String("type"),
-//   			Value: jsii.Number(123),
-//   		},
-//   		WaitIntervalInSeconds: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const deploymentConfigProperty: sagemaker.CfnEndpointPropsMixin.DeploymentConfigProperty = {
+//     autoRollbackConfiguration: {
+//       alarms: [{
+//         alarmName: 'alarmName',
+//       }],
+//     },
+//     blueGreenUpdatePolicy: {
+//       maximumExecutionTimeoutInSeconds: 123,
+//       terminationWaitInSeconds: 123,
+//       trafficRoutingConfiguration: {
+//         canarySize: {
+//           type: 'type',
+//           value: 123,
+//         },
+//         linearStepSize: {
+//           type: 'type',
+//           value: 123,
+//         },
+//         type: 'type',
+//         waitIntervalInSeconds: 123,
+//       },
+//     },
+//     rollingUpdatePolicy: {
+//       maximumBatchSize: {
+//         type: 'type',
+//         value: 123,
+//       },
+//       maximumExecutionTimeoutInSeconds: 123,
+//       rollbackMaximumBatchSize: {
+//         type: 'type',
+//         value: 123,
+//       },
+//       waitIntervalInSeconds: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpoint-deploymentconfig.html
 //

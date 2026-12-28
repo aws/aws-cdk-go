@@ -9,34 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   route53ApplicationRecoveryControllerReadinessCheckStatusChangeProps := &Route53ApplicationRecoveryControllerReadinessCheckStatusChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	NewState: &State{
-//   		ReadinessStatus: &[]*string{
-//   			jsii.String("readinessStatus"),
-//   		},
-//   	},
-//   	PreviousState: &State{
-//   		ReadinessStatus: &[]*string{
-//   			jsii.String("readinessStatus"),
-//   		},
-//   	},
-//   	ReadinessCheckName: &[]*string{
-//   		jsii.String("readinessCheckName"),
-//   	},
-//   }
+//   import { events as route53recoveryreadiness_events } from '@aws-cdk/mixins-preview/aws-route53recoveryreadiness';
+//   const route53ApplicationRecoveryControllerReadinessCheckStatusChangeProps: route53recoveryreadiness_events.Route53ApplicationRecoveryControllerReadinessCheckStatusChange.Route53ApplicationRecoveryControllerReadinessCheckStatusChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     newState: {
+//       readinessStatus: ['readinessStatus'],
+//     },
+//     previousState: {
+//       readinessStatus: ['readinessStatus'],
+//     },
+//     readinessCheckName: ['readinessCheckName'],
+//   };
 //
 // Experimental.
 type Route53ApplicationRecoveryControllerReadinessCheckStatusChange_Route53ApplicationRecoveryControllerReadinessCheckStatusChangeProps struct {

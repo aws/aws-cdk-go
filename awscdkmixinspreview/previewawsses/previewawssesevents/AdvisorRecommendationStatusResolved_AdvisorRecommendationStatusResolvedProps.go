@@ -9,27 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   advisorRecommendationStatusResolvedProps := &AdvisorRecommendationStatusResolvedProps{
-//   	Data: &[]*string{
-//   		jsii.String("data"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as ses_events } from '@aws-cdk/mixins-preview/aws-ses';
+//   const advisorRecommendationStatusResolvedProps: ses_events.AdvisorRecommendationStatusResolved.AdvisorRecommendationStatusResolvedProps = {
+//     data: ['data'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type AdvisorRecommendationStatusResolved_AdvisorRecommendationStatusResolvedProps struct {

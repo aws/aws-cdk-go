@@ -4,14 +4,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   metadataPropertiesProperty := &MetadataPropertiesProperty{
-//   	CommitId: jsii.String("commitId"),
-//   	GeneratedBy: jsii.String("generatedBy"),
-//   	ProjectId: jsii.String("projectId"),
-//   	Repository: jsii.String("repository"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const metadataPropertiesProperty: sagemaker.CfnActionPropsMixin.MetadataPropertiesProperty = {
+//     commitId: 'commitId',
+//     generatedBy: 'generatedBy',
+//     projectId: 'projectId',
+//     repository: 'repository',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-action-metadataproperties.html
 //

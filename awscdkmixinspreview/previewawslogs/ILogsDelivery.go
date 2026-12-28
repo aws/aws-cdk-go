@@ -11,7 +11,7 @@ import (
 type ILogsDelivery interface {
 	// Binds the log delivery to a source resource and creates a delivery connection between the source and destination.
 	//
-	// Returns: The delivery reference.
+	// Returns: LogsDeliveryConfig.
 	// Experimental.
 	Bind(scope constructs.IConstruct, logType *string, sourceResourceArn *string) ILogsDeliveryConfig
 }

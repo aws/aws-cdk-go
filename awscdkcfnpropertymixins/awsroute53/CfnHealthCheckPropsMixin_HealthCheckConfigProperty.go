@@ -6,36 +6,31 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   healthCheckConfigProperty := &HealthCheckConfigProperty{
-//   	AlarmIdentifier: &AlarmIdentifierProperty{
-//   		Name: jsii.String("name"),
-//   		Region: jsii.String("region"),
-//   	},
-//   	ChildHealthChecks: &[]interface{}{
-//   		jsii.String("childHealthChecks"),
-//   	},
-//   	EnableSni: jsii.Boolean(false),
-//   	EndpointType: jsii.String("endpointType"),
-//   	FailureThreshold: jsii.Number(123),
-//   	FullyQualifiedDomainName: jsii.String("fullyQualifiedDomainName"),
-//   	HealthCheckSourceId: jsii.String("healthCheckSourceId"),
-//   	HealthThreshold: jsii.Number(123),
-//   	InsufficientDataHealthStatus: jsii.String("insufficientDataHealthStatus"),
-//   	Inverted: jsii.Boolean(false),
-//   	IpAddress: jsii.String("ipAddress"),
-//   	MeasureLatency: jsii.Boolean(false),
-//   	Port: jsii.Number(123),
-//   	Regions: &[]*string{
-//   		jsii.String("regions"),
-//   	},
-//   	RequestInterval: jsii.Number(123),
-//   	ResourcePath: jsii.String("resourcePath"),
-//   	RoutingControlArn: jsii.String("routingControlArn"),
-//   	SearchString: jsii.String("searchString"),
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   const healthCheckConfigProperty: route53.CfnHealthCheckPropsMixin.HealthCheckConfigProperty = {
+//     alarmIdentifier: {
+//       name: 'name',
+//       region: 'region',
+//     },
+//     childHealthChecks: ['childHealthChecks'],
+//     enableSni: false,
+//     endpointType: 'endpointType',
+//     failureThreshold: 123,
+//     fullyQualifiedDomainName: 'fullyQualifiedDomainName',
+//     healthCheckSourceId: 'healthCheckSourceId',
+//     healthThreshold: 123,
+//     insufficientDataHealthStatus: 'insufficientDataHealthStatus',
+//     inverted: false,
+//     ipAddress: 'ipAddress',
+//     measureLatency: false,
+//     port: 123,
+//     regions: ['regions'],
+//     requestInterval: 123,
+//     resourcePath: 'resourcePath',
+//     routingControlArn: 'routingControlArn',
+//     searchString: 'searchString',
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-healthcheck-healthcheckconfig.html
 //
@@ -102,12 +97,9 @@ type CfnHealthCheckPropsMixin_HealthCheckConfigProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-healthcheck-healthcheckconfig.html#cfn-route53-healthcheck-healthcheckconfig-fullyqualifieddomainname
 	//
 	FullyQualifiedDomainName *string `field:"optional" json:"fullyQualifiedDomainName" yaml:"fullyQualifiedDomainName"`
-	// The ID of the health check source that Route 53 uses to reach a private endpoint.
-	//
-	// Required when EndpointType is PRIVATE.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-healthcheck-healthcheckconfig.html#cfn-route53-healthcheck-healthcheckconfig-healthchecksourceid
 	//
-	HealthCheckSourceId *string `field:"optional" json:"healthCheckSourceId" yaml:"healthCheckSourceId"`
+	HealthCheckSourceId interface{} `field:"optional" json:"healthCheckSourceId" yaml:"healthCheckSourceId"`
 	// The number of child health checks that are associated with a `CALCULATED` health check that Amazon Route 53 must consider healthy for the `CALCULATED` health check to be considered healthy.
 	//
 	// To specify the child health checks that you want to associate with a `CALCULATED` health check, use the [ChildHealthChecks](https://docs.aws.amazon.com/Route53/latest/APIReference/API_UpdateHealthCheck.html#Route53-UpdateHealthCheck-request-ChildHealthChecks) element.

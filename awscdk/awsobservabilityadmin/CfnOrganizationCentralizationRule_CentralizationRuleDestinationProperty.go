@@ -20,6 +20,7 @@ package awsobservabilityadmin
 //   			// the properties below are optional
 //   			KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		},
+//   		LogGroupDeletionProtection: jsii.String("logGroupDeletionProtection"),
 //   		LogGroupNameConfiguration: &LogGroupNameConfigurationProperty{
 //   			LogGroupNamePattern: jsii.String("logGroupNamePattern"),
 //   		},
@@ -43,6 +44,11 @@ package awsobservabilityadmin
 //   			Region: jsii.String("region"),
 //   		},
 //   	},
+//   	DestinationProfilesConfiguration: &DestinationProfilesConfigurationProperty{
+//   		BackupConfiguration: &ProfilesBackupConfigurationProperty{
+//   			Region: jsii.String("region"),
+//   		},
+//   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-centralizationruledestination.html
@@ -63,5 +69,8 @@ type CfnOrganizationCentralizationRule_CentralizationRuleDestinationProperty str
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-centralizationruledestination.html#cfn-observabilityadmin-organizationcentralizationrule-centralizationruledestination-destinationmetricsconfiguration
 	//
 	DestinationMetricsConfiguration interface{} `field:"optional" json:"destinationMetricsConfiguration" yaml:"destinationMetricsConfiguration"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-centralizationruledestination.html#cfn-observabilityadmin-organizationcentralizationrule-centralizationruledestination-destinationprofilesconfiguration
+	//
+	DestinationProfilesConfiguration interface{} `field:"optional" json:"destinationProfilesConfiguration" yaml:"destinationProfilesConfiguration"`
 }
 

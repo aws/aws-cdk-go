@@ -6,13 +6,12 @@ package awssystemsmanagersap
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   componentInfoProperty := &ComponentInfoProperty{
-//   	ComponentType: jsii.String("componentType"),
-//   	Ec2InstanceId: jsii.String("ec2InstanceId"),
-//   	Sid: jsii.String("sid"),
-//   }
+//   import { aws_systemsmanagersap as systemsmanagersap } from '@aws-cdk/cfn-property-mixins';
+//   const componentInfoProperty: systemsmanagersap.CfnApplicationPropsMixin.ComponentInfoProperty = {
+//     componentType: 'componentType',
+//     ec2InstanceId: 'ec2InstanceId',
+//     sid: 'sid',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-systemsmanagersap-application-componentinfo.html
 //

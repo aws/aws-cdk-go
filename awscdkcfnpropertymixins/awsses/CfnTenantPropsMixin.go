@@ -17,38 +17,31 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnTenantPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnTenantPropsMixin(&CfnTenantMixinProps{
-//   	ReputationEntity: &ReputationEntityProperty{
-//   		Policy: &ReputationPolicyProperty{
-//   			ReputationEntityPolicy: jsii.String("reputationEntityPolicy"),
-//   		},
-//   	},
-//   	ResourceAssociations: &[]interface{}{
-//   		&ResourceAssociationProperty{
-//   			ResourceArn: jsii.String("resourceArn"),
-//   		},
-//   	},
-//   	SuppressionAttributes: &TenantSuppressionAttributesProperty{
-//   		SuppressedReasons: &[]*string{
-//   			jsii.String("suppressedReasons"),
-//   		},
-//   		SuppressionScope: jsii.String("suppressionScope"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TenantName: jsii.String("tenantName"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnTenantPropsMixin = new ses.CfnTenantPropsMixin({
+//     reputationEntity: {
+//       policy: {
+//         reputationEntityPolicy: 'reputationEntityPolicy',
+//       },
+//     },
+//     resourceAssociations: [{
+//       resourceArn: 'resourceArn',
+//     }],
+//     suppressionAttributes: {
+//       suppressedReasons: ['suppressedReasons'],
+//       suppressionScope: 'suppressionScope',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     tenantName: 'tenantName',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-tenant.html
 //

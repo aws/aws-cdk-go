@@ -6,19 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   forecastScenarioProperty := &ForecastScenarioProperty{
-//   	WhatIfPointScenario: &WhatIfPointScenarioProperty{
-//   		Date: jsii.String("date"),
-//   		Value: jsii.Number(123),
-//   	},
-//   	WhatIfRangeScenario: &WhatIfRangeScenarioProperty{
-//   		EndDate: jsii.String("endDate"),
-//   		StartDate: jsii.String("startDate"),
-//   		Value: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const forecastScenarioProperty: quicksight.CfnDashboardPropsMixin.ForecastScenarioProperty = {
+//     whatIfPointScenario: {
+//       date: 'date',
+//       value: 123,
+//     },
+//     whatIfRangeScenario: {
+//       endDate: 'endDate',
+//       startDate: 'startDate',
+//       value: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-forecastscenario.html
 //

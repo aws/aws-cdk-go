@@ -17,7 +17,7 @@ import (
 //   })
 //
 type BrowserCustomProps struct {
-	// The name of the browser custom tool Valid characters are a-z, A-Z, 0-9, _ (underscore) The name must start with a letter and can be up to 48 characters long Pattern: [a-zA-Z][a-zA-Z0-9_]{0,47}.
+	// The name of the browser custom tool Valid characters are a-z, A-Z, 0-9, _ (underscore) The name must start with a letter and can be up to 48 characters long Pattern: `[a-zA-Z][a-zA-Z0-9_]{0,47}`.
 	// Default: - auto generate.
 	//
 	BrowserCustomName *string `field:"optional" json:"browserCustomName" yaml:"browserCustomName"`

@@ -17,46 +17,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnConnectorPropsMixin := awscdkcfnpropertymixins.Aws_securityhub.NewCfnConnectorPropsMixin(&CfnConnectorMixinProps{
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	Provider: &ProviderProperty{
-//   		Azure: &AzureProviderConfigurationProperty{
-//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   			AzureRegions: &[]*string{
-//   				jsii.String("azureRegions"),
-//   			},
-//   			ScopeConfiguration: &AzureScopeConfigurationProperty{
-//   				ScopeType: jsii.String("scopeType"),
-//   				ScopeValues: &[]*string{
-//   					jsii.String("scopeValues"),
-//   				},
-//   			},
-//   		},
-//   		Gcp: &GcpProviderConfigurationProperty{
-//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
-//   			GcpRegions: &[]*string{
-//   				jsii.String("gcpRegions"),
-//   			},
-//   			ScopeConfiguration: &GcpScopeConfigurationProperty{
-//   				ScopeType: jsii.String("scopeType"),
-//   				ScopeValues: &[]*string{
-//   					jsii.String("scopeValues"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnConnectorPropsMixin = new securityhub.CfnConnectorPropsMixin({
+//     description: 'description',
+//     name: 'name',
+//     provider: {
+//       azure: {
+//         awsConfigConnectorArn: 'awsConfigConnectorArn',
+//         azureRegions: ['azureRegions'],
+//         scopeConfiguration: {
+//           scopeType: 'scopeType',
+//           scopeValues: ['scopeValues'],
+//         },
+//       },
+//       gcp: {
+//         awsConfigConnectorArn: 'awsConfigConnectorArn',
+//         gcpRegions: ['gcpRegions'],
+//         scopeConfiguration: {
+//           scopeType: 'scopeType',
+//           scopeValues: ['scopeValues'],
+//         },
+//       },
+//     },
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-connector.html
 //

@@ -7,7 +7,8 @@ import (
 // Props type for aws.guardduty@GuardDutyFinding event.
 //
 // Example:
-//
+//   // The generated example for this type would exceed 500 lines,
+//   // and has been elided for readability.
 //
 // Experimental.
 type GuardDutyFinding_GuardDutyFindingProps struct {

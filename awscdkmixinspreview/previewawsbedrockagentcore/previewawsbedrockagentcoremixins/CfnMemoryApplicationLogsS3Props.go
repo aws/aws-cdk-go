@@ -7,22 +7,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
 //
-//   var keyRef IKeyRef
-//
-//   cfnMemoryApplicationLogsS3Props := &CfnMemoryApplicationLogsS3Props{
-//   	EncryptionKey: keyRef,
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMemoryApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: &[]CfnMemoryApplicationLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnMemoryApplicationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const cfnMemoryApplicationLogsS3Props: bedrockagentcore_mixins.CfnMemoryApplicationLogsS3Props = {
+//     encryptionKey: keyRef,
+//     outputFormat: bedrockagentcore_mixins.CfnMemoryApplicationLogsOutputFormat.S3.PLAIN,
+//     recordFields: [bedrockagentcore_mixins.CfnMemoryApplicationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnMemoryApplicationLogsS3Props struct {
-	// Encrpytion key for your delivery bucket.
+	// Encryption key for your delivery bucket.
+	//
+	// Will attempt to find encryption key if omitted.
 	// Experimental.
 	EncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// Format for log output, options are plain,json,w3c,parquet.

@@ -9,34 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3outposts as s3outposts } from '@aws-cdk/cfn-property-mixins';
 //
-//   var filter interface{}
-//
-//   cfnBucketMixinProps := &CfnBucketMixinProps{
-//   	BucketName: jsii.String("bucketName"),
-//   	LifecycleConfiguration: &LifecycleConfigurationProperty{
-//   		Rules: &[]interface{}{
-//   			&RuleProperty{
-//   				AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
-//   					DaysAfterInitiation: jsii.Number(123),
-//   				},
-//   				ExpirationDate: jsii.String("expirationDate"),
-//   				ExpirationInDays: jsii.Number(123),
-//   				Filter: filter,
-//   				Id: jsii.String("id"),
-//   				Status: jsii.String("status"),
-//   			},
-//   		},
-//   	},
-//   	OutpostId: jsii.String("outpostId"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   declare const filter: any;
+//   const cfnBucketMixinProps: s3outposts.CfnBucketMixinProps = {
+//     bucketName: 'bucketName',
+//     lifecycleConfiguration: {
+//       rules: [{
+//         abortIncompleteMultipartUpload: {
+//           daysAfterInitiation: 123,
+//         },
+//         expirationDate: 'expirationDate',
+//         expirationInDays: 123,
+//         filter: filter,
+//         id: 'id',
+//         status: 'status',
+//       }],
+//     },
+//     outpostId: 'outpostId',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3outposts-bucket.html
 //

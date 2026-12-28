@@ -4,17 +4,14 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   artifactSourceProperty := &ArtifactSourceProperty{
-//   	SourceTypes: &[]interface{}{
-//   		&ArtifactSourceTypeProperty{
-//   			SourceIdType: jsii.String("sourceIdType"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	SourceUri: jsii.String("sourceUri"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const artifactSourceProperty: sagemaker.CfnArtifactPropsMixin.ArtifactSourceProperty = {
+//     sourceTypes: [{
+//       sourceIdType: 'sourceIdType',
+//       value: 'value',
+//     }],
+//     sourceUri: 'sourceUri',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-artifact-artifactsource.html
 //

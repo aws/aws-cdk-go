@@ -6,26 +6,17 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
 //
-//   var overrides interface{}
-//
-//   launchTemplateConfigs := &LaunchTemplateConfigs{
-//   	LaunchTemplateSpecification: &LaunchTemplateSpecification{
-//   		LaunchTemplateId: &[]*string{
-//   			jsii.String("launchTemplateId"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Overrides: &[]interface{}{
-//   		overrides,
-//   	},
-//   	Tag: &[]*string{
-//   		jsii.String("tag"),
-//   	},
-//   }
+//   declare const overrides: any;
+//   const launchTemplateConfigs: ec2_events.AWSAPICallViaCloudTrail.LaunchTemplateConfigs = {
+//     launchTemplateSpecification: {
+//       launchTemplateId: ['launchTemplateId'],
+//       version: ['version'],
+//     },
+//     overrides: [overrides],
+//     tag: ['tag'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_LaunchTemplateConfigs struct {

@@ -41,6 +41,7 @@ package awscognito
 //   		jsii.String("logoutUrLs"),
 //   	},
 //   	PreventUserExistenceErrors: jsii.String("preventUserExistenceErrors"),
+//   	PublishSecretsInAwsSecretsManager: jsii.Boolean(false),
 //   	ReadAttributes: &[]*string{
 //   		jsii.String("readAttributes"),
 //   	},
@@ -219,6 +220,12 @@ type CfnUserPoolClientMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolclient.html#cfn-cognito-userpoolclient-preventuserexistenceerrors
 	//
 	PreventUserExistenceErrors *string `field:"optional" json:"preventUserExistenceErrors" yaml:"preventUserExistenceErrors"`
+	// When true, Amazon Cognito also stores the app client's secret in an AWS Secrets Manager secret, rotates it, and returns ClientSecretArn instead of ClientSecret.
+	//
+	// Requires a client secret (GenerateSecret). Setting it to false, or removing it from a template where it was true, deletes the Secrets Manager secret immediately, with no recovery window.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolclient.html#cfn-cognito-userpoolclient-publishsecretsinawssecretsmanager
+	//
+	PublishSecretsInAwsSecretsManager interface{} `field:"optional" json:"publishSecretsInAwsSecretsManager" yaml:"publishSecretsInAwsSecretsManager"`
 	// The list of user attributes that you want your app client to have read access to.
 	//
 	// After your user authenticates in your app, their access token authorizes them to read their own attribute value for any attribute in this list. An example of this kind of activity is when your user selects a link to view their profile information.

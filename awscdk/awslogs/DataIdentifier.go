@@ -46,7 +46,7 @@ import (
 //   })
 //
 type DataIdentifier interface {
-	// - name of the identifier.
+	// name of the identifier.
 	Name() *string
 	ToString() *string
 }

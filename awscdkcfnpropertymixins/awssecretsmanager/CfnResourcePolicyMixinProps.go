@@ -6,15 +6,14 @@ package awssecretsmanager
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
 //
-//   var resourcePolicy interface{}
-//
-//   cfnResourcePolicyMixinProps := &CfnResourcePolicyMixinProps{
-//   	BlockPublicPolicy: jsii.Boolean(false),
-//   	ResourcePolicy: resourcePolicy,
-//   	SecretId: jsii.String("secretId"),
-//   }
+//   declare const resourcePolicy: any;
+//   const cfnResourcePolicyMixinProps: secretsmanager.CfnResourcePolicyMixinProps = {
+//     blockPublicPolicy: false,
+//     resourcePolicy: resourcePolicy,
+//     secretId: 'secretId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-secretsmanager-resourcepolicy.html
 //

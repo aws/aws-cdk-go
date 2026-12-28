@@ -10,16 +10,15 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   iPSetReferenceStatementProperty := map[string]*string{
-//   	"arn": jsii.String("arn"),
-//   	"ipSetForwardedIpConfig": map[string]*string{
-//   		"fallbackBehavior": jsii.String("fallbackBehavior"),
-//   		"headerName": jsii.String("headerName"),
-//   		"position": jsii.String("position"),
-//   	},
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const iPSetReferenceStatementProperty: wafv2.CfnWebACLPropsMixin.IPSetReferenceStatementProperty = {
+//     arn: 'arn',
+//     ipSetForwardedIpConfig: {
+//       fallbackBehavior: 'fallbackBehavior',
+//       headerName: 'headerName',
+//       position: 'position',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-ipsetreferencestatement.html
 //

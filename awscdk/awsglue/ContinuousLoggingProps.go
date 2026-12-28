@@ -48,7 +48,7 @@ type ContinuousLoggingProps struct {
 	// Apply the provided conversion pattern.
 	//
 	// This is a Log4j Conversion Pattern to customize driver and executor logs.
-	// Default: `%d{yy/MM/dd HH:mm:ss} %p %c{1}: %m%n`.
+	// Default: '%d{yy/MM/dd HH:mm:ss} %p %c{1}: %m%n'.
 	//
 	ConversionPattern *string `field:"optional" json:"conversionPattern" yaml:"conversionPattern"`
 	// Specify a custom CloudWatch log group name.

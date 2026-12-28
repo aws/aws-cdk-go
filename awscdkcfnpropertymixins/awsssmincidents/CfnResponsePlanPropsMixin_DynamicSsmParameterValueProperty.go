@@ -6,11 +6,10 @@ package awsssmincidents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dynamicSsmParameterValueProperty := &DynamicSsmParameterValueProperty{
-//   	Variable: jsii.String("variable"),
-//   }
+//   import { aws_ssmincidents as ssmincidents } from '@aws-cdk/cfn-property-mixins';
+//   const dynamicSsmParameterValueProperty: ssmincidents.CfnResponsePlanPropsMixin.DynamicSsmParameterValueProperty = {
+//     variable: 'variable',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmincidents-responseplan-dynamicssmparametervalue.html
 //

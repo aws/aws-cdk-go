@@ -11,12 +11,27 @@ import (
 //   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
+//   var iam interface{}
+//
 //   cfnPolicyEngineProps := &CfnPolicyEngineProps{
 //   	Name: jsii.String("name"),
 //
 //   	// the properties below are optional
 //   	Description: jsii.String("description"),
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
+//   	PolicyInformationProviderConfiguration: map[string]interface{}{
+//   		"policyInformationProviderConfigurationKey": &PolicyInformationProviderConfigurationProperty{
+//   			CredentialProvider: &PolicyInformationProviderCredentialProviderProperty{
+//   				ApiKey: &ApiKeyCredentialProviderProperty{
+//   					Arn: jsii.String("arn"),
+//   				},
+//   				Iam: iam,
+//   			},
+//
+//   			// the properties below are optional
+//   			Url: jsii.String("url"),
+//   		},
+//   	},
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -40,6 +55,10 @@ type CfnPolicyEngineProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-policyengine.html#cfn-bedrockagentcore-policyengine-encryptionkeyarn
 	//
 	EncryptionKeyArn *string `field:"optional" json:"encryptionKeyArn" yaml:"encryptionKeyArn"`
+	// The policy information provider configurations on the policy engine, keyed by provider template id.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-policyengine.html#cfn-bedrockagentcore-policyengine-policyinformationproviderconfiguration
+	//
+	PolicyInformationProviderConfiguration interface{} `field:"optional" json:"policyInformationProviderConfiguration" yaml:"policyInformationProviderConfiguration"`
 	// A list of tags to assign to the policy engine.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-policyengine.html#cfn-bedrockagentcore-policyengine-tags
 	//

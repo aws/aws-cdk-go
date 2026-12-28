@@ -4,24 +4,23 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   visualTitleFontConfigurationProperty := &VisualTitleFontConfigurationProperty{
-//   	FontConfiguration: &FontConfigurationProperty{
-//   		FontColor: jsii.String("fontColor"),
-//   		FontDecoration: jsii.String("fontDecoration"),
-//   		FontFamily: jsii.String("fontFamily"),
-//   		FontSize: &FontSizeProperty{
-//   			Absolute: jsii.String("absolute"),
-//   		},
-//   		FontStyle: jsii.String("fontStyle"),
-//   		FontWeight: &FontWeightProperty{
-//   			Name: jsii.String("name"),
-//   		},
-//   	},
-//   	TextAlignment: jsii.String("textAlignment"),
-//   	TextTransform: jsii.String("textTransform"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const visualTitleFontConfigurationProperty: quicksight.CfnThemePropsMixin.VisualTitleFontConfigurationProperty = {
+//     fontConfiguration: {
+//       fontColor: 'fontColor',
+//       fontDecoration: 'fontDecoration',
+//       fontFamily: 'fontFamily',
+//       fontSize: {
+//         absolute: 'absolute',
+//       },
+//       fontStyle: 'fontStyle',
+//       fontWeight: {
+//         name: 'name',
+//       },
+//     },
+//     textAlignment: 'textAlignment',
+//     textTransform: 'textTransform',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-theme-visualtitlefontconfiguration.html
 //

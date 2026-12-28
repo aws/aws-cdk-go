@@ -18,16 +18,15 @@ import (
 //
 // Buckets can be either defined within this stack:
 //
-//   new Bucket(this, 'MyBucket', { props });
+// ```
+// new Bucket(this, 'MyBucket', { ... });
+// ```
 //
 // Or imported from an existing bucket:
 //
-//   Bucket.import(this, 'MyImportedBucket', { bucketArn: ... });
-//
-// You can also export a bucket and import it into another stack:
-//
-//   const ref = myBucket.export();
-//   Bucket.import(this, 'MyImportedBucket', ref);
+// ```
+// Bucket.fromBucketArn(this, 'MyImportedBucket', 'arn:aws:s3:::my-bucket');
+// ```.
 type BucketBase interface {
 	awscdk.Resource
 	awsiam.IEncryptedResource
@@ -170,7 +169,7 @@ type BucketBase interface {
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
 	// Returns an ARN that represents all objects within the bucket that match the key pattern specified.
 	//
-	// To represent all keys, specify ``"*"``.
+	// To represent all keys, specify `"*"`.
 	//
 	// If you need to specify a keyPattern with multiple components, concatenate them into a single string, e.g.:
 	//
@@ -225,8 +224,10 @@ type BucketBase interface {
 	// as needed. For example, you can add a condition that will restrict access only
 	// to an IPv4 range like this:
 	//
-	//     const grant = bucket.grantPublicAccess();
-	//     grant.resourceStatement!.addCondition(‘IpAddress’, { “aws:SourceIp”: “54.240.143.0/24” });
+	// ```
+	// const grant = bucket.grantPublicAccess();
+	// grant.resourceStatement!.addCondition(‘IpAddress’, { “aws:SourceIp”: “54.240.143.0/24” });
+	// ```
 	//
 	// Note that if this `IBucket` refers to an existing bucket, possibly not
 	// managed by CloudFormation, this method will have no effect, since it's

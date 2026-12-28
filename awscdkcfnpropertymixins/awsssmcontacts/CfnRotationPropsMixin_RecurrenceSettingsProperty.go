@@ -6,38 +6,27 @@ package awsssmcontacts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   recurrenceSettingsProperty := &RecurrenceSettingsProperty{
-//   	DailySettings: &[]*string{
-//   		jsii.String("dailySettings"),
-//   	},
-//   	MonthlySettings: &[]interface{}{
-//   		&MonthlySettingProperty{
-//   			DayOfMonth: jsii.Number(123),
-//   			HandOffTime: jsii.String("handOffTime"),
-//   		},
-//   	},
-//   	NumberOfOnCalls: jsii.Number(123),
-//   	RecurrenceMultiplier: jsii.Number(123),
-//   	ShiftCoverages: &[]interface{}{
-//   		&ShiftCoverageProperty{
-//   			CoverageTimes: &[]interface{}{
-//   				&CoverageTimeProperty{
-//   					EndTime: jsii.String("endTime"),
-//   					StartTime: jsii.String("startTime"),
-//   				},
-//   			},
-//   			DayOfWeek: jsii.String("dayOfWeek"),
-//   		},
-//   	},
-//   	WeeklySettings: &[]interface{}{
-//   		&WeeklySettingProperty{
-//   			DayOfWeek: jsii.String("dayOfWeek"),
-//   			HandOffTime: jsii.String("handOffTime"),
-//   		},
-//   	},
-//   }
+//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
+//   const recurrenceSettingsProperty: ssmcontacts.CfnRotationPropsMixin.RecurrenceSettingsProperty = {
+//     dailySettings: ['dailySettings'],
+//     monthlySettings: [{
+//       dayOfMonth: 123,
+//       handOffTime: 'handOffTime',
+//     }],
+//     numberOfOnCalls: 123,
+//     recurrenceMultiplier: 123,
+//     shiftCoverages: [{
+//       coverageTimes: [{
+//         endTime: 'endTime',
+//         startTime: 'startTime',
+//       }],
+//       dayOfWeek: 'dayOfWeek',
+//     }],
+//     weeklySettings: [{
+//       dayOfWeek: 'dayOfWeek',
+//       handOffTime: 'handOffTime',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmcontacts-rotation-recurrencesettings.html
 //

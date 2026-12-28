@@ -6,21 +6,14 @@ package previewawscodepipelineevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   inputArtifacts := &InputArtifacts{
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	S3Location: &S3Location{
-//   		Bucket: &[]*string{
-//   			jsii.String("bucket"),
-//   		},
-//   		Key: &[]*string{
-//   			jsii.String("key"),
-//   		},
-//   	},
-//   }
+//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
+//   const inputArtifacts: codepipeline_events.CodePipelineActionExecutionStateChange.InputArtifacts = {
+//     name: ['name'],
+//     s3Location: {
+//       bucket: ['bucket'],
+//       key: ['key'],
+//     },
+//   };
 //
 // Experimental.
 type CodePipelineActionExecutionStateChange_InputArtifacts struct {

@@ -14,6 +14,7 @@ package awsiam
 //   	Password: jsii.String("password"),
 //
 //   	// the properties below are optional
+//   	MaxSigninSessionDuration: jsii.Number(123),
 //   	PasswordResetRequired: jsii.Boolean(false),
 //   }
 //
@@ -24,6 +25,9 @@ type CfnUser_LoginProfileProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html#cfn-iam-user-loginprofile-password
 	//
 	Password *string `field:"required" json:"password" yaml:"password"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html#cfn-iam-user-loginprofile-maxsigninsessionduration
+	//
+	MaxSigninSessionDuration *float64 `field:"optional" json:"maxSigninSessionDuration" yaml:"maxSigninSessionDuration"`
 	// Specifies whether the user is required to set a new password on next sign-in.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html#cfn-iam-user-loginprofile-passwordresetrequired
 	//

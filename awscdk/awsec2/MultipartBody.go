@@ -19,7 +19,7 @@ import (
 type MultipartBody interface {
 	// Render body part as the string.
 	//
-	// Subclasses should not add leading nor trailing new line characters (\r \n).
+	// Subclasses should not add leading nor trailing new line characters (`\r` `\n`).
 	RenderBodyPart() *[]*string
 }
 

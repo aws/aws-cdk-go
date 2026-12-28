@@ -9,37 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2ImageBuilderImageStateChangeProps := &EC2ImageBuilderImageStateChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	PreviousState: &ImageState{
-//   		Reason: &[]*string{
-//   			jsii.String("reason"),
-//   		},
-//   		Status: &[]*string{
-//   			jsii.String("status"),
-//   		},
-//   	},
-//   	State: &ImageState{
-//   		Reason: &[]*string{
-//   			jsii.String("reason"),
-//   		},
-//   		Status: &[]*string{
-//   			jsii.String("status"),
-//   		},
-//   	},
-//   }
+//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
+//   const eC2ImageBuilderImageStateChangeProps: imagebuilder_events.EC2ImageBuilderImageStateChange.EC2ImageBuilderImageStateChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     previousState: {
+//       reason: ['reason'],
+//       status: ['status'],
+//     },
+//     state: {
+//       reason: ['reason'],
+//       status: ['status'],
+//     },
+//   };
 //
 // Experimental.
 type EC2ImageBuilderImageStateChange_EC2ImageBuilderImageStateChangeProps struct {

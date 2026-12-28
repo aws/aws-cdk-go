@@ -6,49 +6,44 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   brokerNodeGroupInfoProperty := &BrokerNodeGroupInfoProperty{
-//   	BrokerAzDistribution: jsii.String("brokerAzDistribution"),
-//   	ClientSubnets: &[]interface{}{
-//   		jsii.String("clientSubnets"),
-//   	},
-//   	ConnectivityInfo: &ConnectivityInfoProperty{
-//   		NetworkType: jsii.String("networkType"),
-//   		PublicAccess: &PublicAccessProperty{
-//   			Type: jsii.String("type"),
-//   		},
-//   		VpcConnectivity: &VpcConnectivityProperty{
-//   			ClientAuthentication: &VpcConnectivityClientAuthenticationProperty{
-//   				Sasl: &VpcConnectivitySaslProperty{
-//   					Iam: &VpcConnectivityIamProperty{
-//   						Enabled: jsii.Boolean(false),
-//   					},
-//   					Scram: &VpcConnectivityScramProperty{
-//   						Enabled: jsii.Boolean(false),
-//   					},
-//   				},
-//   				Tls: &VpcConnectivityTlsProperty{
-//   					Enabled: jsii.Boolean(false),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	InstanceType: jsii.String("instanceType"),
-//   	SecurityGroups: &[]interface{}{
-//   		jsii.String("securityGroups"),
-//   	},
-//   	StorageInfo: &StorageInfoProperty{
-//   		EbsStorageInfo: &EBSStorageInfoProperty{
-//   			ProvisionedThroughput: &ProvisionedThroughputProperty{
-//   				Enabled: jsii.Boolean(false),
-//   				VolumeThroughput: jsii.Number(123),
-//   			},
-//   			VolumeSize: jsii.Number(123),
-//   		},
-//   	},
-//   	TopicReassignment: jsii.String("topicReassignment"),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const brokerNodeGroupInfoProperty: msk.CfnClusterPropsMixin.BrokerNodeGroupInfoProperty = {
+//     brokerAzDistribution: 'brokerAzDistribution',
+//     clientSubnets: ['clientSubnets'],
+//     connectivityInfo: {
+//       networkType: 'networkType',
+//       publicAccess: {
+//         type: 'type',
+//       },
+//       vpcConnectivity: {
+//         clientAuthentication: {
+//           sasl: {
+//             iam: {
+//               enabled: false,
+//             },
+//             scram: {
+//               enabled: false,
+//             },
+//           },
+//           tls: {
+//             enabled: false,
+//           },
+//         },
+//       },
+//     },
+//     instanceType: 'instanceType',
+//     securityGroups: ['securityGroups'],
+//     storageInfo: {
+//       ebsStorageInfo: {
+//         provisionedThroughput: {
+//           enabled: false,
+//           volumeThroughput: 123,
+//         },
+//         volumeSize: 123,
+//       },
+//     },
+//     topicReassignment: 'topicReassignment',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-brokernodegroupinfo.html
 //

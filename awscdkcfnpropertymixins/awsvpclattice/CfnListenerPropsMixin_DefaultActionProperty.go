@@ -8,21 +8,18 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   defaultActionProperty := &DefaultActionProperty{
-//   	FixedResponse: &FixedResponseProperty{
-//   		StatusCode: jsii.Number(123),
-//   	},
-//   	Forward: &ForwardProperty{
-//   		TargetGroups: &[]interface{}{
-//   			&WeightedTargetGroupProperty{
-//   				TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
-//   				Weight: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   const defaultActionProperty: vpclattice.CfnListenerPropsMixin.DefaultActionProperty = {
+//     fixedResponse: {
+//       statusCode: 123,
+//     },
+//     forward: {
+//       targetGroups: [{
+//         targetGroupIdentifier: 'targetGroupIdentifier',
+//         weight: 123,
+//       }],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-listener-defaultaction.html
 //

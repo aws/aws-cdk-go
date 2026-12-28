@@ -9,32 +9,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
 //
-//   var keyRef IKeyRef
-//
-//   s3LogsDeliveryProps := &S3LogsDeliveryProps{
-//   	KmsKey: keyRef,
-//   	MandatoryFields: &[]*string{
-//   		jsii.String("mandatoryFields"),
-//   	},
-//   	OutputFormat: jsii.String("outputFormat"),
-//   	PermissionsVersion: awscdkmixinspreview.Aws_logs.S3LogsDeliveryPermissionsVersion_V1,
-//   	ProvidedFields: &[]*string{
-//   		jsii.String("providedFields"),
-//   	},
-//   }
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const s3LogsDeliveryProps: logs.S3LogsDeliveryProps = {
+//     encryptionKey: keyRef,
+//     mandatoryFields: ['mandatoryFields'],
+//     outputFormat: 'outputFormat',
+//     permissionsVersion: logs.S3LogsDeliveryPermissionsVersion.V1,
+//     providedFields: ['providedFields'],
+//   };
 //
 // Experimental.
 type S3LogsDeliveryProps struct {
-	// Any recordFields that a mandatory to be included in a log delivery of a certain log type.
+	// Any recordFields that are mandatory to be included in a log delivery of a certain log type These will be included whether fields were specified to be included or not.
 	// Default: - log type has no mandatory fields.
 	//
 	// Experimental.
 	MandatoryFields *[]*string `field:"optional" json:"mandatoryFields" yaml:"mandatoryFields"`
-	// RecordFields the user has defined to be used in log delivery.
-	// Default: - no fields were provided.
+	// RecordFields the user wants to include in log delivery (mandatory fields will always be included).
+	// Default: - no fields are provided to perform log delivery, if this log type has mandatory fields
+	// they will be included in the log delivery.
 	//
 	// Experimental.
 	ProvidedFields *[]*string `field:"optional" json:"providedFields" yaml:"providedFields"`
@@ -43,17 +39,19 @@ type S3LogsDeliveryProps struct {
 	//
 	// Experimental.
 	OutputFormat *string `field:"optional" json:"outputFormat" yaml:"outputFormat"`
-	// KMS key to use for encrypting logs in the S3 bucket.
+	// The KMS key that is used to encrypt the bucket used for log delivery.
 	//
-	// When provided, grants the logs delivery service permissions to use the key.
+	// Grants permissions required for log delivery when provided. Does not change
+	// the bucket's encryption configuration.
 	// Default: - No encryption key is configured.
 	//
 	// Experimental.
-	KmsKey interfacesawskms.IKeyRef `field:"optional" json:"kmsKey" yaml:"kmsKey"`
+	EncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// The permissions version ('V1' or 'V2') to be used for this delivery.
 	//
-	// Depending on the source of the logs, different permissions are required.
-	// Default: "V2".
+	// Depends on how Vended Logs are implemented for the source resource.
+	// Almost all source resources that can use this Mixin will use V2 permissions.
+	// Default: S3LogsDeliveryPermissionsVersion.V2
 	//
 	// Experimental.
 	PermissionsVersion S3LogsDeliveryPermissionsVersion `field:"optional" json:"permissionsVersion" yaml:"permissionsVersion"`

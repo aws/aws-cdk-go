@@ -4,240 +4,219 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   geospatialLayerDefinitionProperty := &GeospatialLayerDefinitionProperty{
-//   	LineLayer: &GeospatialLineLayerProperty{
-//   		Style: &GeospatialLineStyleProperty{
-//   			LineSymbolStyle: &GeospatialLineSymbolStyleProperty{
-//   				FillColor: &GeospatialColorProperty{
-//   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: &[]interface{}{
-//   							&GeospatialCategoricalDataColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.String("dataValue"),
-//   							},
-//   						},
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   					},
-//   					Gradient: &GeospatialGradientColorProperty{
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: &[]interface{}{
-//   							&GeospatialGradientStepColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.Number(123),
-//   							},
-//   						},
-//   					},
-//   					Solid: &GeospatialSolidColorProperty{
-//   						Color: jsii.String("color"),
-//   						State: jsii.String("state"),
-//   					},
-//   				},
-//   				LineWidth: &GeospatialLineWidthProperty{
-//   					LineWidth: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	PointLayer: &GeospatialPointLayerProperty{
-//   		Style: &GeospatialPointStyleProperty{
-//   			CircleSymbolStyle: &GeospatialCircleSymbolStyleProperty{
-//   				CircleRadius: &GeospatialCircleRadiusProperty{
-//   					Radius: jsii.Number(123),
-//   				},
-//   				FillColor: &GeospatialColorProperty{
-//   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: &[]interface{}{
-//   							&GeospatialCategoricalDataColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.String("dataValue"),
-//   							},
-//   						},
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   					},
-//   					Gradient: &GeospatialGradientColorProperty{
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: &[]interface{}{
-//   							&GeospatialGradientStepColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.Number(123),
-//   							},
-//   						},
-//   					},
-//   					Solid: &GeospatialSolidColorProperty{
-//   						Color: jsii.String("color"),
-//   						State: jsii.String("state"),
-//   					},
-//   				},
-//   				StrokeColor: &GeospatialColorProperty{
-//   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: &[]interface{}{
-//   							&GeospatialCategoricalDataColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.String("dataValue"),
-//   							},
-//   						},
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   					},
-//   					Gradient: &GeospatialGradientColorProperty{
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: &[]interface{}{
-//   							&GeospatialGradientStepColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.Number(123),
-//   							},
-//   						},
-//   					},
-//   					Solid: &GeospatialSolidColorProperty{
-//   						Color: jsii.String("color"),
-//   						State: jsii.String("state"),
-//   					},
-//   				},
-//   				StrokeWidth: &GeospatialLineWidthProperty{
-//   					LineWidth: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	PolygonLayer: &GeospatialPolygonLayerProperty{
-//   		Style: &GeospatialPolygonStyleProperty{
-//   			PolygonSymbolStyle: &GeospatialPolygonSymbolStyleProperty{
-//   				FillColor: &GeospatialColorProperty{
-//   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: &[]interface{}{
-//   							&GeospatialCategoricalDataColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.String("dataValue"),
-//   							},
-//   						},
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   					},
-//   					Gradient: &GeospatialGradientColorProperty{
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: &[]interface{}{
-//   							&GeospatialGradientStepColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.Number(123),
-//   							},
-//   						},
-//   					},
-//   					Solid: &GeospatialSolidColorProperty{
-//   						Color: jsii.String("color"),
-//   						State: jsii.String("state"),
-//   					},
-//   				},
-//   				StrokeColor: &GeospatialColorProperty{
-//   					Categorical: &GeospatialCategoricalColorProperty{
-//   						CategoryDataColors: &[]interface{}{
-//   							&GeospatialCategoricalDataColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.String("dataValue"),
-//   							},
-//   						},
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   					},
-//   					Gradient: &GeospatialGradientColorProperty{
-//   						DefaultOpacity: jsii.Number(123),
-//   						NullDataSettings: &GeospatialNullDataSettingsProperty{
-//   							SymbolStyle: &GeospatialNullSymbolStyleProperty{
-//   								FillColor: jsii.String("fillColor"),
-//   								StrokeColor: jsii.String("strokeColor"),
-//   								StrokeWidth: jsii.Number(123),
-//   							},
-//   						},
-//   						NullDataVisibility: jsii.String("nullDataVisibility"),
-//   						StepColors: &[]interface{}{
-//   							&GeospatialGradientStepColorProperty{
-//   								Color: jsii.String("color"),
-//   								DataValue: jsii.Number(123),
-//   							},
-//   						},
-//   					},
-//   					Solid: &GeospatialSolidColorProperty{
-//   						Color: jsii.String("color"),
-//   						State: jsii.String("state"),
-//   					},
-//   				},
-//   				StrokeWidth: &GeospatialLineWidthProperty{
-//   					LineWidth: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const geospatialLayerDefinitionProperty: quicksight.CfnTemplatePropsMixin.GeospatialLayerDefinitionProperty = {
+//     lineLayer: {
+//       style: {
+//         lineSymbolStyle: {
+//           fillColor: {
+//             categorical: {
+//               categoryDataColors: [{
+//                 color: 'color',
+//                 dataValue: 'dataValue',
+//               }],
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//             },
+//             gradient: {
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//               stepColors: [{
+//                 color: 'color',
+//                 dataValue: 123,
+//               }],
+//             },
+//             solid: {
+//               color: 'color',
+//               state: 'state',
+//             },
+//           },
+//           lineWidth: {
+//             lineWidth: 123,
+//           },
+//         },
+//       },
+//     },
+//     pointLayer: {
+//       style: {
+//         circleSymbolStyle: {
+//           circleRadius: {
+//             radius: 123,
+//           },
+//           fillColor: {
+//             categorical: {
+//               categoryDataColors: [{
+//                 color: 'color',
+//                 dataValue: 'dataValue',
+//               }],
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//             },
+//             gradient: {
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//               stepColors: [{
+//                 color: 'color',
+//                 dataValue: 123,
+//               }],
+//             },
+//             solid: {
+//               color: 'color',
+//               state: 'state',
+//             },
+//           },
+//           strokeColor: {
+//             categorical: {
+//               categoryDataColors: [{
+//                 color: 'color',
+//                 dataValue: 'dataValue',
+//               }],
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//             },
+//             gradient: {
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//               stepColors: [{
+//                 color: 'color',
+//                 dataValue: 123,
+//               }],
+//             },
+//             solid: {
+//               color: 'color',
+//               state: 'state',
+//             },
+//           },
+//           strokeWidth: {
+//             lineWidth: 123,
+//           },
+//         },
+//       },
+//     },
+//     polygonLayer: {
+//       style: {
+//         polygonSymbolStyle: {
+//           fillColor: {
+//             categorical: {
+//               categoryDataColors: [{
+//                 color: 'color',
+//                 dataValue: 'dataValue',
+//               }],
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//             },
+//             gradient: {
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//               stepColors: [{
+//                 color: 'color',
+//                 dataValue: 123,
+//               }],
+//             },
+//             solid: {
+//               color: 'color',
+//               state: 'state',
+//             },
+//           },
+//           strokeColor: {
+//             categorical: {
+//               categoryDataColors: [{
+//                 color: 'color',
+//                 dataValue: 'dataValue',
+//               }],
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//             },
+//             gradient: {
+//               defaultOpacity: 123,
+//               nullDataSettings: {
+//                 symbolStyle: {
+//                   fillColor: 'fillColor',
+//                   strokeColor: 'strokeColor',
+//                   strokeWidth: 123,
+//                 },
+//               },
+//               nullDataVisibility: 'nullDataVisibility',
+//               stepColors: [{
+//                 color: 'color',
+//                 dataValue: 123,
+//               }],
+//             },
+//             solid: {
+//               color: 'color',
+//               state: 'state',
+//             },
+//           },
+//           strokeWidth: {
+//             lineWidth: 123,
+//           },
+//         },
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-geospatiallayerdefinition.html
 //

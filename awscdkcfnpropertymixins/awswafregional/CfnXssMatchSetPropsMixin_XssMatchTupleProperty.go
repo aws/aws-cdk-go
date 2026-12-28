@@ -13,15 +13,14 @@ package awswafregional
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   xssMatchTupleProperty := &XssMatchTupleProperty{
-//   	FieldToMatch: &FieldToMatchProperty{
-//   		Data: jsii.String("data"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	TextTransformation: jsii.String("textTransformation"),
-//   }
+//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
+//   const xssMatchTupleProperty: wafregional.CfnXssMatchSetPropsMixin.XssMatchTupleProperty = {
+//     fieldToMatch: {
+//       data: 'data',
+//       type: 'type',
+//     },
+//     textTransformation: 'textTransformation',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafregional-xssmatchset-xssmatchtuple.html
 //

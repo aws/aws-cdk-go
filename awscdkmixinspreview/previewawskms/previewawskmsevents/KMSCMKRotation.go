@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   kMSCMKRotation := awscdkmixinspreview.Events.NewKMSCMKRotation()
+//   import { events as kms_events } from '@aws-cdk/mixins-preview/aws-kms';
+//   const kMSCMKRotation = new kms_events.KMSCMKRotation();
 //
 // Experimental.
 type KMSCMKRotation interface {

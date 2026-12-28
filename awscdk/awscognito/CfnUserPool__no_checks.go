@@ -116,6 +116,10 @@ func (j *jsiiProxy_CfnUserPool) validateSetAccountRecoverySettingParameters(val 
 	return nil
 }
 
+func (j *jsiiProxy_CfnUserPool) validateSetAcrConfigurationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnUserPool) validateSetAdminCreateUserConfigParameters(val interface{}) error {
 	return nil
 }

@@ -6,39 +6,38 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   tableFieldURLConfigurationProperty := &TableFieldURLConfigurationProperty{
-//   	ImageConfiguration: &TableFieldImageConfigurationProperty{
-//   		SizingOptions: &TableCellImageSizingConfigurationProperty{
-//   			TableCellImageScalingConfiguration: jsii.String("tableCellImageScalingConfiguration"),
-//   		},
-//   	},
-//   	LinkConfiguration: &TableFieldLinkConfigurationProperty{
-//   		Content: &TableFieldLinkContentConfigurationProperty{
-//   			CustomIconContent: &TableFieldCustomIconContentProperty{
-//   				Icon: jsii.String("icon"),
-//   			},
-//   			CustomTextContent: &TableFieldCustomTextContentProperty{
-//   				FontConfiguration: &FontConfigurationProperty{
-//   					FontColor: jsii.String("fontColor"),
-//   					FontDecoration: jsii.String("fontDecoration"),
-//   					FontFamily: jsii.String("fontFamily"),
-//   					FontSize: &FontSizeProperty{
-//   						Absolute: jsii.String("absolute"),
-//   						Relative: jsii.String("relative"),
-//   					},
-//   					FontStyle: jsii.String("fontStyle"),
-//   					FontWeight: &FontWeightProperty{
-//   						Name: jsii.String("name"),
-//   					},
-//   				},
-//   				Value: jsii.String("value"),
-//   			},
-//   		},
-//   		Target: jsii.String("target"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const tableFieldURLConfigurationProperty: quicksight.CfnDashboardPropsMixin.TableFieldURLConfigurationProperty = {
+//     imageConfiguration: {
+//       sizingOptions: {
+//         tableCellImageScalingConfiguration: 'tableCellImageScalingConfiguration',
+//       },
+//     },
+//     linkConfiguration: {
+//       content: {
+//         customIconContent: {
+//           icon: 'icon',
+//         },
+//         customTextContent: {
+//           fontConfiguration: {
+//             fontColor: 'fontColor',
+//             fontDecoration: 'fontDecoration',
+//             fontFamily: 'fontFamily',
+//             fontSize: {
+//               absolute: 'absolute',
+//               relative: 'relative',
+//             },
+//             fontStyle: 'fontStyle',
+//             fontWeight: {
+//               name: 'name',
+//             },
+//           },
+//           value: 'value',
+//         },
+//       },
+//       target: 'target',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-tablefieldurlconfiguration.html
 //

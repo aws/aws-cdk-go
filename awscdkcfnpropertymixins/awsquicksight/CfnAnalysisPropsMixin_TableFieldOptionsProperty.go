@@ -6,64 +6,55 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   tableFieldOptionsProperty := &TableFieldOptionsProperty{
-//   	Order: &[]*string{
-//   		jsii.String("order"),
-//   	},
-//   	PinnedFieldOptions: &TablePinnedFieldOptionsProperty{
-//   		PinnedLeftFields: &[]*string{
-//   			jsii.String("pinnedLeftFields"),
-//   		},
-//   	},
-//   	SelectedFieldOptions: &[]interface{}{
-//   		&TableFieldOptionProperty{
-//   			CustomLabel: jsii.String("customLabel"),
-//   			FieldId: jsii.String("fieldId"),
-//   			UrlStyling: &TableFieldURLConfigurationProperty{
-//   				ImageConfiguration: &TableFieldImageConfigurationProperty{
-//   					SizingOptions: &TableCellImageSizingConfigurationProperty{
-//   						TableCellImageScalingConfiguration: jsii.String("tableCellImageScalingConfiguration"),
-//   					},
-//   				},
-//   				LinkConfiguration: &TableFieldLinkConfigurationProperty{
-//   					Content: &TableFieldLinkContentConfigurationProperty{
-//   						CustomIconContent: &TableFieldCustomIconContentProperty{
-//   							Icon: jsii.String("icon"),
-//   						},
-//   						CustomTextContent: &TableFieldCustomTextContentProperty{
-//   							FontConfiguration: &FontConfigurationProperty{
-//   								FontColor: jsii.String("fontColor"),
-//   								FontDecoration: jsii.String("fontDecoration"),
-//   								FontFamily: jsii.String("fontFamily"),
-//   								FontSize: &FontSizeProperty{
-//   									Absolute: jsii.String("absolute"),
-//   									Relative: jsii.String("relative"),
-//   								},
-//   								FontStyle: jsii.String("fontStyle"),
-//   								FontWeight: &FontWeightProperty{
-//   									Name: jsii.String("name"),
-//   								},
-//   							},
-//   							Value: jsii.String("value"),
-//   						},
-//   					},
-//   					Target: jsii.String("target"),
-//   				},
-//   			},
-//   			Visibility: jsii.String("visibility"),
-//   			Width: jsii.String("width"),
-//   		},
-//   	},
-//   	TransposedTableOptions: &[]interface{}{
-//   		&TransposedTableOptionProperty{
-//   			ColumnIndex: jsii.Number(123),
-//   			ColumnType: jsii.String("columnType"),
-//   			ColumnWidth: jsii.String("columnWidth"),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const tableFieldOptionsProperty: quicksight.CfnAnalysisPropsMixin.TableFieldOptionsProperty = {
+//     order: ['order'],
+//     pinnedFieldOptions: {
+//       pinnedLeftFields: ['pinnedLeftFields'],
+//     },
+//     selectedFieldOptions: [{
+//       customLabel: 'customLabel',
+//       fieldId: 'fieldId',
+//       urlStyling: {
+//         imageConfiguration: {
+//           sizingOptions: {
+//             tableCellImageScalingConfiguration: 'tableCellImageScalingConfiguration',
+//           },
+//         },
+//         linkConfiguration: {
+//           content: {
+//             customIconContent: {
+//               icon: 'icon',
+//             },
+//             customTextContent: {
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               value: 'value',
+//             },
+//           },
+//           target: 'target',
+//         },
+//       },
+//       visibility: 'visibility',
+//       width: 'width',
+//     }],
+//     transposedTableOptions: [{
+//       columnIndex: 123,
+//       columnType: 'columnType',
+//       columnWidth: 'columnWidth',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-tablefieldoptions.html
 //

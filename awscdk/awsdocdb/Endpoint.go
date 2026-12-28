@@ -24,7 +24,7 @@ type Endpoint interface {
 	// This can potentially be a CDK token. If you need to embed the port in a string (e.g. instance user data script),
 	// use `Endpoint.portAsString`.
 	Port() *float64
-	// The combination of ``HOSTNAME:PORT`` for this endpoint.
+	// The combination of `HOSTNAME:PORT` for this endpoint.
 	SocketAddress() *string
 	// Returns the port number as a string representation that can be used for embedding within other strings.
 	//
@@ -32,7 +32,7 @@ type Endpoint interface {
 	// representation is embedded in a string. This function returns the port either as an unresolved string token or
 	// as a resolved string representation of the port value.
 	//
-	// Returns: An (un)resolved string representation of the endpoint's port number.
+	// Returns: `{string}` An (un)resolved string representation of the endpoint's port number.
 	PortAsString() *string
 }
 

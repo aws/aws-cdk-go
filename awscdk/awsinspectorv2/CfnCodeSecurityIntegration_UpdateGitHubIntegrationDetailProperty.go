@@ -11,6 +11,9 @@ package awsinspectorv2
 //   updateGitHubIntegrationDetailProperty := &UpdateGitHubIntegrationDetailProperty{
 //   	Code: jsii.String("code"),
 //   	InstallationId: jsii.String("installationId"),
+//
+//   	// the properties below are optional
+//   	StateToken: jsii.String("stateToken"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubintegrationdetail.html
@@ -24,5 +27,8 @@ type CfnCodeSecurityIntegration_UpdateGitHubIntegrationDetailProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubintegrationdetail-installationid
 	//
 	InstallationId *string `field:"required" json:"installationId" yaml:"installationId"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubintegrationdetail-statetoken
+	//
+	StateToken *string `field:"optional" json:"stateToken" yaml:"stateToken"`
 }
 

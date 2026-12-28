@@ -40,7 +40,7 @@ type AttributeGroupAssociationProps struct {
 	AttributeGroupName *string `field:"required" json:"attributeGroupName" yaml:"attributeGroupName"`
 	// A JSON of nested key-value pairs that represent the attributes in the group.
 	//
-	// Attributes maybe an empty JSON '{}', but must be explicitly stated.
+	// Attributes maybe an empty JSON `'{}'`, but must be explicitly stated.
 	// Experimental.
 	Attributes *map[string]interface{} `field:"required" json:"attributes" yaml:"attributes"`
 	// Description for attribute group.

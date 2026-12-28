@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   translateParallelDataStateChange := awscdkmixinspreview.Events.NewTranslateParallelDataStateChange()
+//   import { events as translate_events } from '@aws-cdk/mixins-preview/aws-translate';
+//   const translateParallelDataStateChange = new translate_events.TranslateParallelDataStateChange();
 //
 // Experimental.
 type TranslateParallelDataStateChange interface {

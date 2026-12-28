@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnHubSecurityFindingLogs := awscdkmixinspreview.Mixins.NewCfnHubSecurityFindingLogs()
+//   import { mixins as securityhub_mixins } from '@aws-cdk/mixins-preview/aws-securityhub';
+//   const cfnHubSecurityFindingLogs = new securityhub_mixins.CfnHubSecurityFindingLogs();
 //
 type CfnHubSecurityFindingLogs interface {
 	// Delivers logs to a pre-created delivery destination.

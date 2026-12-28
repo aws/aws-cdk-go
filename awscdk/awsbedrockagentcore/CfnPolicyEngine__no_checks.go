@@ -108,6 +108,10 @@ func (j *jsiiProxy_CfnPolicyEngine) validateSetNameParameters(val *string) error
 	return nil
 }
 
+func (j *jsiiProxy_CfnPolicyEngine) validateSetPolicyInformationProviderConfigurationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnPolicyEngine) validateSetTagsParameters(val *[]*awscdk.CfnTag) error {
 	return nil
 }

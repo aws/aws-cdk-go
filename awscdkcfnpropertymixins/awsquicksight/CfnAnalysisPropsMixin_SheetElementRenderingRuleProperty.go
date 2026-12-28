@@ -6,14 +6,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sheetElementRenderingRuleProperty := &SheetElementRenderingRuleProperty{
-//   	ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   	Expression: jsii.String("expression"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sheetElementRenderingRuleProperty: quicksight.CfnAnalysisPropsMixin.SheetElementRenderingRuleProperty = {
+//     configurationOverrides: {
+//       visibility: 'visibility',
+//     },
+//     expression: 'expression',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-sheetelementrenderingrule.html
 //

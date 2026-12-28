@@ -9,73 +9,34 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aWSServiceEventViaCloudTrailProps := &AWSServiceEventViaCloudTrailProps{
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	ReadOnly: &[]*string{
-//   		jsii.String("readOnly"),
-//   	},
-//   	ServiceEventDetails: &ServiceEventDetails{
-//   		ConnectionId: &[]*string{
-//   			jsii.String("connectionId"),
-//   		},
-//   		EventStatus: &[]*string{
-//   			jsii.String("eventStatus"),
-//   		},
-//   		FailureReason: &[]*string{
-//   			jsii.String("failureReason"),
-//   		},
-//   		NodeArn: &[]*string{
-//   			jsii.String("nodeArn"),
-//   		},
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		InvokedBy: &[]*string{
-//   			jsii.String("invokedBy"),
-//   		},
-//   	},
-//   }
+//   import { events as appmesh_events } from '@aws-cdk/mixins-preview/aws-appmesh';
+//   const aWSServiceEventViaCloudTrailProps: appmesh_events.AWSServiceEventViaCloudTrail.AWSServiceEventViaCloudTrailProps = {
+//     awsRegion: ['awsRegion'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     readOnly: ['readOnly'],
+//     serviceEventDetails: {
+//       connectionId: ['connectionId'],
+//       eventStatus: ['eventStatus'],
+//       failureReason: ['failureReason'],
+//       nodeArn: ['nodeArn'],
+//     },
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accountId: ['accountId'],
+//       invokedBy: ['invokedBy'],
+//     },
+//   };
 //
 // Experimental.
 type AWSServiceEventViaCloudTrail_AWSServiceEventViaCloudTrailProps struct {

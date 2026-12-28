@@ -40,12 +40,20 @@ func init() {
 		reflect.TypeOf((*CfnLifecyclePolicyPropsMixin_ArchiveRuleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_dlm.CfnLifecyclePolicyPropsMixin.CopyIntervalProperty",
+		reflect.TypeOf((*CfnLifecyclePolicyPropsMixin_CopyIntervalProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_dlm.CfnLifecyclePolicyPropsMixin.CreateRuleProperty",
 		reflect.TypeOf((*CfnLifecyclePolicyPropsMixin_CreateRuleProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_dlm.CfnLifecyclePolicyPropsMixin.CrossRegionCopyActionProperty",
 		reflect.TypeOf((*CfnLifecyclePolicyPropsMixin_CrossRegionCopyActionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_dlm.CfnLifecyclePolicyPropsMixin.CrossRegionCopyConfigurationProperty",
+		reflect.TypeOf((*CfnLifecyclePolicyPropsMixin_CrossRegionCopyConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_dlm.CfnLifecyclePolicyPropsMixin.CrossRegionCopyDeprecateRuleProperty",

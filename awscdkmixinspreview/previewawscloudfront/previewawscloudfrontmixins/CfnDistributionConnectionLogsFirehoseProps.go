@@ -4,14 +4,11 @@ package previewawscloudfrontmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnDistributionConnectionLogsFirehoseProps := &CfnDistributionConnectionLogsFirehoseProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnDistributionConnectionLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: &[]CfnDistributionConnectionLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnDistributionConnectionLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as cloudfront_mixins } from '@aws-cdk/mixins-preview/aws-cloudfront';
+//   const cfnDistributionConnectionLogsFirehoseProps: cloudfront_mixins.CfnDistributionConnectionLogsFirehoseProps = {
+//     outputFormat: cloudfront_mixins.CfnDistributionConnectionLogsOutputFormat.Firehose.PLAIN,
+//     recordFields: [cloudfront_mixins.CfnDistributionConnectionLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnDistributionConnectionLogsFirehoseProps struct {

@@ -6,12 +6,11 @@ package awssecuritylake
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   subscriberIdentityProperty := &SubscriberIdentityProperty{
-//   	ExternalId: jsii.String("externalId"),
-//   	Principal: jsii.String("principal"),
-//   }
+//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
+//   const subscriberIdentityProperty: securitylake.CfnSubscriberPropsMixin.SubscriberIdentityProperty = {
+//     externalId: 'externalId',
+//     principal: 'principal',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securitylake-subscriber-subscriberidentity.html
 //

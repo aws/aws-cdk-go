@@ -6,15 +6,14 @@ package awsroute53resolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   targetAddressProperty := &TargetAddressProperty{
-//   	Ip: jsii.String("ip"),
-//   	Ipv6: jsii.String("ipv6"),
-//   	Port: jsii.String("port"),
-//   	Protocol: jsii.String("protocol"),
-//   	ServerNameIndication: jsii.String("serverNameIndication"),
-//   }
+//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
+//   const targetAddressProperty: route53resolver.CfnResolverRulePropsMixin.TargetAddressProperty = {
+//     ip: 'ip',
+//     ipv6: 'ipv6',
+//     port: 'port',
+//     protocol: 'protocol',
+//     serverNameIndication: 'serverNameIndication',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-resolverrule-targetaddress.html
 //

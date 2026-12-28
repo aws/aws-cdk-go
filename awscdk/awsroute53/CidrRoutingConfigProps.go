@@ -33,7 +33,7 @@ type CidrRoutingConfigProps struct {
 	// The CIDR collection ID.
 	CollectionId *string `field:"required" json:"collectionId" yaml:"collectionId"`
 	// The CIDR collection location name.
-	// Default: `*`.
+	// Default: '*'.
 	//
 	LocationName *string `field:"optional" json:"locationName" yaml:"locationName"`
 }

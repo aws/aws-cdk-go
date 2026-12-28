@@ -4,36 +4,31 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   multiAgentConfigurationProperty := &MultiAgentConfigurationProperty{
-//   	DelegateAgentConfiguration: &DelegateAgentConfigurationProperty{
-//   		AgentTarget: &AgentTargetProperty{
-//   			AiAgentId: jsii.String("aiAgentId"),
-//   			ApplicationId: jsii.String("applicationId"),
-//   		},
-//   		Instruction: &MultiAgentInstructionProperty{
-//   			Examples: &[]*string{
-//   				jsii.String("examples"),
-//   			},
-//   			Instruction: jsii.String("instruction"),
-//   		},
-//   	},
-//   	HandoffAgentConfiguration: &HandoffAgentConfigurationProperty{
-//   		AgentTarget: &AgentTargetProperty{
-//   			AiAgentId: jsii.String("aiAgentId"),
-//   			ApplicationId: jsii.String("applicationId"),
-//   		},
-//   		AudioStreamingEnabled: jsii.Boolean(false),
-//   		ImmediateHandoff: jsii.Boolean(false),
-//   		Instruction: &MultiAgentInstructionProperty{
-//   			Examples: &[]*string{
-//   				jsii.String("examples"),
-//   			},
-//   			Instruction: jsii.String("instruction"),
-//   		},
-//   	},
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const multiAgentConfigurationProperty: wisdom.CfnAIAgentPropsMixin.MultiAgentConfigurationProperty = {
+//     delegateAgentConfiguration: {
+//       agentTarget: {
+//         aiAgentId: 'aiAgentId',
+//         applicationId: 'applicationId',
+//       },
+//       instruction: {
+//         examples: ['examples'],
+//         instruction: 'instruction',
+//       },
+//     },
+//     handoffAgentConfiguration: {
+//       agentTarget: {
+//         aiAgentId: 'aiAgentId',
+//         applicationId: 'applicationId',
+//       },
+//       audioStreamingEnabled: false,
+//       immediateHandoff: false,
+//       instruction: {
+//         examples: ['examples'],
+//         instruction: 'instruction',
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-multiagentconfiguration.html
 //

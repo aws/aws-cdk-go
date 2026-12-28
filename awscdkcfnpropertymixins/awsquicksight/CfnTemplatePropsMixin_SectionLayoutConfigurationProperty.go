@@ -6,46 +6,41 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sectionLayoutConfigurationProperty := &SectionLayoutConfigurationProperty{
-//   	FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   		Elements: &[]interface{}{
-//   			&FreeFormLayoutElementProperty{
-//   				BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
-//   					Color: jsii.String("color"),
-//   					Visibility: jsii.String("visibility"),
-//   				},
-//   				BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   					Color: jsii.String("color"),
-//   					Visibility: jsii.String("visibility"),
-//   				},
-//   				ElementId: jsii.String("elementId"),
-//   				ElementType: jsii.String("elementType"),
-//   				Height: jsii.String("height"),
-//   				LoadingAnimation: &LoadingAnimationProperty{
-//   					Visibility: jsii.String("visibility"),
-//   				},
-//   				RenderingRules: &[]interface{}{
-//   					&SheetElementRenderingRuleProperty{
-//   						ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
-//   							Visibility: jsii.String("visibility"),
-//   						},
-//   						Expression: jsii.String("expression"),
-//   					},
-//   				},
-//   				SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   					Color: jsii.String("color"),
-//   					Visibility: jsii.String("visibility"),
-//   				},
-//   				Visibility: jsii.String("visibility"),
-//   				Width: jsii.String("width"),
-//   				XAxisLocation: jsii.String("xAxisLocation"),
-//   				YAxisLocation: jsii.String("yAxisLocation"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sectionLayoutConfigurationProperty: quicksight.CfnTemplatePropsMixin.SectionLayoutConfigurationProperty = {
+//     freeFormLayout: {
+//       elements: [{
+//         backgroundStyle: {
+//           color: 'color',
+//           visibility: 'visibility',
+//         },
+//         borderStyle: {
+//           color: 'color',
+//           visibility: 'visibility',
+//         },
+//         elementId: 'elementId',
+//         elementType: 'elementType',
+//         height: 'height',
+//         loadingAnimation: {
+//           visibility: 'visibility',
+//         },
+//         renderingRules: [{
+//           configurationOverrides: {
+//             visibility: 'visibility',
+//           },
+//           expression: 'expression',
+//         }],
+//         selectedBorderStyle: {
+//           color: 'color',
+//           visibility: 'visibility',
+//         },
+//         visibility: 'visibility',
+//         width: 'width',
+//         xAxisLocation: 'xAxisLocation',
+//         yAxisLocation: 'yAxisLocation',
+//       }],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-sectionlayoutconfiguration.html
 //

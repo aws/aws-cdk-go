@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   recordingStateChangeProps := &RecordingStateChangeProps{
-//   	ChannelName: &[]*string{
-//   		jsii.String("channelName"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	RecordingS3BucketName: &[]*string{
-//   		jsii.String("recordingS3BucketName"),
-//   	},
-//   	RecordingS3KeyPrefix: &[]*string{
-//   		jsii.String("recordingS3KeyPrefix"),
-//   	},
-//   	RecordingStatus: &[]*string{
-//   		jsii.String("recordingStatus"),
-//   	},
-//   	RecordingStatusReason: &[]*string{
-//   		jsii.String("recordingStatusReason"),
-//   	},
-//   	StreamId: &[]*string{
-//   		jsii.String("streamId"),
-//   	},
-//   }
+//   import { events as ivs_events } from '@aws-cdk/mixins-preview/aws-ivs';
+//   const recordingStateChangeProps: ivs_events.RecordingStateChange.RecordingStateChangeProps = {
+//     channelName: ['channelName'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     recordingS3BucketName: ['recordingS3BucketName'],
+//     recordingS3KeyPrefix: ['recordingS3KeyPrefix'],
+//     recordingStatus: ['recordingStatus'],
+//     recordingStatusReason: ['recordingStatusReason'],
+//     streamId: ['streamId'],
+//   };
 //
 // Experimental.
 type RecordingStateChange_RecordingStateChangeProps struct {

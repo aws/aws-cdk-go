@@ -6,26 +6,25 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnRefreshScheduleMixinProps := &CfnRefreshScheduleMixinProps{
-//   	AwsAccountId: jsii.String("awsAccountId"),
-//   	DataSetId: jsii.String("dataSetId"),
-//   	Schedule: &RefreshScheduleMapProperty{
-//   		RefreshType: jsii.String("refreshType"),
-//   		ScheduleFrequency: &ScheduleFrequencyProperty{
-//   			Interval: jsii.String("interval"),
-//   			RefreshOnDay: &RefreshOnDayProperty{
-//   				DayOfMonth: jsii.String("dayOfMonth"),
-//   				DayOfWeek: jsii.String("dayOfWeek"),
-//   			},
-//   			TimeOfTheDay: jsii.String("timeOfTheDay"),
-//   			TimeZone: jsii.String("timeZone"),
-//   		},
-//   		ScheduleId: jsii.String("scheduleId"),
-//   		StartAfterDateTime: jsii.String("startAfterDateTime"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const cfnRefreshScheduleMixinProps: quicksight.CfnRefreshScheduleMixinProps = {
+//     awsAccountId: 'awsAccountId',
+//     dataSetId: 'dataSetId',
+//     schedule: {
+//       refreshType: 'refreshType',
+//       scheduleFrequency: {
+//         interval: 'interval',
+//         refreshOnDay: {
+//           dayOfMonth: 'dayOfMonth',
+//           dayOfWeek: 'dayOfWeek',
+//         },
+//         timeOfTheDay: 'timeOfTheDay',
+//         timeZone: 'timeZone',
+//       },
+//       scheduleId: 'scheduleId',
+//       startAfterDateTime: 'startAfterDateTime',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-refreshschedule.html
 //

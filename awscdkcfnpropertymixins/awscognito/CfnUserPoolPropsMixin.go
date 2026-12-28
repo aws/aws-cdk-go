@@ -34,6 +34,20 @@ import (
 //   			},
 //   		},
 //   	},
+//   	AcrConfiguration: &AcrConfigurationProperty{
+//   		Level1: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level2: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level3: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level4: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   	},
 //   	AdminCreateUserConfig: &AdminCreateUserConfigProperty{
 //   		AllowAdminCreateUserOnly: jsii.Boolean(false),
 //   		InviteMessageTemplate: &InviteMessageTemplateProperty{

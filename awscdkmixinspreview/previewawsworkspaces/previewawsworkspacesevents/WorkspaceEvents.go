@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as workspaces_events } from '@aws-cdk/mixins-preview/aws-workspaces';
+//   import { aws_workspaces as interfaces_workspaces } from 'aws-cdk-lib/interfaces';
 //
-//   var workspaceRef IWorkspaceRef
-//
-//   workspaceEvents := awscdkmixinspreview.Events.WorkspaceEvents_FromWorkspace(workspaceRef)
+//   declare const workspaceRef: interfaces_workspaces.IWorkspaceRef;
+//   const workspaceEvents = workspaces_events.WorkspaceEvents.fromWorkspace(workspaceRef);
 //
 // Experimental.
 type WorkspaceEvents interface {

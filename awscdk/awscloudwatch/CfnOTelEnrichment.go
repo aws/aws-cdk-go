@@ -19,6 +19,7 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnOTelEnrichment := awscdk.Aws_cloudwatch.NewCfnOTelEnrichment(this, jsii.String("MyCfnOTelEnrichment"), &CfnOTelEnrichmentProps{
+//   	EnableTagEnrichment: jsii.Boolean(false),
 //   	ExcludeFilters: &[]interface{}{
 //   		&OTelEnrichmentMetricSelectorProperty{
 //   			Namespace: jsii.String("namespace"),
@@ -63,6 +64,9 @@ type CfnOTelEnrichment interface {
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	// Specifies whether enriched metrics include resource tag labels.
+	EnableTagEnrichment() interface{}
+	SetEnableTagEnrichment(val interface{})
 	Env() *interfaces.ResourceEnvironment
 	// Removes metrics from the include set.
 	ExcludeFilters() interface{}
@@ -346,6 +350,16 @@ func (j *jsiiProxy_CfnOTelEnrichment) CreationStack() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnOTelEnrichment) EnableTagEnrichment() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enableTagEnrichment",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnOTelEnrichment) Env() *interfaces.ResourceEnvironment {
 	var returns *interfaces.ResourceEnvironment
 	_jsii_.Get(
@@ -473,6 +487,17 @@ func NewCfnOTelEnrichment_Override(c CfnOTelEnrichment, scope constructs.Constru
 		"aws-cdk-lib.aws_cloudwatch.CfnOTelEnrichment",
 		[]interface{}{scope, id, props},
 		c,
+	)
+}
+
+func (j *jsiiProxy_CfnOTelEnrichment)SetEnableTagEnrichment(val interface{}) {
+	if err := j.validateSetEnableTagEnrichmentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enableTagEnrichment",
+		val,
 	)
 }
 

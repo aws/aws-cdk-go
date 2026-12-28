@@ -6,63 +6,30 @@ package previewawselasticloadbalancingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParameters := &RequestParameters{
-//   	HealthCheck: &HealthCheck1{
-//   		HealthyThreshold: &[]*string{
-//   			jsii.String("healthyThreshold"),
-//   		},
-//   		Interval: &[]*string{
-//   			jsii.String("interval"),
-//   		},
-//   		Target: &[]*string{
-//   			jsii.String("target"),
-//   		},
-//   		Timeout: &[]*string{
-//   			jsii.String("timeout"),
-//   		},
-//   		UnhealthyThreshold: &[]*string{
-//   			jsii.String("unhealthyThreshold"),
-//   		},
-//   	},
-//   	Instances: &[]ResponseElementsItem{
-//   		&ResponseElementsItem{
-//   			InstanceId: &[]*string{
-//   				jsii.String("instanceId"),
-//   			},
-//   		},
-//   	},
-//   	Listeners: &[]RequestParametersItem{
-//   		&RequestParametersItem{
-//   			InstancePort: &[]*string{
-//   				jsii.String("instancePort"),
-//   			},
-//   			LoadBalancerPort: &[]*string{
-//   				jsii.String("loadBalancerPort"),
-//   			},
-//   			Protocol: &[]*string{
-//   				jsii.String("protocol"),
-//   			},
-//   		},
-//   	},
-//   	LoadBalancerName: &[]*string{
-//   		jsii.String("loadBalancerName"),
-//   	},
-//   	Subnets: &[]*string{
-//   		jsii.String("subnets"),
-//   	},
-//   	TargetGroupArn: &[]*string{
-//   		jsii.String("targetGroupArn"),
-//   	},
-//   	Targets: &[]RequestParametersItem1{
-//   		&RequestParametersItem1{
-//   			Id: &[]*string{
-//   				jsii.String("id"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as elasticloadbalancing_events } from '@aws-cdk/mixins-preview/aws-elasticloadbalancing';
+//   const requestParameters: elasticloadbalancing_events.AWSAPICallViaCloudTrail.RequestParameters = {
+//     healthCheck: {
+//       healthyThreshold: ['healthyThreshold'],
+//       interval: ['interval'],
+//       target: ['target'],
+//       timeout: ['timeout'],
+//       unhealthyThreshold: ['unhealthyThreshold'],
+//     },
+//     instances: [{
+//       instanceId: ['instanceId'],
+//     }],
+//     listeners: [{
+//       instancePort: ['instancePort'],
+//       loadBalancerPort: ['loadBalancerPort'],
+//       protocol: ['protocol'],
+//     }],
+//     loadBalancerName: ['loadBalancerName'],
+//     subnets: ['subnets'],
+//     targetGroupArn: ['targetGroupArn'],
+//     targets: [{
+//       id: ['id'],
+//     }],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

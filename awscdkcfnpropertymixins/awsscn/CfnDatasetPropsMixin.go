@@ -15,50 +15,41 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_scn as scn } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDatasetPropsMixin := awscdkcfnpropertymixins.Aws_scn.NewCfnDatasetPropsMixin(&CfnDatasetMixinProps{
-//   	Description: jsii.String("description"),
-//   	InstanceId: jsii.String("instanceId"),
-//   	Name: jsii.String("name"),
-//   	Namespace: jsii.String("namespace"),
-//   	PartitionSpec: &PartitionSpecProperty{
-//   		Fields: &[]interface{}{
-//   			&DataLakeDatasetPartitionFieldProperty{
-//   				Name: jsii.String("name"),
-//   				Transform: &TransformProperty{
-//   					Type: jsii.String("type"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Schema: &SchemaProperty{
-//   		Fields: &[]interface{}{
-//   			&DataLakeDatasetSchemaFieldProperty{
-//   				IsRequired: jsii.Boolean(false),
-//   				Name: jsii.String("name"),
-//   				Type: jsii.String("type"),
-//   			},
-//   		},
-//   		Name: jsii.String("name"),
-//   		PrimaryKeys: &[]interface{}{
-//   			&DataLakeDatasetPrimaryKeyFieldProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDatasetPropsMixin = new scn.CfnDatasetPropsMixin({
+//     description: 'description',
+//     instanceId: 'instanceId',
+//     name: 'name',
+//     namespace: 'namespace',
+//     partitionSpec: {
+//       fields: [{
+//         name: 'name',
+//         transform: {
+//           type: 'type',
+//         },
+//       }],
+//     },
+//     schema: {
+//       fields: [{
+//         isRequired: false,
+//         name: 'name',
+//         type: 'type',
+//       }],
+//       name: 'name',
+//       primaryKeys: [{
+//         name: 'name',
+//       }],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-scn-dataset.html
 //

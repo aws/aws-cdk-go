@@ -6,14 +6,13 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   schemaFieldProperty := &SchemaFieldProperty{
-//   	Id: jsii.Number(123),
-//   	Name: jsii.String("name"),
-//   	Required: jsii.Boolean(false),
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
+//   const schemaFieldProperty: s3tables.CfnTablePropsMixin.SchemaFieldProperty = {
+//     id: 123,
+//     name: 'name',
+//     required: false,
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-table-schemafield.html
 //

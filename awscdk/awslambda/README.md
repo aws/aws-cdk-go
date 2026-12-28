@@ -2110,7 +2110,7 @@ role := iam.NewRole(this, jsii.String("S3FilesRole"), &RoleProps{
 })
 
 // S3 permissions: read/write access to the bucket and objects
-role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("s3:ListBucket*"),
 	},
@@ -2118,7 +2118,7 @@ role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 		bucket.bucketArn,
 	},
 }))
-role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("s3:AbortMultipartUpload"),
 		jsii.String("s3:DeleteObject"),
@@ -2133,7 +2133,7 @@ role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 
 // EventBridge permissions: S3 Files creates rules prefixed "DO-NOT-DELETE-S3-Files"
 // to detect S3 object changes and trigger data synchronization.
-role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("events:DeleteRule"),
 		jsii.String("events:DisableRule"),
@@ -2151,7 +2151,7 @@ role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 		},
 	},
 }))
-role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("events:DescribeRule"),
 		jsii.String("events:ListRuleNamesByTarget"),

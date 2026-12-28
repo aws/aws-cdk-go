@@ -13,6 +13,8 @@ package awsmedialive
 //   multicastSettingsProperty := &MulticastSettingsProperty{
 //   	Sources: &[]interface{}{
 //   		&MulticastSourceProperty{
+//   			SecondarySourceIp: jsii.String("secondarySourceIp"),
+//   			SecondaryUrl: jsii.String("secondaryUrl"),
 //   			SourceIp: jsii.String("sourceIp"),
 //   			Url: jsii.String("url"),
 //   		},

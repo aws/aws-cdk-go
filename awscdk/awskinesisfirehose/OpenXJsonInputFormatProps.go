@@ -24,11 +24,11 @@ type OpenXJsonInputFormatProps struct {
 	//
 	// This is useful because Apache Hive does not allow dots in column names.
 	// For example, if the JSON contains a key whose name is "a.b", you can define the column name to be "a_b" when using this option.
-	// Default: `false`.
+	// Default: false.
 	//
 	ConvertDotsInJsonKeysToUnderscores *bool `field:"optional" json:"convertDotsInJsonKeysToUnderscores" yaml:"convertDotsInJsonKeysToUnderscores"`
 	// Whether the JSON keys should be lowercased when written as column names.
-	// Default: `true`.
+	// Default: true.
 	//
 	LowercaseColumnNames *bool `field:"optional" json:"lowercaseColumnNames" yaml:"lowercaseColumnNames"`
 }

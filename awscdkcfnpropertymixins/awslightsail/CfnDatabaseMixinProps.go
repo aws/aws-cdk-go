@@ -118,7 +118,17 @@ type CfnDatabaseMixinProps struct {
 	MasterUsername *string `field:"optional" json:"masterUsername" yaml:"masterUsername"`
 	// The password for the primary user of the database.
 	//
-	// The password can include any printable ASCII character except the following: /, ", or.
+	// The password can include any printable ASCII character except the following: /, ", or @. It cannot contain spaces.
+	//
+	// > The `MasterUserPassword` and `RotateMasterUserPassword` parameters cannot be used together in the same template.
+	//
+	// *MySQL*
+	//
+	// Constraints: Must contain 8-41 characters.
+	//
+	// *PostgreSQL*
+	//
+	// Constraints: Must contain 8-128 characters.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lightsail-database.html#cfn-lightsail-database-masteruserpassword
 	//
 	MasterUserPassword *string `field:"optional" json:"masterUserPassword" yaml:"masterUserPassword"`

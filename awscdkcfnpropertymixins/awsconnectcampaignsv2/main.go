@@ -159,4 +159,48 @@ func init() {
 		"@aws-cdk/cfn-property-mixins.aws_connectcampaignsv2.CfnCampaignPropsMixin.WhatsAppOutboundModeProperty",
 		reflect.TypeOf((*CfnCampaignPropsMixin_WhatsAppOutboundModeProperty)(nil)).Elem(),
 	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_connectcampaignsv2.CfnInstanceIntegrationMixinProps",
+		reflect.TypeOf((*CfnInstanceIntegrationMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_connectcampaignsv2.CfnInstanceIntegrationPropsMixin",
+		reflect.TypeOf((*CfnInstanceIntegrationPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnInstanceIntegrationPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_connectcampaignsv2.CfnInstanceOnboardingMixinProps",
+		reflect.TypeOf((*CfnInstanceOnboardingMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_connectcampaignsv2.CfnInstanceOnboardingPropsMixin",
+		reflect.TypeOf((*CfnInstanceOnboardingPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnInstanceOnboardingPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_connectcampaignsv2.CfnInstanceOnboardingPropsMixin.EncryptionConfigProperty",
+		reflect.TypeOf((*CfnInstanceOnboardingPropsMixin_EncryptionConfigProperty)(nil)).Elem(),
+	)
 }

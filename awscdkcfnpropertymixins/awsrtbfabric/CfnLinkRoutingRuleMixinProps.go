@@ -9,30 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnLinkRoutingRuleMixinProps := &CfnLinkRoutingRuleMixinProps{
-//   	Conditions: &RuleConditionProperty{
-//   		HostHeader: jsii.String("hostHeader"),
-//   		HostHeaderWildcard: jsii.String("hostHeaderWildcard"),
-//   		PathExact: jsii.String("pathExact"),
-//   		PathPrefix: jsii.String("pathPrefix"),
-//   		QueryStringEquals: &QueryStringKeyValuePairProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   		QueryStringExists: jsii.String("queryStringExists"),
-//   	},
-//   	GatewayId: jsii.String("gatewayId"),
-//   	LinkId: jsii.String("linkId"),
-//   	Priority: jsii.Number(123),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   const cfnLinkRoutingRuleMixinProps: rtbfabric.CfnLinkRoutingRuleMixinProps = {
+//     conditions: {
+//       hostHeader: 'hostHeader',
+//       hostHeaderWildcard: 'hostHeaderWildcard',
+//       pathExact: 'pathExact',
+//       pathPrefix: 'pathPrefix',
+//       queryStringEquals: {
+//         key: 'key',
+//         value: 'value',
+//       },
+//       queryStringExists: 'queryStringExists',
+//     },
+//     gatewayId: 'gatewayId',
+//     linkId: 'linkId',
+//     priority: 123,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rtbfabric-linkroutingrule.html
 //

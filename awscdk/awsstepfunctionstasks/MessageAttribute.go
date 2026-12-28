@@ -10,7 +10,7 @@ package awsstepfunctionstasks
 //   task1 := tasks.NewSnsPublish(this, jsii.String("Publish1"), &SnsPublishProps{
 //   	Topic: Topic,
 //   	IntegrationPattern: sfn.IntegrationPattern_REQUEST_RESPONSE,
-//   	Message: sfn.TaskInput_FromDataAt(jsii.String("$.state.message")),
+//   	Message: sfn.TaskInput_FromJsonPathAt(jsii.String("$.state.message")),
 //   	MessageAttributes: map[string]MessageAttribute{
 //   		"place": &MessageAttribute{
 //   			Value: sfn.JsonPath_StringAt(jsii.String("$.place")),

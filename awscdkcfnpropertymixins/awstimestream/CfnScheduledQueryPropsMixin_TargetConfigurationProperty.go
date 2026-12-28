@@ -6,47 +6,38 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   targetConfigurationProperty := &TargetConfigurationProperty{
-//   	TimestreamConfiguration: &TimestreamConfigurationProperty{
-//   		DatabaseName: jsii.String("databaseName"),
-//   		DimensionMappings: &[]interface{}{
-//   			&DimensionMappingProperty{
-//   				DimensionValueType: jsii.String("dimensionValueType"),
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		MeasureNameColumn: jsii.String("measureNameColumn"),
-//   		MixedMeasureMappings: &[]interface{}{
-//   			&MixedMeasureMappingProperty{
-//   				MeasureName: jsii.String("measureName"),
-//   				MeasureValueType: jsii.String("measureValueType"),
-//   				MultiMeasureAttributeMappings: &[]interface{}{
-//   					&MultiMeasureAttributeMappingProperty{
-//   						MeasureValueType: jsii.String("measureValueType"),
-//   						SourceColumn: jsii.String("sourceColumn"),
-//   						TargetMultiMeasureAttributeName: jsii.String("targetMultiMeasureAttributeName"),
-//   					},
-//   				},
-//   				SourceColumn: jsii.String("sourceColumn"),
-//   				TargetMeasureName: jsii.String("targetMeasureName"),
-//   			},
-//   		},
-//   		MultiMeasureMappings: &MultiMeasureMappingsProperty{
-//   			MultiMeasureAttributeMappings: &[]interface{}{
-//   				&MultiMeasureAttributeMappingProperty{
-//   					MeasureValueType: jsii.String("measureValueType"),
-//   					SourceColumn: jsii.String("sourceColumn"),
-//   					TargetMultiMeasureAttributeName: jsii.String("targetMultiMeasureAttributeName"),
-//   				},
-//   			},
-//   			TargetMultiMeasureName: jsii.String("targetMultiMeasureName"),
-//   		},
-//   		TableName: jsii.String("tableName"),
-//   		TimeColumn: jsii.String("timeColumn"),
-//   	},
-//   }
+//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   const targetConfigurationProperty: timestream.CfnScheduledQueryPropsMixin.TargetConfigurationProperty = {
+//     timestreamConfiguration: {
+//       databaseName: 'databaseName',
+//       dimensionMappings: [{
+//         dimensionValueType: 'dimensionValueType',
+//         name: 'name',
+//       }],
+//       measureNameColumn: 'measureNameColumn',
+//       mixedMeasureMappings: [{
+//         measureName: 'measureName',
+//         measureValueType: 'measureValueType',
+//         multiMeasureAttributeMappings: [{
+//           measureValueType: 'measureValueType',
+//           sourceColumn: 'sourceColumn',
+//           targetMultiMeasureAttributeName: 'targetMultiMeasureAttributeName',
+//         }],
+//         sourceColumn: 'sourceColumn',
+//         targetMeasureName: 'targetMeasureName',
+//       }],
+//       multiMeasureMappings: {
+//         multiMeasureAttributeMappings: [{
+//           measureValueType: 'measureValueType',
+//           sourceColumn: 'sourceColumn',
+//           targetMultiMeasureAttributeName: 'targetMultiMeasureAttributeName',
+//         }],
+//         targetMultiMeasureName: 'targetMultiMeasureName',
+//       },
+//       tableName: 'tableName',
+//       timeColumn: 'timeColumn',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-scheduledquery-targetconfiguration.html
 //

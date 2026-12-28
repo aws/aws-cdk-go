@@ -22,25 +22,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnXssMatchSetPropsMixin := awscdkcfnpropertymixins.Aws_waf.NewCfnXssMatchSetPropsMixin(&CfnXssMatchSetMixinProps{
-//   	Name: jsii.String("name"),
-//   	XssMatchTuples: &[]interface{}{
-//   		&XssMatchTupleProperty{
-//   			FieldToMatch: &FieldToMatchProperty{
-//   				Data: jsii.String("data"),
-//   				Type: jsii.String("type"),
-//   			},
-//   			TextTransformation: jsii.String("textTransformation"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnXssMatchSetPropsMixin = new waf.CfnXssMatchSetPropsMixin({
+//     name: 'name',
+//     xssMatchTuples: [{
+//       fieldToMatch: {
+//         data: 'data',
+//         type: 'type',
+//       },
+//       textTransformation: 'textTransformation',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-waf-xssmatchset.html
 //

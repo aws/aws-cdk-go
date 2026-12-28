@@ -9,17 +9,17 @@ import (
 // Example:
 //   var vpc Vpc
 //
-//
-//   logGroup := logs.NewLogGroup(this, jsii.String("MyCustomLogGroup"))
-//
-//   role := iam.NewRole(this, jsii.String("MyCustomRole"), &RoleProps{
-//   	AssumedBy: iam.NewServicePrincipal(jsii.String("vpc-flow-logs.amazonaws.com")),
+//   cluster := rds.NewDatabaseCluster(this, jsii.String("Database"), &DatabaseClusterProps{
+//   	Engine: rds.DatabaseClusterEngine_AuroraMysql(&AuroraMysqlClusterEngineProps{
+//   		Version: rds.AuroraMysqlEngineVersion_VER_3_03_0(),
+//   	}),
+//   	Writer: rds.ClusterInstance_Provisioned(jsii.String("writer")),
+//   	Vpc: Vpc,
 //   })
-//
-//   ec2.NewFlowLog(this, jsii.String("FlowLog"), &FlowLogProps{
-//   	ResourceType: ec2.FlowLogResourceType_FromVpc(vpc),
-//   	Destination: ec2.FlowLogDestination_ToCloudWatchLogs(logGroup, role),
+//   role := iam.NewRole(this, jsii.String("AppRole"), &RoleProps{
+//   	AssumedBy: iam.NewServicePrincipal(jsii.String("someservice.amazonaws.com")),
 //   })
+//   cluster.GrantConnect(role, jsii.String("somedbuser"))
 //
 type RoleProps struct {
 	// The IAM principal (i.e. `new ServicePrincipal('sns.amazonaws.com')`) which can assume this role.
@@ -43,7 +43,7 @@ type RoleProps struct {
 	// A list of named policies to inline into this role.
 	//
 	// These policies will be
-	// created with the role, whereas those added by ``addToPolicy`` are added
+	// created with the role, whereas those added by `addToPolicy` are added
 	// using a separate CloudFormation resource (allowing a way around circular
 	// dependencies that could otherwise be introduced).
 	// Default: - No policy is inlined in the Role resource.
@@ -70,6 +70,8 @@ type RoleProps struct {
 	// security credentials are valid for one hour by default. This applies when
 	// you use the AssumeRole* API operations or the assume-role* CLI operations
 	// but does not apply when you use those operations to create a console URL.
+	// See: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use.html
+	//
 	// Default: Duration.hours(1)
 	//
 	MaxSessionDuration awscdk.Duration `field:"optional" json:"maxSessionDuration" yaml:"maxSessionDuration"`
@@ -87,6 +89,10 @@ type RoleProps struct {
 	// an IAM entity. An entity's permissions boundary allows it to perform only
 	// the actions that are allowed by both its identity-based policies and its
 	// permissions boundaries.
+	//
+	// See {@link https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-role.html#cfn-iam-role-permissionsboundary}
+	// See: https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html
+	//
 	// Default: - No permissions boundary.
 	//
 	PermissionsBoundary IManagedPolicy `field:"optional" json:"permissionsBoundary" yaml:"permissionsBoundary"`

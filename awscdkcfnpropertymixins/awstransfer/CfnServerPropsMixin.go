@@ -17,91 +17,70 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServerPropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnServerPropsMixin(&CfnServerMixinProps{
-//   	Certificate: jsii.String("certificate"),
-//   	CreateWithHostKey: jsii.Boolean(false),
-//   	Domain: jsii.String("domain"),
-//   	EndpointDetails: &EndpointDetailsProperty{
-//   		AddressAllocationIds: &[]*string{
-//   			jsii.String("addressAllocationIds"),
-//   		},
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		SubnetIds: &[]*string{
-//   			jsii.String("subnetIds"),
-//   		},
-//   		VpcEndpointId: jsii.String("vpcEndpointId"),
-//   		VpcId: jsii.String("vpcId"),
-//   	},
-//   	EndpointType: jsii.String("endpointType"),
-//   	IdentityProviderDetails: &IdentityProviderDetailsProperty{
-//   		DirectoryId: jsii.String("directoryId"),
-//   		Function: jsii.String("function"),
-//   		InvocationRole: jsii.String("invocationRole"),
-//   		SftpAuthenticationMethods: jsii.String("sftpAuthenticationMethods"),
-//   		Url: jsii.String("url"),
-//   	},
-//   	IdentityProviderType: jsii.String("identityProviderType"),
-//   	IpAddressType: jsii.String("ipAddressType"),
-//   	LoggingRole: jsii.String("loggingRole"),
-//   	PostAuthenticationLoginBanner: jsii.String("postAuthenticationLoginBanner"),
-//   	PreAuthenticationLoginBanner: jsii.String("preAuthenticationLoginBanner"),
-//   	ProtocolDetails: &ProtocolDetailsProperty{
-//   		As2Transports: &[]*string{
-//   			jsii.String("as2Transports"),
-//   		},
-//   		PassiveIp: jsii.String("passiveIp"),
-//   		ProxyConfig: &ProxyConfigProperty{
-//   			SftpMode: jsii.String("sftpMode"),
-//   		},
-//   		SetStatOption: jsii.String("setStatOption"),
-//   		SftpPorts: &[]interface{}{
-//   			&SftpPortWithOptionsProperty{
-//   				CommunicationMode: jsii.String("communicationMode"),
-//   				SftpPort: jsii.Number(123),
-//   			},
-//   		},
-//   		TlsSessionResumptionMode: jsii.String("tlsSessionResumptionMode"),
-//   	},
-//   	Protocols: &[]*string{
-//   		jsii.String("protocols"),
-//   	},
-//   	S3StorageOptions: &S3StorageOptionsProperty{
-//   		DirectoryListingOptimization: jsii.String("directoryListingOptimization"),
-//   	},
-//   	SecurityPolicyName: jsii.String("securityPolicyName"),
-//   	StructuredLogDestinations: &[]*string{
-//   		jsii.String("structuredLogDestinations"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WorkflowDetails: &WorkflowDetailsProperty{
-//   		OnPartialUpload: &[]interface{}{
-//   			&WorkflowDetailProperty{
-//   				ExecutionRole: jsii.String("executionRole"),
-//   				WorkflowId: jsii.String("workflowId"),
-//   			},
-//   		},
-//   		OnUpload: &[]interface{}{
-//   			&WorkflowDetailProperty{
-//   				ExecutionRole: jsii.String("executionRole"),
-//   				WorkflowId: jsii.String("workflowId"),
-//   			},
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServerPropsMixin = new transfer.CfnServerPropsMixin({
+//     certificate: 'certificate',
+//     createWithHostKey: false,
+//     domain: 'domain',
+//     endpointDetails: {
+//       addressAllocationIds: ['addressAllocationIds'],
+//       securityGroupIds: ['securityGroupIds'],
+//       subnetIds: ['subnetIds'],
+//       vpcEndpointId: 'vpcEndpointId',
+//       vpcId: 'vpcId',
+//     },
+//     endpointType: 'endpointType',
+//     identityProviderDetails: {
+//       directoryId: 'directoryId',
+//       function: 'function',
+//       invocationRole: 'invocationRole',
+//       sftpAuthenticationMethods: 'sftpAuthenticationMethods',
+//       url: 'url',
+//     },
+//     identityProviderType: 'identityProviderType',
+//     ipAddressType: 'ipAddressType',
+//     loggingRole: 'loggingRole',
+//     postAuthenticationLoginBanner: 'postAuthenticationLoginBanner',
+//     preAuthenticationLoginBanner: 'preAuthenticationLoginBanner',
+//     protocolDetails: {
+//       as2Transports: ['as2Transports'],
+//       passiveIp: 'passiveIp',
+//       proxyConfig: {
+//         sftpMode: 'sftpMode',
+//       },
+//       setStatOption: 'setStatOption',
+//       sftpPorts: [{
+//         communicationMode: 'communicationMode',
+//         sftpPort: 123,
+//       }],
+//       tlsSessionResumptionMode: 'tlsSessionResumptionMode',
+//     },
+//     protocols: ['protocols'],
+//     s3StorageOptions: {
+//       directoryListingOptimization: 'directoryListingOptimization',
+//     },
+//     securityPolicyName: 'securityPolicyName',
+//     structuredLogDestinations: ['structuredLogDestinations'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     workflowDetails: {
+//       onPartialUpload: [{
+//         executionRole: 'executionRole',
+//         workflowId: 'workflowId',
+//       }],
+//       onUpload: [{
+//         executionRole: 'executionRole',
+//         workflowId: 'workflowId',
+//       }],
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-server.html
 //

@@ -9,58 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   gameLiftQueuePlacementEventProps := &GameLiftQueuePlacementEventProps{
-//   	DnsName: &[]*string{
-//   		jsii.String("dnsName"),
-//   	},
-//   	EndTime: &[]*string{
-//   		jsii.String("endTime"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	GameSessionArn: &[]*string{
-//   		jsii.String("gameSessionArn"),
-//   	},
-//   	GameSessionRegion: &[]*string{
-//   		jsii.String("gameSessionRegion"),
-//   	},
-//   	IpAddress: &[]*string{
-//   		jsii.String("ipAddress"),
-//   	},
-//   	PlacedPlayerSessions: &[]GameLiftQueuePlacementEventItem{
-//   		&GameLiftQueuePlacementEventItem{
-//   			PlayerId: &[]*string{
-//   				jsii.String("playerId"),
-//   			},
-//   			PlayerSessionId: &[]*string{
-//   				jsii.String("playerSessionId"),
-//   			},
-//   		},
-//   	},
-//   	PlacementId: &[]*string{
-//   		jsii.String("placementId"),
-//   	},
-//   	Port: &[]*string{
-//   		jsii.String("port"),
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as gamelift_events } from '@aws-cdk/mixins-preview/aws-gamelift';
+//   const gameLiftQueuePlacementEventProps: gamelift_events.GameLiftQueuePlacementEvent.GameLiftQueuePlacementEventProps = {
+//     dnsName: ['dnsName'],
+//     endTime: ['endTime'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     gameSessionArn: ['gameSessionArn'],
+//     gameSessionRegion: ['gameSessionRegion'],
+//     ipAddress: ['ipAddress'],
+//     placedPlayerSessions: [{
+//       playerId: ['playerId'],
+//       playerSessionId: ['playerSessionId'],
+//     }],
+//     placementId: ['placementId'],
+//     port: ['port'],
+//     startTime: ['startTime'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type GameLiftQueuePlacementEvent_GameLiftQueuePlacementEventProps struct {

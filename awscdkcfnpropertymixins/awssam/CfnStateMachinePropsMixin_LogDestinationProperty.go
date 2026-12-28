@@ -4,13 +4,12 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   logDestinationProperty := &LogDestinationProperty{
-//   	CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
-//   		LogGroupArn: jsii.String("logGroupArn"),
-//   	},
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const logDestinationProperty: sam.CfnStateMachinePropsMixin.LogDestinationProperty = {
+//     cloudWatchLogsLogGroup: {
+//       logGroupArn: 'logGroupArn',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-statemachine-logdestination.html
 //

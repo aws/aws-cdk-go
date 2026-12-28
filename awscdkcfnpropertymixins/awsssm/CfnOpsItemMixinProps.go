@@ -9,22 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnOpsItemMixinProps := &CfnOpsItemMixinProps{
-//   	Category: jsii.String("category"),
-//   	Description: jsii.String("description"),
-//   	Priority: jsii.Number(123),
-//   	Severity: jsii.String("severity"),
-//   	Source: jsii.String("source"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Title: jsii.String("title"),
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const cfnOpsItemMixinProps: ssm.CfnOpsItemMixinProps = {
+//     category: 'category',
+//     description: 'description',
+//     priority: 123,
+//     severity: 'severity',
+//     source: 'source',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     title: 'title',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-opsitem.html
 //

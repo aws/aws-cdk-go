@@ -8,160 +8,153 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   themeConfigurationProperty := &ThemeConfigurationProperty{
-//   	DataColorPalette: &DataColorPaletteProperty{
-//   		Colors: &[]*string{
-//   			jsii.String("colors"),
-//   		},
-//   		EmptyFillColor: jsii.String("emptyFillColor"),
-//   		MinMaxGradient: &[]*string{
-//   			jsii.String("minMaxGradient"),
-//   		},
-//   	},
-//   	Sheet: &SheetStyleProperty{
-//   		Background: &SheetBackgroundStyleProperty{
-//   			Color: jsii.String("color"),
-//   			Gradient: jsii.String("gradient"),
-//   		},
-//   		Tile: &TileStyleProperty{
-//   			BackgroundColor: jsii.String("backgroundColor"),
-//   			Border: &BorderStyleProperty{
-//   				Color: jsii.String("color"),
-//   				Show: jsii.Boolean(false),
-//   				Width: jsii.String("width"),
-//   			},
-//   			BorderRadius: jsii.String("borderRadius"),
-//   			Padding: jsii.String("padding"),
-//   		},
-//   		TileLayout: &TileLayoutStyleProperty{
-//   			Gutter: &GutterStyleProperty{
-//   				Show: jsii.Boolean(false),
-//   			},
-//   			Margin: &MarginStyleProperty{
-//   				Show: jsii.Boolean(false),
-//   			},
-//   		},
-//   	},
-//   	Typography: &TypographyProperty{
-//   		AxisLabelFontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		AxisTitleFontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		DataLabelFontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		FontFamilies: &[]interface{}{
-//   			&FontProperty{
-//   				FontFamily: jsii.String("fontFamily"),
-//   			},
-//   		},
-//   		LegendTitleFontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		LegendValueFontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		VisualSubtitleFontConfiguration: &VisualSubtitleFontConfigurationProperty{
-//   			FontConfiguration: &FontConfigurationProperty{
-//   				FontColor: jsii.String("fontColor"),
-//   				FontDecoration: jsii.String("fontDecoration"),
-//   				FontFamily: jsii.String("fontFamily"),
-//   				FontSize: &FontSizeProperty{
-//   					Absolute: jsii.String("absolute"),
-//   				},
-//   				FontStyle: jsii.String("fontStyle"),
-//   				FontWeight: &FontWeightProperty{
-//   					Name: jsii.String("name"),
-//   				},
-//   			},
-//   			TextAlignment: jsii.String("textAlignment"),
-//   			TextTransform: jsii.String("textTransform"),
-//   		},
-//   		VisualTitleFontConfiguration: &VisualTitleFontConfigurationProperty{
-//   			FontConfiguration: &FontConfigurationProperty{
-//   				FontColor: jsii.String("fontColor"),
-//   				FontDecoration: jsii.String("fontDecoration"),
-//   				FontFamily: jsii.String("fontFamily"),
-//   				FontSize: &FontSizeProperty{
-//   					Absolute: jsii.String("absolute"),
-//   				},
-//   				FontStyle: jsii.String("fontStyle"),
-//   				FontWeight: &FontWeightProperty{
-//   					Name: jsii.String("name"),
-//   				},
-//   			},
-//   			TextAlignment: jsii.String("textAlignment"),
-//   			TextTransform: jsii.String("textTransform"),
-//   		},
-//   	},
-//   	UiColorPalette: &UIColorPaletteProperty{
-//   		Accent: jsii.String("accent"),
-//   		AccentForeground: jsii.String("accentForeground"),
-//   		Danger: jsii.String("danger"),
-//   		DangerForeground: jsii.String("dangerForeground"),
-//   		Dimension: jsii.String("dimension"),
-//   		DimensionForeground: jsii.String("dimensionForeground"),
-//   		Measure: jsii.String("measure"),
-//   		MeasureForeground: jsii.String("measureForeground"),
-//   		PrimaryBackground: jsii.String("primaryBackground"),
-//   		PrimaryForeground: jsii.String("primaryForeground"),
-//   		SecondaryBackground: jsii.String("secondaryBackground"),
-//   		SecondaryForeground: jsii.String("secondaryForeground"),
-//   		Success: jsii.String("success"),
-//   		SuccessForeground: jsii.String("successForeground"),
-//   		Warning: jsii.String("warning"),
-//   		WarningForeground: jsii.String("warningForeground"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const themeConfigurationProperty: quicksight.CfnThemePropsMixin.ThemeConfigurationProperty = {
+//     dataColorPalette: {
+//       colors: ['colors'],
+//       emptyFillColor: 'emptyFillColor',
+//       minMaxGradient: ['minMaxGradient'],
+//     },
+//     sheet: {
+//       background: {
+//         color: 'color',
+//         gradient: 'gradient',
+//       },
+//       tile: {
+//         backgroundColor: 'backgroundColor',
+//         border: {
+//           color: 'color',
+//           show: false,
+//           width: 'width',
+//         },
+//         borderRadius: 'borderRadius',
+//         padding: 'padding',
+//       },
+//       tileLayout: {
+//         gutter: {
+//           show: false,
+//         },
+//         margin: {
+//           show: false,
+//         },
+//       },
+//     },
+//     typography: {
+//       axisLabelFontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       axisTitleFontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       dataLabelFontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       fontFamilies: [{
+//         fontFamily: 'fontFamily',
+//       }],
+//       legendTitleFontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       legendValueFontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       visualSubtitleFontConfiguration: {
+//         fontConfiguration: {
+//           fontColor: 'fontColor',
+//           fontDecoration: 'fontDecoration',
+//           fontFamily: 'fontFamily',
+//           fontSize: {
+//             absolute: 'absolute',
+//           },
+//           fontStyle: 'fontStyle',
+//           fontWeight: {
+//             name: 'name',
+//           },
+//         },
+//         textAlignment: 'textAlignment',
+//         textTransform: 'textTransform',
+//       },
+//       visualTitleFontConfiguration: {
+//         fontConfiguration: {
+//           fontColor: 'fontColor',
+//           fontDecoration: 'fontDecoration',
+//           fontFamily: 'fontFamily',
+//           fontSize: {
+//             absolute: 'absolute',
+//           },
+//           fontStyle: 'fontStyle',
+//           fontWeight: {
+//             name: 'name',
+//           },
+//         },
+//         textAlignment: 'textAlignment',
+//         textTransform: 'textTransform',
+//       },
+//     },
+//     uiColorPalette: {
+//       accent: 'accent',
+//       accentForeground: 'accentForeground',
+//       danger: 'danger',
+//       dangerForeground: 'dangerForeground',
+//       dimension: 'dimension',
+//       dimensionForeground: 'dimensionForeground',
+//       measure: 'measure',
+//       measureForeground: 'measureForeground',
+//       primaryBackground: 'primaryBackground',
+//       primaryForeground: 'primaryForeground',
+//       secondaryBackground: 'secondaryBackground',
+//       secondaryForeground: 'secondaryForeground',
+//       success: 'success',
+//       successForeground: 'successForeground',
+//       warning: 'warning',
+//       warningForeground: 'warningForeground',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-theme-themeconfiguration.html
 //

@@ -240,6 +240,7 @@ type PipelineProject interface {
 	// You can filter specific build status events using an event
 	// pattern filter on the `build-status` detail field:
 	//
+	// ```
 	//    const rule = project.onStateChange('OnBuildStarted', { target });
 	//    rule.addEventPattern({
 	//      detail: {
@@ -251,6 +252,7 @@ type PipelineProject interface {
 	//        ]
 	//      }
 	//    });
+	// ```
 	//
 	// You can also use the methods `onBuildFailed` and `onBuildSucceeded` to define rules for
 	// these specific state changes.
@@ -423,6 +425,11 @@ func PipelineProject_FromProjectArn(scope constructs.Construct, id *string, proj
 }
 
 // Import a Project defined either outside the CDK, or in a different CDK Stack (and exported using the `export` method).
+//
+// If you're importing a CodeBuild Project for use
+// in a CodePipeline, make sure the existing Project
+// has permissions to access the S3 Bucket of that Pipeline -
+// otherwise, builds in that Pipeline will always fail.
 //
 // Returns: a reference to the existing Project.
 func PipelineProject_FromProjectName(scope constructs.Construct, id *string, projectName *string) IProject {

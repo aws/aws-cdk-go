@@ -114,7 +114,6 @@ type CfnDataLakeSettings interface {
 	//
 	// By default, the account ID.
 	AttrCatalogId() *string
-	AttrId() *string
 	// A unique ID to identify the settings managed by this stack.
 	//
 	// This will always equal `main` for a stack which can manage the boolean properties (i.e. all stacks with MutationType REPLACE and any stack with MutationType APPEND which sets boolean properties).
@@ -395,16 +394,6 @@ func (j *jsiiProxy_CfnDataLakeSettings) AttrCatalogId() *string {
 	_jsii_.Get(
 		j,
 		"attrCatalogId",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_CfnDataLakeSettings) AttrId() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"attrId",
 		&returns,
 	)
 	return returns

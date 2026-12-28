@@ -6,12 +6,11 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ipRuleItemProperty := &IpRuleItemProperty{
-//   	IpRule: jsii.String("ipRule"),
-//   	RuleDesc: jsii.String("ruleDesc"),
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const ipRuleItemProperty: workspaces.CfnWorkspaceIpGroupPropsMixin.IpRuleItemProperty = {
+//     ipRule: 'ipRule',
+//     ruleDesc: 'ruleDesc',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-workspaceipgroup-ipruleitem.html
 //

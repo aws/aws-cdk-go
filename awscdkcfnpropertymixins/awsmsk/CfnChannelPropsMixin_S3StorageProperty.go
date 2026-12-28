@@ -6,16 +6,15 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3StorageProperty := &S3StorageProperty{
-//   	BucketArn: jsii.String("bucketArn"),
-//   	CompressionType: jsii.String("compressionType"),
-//   	ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
-//   	OutputKeyTemplate: jsii.String("outputKeyTemplate"),
-//   	OutputPrefix: jsii.String("outputPrefix"),
-//   	StorageClass: jsii.String("storageClass"),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const s3StorageProperty: msk.CfnChannelPropsMixin.S3StorageProperty = {
+//     bucketArn: 'bucketArn',
+//     compressionType: 'compressionType',
+//     expectedBucketOwner: 'expectedBucketOwner',
+//     outputKeyTemplate: 'outputKeyTemplate',
+//     outputPrefix: 'outputPrefix',
+//     storageClass: 'storageClass',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-channel-s3storage.html
 //

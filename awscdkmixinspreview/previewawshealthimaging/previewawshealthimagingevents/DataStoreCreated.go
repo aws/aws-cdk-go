@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dataStoreCreated := awscdkmixinspreview.Events.NewDataStoreCreated()
+//   import { events as healthimaging_events } from '@aws-cdk/mixins-preview/aws-healthimaging';
+//   const dataStoreCreated = new healthimaging_events.DataStoreCreated();
 //
 // Experimental.
 type DataStoreCreated interface {

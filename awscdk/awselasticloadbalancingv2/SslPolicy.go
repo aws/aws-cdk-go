@@ -97,7 +97,8 @@ const (
 	//
 	// This policy includes TLS 1.3, and is backwards compatible with TLS 1.2
 	//
-	// When feature flag.
+	// When feature flag `@aws-cdk/aws-elasticloadbalancingv2:usePostQuantumTlsPolicy` is enabled,
+	// listeners automatically use the post-quantum policy instead.
 	SslPolicy_RECOMMENDED_TLS SslPolicy = "RECOMMENDED_TLS"
 	// TLS 1.3 and 1.2 with post-quantum hybrid key exchange using ML-KEM.
 	//

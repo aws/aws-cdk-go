@@ -14,6 +14,7 @@ import (
 //   cfnConnectionMixinProps := &CfnConnectionMixinProps{
 //   	ConnectionName: jsii.String("connectionName"),
 //   	HostArn: jsii.String("hostArn"),
+//   	ProviderEndpoint: jsii.String("providerEndpoint"),
 //   	ProviderType: jsii.String("providerType"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
@@ -36,6 +37,10 @@ type CfnConnectionMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codeconnections-connection.html#cfn-codeconnections-connection-hostarn
 	//
 	HostArn *string `field:"optional" json:"hostArn" yaml:"hostArn"`
+	// The URL of the GitHub Enterprise Cloud with data residency tenant, for example https://subdomain.ghe.com. Required when ProviderType is GitHubEnterpriseCloudDataResidency.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codeconnections-connection.html#cfn-codeconnections-connection-providerendpoint
+	//
+	ProviderEndpoint *string `field:"optional" json:"providerEndpoint" yaml:"providerEndpoint"`
 	// The name of the external provider where your third-party code repository is configured.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codeconnections-connection.html#cfn-codeconnections-connection-providertype
 	//

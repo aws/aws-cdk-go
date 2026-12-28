@@ -18,12 +18,24 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
+//   var iam interface{}
 //   var mergeStrategy IMergeStrategy
 //
 //   cfnPolicyEnginePropsMixin := awscdkcfnpropertymixins.Aws_bedrockagentcore.NewCfnPolicyEnginePropsMixin(&CfnPolicyEngineMixinProps{
 //   	Description: jsii.String("description"),
 //   	EncryptionKeyArn: jsii.String("encryptionKeyArn"),
 //   	Name: jsii.String("name"),
+//   	PolicyInformationProviderConfiguration: map[string]interface{}{
+//   		"policyInformationProviderConfigurationKey": &PolicyInformationProviderConfigurationProperty{
+//   			CredentialProvider: &PolicyInformationProviderCredentialProviderProperty{
+//   				ApiKey: &ApiKeyCredentialProviderProperty{
+//   					Arn: jsii.String("arn"),
+//   				},
+//   				Iam: iam,
+//   			},
+//   			Url: jsii.String("url"),
+//   		},
+//   	},
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),

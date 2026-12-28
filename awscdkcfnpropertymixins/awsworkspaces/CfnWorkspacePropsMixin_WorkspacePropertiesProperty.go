@@ -6,15 +6,14 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   workspacePropertiesProperty := &WorkspacePropertiesProperty{
-//   	ComputeTypeName: jsii.String("computeTypeName"),
-//   	RootVolumeSizeGib: jsii.Number(123),
-//   	RunningMode: jsii.String("runningMode"),
-//   	RunningModeAutoStopTimeoutInMinutes: jsii.Number(123),
-//   	UserVolumeSizeGib: jsii.Number(123),
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const workspacePropertiesProperty: workspaces.CfnWorkspacePropsMixin.WorkspacePropertiesProperty = {
+//     computeTypeName: 'computeTypeName',
+//     rootVolumeSizeGib: 123,
+//     runningMode: 'runningMode',
+//     runningModeAutoStopTimeoutInMinutes: 123,
+//     userVolumeSizeGib: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-workspace-workspaceproperties.html
 //

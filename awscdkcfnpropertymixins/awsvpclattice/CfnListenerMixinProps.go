@@ -9,33 +9,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnListenerMixinProps := &CfnListenerMixinProps{
-//   	DefaultAction: &DefaultActionProperty{
-//   		FixedResponse: &FixedResponseProperty{
-//   			StatusCode: jsii.Number(123),
-//   		},
-//   		Forward: &ForwardProperty{
-//   			TargetGroups: &[]interface{}{
-//   				&WeightedTargetGroupProperty{
-//   					TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
-//   					Weight: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	Port: jsii.Number(123),
-//   	Protocol: jsii.String("protocol"),
-//   	ServiceIdentifier: jsii.String("serviceIdentifier"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   const cfnListenerMixinProps: vpclattice.CfnListenerMixinProps = {
+//     defaultAction: {
+//       fixedResponse: {
+//         statusCode: 123,
+//       },
+//       forward: {
+//         targetGroups: [{
+//           targetGroupIdentifier: 'targetGroupIdentifier',
+//           weight: 123,
+//         }],
+//       },
+//     },
+//     name: 'name',
+//     port: 123,
+//     protocol: 'protocol',
+//     serviceIdentifier: 'serviceIdentifier',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-listener.html
 //

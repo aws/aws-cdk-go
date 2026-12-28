@@ -9,33 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   networkManagerPolicyUpdateProps := &NetworkManagerPolicyUpdateProps{
-//   	ChangeDescription: &[]*string{
-//   		jsii.String("changeDescription"),
-//   	},
-//   	ChangeType: &[]*string{
-//   		jsii.String("changeType"),
-//   	},
-//   	CoreNetworkArn: &[]*string{
-//   		jsii.String("coreNetworkArn"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	PolicyVersionId: &[]*string{
-//   		jsii.String("policyVersionId"),
-//   	},
-//   }
+//   import { events as networkmanager_events } from '@aws-cdk/mixins-preview/aws-networkmanager';
+//   const networkManagerPolicyUpdateProps: networkmanager_events.NetworkManagerPolicyUpdate.NetworkManagerPolicyUpdateProps = {
+//     changeDescription: ['changeDescription'],
+//     changeType: ['changeType'],
+//     coreNetworkArn: ['coreNetworkArn'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     policyVersionId: ['policyVersionId'],
+//   };
 //
 // Experimental.
 type NetworkManagerPolicyUpdate_NetworkManagerPolicyUpdateProps struct {

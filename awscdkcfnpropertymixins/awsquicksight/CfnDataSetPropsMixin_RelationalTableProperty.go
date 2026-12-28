@@ -6,22 +6,19 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   relationalTableProperty := &RelationalTableProperty{
-//   	Catalog: jsii.String("catalog"),
-//   	DataSourceArn: jsii.String("dataSourceArn"),
-//   	InputColumns: &[]interface{}{
-//   		&InputColumnProperty{
-//   			Id: jsii.String("id"),
-//   			Name: jsii.String("name"),
-//   			SubType: jsii.String("subType"),
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	Schema: jsii.String("schema"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const relationalTableProperty: quicksight.CfnDataSetPropsMixin.RelationalTableProperty = {
+//     catalog: 'catalog',
+//     dataSourceArn: 'dataSourceArn',
+//     inputColumns: [{
+//       id: 'id',
+//       name: 'name',
+//       subType: 'subType',
+//       type: 'type',
+//     }],
+//     name: 'name',
+//     schema: 'schema',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-relationaltable.html
 //

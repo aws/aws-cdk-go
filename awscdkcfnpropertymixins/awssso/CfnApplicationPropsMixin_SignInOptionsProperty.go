@@ -6,12 +6,11 @@ package awssso
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   signInOptionsProperty := &SignInOptionsProperty{
-//   	ApplicationUrl: jsii.String("applicationUrl"),
-//   	Origin: jsii.String("origin"),
-//   }
+//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   const signInOptionsProperty: sso.CfnApplicationPropsMixin.SignInOptionsProperty = {
+//     applicationUrl: 'applicationUrl',
+//     origin: 'origin',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sso-application-signinoptions.html
 //

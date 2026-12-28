@@ -19,27 +19,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnActivityPropsMixin := awscdkcfnpropertymixins.Aws_stepfunctions.NewCfnActivityPropsMixin(&CfnActivityMixinProps{
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsDataKeyReusePeriodSeconds: jsii.Number(123),
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	Tags: &[]TagsEntryProperty{
-//   		&TagsEntryProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnActivityPropsMixin = new stepfunctions.CfnActivityPropsMixin({
+//     encryptionConfiguration: {
+//       kmsDataKeyReusePeriodSeconds: 123,
+//       kmsKeyId: 'kmsKeyId',
+//       type: 'type',
+//     },
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-activity.html
 //

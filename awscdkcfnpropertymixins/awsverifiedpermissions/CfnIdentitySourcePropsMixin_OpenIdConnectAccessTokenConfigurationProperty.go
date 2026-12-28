@@ -10,14 +10,11 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   openIdConnectAccessTokenConfigurationProperty := &OpenIdConnectAccessTokenConfigurationProperty{
-//   	Audiences: &[]*string{
-//   		jsii.String("audiences"),
-//   	},
-//   	PrincipalIdClaim: jsii.String("principalIdClaim"),
-//   }
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   const openIdConnectAccessTokenConfigurationProperty: verifiedpermissions.CfnIdentitySourcePropsMixin.OpenIdConnectAccessTokenConfigurationProperty = {
+//     audiences: ['audiences'],
+//     principalIdClaim: 'principalIdClaim',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-identitysource-openidconnectaccesstokenconfiguration.html
 //

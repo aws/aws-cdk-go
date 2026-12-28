@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eCRImageScan := awscdkmixinspreview.Events.NewECRImageScan()
+//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
+//   const eCRImageScan = new ecr_events.ECRImageScan();
 //
 // Experimental.
 type ECRImageScan interface {

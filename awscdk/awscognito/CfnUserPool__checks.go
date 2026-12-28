@@ -284,6 +284,30 @@ func (j *jsiiProxy_CfnUserPool) validateSetAccountRecoverySettingParameters(val 
 	return nil
 }
 
+func (j *jsiiProxy_CfnUserPool) validateSetAcrConfigurationParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnUserPool_AcrConfigurationProperty:
+		val := val.(*CfnUserPool_AcrConfigurationProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnUserPool_AcrConfigurationProperty:
+		val_ := val.(CfnUserPool_AcrConfigurationProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnUserPool_AcrConfigurationProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnUserPool) validateSetAdminCreateUserConfigParameters(val interface{}) error {
 	switch val.(type) {
 	case awscdk.IResolvable:

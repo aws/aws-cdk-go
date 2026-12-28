@@ -4,13 +4,12 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   multiRegionTargetsProperty := &MultiRegionTargetsProperty{
-//   	DisasterRecoveryApproach: jsii.String("disasterRecoveryApproach"),
-//   	RpoInMinutes: jsii.Number(123),
-//   	RtoInMinutes: jsii.Number(123),
-//   }
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   const multiRegionTargetsProperty: resiliencehubv2.CfnPolicyPropsMixin.MultiRegionTargetsProperty = {
+//     disasterRecoveryApproach: 'disasterRecoveryApproach',
+//     rpoInMinutes: 123,
+//     rtoInMinutes: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-policy-multiregiontargets.html
 //

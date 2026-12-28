@@ -136,6 +136,15 @@ import (
 //   			InstanceMarketOptions: &ServiceManagedEc2InstanceMarketOptionsProperty{
 //   				Type: jsii.String("type"),
 //   			},
+//   			MultiRegionConfiguration: &MultiRegionConfigurationProperty{
+//   				RegionSelection: &RegionSelectionConfigurationProperty{
+//   					Regions: &[]interface{}{
+//   						&RegionConfigurationProperty{
+//   							Region: jsii.String("region"),
+//   						},
+//   					},
+//   				},
+//   			},
 //   			PersistentVolumeConfiguration: &PersistentVolumeConfigurationProperty{
 //   				Iops: jsii.Number(123),
 //   				LastUsedTtlHours: jsii.Number(123),

@@ -6,14 +6,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   spacingProperty := &SpacingProperty{
-//   	Bottom: jsii.String("bottom"),
-//   	Left: jsii.String("left"),
-//   	Right: jsii.String("right"),
-//   	Top: jsii.String("top"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const spacingProperty: quicksight.CfnTemplatePropsMixin.SpacingProperty = {
+//     bottom: 'bottom',
+//     left: 'left',
+//     right: 'right',
+//     top: 'top',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-spacing.html
 //

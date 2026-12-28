@@ -21,28 +21,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnByteMatchSetPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnByteMatchSetPropsMixin(&CfnByteMatchSetMixinProps{
-//   	ByteMatchTuples: &[]interface{}{
-//   		&ByteMatchTupleProperty{
-//   			FieldToMatch: &FieldToMatchProperty{
-//   				Data: jsii.String("data"),
-//   				Type: jsii.String("type"),
-//   			},
-//   			PositionalConstraint: jsii.String("positionalConstraint"),
-//   			TargetString: jsii.String("targetString"),
-//   			TargetStringBase64: jsii.String("targetStringBase64"),
-//   			TextTransformation: jsii.String("textTransformation"),
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnByteMatchSetPropsMixin = new wafregional.CfnByteMatchSetPropsMixin({
+//     byteMatchTuples: [{
+//       fieldToMatch: {
+//         data: 'data',
+//         type: 'type',
+//       },
+//       positionalConstraint: 'positionalConstraint',
+//       targetString: 'targetString',
+//       targetStringBase64: 'targetStringBase64',
+//       textTransformation: 'textTransformation',
+//     }],
+//     name: 'name',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafregional-bytematchset.html
 //

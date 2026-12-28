@@ -6,25 +6,22 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   emailMessageTemplateContentProperty := &EmailMessageTemplateContentProperty{
-//   	Body: &EmailMessageTemplateContentBodyProperty{
-//   		Html: &MessageTemplateBodyContentProviderProperty{
-//   			Content: jsii.String("content"),
-//   		},
-//   		PlainText: &MessageTemplateBodyContentProviderProperty{
-//   			Content: jsii.String("content"),
-//   		},
-//   	},
-//   	Headers: &[]interface{}{
-//   		&EmailMessageTemplateHeaderProperty{
-//   			Name: jsii.String("name"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Subject: jsii.String("subject"),
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const emailMessageTemplateContentProperty: wisdom.CfnMessageTemplatePropsMixin.EmailMessageTemplateContentProperty = {
+//     body: {
+//       html: {
+//         content: 'content',
+//       },
+//       plainText: {
+//         content: 'content',
+//       },
+//     },
+//     headers: [{
+//       name: 'name',
+//       value: 'value',
+//     }],
+//     subject: 'subject',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-messagetemplate-emailmessagetemplatecontent.html
 //

@@ -4,51 +4,44 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
 //
-//   var annotations interface{}
-//   var inputSchema interface{}
-//   var outputSchema interface{}
-//
-//   toolConfigurationProperty := &ToolConfigurationProperty{
-//   	Annotations: annotations,
-//   	Description: jsii.String("description"),
-//   	InputSchema: inputSchema,
-//   	Instruction: &ToolInstructionProperty{
-//   		Examples: &[]*string{
-//   			jsii.String("examples"),
-//   		},
-//   		Instruction: jsii.String("instruction"),
-//   	},
-//   	OutputFilters: &[]interface{}{
-//   		&ToolOutputFilterProperty{
-//   			JsonPath: jsii.String("jsonPath"),
-//   			OutputConfiguration: &ToolOutputConfigurationProperty{
-//   				OutputVariableNameOverride: jsii.String("outputVariableNameOverride"),
-//   				SessionDataNamespace: jsii.String("sessionDataNamespace"),
-//   			},
-//   		},
-//   	},
-//   	OutputSchema: outputSchema,
-//   	OverrideInputValues: &[]interface{}{
-//   		&ToolOverrideInputValueProperty{
-//   			JsonPath: jsii.String("jsonPath"),
-//   			Value: &ToolOverrideInputValueConfigurationProperty{
-//   				Constant: &ToolOverrideConstantInputValueProperty{
-//   					Type: jsii.String("type"),
-//   					Value: jsii.String("value"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Title: jsii.String("title"),
-//   	ToolId: jsii.String("toolId"),
-//   	ToolName: jsii.String("toolName"),
-//   	ToolType: jsii.String("toolType"),
-//   	UserInteractionConfiguration: &UserInteractionConfigurationProperty{
-//   		IsUserConfirmationRequired: jsii.Boolean(false),
-//   	},
-//   }
+//   declare const annotations: any;
+//   declare const inputSchema: any;
+//   declare const outputSchema: any;
+//   const toolConfigurationProperty: wisdom.CfnAIAgentPropsMixin.ToolConfigurationProperty = {
+//     annotations: annotations,
+//     description: 'description',
+//     inputSchema: inputSchema,
+//     instruction: {
+//       examples: ['examples'],
+//       instruction: 'instruction',
+//     },
+//     outputFilters: [{
+//       jsonPath: 'jsonPath',
+//       outputConfiguration: {
+//         outputVariableNameOverride: 'outputVariableNameOverride',
+//         sessionDataNamespace: 'sessionDataNamespace',
+//       },
+//     }],
+//     outputSchema: outputSchema,
+//     overrideInputValues: [{
+//       jsonPath: 'jsonPath',
+//       value: {
+//         constant: {
+//           type: 'type',
+//           value: 'value',
+//         },
+//       },
+//     }],
+//     title: 'title',
+//     toolId: 'toolId',
+//     toolName: 'toolName',
+//     toolType: 'toolType',
+//     userInteractionConfiguration: {
+//       isUserConfirmationRequired: false,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-toolconfiguration.html
 //

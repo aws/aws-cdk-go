@@ -6,13 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   endpointMetadataProperty := &EndpointMetadataProperty{
-//   	EndpointConfigName: jsii.String("endpointConfigName"),
-//   	EndpointName: jsii.String("endpointName"),
-//   	EndpointStatus: jsii.String("endpointStatus"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const endpointMetadataProperty: sagemaker.CfnInferenceExperimentPropsMixin.EndpointMetadataProperty = {
+//     endpointConfigName: 'endpointConfigName',
+//     endpointName: 'endpointName',
+//     endpointStatus: 'endpointStatus',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferenceexperiment-endpointmetadata.html
 //

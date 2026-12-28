@@ -52,6 +52,8 @@ import (
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		MasterSecretArn: jsii.String("masterSecretArn"),
 //   		MasterSecretKmsKeyArn: jsii.String("masterSecretKmsKeyArn"),
+//   		PermissionsBoundaryArn: jsii.String("permissionsBoundaryArn"),
+//   		RoleArn: jsii.String("roleArn"),
 //   		RotationLambdaName: jsii.String("rotationLambdaName"),
 //   		Runtime: jsii.String("runtime"),
 //   		SuperuserSecretArn: jsii.String("superuserSecretArn"),

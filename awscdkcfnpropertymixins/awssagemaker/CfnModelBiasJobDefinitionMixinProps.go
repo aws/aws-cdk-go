@@ -9,105 +9,96 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnModelBiasJobDefinitionMixinProps := &CfnModelBiasJobDefinitionMixinProps{
-//   	EndpointName: jsii.String("endpointName"),
-//   	JobDefinitionName: jsii.String("jobDefinitionName"),
-//   	JobResources: &MonitoringResourcesProperty{
-//   		ClusterConfig: &ClusterConfigProperty{
-//   			InstanceCount: jsii.Number(123),
-//   			InstanceType: jsii.String("instanceType"),
-//   			VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
-//   			VolumeSizeInGb: jsii.Number(123),
-//   		},
-//   	},
-//   	ModelBiasAppSpecification: &ModelBiasAppSpecificationProperty{
-//   		ConfigUri: jsii.String("configUri"),
-//   		Environment: map[string]*string{
-//   			"environmentKey": jsii.String("environment"),
-//   		},
-//   		ImageUri: jsii.String("imageUri"),
-//   	},
-//   	ModelBiasBaselineConfig: &ModelBiasBaselineConfigProperty{
-//   		BaseliningJobName: jsii.String("baseliningJobName"),
-//   		ConstraintsResource: &ConstraintsResourceProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   		},
-//   	},
-//   	ModelBiasJobInput: &ModelBiasJobInputProperty{
-//   		BatchTransformInput: &BatchTransformInputProperty{
-//   			DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
-//   			DatasetFormat: &DatasetFormatProperty{
-//   				Csv: &CsvProperty{
-//   					Header: jsii.Boolean(false),
-//   				},
-//   				Json: &JsonProperty{
-//   					Line: jsii.Boolean(false),
-//   				},
-//   				Parquet: jsii.Boolean(false),
-//   			},
-//   			EndTimeOffset: jsii.String("endTimeOffset"),
-//   			FeaturesAttribute: jsii.String("featuresAttribute"),
-//   			InferenceAttribute: jsii.String("inferenceAttribute"),
-//   			LocalPath: jsii.String("localPath"),
-//   			ProbabilityAttribute: jsii.String("probabilityAttribute"),
-//   			ProbabilityThresholdAttribute: jsii.Number(123),
-//   			S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   			S3InputMode: jsii.String("s3InputMode"),
-//   			StartTimeOffset: jsii.String("startTimeOffset"),
-//   		},
-//   		EndpointInput: &EndpointInputProperty{
-//   			EndpointName: jsii.String("endpointName"),
-//   			EndTimeOffset: jsii.String("endTimeOffset"),
-//   			FeaturesAttribute: jsii.String("featuresAttribute"),
-//   			InferenceAttribute: jsii.String("inferenceAttribute"),
-//   			LocalPath: jsii.String("localPath"),
-//   			ProbabilityAttribute: jsii.String("probabilityAttribute"),
-//   			ProbabilityThresholdAttribute: jsii.Number(123),
-//   			S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   			S3InputMode: jsii.String("s3InputMode"),
-//   			StartTimeOffset: jsii.String("startTimeOffset"),
-//   		},
-//   		GroundTruthS3Input: &MonitoringGroundTruthS3InputProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   		},
-//   	},
-//   	ModelBiasJobOutputConfig: &MonitoringOutputConfigProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		MonitoringOutputs: &[]interface{}{
-//   			&MonitoringOutputProperty{
-//   				S3Output: &S3OutputProperty{
-//   					LocalPath: jsii.String("localPath"),
-//   					S3UploadMode: jsii.String("s3UploadMode"),
-//   					S3Uri: jsii.String("s3Uri"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	NetworkConfig: &NetworkConfigProperty{
-//   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
-//   		EnableNetworkIsolation: jsii.Boolean(false),
-//   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: &[]*string{
-//   				jsii.String("securityGroupIds"),
-//   			},
-//   			Subnets: &[]*string{
-//   				jsii.String("subnets"),
-//   			},
-//   		},
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	StoppingCondition: &StoppingConditionProperty{
-//   		MaxRuntimeInSeconds: jsii.Number(123),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnModelBiasJobDefinitionMixinProps: sagemaker.CfnModelBiasJobDefinitionMixinProps = {
+//     endpointName: 'endpointName',
+//     jobDefinitionName: 'jobDefinitionName',
+//     jobResources: {
+//       clusterConfig: {
+//         instanceCount: 123,
+//         instanceType: 'instanceType',
+//         volumeKmsKeyId: 'volumeKmsKeyId',
+//         volumeSizeInGb: 123,
+//       },
+//     },
+//     modelBiasAppSpecification: {
+//       configUri: 'configUri',
+//       environment: {
+//         environmentKey: 'environment',
+//       },
+//       imageUri: 'imageUri',
+//     },
+//     modelBiasBaselineConfig: {
+//       baseliningJobName: 'baseliningJobName',
+//       constraintsResource: {
+//         s3Uri: 's3Uri',
+//       },
+//     },
+//     modelBiasJobInput: {
+//       batchTransformInput: {
+//         dataCapturedDestinationS3Uri: 'dataCapturedDestinationS3Uri',
+//         datasetFormat: {
+//           csv: {
+//             header: false,
+//           },
+//           json: {
+//             line: false,
+//           },
+//           parquet: false,
+//         },
+//         endTimeOffset: 'endTimeOffset',
+//         featuresAttribute: 'featuresAttribute',
+//         inferenceAttribute: 'inferenceAttribute',
+//         localPath: 'localPath',
+//         probabilityAttribute: 'probabilityAttribute',
+//         probabilityThresholdAttribute: 123,
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//         startTimeOffset: 'startTimeOffset',
+//       },
+//       endpointInput: {
+//         endpointName: 'endpointName',
+//         endTimeOffset: 'endTimeOffset',
+//         featuresAttribute: 'featuresAttribute',
+//         inferenceAttribute: 'inferenceAttribute',
+//         localPath: 'localPath',
+//         probabilityAttribute: 'probabilityAttribute',
+//         probabilityThresholdAttribute: 123,
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//         startTimeOffset: 'startTimeOffset',
+//       },
+//       groundTruthS3Input: {
+//         s3Uri: 's3Uri',
+//       },
+//     },
+//     modelBiasJobOutputConfig: {
+//       kmsKeyId: 'kmsKeyId',
+//       monitoringOutputs: [{
+//         s3Output: {
+//           localPath: 'localPath',
+//           s3UploadMode: 's3UploadMode',
+//           s3Uri: 's3Uri',
+//         },
+//       }],
+//     },
+//     networkConfig: {
+//       enableInterContainerTrafficEncryption: false,
+//       enableNetworkIsolation: false,
+//       vpcConfig: {
+//         securityGroupIds: ['securityGroupIds'],
+//         subnets: ['subnets'],
+//       },
+//     },
+//     roleArn: 'roleArn',
+//     stoppingCondition: {
+//       maxRuntimeInSeconds: 123,
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-modelbiasjobdefinition.html
 //

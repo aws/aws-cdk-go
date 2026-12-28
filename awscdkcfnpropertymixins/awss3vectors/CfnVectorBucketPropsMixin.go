@@ -42,26 +42,32 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3vectors as s3vectors } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnVectorBucketPropsMixin := awscdkcfnpropertymixins.Aws_s3vectors.NewCfnVectorBucketPropsMixin(&CfnVectorBucketMixinProps{
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		SseType: jsii.String("sseType"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VectorBucketName: jsii.String("vectorBucketName"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnVectorBucketPropsMixin = new s3vectors.CfnVectorBucketPropsMixin({
+//     encryptionConfiguration: {
+//       kmsKeyArn: 'kmsKeyArn',
+//       sseType: 'sseType',
+//     },
+//     loggingConfiguration: {
+//       targetBucket: 'targetBucket',
+//       targetObjectKeyFormat: {
+//         partitionedPrefix: {
+//           partitionDateSource: 'partitionDateSource',
+//         },
+//       },
+//       targetPrefix: 'targetPrefix',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vectorBucketName: 'vectorBucketName',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-vectorbucket.html
 //

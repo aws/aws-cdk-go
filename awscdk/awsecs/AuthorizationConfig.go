@@ -16,8 +16,9 @@ package awsecs
 type AuthorizationConfig struct {
 	// The access point ID to use.
 	//
-	// If an access point is specified, the root directory value will be
-	// relative to the directory set for the access point.
+	// If an access point is specified, the root directory value specified in the
+	// EFSVolumeConfiguration must either be omitted or set to `/` which will enforce
+	// the path set on the EFS access point.
 	// If specified, transit encryption must be enabled in the EFSVolumeConfiguration.
 	// Default: No id.
 	//

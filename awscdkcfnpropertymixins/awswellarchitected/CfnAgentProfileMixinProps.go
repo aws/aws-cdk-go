@@ -9,34 +9,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnAgentProfileMixinProps := &CfnAgentProfileMixinProps{
-//   	AggregationConfiguration: &[]interface{}{
-//   		&AggregationConfigurationProperty{
-//   			AccessRoleArn: jsii.String("accessRoleArn"),
-//   			AccountId: jsii.String("accountId"),
-//   			Regions: &[]*string{
-//   				jsii.String("regions"),
-//   			},
-//   		},
-//   	},
-//   	BusinessOverview: jsii.String("businessOverview"),
-//   	DeletionProtection: jsii.Boolean(false),
-//   	Description: jsii.String("description"),
-//   	DisplayName: jsii.String("displayName"),
-//   	ExecutionRoleArn: jsii.String("executionRoleArn"),
-//   	Name: jsii.String("name"),
-//   	Pillars: &[]*string{
-//   		jsii.String("pillars"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   const cfnAgentProfileMixinProps: wellarchitected.CfnAgentProfileMixinProps = {
+//     aggregationConfiguration: [{
+//       accessRoleArn: 'accessRoleArn',
+//       accountId: 'accountId',
+//       regions: ['regions'],
+//     }],
+//     businessOverview: 'businessOverview',
+//     deletionProtection: false,
+//     description: 'description',
+//     displayName: 'displayName',
+//     executionRoleArn: 'executionRoleArn',
+//     name: 'name',
+//     pillars: ['pillars'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentprofile.html
 //

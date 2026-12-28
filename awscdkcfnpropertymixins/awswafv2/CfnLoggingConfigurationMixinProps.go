@@ -6,31 +6,26 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var jsonBody interface{}
-//   var loggingFilter interface{}
-//   var method interface{}
-//   var queryString interface{}
-//   var singleHeader interface{}
-//   var uriPath interface{}
-//
-//   cfnLoggingConfigurationMixinProps := &CfnLoggingConfigurationMixinProps{
-//   	LogDestinationConfigs: &[]interface{}{
-//   		jsii.String("logDestinationConfigs"),
-//   	},
-//   	LoggingFilter: loggingFilter,
-//   	RedactedFields: &[]interface{}{
-//   		&FieldToMatchProperty{
-//   			JsonBody: jsonBody,
-//   			Method: method,
-//   			QueryString: queryString,
-//   			SingleHeader: singleHeader,
-//   			UriPath: uriPath,
-//   		},
-//   	},
-//   	ResourceArn: jsii.String("resourceArn"),
-//   }
+//   declare const jsonBody: any;
+//   declare const loggingFilter: any;
+//   declare const method: any;
+//   declare const queryString: any;
+//   declare const singleHeader: any;
+//   declare const uriPath: any;
+//   const cfnLoggingConfigurationMixinProps: wafv2.CfnLoggingConfigurationMixinProps = {
+//     logDestinationConfigs: ['logDestinationConfigs'],
+//     loggingFilter: loggingFilter,
+//     redactedFields: [{
+//       jsonBody: jsonBody,
+//       method: method,
+//       queryString: queryString,
+//       singleHeader: singleHeader,
+//       uriPath: uriPath,
+//     }],
+//     resourceArn: 'resourceArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-loggingconfiguration.html
 //

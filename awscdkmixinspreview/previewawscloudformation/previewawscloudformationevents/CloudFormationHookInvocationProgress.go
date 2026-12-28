@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cloudFormationHookInvocationProgress := awscdkmixinspreview.Events.NewCloudFormationHookInvocationProgress()
+//   import { events as cloudformation_events } from '@aws-cdk/mixins-preview/aws-cloudformation';
+//   const cloudFormationHookInvocationProgress = new cloudformation_events.CloudFormationHookInvocationProgress();
 //
 // Experimental.
 type CloudFormationHookInvocationProgress interface {

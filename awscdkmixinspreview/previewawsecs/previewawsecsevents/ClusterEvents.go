@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
+//   import { aws_ecs as interfaces_ecs } from 'aws-cdk-lib/interfaces';
 //
-//   var clusterRef IClusterRef
-//
-//   clusterEvents := awscdkmixinspreview.Events.ClusterEvents_FromCluster(clusterRef)
+//   declare const clusterRef: interfaces_ecs.IClusterRef;
+//   const clusterEvents = ecs_events.ClusterEvents.fromCluster(clusterRef);
 //
 // Experimental.
 type ClusterEvents interface {

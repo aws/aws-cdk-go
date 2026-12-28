@@ -19,30 +19,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnPublicDnsNamespacePropsMixin := awscdkcfnpropertymixins.Aws_servicediscovery.NewCfnPublicDnsNamespacePropsMixin(&CfnPublicDnsNamespaceMixinProps{
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	Properties: &PropertiesProperty{
-//   		DnsProperties: &PublicDnsPropertiesMutableProperty{
-//   			Soa: &SOAProperty{
-//   				Ttl: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnPublicDnsNamespacePropsMixin = new servicediscovery.CfnPublicDnsNamespacePropsMixin({
+//     description: 'description',
+//     name: 'name',
+//     properties: {
+//       dnsProperties: {
+//         soa: {
+//           ttl: 123,
+//         },
+//       },
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicediscovery-publicdnsnamespace.html
 //

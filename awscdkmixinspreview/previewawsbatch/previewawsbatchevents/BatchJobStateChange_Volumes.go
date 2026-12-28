@@ -6,18 +6,13 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   volumes := &Volumes{
-//   	Host: &Host{
-//   		SourcePath: &[]*string{
-//   			jsii.String("sourcePath"),
-//   		},
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   }
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
+//   const volumes: batch_events.BatchJobStateChange.Volumes = {
+//     host: {
+//       sourcePath: ['sourcePath'],
+//     },
+//     name: ['name'],
+//   };
 //
 // Experimental.
 type BatchJobStateChange_Volumes struct {

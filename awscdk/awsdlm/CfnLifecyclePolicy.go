@@ -23,6 +23,17 @@ import (
 //   cfnLifecyclePolicy := awscdk.Aws_dlm.NewCfnLifecyclePolicy(this, jsii.String("MyCfnLifecyclePolicy"), &CfnLifecyclePolicyProps{
 //   	CopyTags: jsii.Boolean(false),
 //   	CreateInterval: jsii.Number(123),
+//   	CrossRegionCopyConfiguration: &CrossRegionCopyConfigurationProperty{
+//   		CopyInterval: &CopyIntervalProperty{
+//   			Interval: jsii.Number(123),
+//   			IntervalUnit: jsii.String("intervalUnit"),
+//   		},
+//   		Destinations: &[]interface{}{
+//   			&CrossRegionCopyTargetProperty{
+//   				TargetRegion: jsii.String("targetRegion"),
+//   			},
+//   		},
+//   	},
 //   	CrossRegionCopyTargets: &[]interface{}{
 //   		&CrossRegionCopyTargetProperty{
 //   			TargetRegion: jsii.String("targetRegion"),
@@ -44,6 +55,7 @@ import (
 //   	},
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
 //   	ExtendDeletion: jsii.Boolean(false),
+//   	PolicyClass: jsii.String("policyClass"),
 //   	PolicyDetails: &PolicyDetailsProperty{
 //   		Actions: &[]interface{}{
 //   			&ActionProperty{
@@ -69,6 +81,17 @@ import (
 //   		},
 //   		CopyTags: jsii.Boolean(false),
 //   		CreateInterval: jsii.Number(123),
+//   		CrossRegionCopyConfiguration: &CrossRegionCopyConfigurationProperty{
+//   			CopyInterval: &CopyIntervalProperty{
+//   				Interval: jsii.Number(123),
+//   				IntervalUnit: jsii.String("intervalUnit"),
+//   			},
+//   			Destinations: &[]interface{}{
+//   				&CrossRegionCopyTargetProperty{
+//   					TargetRegion: jsii.String("targetRegion"),
+//   				},
+//   			},
+//   		},
 //   		CrossRegionCopyTargets: &[]interface{}{
 //   			&CrossRegionCopyTargetProperty{
 //   				TargetRegion: jsii.String("targetRegion"),
@@ -244,6 +267,24 @@ type CfnLifecyclePolicy interface {
 	awscdk.ITaggable
 	// The Amazon Resource Name (ARN) of the lifecycle policy.
 	AttrArn() *string
+	// **[Multi-Availability Zone policies only]** Cross-Region copy configuration.
+	//
+	// Both `CopyInterval` and `Destinations` are required when set. Specify `{}` to disable cross-Region copying; omit to keep the current setting.
+	AttrPolicyDetailsCrossRegionCopyConfiguration() awscdk.IResolvable
+	// **[Multi-Availability Zone policies only]** Specifies how often the policy copies snapshots to the destination Regions.
+	AttrPolicyDetailsCrossRegionCopyConfigurationCopyInterval() awscdk.IResolvable
+	// The interval between cross-Region copies.
+	//
+	// The minimum is 1.
+	AttrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalInterval() *float64
+	// The unit of time in which to measure the **Interval**.
+	//
+	// For example, to copy snapshots every 4 hours, specify `Interval=4` and `IntervalUnit=HOURS`.
+	AttrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalIntervalUnit() *string
+	// The destination Regions for the snapshot copies.
+	//
+	// You can specify up to 3 destination Regions. Each Region can be specified only once.
+	AttrPolicyDetailsCrossRegionCopyConfigurationDestinations() awscdk.IResolvable
 	// The identifier of the lifecycle policy.
 	AttrPolicyId() *string
 	// Options for this resource, such as condition, update policy etc.
@@ -262,6 +303,9 @@ type CfnLifecyclePolicy interface {
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	// **[Multi-Availability Zone policies only]** Cross-Region copy configuration.
+	CrossRegionCopyConfiguration() interface{}
+	SetCrossRegionCopyConfiguration(val interface{})
 	// *[Default policies only]* Specifies destination Regions for snapshot or AMI copies.
 	CrossRegionCopyTargets() interface{}
 	SetCrossRegionCopyTargets(val interface{})
@@ -295,6 +339,11 @@ type CfnLifecyclePolicy interface {
 	LogicalId() *string
 	// The tree node.
 	Node() constructs.Node
+	// The policy classification.
+	//
+	// Currently supported values:.
+	PolicyClass() *string
+	SetPolicyClass(val *string)
 	// The configuration details of the lifecycle policy.
 	PolicyDetails() interface{}
 	SetPolicyDetails(val interface{})
@@ -512,6 +561,56 @@ func (j *jsiiProxy_CfnLifecyclePolicy) AttrArn() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnLifecyclePolicy) AttrPolicyDetailsCrossRegionCopyConfiguration() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrPolicyDetailsCrossRegionCopyConfiguration",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnLifecyclePolicy) AttrPolicyDetailsCrossRegionCopyConfigurationCopyInterval() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrPolicyDetailsCrossRegionCopyConfigurationCopyInterval",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnLifecyclePolicy) AttrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalInterval() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"attrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalInterval",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnLifecyclePolicy) AttrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalIntervalUnit() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrPolicyDetailsCrossRegionCopyConfigurationCopyIntervalIntervalUnit",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnLifecyclePolicy) AttrPolicyDetailsCrossRegionCopyConfigurationDestinations() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrPolicyDetailsCrossRegionCopyConfigurationDestinations",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnLifecyclePolicy) AttrPolicyId() *string {
 	var returns *string
 	_jsii_.Get(
@@ -587,6 +686,16 @@ func (j *jsiiProxy_CfnLifecyclePolicy) CreationStack() *[]*string {
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnLifecyclePolicy) CrossRegionCopyConfiguration() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"crossRegionCopyConfiguration",
 		&returns,
 	)
 	return returns
@@ -687,6 +796,16 @@ func (j *jsiiProxy_CfnLifecyclePolicy) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnLifecyclePolicy) PolicyClass() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"policyClass",
 		&returns,
 	)
 	return returns
@@ -831,6 +950,17 @@ func (j *jsiiProxy_CfnLifecyclePolicy)SetCreateInterval(val *float64) {
 	)
 }
 
+func (j *jsiiProxy_CfnLifecyclePolicy)SetCrossRegionCopyConfiguration(val interface{}) {
+	if err := j.validateSetCrossRegionCopyConfigurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"crossRegionCopyConfiguration",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnLifecyclePolicy)SetCrossRegionCopyTargets(val interface{}) {
 	if err := j.validateSetCrossRegionCopyTargetsParameters(val); err != nil {
 		panic(err)
@@ -884,6 +1014,14 @@ func (j *jsiiProxy_CfnLifecyclePolicy)SetExtendDeletion(val interface{}) {
 	_jsii_.Set(
 		j,
 		"extendDeletion",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnLifecyclePolicy)SetPolicyClass(val *string) {
+	_jsii_.Set(
+		j,
+		"policyClass",
 		val,
 	)
 }

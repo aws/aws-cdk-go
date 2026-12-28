@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   mediaLiveMultiplexAlert := awscdkmixinspreview.Events.NewMediaLiveMultiplexAlert()
+//   import { events as medialive_events } from '@aws-cdk/mixins-preview/aws-medialive';
+//   const mediaLiveMultiplexAlert = new medialive_events.MediaLiveMultiplexAlert();
 //
 // Experimental.
 type MediaLiveMultiplexAlert interface {

@@ -6,24 +6,15 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
 //
-//   var networkBindings interface{}
-//
-//   requestParametersItem1 := &RequestParametersItem1{
-//   	ContainerName: &[]*string{
-//   		jsii.String("containerName"),
-//   	},
-//   	ExitCode: &[]*string{
-//   		jsii.String("exitCode"),
-//   	},
-//   	NetworkBindings: &[]interface{}{
-//   		networkBindings,
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   declare const networkBindings: any;
+//   const requestParametersItem1: ecs_events.AWSAPICallViaCloudTrail.RequestParametersItem1 = {
+//     containerName: ['containerName'],
+//     exitCode: ['exitCode'],
+//     networkBindings: [networkBindings],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem1 struct {

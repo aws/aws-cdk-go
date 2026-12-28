@@ -6,45 +6,26 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   remoteIpDetails1 := &RemoteIpDetails1{
-//   	City: &City1{
-//   		CityName: &[]*string{
-//   			jsii.String("cityName"),
-//   		},
-//   	},
-//   	Country: &Country1{
-//   		CountryName: &[]*string{
-//   			jsii.String("countryName"),
-//   		},
-//   	},
-//   	GeoLocation: &GeoLocation{
-//   		Lat: &[]*string{
-//   			jsii.String("lat"),
-//   		},
-//   		Lon: &[]*string{
-//   			jsii.String("lon"),
-//   		},
-//   	},
-//   	IpAddressV4: &[]*string{
-//   		jsii.String("ipAddressV4"),
-//   	},
-//   	Organization: &Organization1{
-//   		Asn: &[]*string{
-//   			jsii.String("asn"),
-//   		},
-//   		AsnOrg: &[]*string{
-//   			jsii.String("asnOrg"),
-//   		},
-//   		Isp: &[]*string{
-//   			jsii.String("isp"),
-//   		},
-//   		Org: &[]*string{
-//   			jsii.String("org"),
-//   		},
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const remoteIpDetails1: guardduty_events.GuardDutyFinding.RemoteIpDetails1 = {
+//     city: {
+//       cityName: ['cityName'],
+//     },
+//     country: {
+//       countryName: ['countryName'],
+//     },
+//     geoLocation: {
+//       lat: ['lat'],
+//       lon: ['lon'],
+//     },
+//     ipAddressV4: ['ipAddressV4'],
+//     organization: {
+//       asn: ['asn'],
+//       asnOrg: ['asnOrg'],
+//       isp: ['isp'],
+//       org: ['org'],
+//     },
+//   };
 //
 // Experimental.
 type GuardDutyFinding_RemoteIpDetails1 struct {

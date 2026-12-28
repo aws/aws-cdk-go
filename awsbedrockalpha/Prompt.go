@@ -295,7 +295,7 @@ func (j *jsiiProxy_Prompt) Variants() *[]IPromptVariant {
 }
 
 
-// ****************************************************************************                           CONSTRUCTOR ***************************************************************************.
+// **************************************************************************** CONSTRUCTOR ***************************************************************************.
 // Experimental.
 func NewPrompt(scope constructs.Construct, id *string, props *PromptProps) Prompt {
 	_init_.Initialize()
@@ -314,7 +314,7 @@ func NewPrompt(scope constructs.Construct, id *string, props *PromptProps) Promp
 	return &j
 }
 
-// ****************************************************************************                           CONSTRUCTOR ***************************************************************************.
+// **************************************************************************** CONSTRUCTOR ***************************************************************************.
 // Experimental.
 func NewPrompt_Override(p Prompt, scope constructs.Construct, id *string, props *PromptProps) {
 	_init_.Initialize()

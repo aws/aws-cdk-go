@@ -4,13 +4,12 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sQSEventProperty := &SQSEventProperty{
-//   	BatchSize: jsii.Number(123),
-//   	Enabled: jsii.Boolean(false),
-//   	Queue: jsii.String("queue"),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const sQSEventProperty: sam.CfnFunctionPropsMixin.SQSEventProperty = {
+//     batchSize: 123,
+//     enabled: false,
+//     queue: 'queue',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-sqsevent.html
 //

@@ -34,6 +34,15 @@ import (
 //   	DisplayName: jsii.String("displayName"),
 //   	FarmId: jsii.String("farmId"),
 //   	JobAttachmentSettings: &JobAttachmentSettingsProperty{
+//   		MultiRegionSettings: &MultiRegionJobAttachmentSettingsProperty{
+//   			Regions: &[]interface{}{
+//   				&RegionalJobAttachmentSettingProperty{
+//   					Region: jsii.String("region"),
+//   					RootPrefix: jsii.String("rootPrefix"),
+//   					S3BucketName: jsii.String("s3BucketName"),
+//   				},
+//   			},
+//   		},
 //   		RootPrefix: jsii.String("rootPrefix"),
 //   		S3BucketName: jsii.String("s3BucketName"),
 //   	},

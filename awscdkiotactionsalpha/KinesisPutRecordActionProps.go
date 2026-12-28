@@ -30,7 +30,7 @@ type KinesisPutRecordActionProps struct {
 	Role awsiam.IRole `field:"optional" json:"role" yaml:"role"`
 	// The partition key used to determine to which shard the data is written.
 	//
-	// The partition key is usually composed of an expression (for example, ${topic()} or ${timestamp()}).
+	// The partition key is usually composed of an expression (for example, `${topic()}` or `${timestamp()}`).
 	// See: https://docs.aws.amazon.com/kinesis/latest/APIReference/API_PutRecord.html#API_PutRecord_RequestParameters
 	//
 	// Experimental.

@@ -10,42 +10,41 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   brandingConfigurationProperty := &BrandingConfigurationProperty{
-//   	ColorTheme: jsii.String("colorTheme"),
-//   	Favicon: jsii.String("favicon"),
-//   	FaviconMetadata: &ImageMetadataProperty{
-//   		FileExtension: jsii.String("fileExtension"),
-//   		LastUploadTimestamp: jsii.String("lastUploadTimestamp"),
-//   		MimeType: jsii.String("mimeType"),
-//   	},
-//   	LocalizedStrings: map[string]interface{}{
-//   		"localizedStringsKey": &LocalizedBrandingStringsProperty{
-//   			BrowserTabTitle: jsii.String("browserTabTitle"),
-//   			ContactButtonText: jsii.String("contactButtonText"),
-//   			ContactLink: jsii.String("contactLink"),
-//   			LoadingText: jsii.String("loadingText"),
-//   			LoginButtonText: jsii.String("loginButtonText"),
-//   			LoginDescription: jsii.String("loginDescription"),
-//   			LoginTitle: jsii.String("loginTitle"),
-//   			WelcomeText: jsii.String("welcomeText"),
-//   		},
-//   	},
-//   	Logo: jsii.String("logo"),
-//   	LogoMetadata: &ImageMetadataProperty{
-//   		FileExtension: jsii.String("fileExtension"),
-//   		LastUploadTimestamp: jsii.String("lastUploadTimestamp"),
-//   		MimeType: jsii.String("mimeType"),
-//   	},
-//   	TermsOfService: jsii.String("termsOfService"),
-//   	Wallpaper: jsii.String("wallpaper"),
-//   	WallpaperMetadata: &ImageMetadataProperty{
-//   		FileExtension: jsii.String("fileExtension"),
-//   		LastUploadTimestamp: jsii.String("lastUploadTimestamp"),
-//   		MimeType: jsii.String("mimeType"),
-//   	},
-//   }
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   const brandingConfigurationProperty: workspacesweb.CfnUserSettingsPropsMixin.BrandingConfigurationProperty = {
+//     colorTheme: 'colorTheme',
+//     favicon: 'favicon',
+//     faviconMetadata: {
+//       fileExtension: 'fileExtension',
+//       lastUploadTimestamp: 'lastUploadTimestamp',
+//       mimeType: 'mimeType',
+//     },
+//     localizedStrings: {
+//       localizedStringsKey: {
+//         browserTabTitle: 'browserTabTitle',
+//         contactButtonText: 'contactButtonText',
+//         contactLink: 'contactLink',
+//         loadingText: 'loadingText',
+//         loginButtonText: 'loginButtonText',
+//         loginDescription: 'loginDescription',
+//         loginTitle: 'loginTitle',
+//         welcomeText: 'welcomeText',
+//       },
+//     },
+//     logo: 'logo',
+//     logoMetadata: {
+//       fileExtension: 'fileExtension',
+//       lastUploadTimestamp: 'lastUploadTimestamp',
+//       mimeType: 'mimeType',
+//     },
+//     termsOfService: 'termsOfService',
+//     wallpaper: 'wallpaper',
+//     wallpaperMetadata: {
+//       fileExtension: 'fileExtension',
+//       lastUploadTimestamp: 'lastUploadTimestamp',
+//       mimeType: 'mimeType',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-usersettings-brandingconfiguration.html
 //

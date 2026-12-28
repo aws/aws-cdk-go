@@ -665,6 +665,10 @@ func init() {
 		reflect.TypeOf((*CfnCluster_DeploymentConfigProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_sagemaker.CfnCluster.DrainPolicyProperty",
+		reflect.TypeOf((*CfnCluster_DrainPolicyProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_sagemaker.CfnCluster.EnvironmentConfigProperty",
 		reflect.TypeOf((*CfnCluster_EnvironmentConfigProperty)(nil)).Elem(),
 	)

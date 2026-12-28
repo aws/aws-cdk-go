@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sageMakerModelPackageStateChange := awscdkmixinspreview.Events.NewSageMakerModelPackageStateChange()
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const sageMakerModelPackageStateChange = new sagemaker_events.SageMakerModelPackageStateChange();
 //
 // Experimental.
 type SageMakerModelPackageStateChange interface {

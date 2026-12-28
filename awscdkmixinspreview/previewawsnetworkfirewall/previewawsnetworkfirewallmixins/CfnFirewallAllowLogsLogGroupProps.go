@@ -4,14 +4,11 @@ package previewawsnetworkfirewallmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnFirewallAllowLogsLogGroupProps := &CfnFirewallAllowLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnFirewallAllowLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnFirewallAllowLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnFirewallAllowLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as networkfirewall_mixins } from '@aws-cdk/mixins-preview/aws-networkfirewall';
+//   const cfnFirewallAllowLogsLogGroupProps: networkfirewall_mixins.CfnFirewallAllowLogsLogGroupProps = {
+//     outputFormat: networkfirewall_mixins.CfnFirewallAllowLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [networkfirewall_mixins.CfnFirewallAllowLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnFirewallAllowLogsLogGroupProps struct {

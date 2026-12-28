@@ -55,6 +55,19 @@ import (
 //   				ParameterValue: jsii.String("parameterValue"),
 //   			},
 //   		},
+//   		JobSubmitPlugins: &[]interface{}{
+//   			&JobSubmitPluginProperty{
+//   				Name: jsii.String("name"),
+//   				ScriptSource: &JobSubmitScriptSourceProperty{
+//   					ScriptLocation: jsii.String("scriptLocation"),
+//
+//   					// the properties below are optional
+//   					Checksum: jsii.String("checksum"),
+//   					S3VersionId: jsii.String("s3VersionId"),
+//   				},
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
 //   		JwtAuth: &JwtAuthProperty{
 //   			JwtKey: &JwtKeyProperty{
 //   				SecretArn: jsii.String("secretArn"),

@@ -31,7 +31,7 @@ import (
 // See: https://docs.aws.amazon.com/signer/latest/developerguide/gs-platform.html
 //
 type Platform interface {
-	// - The id of signing platform.
+	// The id of signing platform.
 	PlatformId() *string
 }
 

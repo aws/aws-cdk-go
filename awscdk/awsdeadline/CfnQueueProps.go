@@ -28,6 +28,17 @@ import (
 //   	JobAttachmentSettings: &JobAttachmentSettingsProperty{
 //   		RootPrefix: jsii.String("rootPrefix"),
 //   		S3BucketName: jsii.String("s3BucketName"),
+//
+//   		// the properties below are optional
+//   		MultiRegionSettings: &MultiRegionJobAttachmentSettingsProperty{
+//   			Regions: &[]interface{}{
+//   				&RegionalJobAttachmentSettingProperty{
+//   					Region: jsii.String("region"),
+//   					RootPrefix: jsii.String("rootPrefix"),
+//   					S3BucketName: jsii.String("s3BucketName"),
+//   				},
+//   			},
+//   		},
 //   	},
 //   	JobRunAsUser: &JobRunAsUserProperty{
 //   		RunAs: jsii.String("runAs"),

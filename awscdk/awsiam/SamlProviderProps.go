@@ -18,7 +18,7 @@ type SamlProviderProps struct {
 	//
 	// This parameter allows a string of characters consisting of upper and
 	// lowercase alphanumeric characters with no spaces. You can also include
-	// any of the following characters: _+=,.@-
+	// any of the following characters: `_+=,.@-`
 	//
 	// Length must be between 1 and 128 characters.
 	// Default: - a CloudFormation generated name.

@@ -6,17 +6,14 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   connectionPoolConfigurationInfoFormatProperty := &ConnectionPoolConfigurationInfoFormatProperty{
-//   	ConnectionBorrowTimeout: jsii.Number(123),
-//   	InitQuery: jsii.String("initQuery"),
-//   	MaxConnectionsPercent: jsii.Number(123),
-//   	MaxIdleConnectionsPercent: jsii.Number(123),
-//   	SessionPinningFilters: &[]*string{
-//   		jsii.String("sessionPinningFilters"),
-//   	},
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const connectionPoolConfigurationInfoFormatProperty: rds.CfnDBProxyTargetGroupPropsMixin.ConnectionPoolConfigurationInfoFormatProperty = {
+//     connectionBorrowTimeout: 123,
+//     initQuery: 'initQuery',
+//     maxConnectionsPercent: 123,
+//     maxIdleConnectionsPercent: 123,
+//     sessionPinningFilters: ['sessionPinningFilters'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbproxytargetgroup-connectionpoolconfigurationinfoformat.html
 //

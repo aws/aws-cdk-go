@@ -6,11 +6,10 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   queryExecutionOptionsProperty := &QueryExecutionOptionsProperty{
-//   	QueryExecutionMode: jsii.String("queryExecutionMode"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const queryExecutionOptionsProperty: quicksight.CfnTemplatePropsMixin.QueryExecutionOptionsProperty = {
+//     queryExecutionMode: 'queryExecutionMode',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-queryexecutionoptions.html
 //

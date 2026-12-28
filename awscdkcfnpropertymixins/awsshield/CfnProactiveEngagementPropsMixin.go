@@ -29,23 +29,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnProactiveEngagementPropsMixin := awscdkcfnpropertymixins.Aws_shield.NewCfnProactiveEngagementPropsMixin(&CfnProactiveEngagementMixinProps{
-//   	EmergencyContactList: &[]interface{}{
-//   		&EmergencyContactProperty{
-//   			ContactNotes: jsii.String("contactNotes"),
-//   			EmailAddress: jsii.String("emailAddress"),
-//   			PhoneNumber: jsii.String("phoneNumber"),
-//   		},
-//   	},
-//   	ProactiveEngagementStatus: jsii.String("proactiveEngagementStatus"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnProactiveEngagementPropsMixin = new shield.CfnProactiveEngagementPropsMixin({
+//     emergencyContactList: [{
+//       contactNotes: 'contactNotes',
+//       emailAddress: 'emailAddress',
+//       phoneNumber: 'phoneNumber',
+//     }],
+//     proactiveEngagementStatus: 'proactiveEngagementStatus',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-shield-proactiveengagement.html
 //

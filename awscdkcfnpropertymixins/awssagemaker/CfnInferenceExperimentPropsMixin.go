@@ -21,67 +21,56 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnInferenceExperimentPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnInferenceExperimentPropsMixin(&CfnInferenceExperimentMixinProps{
-//   	DataStorageConfig: &DataStorageConfigProperty{
-//   		ContentType: &CaptureContentTypeHeaderProperty{
-//   			CsvContentTypes: &[]*string{
-//   				jsii.String("csvContentTypes"),
-//   			},
-//   			JsonContentTypes: &[]*string{
-//   				jsii.String("jsonContentTypes"),
-//   			},
-//   		},
-//   		Destination: jsii.String("destination"),
-//   		KmsKey: jsii.String("kmsKey"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	DesiredState: jsii.String("desiredState"),
-//   	EndpointName: jsii.String("endpointName"),
-//   	KmsKey: jsii.String("kmsKey"),
-//   	ModelVariants: &[]interface{}{
-//   		&ModelVariantConfigProperty{
-//   			InfrastructureConfig: &ModelInfrastructureConfigProperty{
-//   				InfrastructureType: jsii.String("infrastructureType"),
-//   				RealTimeInferenceConfig: &RealTimeInferenceConfigProperty{
-//   					InstanceCount: jsii.Number(123),
-//   					InstanceType: jsii.String("instanceType"),
-//   				},
-//   			},
-//   			ModelName: jsii.String("modelName"),
-//   			VariantName: jsii.String("variantName"),
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	Schedule: &InferenceExperimentScheduleProperty{
-//   		EndTime: jsii.String("endTime"),
-//   		StartTime: jsii.String("startTime"),
-//   	},
-//   	ShadowModeConfig: &ShadowModeConfigProperty{
-//   		ShadowModelVariants: &[]interface{}{
-//   			&ShadowModelVariantConfigProperty{
-//   				SamplingPercentage: jsii.Number(123),
-//   				ShadowModelVariantName: jsii.String("shadowModelVariantName"),
-//   			},
-//   		},
-//   		SourceModelVariantName: jsii.String("sourceModelVariantName"),
-//   	},
-//   	StatusReason: jsii.String("statusReason"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Type: jsii.String("type"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnInferenceExperimentPropsMixin = new sagemaker.CfnInferenceExperimentPropsMixin({
+//     dataStorageConfig: {
+//       contentType: {
+//         csvContentTypes: ['csvContentTypes'],
+//         jsonContentTypes: ['jsonContentTypes'],
+//       },
+//       destination: 'destination',
+//       kmsKey: 'kmsKey',
+//     },
+//     description: 'description',
+//     desiredState: 'desiredState',
+//     endpointName: 'endpointName',
+//     kmsKey: 'kmsKey',
+//     modelVariants: [{
+//       infrastructureConfig: {
+//         infrastructureType: 'infrastructureType',
+//         realTimeInferenceConfig: {
+//           instanceCount: 123,
+//           instanceType: 'instanceType',
+//         },
+//       },
+//       modelName: 'modelName',
+//       variantName: 'variantName',
+//     }],
+//     name: 'name',
+//     roleArn: 'roleArn',
+//     schedule: {
+//       endTime: 'endTime',
+//       startTime: 'startTime',
+//     },
+//     shadowModeConfig: {
+//       shadowModelVariants: [{
+//         samplingPercentage: 123,
+//         shadowModelVariantName: 'shadowModelVariantName',
+//       }],
+//       sourceModelVariantName: 'sourceModelVariantName',
+//     },
+//     statusReason: 'statusReason',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     type: 'type',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-inferenceexperiment.html
 //

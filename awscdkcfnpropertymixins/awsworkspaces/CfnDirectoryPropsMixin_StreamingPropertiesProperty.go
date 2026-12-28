@@ -6,28 +6,23 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   streamingPropertiesProperty := &StreamingPropertiesProperty{
-//   	GlobalAccelerator: &GlobalAcceleratorForDirectoryProperty{
-//   		Mode: jsii.String("mode"),
-//   		PreferredProtocol: jsii.String("preferredProtocol"),
-//   	},
-//   	StorageConnectors: &[]interface{}{
-//   		&StorageConnectorProperty{
-//   			ConnectorType: jsii.String("connectorType"),
-//   			Status: jsii.String("status"),
-//   		},
-//   	},
-//   	StreamingExperiencePreferredProtocol: jsii.String("streamingExperiencePreferredProtocol"),
-//   	UserSettings: &[]interface{}{
-//   		&UserSettingProperty{
-//   			Action: jsii.String("action"),
-//   			MaximumLength: jsii.Number(123),
-//   			Permission: jsii.String("permission"),
-//   		},
-//   	},
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const streamingPropertiesProperty: workspaces.CfnDirectoryPropsMixin.StreamingPropertiesProperty = {
+//     globalAccelerator: {
+//       mode: 'mode',
+//       preferredProtocol: 'preferredProtocol',
+//     },
+//     storageConnectors: [{
+//       connectorType: 'connectorType',
+//       status: 'status',
+//     }],
+//     streamingExperiencePreferredProtocol: 'streamingExperiencePreferredProtocol',
+//     userSettings: [{
+//       action: 'action',
+//       maximumLength: 123,
+//       permission: 'permission',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-directory-streamingproperties.html
 //

@@ -9,30 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   workflowStatusChangeProps := &WorkflowStatusChangeProps{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	OmicsVersion: &[]*string{
-//   		jsii.String("omicsVersion"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
+//   const workflowStatusChangeProps: omics_events.WorkflowStatusChange.WorkflowStatusChangeProps = {
+//     arn: ['arn'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     omicsVersion: ['omicsVersion'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type WorkflowStatusChange_WorkflowStatusChangeProps struct {

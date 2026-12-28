@@ -28,6 +28,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ram.CfnPermissionAssociationPropsMixin.PermissionTemplateParameterProperty",
+		reflect.TypeOf((*CfnPermissionAssociationPropsMixin_PermissionTemplateParameterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_ram.CfnPermissionMixinProps",
 		reflect.TypeOf((*CfnPermissionMixinProps)(nil)).Elem(),
 	)
@@ -46,6 +50,10 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ram.CfnPermissionPropsMixin.PermissionTemplateParameterDeclarationProperty",
+		reflect.TypeOf((*CfnPermissionPropsMixin_PermissionTemplateParameterDeclarationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_ram.CfnPrincipalAssociationMixinProps",
@@ -106,6 +114,14 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ram.CfnResourceSharePropsMixin.PermissionArnTemplateParametersProperty",
+		reflect.TypeOf((*CfnResourceSharePropsMixin_PermissionArnTemplateParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_ram.CfnResourceSharePropsMixin.PermissionTemplateParameterProperty",
+		reflect.TypeOf((*CfnResourceSharePropsMixin_PermissionTemplateParameterProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_ram.CfnResourceSharePropsMixin.ResourceShareConfigurationProperty",

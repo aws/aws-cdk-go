@@ -9,39 +9,34 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnSecretMixinProps := &CfnSecretMixinProps{
-//   	Description: jsii.String("description"),
-//   	GenerateSecretString: &GenerateSecretStringProperty{
-//   		ExcludeCharacters: jsii.String("excludeCharacters"),
-//   		ExcludeLowercase: jsii.Boolean(false),
-//   		ExcludeNumbers: jsii.Boolean(false),
-//   		ExcludePunctuation: jsii.Boolean(false),
-//   		ExcludeUppercase: jsii.Boolean(false),
-//   		GenerateStringKey: jsii.String("generateStringKey"),
-//   		IncludeSpace: jsii.Boolean(false),
-//   		PasswordLength: jsii.Number(123),
-//   		RequireEachIncludedType: jsii.Boolean(false),
-//   		SecretStringTemplate: jsii.String("secretStringTemplate"),
-//   	},
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Name: jsii.String("name"),
-//   	ReplicaRegions: &[]interface{}{
-//   		&ReplicaRegionProperty{
-//   			KmsKeyId: jsii.String("kmsKeyId"),
-//   			Region: jsii.String("region"),
-//   		},
-//   	},
-//   	SecretString: jsii.String("secretString"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
+//   const cfnSecretMixinProps: secretsmanager.CfnSecretMixinProps = {
+//     description: 'description',
+//     generateSecretString: {
+//       excludeCharacters: 'excludeCharacters',
+//       excludeLowercase: false,
+//       excludeNumbers: false,
+//       excludePunctuation: false,
+//       excludeUppercase: false,
+//       generateStringKey: 'generateStringKey',
+//       includeSpace: false,
+//       passwordLength: 123,
+//       requireEachIncludedType: false,
+//       secretStringTemplate: 'secretStringTemplate',
+//     },
+//     kmsKeyId: 'kmsKeyId',
+//     name: 'name',
+//     replicaRegions: [{
+//       kmsKeyId: 'kmsKeyId',
+//       region: 'region',
+//     }],
+//     secretString: 'secretString',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-secretsmanager-secret.html
 //
@@ -109,7 +104,7 @@ type CfnSecretMixinProps struct {
 	// - Maximum value length: 255 Unicode characters in UTF-8
 	// - Tag keys and values are case sensitive.
 	// - Do not use the `aws:` prefix in your tag names or values because AWS reserves it for AWS use. You can't edit or delete tag names or values with this prefix. Tags with this prefix do not count against your tags per secret limit.
-	// - If you use your tagging schema across multiple services and resources, other services might have restrictions on allowed characters. Generally allowed characters: letters, spaces, and numbers representable in UTF-8, plus the following special characters: + - = . _ : /
+	// - If you use your tagging schema across multiple services and resources, other services might have restrictions on allowed characters. Generally allowed characters: letters, spaces, and numbers representable in UTF-8, plus the following special characters: + - = . _ : / @.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-secretsmanager-secret.html#cfn-secretsmanager-secret-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`

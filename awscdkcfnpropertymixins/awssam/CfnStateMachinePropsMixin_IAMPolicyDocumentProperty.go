@@ -4,14 +4,13 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
 //
-//   var statement interface{}
-//
-//   iAMPolicyDocumentProperty := map[string]interface{}{
-//   	"statement": statement,
-//   	"version": jsii.String("version"),
-//   }
+//   declare const statement: any;
+//   const iAMPolicyDocumentProperty: sam.CfnStateMachinePropsMixin.IAMPolicyDocumentProperty = {
+//     statement: statement,
+//     version: 'version',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-statemachine-iampolicydocument.html
 //

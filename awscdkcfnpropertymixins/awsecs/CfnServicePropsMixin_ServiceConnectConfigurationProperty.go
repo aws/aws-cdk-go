@@ -81,6 +81,10 @@ type CfnServicePropsMixin_ServiceConnectConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecs-service-serviceconnectconfiguration.html#cfn-ecs-service-serviceconnectconfiguration-accesslogconfiguration
 	//
 	AccessLogConfiguration interface{} `field:"optional" json:"accessLogConfiguration" yaml:"accessLogConfiguration"`
+	// The settings for the Service Connect proxy container that Amazon ECS adds to each task in this service.
+	//
+	// Each object in the list sets exactly one setting, and each setting can appear only once in the list.
+	//  Your changes to these settings apply only to tasks that Amazon ECS launches after you update the service. Your running tasks keep their existing settings until Amazon ECS replaces them. If you update the ``serviceConnectConfiguration`` of your service and don't include ``containerConfigurations``, the proxy container settings return to their defaults.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecs-service-serviceconnectconfiguration.html#cfn-ecs-service-serviceconnectconfiguration-containerconfigurations
 	//
 	ContainerConfigurations interface{} `field:"optional" json:"containerConfigurations" yaml:"containerConfigurations"`

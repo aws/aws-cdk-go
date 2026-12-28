@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   rDSDBInstanceEvent := awscdkmixinspreview.Events.NewRDSDBInstanceEvent()
+//   import { events as rds_events } from '@aws-cdk/mixins-preview/aws-rds';
+//   const rDSDBInstanceEvent = new rds_events.RDSDBInstanceEvent();
 //
 // Experimental.
 type RDSDBInstanceEvent interface {

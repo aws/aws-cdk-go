@@ -1,6 +1,10 @@
 package awsconnect
 
 
+// The pre-evaluation filters for a rule, that restrict a rule to be applied to only certain resources based on the resource's attributes, such as tags assigned to a contact.
+//
+// The pre-evaluation filters are applied even before rule conditions are evaluated and are used to enforce tag-based-access-control while applying rules.
+//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
@@ -21,7 +25,9 @@ package awsconnect
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilters.html
 //
 type CfnRulePropsMixin_PreEvaluationFiltersProperty struct {
-	// A list of filter conditions that are combined with AND logic.
+	// A list of conditions that the rule evaluates together using AND logic.
+	//
+	// All conditions must be met for the event to be evaluated by the rule.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-rule-preevaluationfilters.html#cfn-connect-rule-preevaluationfilters-andconditions
 	//
 	AndConditions interface{} `field:"optional" json:"andConditions" yaml:"andConditions"`

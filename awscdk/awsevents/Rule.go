@@ -72,31 +72,37 @@ type Rule interface {
 	//
 	// For example, if the rule already contains the pattern:
 	//
+	// ```
 	//    {
 	//      "resources": [ "r1" ],
 	//      "detail": {
 	//        "hello": [ 1 ]
 	//      }
 	//    }
+	// ```
 	//
 	// And `addEventPattern` is called with the pattern:
 	//
+	// ```
 	//    {
 	//      "resources": [ "r2" ],
 	//      "detail": {
 	//        "foo": [ "bar" ]
 	//      }
 	//    }
+	// ```
 	//
 	// The resulting event pattern will be:
 	//
+	// ```
 	//    {
 	//      "resources": [ "r1", "r2" ],
 	//      "detail": {
 	//        "hello": [ 1 ],
 	//        "foo": [ "bar" ]
 	//      }
-	// }.
+	//    }
+	// ```.
 	AddEventPattern(eventPattern *EventPattern)
 	// Adds a target to the rule. The abstract class RuleTarget can be extended to define new targets.
 	//

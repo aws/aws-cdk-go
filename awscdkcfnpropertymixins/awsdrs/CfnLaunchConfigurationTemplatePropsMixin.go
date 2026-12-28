@@ -30,6 +30,7 @@ import (
 //   		OsByol: jsii.Boolean(false),
 //   	},
 //   	PostLaunchEnabled: jsii.Boolean(false),
+//   	RecoveryMode: jsii.String("recoveryMode"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),

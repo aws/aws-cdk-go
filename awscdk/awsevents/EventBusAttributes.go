@@ -19,12 +19,20 @@ package awsevents
 //
 type EventBusAttributes struct {
 	// The ARN of this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#Arn-fn::getatt
+	//
 	EventBusArn *string `field:"required" json:"eventBusArn" yaml:"eventBusArn"`
 	// The physical ID of this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#cfn-events-eventbus-name
+	//
 	EventBusName *string `field:"required" json:"eventBusName" yaml:"eventBusName"`
 	// The JSON policy of this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#Policy-fn::getatt
+	//
 	EventBusPolicy *string `field:"required" json:"eventBusPolicy" yaml:"eventBusPolicy"`
 	// The partner event source to associate with this event bus resource.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html#cfn-events-eventbus-eventsourcename
+	//
 	// Default: - no partner event source.
 	//
 	EventSourceName *string `field:"optional" json:"eventSourceName" yaml:"eventSourceName"`

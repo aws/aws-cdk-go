@@ -15,35 +15,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnResolverRulePropsMixin := awscdkcfnpropertymixins.Aws_route53resolver.NewCfnResolverRulePropsMixin(&CfnResolverRuleMixinProps{
-//   	DelegationRecord: jsii.String("delegationRecord"),
-//   	DomainName: jsii.String("domainName"),
-//   	Name: jsii.String("name"),
-//   	ResolverEndpointId: jsii.String("resolverEndpointId"),
-//   	RuleType: jsii.String("ruleType"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TargetIps: &[]interface{}{
-//   		&TargetAddressProperty{
-//   			Ip: jsii.String("ip"),
-//   			Ipv6: jsii.String("ipv6"),
-//   			Port: jsii.String("port"),
-//   			Protocol: jsii.String("protocol"),
-//   			ServerNameIndication: jsii.String("serverNameIndication"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnResolverRulePropsMixin = new route53resolver.CfnResolverRulePropsMixin({
+//     delegationRecord: 'delegationRecord',
+//     domainName: 'domainName',
+//     name: 'name',
+//     resolverEndpointId: 'resolverEndpointId',
+//     ruleType: 'ruleType',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targetIps: [{
+//       ip: 'ip',
+//       ipv6: 'ipv6',
+//       port: 'port',
+//       protocol: 'protocol',
+//       serverNameIndication: 'serverNameIndication',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-resolverrule.html
 //

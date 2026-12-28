@@ -15,44 +15,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var inlinePolicy interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnPermissionSetPropsMixin := awscdkcfnpropertymixins.Aws_sso.NewCfnPermissionSetPropsMixin(&CfnPermissionSetMixinProps{
-//   	CustomerManagedPolicyReferences: &[]interface{}{
-//   		&CustomerManagedPolicyReferenceProperty{
-//   			Name: jsii.String("name"),
-//   			Path: jsii.String("path"),
-//   		},
-//   	},
-//   	Description: jsii.String("description"),
-//   	InlinePolicy: inlinePolicy,
-//   	InstanceArn: jsii.String("instanceArn"),
-//   	ManagedPolicies: &[]*string{
-//   		jsii.String("managedPolicies"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	PermissionsBoundary: &PermissionsBoundaryProperty{
-//   		CustomerManagedPolicyReference: &CustomerManagedPolicyReferenceProperty{
-//   			Name: jsii.String("name"),
-//   			Path: jsii.String("path"),
-//   		},
-//   		ManagedPolicyArn: jsii.String("managedPolicyArn"),
-//   	},
-//   	RelayStateType: jsii.String("relayStateType"),
-//   	SessionDuration: jsii.String("sessionDuration"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const inlinePolicy: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnPermissionSetPropsMixin = new sso.CfnPermissionSetPropsMixin({
+//     customerManagedPolicyReferences: [{
+//       name: 'name',
+//       path: 'path',
+//     }],
+//     description: 'description',
+//     inlinePolicy: inlinePolicy,
+//     instanceArn: 'instanceArn',
+//     managedPolicies: ['managedPolicies'],
+//     name: 'name',
+//     permissionsBoundary: {
+//       customerManagedPolicyReference: {
+//         name: 'name',
+//         path: 'path',
+//       },
+//       managedPolicyArn: 'managedPolicyArn',
+//     },
+//     relayStateType: 'relayStateType',
+//     sessionDuration: 'sessionDuration',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-permissionset.html
 //

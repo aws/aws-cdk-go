@@ -6,19 +6,12 @@ package previewawsxrayevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   clientRequestImpactStatistics := &ClientRequestImpactStatistics{
-//   	FaultCount: &[]*string{
-//   		jsii.String("faultCount"),
-//   	},
-//   	OkCount: &[]*string{
-//   		jsii.String("okCount"),
-//   	},
-//   	TotalCount: &[]*string{
-//   		jsii.String("totalCount"),
-//   	},
-//   }
+//   import { events as xray_events } from '@aws-cdk/mixins-preview/aws-xray';
+//   const clientRequestImpactStatistics: xray_events.AWSXRayInsightUpdate.ClientRequestImpactStatistics = {
+//     faultCount: ['faultCount'],
+//     okCount: ['okCount'],
+//     totalCount: ['totalCount'],
+//   };
 //
 // Experimental.
 type AWSXRayInsightUpdate_ClientRequestImpactStatistics struct {

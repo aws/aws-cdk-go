@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnRuntimeApplicationLogs := awscdkmixinspreview.Mixins.NewCfnRuntimeApplicationLogs()
+//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
+//   const cfnRuntimeApplicationLogs = new bedrockagentcore_mixins.CfnRuntimeApplicationLogs();
 //
 type CfnRuntimeApplicationLogs interface {
 	// Delivers logs to a pre-created delivery destination.

@@ -12,47 +12,9 @@ package awsmwaa
 //   var tags interface{}
 //
 //   cfnEnvironmentProps := &CfnEnvironmentProps{
-//   	Name: jsii.String("name"),
-//
-//   	// the properties below are optional
-//   	AirflowConfigurationOptions: airflowConfigurationOptions,
-//   	AirflowVersion: jsii.String("airflowVersion"),
 //   	DagS3Path: jsii.String("dagS3Path"),
-//   	EndpointManagement: jsii.String("endpointManagement"),
-//   	EnvironmentClass: jsii.String("environmentClass"),
 //   	ExecutionRoleArn: jsii.String("executionRoleArn"),
-//   	KmsKey: jsii.String("kmsKey"),
-//   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		DagProcessingLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		SchedulerLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		TaskLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		WebserverLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		WorkerLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   	},
-//   	MaxWebservers: jsii.Number(123),
-//   	MaxWorkers: jsii.Number(123),
-//   	MinWebservers: jsii.Number(123),
-//   	MinWorkers: jsii.Number(123),
+//   	Name: jsii.String("name"),
 //   	NetworkConfiguration: &NetworkConfigurationProperty{
 //   		SecurityGroupIds: &[]*string{
 //   			jsii.String("securityGroupIds"),
@@ -61,15 +23,73 @@ package awsmwaa
 //   			jsii.String("subnetIds"),
 //   		},
 //   	},
+//   	SourceBucketArn: jsii.String("sourceBucketArn"),
+//
+//   	// the properties below are optional
+//   	AirflowConfigurationOptions: airflowConfigurationOptions,
+//   	AirflowVersion: jsii.String("airflowVersion"),
+//   	EndpointManagement: jsii.String("endpointManagement"),
+//   	EnvironmentClass: jsii.String("environmentClass"),
+//   	IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   		IdentityStoreId: jsii.String("identityStoreId"),
+//   		StartUrl: jsii.String("startUrl"),
+//   	},
+//   	KmsKey: jsii.String("kmsKey"),
+//   	LoggingConfiguration: &LoggingConfigurationProperty{
+//   		DagProcessingLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		SchedulerLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		TaskLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		WebserverLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   		WorkerLogs: &ModuleLoggingConfigurationProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//
+//   			// the properties below are optional
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   		},
+//   	},
+//   	MaxWebservers: jsii.Number(123),
+//   	MaxWorkers: jsii.Number(123),
+//   	MinWebservers: jsii.Number(123),
+//   	MinWorkers: jsii.Number(123),
 //   	PluginsS3ObjectVersion: jsii.String("pluginsS3ObjectVersion"),
 //   	PluginsS3Path: jsii.String("pluginsS3Path"),
 //   	RequirementsS3ObjectVersion: jsii.String("requirementsS3ObjectVersion"),
 //   	RequirementsS3Path: jsii.String("requirementsS3Path"),
 //   	Schedulers: jsii.Number(123),
-//   	SourceBucketArn: jsii.String("sourceBucketArn"),
 //   	StartupScriptS3ObjectVersion: jsii.String("startupScriptS3ObjectVersion"),
 //   	StartupScriptS3Path: jsii.String("startupScriptS3Path"),
 //   	Tags: tags,
+//   	Teams: map[string]interface{}{
+//   		"teamsKey": &TeamConfigProperty{
+//   			DagS3Path: jsii.String("dagS3Path"),
+//   			SourceBucketArn: jsii.String("sourceBucketArn"),
+//   		},
+//   	},
 //   	WebserverAccessMode: jsii.String("webserverAccessMode"),
 //   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
 //   	WorkerReplacementStrategy: jsii.String("workerReplacementStrategy"),
@@ -78,10 +98,34 @@ package awsmwaa
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html
 //
 type CfnEnvironmentProps struct {
+	// The relative path to the DAGs folder on your Amazon S3 bucket.
+	//
+	// For example, `dags` . To learn more, see [Adding or updating DAGs](https://docs.aws.amazon.com/mwaa/latest/userguide/configuring-dag-folder.html) .
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-dags3path
+	//
+	DagS3Path *string `field:"required" json:"dagS3Path" yaml:"dagS3Path"`
+	// The Amazon Resource Name (ARN) of the execution role in IAM that allows MWAA to access AWS resources in your environment.
+	//
+	// For example, `arn:aws:iam::123456789:role/my-execution-role` . To learn more, see [Amazon MWAA Execution role](https://docs.aws.amazon.com/mwaa/latest/userguide/mwaa-create-role.html) .
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-executionrolearn
+	//
+	ExecutionRoleArn interface{} `field:"required" json:"executionRoleArn" yaml:"executionRoleArn"`
 	// The name of your Amazon MWAA environment.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-name
 	//
 	Name *string `field:"required" json:"name" yaml:"name"`
+	// The VPC networking components used to secure and enable network traffic between the AWS resources for your environment.
+	//
+	// To learn more, see [About networking on Amazon MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/networking-about.html) .
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-networkconfiguration
+	//
+	NetworkConfiguration interface{} `field:"required" json:"networkConfiguration" yaml:"networkConfiguration"`
+	// The Amazon Resource Name (ARN) of the Amazon S3 bucket where your DAG code and supporting files are stored.
+	//
+	// For example, `arn:aws:s3:::my-airflow-bucket-unique-name` . To learn more, see [Create an Amazon S3 bucket for Amazon MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/mwaa-s3-bucket.html) .
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-sourcebucketarn
+	//
+	SourceBucketArn interface{} `field:"required" json:"sourceBucketArn" yaml:"sourceBucketArn"`
 	// A list of key-value pairs containing the Airflow configuration options for your environment.
 	//
 	// For example, `core.default_timezone: utc` . To learn more, see [Apache Airflow configuration options](https://docs.aws.amazon.com/mwaa/latest/userguide/configuring-env-variables.html) .
@@ -98,12 +142,6 @@ type CfnEnvironmentProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-airflowversion
 	//
 	AirflowVersion *string `field:"optional" json:"airflowVersion" yaml:"airflowVersion"`
-	// The relative path to the DAGs folder on your Amazon S3 bucket.
-	//
-	// For example, `dags` . To learn more, see [Adding or updating DAGs](https://docs.aws.amazon.com/mwaa/latest/userguide/configuring-dag-folder.html) .
-	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-dags3path
-	//
-	DagS3Path *string `field:"optional" json:"dagS3Path" yaml:"dagS3Path"`
 	// Defines whether the VPC endpoints configured for the environment are created, and managed, by the customer or by Amazon MWAA.
 	//
 	// If set to `SERVICE` , Amazon MWAA will create and manage the required VPC endpoints in your VPC. If set to `CUSTOMER` , you must create, and manage, the VPC endpoints in your VPC.
@@ -116,12 +154,10 @@ type CfnEnvironmentProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-environmentclass
 	//
 	EnvironmentClass *string `field:"optional" json:"environmentClass" yaml:"environmentClass"`
-	// The Amazon Resource Name (ARN) of the execution role in IAM that allows MWAA to access AWS resources in your environment.
+	// The AWS IAM Identity Center (IdC) configuration for the environment.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-identitycenterconfiguration
 	//
-	// For example, `arn:aws:iam::123456789:role/my-execution-role` . To learn more, see [Amazon MWAA Execution role](https://docs.aws.amazon.com/mwaa/latest/userguide/mwaa-create-role.html) .
-	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-executionrolearn
-	//
-	ExecutionRoleArn interface{} `field:"optional" json:"executionRoleArn" yaml:"executionRoleArn"`
+	IdentityCenterConfiguration interface{} `field:"optional" json:"identityCenterConfiguration" yaml:"identityCenterConfiguration"`
 	// The AWS Key Management Service (KMS) key to encrypt and decrypt the data in your environment.
 	//
 	// You can use an AWS KMS key managed by MWAA, or a customer-managed KMS key (advanced).
@@ -160,12 +196,6 @@ type CfnEnvironmentProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-minworkers
 	//
 	MinWorkers *float64 `field:"optional" json:"minWorkers" yaml:"minWorkers"`
-	// The VPC networking components used to secure and enable network traffic between the AWS resources for your environment.
-	//
-	// To learn more, see [About networking on Amazon MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/networking-about.html) .
-	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-networkconfiguration
-	//
-	NetworkConfiguration interface{} `field:"optional" json:"networkConfiguration" yaml:"networkConfiguration"`
 	// The version of the plugins.zip file on your Amazon S3 bucket. To learn more, see [Installing custom plugins](https://docs.aws.amazon.com/mwaa/latest/userguide/configuring-dag-import-plugins.html) .
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-pluginss3objectversion
 	//
@@ -189,12 +219,6 @@ type CfnEnvironmentProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-schedulers
 	//
 	Schedulers *float64 `field:"optional" json:"schedulers" yaml:"schedulers"`
-	// The Amazon Resource Name (ARN) of the Amazon S3 bucket where your DAG code and supporting files are stored.
-	//
-	// For example, `arn:aws:s3:::my-airflow-bucket-unique-name` . To learn more, see [Create an Amazon S3 bucket for Amazon MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/mwaa-s3-bucket.html) .
-	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-sourcebucketarn
-	//
-	SourceBucketArn interface{} `field:"optional" json:"sourceBucketArn" yaml:"sourceBucketArn"`
 	// The version of the startup shell script in your Amazon S3 bucket.
 	//
 	// You must specify the [version ID](https://docs.aws.amazon.com/AmazonS3/latest/userguide/versioning-workflows.html) that Amazon S3 assigns to the file every time you update the script.
@@ -219,6 +243,12 @@ type CfnEnvironmentProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-tags
 	//
 	Tags interface{} `field:"optional" json:"tags" yaml:"tags"`
+	// A map of team names to their configuration, for multi-team environments (1 to 20 teams).
+	//
+	// Team names must be 3 to 50 characters, alphanumeric with hyphens and underscores.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-teams
+	//
+	Teams interface{} `field:"optional" json:"teams" yaml:"teams"`
 	// The Apache Airflow *Web server* access mode.
 	//
 	// To learn more, see [Apache Airflow access modes](https://docs.aws.amazon.com/mwaa/latest/userguide/configuring-networking.html) . Valid values: `PRIVATE_ONLY` or `PUBLIC_ONLY` .

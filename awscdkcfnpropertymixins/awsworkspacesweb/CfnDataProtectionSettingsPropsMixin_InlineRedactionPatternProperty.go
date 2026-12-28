@@ -6,28 +6,23 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   inlineRedactionPatternProperty := &InlineRedactionPatternProperty{
-//   	BuiltInPatternId: jsii.String("builtInPatternId"),
-//   	ConfidenceLevel: jsii.Number(123),
-//   	CustomPattern: &CustomPatternProperty{
-//   		KeywordRegex: jsii.String("keywordRegex"),
-//   		PatternDescription: jsii.String("patternDescription"),
-//   		PatternName: jsii.String("patternName"),
-//   		PatternRegex: jsii.String("patternRegex"),
-//   	},
-//   	EnforcedUrls: &[]*string{
-//   		jsii.String("enforcedUrls"),
-//   	},
-//   	ExemptUrls: &[]*string{
-//   		jsii.String("exemptUrls"),
-//   	},
-//   	RedactionPlaceHolder: &RedactionPlaceHolderProperty{
-//   		RedactionPlaceHolderText: jsii.String("redactionPlaceHolderText"),
-//   		RedactionPlaceHolderType: jsii.String("redactionPlaceHolderType"),
-//   	},
-//   }
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   const inlineRedactionPatternProperty: workspacesweb.CfnDataProtectionSettingsPropsMixin.InlineRedactionPatternProperty = {
+//     builtInPatternId: 'builtInPatternId',
+//     confidenceLevel: 123,
+//     customPattern: {
+//       keywordRegex: 'keywordRegex',
+//       patternDescription: 'patternDescription',
+//       patternName: 'patternName',
+//       patternRegex: 'patternRegex',
+//     },
+//     enforcedUrls: ['enforcedUrls'],
+//     exemptUrls: ['exemptUrls'],
+//     redactionPlaceHolder: {
+//       redactionPlaceHolderText: 'redactionPlaceHolderText',
+//       redactionPlaceHolderType: 'redactionPlaceHolderType',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-dataprotectionsettings-inlineredactionpattern.html
 //

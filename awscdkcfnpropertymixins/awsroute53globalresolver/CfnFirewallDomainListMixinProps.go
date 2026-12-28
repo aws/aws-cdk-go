@@ -9,24 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnFirewallDomainListMixinProps := &CfnFirewallDomainListMixinProps{
-//   	ClientToken: jsii.String("clientToken"),
-//   	Description: jsii.String("description"),
-//   	DomainFileUrl: jsii.String("domainFileUrl"),
-//   	Domains: &[]*string{
-//   		jsii.String("domains"),
-//   	},
-//   	GlobalResolverId: jsii.String("globalResolverId"),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
+//   const cfnFirewallDomainListMixinProps: route53globalresolver.CfnFirewallDomainListMixinProps = {
+//     clientToken: 'clientToken',
+//     description: 'description',
+//     domainFileUrl: 'domainFileUrl',
+//     domains: ['domains'],
+//     globalResolverId: 'globalResolverId',
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-firewalldomainlist.html
 //

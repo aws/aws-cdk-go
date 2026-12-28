@@ -4,30 +4,23 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   topicConfigurationProperty := &TopicConfigurationProperty{
-//   	ColumnGroupSchemaList: &[]interface{}{
-//   		&ColumnGroupSchemaProperty{
-//   			ColumnGroupColumnSchemaList: &[]interface{}{
-//   				&ColumnGroupColumnSchemaProperty{
-//   					Name: jsii.String("name"),
-//   				},
-//   			},
-//   			Name: jsii.String("name"),
-//   		},
-//   	},
-//   	DataSetSchema: &DataSetSchemaProperty{
-//   		ColumnSchemaList: &[]interface{}{
-//   			&ColumnSchemaProperty{
-//   				DataType: jsii.String("dataType"),
-//   				GeographicRole: jsii.String("geographicRole"),
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   	},
-//   	Placeholder: jsii.String("placeholder"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const topicConfigurationProperty: quicksight.CfnTemplatePropsMixin.TopicConfigurationProperty = {
+//     columnGroupSchemaList: [{
+//       columnGroupColumnSchemaList: [{
+//         name: 'name',
+//       }],
+//       name: 'name',
+//     }],
+//     dataSetSchema: {
+//       columnSchemaList: [{
+//         dataType: 'dataType',
+//         geographicRole: 'geographicRole',
+//         name: 'name',
+//       }],
+//     },
+//     placeholder: 'placeholder',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-topicconfiguration.html
 //

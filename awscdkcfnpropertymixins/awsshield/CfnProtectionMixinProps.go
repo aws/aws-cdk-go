@@ -9,31 +9,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
 //
-//   var block interface{}
-//   var count interface{}
-//
-//   cfnProtectionMixinProps := &CfnProtectionMixinProps{
-//   	ApplicationLayerAutomaticResponseConfiguration: &ApplicationLayerAutomaticResponseConfigurationProperty{
-//   		Action: &ActionProperty{
-//   			Block: block,
-//   			Count: count,
-//   		},
-//   		Status: jsii.String("status"),
-//   	},
-//   	HealthCheckArns: &[]*string{
-//   		jsii.String("healthCheckArns"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	ResourceArn: jsii.String("resourceArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   declare const block: any;
+//   declare const count: any;
+//   const cfnProtectionMixinProps: shield.CfnProtectionMixinProps = {
+//     applicationLayerAutomaticResponseConfiguration: {
+//       action: {
+//         block: block,
+//         count: count,
+//       },
+//       status: 'status',
+//     },
+//     healthCheckArns: ['healthCheckArns'],
+//     name: 'name',
+//     resourceArn: 'resourceArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-shield-protection.html
 //

@@ -6,14 +6,13 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   confluenceInputProperty := &ConfluenceInputProperty{
-//   	Code: jsii.String("code"),
-//   	InstallationId: jsii.String("installationId"),
-//   	SiteUrl: jsii.String("siteUrl"),
-//   	State: jsii.String("state"),
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const confluenceInputProperty: securityagent.CfnIntegrationPropsMixin.ConfluenceInputProperty = {
+//     code: 'code',
+//     installationId: 'installationId',
+//     siteUrl: 'siteUrl',
+//     state: 'state',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-integration-confluenceinput.html
 //

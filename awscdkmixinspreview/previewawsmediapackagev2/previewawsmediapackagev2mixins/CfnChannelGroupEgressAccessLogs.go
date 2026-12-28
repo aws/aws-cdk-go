@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnChannelGroupEgressAccessLogs := awscdkmixinspreview.Mixins.NewCfnChannelGroupEgressAccessLogs()
+//   import { mixins as mediapackagev2_mixins } from '@aws-cdk/mixins-preview/aws-mediapackagev2';
+//   const cfnChannelGroupEgressAccessLogs = new mediapackagev2_mixins.CfnChannelGroupEgressAccessLogs();
 //
 type CfnChannelGroupEgressAccessLogs interface {
 	// Delivers logs to a pre-created delivery destination.

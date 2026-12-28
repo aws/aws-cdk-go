@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   devOpsGuruNewAnomalyAssociation := awscdkmixinspreview.Events.NewDevOpsGuruNewAnomalyAssociation()
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const devOpsGuruNewAnomalyAssociation = new devopsguru_events.DevOpsGuruNewAnomalyAssociation();
 //
 // Experimental.
 type DevOpsGuruNewAnomalyAssociation interface {

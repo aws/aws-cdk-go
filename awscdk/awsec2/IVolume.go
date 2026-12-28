@@ -20,7 +20,7 @@ type IVolume interface {
 	//
 	// CAUTION: Granting an instance permission to attach to itself using this method will lead to
 	// an unresolvable circular reference between the instance role and the instance.
-	// Use `IVolume.grantAttachVolumeToSelf` to grant an instance permission to attach this
+	// Use `IVolume.grantAttachVolumeByResourceTag` to grant an instance permission to attach this
 	// volume to itself.
 	GrantAttachVolume(grantee awsiam.IGrantable, instances *[]interfacesawsec2.IInstanceRef) awsiam.Grant
 	// Grants permission to attach the Volume by a ResourceTag condition.
@@ -36,7 +36,7 @@ type IVolume interface {
 	GrantAttachVolumeByResourceTag(grantee awsiam.IGrantable, constructs *[]constructs.Construct, tagKeySuffix *string) awsiam.Grant
 	// Grants permission to detach this Volume from an instance CAUTION: Granting an instance permission to detach from itself using this method will lead to an unresolvable circular reference between the instance role and the instance.
 	//
-	// Use `IVolume.grantDetachVolumeFromSelf` to grant an instance permission to detach this
+	// Use `IVolume.grantDetachVolumeByResourceTag` to grant an instance permission to detach this
 	// volume from itself.
 	GrantDetachVolume(grantee awsiam.IGrantable, instances *[]interfacesawsec2.IInstanceRef) awsiam.Grant
 	// Grants permission to detach the Volume by a ResourceTag condition.

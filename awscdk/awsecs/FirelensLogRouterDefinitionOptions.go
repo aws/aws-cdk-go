@@ -137,7 +137,7 @@ type FirelensLogRouterDefinitionOptions struct {
 	//
 	// This string is passed directly to the Docker daemon.
 	// Images in the Docker Hub registry are available by default.
-	// Other repositories are specified with either repository-url/image:tag or repository-url/image@digest.
+	// Other repositories are specified with either repository-url/image:tag or `repository-url/image@digest`.
 	// TODO: Update these to specify using classes of IContainerImage.
 	Image ContainerImage `field:"required" json:"image" yaml:"image"`
 	// The command that is passed to the container.

@@ -6,50 +6,43 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   pivotOperationProperty := &PivotOperationProperty{
-//   	Alias: jsii.String("alias"),
-//   	GroupByColumnNames: &[]*string{
-//   		jsii.String("groupByColumnNames"),
-//   	},
-//   	PivotConfiguration: &PivotConfigurationProperty{
-//   		LabelColumnName: jsii.String("labelColumnName"),
-//   		PivotedLabels: &[]interface{}{
-//   			&PivotedLabelProperty{
-//   				LabelName: jsii.String("labelName"),
-//   				NewColumnId: jsii.String("newColumnId"),
-//   				NewColumnName: jsii.String("newColumnName"),
-//   			},
-//   		},
-//   	},
-//   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: &[]interface{}{
-//   			&DataSetColumnIdMappingProperty{
-//   				SourceColumnId: jsii.String("sourceColumnId"),
-//   				TargetColumnId: jsii.String("targetColumnId"),
-//   			},
-//   		},
-//   		TransformOperationId: jsii.String("transformOperationId"),
-//   	},
-//   	ValueColumnConfiguration: &ValueColumnConfigurationProperty{
-//   		AggregationFunction: &DataPrepAggregationFunctionProperty{
-//   			ListAggregation: &DataPrepListAggregationFunctionProperty{
-//   				Distinct: jsii.Boolean(false),
-//   				InputColumnName: jsii.String("inputColumnName"),
-//   				Separator: jsii.String("separator"),
-//   			},
-//   			PercentileAggregation: &DataPrepPercentileAggregationFunctionProperty{
-//   				InputColumnName: jsii.String("inputColumnName"),
-//   				PercentileValue: jsii.Number(123),
-//   			},
-//   			SimpleAggregation: &DataPrepSimpleAggregationFunctionProperty{
-//   				FunctionType: jsii.String("functionType"),
-//   				InputColumnName: jsii.String("inputColumnName"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const pivotOperationProperty: quicksight.CfnDataSetPropsMixin.PivotOperationProperty = {
+//     alias: 'alias',
+//     groupByColumnNames: ['groupByColumnNames'],
+//     pivotConfiguration: {
+//       labelColumnName: 'labelColumnName',
+//       pivotedLabels: [{
+//         labelName: 'labelName',
+//         newColumnId: 'newColumnId',
+//         newColumnName: 'newColumnName',
+//       }],
+//     },
+//     source: {
+//       columnIdMappings: [{
+//         sourceColumnId: 'sourceColumnId',
+//         targetColumnId: 'targetColumnId',
+//       }],
+//       transformOperationId: 'transformOperationId',
+//     },
+//     valueColumnConfiguration: {
+//       aggregationFunction: {
+//         listAggregation: {
+//           distinct: false,
+//           inputColumnName: 'inputColumnName',
+//           separator: 'separator',
+//         },
+//         percentileAggregation: {
+//           inputColumnName: 'inputColumnName',
+//           percentileValue: 123,
+//         },
+//         simpleAggregation: {
+//           functionType: 'functionType',
+//           inputColumnName: 'inputColumnName',
+//         },
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-pivotoperation.html
 //

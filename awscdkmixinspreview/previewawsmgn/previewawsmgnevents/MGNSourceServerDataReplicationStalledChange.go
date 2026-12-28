@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   mGNSourceServerDataReplicationStalledChange := awscdkmixinspreview.Events.NewMGNSourceServerDataReplicationStalledChange()
+//   import { events as mgn_events } from '@aws-cdk/mixins-preview/aws-mgn';
+//   const mGNSourceServerDataReplicationStalledChange = new mgn_events.MGNSourceServerDataReplicationStalledChange();
 //
 // Experimental.
 type MGNSourceServerDataReplicationStalledChange interface {

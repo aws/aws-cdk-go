@@ -49,7 +49,7 @@ type Credentials interface {
 	// The characters to exclude from the generated password.
 	//
 	// Only used if `password` has not been set.
-	// Default: - the DatabaseSecret default exclude character set (" %+~`#$&*()|[]{}:;<>?!'/@\"\\")
+	// Default: - the DatabaseSecret default exclude character set (a space, a backtick and `%+~#$&*()|[]{}:;<>?!'/@"\`)
 	//
 	ExcludeCharacters() *string
 	// Password.
@@ -214,9 +214,9 @@ func Credentials_FromPassword(username *string, password awscdk.SecretValue) Cre
 	return returns
 }
 
-// Creates Credentials from an existing Secrets Manager ``Secret`` (or ``DatabaseSecret``).
+// Creates Credentials from an existing Secrets Manager `Secret` (or `DatabaseSecret`).
 //
-// The Secret must be a JSON string with a ``username`` and ``password`` field:
+// The Secret must be a JSON string with a `username` and `password` field:
 // ```
 // {
 //   ...

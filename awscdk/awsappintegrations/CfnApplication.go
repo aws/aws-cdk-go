@@ -75,6 +75,7 @@ type CfnApplication interface {
 	awscdk.IInspectable
 	interfacesawsappintegrations.IApplicationRef
 	awscdk.ITaggableV2
+	// The configuration settings for the application.
 	ApplicationConfig() interface{}
 	SetApplicationConfig(val interface{})
 	// A reference to a Application resource.
@@ -91,8 +92,9 @@ type CfnApplication interface {
 	AttrId() *string
 	// The region in which the application was last modified.
 	AttrLastModifiedRegion() *string
-	// The time when the application was last modified.
+	// The last modified time of the application.
 	AttrLastModifiedTime() *string
+	// The authentication settings that Connect Customer uses to call an external application endpoint.
 	AuthConfig() interface{}
 	SetAuthConfig(val interface{})
 	// Tag Manager which manages the tags for this resource.
@@ -111,9 +113,10 @@ type CfnApplication interface {
 	Description() *string
 	SetDescription(val *string)
 	Env() *interfaces.ResourceEnvironment
+	// The iframe configuration for the application.
 	IframeConfig() interface{}
 	SetIframeConfig(val interface{})
-	// The initialization timeout in milliseconds.
+	// The maximum time in milliseconds allowed to establish a connection with the workspace.
 	InitializationTimeout() *float64
 	SetInitializationTimeout(val *float64)
 	// Indicates whether the application is a service.

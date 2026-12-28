@@ -36,6 +36,8 @@ type FileSystemProps struct {
 	//
 	EnableAutomaticBackups *bool `field:"optional" json:"enableAutomaticBackups" yaml:"enableAutomaticBackups"`
 	// Defines if the data at rest in the file system is encrypted or not.
+	// See: https://docs.aws.amazon.com/cdk/latest/guide/featureflags.html
+	//
 	// Default: - If your application has the '@aws-cdk/aws-efs:defaultEncryptionAtRest' feature flag set, the default is true, otherwise, the default is false.
 	//
 	Encrypted *bool `field:"optional" json:"encrypted" yaml:"encrypted"`
@@ -49,7 +51,7 @@ type FileSystemProps struct {
 	FileSystemPolicy awsiam.PolicyDocument `field:"optional" json:"fileSystemPolicy" yaml:"fileSystemPolicy"`
 	// The KMS key used for encryption.
 	//
-	// This is required to encrypt the data at rest if.
+	// This is required to encrypt the data at rest if `encrypted` is set to true.
 	// Default: - if 'encrypted' is true, the default key for EFS (/aws/elasticfilesystem) is used.
 	//
 	KmsKey interfacesawskms.IKeyRef `field:"optional" json:"kmsKey" yaml:"kmsKey"`
@@ -60,6 +62,8 @@ type FileSystemProps struct {
 	// Whether this is a One Zone file system.
 	//
 	// If enabled, `performanceMode` must be set to `GENERAL_PURPOSE` and `vpcSubnets` cannot be set.
+	// See: https://docs.aws.amazon.com/efs/latest/ug/availability-durability.html#file-system-type
+	//
 	// Default: false.
 	//
 	OneZone *bool `field:"optional" json:"oneZone" yaml:"oneZone"`

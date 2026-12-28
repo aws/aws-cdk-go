@@ -8,15 +8,14 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   instanceAssociationOutputLocationProperty := &InstanceAssociationOutputLocationProperty{
-//   	S3Location: &S3OutputLocationProperty{
-//   		OutputS3BucketName: jsii.String("outputS3BucketName"),
-//   		OutputS3KeyPrefix: jsii.String("outputS3KeyPrefix"),
-//   		OutputS3Region: jsii.String("outputS3Region"),
-//   	},
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const instanceAssociationOutputLocationProperty: ssm.CfnAssociationPropsMixin.InstanceAssociationOutputLocationProperty = {
+//     s3Location: {
+//       outputS3BucketName: 'outputS3BucketName',
+//       outputS3KeyPrefix: 'outputS3KeyPrefix',
+//       outputS3Region: 'outputS3Region',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-association-instanceassociationoutputlocation.html
 //

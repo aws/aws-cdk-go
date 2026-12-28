@@ -9,71 +9,32 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sFTPConnectorFileRetrieveFailedProps := &SFTPConnectorFileRetrieveFailedProps{
-//   	Bytes: &[]*string{
-//   		jsii.String("bytes"),
-//   	},
-//   	ConnectorId: &[]*string{
-//   		jsii.String("connectorId"),
-//   	},
-//   	EndTimestamp: &[]*string{
-//   		jsii.String("endTimestamp"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	FailureCode: &[]*string{
-//   		jsii.String("failureCode"),
-//   	},
-//   	FailureMessage: &[]*string{
-//   		jsii.String("failureMessage"),
-//   	},
-//   	FilePath: &[]*string{
-//   		jsii.String("filePath"),
-//   	},
-//   	FileTransferId: &[]*string{
-//   		jsii.String("fileTransferId"),
-//   	},
-//   	LocalDirectoryPath: &[]*string{
-//   		jsii.String("localDirectoryPath"),
-//   	},
-//   	LocalFileLocation: &LocalFileLocation{
-//   		Bucket: &[]*string{
-//   			jsii.String("bucket"),
-//   		},
-//   		Domain: &[]*string{
-//   			jsii.String("domain"),
-//   		},
-//   		Key: &[]*string{
-//   			jsii.String("key"),
-//   		},
-//   	},
-//   	Operation: &[]*string{
-//   		jsii.String("operation"),
-//   	},
-//   	StartTimestamp: &[]*string{
-//   		jsii.String("startTimestamp"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	TransferId: &[]*string{
-//   		jsii.String("transferId"),
-//   	},
-//   	Url: &[]*string{
-//   		jsii.String("url"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const sFTPConnectorFileRetrieveFailedProps: transfer_events.SFTPConnectorFileRetrieveFailed.SFTPConnectorFileRetrieveFailedProps = {
+//     bytes: ['bytes'],
+//     connectorId: ['connectorId'],
+//     endTimestamp: ['endTimestamp'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     failureCode: ['failureCode'],
+//     failureMessage: ['failureMessage'],
+//     filePath: ['filePath'],
+//     fileTransferId: ['fileTransferId'],
+//     localDirectoryPath: ['localDirectoryPath'],
+//     localFileLocation: {
+//       bucket: ['bucket'],
+//       domain: ['domain'],
+//       key: ['key'],
+//     },
+//     operation: ['operation'],
+//     startTimestamp: ['startTimestamp'],
+//     statusCode: ['statusCode'],
+//     transferId: ['transferId'],
+//     url: ['url'],
+//   };
 //
 // Experimental.
 type SFTPConnectorFileRetrieveFailed_SFTPConnectorFileRetrieveFailedProps struct {

@@ -30,7 +30,7 @@ type GrantDelegationOptions struct {
 	//
 	// > All letters must be lowercase.
 	// > The DNS name must be without the trailing dot.
-	// > Characters other than a–z, 0–9, - (hyphen), _ (underscore), and . (period, as a delimiter between labels) must use escape codes in the format \three-digit octal code. For example, \052 is the octal code for character *.
+	// > Characters other than a–z, 0–9, - (hyphen), _ (underscore), and . (period, as a delimiter between labels) must use escape codes in the format `\` followed by a three-digit octal code. For example, `\052` is the octal code for character `*`.
 	// Default: the grant allows delegation to any hosted zone.
 	//
 	DelegatedZoneNames *[]*string `field:"optional" json:"delegatedZoneNames" yaml:"delegatedZoneNames"`

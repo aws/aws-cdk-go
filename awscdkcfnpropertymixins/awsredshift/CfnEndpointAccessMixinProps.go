@@ -6,17 +6,14 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnEndpointAccessMixinProps := &CfnEndpointAccessMixinProps{
-//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   	EndpointName: jsii.String("endpointName"),
-//   	ResourceOwner: jsii.String("resourceOwner"),
-//   	SubnetGroupName: jsii.String("subnetGroupName"),
-//   	VpcSecurityGroupIds: &[]interface{}{
-//   		jsii.String("vpcSecurityGroupIds"),
-//   	},
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const cfnEndpointAccessMixinProps: redshift.CfnEndpointAccessMixinProps = {
+//     clusterIdentifier: 'clusterIdentifier',
+//     endpointName: 'endpointName',
+//     resourceOwner: 'resourceOwner',
+//     subnetGroupName: 'subnetGroupName',
+//     vpcSecurityGroupIds: ['vpcSecurityGroupIds'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-endpointaccess.html
 //

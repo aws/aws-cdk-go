@@ -19,51 +19,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnCloudFormationProvisionedProductPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnCloudFormationProvisionedProductPropsMixin(&CfnCloudFormationProvisionedProductMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	NotificationArns: &[]*string{
-//   		jsii.String("notificationArns"),
-//   	},
-//   	PathId: jsii.String("pathId"),
-//   	PathName: jsii.String("pathName"),
-//   	ProductId: jsii.String("productId"),
-//   	ProductName: jsii.String("productName"),
-//   	ProvisionedProductName: jsii.String("provisionedProductName"),
-//   	ProvisioningArtifactId: jsii.String("provisioningArtifactId"),
-//   	ProvisioningArtifactName: jsii.String("provisioningArtifactName"),
-//   	ProvisioningParameters: &[]interface{}{
-//   		&ProvisioningParameterProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ProvisioningPreferences: &ProvisioningPreferencesProperty{
-//   		StackSetAccounts: &[]*string{
-//   			jsii.String("stackSetAccounts"),
-//   		},
-//   		StackSetFailureToleranceCount: jsii.Number(123),
-//   		StackSetFailureTolerancePercentage: jsii.Number(123),
-//   		StackSetMaxConcurrencyCount: jsii.Number(123),
-//   		StackSetMaxConcurrencyPercentage: jsii.Number(123),
-//   		StackSetOperationType: jsii.String("stackSetOperationType"),
-//   		StackSetRegions: &[]*string{
-//   			jsii.String("stackSetRegions"),
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnCloudFormationProvisionedProductPropsMixin = new servicecatalog.CfnCloudFormationProvisionedProductPropsMixin({
+//     acceptLanguage: 'acceptLanguage',
+//     notificationArns: ['notificationArns'],
+//     pathId: 'pathId',
+//     pathName: 'pathName',
+//     productId: 'productId',
+//     productName: 'productName',
+//     provisionedProductName: 'provisionedProductName',
+//     provisioningArtifactId: 'provisioningArtifactId',
+//     provisioningArtifactName: 'provisioningArtifactName',
+//     provisioningParameters: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     provisioningPreferences: {
+//       stackSetAccounts: ['stackSetAccounts'],
+//       stackSetFailureToleranceCount: 123,
+//       stackSetFailureTolerancePercentage: 123,
+//       stackSetMaxConcurrencyCount: 123,
+//       stackSetMaxConcurrencyPercentage: 123,
+//       stackSetOperationType: 'stackSetOperationType',
+//       stackSetRegions: ['stackSetRegions'],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-cloudformationprovisionedproduct.html
 //

@@ -13,7 +13,7 @@ package awsec2
 //   	Vpc: myVpc,
 //   	AvailabilityZone: jsii.String("eu-west-2a"),
 //   	Ipv4CidrBlock: awsec2alpha.NewIpCidr(jsii.String("10.0.0.0/24")),
-//   	SubnetType: awscdk.SubnetType_PRIVATE,
+//   	SubnetType: awscdk.SubnetType_PRIVATE_WITH_EGRESS,
 //   })
 //
 //   dynamoEndpoint := ec2.NewGatewayVpcEndpoint(this, jsii.String("DynamoEndpoint"), &GatewayVpcEndpointProps{

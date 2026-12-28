@@ -130,9 +130,6 @@ type CfnHealthCheck_HealthCheckConfigProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-healthcheck-healthcheckconfig.html#cfn-route53-healthcheck-healthcheckconfig-fullyqualifieddomainname
 	//
 	FullyQualifiedDomainName *string `field:"optional" json:"fullyQualifiedDomainName" yaml:"fullyQualifiedDomainName"`
-	// The ID of the health check source that Route 53 uses to reach a private endpoint.
-	//
-	// Required when EndpointType is PRIVATE.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-healthcheck-healthcheckconfig.html#cfn-route53-healthcheck-healthcheckconfig-healthchecksourceid
 	//
 	HealthCheckSourceId *string `field:"optional" json:"healthCheckSourceId" yaml:"healthCheckSourceId"`

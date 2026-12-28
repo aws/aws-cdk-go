@@ -6,14 +6,13 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policy interface{}
-//
-//   cfnClusterPolicyMixinProps := &CfnClusterPolicyMixinProps{
-//   	ClusterArn: jsii.String("clusterArn"),
-//   	Policy: policy,
-//   }
+//   declare const policy: any;
+//   const cfnClusterPolicyMixinProps: msk.CfnClusterPolicyMixinProps = {
+//     clusterArn: 'clusterArn',
+//     policy: policy,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-clusterpolicy.html
 //

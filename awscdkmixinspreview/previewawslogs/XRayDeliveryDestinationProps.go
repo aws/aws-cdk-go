@@ -6,11 +6,10 @@ package previewawslogs
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   xRayDeliveryDestinationProps := &XRayDeliveryDestinationProps{
-//   	SourceResource: jsii.String("sourceResource"),
-//   }
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   const xRayDeliveryDestinationProps: logs.XRayDeliveryDestinationProps = {
+//     sourceResource: 'sourceResource',
+//   };
 //
 // Experimental.
 type XRayDeliveryDestinationProps struct {

@@ -6,12 +6,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   realTimeInferenceConfigProperty := &RealTimeInferenceConfigProperty{
-//   	InstanceCount: jsii.Number(123),
-//   	InstanceType: jsii.String("instanceType"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const realTimeInferenceConfigProperty: sagemaker.CfnInferenceExperimentPropsMixin.RealTimeInferenceConfigProperty = {
+//     instanceCount: 123,
+//     instanceType: 'instanceType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferenceexperiment-realtimeinferenceconfig.html
 //

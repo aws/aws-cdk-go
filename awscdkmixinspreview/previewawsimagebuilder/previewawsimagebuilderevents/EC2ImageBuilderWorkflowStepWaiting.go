@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2ImageBuilderWorkflowStepWaiting := awscdkmixinspreview.Events.NewEC2ImageBuilderWorkflowStepWaiting()
+//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
+//   const eC2ImageBuilderWorkflowStepWaiting = new imagebuilder_events.EC2ImageBuilderWorkflowStepWaiting();
 //
 // Experimental.
 type EC2ImageBuilderWorkflowStepWaiting interface {

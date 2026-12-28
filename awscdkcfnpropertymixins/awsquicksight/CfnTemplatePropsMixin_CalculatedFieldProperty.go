@@ -6,14 +6,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   calculatedFieldProperty := &CalculatedFieldProperty{
-//   	DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   	Expression: jsii.String("expression"),
-//   	Name: jsii.String("name"),
-//   	TopicIdentifier: jsii.String("topicIdentifier"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const calculatedFieldProperty: quicksight.CfnTemplatePropsMixin.CalculatedFieldProperty = {
+//     dataSetIdentifier: 'dataSetIdentifier',
+//     expression: 'expression',
+//     name: 'name',
+//     topicIdentifier: 'topicIdentifier',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-calculatedfield.html
 //

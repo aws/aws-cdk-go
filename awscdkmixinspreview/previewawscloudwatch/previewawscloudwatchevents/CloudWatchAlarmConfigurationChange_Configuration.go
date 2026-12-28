@@ -6,90 +6,39 @@ package previewawscloudwatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   configuration := &Configuration{
-//   	ActionsEnabled: &[]*string{
-//   		jsii.String("actionsEnabled"),
-//   	},
-//   	ActionsSuppressor: &[]*string{
-//   		jsii.String("actionsSuppressor"),
-//   	},
-//   	ActionsSuppressorExtensionPeriod: &[]*string{
-//   		jsii.String("actionsSuppressorExtensionPeriod"),
-//   	},
-//   	ActionsSuppressorWaitPeriod: &[]*string{
-//   		jsii.String("actionsSuppressorWaitPeriod"),
-//   	},
-//   	AlarmActions: &[]*string{
-//   		jsii.String("alarmActions"),
-//   	},
-//   	AlarmName: &[]*string{
-//   		jsii.String("alarmName"),
-//   	},
-//   	AlarmRule: &[]*string{
-//   		jsii.String("alarmRule"),
-//   	},
-//   	ComparisonOperator: &[]*string{
-//   		jsii.String("comparisonOperator"),
-//   	},
-//   	DatapointsToAlarm: &[]*string{
-//   		jsii.String("datapointsToAlarm"),
-//   	},
-//   	Description: &[]*string{
-//   		jsii.String("description"),
-//   	},
-//   	EvaluateLowSampleCountPercentile: &[]*string{
-//   		jsii.String("evaluateLowSampleCountPercentile"),
-//   	},
-//   	EvaluationPeriods: &[]*string{
-//   		jsii.String("evaluationPeriods"),
-//   	},
-//   	InsufficientDataActions: &[]*string{
-//   		jsii.String("insufficientDataActions"),
-//   	},
-//   	Metrics: &[]ConfigurationItem{
-//   		&ConfigurationItem{
-//   			Id: &[]*string{
-//   				jsii.String("id"),
-//   			},
-//   			MetricStat: &MetricStat{
-//   				Metric: &Metric{
-//   					Dimensions: &[]*string{
-//   						jsii.String("dimensions"),
-//   					},
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   					Namespace: &[]*string{
-//   						jsii.String("namespace"),
-//   					},
-//   				},
-//   				Period: &[]*string{
-//   					jsii.String("period"),
-//   				},
-//   				Stat: &[]*string{
-//   					jsii.String("stat"),
-//   				},
-//   			},
-//   			ReturnData: &[]*string{
-//   				jsii.String("returnData"),
-//   			},
-//   		},
-//   	},
-//   	OkActions: &[]*string{
-//   		jsii.String("okActions"),
-//   	},
-//   	Threshold: &[]*string{
-//   		jsii.String("threshold"),
-//   	},
-//   	Timestamp: &[]*string{
-//   		jsii.String("timestamp"),
-//   	},
-//   	TreatMissingData: &[]*string{
-//   		jsii.String("treatMissingData"),
-//   	},
-//   }
+//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
+//   const configuration: cloudwatch_events.CloudWatchAlarmConfigurationChange.Configuration = {
+//     actionsEnabled: ['actionsEnabled'],
+//     actionsSuppressor: ['actionsSuppressor'],
+//     actionsSuppressorExtensionPeriod: ['actionsSuppressorExtensionPeriod'],
+//     actionsSuppressorWaitPeriod: ['actionsSuppressorWaitPeriod'],
+//     alarmActions: ['alarmActions'],
+//     alarmName: ['alarmName'],
+//     alarmRule: ['alarmRule'],
+//     comparisonOperator: ['comparisonOperator'],
+//     datapointsToAlarm: ['datapointsToAlarm'],
+//     description: ['description'],
+//     evaluateLowSampleCountPercentile: ['evaluateLowSampleCountPercentile'],
+//     evaluationPeriods: ['evaluationPeriods'],
+//     insufficientDataActions: ['insufficientDataActions'],
+//     metrics: [{
+//       id: ['id'],
+//       metricStat: {
+//         metric: {
+//           dimensions: ['dimensions'],
+//           name: ['name'],
+//           namespace: ['namespace'],
+//         },
+//         period: ['period'],
+//         stat: ['stat'],
+//       },
+//       returnData: ['returnData'],
+//     }],
+//     okActions: ['okActions'],
+//     threshold: ['threshold'],
+//     timestamp: ['timestamp'],
+//     treatMissingData: ['treatMissingData'],
+//   };
 //
 // Experimental.
 type CloudWatchAlarmConfigurationChange_Configuration struct {

@@ -171,7 +171,7 @@ ApplicationAssociator will not be able to find them. Call `associateStage` on ea
 Pipeline, as shown in the example below:
 
 ```go
-import "github.com/aws/aws-cdk-go/awscdk"
+import cdk "github.com/aws/aws-cdk-go/awscdk"
 import codepipeline "github.com/aws/aws-cdk-go/awscdk"
 import codecommit "github.com/aws/aws-cdk-go/awscdk"
 var repo Repository

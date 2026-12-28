@@ -105,7 +105,7 @@ type TableOptions struct {
 	// Whether CloudWatch contributor insights is enabled.
 	// Default: false.
 	//
-	// Deprecated: use `contributorInsightsSpecification instead.
+	// Deprecated: use `contributorInsightsSpecification` instead.
 	ContributorInsightsEnabled *bool `field:"optional" json:"contributorInsightsEnabled" yaml:"contributorInsightsEnabled"`
 	// Whether CloudWatch contributor insights is enabled and what mode is selected.
 	// Default: - contributor insights is not enabled.

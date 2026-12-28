@@ -6,16 +6,11 @@ package previewawsdlmevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   policyDetailsItem1 := &PolicyDetailsItem1{
-//   	Key: &[]*string{
-//   		jsii.String("key"),
-//   	},
-//   	Value: &[]*string{
-//   		jsii.String("value"),
-//   	},
-//   }
+//   import { events as dlm_events } from '@aws-cdk/mixins-preview/aws-dlm';
+//   const policyDetailsItem1: dlm_events.AWSAPICallViaCloudTrail.PolicyDetailsItem1 = {
+//     key: ['key'],
+//     value: ['value'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_PolicyDetailsItem1 struct {

@@ -31,6 +31,18 @@ import (
 //   cfnSAMLProviderPropsMixin := awscdkcfnpropertymixins.Aws_iam.NewCfnSAMLProviderPropsMixin(&CfnSAMLProviderMixinProps{
 //   	AddPrivateKey: jsii.String("addPrivateKey"),
 //   	AssertionEncryptionMode: jsii.String("assertionEncryptionMode"),
+//   	ContextProvider: &ContextProviderProperty{
+//   		KeyDefinitionList: &[]interface{}{
+//   			&ContextProviderKeyDefinitionProperty{
+//   				SourceKey: jsii.String("sourceKey"),
+//   				TargetKey: jsii.String("targetKey"),
+//   			},
+//   		},
+//   		SubjectSourceKey: jsii.String("subjectSourceKey"),
+//   		SubjectTypeSourceKey: jsii.String("subjectTypeSourceKey"),
+//   		SubjectTypeValue: jsii.String("subjectTypeValue"),
+//   	},
+//   	IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   	Name: jsii.String("name"),
 //   	PrivateKeyList: &[]interface{}{
 //   		&SAMLPrivateKeyProperty{

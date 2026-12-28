@@ -15,6 +15,9 @@ import (
 // Any modifications made on the returned resource objects will be reflected in the resulting CDK template.
 //
 // Example:
+//   import cfn_inc "github.com/aws/aws-cdk-go/awscdk"
+//
+//
 //   cfnTemplate := cfn_inc.NewCfnInclude(this, jsii.String("Template"), &CfnIncludeProps{
 //   	TemplateFile: jsii.String("my-template.json"),
 //   })

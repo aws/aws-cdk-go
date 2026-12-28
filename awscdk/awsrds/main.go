@@ -1554,6 +1554,11 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "attrCreateTime", GoGetter: "AttrCreateTime"},
 			_jsii_.MemberProperty{JsiiProperty: "attrIntegrationArn", GoGetter: "AttrIntegrationArn"},
+			_jsii_.MemberProperty{JsiiProperty: "attrStatistics", GoGetter: "AttrStatistics"},
+			_jsii_.MemberProperty{JsiiProperty: "attrStatisticsReplicationLagMilliseconds", GoGetter: "AttrStatisticsReplicationLagMilliseconds"},
+			_jsii_.MemberProperty{JsiiProperty: "attrStatisticsTablesDropped", GoGetter: "AttrStatisticsTablesDropped"},
+			_jsii_.MemberProperty{JsiiProperty: "attrStatisticsTablesErrored", GoGetter: "AttrStatisticsTablesErrored"},
+			_jsii_.MemberProperty{JsiiProperty: "attrStatisticsTablesReplicating", GoGetter: "AttrStatisticsTablesReplicating"},
 			_jsii_.MemberProperty{JsiiProperty: "cdkTagManager", GoGetter: "CdkTagManager"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnOptions", GoGetter: "CfnOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "cfnProperties", GoGetter: "CfnProperties"},
@@ -1562,6 +1567,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "cfnResourceType", GoGetter: "CfnResourceType"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
 			_jsii_.MemberProperty{JsiiProperty: "dataFilter", GoGetter: "DataFilter"},
+			_jsii_.MemberProperty{JsiiProperty: "dataRules", GoGetter: "DataRules"},
 			_jsii_.MemberProperty{JsiiProperty: "description", GoGetter: "Description"},
 			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
 			_jsii_.MemberMethod{JsiiMethod: "getAtt", GoMethod: "GetAtt"},
@@ -1598,6 +1604,10 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__awscdkITaggableV2)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_rds.CfnIntegration.IntegrationStatisticsProperty",
+		reflect.TypeOf((*CfnIntegration_IntegrationStatisticsProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_rds.CfnIntegrationProps",

@@ -149,7 +149,7 @@ type EksContainerDefinitionProps struct {
 	//
 	MemoryReservation awscdk.Size `field:"optional" json:"memoryReservation" yaml:"memoryReservation"`
 	// The name of this container.
-	// Default: : `'Default'`.
+	// Default: 'Default'.
 	//
 	Name *string `field:"optional" json:"name" yaml:"name"`
 	// If specified, gives this container elevated permissions on the host container instance.
@@ -158,7 +158,7 @@ type EksContainerDefinitionProps struct {
 	//
 	// This parameter maps to `privileged` policy in the Privileged pod security policies in the Kubernetes documentation.
 	//
-	// *Note*: this is only compatible with Kubernetes < v1.25
+	// *Note*: this is only compatible with Kubernetes `<` v1.25
 	// See: https://kubernetes.io/docs/concepts/security/pod-security-policy/#volumes-and-file-systems
 	//
 	// Default: false.
@@ -168,7 +168,7 @@ type EksContainerDefinitionProps struct {
 	//
 	// This parameter maps to `ReadOnlyRootFilesystem` policy in the Volumes and file systems pod security policies in the Kubernetes documentation.
 	//
-	// *Note*: this is only compatible with Kubernetes < v1.25
+	// *Note*: this is only compatible with Kubernetes `<` v1.25
 	// See: https://kubernetes.io/docs/concepts/security/pod-security-policy/#volumes-and-file-systems
 	//
 	// Default: false.
@@ -179,7 +179,7 @@ type EksContainerDefinitionProps struct {
 	// If this parameter isn't specified, the default is the group that's specified in the image metadata.
 	// This parameter maps to `RunAsGroup` and `MustRunAs` policy in the Users and groups pod security policies in the Kubernetes documentation.
 	//
-	// *Note*: this is only compatible with Kubernetes < v1.25
+	// *Note*: this is only compatible with Kubernetes `<` v1.25
 	// See: https://kubernetes.io/docs/concepts/security/pod-security-policy/#users-and-groups
 	//
 	// Default: none.
@@ -190,7 +190,7 @@ type EksContainerDefinitionProps struct {
 	// Otherwise, no such rule is enforced.
 	// This parameter maps to `RunAsUser` and `MustRunAsNonRoot` policy in the Users and groups pod security policies in the Kubernetes documentation.
 	//
-	// *Note*: this is only compatible with Kubernetes < v1.25
+	// *Note*: this is only compatible with Kubernetes `<` v1.25
 	// See: https://kubernetes.io/docs/concepts/security/pod-security-policy/#users-and-groups
 	//
 	// Default: - the container is *not* required to run as a non-root user.
@@ -200,7 +200,7 @@ type EksContainerDefinitionProps struct {
 	//
 	// This parameter maps to `RunAsUser` and `MustRunAs` policy in the Users and groups pod security policies in the Kubernetes documentation.
 	//
-	// *Note*: this is only compatible with Kubernetes < v1.25
+	// *Note*: this is only compatible with Kubernetes `<` v1.25
 	// See: https://kubernetes.io/docs/concepts/security/pod-security-policy/#users-and-groups
 	//
 	// Default: - the user that is specified in the image metadata.

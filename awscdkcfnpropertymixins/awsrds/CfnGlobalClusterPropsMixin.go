@@ -21,28 +21,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnGlobalClusterPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnGlobalClusterPropsMixin(&CfnGlobalClusterMixinProps{
-//   	DeletionProtection: jsii.Boolean(false),
-//   	Engine: jsii.String("engine"),
-//   	EngineLifecycleSupport: jsii.String("engineLifecycleSupport"),
-//   	EngineVersion: jsii.String("engineVersion"),
-//   	GlobalClusterIdentifier: jsii.String("globalClusterIdentifier"),
-//   	SourceDbClusterIdentifier: jsii.String("sourceDbClusterIdentifier"),
-//   	StorageEncrypted: jsii.Boolean(false),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnGlobalClusterPropsMixin = new rds.CfnGlobalClusterPropsMixin({
+//     deletionProtection: false,
+//     engine: 'engine',
+//     engineLifecycleSupport: 'engineLifecycleSupport',
+//     engineVersion: 'engineVersion',
+//     globalClusterIdentifier: 'globalClusterIdentifier',
+//     sourceDbClusterIdentifier: 'sourceDbClusterIdentifier',
+//     storageEncrypted: false,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-globalcluster.html
 //

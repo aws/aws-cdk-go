@@ -15,27 +15,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnOpsItemPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnOpsItemPropsMixin(&CfnOpsItemMixinProps{
-//   	Category: jsii.String("category"),
-//   	Description: jsii.String("description"),
-//   	Priority: jsii.Number(123),
-//   	Severity: jsii.String("severity"),
-//   	Source: jsii.String("source"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Title: jsii.String("title"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnOpsItemPropsMixin = new ssm.CfnOpsItemPropsMixin({
+//     category: 'category',
+//     description: 'description',
+//     priority: 123,
+//     severity: 'severity',
+//     source: 'source',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     title: 'title',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-opsitem.html
 //

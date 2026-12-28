@@ -93,7 +93,7 @@ type ResourceProps struct {
 	// The parent resource of this resource.
 	//
 	// You can either pass another
-	// `Resource` object or a `RestApi` object here.
+	// `Resource` object or the root resource of a `RestApi` (`api.root`) here.
 	Parent IResource `field:"required" json:"parent" yaml:"parent"`
 	// A path name for the resource.
 	PathPart *string `field:"required" json:"pathPart" yaml:"pathPart"`

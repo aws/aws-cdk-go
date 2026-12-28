@@ -15,7 +15,7 @@ import (
 // You can also specify a custom image using the static method:
 //
 // - LinuxBuildImage.fromEcrRepository(repo[, tag])
-// - LinuxBuildImage.fromDockerRegistry(image[, { secretsManagerCredentials }])
+// - LinuxBuildImage.fromDockerRegistry(image[, `{ secretsManagerCredentials }`])
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.

@@ -6,23 +6,22 @@ package awssecuritylake
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
 //
-//   var sqsNotificationConfiguration interface{}
-//
-//   cfnSubscriberNotificationMixinProps := &CfnSubscriberNotificationMixinProps{
-//   	NotificationConfiguration: &NotificationConfigurationProperty{
-//   		HttpsNotificationConfiguration: &HttpsNotificationConfigurationProperty{
-//   			AuthorizationApiKeyName: jsii.String("authorizationApiKeyName"),
-//   			AuthorizationApiKeyValue: jsii.String("authorizationApiKeyValue"),
-//   			Endpoint: jsii.String("endpoint"),
-//   			HttpMethod: jsii.String("httpMethod"),
-//   			TargetRoleArn: jsii.String("targetRoleArn"),
-//   		},
-//   		SqsNotificationConfiguration: sqsNotificationConfiguration,
-//   	},
-//   	SubscriberArn: jsii.String("subscriberArn"),
-//   }
+//   declare const sqsNotificationConfiguration: any;
+//   const cfnSubscriberNotificationMixinProps: securitylake.CfnSubscriberNotificationMixinProps = {
+//     notificationConfiguration: {
+//       httpsNotificationConfiguration: {
+//         authorizationApiKeyName: 'authorizationApiKeyName',
+//         authorizationApiKeyValue: 'authorizationApiKeyValue',
+//         endpoint: 'endpoint',
+//         httpMethod: 'httpMethod',
+//         targetRoleArn: 'targetRoleArn',
+//       },
+//       sqsNotificationConfiguration: sqsNotificationConfiguration,
+//     },
+//     subscriberArn: 'subscriberArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securitylake-subscribernotification.html
 //

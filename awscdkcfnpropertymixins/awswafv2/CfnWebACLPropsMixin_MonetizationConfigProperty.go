@@ -6,41 +6,30 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   monetizationConfigProperty := &MonetizationConfigProperty{
-//   	ConnectedAccountConfigs: &[]interface{}{
-//   		&ConnectedAccountConfigProperty{
-//   			ConnectedAccountArn: jsii.String("connectedAccountArn"),
-//   			PaymentNetworks: &[]interface{}{
-//   				&ConnectedAccountChainConfigProperty{
-//   					Chain: jsii.String("chain"),
-//   					Prices: &[]interface{}{
-//   						&ConnectedAccountPriceProperty{
-//   							Amount: jsii.String("amount"),
-//   							Currency: jsii.String("currency"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   	CryptoConfig: &CryptoConfigProperty{
-//   		PaymentNetworks: &[]interface{}{
-//   			&PaymentNetworkProperty{
-//   				Chain: jsii.String("chain"),
-//   				Prices: &[]interface{}{
-//   					&PriceProperty{
-//   						Amount: jsii.String("amount"),
-//   						Currency: jsii.String("currency"),
-//   					},
-//   				},
-//   				WalletAddress: jsii.String("walletAddress"),
-//   			},
-//   		},
-//   	},
-//   	CurrencyMode: jsii.String("currencyMode"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const monetizationConfigProperty: wafv2.CfnWebACLPropsMixin.MonetizationConfigProperty = {
+//     connectedAccountConfigs: [{
+//       connectedAccountArn: 'connectedAccountArn',
+//       paymentNetworks: [{
+//         chain: 'chain',
+//         prices: [{
+//           amount: 'amount',
+//           currency: 'currency',
+//         }],
+//       }],
+//     }],
+//     cryptoConfig: {
+//       paymentNetworks: [{
+//         chain: 'chain',
+//         prices: [{
+//           amount: 'amount',
+//           currency: 'currency',
+//         }],
+//         walletAddress: 'walletAddress',
+//       }],
+//     },
+//     currencyMode: 'currencyMode',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-monetizationconfig.html
 //

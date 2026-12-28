@@ -17,26 +17,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnFirewallDomainListPropsMixin := awscdkcfnpropertymixins.Aws_route53resolver.NewCfnFirewallDomainListPropsMixin(&CfnFirewallDomainListMixinProps{
-//   	DomainFileUrl: jsii.String("domainFileUrl"),
-//   	Domains: &[]*string{
-//   		jsii.String("domains"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnFirewallDomainListPropsMixin = new route53resolver.CfnFirewallDomainListPropsMixin({
+//     domainFileUrl: 'domainFileUrl',
+//     domains: ['domains'],
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-firewalldomainlist.html
 //

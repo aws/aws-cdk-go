@@ -35,7 +35,7 @@ type SecretProps struct {
 	//
 	// Only one of `secretString` and `generateSecretString` can be provided.
 	// Default: - 32 characters with upper-case letters, lower-case letters, punctuation and numbers (at least one from each
-	// category), per the default values of ``SecretStringGenerator``.
+	// category), per the default values of `SecretStringGenerator`.
 	//
 	GenerateSecretString *SecretStringGenerator `field:"optional" json:"generateSecretString" yaml:"generateSecretString"`
 	// Policy to apply when the secret is removed from this stack.

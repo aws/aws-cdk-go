@@ -6,64 +6,35 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   session := &Session{
-//   	AuthenticationAudioProgress: &AuthenticationAudioProgress{
-//   		AudioAggregationEndedAt: &[]*string{
-//   			jsii.String("audioAggregationEndedAt"),
-//   		},
-//   		AudioAggregationStartedAt: &[]*string{
-//   			jsii.String("audioAggregationStartedAt"),
-//   		},
-//   	},
-//   	AuthenticationConfiguration: &AuthenticationConfiguration{
-//   		AcceptanceThreshold: &[]*string{
-//   			jsii.String("acceptanceThreshold"),
-//   		},
-//   	},
-//   	EnrollmentAudioProgress: &EnrollmentAudioProgress{
-//   		AudioAggregationEndedAt: &[]*string{
-//   			jsii.String("audioAggregationEndedAt"),
-//   		},
-//   		AudioAggregationStartedAt: &[]*string{
-//   			jsii.String("audioAggregationStartedAt"),
-//   		},
-//   		AudioAggregationStatus: &[]*string{
-//   			jsii.String("audioAggregationStatus"),
-//   		},
-//   	},
-//   	FraudDetectionAudioProgress: &AuthenticationAudioProgress{
-//   		AudioAggregationEndedAt: &[]*string{
-//   			jsii.String("audioAggregationEndedAt"),
-//   		},
-//   		AudioAggregationStartedAt: &[]*string{
-//   			jsii.String("audioAggregationStartedAt"),
-//   		},
-//   	},
-//   	FraudDetectionConfiguration: &FraudDetectionConfiguration{
-//   		RiskThreshold: &[]*string{
-//   			jsii.String("riskThreshold"),
-//   		},
-//   		WatchlistId: &[]*string{
-//   			jsii.String("watchlistId"),
-//   		},
-//   	},
-//   	GeneratedSpeakerId: &[]*string{
-//   		jsii.String("generatedSpeakerId"),
-//   	},
-//   	SessionId: &[]*string{
-//   		jsii.String("sessionId"),
-//   	},
-//   	SessionName: &[]*string{
-//   		jsii.String("sessionName"),
-//   	},
-//   	StreamingConfiguration: &StreamingConfiguration{
-//   		AuthenticationMinimumSpeechInSeconds: &[]*string{
-//   			jsii.String("authenticationMinimumSpeechInSeconds"),
-//   		},
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const session: voiceid_events.VoiceIdStartSessionAction.Session = {
+//     authenticationAudioProgress: {
+//       audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//       audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//     },
+//     authenticationConfiguration: {
+//       acceptanceThreshold: ['acceptanceThreshold'],
+//     },
+//     enrollmentAudioProgress: {
+//       audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//       audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//       audioAggregationStatus: ['audioAggregationStatus'],
+//     },
+//     fraudDetectionAudioProgress: {
+//       audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//       audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//     },
+//     fraudDetectionConfiguration: {
+//       riskThreshold: ['riskThreshold'],
+//       watchlistId: ['watchlistId'],
+//     },
+//     generatedSpeakerId: ['generatedSpeakerId'],
+//     sessionId: ['sessionId'],
+//     sessionName: ['sessionName'],
+//     streamingConfiguration: {
+//       authenticationMinimumSpeechInSeconds: ['authenticationMinimumSpeechInSeconds'],
+//     },
+//   };
 //
 // Experimental.
 type VoiceIdStartSessionAction_Session struct {

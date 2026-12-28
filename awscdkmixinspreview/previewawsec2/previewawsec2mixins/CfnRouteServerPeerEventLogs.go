@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnRouteServerPeerEventLogs := awscdkmixinspreview.Mixins.NewCfnRouteServerPeerEventLogs()
+//   import { mixins as ec2_mixins } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const cfnRouteServerPeerEventLogs = new ec2_mixins.CfnRouteServerPeerEventLogs();
 //
 type CfnRouteServerPeerEventLogs interface {
 	// Delivers logs to a pre-created delivery destination.

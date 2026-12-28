@@ -6,67 +6,66 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
 //
-//   var dataDriven interface{}
-//
-//   axisDisplayOptionsProperty := &AxisDisplayOptionsProperty{
-//   	AxisLineVisibility: jsii.String("axisLineVisibility"),
-//   	AxisOffset: jsii.String("axisOffset"),
-//   	DataOptions: &AxisDataOptionsProperty{
-//   		DateAxisOptions: &DateAxisOptionsProperty{
-//   			MissingDateVisibility: jsii.String("missingDateVisibility"),
-//   		},
-//   		NumericAxisOptions: &NumericAxisOptionsProperty{
-//   			Range: &AxisDisplayRangeProperty{
-//   				DataDriven: dataDriven,
-//   				MinMax: &AxisDisplayMinMaxRangeProperty{
-//   					Maximum: jsii.Number(123),
-//   					Minimum: jsii.Number(123),
-//   				},
-//   			},
-//   			Scale: &AxisScaleProperty{
-//   				Linear: &AxisLinearScaleProperty{
-//   					StepCount: jsii.Number(123),
-//   					StepSize: jsii.Number(123),
-//   				},
-//   				Logarithmic: &AxisLogarithmicScaleProperty{
-//   					Base: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	GridLineVisibility: jsii.String("gridLineVisibility"),
-//   	ScrollbarOptions: &ScrollBarOptionsProperty{
-//   		Visibility: jsii.String("visibility"),
-//   		VisibleRange: &VisibleRangeOptionsProperty{
-//   			PercentRange: &PercentVisibleRangeProperty{
-//   				From: jsii.Number(123),
-//   				To: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   	TickLabelOptions: &AxisTickLabelOptionsProperty{
-//   		LabelOptions: &LabelOptionsProperty{
-//   			CustomLabel: jsii.String("customLabel"),
-//   			FontConfiguration: &FontConfigurationProperty{
-//   				FontColor: jsii.String("fontColor"),
-//   				FontDecoration: jsii.String("fontDecoration"),
-//   				FontFamily: jsii.String("fontFamily"),
-//   				FontSize: &FontSizeProperty{
-//   					Absolute: jsii.String("absolute"),
-//   					Relative: jsii.String("relative"),
-//   				},
-//   				FontStyle: jsii.String("fontStyle"),
-//   				FontWeight: &FontWeightProperty{
-//   					Name: jsii.String("name"),
-//   				},
-//   			},
-//   			Visibility: jsii.String("visibility"),
-//   		},
-//   		RotationAngle: jsii.Number(123),
-//   	},
-//   }
+//   declare const dataDriven: any;
+//   const axisDisplayOptionsProperty: quicksight.CfnDashboardPropsMixin.AxisDisplayOptionsProperty = {
+//     axisLineVisibility: 'axisLineVisibility',
+//     axisOffset: 'axisOffset',
+//     dataOptions: {
+//       dateAxisOptions: {
+//         missingDateVisibility: 'missingDateVisibility',
+//       },
+//       numericAxisOptions: {
+//         range: {
+//           dataDriven: dataDriven,
+//           minMax: {
+//             maximum: 123,
+//             minimum: 123,
+//           },
+//         },
+//         scale: {
+//           linear: {
+//             stepCount: 123,
+//             stepSize: 123,
+//           },
+//           logarithmic: {
+//             base: 123,
+//           },
+//         },
+//       },
+//     },
+//     gridLineVisibility: 'gridLineVisibility',
+//     scrollbarOptions: {
+//       visibility: 'visibility',
+//       visibleRange: {
+//         percentRange: {
+//           from: 123,
+//           to: 123,
+//         },
+//       },
+//     },
+//     tickLabelOptions: {
+//       labelOptions: {
+//         customLabel: 'customLabel',
+//         fontConfiguration: {
+//           fontColor: 'fontColor',
+//           fontDecoration: 'fontDecoration',
+//           fontFamily: 'fontFamily',
+//           fontSize: {
+//             absolute: 'absolute',
+//             relative: 'relative',
+//           },
+//           fontStyle: 'fontStyle',
+//           fontWeight: {
+//             name: 'name',
+//           },
+//         },
+//         visibility: 'visibility',
+//       },
+//       rotationAngle: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-axisdisplayoptions.html
 //

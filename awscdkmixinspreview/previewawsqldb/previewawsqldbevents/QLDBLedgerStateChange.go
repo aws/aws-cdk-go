@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   qLDBLedgerStateChange := awscdkmixinspreview.Events.NewQLDBLedgerStateChange()
+//   import { events as qldb_events } from '@aws-cdk/mixins-preview/aws-qldb';
+//   const qLDBLedgerStateChange = new qldb_events.QLDBLedgerStateChange();
 //
 // Experimental.
 type QLDBLedgerStateChange interface {

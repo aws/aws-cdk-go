@@ -40,50 +40,43 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnHostedZonePropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnHostedZonePropsMixin(&CfnHostedZoneMixinProps{
-//   	DelegationSetId: jsii.String("delegationSetId"),
-//   	HostedZoneConfig: &HostedZoneConfigProperty{
-//   		Comment: jsii.String("comment"),
-//   		HostedZoneTier: jsii.String("hostedZoneTier"),
-//   	},
-//   	HostedZoneFeatures: &HostedZoneFeaturesProperty{
-//   		ChangeGuardrails: &[]interface{}{
-//   			&ChangeGuardrailProperty{
-//   				Name: jsii.String("name"),
-//   				Status: jsii.String("status"),
-//   			},
-//   		},
-//   		ChangeHistory: &ChangeHistoryProperty{
-//   			RetentionStartsAt: jsii.String("retentionStartsAt"),
-//   			Status: jsii.String("status"),
-//   		},
-//   		EnableAcceleratedRecovery: jsii.Boolean(false),
-//   		EnablePublicDnsFallback: jsii.Boolean(false),
-//   	},
-//   	HostedZoneTags: &[]HostedZoneTagProperty{
-//   		&HostedZoneTagProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	QueryLoggingConfig: &QueryLoggingConfigProperty{
-//   		CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
-//   	},
-//   	Vpcs: &[]interface{}{
-//   		&VPCProperty{
-//   			VpcId: jsii.String("vpcId"),
-//   			VpcRegion: jsii.String("vpcRegion"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnHostedZonePropsMixin = new route53.CfnHostedZonePropsMixin({
+//     delegationSetId: 'delegationSetId',
+//     hostedZoneConfig: {
+//       comment: 'comment',
+//       hostedZoneTier: 'hostedZoneTier',
+//     },
+//     hostedZoneFeatures: {
+//       changeGuardrails: [{
+//         name: 'name',
+//         status: 'status',
+//       }],
+//       changeHistory: {
+//         retentionStartsAt: 'retentionStartsAt',
+//         status: 'status',
+//       },
+//       enableAcceleratedRecovery: false,
+//       enablePublicDnsFallback: false,
+//     },
+//     hostedZoneTags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     name: 'name',
+//     queryLoggingConfig: {
+//       cloudWatchLogsLogGroupArn: 'cloudWatchLogsLogGroupArn',
+//     },
+//     vpcs: [{
+//       vpcId: 'vpcId',
+//       vpcRegion: 'vpcRegion',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-hostedzone.html
 //

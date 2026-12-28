@@ -6,23 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dashboardSourceTemplateProperty := &DashboardSourceTemplateProperty{
-//   	Arn: jsii.String("arn"),
-//   	DataSetReferences: &[]interface{}{
-//   		&DataSetReferenceProperty{
-//   			DataSetArn: jsii.String("dataSetArn"),
-//   			DataSetPlaceholder: jsii.String("dataSetPlaceholder"),
-//   		},
-//   	},
-//   	TopicReferences: &[]interface{}{
-//   		&TopicReferenceProperty{
-//   			TopicArn: jsii.String("topicArn"),
-//   			TopicPlaceholder: jsii.String("topicPlaceholder"),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dashboardSourceTemplateProperty: quicksight.CfnDashboardPropsMixin.DashboardSourceTemplateProperty = {
+//     arn: 'arn',
+//     dataSetReferences: [{
+//       dataSetArn: 'dataSetArn',
+//       dataSetPlaceholder: 'dataSetPlaceholder',
+//     }],
+//     topicReferences: [{
+//       topicArn: 'topicArn',
+//       topicPlaceholder: 'topicPlaceholder',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-dashboardsourcetemplate.html
 //

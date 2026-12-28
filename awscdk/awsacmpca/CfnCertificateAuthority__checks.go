@@ -284,6 +284,30 @@ func (j *jsiiProxy_CfnCertificateAuthority) validateSetRevocationConfigurationPa
 	return nil
 }
 
+func (j *jsiiProxy_CfnCertificateAuthority) validateSetServiceAffiliationParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnCertificateAuthority_ServiceAffiliationProperty:
+		val := val.(*CfnCertificateAuthority_ServiceAffiliationProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnCertificateAuthority_ServiceAffiliationProperty:
+		val_ := val.(CfnCertificateAuthority_ServiceAffiliationProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnCertificateAuthority_ServiceAffiliationProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnCertificateAuthority) validateSetSigningAlgorithmParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

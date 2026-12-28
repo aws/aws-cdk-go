@@ -42,6 +42,22 @@ import (
 //   	ClientIdList: &[]*string{
 //   		jsii.String("clientIdList"),
 //   	},
+//   	ContextProvider: &ContextProviderProperty{
+//   		SubjectSourceKey: jsii.String("subjectSourceKey"),
+//
+//   		// the properties below are optional
+//   		KeyDefinitionList: &[]interface{}{
+//   			&ContextProviderKeyDefinitionProperty{
+//   				SourceKey: jsii.String("sourceKey"),
+//
+//   				// the properties below are optional
+//   				TargetKey: jsii.String("targetKey"),
+//   			},
+//   		},
+//   		SubjectTypeSourceKey: jsii.String("subjectTypeSourceKey"),
+//   		SubjectTypeValue: jsii.String("subjectTypeValue"),
+//   	},
+//   	IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -63,6 +79,8 @@ type CfnOIDCProvider interface {
 	awscdk.ITaggable
 	// Returns the Amazon Resource Name (ARN) for the specified `AWS::IAM::OIDCProvider` resource.
 	AttrArn() *string
+	// The Amazon Resource Name (ARN) of the identity store associated with the IAM Identity Center instance.
+	AttrIdentityStoreArn() *string
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -72,11 +90,17 @@ type CfnOIDCProvider interface {
 	// A list of client IDs (also known as audiences) that are associated with the specified IAM OIDC provider resource object.
 	ClientIdList() *[]*string
 	SetClientIdList(val *[]*string)
+	// Configuration that maps claims from an OIDC identity provider token into trusted context.
+	ContextProvider() interface{}
+	SetContextProvider(val interface{})
 	// Returns: the stack trace of the point where this Resource was created from, sourced
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
 	Env() *interfaces.ResourceEnvironment
+	// The Amazon Resource Name (ARN) of the IAM Identity Center instance to associate with the OIDC provider.
+	IdentityCenterInstanceArn() *string
+	SetIdentityCenterInstanceArn(val *string)
 	// The logical ID for this CloudFormation stack element.
 	//
 	// The logical ID of the element
@@ -305,6 +329,16 @@ func (j *jsiiProxy_CfnOIDCProvider) AttrArn() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnOIDCProvider) AttrIdentityStoreArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrIdentityStoreArn",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnOIDCProvider) CfnOptions() awscdk.ICfnResourceOptions {
 	var returns awscdk.ICfnResourceOptions
 	_jsii_.Get(
@@ -355,6 +389,16 @@ func (j *jsiiProxy_CfnOIDCProvider) ClientIdList() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnOIDCProvider) ContextProvider() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"contextProvider",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnOIDCProvider) CreationStack() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -370,6 +414,16 @@ func (j *jsiiProxy_CfnOIDCProvider) Env() *interfaces.ResourceEnvironment {
 	_jsii_.Get(
 		j,
 		"env",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnOIDCProvider) IdentityCenterInstanceArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"identityCenterInstanceArn",
 		&returns,
 	)
 	return returns
@@ -519,6 +573,25 @@ func (j *jsiiProxy_CfnOIDCProvider)SetClientIdList(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"clientIdList",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnOIDCProvider)SetContextProvider(val interface{}) {
+	if err := j.validateSetContextProviderParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"contextProvider",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnOIDCProvider)SetIdentityCenterInstanceArn(val *string) {
+	_jsii_.Set(
+		j,
+		"identityCenterInstanceArn",
 		val,
 	)
 }

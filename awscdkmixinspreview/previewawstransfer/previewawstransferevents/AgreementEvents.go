@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   import { aws_transfer as interfaces_transfer } from 'aws-cdk-lib/interfaces';
 //
-//   var agreementRef IAgreementRef
-//
-//   agreementEvents := awscdkmixinspreview.Events.AgreementEvents_FromAgreement(agreementRef)
+//   declare const agreementRef: interfaces_transfer.IAgreementRef;
+//   const agreementEvents = transfer_events.AgreementEvents.fromAgreement(agreementRef);
 //
 // Experimental.
 type AgreementEvents interface {

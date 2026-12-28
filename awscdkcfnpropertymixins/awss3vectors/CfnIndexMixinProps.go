@@ -9,37 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnIndexMixinProps := &CfnIndexMixinProps{
-//   	DataType: jsii.String("dataType"),
-//   	Dimension: jsii.Number(123),
-//   	DistanceMetric: jsii.String("distanceMetric"),
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		SseType: jsii.String("sseType"),
-//   	},
-//   	IndexName: jsii.String("indexName"),
-//   	MetadataConfiguration: &MetadataConfigurationProperty{
-//   		NonFilterableMetadataKeys: &[]*string{
-//   			jsii.String("nonFilterableMetadataKeys"),
-//   		},
-//   		TextSearchConfigurations: &[]interface{}{
-//   			&TextSearchConfigurationProperty{
-//   				Language: jsii.String("language"),
-//   				MetadataKey: jsii.String("metadataKey"),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VectorBucketArn: jsii.String("vectorBucketArn"),
-//   	VectorBucketName: jsii.String("vectorBucketName"),
-//   }
+//   import { aws_s3vectors as s3vectors } from '@aws-cdk/cfn-property-mixins';
+//   const cfnIndexMixinProps: s3vectors.CfnIndexMixinProps = {
+//     dataType: 'dataType',
+//     dimension: 123,
+//     distanceMetric: 'distanceMetric',
+//     encryptionConfiguration: {
+//       kmsKeyArn: 'kmsKeyArn',
+//       sseType: 'sseType',
+//     },
+//     indexName: 'indexName',
+//     metadataConfiguration: {
+//       nonFilterableMetadataKeys: ['nonFilterableMetadataKeys'],
+//       textSearchConfigurations: [{
+//         language: 'language',
+//         metadataKey: 'metadataKey',
+//       }],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vectorBucketArn: 'vectorBucketArn',
+//     vectorBucketName: 'vectorBucketName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-index.html
 //

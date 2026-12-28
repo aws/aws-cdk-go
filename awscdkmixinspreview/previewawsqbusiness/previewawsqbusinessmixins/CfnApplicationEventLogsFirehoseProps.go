@@ -4,14 +4,11 @@ package previewawsqbusinessmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnApplicationEventLogsFirehoseProps := &CfnApplicationEventLogsFirehoseProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnApplicationEventLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: &[]CfnApplicationEventLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnApplicationEventLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as qbusiness_mixins } from '@aws-cdk/mixins-preview/aws-qbusiness';
+//   const cfnApplicationEventLogsFirehoseProps: qbusiness_mixins.CfnApplicationEventLogsFirehoseProps = {
+//     outputFormat: qbusiness_mixins.CfnApplicationEventLogsOutputFormat.Firehose.PLAIN,
+//     recordFields: [qbusiness_mixins.CfnApplicationEventLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnApplicationEventLogsFirehoseProps struct {

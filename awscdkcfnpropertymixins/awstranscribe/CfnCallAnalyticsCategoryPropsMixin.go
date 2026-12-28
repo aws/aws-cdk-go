@@ -15,99 +15,90 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnCallAnalyticsCategoryPropsMixin := awscdkcfnpropertymixins.Aws_transcribe.NewCfnCallAnalyticsCategoryPropsMixin(&CfnCallAnalyticsCategoryMixinProps{
-//   	CategoryName: jsii.String("categoryName"),
-//   	InputType: jsii.String("inputType"),
-//   	Rules: &[]interface{}{
-//   		&RuleProperty{
-//   			InterruptionFilter: &InterruptionFilterProperty{
-//   				AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
-//   					EndTime: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartTime: jsii.Number(123),
-//   				},
-//   				Negate: jsii.Boolean(false),
-//   				ParticipantRole: jsii.String("participantRole"),
-//   				RelativeTimeRange: &RelativeTimeRangeProperty{
-//   					EndPercentage: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartPercentage: jsii.Number(123),
-//   				},
-//   				Threshold: jsii.Number(123),
-//   			},
-//   			NonTalkTimeFilter: &NonTalkTimeFilterProperty{
-//   				AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
-//   					EndTime: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartTime: jsii.Number(123),
-//   				},
-//   				Negate: jsii.Boolean(false),
-//   				RelativeTimeRange: &RelativeTimeRangeProperty{
-//   					EndPercentage: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartPercentage: jsii.Number(123),
-//   				},
-//   				Threshold: jsii.Number(123),
-//   			},
-//   			SentimentFilter: &SentimentFilterProperty{
-//   				AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
-//   					EndTime: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartTime: jsii.Number(123),
-//   				},
-//   				Negate: jsii.Boolean(false),
-//   				ParticipantRole: jsii.String("participantRole"),
-//   				RelativeTimeRange: &RelativeTimeRangeProperty{
-//   					EndPercentage: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartPercentage: jsii.Number(123),
-//   				},
-//   				Sentiments: &[]*string{
-//   					jsii.String("sentiments"),
-//   				},
-//   			},
-//   			TranscriptFilter: &TranscriptFilterProperty{
-//   				AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
-//   					EndTime: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartTime: jsii.Number(123),
-//   				},
-//   				Negate: jsii.Boolean(false),
-//   				ParticipantRole: jsii.String("participantRole"),
-//   				RelativeTimeRange: &RelativeTimeRangeProperty{
-//   					EndPercentage: jsii.Number(123),
-//   					First: jsii.Number(123),
-//   					Last: jsii.Number(123),
-//   					StartPercentage: jsii.Number(123),
-//   				},
-//   				Targets: &[]*string{
-//   					jsii.String("targets"),
-//   				},
-//   				TranscriptFilterType: jsii.String("transcriptFilterType"),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnCallAnalyticsCategoryPropsMixin = new transcribe.CfnCallAnalyticsCategoryPropsMixin({
+//     categoryName: 'categoryName',
+//     inputType: 'inputType',
+//     rules: [{
+//       interruptionFilter: {
+//         absoluteTimeRange: {
+//           endTime: 123,
+//           first: 123,
+//           last: 123,
+//           startTime: 123,
+//         },
+//         negate: false,
+//         participantRole: 'participantRole',
+//         relativeTimeRange: {
+//           endPercentage: 123,
+//           first: 123,
+//           last: 123,
+//           startPercentage: 123,
+//         },
+//         threshold: 123,
+//       },
+//       nonTalkTimeFilter: {
+//         absoluteTimeRange: {
+//           endTime: 123,
+//           first: 123,
+//           last: 123,
+//           startTime: 123,
+//         },
+//         negate: false,
+//         relativeTimeRange: {
+//           endPercentage: 123,
+//           first: 123,
+//           last: 123,
+//           startPercentage: 123,
+//         },
+//         threshold: 123,
+//       },
+//       sentimentFilter: {
+//         absoluteTimeRange: {
+//           endTime: 123,
+//           first: 123,
+//           last: 123,
+//           startTime: 123,
+//         },
+//         negate: false,
+//         participantRole: 'participantRole',
+//         relativeTimeRange: {
+//           endPercentage: 123,
+//           first: 123,
+//           last: 123,
+//           startPercentage: 123,
+//         },
+//         sentiments: ['sentiments'],
+//       },
+//       transcriptFilter: {
+//         absoluteTimeRange: {
+//           endTime: 123,
+//           first: 123,
+//           last: 123,
+//           startTime: 123,
+//         },
+//         negate: false,
+//         participantRole: 'participantRole',
+//         relativeTimeRange: {
+//           endPercentage: 123,
+//           first: 123,
+//           last: 123,
+//           startPercentage: 123,
+//         },
+//         targets: ['targets'],
+//         transcriptFilterType: 'transcriptFilterType',
+//       },
+//     }],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transcribe-callanalyticscategory.html
 //

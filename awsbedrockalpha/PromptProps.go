@@ -40,7 +40,7 @@ type PromptProps struct {
 	// The name of the prompt.
 	//
 	// This will be used as the physical name of the prompt.
-	// Allowed Pattern: ^([0-9a-zA-Z][_-]?){1,100}$
+	// Allowed Pattern: `^([0-9a-zA-Z][_-]?){1,100}$`
 	// Experimental.
 	PromptName *string `field:"required" json:"promptName" yaml:"promptName"`
 	// The Prompt Variant that will be used by default.

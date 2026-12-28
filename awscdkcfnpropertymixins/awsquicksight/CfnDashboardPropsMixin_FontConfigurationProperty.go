@@ -6,21 +6,20 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   fontConfigurationProperty := &FontConfigurationProperty{
-//   	FontColor: jsii.String("fontColor"),
-//   	FontDecoration: jsii.String("fontDecoration"),
-//   	FontFamily: jsii.String("fontFamily"),
-//   	FontSize: &FontSizeProperty{
-//   		Absolute: jsii.String("absolute"),
-//   		Relative: jsii.String("relative"),
-//   	},
-//   	FontStyle: jsii.String("fontStyle"),
-//   	FontWeight: &FontWeightProperty{
-//   		Name: jsii.String("name"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const fontConfigurationProperty: quicksight.CfnDashboardPropsMixin.FontConfigurationProperty = {
+//     fontColor: 'fontColor',
+//     fontDecoration: 'fontDecoration',
+//     fontFamily: 'fontFamily',
+//     fontSize: {
+//       absolute: 'absolute',
+//       relative: 'relative',
+//     },
+//     fontStyle: 'fontStyle',
+//     fontWeight: {
+//       name: 'name',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-fontconfiguration.html
 //

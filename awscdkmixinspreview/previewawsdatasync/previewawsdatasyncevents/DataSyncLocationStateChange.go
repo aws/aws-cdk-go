@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dataSyncLocationStateChange := awscdkmixinspreview.Events.NewDataSyncLocationStateChange()
+//   import { events as datasync_events } from '@aws-cdk/mixins-preview/aws-datasync';
+//   const dataSyncLocationStateChange = new datasync_events.DataSyncLocationStateChange();
 //
 // Experimental.
 type DataSyncLocationStateChange interface {

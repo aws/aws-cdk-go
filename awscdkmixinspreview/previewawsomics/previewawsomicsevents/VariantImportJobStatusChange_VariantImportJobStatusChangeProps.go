@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   variantImportJobStatusChangeProps := &VariantImportJobStatusChangeProps{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	JobId: &[]*string{
-//   		jsii.String("jobId"),
-//   	},
-//   	OmicsVersion: &[]*string{
-//   		jsii.String("omicsVersion"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	StoreId: &[]*string{
-//   		jsii.String("storeId"),
-//   	},
-//   	StoreName: &[]*string{
-//   		jsii.String("storeName"),
-//   	},
-//   }
+//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
+//   const variantImportJobStatusChangeProps: omics_events.VariantImportJobStatusChange.VariantImportJobStatusChangeProps = {
+//     arn: ['arn'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     jobId: ['jobId'],
+//     omicsVersion: ['omicsVersion'],
+//     status: ['status'],
+//     storeId: ['storeId'],
+//     storeName: ['storeName'],
+//   };
 //
 // Experimental.
 type VariantImportJobStatusChange_VariantImportJobStatusChangeProps struct {

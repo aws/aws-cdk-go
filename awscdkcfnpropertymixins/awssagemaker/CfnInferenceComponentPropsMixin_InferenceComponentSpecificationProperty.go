@@ -6,55 +6,52 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   inferenceComponentSpecificationProperty := &InferenceComponentSpecificationProperty{
-//   	BaseInferenceComponentName: jsii.String("baseInferenceComponentName"),
-//   	ComputeResourceRequirements: &InferenceComponentComputeResourceRequirementsProperty{
-//   		MaxMemoryRequiredInMb: jsii.Number(123),
-//   		MinMemoryRequiredInMb: jsii.Number(123),
-//   		NumberOfAcceleratorDevicesRequired: jsii.Number(123),
-//   		NumberOfCpuCoresRequired: jsii.Number(123),
-//   	},
-//   	Container: &InferenceComponentContainerSpecificationProperty{
-//   		ArtifactUrl: jsii.String("artifactUrl"),
-//   		ContainerMetricsConfig: &ContainerMetricsConfigProperty{
-//   			MetricsEndpoints: &[]interface{}{
-//   				&MetricsEndpointProperty{
-//   					MetricPublishFrequencyInSeconds: jsii.Number(123),
-//   					MetricsEndpointPath: jsii.String("metricsEndpointPath"),
-//   				},
-//   			},
-//   		},
-//   		DeployedImage: &DeployedImageProperty{
-//   			ResolutionTime: jsii.String("resolutionTime"),
-//   			ResolvedImage: jsii.String("resolvedImage"),
-//   			SpecifiedImage: jsii.String("specifiedImage"),
-//   		},
-//   		Environment: map[string]*string{
-//   			"environmentKey": jsii.String("environment"),
-//   		},
-//   		Image: jsii.String("image"),
-//   	},
-//   	CurrentDataCacheConfig: &InferenceComponentDataCacheConfigProperty{
-//   		EnableCaching: jsii.Boolean(false),
-//   	},
-//   	DataCacheConfig: &InferenceComponentDataCacheConfigProperty{
-//   		EnableCaching: jsii.Boolean(false),
-//   	},
-//   	ModelName: jsii.String("modelName"),
-//   	SchedulingConfig: &InferenceComponentSchedulingConfigProperty{
-//   		AvailabilityZoneBalance: &InferenceComponentAvailabilityZoneBalanceProperty{
-//   			EnforcementMode: jsii.String("enforcementMode"),
-//   			MaxImbalance: jsii.Number(123),
-//   		},
-//   		PlacementStrategy: jsii.String("placementStrategy"),
-//   	},
-//   	StartupParameters: &InferenceComponentStartupParametersProperty{
-//   		ContainerStartupHealthCheckTimeoutInSeconds: jsii.Number(123),
-//   		ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const inferenceComponentSpecificationProperty: sagemaker.CfnInferenceComponentPropsMixin.InferenceComponentSpecificationProperty = {
+//     baseInferenceComponentName: 'baseInferenceComponentName',
+//     computeResourceRequirements: {
+//       maxMemoryRequiredInMb: 123,
+//       minMemoryRequiredInMb: 123,
+//       numberOfAcceleratorDevicesRequired: 123,
+//       numberOfCpuCoresRequired: 123,
+//     },
+//     container: {
+//       artifactUrl: 'artifactUrl',
+//       containerMetricsConfig: {
+//         metricsEndpoints: [{
+//           metricPublishFrequencyInSeconds: 123,
+//           metricsEndpointPath: 'metricsEndpointPath',
+//         }],
+//       },
+//       deployedImage: {
+//         resolutionTime: 'resolutionTime',
+//         resolvedImage: 'resolvedImage',
+//         specifiedImage: 'specifiedImage',
+//       },
+//       environment: {
+//         environmentKey: 'environment',
+//       },
+//       image: 'image',
+//     },
+//     currentDataCacheConfig: {
+//       enableCaching: false,
+//     },
+//     dataCacheConfig: {
+//       enableCaching: false,
+//     },
+//     modelName: 'modelName',
+//     schedulingConfig: {
+//       availabilityZoneBalance: {
+//         enforcementMode: 'enforcementMode',
+//         maxImbalance: 123,
+//       },
+//       placementStrategy: 'placementStrategy',
+//     },
+//     startupParameters: {
+//       containerStartupHealthCheckTimeoutInSeconds: 123,
+//       modelDataDownloadTimeoutInSeconds: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencecomponent-inferencecomponentspecification.html
 //

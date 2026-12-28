@@ -17,62 +17,55 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnComputeQuotaPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnComputeQuotaPropsMixin(&CfnComputeQuotaMixinProps{
-//   	ActivationState: jsii.String("activationState"),
-//   	ClusterArn: jsii.String("clusterArn"),
-//   	ComputeQuotaConfig: &ComputeQuotaConfigProperty{
-//   		ComputeQuotaResources: &[]interface{}{
-//   			&ComputeQuotaResourceConfigProperty{
-//   				AcceleratorPartition: &AcceleratorPartitionConfigProperty{
-//   					Count: jsii.Number(123),
-//   					Type: jsii.String("type"),
-//   				},
-//   				Accelerators: jsii.Number(123),
-//   				Count: jsii.Number(123),
-//   				InstanceType: jsii.String("instanceType"),
-//   				MemoryInGiB: jsii.Number(123),
-//   				VCpu: jsii.Number(123),
-//   			},
-//   		},
-//   		PreemptTeamTasks: jsii.String("preemptTeamTasks"),
-//   		ResourceSharingConfig: &ResourceSharingConfigProperty{
-//   			AbsoluteBorrowLimits: &[]interface{}{
-//   				&ComputeQuotaResourceConfigProperty{
-//   					AcceleratorPartition: &AcceleratorPartitionConfigProperty{
-//   						Count: jsii.Number(123),
-//   						Type: jsii.String("type"),
-//   					},
-//   					Accelerators: jsii.Number(123),
-//   					Count: jsii.Number(123),
-//   					InstanceType: jsii.String("instanceType"),
-//   					MemoryInGiB: jsii.Number(123),
-//   					VCpu: jsii.Number(123),
-//   				},
-//   			},
-//   			BorrowLimit: jsii.Number(123),
-//   			Strategy: jsii.String("strategy"),
-//   		},
-//   	},
-//   	ComputeQuotaTarget: &ComputeQuotaTargetProperty{
-//   		FairShareWeight: jsii.Number(123),
-//   		TeamName: jsii.String("teamName"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnComputeQuotaPropsMixin = new sagemaker.CfnComputeQuotaPropsMixin({
+//     activationState: 'activationState',
+//     clusterArn: 'clusterArn',
+//     computeQuotaConfig: {
+//       computeQuotaResources: [{
+//         acceleratorPartition: {
+//           count: 123,
+//           type: 'type',
+//         },
+//         accelerators: 123,
+//         count: 123,
+//         instanceType: 'instanceType',
+//         memoryInGiB: 123,
+//         vCpu: 123,
+//       }],
+//       preemptTeamTasks: 'preemptTeamTasks',
+//       resourceSharingConfig: {
+//         absoluteBorrowLimits: [{
+//           acceleratorPartition: {
+//             count: 123,
+//             type: 'type',
+//           },
+//           accelerators: 123,
+//           count: 123,
+//           instanceType: 'instanceType',
+//           memoryInGiB: 123,
+//           vCpu: 123,
+//         }],
+//         borrowLimit: 123,
+//         strategy: 'strategy',
+//       },
+//     },
+//     computeQuotaTarget: {
+//       fairShareWeight: 123,
+//       teamName: 'teamName',
+//     },
+//     description: 'description',
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-computequota.html
 //

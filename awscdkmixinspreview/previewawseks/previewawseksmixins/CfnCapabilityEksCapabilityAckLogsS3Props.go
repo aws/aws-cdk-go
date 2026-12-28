@@ -7,22 +7,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
 //
-//   var keyRef IKeyRef
-//
-//   cfnCapabilityEksCapabilityAckLogsS3Props := &CfnCapabilityEksCapabilityAckLogsS3Props{
-//   	EncryptionKey: keyRef,
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityAckLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: &[]CfnCapabilityEksCapabilityAckLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityAckLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const cfnCapabilityEksCapabilityAckLogsS3Props: eks_mixins.CfnCapabilityEksCapabilityAckLogsS3Props = {
+//     encryptionKey: keyRef,
+//     outputFormat: eks_mixins.CfnCapabilityEksCapabilityAckLogsOutputFormat.S3.PLAIN,
+//     recordFields: [eks_mixins.CfnCapabilityEksCapabilityAckLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnCapabilityEksCapabilityAckLogsS3Props struct {
-	// Encrpytion key for your delivery bucket.
+	// Encryption key for your delivery bucket.
+	//
+	// Will attempt to find encryption key if omitted.
 	// Experimental.
 	EncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// Format for log output, options are plain,json,w3c,parquet.

@@ -6,23 +6,16 @@ package previewawsroute53resolverevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dnsFirewallBlockItem := &DnsFirewallBlockItem{
-//   	ResolverEndpointDetails: &ResolverEndpointDetails{
-//   		Id: &[]*string{
-//   			jsii.String("id"),
-//   		},
-//   	},
-//   	ResolverNetworkInterfaceDetails: &ResolverNetworkInterfaceDetails{
-//   		Id: &[]*string{
-//   			jsii.String("id"),
-//   		},
-//   	},
-//   	ResourceType: &[]*string{
-//   		jsii.String("resourceType"),
-//   	},
-//   }
+//   import { events as route53resolver_events } from '@aws-cdk/mixins-preview/aws-route53resolver';
+//   const dnsFirewallBlockItem: route53resolver_events.DNSFirewallBlock.DnsFirewallBlockItem = {
+//     resolverEndpointDetails: {
+//       id: ['id'],
+//     },
+//     resolverNetworkInterfaceDetails: {
+//       id: ['id'],
+//     },
+//     resourceType: ['resourceType'],
+//   };
 //
 // Experimental.
 type DNSFirewallBlock_DnsFirewallBlockItem struct {

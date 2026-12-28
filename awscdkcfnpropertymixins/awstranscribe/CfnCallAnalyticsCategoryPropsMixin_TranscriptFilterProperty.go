@@ -4,28 +4,25 @@ package awstranscribe
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   transcriptFilterProperty := &TranscriptFilterProperty{
-//   	AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
-//   		EndTime: jsii.Number(123),
-//   		First: jsii.Number(123),
-//   		Last: jsii.Number(123),
-//   		StartTime: jsii.Number(123),
-//   	},
-//   	Negate: jsii.Boolean(false),
-//   	ParticipantRole: jsii.String("participantRole"),
-//   	RelativeTimeRange: &RelativeTimeRangeProperty{
-//   		EndPercentage: jsii.Number(123),
-//   		First: jsii.Number(123),
-//   		Last: jsii.Number(123),
-//   		StartPercentage: jsii.Number(123),
-//   	},
-//   	Targets: &[]*string{
-//   		jsii.String("targets"),
-//   	},
-//   	TranscriptFilterType: jsii.String("transcriptFilterType"),
-//   }
+//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
+//   const transcriptFilterProperty: transcribe.CfnCallAnalyticsCategoryPropsMixin.TranscriptFilterProperty = {
+//     absoluteTimeRange: {
+//       endTime: 123,
+//       first: 123,
+//       last: 123,
+//       startTime: 123,
+//     },
+//     negate: false,
+//     participantRole: 'participantRole',
+//     relativeTimeRange: {
+//       endPercentage: 123,
+//       first: 123,
+//       last: 123,
+//       startPercentage: 123,
+//     },
+//     targets: ['targets'],
+//     transcriptFilterType: 'transcriptFilterType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transcribe-callanalyticscategory-transcriptfilter.html
 //

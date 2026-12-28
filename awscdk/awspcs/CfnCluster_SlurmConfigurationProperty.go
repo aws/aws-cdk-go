@@ -25,6 +25,19 @@ package awspcs
 //   			ParameterValue: jsii.String("parameterValue"),
 //   		},
 //   	},
+//   	JobSubmitPlugins: &[]interface{}{
+//   		&JobSubmitPluginProperty{
+//   			Name: jsii.String("name"),
+//   			ScriptSource: &JobSubmitScriptSourceProperty{
+//   				ScriptLocation: jsii.String("scriptLocation"),
+//
+//   				// the properties below are optional
+//   				Checksum: jsii.String("checksum"),
+//   				S3VersionId: jsii.String("s3VersionId"),
+//   			},
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
 //   	JwtAuth: &JwtAuthProperty{
 //   		JwtKey: &JwtKeyProperty{
 //   			SecretArn: jsii.String("secretArn"),
@@ -64,6 +77,10 @@ type CfnCluster_SlurmConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-slurmconfiguration.html#cfn-pcs-cluster-slurmconfiguration-cgroupcustomsettings
 	//
 	CgroupCustomSettings interface{} `field:"optional" json:"cgroupCustomSettings" yaml:"cgroupCustomSettings"`
+	// Job submit plugins that run at job-submission time.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-slurmconfiguration.html#cfn-pcs-cluster-slurmconfiguration-jobsubmitplugins
+	//
+	JobSubmitPlugins interface{} `field:"optional" json:"jobSubmitPlugins" yaml:"jobSubmitPlugins"`
 	// The JWT authentication configuration for Slurm REST API access.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-slurmconfiguration.html#cfn-pcs-cluster-slurmconfiguration-jwtauth
 	//

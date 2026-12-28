@@ -8,22 +8,17 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
 //
-//   var value interface{}
-//
-//   metricDataItemsProperty := &MetricDataItemsProperty{
-//   	Name: jsii.String("name"),
-//   	Notes: jsii.String("notes"),
-//   	Type: jsii.String("type"),
-//   	Value: value,
-//   	XAxisName: &[]*string{
-//   		jsii.String("xAxisName"),
-//   	},
-//   	YAxisName: &[]*string{
-//   		jsii.String("yAxisName"),
-//   	},
-//   }
+//   declare const value: any;
+//   const metricDataItemsProperty: sagemaker.CfnModelCardPropsMixin.MetricDataItemsProperty = {
+//     name: 'name',
+//     notes: 'notes',
+//     type: 'type',
+//     value: value,
+//     xAxisName: ['xAxisName'],
+//     yAxisName: ['yAxisName'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-metricdataitems.html
 //

@@ -3,7 +3,7 @@ package awsbedrockagentcore
 
 // API key credential provider ARNs for gateway outbound auth (Token Vault identity).
 //
-// Pass this to {@link GatewayCredentialProvider.fromApiKeyIdentityArn } or to {@link ApiKeyCredentialProviderConfiguration}.
+// Pass this to {@link GatewayCredentialProvider.fromApiKeyIdentityArn} or to {@link ApiKeyCredentialProviderConfiguration}.
 //
 // Example:
 //   gateway := agentcore.NewGateway(this, jsii.String("MyGateway"), &GatewayProps{

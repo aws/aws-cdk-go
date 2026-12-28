@@ -8,6 +8,90 @@ import (
 
 func init() {
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorMixinProps",
+		reflect.TypeOf((*CfnConnectorMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin",
+		reflect.TypeOf((*CfnConnectorPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnConnectorPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AwsManagedProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AwsManagedProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureConnectorConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureConnectorConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureEventHubConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureEventHubConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureFlowLogStorageAccountScopeProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureFlowLogStorageAccountScopeProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureFlowLogsInfrastructureProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureFlowLogsInfrastructureProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureInfrastructureProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureInfrastructureProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureResourceIdScopeProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureResourceIdScopeProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureScopeItemProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureScopeItemProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureScopeProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureScopeProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.AzureSubscriptionScopeProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_AzureSubscriptionScopeProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.ConnectorConfigurationProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_ConnectorConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.CustomerManagedProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_CustomerManagedProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.TagFilterProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_TagFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.TelemetryManifestInfrastructureProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_TelemetryManifestInfrastructureProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.TelemetryManifestProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_TelemetryManifestProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnConnectorPropsMixin.TelemetryManifestSourceProperty",
+		reflect.TypeOf((*CfnConnectorPropsMixin_TelemetryManifestSourceProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnDatasetIntegrationMixinProps",
 		reflect.TypeOf((*CfnDatasetIntegrationMixinProps)(nil)).Elem(),
 	)
@@ -68,6 +152,10 @@ func init() {
 		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_DestinationMetricsConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnOrganizationCentralizationRulePropsMixin.DestinationProfilesConfigurationProperty",
+		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_DestinationProfilesConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnOrganizationCentralizationRulePropsMixin.LogGroupNameConfigurationProperty",
 		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_LogGroupNameConfigurationProperty)(nil)).Elem(),
 	)
@@ -84,12 +172,20 @@ func init() {
 		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_MetricsBackupConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnOrganizationCentralizationRulePropsMixin.ProfilesBackupConfigurationProperty",
+		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_ProfilesBackupConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnOrganizationCentralizationRulePropsMixin.SourceLogsConfigurationProperty",
 		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_SourceLogsConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnOrganizationCentralizationRulePropsMixin.SourceMetricsConfigurationProperty",
 		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_SourceMetricsConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnOrganizationCentralizationRulePropsMixin.SourceProfilesConfigurationProperty",
+		reflect.TypeOf((*CfnOrganizationCentralizationRulePropsMixin_SourceProfilesConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_observabilityadmin.CfnOrganizationCentralizationRulePropsMixin.TagPropagationConfigurationProperty",

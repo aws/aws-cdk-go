@@ -37,7 +37,7 @@ type SecretStringGenerator struct {
 	// A string that includes characters that shouldn't be included in the generated password.
 	//
 	// The string can be a minimum
-	// of ``0`` and a maximum of ``4096`` characters long.
+	// of `0` and a maximum of `4096` characters long.
 	// Default: no exclusions.
 	//
 	ExcludeCharacters *string `field:"optional" json:"excludeCharacters" yaml:"excludeCharacters"`
@@ -57,9 +57,9 @@ type SecretStringGenerator struct {
 	// Default: false.
 	//
 	ExcludeUppercase *bool `field:"optional" json:"excludeUppercase" yaml:"excludeUppercase"`
-	// The JSON key name that's used to add the generated password to the JSON structure specified by the ``secretStringTemplate`` parameter.
+	// The JSON key name that's used to add the generated password to the JSON structure specified by the `secretStringTemplate` parameter.
 	//
-	// If you specify ``generateStringKey`` then ``secretStringTemplate``
+	// If you specify `generateStringKey` then `secretStringTemplate`
 	// must be also be specified.
 	GenerateStringKey *string `field:"optional" json:"generateStringKey" yaml:"generateStringKey"`
 	// Specifies that the generated password can include the space character.
@@ -76,10 +76,10 @@ type SecretStringGenerator struct {
 	RequireEachIncludedType *bool `field:"optional" json:"requireEachIncludedType" yaml:"requireEachIncludedType"`
 	// A properly structured JSON string that the generated password can be added to.
 	//
-	// The ``generateStringKey`` is
+	// The `generateStringKey` is
 	// combined with the generated random string and inserted into the JSON structure that's specified by this parameter.
-	// The merged JSON string is returned as the completed SecretString of the secret. If you specify ``secretStringTemplate``
-	// then ``generateStringKey`` must be also be specified.
+	// The merged JSON string is returned as the completed SecretString of the secret. If you specify `secretStringTemplate`
+	// then `generateStringKey` must be also be specified.
 	SecretStringTemplate *string `field:"optional" json:"secretStringTemplate" yaml:"secretStringTemplate"`
 }
 

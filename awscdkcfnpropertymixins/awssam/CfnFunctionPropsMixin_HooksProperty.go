@@ -4,12 +4,11 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   hooksProperty := &HooksProperty{
-//   	PostTraffic: jsii.String("postTraffic"),
-//   	PreTraffic: jsii.String("preTraffic"),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const hooksProperty: sam.CfnFunctionPropsMixin.HooksProperty = {
+//     postTraffic: 'postTraffic',
+//     preTraffic: 'preTraffic',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-hooks.html
 //

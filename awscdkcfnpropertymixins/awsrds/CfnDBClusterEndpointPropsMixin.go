@@ -17,30 +17,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDBClusterEndpointPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDBClusterEndpointPropsMixin(&CfnDBClusterEndpointMixinProps{
-//   	CustomEndpointType: jsii.String("customEndpointType"),
-//   	DbClusterEndpointIdentifier: jsii.String("dbClusterEndpointIdentifier"),
-//   	DbClusterIdentifier: jsii.String("dbClusterIdentifier"),
-//   	ExcludedMembers: &[]*string{
-//   		jsii.String("excludedMembers"),
-//   	},
-//   	StaticMembers: &[]*string{
-//   		jsii.String("staticMembers"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDBClusterEndpointPropsMixin = new rds.CfnDBClusterEndpointPropsMixin({
+//     customEndpointType: 'customEndpointType',
+//     dbClusterEndpointIdentifier: 'dbClusterEndpointIdentifier',
+//     dbClusterIdentifier: 'dbClusterIdentifier',
+//     excludedMembers: ['excludedMembers'],
+//     staticMembers: ['staticMembers'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbclusterendpoint.html
 //

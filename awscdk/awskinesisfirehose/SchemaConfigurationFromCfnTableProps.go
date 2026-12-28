@@ -23,7 +23,7 @@ type SchemaConfigurationFromCfnTableProps struct {
 	// if set to `LATEST`, Firehose uses the most recent table version. This means that any updates to the table are automatically picked up.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-kinesisfirehose-deliverystream-schemaconfiguration.html#cfn-kinesisfirehose-deliverystream-schemaconfiguration-versionid
 	//
-	// Default: `LATEST`.
+	// Default: 'LATEST'.
 	//
 	VersionId *string `field:"optional" json:"versionId" yaml:"versionId"`
 }

@@ -8,19 +8,18 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ruleConditionProperty := &RuleConditionProperty{
-//   	HostHeader: jsii.String("hostHeader"),
-//   	HostHeaderWildcard: jsii.String("hostHeaderWildcard"),
-//   	PathExact: jsii.String("pathExact"),
-//   	PathPrefix: jsii.String("pathPrefix"),
-//   	QueryStringEquals: &QueryStringKeyValuePairProperty{
-//   		Key: jsii.String("key"),
-//   		Value: jsii.String("value"),
-//   	},
-//   	QueryStringExists: jsii.String("queryStringExists"),
-//   }
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   const ruleConditionProperty: rtbfabric.CfnLinkRoutingRulePropsMixin.RuleConditionProperty = {
+//     hostHeader: 'hostHeader',
+//     hostHeaderWildcard: 'hostHeaderWildcard',
+//     pathExact: 'pathExact',
+//     pathPrefix: 'pathPrefix',
+//     queryStringEquals: {
+//       key: 'key',
+//       value: 'value',
+//     },
+//     queryStringExists: 'queryStringExists',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-linkroutingrule-rulecondition.html
 //

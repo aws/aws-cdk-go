@@ -9,54 +9,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fTPServerFileUploadCompletedProps := &FTPServerFileUploadCompletedProps{
-//   	Bytes: &[]*string{
-//   		jsii.String("bytes"),
-//   	},
-//   	ClientIp: &[]*string{
-//   		jsii.String("clientIp"),
-//   	},
-//   	EndTimestamp: &[]*string{
-//   		jsii.String("endTimestamp"),
-//   	},
-//   	Etag: &[]*string{
-//   		jsii.String("etag"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	FilePath: &[]*string{
-//   		jsii.String("filePath"),
-//   	},
-//   	Protocol: &[]*string{
-//   		jsii.String("protocol"),
-//   	},
-//   	ServerId: &[]*string{
-//   		jsii.String("serverId"),
-//   	},
-//   	SessionId: &[]*string{
-//   		jsii.String("sessionId"),
-//   	},
-//   	StartTimestamp: &[]*string{
-//   		jsii.String("startTimestamp"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	Username: &[]*string{
-//   		jsii.String("username"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const fTPServerFileUploadCompletedProps: transfer_events.FTPServerFileUploadCompleted.FTPServerFileUploadCompletedProps = {
+//     bytes: ['bytes'],
+//     clientIp: ['clientIp'],
+//     endTimestamp: ['endTimestamp'],
+//     etag: ['etag'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     filePath: ['filePath'],
+//     protocol: ['protocol'],
+//     serverId: ['serverId'],
+//     sessionId: ['sessionId'],
+//     startTimestamp: ['startTimestamp'],
+//     statusCode: ['statusCode'],
+//     username: ['username'],
+//   };
 //
 // Experimental.
 type FTPServerFileUploadCompleted_FTPServerFileUploadCompletedProps struct {

@@ -92,6 +92,32 @@ import (
 //   							jsii.String("replaceWith"),
 //   						},
 //   					},
+//   					Reply: &ReplyActionProperty{
+//   						Engine: &ReplyEngineProperty{
+//   							AgentCoreHarness: &AgentCoreHarnessReplyEngineProperty{
+//   								AgentHarnessArn: jsii.String("agentHarnessArn"),
+//
+//   								// the properties below are optional
+//   								HarnessQualifier: jsii.String("harnessQualifier"),
+//   							},
+//   							AgentCoreRuntime: &AgentCoreRuntimeReplyEngineProperty{
+//   								AgentRuntimeArn: jsii.String("agentRuntimeArn"),
+//
+//   								// the properties below are optional
+//   								RuntimeQualifier: jsii.String("runtimeQualifier"),
+//   							},
+//   							Lambda: &LambdaReplyEngineProperty{
+//   								FunctionArn: jsii.String("functionArn"),
+//   							},
+//   						},
+//   						FromEmailAddress: jsii.String("fromEmailAddress"),
+//   						RoleArn: jsii.String("roleArn"),
+//
+//   						// the properties below are optional
+//   						ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   						ConfigurationSetName: jsii.String("configurationSetName"),
+//   						RetryTimeMinutes: jsii.Number(123),
+//   					},
 //   					Send: &SendActionProperty{
 //   						RoleArn: jsii.String("roleArn"),
 //

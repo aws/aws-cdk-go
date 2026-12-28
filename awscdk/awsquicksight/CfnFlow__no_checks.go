@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnFlow) validateSetPermissionsParameters(val interface{}) er
 	return nil
 }
 
+func (j *jsiiProxy_CfnFlow) validateSetTagsParameters(val *[]*CfnFlow_FlowTagProperty) error {
+	return nil
+}
+
 func validateNewCfnFlowParameters(scope constructs.Construct, id *string, props *CfnFlowProps) error {
 	return nil
 }

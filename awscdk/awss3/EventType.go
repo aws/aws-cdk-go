@@ -12,6 +12,8 @@ package awss3
 //   	Suffix: jsii.String(".jpg"),
 //   })
 //
+// See: https://docs.aws.amazon.com/AmazonS3/latest/userguide/notification-how-to-event-types-and-destinations.html#supported-notification-event-types
+//
 type EventType string
 
 const (

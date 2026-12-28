@@ -6,12 +6,11 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   redirectAllRequestsToProperty := &RedirectAllRequestsToProperty{
-//   	HostName: jsii.String("hostName"),
-//   	Protocol: jsii.String("protocol"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const redirectAllRequestsToProperty: s3.CfnBucketPropsMixin.RedirectAllRequestsToProperty = {
+//     hostName: 'hostName',
+//     protocol: 'protocol',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-redirectallrequeststo.html
 //

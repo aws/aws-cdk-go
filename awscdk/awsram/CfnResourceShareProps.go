@@ -19,6 +19,21 @@ import (
 //   	PermissionArns: &[]*string{
 //   		jsii.String("permissionArns"),
 //   	},
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionArnTemplateParametersProperty{
+//   			PermissionArn: jsii.String("permissionArn"),
+//
+//   			// the properties below are optional
+//   			PermissionTemplateParameters: &[]interface{}{
+//   				&PermissionTemplateParameterProperty{
+//   					Name: jsii.String("name"),
+//   					Values: &[]*string{
+//   						jsii.String("values"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
 //   	Principals: &[]*string{
 //   		jsii.String("principals"),
 //   	},
@@ -57,6 +72,12 @@ type CfnResourceShareProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-resourceshare.html#cfn-ram-resourceshare-permissionarns
 	//
 	PermissionArns *[]*string `field:"optional" json:"permissionArns" yaml:"permissionArns"`
+	// Specifies the permission template parameters for managed permissions associated with the resource share.
+	//
+	// Each entry maps a permission ARN to its template parameter inputs.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-resourceshare.html#cfn-ram-resourceshare-permissiontemplateparameters
+	//
+	PermissionTemplateParameters interface{} `field:"optional" json:"permissionTemplateParameters" yaml:"permissionTemplateParameters"`
 	// Specifies the principals to associate with the resource share. The possible values are:.
 	//
 	// - An AWS account ID

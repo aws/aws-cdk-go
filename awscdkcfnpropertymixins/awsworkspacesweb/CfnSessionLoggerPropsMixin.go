@@ -15,42 +15,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var all interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnSessionLoggerPropsMixin := awscdkcfnpropertymixins.Aws_workspacesweb.NewCfnSessionLoggerPropsMixin(&CfnSessionLoggerMixinProps{
-//   	AdditionalEncryptionContext: map[string]*string{
-//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
-//   	},
-//   	CustomerManagedKey: jsii.String("customerManagedKey"),
-//   	DisplayName: jsii.String("displayName"),
-//   	EventFilter: &EventFilterProperty{
-//   		All: all,
-//   		Include: &[]*string{
-//   			jsii.String("include"),
-//   		},
-//   	},
-//   	LogConfiguration: &LogConfigurationProperty{
-//   		S3: &S3LogConfigurationProperty{
-//   			Bucket: jsii.String("bucket"),
-//   			BucketOwner: jsii.String("bucketOwner"),
-//   			FolderStructure: jsii.String("folderStructure"),
-//   			KeyPrefix: jsii.String("keyPrefix"),
-//   			LogFileFormat: jsii.String("logFileFormat"),
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const all: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnSessionLoggerPropsMixin = new workspacesweb.CfnSessionLoggerPropsMixin({
+//     additionalEncryptionContext: {
+//       additionalEncryptionContextKey: 'additionalEncryptionContext',
+//     },
+//     customerManagedKey: 'customerManagedKey',
+//     displayName: 'displayName',
+//     eventFilter: {
+//       all: all,
+//       include: ['include'],
+//     },
+//     logConfiguration: {
+//       s3: {
+//         bucket: 'bucket',
+//         bucketOwner: 'bucketOwner',
+//         folderStructure: 'folderStructure',
+//         keyPrefix: 'keyPrefix',
+//         logFileFormat: 'logFileFormat',
+//       },
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-sessionlogger.html
 //

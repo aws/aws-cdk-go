@@ -126,14 +126,14 @@ type CallApiGatewayHttpApiEndpointJsonPathProps struct {
 	// JSONPath expression to select part of the state to be the input to this state.
 	//
 	// May also be the special value JsonPath.DISCARD, which will cause the effective
-	// input to be the empty object {}.
+	// input to be the empty object `{}`.
 	// Default: $.
 	//
 	InputPath *string `field:"optional" json:"inputPath" yaml:"inputPath"`
 	// JSONPath expression to select part of the state to be the output to this state.
 	//
 	// May also be the special value JsonPath.DISCARD, which will cause the effective
-	// output to be the empty object {}.
+	// output to be the empty object `{}`.
 	// Default: $.
 	//
 	OutputPath *string `field:"optional" json:"outputPath" yaml:"outputPath"`

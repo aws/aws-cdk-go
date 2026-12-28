@@ -8,17 +8,14 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cloudWatchDestinationProperty := &CloudWatchDestinationProperty{
-//   	DimensionConfigurations: &[]interface{}{
-//   		&DimensionConfigurationProperty{
-//   			DefaultDimensionValue: jsii.String("defaultDimensionValue"),
-//   			DimensionName: jsii.String("dimensionName"),
-//   			DimensionValueSource: jsii.String("dimensionValueSource"),
-//   		},
-//   	},
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cloudWatchDestinationProperty: ses.CfnConfigurationSetEventDestinationPropsMixin.CloudWatchDestinationProperty = {
+//     dimensionConfigurations: [{
+//       defaultDimensionValue: 'defaultDimensionValue',
+//       dimensionName: 'dimensionName',
+//       dimensionValueSource: 'dimensionValueSource',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-configurationseteventdestination-cloudwatchdestination.html
 //

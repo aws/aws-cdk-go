@@ -6,11 +6,10 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   guardianAttributesProperty := &GuardianAttributesProperty{
-//   	OptimizedSharedDelivery: jsii.String("optimizedSharedDelivery"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const guardianAttributesProperty: ses.CfnVdmAttributesPropsMixin.GuardianAttributesProperty = {
+//     optimizedSharedDelivery: 'optimizedSharedDelivery',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-vdmattributes-guardianattributes.html
 //

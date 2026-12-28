@@ -9,137 +9,64 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sageMakerTrainingJobStateChangeProps := &SageMakerTrainingJobStateChangeProps{
-//   	AlgorithmSpecification: &AlgorithmSpecification{
-//   		TrainingImage: &[]*string{
-//   			jsii.String("trainingImage"),
-//   		},
-//   		TrainingInputMode: &[]*string{
-//   			jsii.String("trainingInputMode"),
-//   		},
-//   	},
-//   	CreationTime: &[]*string{
-//   		jsii.String("creationTime"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	HyperParameters: &[]*string{
-//   		jsii.String("hyperParameters"),
-//   	},
-//   	InputDataConfig: &[]SageMakerTrainingJobStateChangeItem{
-//   		&SageMakerTrainingJobStateChangeItem{
-//   			ChannelName: &[]*string{
-//   				jsii.String("channelName"),
-//   			},
-//   			CompressionType: &[]*string{
-//   				jsii.String("compressionType"),
-//   			},
-//   			ContentType: &[]*string{
-//   				jsii.String("contentType"),
-//   			},
-//   			DataSource: &DataSource{
-//   				S3DataSource: &S3DataSource{
-//   					S3DataDistributionType: &[]*string{
-//   						jsii.String("s3DataDistributionType"),
-//   					},
-//   					S3DataType: &[]*string{
-//   						jsii.String("s3DataType"),
-//   					},
-//   					S3Uri: &[]*string{
-//   						jsii.String("s3Uri"),
-//   					},
-//   				},
-//   			},
-//   			RecordWrapperType: &[]*string{
-//   				jsii.String("recordWrapperType"),
-//   			},
-//   		},
-//   	},
-//   	LastModifiedTime: &[]*string{
-//   		jsii.String("lastModifiedTime"),
-//   	},
-//   	ModelArtifacts: &ModelArtifacts{
-//   		S3ModelArtifacts: &[]*string{
-//   			jsii.String("s3ModelArtifacts"),
-//   		},
-//   	},
-//   	OutputDataConfig: &OutputDataConfig{
-//   		S3OutputPath: &[]*string{
-//   			jsii.String("s3OutputPath"),
-//   		},
-//   	},
-//   	ResourceConfig: &ResourceConfig{
-//   		InstanceCount: &[]*string{
-//   			jsii.String("instanceCount"),
-//   		},
-//   		InstanceType: &[]*string{
-//   			jsii.String("instanceType"),
-//   		},
-//   		VolumeSizeInGb: &[]*string{
-//   			jsii.String("volumeSizeInGb"),
-//   		},
-//   	},
-//   	RoleArn: &[]*string{
-//   		jsii.String("roleArn"),
-//   	},
-//   	SecondaryStatus: &[]*string{
-//   		jsii.String("secondaryStatus"),
-//   	},
-//   	SecondaryStatusTransitions: &[]SageMakerTrainingJobStateChangeItem1{
-//   		&SageMakerTrainingJobStateChangeItem1{
-//   			StartTime: &[]*string{
-//   				jsii.String("startTime"),
-//   			},
-//   			Status: &[]*string{
-//   				jsii.String("status"),
-//   			},
-//   			StatusMessage: &[]*string{
-//   				jsii.String("statusMessage"),
-//   			},
-//   		},
-//   	},
-//   	StoppingCondition: &StoppingCondition{
-//   		MaxRuntimeInSeconds: &[]*string{
-//   			jsii.String("maxRuntimeInSeconds"),
-//   		},
-//   	},
-//   	Tags: &[]Tags{
-//   		&Tags{
-//   			Key: &[]*string{
-//   				jsii.String("key"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	TrainingEndTime: &[]*string{
-//   		jsii.String("trainingEndTime"),
-//   	},
-//   	TrainingJobArn: &[]*string{
-//   		jsii.String("trainingJobArn"),
-//   	},
-//   	TrainingJobName: &[]*string{
-//   		jsii.String("trainingJobName"),
-//   	},
-//   	TrainingJobStatus: &[]*string{
-//   		jsii.String("trainingJobStatus"),
-//   	},
-//   	TrainingStartTime: &[]*string{
-//   		jsii.String("trainingStartTime"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const sageMakerTrainingJobStateChangeProps: sagemaker_events.SageMakerTrainingJobStateChange.SageMakerTrainingJobStateChangeProps = {
+//     algorithmSpecification: {
+//       trainingImage: ['trainingImage'],
+//       trainingInputMode: ['trainingInputMode'],
+//     },
+//     creationTime: ['creationTime'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     hyperParameters: ['hyperParameters'],
+//     inputDataConfig: [{
+//       channelName: ['channelName'],
+//       compressionType: ['compressionType'],
+//       contentType: ['contentType'],
+//       dataSource: {
+//         s3DataSource: {
+//           s3DataDistributionType: ['s3DataDistributionType'],
+//           s3DataType: ['s3DataType'],
+//           s3Uri: ['s3Uri'],
+//         },
+//       },
+//       recordWrapperType: ['recordWrapperType'],
+//     }],
+//     lastModifiedTime: ['lastModifiedTime'],
+//     modelArtifacts: {
+//       s3ModelArtifacts: ['s3ModelArtifacts'],
+//     },
+//     outputDataConfig: {
+//       s3OutputPath: ['s3OutputPath'],
+//     },
+//     resourceConfig: {
+//       instanceCount: ['instanceCount'],
+//       instanceType: ['instanceType'],
+//       volumeSizeInGb: ['volumeSizeInGb'],
+//     },
+//     roleArn: ['roleArn'],
+//     secondaryStatus: ['secondaryStatus'],
+//     secondaryStatusTransitions: [{
+//       startTime: ['startTime'],
+//       status: ['status'],
+//       statusMessage: ['statusMessage'],
+//     }],
+//     stoppingCondition: {
+//       maxRuntimeInSeconds: ['maxRuntimeInSeconds'],
+//     },
+//     tags: [{
+//       key: ['key'],
+//       value: ['value'],
+//     }],
+//     trainingEndTime: ['trainingEndTime'],
+//     trainingJobArn: ['trainingJobArn'],
+//     trainingJobName: ['trainingJobName'],
+//     trainingJobStatus: ['trainingJobStatus'],
+//     trainingStartTime: ['trainingStartTime'],
+//   };
 //
 // Experimental.
 type SageMakerTrainingJobStateChange_SageMakerTrainingJobStateChangeProps struct {

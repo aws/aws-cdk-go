@@ -42,7 +42,7 @@ type EmptyDirVolumeOptions struct {
 	//
 	Readonly *bool `field:"optional" json:"readonly" yaml:"readonly"`
 	// The storage type to use for this Volume.
-	// Default: `EmptyDirMediumType.DISK`
+	// Default: EmptyDirMediumType.DISK
 	//
 	Medium EmptyDirMediumType `field:"optional" json:"medium" yaml:"medium"`
 	// The maximum size for this Volume.

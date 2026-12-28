@@ -254,7 +254,7 @@ type ApplicationLoadBalancedServiceBaseProps struct {
 	// Default: ApplicationLoadBalancedServiceRecordType.ALIAS
 	//
 	RecordType ApplicationLoadBalancedServiceRecordType `field:"optional" json:"recordType" yaml:"recordType"`
-	// Specifies whether the load balancer should redirect traffic on port 80 to the {@link listenerPort} to support HTTP->HTTPS redirects.
+	// Specifies whether the load balancer should redirect traffic on port 80 to the {@link listenerPort} to support HTTP`->`HTTPS redirects.
 	//
 	// This is only valid if the protocol of the ALB is HTTPS.
 	// Default: false.

@@ -6,12 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   geospatialSolidColorProperty := &GeospatialSolidColorProperty{
-//   	Color: jsii.String("color"),
-//   	State: jsii.String("state"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const geospatialSolidColorProperty: quicksight.CfnTemplatePropsMixin.GeospatialSolidColorProperty = {
+//     color: 'color',
+//     state: 'state',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-geospatialsolidcolor.html
 //

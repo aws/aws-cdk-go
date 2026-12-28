@@ -87,7 +87,7 @@ type ManagedKafkaEventSourceProps struct {
 	BisectBatchOnError *bool `field:"optional" json:"bisectBatchOnError" yaml:"bisectBatchOnError"`
 	// The identifier for the Kafka consumer group to join.
 	//
-	// The consumer group ID must be unique among all your Kafka event sources. After creating a Kafka event source mapping with the consumer group ID specified, you cannot update this value.  The value must have a length between 1 and 200 and full the pattern '[a-zA-Z0-9-\/*:_+=.@-]*'.
+	// The consumer group ID must be unique among all your Kafka event sources. After creating a Kafka event source mapping with the consumer group ID specified, you cannot update this value.  The value must have a length between 1 and 200 and full the pattern `'[a-zA-Z0-9-\/*:_+=.@-]*'`.
 	// When `consumptionMode` is `KafkaConsumptionMode.QUEUE`, this is the name of the share group.
 	// See: https://docs.aws.amazon.com/lambda/latest/dg/with-msk.html#services-msk-consumer-group-id
 	//
@@ -125,7 +125,7 @@ type ManagedKafkaEventSourceProps struct {
 	// Add an on Failure Destination for this Kafka event.
 	//
 	// Supported destinations:
-	// - {@link KafkaDlq } - Send failed records to a Kafka topic
+	// - {@link KafkaDlq} - Send failed records to a Kafka topic
 	// - SNS topics - Send failed records to an SNS topic
 	// - SQS queues - Send failed records to an SQS queue
 	// - S3 buckets - Send failed records to an S3 bucket.

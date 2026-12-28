@@ -16,21 +16,16 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   provisioningPreferencesProperty := &ProvisioningPreferencesProperty{
-//   	StackSetAccounts: &[]*string{
-//   		jsii.String("stackSetAccounts"),
-//   	},
-//   	StackSetFailureToleranceCount: jsii.Number(123),
-//   	StackSetFailureTolerancePercentage: jsii.Number(123),
-//   	StackSetMaxConcurrencyCount: jsii.Number(123),
-//   	StackSetMaxConcurrencyPercentage: jsii.Number(123),
-//   	StackSetOperationType: jsii.String("stackSetOperationType"),
-//   	StackSetRegions: &[]*string{
-//   		jsii.String("stackSetRegions"),
-//   	},
-//   }
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   const provisioningPreferencesProperty: servicecatalog.CfnCloudFormationProvisionedProductPropsMixin.ProvisioningPreferencesProperty = {
+//     stackSetAccounts: ['stackSetAccounts'],
+//     stackSetFailureToleranceCount: 123,
+//     stackSetFailureTolerancePercentage: 123,
+//     stackSetMaxConcurrencyCount: 123,
+//     stackSetMaxConcurrencyPercentage: 123,
+//     stackSetOperationType: 'stackSetOperationType',
+//     stackSetRegions: ['stackSetRegions'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-servicecatalog-cloudformationprovisionedproduct-provisioningpreferences.html
 //

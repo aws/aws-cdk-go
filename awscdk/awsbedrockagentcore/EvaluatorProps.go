@@ -58,6 +58,8 @@ type EvaluatorProps struct {
 	// tool call, trace (single request-response), or session (full conversation).
 	Level EvaluationLevel `field:"required" json:"level" yaml:"level"`
 	// The description of the evaluator.
+	//
+	// Can be up to 200 characters long.
 	// Default: - No description.
 	//
 	Description *string `field:"optional" json:"description" yaml:"description"`

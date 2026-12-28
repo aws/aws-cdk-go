@@ -9,35 +9,32 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnEmailIdentityMixinProps := &CfnEmailIdentityMixinProps{
-//   	ConfigurationSetAttributes: &ConfigurationSetAttributesProperty{
-//   		ConfigurationSetName: jsii.String("configurationSetName"),
-//   	},
-//   	DkimAttributes: &DkimAttributesProperty{
-//   		SigningEnabled: jsii.Boolean(false),
-//   	},
-//   	DkimSigningAttributes: &DkimSigningAttributesProperty{
-//   		DomainSigningPrivateKey: jsii.String("domainSigningPrivateKey"),
-//   		DomainSigningSelector: jsii.String("domainSigningSelector"),
-//   		NextSigningKeyLength: jsii.String("nextSigningKeyLength"),
-//   	},
-//   	EmailIdentity: jsii.String("emailIdentity"),
-//   	FeedbackAttributes: &FeedbackAttributesProperty{
-//   		EmailForwardingEnabled: jsii.Boolean(false),
-//   	},
-//   	MailFromAttributes: &MailFromAttributesProperty{
-//   		BehaviorOnMxFailure: jsii.String("behaviorOnMxFailure"),
-//   		MailFromDomain: jsii.String("mailFromDomain"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cfnEmailIdentityMixinProps: ses.CfnEmailIdentityMixinProps = {
+//     configurationSetAttributes: {
+//       configurationSetName: 'configurationSetName',
+//     },
+//     dkimAttributes: {
+//       signingEnabled: false,
+//     },
+//     dkimSigningAttributes: {
+//       domainSigningPrivateKey: 'domainSigningPrivateKey',
+//       domainSigningSelector: 'domainSigningSelector',
+//       nextSigningKeyLength: 'nextSigningKeyLength',
+//     },
+//     emailIdentity: 'emailIdentity',
+//     feedbackAttributes: {
+//       emailForwardingEnabled: false,
+//     },
+//     mailFromAttributes: {
+//       behaviorOnMxFailure: 'behaviorOnMxFailure',
+//       mailFromDomain: 'mailFromDomain',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-emailidentity.html
 //

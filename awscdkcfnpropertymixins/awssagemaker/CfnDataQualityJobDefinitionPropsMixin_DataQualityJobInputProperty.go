@@ -8,33 +8,32 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dataQualityJobInputProperty := &DataQualityJobInputProperty{
-//   	BatchTransformInput: &BatchTransformInputProperty{
-//   		DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
-//   		DatasetFormat: &DatasetFormatProperty{
-//   			Csv: &CsvProperty{
-//   				Header: jsii.Boolean(false),
-//   			},
-//   			Json: &JsonProperty{
-//   				Line: jsii.Boolean(false),
-//   			},
-//   			Parquet: jsii.Boolean(false),
-//   		},
-//   		ExcludeFeaturesAttribute: jsii.String("excludeFeaturesAttribute"),
-//   		LocalPath: jsii.String("localPath"),
-//   		S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   		S3InputMode: jsii.String("s3InputMode"),
-//   	},
-//   	EndpointInput: &EndpointInputProperty{
-//   		EndpointName: jsii.String("endpointName"),
-//   		ExcludeFeaturesAttribute: jsii.String("excludeFeaturesAttribute"),
-//   		LocalPath: jsii.String("localPath"),
-//   		S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   		S3InputMode: jsii.String("s3InputMode"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const dataQualityJobInputProperty: sagemaker.CfnDataQualityJobDefinitionPropsMixin.DataQualityJobInputProperty = {
+//     batchTransformInput: {
+//       dataCapturedDestinationS3Uri: 'dataCapturedDestinationS3Uri',
+//       datasetFormat: {
+//         csv: {
+//           header: false,
+//         },
+//         json: {
+//           line: false,
+//         },
+//         parquet: false,
+//       },
+//       excludeFeaturesAttribute: 'excludeFeaturesAttribute',
+//       localPath: 'localPath',
+//       s3DataDistributionType: 's3DataDistributionType',
+//       s3InputMode: 's3InputMode',
+//     },
+//     endpointInput: {
+//       endpointName: 'endpointName',
+//       excludeFeaturesAttribute: 'excludeFeaturesAttribute',
+//       localPath: 'localPath',
+//       s3DataDistributionType: 's3DataDistributionType',
+//       s3InputMode: 's3InputMode',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-dataqualityjobdefinition-dataqualityjobinput.html
 //

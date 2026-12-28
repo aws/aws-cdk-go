@@ -19,7 +19,7 @@ type IVersion interface {
 	// Defines an alias for this version.
 	// Deprecated: Calling `addAlias` on a `Version` object will cause the Alias to be replaced on every function update. Call `function.addAlias()` or `new Alias()` instead.
 	AddAlias(aliasName *string, options *AliasOptions) Alias
-	// The ARN of the version for Lambda@Edge.
+	// The ARN of the version for `Lambda@Edge`.
 	EdgeArn() *string
 	// The underlying AWS Lambda function.
 	Lambda() IFunction

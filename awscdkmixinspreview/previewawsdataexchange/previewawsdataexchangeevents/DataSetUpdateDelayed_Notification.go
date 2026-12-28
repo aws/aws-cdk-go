@@ -6,57 +6,28 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   notification := &Notification{
-//   	Comment: &[]*string{
-//   		jsii.String("comment"),
-//   	},
-//   	Scope: &Scope{
-//   		LakeFormationTagPolicies: &[]LakeFormationTagPolicyDetails{
-//   			&LakeFormationTagPolicyDetails{
-//   				Database: &[]*string{
-//   					jsii.String("database"),
-//   				},
-//   				Table: &[]*string{
-//   					jsii.String("table"),
-//   				},
-//   			},
-//   		},
-//   		RedshiftDataShares: &[]RedshiftDataShareDetails{
-//   			&RedshiftDataShareDetails{
-//   				Arn: &[]*string{
-//   					jsii.String("arn"),
-//   				},
-//   				Database: &[]*string{
-//   					jsii.String("database"),
-//   				},
-//   				Function: &[]*string{
-//   					jsii.String("function"),
-//   				},
-//   				Table: &[]*string{
-//   					jsii.String("table"),
-//   				},
-//   				View: &[]*string{
-//   					jsii.String("view"),
-//   				},
-//   			},
-//   		},
-//   		S3DataAccesses: &[]S3DataAccessDetails{
-//   			&S3DataAccessDetails{
-//   				KeyPrefixes: &[]*string{
-//   					jsii.String("keyPrefixes"),
-//   				},
-//   				Keys: &[]*string{
-//   					jsii.String("keys"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
+//   const notification: dataexchange_events.DataSetUpdateDelayed.Notification = {
+//     comment: ['comment'],
+//     scope: {
+//       lakeFormationTagPolicies: [{
+//         database: ['database'],
+//         table: ['table'],
+//       }],
+//       redshiftDataShares: [{
+//         arn: ['arn'],
+//         database: ['database'],
+//         function: ['function'],
+//         table: ['table'],
+//         view: ['view'],
+//       }],
+//       s3DataAccesses: [{
+//         keyPrefixes: ['keyPrefixes'],
+//         keys: ['keys'],
+//       }],
+//     },
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type DataSetUpdateDelayed_Notification struct {

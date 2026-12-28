@@ -285,6 +285,9 @@ import (
 //   	},
 //   	TargetConfiguration: &EvaluationFormTargetConfigurationProperty{
 //   		ContactInteractionType: jsii.String("contactInteractionType"),
+//
+//   		// the properties below are optional
+//   		AutomatedParticipantRole: jsii.String("automatedParticipantRole"),
 //   	},
 //   }
 //

@@ -6,13 +6,12 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   messageTemplateAttachmentProperty := &MessageTemplateAttachmentProperty{
-//   	AttachmentId: jsii.String("attachmentId"),
-//   	AttachmentName: jsii.String("attachmentName"),
-//   	S3PresignedUrl: jsii.String("s3PresignedUrl"),
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const messageTemplateAttachmentProperty: wisdom.CfnMessageTemplatePropsMixin.MessageTemplateAttachmentProperty = {
+//     attachmentId: 'attachmentId',
+//     attachmentName: 'attachmentName',
+//     s3PresignedUrl: 's3PresignedUrl',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-messagetemplate-messagetemplateattachment.html
 //

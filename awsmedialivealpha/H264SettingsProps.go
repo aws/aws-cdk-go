@@ -126,7 +126,7 @@ type H264SettingsProps struct {
 	//
 	// Experimental.
 	Framerate Framerate `field:"optional" json:"framerate" yaml:"framerate"`
-	// If enabled, uses reference B frames for GOP structures that have B frames > 1.
+	// If enabled, uses reference B frames for GOP structures that have B frames `>` 1.
 	// Default: - service default.
 	//
 	// Experimental.
@@ -226,7 +226,7 @@ type H264SettingsProps struct {
 	SceneChangeDetect H264SceneChangeDetect `field:"optional" json:"sceneChangeDetect" yaml:"sceneChangeDetect"`
 	// Number of slices per picture.
 	//
-	// Must be <= macroblock rows (progressive) or half (interlaced).
+	// Must be `<=` macroblock rows (progressive) or half (interlaced).
 	// Default: - encoder chooses based on resolution.
 	//
 	// Experimental.

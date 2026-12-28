@@ -8,12 +8,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   clarifyTextConfigProperty := &ClarifyTextConfigProperty{
-//   	Granularity: jsii.String("granularity"),
-//   	Language: jsii.String("language"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const clarifyTextConfigProperty: sagemaker.CfnEndpointConfigPropsMixin.ClarifyTextConfigProperty = {
+//     granularity: 'granularity',
+//     language: 'language',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-clarifytextconfig.html
 //

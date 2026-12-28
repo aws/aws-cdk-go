@@ -17,86 +17,69 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnLinkPropsMixin := awscdkcfnpropertymixins.Aws_rtbfabric.NewCfnLinkPropsMixin(&CfnLinkMixinProps{
-//   	GatewayId: jsii.String("gatewayId"),
-//   	HttpResponderAllowed: jsii.Boolean(false),
-//   	LinkAttributes: &LinkAttributesProperty{
-//   		CustomerProvidedId: jsii.String("customerProvidedId"),
-//   		ResponderErrorMasking: &[]interface{}{
-//   			&ResponderErrorMaskingForHttpCodeProperty{
-//   				Action: jsii.String("action"),
-//   				HttpCode: jsii.String("httpCode"),
-//   				LoggingTypes: &[]*string{
-//   					jsii.String("loggingTypes"),
-//   				},
-//   				ResponseLoggingPercentage: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   	LinkLogSettings: &LinkLogSettingsProperty{
-//   		ApplicationLogs: &ApplicationLogsProperty{
-//   			LinkApplicationLogSampling: &LinkApplicationLogSamplingProperty{
-//   				ErrorLog: jsii.Number(123),
-//   				FilterLog: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   	ModuleConfigurationList: &[]interface{}{
-//   		&ModuleConfigurationProperty{
-//   			DependsOn: &[]*string{
-//   				jsii.String("dependsOn"),
-//   			},
-//   			ModuleParameters: &ModuleParametersProperty{
-//   				NoBid: &NoBidModuleParametersProperty{
-//   					PassThroughPercentage: jsii.Number(123),
-//   					Reason: jsii.String("reason"),
-//   					ReasonCode: jsii.Number(123),
-//   				},
-//   				OpenRtbAttribute: &OpenRtbAttributeModuleParametersProperty{
-//   					Action: &ActionProperty{
-//   						HeaderTag: &HeaderTagActionProperty{
-//   							Name: jsii.String("name"),
-//   							Value: jsii.String("value"),
-//   						},
-//   						NoBid: &NoBidActionProperty{
-//   							NoBidReasonCode: jsii.Number(123),
-//   						},
-//   					},
-//   					FilterConfiguration: &[]interface{}{
-//   						&FilterProperty{
-//   							Criteria: &[]interface{}{
-//   								&FilterCriterionProperty{
-//   									Path: jsii.String("path"),
-//   									Values: &[]*string{
-//   										jsii.String("values"),
-//   									},
-//   								},
-//   							},
-//   						},
-//   					},
-//   					FilterType: jsii.String("filterType"),
-//   					HoldbackPercentage: jsii.Number(123),
-//   				},
-//   			},
-//   			Name: jsii.String("name"),
-//   			Version: jsii.String("version"),
-//   		},
-//   	},
-//   	PeerGatewayId: jsii.String("peerGatewayId"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnLinkPropsMixin = new rtbfabric.CfnLinkPropsMixin({
+//     gatewayId: 'gatewayId',
+//     httpResponderAllowed: false,
+//     linkAttributes: {
+//       customerProvidedId: 'customerProvidedId',
+//       responderErrorMasking: [{
+//         action: 'action',
+//         httpCode: 'httpCode',
+//         loggingTypes: ['loggingTypes'],
+//         responseLoggingPercentage: 123,
+//       }],
+//     },
+//     linkLogSettings: {
+//       applicationLogs: {
+//         linkApplicationLogSampling: {
+//           errorLog: 123,
+//           filterLog: 123,
+//         },
+//       },
+//     },
+//     moduleConfigurationList: [{
+//       dependsOn: ['dependsOn'],
+//       moduleParameters: {
+//         noBid: {
+//           passThroughPercentage: 123,
+//           reason: 'reason',
+//           reasonCode: 123,
+//         },
+//         openRtbAttribute: {
+//           action: {
+//             headerTag: {
+//               name: 'name',
+//               value: 'value',
+//             },
+//             noBid: {
+//               noBidReasonCode: 123,
+//             },
+//           },
+//           filterConfiguration: [{
+//             criteria: [{
+//               path: 'path',
+//               values: ['values'],
+//             }],
+//           }],
+//           filterType: 'filterType',
+//           holdbackPercentage: 123,
+//         },
+//       },
+//       name: 'name',
+//       version: 'version',
+//     }],
+//     peerGatewayId: 'peerGatewayId',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rtbfabric-link.html
 //

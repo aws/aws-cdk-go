@@ -14,13 +14,12 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   endpointProperty := &EndpointProperty{
-//   	Address: jsii.String("address"),
-//   	HostedZoneId: jsii.String("hostedZoneId"),
-//   	Port: jsii.String("port"),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const endpointProperty: rds.CfnDBInstancePropsMixin.EndpointProperty = {
+//     address: 'address',
+//     hostedZoneId: 'hostedZoneId',
+//     port: 'port',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbinstance-endpoint.html
 //

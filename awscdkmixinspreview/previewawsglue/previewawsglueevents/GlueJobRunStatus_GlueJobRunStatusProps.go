@@ -9,44 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   glueJobRunStatusProps := &GlueJobRunStatusProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	JobName: &[]*string{
-//   		jsii.String("jobName"),
-//   	},
-//   	JobRunId: &[]*string{
-//   		jsii.String("jobRunId"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	NotificationCondition: &NotificationCondition{
-//   		NotifyDelayAfter: &[]*string{
-//   			jsii.String("notifyDelayAfter"),
-//   		},
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   	StartedOn: &[]*string{
-//   		jsii.String("startedOn"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
+//   const glueJobRunStatusProps: glue_events.GlueJobRunStatus.GlueJobRunStatusProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     jobName: ['jobName'],
+//     jobRunId: ['jobRunId'],
+//     message: ['message'],
+//     notificationCondition: {
+//       notifyDelayAfter: ['notifyDelayAfter'],
+//     },
+//     severity: ['severity'],
+//     startedOn: ['startedOn'],
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type GlueJobRunStatus_GlueJobRunStatusProps struct {

@@ -38,42 +38,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3vectors as s3vectors } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnIndexPropsMixin := awscdkcfnpropertymixins.Aws_s3vectors.NewCfnIndexPropsMixin(&CfnIndexMixinProps{
-//   	DataType: jsii.String("dataType"),
-//   	Dimension: jsii.Number(123),
-//   	DistanceMetric: jsii.String("distanceMetric"),
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		SseType: jsii.String("sseType"),
-//   	},
-//   	IndexName: jsii.String("indexName"),
-//   	MetadataConfiguration: &MetadataConfigurationProperty{
-//   		NonFilterableMetadataKeys: &[]*string{
-//   			jsii.String("nonFilterableMetadataKeys"),
-//   		},
-//   		TextSearchConfigurations: &[]interface{}{
-//   			&TextSearchConfigurationProperty{
-//   				Language: jsii.String("language"),
-//   				MetadataKey: jsii.String("metadataKey"),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VectorBucketArn: jsii.String("vectorBucketArn"),
-//   	VectorBucketName: jsii.String("vectorBucketName"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnIndexPropsMixin = new s3vectors.CfnIndexPropsMixin({
+//     dataType: 'dataType',
+//     dimension: 123,
+//     distanceMetric: 'distanceMetric',
+//     encryptionConfiguration: {
+//       kmsKeyArn: 'kmsKeyArn',
+//       sseType: 'sseType',
+//     },
+//     indexName: 'indexName',
+//     metadataConfiguration: {
+//       nonFilterableMetadataKeys: ['nonFilterableMetadataKeys'],
+//       textSearchConfigurations: [{
+//         language: 'language',
+//         metadataKey: 'metadataKey',
+//       }],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vectorBucketArn: 'vectorBucketArn',
+//     vectorBucketName: 'vectorBucketName',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-index.html
 //

@@ -90,6 +90,9 @@ import (
 //   			OcspCustomCname: jsii.String("ocspCustomCname"),
 //   		},
 //   	},
+//   	ServiceAffiliation: &ServiceAffiliationProperty{
+//   		ServiceAffiliationCode: jsii.String("serviceAffiliationCode"),
+//   	},
 //   	SigningAlgorithm: jsii.String("signingAlgorithm"),
 //   	Subject: &SubjectProperty{
 //   		CommonName: jsii.String("commonName"),
@@ -150,6 +153,12 @@ type CfnCertificateAuthorityMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-acmpca-certificateauthority.html#cfn-acmpca-certificateauthority-revocationconfiguration
 	//
 	RevocationConfiguration interface{} `field:"optional" json:"revocationConfiguration" yaml:"revocationConfiguration"`
+	// The service affiliation of a service-affiliated certificate authority.
+	//
+	// A service-affiliated certificate authority issues certificates only for the single AWS service named by its affiliation, and requires UsageMode to be set to SERVICE_AFFILIATED at creation. A certificate authority whose affiliation requires multiple Regions (for example, IAM_WORKLOAD_IDENTITY) is created as a multi-Region primary; its Region replicas are created and managed outside CloudFormation, and while any replica exists the certificate authority cannot be deleted, so stack deletion fails until every replica is removed.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-acmpca-certificateauthority.html#cfn-acmpca-certificateauthority-serviceaffiliation
+	//
+	ServiceAffiliation interface{} `field:"optional" json:"serviceAffiliation" yaml:"serviceAffiliation"`
 	// Name of the algorithm your private CA uses to sign certificate requests.
 	//
 	// This parameter should not be confused with the `SigningAlgorithm` parameter used to sign certificates when they are issued.

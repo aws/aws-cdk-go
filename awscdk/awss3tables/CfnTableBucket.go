@@ -19,7 +19,8 @@ import (
 // - If you use this operation with the optional `encryptionConfiguration` parameter you must have the `s3tables:PutTableBucketEncryption` permission.
 // - **Cloud Development Kit** - To use S3 Tables AWS CDK constructs, add the `@aws-cdk/aws-s3tables-alpha` dependency with one of the following options:
 //
-// - NPM: `npm i.
+// - NPM: `npm i @aws-cdk/aws-s3tables-alpha`
+// - Yarn: `yarn add @aws-cdk/aws-s3tables-alpha`.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -53,6 +54,11 @@ import (
 //   				Destinations: &[]interface{}{
 //   					&ReplicationDestinationProperty{
 //   						DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
+//
+//   						// the properties below are optional
+//   						Metrics: &ReplicationMetricsProperty{
+//   							Status: jsii.String("status"),
+//   						},
 //   					},
 //   				},
 //   			},

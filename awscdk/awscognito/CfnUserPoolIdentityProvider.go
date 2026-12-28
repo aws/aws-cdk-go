@@ -28,6 +28,12 @@ import (
 //   	UserPoolId: jsii.String("userPoolId"),
 //
 //   	// the properties below are optional
+//   	AcrMapping: &AcrMappingProperty{
+//   		Level1: jsii.String("level1"),
+//   		Level2: jsii.String("level2"),
+//   		Level3: jsii.String("level3"),
+//   		Level4: jsii.String("level4"),
+//   	},
 //   	AttributeMapping: attributeMapping,
 //   	IdpIdentifiers: &[]*string{
 //   		jsii.String("idpIdentifiers"),
@@ -40,6 +46,8 @@ type CfnUserPoolIdentityProvider interface {
 	awscdk.CfnResource
 	awscdk.IInspectable
 	interfacesawscognito.IUserPoolIdentityProviderRef
+	AcrMapping() interface{}
+	SetAcrMapping(val interface{})
 	// A mapping of IdP attributes to standard and custom user pool attributes.
 	AttributeMapping() interface{}
 	SetAttributeMapping(val interface{})
@@ -275,6 +283,16 @@ type jsiiProxy_CfnUserPoolIdentityProvider struct {
 	internal.Type__interfacesawscognitoIUserPoolIdentityProviderRef
 }
 
+func (j *jsiiProxy_CfnUserPoolIdentityProvider) AcrMapping() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"acrMapping",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnUserPoolIdentityProvider) AttributeMapping() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -492,6 +510,17 @@ func NewCfnUserPoolIdentityProvider_Override(c CfnUserPoolIdentityProvider, scop
 		"aws-cdk-lib.aws_cognito.CfnUserPoolIdentityProvider",
 		[]interface{}{scope, id, props},
 		c,
+	)
+}
+
+func (j *jsiiProxy_CfnUserPoolIdentityProvider)SetAcrMapping(val interface{}) {
+	if err := j.validateSetAcrMappingParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"acrMapping",
+		val,
 	)
 }
 

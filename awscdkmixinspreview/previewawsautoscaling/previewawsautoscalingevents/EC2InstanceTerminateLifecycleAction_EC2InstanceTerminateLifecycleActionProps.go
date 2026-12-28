@@ -9,45 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2InstanceTerminateLifecycleActionProps := &EC2InstanceTerminateLifecycleActionProps{
-//   	AutoScalingGroupName: &[]*string{
-//   		jsii.String("autoScalingGroupName"),
-//   	},
-//   	Destination: &[]*string{
-//   		jsii.String("destination"),
-//   	},
-//   	Ec2InstanceId: &[]*string{
-//   		jsii.String("ec2InstanceId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	LifecycleActionToken: &[]*string{
-//   		jsii.String("lifecycleActionToken"),
-//   	},
-//   	LifecycleHookName: &[]*string{
-//   		jsii.String("lifecycleHookName"),
-//   	},
-//   	LifecycleTransition: &[]*string{
-//   		jsii.String("lifecycleTransition"),
-//   	},
-//   	NotificationMetadata: &[]*string{
-//   		jsii.String("notificationMetadata"),
-//   	},
-//   	Origin: &[]*string{
-//   		jsii.String("origin"),
-//   	},
-//   }
+//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   const eC2InstanceTerminateLifecycleActionProps: autoscaling_events.EC2InstanceTerminateLifecycleAction.EC2InstanceTerminateLifecycleActionProps = {
+//     autoScalingGroupName: ['autoScalingGroupName'],
+//     destination: ['destination'],
+//     ec2InstanceId: ['ec2InstanceId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     lifecycleActionToken: ['lifecycleActionToken'],
+//     lifecycleHookName: ['lifecycleHookName'],
+//     lifecycleTransition: ['lifecycleTransition'],
+//     notificationMetadata: ['notificationMetadata'],
+//     origin: ['origin'],
+//   };
 //
 // Experimental.
 type EC2InstanceTerminateLifecycleAction_EC2InstanceTerminateLifecycleActionProps struct {

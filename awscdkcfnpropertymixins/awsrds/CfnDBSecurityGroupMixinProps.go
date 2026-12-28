@@ -9,26 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDBSecurityGroupMixinProps := &CfnDBSecurityGroupMixinProps{
-//   	DbSecurityGroupIngress: &[]interface{}{
-//   		&IngressProperty{
-//   			Cidrip: jsii.String("cidrip"),
-//   			Ec2SecurityGroupId: jsii.String("ec2SecurityGroupId"),
-//   			Ec2SecurityGroupName: jsii.String("ec2SecurityGroupName"),
-//   			Ec2SecurityGroupOwnerId: jsii.String("ec2SecurityGroupOwnerId"),
-//   		},
-//   	},
-//   	Ec2VpcId: jsii.String("ec2VpcId"),
-//   	GroupDescription: jsii.String("groupDescription"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDBSecurityGroupMixinProps: rds.CfnDBSecurityGroupMixinProps = {
+//     dbSecurityGroupIngress: [{
+//       cidrip: 'cidrip',
+//       ec2SecurityGroupId: 'ec2SecurityGroupId',
+//       ec2SecurityGroupName: 'ec2SecurityGroupName',
+//       ec2SecurityGroupOwnerId: 'ec2SecurityGroupOwnerId',
+//     }],
+//     ec2VpcId: 'ec2VpcId',
+//     groupDescription: 'groupDescription',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbsecuritygroup.html
 //

@@ -8,19 +8,13 @@ import (
 // How users sign in to a CloudWatch Omni domain.
 //
 // Example:
-//   domain := cloudwatch.NewDomain(this, jsii.String("Domain"), &DomainProps{
+//   cloudwatch.NewDomain(this, jsii.String("Domain"), &DomainProps{
 //   	DomainName: jsii.String("observability"),
 //   	IdentityProviders: &[]IdentityProvider{
+//   		cloudwatch.IdentityProvider_IDC(),
 //   		cloudwatch.IdentityProvider_IAM(),
 //   	},
-//   	Tags: map[string]*string{
-//   		"Team": jsii.String("observability"),
-//   	},
-//   })
-//
-//   // The ID-based URL of the domain
-//   awscdk.NewCfnOutput(this, jsii.String("DomainUrl"), &CfnOutputProps{
-//   	Value: domain.DomainEndpointUrl,
+//   	IdentityCenterInstance: cloudwatch.IdentityCenterInstance_FromInstanceArn(jsii.String("arn:aws:sso:::instance/ssoins-1a2b3c4d5e6f7a8b")),
 //   })
 //
 type IdentityProvider interface {

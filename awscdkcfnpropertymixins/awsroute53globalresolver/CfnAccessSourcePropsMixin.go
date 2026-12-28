@@ -15,29 +15,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAccessSourcePropsMixin := awscdkcfnpropertymixins.Aws_route53globalresolver.NewCfnAccessSourcePropsMixin(&CfnAccessSourceMixinProps{
-//   	Cidr: jsii.String("cidr"),
-//   	ClientToken: jsii.String("clientToken"),
-//   	CoreNetworkEndpointId: jsii.String("coreNetworkEndpointId"),
-//   	DnsViewId: jsii.String("dnsViewId"),
-//   	IpAddressType: jsii.String("ipAddressType"),
-//   	Name: jsii.String("name"),
-//   	Protocol: jsii.String("protocol"),
-//   	Segment: jsii.String("segment"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAccessSourcePropsMixin = new route53globalresolver.CfnAccessSourcePropsMixin({
+//     cidr: 'cidr',
+//     clientToken: 'clientToken',
+//     coreNetworkEndpointId: 'coreNetworkEndpointId',
+//     dnsViewId: 'dnsViewId',
+//     ipAddressType: 'ipAddressType',
+//     name: 'name',
+//     protocol: 'protocol',
+//     segment: 'segment',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-accesssource.html
 //

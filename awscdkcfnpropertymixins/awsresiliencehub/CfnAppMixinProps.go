@@ -6,47 +6,40 @@ package awsresiliencehub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnAppMixinProps := &CfnAppMixinProps{
-//   	AppAssessmentSchedule: jsii.String("appAssessmentSchedule"),
-//   	AppTemplateBody: jsii.String("appTemplateBody"),
-//   	Description: jsii.String("description"),
-//   	EventSubscriptions: &[]interface{}{
-//   		&EventSubscriptionProperty{
-//   			EventType: jsii.String("eventType"),
-//   			Name: jsii.String("name"),
-//   			SnsTopicArn: jsii.String("snsTopicArn"),
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	PermissionModel: &PermissionModelProperty{
-//   		CrossAccountRoleArns: &[]*string{
-//   			jsii.String("crossAccountRoleArns"),
-//   		},
-//   		InvokerRoleName: jsii.String("invokerRoleName"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	ResiliencyPolicyArn: jsii.String("resiliencyPolicyArn"),
-//   	ResourceMappings: &[]interface{}{
-//   		&ResourceMappingProperty{
-//   			EksSourceName: jsii.String("eksSourceName"),
-//   			LogicalStackName: jsii.String("logicalStackName"),
-//   			MappingType: jsii.String("mappingType"),
-//   			PhysicalResourceId: &PhysicalResourceIdProperty{
-//   				AwsAccountId: jsii.String("awsAccountId"),
-//   				AwsRegion: jsii.String("awsRegion"),
-//   				Identifier: jsii.String("identifier"),
-//   				Type: jsii.String("type"),
-//   			},
-//   			ResourceName: jsii.String("resourceName"),
-//   			TerraformSourceName: jsii.String("terraformSourceName"),
-//   		},
-//   	},
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   }
+//   import { aws_resiliencehub as resiliencehub } from '@aws-cdk/cfn-property-mixins';
+//   const cfnAppMixinProps: resiliencehub.CfnAppMixinProps = {
+//     appAssessmentSchedule: 'appAssessmentSchedule',
+//     appTemplateBody: 'appTemplateBody',
+//     description: 'description',
+//     eventSubscriptions: [{
+//       eventType: 'eventType',
+//       name: 'name',
+//       snsTopicArn: 'snsTopicArn',
+//     }],
+//     name: 'name',
+//     permissionModel: {
+//       crossAccountRoleArns: ['crossAccountRoleArns'],
+//       invokerRoleName: 'invokerRoleName',
+//       type: 'type',
+//     },
+//     resiliencyPolicyArn: 'resiliencyPolicyArn',
+//     resourceMappings: [{
+//       eksSourceName: 'eksSourceName',
+//       logicalStackName: 'logicalStackName',
+//       mappingType: 'mappingType',
+//       physicalResourceId: {
+//         awsAccountId: 'awsAccountId',
+//         awsRegion: 'awsRegion',
+//         identifier: 'identifier',
+//         type: 'type',
+//       },
+//       resourceName: 'resourceName',
+//       terraformSourceName: 'terraformSourceName',
+//     }],
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehub-app.html
 //

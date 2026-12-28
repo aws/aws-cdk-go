@@ -132,7 +132,7 @@ func BlockDeviceVolume_EbsFromSnapshot(snapshotId *string, options *EbsDeviceSna
 
 // Creates a virtual, ephemeral device.
 //
-// The name will be in the form ephemeral{volumeIndex}.
+// The name will be in the form `ephemeral{volumeIndex}`.
 func BlockDeviceVolume_Ephemeral(volumeIndex *float64) BlockDeviceVolume {
 	_init_.Initialize()
 

@@ -12,15 +12,14 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3ActionProperty := &S3ActionProperty{
-//   	BucketName: jsii.String("bucketName"),
-//   	IamRoleArn: jsii.String("iamRoleArn"),
-//   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
-//   	TopicArn: jsii.String("topicArn"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const s3ActionProperty: ses.CfnReceiptRulePropsMixin.S3ActionProperty = {
+//     bucketName: 'bucketName',
+//     iamRoleArn: 'iamRoleArn',
+//     kmsKeyArn: 'kmsKeyArn',
+//     objectKeyPrefix: 'objectKeyPrefix',
+//     topicArn: 'topicArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-receiptrule-s3action.html
 //

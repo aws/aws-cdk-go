@@ -155,7 +155,7 @@ type Cluster interface {
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
 	// Returns an ARN that represents all tasks within the cluster that match the task pattern specified.
 	//
-	// To represent all tasks, specify ``"*"``.
+	// To represent all tasks, specify `"*"`.
 	ArnForTasks(keyPattern *string) *string
 	// Enable the Fargate capacity providers for this cluster.
 	EnableFargateCapacityProviders()

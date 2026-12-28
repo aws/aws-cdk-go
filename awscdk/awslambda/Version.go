@@ -27,7 +27,7 @@ import (
 //
 // If you want to ensure that you're associating the right version with
 // the right deployment, specify the `codeSha256` property while
-// creating the `Version.
+// creating the `Version`.
 //
 // Example:
 //   lambdaCode := lambda.Code_FromCfnParameters()
@@ -62,7 +62,7 @@ type Version interface {
 	//
 	// Will fail if not a VPC-enabled Lambda Function.
 	Connections() awsec2.Connections
-	// The ARN of the version for Lambda@Edge.
+	// The ARN of the version for `Lambda@Edge`.
 	EdgeArn() *string
 	// The environment this resource belongs to.
 	//

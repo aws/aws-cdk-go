@@ -26,6 +26,7 @@ import (
 //   	AdditionalInfo: jsii.String("additionalInfo"),
 //   	Affinity: jsii.String("affinity"),
 //   	AvailabilityZone: jsii.String("availabilityZone"),
+//   	AvailabilityZoneId: jsii.String("availabilityZoneId"),
 //   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
@@ -35,6 +36,7 @@ import (
 //   				Iops: jsii.Number(123),
 //   				KmsKeyId: jsii.String("kmsKeyId"),
 //   				SnapshotId: jsii.String("snapshotId"),
+//   				Throughput: jsii.Number(123),
 //   				VolumeSize: jsii.Number(123),
 //   				VolumeType: jsii.String("volumeType"),
 //   			},

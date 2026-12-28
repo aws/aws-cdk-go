@@ -10,11 +10,10 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   partitionedPrefixProperty := &PartitionedPrefixProperty{
-//   	PartitionDateSource: jsii.String("partitionDateSource"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const partitionedPrefixProperty: s3.CfnBucketPropsMixin.PartitionedPrefixProperty = {
+//     partitionDateSource: 'partitionDateSource',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-partitionedprefix.html
 //

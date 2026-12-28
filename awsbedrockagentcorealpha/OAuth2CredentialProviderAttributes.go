@@ -33,7 +33,7 @@ type OAuth2CredentialProviderAttributes struct {
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	CallbackUrl *string `field:"optional" json:"callbackUrl" yaml:"callbackUrl"`
 	// ARN of the Secrets Manager secret for OAuth2 client credentials, if known.
-	// Default: - not set; required for {@link OAuth2CredentialProvider.bindForGatewayOAuthTarget } on imported providers
+	// Default: - not set; required for {@link OAuth2CredentialProvider.bindForGatewayOAuthTarget} on imported providers
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	ClientSecretArn *string `field:"optional" json:"clientSecretArn" yaml:"clientSecretArn"`

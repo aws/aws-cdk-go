@@ -9,72 +9,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cloudFormationHookInvocationProgressProps := &CloudFormationHookInvocationProgressProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	HookDetail: &HookDetail{
-//   		Description: &[]*string{
-//   			jsii.String("description"),
-//   		},
-//   		DocumentationUrl: &[]*string{
-//   			jsii.String("documentationUrl"),
-//   		},
-//   		FailureMode: &[]*string{
-//   			jsii.String("failureMode"),
-//   		},
-//   		HookTypeArn: &[]*string{
-//   			jsii.String("hookTypeArn"),
-//   		},
-//   		HookTypeName: &[]*string{
-//   			jsii.String("hookTypeName"),
-//   		},
-//   		HookVersion: &[]*string{
-//   			jsii.String("hookVersion"),
-//   		},
-//   		SourceUrl: &[]*string{
-//   			jsii.String("sourceUrl"),
-//   		},
-//   	},
-//   	Result: &Result{
-//   		Data: &[]*string{
-//   			jsii.String("data"),
-//   		},
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	StatusReason: &[]*string{
-//   		jsii.String("statusReason"),
-//   	},
-//   	TargetDetail: &TargetDetail{
-//   		TargetAction: &[]*string{
-//   			jsii.String("targetAction"),
-//   		},
-//   		TargetId: &[]*string{
-//   			jsii.String("targetId"),
-//   		},
-//   		TargetInvocationPoint: &[]*string{
-//   			jsii.String("targetInvocationPoint"),
-//   		},
-//   		TargetName: &[]*string{
-//   			jsii.String("targetName"),
-//   		},
-//   		TargetType: &[]*string{
-//   			jsii.String("targetType"),
-//   		},
-//   	},
-//   }
+//   import { events as cloudformation_events } from '@aws-cdk/mixins-preview/aws-cloudformation';
+//   const cloudFormationHookInvocationProgressProps: cloudformation_events.CloudFormationHookInvocationProgress.CloudFormationHookInvocationProgressProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     hookDetail: {
+//       description: ['description'],
+//       documentationUrl: ['documentationUrl'],
+//       failureMode: ['failureMode'],
+//       hookTypeArn: ['hookTypeArn'],
+//       hookTypeName: ['hookTypeName'],
+//       hookVersion: ['hookVersion'],
+//       sourceUrl: ['sourceUrl'],
+//     },
+//     result: {
+//       data: ['data'],
+//     },
+//     status: ['status'],
+//     statusReason: ['statusReason'],
+//     targetDetail: {
+//       targetAction: ['targetAction'],
+//       targetId: ['targetId'],
+//       targetInvocationPoint: ['targetInvocationPoint'],
+//       targetName: ['targetName'],
+//       targetType: ['targetType'],
+//     },
+//   };
 //
 // Experimental.
 type CloudFormationHookInvocationProgress_CloudFormationHookInvocationProgressProps struct {

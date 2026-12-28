@@ -93,6 +93,12 @@ import (
 //   		TagKeyScope: jsii.String("tagKeyScope"),
 //   		TagValueScope: jsii.String("tagValueScope"),
 //   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
 //   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-organizationconfigrule.html
@@ -101,8 +107,11 @@ type CfnOrganizationConfigRule interface {
 	awscdk.CfnResource
 	awscdk.IInspectable
 	interfacesawsconfig.IOrganizationConfigRuleRef
+	awscdk.ITaggableV2
 	// The Amazon Resource Name (ARN) of an organization AWS Config rule.
 	AttrOrganizationConfigRuleArn() *string
+	// Tag Manager which manages the tags for this resource.
+	CdkTagManager() awscdk.TagManager
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -152,6 +161,9 @@ type CfnOrganizationConfigRule interface {
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
 	Stack() awscdk.Stack
+	// The tags for the organization config rule.
+	Tags() *[]*awscdk.CfnTag
+	SetTags(val *[]*awscdk.CfnTag)
 	// Deprecated.
 	// Deprecated: use `updatedProperties`
 	//
@@ -333,6 +345,7 @@ type jsiiProxy_CfnOrganizationConfigRule struct {
 	internal.Type__awscdkCfnResource
 	internal.Type__awscdkIInspectable
 	internal.Type__interfacesawsconfigIOrganizationConfigRuleRef
+	internal.Type__awscdkITaggableV2
 }
 
 func (j *jsiiProxy_CfnOrganizationConfigRule) AttrOrganizationConfigRuleArn() *string {
@@ -340,6 +353,16 @@ func (j *jsiiProxy_CfnOrganizationConfigRule) AttrOrganizationConfigRuleArn() *s
 	_jsii_.Get(
 		j,
 		"attrOrganizationConfigRuleArn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnOrganizationConfigRule) CdkTagManager() awscdk.TagManager {
+	var returns awscdk.TagManager
+	_jsii_.Get(
+		j,
+		"cdkTagManager",
 		&returns,
 	)
 	return returns
@@ -505,6 +528,16 @@ func (j *jsiiProxy_CfnOrganizationConfigRule) Stack() awscdk.Stack {
 	return returns
 }
 
+func (j *jsiiProxy_CfnOrganizationConfigRule) Tags() *[]*awscdk.CfnTag {
+	var returns *[]*awscdk.CfnTag
+	_jsii_.Get(
+		j,
+		"tags",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnOrganizationConfigRule) UpdatedProperites() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -603,6 +636,17 @@ func (j *jsiiProxy_CfnOrganizationConfigRule)SetOrganizationManagedRuleMetadata(
 	_jsii_.Set(
 		j,
 		"organizationManagedRuleMetadata",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnOrganizationConfigRule)SetTags(val *[]*awscdk.CfnTag) {
+	if err := j.validateSetTagsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"tags",
 		val,
 	)
 }

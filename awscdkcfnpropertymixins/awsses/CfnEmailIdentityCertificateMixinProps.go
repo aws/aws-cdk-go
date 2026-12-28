@@ -6,13 +6,12 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnEmailIdentityCertificateMixinProps := &CfnEmailIdentityCertificateMixinProps{
-//   	CertificateArn: jsii.String("certificateArn"),
-//   	EmailIdentity: jsii.String("emailIdentity"),
-//   	FromAddress: jsii.String("fromAddress"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cfnEmailIdentityCertificateMixinProps: ses.CfnEmailIdentityCertificateMixinProps = {
+//     certificateArn: 'certificateArn',
+//     emailIdentity: 'emailIdentity',
+//     fromAddress: 'fromAddress',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-emailidentitycertificate.html
 //

@@ -17,14 +17,35 @@ import (
 // > As an aid to help you jumpstart developing CloudFormation templates, the EventBridge console enables you to create templates from the existing event buses in your account. For more information, see [Generating CloudFormation templates from an EventBridge event bus](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-generate-event-bus-template.html) in the *Amazon EventBridge User Guide* .
 //
 // Example:
-//   // The code below shows an example of how to instantiate this type.
-//   // The values are placeholders you should change.
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   var logsDelivery ILogsDelivery
 //
-//   cfnEventBusLogsMixin := awscdkmixinspreview.Mixins.NewCfnEventBusLogsMixin(jsii.String("logType"), logsDelivery)
+//   eventBus := events.NewEventBus(scope, jsii.String("EventBus"), &EventBusProps{
+//   	EventBusName: jsii.String("my-event-bus"),
+//   	LogConfig: &LogConfig{
+//   		IncludeDetail: events.IncludeDetail_NONE,
+//   		Level: events.Level_ERROR,
+//   	},
+//   })
+//
+//   logsBucket := s3.NewBucket(scope, jsii.String("Bucket"))
+//
+//   eventBus.With(eventBusMixins.CfnEventBusLogsMixin_INFO_LOGS().ToS3(logsBucket))
+//
+//   // can also set up log delivery ot encrypted buckets
+//   key := kms.NewKey(scope, jsii.String("EncryptionKey"), &KeyProps{
+//   	Enabled: jsii.Boolean(true),
+//   })
+//
+//   encryptedBucket := s3.NewBucket(scope, jsii.String("EncryptedBucket"), &BucketProps{
+//   	EncryptionKey: key,
+//   })
+//
+//   // if no key is provided, the Mixin will attempt to find it using EncryptedResources.of()
+//   eventBus.With(eventBusMixins.CfnEventBusLogsMixin_ERROR_LOGS().ToS3(encryptedBucket, &CfnEventBusErrorLogsS3Props{
+//   	EncryptionKey: key,
+//   }))
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-eventbus.html
 //
@@ -35,7 +56,7 @@ type CfnEventBusLogsMixin interface {
 	LogType() *string
 	// Apply vended logs configuration to the construct.
 	ApplyTo(construct constructs.IConstruct)
-	// Check if this mixin supports the given construct (has vendedLogs property).
+	// Check if this mixin supports the given construct.
 	Supports(construct constructs.IConstruct) *bool
 }
 

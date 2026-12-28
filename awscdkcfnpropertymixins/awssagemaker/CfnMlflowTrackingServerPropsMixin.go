@@ -17,28 +17,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnMlflowTrackingServerPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnMlflowTrackingServerPropsMixin(&CfnMlflowTrackingServerMixinProps{
-//   	ArtifactStoreUri: jsii.String("artifactStoreUri"),
-//   	AutomaticModelRegistration: jsii.Boolean(false),
-//   	MlflowVersion: jsii.String("mlflowVersion"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrackingServerName: jsii.String("trackingServerName"),
-//   	TrackingServerSize: jsii.String("trackingServerSize"),
-//   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnMlflowTrackingServerPropsMixin = new sagemaker.CfnMlflowTrackingServerPropsMixin({
+//     artifactStoreUri: 'artifactStoreUri',
+//     automaticModelRegistration: false,
+//     mlflowVersion: 'mlflowVersion',
+//     roleArn: 'roleArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     trackingServerName: 'trackingServerName',
+//     trackingServerSize: 'trackingServerSize',
+//     weeklyMaintenanceWindowStart: 'weeklyMaintenanceWindowStart',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-mlflowtrackingserver.html
 //

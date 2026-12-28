@@ -25,6 +25,12 @@ package awsquicksight
 //   			Principal: jsii.String("principal"),
 //   		},
 //   	},
+//   	Tags: &[]FlowTagProperty{
+//   		&FlowTagProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html
@@ -45,5 +51,9 @@ type CfnFlowProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html#cfn-quicksight-flow-permissions
 	//
 	Permissions interface{} `field:"optional" json:"permissions" yaml:"permissions"`
+	// A list of key-value pairs to associate with the flow resource.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html#cfn-quicksight-flow-tags
+	//
+	Tags *[]*CfnFlow_FlowTagProperty `field:"optional" json:"tags" yaml:"tags"`
 }
 

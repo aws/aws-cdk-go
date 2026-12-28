@@ -6,13 +6,10 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   loggingOptions := &LoggingOptions{
-//   	Enabled: &[]*string{
-//   		jsii.String("enabled"),
-//   	},
-//   }
+//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
+//   const loggingOptions: iotanalytics_events.AWSAPICallViaCloudTrail.LoggingOptions = {
+//     enabled: ['enabled'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_LoggingOptions struct {

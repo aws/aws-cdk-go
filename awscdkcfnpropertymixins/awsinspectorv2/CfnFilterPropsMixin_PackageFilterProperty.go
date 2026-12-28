@@ -25,7 +25,20 @@ package awsinspectorv2
 //   		Comparison: jsii.String("comparison"),
 //   		Value: jsii.String("value"),
 //   	},
+//   	PurlQualifier: &PurlQualifierFilterProperty{
+//   		Comparison: jsii.String("comparison"),
+//   		Key: jsii.String("key"),
+//   		Value: jsii.String("value"),
+//   	},
 //   	Release: &StringFilterProperty{
+//   		Comparison: jsii.String("comparison"),
+//   		Value: jsii.String("value"),
+//   	},
+//   	RuntimeReachability: &RuntimeReachabilityFilterProperty{
+//   		Comparison: jsii.String("comparison"),
+//   		Value: jsii.String("value"),
+//   	},
+//   	RuntimeReachabilityReason: &RuntimeReachabilityReasonFilterProperty{
 //   		Comparison: jsii.String("comparison"),
 //   		Value: jsii.String("value"),
 //   	},
@@ -61,10 +74,19 @@ type CfnFilterPropsMixin_PackageFilterProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-name
 	//
 	Name interface{} `field:"optional" json:"name" yaml:"name"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-purlqualifier
+	//
+	PurlQualifier interface{} `field:"optional" json:"purlQualifier" yaml:"purlQualifier"`
 	// An object that contains details on the package release to filter on.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-release
 	//
 	Release interface{} `field:"optional" json:"release" yaml:"release"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-runtimereachability
+	//
+	RuntimeReachability interface{} `field:"optional" json:"runtimeReachability" yaml:"runtimeReachability"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-runtimereachabilityreason
+	//
+	RuntimeReachabilityReason interface{} `field:"optional" json:"runtimeReachabilityReason" yaml:"runtimeReachabilityReason"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-sourcelambdalayerarn
 	//
 	SourceLambdaLayerArn interface{} `field:"optional" json:"sourceLambdaLayerArn" yaml:"sourceLambdaLayerArn"`

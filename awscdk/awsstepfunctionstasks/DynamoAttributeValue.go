@@ -156,7 +156,7 @@ func DynamoAttributeValue_FromBoolean(value *bool) DynamoAttributeValue {
 
 // Sets an attribute of type List.
 //
-// For example:  "L": [ {"S": "Cookies"} , {"S": "Coffee"}, {"N", "3.14159"}]
+// For example:  "L": [ `{"S": "Cookies"}` , `{"S": "Coffee"}`, `{"N", "3.14159"}`]
 func DynamoAttributeValue_FromList(value *[]DynamoAttributeValue) DynamoAttributeValue {
 	_init_.Initialize()
 
@@ -177,7 +177,7 @@ func DynamoAttributeValue_FromList(value *[]DynamoAttributeValue) DynamoAttribut
 
 // Sets an attribute of type Map.
 //
-// For example:  "M": {"Name": {"S": "Joe"}, "Age": {"N": "35"}}.
+// For example:  "M": `{"Name": {"S": "Joe"}, "Age": {"N": "35"}}`.
 func DynamoAttributeValue_FromMap(value *map[string]DynamoAttributeValue) DynamoAttributeValue {
 	_init_.Initialize()
 
@@ -315,7 +315,7 @@ func DynamoAttributeValue_FromStringSet(value *[]*string) DynamoAttributeValue {
 
 // Sets an attribute of type List.
 //
-// For example:  "L": [ {"S": "Cookies"} , {"S": "Coffee"}, {"S", "Veggies"}].
+// For example:  "L": [ `{"S": "Cookies"}` , `{"S": "Coffee"}`, `{"S", "Veggies"}`].
 func DynamoAttributeValue_ListFromJsonata(value *string) DynamoAttributeValue {
 	_init_.Initialize()
 
@@ -336,7 +336,7 @@ func DynamoAttributeValue_ListFromJsonata(value *string) DynamoAttributeValue {
 
 // Sets an attribute of type List.
 //
-// For example:  "L": [ {"S": "Cookies"} , {"S": "Coffee"}, {"S", "Veggies"}].
+// For example:  "L": [ `{"S": "Cookies"}` , `{"S": "Coffee"}`, `{"S", "Veggies"}`].
 func DynamoAttributeValue_ListFromJsonPath(value *string) DynamoAttributeValue {
 	_init_.Initialize()
 
@@ -357,7 +357,7 @@ func DynamoAttributeValue_ListFromJsonPath(value *string) DynamoAttributeValue {
 
 // Sets an attribute of type Map.
 //
-// For example:  "M": {"Name": {"S": "Joe"}, "Age": {"N": "35"}}.
+// For example:  "M": `{"Name": {"S": "Joe"}, "Age": {"N": "35"}}`.
 func DynamoAttributeValue_MapFromJsonata(value *string) DynamoAttributeValue {
 	_init_.Initialize()
 
@@ -378,7 +378,7 @@ func DynamoAttributeValue_MapFromJsonata(value *string) DynamoAttributeValue {
 
 // Sets an attribute of type Map.
 //
-// For example:  "M": {"Name": {"S": "Joe"}, "Age": {"N": "35"}}.
+// For example:  "M": `{"Name": {"S": "Joe"}, "Age": {"N": "35"}}`.
 func DynamoAttributeValue_MapFromJsonPath(value *string) DynamoAttributeValue {
 	_init_.Initialize()
 

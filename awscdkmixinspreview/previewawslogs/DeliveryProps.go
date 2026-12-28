@@ -6,27 +6,23 @@ package previewawslogs
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   deliveryProps := &DeliveryProps{
-//   	MandatoryFields: &[]*string{
-//   		jsii.String("mandatoryFields"),
-//   	},
-//   	OutputFormat: jsii.String("outputFormat"),
-//   	ProvidedFields: &[]*string{
-//   		jsii.String("providedFields"),
-//   	},
-//   }
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   const deliveryProps: logs.DeliveryProps = {
+//     mandatoryFields: ['mandatoryFields'],
+//     outputFormat: 'outputFormat',
+//     providedFields: ['providedFields'],
+//   };
 //
 // Experimental.
 type DeliveryProps struct {
-	// Any recordFields that a mandatory to be included in a log delivery of a certain log type.
+	// Any recordFields that are mandatory to be included in a log delivery of a certain log type These will be included whether fields were specified to be included or not.
 	// Default: - log type has no mandatory fields.
 	//
 	// Experimental.
 	MandatoryFields *[]*string `field:"optional" json:"mandatoryFields" yaml:"mandatoryFields"`
-	// RecordFields the user has defined to be used in log delivery.
-	// Default: - no fields were provided.
+	// RecordFields the user wants to include in log delivery (mandatory fields will always be included).
+	// Default: - no fields are provided to perform log delivery, if this log type has mandatory fields
+	// they will be included in the log delivery.
 	//
 	// Experimental.
 	ProvidedFields *[]*string `field:"optional" json:"providedFields" yaml:"providedFields"`

@@ -9,21 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnProfileAssociationMixinProps := &CfnProfileAssociationMixinProps{
-//   	Arn: jsii.String("arn"),
-//   	Name: jsii.String("name"),
-//   	Priority: jsii.Number(123),
-//   	ProfileId: jsii.String("profileId"),
-//   	ResourceId: jsii.String("resourceId"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_route53profiles as route53profiles } from '@aws-cdk/cfn-property-mixins';
+//   const cfnProfileAssociationMixinProps: route53profiles.CfnProfileAssociationMixinProps = {
+//     arn: 'arn',
+//     name: 'name',
+//     priority: 123,
+//     profileId: 'profileId',
+//     resourceId: 'resourceId',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53profiles-profileassociation.html
 //

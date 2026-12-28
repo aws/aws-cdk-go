@@ -95,7 +95,7 @@ type Rule interface {
 	RuleName() *string
 	// Returns a reference to the rule that can be used in pipeline stage conditions.
 	//
-	// Returns: A string in the format "#{rule.ruleName}" that can be used to reference this rule
+	// Returns: A string in the format `"#{rule.ruleName}"` that can be used to reference this rule
 	Reference() *string
 }
 

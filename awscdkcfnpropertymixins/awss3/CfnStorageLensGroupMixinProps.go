@@ -9,83 +9,62 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnStorageLensGroupMixinProps := &CfnStorageLensGroupMixinProps{
-//   	Filter: &FilterProperty{
-//   		And: &AndProperty{
-//   			MatchAnyPrefix: &[]*string{
-//   				jsii.String("matchAnyPrefix"),
-//   			},
-//   			MatchAnySuffix: &[]*string{
-//   				jsii.String("matchAnySuffix"),
-//   			},
-//   			MatchAnyTag: &[]interface{}{
-//   				&CfnTag{
-//   					Key: jsii.String("key"),
-//   					Value: jsii.String("value"),
-//   				},
-//   			},
-//   			MatchObjectAge: &MatchObjectAgeProperty{
-//   				DaysGreaterThan: jsii.Number(123),
-//   				DaysLessThan: jsii.Number(123),
-//   			},
-//   			MatchObjectSize: &MatchObjectSizeProperty{
-//   				BytesGreaterThan: jsii.Number(123),
-//   				BytesLessThan: jsii.Number(123),
-//   			},
-//   		},
-//   		MatchAnyPrefix: &[]*string{
-//   			jsii.String("matchAnyPrefix"),
-//   		},
-//   		MatchAnySuffix: &[]*string{
-//   			jsii.String("matchAnySuffix"),
-//   		},
-//   		MatchAnyTag: &[]interface{}{
-//   			&CfnTag{
-//   				Key: jsii.String("key"),
-//   				Value: jsii.String("value"),
-//   			},
-//   		},
-//   		MatchObjectAge: &MatchObjectAgeProperty{
-//   			DaysGreaterThan: jsii.Number(123),
-//   			DaysLessThan: jsii.Number(123),
-//   		},
-//   		MatchObjectSize: &MatchObjectSizeProperty{
-//   			BytesGreaterThan: jsii.Number(123),
-//   			BytesLessThan: jsii.Number(123),
-//   		},
-//   		Or: &OrProperty{
-//   			MatchAnyPrefix: &[]*string{
-//   				jsii.String("matchAnyPrefix"),
-//   			},
-//   			MatchAnySuffix: &[]*string{
-//   				jsii.String("matchAnySuffix"),
-//   			},
-//   			MatchAnyTag: &[]interface{}{
-//   				&CfnTag{
-//   					Key: jsii.String("key"),
-//   					Value: jsii.String("value"),
-//   				},
-//   			},
-//   			MatchObjectAge: &MatchObjectAgeProperty{
-//   				DaysGreaterThan: jsii.Number(123),
-//   				DaysLessThan: jsii.Number(123),
-//   			},
-//   			MatchObjectSize: &MatchObjectSizeProperty{
-//   				BytesGreaterThan: jsii.Number(123),
-//   				BytesLessThan: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const cfnStorageLensGroupMixinProps: s3.CfnStorageLensGroupMixinProps = {
+//     filter: {
+//       and: {
+//         matchAnyPrefix: ['matchAnyPrefix'],
+//         matchAnySuffix: ['matchAnySuffix'],
+//         matchAnyTag: [{
+//           key: 'key',
+//           value: 'value',
+//         }],
+//         matchObjectAge: {
+//           daysGreaterThan: 123,
+//           daysLessThan: 123,
+//         },
+//         matchObjectSize: {
+//           bytesGreaterThan: 123,
+//           bytesLessThan: 123,
+//         },
+//       },
+//       matchAnyPrefix: ['matchAnyPrefix'],
+//       matchAnySuffix: ['matchAnySuffix'],
+//       matchAnyTag: [{
+//         key: 'key',
+//         value: 'value',
+//       }],
+//       matchObjectAge: {
+//         daysGreaterThan: 123,
+//         daysLessThan: 123,
+//       },
+//       matchObjectSize: {
+//         bytesGreaterThan: 123,
+//         bytesLessThan: 123,
+//       },
+//       or: {
+//         matchAnyPrefix: ['matchAnyPrefix'],
+//         matchAnySuffix: ['matchAnySuffix'],
+//         matchAnyTag: [{
+//           key: 'key',
+//           value: 'value',
+//         }],
+//         matchObjectAge: {
+//           daysGreaterThan: 123,
+//           daysLessThan: 123,
+//         },
+//         matchObjectSize: {
+//           bytesGreaterThan: 123,
+//           bytesLessThan: 123,
+//         },
+//       },
+//     },
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-storagelensgroup.html
 //

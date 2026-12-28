@@ -6,19 +6,12 @@ package previewawsb2bievents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   inputFileS3Attributes := &InputFileS3Attributes{
-//   	Bucket: &[]*string{
-//   		jsii.String("bucket"),
-//   	},
-//   	ObjectKey: &[]*string{
-//   		jsii.String("objectKey"),
-//   	},
-//   	ObjectSizeBytes: &[]*string{
-//   		jsii.String("objectSizeBytes"),
-//   	},
-//   }
+//   import { events as b2bi_events } from '@aws-cdk/mixins-preview/aws-b2bi';
+//   const inputFileS3Attributes: b2bi_events.AcknowledgementCompleted.InputFileS3Attributes = {
+//     bucket: ['bucket'],
+//     objectKey: ['objectKey'],
+//     objectSizeBytes: ['objectSizeBytes'],
+//   };
 //
 // Experimental.
 type AcknowledgementCompleted_InputFileS3Attributes struct {

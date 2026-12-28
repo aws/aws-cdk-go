@@ -7,6 +7,9 @@ import (
 
 // Timecode insertion mode.
 //
+// This controls timecode insertion in the output elementary stream.
+// To preserve source timecodes, set `TimecodeSource.EMBEDDED` on the channel's `timecodeConfig`.
+//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.

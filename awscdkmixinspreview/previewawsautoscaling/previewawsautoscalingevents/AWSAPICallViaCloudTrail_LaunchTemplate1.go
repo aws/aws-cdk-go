@@ -6,23 +6,16 @@ package previewawsautoscalingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
 //
-//   var overrides interface{}
-//
-//   launchTemplate1 := &LaunchTemplate1{
-//   	LaunchTemplateSpecification: &LaunchTemplateSpecification{
-//   		LaunchTemplateName: &[]*string{
-//   			jsii.String("launchTemplateName"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Overrides: &[]interface{}{
-//   		overrides,
-//   	},
-//   }
+//   declare const overrides: any;
+//   const launchTemplate1: autoscaling_events.AWSAPICallViaCloudTrail.LaunchTemplate1 = {
+//     launchTemplateSpecification: {
+//       launchTemplateName: ['launchTemplateName'],
+//       version: ['version'],
+//     },
+//     overrides: [overrides],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_LaunchTemplate1 struct {

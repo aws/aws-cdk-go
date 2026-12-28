@@ -9,23 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnMlflowTrackingServerMixinProps := &CfnMlflowTrackingServerMixinProps{
-//   	ArtifactStoreUri: jsii.String("artifactStoreUri"),
-//   	AutomaticModelRegistration: jsii.Boolean(false),
-//   	MlflowVersion: jsii.String("mlflowVersion"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrackingServerName: jsii.String("trackingServerName"),
-//   	TrackingServerSize: jsii.String("trackingServerSize"),
-//   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnMlflowTrackingServerMixinProps: sagemaker.CfnMlflowTrackingServerMixinProps = {
+//     artifactStoreUri: 'artifactStoreUri',
+//     automaticModelRegistration: false,
+//     mlflowVersion: 'mlflowVersion',
+//     roleArn: 'roleArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     trackingServerName: 'trackingServerName',
+//     trackingServerSize: 'trackingServerSize',
+//     weeklyMaintenanceWindowStart: 'weeklyMaintenanceWindowStart',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-mlflowtrackingserver.html
 //

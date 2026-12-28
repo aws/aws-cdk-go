@@ -6,19 +6,12 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dnsRequestAction := &DnsRequestAction{
-//   	Blocked: &[]*string{
-//   		jsii.String("blocked"),
-//   	},
-//   	Domain: &[]*string{
-//   		jsii.String("domain"),
-//   	},
-//   	Protocol: &[]*string{
-//   		jsii.String("protocol"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const dnsRequestAction: guardduty_events.GuardDutyFinding.DnsRequestAction = {
+//     blocked: ['blocked'],
+//     domain: ['domain'],
+//     protocol: ['protocol'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_DnsRequestAction struct {

@@ -15,29 +15,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnContentPropsMixin := awscdkcfnpropertymixins.Aws_wisdom.NewCfnContentPropsMixin(&CfnContentMixinProps{
-//   	KnowledgeBaseId: jsii.String("knowledgeBaseId"),
-//   	Metadata: map[string]*string{
-//   		"metadataKey": jsii.String("metadata"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	OverrideLinkOutUri: jsii.String("overrideLinkOutUri"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Title: jsii.String("title"),
-//   	UploadId: jsii.String("uploadId"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnContentPropsMixin = new wisdom.CfnContentPropsMixin({
+//     knowledgeBaseId: 'knowledgeBaseId',
+//     metadata: {
+//       metadataKey: 'metadata',
+//     },
+//     name: 'name',
+//     overrideLinkOutUri: 'overrideLinkOutUri',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     title: 'title',
+//     uploadId: 'uploadId',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-content.html
 //

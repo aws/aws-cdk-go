@@ -4,22 +4,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   channelSpecificationProperty := &ChannelSpecificationProperty{
-//   	Description: jsii.String("description"),
-//   	IsRequired: jsii.Boolean(false),
-//   	Name: jsii.String("name"),
-//   	SupportedCompressionTypes: &[]*string{
-//   		jsii.String("supportedCompressionTypes"),
-//   	},
-//   	SupportedContentTypes: &[]*string{
-//   		jsii.String("supportedContentTypes"),
-//   	},
-//   	SupportedInputModes: &[]*string{
-//   		jsii.String("supportedInputModes"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const channelSpecificationProperty: sagemaker.CfnAlgorithmPropsMixin.ChannelSpecificationProperty = {
+//     description: 'description',
+//     isRequired: false,
+//     name: 'name',
+//     supportedCompressionTypes: ['supportedCompressionTypes'],
+//     supportedContentTypes: ['supportedContentTypes'],
+//     supportedInputModes: ['supportedInputModes'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-algorithm-channelspecification.html
 //

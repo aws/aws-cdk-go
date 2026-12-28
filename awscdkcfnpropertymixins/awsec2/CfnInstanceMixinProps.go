@@ -15,6 +15,7 @@ import (
 //   	AdditionalInfo: jsii.String("additionalInfo"),
 //   	Affinity: jsii.String("affinity"),
 //   	AvailabilityZone: jsii.String("availabilityZone"),
+//   	AvailabilityZoneId: jsii.String("availabilityZoneId"),
 //   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
@@ -24,6 +25,7 @@ import (
 //   				Iops: jsii.Number(123),
 //   				KmsKeyId: jsii.String("kmsKeyId"),
 //   				SnapshotId: jsii.String("snapshotId"),
+//   				Throughput: jsii.Number(123),
 //   				VolumeSize: jsii.Number(123),
 //   				VolumeType: jsii.String("volumeType"),
 //   			},
@@ -193,6 +195,12 @@ type CfnInstanceMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-availabilityzone
 	//
 	AvailabilityZone *string `field:"optional" json:"availabilityZone" yaml:"availabilityZone"`
+	// The ID of the Availability Zone of the instance.
+	//
+	// On input, you can specify AvailabilityZone or AvailabilityZoneId, but not both. If you specify neither one, Amazon EC2 automatically selects an Availability Zone for you.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-availabilityzoneid
+	//
+	AvailabilityZoneId *string `field:"optional" json:"availabilityZoneId" yaml:"availabilityZoneId"`
 	// The block device mapping entries that defines the block devices to attach to the instance at launch.
 	//
 	// By default, the block devices specified in the block device mapping for the AMI are used. You can override the AMI block device mapping using the instance block device mapping. For the root volume, you can override only the volume size, volume type, volume encryption settings, and the `DeleteOnTermination` setting.
@@ -236,12 +244,14 @@ type CfnInstanceMixinProps struct {
 	// > Amazon Elastic Graphics reached end of life on January 8, 2024.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-elasticgpuspecifications
 	//
+	// Deprecated: this property has been deprecated.
 	ElasticGpuSpecifications interface{} `field:"optional" json:"elasticGpuSpecifications" yaml:"elasticGpuSpecifications"`
 	// An elastic inference accelerator to associate with the instance.
 	//
 	// > Amazon Elastic Inference is no longer available.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-elasticinferenceaccelerators
 	//
+	// Deprecated: this property has been deprecated.
 	ElasticInferenceAccelerators interface{} `field:"optional" json:"elasticInferenceAccelerators" yaml:"elasticInferenceAccelerators"`
 	// Indicates whether the instance is enabled for AWS Nitro Enclaves.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-enclaveoptions

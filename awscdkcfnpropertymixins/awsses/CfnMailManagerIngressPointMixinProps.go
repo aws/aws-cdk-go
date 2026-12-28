@@ -9,41 +9,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnMailManagerIngressPointMixinProps := &CfnMailManagerIngressPointMixinProps{
-//   	IngressPointConfiguration: &IngressPointConfigurationProperty{
-//   		SecretArn: jsii.String("secretArn"),
-//   		SmtpPassword: jsii.String("smtpPassword"),
-//   		TlsAuthConfiguration: &TlsAuthConfigurationProperty{
-//   			TrustStore: &TrustStoreProperty{
-//   				CaContent: jsii.String("caContent"),
-//   				CrlContent: jsii.String("crlContent"),
-//   				KmsKeyArn: jsii.String("kmsKeyArn"),
-//   			},
-//   		},
-//   	},
-//   	IngressPointName: jsii.String("ingressPointName"),
-//   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		PrivateNetworkConfiguration: &PrivateNetworkConfigurationProperty{
-//   			VpcEndpointId: jsii.String("vpcEndpointId"),
-//   		},
-//   		PublicNetworkConfiguration: &PublicNetworkConfigurationProperty{
-//   			IpType: jsii.String("ipType"),
-//   		},
-//   	},
-//   	RuleSetId: jsii.String("ruleSetId"),
-//   	StatusToUpdate: jsii.String("statusToUpdate"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TlsPolicy: jsii.String("tlsPolicy"),
-//   	TrafficPolicyId: jsii.String("trafficPolicyId"),
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cfnMailManagerIngressPointMixinProps: ses.CfnMailManagerIngressPointMixinProps = {
+//     ingressPointConfiguration: {
+//       secretArn: 'secretArn',
+//       smtpPassword: 'smtpPassword',
+//       tlsAuthConfiguration: {
+//         trustStore: {
+//           caContent: 'caContent',
+//           crlContent: 'crlContent',
+//           kmsKeyArn: 'kmsKeyArn',
+//         },
+//       },
+//     },
+//     ingressPointName: 'ingressPointName',
+//     networkConfiguration: {
+//       privateNetworkConfiguration: {
+//         vpcEndpointId: 'vpcEndpointId',
+//       },
+//       publicNetworkConfiguration: {
+//         ipType: 'ipType',
+//       },
+//     },
+//     ruleSetId: 'ruleSetId',
+//     statusToUpdate: 'statusToUpdate',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     tlsPolicy: 'tlsPolicy',
+//     trafficPolicyId: 'trafficPolicyId',
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-mailmanageringresspoint.html
 //

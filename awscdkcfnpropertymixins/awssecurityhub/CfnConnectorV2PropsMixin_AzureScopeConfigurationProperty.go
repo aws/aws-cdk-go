@@ -6,14 +6,11 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   azureScopeConfigurationProperty := &AzureScopeConfigurationProperty{
-//   	ScopeType: jsii.String("scopeType"),
-//   	ScopeValues: &[]*string{
-//   		jsii.String("scopeValues"),
-//   	},
-//   }
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   const azureScopeConfigurationProperty: securityhub.CfnConnectorV2PropsMixin.AzureScopeConfigurationProperty = {
+//     scopeType: 'scopeType',
+//     scopeValues: ['scopeValues'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connectorv2-azurescopeconfiguration.html
 //

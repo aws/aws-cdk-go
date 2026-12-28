@@ -4,69 +4,50 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   trainingSpecificationProperty := &TrainingSpecificationProperty{
-//   	MetricDefinitions: &[]interface{}{
-//   		&MetricDefinitionProperty{
-//   			Name: jsii.String("name"),
-//   			Regex: jsii.String("regex"),
-//   		},
-//   	},
-//   	SupportedHyperParameters: &[]interface{}{
-//   		&HyperParameterSpecificationProperty{
-//   			DefaultValue: jsii.String("defaultValue"),
-//   			Description: jsii.String("description"),
-//   			IsRequired: jsii.Boolean(false),
-//   			IsTunable: jsii.Boolean(false),
-//   			Name: jsii.String("name"),
-//   			Range: &ParameterRangeProperty{
-//   				CategoricalParameterRangeSpecification: &CategoricalParameterRangeSpecificationProperty{
-//   					Values: &[]*string{
-//   						jsii.String("values"),
-//   					},
-//   				},
-//   				ContinuousParameterRangeSpecification: &ContinuousParameterRangeSpecificationProperty{
-//   					MaxValue: jsii.String("maxValue"),
-//   					MinValue: jsii.String("minValue"),
-//   				},
-//   				IntegerParameterRangeSpecification: &IntegerParameterRangeSpecificationProperty{
-//   					MaxValue: jsii.String("maxValue"),
-//   					MinValue: jsii.String("minValue"),
-//   				},
-//   			},
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   	SupportedTrainingInstanceTypes: &[]*string{
-//   		jsii.String("supportedTrainingInstanceTypes"),
-//   	},
-//   	SupportedTuningJobObjectiveMetrics: &[]interface{}{
-//   		&HyperParameterTuningJobObjectiveProperty{
-//   			MetricName: jsii.String("metricName"),
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   	SupportsDistributedTraining: jsii.Boolean(false),
-//   	TrainingChannels: &[]interface{}{
-//   		&ChannelSpecificationProperty{
-//   			Description: jsii.String("description"),
-//   			IsRequired: jsii.Boolean(false),
-//   			Name: jsii.String("name"),
-//   			SupportedCompressionTypes: &[]*string{
-//   				jsii.String("supportedCompressionTypes"),
-//   			},
-//   			SupportedContentTypes: &[]*string{
-//   				jsii.String("supportedContentTypes"),
-//   			},
-//   			SupportedInputModes: &[]*string{
-//   				jsii.String("supportedInputModes"),
-//   			},
-//   		},
-//   	},
-//   	TrainingImage: jsii.String("trainingImage"),
-//   	TrainingImageDigest: jsii.String("trainingImageDigest"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const trainingSpecificationProperty: sagemaker.CfnAlgorithmPropsMixin.TrainingSpecificationProperty = {
+//     metricDefinitions: [{
+//       name: 'name',
+//       regex: 'regex',
+//     }],
+//     supportedHyperParameters: [{
+//       defaultValue: 'defaultValue',
+//       description: 'description',
+//       isRequired: false,
+//       isTunable: false,
+//       name: 'name',
+//       range: {
+//         categoricalParameterRangeSpecification: {
+//           values: ['values'],
+//         },
+//         continuousParameterRangeSpecification: {
+//           maxValue: 'maxValue',
+//           minValue: 'minValue',
+//         },
+//         integerParameterRangeSpecification: {
+//           maxValue: 'maxValue',
+//           minValue: 'minValue',
+//         },
+//       },
+//       type: 'type',
+//     }],
+//     supportedTrainingInstanceTypes: ['supportedTrainingInstanceTypes'],
+//     supportedTuningJobObjectiveMetrics: [{
+//       metricName: 'metricName',
+//       type: 'type',
+//     }],
+//     supportsDistributedTraining: false,
+//     trainingChannels: [{
+//       description: 'description',
+//       isRequired: false,
+//       name: 'name',
+//       supportedCompressionTypes: ['supportedCompressionTypes'],
+//       supportedContentTypes: ['supportedContentTypes'],
+//       supportedInputModes: ['supportedInputModes'],
+//     }],
+//     trainingImage: 'trainingImage',
+//     trainingImageDigest: 'trainingImageDigest',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-algorithm-trainingspecification.html
 //

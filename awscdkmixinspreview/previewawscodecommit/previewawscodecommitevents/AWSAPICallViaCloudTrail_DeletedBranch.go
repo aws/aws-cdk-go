@@ -6,16 +6,11 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   deletedBranch := &DeletedBranch{
-//   	BranchName: &[]*string{
-//   		jsii.String("branchName"),
-//   	},
-//   	CommitId: &[]*string{
-//   		jsii.String("commitId"),
-//   	},
-//   }
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   const deletedBranch: codecommit_events.AWSAPICallViaCloudTrail.DeletedBranch = {
+//     branchName: ['branchName'],
+//     commitId: ['commitId'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_DeletedBranch struct {

@@ -9,102 +9,89 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDataQualityJobDefinitionMixinProps := &CfnDataQualityJobDefinitionMixinProps{
-//   	DataQualityAppSpecification: &DataQualityAppSpecificationProperty{
-//   		ContainerArguments: &[]*string{
-//   			jsii.String("containerArguments"),
-//   		},
-//   		ContainerEntrypoint: &[]*string{
-//   			jsii.String("containerEntrypoint"),
-//   		},
-//   		Environment: map[string]*string{
-//   			"environmentKey": jsii.String("environment"),
-//   		},
-//   		ImageUri: jsii.String("imageUri"),
-//   		PostAnalyticsProcessorSourceUri: jsii.String("postAnalyticsProcessorSourceUri"),
-//   		RecordPreprocessorSourceUri: jsii.String("recordPreprocessorSourceUri"),
-//   	},
-//   	DataQualityBaselineConfig: &DataQualityBaselineConfigProperty{
-//   		BaseliningJobName: jsii.String("baseliningJobName"),
-//   		ConstraintsResource: &ConstraintsResourceProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   		},
-//   		StatisticsResource: &StatisticsResourceProperty{
-//   			S3Uri: jsii.String("s3Uri"),
-//   		},
-//   	},
-//   	DataQualityJobInput: &DataQualityJobInputProperty{
-//   		BatchTransformInput: &BatchTransformInputProperty{
-//   			DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
-//   			DatasetFormat: &DatasetFormatProperty{
-//   				Csv: &CsvProperty{
-//   					Header: jsii.Boolean(false),
-//   				},
-//   				Json: &JsonProperty{
-//   					Line: jsii.Boolean(false),
-//   				},
-//   				Parquet: jsii.Boolean(false),
-//   			},
-//   			ExcludeFeaturesAttribute: jsii.String("excludeFeaturesAttribute"),
-//   			LocalPath: jsii.String("localPath"),
-//   			S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   			S3InputMode: jsii.String("s3InputMode"),
-//   		},
-//   		EndpointInput: &EndpointInputProperty{
-//   			EndpointName: jsii.String("endpointName"),
-//   			ExcludeFeaturesAttribute: jsii.String("excludeFeaturesAttribute"),
-//   			LocalPath: jsii.String("localPath"),
-//   			S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   			S3InputMode: jsii.String("s3InputMode"),
-//   		},
-//   	},
-//   	DataQualityJobOutputConfig: &MonitoringOutputConfigProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		MonitoringOutputs: &[]interface{}{
-//   			&MonitoringOutputProperty{
-//   				S3Output: &S3OutputProperty{
-//   					LocalPath: jsii.String("localPath"),
-//   					S3UploadMode: jsii.String("s3UploadMode"),
-//   					S3Uri: jsii.String("s3Uri"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	EndpointName: jsii.String("endpointName"),
-//   	JobDefinitionName: jsii.String("jobDefinitionName"),
-//   	JobResources: &MonitoringResourcesProperty{
-//   		ClusterConfig: &ClusterConfigProperty{
-//   			InstanceCount: jsii.Number(123),
-//   			InstanceType: jsii.String("instanceType"),
-//   			VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
-//   			VolumeSizeInGb: jsii.Number(123),
-//   		},
-//   	},
-//   	NetworkConfig: &NetworkConfigProperty{
-//   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
-//   		EnableNetworkIsolation: jsii.Boolean(false),
-//   		VpcConfig: &VpcConfigProperty{
-//   			SecurityGroupIds: &[]*string{
-//   				jsii.String("securityGroupIds"),
-//   			},
-//   			Subnets: &[]*string{
-//   				jsii.String("subnets"),
-//   			},
-//   		},
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	StoppingCondition: &StoppingConditionProperty{
-//   		MaxRuntimeInSeconds: jsii.Number(123),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDataQualityJobDefinitionMixinProps: sagemaker.CfnDataQualityJobDefinitionMixinProps = {
+//     dataQualityAppSpecification: {
+//       containerArguments: ['containerArguments'],
+//       containerEntrypoint: ['containerEntrypoint'],
+//       environment: {
+//         environmentKey: 'environment',
+//       },
+//       imageUri: 'imageUri',
+//       postAnalyticsProcessorSourceUri: 'postAnalyticsProcessorSourceUri',
+//       recordPreprocessorSourceUri: 'recordPreprocessorSourceUri',
+//     },
+//     dataQualityBaselineConfig: {
+//       baseliningJobName: 'baseliningJobName',
+//       constraintsResource: {
+//         s3Uri: 's3Uri',
+//       },
+//       statisticsResource: {
+//         s3Uri: 's3Uri',
+//       },
+//     },
+//     dataQualityJobInput: {
+//       batchTransformInput: {
+//         dataCapturedDestinationS3Uri: 'dataCapturedDestinationS3Uri',
+//         datasetFormat: {
+//           csv: {
+//             header: false,
+//           },
+//           json: {
+//             line: false,
+//           },
+//           parquet: false,
+//         },
+//         excludeFeaturesAttribute: 'excludeFeaturesAttribute',
+//         localPath: 'localPath',
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//       },
+//       endpointInput: {
+//         endpointName: 'endpointName',
+//         excludeFeaturesAttribute: 'excludeFeaturesAttribute',
+//         localPath: 'localPath',
+//         s3DataDistributionType: 's3DataDistributionType',
+//         s3InputMode: 's3InputMode',
+//       },
+//     },
+//     dataQualityJobOutputConfig: {
+//       kmsKeyId: 'kmsKeyId',
+//       monitoringOutputs: [{
+//         s3Output: {
+//           localPath: 'localPath',
+//           s3UploadMode: 's3UploadMode',
+//           s3Uri: 's3Uri',
+//         },
+//       }],
+//     },
+//     endpointName: 'endpointName',
+//     jobDefinitionName: 'jobDefinitionName',
+//     jobResources: {
+//       clusterConfig: {
+//         instanceCount: 123,
+//         instanceType: 'instanceType',
+//         volumeKmsKeyId: 'volumeKmsKeyId',
+//         volumeSizeInGb: 123,
+//       },
+//     },
+//     networkConfig: {
+//       enableInterContainerTrafficEncryption: false,
+//       enableNetworkIsolation: false,
+//       vpcConfig: {
+//         securityGroupIds: ['securityGroupIds'],
+//         subnets: ['subnets'],
+//       },
+//     },
+//     roleArn: 'roleArn',
+//     stoppingCondition: {
+//       maxRuntimeInSeconds: 123,
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-dataqualityjobdefinition.html
 //

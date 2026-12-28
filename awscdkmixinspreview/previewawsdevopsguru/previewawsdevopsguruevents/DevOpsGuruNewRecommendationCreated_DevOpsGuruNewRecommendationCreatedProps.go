@@ -9,132 +9,59 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   devOpsGuruNewRecommendationCreatedProps := &DevOpsGuruNewRecommendationCreatedProps{
-//   	AccountId: &[]*string{
-//   		jsii.String("accountId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InsightDescription: &[]*string{
-//   		jsii.String("insightDescription"),
-//   	},
-//   	InsightId: &[]*string{
-//   		jsii.String("insightId"),
-//   	},
-//   	InsightName: &[]*string{
-//   		jsii.String("insightName"),
-//   	},
-//   	InsightType: &[]*string{
-//   		jsii.String("insightType"),
-//   	},
-//   	InsightUrl: &[]*string{
-//   		jsii.String("insightUrl"),
-//   	},
-//   	MessageType: &[]*string{
-//   		jsii.String("messageType"),
-//   	},
-//   	Recommendations: &[]Recommendation{
-//   		&Recommendation{
-//   			Description: &[]*string{
-//   				jsii.String("description"),
-//   			},
-//   			Link: &[]*string{
-//   				jsii.String("link"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			Reason: &[]*string{
-//   				jsii.String("reason"),
-//   			},
-//   			RelatedAnomalies: &[]RelatedAnomaly{
-//   				&RelatedAnomaly{
-//   					AssociatedResourceArns: &[]*string{
-//   						jsii.String("associatedResourceArns"),
-//   					},
-//   					Resources: &[]AnomalyResource{
-//   						&AnomalyResource{
-//   							Name: &[]*string{
-//   								jsii.String("name"),
-//   							},
-//   							Type: &[]*string{
-//   								jsii.String("type"),
-//   							},
-//   						},
-//   					},
-//   					SourceDetails: &[]RelatedAnomalySourceDetail{
-//   						&RelatedAnomalySourceDetail{
-//   							CloudWatchMetrics: &[]CloudWatchDimension{
-//   								&CloudWatchDimension{
-//   									MetricName: &[]*string{
-//   										jsii.String("metricName"),
-//   									},
-//   									Namespace: &[]*string{
-//   										jsii.String("namespace"),
-//   									},
-//   								},
-//   							},
-//   						},
-//   					},
-//   				},
-//   			},
-//   			RelatedEvents: &[]RelatedEvent{
-//   				&RelatedEvent{
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   					Resources: &[]EventResource{
-//   						&EventResource{
-//   							Name: &[]*string{
-//   								jsii.String("name"),
-//   							},
-//   							Type: &[]*string{
-//   								jsii.String("type"),
-//   							},
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Region: &[]*string{
-//   		jsii.String("region"),
-//   	},
-//   	ResourceCollection: &ResourceCollection{
-//   		CloudFormation: &CloudFormation{
-//   			StackNames: &[]*string{
-//   				jsii.String("stackNames"),
-//   			},
-//   		},
-//   		Tags: &[]TagType{
-//   			&TagType{
-//   				AppBoundaryKey: &[]*string{
-//   					jsii.String("appBoundaryKey"),
-//   				},
-//   				TagValues: &[]*string{
-//   					jsii.String("tagValues"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	StartTimeIso: &[]*string{
-//   		jsii.String("startTimeIso"),
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const devOpsGuruNewRecommendationCreatedProps: devopsguru_events.DevOpsGuruNewRecommendationCreated.DevOpsGuruNewRecommendationCreatedProps = {
+//     accountId: ['accountId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     insightDescription: ['insightDescription'],
+//     insightId: ['insightId'],
+//     insightName: ['insightName'],
+//     insightType: ['insightType'],
+//     insightUrl: ['insightUrl'],
+//     messageType: ['messageType'],
+//     recommendations: [{
+//       description: ['description'],
+//       link: ['link'],
+//       name: ['name'],
+//       reason: ['reason'],
+//       relatedAnomalies: [{
+//         associatedResourceArns: ['associatedResourceArns'],
+//         resources: [{
+//           name: ['name'],
+//           type: ['type'],
+//         }],
+//         sourceDetails: [{
+//           cloudWatchMetrics: [{
+//             metricName: ['metricName'],
+//             namespace: ['namespace'],
+//           }],
+//         }],
+//       }],
+//       relatedEvents: [{
+//         name: ['name'],
+//         resources: [{
+//           name: ['name'],
+//           type: ['type'],
+//         }],
+//       }],
+//     }],
+//     region: ['region'],
+//     resourceCollection: {
+//       cloudFormation: {
+//         stackNames: ['stackNames'],
+//       },
+//       tags: [{
+//         appBoundaryKey: ['appBoundaryKey'],
+//         tagValues: ['tagValues'],
+//       }],
+//     },
+//     startTime: ['startTime'],
+//     startTimeIso: ['startTimeIso'],
+//   };
 //
 // Experimental.
 type DevOpsGuruNewRecommendationCreated_DevOpsGuruNewRecommendationCreatedProps struct {

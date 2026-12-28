@@ -9,33 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDBProxyTargetGroupMixinProps := &CfnDBProxyTargetGroupMixinProps{
-//   	ConnectionPoolConfigurationInfo: &ConnectionPoolConfigurationInfoFormatProperty{
-//   		ConnectionBorrowTimeout: jsii.Number(123),
-//   		InitQuery: jsii.String("initQuery"),
-//   		MaxConnectionsPercent: jsii.Number(123),
-//   		MaxIdleConnectionsPercent: jsii.Number(123),
-//   		SessionPinningFilters: &[]*string{
-//   			jsii.String("sessionPinningFilters"),
-//   		},
-//   	},
-//   	DbClusterIdentifiers: &[]interface{}{
-//   		jsii.String("dbClusterIdentifiers"),
-//   	},
-//   	DbInstanceIdentifiers: &[]*string{
-//   		jsii.String("dbInstanceIdentifiers"),
-//   	},
-//   	DbProxyName: jsii.String("dbProxyName"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TargetGroupName: jsii.String("targetGroupName"),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDBProxyTargetGroupMixinProps: rds.CfnDBProxyTargetGroupMixinProps = {
+//     connectionPoolConfigurationInfo: {
+//       connectionBorrowTimeout: 123,
+//       initQuery: 'initQuery',
+//       maxConnectionsPercent: 123,
+//       maxIdleConnectionsPercent: 123,
+//       sessionPinningFilters: ['sessionPinningFilters'],
+//     },
+//     dbClusterIdentifiers: ['dbClusterIdentifiers'],
+//     dbInstanceIdentifiers: ['dbInstanceIdentifiers'],
+//     dbProxyName: 'dbProxyName',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targetGroupName: 'targetGroupName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbproxytargetgroup.html
 //

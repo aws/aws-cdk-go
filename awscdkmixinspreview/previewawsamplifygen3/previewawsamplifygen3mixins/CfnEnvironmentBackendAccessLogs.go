@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnEnvironmentBackendAccessLogs := awscdkmixinspreview.Mixins.NewCfnEnvironmentBackendAccessLogs()
+//   import { mixins as amplifygen3_mixins } from '@aws-cdk/mixins-preview/aws-amplifygen3';
+//   const cfnEnvironmentBackendAccessLogs = new amplifygen3_mixins.CfnEnvironmentBackendAccessLogs();
 //
 type CfnEnvironmentBackendAccessLogs interface {
 	// Delivers logs to a pre-created delivery destination.

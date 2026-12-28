@@ -4,14 +4,11 @@ package previewawsgameliftmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnGameSessionQueueQueuePlacementLogsLogGroupProps := &CfnGameSessionQueueQueuePlacementLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnGameSessionQueueQueuePlacementLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnGameSessionQueueQueuePlacementLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnGameSessionQueueQueuePlacementLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as gamelift_mixins } from '@aws-cdk/mixins-preview/aws-gamelift';
+//   const cfnGameSessionQueueQueuePlacementLogsLogGroupProps: gamelift_mixins.CfnGameSessionQueueQueuePlacementLogsLogGroupProps = {
+//     outputFormat: gamelift_mixins.CfnGameSessionQueueQueuePlacementLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [gamelift_mixins.CfnGameSessionQueueQueuePlacementLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnGameSessionQueueQueuePlacementLogsLogGroupProps struct {

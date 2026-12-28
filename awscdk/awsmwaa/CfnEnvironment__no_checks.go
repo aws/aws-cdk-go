@@ -116,6 +116,18 @@ func (j *jsiiProxy_CfnEnvironment) validateSetAirflowConfigurationOptionsParamet
 	return nil
 }
 
+func (j *jsiiProxy_CfnEnvironment) validateSetDagS3PathParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CfnEnvironment) validateSetExecutionRoleArnParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CfnEnvironment) validateSetIdentityCenterConfigurationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnEnvironment) validateSetLoggingConfigurationParameters(val interface{}) error {
 	return nil
 }
@@ -128,7 +140,15 @@ func (j *jsiiProxy_CfnEnvironment) validateSetNetworkConfigurationParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_CfnEnvironment) validateSetSourceBucketArnParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnEnvironment) validateSetTagsRawParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_CfnEnvironment) validateSetTeamsParameters(val interface{}) error {
 	return nil
 }
 

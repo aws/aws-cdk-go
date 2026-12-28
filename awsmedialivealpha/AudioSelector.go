@@ -54,7 +54,7 @@ type AudioSelector interface {
 	// The name of this audio selector.
 	//
 	// Reference it from features that monitor a specific
-	// selector, such as an audio-silence {@link FailoverCondition }.
+	// selector, such as an audio-silence {@link FailoverCondition}.
 	// Experimental.
 	Name() *string
 }

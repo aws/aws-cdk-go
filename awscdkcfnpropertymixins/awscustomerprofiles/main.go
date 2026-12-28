@@ -332,6 +332,34 @@ func init() {
 		reflect.TypeOf((*CfnIntegrationPropsMixin_ZendeskSourcePropertiesProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_customerprofiles.CfnIntentDefinitionMixinProps",
+		reflect.TypeOf((*CfnIntentDefinitionMixinProps)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@aws-cdk/cfn-property-mixins.aws_customerprofiles.CfnIntentDefinitionPropsMixin",
+		reflect.TypeOf((*CfnIntentDefinitionPropsMixin)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyTo", GoMethod: "ApplyTo"},
+			_jsii_.MemberProperty{JsiiProperty: "props", GoGetter: "Props"},
+			_jsii_.MemberProperty{JsiiProperty: "strategy", GoGetter: "Strategy"},
+			_jsii_.MemberMethod{JsiiMethod: "supports", GoMethod: "Supports"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CfnIntentDefinitionPropsMixin{}
+			_jsii_.InitJsiiProxy(&j.Type__awscdkMixin)
+			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_customerprofiles.CfnIntentDefinitionPropsMixin.IntentConfigProperty",
+		reflect.TypeOf((*CfnIntentDefinitionPropsMixin_IntentConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_customerprofiles.CfnIntentDefinitionPropsMixin.IntentTypeConfigProperty",
+		reflect.TypeOf((*CfnIntentDefinitionPropsMixin_IntentTypeConfigProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_customerprofiles.CfnObjectTypeMixinProps",
 		reflect.TypeOf((*CfnObjectTypeMixinProps)(nil)).Elem(),
 	)

@@ -8,11 +8,10 @@ package awsxray
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cloudWatchLogsConfigurationProperty := &CloudWatchLogsConfigurationProperty{
-//   	SpansLogGroupKmsKeyId: jsii.String("spansLogGroupKmsKeyId"),
-//   }
+//   import { aws_xray as xray } from '@aws-cdk/cfn-property-mixins';
+//   const cloudWatchLogsConfigurationProperty: xray.CfnTransactionSearchConfigPropsMixin.CloudWatchLogsConfigurationProperty = {
+//     spansLogGroupKmsKeyId: 'spansLogGroupKmsKeyId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-xray-transactionsearchconfig-cloudwatchlogsconfiguration.html
 //

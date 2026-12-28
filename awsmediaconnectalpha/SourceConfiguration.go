@@ -83,6 +83,9 @@ func SourceConfiguration_Cdi(input *SourceCdi) SourceConfiguration {
 //
 // The entitlement is set by the
 // content originator and the ARN is generated as part of the originator's flow.
+//
+// The entitlement must be imported using `FlowEntitlement.fromFlowEntitlementArn()`
+// as entitlements are created by the content originator in a different AWS account.
 // Experimental.
 func SourceConfiguration_Entitlement(input *EntitlementSource) SourceConfiguration {
 	_init_.Initialize()

@@ -6,12 +6,11 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDefaultHostManagementConfigurationMixinProps := &CfnDefaultHostManagementConfigurationMixinProps{
-//   	CustomerManagedRoleArn: jsii.String("customerManagedRoleArn"),
-//   	PermissionModel: jsii.String("permissionModel"),
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDefaultHostManagementConfigurationMixinProps: ssm.CfnDefaultHostManagementConfigurationMixinProps = {
+//     customerManagedRoleArn: 'customerManagedRoleArn',
+//     permissionModel: 'permissionModel',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-defaulthostmanagementconfiguration.html
 //

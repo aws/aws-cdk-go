@@ -23,6 +23,7 @@ import (
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	MaxSessionDuration: jsii.Number(123),
+//   	MaxSigninSessionDuration: jsii.Number(123),
 //   	Path: jsii.String("path"),
 //   	PermissionsBoundary: jsii.String("permissionsBoundary"),
 //   	Policies: &[]interface{}{
@@ -67,6 +68,9 @@ type CfnRoleProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-role.html#cfn-iam-role-maxsessionduration
 	//
 	MaxSessionDuration *float64 `field:"optional" json:"maxSessionDuration" yaml:"maxSessionDuration"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-role.html#cfn-iam-role-maxsigninsessionduration
+	//
+	MaxSigninSessionDuration *float64 `field:"optional" json:"maxSigninSessionDuration" yaml:"maxSigninSessionDuration"`
 	// The path to the role. For more information about paths, see [IAM Identifiers](https://docs.aws.amazon.com/IAM/latest/UserGuide/Using_Identifiers.html) in the *IAM User Guide* .
 	//
 	// This parameter is optional. If it is not included, it defaults to a slash (/).

@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   gameLiftMatchmakingEvent := awscdkmixinspreview.Events.NewGameLiftMatchmakingEvent()
+//   import { events as gamelift_events } from '@aws-cdk/mixins-preview/aws-gamelift';
+//   const gameLiftMatchmakingEvent = new gamelift_events.GameLiftMatchmakingEvent();
 //
 // Experimental.
 type GameLiftMatchmakingEvent interface {

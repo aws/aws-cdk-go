@@ -9,27 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTrustedTokenIssuerMixinProps := &CfnTrustedTokenIssuerMixinProps{
-//   	InstanceArn: jsii.String("instanceArn"),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrustedTokenIssuerConfiguration: &TrustedTokenIssuerConfigurationProperty{
-//   		OidcJwtConfiguration: &OidcJwtConfigurationProperty{
-//   			ClaimAttributePath: jsii.String("claimAttributePath"),
-//   			IdentityStoreAttributePath: jsii.String("identityStoreAttributePath"),
-//   			IssuerUrl: jsii.String("issuerUrl"),
-//   			JwksRetrievalOption: jsii.String("jwksRetrievalOption"),
-//   		},
-//   	},
-//   	TrustedTokenIssuerType: jsii.String("trustedTokenIssuerType"),
-//   }
+//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTrustedTokenIssuerMixinProps: sso.CfnTrustedTokenIssuerMixinProps = {
+//     instanceArn: 'instanceArn',
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     trustedTokenIssuerConfiguration: {
+//       oidcJwtConfiguration: {
+//         claimAttributePath: 'claimAttributePath',
+//         identityStoreAttributePath: 'identityStoreAttributePath',
+//         issuerUrl: 'issuerUrl',
+//         jwksRetrievalOption: 'jwksRetrievalOption',
+//       },
+//     },
+//     trustedTokenIssuerType: 'trustedTokenIssuerType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-trustedtokenissuer.html
 //

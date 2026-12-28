@@ -6,16 +6,13 @@ package awswellarchitected
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnAgentGoalMixinProps := &CfnAgentGoalMixinProps{
-//   	Description: jsii.String("description"),
-//   	Pillars: &[]*string{
-//   		jsii.String("pillars"),
-//   	},
-//   	ProfileArn: jsii.String("profileArn"),
-//   	Title: jsii.String("title"),
-//   }
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   const cfnAgentGoalMixinProps: wellarchitected.CfnAgentGoalMixinProps = {
+//     description: 'description',
+//     pillars: ['pillars'],
+//     profileArn: 'profileArn',
+//     title: 'title',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentgoal.html
 //

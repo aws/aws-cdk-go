@@ -576,7 +576,7 @@ cluster := eks.NewCluster(this, jsii.String("cluster-to-rename"), &ClusterProps{
 })
 
 // allow the cluster admin role to delete the cluster 'foo'
-cluster.AdminRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+cluster.AdminRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("eks:DeleteCluster"),
 		jsii.String("eks:DescribeCluster"),
@@ -1480,7 +1480,7 @@ var vpc Vpc
 // Option 1: Add your current assumed IAM role to system:masters. Make sure to add relevant policies.
 cluster.awsAuth.AddMastersRole(your_current_role)
 
-your_current_role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+your_current_role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("eks:AccessKubernetesApi"),
 		jsii.String("eks:Describe*"),
@@ -1509,7 +1509,7 @@ cluster := eks.NewCluster(this, jsii.String("EksCluster"), &ClusterProps{
 	MastersRole: MastersRole,
 })
 
-mastersRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+mastersRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("eks:AccessKubernetesApi"),
 		jsii.String("eks:Describe*"),
@@ -1529,7 +1529,7 @@ var cluster Cluster
 consoleReadOnlyRole := iam.NewRole(this, jsii.String("ConsoleReadOnlyRole"), &RoleProps{
 	AssumedBy: iam.NewArnPrincipal(jsii.String("arn_for_trusted_principal")),
 })
-consoleReadOnlyRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+consoleReadOnlyRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("eks:AccessKubernetesApi"),
 		jsii.String("eks:Describe*"),

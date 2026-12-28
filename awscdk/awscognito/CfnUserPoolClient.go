@@ -104,7 +104,14 @@ type CfnUserPoolClient interface {
 	SetAnalyticsConfiguration(val interface{})
 	// The ID of the app client, for example `1example23456789` .
 	AttrClientId() *string
+	// The app client secret.
+	//
+	// Not returned when Amazon Cognito manages the app client's secret in AWS Secrets Manager. Use ClientSecretArn instead.
 	AttrClientSecret() *string
+	// The ARN of the AWS Secrets Manager secret that holds the app client's secret.
+	//
+	// Present only when Amazon Cognito manages the app client's secret in AWS Secrets Manager.
+	AttrClientSecretArn() *string
 	AttrName() *string
 	// Amazon Cognito creates a session token for each API request in an authentication flow.
 	AuthSessionValidity() *float64
@@ -162,6 +169,9 @@ type CfnUserPoolClient interface {
 	// Errors and responses that you want Amazon Cognito APIs to return during authentication, account confirmation, and password recovery when the user doesn't exist in the user pool.
 	PreventUserExistenceErrors() *string
 	SetPreventUserExistenceErrors(val *string)
+	// When true, Amazon Cognito also stores the app client's secret in an AWS Secrets Manager secret, rotates it, and returns ClientSecretArn instead of ClientSecret.
+	PublishSecretsInAwsSecretsManager() interface{}
+	SetPublishSecretsInAwsSecretsManager(val interface{})
 	// The list of user attributes that you want your app client to have read access to.
 	ReadAttributes() *[]*string
 	SetReadAttributes(val *[]*string)
@@ -447,6 +457,16 @@ func (j *jsiiProxy_CfnUserPoolClient) AttrClientSecret() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnUserPoolClient) AttrClientSecretArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrClientSecretArn",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnUserPoolClient) AttrName() *string {
 	var returns *string
 	_jsii_.Get(
@@ -642,6 +662,16 @@ func (j *jsiiProxy_CfnUserPoolClient) PreventUserExistenceErrors() *string {
 	_jsii_.Get(
 		j,
 		"preventUserExistenceErrors",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnUserPoolClient) PublishSecretsInAwsSecretsManager() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"publishSecretsInAwsSecretsManager",
 		&returns,
 	)
 	return returns
@@ -936,6 +966,17 @@ func (j *jsiiProxy_CfnUserPoolClient)SetPreventUserExistenceErrors(val *string) 
 	_jsii_.Set(
 		j,
 		"preventUserExistenceErrors",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnUserPoolClient)SetPublishSecretsInAwsSecretsManager(val interface{}) {
+	if err := j.validateSetPublishSecretsInAwsSecretsManagerParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"publishSecretsInAwsSecretsManager",
 		val,
 	)
 }

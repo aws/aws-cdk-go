@@ -283,7 +283,20 @@ package awsinspectorv2
 //   					Comparison: jsii.String("comparison"),
 //   					Value: jsii.String("value"),
 //   				},
+//   				PurlQualifier: &PurlQualifierFilterProperty{
+//   					Comparison: jsii.String("comparison"),
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
 //   				Release: &StringFilterProperty{
+//   					Comparison: jsii.String("comparison"),
+//   					Value: jsii.String("value"),
+//   				},
+//   				RuntimeReachability: &RuntimeReachabilityFilterProperty{
+//   					Comparison: jsii.String("comparison"),
+//   					Value: jsii.String("value"),
+//   				},
+//   				RuntimeReachabilityReason: &RuntimeReachabilityReasonFilterProperty{
 //   					Comparison: jsii.String("comparison"),
 //   					Value: jsii.String("value"),
 //   				},

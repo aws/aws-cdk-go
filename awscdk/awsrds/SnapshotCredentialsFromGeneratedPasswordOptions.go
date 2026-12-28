@@ -39,7 +39,7 @@ type SnapshotCredentialsFromGeneratedPasswordOptions struct {
 	//
 	EncryptionKey awskms.IKey `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// The characters to exclude from the generated password.
-	// Default: - the DatabaseSecret default exclude character set (" %+~`#$&*()|[]{}:;<>?!'/@\"\\")
+	// Default: - the DatabaseSecret default exclude character set (a space, a backtick and `%+~#$&*()|[]{}:;<>?!'/@"\`)
 	//
 	ExcludeCharacters *string `field:"optional" json:"excludeCharacters" yaml:"excludeCharacters"`
 	// A list of regions where to replicate this secret.

@@ -6,16 +6,11 @@ package previewawsglueevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParameters := &RequestParameters{
-//   	AllocatedCapacity: &[]*string{
-//   		jsii.String("allocatedCapacity"),
-//   	},
-//   	JobName: &[]*string{
-//   		jsii.String("jobName"),
-//   	},
-//   }
+//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
+//   const requestParameters: glue_events.AWSAPICallViaCloudTrail.RequestParameters = {
+//     allocatedCapacity: ['allocatedCapacity'],
+//     jobName: ['jobName'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

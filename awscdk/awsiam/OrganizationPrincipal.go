@@ -21,7 +21,7 @@ type OrganizationPrincipal interface {
 	AssumeRoleAction() *string
 	// The principal to grant permissions to.
 	GrantPrincipal() IPrincipal
-	// The unique identifier (ID) of an organization (i.e. o-12345abcde) It must match regex pattern ^o-[a-z0-9]{10,32}$.
+	// The unique identifier (ID) of an organization (i.e. o-12345abcde) It must match regex pattern `^o-[a-z0-9]{10,32}$`.
 	OrganizationId() *string
 	// Return the policy fragment that identifies this principal in a Policy.
 	PolicyFragment() PrincipalPolicyFragment
@@ -38,6 +38,10 @@ type OrganizationPrincipal interface {
 	// permissions to assume the given role.
 	AddToAssumeRolePolicy(document PolicyDocument)
 	// Add to the policy of this principal.
+	//
+	// Returns: true if the statement was added, false if the principal in
+	// question does not have a policy document to add the statement to.
+	// Deprecated: Use `addToPrincipalPolicy` instead.
 	AddToPolicy(statement PolicyStatement) *bool
 	// Add to the policy of this principal.
 	AddToPrincipalPolicy(statement PolicyStatement) *AddToPrincipalPolicyResult

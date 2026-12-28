@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cacheUpdateFailed := awscdkmixinspreview.Events.NewCacheUpdateFailed()
+//   import { events as elasticache_events } from '@aws-cdk/mixins-preview/aws-elasticache';
+//   const cacheUpdateFailed = new elasticache_events.CacheUpdateFailed();
 //
 // Experimental.
 type CacheUpdateFailed interface {

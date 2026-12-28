@@ -4,12 +4,11 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   toolOutputConfigurationProperty := &ToolOutputConfigurationProperty{
-//   	OutputVariableNameOverride: jsii.String("outputVariableNameOverride"),
-//   	SessionDataNamespace: jsii.String("sessionDataNamespace"),
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const toolOutputConfigurationProperty: wisdom.CfnAIAgentPropsMixin.ToolOutputConfigurationProperty = {
+//     outputVariableNameOverride: 'outputVariableNameOverride',
+//     sessionDataNamespace: 'sessionDataNamespace',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-tooloutputconfiguration.html
 //

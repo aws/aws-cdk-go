@@ -6,12 +6,11 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dnsEntryProperty := &DnsEntryProperty{
-//   	DomainName: jsii.String("domainName"),
-//   	HostedZoneId: jsii.String("hostedZoneId"),
-//   }
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   const dnsEntryProperty: vpclattice.CfnServicePropsMixin.DnsEntryProperty = {
+//     domainName: 'domainName',
+//     hostedZoneId: 'hostedZoneId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-service-dnsentry.html
 //

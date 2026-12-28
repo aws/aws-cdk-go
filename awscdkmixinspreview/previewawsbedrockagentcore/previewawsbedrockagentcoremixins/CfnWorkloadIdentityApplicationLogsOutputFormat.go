@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnWorkloadIdentityApplicationLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnWorkloadIdentityApplicationLogsOutputFormat()
+//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
+//   const cfnWorkloadIdentityApplicationLogsOutputFormat = new bedrockagentcore_mixins.CfnWorkloadIdentityApplicationLogsOutputFormat();
 //
 // Experimental.
 type CfnWorkloadIdentityApplicationLogsOutputFormat interface {

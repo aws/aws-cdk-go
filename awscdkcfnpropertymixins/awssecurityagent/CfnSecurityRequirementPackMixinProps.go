@@ -9,29 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnSecurityRequirementPackMixinProps := &CfnSecurityRequirementPackMixinProps{
-//   	Description: jsii.String("description"),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Name: jsii.String("name"),
-//   	SecurityRequirements: &[]interface{}{
-//   		&SecurityRequirementProperty{
-//   			Description: jsii.String("description"),
-//   			Domain: jsii.String("domain"),
-//   			Evaluation: jsii.String("evaluation"),
-//   			Name: jsii.String("name"),
-//   			Remediation: jsii.String("remediation"),
-//   		},
-//   	},
-//   	Status: jsii.String("status"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const cfnSecurityRequirementPackMixinProps: securityagent.CfnSecurityRequirementPackMixinProps = {
+//     description: 'description',
+//     kmsKeyId: 'kmsKeyId',
+//     name: 'name',
+//     securityRequirements: [{
+//       description: 'description',
+//       domain: 'domain',
+//       evaluation: 'evaluation',
+//       name: 'name',
+//       remediation: 'remediation',
+//     }],
+//     status: 'status',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-securityrequirementpack.html
 //

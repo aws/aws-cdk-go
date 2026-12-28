@@ -9,75 +9,66 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
 //
-//   var copyStepDetails interface{}
-//   var customStepDetails interface{}
-//   var deleteStepDetails interface{}
-//   var tagStepDetails interface{}
-//
-//   cfnWorkflowMixinProps := &CfnWorkflowMixinProps{
-//   	Description: jsii.String("description"),
-//   	OnExceptionSteps: &[]interface{}{
-//   		&WorkflowStepProperty{
-//   			CopyStepDetails: copyStepDetails,
-//   			CustomStepDetails: customStepDetails,
-//   			DecryptStepDetails: &DecryptStepDetailsProperty{
-//   				DestinationFileLocation: &InputFileLocationProperty{
-//   					EfsFileLocation: &EfsInputFileLocationProperty{
-//   						FileSystemId: jsii.String("fileSystemId"),
-//   						Path: jsii.String("path"),
-//   					},
-//   					S3FileLocation: &S3InputFileLocationProperty{
-//   						Bucket: jsii.String("bucket"),
-//   						Key: jsii.String("key"),
-//   					},
-//   				},
-//   				Name: jsii.String("name"),
-//   				OverwriteExisting: jsii.String("overwriteExisting"),
-//   				SourceFileLocation: jsii.String("sourceFileLocation"),
-//   				Type: jsii.String("type"),
-//   			},
-//   			DeleteStepDetails: deleteStepDetails,
-//   			TagStepDetails: tagStepDetails,
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   	Steps: &[]interface{}{
-//   		&WorkflowStepProperty{
-//   			CopyStepDetails: copyStepDetails,
-//   			CustomStepDetails: customStepDetails,
-//   			DecryptStepDetails: &DecryptStepDetailsProperty{
-//   				DestinationFileLocation: &InputFileLocationProperty{
-//   					EfsFileLocation: &EfsInputFileLocationProperty{
-//   						FileSystemId: jsii.String("fileSystemId"),
-//   						Path: jsii.String("path"),
-//   					},
-//   					S3FileLocation: &S3InputFileLocationProperty{
-//   						Bucket: jsii.String("bucket"),
-//   						Key: jsii.String("key"),
-//   					},
-//   				},
-//   				Name: jsii.String("name"),
-//   				OverwriteExisting: jsii.String("overwriteExisting"),
-//   				SourceFileLocation: jsii.String("sourceFileLocation"),
-//   				Type: jsii.String("type"),
-//   			},
-//   			DeleteStepDetails: deleteStepDetails,
-//   			TagStepDetails: tagStepDetails,
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   	StructuredLogDestinations: &[]*string{
-//   		jsii.String("structuredLogDestinations"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   declare const copyStepDetails: any;
+//   declare const customStepDetails: any;
+//   declare const deleteStepDetails: any;
+//   declare const tagStepDetails: any;
+//   const cfnWorkflowMixinProps: transfer.CfnWorkflowMixinProps = {
+//     description: 'description',
+//     onExceptionSteps: [{
+//       copyStepDetails: copyStepDetails,
+//       customStepDetails: customStepDetails,
+//       decryptStepDetails: {
+//         destinationFileLocation: {
+//           efsFileLocation: {
+//             fileSystemId: 'fileSystemId',
+//             path: 'path',
+//           },
+//           s3FileLocation: {
+//             bucket: 'bucket',
+//             key: 'key',
+//           },
+//         },
+//         name: 'name',
+//         overwriteExisting: 'overwriteExisting',
+//         sourceFileLocation: 'sourceFileLocation',
+//         type: 'type',
+//       },
+//       deleteStepDetails: deleteStepDetails,
+//       tagStepDetails: tagStepDetails,
+//       type: 'type',
+//     }],
+//     steps: [{
+//       copyStepDetails: copyStepDetails,
+//       customStepDetails: customStepDetails,
+//       decryptStepDetails: {
+//         destinationFileLocation: {
+//           efsFileLocation: {
+//             fileSystemId: 'fileSystemId',
+//             path: 'path',
+//           },
+//           s3FileLocation: {
+//             bucket: 'bucket',
+//             key: 'key',
+//           },
+//         },
+//         name: 'name',
+//         overwriteExisting: 'overwriteExisting',
+//         sourceFileLocation: 'sourceFileLocation',
+//         type: 'type',
+//       },
+//       deleteStepDetails: deleteStepDetails,
+//       tagStepDetails: tagStepDetails,
+//       type: 'type',
+//     }],
+//     structuredLogDestinations: ['structuredLogDestinations'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-workflow.html
 //

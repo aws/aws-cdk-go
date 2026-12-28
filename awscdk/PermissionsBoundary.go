@@ -48,10 +48,10 @@ type jsiiProxy_PermissionsBoundary struct {
 // that the Stack has the environment specified, it does not work with environment
 // agnostic stacks.
 //
-// - '${AWS::Partition}'
-// - '${AWS::Region}'
-// - '${AWS::AccountId}'
-// - '${Qualifier}'.
+// - `'${AWS::Partition}'`
+// - `'${AWS::Region}'`
+// - `'${AWS::AccountId}'`
+// - `'${Qualifier}'`.
 //
 // Example:
 //   awscdk.NewStage(app, jsii.String("ProdStage"), &StageProps{
@@ -83,10 +83,10 @@ func PermissionsBoundary_FromArn(arn *string) PermissionsBoundary {
 // that the Stack has the environment specified, it does not work with environment
 // agnostic stacks.
 //
-// - '${AWS::Partition}'
-// - '${AWS::Region}'
-// - '${AWS::AccountId}'
-// - '${Qualifier}'.
+// - `'${AWS::Partition}'`
+// - `'${AWS::Region}'`
+// - `'${AWS::AccountId}'`
+// - `'${Qualifier}'`.
 //
 // Example:
 //   awscdk.NewStage(app, jsii.String("ProdStage"), &StageProps{

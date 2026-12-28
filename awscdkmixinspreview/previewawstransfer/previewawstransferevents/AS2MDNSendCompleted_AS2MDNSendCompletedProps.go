@@ -9,92 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aS2MDNSendCompletedProps := &AS2MDNSendCompletedProps{
-//   	AgreementId: &[]*string{
-//   		jsii.String("agreementId"),
-//   	},
-//   	As2From: &[]*string{
-//   		jsii.String("as2From"),
-//   	},
-//   	As2MessageId: &[]*string{
-//   		jsii.String("as2MessageId"),
-//   	},
-//   	As2To: &[]*string{
-//   		jsii.String("as2To"),
-//   	},
-//   	Bytes: &[]*string{
-//   		jsii.String("bytes"),
-//   	},
-//   	ClientIp: &[]*string{
-//   		jsii.String("clientIp"),
-//   	},
-//   	Disposition: &[]*string{
-//   		jsii.String("disposition"),
-//   	},
-//   	EndTimestamp: &[]*string{
-//   		jsii.String("endTimestamp"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	MdnMessageId: &[]*string{
-//   		jsii.String("mdnMessageId"),
-//   	},
-//   	MdnSubject: &[]*string{
-//   		jsii.String("mdnSubject"),
-//   	},
-//   	MdnType: &[]*string{
-//   		jsii.String("mdnType"),
-//   	},
-//   	MessageSubject: &[]*string{
-//   		jsii.String("messageSubject"),
-//   	},
-//   	RequesterFileName: &[]*string{
-//   		jsii.String("requesterFileName"),
-//   	},
-//   	RequestPath: &[]*string{
-//   		jsii.String("requestPath"),
-//   	},
-//   	S3Attributes: &S3Attributes{
-//   		FileBucket: &[]*string{
-//   			jsii.String("fileBucket"),
-//   		},
-//   		FileKey: &[]*string{
-//   			jsii.String("fileKey"),
-//   		},
-//   		JsonBucket: &[]*string{
-//   			jsii.String("jsonBucket"),
-//   		},
-//   		JsonKey: &[]*string{
-//   			jsii.String("jsonKey"),
-//   		},
-//   		MdnBucket: &[]*string{
-//   			jsii.String("mdnBucket"),
-//   		},
-//   		MdnKey: &[]*string{
-//   			jsii.String("mdnKey"),
-//   		},
-//   	},
-//   	ServerId: &[]*string{
-//   		jsii.String("serverId"),
-//   	},
-//   	StartTimestamp: &[]*string{
-//   		jsii.String("startTimestamp"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const aS2MDNSendCompletedProps: transfer_events.AS2MDNSendCompleted.AS2MDNSendCompletedProps = {
+//     agreementId: ['agreementId'],
+//     as2From: ['as2From'],
+//     as2MessageId: ['as2MessageId'],
+//     as2To: ['as2To'],
+//     bytes: ['bytes'],
+//     clientIp: ['clientIp'],
+//     disposition: ['disposition'],
+//     endTimestamp: ['endTimestamp'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     mdnMessageId: ['mdnMessageId'],
+//     mdnSubject: ['mdnSubject'],
+//     mdnType: ['mdnType'],
+//     messageSubject: ['messageSubject'],
+//     requesterFileName: ['requesterFileName'],
+//     requestPath: ['requestPath'],
+//     s3Attributes: {
+//       fileBucket: ['fileBucket'],
+//       fileKey: ['fileKey'],
+//       jsonBucket: ['jsonBucket'],
+//       jsonKey: ['jsonKey'],
+//       mdnBucket: ['mdnBucket'],
+//       mdnKey: ['mdnKey'],
+//     },
+//     serverId: ['serverId'],
+//     startTimestamp: ['startTimestamp'],
+//     statusCode: ['statusCode'],
+//   };
 //
 // Experimental.
 type AS2MDNSendCompleted_AS2MDNSendCompletedProps struct {

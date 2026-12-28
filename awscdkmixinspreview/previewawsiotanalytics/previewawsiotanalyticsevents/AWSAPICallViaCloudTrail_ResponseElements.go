@@ -6,54 +6,25 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   responseElements := &ResponseElements{
-//   	ChannelArn: &[]*string{
-//   		jsii.String("channelArn"),
-//   	},
-//   	ChannelName: &[]*string{
-//   		jsii.String("channelName"),
-//   	},
-//   	DatasetArn: &[]*string{
-//   		jsii.String("datasetArn"),
-//   	},
-//   	DatasetName: &[]*string{
-//   		jsii.String("datasetName"),
-//   	},
-//   	DatastoreArn: &[]*string{
-//   		jsii.String("datastoreArn"),
-//   	},
-//   	DatastoreIndexArn: &[]*string{
-//   		jsii.String("datastoreIndexArn"),
-//   	},
-//   	DatastoreIndexName: &[]*string{
-//   		jsii.String("datastoreIndexName"),
-//   	},
-//   	DatastoreName: &[]*string{
-//   		jsii.String("datastoreName"),
-//   	},
-//   	PipelineArn: &[]*string{
-//   		jsii.String("pipelineArn"),
-//   	},
-//   	PipelineName: &[]*string{
-//   		jsii.String("pipelineName"),
-//   	},
-//   	ReprocessingId: &[]*string{
-//   		jsii.String("reprocessingId"),
-//   	},
-//   	RetentionPeriod: &RetentionPeriod1{
-//   		NumberOfDays: &[]*string{
-//   			jsii.String("numberOfDays"),
-//   		},
-//   		Unlimited: &[]*string{
-//   			jsii.String("unlimited"),
-//   		},
-//   	},
-//   	VersionId: &[]*string{
-//   		jsii.String("versionId"),
-//   	},
-//   }
+//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
+//   const responseElements: iotanalytics_events.AWSAPICallViaCloudTrail.ResponseElements = {
+//     channelArn: ['channelArn'],
+//     channelName: ['channelName'],
+//     datasetArn: ['datasetArn'],
+//     datasetName: ['datasetName'],
+//     datastoreArn: ['datastoreArn'],
+//     datastoreIndexArn: ['datastoreIndexArn'],
+//     datastoreIndexName: ['datastoreIndexName'],
+//     datastoreName: ['datastoreName'],
+//     pipelineArn: ['pipelineArn'],
+//     pipelineName: ['pipelineName'],
+//     reprocessingId: ['reprocessingId'],
+//     retentionPeriod: {
+//       numberOfDays: ['numberOfDays'],
+//       unlimited: ['unlimited'],
+//     },
+//     versionId: ['versionId'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElements struct {

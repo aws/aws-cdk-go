@@ -6,17 +6,14 @@ package awsrefactorspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   uriPathRouteInputProperty := &UriPathRouteInputProperty{
-//   	ActivationState: jsii.String("activationState"),
-//   	AppendSourcePath: jsii.Boolean(false),
-//   	IncludeChildPaths: jsii.Boolean(false),
-//   	Methods: &[]*string{
-//   		jsii.String("methods"),
-//   	},
-//   	SourcePath: jsii.String("sourcePath"),
-//   }
+//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
+//   const uriPathRouteInputProperty: refactorspaces.CfnRoutePropsMixin.UriPathRouteInputProperty = {
+//     activationState: 'activationState',
+//     appendSourcePath: false,
+//     includeChildPaths: false,
+//     methods: ['methods'],
+//     sourcePath: 'sourcePath',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-refactorspaces-route-uripathrouteinput.html
 //

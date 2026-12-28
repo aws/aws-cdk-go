@@ -140,14 +140,16 @@ type CfnFirewallMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-natgatewaycreatemappings
 	//
 	NatGatewayCreateMappings interface{} `field:"optional" json:"natGatewayCreateMappings" yaml:"natGatewayCreateMappings"`
-	// The NAT gateways that the firewall proxies egress traffic through when NoSourcePreservation is true.
+	// Deprecated.
+	//
+	// Attaching an existing NAT gateway to a proxy-mode firewall is no longer supported; use NatGatewayCreateMappings so that Network Firewall creates the NAT gateway. A template that sets this property fails.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-natgatewaymappings
 	//
 	// Deprecated: this property has been deprecated.
 	NatGatewayMappings interface{} `field:"optional" json:"natGatewayMappings" yaml:"natGatewayMappings"`
-	// Indicates whether the firewall operates in proxy mode, where the source IP address of traffic is not preserved.
+	// Deprecated.
 	//
-	// When true, specify NatGatewayMappings and VpcEndpoint instead of the top-level VpcId and SubnetMappings. You can't change this setting after you create the firewall.
+	// You don't need to specify this property: a firewall that you create with VpcEndpoint and NatGatewayCreateMappings is a proxy-mode firewall. Network Firewall still accepts true, and returns true for a proxy-mode firewall. You can't change this setting after you create the firewall.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-nosourcepreservation
 	//
 	// Deprecated: this property has been deprecated.
@@ -190,9 +192,9 @@ type CfnFirewallMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-transparentfilteringnatscope
 	//
 	TransparentFilteringNatScope *string `field:"optional" json:"transparentFilteringNatScope" yaml:"transparentFilteringNatScope"`
-	// The VPC and subnets for a proxy-mode firewall's endpoint.
+	// The VPC and endpoint subnets for a proxy-mode firewall.
 	//
-	// Provide this instead of the top-level VpcId and SubnetMappings when NoSourcePreservation is true.
+	// To create a proxy-mode firewall, provide this and NatGatewayCreateMappings instead of the top-level VpcId and SubnetMappings. VpcId can't be changed after creation. To add an Availability Zone, add an endpoint subnet in that zone here together with a matching NatGatewayCreateMappings entry; to remove an Availability Zone, remove its endpoint subnet.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-networkfirewall-firewall.html#cfn-networkfirewall-firewall-vpcendpoint
 	//
 	VpcEndpoint interface{} `field:"optional" json:"vpcEndpoint" yaml:"vpcEndpoint"`

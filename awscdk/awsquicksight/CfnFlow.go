@@ -35,6 +35,12 @@ import (
 //   			Principal: jsii.String("principal"),
 //   		},
 //   	},
+//   	Tags: &[]FlowTagProperty{
+//   		&FlowTagProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
 //   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html
@@ -43,6 +49,7 @@ type CfnFlow interface {
 	awscdk.CfnResource
 	awscdk.IInspectable
 	interfacesawsquicksight.IFlowRef
+	awscdk.ITaggableV2
 	AttrArn() *string
 	AttrCreatedTime() *string
 	AttrFlowId() *string
@@ -51,6 +58,8 @@ type CfnFlow interface {
 	AttrStepAliases() awscdk.IResolvable
 	AwsAccountId() *string
 	SetAwsAccountId(val *string)
+	// Tag Manager which manages the tags for this resource.
+	CdkTagManager() awscdk.TagManager
 	// Options for this resource, such as condition, update policy etc.
 	CfnOptions() awscdk.ICfnResourceOptions
 	CfnProperties() *map[string]interface{}
@@ -93,6 +102,9 @@ type CfnFlow interface {
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
 	Stack() awscdk.Stack
+	// A list of key-value pairs to associate with the flow resource.
+	Tags() *[]*CfnFlow_FlowTagProperty
+	SetTags(val *[]*CfnFlow_FlowTagProperty)
 	// Deprecated.
 	// Deprecated: use `updatedProperties`
 	//
@@ -274,6 +286,7 @@ type jsiiProxy_CfnFlow struct {
 	internal.Type__awscdkCfnResource
 	internal.Type__awscdkIInspectable
 	internal.Type__interfacesawsquicksightIFlowRef
+	internal.Type__awscdkITaggableV2
 }
 
 func (j *jsiiProxy_CfnFlow) AttrArn() *string {
@@ -341,6 +354,16 @@ func (j *jsiiProxy_CfnFlow) AwsAccountId() *string {
 	_jsii_.Get(
 		j,
 		"awsAccountId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnFlow) CdkTagManager() awscdk.TagManager {
+	var returns awscdk.TagManager
+	_jsii_.Get(
+		j,
+		"cdkTagManager",
 		&returns,
 	)
 	return returns
@@ -496,6 +519,16 @@ func (j *jsiiProxy_CfnFlow) Stack() awscdk.Stack {
 	return returns
 }
 
+func (j *jsiiProxy_CfnFlow) Tags() *[]*CfnFlow_FlowTagProperty {
+	var returns *[]*CfnFlow_FlowTagProperty
+	_jsii_.Get(
+		j,
+		"tags",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnFlow) UpdatedProperites() *map[string]interface{} {
 	var returns *map[string]interface{}
 	_jsii_.Get(
@@ -594,6 +627,17 @@ func (j *jsiiProxy_CfnFlow)SetPermissions(val interface{}) {
 	_jsii_.Set(
 		j,
 		"permissions",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnFlow)SetTags(val *[]*CfnFlow_FlowTagProperty) {
+	if err := j.validateSetTagsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"tags",
 		val,
 	)
 }

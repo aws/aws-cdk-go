@@ -10,18 +10,17 @@ package awsshield
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
 //
-//   var block interface{}
-//   var count interface{}
-//
-//   applicationLayerAutomaticResponseConfigurationProperty := &ApplicationLayerAutomaticResponseConfigurationProperty{
-//   	Action: &ActionProperty{
-//   		Block: block,
-//   		Count: count,
-//   	},
-//   	Status: jsii.String("status"),
-//   }
+//   declare const block: any;
+//   declare const count: any;
+//   const applicationLayerAutomaticResponseConfigurationProperty: shield.CfnProtectionPropsMixin.ApplicationLayerAutomaticResponseConfigurationProperty = {
+//     action: {
+//       block: block,
+//       count: count,
+//     },
+//     status: 'status',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-shield-protection-applicationlayerautomaticresponseconfiguration.html
 //

@@ -26,7 +26,7 @@ type PrivateCertificateProps struct {
 	CertificateAuthority interfacesawsacmpca.ICertificateAuthorityRef `field:"required" json:"certificateAuthority" yaml:"certificateAuthority"`
 	// Fully-qualified domain name to request a private certificate for.
 	//
-	// May contain wildcards, such as ``*.domain.com``.
+	// May contain wildcards, such as `*.domain.com`.
 	DomainName *string `field:"required" json:"domainName" yaml:"domainName"`
 	// Enable or disable export of this certificate.
 	//

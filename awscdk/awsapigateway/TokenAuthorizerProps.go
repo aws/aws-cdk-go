@@ -55,7 +55,7 @@ type TokenAuthorizerProps struct {
 	// this should be `method.request.header.Authorizer` where `Authorizer` is the header containing the bearer token.
 	// See: https://docs.aws.amazon.com/apigateway/latest/api/API_CreateAuthorizer.html#apigw-CreateAuthorizer-request-identitySource
 	//
-	// Default: `IdentitySource.header('Authorization')`
+	// Default: IdentitySource.header('Authorization')
 	//
 	IdentitySource *string `field:"optional" json:"identitySource" yaml:"identitySource"`
 	// An optional regex to be matched against the authorization token.

@@ -6,16 +6,11 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   tagType := &TagType{
-//   	AppBoundaryKey: &[]*string{
-//   		jsii.String("appBoundaryKey"),
-//   	},
-//   	TagValues: &[]*string{
-//   		jsii.String("tagValues"),
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const tagType: devopsguru_events.DevOpsGuruNewInsightOpen.TagType = {
+//     appBoundaryKey: ['appBoundaryKey'],
+//     tagValues: ['tagValues'],
+//   };
 //
 // Experimental.
 type DevOpsGuruNewInsightOpen_TagType struct {

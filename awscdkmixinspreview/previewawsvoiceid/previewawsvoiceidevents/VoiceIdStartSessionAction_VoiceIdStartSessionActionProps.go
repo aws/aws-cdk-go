@@ -9,105 +9,54 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   voiceIdStartSessionActionProps := &VoiceIdStartSessionActionProps{
-//   	Action: &[]*string{
-//   		jsii.String("action"),
-//   	},
-//   	DomainId: &[]*string{
-//   		jsii.String("domainId"),
-//   	},
-//   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: &[]*string{
-//   			jsii.String("errorCode"),
-//   		},
-//   		ErrorMessage: &[]*string{
-//   			jsii.String("errorMessage"),
-//   		},
-//   		ErrorType: &[]*string{
-//   			jsii.String("errorType"),
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Session: &Session{
-//   		AuthenticationAudioProgress: &AuthenticationAudioProgress{
-//   			AudioAggregationEndedAt: &[]*string{
-//   				jsii.String("audioAggregationEndedAt"),
-//   			},
-//   			AudioAggregationStartedAt: &[]*string{
-//   				jsii.String("audioAggregationStartedAt"),
-//   			},
-//   		},
-//   		AuthenticationConfiguration: &AuthenticationConfiguration{
-//   			AcceptanceThreshold: &[]*string{
-//   				jsii.String("acceptanceThreshold"),
-//   			},
-//   		},
-//   		EnrollmentAudioProgress: &EnrollmentAudioProgress{
-//   			AudioAggregationEndedAt: &[]*string{
-//   				jsii.String("audioAggregationEndedAt"),
-//   			},
-//   			AudioAggregationStartedAt: &[]*string{
-//   				jsii.String("audioAggregationStartedAt"),
-//   			},
-//   			AudioAggregationStatus: &[]*string{
-//   				jsii.String("audioAggregationStatus"),
-//   			},
-//   		},
-//   		FraudDetectionAudioProgress: &AuthenticationAudioProgress{
-//   			AudioAggregationEndedAt: &[]*string{
-//   				jsii.String("audioAggregationEndedAt"),
-//   			},
-//   			AudioAggregationStartedAt: &[]*string{
-//   				jsii.String("audioAggregationStartedAt"),
-//   			},
-//   		},
-//   		FraudDetectionConfiguration: &FraudDetectionConfiguration{
-//   			RiskThreshold: &[]*string{
-//   				jsii.String("riskThreshold"),
-//   			},
-//   			WatchlistId: &[]*string{
-//   				jsii.String("watchlistId"),
-//   			},
-//   		},
-//   		GeneratedSpeakerId: &[]*string{
-//   			jsii.String("generatedSpeakerId"),
-//   		},
-//   		SessionId: &[]*string{
-//   			jsii.String("sessionId"),
-//   		},
-//   		SessionName: &[]*string{
-//   			jsii.String("sessionName"),
-//   		},
-//   		StreamingConfiguration: &StreamingConfiguration{
-//   			AuthenticationMinimumSpeechInSeconds: &[]*string{
-//   				jsii.String("authenticationMinimumSpeechInSeconds"),
-//   			},
-//   		},
-//   	},
-//   	SourceId: &[]*string{
-//   		jsii.String("sourceId"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	SystemAttributes: &SystemAttributes{
-//   		AwsConnectOriginalContactArn: &[]*string{
-//   			jsii.String("awsConnectOriginalContactArn"),
-//   		},
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const voiceIdStartSessionActionProps: voiceid_events.VoiceIdStartSessionAction.VoiceIdStartSessionActionProps = {
+//     action: ['action'],
+//     domainId: ['domainId'],
+//     errorInfo: {
+//       errorCode: ['errorCode'],
+//       errorMessage: ['errorMessage'],
+//       errorType: ['errorType'],
+//     },
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     session: {
+//       authenticationAudioProgress: {
+//         audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//         audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//       },
+//       authenticationConfiguration: {
+//         acceptanceThreshold: ['acceptanceThreshold'],
+//       },
+//       enrollmentAudioProgress: {
+//         audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//         audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//         audioAggregationStatus: ['audioAggregationStatus'],
+//       },
+//       fraudDetectionAudioProgress: {
+//         audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//         audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//       },
+//       fraudDetectionConfiguration: {
+//         riskThreshold: ['riskThreshold'],
+//         watchlistId: ['watchlistId'],
+//       },
+//       generatedSpeakerId: ['generatedSpeakerId'],
+//       sessionId: ['sessionId'],
+//       sessionName: ['sessionName'],
+//       streamingConfiguration: {
+//         authenticationMinimumSpeechInSeconds: ['authenticationMinimumSpeechInSeconds'],
+//       },
+//     },
+//     sourceId: ['sourceId'],
+//     status: ['status'],
+//     systemAttributes: {
+//       awsConnectOriginalContactArn: ['awsConnectOriginalContactArn'],
+//     },
+//   };
 //
 // Experimental.
 type VoiceIdStartSessionAction_VoiceIdStartSessionActionProps struct {

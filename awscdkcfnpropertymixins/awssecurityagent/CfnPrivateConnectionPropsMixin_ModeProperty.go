@@ -8,29 +8,22 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   modeProperty := &ModeProperty{
-//   	SelfManaged: &SelfManagedProperty{
-//   		ResourceConfigurationId: jsii.String("resourceConfigurationId"),
-//   	},
-//   	ServiceManaged: &ServiceManagedProperty{
-//   		DnsResolution: jsii.String("dnsResolution"),
-//   		HostAddress: jsii.String("hostAddress"),
-//   		IpAddressType: jsii.String("ipAddressType"),
-//   		Ipv4AddressesPerEni: jsii.Number(123),
-//   		PortRanges: &[]*string{
-//   			jsii.String("portRanges"),
-//   		},
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		SubnetIds: &[]*string{
-//   			jsii.String("subnetIds"),
-//   		},
-//   		VpcId: jsii.String("vpcId"),
-//   	},
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const modeProperty: securityagent.CfnPrivateConnectionPropsMixin.ModeProperty = {
+//     selfManaged: {
+//       resourceConfigurationId: 'resourceConfigurationId',
+//     },
+//     serviceManaged: {
+//       dnsResolution: 'dnsResolution',
+//       hostAddress: 'hostAddress',
+//       ipAddressType: 'ipAddressType',
+//       ipv4AddressesPerEni: 123,
+//       portRanges: ['portRanges'],
+//       securityGroupIds: ['securityGroupIds'],
+//       subnetIds: ['subnetIds'],
+//       vpcId: 'vpcId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-privateconnection-mode.html
 //

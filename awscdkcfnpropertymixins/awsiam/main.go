@@ -132,6 +132,14 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_iam.CfnOIDCProviderPropsMixin.ContextProviderKeyDefinitionProperty",
+		reflect.TypeOf((*CfnOIDCProviderPropsMixin_ContextProviderKeyDefinitionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_iam.CfnOIDCProviderPropsMixin.ContextProviderProperty",
+		reflect.TypeOf((*CfnOIDCProviderPropsMixin_ContextProviderProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_iam.CfnPolicyMixinProps",
 		reflect.TypeOf((*CfnPolicyMixinProps)(nil)).Elem(),
 	)
@@ -214,6 +222,14 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__constructsIMixin)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_iam.CfnSAMLProviderPropsMixin.ContextProviderKeyDefinitionProperty",
+		reflect.TypeOf((*CfnSAMLProviderPropsMixin_ContextProviderKeyDefinitionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_iam.CfnSAMLProviderPropsMixin.ContextProviderProperty",
+		reflect.TypeOf((*CfnSAMLProviderPropsMixin_ContextProviderProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_iam.CfnSAMLProviderPropsMixin.SAMLPrivateKeyProperty",

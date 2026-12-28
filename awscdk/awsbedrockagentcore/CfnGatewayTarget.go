@@ -282,6 +282,12 @@ import (
 //   					DefaultReturnUrl: jsii.String("defaultReturnUrl"),
 //   					GrantType: jsii.String("grantType"),
 //   				},
+//   				SvidCredentialProvider: &SvidCredentialProviderProperty{
+//   					Audiences: &[]*string{
+//   						jsii.String("audiences"),
+//   					},
+//   					SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   				},
 //   			},
 //   		},
 //   	},

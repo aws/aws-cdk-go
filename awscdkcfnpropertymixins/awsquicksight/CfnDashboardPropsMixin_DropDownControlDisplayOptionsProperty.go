@@ -6,34 +6,33 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dropDownControlDisplayOptionsProperty := &DropDownControlDisplayOptionsProperty{
-//   	InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   		InfoIconText: jsii.String("infoIconText"),
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   	SelectAllOptions: &ListControlSelectAllOptionsProperty{
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   	TitleOptions: &LabelOptionsProperty{
-//   		CustomLabel: jsii.String("customLabel"),
-//   		FontConfiguration: &FontConfigurationProperty{
-//   			FontColor: jsii.String("fontColor"),
-//   			FontDecoration: jsii.String("fontDecoration"),
-//   			FontFamily: jsii.String("fontFamily"),
-//   			FontSize: &FontSizeProperty{
-//   				Absolute: jsii.String("absolute"),
-//   				Relative: jsii.String("relative"),
-//   			},
-//   			FontStyle: jsii.String("fontStyle"),
-//   			FontWeight: &FontWeightProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   		Visibility: jsii.String("visibility"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dropDownControlDisplayOptionsProperty: quicksight.CfnDashboardPropsMixin.DropDownControlDisplayOptionsProperty = {
+//     infoIconLabelOptions: {
+//       infoIconText: 'infoIconText',
+//       visibility: 'visibility',
+//     },
+//     selectAllOptions: {
+//       visibility: 'visibility',
+//     },
+//     titleOptions: {
+//       customLabel: 'customLabel',
+//       fontConfiguration: {
+//         fontColor: 'fontColor',
+//         fontDecoration: 'fontDecoration',
+//         fontFamily: 'fontFamily',
+//         fontSize: {
+//           absolute: 'absolute',
+//           relative: 'relative',
+//         },
+//         fontStyle: 'fontStyle',
+//         fontWeight: {
+//           name: 'name',
+//         },
+//       },
+//       visibility: 'visibility',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-dropdowncontroldisplayoptions.html
 //

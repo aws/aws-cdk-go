@@ -15,28 +15,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnIntegrationPropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnIntegrationPropsMixin(&CfnIntegrationMixinProps{
-//   	AdditionalEncryptionContext: map[string]*string{
-//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
-//   	},
-//   	IntegrationName: jsii.String("integrationName"),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	SourceArn: jsii.String("sourceArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TargetArn: jsii.String("targetArn"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnIntegrationPropsMixin = new redshift.CfnIntegrationPropsMixin({
+//     additionalEncryptionContext: {
+//       additionalEncryptionContextKey: 'additionalEncryptionContext',
+//     },
+//     integrationName: 'integrationName',
+//     kmsKeyId: 'kmsKeyId',
+//     sourceArn: 'sourceArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targetArn: 'targetArn',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-integration.html
 //

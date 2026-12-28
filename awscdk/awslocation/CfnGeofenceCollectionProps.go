@@ -71,7 +71,8 @@ type CfnGeofenceCollectionProps struct {
 	// - Each resource tag must be unique with a maximum of one value.
 	// - Maximum key length: 128 Unicode characters in UTF-8
 	// - Maximum value length: 256 Unicode characters in UTF-8
-	// - Can use alphanumeric characters (A–Z, a–z, 0–9), and the following characters: + - = . _ : /
+	// - Can use alphanumeric characters (A–Z, a–z, 0–9), and the following characters: + - = . _ : / @.
+	// - Cannot use "aws:" as a prefix for a key.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-location-geofencecollection.html#cfn-location-geofencecollection-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`

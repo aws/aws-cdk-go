@@ -762,6 +762,225 @@ alarmMuteRule.AddAlarm(alarm2)
 
 For more information on alarm mute rules, see the [AWS documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-mute-rules.html).
 
+## Log Alarms
+
+Log alarms evaluate a scheduled CloudWatch Logs query against one or more log
+groups and alarm on the aggregated results. Instead of a metric, a `LogAlarm`
+runs a query on a schedule and compares an aggregation of the results (for
+example `count(*)`) against a threshold using an M-out-of-N evaluation.
+
+### How Log Alarms Differ from Standard CloudWatch Alarms
+
+The standard `Alarm` construct is built around a metric, a comparison operator,
+a threshold, and evaluation periods. Log alarms have a different model:
+
+* Instead of a metric, a log alarm runs a scheduled query (`queryString`) against log groups.
+* Instead of `evaluationPeriods` and `datapointsToAlarm`, log alarms use `queryResultsToEvaluate` (N) and `queryResultsToAlarm` (M).
+* The alarm can optionally include matching log lines in its notifications via `actionLogLines`.
+
+### Creating a Log Alarm
+
+```go
+import logs "github.com/aws/aws-cdk-go/awscdk"
+
+var logGroup LogGroup
+
+
+cloudwatch.NewLogAlarm(this, jsii.String("ErrorRateAlarm"), &LogAlarmProps{
+	Threshold: jsii.Number(5),
+	ComparisonOperator: cloudwatch.ComparisonOperator_GREATER_THAN_THRESHOLD,
+	QueryResultsToEvaluate: jsii.Number(3),
+	QueryResultsToAlarm: jsii.Number(2),
+	QueryString: jsii.String("fields @message | filter @message like /ERROR/"),
+	AggregationExpression: jsii.String("count(*)"),
+	LogGroups: &[]ILogGroupRef{
+		logGroup,
+	},
+	ScheduleRate: awscdk.Duration_Minutes(jsii.Number(5)),
+})
+```
+
+Each run queries the window that ends at the run's scheduled time and starts `scheduleRate` before it, so consecutive runs cover adjacent windows. Set `scheduleStartTimeOffset` and `scheduleEndTimeOffset` to query a different window, for example to wait for late-arriving logs.
+
+The construct creates the scheduled query role and grants it query access to `logGroups`. Pass `scheduledQueryRole` to supply your own role instead. That role must trust `logs.amazonaws.com`.
+
+### Selecting Log Groups in the Query
+
+Omit `logGroups` when the query selects its own log groups with a `SOURCE` command. The construct cannot know those log groups at synthesis time, so it grants query access to every log group in the alarm's account and region. It emits a synthesis-time warning about that grant.
+
+```go
+cloudwatch.NewLogAlarm(this, jsii.String("SourceQueryAlarm"), &LogAlarmProps{
+	Threshold: jsii.Number(5),
+	ComparisonOperator: cloudwatch.ComparisonOperator_GREATER_THAN_THRESHOLD,
+	QueryResultsToEvaluate: jsii.Number(3),
+	QueryResultsToAlarm: jsii.Number(2),
+	QueryString: jsii.String("SOURCE logGroups(namePrefix: ['/aws/lambda/']) | fields @message | filter @message like /ERROR/"),
+	AggregationExpression: jsii.String("count(*)"),
+	ScheduleRate: awscdk.Duration_Minutes(jsii.Number(5)),
+})
+```
+
+### Querying Encrypted Log Groups
+
+A log group encrypted with a KMS key can only be queried with `kms:Decrypt` on that key.
+The construct does not grant it.
+Grant it to the scheduled query role yourself:
+
+```go
+var logGroupKey IKey
+var logAlarm LogAlarm
+
+
+logGroupKey.GrantDecrypt(logAlarm.ScheduledQueryRole)
+```
+
+### Including Log Lines in Notifications
+
+Set `actionLogLines` to include matching log lines in alarm notifications.
+A role that lets CloudWatch read the log lines is auto-created.
+Pass `role` to supply your own instead.
+Set `alarmName` to a literal name to scope the auto-created role's trust policy to this alarm.
+With a generated name, that trust policy matches any alarm in the account and region.
+
+The log lines are delivered verbatim to the alarm action targets.
+Those targets may reach a wider audience than the source log group.
+Shape the output with `fields` in the query.
+Mask sensitive data with CloudWatch Logs data protection.
+Restrict and encrypt the targets.
+
+```go
+import logs "github.com/aws/aws-cdk-go/awscdk"
+
+var logGroup LogGroup
+
+
+cloudwatch.NewLogAlarm(this, jsii.String("ErrorRateAlarm"), &LogAlarmProps{
+	Threshold: jsii.Number(5),
+	ComparisonOperator: cloudwatch.ComparisonOperator_GREATER_THAN_THRESHOLD,
+	QueryResultsToEvaluate: jsii.Number(3),
+	QueryResultsToAlarm: jsii.Number(2),
+	ActionLogLines: &LogAlarmActionLogLines{
+		Count: jsii.Number(10),
+	},
+	QueryString: jsii.String("fields @message | filter @message like /ERROR/"),
+	AggregationExpression: jsii.String("count(*)"),
+	LogGroups: &[]ILogGroupRef{
+		logGroup,
+	},
+	ScheduleRate: awscdk.Duration_Minutes(jsii.Number(5)),
+})
+```
+
+### Adding Actions
+
+`LogAlarm` extends `AlarmBase`, so you can add alarm, OK, and insufficient-data
+actions the same way as standard alarms:
+
+```go
+import cw_actions "github.com/aws/aws-cdk-go/awscdk"
+
+var logAlarm LogAlarm
+var topic Topic
+
+
+logAlarm.AddAlarmAction(cw_actions.NewSnsAction(topic))
+```
+
+Log alarms dispatch a narrower set of action types than metric alarms.
+Each action list accepts at most 5 actions.
+See [PutLogAlarm](https://docs.aws.amazon.com/AmazonCloudWatch/latest/APIReference/API_PutLogAlarm.html) for the action types each alarm state supports.
+Adding an action of a type log alarms do not dispatch emits a synthesis-time warning.
+The type is only checked when the action ARN is known at synthesis time.
+
+The warning's context carries the action ARN's `service` and `resource` type, and the alarm `state` that triggers the action.
+Acknowledge it with a `where` filter on those keys to suppress it only for matching actions:
+
+```go
+import "github.com/aws/aws-cdk-go/awscdk"
+
+var logAlarm LogAlarm
+
+
+awscdk.Validations_Of(logAlarm).Acknowledge(&Acknowledgment{
+	Id: jsii.String("aws-cdk-lib/aws-cloudwatch:logAlarmUnsupportedAction"),
+	Reason: jsii.String("this OpsItem action is attached to the OK state intentionally"),
+	Where: map[string]interface{}{
+		"service": jsii.String("ssm"),
+		"resource": jsii.String("opsitem"),
+		"state": cloudwatch.AlarmState_OK,
+	},
+})
+```
+
+### Delaying Evaluation with a Warm-Up Period
+
+Set `warmUp` to hold the alarm in `INSUFFICIENT_DATA` for a period after
+it is created or updated. This reduces alarm noise while a new resource starts
+publishing data. Alarm actions are not performed during the warm-up period.
+
+```go
+import logs "github.com/aws/aws-cdk-go/awscdk"
+
+var logGroup LogGroup
+
+
+cloudwatch.NewLogAlarm(this, jsii.String("ErrorRateAlarm"), &LogAlarmProps{
+	Threshold: jsii.Number(5),
+	QueryResultsToEvaluate: jsii.Number(1),
+	QueryString: jsii.String("fields @message | filter @message like /ERROR/"),
+	AggregationExpression: jsii.String("count(*)"),
+	LogGroups: &[]ILogGroupRef{
+		logGroup,
+	},
+	ScheduleRate: awscdk.Duration_Minutes(jsii.Number(5)),
+	WarmUp: &LogAlarmWarmUp{
+		WarmUpPeriod: awscdk.Duration_*Minutes(jsii.Number(30)),
+	},
+})
+```
+
+By default the alarm ends the warm-up period early once it has enough data to fill its
+evaluation window. Set `onlyStartEvaluatingAfterWarmUpPeriodEnds` to make it wait for
+the whole period.
+
+### Tagging a Log Alarm
+
+`tags` applies to the alarm.
+The scheduled query that backs the alarm is a separate CloudWatch Logs resource.
+Tag it through `scheduledQueryTags`:
+
+```go
+import logs "github.com/aws/aws-cdk-go/awscdk"
+
+var logGroup LogGroup
+
+
+cloudwatch.NewLogAlarm(this, jsii.String("TaggedAlarm"), &LogAlarmProps{
+	Threshold: jsii.Number(5),
+	QueryResultsToEvaluate: jsii.Number(1),
+	QueryString: jsii.String("fields @message | filter @message like /ERROR/"),
+	AggregationExpression: jsii.String("count(*)"),
+	LogGroups: &[]ILogGroupRef{
+		logGroup,
+	},
+	ScheduleRate: awscdk.Duration_Minutes(jsii.Number(5)),
+	Tags: map[string]*string{
+		"team": jsii.String("payments"),
+	},
+	ScheduledQueryTags: map[string]*string{
+		"team": jsii.String("payments"),
+	},
+})
+```
+
+### Importing an Existing Log Alarm
+
+```go
+importedByArn := cloudwatch.LogAlarm_FromLogAlarmArn(this, jsii.String("ImportedAlarm"), jsii.String("arn:aws:cloudwatch:us-east-1:123456789012:alarm:MyLogAlarm"))
+
+importedByName := cloudwatch.LogAlarm_FromLogAlarmName(this, jsii.String("ImportedByName"), jsii.String("MyLogAlarm"))
+```
+
 ## Dashboards
 
 Dashboards are set of Widgets stored server-side which can be accessed quickly
@@ -1441,8 +1660,8 @@ dashboard.AddWidgets(cloudwatch.NewLogQueryWidget(&LogQueryWidgetProps{
 
 [CloudWatch Omni](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-omni.html) is an observability
 experience for applications and AI agents that users reach through a sign-in URL, with identities they already have in IAM
-or IAM Identity Center. Its resources form a tree: a domain configures sign-in, and the spaces under a domain give access to
-the telemetry of one account and Region.
+or IAM Identity Center. Its resources form a tree: a domain configures sign-in, the spaces under a domain give access to
+the telemetry of one account and Region, and a space holds content such as dashboards.
 
 ### Domains
 
@@ -1484,6 +1703,10 @@ cloudwatch.NewDomain(this, jsii.String("Domain"), &DomainProps{
 
 `IdentityProvider.of()` names a provider that has no static member yet.
 
+`identityProviders` that include `IdentityProvider.IDC` require `identityCenterInstance`, and a domain without one fails
+synthesis. Without `IdentityProvider.IDC`, users cannot sign in through an `identityCenterInstance`, and synthesis
+adds a warning.
+
 By default the domain is retained when it is removed from the stack. Set `removalPolicy: RemovalPolicy.DESTROY` to delete it
 with the stack.
 
@@ -1518,7 +1741,8 @@ space := cloudwatch.NewSpace(this, jsii.String("Space"), &SpaceProps{
 
 In a member account of an organization, the space belongs to the organization domain that the management account created.
 That domain is defined in another app, so use its ID. `DomainIdentifier.fromDomainForOrganization()` takes an organization
-domain defined in the same app, such as a `CfnDomainForOrganization`. The management account itself cannot create a space
+domain defined in the same app or referenced, such as a `DomainForOrganization` (see
+[Organization domains](#organization-domains)). The management account itself cannot create a space
 in its organization domain.
 
 ```go
@@ -1615,4 +1839,582 @@ withDomain := cloudwatch.Space_FromSpaceAttributes(this, jsii.String("WithDomain
 	SpaceArn: jsii.String("arn:aws:cloudwatch:us-east-1:123456789012:space/abcd1234-5678-90ab-cdef-1234567890ab"),
 	DomainId: jsii.String("d-abc456"),
 })
+```
+
+### Omni dashboards
+
+A CloudWatch Omni dashboard is a saved arrangement of panels in a space. Its body is one JSON document in the format that
+CloudWatch Omni defines. `OmniDashboardBody` produces the body from an object, a string or a file:
+
+```go
+var space Space
+
+
+cloudwatch.NewOmniDashboard(this, jsii.String("ServiceHealth"), &OmniDashboardProps{
+	Space: Space,
+	OmniDashboardName: jsii.String("service-health"),
+	Description: jsii.String("Service health for OrderProcessor"),
+	Body: cloudwatch.OmniDashboardBody_FromObject(map[string]interface{}{
+		"panels": []interface{}{
+			map[string]interface{}{
+				"type": jsii.String("markdown"),
+				"title": jsii.String("Overview"),
+				"layout": map[string]*f64{
+					"x": jsii.Number(0),
+					"y": jsii.Number(0),
+					"w": jsii.Number(60),
+					"h": jsii.Number(120),
+				},
+				"config": map[string]*string{
+					"content": jsii.String("Service health for OrderProcessor."),
+				},
+			},
+			map[string]interface{}{
+				"type": jsii.String("explore"),
+				"title": jsii.String("Lambda errors"),
+				"layout": map[string]*f64{
+					"x": jsii.Number(0),
+					"y": jsii.Number(120),
+					"w": jsii.Number(60),
+					"h": jsii.Number(400),
+				},
+				"config": map[string]interface{}{
+					"queries": []map[string]*string{
+						map[string]*string{
+							"queryId": jsii.String("A"),
+							"queryLanguage": jsii.String("promql"),
+							"queryString": jsii.String("sum(rate(aws_lambda_errors_sum{function_name=\"OrderProcessor\"}[5m]))"),
+						},
+					},
+					"visualization": jsii.String("line"),
+				},
+			},
+		},
+	}),
+})
+```
+
+`OmniDashboardBody.fromString()` takes the JSON as a string. `OmniDashboardBody.fromFile()` reads it from a file when the
+dashboard is defined; build the path from `__dirname` so that it does not depend on the directory the app runs in:
+
+```go
+var space Space
+
+
+cloudwatch.NewOmniDashboard(this, jsii.String("FromFile"), &OmniDashboardProps{
+	Space: Space,
+	OmniDashboardName: jsii.String("from-file"),
+	Body: cloudwatch.OmniDashboardBody_FromFile(path.join(__dirname, jsii.String("dashboard.json"))),
+})
+```
+
+The construct passes the body through without checking it: CloudFormation and the service reject a body they cannot read
+when the stack is deployed.
+
+A space, including one referenced with `Space.fromSpaceArn()` or `Space.fromSpaceAttributes()`, can also add the
+dashboard itself, with `addOmniDashboard()`:
+
+```go
+var space ISpace
+
+
+space.AddOmniDashboard(jsii.String("Overview"), &OmniDashboardOptions{
+	OmniDashboardName: jsii.String("overview"),
+	Body: cloudwatch.OmniDashboardBody_FromString(jsii.String("{\"panels\":[]}")),
+})
+```
+
+The dashboard's `space` is create-only, so moving a dashboard to another space replaces it. Its name, body, description
+and tags update in place. Removing `description` leaves the previous description on the dashboard. Who can see and edit a
+dashboard is set by the space's access grants, in addition to the IAM permissions that let a principal reach CloudWatch
+Omni.
+
+To reference an existing dashboard, use `OmniDashboard.fromOmniDashboardAttributes()` with its space and ID. A dashboard
+referenced with `OmniDashboard.fromOmniDashboardArn()` has no known space, because the ARN does not carry it, so reading its
+`omniDashboardRef` throws.
+
+```go
+var space ISpace
+
+
+dashboard := cloudwatch.OmniDashboard_FromOmniDashboardAttributes(this, jsii.String("Existing"), &OmniDashboardAttributes{
+	Space: Space,
+	OmniDashboardId: jsii.String("c3d4e5f6-7a8b-4c9d-8e0f-1a2b3c4d5e6f"),
+})
+```
+
+`OmniDashboard` and the [`Dashboard`](#dashboards) construct are separate resources. `Dashboard` creates a classic
+CloudWatch dashboard (`AWS::CloudWatch::Dashboard`) from widgets and metrics, and `OmniDashboard` creates a CloudWatch Omni
+dashboard (`AWS::CloudWatch::OmniDashboard`) in a space. They share no widget or metric classes.
+
+### Access grants
+
+An access grant gives a principal a permission in a space. The principal is who gets access, such as an IAM role or an
+IAM Identity Center group, and the permission is either a built-in level that covers the whole space or a list of
+specific actions (see [Scoped actions and custom permissions](#scoped-actions-and-custom-permissions)). The built-in
+levels are:
+
+* `AccessGrantPermission.READ` (Viewer): read-only access to the whole space, including queries and the Omni agent.
+* `AccessGrantPermission.READ_WRITE_DELETE` (Editor): everything a Viewer can do, plus creating, changing and deleting
+  resources other than integrations, and managing datasets.
+* `AccessGrantPermission.SPACE_ADMIN` (Space Admin): full access, including managing members and their permissions, and
+  connecting, changing and removing integrations.
+
+```go
+var space Space
+var operators IRole
+
+
+cloudwatch.NewAccessGrant(this, jsii.String("OperatorsView"), &AccessGrantProps{
+	Space: Space,
+	Principal: cloudwatch.AccessGrantPrincipal_IamRole(operators),
+	Permission: cloudwatch.AccessGrantPermission_READ(),
+})
+cloudwatch.NewAccessGrant(this, jsii.String("SreEditors"), &AccessGrantProps{
+	Space: Space,
+	Principal: cloudwatch.AccessGrantPrincipal_IdentityCenterGroup(jsii.String("a1b2c3d4-e5f6-7a8b-9c0d-e1f2a3b4c5d6")),
+	Permission: cloudwatch.AccessGrantPermission_READ_WRITE_DELETE(),
+})
+```
+
+`space.addAccessGrant()` defines the grant as a child of the space, with the space filled in:
+
+```go
+var space Space
+var operators IRole
+
+
+space.addAccessGrant(jsii.String("OperatorsAdmin"), &AccessGrantOptions{
+	Principal: cloudwatch.AccessGrantPrincipal_IamRole(operators),
+	Permission: cloudwatch.AccessGrantPermission_SPACE_ADMIN(),
+})
+```
+
+`AccessGrantPrincipal` sends the identifier that the service expects:
+
+| Factory | Principal type | Principal ID |
+| --- | --- | --- |
+| `iamRole(role)` | `IAM_ROLE` | The role ARN |
+| `iamUser(user)` | `IAM_USER` | The user ARN |
+| `accountRoot()` | `IAM_ROOT` | `arn:<partition>:iam::<account>:root` of the account the grant is deployed in |
+| `identityCenterUser(options)` | `IDC_USER` | The Identity Store user ID, and optionally user attributes |
+| `identityCenterGroup(groupId)` | `IDC_GROUP` | The Identity Store group ID |
+| `accessProfile(profile)` | `ACCESS_PROFILE` | The access profile ID |
+| `allAlerts()` | `ALERT` | `ALL`, every alert in the space |
+| `of(principalType, principalId)` | as given | as given |
+
+An IAM principal must be in the space's account. An
+access profile cannot get `SPACE_ADMIN`.
+
+An Identity Center user is selected by user ID, by user attributes, or both. With attributes and no user ID, the grant
+applies to every Identity Center user who matches all the attributes, including users added later. With both, it applies
+to that user while the user matches the attributes. The attribute keys are `userName`, `active`, `userStatus`,
+`displayName`, `email`, `name.givenName`, `name.familyName`, `enterprise.department`, `enterprise.division`,
+`enterprise.organization`, `enterprise.costCenter` and `enterprise.employeeNumber`, and the value of `active` is `true` or
+`false`.
+
+```go
+var space Space
+
+
+// Every active Identity Center user in the SRE department gets Viewer access
+cloudwatch.NewAccessGrant(this, jsii.String("SreDepartmentView"), &AccessGrantProps{
+	Space: Space,
+	Principal: cloudwatch.AccessGrantPrincipal_IdentityCenterUser(&IdentityCenterUserPrincipalOptions{
+		Attributes: map[string]*string{
+			"enterprise.department": jsii.String("sre"),
+			"active": jsii.String("true"),
+		},
+	}),
+	Permission: cloudwatch.AccessGrantPermission_READ(),
+})
+```
+
+#### Scoped actions and custom permissions
+
+`AccessGrantPermission.custom()` gives exactly the listed actions, optionally limited to resources, and nothing else. Each
+`ScopedAction` lists actions in `service:Action` form, and each `ResourceScope` limits them to one `ScopedResourceType`, to
+specific resource ARNs, or to resources with given tags. A grant has at most 20 scoped actions. See
+[Custom grant actions](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-custom-grant-actions.html) for
+the actions and what each one needs; for example, viewing a dashboard also needs the query actions.
+
+```go
+var space Space
+var sre IRole
+
+
+// Lists and opens only the dashboards tagged Team=sre
+cloudwatch.NewAccessGrant(this, jsii.String("SreDashboards"), &AccessGrantProps{
+	Space: Space,
+	Principal: cloudwatch.AccessGrantPrincipal_IamRole(sre),
+	Permission: cloudwatch.AccessGrantPermission_Custom([]ScopedAction{
+		&ScopedAction{
+			Actions: &[]*string{
+				jsii.String("cloudwatch:ListOmniDashboards"),
+				jsii.String("cloudwatch:GetOmniDashboard"),
+			},
+			Resources: &[]ResourceScope{
+				&ResourceScope{
+					ResourceType: cloudwatch.ScopedResourceType_OMNI_DASHBOARD(),
+					Tags: map[string]*string{
+						"Team": jsii.String("sre"),
+					},
+				},
+			},
+		},
+	}),
+})
+```
+
+`contextConditions` limits which integration target a `cloudwatch:InvokeIntegration` request can name: `channelNames`
+for Slack channels and `serviceIds` for PagerDuty services. Use one key per scoped action, and put Slack and PagerDuty in
+separate scoped actions.
+
+```go
+var space Space
+var responders IRole
+
+
+// Posts only to the Slack channels oncall-alerts and sre
+cloudwatch.NewAccessGrant(this, jsii.String("SlackResponders"), &AccessGrantProps{
+	Space: Space,
+	Principal: cloudwatch.AccessGrantPrincipal_IamRole(responders),
+	Permission: cloudwatch.AccessGrantPermission_Custom([]ScopedAction{
+		&ScopedAction{
+			Actions: &[]*string{
+				jsii.String("cloudwatch:InvokeIntegration"),
+			},
+			ContextConditions: map[string][]*string{
+				"channelNames": []*string{
+					jsii.String("oncall-alerts"),
+					jsii.String("sre"),
+				},
+			},
+		},
+	}),
+})
+```
+
+`withActionScopes()` narrows a built-in level: each scoped action limits only the actions it names, which must belong to
+the level, and the principal keeps the rest of the level. To allow only the listed actions, use `custom()`, which lists
+every scoped action of a custom permission; `withActionScopes()` throws on a custom permission.
+
+On `ScopedResourceType.DATASET`, a `dataScope` limits which rows of telemetry the principal can read. A row matches when
+it matches every condition of any one `RowScopeGroup`, and a condition matches when the field equals one of its values.
+The conditions filter only the signal types in `signalTypes`: the principal reads every row of a signal type the list
+does not name. Dataset scopes allow the actions `GetRecords`, `GetMetricData` and `ListMetrics`.
+
+A data scope filters log and trace rows at read time; it is not a containment boundary. It does not filter metrics, and it
+does not apply to dataset creation and export, AI-assisted summaries or prompt playground runs, so a principal that can
+build a dataset can still reach the filtered rows. Scope or leave out those actions as well. See
+[Control access to your space](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-control-access-to-your-space.html).
+
+```go
+var space Space
+var checkoutTeam IRole
+
+
+// Viewer access, with log and trace queries filtered to rows where
+// (service.name = checkout AND environment = prod) OR (service.name = payments)
+cloudwatch.NewAccessGrant(this, jsii.String("CheckoutView"), &AccessGrantProps{
+	Space: Space,
+	Principal: cloudwatch.AccessGrantPrincipal_IamRole(checkoutTeam),
+	Permission: cloudwatch.AccessGrantPermission_READ().WithActionScopes([]ScopedAction{
+		&ScopedAction{
+			Actions: &[]*string{
+				jsii.String("cloudwatch:GetRecords"),
+				jsii.String("cloudwatch:GetMetricData"),
+				jsii.String("cloudwatch:ListMetrics"),
+			},
+			Resources: &[]ResourceScope{
+				&ResourceScope{
+					ResourceType: cloudwatch.ScopedResourceType_DATASET(),
+					DataScope: &DataScope{
+						SignalTypes: &[]SignalType{
+							cloudwatch.SignalType_LOGS(),
+							cloudwatch.SignalType_TRACES(),
+						},
+						RowScopeGroups: &[]RowScopeGroup{
+							&RowScopeGroup{
+								Conditions: &[]RowScope{
+									&RowScope{
+										Field: jsii.String("resource['attributes']['service.name']"),
+										Values: &[]*string{
+											jsii.String("checkout"),
+										},
+									},
+									&RowScope{
+										Field: jsii.String("resource['attributes']['deployment.environment.name']"),
+										Values: &[]*string{
+											jsii.String("prod"),
+										},
+									},
+								},
+							},
+							&RowScopeGroup{
+								Conditions: &[]RowScope{
+									&RowScope{
+										Field: jsii.String("resource['attributes']['service.name']"),
+										Values: &[]*string{
+											jsii.String("payments"),
+										},
+									},
+								},
+							},
+						},
+					},
+				},
+			},
+		},
+	}),
+})
+```
+
+A principal with several grants gets the union of what they allow, so a grant without a row scope gives the full view
+whatever the others limit.
+
+`AccessGrantPermission.assumeAccessProfile()` lets a principal run as an access profile. It renders a custom permission
+with the action `cloudwatch:AssumeAccessProfile` on the profile's ARN. `AccessGrantPrincipal.allAlerts()` names every
+alert in the space and accepts only this permission:
+
+```go
+var space Space
+var profile AccessProfile
+
+
+cloudwatch.NewAccessGrant(this, jsii.String("AlertsAssumeProfile"), &AccessGrantProps{
+	Space: Space,
+	Principal: cloudwatch.AccessGrantPrincipal_AllAlerts(),
+	Permission: cloudwatch.AccessGrantPermission_AssumeAccessProfile(profile),
+})
+```
+
+`ScopedResourceType.of()` and `SignalType.of()` name values that have no static member yet.
+
+#### Domain ID and replacement
+
+An access grant needs the ID of its space's domain. A `Space` or `CfnSpace` of the app carries it, and so does a space
+referenced with `Space.fromSpaceAttributes({ spaceArn, domainId })`. For a space that does not carry it, such as one
+referenced with `Space.fromSpaceArn()`, pass `domain`; without it, the grant throws at synthesis. When the space carries
+a domain ID, `domain` is not used.
+
+```go
+var sre IRole
+
+
+space := cloudwatch.Space_FromSpaceArn(this, jsii.String("Space"), jsii.String("arn:aws:cloudwatch:us-east-1:123456789012:space/abcd1234-5678-90ab-cdef-1234567890ab"))
+space.AddAccessGrant(jsii.String("SreView"), &AccessGrantOptions{
+	Domain: cloudwatch.DomainIdentifier_FromDomainId(jsii.String("d-abc456")),
+	Principal: cloudwatch.AccessGrantPrincipal_IamRole(sre),
+	Permission: cloudwatch.AccessGrantPermission_READ(),
+})
+```
+
+Every property of an access grant is create-only, so any change to a grant replaces it. Unlike the CloudFormation default,
+the `AWS::CloudWatch::AccessGrant` resource type declares the replacement strategy `delete_then_create`: CloudFormation
+deletes the old grant before it creates the new one, and the principal has no access in between. This includes tags, and
+tags added with `Tags.of()` to a scope that contains the grant, so a tag change on a stack replaces every grant in it. When
+`accessGrantName` is omitted, the construct generates a name from the construct path.
+
+The service does not delete the last grant that gives Space Admin access in a space, so replacing or removing that grant
+fails. Before you change or remove it, add another Space Admin grant. The identity that creates a space gets a
+service-managed Space Admin grant, so a grant defined in the app is usually not the last one. See
+[Manage space members and permissions](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-manage-space-members-and-permissions.html).
+
+To reference an existing access grant, use `AccessGrant.fromAccessGrantArn()`:
+
+```go
+grant := cloudwatch.AccessGrant_FromAccessGrantArn(this, jsii.String("Grant"), jsii.String("arn:aws:cloudwatch:us-east-1:123456789012:access-grant/0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d"))
+```
+
+### Access profiles
+
+An access profile is an identity in a space for work that runs when no one is signed in, such as an alert that evaluates
+its query on a schedule. A profile has no access of its own: access grants whose principal is the profile decide what it
+can read, and grants with `AccessGrantPermission.assumeAccessProfile()` decide who can run as it. `space` takes any
+`ISpaceRef`, so a `Space`, a `CfnSpace` or a referenced space works.
+
+```go
+var space Space
+
+
+profile := cloudwatch.NewAccessProfile(this, jsii.String("ReadersProfile"), &AccessProfileProps{
+	Space: Space,
+	AccessProfileName: jsii.String("readers"),
+	Description: jsii.String("Read-only access profile for the service space."),
+})
+```
+
+`accessProfileName`, `description` and `tags` update in place, and a change to `space` replaces the profile. Removing
+`description` leaves the previous description on the profile. An update to the profile also replaces every access grant
+in the stack that refers to it, both the grants to the profile and the `assumeAccessProfile()` grants, because every
+property of an access grant is create-only. A replaced grant is deleted before its replacement is created, so the
+access it gives stops until the new grant exists.
+
+`profile.addAccessGrant()` defines an access grant in the profile's space whose principal is the profile, as a child of
+the profile. It takes the same options as `space.addAccessGrant()` without `principal`, and the service rejects
+`AccessGrantPermission.SPACE_ADMIN` for a profile. The two grants below give the profile the same permission; they differ
+only in their construct path, and so in their generated `accessGrantName`:
+
+```go
+var profile AccessProfile
+
+
+profile.addAccessGrant(jsii.String("View"), &AccessProfileGrantOptions{
+	Permission: cloudwatch.AccessGrantPermission_READ(),
+})
+
+cloudwatch.NewAccessGrant(this, jsii.String("ProfileView"), &AccessGrantProps{
+	Space: profile.Space,
+	Principal: cloudwatch.AccessGrantPrincipal_AccessProfile(profile),
+	Permission: cloudwatch.AccessGrantPermission_READ(),
+})
+```
+
+To reference an existing access profile, use `AccessProfile.fromAccessProfileAttributes()` with its space and ID. The
+profile's ARN does not carry the ID of its space, so there is no method that takes only the ARN. A referenced profile
+also has `addAccessGrant()`:
+
+```go
+var space ISpace
+
+
+profile := cloudwatch.AccessProfile_FromAccessProfileAttributes(this, jsii.String("Profile"), &AccessProfileAttributes{
+	Space: Space,
+	AccessProfileId: jsii.String("cw-ap-123456789012-use1-readers-a1b2c3d4"),
+})
+profile.AddAccessGrant(jsii.String("View"), &AccessProfileGrantOptions{
+	Permission: cloudwatch.AccessGrantPermission_READ(),
+})
+```
+
+### Organization domains
+
+An organization in AWS Organizations that uses CloudWatch Omni in many accounts can configure sign-in once, with an
+organization domain, instead of a domain in each account. The organization domain is defined in the management account,
+the spaces of the member accounts belong to it, and organization access grants give principals administrative access to
+it. Before you create an organization domain, enable trusted access for CloudWatch in AWS Organizations. See
+[Set up CloudWatch Omni for your organization](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-set-up-omni-for-your-organization.html).
+
+Deploy this stack to the management account:
+
+```go
+orgDomain := cloudwatch.NewDomainForOrganization(this, jsii.String("OrgDomain"), &DomainForOrganizationProps{
+	DomainName: jsii.String("org-observability"),
+	IdentityProviders: &[]IdentityProvider{
+		cloudwatch.IdentityProvider_IDC(),
+	},
+	IdentityCenterInstance: cloudwatch.IdentityCenterInstance_FromInstanceArn(jsii.String("arn:aws:sso:::instance/ssoins-1a2b3c4d5e6f7a8b")),
+})
+
+orgDomain.addAccessGrant(jsii.String("PlatformAdmins"), &DomainAccessGrantForOrganizationOptions{
+	AccessGrantName: jsii.String("platform-admins"),
+	Principal: cloudwatch.DomainAccessGrantForOrganizationPrincipal_IdentityCenterGroup(jsii.String("a1b2c3d4-e5f6-7a8b-9c0d-e1f2a3b4c5d6")),
+})
+```
+
+When the organization domain uses IAM Identity Center, deploy it in the primary Region of the Identity Center instance.
+The Region of an organization domain cannot change after it is created. As with an account domain, `IdentityProvider.IDC`
+requires `identityCenterInstance`, and an `identityCenterInstance` without `IdentityProvider.IDC` produces a warning.
+
+A member account creates its spaces in its own stacks and names the organization domain by ID (see [Spaces](#spaces)).
+`DomainForOrganization.fromDomainForOrganizationId()` and `DomainForOrganization.fromDomainForOrganizationArn()` reference
+an existing organization domain:
+
+```go
+orgDomain := cloudwatch.DomainForOrganization_FromDomainForOrganizationId(this, jsii.String("OrgDomain"), jsii.String("d-abc456"))
+
+cloudwatch.NewSpace(this, jsii.String("Space"), &SpaceProps{
+	Domain: cloudwatch.DomainIdentifier_FromDomainForOrganization(orgDomain),
+	SpaceName: jsii.String("payments"),
+})
+```
+
+An organization domain referenced by ID has no known ARN, and reading its `domainForOrganizationArn` throws.
+
+Creating an organization access grant requires a domain admin: a principal with an `ADMIN` organization access grant on
+the domain. When the stack creates the organization domain, the service gives the deployment role that grant. For a
+referenced organization domain that was created elsewhere, such as on the CloudWatch Omni setup page, a domain admin in
+the management account must first add an `ADMIN` organization access grant for the stack's CloudFormation execution role
+before `addAccessGrant()` or `DomainAccessGrantForOrganization` can deploy.
+
+#### Organization domain rules
+
+* An organization has at most one organization domain. It is created, updated and deleted from the management account.
+* The management account cannot create an organization domain while it has an account `Domain`, and an account cannot
+  create its own `Domain` while an organization domain governs it. The management account cannot create a space in the
+  organization domain.
+* The service gives an `ADMIN` grant to the identity that creates the organization domain. Under CloudFormation that is
+  the deployment role, not a person, so add organization access grants for the people who administer the domain.
+* By default the organization domain, and the domain access role the construct creates for it, are retained when they are
+  removed from the stack. Set `removalPolicy: RemovalPolicy.DESTROY` to delete both with the stack.
+* `domainAccessRole` is create-only. CloudFormation replaces a resource by creating the new one before it deletes the old
+  one, and an organization has at most one organization domain, so a change to the role, including between the default
+  role and a supplied one, fails the deployment. To change the role, delete the organization domain and create it again:
+  deploy `removalPolicy: RemovalPolicy.DESTROY` first, then remove the domain in one deployment and add it back with the
+  new role in the next.
+
+#### Domain access role
+
+CloudWatch Omni assumes the domain access role to manage the organization domain. When `domainAccessRole` is omitted, the
+construct creates a role that trusts `cloudwatch.amazonaws.com` for `sts:AssumeRole`, `sts:TagSession` and
+`sts:SetContext`, on the conditions that `aws:SourceAccount` is the stack's account and `aws:SourceArn` matches
+`arn:<partition>:cloudwatch:*:<account>:organization-domain/*`, and attaches the AWS managed policy
+`CloudWatchOmniDomainAccessPolicy`. The source ARN is a pattern because the ID of the organization domain is not known
+when the role is created. A role you supply needs the same trust and permissions: the service checks that it can assume
+the role when it creates the organization domain, and the deployment fails if it cannot. The role is available as
+`orgDomain.domainAccessRole`.
+
+```go
+cloudwatch.NewDomainForOrganization(this, jsii.String("OrgDomain"), &DomainForOrganizationProps{
+	DomainName: jsii.String("org-observability"),
+	IdentityProviders: &[]IdentityProvider{
+		cloudwatch.IdentityProvider_IAM(),
+	},
+	DomainAccessRole: iam.Role_FromRoleArn(this, jsii.String("DomainAccessRole"), jsii.String("arn:aws:iam::123456789012:role/MyOmniDomainAccessRole")),
+})
+```
+
+The identity that deploys the stack passes the domain access role to the service, so it needs `iam:PassRole` on the
+role, with `iam:PassedToService` equal to `cloudwatch.amazonaws.com`. The default CDK bootstrap execution role already
+allows this.
+
+#### Organization access grants
+
+An organization access grant gives a principal administrative access to the organization domain. It always confers the
+`ADMIN` permission, so it has no `permission` property. `DomainAccessGrantForOrganizationPrincipal` sends the identifier
+that the service expects:
+
+| Factory | Principal type | Principal ID |
+| --- | --- | --- |
+| `iamRole(role)` | `IAM_ROLE` | The role ARN |
+| `iamUser(user)` | `IAM_USER` | The user ARN |
+| `accountRoot()` | `IAM_ROOT` | `arn:<partition>:iam::<account>:root` of the account the grant is deployed in |
+| `identityCenterUser(options)` | `IDC_USER` | The Identity Store user ID, and optionally user attributes |
+| `identityCenterGroup(groupId)` | `IDC_GROUP` | The Identity Store group ID |
+| `of(principalType, principalId)` | as given | as given |
+
+An IAM principal must be in the management account or a delegated administrator account. An Identity Center user is
+selected as for an access grant (see [Access grants](#access-grants)).
+
+```go
+var orgDomain DomainForOrganization
+var platformAdmins IRole
+
+
+cloudwatch.NewDomainAccessGrantForOrganization(this, jsii.String("PlatformAdmins"), &DomainAccessGrantForOrganizationProps{
+	Domain: orgDomain,
+	Principal: cloudwatch.DomainAccessGrantForOrganizationPrincipal_IamRole(platformAdmins),
+})
+```
+
+Every property of an organization access grant is create-only, and the resource type declares the replacement strategy
+`delete_then_create`, so any change replaces the grant and the principal has no access in between. This includes tags,
+and tags added with `Tags.of()` to a scope that contains the grant. When `accessGrantName` is omitted, the construct
+generates a name from the construct path.
+
+To reference an existing organization access grant, use `DomainAccessGrantForOrganization.fromDomainAccessGrantForOrganizationArn()`:
+
+```go
+grant := cloudwatch.DomainAccessGrantForOrganization_FromDomainAccessGrantForOrganizationArn(this, jsii.String("Grant"), jsii.String("arn:aws:cloudwatch:us-east-1:123456789012:organization-access-grant/0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d"))
 ```

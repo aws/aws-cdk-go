@@ -6,14 +6,13 @@ package awsresourcegroups
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTagSyncTaskMixinProps := &CfnTagSyncTaskMixinProps{
-//   	Group: jsii.String("group"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	TagKey: jsii.String("tagKey"),
-//   	TagValue: jsii.String("tagValue"),
-//   }
+//   import { aws_resourcegroups as resourcegroups } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTagSyncTaskMixinProps: resourcegroups.CfnTagSyncTaskMixinProps = {
+//     group: 'group',
+//     roleArn: 'roleArn',
+//     tagKey: 'tagKey',
+//     tagValue: 'tagValue',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resourcegroups-tagsynctask.html
 //

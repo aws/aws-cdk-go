@@ -26,7 +26,7 @@ type StringParameterProps struct {
 	// A regular expression used to validate the parameter value.
 	//
 	// For example, for String types with values restricted to
-	// numbers, you can specify the following: ``^\d+$``.
+	// numbers, you can specify the following: `^\d+$`.
 	// Default: no validation is performed.
 	//
 	AllowedPattern *string `field:"optional" json:"allowedPattern" yaml:"allowedPattern"`
@@ -61,7 +61,7 @@ type StringParameterProps struct {
 	Tier ParameterTier `field:"optional" json:"tier" yaml:"tier"`
 	// The value of the parameter.
 	//
-	// It may not reference another parameter and ``{{}}`` cannot be used in the value.
+	// It may not reference another parameter and `{{}}` cannot be used in the value.
 	StringValue *string `field:"required" json:"stringValue" yaml:"stringValue"`
 	// The data type of the parameter, such as `text` or `aws:ec2:image`.
 	// Default: ParameterDataType.TEXT

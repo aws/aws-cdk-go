@@ -14,6 +14,18 @@ import (
 //   cfnSAMLProviderMixinProps := &CfnSAMLProviderMixinProps{
 //   	AddPrivateKey: jsii.String("addPrivateKey"),
 //   	AssertionEncryptionMode: jsii.String("assertionEncryptionMode"),
+//   	ContextProvider: &ContextProviderProperty{
+//   		KeyDefinitionList: &[]interface{}{
+//   			&ContextProviderKeyDefinitionProperty{
+//   				SourceKey: jsii.String("sourceKey"),
+//   				TargetKey: jsii.String("targetKey"),
+//   			},
+//   		},
+//   		SubjectSourceKey: jsii.String("subjectSourceKey"),
+//   		SubjectTypeSourceKey: jsii.String("subjectTypeSourceKey"),
+//   		SubjectTypeValue: jsii.String("subjectTypeValue"),
+//   	},
+//   	IdentityCenterInstanceArn: jsii.String("identityCenterInstanceArn"),
 //   	Name: jsii.String("name"),
 //   	PrivateKeyList: &[]interface{}{
 //   		&SAMLPrivateKeyProperty{
@@ -44,6 +56,14 @@ type CfnSAMLProviderMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-samlprovider.html#cfn-iam-samlprovider-assertionencryptionmode
 	//
 	AssertionEncryptionMode *string `field:"optional" json:"assertionEncryptionMode" yaml:"assertionEncryptionMode"`
+	// The context provider configuration for the SAML provider (Trusted Context Injection).
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-samlprovider.html#cfn-iam-samlprovider-contextprovider
+	//
+	ContextProvider interface{} `field:"optional" json:"contextProvider" yaml:"contextProvider"`
+	// The Amazon Resource Name (ARN) of the IAM Identity Center instance to associate with the SAML provider.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-samlprovider.html#cfn-iam-samlprovider-identitycenterinstancearn
+	//
+	IdentityCenterInstanceArn *string `field:"optional" json:"identityCenterInstanceArn" yaml:"identityCenterInstanceArn"`
 	// The name of the provider to create.
 	//
 	// This parameter allows (through its [regex pattern](https://docs.aws.amazon.com/http://wikipedia.org/wiki/regex) ) a string of characters consisting of upper and lowercase alphanumeric characters with no spaces. You can also include any of the following characters: _+=,.@-

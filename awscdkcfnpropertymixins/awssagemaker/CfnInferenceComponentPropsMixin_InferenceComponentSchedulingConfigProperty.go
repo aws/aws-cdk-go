@@ -6,15 +6,14 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   inferenceComponentSchedulingConfigProperty := &InferenceComponentSchedulingConfigProperty{
-//   	AvailabilityZoneBalance: &InferenceComponentAvailabilityZoneBalanceProperty{
-//   		EnforcementMode: jsii.String("enforcementMode"),
-//   		MaxImbalance: jsii.Number(123),
-//   	},
-//   	PlacementStrategy: jsii.String("placementStrategy"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const inferenceComponentSchedulingConfigProperty: sagemaker.CfnInferenceComponentPropsMixin.InferenceComponentSchedulingConfigProperty = {
+//     availabilityZoneBalance: {
+//       enforcementMode: 'enforcementMode',
+//       maxImbalance: 123,
+//     },
+//     placementStrategy: 'placementStrategy',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencecomponent-inferencecomponentschedulingconfig.html
 //

@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   storageGatewayObjectUploadEvent := awscdkmixinspreview.Events.NewStorageGatewayObjectUploadEvent()
+//   import { events as storagegateway_events } from '@aws-cdk/mixins-preview/aws-storagegateway';
+//   const storageGatewayObjectUploadEvent = new storagegateway_events.StorageGatewayObjectUploadEvent();
 //
 // Experimental.
 type StorageGatewayObjectUploadEvent interface {

@@ -352,6 +352,10 @@ func init() {
 		reflect.TypeOf((*CfnClusterPropsMixin_DeploymentConfigProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnClusterPropsMixin.DrainPolicyProperty",
+		reflect.TypeOf((*CfnClusterPropsMixin_DrainPolicyProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_sagemaker.CfnClusterPropsMixin.EnvironmentConfigProperty",
 		reflect.TypeOf((*CfnClusterPropsMixin_EnvironmentConfigProperty)(nil)).Elem(),
 	)

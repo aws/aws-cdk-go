@@ -8,12 +8,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sourceAlgorithmProperty := &SourceAlgorithmProperty{
-//   	AlgorithmName: jsii.String("algorithmName"),
-//   	ModelDataUrl: jsii.String("modelDataUrl"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const sourceAlgorithmProperty: sagemaker.CfnModelCardPropsMixin.SourceAlgorithmProperty = {
+//     algorithmName: 'algorithmName',
+//     modelDataUrl: 'modelDataUrl',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-sourcealgorithm.html
 //

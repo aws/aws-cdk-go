@@ -16,7 +16,7 @@ import (
 //
 // You can also specify a custom image using one of the static methods:
 //
-// - WindowsBuildImage.fromDockerRegistry(image[, { secretsManagerCredentials }, imageType])
+// - WindowsBuildImage.fromDockerRegistry(image[, `{ secretsManagerCredentials }`, imageType])
 // - WindowsBuildImage.fromEcrRepository(repo[, tag, imageType])
 // - WindowsBuildImage.fromAsset(parent, id, props, [, imageType])
 //

@@ -14,17 +14,21 @@ package awslambda
 // on the event source mapping's internal operations such as connection management,
 // polling behavior, and infrastructure-level error conditions.
 //
+// ```
 // // Configure INFO level logging for production monitoring
 // let func: lambda.IFunction;
 // const eventSourceMapping = func.addEventSourceMapping(`eventSourceMappingName`, {
 //   logLevel: lambda.EventSourceMappingLogLevel.INFO
 // });
+// ```
 //
+// ```
 // // Configure DEBUG level logging for detailed troubleshooting
 // let func: lambda.IFunction;
 // const eventSourceMapping = func.addEventSourceMapping(`eventSourceMappingName`, {
 //   logLevel: lambda.EventSourceMappingLogLevel.DEBUG
-// });.
+// });
+// ```.
 //
 // Example:
 //   import "github.com/aws/aws-cdk-go/awscdk"

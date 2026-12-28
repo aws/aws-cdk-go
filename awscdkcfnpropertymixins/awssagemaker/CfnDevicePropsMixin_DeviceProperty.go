@@ -6,13 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   deviceProperty := &DeviceProperty{
-//   	Description: jsii.String("description"),
-//   	DeviceName: jsii.String("deviceName"),
-//   	IotThingName: jsii.String("iotThingName"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const deviceProperty: sagemaker.CfnDevicePropsMixin.DeviceProperty = {
+//     description: 'description',
+//     deviceName: 'deviceName',
+//     iotThingName: 'iotThingName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-device-device.html
 //

@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codeCommitCommentOnCommit := awscdkmixinspreview.Events.NewCodeCommitCommentOnCommit()
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   const codeCommitCommentOnCommit = new codecommit_events.CodeCommitCommentOnCommit();
 //
 // Experimental.
 type CodeCommitCommentOnCommit interface {

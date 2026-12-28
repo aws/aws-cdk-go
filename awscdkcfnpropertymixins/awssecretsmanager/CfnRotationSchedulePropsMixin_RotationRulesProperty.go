@@ -13,13 +13,12 @@ package awssecretsmanager
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   rotationRulesProperty := &RotationRulesProperty{
-//   	AutomaticallyAfterDays: jsii.Number(123),
-//   	Duration: jsii.String("duration"),
-//   	ScheduleExpression: jsii.String("scheduleExpression"),
-//   }
+//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
+//   const rotationRulesProperty: secretsmanager.CfnRotationSchedulePropsMixin.RotationRulesProperty = {
+//     automaticallyAfterDays: 123,
+//     duration: 'duration',
+//     scheduleExpression: 'scheduleExpression',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-rotationrules.html
 //

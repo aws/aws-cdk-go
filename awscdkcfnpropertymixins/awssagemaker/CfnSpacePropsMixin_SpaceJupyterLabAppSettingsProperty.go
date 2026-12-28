@@ -6,27 +6,24 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   spaceJupyterLabAppSettingsProperty := &SpaceJupyterLabAppSettingsProperty{
-//   	AppLifecycleManagement: &SpaceAppLifecycleManagementProperty{
-//   		IdleSettings: &SpaceIdleSettingsProperty{
-//   			IdleTimeoutInMinutes: jsii.Number(123),
-//   		},
-//   	},
-//   	CodeRepositories: &[]interface{}{
-//   		&CodeRepositoryProperty{
-//   			RepositoryUrl: jsii.String("repositoryUrl"),
-//   		},
-//   	},
-//   	DefaultResourceSpec: &ResourceSpecProperty{
-//   		InstanceType: jsii.String("instanceType"),
-//   		LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
-//   		SageMakerImageArn: jsii.String("sageMakerImageArn"),
-//   		SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
-//   		TrainingPlanArn: jsii.String("trainingPlanArn"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const spaceJupyterLabAppSettingsProperty: sagemaker.CfnSpacePropsMixin.SpaceJupyterLabAppSettingsProperty = {
+//     appLifecycleManagement: {
+//       idleSettings: {
+//         idleTimeoutInMinutes: 123,
+//       },
+//     },
+//     codeRepositories: [{
+//       repositoryUrl: 'repositoryUrl',
+//     }],
+//     defaultResourceSpec: {
+//       instanceType: 'instanceType',
+//       lifecycleConfigArn: 'lifecycleConfigArn',
+//       sageMakerImageArn: 'sageMakerImageArn',
+//       sageMakerImageVersionArn: 'sageMakerImageVersionArn',
+//       trainingPlanArn: 'trainingPlanArn',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-space-spacejupyterlabappsettings.html
 //

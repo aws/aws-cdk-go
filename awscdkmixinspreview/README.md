@@ -1,6 +1,6 @@
 # CDK Mixins
 
-> **Note**: The core Mixins mechanism  is now GA  and available in `constructs` and `aws-cdk-lib` (`Mixins`, `Mixin`, `IMixin`, `MixinApplicator`, `ConstructSelector`).
+> **Note**: The core Mixins mechanism is now GA and available in `constructs` and `aws-cdk-lib` (`Mixins`, `Mixin`, `IMixin`, `MixinApplicator`, `ConstructSelector`).
 > All service Mixins are now available in `aws-cdk-lib`.
 > Please update your imports.
 >
@@ -24,22 +24,24 @@ CDK Mixins provide a new, advanced way to add functionality through composable a
 Unlike traditional L2 constructs that bundle all features together, Mixins allow you to pick and choose exactly the capabilities you need for constructs.
 Mixins can be applied during or after construct construction.
 Mixins are an *addition*, *not* a replacement for construct properties.
-By itself, they cannot change optionality of properties or change defaults.
+By itself, it cannot change optionality of properties or defaults.
 
 ## Usage and documentation
 
-See the [documentation for CDK Mixins](https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib-readme.html#mixins) in  `aws-cdk-lib`.
+See the [documentation for CDK Mixins](https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib-readme.html#mixins) in `aws-cdk-lib`.
 
 ### Built-in Mixins
 
 ### Logs Delivery
 
-Configures vended logs delivery for supported resources to various destinations:
+Vended Logs can delivery to 3 main destinations, a CloudWatch Log Group, an S3 bucket, and a Firehose Delivery Stream. Some resources (mostly Bedrock Agentcore resources) can deliver to a fourth destination, XRay Traces. Setting up Vended Logs delivery to each of these destinations, looks largely the same, you set up the resource which will be the source of the logs, you set up the resource which will be where the logs are delivered to, and you invoke the Mixin to perform the connection.
+
+Configures Vended Logs for a CloudWatch Log Group destination:
 
 ```go
 import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 
-// Create CloudFront distribution
+// Create CloudFront distribution (source resource)
 var origin IBucket
 
 distribution := cloudfront.NewDistribution(scope, jsii.String("Distribution"), &DistributionProps{
@@ -63,6 +65,114 @@ distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().To
 }))
 ```
 
+Configures Vended Logs for encrypted and unencrypted S3 Bucket destinations
+For encrypted S3 buckets, if the key is imported/referenced (EX: `kms.Key.fromKeyArn()`), the Mixin cannot update the key policy. Permissions for log delivery must be added manually.
+
+```go
+import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+import "github.com/aws/aws-cdk-go/awscdk"
+
+
+eventBus := events.NewEventBus(scope, jsii.String("EventBus"), &EventBusProps{
+	EventBusName: jsii.String("my-event-bus"),
+	LogConfig: &LogConfig{
+		IncludeDetail: events.IncludeDetail_NONE,
+		Level: events.Level_ERROR,
+	},
+})
+
+logsBucket := s3.NewBucket(scope, jsii.String("Bucket"))
+
+eventBus.With(eventBusMixins.CfnEventBusLogsMixin_INFO_LOGS().ToS3(logsBucket))
+
+// can also set up log delivery ot encrypted buckets
+key := kms.NewKey(scope, jsii.String("EncryptionKey"), &KeyProps{
+	Enabled: jsii.Boolean(true),
+})
+
+encryptedBucket := s3.NewBucket(scope, jsii.String("EncryptedBucket"), &BucketProps{
+	EncryptionKey: key,
+})
+
+// if no key is provided, the Mixin will attempt to find it using EncryptedResources.of()
+eventBus.With(eventBusMixins.CfnEventBusLogsMixin_ERROR_LOGS().ToS3(encryptedBucket, &CfnEventBusErrorLogsS3Props{
+	EncryptionKey: key,
+}))
+```
+
+Configures Vended Logs for a Firehose Delivery Stream destination:
+
+```go
+import eventBusMixins "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+import "github.com/aws/aws-cdk-go/awscdk"
+import firehose "github.com/aws/aws-cdk-go/awscdk"
+import cdk "github.com/aws/aws-cdk-go/awscdk"
+
+
+eventBus := events.NewEventBus(scope, jsii.String("EventBus"), &EventBusProps{
+	EventBusName: jsii.String("my-event-bus"),
+	LogConfig: &LogConfig{
+		IncludeDetail: events.IncludeDetail_NONE,
+		Level: events.Level_TRACE,
+	},
+})
+
+firehoseBucket := s3.NewBucket(scope, jsii.String("FirehoseBucket"), &BucketProps{
+	RemovalPolicy: cdk.RemovalPolicy_DESTROY,
+	AutoDeleteObjects: jsii.Boolean(true),
+	Encryption: s3.BucketEncryption_S3_MANAGED,
+})
+
+deliveryStream := firehose.NewCfnDeliveryStream(scope, jsii.String("DeliveryStream"), &CfnDeliveryStreamProps{
+	S3DestinationConfiguration: &S3DestinationConfigurationProperty{
+		BucketArn: firehoseBucket.bucketArn,
+		BufferingHints: &BufferingHintsProperty{
+			IntervalInSeconds: jsii.Number(10),
+			SizeInMBs: jsii.Number(1),
+		},
+		RoleArn: iam.NewRole(scope, jsii.String("FirehoseRole"), &RoleProps{
+			AssumedBy: iam.NewServicePrincipal(jsii.String("firehose.amazonaws.com")),
+			InlinePolicies: map[string]PolicyDocument{
+				"s3": iam.NewPolicyDocument(&PolicyDocumentProps{
+					Statements: &[]PolicyStatement{
+						iam.NewPolicyStatement(&PolicyStatementProps{
+							Actions: &[]*string{
+								jsii.String("s3:PutObject"),
+							},
+							Resources: &[]*string{
+								firehoseBucket.ArnForObjects(jsii.String("*")),
+							},
+						}),
+					},
+				}),
+			},
+		}).roleArn,
+	},
+	DeliveryStreamEncryptionConfigurationInput: &DeliveryStreamEncryptionConfigurationInputProperty{
+		KeyType: jsii.String("AWS_OWNED_CMK"),
+	},
+})
+
+eventBus.With(eventBusMixins.CfnEventBusLogsMixin_ERROR_LOGS().ToFirehose(deliveryStream))
+```
+
+Configures Vended Logs for XRay Traces (unlike the other destinations, XRay Traces do not have a resource assoicated with them):
+
+```go
+import memoryMixins "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+import agentcore "github.com/aws/aws-cdk-go/awscdk"
+
+
+memory := agentcore.NewCfnMemory(scope, jsii.String("Memory"), &CfnMemoryProps{
+	Name: jsii.String("agentcore_memory"),
+	EventExpiryDuration: jsii.Number(7),
+})
+
+memory.With(memoryMixins.CfnMemoryLogsMixin_TRACES().ToXRay())
+```
+
+When using the above methods to set up a Vended Logs configuration, the `CfnDeliveryDestination` resource is created for you as a part of the Mixin. However, there may be cases when you want to define the `CfnDeliveryDestination` resource and have the Mixin set up the rest of the connection. For those cases, use `toDestination()` when working with the Mixin.
+
 Configures vended logs delivery for supported resources when a pre-created destination is provided:
 
 ```go
@@ -79,10 +189,35 @@ distribution := cloudfront.NewDistribution(scope, jsii.String("Distribution"), &
 
 // Create destination bucket
 destBucket := s3.NewBucket(scope, jsii.String("DeliveryBucket"))
+env := destBucket.env
 // Add permissions to bucket to facilitate log delivery
 bucketPolicy := s3.NewBucketPolicy(scope, jsii.String("DeliveryBucketPolicy"), &BucketPolicyProps{
 	Bucket: destBucket,
-	Document: iam.NewPolicyDocument(),
+	Document: iam.NewPolicyDocument(&PolicyDocumentProps{
+		Statements: &[]PolicyStatement{
+			iam.NewPolicyStatement(&PolicyStatementProps{
+				Effect: iam.Effect_ALLOW,
+				Principals: &[]IPrincipal{
+					iam.NewServicePrincipal(jsii.String("delivery.logs.amazonaws.com")),
+				},
+				Actions: &[]*string{
+					jsii.String("s3:PutObject"),
+				},
+				Resources: &[]*string{
+					fmt.Sprintf("%v/AWSLogs/%v/*", destBucket.bucketArn, env.Account),
+				},
+				Conditions: map[string]interface{}{
+					"StringEquals": map[string]interface{}{
+						"s3:x-amz-acl": jsii.String("bucket-owner-full-control"),
+						"aws:SourceAccount": env.*Account,
+					},
+					"ArnLike": map[string]*string{
+						"aws:SourceArn": fmt.Sprintf("arn:aws:logs:%v:%v:delivery-source:*", env.region, env.*Account),
+					},
+				},
+			}),
+		},
+	}),
 })
 // Create S3 delivery destination for logs
 destination := logs.NewCfnDeliveryDestination(scope, jsii.String("Destination"), &CfnDeliveryDestinationProps{
@@ -94,13 +229,13 @@ destination := logs.NewCfnDeliveryDestination(scope, jsii.String("Destination"),
 distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().ToDestination(destination))
 ```
 
-Vended Logs Configuration for Cross Account delivery (only supported for S3 and Firehose destinations)
+Configures Vended Logs delivery cross account using `toDestination` (only supported for S3 and Firehose destinations):
 
 ```go
+import "github.com/aws/aws-cdk-go/awscdk"
 import logDestinations "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 import cloudfrontMixins "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 
-// Create CloudFront distribution
 var origin IBucket
 
 
@@ -108,37 +243,57 @@ destinationAccount := "123456789012"
 sourceAccount := "234567890123"
 region := "us-east-1"
 
+type destinationStack struct {
+	Stack
+}
+
+func newDestinationStack(scope Construct, id *string, props StackProps) *destinationStack {
+	this := &destinationStack{}
+	cdk.NewStack_Override(this, scope, id, props)
+	// Create destination bucket
+	destBucket := s3.NewBucket(this, jsii.String("DeliveryBucket"))
+	logDestinations.NewS3DeliveryDestination(this, jsii.String("Destination"), &S3DeliveryDestinationProps{
+		Bucket: destBucket,
+		SourceAccountId: sourceAccount,
+	})
+	return this
+}
+
+type sourceStack struct {
+	Stack
+}
+
+func newSourceStack(scope Construct, id *string, props StackProps) *sourceStack {
+	this := &sourceStack{}
+	cdk.NewStack_Override(this, scope, id, props)
+	// Create CloudFront distribution
+	distribution := cloudfront.NewDistribution(this, jsii.String("Distribution"), &DistributionProps{
+		DefaultBehavior: &BehaviorOptions{
+			Origin: origins.S3BucketOrigin_WithOriginAccessControl(origin),
+		},
+	})
+
+	destination := logs.CfnDeliveryDestination_FromDeliveryDestinationArn(this, jsii.String("Destination"), fmt.Sprintf("arn:aws:logs:%v:%v:delivery-destination:<name of delivery destination>", region, destinationAccount))
+
+	distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().ToDestination(destination))
+	return this
+}
+
 app := awscdk.NewApp()
 
-destStack := awscdk.NewStack(app, jsii.String("destination-stack"), &StackProps{
+destStack := newDestinationStack(app, jsii.String("destination-stack"), &StackProps{
 	Env: &Environment{
 		Account: destinationAccount,
 		Region: jsii.String(*Region),
 	},
 })
 
-// Create destination bucket
-destBucket := s3.NewBucket(destStack, jsii.String("DeliveryBucket"))
-logDestinations.NewS3DeliveryDestination(destStack, jsii.String("Destination"), &S3DeliveryDestinationProps{
-	Bucket: destBucket,
-	SourceAccountId: sourceAccount,
-})
-
-sourceStack := awscdk.NewStack(app, jsii.String("source-stack"), &StackProps{
+sourceStack := newSourceStack(app, jsii.String("source-stack"), &StackProps{
 	Env: &Environment{
 		Account: sourceAccount,
 		Region: jsii.String(*Region),
 	},
 })
-distribution := cloudfront.NewDistribution(sourceStack, jsii.String("Distribution"), &DistributionProps{
-	DefaultBehavior: &BehaviorOptions{
-		Origin: origins.S3BucketOrigin_WithOriginAccessControl(origin),
-	},
-})
-
-destination := logs.CfnDeliveryDestination_FromDeliveryDestinationArn(sourceStack, jsii.String("Destination"), jsii.String("arn of Delivery Destination in destinationAccount"))
-
-distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().ToDestination(destination))
 ```
 
 ---

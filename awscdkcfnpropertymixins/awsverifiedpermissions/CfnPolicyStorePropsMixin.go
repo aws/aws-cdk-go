@@ -17,41 +17,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var default_ interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnPolicyStorePropsMixin := awscdkcfnpropertymixins.Aws_verifiedpermissions.NewCfnPolicyStorePropsMixin(&CfnPolicyStoreMixinProps{
-//   	DeletionProtection: &DeletionProtectionProperty{
-//   		Mode: jsii.String("mode"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	EncryptionSettings: &EncryptionSettingsProperty{
-//   		Default: default_,
-//   		KmsEncryptionSettings: &KmsEncryptionSettingsProperty{
-//   			EncryptionContext: map[string]*string{
-//   				"encryptionContextKey": jsii.String("encryptionContext"),
-//   			},
-//   			Key: jsii.String("key"),
-//   		},
-//   	},
-//   	Schema: &SchemaDefinitionProperty{
-//   		CedarJson: jsii.String("cedarJson"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ValidationSettings: &ValidationSettingsProperty{
-//   		Mode: jsii.String("mode"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const default_: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnPolicyStorePropsMixin = new verifiedpermissions.CfnPolicyStorePropsMixin({
+//     deletionProtection: {
+//       mode: 'mode',
+//     },
+//     description: 'description',
+//     encryptionSettings: {
+//       default: default_,
+//       kmsEncryptionSettings: {
+//         encryptionContext: {
+//           encryptionContextKey: 'encryptionContext',
+//         },
+//         key: 'key',
+//       },
+//     },
+//     schema: {
+//       cedarJson: 'cedarJson',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     validationSettings: {
+//       mode: 'mode',
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-verifiedpermissions-policystore.html
 //

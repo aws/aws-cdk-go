@@ -6,14 +6,13 @@ package awssns
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   loggingConfigProperty := &LoggingConfigProperty{
-//   	FailureFeedbackRoleArn: jsii.String("failureFeedbackRoleArn"),
-//   	Protocol: jsii.String("protocol"),
-//   	SuccessFeedbackRoleArn: jsii.String("successFeedbackRoleArn"),
-//   	SuccessFeedbackSampleRate: jsii.String("successFeedbackSampleRate"),
-//   }
+//   import { aws_sns as sns } from '@aws-cdk/cfn-property-mixins';
+//   const loggingConfigProperty: sns.CfnTopicPropsMixin.LoggingConfigProperty = {
+//     failureFeedbackRoleArn: 'failureFeedbackRoleArn',
+//     protocol: 'protocol',
+//     successFeedbackRoleArn: 'successFeedbackRoleArn',
+//     successFeedbackSampleRate: 'successFeedbackSampleRate',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sns-topic-loggingconfig.html
 //

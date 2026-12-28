@@ -27,10 +27,10 @@ type ConditionalAttributeAccessor interface {
 	// Equality comparison (==).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	EqualTo(value interface{}) ConditionalPolicyStatement
-	// Greater than comparison (>).
+	// Greater than comparison (`>`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	GreaterThan(value *float64) ConditionalPolicyStatement
-	// Greater than or equals comparison (>=).
+	// Greater than or equals comparison (`>=`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	GreaterThanOrEqualTo(value *float64) ConditionalPolicyStatement
 	// Check if attribute is in a set/list.
@@ -39,10 +39,10 @@ type ConditionalAttributeAccessor interface {
 	// IP range check - tests if IP address is in CIDR range.
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	IsInRange(ipRange *string) ConditionalPolicyStatement
-	// Less than comparison (<).
+	// Less than comparison (`<`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	LessThan(value *float64) ConditionalPolicyStatement
-	// Less than or equals comparison (<=).
+	// Less than or equals comparison (`<=`).
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	LessThanOrEqualTo(value *float64) ConditionalPolicyStatement
 	// Inequality comparison (!=).

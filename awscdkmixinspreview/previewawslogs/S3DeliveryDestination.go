@@ -14,11 +14,14 @@ import (
 
 // Creates an S3 delivery destination for CloudWatch Logs.
 //
+// Including adding permissions requires for Vended Log delivery to the bucket and
+// KMS key (if one is associated with the bucket).
+//
 // Example:
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //   import logDestinations "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //   import cloudfrontMixins "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   // Create CloudFront distribution
 //   var origin IBucket
 //
 //
@@ -26,37 +29,57 @@ import (
 //   sourceAccount := "234567890123"
 //   region := "us-east-1"
 //
+//   type destinationStack struct {
+//   	Stack
+//   }
+//
+//   func newDestinationStack(scope Construct, id *string, props StackProps) *destinationStack {
+//   	this := &destinationStack{}
+//   	cdk.NewStack_Override(this, scope, id, props)
+//   	// Create destination bucket
+//   	destBucket := s3.NewBucket(this, jsii.String("DeliveryBucket"))
+//   	logDestinations.NewS3DeliveryDestination(this, jsii.String("Destination"), &S3DeliveryDestinationProps{
+//   		Bucket: destBucket,
+//   		SourceAccountId: sourceAccount,
+//   	})
+//   	return this
+//   }
+//
+//   type sourceStack struct {
+//   	Stack
+//   }
+//
+//   func newSourceStack(scope Construct, id *string, props StackProps) *sourceStack {
+//   	this := &sourceStack{}
+//   	cdk.NewStack_Override(this, scope, id, props)
+//   	// Create CloudFront distribution
+//   	distribution := cloudfront.NewDistribution(this, jsii.String("Distribution"), &DistributionProps{
+//   		DefaultBehavior: &BehaviorOptions{
+//   			Origin: origins.S3BucketOrigin_WithOriginAccessControl(origin),
+//   		},
+//   	})
+//
+//   	destination := logs.CfnDeliveryDestination_FromDeliveryDestinationArn(this, jsii.String("Destination"), fmt.Sprintf("arn:aws:logs:%v:%v:delivery-destination:<name of delivery destination>", region, destinationAccount))
+//
+//   	distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().ToDestination(destination))
+//   	return this
+//   }
+//
 //   app := awscdk.NewApp()
 //
-//   destStack := awscdk.NewStack(app, jsii.String("destination-stack"), &StackProps{
+//   destStack := newDestinationStack(app, jsii.String("destination-stack"), &StackProps{
 //   	Env: &Environment{
 //   		Account: destinationAccount,
 //   		Region: jsii.String(*Region),
 //   	},
 //   })
 //
-//   // Create destination bucket
-//   destBucket := s3.NewBucket(destStack, jsii.String("DeliveryBucket"))
-//   logDestinations.NewS3DeliveryDestination(destStack, jsii.String("Destination"), &S3DeliveryDestinationProps{
-//   	Bucket: destBucket,
-//   	SourceAccountId: sourceAccount,
-//   })
-//
-//   sourceStack := awscdk.NewStack(app, jsii.String("source-stack"), &StackProps{
+//   sourceStack := newSourceStack(app, jsii.String("source-stack"), &StackProps{
 //   	Env: &Environment{
 //   		Account: sourceAccount,
 //   		Region: jsii.String(*Region),
 //   	},
 //   })
-//   distribution := cloudfront.NewDistribution(sourceStack, jsii.String("Distribution"), &DistributionProps{
-//   	DefaultBehavior: &BehaviorOptions{
-//   		Origin: origins.S3BucketOrigin_WithOriginAccessControl(origin),
-//   	},
-//   })
-//
-//   destination := logs.CfnDeliveryDestination_FromDeliveryDestinationArn(sourceStack, jsii.String("Destination"), jsii.String("arn of Delivery Destination in destinationAccount"))
-//
-//   distribution.With(cloudfrontMixins.CfnDistributionLogsMixin_CONNECTION_LOGS().ToDestination(destination))
 //
 // Experimental.
 type S3DeliveryDestination interface {

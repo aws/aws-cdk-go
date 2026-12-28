@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnCapabilityEksCapabilityKroLogs := awscdkmixinspreview.Mixins.NewCfnCapabilityEksCapabilityKroLogs()
+//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
+//   const cfnCapabilityEksCapabilityKroLogs = new eks_mixins.CfnCapabilityEksCapabilityKroLogs();
 //
 type CfnCapabilityEksCapabilityKroLogs interface {
 	// Delivers logs to a pre-created delivery destination.

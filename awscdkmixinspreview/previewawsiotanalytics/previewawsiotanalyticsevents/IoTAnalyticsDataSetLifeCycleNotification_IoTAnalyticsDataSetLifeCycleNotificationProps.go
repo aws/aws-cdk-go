@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   ioTAnalyticsDataSetLifeCycleNotificationProps := &IoTAnalyticsDataSetLifeCycleNotificationProps{
-//   	ContentDeliveryRuleIndex: &[]*string{
-//   		jsii.String("contentDeliveryRuleIndex"),
-//   	},
-//   	DatasetName: &[]*string{
-//   		jsii.String("datasetName"),
-//   	},
-//   	EventDetailVersion: &[]*string{
-//   		jsii.String("eventDetailVersion"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   	VersionId: &[]*string{
-//   		jsii.String("versionId"),
-//   	},
-//   }
+//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
+//   const ioTAnalyticsDataSetLifeCycleNotificationProps: iotanalytics_events.IoTAnalyticsDataSetLifeCycleNotification.IoTAnalyticsDataSetLifeCycleNotificationProps = {
+//     contentDeliveryRuleIndex: ['contentDeliveryRuleIndex'],
+//     datasetName: ['datasetName'],
+//     eventDetailVersion: ['eventDetailVersion'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     message: ['message'],
+//     state: ['state'],
+//     versionId: ['versionId'],
+//   };
 //
 // Experimental.
 type IoTAnalyticsDataSetLifeCycleNotification_IoTAnalyticsDataSetLifeCycleNotificationProps struct {

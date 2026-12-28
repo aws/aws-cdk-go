@@ -6,13 +6,10 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   localIpDetails1 := &LocalIpDetails1{
-//   	IpAddressV4: &[]*string{
-//   		jsii.String("ipAddressV4"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const localIpDetails1: guardduty_events.GuardDutyFinding.LocalIpDetails1 = {
+//     ipAddressV4: ['ipAddressV4'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_LocalIpDetails1 struct {

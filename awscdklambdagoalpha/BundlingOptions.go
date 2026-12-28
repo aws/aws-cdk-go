@@ -134,7 +134,7 @@ type BundlingOptions struct {
 	// Experimental.
 	CommandHooks ICommandHooks `field:"optional" json:"commandHooks" yaml:"commandHooks"`
 	// A custom bundling Docker image.
-	// Default: - use the Docker image provided by.
+	// Default: - use the Docker image provided by @aws-cdk/aws-lambda-go-alpha.
 	//
 	// Experimental.
 	DockerImage awscdk.DockerImage `field:"optional" json:"dockerImage" yaml:"dockerImage"`

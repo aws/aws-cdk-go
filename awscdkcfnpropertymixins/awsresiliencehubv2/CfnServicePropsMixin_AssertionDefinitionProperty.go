@@ -6,11 +6,10 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   assertionDefinitionProperty := &AssertionDefinitionProperty{
-//   	Text: jsii.String("text"),
-//   }
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   const assertionDefinitionProperty: resiliencehubv2.CfnServicePropsMixin.AssertionDefinitionProperty = {
+//     text: 'text',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-assertiondefinition.html
 //

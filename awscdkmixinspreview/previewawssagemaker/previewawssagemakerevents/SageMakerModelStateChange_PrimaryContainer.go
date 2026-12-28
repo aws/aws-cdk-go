@@ -6,19 +6,12 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   primaryContainer := &PrimaryContainer{
-//   	ContainerHostname: &[]*string{
-//   		jsii.String("containerHostname"),
-//   	},
-//   	Image: &[]*string{
-//   		jsii.String("image"),
-//   	},
-//   	ModelDataUrl: &[]*string{
-//   		jsii.String("modelDataUrl"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const primaryContainer: sagemaker_events.SageMakerModelStateChange.PrimaryContainer = {
+//     containerHostname: ['containerHostname'],
+//     image: ['image'],
+//     modelDataUrl: ['modelDataUrl'],
+//   };
 //
 // Experimental.
 type SageMakerModelStateChange_PrimaryContainer struct {

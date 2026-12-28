@@ -8,21 +8,20 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   routingRuleProperty := &RoutingRuleProperty{
-//   	RedirectRule: &RedirectRuleProperty{
-//   		HostName: jsii.String("hostName"),
-//   		HttpRedirectCode: jsii.String("httpRedirectCode"),
-//   		Protocol: jsii.String("protocol"),
-//   		ReplaceKeyPrefixWith: jsii.String("replaceKeyPrefixWith"),
-//   		ReplaceKeyWith: jsii.String("replaceKeyWith"),
-//   	},
-//   	RoutingRuleCondition: &RoutingRuleConditionProperty{
-//   		HttpErrorCodeReturnedEquals: jsii.String("httpErrorCodeReturnedEquals"),
-//   		KeyPrefixEquals: jsii.String("keyPrefixEquals"),
-//   	},
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const routingRuleProperty: s3.CfnBucketPropsMixin.RoutingRuleProperty = {
+//     redirectRule: {
+//       hostName: 'hostName',
+//       httpRedirectCode: 'httpRedirectCode',
+//       protocol: 'protocol',
+//       replaceKeyPrefixWith: 'replaceKeyPrefixWith',
+//       replaceKeyWith: 'replaceKeyWith',
+//     },
+//     routingRuleCondition: {
+//       httpErrorCodeReturnedEquals: 'httpErrorCodeReturnedEquals',
+//       keyPrefixEquals: 'keyPrefixEquals',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-routingrule.html
 //

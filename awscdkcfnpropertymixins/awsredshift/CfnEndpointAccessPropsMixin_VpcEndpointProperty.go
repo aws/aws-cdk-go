@@ -6,20 +6,17 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   vpcEndpointProperty := &VpcEndpointProperty{
-//   	NetworkInterfaces: &[]interface{}{
-//   		&NetworkInterfaceProperty{
-//   			AvailabilityZone: jsii.String("availabilityZone"),
-//   			NetworkInterfaceId: jsii.String("networkInterfaceId"),
-//   			PrivateIpAddress: jsii.String("privateIpAddress"),
-//   			SubnetId: jsii.String("subnetId"),
-//   		},
-//   	},
-//   	VpcEndpointId: jsii.String("vpcEndpointId"),
-//   	VpcId: jsii.String("vpcId"),
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const vpcEndpointProperty: redshift.CfnEndpointAccessPropsMixin.VpcEndpointProperty = {
+//     networkInterfaces: [{
+//       availabilityZone: 'availabilityZone',
+//       networkInterfaceId: 'networkInterfaceId',
+//       privateIpAddress: 'privateIpAddress',
+//       subnetId: 'subnetId',
+//     }],
+//     vpcEndpointId: 'vpcEndpointId',
+//     vpcId: 'vpcId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-endpointaccess-vpcendpoint.html
 //

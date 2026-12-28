@@ -15,25 +15,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//   var modelPackageGroupPolicy interface{}
-//
-//   cfnModelPackageGroupPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnModelPackageGroupPropsMixin(&CfnModelPackageGroupMixinProps{
-//   	ModelPackageGroupDescription: jsii.String("modelPackageGroupDescription"),
-//   	ModelPackageGroupName: jsii.String("modelPackageGroupName"),
-//   	ModelPackageGroupPolicy: modelPackageGroupPolicy,
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   declare const modelPackageGroupPolicy: any;
+//   const cfnModelPackageGroupPropsMixin = new sagemaker.CfnModelPackageGroupPropsMixin({
+//     modelPackageGroupDescription: 'modelPackageGroupDescription',
+//     modelPackageGroupName: 'modelPackageGroupName',
+//     modelPackageGroupPolicy: modelPackageGroupPolicy,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-modelpackagegroup.html
 //

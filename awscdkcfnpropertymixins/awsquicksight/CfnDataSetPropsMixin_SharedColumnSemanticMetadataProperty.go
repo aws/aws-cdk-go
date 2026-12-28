@@ -4,26 +4,21 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sharedColumnSemanticMetadataProperty := &SharedColumnSemanticMetadataProperty{
-//   	ColumnNames: &[]*string{
-//   		jsii.String("columnNames"),
-//   	},
-//   	ColumnProperties: &[]interface{}{
-//   		&ColumnSemanticPropertyProperty{
-//   			AdditionalNotes: &AdditionalNotesProperty{
-//   				Text: jsii.String("text"),
-//   			},
-//   			Description: &ColumnDescriptionProperty{
-//   				Text: jsii.String("text"),
-//   			},
-//   			SemanticType: &ColumnSemanticTypeProperty{
-//   				GeographicalRole: jsii.String("geographicalRole"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sharedColumnSemanticMetadataProperty: quicksight.CfnDataSetPropsMixin.SharedColumnSemanticMetadataProperty = {
+//     columnNames: ['columnNames'],
+//     columnProperties: [{
+//       additionalNotes: {
+//         text: 'text',
+//       },
+//       description: {
+//         text: 'text',
+//       },
+//       semanticType: {
+//         geographicalRole: 'geographicalRole',
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-sharedcolumnsemanticmetadata.html
 //

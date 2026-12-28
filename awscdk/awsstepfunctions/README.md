@@ -1401,10 +1401,10 @@ This will grant the IAM principal the specified actions onto the activity.
 to create an alarm on a particular task failing:
 
 ```go
-var task Task
+var task TaskStateBase
 
 cloudwatch.NewAlarm(this, jsii.String("TaskAlarm"), &AlarmProps{
-	Metric: task.metricFailed(),
+	Metric: task.MetricFailed(),
 	Threshold: jsii.Number(1),
 	EvaluationPeriods: jsii.Number(1),
 })
@@ -1500,6 +1500,7 @@ If a state machine is encrypted with a customer managed key and has logging enab
 ```go
 import "github.com/aws/aws-cdk-go/awscdk"
 import "github.com/aws/aws-cdk-go/awscdk"
+import "github.com/aws/aws-cdk-go/awscdk"
 import logs "github.com/aws/aws-cdk-go/awscdk"
 
 
@@ -1529,7 +1530,7 @@ logGroupKey.addToResourcePolicy(aws_iam.NewPolicyStatement(&PolicyStatementProps
 			"kms:EncryptionContext:aws:logs:arn": cdk.Stack_*Of(this).formatArn(&ArnComponents{
 				Service: jsii.String("logs"),
 				Resource: jsii.String("log-group"),
-				Sep: jsii.String(":"),
+				ArnFormat: cdk.ArnFormat_COLON_RESOURCE_NAME,
 				ResourceName: jsii.String("/aws/vendedlogs/states/MyLogGroup"),
 			}),
 		},

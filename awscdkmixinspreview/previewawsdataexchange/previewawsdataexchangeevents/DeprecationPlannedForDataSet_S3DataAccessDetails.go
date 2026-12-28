@@ -6,16 +6,11 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   s3DataAccessDetails := &S3DataAccessDetails{
-//   	KeyPrefixes: &[]*string{
-//   		jsii.String("keyPrefixes"),
-//   	},
-//   	Keys: &[]*string{
-//   		jsii.String("keys"),
-//   	},
-//   }
+//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
+//   const s3DataAccessDetails: dataexchange_events.DeprecationPlannedForDataSet.S3DataAccessDetails = {
+//     keyPrefixes: ['keyPrefixes'],
+//     keys: ['keys'],
+//   };
 //
 // Experimental.
 type DeprecationPlannedForDataSet_S3DataAccessDetails struct {

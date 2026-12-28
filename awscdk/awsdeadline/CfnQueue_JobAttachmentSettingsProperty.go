@@ -13,6 +13,17 @@ package awsdeadline
 //   jobAttachmentSettingsProperty := &JobAttachmentSettingsProperty{
 //   	RootPrefix: jsii.String("rootPrefix"),
 //   	S3BucketName: jsii.String("s3BucketName"),
+//
+//   	// the properties below are optional
+//   	MultiRegionSettings: &MultiRegionJobAttachmentSettingsProperty{
+//   		Regions: &[]interface{}{
+//   			&RegionalJobAttachmentSettingProperty{
+//   				Region: jsii.String("region"),
+//   				RootPrefix: jsii.String("rootPrefix"),
+//   				S3BucketName: jsii.String("s3BucketName"),
+//   			},
+//   		},
+//   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-jobattachmentsettings.html
@@ -26,5 +37,8 @@ type CfnQueue_JobAttachmentSettingsProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-jobattachmentsettings.html#cfn-deadline-queue-jobattachmentsettings-s3bucketname
 	//
 	S3BucketName *string `field:"required" json:"s3BucketName" yaml:"s3BucketName"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-jobattachmentsettings.html#cfn-deadline-queue-jobattachmentsettings-multiregionsettings
+	//
+	MultiRegionSettings interface{} `field:"optional" json:"multiRegionSettings" yaml:"multiRegionSettings"`
 }
 

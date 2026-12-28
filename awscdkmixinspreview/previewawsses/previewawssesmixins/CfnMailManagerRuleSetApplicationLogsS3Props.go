@@ -7,22 +7,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
 //
-//   var keyRef IKeyRef
-//
-//   cfnMailManagerRuleSetApplicationLogsS3Props := &CfnMailManagerRuleSetApplicationLogsS3Props{
-//   	EncryptionKey: keyRef,
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerRuleSetApplicationLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: &[]CfnMailManagerRuleSetApplicationLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnMailManagerRuleSetApplicationLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const cfnMailManagerRuleSetApplicationLogsS3Props: ses_mixins.CfnMailManagerRuleSetApplicationLogsS3Props = {
+//     encryptionKey: keyRef,
+//     outputFormat: ses_mixins.CfnMailManagerRuleSetApplicationLogsOutputFormat.S3.PLAIN,
+//     recordFields: [ses_mixins.CfnMailManagerRuleSetApplicationLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnMailManagerRuleSetApplicationLogsS3Props struct {
-	// Encrpytion key for your delivery bucket.
+	// Encryption key for your delivery bucket.
+	//
+	// Will attempt to find encryption key if omitted.
 	// Experimental.
 	EncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// Format for log output, options are plain,json,w3c,parquet.

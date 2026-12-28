@@ -73,7 +73,9 @@ func NewOutputLocking_Override(o OutputLocking) {
 	)
 }
 
-// Disable output locking (optionally with a custom epoch).
+// Disable output locking (optionally with a custom epoch). MediaLive will not attempt to synchronise the output of pipelines.
+//
+// AWS advises against disabling output locking, as it has negative side effects in most workflows.
 // Experimental.
 func OutputLocking_Disabled(customEpoch *string) OutputLocking {
 	_init_.Initialize()

@@ -6,16 +6,11 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cloudWatchDimension := &CloudWatchDimension{
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Value: &[]*string{
-//   		jsii.String("value"),
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const cloudWatchDimension: devopsguru_events.DevOpsGuruInsightClosed.CloudWatchDimension = {
+//     name: ['name'],
+//     value: ['value'],
+//   };
 //
 // Experimental.
 type DevOpsGuruInsightClosed_CloudWatchDimension struct {

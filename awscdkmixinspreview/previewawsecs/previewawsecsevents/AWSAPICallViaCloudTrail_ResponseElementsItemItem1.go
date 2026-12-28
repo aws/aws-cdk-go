@@ -6,36 +6,19 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
 //
-//   var networkInterfaces interface{}
-//
-//   responseElementsItemItem1 := &ResponseElementsItemItem1{
-//   	ContainerArn: &[]*string{
-//   		jsii.String("containerArn"),
-//   	},
-//   	Cpu: &[]*string{
-//   		jsii.String("cpu"),
-//   	},
-//   	Image: &[]*string{
-//   		jsii.String("image"),
-//   	},
-//   	LastStatus: &[]*string{
-//   		jsii.String("lastStatus"),
-//   	},
-//   	Memory: &[]*string{
-//   		jsii.String("memory"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	NetworkInterfaces: &[]interface{}{
-//   		networkInterfaces,
-//   	},
-//   	TaskArn: &[]*string{
-//   		jsii.String("taskArn"),
-//   	},
-//   }
+//   declare const networkInterfaces: any;
+//   const responseElementsItemItem1: ecs_events.AWSAPICallViaCloudTrail.ResponseElementsItemItem1 = {
+//     containerArn: ['containerArn'],
+//     cpu: ['cpu'],
+//     image: ['image'],
+//     lastStatus: ['lastStatus'],
+//     memory: ['memory'],
+//     name: ['name'],
+//     networkInterfaces: [networkInterfaces],
+//     taskArn: ['taskArn'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElementsItemItem1 struct {

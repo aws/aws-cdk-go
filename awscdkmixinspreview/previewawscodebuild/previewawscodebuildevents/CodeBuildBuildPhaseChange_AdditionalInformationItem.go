@@ -6,28 +6,15 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   additionalInformationItem := &AdditionalInformationItem{
-//   	DurationInSeconds: &[]*string{
-//   		jsii.String("durationInSeconds"),
-//   	},
-//   	EndTime: &[]*string{
-//   		jsii.String("endTime"),
-//   	},
-//   	PhaseContext: &[]*string{
-//   		jsii.String("phaseContext"),
-//   	},
-//   	PhaseStatus: &[]*string{
-//   		jsii.String("phaseStatus"),
-//   	},
-//   	PhaseType: &[]*string{
-//   		jsii.String("phaseType"),
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const additionalInformationItem: codebuild_events.CodeBuildBuildPhaseChange.AdditionalInformationItem = {
+//     durationInSeconds: ['durationInSeconds'],
+//     endTime: ['endTime'],
+//     phaseContext: ['phaseContext'],
+//     phaseStatus: ['phaseStatus'],
+//     phaseType: ['phaseType'],
+//     startTime: ['startTime'],
+//   };
 //
 // Experimental.
 type CodeBuildBuildPhaseChange_AdditionalInformationItem struct {

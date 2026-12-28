@@ -4,11 +4,10 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   rebalancingProperty := &RebalancingProperty{
-//   	Status: jsii.String("status"),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const rebalancingProperty: msk.CfnClusterPropsMixin.RebalancingProperty = {
+//     status: 'status',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-rebalancing.html
 //

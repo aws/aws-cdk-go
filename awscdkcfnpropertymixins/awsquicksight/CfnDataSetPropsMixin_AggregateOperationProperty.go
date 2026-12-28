@@ -6,44 +6,37 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   aggregateOperationProperty := &AggregateOperationProperty{
-//   	Aggregations: &[]interface{}{
-//   		&AggregationProperty{
-//   			AggregationFunction: &DataPrepAggregationFunctionProperty{
-//   				ListAggregation: &DataPrepListAggregationFunctionProperty{
-//   					Distinct: jsii.Boolean(false),
-//   					InputColumnName: jsii.String("inputColumnName"),
-//   					Separator: jsii.String("separator"),
-//   				},
-//   				PercentileAggregation: &DataPrepPercentileAggregationFunctionProperty{
-//   					InputColumnName: jsii.String("inputColumnName"),
-//   					PercentileValue: jsii.Number(123),
-//   				},
-//   				SimpleAggregation: &DataPrepSimpleAggregationFunctionProperty{
-//   					FunctionType: jsii.String("functionType"),
-//   					InputColumnName: jsii.String("inputColumnName"),
-//   				},
-//   			},
-//   			NewColumnId: jsii.String("newColumnId"),
-//   			NewColumnName: jsii.String("newColumnName"),
-//   		},
-//   	},
-//   	Alias: jsii.String("alias"),
-//   	GroupByColumnNames: &[]*string{
-//   		jsii.String("groupByColumnNames"),
-//   	},
-//   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: &[]interface{}{
-//   			&DataSetColumnIdMappingProperty{
-//   				SourceColumnId: jsii.String("sourceColumnId"),
-//   				TargetColumnId: jsii.String("targetColumnId"),
-//   			},
-//   		},
-//   		TransformOperationId: jsii.String("transformOperationId"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const aggregateOperationProperty: quicksight.CfnDataSetPropsMixin.AggregateOperationProperty = {
+//     aggregations: [{
+//       aggregationFunction: {
+//         listAggregation: {
+//           distinct: false,
+//           inputColumnName: 'inputColumnName',
+//           separator: 'separator',
+//         },
+//         percentileAggregation: {
+//           inputColumnName: 'inputColumnName',
+//           percentileValue: 123,
+//         },
+//         simpleAggregation: {
+//           functionType: 'functionType',
+//           inputColumnName: 'inputColumnName',
+//         },
+//       },
+//       newColumnId: 'newColumnId',
+//       newColumnName: 'newColumnName',
+//     }],
+//     alias: 'alias',
+//     groupByColumnNames: ['groupByColumnNames'],
+//     source: {
+//       columnIdMappings: [{
+//         sourceColumnId: 'sourceColumnId',
+//         targetColumnId: 'targetColumnId',
+//       }],
+//       transformOperationId: 'transformOperationId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-aggregateoperation.html
 //

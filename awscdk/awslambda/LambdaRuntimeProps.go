@@ -27,7 +27,7 @@ type LambdaRuntimeProps struct {
 	// Default: false.
 	//
 	SupportsCodeGuruProfiling *bool `field:"optional" json:"supportsCodeGuruProfiling" yaml:"supportsCodeGuruProfiling"`
-	// Whether the ``ZipFile`` (aka inline code) property can be used with this runtime.
+	// Whether the `ZipFile` (aka inline code) property can be used with this runtime.
 	// Default: false.
 	//
 	SupportsInlineCode *bool `field:"optional" json:"supportsInlineCode" yaml:"supportsInlineCode"`

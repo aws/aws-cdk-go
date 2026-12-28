@@ -15,54 +15,49 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_mwaaserverless as mwaaserverless } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnWorkflowPropsMixin := awscdkcfnpropertymixins.Aws_mwaaserverless.NewCfnWorkflowPropsMixin(&CfnWorkflowMixinProps{
-//   	Code: &CodeProperty{
-//   		S3Location: &CodeS3LocationProperty{
-//   			Bucket: jsii.String("bucket"),
-//   			ObjectKey: jsii.String("objectKey"),
-//   			VersionId: jsii.String("versionId"),
-//   		},
-//   	},
-//   	DefinitionS3Location: &S3LocationProperty{
-//   		Bucket: jsii.String("bucket"),
-//   		ObjectKey: jsii.String("objectKey"),
-//   		VersionId: jsii.String("versionId"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	Environment: &EnvironmentProperty{
-//   		Variables: map[string]*string{
-//   			"variablesKey": jsii.String("variables"),
-//   		},
-//   	},
-//   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		LogGroupName: jsii.String("logGroupName"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		SubnetIds: &[]*string{
-//   			jsii.String("subnetIds"),
-//   		},
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	TriggerMode: jsii.String("triggerMode"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnWorkflowPropsMixin = new mwaaserverless.CfnWorkflowPropsMixin({
+//     code: {
+//       s3Location: {
+//         bucket: 'bucket',
+//         objectKey: 'objectKey',
+//         versionId: 'versionId',
+//       },
+//     },
+//     definitionS3Location: {
+//       bucket: 'bucket',
+//       objectKey: 'objectKey',
+//       versionId: 'versionId',
+//     },
+//     description: 'description',
+//     encryptionConfiguration: {
+//       kmsKeyId: 'kmsKeyId',
+//       type: 'type',
+//     },
+//     environment: {
+//       variables: {
+//         variablesKey: 'variables',
+//       },
+//     },
+//     loggingConfiguration: {
+//       logGroupName: 'logGroupName',
+//     },
+//     name: 'name',
+//     networkConfiguration: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnetIds: ['subnetIds'],
+//     },
+//     roleArn: 'roleArn',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     triggerMode: 'triggerMode',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaaserverless-workflow.html
 //

@@ -6,13 +6,10 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   monitoring := &Monitoring{
-//   	Enabled: &[]*string{
-//   		jsii.String("enabled"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const monitoring: ec2_events.AWSAPICallViaCloudTrail.Monitoring = {
+//     enabled: ['enabled'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Monitoring struct {

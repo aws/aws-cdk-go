@@ -9,52 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   objectAccessTierChangedProps := &ObjectAccessTierChangedProps{
-//   	Bucket: &Bucket{
-//   		Name: &[]*string{
-//   			jsii.String("name"),
-//   		},
-//   	},
-//   	DestinationAccessTier: &[]*string{
-//   		jsii.String("destinationAccessTier"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Object: &ObjectType{
-//   		Etag: &[]*string{
-//   			jsii.String("etag"),
-//   		},
-//   		Key: &[]*string{
-//   			jsii.String("key"),
-//   		},
-//   		Size: &[]*string{
-//   			jsii.String("size"),
-//   		},
-//   		VersionId: &[]*string{
-//   			jsii.String("versionId"),
-//   		},
-//   	},
-//   	Requester: &[]*string{
-//   		jsii.String("requester"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
+//   const objectAccessTierChangedProps: s3_events.ObjectAccessTierChanged.ObjectAccessTierChangedProps = {
+//     bucket: {
+//       name: ['name'],
+//     },
+//     destinationAccessTier: ['destinationAccessTier'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     object: {
+//       etag: ['etag'],
+//       key: ['key'],
+//       size: ['size'],
+//       versionId: ['versionId'],
+//     },
+//     requester: ['requester'],
+//     requestId: ['requestId'],
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type ObjectAccessTierChanged_ObjectAccessTierChangedProps struct {

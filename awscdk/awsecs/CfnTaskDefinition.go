@@ -433,6 +433,7 @@ type CfnTaskDefinition interface {
 	// The short name or full Amazon Resource Name (ARN) of the AWS Identity and Access Management role that grants containers in the task permission to call AWS APIs on your behalf.
 	TaskRoleArn() *string
 	SetTaskRoleArn(val *string)
+	// The trusted execution configuration for a task.
 	TrustedExecutionConfiguration() interface{}
 	SetTrustedExecutionConfiguration(val interface{})
 	// Deprecated.

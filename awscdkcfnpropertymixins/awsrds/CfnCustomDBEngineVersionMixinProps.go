@@ -9,30 +9,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnCustomDBEngineVersionMixinProps := &CfnCustomDBEngineVersionMixinProps{
-//   	DatabaseInstallationFiles: &[]*string{
-//   		jsii.String("databaseInstallationFiles"),
-//   	},
-//   	DatabaseInstallationFilesS3BucketName: jsii.String("databaseInstallationFilesS3BucketName"),
-//   	DatabaseInstallationFilesS3Prefix: jsii.String("databaseInstallationFilesS3Prefix"),
-//   	Description: jsii.String("description"),
-//   	Engine: jsii.String("engine"),
-//   	EngineVersion: jsii.String("engineVersion"),
-//   	ImageId: jsii.String("imageId"),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Manifest: jsii.String("manifest"),
-//   	SourceCustomDbEngineVersionIdentifier: jsii.String("sourceCustomDbEngineVersionIdentifier"),
-//   	Status: jsii.String("status"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	UseAwsProvidedLatestImage: jsii.Boolean(false),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const cfnCustomDBEngineVersionMixinProps: rds.CfnCustomDBEngineVersionMixinProps = {
+//     databaseInstallationFiles: ['databaseInstallationFiles'],
+//     databaseInstallationFilesS3BucketName: 'databaseInstallationFilesS3BucketName',
+//     databaseInstallationFilesS3Prefix: 'databaseInstallationFilesS3Prefix',
+//     description: 'description',
+//     engine: 'engine',
+//     engineVersion: 'engineVersion',
+//     imageId: 'imageId',
+//     kmsKeyId: 'kmsKeyId',
+//     manifest: 'manifest',
+//     sourceCustomDbEngineVersionIdentifier: 'sourceCustomDbEngineVersionIdentifier',
+//     status: 'status',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     useAwsProvidedLatestImage: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-customdbengineversion.html
 //

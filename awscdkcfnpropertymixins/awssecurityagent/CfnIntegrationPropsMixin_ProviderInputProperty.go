@@ -8,35 +8,34 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   providerInputProperty := &ProviderInputProperty{
-//   	Bitbucket: &BitbucketInputProperty{
-//   		Code: jsii.String("code"),
-//   		InstallationId: jsii.String("installationId"),
-//   		State: jsii.String("state"),
-//   		Workspace: jsii.String("workspace"),
-//   	},
-//   	Confluence: &ConfluenceInputProperty{
-//   		Code: jsii.String("code"),
-//   		InstallationId: jsii.String("installationId"),
-//   		SiteUrl: jsii.String("siteUrl"),
-//   		State: jsii.String("state"),
-//   	},
-//   	Github: &GitHubInputProperty{
-//   		Code: jsii.String("code"),
-//   		InstallationId: jsii.String("installationId"),
-//   		OrganizationName: jsii.String("organizationName"),
-//   		State: jsii.String("state"),
-//   		TargetUrl: jsii.String("targetUrl"),
-//   	},
-//   	Gitlab: &GitLabInputProperty{
-//   		AccessToken: jsii.String("accessToken"),
-//   		GroupId: jsii.String("groupId"),
-//   		TargetUrl: jsii.String("targetUrl"),
-//   		TokenType: jsii.String("tokenType"),
-//   	},
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const providerInputProperty: securityagent.CfnIntegrationPropsMixin.ProviderInputProperty = {
+//     bitbucket: {
+//       code: 'code',
+//       installationId: 'installationId',
+//       state: 'state',
+//       workspace: 'workspace',
+//     },
+//     confluence: {
+//       code: 'code',
+//       installationId: 'installationId',
+//       siteUrl: 'siteUrl',
+//       state: 'state',
+//     },
+//     github: {
+//       code: 'code',
+//       installationId: 'installationId',
+//       organizationName: 'organizationName',
+//       state: 'state',
+//       targetUrl: 'targetUrl',
+//     },
+//     gitlab: {
+//       accessToken: 'accessToken',
+//       groupId: 'groupId',
+//       targetUrl: 'targetUrl',
+//       tokenType: 'tokenType',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-integration-providerinput.html
 //

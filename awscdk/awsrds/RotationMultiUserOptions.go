@@ -31,7 +31,7 @@ type RotationMultiUserOptions struct {
 	//
 	Endpoint awsec2.IInterfaceVpcEndpoint `field:"optional" json:"endpoint" yaml:"endpoint"`
 	// Specifies characters to not include in generated passwords.
-	// Default: " %+~`#$&*()|[]{}:;<>?!'/@\"\\"
+	// Default: a space, a backtick and `%+~#$&*()|[]{}:;<>?!'/@"\`
 	//
 	ExcludeCharacters *string `field:"optional" json:"excludeCharacters" yaml:"excludeCharacters"`
 	// Specifies whether to rotate the secret immediately or wait until the next scheduled rotation window.

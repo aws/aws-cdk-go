@@ -4,27 +4,24 @@ package awstranscribe
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sentimentFilterProperty := &SentimentFilterProperty{
-//   	AbsoluteTimeRange: &AbsoluteTimeRangeProperty{
-//   		EndTime: jsii.Number(123),
-//   		First: jsii.Number(123),
-//   		Last: jsii.Number(123),
-//   		StartTime: jsii.Number(123),
-//   	},
-//   	Negate: jsii.Boolean(false),
-//   	ParticipantRole: jsii.String("participantRole"),
-//   	RelativeTimeRange: &RelativeTimeRangeProperty{
-//   		EndPercentage: jsii.Number(123),
-//   		First: jsii.Number(123),
-//   		Last: jsii.Number(123),
-//   		StartPercentage: jsii.Number(123),
-//   	},
-//   	Sentiments: &[]*string{
-//   		jsii.String("sentiments"),
-//   	},
-//   }
+//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
+//   const sentimentFilterProperty: transcribe.CfnCallAnalyticsCategoryPropsMixin.SentimentFilterProperty = {
+//     absoluteTimeRange: {
+//       endTime: 123,
+//       first: 123,
+//       last: 123,
+//       startTime: 123,
+//     },
+//     negate: false,
+//     participantRole: 'participantRole',
+//     relativeTimeRange: {
+//       endPercentage: 123,
+//       first: 123,
+//       last: 123,
+//       startPercentage: 123,
+//     },
+//     sentiments: ['sentiments'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transcribe-callanalyticscategory-sentimentfilter.html
 //

@@ -9,40 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
 //
-//   var serviceCatalogProvisioningDetails interface{}
-//
-//   cfnProjectMixinProps := &CfnProjectMixinProps{
-//   	ProjectDescription: jsii.String("projectDescription"),
-//   	ProjectName: jsii.String("projectName"),
-//   	ServiceCatalogProvisionedProductDetails: &ServiceCatalogProvisionedProductDetailsProperty{
-//   		ProvisionedProductId: jsii.String("provisionedProductId"),
-//   		ProvisionedProductStatusMessage: jsii.String("provisionedProductStatusMessage"),
-//   	},
-//   	ServiceCatalogProvisioningDetails: serviceCatalogProvisioningDetails,
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TemplateProviderDetails: &[]interface{}{
-//   		&TemplateProviderDetailProperty{
-//   			CfnTemplateProviderDetail: &CfnTemplateProviderDetailProperty{
-//   				Parameters: &[]interface{}{
-//   					&CfnStackParameterProperty{
-//   						Key: jsii.String("key"),
-//   						Value: jsii.String("value"),
-//   					},
-//   				},
-//   				RoleArn: jsii.String("roleArn"),
-//   				TemplateName: jsii.String("templateName"),
-//   				TemplateUrl: jsii.String("templateUrl"),
-//   			},
-//   		},
-//   	},
-//   }
+//   declare const serviceCatalogProvisioningDetails: any;
+//   const cfnProjectMixinProps: sagemaker.CfnProjectMixinProps = {
+//     projectDescription: 'projectDescription',
+//     projectName: 'projectName',
+//     serviceCatalogProvisionedProductDetails: {
+//       provisionedProductId: 'provisionedProductId',
+//       provisionedProductStatusMessage: 'provisionedProductStatusMessage',
+//     },
+//     serviceCatalogProvisioningDetails: serviceCatalogProvisioningDetails,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     templateProviderDetails: [{
+//       cfnTemplateProviderDetail: {
+//         parameters: [{
+//           key: 'key',
+//           value: 'value',
+//         }],
+//         roleArn: 'roleArn',
+//         templateName: 'templateName',
+//         templateUrl: 'templateUrl',
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-project.html
 //

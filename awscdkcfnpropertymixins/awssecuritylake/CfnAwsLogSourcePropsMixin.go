@@ -19,21 +19,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAwsLogSourcePropsMixin := awscdkcfnpropertymixins.Aws_securitylake.NewCfnAwsLogSourcePropsMixin(&CfnAwsLogSourceMixinProps{
-//   	Accounts: &[]*string{
-//   		jsii.String("accounts"),
-//   	},
-//   	DataLakeArn: jsii.String("dataLakeArn"),
-//   	SourceName: jsii.String("sourceName"),
-//   	SourceVersion: jsii.String("sourceVersion"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAwsLogSourcePropsMixin = new securitylake.CfnAwsLogSourcePropsMixin({
+//     accounts: ['accounts'],
+//     dataLakeArn: 'dataLakeArn',
+//     sourceName: 'sourceName',
+//     sourceVersion: 'sourceVersion',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securitylake-awslogsource.html
 //

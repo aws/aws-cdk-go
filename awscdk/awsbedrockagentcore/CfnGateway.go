@@ -164,6 +164,7 @@ import (
 //   	WafConfiguration: &WafConfigurationProperty{
 //   		FailureMode: jsii.String("failureMode"),
 //   	},
+//   	WorkloadIdentityTemplateArn: jsii.String("workloadIdentityTemplateArn"),
 //   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-gateway.html
@@ -272,6 +273,8 @@ type CfnGateway interface {
 	UpdatedProperties() *map[string]interface{}
 	WafConfiguration() interface{}
 	SetWafConfiguration(val interface{})
+	WorkloadIdentityTemplateArn() *string
+	SetWorkloadIdentityTemplateArn(val *string)
 	// Syntactic sugar for `addOverride(path, undefined)`.
 	AddDeletionOverride(path *string)
 	// Indicates that this resource depends on another resource and cannot be provisioned unless the other resource has been successfully provisioned.
@@ -813,6 +816,16 @@ func (j *jsiiProxy_CfnGateway) WafConfiguration() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_CfnGateway) WorkloadIdentityTemplateArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"workloadIdentityTemplateArn",
+		&returns,
+	)
+	return returns
+}
+
 
 // Create a new `AWS::BedrockAgentCore::Gateway`.
 func NewCfnGateway(scope constructs.Construct, id *string, props *CfnGatewayProps) CfnGateway {
@@ -978,6 +991,14 @@ func (j *jsiiProxy_CfnGateway)SetWafConfiguration(val interface{}) {
 	_jsii_.Set(
 		j,
 		"wafConfiguration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnGateway)SetWorkloadIdentityTemplateArn(val *string) {
+	_jsii_.Set(
+		j,
+		"workloadIdentityTemplateArn",
 		val,
 	)
 }

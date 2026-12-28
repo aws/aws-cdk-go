@@ -6,15 +6,14 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   pathMatchProperty := &PathMatchProperty{
-//   	CaseSensitive: jsii.Boolean(false),
-//   	Match: &PathMatchTypeProperty{
-//   		Exact: jsii.String("exact"),
-//   		Prefix: jsii.String("prefix"),
-//   	},
-//   }
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   const pathMatchProperty: vpclattice.CfnRulePropsMixin.PathMatchProperty = {
+//     caseSensitive: false,
+//     match: {
+//       exact: 'exact',
+//       prefix: 'prefix',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-rule-pathmatch.html
 //

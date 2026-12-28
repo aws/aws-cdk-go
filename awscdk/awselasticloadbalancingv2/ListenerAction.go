@@ -238,8 +238,8 @@ func ListenerAction_Forward(targetGroups *[]IApplicationTargetGroup, options *Fo
 // - `#{path}` (the leading "/" is removed)
 // - `#{query}`
 //
-// For example, you can change the path to "/new/#{path}", the hostname to
-// "example.#{host}", or the query to "#{query}&value=xyz".
+// For example, you can change the path to `"/new/#{path}"`, the hostname to
+// `"example.#{host}"`, or the query to `"#{query}&value=xyz"`.
 // See: https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-listeners.html#redirect-actions
 //
 func ListenerAction_Redirect(options *RedirectOptions) ListenerAction {

@@ -93,6 +93,9 @@ type CfnCertificateAuthority interface {
 	// Information about the Online Certificate Status Protocol (OCSP) configuration or certificate revocation list (CRL) created and maintained by your private CA.
 	RevocationConfiguration() interface{}
 	SetRevocationConfiguration(val interface{})
+	// The service affiliation of a service-affiliated certificate authority.
+	ServiceAffiliation() interface{}
+	SetServiceAffiliation(val interface{})
 	// Name of the algorithm your private CA uses to sign certificate requests.
 	SigningAlgorithm() *string
 	SetSigningAlgorithm(val *string)
@@ -458,6 +461,16 @@ func (j *jsiiProxy_CfnCertificateAuthority) RevocationConfiguration() interface{
 	return returns
 }
 
+func (j *jsiiProxy_CfnCertificateAuthority) ServiceAffiliation() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"serviceAffiliation",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnCertificateAuthority) SigningAlgorithm() *string {
 	var returns *string
 	_jsii_.Get(
@@ -615,6 +628,17 @@ func (j *jsiiProxy_CfnCertificateAuthority)SetRevocationConfiguration(val interf
 	_jsii_.Set(
 		j,
 		"revocationConfiguration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnCertificateAuthority)SetServiceAffiliation(val interface{}) {
+	if err := j.validateSetServiceAffiliationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serviceAffiliation",
 		val,
 	)
 }

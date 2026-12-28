@@ -4,7 +4,8 @@ package awsquicksight
 // A flexible visualization type that allows engineers to create new custom charts in Quick Sight.
 //
 // Example:
-//
+//   // The generated example for this type would exceed 500 lines,
+//   // and has been elided for readability.
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-pluginvisual.html
 //

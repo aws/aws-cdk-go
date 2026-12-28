@@ -9,33 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   opsWorksCommandStateChangeProps := &OpsWorksCommandStateChangeProps{
-//   	CommandId: &[]*string{
-//   		jsii.String("commandId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InstanceId: &[]*string{
-//   		jsii.String("instanceId"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as opsworks_events } from '@aws-cdk/mixins-preview/aws-opsworks';
+//   const opsWorksCommandStateChangeProps: opsworks_events.OpsWorksCommandStateChange.OpsWorksCommandStateChangeProps = {
+//     commandId: ['commandId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     instanceId: ['instanceId'],
+//     status: ['status'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type OpsWorksCommandStateChange_OpsWorksCommandStateChangeProps struct {

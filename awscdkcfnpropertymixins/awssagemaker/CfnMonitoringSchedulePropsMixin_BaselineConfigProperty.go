@@ -6,16 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   baselineConfigProperty := &BaselineConfigProperty{
-//   	ConstraintsResource: &ConstraintsResourceProperty{
-//   		S3Uri: jsii.String("s3Uri"),
-//   	},
-//   	StatisticsResource: &StatisticsResourceProperty{
-//   		S3Uri: jsii.String("s3Uri"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const baselineConfigProperty: sagemaker.CfnMonitoringSchedulePropsMixin.BaselineConfigProperty = {
+//     constraintsResource: {
+//       s3Uri: 's3Uri',
+//     },
+//     statisticsResource: {
+//       s3Uri: 's3Uri',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-monitoringschedule-baselineconfig.html
 //

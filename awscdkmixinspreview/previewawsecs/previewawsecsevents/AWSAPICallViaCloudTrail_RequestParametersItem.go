@@ -6,16 +6,11 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParametersItem := &RequestParametersItem{
-//   	Expression: &[]*string{
-//   		jsii.String("expression"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
+//   const requestParametersItem: ecs_events.AWSAPICallViaCloudTrail.RequestParametersItem = {
+//     expression: ['expression'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem struct {

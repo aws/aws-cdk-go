@@ -8,11 +8,10 @@ package awssecuritylake
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   encryptionConfigurationProperty := &EncryptionConfigurationProperty{
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   }
+//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
+//   const encryptionConfigurationProperty: securitylake.CfnDataLakePropsMixin.EncryptionConfigurationProperty = {
+//     kmsKeyId: 'kmsKeyId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securitylake-datalake-encryptionconfiguration.html
 //

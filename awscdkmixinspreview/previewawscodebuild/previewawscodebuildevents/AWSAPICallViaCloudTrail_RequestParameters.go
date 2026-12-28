@@ -6,22 +6,13 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParameters := &RequestParameters{
-//   	AwsActId: &[]*string{
-//   		jsii.String("awsActId"),
-//   	},
-//   	InvokedBy: &[]*string{
-//   		jsii.String("invokedBy"),
-//   	},
-//   	PayerId: &[]*string{
-//   		jsii.String("payerId"),
-//   	},
-//   	UserArn: &[]*string{
-//   		jsii.String("userArn"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const requestParameters: codebuild_events.AWSAPICallViaCloudTrail.RequestParameters = {
+//     awsActId: ['awsActId'],
+//     invokedBy: ['invokedBy'],
+//     payerId: ['payerId'],
+//     userArn: ['userArn'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

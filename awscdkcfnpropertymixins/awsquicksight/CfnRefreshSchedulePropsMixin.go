@@ -15,31 +15,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnRefreshSchedulePropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnRefreshSchedulePropsMixin(&CfnRefreshScheduleMixinProps{
-//   	AwsAccountId: jsii.String("awsAccountId"),
-//   	DataSetId: jsii.String("dataSetId"),
-//   	Schedule: &RefreshScheduleMapProperty{
-//   		RefreshType: jsii.String("refreshType"),
-//   		ScheduleFrequency: &ScheduleFrequencyProperty{
-//   			Interval: jsii.String("interval"),
-//   			RefreshOnDay: &RefreshOnDayProperty{
-//   				DayOfMonth: jsii.String("dayOfMonth"),
-//   				DayOfWeek: jsii.String("dayOfWeek"),
-//   			},
-//   			TimeOfTheDay: jsii.String("timeOfTheDay"),
-//   			TimeZone: jsii.String("timeZone"),
-//   		},
-//   		ScheduleId: jsii.String("scheduleId"),
-//   		StartAfterDateTime: jsii.String("startAfterDateTime"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnRefreshSchedulePropsMixin = new quicksight.CfnRefreshSchedulePropsMixin({
+//     awsAccountId: 'awsAccountId',
+//     dataSetId: 'dataSetId',
+//     schedule: {
+//       refreshType: 'refreshType',
+//       scheduleFrequency: {
+//         interval: 'interval',
+//         refreshOnDay: {
+//           dayOfMonth: 'dayOfMonth',
+//           dayOfWeek: 'dayOfWeek',
+//         },
+//         timeOfTheDay: 'timeOfTheDay',
+//         timeZone: 'timeZone',
+//       },
+//       scheduleId: 'scheduleId',
+//       startAfterDateTime: 'startAfterDateTime',
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-refreshschedule.html
 //

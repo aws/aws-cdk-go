@@ -6,25 +6,24 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3DestinationConfigurationProperty := &S3DestinationConfigurationProperty{
-//   	DataFreshnessInSeconds: jsii.Number(123),
-//   	DeadLetterQueueS3: &DeadLetterQueueS3Property{
-//   		BucketArn: jsii.String("bucketArn"),
-//   		ErrorOutputPrefix: jsii.String("errorOutputPrefix"),
-//   		ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
-//   	},
-//   	ServiceExecutionRoleArn: jsii.String("serviceExecutionRoleArn"),
-//   	Storage: &S3StorageProperty{
-//   		BucketArn: jsii.String("bucketArn"),
-//   		CompressionType: jsii.String("compressionType"),
-//   		ExpectedBucketOwner: jsii.String("expectedBucketOwner"),
-//   		OutputKeyTemplate: jsii.String("outputKeyTemplate"),
-//   		OutputPrefix: jsii.String("outputPrefix"),
-//   		StorageClass: jsii.String("storageClass"),
-//   	},
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const s3DestinationConfigurationProperty: msk.CfnChannelPropsMixin.S3DestinationConfigurationProperty = {
+//     dataFreshnessInSeconds: 123,
+//     deadLetterQueueS3: {
+//       bucketArn: 'bucketArn',
+//       errorOutputPrefix: 'errorOutputPrefix',
+//       expectedBucketOwner: 'expectedBucketOwner',
+//     },
+//     serviceExecutionRoleArn: 'serviceExecutionRoleArn',
+//     storage: {
+//       bucketArn: 'bucketArn',
+//       compressionType: 'compressionType',
+//       expectedBucketOwner: 'expectedBucketOwner',
+//       outputKeyTemplate: 'outputKeyTemplate',
+//       outputPrefix: 'outputPrefix',
+//       storageClass: 'storageClass',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-channel-s3destinationconfiguration.html
 //

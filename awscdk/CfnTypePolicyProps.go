@@ -1,0 +1,32 @@
+package awscdk
+
+
+// Properties for defining a `CfnTypePolicy`.
+//
+// Example:
+//   // The code below shows an example of how to instantiate this type.
+//   // The values are placeholders you should change.
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//
+//   var policyDocument interface{}
+//
+//   cfnTypePolicyProps := &CfnTypePolicyProps{
+//   	PolicyDocument: policyDocument,
+//   	TypeArn: jsii.String("typeArn"),
+//   }
+//
+// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudformation-typepolicy.html
+//
+type CfnTypePolicyProps struct {
+	// The type policy document, as a JSON object.
+	//
+	// Each statement must allow or deny the cloudformation:DescribeType action on the type's unversioned ARN, to principals in your organization (account IDs, account root ARNs, or "*" with an aws:PrincipalOrgID or aws:PrincipalOrgPaths condition). The policy can have at most 25 statements and 8,192 characters. The service stores the document in a canonical form, so keep the form the service returns, to avoid drift.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudformation-typepolicy.html#cfn-cloudformation-typepolicy-policydocument
+	//
+	PolicyDocument interface{} `field:"required" json:"policyDocument" yaml:"policyDocument"`
+	// The Amazon Resource Name (ARN) of the private resource type the policy is attached to, without a version, for example arn:aws:cloudformation:us-east-1:111122223333:type/resource/MyOrg-MyService-MyResource.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudformation-typepolicy.html#cfn-cloudformation-typepolicy-typearn
+	//
+	TypeArn *string `field:"required" json:"typeArn" yaml:"typeArn"`
+}
+

@@ -6,16 +6,11 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   networkInterfaceSetItem := &NetworkInterfaceSetItem{
-//   	DeviceIndex: &[]*string{
-//   		jsii.String("deviceIndex"),
-//   	},
-//   	SubnetId: &[]*string{
-//   		jsii.String("subnetId"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const networkInterfaceSetItem: ec2_events.AWSAPICallViaCloudTrail.NetworkInterfaceSetItem = {
+//     deviceIndex: ['deviceIndex'],
+//     subnetId: ['subnetId'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_NetworkInterfaceSetItem struct {

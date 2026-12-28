@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnApplicationEventLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnApplicationEventLogsOutputFormat()
+//   import { mixins as qbusiness_mixins } from '@aws-cdk/mixins-preview/aws-qbusiness';
+//   const cfnApplicationEventLogsOutputFormat = new qbusiness_mixins.CfnApplicationEventLogsOutputFormat();
 //
 // Experimental.
 type CfnApplicationEventLogsOutputFormat interface {

@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   route53ApplicationRecoveryControllerCellReadinessStatusChange := awscdkmixinspreview.Events.NewRoute53ApplicationRecoveryControllerCellReadinessStatusChange()
+//   import { events as route53recoveryreadiness_events } from '@aws-cdk/mixins-preview/aws-route53recoveryreadiness';
+//   const route53ApplicationRecoveryControllerCellReadinessStatusChange = new route53recoveryreadiness_events.Route53ApplicationRecoveryControllerCellReadinessStatusChange();
 //
 // Experimental.
 type Route53ApplicationRecoveryControllerCellReadinessStatusChange interface {

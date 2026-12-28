@@ -19,6 +19,7 @@ import (
 //
 //   	// the properties below are optional
 //   	AcceptRoleSessionName: jsii.Boolean(false),
+//   	AliasName: jsii.String("aliasName"),
 //   	AttributeMappings: &[]interface{}{
 //   		&AttributeMappingProperty{
 //   			CertificateField: jsii.String("certificateField"),
@@ -59,6 +60,12 @@ type CfnProfileProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-profile.html#cfn-rolesanywhere-profile-acceptrolesessionname
 	//
 	AcceptRoleSessionName interface{} `field:"optional" json:"acceptRoleSessionName" yaml:"acceptRoleSessionName"`
+	// The alias name of the profile.
+	//
+	// It must be unique among the profiles in the account and Region, and names starting with aws/ are reserved. While AliasName is set in the template it is sent on every update: if the alias was changed outside CloudFormation and another resource now uses this name, updates fail until the template or that resource changes. To move or swap an alias between resources in one stack, use DependsOn so the resource that releases the alias is updated first, or make the change in two stack updates.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-profile.html#cfn-rolesanywhere-profile-aliasname
+	//
+	AliasName *string `field:"optional" json:"aliasName" yaml:"aliasName"`
 	// A mapping applied to the authenticating end-entity certificate.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-profile.html#cfn-rolesanywhere-profile-attributemappings
 	//

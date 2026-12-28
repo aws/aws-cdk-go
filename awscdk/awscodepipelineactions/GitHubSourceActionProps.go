@@ -50,7 +50,7 @@ type GitHubSourceActionProps struct {
 	// It is recommended to use a Secrets Manager `Secret` to obtain the token:
 	//
 	//   const oauth = cdk.SecretValue.secretsManager('my-github-token');
-	//   new GitHubSourceAction(this, 'GitHubAction', { oauthToken: oauth, ... });
+	//   new GitHubSourceAction(this, 'GitHubAction', `{ oauthToken: oauth, ... }`);
 	//
 	// If you rotate the value in the Secret, you must also change at least one property
 	// of the CodePipeline to force CloudFormation to re-read the secret.

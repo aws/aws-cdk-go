@@ -6,23 +6,18 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnMaintenanceWindowTargetMixinProps := &CfnMaintenanceWindowTargetMixinProps{
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	OwnerInformation: jsii.String("ownerInformation"),
-//   	ResourceType: jsii.String("resourceType"),
-//   	Targets: &[]interface{}{
-//   		&TargetsProperty{
-//   			Key: jsii.String("key"),
-//   			Values: &[]*string{
-//   				jsii.String("values"),
-//   			},
-//   		},
-//   	},
-//   	WindowId: jsii.String("windowId"),
-//   }
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   const cfnMaintenanceWindowTargetMixinProps: ssm.CfnMaintenanceWindowTargetMixinProps = {
+//     description: 'description',
+//     name: 'name',
+//     ownerInformation: 'ownerInformation',
+//     resourceType: 'resourceType',
+//     targets: [{
+//       key: 'key',
+//       values: ['values'],
+//     }],
+//     windowId: 'windowId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-maintenancewindowtarget.html
 //

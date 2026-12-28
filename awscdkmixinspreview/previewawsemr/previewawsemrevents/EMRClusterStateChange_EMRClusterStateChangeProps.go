@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eMRClusterStateChangeProps := &EMRClusterStateChangeProps{
-//   	ClusterId: &[]*string{
-//   		jsii.String("clusterId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   	StateChangeReason: &[]*string{
-//   		jsii.String("stateChangeReason"),
-//   	},
-//   }
+//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
+//   const eMRClusterStateChangeProps: emr_events.EMRClusterStateChange.EMRClusterStateChangeProps = {
+//     clusterId: ['clusterId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     message: ['message'],
+//     name: ['name'],
+//     severity: ['severity'],
+//     state: ['state'],
+//     stateChangeReason: ['stateChangeReason'],
+//   };
 //
 // Experimental.
 type EMRClusterStateChange_EMRClusterStateChangeProps struct {

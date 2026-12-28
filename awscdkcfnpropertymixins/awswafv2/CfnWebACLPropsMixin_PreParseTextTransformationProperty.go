@@ -6,12 +6,11 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   preParseTextTransformationProperty := &PreParseTextTransformationProperty{
-//   	Priority: jsii.Number(123),
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const preParseTextTransformationProperty: wafv2.CfnWebACLPropsMixin.PreParseTextTransformationProperty = {
+//     priority: 123,
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-preparsetexttransformation.html
 //

@@ -9,24 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnRequesterGatewayMixinProps := &CfnRequesterGatewayMixinProps{
-//   	Description: jsii.String("description"),
-//   	SecurityGroupIds: &[]interface{}{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetIds: &[]interface{}{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcId: jsii.String("vpcId"),
-//   }
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   const cfnRequesterGatewayMixinProps: rtbfabric.CfnRequesterGatewayMixinProps = {
+//     description: 'description',
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetIds: ['subnetIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcId: 'vpcId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rtbfabric-requestergateway.html
 //

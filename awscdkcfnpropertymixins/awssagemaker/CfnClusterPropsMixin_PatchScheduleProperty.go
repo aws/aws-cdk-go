@@ -6,11 +6,10 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   patchScheduleProperty := &PatchScheduleProperty{
-//   	NextPatchDate: jsii.String("nextPatchDate"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const patchScheduleProperty: sagemaker.CfnClusterPropsMixin.PatchScheduleProperty = {
+//     nextPatchDate: 'nextPatchDate',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-patchschedule.html
 //

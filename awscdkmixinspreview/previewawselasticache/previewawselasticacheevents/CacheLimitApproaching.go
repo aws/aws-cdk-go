@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cacheLimitApproaching := awscdkmixinspreview.Events.NewCacheLimitApproaching()
+//   import { events as elasticache_events } from '@aws-cdk/mixins-preview/aws-elasticache';
+//   const cacheLimitApproaching = new elasticache_events.CacheLimitApproaching();
 //
 // Experimental.
 type CacheLimitApproaching interface {

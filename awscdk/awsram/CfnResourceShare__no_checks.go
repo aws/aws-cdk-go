@@ -112,6 +112,10 @@ func (j *jsiiProxy_CfnResourceShare) validateSetNameParameters(val *string) erro
 	return nil
 }
 
+func (j *jsiiProxy_CfnResourceShare) validateSetPermissionTemplateParametersParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnResourceShare) validateSetResourceShareConfigurationParameters(val interface{}) error {
 	return nil
 }

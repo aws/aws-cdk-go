@@ -13,9 +13,13 @@ import (
 type IPipe interface {
 	awscdk.IResource
 	// The ARN of the pipe.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pipes-pipe.html#Arn-fn::getatt
+	//
 	// Experimental.
 	PipeArn() *string
 	// The name of the pipe.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pipes-pipe.html#cfn-pipes-pipe-name
+	//
 	// Experimental.
 	PipeName() *string
 	// The role used by the pipe.

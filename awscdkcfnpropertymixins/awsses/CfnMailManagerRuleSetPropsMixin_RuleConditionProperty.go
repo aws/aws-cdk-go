@@ -8,76 +8,65 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ruleConditionProperty := &RuleConditionProperty{
-//   	BooleanExpression: &RuleBooleanExpressionProperty{
-//   		Evaluate: &RuleBooleanToEvaluateProperty{
-//   			Analysis: &AnalysisProperty{
-//   				Analyzer: jsii.String("analyzer"),
-//   				ResultField: jsii.String("resultField"),
-//   			},
-//   			Attribute: jsii.String("attribute"),
-//   			IsInAddressList: &RuleIsInAddressListProperty{
-//   				AddressLists: &[]*string{
-//   					jsii.String("addressLists"),
-//   				},
-//   				Attribute: jsii.String("attribute"),
-//   			},
-//   		},
-//   		Operator: jsii.String("operator"),
-//   	},
-//   	DmarcExpression: &RuleDmarcExpressionProperty{
-//   		Operator: jsii.String("operator"),
-//   		Values: &[]*string{
-//   			jsii.String("values"),
-//   		},
-//   	},
-//   	IpExpression: &RuleIpExpressionProperty{
-//   		Evaluate: &RuleIpToEvaluateProperty{
-//   			Attribute: jsii.String("attribute"),
-//   		},
-//   		Operator: jsii.String("operator"),
-//   		Values: &[]*string{
-//   			jsii.String("values"),
-//   		},
-//   	},
-//   	NumberExpression: &RuleNumberExpressionProperty{
-//   		Evaluate: &RuleNumberToEvaluateProperty{
-//   			Attribute: jsii.String("attribute"),
-//   		},
-//   		Operator: jsii.String("operator"),
-//   		Value: jsii.Number(123),
-//   	},
-//   	StringExpression: &RuleStringExpressionProperty{
-//   		Evaluate: &RuleStringToEvaluateProperty{
-//   			Analysis: &AnalysisProperty{
-//   				Analyzer: jsii.String("analyzer"),
-//   				ResultField: jsii.String("resultField"),
-//   			},
-//   			Attribute: jsii.String("attribute"),
-//   			ClientCertificateAttribute: jsii.String("clientCertificateAttribute"),
-//   			MimeHeaderAttribute: jsii.String("mimeHeaderAttribute"),
-//   		},
-//   		Operator: jsii.String("operator"),
-//   		Values: &[]*string{
-//   			jsii.String("values"),
-//   		},
-//   	},
-//   	VerdictExpression: &RuleVerdictExpressionProperty{
-//   		Evaluate: &RuleVerdictToEvaluateProperty{
-//   			Analysis: &AnalysisProperty{
-//   				Analyzer: jsii.String("analyzer"),
-//   				ResultField: jsii.String("resultField"),
-//   			},
-//   			Attribute: jsii.String("attribute"),
-//   		},
-//   		Operator: jsii.String("operator"),
-//   		Values: &[]*string{
-//   			jsii.String("values"),
-//   		},
-//   	},
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const ruleConditionProperty: ses.CfnMailManagerRuleSetPropsMixin.RuleConditionProperty = {
+//     booleanExpression: {
+//       evaluate: {
+//         analysis: {
+//           analyzer: 'analyzer',
+//           resultField: 'resultField',
+//         },
+//         attribute: 'attribute',
+//         isInAddressList: {
+//           addressLists: ['addressLists'],
+//           attribute: 'attribute',
+//         },
+//       },
+//       operator: 'operator',
+//     },
+//     dmarcExpression: {
+//       operator: 'operator',
+//       values: ['values'],
+//     },
+//     ipExpression: {
+//       evaluate: {
+//         attribute: 'attribute',
+//       },
+//       operator: 'operator',
+//       values: ['values'],
+//     },
+//     numberExpression: {
+//       evaluate: {
+//         attribute: 'attribute',
+//       },
+//       operator: 'operator',
+//       value: 123,
+//     },
+//     stringExpression: {
+//       evaluate: {
+//         analysis: {
+//           analyzer: 'analyzer',
+//           resultField: 'resultField',
+//         },
+//         attribute: 'attribute',
+//         clientCertificateAttribute: 'clientCertificateAttribute',
+//         mimeHeaderAttribute: 'mimeHeaderAttribute',
+//       },
+//       operator: 'operator',
+//       values: ['values'],
+//     },
+//     verdictExpression: {
+//       evaluate: {
+//         analysis: {
+//           analyzer: 'analyzer',
+//           resultField: 'resultField',
+//         },
+//         attribute: 'attribute',
+//       },
+//       operator: 'operator',
+//       values: ['values'],
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagerruleset-rulecondition.html
 //

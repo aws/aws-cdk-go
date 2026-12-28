@@ -14,12 +14,11 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   forwardedIPConfigurationProperty := &ForwardedIPConfigurationProperty{
-//   	FallbackBehavior: jsii.String("fallbackBehavior"),
-//   	HeaderName: jsii.String("headerName"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const forwardedIPConfigurationProperty: wafv2.CfnWebACLPropsMixin.ForwardedIPConfigurationProperty = {
+//     fallbackBehavior: 'fallbackBehavior',
+//     headerName: 'headerName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-forwardedipconfiguration.html
 //

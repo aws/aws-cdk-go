@@ -6,17 +6,16 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   storageInfoProperty := &StorageInfoProperty{
-//   	EbsStorageInfo: &EBSStorageInfoProperty{
-//   		ProvisionedThroughput: &ProvisionedThroughputProperty{
-//   			Enabled: jsii.Boolean(false),
-//   			VolumeThroughput: jsii.Number(123),
-//   		},
-//   		VolumeSize: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const storageInfoProperty: msk.CfnClusterPropsMixin.StorageInfoProperty = {
+//     ebsStorageInfo: {
+//       provisionedThroughput: {
+//         enabled: false,
+//         volumeThroughput: 123,
+//       },
+//       volumeSize: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-storageinfo.html
 //

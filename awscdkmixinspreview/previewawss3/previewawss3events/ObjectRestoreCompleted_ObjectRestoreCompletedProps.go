@@ -9,55 +9,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   objectRestoreCompletedProps := &ObjectRestoreCompletedProps{
-//   	Bucket: &Bucket{
-//   		Name: &[]*string{
-//   			jsii.String("name"),
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Object: &ObjectType{
-//   		Etag: &[]*string{
-//   			jsii.String("etag"),
-//   		},
-//   		Key: &[]*string{
-//   			jsii.String("key"),
-//   		},
-//   		Size: &[]*string{
-//   			jsii.String("size"),
-//   		},
-//   		VersionId: &[]*string{
-//   			jsii.String("versionId"),
-//   		},
-//   	},
-//   	Requester: &[]*string{
-//   		jsii.String("requester"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RestoreExpiryTime: &[]*string{
-//   		jsii.String("restoreExpiryTime"),
-//   	},
-//   	SourceStorageClass: &[]*string{
-//   		jsii.String("sourceStorageClass"),
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
+//   const objectRestoreCompletedProps: s3_events.ObjectRestoreCompleted.ObjectRestoreCompletedProps = {
+//     bucket: {
+//       name: ['name'],
+//     },
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     object: {
+//       etag: ['etag'],
+//       key: ['key'],
+//       size: ['size'],
+//       versionId: ['versionId'],
+//     },
+//     requester: ['requester'],
+//     requestId: ['requestId'],
+//     restoreExpiryTime: ['restoreExpiryTime'],
+//     sourceStorageClass: ['sourceStorageClass'],
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type ObjectRestoreCompleted_ObjectRestoreCompletedProps struct {

@@ -24,9 +24,6 @@ import (
 // entire deployment. If you are using session credentials, make sure the
 // session lifetime is long enough.
 //
-// This is the only StackSynthesizer that supports customizing asset behavior
-// by overriding `Stack.addFileAsset()` and `Stack.addDockerImageAsset()`.
-//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
@@ -117,7 +114,7 @@ type LegacyStackSynthesizer interface {
 	// property should be set when calling `emitArtifact.`
 	//
 	// If the template is *NOT* uploaded as an asset first and the template turns
-	// out to be >50KB, it will need to be uploaded to S3 anyway. At that point
+	// out to be `>`50KB, it will need to be uploaded to S3 anyway. At that point
 	// the credentials will be the same identity that is doing the `UpdateStack`
 	// call, which may not have the right permissions to write to S3.
 	SynthesizeTemplate(session ISynthesisSession, lookupRoleArn *string, lookupRoleExternalId *string, lookupRoleAdditionalOptions *map[string]interface{}) *FileAssetSource

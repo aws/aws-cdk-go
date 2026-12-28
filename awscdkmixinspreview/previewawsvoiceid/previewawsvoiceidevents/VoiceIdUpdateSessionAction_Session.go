@@ -6,32 +6,19 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   session := &Session{
-//   	AuthenticationConfiguration: &AuthenticationConfiguration{
-//   		AcceptanceThreshold: &[]*string{
-//   			jsii.String("acceptanceThreshold"),
-//   		},
-//   	},
-//   	FraudDetectionConfiguration: &FraudDetectionConfiguration{
-//   		RiskThreshold: &[]*string{
-//   			jsii.String("riskThreshold"),
-//   		},
-//   		WatchlistId: &[]*string{
-//   			jsii.String("watchlistId"),
-//   		},
-//   	},
-//   	GeneratedSpeakerId: &[]*string{
-//   		jsii.String("generatedSpeakerId"),
-//   	},
-//   	SessionId: &[]*string{
-//   		jsii.String("sessionId"),
-//   	},
-//   	SessionName: &[]*string{
-//   		jsii.String("sessionName"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const session: voiceid_events.VoiceIdUpdateSessionAction.Session = {
+//     authenticationConfiguration: {
+//       acceptanceThreshold: ['acceptanceThreshold'],
+//     },
+//     fraudDetectionConfiguration: {
+//       riskThreshold: ['riskThreshold'],
+//       watchlistId: ['watchlistId'],
+//     },
+//     generatedSpeakerId: ['generatedSpeakerId'],
+//     sessionId: ['sessionId'],
+//     sessionName: ['sessionName'],
+//   };
 //
 // Experimental.
 type VoiceIdUpdateSessionAction_Session struct {

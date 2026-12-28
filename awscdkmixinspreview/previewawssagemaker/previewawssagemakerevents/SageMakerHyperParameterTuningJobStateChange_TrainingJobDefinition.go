@@ -6,103 +6,52 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   trainingJobDefinition := &TrainingJobDefinition{
-//   	AlgorithmSpecification: &AlgorithmSpecification{
-//   		MetricDefinitions: &[]AlgorithmSpecificationItem{
-//   			&AlgorithmSpecificationItem{
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				Regex: &[]*string{
-//   					jsii.String("regex"),
-//   				},
-//   			},
-//   		},
-//   		TrainingImage: &[]*string{
-//   			jsii.String("trainingImage"),
-//   		},
-//   		TrainingInputMode: &[]*string{
-//   			jsii.String("trainingInputMode"),
-//   		},
-//   	},
-//   	InputDataConfig: &[]TrainingJobDefinitionItem{
-//   		&TrainingJobDefinitionItem{
-//   			ChannelName: &[]*string{
-//   				jsii.String("channelName"),
-//   			},
-//   			CompressionType: &[]*string{
-//   				jsii.String("compressionType"),
-//   			},
-//   			ContentType: &[]*string{
-//   				jsii.String("contentType"),
-//   			},
-//   			DataSource: &DataSource{
-//   				S3DataSource: &S3DataSource{
-//   					S3DataDistributionType: &[]*string{
-//   						jsii.String("s3DataDistributionType"),
-//   					},
-//   					S3DataType: &[]*string{
-//   						jsii.String("s3DataType"),
-//   					},
-//   					S3Uri: &[]*string{
-//   						jsii.String("s3Uri"),
-//   					},
-//   				},
-//   			},
-//   			RecordWrapperType: &[]*string{
-//   				jsii.String("recordWrapperType"),
-//   			},
-//   		},
-//   	},
-//   	OutputDataConfig: &OutputDataConfig{
-//   		KmsKeyId: &[]*string{
-//   			jsii.String("kmsKeyId"),
-//   		},
-//   		S3OutputPath: &[]*string{
-//   			jsii.String("s3OutputPath"),
-//   		},
-//   	},
-//   	ResourceConfig: &ResourceConfig{
-//   		InstanceCount: &[]*string{
-//   			jsii.String("instanceCount"),
-//   		},
-//   		InstanceType: &[]*string{
-//   			jsii.String("instanceType"),
-//   		},
-//   		VolumeKmsKeyId: &[]*string{
-//   			jsii.String("volumeKmsKeyId"),
-//   		},
-//   		VolumeSizeInGb: &[]*string{
-//   			jsii.String("volumeSizeInGb"),
-//   		},
-//   	},
-//   	RoleArn: &[]*string{
-//   		jsii.String("roleArn"),
-//   	},
-//   	StaticHyperParameters: &Tags{
-//   		Key: &[]*string{
-//   			jsii.String("key"),
-//   		},
-//   		Value: &[]*string{
-//   			jsii.String("value"),
-//   		},
-//   	},
-//   	StoppingCondition: &StoppingCondition{
-//   		MaxRuntimeInSeconds: &[]*string{
-//   			jsii.String("maxRuntimeInSeconds"),
-//   		},
-//   	},
-//   	VpcConfig: &VpcConfig{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		Subnets: &[]*string{
-//   			jsii.String("subnets"),
-//   		},
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const trainingJobDefinition: sagemaker_events.SageMakerHyperParameterTuningJobStateChange.TrainingJobDefinition = {
+//     algorithmSpecification: {
+//       metricDefinitions: [{
+//         name: ['name'],
+//         regex: ['regex'],
+//       }],
+//       trainingImage: ['trainingImage'],
+//       trainingInputMode: ['trainingInputMode'],
+//     },
+//     inputDataConfig: [{
+//       channelName: ['channelName'],
+//       compressionType: ['compressionType'],
+//       contentType: ['contentType'],
+//       dataSource: {
+//         s3DataSource: {
+//           s3DataDistributionType: ['s3DataDistributionType'],
+//           s3DataType: ['s3DataType'],
+//           s3Uri: ['s3Uri'],
+//         },
+//       },
+//       recordWrapperType: ['recordWrapperType'],
+//     }],
+//     outputDataConfig: {
+//       kmsKeyId: ['kmsKeyId'],
+//       s3OutputPath: ['s3OutputPath'],
+//     },
+//     resourceConfig: {
+//       instanceCount: ['instanceCount'],
+//       instanceType: ['instanceType'],
+//       volumeKmsKeyId: ['volumeKmsKeyId'],
+//       volumeSizeInGb: ['volumeSizeInGb'],
+//     },
+//     roleArn: ['roleArn'],
+//     staticHyperParameters: {
+//       key: ['key'],
+//       value: ['value'],
+//     },
+//     stoppingCondition: {
+//       maxRuntimeInSeconds: ['maxRuntimeInSeconds'],
+//     },
+//     vpcConfig: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnets: ['subnets'],
+//     },
+//   };
 //
 // Experimental.
 type SageMakerHyperParameterTuningJobStateChange_TrainingJobDefinition struct {

@@ -86,14 +86,14 @@ type EmrAddStepProps struct {
 	// JSONPath expression to select part of the state to be the input to this state.
 	//
 	// May also be the special value JsonPath.DISCARD, which will cause the effective
-	// input to be the empty object {}.
+	// input to be the empty object `{}`.
 	// Default: $.
 	//
 	InputPath *string `field:"optional" json:"inputPath" yaml:"inputPath"`
 	// JSONPath expression to select part of the state to be the output to this state.
 	//
 	// May also be the special value JsonPath.DISCARD, which will cause the effective
-	// output to be the empty object {}.
+	// output to be the empty object `{}`.
 	// Default: $.
 	//
 	OutputPath *string `field:"optional" json:"outputPath" yaml:"outputPath"`
@@ -102,7 +102,7 @@ type EmrAddStepProps struct {
 	// When specified, the value overrides the state output default.
 	// The output field accepts any JSON value (object, array, string, number, boolean, null).
 	// Any string value, including those inside objects or arrays,
-	// will be evaluated as JSONata if surrounded by {% %} characters.
+	// will be evaluated as JSONata if surrounded by `{% %}` characters.
 	// Output also accepts a JSONata expression directly.
 	// See: https://docs.aws.amazon.com/step-functions/latest/dg/concepts-input-output-filtering.html
 	//

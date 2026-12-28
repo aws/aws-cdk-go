@@ -25,18 +25,17 @@ package awsrum
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   metricDefinitionProperty := &MetricDefinitionProperty{
-//   	DimensionKeys: map[string]*string{
-//   		"dimensionKeysKey": jsii.String("dimensionKeys"),
-//   	},
-//   	EventPattern: jsii.String("eventPattern"),
-//   	Name: jsii.String("name"),
-//   	Namespace: jsii.String("namespace"),
-//   	UnitLabel: jsii.String("unitLabel"),
-//   	ValueKey: jsii.String("valueKey"),
-//   }
+//   import { aws_rum as rum } from '@aws-cdk/cfn-property-mixins';
+//   const metricDefinitionProperty: rum.CfnAppMonitorPropsMixin.MetricDefinitionProperty = {
+//     dimensionKeys: {
+//       dimensionKeysKey: 'dimensionKeys',
+//     },
+//     eventPattern: 'eventPattern',
+//     name: 'name',
+//     namespace: 'namespace',
+//     unitLabel: 'unitLabel',
+//     valueKey: 'valueKey',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rum-appmonitor-metricdefinition.html
 //

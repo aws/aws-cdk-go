@@ -6,35 +6,20 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
 //
-//   var environment interface{}
-//   var resourceRequirements interface{}
-//
-//   overrides := &Overrides{
-//   	ContainerOverrides: &[]OverridesItem{
-//   		&OverridesItem{
-//   			Command: &[]*string{
-//   				jsii.String("command"),
-//   			},
-//   			Cpu: &[]*string{
-//   				jsii.String("cpu"),
-//   			},
-//   			Environment: &[]interface{}{
-//   				environment,
-//   			},
-//   			Memory: &[]*string{
-//   				jsii.String("memory"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			ResourceRequirements: &[]interface{}{
-//   				resourceRequirements,
-//   			},
-//   		},
-//   	},
-//   }
+//   declare const environment: any;
+//   declare const resourceRequirements: any;
+//   const overrides: ecs_events.AWSAPICallViaCloudTrail.Overrides = {
+//     containerOverrides: [{
+//       command: ['command'],
+//       cpu: ['cpu'],
+//       environment: [environment],
+//       memory: ['memory'],
+//       name: ['name'],
+//       resourceRequirements: [resourceRequirements],
+//     }],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Overrides struct {

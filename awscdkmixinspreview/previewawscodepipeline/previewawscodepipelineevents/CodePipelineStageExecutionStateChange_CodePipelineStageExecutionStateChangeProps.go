@@ -9,36 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codePipelineStageExecutionStateChangeProps := &CodePipelineStageExecutionStateChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ExecutionId: &[]*string{
-//   		jsii.String("executionId"),
-//   	},
-//   	Pipeline: &[]*string{
-//   		jsii.String("pipeline"),
-//   	},
-//   	Stage: &[]*string{
-//   		jsii.String("stage"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
+//   const codePipelineStageExecutionStateChangeProps: codepipeline_events.CodePipelineStageExecutionStateChange.CodePipelineStageExecutionStateChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     executionId: ['executionId'],
+//     pipeline: ['pipeline'],
+//     stage: ['stage'],
+//     state: ['state'],
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type CodePipelineStageExecutionStateChange_CodePipelineStageExecutionStateChangeProps struct {

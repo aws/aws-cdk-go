@@ -24,6 +24,7 @@ package awsec2
 //   		Iops: jsii.Number(123),
 //   		KmsKeyId: jsii.String("kmsKeyId"),
 //   		SnapshotId: jsii.String("snapshotId"),
+//   		Throughput: jsii.Number(123),
 //   		VolumeSize: jsii.Number(123),
 //   		VolumeType: jsii.String("volumeType"),
 //   	},

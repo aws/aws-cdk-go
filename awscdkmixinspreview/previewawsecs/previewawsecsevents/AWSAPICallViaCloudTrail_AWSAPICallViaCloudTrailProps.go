@@ -9,350 +9,147 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
 //
-//   var environment interface{}
-//   var inferenceAcceleratorOverrides interface{}
-//   var networkBindings interface{}
-//   var networkInterfaces interface{}
-//   var resourceRequirements interface{}
-//   var tags interface{}
-//
-//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RequestParameters: &RequestParameters{
-//   		Cluster: &[]*string{
-//   			jsii.String("cluster"),
-//   		},
-//   		ContainerInstance: &[]*string{
-//   			jsii.String("containerInstance"),
-//   		},
-//   		Containers: &[]RequestParametersItem1{
-//   			&RequestParametersItem1{
-//   				ContainerName: &[]*string{
-//   					jsii.String("containerName"),
-//   				},
-//   				ExitCode: &[]*string{
-//   					jsii.String("exitCode"),
-//   				},
-//   				NetworkBindings: &[]interface{}{
-//   					networkBindings,
-//   				},
-//   				Status: &[]*string{
-//   					jsii.String("status"),
-//   				},
-//   			},
-//   		},
-//   		Count: &[]*string{
-//   			jsii.String("count"),
-//   		},
-//   		EnableEcsManagedTags: &[]*string{
-//   			jsii.String("enableEcsManagedTags"),
-//   		},
-//   		ExecutionStoppedAt: &[]*string{
-//   			jsii.String("executionStoppedAt"),
-//   		},
-//   		LaunchType: &[]*string{
-//   			jsii.String("launchType"),
-//   		},
-//   		NetworkConfiguration: &NetworkConfiguration{
-//   			AwsvpcConfiguration: &AwsvpcConfiguration{
-//   				AssignPublicIp: &[]*string{
-//   					jsii.String("assignPublicIp"),
-//   				},
-//   				Subnets: &[]*string{
-//   					jsii.String("subnets"),
-//   				},
-//   			},
-//   		},
-//   		Overrides: &Overrides{
-//   			ContainerOverrides: &[]OverridesItem{
-//   				&OverridesItem{
-//   					Command: &[]*string{
-//   						jsii.String("command"),
-//   					},
-//   					Cpu: &[]*string{
-//   						jsii.String("cpu"),
-//   					},
-//   					Environment: &[]interface{}{
-//   						environment,
-//   					},
-//   					Memory: &[]*string{
-//   						jsii.String("memory"),
-//   					},
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   					ResourceRequirements: &[]interface{}{
-//   						resourceRequirements,
-//   					},
-//   				},
-//   			},
-//   		},
-//   		PlacementConstraints: &[]RequestParametersItem{
-//   			&RequestParametersItem{
-//   				Expression: &[]*string{
-//   					jsii.String("expression"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   			},
-//   		},
-//   		PullStartedAt: &[]*string{
-//   			jsii.String("pullStartedAt"),
-//   		},
-//   		PullStoppedAt: &[]*string{
-//   			jsii.String("pullStoppedAt"),
-//   		},
-//   		Reason: &[]*string{
-//   			jsii.String("reason"),
-//   		},
-//   		StartedBy: &[]*string{
-//   			jsii.String("startedBy"),
-//   		},
-//   		Status: &[]*string{
-//   			jsii.String("status"),
-//   		},
-//   		Task: &[]*string{
-//   			jsii.String("task"),
-//   		},
-//   		TaskDefinition: &[]*string{
-//   			jsii.String("taskDefinition"),
-//   		},
-//   	},
-//   	ResponseElements: &ResponseElements{
-//   		Acknowledgment: &[]*string{
-//   			jsii.String("acknowledgment"),
-//   		},
-//   		Endpoint: &[]*string{
-//   			jsii.String("endpoint"),
-//   		},
-//   		Failures: &[]*string{
-//   			jsii.String("failures"),
-//   		},
-//   		Tasks: &[]ResponseElementsItem{
-//   			&ResponseElementsItem{
-//   				Attachments: &[]ResponseElementsItemItem{
-//   					&ResponseElementsItemItem{
-//   						Details: &[]ResponseElementsItemItemItem{
-//   							&ResponseElementsItemItemItem{
-//   								Name: &[]*string{
-//   									jsii.String("name"),
-//   								},
-//   								Value: &[]*string{
-//   									jsii.String("value"),
-//   								},
-//   							},
-//   						},
-//   						Id: &[]*string{
-//   							jsii.String("id"),
-//   						},
-//   						Status: &[]*string{
-//   							jsii.String("status"),
-//   						},
-//   						Type: &[]*string{
-//   							jsii.String("type"),
-//   						},
-//   					},
-//   				},
-//   				ClusterArn: &[]*string{
-//   					jsii.String("clusterArn"),
-//   				},
-//   				ContainerInstanceArn: &[]*string{
-//   					jsii.String("containerInstanceArn"),
-//   				},
-//   				Containers: &[]ResponseElementsItemItem1{
-//   					&ResponseElementsItemItem1{
-//   						ContainerArn: &[]*string{
-//   							jsii.String("containerArn"),
-//   						},
-//   						Cpu: &[]*string{
-//   							jsii.String("cpu"),
-//   						},
-//   						Image: &[]*string{
-//   							jsii.String("image"),
-//   						},
-//   						LastStatus: &[]*string{
-//   							jsii.String("lastStatus"),
-//   						},
-//   						Memory: &[]*string{
-//   							jsii.String("memory"),
-//   						},
-//   						Name: &[]*string{
-//   							jsii.String("name"),
-//   						},
-//   						NetworkInterfaces: &[]interface{}{
-//   							networkInterfaces,
-//   						},
-//   						TaskArn: &[]*string{
-//   							jsii.String("taskArn"),
-//   						},
-//   					},
-//   				},
-//   				Cpu: &[]*string{
-//   					jsii.String("cpu"),
-//   				},
-//   				CreatedAt: &[]*string{
-//   					jsii.String("createdAt"),
-//   				},
-//   				DesiredStatus: &[]*string{
-//   					jsii.String("desiredStatus"),
-//   				},
-//   				Group: &[]*string{
-//   					jsii.String("group"),
-//   				},
-//   				LastStatus: &[]*string{
-//   					jsii.String("lastStatus"),
-//   				},
-//   				LaunchType: &[]*string{
-//   					jsii.String("launchType"),
-//   				},
-//   				Memory: &[]*string{
-//   					jsii.String("memory"),
-//   				},
-//   				Overrides: &Overrides1{
-//   					ContainerOverrides: &[]Overrides1Item{
-//   						&Overrides1Item{
-//   							Command: &[]*string{
-//   								jsii.String("command"),
-//   							},
-//   							Cpu: &[]*string{
-//   								jsii.String("cpu"),
-//   							},
-//   							Environment: &[]interface{}{
-//   								environment,
-//   							},
-//   							Memory: &[]*string{
-//   								jsii.String("memory"),
-//   							},
-//   							Name: &[]*string{
-//   								jsii.String("name"),
-//   							},
-//   							ResourceRequirements: &[]interface{}{
-//   								resourceRequirements,
-//   							},
-//   						},
-//   					},
-//   					InferenceAcceleratorOverrides: &[]interface{}{
-//   						inferenceAcceleratorOverrides,
-//   					},
-//   				},
-//   				PlatformVersion: &[]*string{
-//   					jsii.String("platformVersion"),
-//   				},
-//   				StartedBy: &[]*string{
-//   					jsii.String("startedBy"),
-//   				},
-//   				Tags: &[]interface{}{
-//   					tags,
-//   				},
-//   				TaskArn: &[]*string{
-//   					jsii.String("taskArn"),
-//   				},
-//   				TaskDefinitionArn: &[]*string{
-//   					jsii.String("taskDefinitionArn"),
-//   				},
-//   				Version: &[]*string{
-//   					jsii.String("version"),
-//   				},
-//   			},
-//   		},
-//   		TelemetryEndpoint: &[]*string{
-//   			jsii.String("telemetryEndpoint"),
-//   		},
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: &[]*string{
-//   			jsii.String("accessKeyId"),
-//   		},
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Arn: &[]*string{
-//   			jsii.String("arn"),
-//   		},
-//   		InvokedBy: &[]*string{
-//   			jsii.String("invokedBy"),
-//   		},
-//   		PrincipalId: &[]*string{
-//   			jsii.String("principalId"),
-//   		},
-//   		SessionContext: &SessionContext{
-//   			Attributes: &Attributes{
-//   				CreationDate: &[]*string{
-//   					jsii.String("creationDate"),
-//   				},
-//   				MfaAuthenticated: &[]*string{
-//   					jsii.String("mfaAuthenticated"),
-//   				},
-//   			},
-//   			SessionIssuer: &SessionIssuer{
-//   				AccountId: &[]*string{
-//   					jsii.String("accountId"),
-//   				},
-//   				Arn: &[]*string{
-//   					jsii.String("arn"),
-//   				},
-//   				PrincipalId: &[]*string{
-//   					jsii.String("principalId"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				UserName: &[]*string{
-//   					jsii.String("userName"),
-//   				},
-//   			},
-//   			WebIdFederationData: &[]*string{
-//   				jsii.String("webIdFederationData"),
-//   			},
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   }
+//   declare const environment: any;
+//   declare const inferenceAcceleratorOverrides: any;
+//   declare const networkBindings: any;
+//   declare const networkInterfaces: any;
+//   declare const resourceRequirements: any;
+//   declare const tags: any;
+//   const aWSAPICallViaCloudTrailProps: ecs_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
+//     awsRegion: ['awsRegion'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     requestId: ['requestId'],
+//     requestParameters: {
+//       cluster: ['cluster'],
+//       containerInstance: ['containerInstance'],
+//       containers: [{
+//         containerName: ['containerName'],
+//         exitCode: ['exitCode'],
+//         networkBindings: [networkBindings],
+//         status: ['status'],
+//       }],
+//       count: ['count'],
+//       enableEcsManagedTags: ['enableEcsManagedTags'],
+//       executionStoppedAt: ['executionStoppedAt'],
+//       launchType: ['launchType'],
+//       networkConfiguration: {
+//         awsvpcConfiguration: {
+//           assignPublicIp: ['assignPublicIp'],
+//           subnets: ['subnets'],
+//         },
+//       },
+//       overrides: {
+//         containerOverrides: [{
+//           command: ['command'],
+//           cpu: ['cpu'],
+//           environment: [environment],
+//           memory: ['memory'],
+//           name: ['name'],
+//           resourceRequirements: [resourceRequirements],
+//         }],
+//       },
+//       placementConstraints: [{
+//         expression: ['expression'],
+//         type: ['type'],
+//       }],
+//       pullStartedAt: ['pullStartedAt'],
+//       pullStoppedAt: ['pullStoppedAt'],
+//       reason: ['reason'],
+//       startedBy: ['startedBy'],
+//       status: ['status'],
+//       task: ['task'],
+//       taskDefinition: ['taskDefinition'],
+//     },
+//     responseElements: {
+//       acknowledgment: ['acknowledgment'],
+//       endpoint: ['endpoint'],
+//       failures: ['failures'],
+//       tasks: [{
+//         attachments: [{
+//           details: [{
+//             name: ['name'],
+//             value: ['value'],
+//           }],
+//           id: ['id'],
+//           status: ['status'],
+//           type: ['type'],
+//         }],
+//         clusterArn: ['clusterArn'],
+//         containerInstanceArn: ['containerInstanceArn'],
+//         containers: [{
+//           containerArn: ['containerArn'],
+//           cpu: ['cpu'],
+//           image: ['image'],
+//           lastStatus: ['lastStatus'],
+//           memory: ['memory'],
+//           name: ['name'],
+//           networkInterfaces: [networkInterfaces],
+//           taskArn: ['taskArn'],
+//         }],
+//         cpu: ['cpu'],
+//         createdAt: ['createdAt'],
+//         desiredStatus: ['desiredStatus'],
+//         group: ['group'],
+//         lastStatus: ['lastStatus'],
+//         launchType: ['launchType'],
+//         memory: ['memory'],
+//         overrides: {
+//           containerOverrides: [{
+//             command: ['command'],
+//             cpu: ['cpu'],
+//             environment: [environment],
+//             memory: ['memory'],
+//             name: ['name'],
+//             resourceRequirements: [resourceRequirements],
+//           }],
+//           inferenceAcceleratorOverrides: [inferenceAcceleratorOverrides],
+//         },
+//         platformVersion: ['platformVersion'],
+//         startedBy: ['startedBy'],
+//         tags: [tags],
+//         taskArn: ['taskArn'],
+//         taskDefinitionArn: ['taskDefinitionArn'],
+//         version: ['version'],
+//       }],
+//       telemetryEndpoint: ['telemetryEndpoint'],
+//     },
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accessKeyId: ['accessKeyId'],
+//       accountId: ['accountId'],
+//       arn: ['arn'],
+//       invokedBy: ['invokedBy'],
+//       principalId: ['principalId'],
+//       sessionContext: {
+//         attributes: {
+//           creationDate: ['creationDate'],
+//           mfaAuthenticated: ['mfaAuthenticated'],
+//         },
+//         sessionIssuer: {
+//           accountId: ['accountId'],
+//           arn: ['arn'],
+//           principalId: ['principalId'],
+//           type: ['type'],
+//           userName: ['userName'],
+//         },
+//         webIdFederationData: ['webIdFederationData'],
+//       },
+//       type: ['type'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

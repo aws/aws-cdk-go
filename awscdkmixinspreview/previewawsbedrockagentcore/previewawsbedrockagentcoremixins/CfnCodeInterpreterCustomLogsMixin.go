@@ -21,12 +21,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
 //
-//   var logsDelivery ILogsDelivery
-//
-//   cfnCodeInterpreterCustomLogsMixin := awscdkmixinspreview.Mixins.NewCfnCodeInterpreterCustomLogsMixin(jsii.String("logType"), logsDelivery)
+//   declare const logsDelivery: logs.ILogsDelivery;
+//   const cfnCodeInterpreterCustomLogsMixin = new bedrockagentcore_mixins.CfnCodeInterpreterCustomLogsMixin('logType', logsDelivery);
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-codeinterpretercustom.html
 //
@@ -37,7 +36,7 @@ type CfnCodeInterpreterCustomLogsMixin interface {
 	LogType() *string
 	// Apply vended logs configuration to the construct.
 	ApplyTo(construct constructs.IConstruct)
-	// Check if this mixin supports the given construct (has vendedLogs property).
+	// Check if this mixin supports the given construct.
 	Supports(construct constructs.IConstruct) *bool
 }
 

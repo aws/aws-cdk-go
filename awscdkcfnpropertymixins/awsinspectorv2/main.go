@@ -72,16 +72,36 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.CodeSecurityIntegrationVpcConfigurationProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_CodeSecurityIntegrationVpcConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.CreateDetailsProperty",
 		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_CreateDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.CreateGitHubEnterpriseIntegrationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_CreateGitHubEnterpriseIntegrationDetailProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.CreateGitLabSelfManagedIntegrationDetailProperty",
 		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_CreateGitLabSelfManagedIntegrationDetailProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.GitHubEnterpriseServerAppRegistrationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_GitHubEnterpriseServerAppRegistrationDetailProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.UpdateDetailsProperty",
 		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_UpdateDetailsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.UpdateGitHubEnterpriseServerAppInstallationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_UpdateGitHubEnterpriseServerAppInstallationDetailProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.UpdateGitHubEnterpriseServerIntegrationDetailProperty",
+		reflect.TypeOf((*CfnCodeSecurityIntegrationPropsMixin_UpdateGitHubEnterpriseServerIntegrationDetailProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnCodeSecurityIntegrationPropsMixin.UpdateGitHubIntegrationDetailProperty",
@@ -218,6 +238,18 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnFilterPropsMixin.PortRangeFilterProperty",
 		reflect.TypeOf((*CfnFilterPropsMixin_PortRangeFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnFilterPropsMixin.PurlQualifierFilterProperty",
+		reflect.TypeOf((*CfnFilterPropsMixin_PurlQualifierFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnFilterPropsMixin.RuntimeReachabilityFilterProperty",
+		reflect.TypeOf((*CfnFilterPropsMixin_RuntimeReachabilityFilterProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnFilterPropsMixin.RuntimeReachabilityReasonFilterProperty",
+		reflect.TypeOf((*CfnFilterPropsMixin_RuntimeReachabilityReasonFilterProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_inspectorv2.CfnFilterPropsMixin.StringFilterProperty",

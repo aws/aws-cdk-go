@@ -116,6 +116,7 @@ type CfnService interface {
 	// Determines whether to force a new deployment of the service.
 	ForceNewDeployment() interface{}
 	SetForceNewDeployment(val interface{})
+	// The gateway connectors that attach the service to a gateway ingress path.
 	GatewayConnectors() interface{}
 	SetGatewayConnectors(val interface{})
 	// The period of time, in seconds, that the Amazon ECS service scheduler ignores unhealthy Elastic Load Balancing, VPC Lattice, and container health checks after a task has first started.

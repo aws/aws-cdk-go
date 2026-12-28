@@ -6,27 +6,16 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   source := &Source{
-//   	Auth: &Auth{
-//   		Resource: &[]*string{
-//   			jsii.String("resource"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	Buildspec: &[]*string{
-//   		jsii.String("buildspec"),
-//   	},
-//   	Location: &[]*string{
-//   		jsii.String("location"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const source: codebuild_events.CodeBuildBuildStateChange.Source = {
+//     auth: {
+//       resource: ['resource'],
+//       type: ['type'],
+//     },
+//     buildspec: ['buildspec'],
+//     location: ['location'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type CodeBuildBuildStateChange_Source struct {

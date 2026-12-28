@@ -9,27 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   translateParallelDataStateChangeProps := &TranslateParallelDataStateChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	JobId: &[]*string{
-//   		jsii.String("jobId"),
-//   	},
-//   	JobStatus: &[]*string{
-//   		jsii.String("jobStatus"),
-//   	},
-//   }
+//   import { events as translate_events } from '@aws-cdk/mixins-preview/aws-translate';
+//   const translateParallelDataStateChangeProps: translate_events.TranslateParallelDataStateChange.TranslateParallelDataStateChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     jobId: ['jobId'],
+//     jobStatus: ['jobStatus'],
+//   };
 //
 // Experimental.
 type TranslateParallelDataStateChange_TranslateParallelDataStateChangeProps struct {

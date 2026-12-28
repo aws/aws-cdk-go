@@ -17,29 +17,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//   var parallelismConfiguration interface{}
-//   var pipelineDefinition interface{}
-//
-//   cfnPipelinePropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnPipelinePropsMixin(&CfnPipelineMixinProps{
-//   	ParallelismConfiguration: parallelismConfiguration,
-//   	PipelineDefinition: pipelineDefinition,
-//   	PipelineDescription: jsii.String("pipelineDescription"),
-//   	PipelineDisplayName: jsii.String("pipelineDisplayName"),
-//   	PipelineName: jsii.String("pipelineName"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   declare const parallelismConfiguration: any;
+//   declare const pipelineDefinition: any;
+//   const cfnPipelinePropsMixin = new sagemaker.CfnPipelinePropsMixin({
+//     parallelismConfiguration: parallelismConfiguration,
+//     pipelineDefinition: pipelineDefinition,
+//     pipelineDescription: 'pipelineDescription',
+//     pipelineDisplayName: 'pipelineDisplayName',
+//     pipelineName: 'pipelineName',
+//     roleArn: 'roleArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-pipeline.html
 //

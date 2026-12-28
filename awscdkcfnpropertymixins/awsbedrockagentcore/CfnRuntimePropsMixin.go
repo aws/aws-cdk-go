@@ -67,6 +67,17 @@ import (
 //   					jsii.String("workloadIdentities"),
 //   				},
 //   			},
+//   			CertificateConfigurations: &[]interface{}{
+//   				&CertificateConfigurationProperty{
+//   					S3: &S3CertificateConfigurationProperty{
+//   						BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
+//   						Uri: jsii.String("uri"),
+//   					},
+//   					SecretsManager: &SecretsManagerCertificateConfigurationProperty{
+//   						SecretArn: jsii.String("secretArn"),
+//   					},
+//   				},
+//   			},
 //   			CustomClaims: &[]interface{}{
 //   				&CustomClaimValidationTypeProperty{
 //   					AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{
@@ -130,6 +141,16 @@ import (
 //   	},
 //   	CapacityProviderConfiguration: &CapacityProviderConfigurationProperty{
 //   		CapacityProviderArn: jsii.String("capacityProviderArn"),
+//   		OperatingSystemConfiguration: &OperatingSystemConfigurationProperty{
+//   			Linux: &LinuxOperatingSystemConfigurationProperty{
+//   				PrivilegeMode: jsii.String("privilegeMode"),
+//   			},
+//   		},
+//   	},
+//   	CpuConfigurations: &[]interface{}{
+//   		&CpuConfigurationProperty{
+//   			Architecture: jsii.String("architecture"),
+//   		},
 //   	},
 //   	Description: jsii.String("description"),
 //   	EnvironmentVariables: map[string]*string{
@@ -204,6 +225,7 @@ import (
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
+//   	WorkloadIdentityTemplateArn: jsii.String("workloadIdentityTemplateArn"),
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,
 //   })

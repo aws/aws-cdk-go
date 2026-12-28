@@ -6,13 +6,10 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cacheHitResult := &CacheHitResult{
-//   	SourcePipelineExecutionArn: &[]*string{
-//   		jsii.String("sourcePipelineExecutionArn"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const cacheHitResult: sagemaker_events.SageMakerModelBuildingPipelineExecutionStepStatusChange.CacheHitResult = {
+//     sourcePipelineExecutionArn: ['sourcePipelineExecutionArn'],
+//   };
 //
 // Experimental.
 type SageMakerModelBuildingPipelineExecutionStepStatusChange_CacheHitResult struct {

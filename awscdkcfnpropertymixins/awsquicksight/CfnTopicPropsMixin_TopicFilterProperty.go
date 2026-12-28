@@ -6,68 +6,63 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   topicFilterProperty := &TopicFilterProperty{
-//   	CategoryFilter: &TopicCategoryFilterProperty{
-//   		CategoryFilterFunction: jsii.String("categoryFilterFunction"),
-//   		CategoryFilterType: jsii.String("categoryFilterType"),
-//   		Constant: &TopicCategoryFilterConstantProperty{
-//   			CollectiveConstant: &CollectiveConstantProperty{
-//   				ValueList: &[]*string{
-//   					jsii.String("valueList"),
-//   				},
-//   			},
-//   			ConstantType: jsii.String("constantType"),
-//   			SingularConstant: jsii.String("singularConstant"),
-//   		},
-//   		Inverse: jsii.Boolean(false),
-//   	},
-//   	DateRangeFilter: &TopicDateRangeFilterProperty{
-//   		Constant: &TopicRangeFilterConstantProperty{
-//   			ConstantType: jsii.String("constantType"),
-//   			RangeConstant: &RangeConstantProperty{
-//   				Maximum: jsii.String("maximum"),
-//   				Minimum: jsii.String("minimum"),
-//   			},
-//   		},
-//   		Inclusive: jsii.Boolean(false),
-//   	},
-//   	FilterClass: jsii.String("filterClass"),
-//   	FilterDescription: jsii.String("filterDescription"),
-//   	FilterName: jsii.String("filterName"),
-//   	FilterSynonyms: &[]*string{
-//   		jsii.String("filterSynonyms"),
-//   	},
-//   	FilterType: jsii.String("filterType"),
-//   	NumericEqualityFilter: &TopicNumericEqualityFilterProperty{
-//   		Aggregation: jsii.String("aggregation"),
-//   		Constant: &TopicSingularFilterConstantProperty{
-//   			ConstantType: jsii.String("constantType"),
-//   			SingularConstant: jsii.String("singularConstant"),
-//   		},
-//   	},
-//   	NumericRangeFilter: &TopicNumericRangeFilterProperty{
-//   		Aggregation: jsii.String("aggregation"),
-//   		Constant: &TopicRangeFilterConstantProperty{
-//   			ConstantType: jsii.String("constantType"),
-//   			RangeConstant: &RangeConstantProperty{
-//   				Maximum: jsii.String("maximum"),
-//   				Minimum: jsii.String("minimum"),
-//   			},
-//   		},
-//   		Inclusive: jsii.Boolean(false),
-//   	},
-//   	OperandFieldName: jsii.String("operandFieldName"),
-//   	RelativeDateFilter: &TopicRelativeDateFilterProperty{
-//   		Constant: &TopicSingularFilterConstantProperty{
-//   			ConstantType: jsii.String("constantType"),
-//   			SingularConstant: jsii.String("singularConstant"),
-//   		},
-//   		RelativeDateFilterFunction: jsii.String("relativeDateFilterFunction"),
-//   		TimeGranularity: jsii.String("timeGranularity"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const topicFilterProperty: quicksight.CfnTopicPropsMixin.TopicFilterProperty = {
+//     categoryFilter: {
+//       categoryFilterFunction: 'categoryFilterFunction',
+//       categoryFilterType: 'categoryFilterType',
+//       constant: {
+//         collectiveConstant: {
+//           valueList: ['valueList'],
+//         },
+//         constantType: 'constantType',
+//         singularConstant: 'singularConstant',
+//       },
+//       inverse: false,
+//     },
+//     dateRangeFilter: {
+//       constant: {
+//         constantType: 'constantType',
+//         rangeConstant: {
+//           maximum: 'maximum',
+//           minimum: 'minimum',
+//         },
+//       },
+//       inclusive: false,
+//     },
+//     filterClass: 'filterClass',
+//     filterDescription: 'filterDescription',
+//     filterName: 'filterName',
+//     filterSynonyms: ['filterSynonyms'],
+//     filterType: 'filterType',
+//     numericEqualityFilter: {
+//       aggregation: 'aggregation',
+//       constant: {
+//         constantType: 'constantType',
+//         singularConstant: 'singularConstant',
+//       },
+//     },
+//     numericRangeFilter: {
+//       aggregation: 'aggregation',
+//       constant: {
+//         constantType: 'constantType',
+//         rangeConstant: {
+//           maximum: 'maximum',
+//           minimum: 'minimum',
+//         },
+//       },
+//       inclusive: false,
+//     },
+//     operandFieldName: 'operandFieldName',
+//     relativeDateFilter: {
+//       constant: {
+//         constantType: 'constantType',
+//         singularConstant: 'singularConstant',
+//       },
+//       relativeDateFilterFunction: 'relativeDateFilterFunction',
+//       timeGranularity: 'timeGranularity',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-topicfilter.html
 //

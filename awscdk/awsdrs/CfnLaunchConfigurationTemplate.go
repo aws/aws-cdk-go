@@ -28,6 +28,7 @@ import (
 //   		OsByol: jsii.Boolean(false),
 //   	},
 //   	PostLaunchEnabled: jsii.Boolean(false),
+//   	RecoveryMode: jsii.String("recoveryMode"),
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -96,6 +97,9 @@ type CfnLaunchConfigurationTemplate interface {
 	// Whether we want to activate post-launch actions.
 	PostLaunchEnabled() interface{}
 	SetPostLaunchEnabled(val interface{})
+	// Recovery mode to use during launch.
+	RecoveryMode() *string
+	SetRecoveryMode(val *string)
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
 	//
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
@@ -485,6 +489,16 @@ func (j *jsiiProxy_CfnLaunchConfigurationTemplate) PostLaunchEnabled() interface
 	return returns
 }
 
+func (j *jsiiProxy_CfnLaunchConfigurationTemplate) RecoveryMode() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"recoveryMode",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnLaunchConfigurationTemplate) Ref() *string {
 	var returns *string
 	_jsii_.Get(
@@ -642,6 +656,14 @@ func (j *jsiiProxy_CfnLaunchConfigurationTemplate)SetPostLaunchEnabled(val inter
 	_jsii_.Set(
 		j,
 		"postLaunchEnabled",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnLaunchConfigurationTemplate)SetRecoveryMode(val *string) {
+	_jsii_.Set(
+		j,
+		"recoveryMode",
 		val,
 	)
 }

@@ -15,17 +15,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAcceptedPortfolioSharePropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnAcceptedPortfolioSharePropsMixin(&CfnAcceptedPortfolioShareMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	PortfolioId: jsii.String("portfolioId"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAcceptedPortfolioSharePropsMixin = new servicecatalog.CfnAcceptedPortfolioSharePropsMixin({
+//     acceptLanguage: 'acceptLanguage',
+//     portfolioId: 'portfolioId',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-acceptedportfolioshare.html
 //

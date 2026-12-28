@@ -6,13 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   businessDetailsProperty := &BusinessDetailsProperty{
-//   	BusinessProblem: jsii.String("businessProblem"),
-//   	BusinessStakeholders: jsii.String("businessStakeholders"),
-//   	LineOfBusiness: jsii.String("lineOfBusiness"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const businessDetailsProperty: sagemaker.CfnModelCardPropsMixin.BusinessDetailsProperty = {
+//     businessProblem: 'businessProblem',
+//     businessStakeholders: 'businessStakeholders',
+//     lineOfBusiness: 'lineOfBusiness',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-businessdetails.html
 //

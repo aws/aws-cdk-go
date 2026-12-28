@@ -4,13 +4,10 @@ package previewawsdsqlmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnClusterAuditLogsDestProps := &CfnClusterAuditLogsDestProps{
-//   	RecordFields: &[]CfnClusterAuditLogsRecordFields{
-//   		awscdkmixinspreview.Mixins.CfnClusterAuditLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as dsql_mixins } from '@aws-cdk/mixins-preview/aws-dsql';
+//   const cfnClusterAuditLogsDestProps: dsql_mixins.CfnClusterAuditLogsDestProps = {
+//     recordFields: [dsql_mixins.CfnClusterAuditLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnClusterAuditLogsDestProps struct {

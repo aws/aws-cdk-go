@@ -6,12 +6,11 @@ package awsroute53recoveryreadiness
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   r53ResourceRecordProperty := &R53ResourceRecordProperty{
-//   	DomainName: jsii.String("domainName"),
-//   	RecordSetId: jsii.String("recordSetId"),
-//   }
+//   import { aws_route53recoveryreadiness as route53recoveryreadiness } from '@aws-cdk/cfn-property-mixins';
+//   const r53ResourceRecordProperty: route53recoveryreadiness.CfnResourceSetPropsMixin.R53ResourceRecordProperty = {
+//     domainName: 'domainName',
+//     recordSetId: 'recordSetId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53recoveryreadiness-resourceset-r53resourcerecord.html
 //

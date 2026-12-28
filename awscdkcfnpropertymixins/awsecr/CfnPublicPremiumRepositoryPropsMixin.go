@@ -10,9 +10,9 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
-// Resource Type definition for AWS::ECR::PublicPremiumRepository, which specifies an Amazon ECR Public premium repository.
+// The AWS::ECR::PublicPremiumRepository resource specifies a premium repository in a public registry for paid content that's sold through AWS Marketplace.
 //
-// Premium repositories sell access to container images through AWS Marketplace products, and only buyers entitled to one of the repository's products can pull from it. For more information, see https://docs.aws.amazon.com/AmazonECR/latest/public/what-is-ecr.html in the Amazon ECR Public User Guide.
+// Your registry must be verified and have an approved custom registry alias. For more information, see https://docs.aws.amazon.com/AmazonECR/latest/public/what-is-ecr.html in the Amazon ECR Public User Guide.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.

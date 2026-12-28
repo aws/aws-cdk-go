@@ -6,19 +6,12 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   affectedResources1 := &AffectedResources1{
-//   	AwsCloudTrailTrail: &[]*string{
-//   		jsii.String("awsCloudTrailTrail"),
-//   	},
-//   	AwsEc2Instance: &[]*string{
-//   		jsii.String("awsEc2Instance"),
-//   	},
-//   	AwsS3Bucket: &[]*string{
-//   		jsii.String("awsS3Bucket"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const affectedResources1: guardduty_events.GuardDutyFinding.AffectedResources1 = {
+//     awsCloudTrailTrail: ['awsCloudTrailTrail'],
+//     awsEc2Instance: ['awsEc2Instance'],
+//     awsS3Bucket: ['awsS3Bucket'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_AffectedResources1 struct {

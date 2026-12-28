@@ -6,12 +6,11 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   endpointProperty := &EndpointProperty{
-//   	Address: jsii.String("address"),
-//   	Port: jsii.String("port"),
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const endpointProperty: redshift.CfnClusterPropsMixin.EndpointProperty = {
+//     address: 'address',
+//     port: 'port',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-cluster-endpoint.html
 //

@@ -17,7 +17,7 @@ import (
 // See: https://docs.aws.amazon.com/sagemaker/latest/dg/ei.html
 //
 type AcceleratorClass interface {
-	// - Elastic Inference accelerator generation.
+	// Elastic Inference accelerator generation.
 	Version() *string
 }
 

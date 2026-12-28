@@ -6,16 +6,15 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   conditionProperty := &ConditionProperty{
-//   	ActionCondition: &ActionConditionProperty{
-//   		Action: jsii.String("action"),
-//   	},
-//   	LabelNameCondition: &LabelNameConditionProperty{
-//   		LabelName: jsii.String("labelName"),
-//   	},
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const conditionProperty: wafv2.CfnLoggingConfigurationPropsMixin.ConditionProperty = {
+//     actionCondition: {
+//       action: 'action',
+//     },
+//     labelNameCondition: {
+//       labelName: 'labelName',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-loggingconfiguration-condition.html
 //

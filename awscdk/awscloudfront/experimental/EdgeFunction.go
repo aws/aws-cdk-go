@@ -15,10 +15,10 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
-// A Lambda@Edge function.
+// A `Lambda@Edge` function.
 //
-// Convenience resource for requesting a Lambda function in the 'us-east-1' region for use with Lambda@Edge.
-// Implements several restrictions enforced by Lambda@Edge.
+// Convenience resource for requesting a Lambda function in the 'us-east-1' region for use with `Lambda@Edge`.
+// Implements several restrictions enforced by `Lambda@Edge`.
 //
 // Note that this construct requires that the 'us-east-1' region has been bootstrapped.
 // See https://docs.aws.amazon.com/cdk/latest/guide/bootstrapping.html or 'cdk bootstrap --help' for options.
@@ -55,7 +55,7 @@ type EdgeFunction interface {
 	Connections() awsec2.Connections
 	// Convenience method to make `EdgeFunction` conform to the same interface as `Function`.
 	CurrentVersion() awslambda.IVersion
-	// The ARN of the version for Lambda@Edge.
+	// The ARN of the version for `Lambda@Edge`.
 	EdgeArn() *string
 	// The environment this resource belongs to.
 	//

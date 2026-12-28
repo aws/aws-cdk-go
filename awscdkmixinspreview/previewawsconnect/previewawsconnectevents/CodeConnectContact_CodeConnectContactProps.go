@@ -9,55 +9,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codeConnectContactProps := &CodeConnectContactProps{
-//   	AgentInfo: &AgentInfo{
-//   		AgentArn: &[]*string{
-//   			jsii.String("agentArn"),
-//   		},
-//   	},
-//   	Channel: &[]*string{
-//   		jsii.String("channel"),
-//   	},
-//   	ContactId: &[]*string{
-//   		jsii.String("contactId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	InitialContactId: &[]*string{
-//   		jsii.String("initialContactId"),
-//   	},
-//   	InitiationMethod: &[]*string{
-//   		jsii.String("initiationMethod"),
-//   	},
-//   	InstanceArn: &[]*string{
-//   		jsii.String("instanceArn"),
-//   	},
-//   	PreviousContactId: &[]*string{
-//   		jsii.String("previousContactId"),
-//   	},
-//   	QueueInfo: &QueueInfo{
-//   		QueueArn: &[]*string{
-//   			jsii.String("queueArn"),
-//   		},
-//   		QueueType: &[]*string{
-//   			jsii.String("queueType"),
-//   		},
-//   	},
-//   }
+//   import { events as connect_events } from '@aws-cdk/mixins-preview/aws-connect';
+//   const codeConnectContactProps: connect_events.CodeConnectContact.CodeConnectContactProps = {
+//     agentInfo: {
+//       agentArn: ['agentArn'],
+//     },
+//     channel: ['channel'],
+//     contactId: ['contactId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventType: ['eventType'],
+//     initialContactId: ['initialContactId'],
+//     initiationMethod: ['initiationMethod'],
+//     instanceArn: ['instanceArn'],
+//     previousContactId: ['previousContactId'],
+//     queueInfo: {
+//       queueArn: ['queueArn'],
+//       queueType: ['queueType'],
+//     },
+//   };
 //
 // Experimental.
 type CodeConnectContact_CodeConnectContactProps struct {

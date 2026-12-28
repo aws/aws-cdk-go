@@ -8,14 +8,13 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3TablesDestinationProperty := &S3TablesDestinationProperty{
-//   	TableArn: jsii.String("tableArn"),
-//   	TableBucketArn: jsii.String("tableBucketArn"),
-//   	TableName: jsii.String("tableName"),
-//   	TableNamespace: jsii.String("tableNamespace"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const s3TablesDestinationProperty: s3.CfnBucketPropsMixin.S3TablesDestinationProperty = {
+//     tableArn: 'tableArn',
+//     tableBucketArn: 'tableBucketArn',
+//     tableName: 'tableName',
+//     tableNamespace: 'tableNamespace',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-s3tablesdestination.html
 //

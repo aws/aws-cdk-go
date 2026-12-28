@@ -127,7 +127,7 @@ type DatabaseSecret interface {
 	// The name of the secret.
 	//
 	// For "owned" secrets, this will be the full resource name (secret name + suffix), unless the
-	// '@aws-cdk/aws-secretsmanager:parseOwnedSecretName' feature flag is set.
+	// `'@aws-cdk/aws-secretsmanager:parseOwnedSecretName'` feature flag is set.
 	SecretName() *string
 	// A reference to a Secret resource.
 	SecretRef() *interfacesawssecretsmanager.SecretReference

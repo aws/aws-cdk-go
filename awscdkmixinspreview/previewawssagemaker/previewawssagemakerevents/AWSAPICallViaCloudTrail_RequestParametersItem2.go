@@ -6,29 +6,18 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParametersItem2 := &RequestParametersItem2{
-//   	ChannelName: &[]*string{
-//   		jsii.String("channelName"),
-//   	},
-//   	ContentType: &[]*string{
-//   		jsii.String("contentType"),
-//   	},
-//   	DataSource: &DataSource1{
-//   		S3DataSource: &S3DataSource1{
-//   			S3DataDistributionType: &[]*string{
-//   				jsii.String("s3DataDistributionType"),
-//   			},
-//   			S3DataType: &[]*string{
-//   				jsii.String("s3DataType"),
-//   			},
-//   			S3Uri: &[]*string{
-//   				jsii.String("s3Uri"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const requestParametersItem2: sagemaker_events.AWSAPICallViaCloudTrail.RequestParametersItem2 = {
+//     channelName: ['channelName'],
+//     contentType: ['contentType'],
+//     dataSource: {
+//       s3DataSource: {
+//         s3DataDistributionType: ['s3DataDistributionType'],
+//         s3DataType: ['s3DataType'],
+//         s3Uri: ['s3Uri'],
+//       },
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem2 struct {

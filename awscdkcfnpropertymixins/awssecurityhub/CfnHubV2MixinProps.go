@@ -6,16 +6,16 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnHubV2MixinProps := &CfnHubV2MixinProps{
-//   	NetworkScanning: &NetworkScanningProperty{
-//   		Status: jsii.String("status"),
-//   	},
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   }
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   const cfnHubV2MixinProps: securityhub.CfnHubV2MixinProps = {
+//     networkScanning: {
+//       status: 'status',
+//     },
+//     securityHubPlan: 'securityHubPlan',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html
 //
@@ -26,6 +26,12 @@ type CfnHubV2MixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html#cfn-securityhub-hubv2-networkscanning
 	//
 	NetworkScanning interface{} `field:"optional" json:"networkScanning" yaml:"networkScanning"`
+	// The Security Hub plan for this account and Region: SECURITYHUB or SECURITYHUB_ESSENTIALS.
+	//
+	// Available only in the AWS commercial partition. If you omit this property, CloudFormation doesn't change the plan, except that a rollback can restore SECURITYHUB_ESSENTIALS when the restored template sets NetworkScanning to ENABLED. A new hub uses SECURITYHUB_ESSENTIALS unless an organization policy sets a different plan, in which case you must specify that plan. SECURITYHUB doesn't support Network Scanning: changing to SECURITYHUB disables it, and you can't set NetworkScanning to ENABLED with SECURITYHUB.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html#cfn-securityhub-hubv2-securityhubplan
+	//
+	SecurityHubPlan *string `field:"optional" json:"securityHubPlan" yaml:"securityHubPlan"`
 	// The tags to add to the hub V2 resource when you enable Security Hub CSPM.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html#cfn-securityhub-hubv2-tags
 	//

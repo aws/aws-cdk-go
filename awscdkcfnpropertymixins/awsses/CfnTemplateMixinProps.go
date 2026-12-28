@@ -9,22 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTemplateMixinProps := &CfnTemplateMixinProps{
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Template: &TemplateProperty{
-//   		HtmlPart: jsii.String("htmlPart"),
-//   		SubjectPart: jsii.String("subjectPart"),
-//   		TemplateName: jsii.String("templateName"),
-//   		TextPart: jsii.String("textPart"),
-//   	},
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTemplateMixinProps: ses.CfnTemplateMixinProps = {
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     template: {
+//       htmlPart: 'htmlPart',
+//       subjectPart: 'subjectPart',
+//       templateName: 'templateName',
+//       textPart: 'textPart',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-template.html
 //

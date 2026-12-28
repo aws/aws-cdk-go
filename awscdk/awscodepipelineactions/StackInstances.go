@@ -69,7 +69,7 @@ func NewStackInstances_Override(s StackInstances) {
 	)
 }
 
-// Create stack instances in a set of accounts or organizational units taken from the pipeline artifacts, and a set of regions  The file must be a JSON file containing a list of strings.
+// Create stack instances in a set of accounts or organizational units taken from the pipeline artifacts, and a set of regions The file must be a JSON file containing a list of strings.
 //
 // For example:
 //

@@ -87,6 +87,12 @@ import (
 //   		TagKeyScope: jsii.String("tagKeyScope"),
 //   		TagValueScope: jsii.String("tagValueScope"),
 //   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
 //   }, &CfnPropertyMixinOptions{
 //   	Strategy: mergeStrategy,
 //   })

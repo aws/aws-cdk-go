@@ -864,6 +864,10 @@ func init() {
 		reflect.TypeOf((*CfnGatewayTargetPropsMixin_StickinessConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayTargetPropsMixin.SvidCredentialProviderProperty",
+		reflect.TypeOf((*CfnGatewayTargetPropsMixin_SvidCredentialProviderProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnGatewayTargetPropsMixin.TargetConfigurationProperty",
 		reflect.TypeOf((*CfnGatewayTargetPropsMixin_TargetConfigurationProperty)(nil)).Elem(),
 	)
@@ -1704,6 +1708,18 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPolicyEnginePropsMixin.ApiKeyCredentialProviderProperty",
+		reflect.TypeOf((*CfnPolicyEnginePropsMixin_ApiKeyCredentialProviderProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPolicyEnginePropsMixin.PolicyInformationProviderConfigurationProperty",
+		reflect.TypeOf((*CfnPolicyEnginePropsMixin_PolicyInformationProviderConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPolicyEnginePropsMixin.PolicyInformationProviderCredentialProviderProperty",
+		reflect.TypeOf((*CfnPolicyEnginePropsMixin_PolicyInformationProviderCredentialProviderProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnPolicyMixinProps",
 		reflect.TypeOf((*CfnPolicyMixinProps)(nil)).Elem(),
 	)
@@ -1824,6 +1840,10 @@ func init() {
 		reflect.TypeOf((*CfnRuntimePropsMixin_CapacityProviderVolumeConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnRuntimePropsMixin_CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.ClaimMatchValueTypeProperty",
 		reflect.TypeOf((*CfnRuntimePropsMixin_ClaimMatchValueTypeProperty)(nil)).Elem(),
 	)
@@ -1838,6 +1858,10 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.ContainerConfigurationProperty",
 		reflect.TypeOf((*CfnRuntimePropsMixin_ContainerConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.CpuConfigurationProperty",
+		reflect.TypeOf((*CfnRuntimePropsMixin_CpuConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.CustomClaimValidationTypeProperty",
@@ -1876,12 +1900,20 @@ func init() {
 		reflect.TypeOf((*CfnRuntimePropsMixin_LifecycleHookProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.LinuxOperatingSystemConfigurationProperty",
+		reflect.TypeOf((*CfnRuntimePropsMixin_LinuxOperatingSystemConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.ManagedVpcResourceProperty",
 		reflect.TypeOf((*CfnRuntimePropsMixin_ManagedVpcResourceProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.NetworkConfigurationProperty",
 		reflect.TypeOf((*CfnRuntimePropsMixin_NetworkConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.OperatingSystemConfigurationProperty",
+		reflect.TypeOf((*CfnRuntimePropsMixin_OperatingSystemConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.PrivateEndpointOverrideProperty",
@@ -1908,12 +1940,20 @@ func init() {
 		reflect.TypeOf((*CfnRuntimePropsMixin_S3BucketMountConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.S3CertificateConfigurationProperty",
+		reflect.TypeOf((*CfnRuntimePropsMixin_S3CertificateConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.S3FilesAccessPointConfigurationProperty",
 		reflect.TypeOf((*CfnRuntimePropsMixin_S3FilesAccessPointConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.S3LocationProperty",
 		reflect.TypeOf((*CfnRuntimePropsMixin_S3LocationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.SecretsManagerCertificateConfigurationProperty",
+		reflect.TypeOf((*CfnRuntimePropsMixin_SecretsManagerCertificateConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_bedrockagentcore.CfnRuntimePropsMixin.SelfManagedLatticeResourceProperty",

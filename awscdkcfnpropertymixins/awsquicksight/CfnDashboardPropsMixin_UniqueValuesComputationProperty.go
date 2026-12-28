@@ -6,259 +6,258 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   uniqueValuesComputationProperty := &UniqueValuesComputationProperty{
-//   	Category: &DimensionFieldProperty{
-//   		CategoricalDimensionField: &CategoricalDimensionFieldProperty{
-//   			Column: &ColumnIdentifierProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   				TopicIdentifier: jsii.String("topicIdentifier"),
-//   			},
-//   			FieldId: jsii.String("fieldId"),
-//   			FormatConfiguration: &StringFormatConfigurationProperty{
-//   				NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   					NullString: jsii.String("nullString"),
-//   				},
-//   				NumericFormatConfiguration: &NumericFormatConfigurationProperty{
-//   					CurrencyDisplayFormatConfiguration: &CurrencyDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						NumberScale: jsii.String("numberScale"),
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   						Symbol: jsii.String("symbol"),
-//   					},
-//   					NumberDisplayFormatConfiguration: &NumberDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						NumberScale: jsii.String("numberScale"),
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   					},
-//   					PercentageDisplayFormatConfiguration: &PercentageDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   					},
-//   				},
-//   			},
-//   			HierarchyId: jsii.String("hierarchyId"),
-//   		},
-//   		DateDimensionField: &DateDimensionFieldProperty{
-//   			Column: &ColumnIdentifierProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   				TopicIdentifier: jsii.String("topicIdentifier"),
-//   			},
-//   			DateGranularity: jsii.String("dateGranularity"),
-//   			FieldId: jsii.String("fieldId"),
-//   			FormatConfiguration: &DateTimeFormatConfigurationProperty{
-//   				DateTimeFormat: jsii.String("dateTimeFormat"),
-//   				NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   					NullString: jsii.String("nullString"),
-//   				},
-//   				NumericFormatConfiguration: &NumericFormatConfigurationProperty{
-//   					CurrencyDisplayFormatConfiguration: &CurrencyDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						NumberScale: jsii.String("numberScale"),
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   						Symbol: jsii.String("symbol"),
-//   					},
-//   					NumberDisplayFormatConfiguration: &NumberDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						NumberScale: jsii.String("numberScale"),
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   					},
-//   					PercentageDisplayFormatConfiguration: &PercentageDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   					},
-//   				},
-//   			},
-//   			HierarchyId: jsii.String("hierarchyId"),
-//   		},
-//   		NumericalDimensionField: &NumericalDimensionFieldProperty{
-//   			Column: &ColumnIdentifierProperty{
-//   				ColumnName: jsii.String("columnName"),
-//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   				TopicIdentifier: jsii.String("topicIdentifier"),
-//   			},
-//   			FieldId: jsii.String("fieldId"),
-//   			FormatConfiguration: &NumberFormatConfigurationProperty{
-//   				FormatConfiguration: &NumericFormatConfigurationProperty{
-//   					CurrencyDisplayFormatConfiguration: &CurrencyDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						NumberScale: jsii.String("numberScale"),
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   						Symbol: jsii.String("symbol"),
-//   					},
-//   					NumberDisplayFormatConfiguration: &NumberDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						NumberScale: jsii.String("numberScale"),
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   					},
-//   					PercentageDisplayFormatConfiguration: &PercentageDisplayFormatConfigurationProperty{
-//   						DecimalPlacesConfiguration: &DecimalPlacesConfigurationProperty{
-//   							DecimalPlaces: jsii.Number(123),
-//   						},
-//   						NegativeValueConfiguration: &NegativeValueConfigurationProperty{
-//   							DisplayMode: jsii.String("displayMode"),
-//   						},
-//   						NullValueFormatConfiguration: &NullValueFormatConfigurationProperty{
-//   							NullString: jsii.String("nullString"),
-//   						},
-//   						Prefix: jsii.String("prefix"),
-//   						SeparatorConfiguration: &NumericSeparatorConfigurationProperty{
-//   							DecimalSeparator: jsii.String("decimalSeparator"),
-//   							ThousandsSeparator: &ThousandSeparatorOptionsProperty{
-//   								GroupingStyle: jsii.String("groupingStyle"),
-//   								Symbol: jsii.String("symbol"),
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   						},
-//   						Suffix: jsii.String("suffix"),
-//   					},
-//   				},
-//   			},
-//   			HierarchyId: jsii.String("hierarchyId"),
-//   		},
-//   	},
-//   	ComputationId: jsii.String("computationId"),
-//   	Name: jsii.String("name"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const uniqueValuesComputationProperty: quicksight.CfnDashboardPropsMixin.UniqueValuesComputationProperty = {
+//     category: {
+//       categoricalDimensionField: {
+//         column: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         fieldId: 'fieldId',
+//         formatConfiguration: {
+//           nullValueFormatConfiguration: {
+//             nullString: 'nullString',
+//           },
+//           numericFormatConfiguration: {
+//             currencyDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               numberScale: 'numberScale',
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//               symbol: 'symbol',
+//             },
+//             numberDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               numberScale: 'numberScale',
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//             },
+//             percentageDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//             },
+//           },
+//         },
+//         hierarchyId: 'hierarchyId',
+//       },
+//       dateDimensionField: {
+//         column: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         dateGranularity: 'dateGranularity',
+//         fieldId: 'fieldId',
+//         formatConfiguration: {
+//           dateTimeFormat: 'dateTimeFormat',
+//           nullValueFormatConfiguration: {
+//             nullString: 'nullString',
+//           },
+//           numericFormatConfiguration: {
+//             currencyDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               numberScale: 'numberScale',
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//               symbol: 'symbol',
+//             },
+//             numberDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               numberScale: 'numberScale',
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//             },
+//             percentageDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//             },
+//           },
+//         },
+//         hierarchyId: 'hierarchyId',
+//       },
+//       numericalDimensionField: {
+//         column: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         fieldId: 'fieldId',
+//         formatConfiguration: {
+//           formatConfiguration: {
+//             currencyDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               numberScale: 'numberScale',
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//               symbol: 'symbol',
+//             },
+//             numberDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               numberScale: 'numberScale',
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//             },
+//             percentageDisplayFormatConfiguration: {
+//               decimalPlacesConfiguration: {
+//                 decimalPlaces: 123,
+//               },
+//               negativeValueConfiguration: {
+//                 displayMode: 'displayMode',
+//               },
+//               nullValueFormatConfiguration: {
+//                 nullString: 'nullString',
+//               },
+//               prefix: 'prefix',
+//               separatorConfiguration: {
+//                 decimalSeparator: 'decimalSeparator',
+//                 thousandsSeparator: {
+//                   groupingStyle: 'groupingStyle',
+//                   symbol: 'symbol',
+//                   visibility: 'visibility',
+//                 },
+//               },
+//               suffix: 'suffix',
+//             },
+//           },
+//         },
+//         hierarchyId: 'hierarchyId',
+//       },
+//     },
+//     computationId: 'computationId',
+//     name: 'name',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-uniquevaluescomputation.html
 //

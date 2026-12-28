@@ -9,20 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTapePoolMixinProps := &CfnTapePoolMixinProps{
-//   	PoolName: jsii.String("poolName"),
-//   	RetentionLockTimeInDays: jsii.Number(123),
-//   	RetentionLockType: jsii.String("retentionLockType"),
-//   	StorageClass: jsii.String("storageClass"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_storagegateway as storagegateway } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTapePoolMixinProps: storagegateway.CfnTapePoolMixinProps = {
+//     poolName: 'poolName',
+//     retentionLockTimeInDays: 123,
+//     retentionLockType: 'retentionLockType',
+//     storageClass: 'storageClass',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-storagegateway-tapepool.html
 //

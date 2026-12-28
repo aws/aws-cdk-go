@@ -6,20 +6,18 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   replicationConfigurationProperty := &ReplicationConfigurationProperty{
-//   	Role: jsii.String("role"),
-//   	Rules: &[]interface{}{
-//   		&ReplicationRuleProperty{
-//   			Destinations: &[]interface{}{
-//   				&ReplicationDestinationProperty{
-//   					DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
+//   const replicationConfigurationProperty: s3tables.CfnTableBucketPropsMixin.ReplicationConfigurationProperty = {
+//     role: 'role',
+//     rules: [{
+//       destinations: [{
+//         destinationTableBucketArn: 'destinationTableBucketArn',
+//         metrics: {
+//           status: 'status',
+//         },
+//       }],
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-tablebucket-replicationconfiguration.html
 //

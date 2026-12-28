@@ -4,17 +4,16 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   toolOverrideInputValueProperty := &ToolOverrideInputValueProperty{
-//   	JsonPath: jsii.String("jsonPath"),
-//   	Value: &ToolOverrideInputValueConfigurationProperty{
-//   		Constant: &ToolOverrideConstantInputValueProperty{
-//   			Type: jsii.String("type"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const toolOverrideInputValueProperty: wisdom.CfnAIAgentPropsMixin.ToolOverrideInputValueProperty = {
+//     jsonPath: 'jsonPath',
+//     value: {
+//       constant: {
+//         type: 'type',
+//         value: 'value',
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-tooloverrideinputvalue.html
 //

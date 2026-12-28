@@ -320,7 +320,7 @@ var autoScalingGroup AutoScalingGroup
 
 
 autoScalingGroup.scaleOnRequestCount(jsii.String("LimitRPS"), &RequestCountScalingProps{
-	TargetRequestsPerSecond: jsii.Number(1000),
+	TargetRequestsPerMinute: jsii.Number(60000),
 })
 ```
 

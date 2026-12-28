@@ -57,6 +57,7 @@ type DockerImageAssetInvalidationOptions struct {
 	// Use `repositoryName` while calculating the asset hash.
 	// Default: true.
 	//
+	// Deprecated: this option has no effect, because `DockerImageAssetOptions.repositoryName` has been removed.
 	RepositoryName *bool `field:"optional" json:"repositoryName" yaml:"repositoryName"`
 	// Use `target` while calculating the asset hash.
 	// Default: true.

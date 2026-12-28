@@ -224,7 +224,7 @@ type KubectlProvider interface {
 	//
 	// The result will be:
 	//
-	//   <path.join('')><md5(path.join('/')>
+	//   `<path.join('')><md5(path.join('/')>`
 	//     "human"      "hash"
 	//
 	// If the "human" part of the ID exceeds 240 characters, we simply trim it so
@@ -323,7 +323,7 @@ type KubectlProvider interface {
 	//
 	// The ARN will be formatted as follows:
 	//
-	//   arn:{partition}:{service}:{region}:{account}:{resource}{sep}{resource-name}
+	//   `arn:{partition}:{service}:{region}:{account}:{resource}{sep}{resource-name}`
 	//
 	// The required ARN pieces that are omitted will be taken from the stack that
 	// the 'scope' is attached to. If all ARN pieces are supplied, the supplied scope

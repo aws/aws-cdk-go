@@ -7,22 +7,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { mixins as elasticloadbalancingv2_mixins } from '@aws-cdk/mixins-preview/aws-elasticloadbalancingv2';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
 //
-//   var keyRef IKeyRef
-//
-//   cfnLoadBalancerNlbAccessLogsS3Props := &CfnLoadBalancerNlbAccessLogsS3Props{
-//   	EncryptionKey: keyRef,
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnLoadBalancerNlbAccessLogsOutputFormat.S3_PLAIN,
-//   	RecordFields: &[]CfnLoadBalancerNlbAccessLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnLoadBalancerNlbAccessLogsRecordFields_TLS_VERIFY_STATUS,
-//   	},
-//   }
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const cfnLoadBalancerNlbAccessLogsS3Props: elasticloadbalancingv2_mixins.CfnLoadBalancerNlbAccessLogsS3Props = {
+//     encryptionKey: keyRef,
+//     outputFormat: elasticloadbalancingv2_mixins.CfnLoadBalancerNlbAccessLogsOutputFormat.S3.PLAIN,
+//     recordFields: [elasticloadbalancingv2_mixins.CfnLoadBalancerNlbAccessLogsRecordFields.TLS_VERIFY_STATUS],
+//   };
 //
 // Experimental.
 type CfnLoadBalancerNlbAccessLogsS3Props struct {
-	// Encrpytion key for your delivery bucket.
+	// Encryption key for your delivery bucket.
+	//
+	// Will attempt to find encryption key if omitted.
 	// Experimental.
 	EncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
 	// Format for log output, options are plain,json,w3c,parquet.

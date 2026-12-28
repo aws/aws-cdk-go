@@ -6,72 +6,77 @@ package awsmwaa
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_mwaa as mwaa } from '@aws-cdk/cfn-property-mixins';
 //
-//   var airflowConfigurationOptions interface{}
-//   var tags interface{}
-//
-//   cfnEnvironmentMixinProps := &CfnEnvironmentMixinProps{
-//   	AirflowConfigurationOptions: airflowConfigurationOptions,
-//   	AirflowVersion: jsii.String("airflowVersion"),
-//   	DagS3Path: jsii.String("dagS3Path"),
-//   	EndpointManagement: jsii.String("endpointManagement"),
-//   	EnvironmentClass: jsii.String("environmentClass"),
-//   	ExecutionRoleArn: jsii.String("executionRoleArn"),
-//   	KmsKey: jsii.String("kmsKey"),
-//   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		DagProcessingLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		SchedulerLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		TaskLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		WebserverLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   		WorkerLogs: &ModuleLoggingConfigurationProperty{
-//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
-//   			Enabled: jsii.Boolean(false),
-//   			LogLevel: jsii.String("logLevel"),
-//   		},
-//   	},
-//   	MaxWebservers: jsii.Number(123),
-//   	MaxWorkers: jsii.Number(123),
-//   	MinWebservers: jsii.Number(123),
-//   	MinWorkers: jsii.Number(123),
-//   	Name: jsii.String("name"),
-//   	NetworkConfiguration: &NetworkConfigurationProperty{
-//   		SecurityGroupIds: &[]interface{}{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		SubnetIds: &[]interface{}{
-//   			jsii.String("subnetIds"),
-//   		},
-//   	},
-//   	PluginsS3ObjectVersion: jsii.String("pluginsS3ObjectVersion"),
-//   	PluginsS3Path: jsii.String("pluginsS3Path"),
-//   	RequirementsS3ObjectVersion: jsii.String("requirementsS3ObjectVersion"),
-//   	RequirementsS3Path: jsii.String("requirementsS3Path"),
-//   	Schedulers: jsii.Number(123),
-//   	SourceBucketArn: jsii.String("sourceBucketArn"),
-//   	StartupScriptS3ObjectVersion: jsii.String("startupScriptS3ObjectVersion"),
-//   	StartupScriptS3Path: jsii.String("startupScriptS3Path"),
-//   	Tags: tags,
-//   	WebserverAccessMode: jsii.String("webserverAccessMode"),
-//   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
-//   	WorkerReplacementStrategy: jsii.String("workerReplacementStrategy"),
-//   }
+//   declare const airflowConfigurationOptions: any;
+//   declare const tags: any;
+//   const cfnEnvironmentMixinProps: mwaa.CfnEnvironmentMixinProps = {
+//     airflowConfigurationOptions: airflowConfigurationOptions,
+//     airflowVersion: 'airflowVersion',
+//     dagS3Path: 'dagS3Path',
+//     endpointManagement: 'endpointManagement',
+//     environmentClass: 'environmentClass',
+//     executionRoleArn: 'executionRoleArn',
+//     identityCenterConfiguration: {
+//       identityStoreId: 'identityStoreId',
+//       startUrl: 'startUrl',
+//     },
+//     kmsKey: 'kmsKey',
+//     loggingConfiguration: {
+//       dagProcessingLogs: {
+//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//         enabled: false,
+//         logLevel: 'logLevel',
+//       },
+//       schedulerLogs: {
+//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//         enabled: false,
+//         logLevel: 'logLevel',
+//       },
+//       taskLogs: {
+//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//         enabled: false,
+//         logLevel: 'logLevel',
+//       },
+//       webserverLogs: {
+//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//         enabled: false,
+//         logLevel: 'logLevel',
+//       },
+//       workerLogs: {
+//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
+//         enabled: false,
+//         logLevel: 'logLevel',
+//       },
+//     },
+//     maxWebservers: 123,
+//     maxWorkers: 123,
+//     minWebservers: 123,
+//     minWorkers: 123,
+//     name: 'name',
+//     networkConfiguration: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnetIds: ['subnetIds'],
+//     },
+//     pluginsS3ObjectVersion: 'pluginsS3ObjectVersion',
+//     pluginsS3Path: 'pluginsS3Path',
+//     requirementsS3ObjectVersion: 'requirementsS3ObjectVersion',
+//     requirementsS3Path: 'requirementsS3Path',
+//     schedulers: 123,
+//     sourceBucketArn: 'sourceBucketArn',
+//     startupScriptS3ObjectVersion: 'startupScriptS3ObjectVersion',
+//     startupScriptS3Path: 'startupScriptS3Path',
+//     tags: tags,
+//     teams: {
+//       teamsKey: {
+//         dagS3Path: 'dagS3Path',
+//         sourceBucketArn: 'sourceBucketArn',
+//       },
+//     },
+//     webserverAccessMode: 'webserverAccessMode',
+//     weeklyMaintenanceWindowStart: 'weeklyMaintenanceWindowStart',
+//     workerReplacementStrategy: 'workerReplacementStrategy',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html
 //
@@ -116,6 +121,10 @@ type CfnEnvironmentMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-executionrolearn
 	//
 	ExecutionRoleArn interface{} `field:"optional" json:"executionRoleArn" yaml:"executionRoleArn"`
+	// The AWS IAM Identity Center (IdC) configuration for the environment.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-identitycenterconfiguration
+	//
+	IdentityCenterConfiguration interface{} `field:"optional" json:"identityCenterConfiguration" yaml:"identityCenterConfiguration"`
 	// The AWS Key Management Service (KMS) key to encrypt and decrypt the data in your environment.
 	//
 	// You can use an AWS KMS key managed by MWAA, or a customer-managed KMS key (advanced).
@@ -217,6 +226,12 @@ type CfnEnvironmentMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-tags
 	//
 	Tags interface{} `field:"optional" json:"tags" yaml:"tags"`
+	// A map of team names to their configuration, for multi-team environments (1 to 20 teams).
+	//
+	// Team names must be 3 to 50 characters, alphanumeric with hyphens and underscores.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html#cfn-mwaa-environment-teams
+	//
+	Teams interface{} `field:"optional" json:"teams" yaml:"teams"`
 	// The Apache Airflow *Web server* access mode.
 	//
 	// To learn more, see [Apache Airflow access modes](https://docs.aws.amazon.com/mwaa/latest/userguide/configuring-networking.html) . Valid values: `PRIVATE_ONLY` or `PUBLIC_ONLY` .

@@ -8,6 +8,8 @@ package awscdkamplifyalpha
 //   	BuildComputeType: amplify.BuildComputeType_LARGE_16GB,
 //   })
 //
+// See: https://docs.aws.amazon.com/amplify/latest/userguide/custom-build-instance.html
+//
 // Experimental.
 type BuildComputeType string
 

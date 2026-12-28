@@ -6,45 +6,32 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   trainingJobDetailsProperty := &TrainingJobDetailsProperty{
-//   	HyperParameters: &[]interface{}{
-//   		&TrainingHyperParameterProperty{
-//   			Name: jsii.String("name"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrainingArn: jsii.String("trainingArn"),
-//   	TrainingDatasets: &[]*string{
-//   		jsii.String("trainingDatasets"),
-//   	},
-//   	TrainingEnvironment: &TrainingEnvironmentProperty{
-//   		ContainerImage: &[]*string{
-//   			jsii.String("containerImage"),
-//   		},
-//   	},
-//   	TrainingMetrics: &[]interface{}{
-//   		&TrainingMetricProperty{
-//   			Name: jsii.String("name"),
-//   			Notes: jsii.String("notes"),
-//   			Value: jsii.Number(123),
-//   		},
-//   	},
-//   	UserProvidedHyperParameters: &[]interface{}{
-//   		&TrainingHyperParameterProperty{
-//   			Name: jsii.String("name"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	UserProvidedTrainingMetrics: &[]interface{}{
-//   		&TrainingMetricProperty{
-//   			Name: jsii.String("name"),
-//   			Notes: jsii.String("notes"),
-//   			Value: jsii.Number(123),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const trainingJobDetailsProperty: sagemaker.CfnModelCardPropsMixin.TrainingJobDetailsProperty = {
+//     hyperParameters: [{
+//       name: 'name',
+//       value: 'value',
+//     }],
+//     trainingArn: 'trainingArn',
+//     trainingDatasets: ['trainingDatasets'],
+//     trainingEnvironment: {
+//       containerImage: ['containerImage'],
+//     },
+//     trainingMetrics: [{
+//       name: 'name',
+//       notes: 'notes',
+//       value: 123,
+//     }],
+//     userProvidedHyperParameters: [{
+//       name: 'name',
+//       value: 'value',
+//     }],
+//     userProvidedTrainingMetrics: [{
+//       name: 'name',
+//       notes: 'notes',
+//       value: 123,
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-trainingjobdetails.html
 //

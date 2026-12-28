@@ -6,19 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dataPathColorProperty := &DataPathColorProperty{
-//   	Color: jsii.String("color"),
-//   	Element: &DataPathValueProperty{
-//   		DataPathType: &DataPathTypeProperty{
-//   			PivotTableDataPathType: jsii.String("pivotTableDataPathType"),
-//   		},
-//   		FieldId: jsii.String("fieldId"),
-//   		FieldValue: jsii.String("fieldValue"),
-//   	},
-//   	TimeGranularity: jsii.String("timeGranularity"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dataPathColorProperty: quicksight.CfnDashboardPropsMixin.DataPathColorProperty = {
+//     color: 'color',
+//     element: {
+//       dataPathType: {
+//         pivotTableDataPathType: 'pivotTableDataPathType',
+//       },
+//       fieldId: 'fieldId',
+//       fieldValue: 'fieldValue',
+//     },
+//     timeGranularity: 'timeGranularity',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-datapathcolor.html
 //

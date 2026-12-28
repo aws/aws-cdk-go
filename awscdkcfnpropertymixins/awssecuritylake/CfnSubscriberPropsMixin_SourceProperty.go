@@ -8,18 +8,17 @@ package awssecuritylake
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sourceProperty := &SourceProperty{
-//   	AwsLogSource: &AwsLogSourceProperty{
-//   		SourceName: jsii.String("sourceName"),
-//   		SourceVersion: jsii.String("sourceVersion"),
-//   	},
-//   	CustomLogSource: &CustomLogSourceProperty{
-//   		SourceName: jsii.String("sourceName"),
-//   		SourceVersion: jsii.String("sourceVersion"),
-//   	},
-//   }
+//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
+//   const sourceProperty: securitylake.CfnSubscriberPropsMixin.SourceProperty = {
+//     awsLogSource: {
+//       sourceName: 'sourceName',
+//       sourceVersion: 'sourceVersion',
+//     },
+//     customLogSource: {
+//       sourceName: 'sourceName',
+//       sourceVersion: 'sourceVersion',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securitylake-subscriber-source.html
 //

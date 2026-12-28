@@ -15,24 +15,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnMedicalVocabularyPropsMixin := awscdkcfnpropertymixins.Aws_transcribe.NewCfnMedicalVocabularyPropsMixin(&CfnMedicalVocabularyMixinProps{
-//   	LanguageCode: jsii.String("languageCode"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VocabularyFileUri: jsii.String("vocabularyFileUri"),
-//   	VocabularyName: jsii.String("vocabularyName"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnMedicalVocabularyPropsMixin = new transcribe.CfnMedicalVocabularyPropsMixin({
+//     languageCode: 'languageCode',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vocabularyFileUri: 'vocabularyFileUri',
+//     vocabularyName: 'vocabularyName',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transcribe-medicalvocabulary.html
 //

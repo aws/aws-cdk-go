@@ -31,49 +31,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnHealthCheckPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnHealthCheckPropsMixin(&CfnHealthCheckMixinProps{
-//   	HealthCheckConfig: &HealthCheckConfigProperty{
-//   		AlarmIdentifier: &AlarmIdentifierProperty{
-//   			Name: jsii.String("name"),
-//   			Region: jsii.String("region"),
-//   		},
-//   		ChildHealthChecks: &[]interface{}{
-//   			jsii.String("childHealthChecks"),
-//   		},
-//   		EnableSni: jsii.Boolean(false),
-//   		EndpointType: jsii.String("endpointType"),
-//   		FailureThreshold: jsii.Number(123),
-//   		FullyQualifiedDomainName: jsii.String("fullyQualifiedDomainName"),
-//   		HealthCheckSourceId: jsii.String("healthCheckSourceId"),
-//   		HealthThreshold: jsii.Number(123),
-//   		InsufficientDataHealthStatus: jsii.String("insufficientDataHealthStatus"),
-//   		Inverted: jsii.Boolean(false),
-//   		IpAddress: jsii.String("ipAddress"),
-//   		MeasureLatency: jsii.Boolean(false),
-//   		Port: jsii.Number(123),
-//   		Regions: &[]*string{
-//   			jsii.String("regions"),
-//   		},
-//   		RequestInterval: jsii.Number(123),
-//   		ResourcePath: jsii.String("resourcePath"),
-//   		RoutingControlArn: jsii.String("routingControlArn"),
-//   		SearchString: jsii.String("searchString"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	HealthCheckTags: &[]HealthCheckTagProperty{
-//   		&HealthCheckTagProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnHealthCheckPropsMixin = new route53.CfnHealthCheckPropsMixin({
+//     healthCheckConfig: {
+//       alarmIdentifier: {
+//         name: 'name',
+//         region: 'region',
+//       },
+//       childHealthChecks: ['childHealthChecks'],
+//       enableSni: false,
+//       endpointType: 'endpointType',
+//       failureThreshold: 123,
+//       fullyQualifiedDomainName: 'fullyQualifiedDomainName',
+//       healthCheckSourceId: 'healthCheckSourceId',
+//       healthThreshold: 123,
+//       insufficientDataHealthStatus: 'insufficientDataHealthStatus',
+//       inverted: false,
+//       ipAddress: 'ipAddress',
+//       measureLatency: false,
+//       port: 123,
+//       regions: ['regions'],
+//       requestInterval: 123,
+//       resourcePath: 'resourcePath',
+//       routingControlArn: 'routingControlArn',
+//       searchString: 'searchString',
+//       type: 'type',
+//     },
+//     healthCheckTags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-healthcheck.html
 //

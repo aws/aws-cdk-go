@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   networkManagerPolicyUpdate := awscdkmixinspreview.Events.NewNetworkManagerPolicyUpdate()
+//   import { events as networkmanager_events } from '@aws-cdk/mixins-preview/aws-networkmanager';
+//   const networkManagerPolicyUpdate = new networkmanager_events.NetworkManagerPolicyUpdate();
 //
 // Experimental.
 type NetworkManagerPolicyUpdate interface {

@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   chimeVoiceConnectorStreamingStatus := awscdkmixinspreview.Events.NewChimeVoiceConnectorStreamingStatus()
+//   import { events as chime_events } from '@aws-cdk/mixins-preview/aws-chime';
+//   const chimeVoiceConnectorStreamingStatus = new chime_events.ChimeVoiceConnectorStreamingStatus();
 //
 // Experimental.
 type ChimeVoiceConnectorStreamingStatus interface {

@@ -6,19 +6,12 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   objectiveStatusCounters := &ObjectiveStatusCounters{
-//   	Failed: &[]*string{
-//   		jsii.String("failed"),
-//   	},
-//   	Pending: &[]*string{
-//   		jsii.String("pending"),
-//   	},
-//   	Succeeded: &[]*string{
-//   		jsii.String("succeeded"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const objectiveStatusCounters: sagemaker_events.SageMakerHyperParameterTuningJobStateChange.ObjectiveStatusCounters = {
+//     failed: ['failed'],
+//     pending: ['pending'],
+//     succeeded: ['succeeded'],
+//   };
 //
 // Experimental.
 type SageMakerHyperParameterTuningJobStateChange_ObjectiveStatusCounters struct {

@@ -26,24 +26,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnRulePropsMixin := awscdkcfnpropertymixins.Aws_waf.NewCfnRulePropsMixin(&CfnRuleMixinProps{
-//   	MetricName: jsii.String("metricName"),
-//   	Name: jsii.String("name"),
-//   	Predicates: &[]interface{}{
-//   		&PredicateProperty{
-//   			DataId: jsii.String("dataId"),
-//   			Negated: jsii.Boolean(false),
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnRulePropsMixin = new waf.CfnRulePropsMixin({
+//     metricName: 'metricName',
+//     name: 'name',
+//     predicates: [{
+//       dataId: 'dataId',
+//       negated: false,
+//       type: 'type',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-waf-rule.html
 //

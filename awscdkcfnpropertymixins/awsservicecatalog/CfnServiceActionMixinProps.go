@@ -6,20 +6,17 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnServiceActionMixinProps := &CfnServiceActionMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	Definition: &[]interface{}{
-//   		&DefinitionParameterProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	DefinitionType: jsii.String("definitionType"),
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   }
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   const cfnServiceActionMixinProps: servicecatalog.CfnServiceActionMixinProps = {
+//     acceptLanguage: 'acceptLanguage',
+//     definition: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     definitionType: 'definitionType',
+//     description: 'description',
+//     name: 'name',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-serviceaction.html
 //

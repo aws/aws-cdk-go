@@ -8,14 +8,13 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   publicAccessBlockConfigurationProperty := &PublicAccessBlockConfigurationProperty{
-//   	BlockPublicAcls: jsii.Boolean(false),
-//   	BlockPublicPolicy: jsii.Boolean(false),
-//   	IgnorePublicAcls: jsii.Boolean(false),
-//   	RestrictPublicBuckets: jsii.Boolean(false),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const publicAccessBlockConfigurationProperty: s3.CfnMultiRegionAccessPointPropsMixin.PublicAccessBlockConfigurationProperty = {
+//     blockPublicAcls: false,
+//     blockPublicPolicy: false,
+//     ignorePublicAcls: false,
+//     restrictPublicBuckets: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-multiregionaccesspoint-publicaccessblockconfiguration.html
 //

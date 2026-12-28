@@ -5612,6 +5612,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_quicksight.CfnFlowPropsMixin.FlowTagProperty",
+		reflect.TypeOf((*CfnFlowPropsMixin_FlowTagProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_quicksight.CfnFlowPropsMixin.PermissionProperty",
 		reflect.TypeOf((*CfnFlowPropsMixin_PermissionProperty)(nil)).Elem(),
 	)

@@ -4,13 +4,10 @@ package previewawselasticloadbalancingv2mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnLoadBalancerNlbAccessLogsDestProps := &CfnLoadBalancerNlbAccessLogsDestProps{
-//   	RecordFields: &[]CfnLoadBalancerNlbAccessLogsRecordFields{
-//   		awscdkmixinspreview.Mixins.CfnLoadBalancerNlbAccessLogsRecordFields_TLS_VERIFY_STATUS,
-//   	},
-//   }
+//   import { mixins as elasticloadbalancingv2_mixins } from '@aws-cdk/mixins-preview/aws-elasticloadbalancingv2';
+//   const cfnLoadBalancerNlbAccessLogsDestProps: elasticloadbalancingv2_mixins.CfnLoadBalancerNlbAccessLogsDestProps = {
+//     recordFields: [elasticloadbalancingv2_mixins.CfnLoadBalancerNlbAccessLogsRecordFields.TLS_VERIFY_STATUS],
+//   };
 //
 // Experimental.
 type CfnLoadBalancerNlbAccessLogsDestProps struct {

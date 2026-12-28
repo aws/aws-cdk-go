@@ -9,75 +9,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codeGuruProfilerRecommendationStateChangeProps := &CodeGuruProfilerRecommendationStateChangeProps{
-//   	ComputeInstanceArns: &[]*string{
-//   		jsii.String("computeInstanceArns"),
-//   	},
-//   	DeduplicationId: &[]*string{
-//   		jsii.String("deduplicationId"),
-//   	},
-//   	EventEndTime: &[]*string{
-//   		jsii.String("eventEndTime"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventStartTime: &[]*string{
-//   		jsii.String("eventStartTime"),
-//   	},
-//   	ExpiresOn: &[]*string{
-//   		jsii.String("expiresOn"),
-//   	},
-//   	Recommendation: &Recommendation{
-//   		Description: &Description{
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   		Name: &Name{
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   		Reason: &Reason{
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   		ResolutionSteps: &ResolutionSteps{
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	Schema: &[]*string{
-//   		jsii.String("schema"),
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   	SourceUrl: &[]*string{
-//   		jsii.String("sourceUrl"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	Title: &Title{
-//   		Value: &[]*string{
-//   			jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { events as codeguruprofiler_events } from '@aws-cdk/mixins-preview/aws-codeguruprofiler';
+//   const codeGuruProfilerRecommendationStateChangeProps: codeguruprofiler_events.CodeGuruProfilerRecommendationStateChange.CodeGuruProfilerRecommendationStateChangeProps = {
+//     computeInstanceArns: ['computeInstanceArns'],
+//     deduplicationId: ['deduplicationId'],
+//     eventEndTime: ['eventEndTime'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventStartTime: ['eventStartTime'],
+//     expiresOn: ['expiresOn'],
+//     recommendation: {
+//       description: {
+//         value: ['value'],
+//       },
+//       name: {
+//         value: ['value'],
+//       },
+//       reason: {
+//         value: ['value'],
+//       },
+//       resolutionSteps: {
+//         value: ['value'],
+//       },
+//     },
+//     schema: ['schema'],
+//     severity: ['severity'],
+//     sourceUrl: ['sourceUrl'],
+//     status: ['status'],
+//     title: {
+//       value: ['value'],
+//     },
+//   };
 //
 // Experimental.
 type CodeGuruProfilerRecommendationStateChange_CodeGuruProfilerRecommendationStateChangeProps struct {

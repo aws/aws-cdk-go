@@ -15,25 +15,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnCRLPropsMixin := awscdkcfnpropertymixins.Aws_rolesanywhere.NewCfnCRLPropsMixin(&CfnCRLMixinProps{
-//   	CrlData: jsii.String("crlData"),
-//   	Enabled: jsii.Boolean(false),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrustAnchorArn: jsii.String("trustAnchorArn"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnCRLPropsMixin = new rolesanywhere.CfnCRLPropsMixin({
+//     aliasName: 'aliasName',
+//     crlData: 'crlData',
+//     enabled: false,
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     trustAnchorArn: 'trustAnchorArn',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html
 //

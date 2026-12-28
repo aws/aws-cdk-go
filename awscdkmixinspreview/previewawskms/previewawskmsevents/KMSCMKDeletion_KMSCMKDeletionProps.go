@@ -9,24 +9,15 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   kMSCMKDeletionProps := &KMSCMKDeletionProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	KeyId: &[]*string{
-//   		jsii.String("keyId"),
-//   	},
-//   }
+//   import { events as kms_events } from '@aws-cdk/mixins-preview/aws-kms';
+//   const kMSCMKDeletionProps: kms_events.KMSCMKDeletion.KMSCMKDeletionProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     keyId: ['keyId'],
+//   };
 //
 // Experimental.
 type KMSCMKDeletion_KMSCMKDeletionProps struct {

@@ -6,25 +6,14 @@ package previewawss3events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParameters := &RequestParameters{
-//   	BucketName: &[]*string{
-//   		jsii.String("bucketName"),
-//   	},
-//   	Host: &[]*string{
-//   		jsii.String("host"),
-//   	},
-//   	Key: &[]*string{
-//   		jsii.String("key"),
-//   	},
-//   	LegalHold: &[]*string{
-//   		jsii.String("legalHold"),
-//   	},
-//   	Retention: &[]*string{
-//   		jsii.String("retention"),
-//   	},
-//   }
+//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
+//   const requestParameters: s3_events.AWSAPICallViaCloudTrail.RequestParameters = {
+//     bucketName: ['bucketName'],
+//     host: ['host'],
+//     key: ['key'],
+//     legalHold: ['legalHold'],
+//     retention: ['retention'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

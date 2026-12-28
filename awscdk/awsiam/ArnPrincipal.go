@@ -27,7 +27,7 @@ import (
 //   	MastersRole: MastersRole,
 //   })
 //
-//   mastersRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+//   mastersRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("eks:AccessKubernetesApi"),
 //   		jsii.String("eks:Describe*"),
@@ -63,6 +63,10 @@ type ArnPrincipal interface {
 	// permissions to assume the given role.
 	AddToAssumeRolePolicy(document PolicyDocument)
 	// Add to the policy of this principal.
+	//
+	// Returns: true if the statement was added, false if the principal in
+	// question does not have a policy document to add the statement to.
+	// Deprecated: Use `addToPrincipalPolicy` instead.
 	AddToPolicy(statement PolicyStatement) *bool
 	// Add to the policy of this principal.
 	AddToPrincipalPolicy(statement PolicyStatement) *AddToPrincipalPolicyResult

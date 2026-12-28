@@ -9,21 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnVectorBucketMixinProps := &CfnVectorBucketMixinProps{
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		SseType: jsii.String("sseType"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VectorBucketName: jsii.String("vectorBucketName"),
-//   }
+//   import { aws_s3vectors as s3vectors } from '@aws-cdk/cfn-property-mixins';
+//   const cfnVectorBucketMixinProps: s3vectors.CfnVectorBucketMixinProps = {
+//     encryptionConfiguration: {
+//       kmsKeyArn: 'kmsKeyArn',
+//       sseType: 'sseType',
+//     },
+//     loggingConfiguration: {
+//       targetBucket: 'targetBucket',
+//       targetObjectKeyFormat: {
+//         partitionedPrefix: {
+//           partitionDateSource: 'partitionDateSource',
+//         },
+//       },
+//       targetPrefix: 'targetPrefix',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vectorBucketName: 'vectorBucketName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-vectorbucket.html
 //
@@ -32,6 +38,10 @@ type CfnVectorBucketMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-vectorbucket.html#cfn-s3vectors-vectorbucket-encryptionconfiguration
 	//
 	EncryptionConfiguration interface{} `field:"optional" json:"encryptionConfiguration" yaml:"encryptionConfiguration"`
+	// Describes where logs are stored and the prefix that Amazon S3 assigns to all log object keys for a vector bucket.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-vectorbucket.html#cfn-s3vectors-vectorbucket-loggingconfiguration
+	//
+	LoggingConfiguration interface{} `field:"optional" json:"loggingConfiguration" yaml:"loggingConfiguration"`
 	// User tags (key-value pairs) to associate with the vector bucket.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-vectorbucket.html#cfn-s3vectors-vectorbucket-tags
 	//

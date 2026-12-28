@@ -6,56 +6,27 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
 //
-//   var ipv6Addresses interface{}
-//
-//   instanceDetailsItem := &InstanceDetailsItem{
-//   	Ipv6Addresses: &[]interface{}{
-//   		ipv6Addresses,
-//   	},
-//   	NetworkInterfaceId: &[]*string{
-//   		jsii.String("networkInterfaceId"),
-//   	},
-//   	PrivateDnsName: &[]*string{
-//   		jsii.String("privateDnsName"),
-//   	},
-//   	PrivateIpAddress: &[]*string{
-//   		jsii.String("privateIpAddress"),
-//   	},
-//   	PrivateIpAddresses: &[]InstanceDetailsItemItem{
-//   		&InstanceDetailsItemItem{
-//   			PrivateDnsName: &[]*string{
-//   				jsii.String("privateDnsName"),
-//   			},
-//   			PrivateIpAddress: &[]*string{
-//   				jsii.String("privateIpAddress"),
-//   			},
-//   		},
-//   	},
-//   	PublicDnsName: &[]*string{
-//   		jsii.String("publicDnsName"),
-//   	},
-//   	PublicIp: &[]*string{
-//   		jsii.String("publicIp"),
-//   	},
-//   	SecurityGroups: &[]InstanceDetailsItemItem1{
-//   		&InstanceDetailsItemItem1{
-//   			GroupId: &[]*string{
-//   				jsii.String("groupId"),
-//   			},
-//   			GroupName: &[]*string{
-//   				jsii.String("groupName"),
-//   			},
-//   		},
-//   	},
-//   	SubnetId: &[]*string{
-//   		jsii.String("subnetId"),
-//   	},
-//   	VpcId: &[]*string{
-//   		jsii.String("vpcId"),
-//   	},
-//   }
+//   declare const ipv6Addresses: any;
+//   const instanceDetailsItem: guardduty_events.GuardDutyFinding.InstanceDetailsItem = {
+//     ipv6Addresses: [ipv6Addresses],
+//     networkInterfaceId: ['networkInterfaceId'],
+//     privateDnsName: ['privateDnsName'],
+//     privateIpAddress: ['privateIpAddress'],
+//     privateIpAddresses: [{
+//       privateDnsName: ['privateDnsName'],
+//       privateIpAddress: ['privateIpAddress'],
+//     }],
+//     publicDnsName: ['publicDnsName'],
+//     publicIp: ['publicIp'],
+//     securityGroups: [{
+//       groupId: ['groupId'],
+//       groupName: ['groupName'],
+//     }],
+//     subnetId: ['subnetId'],
+//     vpcId: ['vpcId'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_InstanceDetailsItem struct {

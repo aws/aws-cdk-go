@@ -8,26 +8,25 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   uIColorPaletteProperty := &UIColorPaletteProperty{
-//   	Accent: jsii.String("accent"),
-//   	AccentForeground: jsii.String("accentForeground"),
-//   	Danger: jsii.String("danger"),
-//   	DangerForeground: jsii.String("dangerForeground"),
-//   	Dimension: jsii.String("dimension"),
-//   	DimensionForeground: jsii.String("dimensionForeground"),
-//   	Measure: jsii.String("measure"),
-//   	MeasureForeground: jsii.String("measureForeground"),
-//   	PrimaryBackground: jsii.String("primaryBackground"),
-//   	PrimaryForeground: jsii.String("primaryForeground"),
-//   	SecondaryBackground: jsii.String("secondaryBackground"),
-//   	SecondaryForeground: jsii.String("secondaryForeground"),
-//   	Success: jsii.String("success"),
-//   	SuccessForeground: jsii.String("successForeground"),
-//   	Warning: jsii.String("warning"),
-//   	WarningForeground: jsii.String("warningForeground"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const uIColorPaletteProperty: quicksight.CfnThemePropsMixin.UIColorPaletteProperty = {
+//     accent: 'accent',
+//     accentForeground: 'accentForeground',
+//     danger: 'danger',
+//     dangerForeground: 'dangerForeground',
+//     dimension: 'dimension',
+//     dimensionForeground: 'dimensionForeground',
+//     measure: 'measure',
+//     measureForeground: 'measureForeground',
+//     primaryBackground: 'primaryBackground',
+//     primaryForeground: 'primaryForeground',
+//     secondaryBackground: 'secondaryBackground',
+//     secondaryForeground: 'secondaryForeground',
+//     success: 'success',
+//     successForeground: 'successForeground',
+//     warning: 'warning',
+//     warningForeground: 'warningForeground',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-theme-uicolorpalette.html
 //

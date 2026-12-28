@@ -4,20 +4,19 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   mediaExtractionConfigurationProperty := &MediaExtractionConfigurationProperty{
-//   	AudioExtractionConfiguration: &AudioExtractionConfigurationProperty{
-//   		AudioExtractionStatus: jsii.String("audioExtractionStatus"),
-//   	},
-//   	ImageExtractionConfiguration: &ImageExtractionConfigurationProperty{
-//   		ImageExtractionStatus: jsii.String("imageExtractionStatus"),
-//   	},
-//   	VideoExtractionConfiguration: &VideoExtractionConfigurationProperty{
-//   		VideoExtractionStatus: jsii.String("videoExtractionStatus"),
-//   		VideoExtractionType: jsii.String("videoExtractionType"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const mediaExtractionConfigurationProperty: quicksight.CfnKnowledgeBasePropsMixin.MediaExtractionConfigurationProperty = {
+//     audioExtractionConfiguration: {
+//       audioExtractionStatus: 'audioExtractionStatus',
+//     },
+//     imageExtractionConfiguration: {
+//       imageExtractionStatus: 'imageExtractionStatus',
+//     },
+//     videoExtractionConfiguration: {
+//       videoExtractionStatus: 'videoExtractionStatus',
+//       videoExtractionType: 'videoExtractionType',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-knowledgebase-mediaextractionconfiguration.html
 //

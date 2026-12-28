@@ -4,66 +4,39 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
 //
-//   var customStatements interface{}
-//
-//   apiEventProperty := &ApiEventProperty{
-//   	Auth: &AuthProperty{
-//   		ApiKeyRequired: jsii.Boolean(false),
-//   		AuthorizationScopes: &[]*string{
-//   			jsii.String("authorizationScopes"),
-//   		},
-//   		Authorizer: jsii.String("authorizer"),
-//   		ResourcePolicy: &AuthResourcePolicyProperty{
-//   			AwsAccountBlacklist: &[]*string{
-//   				jsii.String("awsAccountBlacklist"),
-//   			},
-//   			AwsAccountWhitelist: &[]*string{
-//   				jsii.String("awsAccountWhitelist"),
-//   			},
-//   			CustomStatements: &[]interface{}{
-//   				customStatements,
-//   			},
-//   			IntrinsicVpcBlacklist: &[]*string{
-//   				jsii.String("intrinsicVpcBlacklist"),
-//   			},
-//   			IntrinsicVpceBlacklist: &[]*string{
-//   				jsii.String("intrinsicVpceBlacklist"),
-//   			},
-//   			IntrinsicVpceWhitelist: &[]*string{
-//   				jsii.String("intrinsicVpceWhitelist"),
-//   			},
-//   			IntrinsicVpcWhitelist: &[]*string{
-//   				jsii.String("intrinsicVpcWhitelist"),
-//   			},
-//   			IpRangeBlacklist: &[]*string{
-//   				jsii.String("ipRangeBlacklist"),
-//   			},
-//   			IpRangeWhitelist: &[]*string{
-//   				jsii.String("ipRangeWhitelist"),
-//   			},
-//   			SourceVpcBlacklist: &[]*string{
-//   				jsii.String("sourceVpcBlacklist"),
-//   			},
-//   			SourceVpcWhitelist: &[]*string{
-//   				jsii.String("sourceVpcWhitelist"),
-//   			},
-//   		},
-//   	},
-//   	Method: jsii.String("method"),
-//   	Path: jsii.String("path"),
-//   	RequestModel: &RequestModelProperty{
-//   		Model: jsii.String("model"),
-//   		Required: jsii.Boolean(false),
-//   		ValidateBody: jsii.Boolean(false),
-//   		ValidateParameters: jsii.Boolean(false),
-//   	},
-//   	RequestParameters: &[]interface{}{
-//   		jsii.String("requestParameters"),
-//   	},
-//   	RestApiId: jsii.String("restApiId"),
-//   }
+//   declare const customStatements: any;
+//   const apiEventProperty: sam.CfnFunctionPropsMixin.ApiEventProperty = {
+//     auth: {
+//       apiKeyRequired: false,
+//       authorizationScopes: ['authorizationScopes'],
+//       authorizer: 'authorizer',
+//       resourcePolicy: {
+//         awsAccountBlacklist: ['awsAccountBlacklist'],
+//         awsAccountWhitelist: ['awsAccountWhitelist'],
+//         customStatements: [customStatements],
+//         intrinsicVpcBlacklist: ['intrinsicVpcBlacklist'],
+//         intrinsicVpceBlacklist: ['intrinsicVpceBlacklist'],
+//         intrinsicVpceWhitelist: ['intrinsicVpceWhitelist'],
+//         intrinsicVpcWhitelist: ['intrinsicVpcWhitelist'],
+//         ipRangeBlacklist: ['ipRangeBlacklist'],
+//         ipRangeWhitelist: ['ipRangeWhitelist'],
+//         sourceVpcBlacklist: ['sourceVpcBlacklist'],
+//         sourceVpcWhitelist: ['sourceVpcWhitelist'],
+//       },
+//     },
+//     method: 'method',
+//     path: 'path',
+//     requestModel: {
+//       model: 'model',
+//       required: false,
+//       validateBody: false,
+//       validateParameters: false,
+//     },
+//     requestParameters: ['requestParameters'],
+//     restApiId: 'restApiId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-apievent.html
 //

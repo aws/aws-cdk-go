@@ -8,13 +8,12 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   transitionProperty := &TransitionProperty{
-//   	StorageClass: jsii.String("storageClass"),
-//   	TransitionDate: NewDate(),
-//   	TransitionInDays: jsii.Number(123),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const transitionProperty: s3.CfnBucketPropsMixin.TransitionProperty = {
+//     storageClass: 'storageClass',
+//     transitionDate: new Date(),
+//     transitionInDays: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-transition.html
 //

@@ -35,35 +35,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var block interface{}
-//   var count interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnProtectionPropsMixin := awscdkcfnpropertymixins.Aws_shield.NewCfnProtectionPropsMixin(&CfnProtectionMixinProps{
-//   	ApplicationLayerAutomaticResponseConfiguration: &ApplicationLayerAutomaticResponseConfigurationProperty{
-//   		Action: &ActionProperty{
-//   			Block: block,
-//   			Count: count,
-//   		},
-//   		Status: jsii.String("status"),
-//   	},
-//   	HealthCheckArns: &[]*string{
-//   		jsii.String("healthCheckArns"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	ResourceArn: jsii.String("resourceArn"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const block: any;
+//   declare const count: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnProtectionPropsMixin = new shield.CfnProtectionPropsMixin({
+//     applicationLayerAutomaticResponseConfiguration: {
+//       action: {
+//         block: block,
+//         count: count,
+//       },
+//       status: 'status',
+//     },
+//     healthCheckArns: ['healthCheckArns'],
+//     name: 'name',
+//     resourceArn: 'resourceArn',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-shield-protection.html
 //

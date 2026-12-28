@@ -63,7 +63,7 @@ type ClusterProps struct {
 	// Experimental.
 	ClusterName *string `field:"optional" json:"clusterName" yaml:"clusterName"`
 	// Settings for the individual instances that are launched.
-	// Default: `ClusterType.MULTI_NODE`
+	// Default: ClusterType.MULTI_NODE
 	//
 	// Experimental.
 	ClusterType ClusterType `field:"optional" json:"clusterType" yaml:"clusterType"`
@@ -121,7 +121,7 @@ type ClusterProps struct {
 	// Experimental.
 	MultiAz *bool `field:"optional" json:"multiAz" yaml:"multiAz"`
 	// The node type to be provisioned for the cluster.
-	// Default: `NodeType.RA3_LARGE`
+	// Default: NodeType.RA3_LARGE
 	//
 	// Experimental.
 	NodeType NodeType `field:"optional" json:"nodeType" yaml:"nodeType"`

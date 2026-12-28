@@ -22,6 +22,8 @@ package awssecretsmanager
 //   	KmsKeyArn: jsii.String("kmsKeyArn"),
 //   	MasterSecretArn: jsii.String("masterSecretArn"),
 //   	MasterSecretKmsKeyArn: jsii.String("masterSecretKmsKeyArn"),
+//   	PermissionsBoundaryArn: jsii.String("permissionsBoundaryArn"),
+//   	RoleArn: jsii.String("roleArn"),
 //   	RotationLambdaName: jsii.String("rotationLambdaName"),
 //   	Runtime: jsii.String("runtime"),
 //   	SuperuserSecretArn: jsii.String("superuserSecretArn"),
@@ -80,6 +82,16 @@ type CfnRotationSchedule_HostedRotationLambdaProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-mastersecretkmskeyarn
 	//
 	MasterSecretKmsKeyArn *string `field:"optional" json:"masterSecretKmsKeyArn" yaml:"masterSecretKmsKeyArn"`
+	// The ARN of an IAM managed policy to use as the permissions boundary for the execution role that CloudFormation creates for the Lambda rotation function.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-permissionsboundaryarn
+	//
+	PermissionsBoundaryArn *string `field:"optional" json:"permissionsBoundaryArn" yaml:"permissionsBoundaryArn"`
+	// The ARN of an IAM role to use as this function's execution role.
+	//
+	// If a role isn't specified, one is created for you automatically. This parameter cannot be used together with PermissionsBoundaryArn.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-rolearn
+	//
+	RoleArn *string `field:"optional" json:"roleArn" yaml:"roleArn"`
 	// The name of the Lambda rotation function.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-rotationlambdaname
 	//

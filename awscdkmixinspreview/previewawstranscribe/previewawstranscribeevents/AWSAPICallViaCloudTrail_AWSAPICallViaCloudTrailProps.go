@@ -9,145 +9,66 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RequestParameters: &RequestParameters{
-//   		LanguageCode: &[]*string{
-//   			jsii.String("languageCode"),
-//   		},
-//   		Media: &Media{
-//   			MediaFileUri: &[]*string{
-//   				jsii.String("mediaFileUri"),
-//   			},
-//   		},
-//   		MediaFormat: &[]*string{
-//   			jsii.String("mediaFormat"),
-//   		},
-//   		MediaSampleRateHertz: &[]*string{
-//   			jsii.String("mediaSampleRateHertz"),
-//   		},
-//   		Settings: &Settings{
-//   			ChannelIdentification: &[]*string{
-//   				jsii.String("channelIdentification"),
-//   			},
-//   			VocabularyName: &[]*string{
-//   				jsii.String("vocabularyName"),
-//   			},
-//   		},
-//   		TranscriptionJobName: &[]*string{
-//   			jsii.String("transcriptionJobName"),
-//   		},
-//   		VocabularyName: &[]*string{
-//   			jsii.String("vocabularyName"),
-//   		},
-//   	},
-//   	ResponseElements: &ResponseElements{
-//   		LanguageCode: &[]*string{
-//   			jsii.String("languageCode"),
-//   		},
-//   		TranscriptionJob: &TranscriptionJob{
-//   			CreationTime: &[]*string{
-//   				jsii.String("creationTime"),
-//   			},
-//   			LanguageCode: &[]*string{
-//   				jsii.String("languageCode"),
-//   			},
-//   			Media: &Media1{
-//   				MediaFileUri: &[]*string{
-//   					jsii.String("mediaFileUri"),
-//   				},
-//   			},
-//   			MediaFormat: &[]*string{
-//   				jsii.String("mediaFormat"),
-//   			},
-//   			MediaSampleRateHertz: &[]*string{
-//   				jsii.String("mediaSampleRateHertz"),
-//   			},
-//   			Settings: &Settings1{
-//   				ChannelIdentification: &[]*string{
-//   					jsii.String("channelIdentification"),
-//   				},
-//   				VocabularyName: &[]*string{
-//   					jsii.String("vocabularyName"),
-//   				},
-//   			},
-//   			TranscriptionJobName: &[]*string{
-//   				jsii.String("transcriptionJobName"),
-//   			},
-//   			TranscriptionJobStatus: &[]*string{
-//   				jsii.String("transcriptionJobStatus"),
-//   			},
-//   		},
-//   		VocabularyName: &[]*string{
-//   			jsii.String("vocabularyName"),
-//   		},
-//   		VocabularyState: &[]*string{
-//   			jsii.String("vocabularyState"),
-//   		},
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: &[]*string{
-//   			jsii.String("accessKeyId"),
-//   		},
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Arn: &[]*string{
-//   			jsii.String("arn"),
-//   		},
-//   		PrincipalId: &[]*string{
-//   			jsii.String("principalId"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   		UserName: &[]*string{
-//   			jsii.String("userName"),
-//   		},
-//   	},
-//   }
+//   import { events as transcribe_events } from '@aws-cdk/mixins-preview/aws-transcribe';
+//   const aWSAPICallViaCloudTrailProps: transcribe_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
+//     awsRegion: ['awsRegion'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     requestId: ['requestId'],
+//     requestParameters: {
+//       languageCode: ['languageCode'],
+//       media: {
+//         mediaFileUri: ['mediaFileUri'],
+//       },
+//       mediaFormat: ['mediaFormat'],
+//       mediaSampleRateHertz: ['mediaSampleRateHertz'],
+//       settings: {
+//         channelIdentification: ['channelIdentification'],
+//         vocabularyName: ['vocabularyName'],
+//       },
+//       transcriptionJobName: ['transcriptionJobName'],
+//       vocabularyName: ['vocabularyName'],
+//     },
+//     responseElements: {
+//       languageCode: ['languageCode'],
+//       transcriptionJob: {
+//         creationTime: ['creationTime'],
+//         languageCode: ['languageCode'],
+//         media: {
+//           mediaFileUri: ['mediaFileUri'],
+//         },
+//         mediaFormat: ['mediaFormat'],
+//         mediaSampleRateHertz: ['mediaSampleRateHertz'],
+//         settings: {
+//           channelIdentification: ['channelIdentification'],
+//           vocabularyName: ['vocabularyName'],
+//         },
+//         transcriptionJobName: ['transcriptionJobName'],
+//         transcriptionJobStatus: ['transcriptionJobStatus'],
+//       },
+//       vocabularyName: ['vocabularyName'],
+//       vocabularyState: ['vocabularyState'],
+//     },
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accessKeyId: ['accessKeyId'],
+//       accountId: ['accountId'],
+//       arn: ['arn'],
+//       principalId: ['principalId'],
+//       type: ['type'],
+//       userName: ['userName'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

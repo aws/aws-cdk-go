@@ -29,6 +29,17 @@ package awsbedrockagentcore
 //   				jsii.String("workloadIdentities"),
 //   			},
 //   		},
+//   		CertificateConfigurations: &[]interface{}{
+//   			&CertificateConfigurationProperty{
+//   				S3: &S3CertificateConfigurationProperty{
+//   					BucketOwnerAccountId: jsii.String("bucketOwnerAccountId"),
+//   					Uri: jsii.String("uri"),
+//   				},
+//   				SecretsManager: &SecretsManagerCertificateConfigurationProperty{
+//   					SecretArn: jsii.String("secretArn"),
+//   				},
+//   			},
+//   		},
 //   		CustomClaims: &[]interface{}{
 //   			&CustomClaimValidationTypeProperty{
 //   				AuthorizingClaimMatchValue: &AuthorizingClaimMatchValueTypeProperty{

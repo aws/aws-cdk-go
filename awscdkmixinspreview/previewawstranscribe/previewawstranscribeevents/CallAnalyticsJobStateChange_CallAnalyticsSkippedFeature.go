@@ -6,19 +6,12 @@ package previewawstranscribeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   callAnalyticsSkippedFeature := &CallAnalyticsSkippedFeature{
-//   	Feature: &[]*string{
-//   		jsii.String("feature"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	ReasonCode: &[]*string{
-//   		jsii.String("reasonCode"),
-//   	},
-//   }
+//   import { events as transcribe_events } from '@aws-cdk/mixins-preview/aws-transcribe';
+//   const callAnalyticsSkippedFeature: transcribe_events.CallAnalyticsJobStateChange.CallAnalyticsSkippedFeature = {
+//     feature: ['feature'],
+//     message: ['message'],
+//     reasonCode: ['reasonCode'],
+//   };
 //
 // Experimental.
 type CallAnalyticsJobStateChange_CallAnalyticsSkippedFeature struct {

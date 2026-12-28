@@ -6,18 +6,17 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   athenaDatasetDefinitionProperty := &AthenaDatasetDefinitionProperty{
-//   	Catalog: jsii.String("catalog"),
-//   	Database: jsii.String("database"),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	OutputCompression: jsii.String("outputCompression"),
-//   	OutputFormat: jsii.String("outputFormat"),
-//   	OutputS3Uri: jsii.String("outputS3Uri"),
-//   	QueryString: jsii.String("queryString"),
-//   	WorkGroup: jsii.String("workGroup"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const athenaDatasetDefinitionProperty: sagemaker.CfnProcessingJobPropsMixin.AthenaDatasetDefinitionProperty = {
+//     catalog: 'catalog',
+//     database: 'database',
+//     kmsKeyId: 'kmsKeyId',
+//     outputCompression: 'outputCompression',
+//     outputFormat: 'outputFormat',
+//     outputS3Uri: 'outputS3Uri',
+//     queryString: 'queryString',
+//     workGroup: 'workGroup',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-processingjob-athenadatasetdefinition.html
 //

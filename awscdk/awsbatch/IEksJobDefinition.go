@@ -12,7 +12,7 @@ type IEksJobDefinition interface {
 	// The DNS Policy of the pod used by this Job Definition.
 	// See: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-s-dns-policy
 	//
-	// Default: `DnsPolicy.CLUSTER_FIRST`
+	// Default: DnsPolicy.CLUSTER_FIRST
 	//
 	DnsPolicy() DnsPolicy
 	// The name of the service account that's used to run the container.

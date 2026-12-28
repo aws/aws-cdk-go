@@ -4,12 +4,11 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   provisionedThroughputProperty := &ProvisionedThroughputProperty{
-//   	ReadCapacityUnits: jsii.Number(123),
-//   	WriteCapacityUnits: jsii.Number(123),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const provisionedThroughputProperty: sam.CfnSimpleTablePropsMixin.ProvisionedThroughputProperty = {
+//     readCapacityUnits: 123,
+//     writeCapacityUnits: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-simpletable-provisionedthroughput.html
 //

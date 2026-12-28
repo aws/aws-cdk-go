@@ -13,25 +13,20 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   protocolDetailsProperty := &ProtocolDetailsProperty{
-//   	As2Transports: &[]*string{
-//   		jsii.String("as2Transports"),
-//   	},
-//   	PassiveIp: jsii.String("passiveIp"),
-//   	ProxyConfig: &ProxyConfigProperty{
-//   		SftpMode: jsii.String("sftpMode"),
-//   	},
-//   	SetStatOption: jsii.String("setStatOption"),
-//   	SftpPorts: &[]interface{}{
-//   		&SftpPortWithOptionsProperty{
-//   			CommunicationMode: jsii.String("communicationMode"),
-//   			SftpPort: jsii.Number(123),
-//   		},
-//   	},
-//   	TlsSessionResumptionMode: jsii.String("tlsSessionResumptionMode"),
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const protocolDetailsProperty: transfer.CfnServerPropsMixin.ProtocolDetailsProperty = {
+//     as2Transports: ['as2Transports'],
+//     passiveIp: 'passiveIp',
+//     proxyConfig: {
+//       sftpMode: 'sftpMode',
+//     },
+//     setStatOption: 'setStatOption',
+//     sftpPorts: [{
+//       communicationMode: 'communicationMode',
+//       sftpPort: 123,
+//     }],
+//     tlsSessionResumptionMode: 'tlsSessionResumptionMode',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-server-protocoldetails.html
 //

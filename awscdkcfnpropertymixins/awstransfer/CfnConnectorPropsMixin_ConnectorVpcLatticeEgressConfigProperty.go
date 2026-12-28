@@ -8,12 +8,11 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   connectorVpcLatticeEgressConfigProperty := &ConnectorVpcLatticeEgressConfigProperty{
-//   	PortNumber: jsii.Number(123),
-//   	ResourceConfigurationArn: jsii.String("resourceConfigurationArn"),
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const connectorVpcLatticeEgressConfigProperty: transfer.CfnConnectorPropsMixin.ConnectorVpcLatticeEgressConfigProperty = {
+//     portNumber: 123,
+//     resourceConfigurationArn: 'resourceConfigurationArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-connector-connectorvpclatticeegressconfig.html
 //

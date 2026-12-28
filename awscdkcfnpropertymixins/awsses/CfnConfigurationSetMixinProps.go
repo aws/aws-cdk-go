@@ -9,56 +9,51 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnConfigurationSetMixinProps := &CfnConfigurationSetMixinProps{
-//   	ArchivingOptions: &ArchivingOptionsProperty{
-//   		ArchiveArn: jsii.String("archiveArn"),
-//   	},
-//   	DeliveryOptions: &DeliveryOptionsProperty{
-//   		MaxDeliverySeconds: jsii.Number(123),
-//   		SendingPoolName: jsii.String("sendingPoolName"),
-//   		TlsPolicy: jsii.String("tlsPolicy"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	ReputationOptions: &ReputationOptionsProperty{
-//   		ReputationMetricsEnabled: jsii.Boolean(false),
-//   	},
-//   	SendingOptions: &SendingOptionsProperty{
-//   		SendingEnabled: jsii.Boolean(false),
-//   	},
-//   	SuppressionOptions: &SuppressionOptionsProperty{
-//   		SuppressedReasons: &[]*string{
-//   			jsii.String("suppressedReasons"),
-//   		},
-//   		ValidationOptions: &ValidationOptionsProperty{
-//   			ConditionThreshold: &ConditionThresholdProperty{
-//   				ConditionThresholdEnabled: jsii.String("conditionThresholdEnabled"),
-//   				OverallConfidenceThreshold: &OverallConfidenceThresholdProperty{
-//   					ConfidenceVerdictThreshold: jsii.String("confidenceVerdictThreshold"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrackingOptions: &TrackingOptionsProperty{
-//   		CustomRedirectDomain: jsii.String("customRedirectDomain"),
-//   		HttpsPolicy: jsii.String("httpsPolicy"),
-//   	},
-//   	VdmOptions: &VdmOptionsProperty{
-//   		DashboardOptions: &DashboardOptionsProperty{
-//   			EngagementMetrics: jsii.String("engagementMetrics"),
-//   		},
-//   		GuardianOptions: &GuardianOptionsProperty{
-//   			OptimizedSharedDelivery: jsii.String("optimizedSharedDelivery"),
-//   		},
-//   	},
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const cfnConfigurationSetMixinProps: ses.CfnConfigurationSetMixinProps = {
+//     archivingOptions: {
+//       archiveArn: 'archiveArn',
+//     },
+//     deliveryOptions: {
+//       maxDeliverySeconds: 123,
+//       sendingPoolName: 'sendingPoolName',
+//       tlsPolicy: 'tlsPolicy',
+//     },
+//     name: 'name',
+//     reputationOptions: {
+//       reputationMetricsEnabled: false,
+//     },
+//     sendingOptions: {
+//       sendingEnabled: false,
+//     },
+//     suppressionOptions: {
+//       suppressedReasons: ['suppressedReasons'],
+//       validationOptions: {
+//         conditionThreshold: {
+//           conditionThresholdEnabled: 'conditionThresholdEnabled',
+//           overallConfidenceThreshold: {
+//             confidenceVerdictThreshold: 'confidenceVerdictThreshold',
+//           },
+//         },
+//       },
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     trackingOptions: {
+//       customRedirectDomain: 'customRedirectDomain',
+//       httpsPolicy: 'httpsPolicy',
+//     },
+//     vdmOptions: {
+//       dashboardOptions: {
+//         engagementMetrics: 'engagementMetrics',
+//       },
+//       guardianOptions: {
+//         optimizedSharedDelivery: 'optimizedSharedDelivery',
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-configurationset.html
 //

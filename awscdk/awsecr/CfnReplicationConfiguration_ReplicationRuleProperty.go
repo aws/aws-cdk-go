@@ -35,6 +35,9 @@ type CfnReplicationConfiguration_ReplicationRuleProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecr-replicationconfiguration-replicationrule.html#cfn-ecr-replicationconfiguration-replicationrule-destinations
 	//
 	Destinations interface{} `field:"required" json:"destinations" yaml:"destinations"`
+	// The delete replication configuration for a replication rule.
+	//
+	// When delete replication is enabled, the service replicates image deletions and image tag removals in the source registry to the replication destinations.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecr-replicationconfiguration-replicationrule.html#cfn-ecr-replicationconfiguration-replicationrule-deletereplication
 	//
 	DeleteReplication interface{} `field:"optional" json:"deleteReplication" yaml:"deleteReplication"`

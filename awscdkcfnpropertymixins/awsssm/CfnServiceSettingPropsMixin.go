@@ -17,17 +17,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServiceSettingPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnServiceSettingPropsMixin(&CfnServiceSettingMixinProps{
-//   	SettingId: jsii.String("settingId"),
-//   	SettingValue: jsii.String("settingValue"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServiceSettingPropsMixin = new ssm.CfnServiceSettingPropsMixin({
+//     settingId: 'settingId',
+//     settingValue: 'settingValue',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-servicesetting.html
 //

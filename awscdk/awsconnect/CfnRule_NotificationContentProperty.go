@@ -1,6 +1,10 @@
 package awsconnect
 
 
+// A map of localized notification content where keys are locale codes and values are the notification text in that locale.
+//
+// Each localized string can be 0-500 visible characters.
+//
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.

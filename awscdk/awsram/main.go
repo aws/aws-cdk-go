@@ -41,6 +41,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
 			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "permissionRef", GoGetter: "PermissionRef"},
+			_jsii_.MemberProperty{JsiiProperty: "permissionTemplateParameters", GoGetter: "PermissionTemplateParameters"},
 			_jsii_.MemberProperty{JsiiProperty: "policyTemplate", GoGetter: "PolicyTemplate"},
 			_jsii_.MemberProperty{JsiiProperty: "ref", GoGetter: "Ref"},
 			_jsii_.MemberMethod{JsiiMethod: "removeDependency", GoMethod: "RemoveDependency"},
@@ -50,6 +51,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "resourceType", GoGetter: "ResourceType"},
 			_jsii_.MemberMethod{JsiiMethod: "shouldSynthesize", GoMethod: "ShouldSynthesize"},
 			_jsii_.MemberProperty{JsiiProperty: "stack", GoGetter: "Stack"},
+			_jsii_.MemberProperty{JsiiProperty: "status", GoGetter: "Status"},
 			_jsii_.MemberProperty{JsiiProperty: "tags", GoGetter: "Tags"},
 			_jsii_.MemberProperty{JsiiProperty: "tagsRaw", GoGetter: "TagsRaw"},
 			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
@@ -66,6 +68,10 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__awscdkITaggable)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ram.CfnPermission.PermissionTemplateParameterDeclarationProperty",
+		reflect.TypeOf((*CfnPermission_PermissionTemplateParameterDeclarationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterClass(
 		"aws-cdk-lib.aws_ram.CfnPermissionAssociation",
@@ -103,6 +109,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "permissionArn", GoGetter: "PermissionArn"},
 			_jsii_.MemberProperty{JsiiProperty: "permissionAssociationRef", GoGetter: "PermissionAssociationRef"},
+			_jsii_.MemberProperty{JsiiProperty: "permissionTemplateParameters", GoGetter: "PermissionTemplateParameters"},
 			_jsii_.MemberProperty{JsiiProperty: "ref", GoGetter: "Ref"},
 			_jsii_.MemberMethod{JsiiMethod: "removeDependency", GoMethod: "RemoveDependency"},
 			_jsii_.MemberMethod{JsiiMethod: "removeResourceDependency", GoMethod: "RemoveResourceDependency"},
@@ -125,6 +132,10 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__interfacesawsramIPermissionAssociationRef)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ram.CfnPermissionAssociation.PermissionTemplateParameterProperty",
+		reflect.TypeOf((*CfnPermissionAssociation_PermissionTemplateParameterProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_ram.CfnPermissionAssociationProps",
@@ -293,6 +304,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "obtainDependencies", GoMethod: "ObtainDependencies"},
 			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
 			_jsii_.MemberProperty{JsiiProperty: "permissionArns", GoGetter: "PermissionArns"},
+			_jsii_.MemberProperty{JsiiProperty: "permissionTemplateParameters", GoGetter: "PermissionTemplateParameters"},
 			_jsii_.MemberProperty{JsiiProperty: "principals", GoGetter: "Principals"},
 			_jsii_.MemberProperty{JsiiProperty: "ref", GoGetter: "Ref"},
 			_jsii_.MemberMethod{JsiiMethod: "removeDependency", GoMethod: "RemoveDependency"},
@@ -321,6 +333,14 @@ func init() {
 			_jsii_.InitJsiiProxy(&j.Type__awscdkITaggable)
 			return &j
 		},
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ram.CfnResourceShare.PermissionArnTemplateParametersProperty",
+		reflect.TypeOf((*CfnResourceShare_PermissionArnTemplateParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ram.CfnResourceShare.PermissionTemplateParameterProperty",
+		reflect.TypeOf((*CfnResourceShare_PermissionTemplateParameterProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_ram.CfnResourceShare.ResourceShareConfigurationProperty",

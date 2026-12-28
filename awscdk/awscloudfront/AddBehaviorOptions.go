@@ -40,7 +40,7 @@ type AddBehaviorOptions struct {
 	// Default: true.
 	//
 	Compress *bool `field:"optional" json:"compress" yaml:"compress"`
-	// The Lambda@Edge functions to invoke before serving the contents.
+	// The `Lambda@Edge` functions to invoke before serving the contents.
 	// See: https://aws.amazon.com/lambda/edge
 	//
 	// Default: - no Lambda functions will be invoked.
@@ -51,7 +51,7 @@ type AddBehaviorOptions struct {
 	// If the `enableGrpc` is set to true, the following restrictions apply:
 	// - The `allowedMethods` property must be `AllowedMethods.ALLOW_ALL` to include POST method because gRPC only supports POST method.
 	// - The `httpVersion` property must be `HttpVersion.HTTP2` or `HttpVersion.HTTP2_AND_3` because gRPC only supports versions including HTTP/2.
-	// - The `edgeLambdas` property can't be specified because gRPC is not supported with Lambda@Edge.
+	// - The `edgeLambdas` property can't be specified because gRPC is not supported with `Lambda@Edge`.
 	// See: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-using-grpc.html
 	//
 	// Default: false.

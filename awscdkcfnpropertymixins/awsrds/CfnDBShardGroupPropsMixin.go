@@ -19,27 +19,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDBShardGroupPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDBShardGroupPropsMixin(&CfnDBShardGroupMixinProps{
-//   	ComputeRedundancy: jsii.Number(123),
-//   	DbClusterIdentifier: jsii.String("dbClusterIdentifier"),
-//   	DbShardGroupIdentifier: jsii.String("dbShardGroupIdentifier"),
-//   	MaxAcu: jsii.Number(123),
-//   	MinAcu: jsii.Number(123),
-//   	PubliclyAccessible: jsii.Boolean(false),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDBShardGroupPropsMixin = new rds.CfnDBShardGroupPropsMixin({
+//     computeRedundancy: 123,
+//     dbClusterIdentifier: 'dbClusterIdentifier',
+//     dbShardGroupIdentifier: 'dbShardGroupIdentifier',
+//     maxAcu: 123,
+//     minAcu: 123,
+//     publiclyAccessible: false,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbshardgroup.html
 //

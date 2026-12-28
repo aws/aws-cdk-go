@@ -243,6 +243,7 @@ type CfnRule interface {
 	SetName(val *string)
 	// The tree node.
 	Node() constructs.Node
+	// The pre-evaluation filters for a rule, that restrict a rule to be applied to only certain resources based on the resource's attributes, such as tags assigned to a contact.
 	PreEvaluationFilters() interface{}
 	SetPreEvaluationFilters(val interface{})
 	// The publish status of the rule.

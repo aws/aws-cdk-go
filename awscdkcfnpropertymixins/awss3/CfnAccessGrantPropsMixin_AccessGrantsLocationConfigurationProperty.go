@@ -8,11 +8,10 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   accessGrantsLocationConfigurationProperty := &AccessGrantsLocationConfigurationProperty{
-//   	S3SubPrefix: jsii.String("s3SubPrefix"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const accessGrantsLocationConfigurationProperty: s3.CfnAccessGrantPropsMixin.AccessGrantsLocationConfigurationProperty = {
+//     s3SubPrefix: 's3SubPrefix',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-accessgrant-accessgrantslocationconfiguration.html
 //

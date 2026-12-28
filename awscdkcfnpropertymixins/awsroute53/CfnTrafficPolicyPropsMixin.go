@@ -17,18 +17,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnTrafficPolicyPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnTrafficPolicyPropsMixin(&CfnTrafficPolicyMixinProps{
-//   	Comment: jsii.String("comment"),
-//   	Document: jsii.String("document"),
-//   	Name: jsii.String("name"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnTrafficPolicyPropsMixin = new route53.CfnTrafficPolicyPropsMixin({
+//     comment: 'comment',
+//     document: 'document',
+//     name: 'name',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-trafficpolicy.html
 //

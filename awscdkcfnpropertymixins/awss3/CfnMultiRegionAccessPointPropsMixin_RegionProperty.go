@@ -6,12 +6,11 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   regionProperty := &RegionProperty{
-//   	Bucket: jsii.String("bucket"),
-//   	BucketAccountId: jsii.String("bucketAccountId"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const regionProperty: s3.CfnMultiRegionAccessPointPropsMixin.RegionProperty = {
+//     bucket: 'bucket',
+//     bucketAccountId: 'bucketAccountId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-multiregionaccesspoint-region.html
 //

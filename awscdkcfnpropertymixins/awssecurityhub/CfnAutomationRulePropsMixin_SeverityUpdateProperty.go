@@ -6,13 +6,12 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   severityUpdateProperty := &SeverityUpdateProperty{
-//   	Label: jsii.String("label"),
-//   	Normalized: jsii.Number(123),
-//   	Product: jsii.Number(123),
-//   }
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   const severityUpdateProperty: securityhub.CfnAutomationRulePropsMixin.SeverityUpdateProperty = {
+//     label: 'label',
+//     normalized: 123,
+//     product: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrule-severityupdate.html
 //

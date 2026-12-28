@@ -15,36 +15,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServerlessClusterPropsMixin := awscdkcfnpropertymixins.Aws_msk.NewCfnServerlessClusterPropsMixin(&CfnServerlessClusterMixinProps{
-//   	ClientAuthentication: &ClientAuthenticationProperty{
-//   		Sasl: &SaslProperty{
-//   			Iam: &IamProperty{
-//   				Enabled: jsii.Boolean(false),
-//   			},
-//   		},
-//   	},
-//   	ClusterName: jsii.String("clusterName"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	VpcConfigs: &[]interface{}{
-//   		&VpcConfigProperty{
-//   			SecurityGroups: &[]interface{}{
-//   				jsii.String("securityGroups"),
-//   			},
-//   			SubnetIds: &[]interface{}{
-//   				jsii.String("subnetIds"),
-//   			},
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServerlessClusterPropsMixin = new msk.CfnServerlessClusterPropsMixin({
+//     clientAuthentication: {
+//       sasl: {
+//         iam: {
+//           enabled: false,
+//         },
+//       },
+//     },
+//     clusterName: 'clusterName',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     vpcConfigs: [{
+//       securityGroups: ['securityGroups'],
+//       subnetIds: ['subnetIds'],
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-serverlesscluster.html
 //

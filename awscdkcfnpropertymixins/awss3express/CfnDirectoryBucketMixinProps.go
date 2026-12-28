@@ -9,70 +9,57 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDirectoryBucketMixinProps := &CfnDirectoryBucketMixinProps{
-//   	BucketEncryption: &BucketEncryptionProperty{
-//   		ServerSideEncryptionConfiguration: &[]interface{}{
-//   			&ServerSideEncryptionRuleProperty{
-//   				BucketKeyEnabled: jsii.Boolean(false),
-//   				ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{
-//   					KmsMasterKeyId: jsii.String("kmsMasterKeyId"),
-//   					SseAlgorithm: jsii.String("sseAlgorithm"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	BucketName: jsii.String("bucketName"),
-//   	DataRedundancy: jsii.String("dataRedundancy"),
-//   	InventoryConfigurations: &[]interface{}{
-//   		&InventoryConfigurationProperty{
-//   			Destination: &DestinationProperty{
-//   				BucketAccountId: jsii.String("bucketAccountId"),
-//   				BucketArn: jsii.String("bucketArn"),
-//   				Format: jsii.String("format"),
-//   				Prefix: jsii.String("prefix"),
-//   			},
-//   			Enabled: jsii.Boolean(false),
-//   			Id: jsii.String("id"),
-//   			IncludedObjectVersions: jsii.String("includedObjectVersions"),
-//   			OptionalFields: &[]*string{
-//   				jsii.String("optionalFields"),
-//   			},
-//   			Prefix: jsii.String("prefix"),
-//   			ScheduleFrequency: jsii.String("scheduleFrequency"),
-//   		},
-//   	},
-//   	LifecycleConfiguration: &LifecycleConfigurationProperty{
-//   		Rules: &[]interface{}{
-//   			&RuleProperty{
-//   				AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
-//   					DaysAfterInitiation: jsii.Number(123),
-//   				},
-//   				ExpirationInDays: jsii.Number(123),
-//   				Id: jsii.String("id"),
-//   				ObjectSizeGreaterThan: jsii.String("objectSizeGreaterThan"),
-//   				ObjectSizeLessThan: jsii.String("objectSizeLessThan"),
-//   				Prefix: jsii.String("prefix"),
-//   				Status: jsii.String("status"),
-//   			},
-//   		},
-//   	},
-//   	LocationName: jsii.String("locationName"),
-//   	MetricsConfigurations: &[]interface{}{
-//   		&MetricsConfigurationProperty{
-//   			AccessPointArn: jsii.String("accessPointArn"),
-//   			Id: jsii.String("id"),
-//   			Prefix: jsii.String("prefix"),
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_s3express as s3express } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDirectoryBucketMixinProps: s3express.CfnDirectoryBucketMixinProps = {
+//     bucketEncryption: {
+//       serverSideEncryptionConfiguration: [{
+//         bucketKeyEnabled: false,
+//         serverSideEncryptionByDefault: {
+//           kmsMasterKeyId: 'kmsMasterKeyId',
+//           sseAlgorithm: 'sseAlgorithm',
+//         },
+//       }],
+//     },
+//     bucketName: 'bucketName',
+//     dataRedundancy: 'dataRedundancy',
+//     inventoryConfigurations: [{
+//       destination: {
+//         bucketAccountId: 'bucketAccountId',
+//         bucketArn: 'bucketArn',
+//         format: 'format',
+//         prefix: 'prefix',
+//       },
+//       enabled: false,
+//       id: 'id',
+//       includedObjectVersions: 'includedObjectVersions',
+//       optionalFields: ['optionalFields'],
+//       prefix: 'prefix',
+//       scheduleFrequency: 'scheduleFrequency',
+//     }],
+//     lifecycleConfiguration: {
+//       rules: [{
+//         abortIncompleteMultipartUpload: {
+//           daysAfterInitiation: 123,
+//         },
+//         expirationInDays: 123,
+//         id: 'id',
+//         objectSizeGreaterThan: 'objectSizeGreaterThan',
+//         objectSizeLessThan: 'objectSizeLessThan',
+//         prefix: 'prefix',
+//         status: 'status',
+//       }],
+//     },
+//     locationName: 'locationName',
+//     metricsConfigurations: [{
+//       accessPointArn: 'accessPointArn',
+//       id: 'id',
+//       prefix: 'prefix',
+//     }],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3express-directorybucket.html
 //

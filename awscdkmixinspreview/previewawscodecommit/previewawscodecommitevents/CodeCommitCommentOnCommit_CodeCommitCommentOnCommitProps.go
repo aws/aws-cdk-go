@@ -9,48 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codeCommitCommentOnCommitProps := &CodeCommitCommentOnCommitProps{
-//   	AfterCommitId: &[]*string{
-//   		jsii.String("afterCommitId"),
-//   	},
-//   	BeforeCommitId: &[]*string{
-//   		jsii.String("beforeCommitId"),
-//   	},
-//   	CallerUserArn: &[]*string{
-//   		jsii.String("callerUserArn"),
-//   	},
-//   	CommentId: &[]*string{
-//   		jsii.String("commentId"),
-//   	},
-//   	Event: &[]*string{
-//   		jsii.String("event"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InReplyTo: &[]*string{
-//   		jsii.String("inReplyTo"),
-//   	},
-//   	NotificationBody: &[]*string{
-//   		jsii.String("notificationBody"),
-//   	},
-//   	RepositoryId: &[]*string{
-//   		jsii.String("repositoryId"),
-//   	},
-//   	RepositoryName: &[]*string{
-//   		jsii.String("repositoryName"),
-//   	},
-//   }
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   const codeCommitCommentOnCommitProps: codecommit_events.CodeCommitCommentOnCommit.CodeCommitCommentOnCommitProps = {
+//     afterCommitId: ['afterCommitId'],
+//     beforeCommitId: ['beforeCommitId'],
+//     callerUserArn: ['callerUserArn'],
+//     commentId: ['commentId'],
+//     event: ['event'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     inReplyTo: ['inReplyTo'],
+//     notificationBody: ['notificationBody'],
+//     repositoryId: ['repositoryId'],
+//     repositoryName: ['repositoryName'],
+//   };
 //
 // Experimental.
 type CodeCommitCommentOnCommit_CodeCommitCommentOnCommitProps struct {

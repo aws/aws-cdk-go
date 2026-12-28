@@ -188,7 +188,7 @@ type BucketProps struct {
 	// The default retention mode and rules for S3 Object Lock.
 	//
 	// Default retention can be configured after a bucket is created if the bucket already
-	// has object lock enabled. Enabling object lock for existing buckets is not supported.
+	// has object lock enabled.
 	// See: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-overview.html#object-lock-bucket-config-enable
 	//
 	// Default: no default retention period.
@@ -196,8 +196,7 @@ type BucketProps struct {
 	ObjectLockDefaultRetention ObjectLockRetention `field:"optional" json:"objectLockDefaultRetention" yaml:"objectLockDefaultRetention"`
 	// Enable object lock on the bucket.
 	//
-	// Enabling object lock for existing buckets is not supported. Object lock must be
-	// enabled when the bucket is created.
+	// You can enable Object Lock for new or existing buckets.
 	// See: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-overview.html#object-lock-bucket-config-enable
 	//
 	// Default: false, unless objectLockDefaultRetention is set (then, true).

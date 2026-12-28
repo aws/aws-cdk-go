@@ -17,21 +17,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAssignmentPropsMixin := awscdkcfnpropertymixins.Aws_sso.NewCfnAssignmentPropsMixin(&CfnAssignmentMixinProps{
-//   	InstanceArn: jsii.String("instanceArn"),
-//   	PermissionSetArn: jsii.String("permissionSetArn"),
-//   	PrincipalId: jsii.String("principalId"),
-//   	PrincipalType: jsii.String("principalType"),
-//   	TargetId: jsii.String("targetId"),
-//   	TargetType: jsii.String("targetType"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAssignmentPropsMixin = new sso.CfnAssignmentPropsMixin({
+//     instanceArn: 'instanceArn',
+//     permissionSetArn: 'permissionSetArn',
+//     principalId: 'principalId',
+//     principalType: 'principalType',
+//     targetId: 'targetId',
+//     targetType: 'targetType',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-assignment.html
 //

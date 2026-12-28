@@ -100,6 +100,8 @@ import (
 //   	},
 //   })
 //
+// See: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/using-managed-cache-policies.html
+//
 type CachePolicy interface {
 	awscdk.Resource
 	ICachePolicy

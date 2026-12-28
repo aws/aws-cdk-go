@@ -4,15 +4,12 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   posixUserProperty := &PosixUserProperty{
-//   	Gid: jsii.String("gid"),
-//   	SecondaryGids: &[]*string{
-//   		jsii.String("secondaryGids"),
-//   	},
-//   	Uid: jsii.String("uid"),
-//   }
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
+//   const posixUserProperty: s3files.CfnAccessPointPropsMixin.PosixUserProperty = {
+//     gid: 'gid',
+//     secondaryGids: ['secondaryGids'],
+//     uid: 'uid',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3files-accesspoint-posixuser.html
 //

@@ -46,7 +46,7 @@ package awsapigateway
 type ModelOptions struct {
 	// The schema to use to transform data to one or more output formats.
 	//
-	// Specify null ({}) if you don't want to specify a schema.
+	// Specify null `({})` if you don't want to specify a schema.
 	Schema *JsonSchema `field:"required" json:"schema" yaml:"schema"`
 	// The content type for the model.
 	//

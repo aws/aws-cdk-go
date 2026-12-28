@@ -21,7 +21,7 @@ type ApiKeyCredentialProviderAttributes struct {
 	// ARN of the credential provider.
 	CredentialProviderArn *string `field:"required" json:"credentialProviderArn" yaml:"credentialProviderArn"`
 	// ARN of the Secrets Manager secret for the API key, if known.
-	// Default: - not set; required for {@link ApiKeyCredentialProvider.bindForGatewayApiKeyTarget } on imported providers
+	// Default: - not set; required for {@link ApiKeyCredentialProvider.bindForGatewayApiKeyTarget} on imported providers
 	//
 	ApiKeySecretArn *string `field:"optional" json:"apiKeySecretArn" yaml:"apiKeySecretArn"`
 	// Resource creation time.

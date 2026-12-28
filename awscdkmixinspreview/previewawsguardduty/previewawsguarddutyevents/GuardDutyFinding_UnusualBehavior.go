@@ -6,58 +6,25 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   unusualBehavior := &UnusualBehavior{
-//   	IsUnusualUserIdentity: &[]*string{
-//   		jsii.String("isUnusualUserIdentity"),
-//   	},
-//   	NumberOfPast24HoursApIsBucketProfiling: &[]*string{
-//   		jsii.String("numberOfPast24HoursApIsBucketProfiling"),
-//   	},
-//   	NumberOfPast24HoursApIsBucketUserIdentityProfiling: &[]*string{
-//   		jsii.String("numberOfPast24HoursApIsBucketUserIdentityProfiling"),
-//   	},
-//   	NumberOfPast24HoursApIsUserIdentityProfiling: &[]*string{
-//   		jsii.String("numberOfPast24HoursApIsUserIdentityProfiling"),
-//   	},
-//   	UnusualApIsAccountProfiling: &[]*string{
-//   		jsii.String("unusualApIsAccountProfiling"),
-//   	},
-//   	UnusualApIsUserIdentityProfiling: &[]*string{
-//   		jsii.String("unusualApIsUserIdentityProfiling"),
-//   	},
-//   	UnusualAsNsAccountProfiling: &[]*string{
-//   		jsii.String("unusualAsNsAccountProfiling"),
-//   	},
-//   	UnusualAsNsBucketProfiling: &[]*string{
-//   		jsii.String("unusualAsNsBucketProfiling"),
-//   	},
-//   	UnusualAsNsUserIdentityProfiling: &[]*string{
-//   		jsii.String("unusualAsNsUserIdentityProfiling"),
-//   	},
-//   	UnusualBucketsAccountProfiling: &[]*string{
-//   		jsii.String("unusualBucketsAccountProfiling"),
-//   	},
-//   	UnusualBucketsUserIdentityProfiling: &[]*string{
-//   		jsii.String("unusualBucketsUserIdentityProfiling"),
-//   	},
-//   	UnusualUserAgentsAccountProfiling: &[]*string{
-//   		jsii.String("unusualUserAgentsAccountProfiling"),
-//   	},
-//   	UnusualUserAgentsUserIdentityProfiling: &[]*string{
-//   		jsii.String("unusualUserAgentsUserIdentityProfiling"),
-//   	},
-//   	UnusualUserNamesAccountProfiling: &[]*string{
-//   		jsii.String("unusualUserNamesAccountProfiling"),
-//   	},
-//   	UnusualUserNamesBucketProfiling: &[]*string{
-//   		jsii.String("unusualUserNamesBucketProfiling"),
-//   	},
-//   	UnusualUserTypesAccountProfiling: &[]*string{
-//   		jsii.String("unusualUserTypesAccountProfiling"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const unusualBehavior: guardduty_events.GuardDutyFinding.UnusualBehavior = {
+//     isUnusualUserIdentity: ['isUnusualUserIdentity'],
+//     numberOfPast24HoursApIsBucketProfiling: ['numberOfPast24HoursApIsBucketProfiling'],
+//     numberOfPast24HoursApIsBucketUserIdentityProfiling: ['numberOfPast24HoursApIsBucketUserIdentityProfiling'],
+//     numberOfPast24HoursApIsUserIdentityProfiling: ['numberOfPast24HoursApIsUserIdentityProfiling'],
+//     unusualApIsAccountProfiling: ['unusualApIsAccountProfiling'],
+//     unusualApIsUserIdentityProfiling: ['unusualApIsUserIdentityProfiling'],
+//     unusualAsNsAccountProfiling: ['unusualAsNsAccountProfiling'],
+//     unusualAsNsBucketProfiling: ['unusualAsNsBucketProfiling'],
+//     unusualAsNsUserIdentityProfiling: ['unusualAsNsUserIdentityProfiling'],
+//     unusualBucketsAccountProfiling: ['unusualBucketsAccountProfiling'],
+//     unusualBucketsUserIdentityProfiling: ['unusualBucketsUserIdentityProfiling'],
+//     unusualUserAgentsAccountProfiling: ['unusualUserAgentsAccountProfiling'],
+//     unusualUserAgentsUserIdentityProfiling: ['unusualUserAgentsUserIdentityProfiling'],
+//     unusualUserNamesAccountProfiling: ['unusualUserNamesAccountProfiling'],
+//     unusualUserNamesBucketProfiling: ['unusualUserNamesBucketProfiling'],
+//     unusualUserTypesAccountProfiling: ['unusualUserTypesAccountProfiling'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_UnusualBehavior struct {

@@ -56,7 +56,7 @@ type EbsDeviceOptionsBase struct {
 	// The EBS volume type.
 	// See: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html
 	//
-	// Default: `EbsDeviceVolumeType.GP2`
+	// Default: EbsDeviceVolumeType.GP2
 	//
 	VolumeType EbsDeviceVolumeType `field:"optional" json:"volumeType" yaml:"volumeType"`
 }

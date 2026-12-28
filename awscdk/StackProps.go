@@ -83,7 +83,7 @@ type StackProps struct {
 	//   awscdk.Newstack(app, jsii.String("Stack2"), &StackProps{
 	//   	Env: &Environment{
 	//   		Account: process.env.cDK_DEFAULT_ACCOUNT,
-	//   		Region: process.env.cDK_DEFAULT_REGION,
+	//   		Region: process.env.*cDK_DEFAULT_ACCOUNT,
 	//   	},
 	//   })
 	//

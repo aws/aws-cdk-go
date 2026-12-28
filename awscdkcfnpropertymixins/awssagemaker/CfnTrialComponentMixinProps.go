@@ -6,46 +6,43 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnTrialComponentMixinProps := &CfnTrialComponentMixinProps{
-//   	DisplayName: jsii.String("displayName"),
-//   	InputArtifacts: map[string]interface{}{
-//   		"inputArtifactsKey": &TrialComponentArtifactProperty{
-//   			MediaType: jsii.String("mediaType"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	MetadataProperties: &MetadataPropertiesProperty{
-//   		CommitId: jsii.String("commitId"),
-//   		GeneratedBy: jsii.String("generatedBy"),
-//   		ProjectId: jsii.String("projectId"),
-//   		Repository: jsii.String("repository"),
-//   	},
-//   	OutputArtifacts: map[string]interface{}{
-//   		"outputArtifactsKey": &TrialComponentArtifactProperty{
-//   			MediaType: jsii.String("mediaType"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Parameters: map[string]interface{}{
-//   		"parametersKey": &TrialComponentParameterValueProperty{
-//   			NumberValue: jsii.Number(123),
-//   			StringValue: jsii.String("stringValue"),
-//   		},
-//   	},
-//   	Status: &TrialComponentStatusProperty{
-//   		Message: jsii.String("message"),
-//   		PrimaryStatus: jsii.String("primaryStatus"),
-//   	},
-//   	Tags: &[]TagsItemsProperty{
-//   		&TagsItemsProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TrialComponentName: jsii.String("trialComponentName"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnTrialComponentMixinProps: sagemaker.CfnTrialComponentMixinProps = {
+//     displayName: 'displayName',
+//     inputArtifacts: {
+//       inputArtifactsKey: {
+//         mediaType: 'mediaType',
+//         value: 'value',
+//       },
+//     },
+//     metadataProperties: {
+//       commitId: 'commitId',
+//       generatedBy: 'generatedBy',
+//       projectId: 'projectId',
+//       repository: 'repository',
+//     },
+//     outputArtifacts: {
+//       outputArtifactsKey: {
+//         mediaType: 'mediaType',
+//         value: 'value',
+//       },
+//     },
+//     parameters: {
+//       parametersKey: {
+//         numberValue: 123,
+//         stringValue: 'stringValue',
+//       },
+//     },
+//     status: {
+//       message: 'message',
+//       primaryStatus: 'primaryStatus',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     trialComponentName: 'trialComponentName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-trialcomponent.html
 //

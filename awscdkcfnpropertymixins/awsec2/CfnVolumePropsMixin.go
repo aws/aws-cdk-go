@@ -44,6 +44,16 @@ import (
 //   	Iops: jsii.Number(123),
 //   	KmsKeyId: jsii.String("kmsKeyId"),
 //   	MultiAttachEnabled: jsii.Boolean(false),
+//   	MultiAvailabilityZoneConfiguration: &MultiAvailabilityZoneConfigurationProperty{
+//   		ConfigurationType: jsii.String("configurationType"),
+//   		ForceDetachStandby: jsii.Boolean(false),
+//   		StandbyAvailabilityZones: &[]interface{}{
+//   			&StandbyAvailabilityZoneProperty{
+//   				AvailabilityZone: jsii.String("availabilityZone"),
+//   				AvailabilityZoneId: jsii.String("availabilityZoneId"),
+//   			},
+//   		},
+//   	},
 //   	OutpostArn: jsii.String("outpostArn"),
 //   	Size: jsii.Number(123),
 //   	SnapshotId: jsii.String("snapshotId"),
@@ -55,6 +65,7 @@ import (
 //   		},
 //   	},
 //   	Throughput: jsii.Number(123),
+//   	TrimOnAttach: jsii.String("trimOnAttach"),
 //   	VolumeInitializationRate: jsii.Number(123),
 //   	VolumeType: jsii.String("volumeType"),
 //   }, &CfnPropertyMixinOptions{

@@ -191,7 +191,7 @@ func NewARecord_Override(a ARecord, scope constructs.Construct, id *string, prop
 // Creates new A record of type alias with target set to an existing A Record DNS.
 //
 // Use when the target A record is created outside of CDK
-// For records created as part of CDK use.
+// For records created as part of CDK use `@aws-cdk-lib/aws-route53-targets/route53-record.ts`
 //
 // Returns: AWS::Route53::RecordSet of type A with target alias set to existing A record.
 func ARecord_FromARecordAttributes(scope constructs.Construct, id *string, attrs *ARecordAttrs) ARecord {

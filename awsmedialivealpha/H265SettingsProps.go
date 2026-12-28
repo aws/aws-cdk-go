@@ -96,7 +96,7 @@ type H265SettingsProps struct {
 	//
 	// Experimental.
 	FlickerAq FlickerAq `field:"optional" json:"flickerAq" yaml:"flickerAq"`
-	// If enabled, uses reference B frames for GOP structures that have B frames > 1.
+	// If enabled, uses reference B frames for GOP structures that have B frames `>` 1.
 	// Default: - service default.
 	//
 	// Experimental.

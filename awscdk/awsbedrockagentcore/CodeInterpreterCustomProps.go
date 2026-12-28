@@ -21,7 +21,7 @@ import (
 //   })
 //
 type CodeInterpreterCustomProps struct {
-	// The name of the code interpreter Valid characters are a-z, A-Z, 0-9, _ (underscore) The name must start with a letter and can be up to 48 characters long Pattern: [a-zA-Z][a-zA-Z0-9_]{0,47}.
+	// The name of the code interpreter Valid characters are a-z, A-Z, 0-9, _ (underscore) The name must start with a letter and can be up to 48 characters long Pattern: `[a-zA-Z][a-zA-Z0-9_]{0,47}`.
 	// Default: - auto generate.
 	//
 	CodeInterpreterCustomName *string `field:"optional" json:"codeInterpreterCustomName" yaml:"codeInterpreterCustomName"`

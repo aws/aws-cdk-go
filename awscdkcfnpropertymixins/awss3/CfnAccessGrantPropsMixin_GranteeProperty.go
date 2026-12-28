@@ -8,12 +8,11 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   granteeProperty := &GranteeProperty{
-//   	GranteeIdentifier: jsii.String("granteeIdentifier"),
-//   	GranteeType: jsii.String("granteeType"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const granteeProperty: s3.CfnAccessGrantPropsMixin.GranteeProperty = {
+//     granteeIdentifier: 'granteeIdentifier',
+//     granteeType: 'granteeType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-accessgrant-grantee.html
 //

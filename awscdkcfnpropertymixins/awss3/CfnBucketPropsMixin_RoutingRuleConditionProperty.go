@@ -8,12 +8,11 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   routingRuleConditionProperty := &RoutingRuleConditionProperty{
-//   	HttpErrorCodeReturnedEquals: jsii.String("httpErrorCodeReturnedEquals"),
-//   	KeyPrefixEquals: jsii.String("keyPrefixEquals"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const routingRuleConditionProperty: s3.CfnBucketPropsMixin.RoutingRuleConditionProperty = {
+//     httpErrorCodeReturnedEquals: 'httpErrorCodeReturnedEquals',
+//     keyPrefixEquals: 'keyPrefixEquals',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-routingrulecondition.html
 //

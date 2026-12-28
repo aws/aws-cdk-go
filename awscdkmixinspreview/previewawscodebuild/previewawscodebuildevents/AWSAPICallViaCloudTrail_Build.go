@@ -6,170 +6,73 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   build := &Build{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	Artifacts: &Artifacts{
-//   		EncryptionDisabled: &[]*string{
-//   			jsii.String("encryptionDisabled"),
-//   		},
-//   		Location: &[]*string{
-//   			jsii.String("location"),
-//   		},
-//   	},
-//   	BuildComplete: &[]*string{
-//   		jsii.String("buildComplete"),
-//   	},
-//   	BuildStatus: &[]*string{
-//   		jsii.String("buildStatus"),
-//   	},
-//   	Cache: &Cache{
-//   		Location: &[]*string{
-//   			jsii.String("location"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	CurrentPhase: &[]*string{
-//   		jsii.String("currentPhase"),
-//   	},
-//   	EncryptionKey: &[]*string{
-//   		jsii.String("encryptionKey"),
-//   	},
-//   	EndTime: &[]*string{
-//   		jsii.String("endTime"),
-//   	},
-//   	Environment: &Environment{
-//   		Certificate: &[]*string{
-//   			jsii.String("certificate"),
-//   		},
-//   		ComputeType: &[]*string{
-//   			jsii.String("computeType"),
-//   		},
-//   		EnvironmentVariables: &[]EnvironmentItem{
-//   			&EnvironmentItem{
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				Value: &[]*string{
-//   					jsii.String("value"),
-//   				},
-//   			},
-//   		},
-//   		Image: &[]*string{
-//   			jsii.String("image"),
-//   		},
-//   		ImagePullCredentialsType: &[]*string{
-//   			jsii.String("imagePullCredentialsType"),
-//   		},
-//   		PrivilegedMode: &[]*string{
-//   			jsii.String("privilegedMode"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	Id: &[]*string{
-//   		jsii.String("id"),
-//   	},
-//   	Initiator: &[]*string{
-//   		jsii.String("initiator"),
-//   	},
-//   	Logs: &Logs{
-//   		DeepLink: &[]*string{
-//   			jsii.String("deepLink"),
-//   		},
-//   		GroupName: &[]*string{
-//   			jsii.String("groupName"),
-//   		},
-//   		StreamName: &[]*string{
-//   			jsii.String("streamName"),
-//   		},
-//   	},
-//   	Phases: &[]BuildPhase{
-//   		&BuildPhase{
-//   			DurationInSeconds: &[]*string{
-//   				jsii.String("durationInSeconds"),
-//   			},
-//   			EndTime: &[]*string{
-//   				jsii.String("endTime"),
-//   			},
-//   			PhaseContext: &[]*string{
-//   				jsii.String("phaseContext"),
-//   			},
-//   			PhaseStatus: &[]*string{
-//   				jsii.String("phaseStatus"),
-//   			},
-//   			PhaseType: &[]*string{
-//   				jsii.String("phaseType"),
-//   			},
-//   			StartTime: &[]*string{
-//   				jsii.String("startTime"),
-//   			},
-//   		},
-//   	},
-//   	ProjectName: &[]*string{
-//   		jsii.String("projectName"),
-//   	},
-//   	QueuedTimeoutInMinutes: &[]*string{
-//   		jsii.String("queuedTimeoutInMinutes"),
-//   	},
-//   	ResolvedSourceVersion: &[]*string{
-//   		jsii.String("resolvedSourceVersion"),
-//   	},
-//   	ServiceRole: &[]*string{
-//   		jsii.String("serviceRole"),
-//   	},
-//   	Source: &Source{
-//   		Auth: &Auth{
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   		},
-//   		Buildspec: &[]*string{
-//   			jsii.String("buildspec"),
-//   		},
-//   		InsecureSsl: &[]*string{
-//   			jsii.String("insecureSsl"),
-//   		},
-//   		Location: &[]*string{
-//   			jsii.String("location"),
-//   		},
-//   		ReportBuildStatus: &[]*string{
-//   			jsii.String("reportBuildStatus"),
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	SourceVersion: &[]*string{
-//   		jsii.String("sourceVersion"),
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	TimeoutInMinutes: &[]*string{
-//   		jsii.String("timeoutInMinutes"),
-//   	},
-//   	VpcConfig: &VpcConfig{
-//   		SecurityGroupIds: &[]*string{
-//   			jsii.String("securityGroupIds"),
-//   		},
-//   		Subnets: &[]*string{
-//   			jsii.String("subnets"),
-//   		},
-//   		VpcId: &[]*string{
-//   			jsii.String("vpcId"),
-//   		},
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const build: codebuild_events.AWSAPICallViaCloudTrail.Build = {
+//     arn: ['arn'],
+//     artifacts: {
+//       encryptionDisabled: ['encryptionDisabled'],
+//       location: ['location'],
+//     },
+//     buildComplete: ['buildComplete'],
+//     buildStatus: ['buildStatus'],
+//     cache: {
+//       location: ['location'],
+//       type: ['type'],
+//     },
+//     currentPhase: ['currentPhase'],
+//     encryptionKey: ['encryptionKey'],
+//     endTime: ['endTime'],
+//     environment: {
+//       certificate: ['certificate'],
+//       computeType: ['computeType'],
+//       environmentVariables: [{
+//         name: ['name'],
+//         type: ['type'],
+//         value: ['value'],
+//       }],
+//       image: ['image'],
+//       imagePullCredentialsType: ['imagePullCredentialsType'],
+//       privilegedMode: ['privilegedMode'],
+//       type: ['type'],
+//     },
+//     id: ['id'],
+//     initiator: ['initiator'],
+//     logs: {
+//       deepLink: ['deepLink'],
+//       groupName: ['groupName'],
+//       streamName: ['streamName'],
+//     },
+//     phases: [{
+//       durationInSeconds: ['durationInSeconds'],
+//       endTime: ['endTime'],
+//       phaseContext: ['phaseContext'],
+//       phaseStatus: ['phaseStatus'],
+//       phaseType: ['phaseType'],
+//       startTime: ['startTime'],
+//     }],
+//     projectName: ['projectName'],
+//     queuedTimeoutInMinutes: ['queuedTimeoutInMinutes'],
+//     resolvedSourceVersion: ['resolvedSourceVersion'],
+//     serviceRole: ['serviceRole'],
+//     source: {
+//       auth: {
+//         type: ['type'],
+//       },
+//       buildspec: ['buildspec'],
+//       insecureSsl: ['insecureSsl'],
+//       location: ['location'],
+//       reportBuildStatus: ['reportBuildStatus'],
+//       type: ['type'],
+//     },
+//     sourceVersion: ['sourceVersion'],
+//     startTime: ['startTime'],
+//     timeoutInMinutes: ['timeoutInMinutes'],
+//     vpcConfig: {
+//       securityGroupIds: ['securityGroupIds'],
+//       subnets: ['subnets'],
+//       vpcId: ['vpcId'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Build struct {

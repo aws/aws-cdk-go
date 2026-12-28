@@ -4,14 +4,13 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   aIPromptInferenceConfigurationProperty := &AIPromptInferenceConfigurationProperty{
-//   	MaxTokensToSample: jsii.Number(123),
-//   	Temperature: jsii.Number(123),
-//   	TopK: jsii.Number(123),
-//   	TopP: jsii.Number(123),
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const aIPromptInferenceConfigurationProperty: wisdom.CfnAIPromptPropsMixin.AIPromptInferenceConfigurationProperty = {
+//     maxTokensToSample: 123,
+//     temperature: 123,
+//     topK: 123,
+//     topP: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiprompt-aipromptinferenceconfiguration.html
 //

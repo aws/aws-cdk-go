@@ -6,38 +6,37 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   effectivePolicyValuesProperty := &EffectivePolicyValuesProperty{
-//   	AvailabilitySlo: &SloSourceProperty{
-//   		PolicyName: jsii.String("policyName"),
-//   		Value: jsii.Number(123),
-//   	},
-//   	MultiAzDrApproach: &DisasterRecoverySourceProperty{
-//   		PolicyName: jsii.String("policyName"),
-//   		Value: jsii.String("value"),
-//   	},
-//   	MultiAzRpo: &TargetSourceProperty{
-//   		PolicyName: jsii.String("policyName"),
-//   		Value: jsii.Number(123),
-//   	},
-//   	MultiAzRto: &TargetSourceProperty{
-//   		PolicyName: jsii.String("policyName"),
-//   		Value: jsii.Number(123),
-//   	},
-//   	MultiRegionDrApproach: &DisasterRecoverySourceProperty{
-//   		PolicyName: jsii.String("policyName"),
-//   		Value: jsii.String("value"),
-//   	},
-//   	MultiRegionRpo: &TargetSourceProperty{
-//   		PolicyName: jsii.String("policyName"),
-//   		Value: jsii.Number(123),
-//   	},
-//   	MultiRegionRto: &TargetSourceProperty{
-//   		PolicyName: jsii.String("policyName"),
-//   		Value: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   const effectivePolicyValuesProperty: resiliencehubv2.CfnServicePropsMixin.EffectivePolicyValuesProperty = {
+//     availabilitySlo: {
+//       policyName: 'policyName',
+//       value: 123,
+//     },
+//     multiAzDrApproach: {
+//       policyName: 'policyName',
+//       value: 'value',
+//     },
+//     multiAzRpo: {
+//       policyName: 'policyName',
+//       value: 123,
+//     },
+//     multiAzRto: {
+//       policyName: 'policyName',
+//       value: 123,
+//     },
+//     multiRegionDrApproach: {
+//       policyName: 'policyName',
+//       value: 'value',
+//     },
+//     multiRegionRpo: {
+//       policyName: 'policyName',
+//       value: 123,
+//     },
+//     multiRegionRto: {
+//       policyName: 'policyName',
+//       value: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-effectivepolicyvalues.html
 //

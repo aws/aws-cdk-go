@@ -9,53 +9,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eCRImageScanProps := &ECRImageScanProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	FindingSeverityCounts: &FindingSeverityCounts{
-//   		Critical: &[]*string{
-//   			jsii.String("critical"),
-//   		},
-//   		High: &[]*string{
-//   			jsii.String("high"),
-//   		},
-//   		Informational: &[]*string{
-//   			jsii.String("informational"),
-//   		},
-//   		Low: &[]*string{
-//   			jsii.String("low"),
-//   		},
-//   		Medium: &[]*string{
-//   			jsii.String("medium"),
-//   		},
-//   		Undefined: &[]*string{
-//   			jsii.String("undefined"),
-//   		},
-//   	},
-//   	ImageDigest: &[]*string{
-//   		jsii.String("imageDigest"),
-//   	},
-//   	ImageTags: &[]*string{
-//   		jsii.String("imageTags"),
-//   	},
-//   	RepositoryName: &[]*string{
-//   		jsii.String("repositoryName"),
-//   	},
-//   	ScanStatus: &[]*string{
-//   		jsii.String("scanStatus"),
-//   	},
-//   }
+//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
+//   const eCRImageScanProps: ecr_events.ECRImageScan.ECRImageScanProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     findingSeverityCounts: {
+//       critical: ['critical'],
+//       high: ['high'],
+//       informational: ['informational'],
+//       low: ['low'],
+//       medium: ['medium'],
+//       undefined: ['undefined'],
+//     },
+//     imageDigest: ['imageDigest'],
+//     imageTags: ['imageTags'],
+//     repositoryName: ['repositoryName'],
+//     scanStatus: ['scanStatus'],
+//   };
 //
 // Experimental.
 type ECRImageScan_ECRImageScanProps struct {

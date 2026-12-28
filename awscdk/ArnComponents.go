@@ -61,7 +61,6 @@ type ArnComponents struct {
 	Account *string `field:"optional" json:"account" yaml:"account"`
 	// The specific ARN format to use for this ARN value.
 	// Default: - ':' when `arnFormat` is `COLON_RESOURCE_NAME`, '/' otherwise.
-	// The deprecated `sep` property takes precedence when specified.
 	//
 	ArnFormat ArnFormat `field:"optional" json:"arnFormat" yaml:"arnFormat"`
 	// The partition that the resource is in.
@@ -80,7 +79,7 @@ type ArnComponents struct {
 	// Default: The region the stack is deployed to.
 	//
 	Region *string `field:"optional" json:"region" yaml:"region"`
-	// Resource name or path within the resource (i.e. S3 bucket object key) or a wildcard such as ``"*"``. This is service-dependent.
+	// Resource name or path within the resource (i.e. S3 bucket object key) or a wildcard such as `"*"`. This is service-dependent.
 	ResourceName *string `field:"optional" json:"resourceName" yaml:"resourceName"`
 }
 

@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codeDeployDeploymentStateChangeNotificationProps := &CodeDeployDeploymentStateChangeNotificationProps{
-//   	Application: &[]*string{
-//   		jsii.String("application"),
-//   	},
-//   	DeploymentGroup: &[]*string{
-//   		jsii.String("deploymentGroup"),
-//   	},
-//   	DeploymentId: &[]*string{
-//   		jsii.String("deploymentId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InstanceGroupId: &[]*string{
-//   		jsii.String("instanceGroupId"),
-//   	},
-//   	Region: &[]*string{
-//   		jsii.String("region"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as codedeploy_events } from '@aws-cdk/mixins-preview/aws-codedeploy';
+//   const codeDeployDeploymentStateChangeNotificationProps: codedeploy_events.CodeDeployDeploymentStateChangeNotification.CodeDeployDeploymentStateChangeNotificationProps = {
+//     application: ['application'],
+//     deploymentGroup: ['deploymentGroup'],
+//     deploymentId: ['deploymentId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     instanceGroupId: ['instanceGroupId'],
+//     region: ['region'],
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type CodeDeployDeploymentStateChangeNotification_CodeDeployDeploymentStateChangeNotificationProps struct {

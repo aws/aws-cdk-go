@@ -472,6 +472,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_rds.CfnIntegrationPropsMixin.IntegrationStatisticsProperty",
+		reflect.TypeOf((*CfnIntegrationPropsMixin_IntegrationStatisticsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_rds.CfnOptionGroupMixinProps",
 		reflect.TypeOf((*CfnOptionGroupMixinProps)(nil)).Elem(),
 	)

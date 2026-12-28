@@ -6,14 +6,13 @@ package awsresourceexplorer2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnIndexMixinProps := &CfnIndexMixinProps{
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_resourceexplorer2 as resourceexplorer2 } from '@aws-cdk/cfn-property-mixins';
+//   const cfnIndexMixinProps: resourceexplorer2.CfnIndexMixinProps = {
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resourceexplorer2-index.html
 //

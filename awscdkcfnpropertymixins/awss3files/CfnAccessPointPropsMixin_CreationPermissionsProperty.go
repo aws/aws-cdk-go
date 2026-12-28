@@ -4,13 +4,12 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   creationPermissionsProperty := &CreationPermissionsProperty{
-//   	OwnerGid: jsii.String("ownerGid"),
-//   	OwnerUid: jsii.String("ownerUid"),
-//   	Permissions: jsii.String("permissions"),
-//   }
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
+//   const creationPermissionsProperty: s3files.CfnAccessPointPropsMixin.CreationPermissionsProperty = {
+//     ownerGid: 'ownerGid',
+//     ownerUid: 'ownerUid',
+//     permissions: 'permissions',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3files-accesspoint-creationpermissions.html
 //

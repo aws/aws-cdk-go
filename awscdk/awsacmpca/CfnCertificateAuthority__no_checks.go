@@ -116,6 +116,10 @@ func (j *jsiiProxy_CfnCertificateAuthority) validateSetRevocationConfigurationPa
 	return nil
 }
 
+func (j *jsiiProxy_CfnCertificateAuthority) validateSetServiceAffiliationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnCertificateAuthority) validateSetSigningAlgorithmParameters(val *string) error {
 	return nil
 }

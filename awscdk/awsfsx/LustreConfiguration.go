@@ -39,6 +39,8 @@ type LustreConfiguration struct {
 	// For more information, see [Automatically import updates from your S3 bucket](https://docs.aws.amazon.com/fsx/latest/LustreGuide/autoimport-data-repo.html) .
 	//
 	// > This parameter is not supported for Lustre file systems using the `Persistent_2` deployment type.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-fsx-filesystem-lustreconfiguration.html#cfn-fsx-filesystem-lustreconfiguration-autoimportpolicy
+	//
 	// Default: - no import policy.
 	//
 	AutoImportPolicy LustreAutoImportPolicy `field:"optional" json:"autoImportPolicy" yaml:"autoImportPolicy"`
@@ -62,6 +64,8 @@ type LustreConfiguration struct {
 	// Sets the data compression configuration for the file system.
 	//
 	// For more information, see [Lustre data compression](https://docs.aws.amazon.com/fsx/latest/LustreGuide/data-compression.html) in the *Amazon FSx for Lustre User Guide* .
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-fsx-filesystem-lustreconfiguration.html#cfn-fsx-filesystem-lustreconfiguration-datacompressiontype
+	//
 	// Default: - no compression.
 	//
 	DataCompressionType LustreDataCompressionType `field:"optional" json:"dataCompressionType" yaml:"dataCompressionType"`
@@ -88,7 +92,7 @@ type LustreConfiguration struct {
 	ImportedFileChunkSizeMiB *float64 `field:"optional" json:"importedFileChunkSizeMiB" yaml:"importedFileChunkSizeMiB"`
 	// The path to the Amazon S3 bucket (including the optional prefix) that you're using as the data repository for your Amazon FSx for Lustre file system.
 	//
-	// Must be of the format "s3://{bucketName}/optional-prefix" and cannot
+	// Must be of the format `"s3://{bucketName}/optional-prefix"` and cannot
 	// exceed 900 characters.
 	// Default: - no bucket is imported.
 	//

@@ -6,12 +6,11 @@ package awsscheduler
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   placementConstraintProperty := &PlacementConstraintProperty{
-//   	Expression: jsii.String("expression"),
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_scheduler as scheduler } from '@aws-cdk/cfn-property-mixins';
+//   const placementConstraintProperty: scheduler.CfnSchedulePropsMixin.PlacementConstraintProperty = {
+//     expression: 'expression',
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-placementconstraint.html
 //

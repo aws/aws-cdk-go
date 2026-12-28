@@ -9,11 +9,14 @@ package interfacesawslakeformation
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   dataLakeSettingsReference := &DataLakeSettingsReference{
-//   	DataLakeSettingsId: jsii.String("dataLakeSettingsId"),
+//   	CatalogId: jsii.String("catalogId"),
+//   	UniqueId: jsii.String("uniqueId"),
 //   }
 //
 type DataLakeSettingsReference struct {
-	// The Id of the DataLakeSettings resource.
-	DataLakeSettingsId *string `field:"required" json:"dataLakeSettingsId" yaml:"dataLakeSettingsId"`
+	// The CatalogId of the DataLakeSettings resource.
+	CatalogId *string `field:"required" json:"catalogId" yaml:"catalogId"`
+	// The UniqueId of the DataLakeSettings resource.
+	UniqueId *string `field:"required" json:"uniqueId" yaml:"uniqueId"`
 }
 

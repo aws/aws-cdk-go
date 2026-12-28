@@ -6,19 +6,12 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fraudDetectionConfig := &FraudDetectionConfig{
-//   	FraudDetectionAction: &[]*string{
-//   		jsii.String("fraudDetectionAction"),
-//   	},
-//   	FraudDetectionThreshold: &[]*string{
-//   		jsii.String("fraudDetectionThreshold"),
-//   	},
-//   	WatchlistIds: &[]*string{
-//   		jsii.String("watchlistIds"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const fraudDetectionConfig: voiceid_events.VoiceIdBatchSpeakerEnrollmentAction.FraudDetectionConfig = {
+//     fraudDetectionAction: ['fraudDetectionAction'],
+//     fraudDetectionThreshold: ['fraudDetectionThreshold'],
+//     watchlistIds: ['watchlistIds'],
+//   };
 //
 // Experimental.
 type VoiceIdBatchSpeakerEnrollmentAction_FraudDetectionConfig struct {

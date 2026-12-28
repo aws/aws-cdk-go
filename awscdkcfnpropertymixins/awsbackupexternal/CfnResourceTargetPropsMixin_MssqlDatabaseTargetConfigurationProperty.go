@@ -1,0 +1,49 @@
+package awsbackupexternal
+
+
+// Target configuration for Microsoft SQL Server database targets.
+//
+// Example:
+//   // The code below shows an example of how to instantiate this type.
+//   // The values are placeholders you should change.
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   mssqlDatabaseTargetConfigurationProperty := &MssqlDatabaseTargetConfigurationProperty{
+//   	BackupStreamCount: jsii.Number(123),
+//   	FullBackupAfterDays: jsii.Number(123),
+//   	FullBackupAfterScheduleExpression: jsii.String("fullBackupAfterScheduleExpression"),
+//   	IsCopyOnlyFull: jsii.Boolean(false),
+//   	LogBackupFrequencyInMinutes: jsii.Number(123),
+//   }
+//
+// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html
+//
+type CfnResourceTargetPropsMixin_MssqlDatabaseTargetConfigurationProperty struct {
+	// Number of parallel streams to use for the backup.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-backupstreamcount
+	//
+	BackupStreamCount *float64 `field:"optional" json:"backupStreamCount" yaml:"backupStreamCount"`
+	// Threshold, in days, that decides whether a backup job takes a full or an incremental backup.
+	//
+	// A full backup is taken when the target's most recent full backup is older than this many days.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-fullbackupafterdays
+	//
+	FullBackupAfterDays *float64 `field:"optional" json:"fullBackupAfterDays" yaml:"fullBackupAfterDays"`
+	// Optional cron expression that also forces a full backup when no full backup has been taken since it last matched.
+	//
+	// Evaluated alongside FullBackupAfterDays. Only cron expressions are supported, e.g. cron(0 3 ? * SUN *).
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-fullbackupafterscheduleexpression
+	//
+	FullBackupAfterScheduleExpression *string `field:"optional" json:"fullBackupAfterScheduleExpression" yaml:"fullBackupAfterScheduleExpression"`
+	// Whether to take a copy-only backup, which does not disturb the normal backup sequence.
+	//
+	// Used during migration from another backup solution.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-iscopyonlyfull
+	//
+	IsCopyOnlyFull interface{} `field:"optional" json:"isCopyOnlyFull" yaml:"isCopyOnlyFull"`
+	// If log backup is enabled, the frequency for log backup in minutes.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-logbackupfrequencyinminutes
+	//
+	LogBackupFrequencyInMinutes *float64 `field:"optional" json:"logBackupFrequencyInMinutes" yaml:"logBackupFrequencyInMinutes"`
+}
+

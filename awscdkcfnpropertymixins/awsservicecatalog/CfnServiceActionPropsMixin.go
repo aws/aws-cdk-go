@@ -15,25 +15,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServiceActionPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnServiceActionPropsMixin(&CfnServiceActionMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	Definition: &[]interface{}{
-//   		&DefinitionParameterProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	DefinitionType: jsii.String("definitionType"),
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServiceActionPropsMixin = new servicecatalog.CfnServiceActionPropsMixin({
+//     acceptLanguage: 'acceptLanguage',
+//     definition: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     definitionType: 'definitionType',
+//     description: 'description',
+//     name: 'name',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-serviceaction.html
 //

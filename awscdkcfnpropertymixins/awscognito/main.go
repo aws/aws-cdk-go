@@ -320,6 +320,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cognito.CfnUserPoolIdentityProviderPropsMixin.AcrMappingProperty",
+		reflect.TypeOf((*CfnUserPoolIdentityProviderPropsMixin_AcrMappingProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cognito.CfnUserPoolMixinProps",
 		reflect.TypeOf((*CfnUserPoolMixinProps)(nil)).Elem(),
 	)
@@ -342,6 +346,14 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cognito.CfnUserPoolPropsMixin.AccountRecoverySettingProperty",
 		reflect.TypeOf((*CfnUserPoolPropsMixin_AccountRecoverySettingProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cognito.CfnUserPoolPropsMixin.AcrConfigurationProperty",
+		reflect.TypeOf((*CfnUserPoolPropsMixin_AcrConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cognito.CfnUserPoolPropsMixin.AcrLevelConfigProperty",
+		reflect.TypeOf((*CfnUserPoolPropsMixin_AcrLevelConfigProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cognito.CfnUserPoolPropsMixin.AdminCreateUserConfigProperty",

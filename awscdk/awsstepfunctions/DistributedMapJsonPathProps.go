@@ -108,14 +108,14 @@ type DistributedMapJsonPathProps struct {
 	// JSONPath expression to select part of the state to be the input to this state.
 	//
 	// May also be the special value JsonPath.DISCARD, which will cause the effective
-	// input to be the empty object {}.
+	// input to be the empty object `{}`.
 	// Default: $.
 	//
 	InputPath *string `field:"optional" json:"inputPath" yaml:"inputPath"`
 	// JSONPath expression to select part of the state to be the output to this state.
 	//
 	// May also be the special value JsonPath.DISCARD, which will cause the effective
-	// output to be the empty object {}.
+	// output to be the empty object `{}`.
 	// Default: $.
 	//
 	OutputPath *string `field:"optional" json:"outputPath" yaml:"outputPath"`
@@ -174,9 +174,9 @@ type DistributedMapJsonPathProps struct {
 	// Configuration for S3 location in which to save Map Run results.
 	// Default: - No resultWriter.
 	//
-	// Deprecated: Use {@link resultWriterV2 }.
+	// Deprecated: Use {@link resultWriterV2}.
 	ResultWriter ResultWriter `field:"optional" json:"resultWriter" yaml:"resultWriter"`
-	// Configuration for S3 location in which to save Map Run results Enable "@aws-cdk/aws-stepfunctions:useDistributedMapResultWriterV2" feature in the context to use resultWriterV2 Example: stack.node.setContext("@aws-cdk/aws-stepfunctions:useDistributedMapResultWriterV2", true);
+	// Configuration for S3 location in which to save Map Run results Enable `"@aws-cdk/aws-stepfunctions:useDistributedMapResultWriterV2"` feature in the context to use resultWriterV2 Example: `stack.node.setContext("@aws-cdk/aws-stepfunctions:useDistributedMapResultWriterV2", true);`.
 	// Default: - No resultWriterV2.
 	//
 	ResultWriterV2 ResultWriterV2 `field:"optional" json:"resultWriterV2" yaml:"resultWriterV2"`

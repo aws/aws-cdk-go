@@ -9,42 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   callAnalyticsJobStateChangeProps := &CallAnalyticsJobStateChangeProps{
-//   	AnalyticsJobDetails: &AnalyticsJobDetails{
-//   		Skipped: &[]CallAnalyticsSkippedFeature{
-//   			&CallAnalyticsSkippedFeature{
-//   				Feature: &[]*string{
-//   					jsii.String("feature"),
-//   				},
-//   				Message: &[]*string{
-//   					jsii.String("message"),
-//   				},
-//   				ReasonCode: &[]*string{
-//   					jsii.String("reasonCode"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	JobName: &[]*string{
-//   		jsii.String("jobName"),
-//   	},
-//   	JobStatus: &[]*string{
-//   		jsii.String("jobStatus"),
-//   	},
-//   }
+//   import { events as transcribe_events } from '@aws-cdk/mixins-preview/aws-transcribe';
+//   const callAnalyticsJobStateChangeProps: transcribe_events.CallAnalyticsJobStateChange.CallAnalyticsJobStateChangeProps = {
+//     analyticsJobDetails: {
+//       skipped: [{
+//         feature: ['feature'],
+//         message: ['message'],
+//         reasonCode: ['reasonCode'],
+//       }],
+//     },
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     jobName: ['jobName'],
+//     jobStatus: ['jobStatus'],
+//   };
 //
 // Experimental.
 type CallAnalyticsJobStateChange_CallAnalyticsJobStateChangeProps struct {

@@ -6,16 +6,11 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   outputDataConfig := &OutputDataConfig{
-//   	KmsKeyId: &[]*string{
-//   		jsii.String("kmsKeyId"),
-//   	},
-//   	S3OutputPath: &[]*string{
-//   		jsii.String("s3OutputPath"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const outputDataConfig: sagemaker_events.SageMakerHyperParameterTuningJobStateChange.OutputDataConfig = {
+//     kmsKeyId: ['kmsKeyId'],
+//     s3OutputPath: ['s3OutputPath'],
+//   };
 //
 // Experimental.
 type SageMakerHyperParameterTuningJobStateChange_OutputDataConfig struct {

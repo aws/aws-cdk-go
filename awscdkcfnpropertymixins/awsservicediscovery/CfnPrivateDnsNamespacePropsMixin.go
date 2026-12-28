@@ -17,31 +17,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnPrivateDnsNamespacePropsMixin := awscdkcfnpropertymixins.Aws_servicediscovery.NewCfnPrivateDnsNamespacePropsMixin(&CfnPrivateDnsNamespaceMixinProps{
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	Properties: &PropertiesProperty{
-//   		DnsProperties: &PrivateDnsPropertiesMutableProperty{
-//   			Soa: &SOAProperty{
-//   				Ttl: jsii.Number(123),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Vpc: jsii.String("vpc"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnPrivateDnsNamespacePropsMixin = new servicediscovery.CfnPrivateDnsNamespacePropsMixin({
+//     description: 'description',
+//     name: 'name',
+//     properties: {
+//       dnsProperties: {
+//         soa: {
+//           ttl: 123,
+//         },
+//       },
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpc: 'vpc',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicediscovery-privatednsnamespace.html
 //

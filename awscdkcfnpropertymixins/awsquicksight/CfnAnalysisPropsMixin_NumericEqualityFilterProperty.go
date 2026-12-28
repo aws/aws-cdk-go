@@ -6,255 +6,250 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   numericEqualityFilterProperty := &NumericEqualityFilterProperty{
-//   	AggregationFunction: &AggregationFunctionProperty{
-//   		AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
-//   			SimpleAttributeAggregation: jsii.String("simpleAttributeAggregation"),
-//   			ValueForMultipleValues: jsii.String("valueForMultipleValues"),
-//   		},
-//   		CategoricalAggregationFunction: jsii.String("categoricalAggregationFunction"),
-//   		DateAggregationFunction: jsii.String("dateAggregationFunction"),
-//   		NumericalAggregationFunction: &NumericalAggregationFunctionProperty{
-//   			PercentileAggregation: &PercentileAggregationProperty{
-//   				PercentileValue: jsii.Number(123),
-//   			},
-//   			SimpleNumericalAggregation: jsii.String("simpleNumericalAggregation"),
-//   		},
-//   	},
-//   	Column: &ColumnIdentifierProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   		TopicIdentifier: jsii.String("topicIdentifier"),
-//   	},
-//   	DefaultFilterControlConfiguration: &DefaultFilterControlConfigurationProperty{
-//   		ControlOptions: &DefaultFilterControlOptionsProperty{
-//   			DefaultDateTimePickerOptions: &DefaultDateTimePickerControlOptionsProperty{
-//   				CommitMode: jsii.String("commitMode"),
-//   				DisplayOptions: &DateTimePickerControlDisplayOptionsProperty{
-//   					DateIconVisibility: jsii.String("dateIconVisibility"),
-//   					DateTimeFormat: jsii.String("dateTimeFormat"),
-//   					HelperTextVisibility: jsii.String("helperTextVisibility"),
-//   					InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   						InfoIconText: jsii.String("infoIconText"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					TitleOptions: &LabelOptionsProperty{
-//   						CustomLabel: jsii.String("customLabel"),
-//   						FontConfiguration: &FontConfigurationProperty{
-//   							FontColor: jsii.String("fontColor"),
-//   							FontDecoration: jsii.String("fontDecoration"),
-//   							FontFamily: jsii.String("fontFamily"),
-//   							FontSize: &FontSizeProperty{
-//   								Absolute: jsii.String("absolute"),
-//   								Relative: jsii.String("relative"),
-//   							},
-//   							FontStyle: jsii.String("fontStyle"),
-//   							FontWeight: &FontWeightProperty{
-//   								Name: jsii.String("name"),
-//   							},
-//   						},
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   				},
-//   				Type: jsii.String("type"),
-//   			},
-//   			DefaultDropdownOptions: &DefaultFilterDropDownControlOptionsProperty{
-//   				CommitMode: jsii.String("commitMode"),
-//   				DisplayOptions: &DropDownControlDisplayOptionsProperty{
-//   					InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   						InfoIconText: jsii.String("infoIconText"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					SelectAllOptions: &ListControlSelectAllOptionsProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					TitleOptions: &LabelOptionsProperty{
-//   						CustomLabel: jsii.String("customLabel"),
-//   						FontConfiguration: &FontConfigurationProperty{
-//   							FontColor: jsii.String("fontColor"),
-//   							FontDecoration: jsii.String("fontDecoration"),
-//   							FontFamily: jsii.String("fontFamily"),
-//   							FontSize: &FontSizeProperty{
-//   								Absolute: jsii.String("absolute"),
-//   								Relative: jsii.String("relative"),
-//   							},
-//   							FontStyle: jsii.String("fontStyle"),
-//   							FontWeight: &FontWeightProperty{
-//   								Name: jsii.String("name"),
-//   							},
-//   						},
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   				},
-//   				SelectableValues: &FilterSelectableValuesProperty{
-//   					Values: &[]*string{
-//   						jsii.String("values"),
-//   					},
-//   				},
-//   				Type: jsii.String("type"),
-//   			},
-//   			DefaultListOptions: &DefaultFilterListControlOptionsProperty{
-//   				DisplayOptions: &ListControlDisplayOptionsProperty{
-//   					InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   						InfoIconText: jsii.String("infoIconText"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					SearchOptions: &ListControlSearchOptionsProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					SelectAllOptions: &ListControlSelectAllOptionsProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					TitleOptions: &LabelOptionsProperty{
-//   						CustomLabel: jsii.String("customLabel"),
-//   						FontConfiguration: &FontConfigurationProperty{
-//   							FontColor: jsii.String("fontColor"),
-//   							FontDecoration: jsii.String("fontDecoration"),
-//   							FontFamily: jsii.String("fontFamily"),
-//   							FontSize: &FontSizeProperty{
-//   								Absolute: jsii.String("absolute"),
-//   								Relative: jsii.String("relative"),
-//   							},
-//   							FontStyle: jsii.String("fontStyle"),
-//   							FontWeight: &FontWeightProperty{
-//   								Name: jsii.String("name"),
-//   							},
-//   						},
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   				},
-//   				SelectableValues: &FilterSelectableValuesProperty{
-//   					Values: &[]*string{
-//   						jsii.String("values"),
-//   					},
-//   				},
-//   				Type: jsii.String("type"),
-//   			},
-//   			DefaultRelativeDateTimeOptions: &DefaultRelativeDateTimeControlOptionsProperty{
-//   				CommitMode: jsii.String("commitMode"),
-//   				DisplayOptions: &RelativeDateTimeControlDisplayOptionsProperty{
-//   					DateTimeFormat: jsii.String("dateTimeFormat"),
-//   					InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   						InfoIconText: jsii.String("infoIconText"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					TitleOptions: &LabelOptionsProperty{
-//   						CustomLabel: jsii.String("customLabel"),
-//   						FontConfiguration: &FontConfigurationProperty{
-//   							FontColor: jsii.String("fontColor"),
-//   							FontDecoration: jsii.String("fontDecoration"),
-//   							FontFamily: jsii.String("fontFamily"),
-//   							FontSize: &FontSizeProperty{
-//   								Absolute: jsii.String("absolute"),
-//   								Relative: jsii.String("relative"),
-//   							},
-//   							FontStyle: jsii.String("fontStyle"),
-//   							FontWeight: &FontWeightProperty{
-//   								Name: jsii.String("name"),
-//   							},
-//   						},
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   				},
-//   			},
-//   			DefaultSliderOptions: &DefaultSliderControlOptionsProperty{
-//   				DisplayOptions: &SliderControlDisplayOptionsProperty{
-//   					InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   						InfoIconText: jsii.String("infoIconText"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					TitleOptions: &LabelOptionsProperty{
-//   						CustomLabel: jsii.String("customLabel"),
-//   						FontConfiguration: &FontConfigurationProperty{
-//   							FontColor: jsii.String("fontColor"),
-//   							FontDecoration: jsii.String("fontDecoration"),
-//   							FontFamily: jsii.String("fontFamily"),
-//   							FontSize: &FontSizeProperty{
-//   								Absolute: jsii.String("absolute"),
-//   								Relative: jsii.String("relative"),
-//   							},
-//   							FontStyle: jsii.String("fontStyle"),
-//   							FontWeight: &FontWeightProperty{
-//   								Name: jsii.String("name"),
-//   							},
-//   						},
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   				},
-//   				MaximumValue: jsii.Number(123),
-//   				MinimumValue: jsii.Number(123),
-//   				StepSize: jsii.Number(123),
-//   				Type: jsii.String("type"),
-//   			},
-//   			DefaultTextAreaOptions: &DefaultTextAreaControlOptionsProperty{
-//   				Delimiter: jsii.String("delimiter"),
-//   				DisplayOptions: &TextAreaControlDisplayOptionsProperty{
-//   					InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   						InfoIconText: jsii.String("infoIconText"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					PlaceholderOptions: &TextControlPlaceholderOptionsProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					TitleOptions: &LabelOptionsProperty{
-//   						CustomLabel: jsii.String("customLabel"),
-//   						FontConfiguration: &FontConfigurationProperty{
-//   							FontColor: jsii.String("fontColor"),
-//   							FontDecoration: jsii.String("fontDecoration"),
-//   							FontFamily: jsii.String("fontFamily"),
-//   							FontSize: &FontSizeProperty{
-//   								Absolute: jsii.String("absolute"),
-//   								Relative: jsii.String("relative"),
-//   							},
-//   							FontStyle: jsii.String("fontStyle"),
-//   							FontWeight: &FontWeightProperty{
-//   								Name: jsii.String("name"),
-//   							},
-//   						},
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   				},
-//   			},
-//   			DefaultTextFieldOptions: &DefaultTextFieldControlOptionsProperty{
-//   				DisplayOptions: &TextFieldControlDisplayOptionsProperty{
-//   					InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   						InfoIconText: jsii.String("infoIconText"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					PlaceholderOptions: &TextControlPlaceholderOptionsProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					TitleOptions: &LabelOptionsProperty{
-//   						CustomLabel: jsii.String("customLabel"),
-//   						FontConfiguration: &FontConfigurationProperty{
-//   							FontColor: jsii.String("fontColor"),
-//   							FontDecoration: jsii.String("fontDecoration"),
-//   							FontFamily: jsii.String("fontFamily"),
-//   							FontSize: &FontSizeProperty{
-//   								Absolute: jsii.String("absolute"),
-//   								Relative: jsii.String("relative"),
-//   							},
-//   							FontStyle: jsii.String("fontStyle"),
-//   							FontWeight: &FontWeightProperty{
-//   								Name: jsii.String("name"),
-//   							},
-//   						},
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		Title: jsii.String("title"),
-//   	},
-//   	FilterId: jsii.String("filterId"),
-//   	MatchOperator: jsii.String("matchOperator"),
-//   	NullOption: jsii.String("nullOption"),
-//   	ParameterName: jsii.String("parameterName"),
-//   	SelectAllOptions: jsii.String("selectAllOptions"),
-//   	Value: jsii.Number(123),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const numericEqualityFilterProperty: quicksight.CfnAnalysisPropsMixin.NumericEqualityFilterProperty = {
+//     aggregationFunction: {
+//       attributeAggregationFunction: {
+//         simpleAttributeAggregation: 'simpleAttributeAggregation',
+//         valueForMultipleValues: 'valueForMultipleValues',
+//       },
+//       categoricalAggregationFunction: 'categoricalAggregationFunction',
+//       dateAggregationFunction: 'dateAggregationFunction',
+//       numericalAggregationFunction: {
+//         percentileAggregation: {
+//           percentileValue: 123,
+//         },
+//         simpleNumericalAggregation: 'simpleNumericalAggregation',
+//       },
+//     },
+//     column: {
+//       columnName: 'columnName',
+//       dataSetIdentifier: 'dataSetIdentifier',
+//       topicIdentifier: 'topicIdentifier',
+//     },
+//     defaultFilterControlConfiguration: {
+//       controlOptions: {
+//         defaultDateTimePickerOptions: {
+//           commitMode: 'commitMode',
+//           displayOptions: {
+//             dateIconVisibility: 'dateIconVisibility',
+//             dateTimeFormat: 'dateTimeFormat',
+//             helperTextVisibility: 'helperTextVisibility',
+//             infoIconLabelOptions: {
+//               infoIconText: 'infoIconText',
+//               visibility: 'visibility',
+//             },
+//             titleOptions: {
+//               customLabel: 'customLabel',
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               visibility: 'visibility',
+//             },
+//           },
+//           type: 'type',
+//         },
+//         defaultDropdownOptions: {
+//           commitMode: 'commitMode',
+//           displayOptions: {
+//             infoIconLabelOptions: {
+//               infoIconText: 'infoIconText',
+//               visibility: 'visibility',
+//             },
+//             selectAllOptions: {
+//               visibility: 'visibility',
+//             },
+//             titleOptions: {
+//               customLabel: 'customLabel',
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               visibility: 'visibility',
+//             },
+//           },
+//           selectableValues: {
+//             values: ['values'],
+//           },
+//           type: 'type',
+//         },
+//         defaultListOptions: {
+//           displayOptions: {
+//             infoIconLabelOptions: {
+//               infoIconText: 'infoIconText',
+//               visibility: 'visibility',
+//             },
+//             searchOptions: {
+//               visibility: 'visibility',
+//             },
+//             selectAllOptions: {
+//               visibility: 'visibility',
+//             },
+//             titleOptions: {
+//               customLabel: 'customLabel',
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               visibility: 'visibility',
+//             },
+//           },
+//           selectableValues: {
+//             values: ['values'],
+//           },
+//           type: 'type',
+//         },
+//         defaultRelativeDateTimeOptions: {
+//           commitMode: 'commitMode',
+//           displayOptions: {
+//             dateTimeFormat: 'dateTimeFormat',
+//             infoIconLabelOptions: {
+//               infoIconText: 'infoIconText',
+//               visibility: 'visibility',
+//             },
+//             titleOptions: {
+//               customLabel: 'customLabel',
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               visibility: 'visibility',
+//             },
+//           },
+//         },
+//         defaultSliderOptions: {
+//           displayOptions: {
+//             infoIconLabelOptions: {
+//               infoIconText: 'infoIconText',
+//               visibility: 'visibility',
+//             },
+//             titleOptions: {
+//               customLabel: 'customLabel',
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               visibility: 'visibility',
+//             },
+//           },
+//           maximumValue: 123,
+//           minimumValue: 123,
+//           stepSize: 123,
+//           type: 'type',
+//         },
+//         defaultTextAreaOptions: {
+//           delimiter: 'delimiter',
+//           displayOptions: {
+//             infoIconLabelOptions: {
+//               infoIconText: 'infoIconText',
+//               visibility: 'visibility',
+//             },
+//             placeholderOptions: {
+//               visibility: 'visibility',
+//             },
+//             titleOptions: {
+//               customLabel: 'customLabel',
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               visibility: 'visibility',
+//             },
+//           },
+//         },
+//         defaultTextFieldOptions: {
+//           displayOptions: {
+//             infoIconLabelOptions: {
+//               infoIconText: 'infoIconText',
+//               visibility: 'visibility',
+//             },
+//             placeholderOptions: {
+//               visibility: 'visibility',
+//             },
+//             titleOptions: {
+//               customLabel: 'customLabel',
+//               fontConfiguration: {
+//                 fontColor: 'fontColor',
+//                 fontDecoration: 'fontDecoration',
+//                 fontFamily: 'fontFamily',
+//                 fontSize: {
+//                   absolute: 'absolute',
+//                   relative: 'relative',
+//                 },
+//                 fontStyle: 'fontStyle',
+//                 fontWeight: {
+//                   name: 'name',
+//                 },
+//               },
+//               visibility: 'visibility',
+//             },
+//           },
+//         },
+//       },
+//       title: 'title',
+//     },
+//     filterId: 'filterId',
+//     matchOperator: 'matchOperator',
+//     nullOption: 'nullOption',
+//     parameterName: 'parameterName',
+//     selectAllOptions: 'selectAllOptions',
+//     value: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-numericequalityfilter.html
 //

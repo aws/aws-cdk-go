@@ -116,6 +116,10 @@ func (j *jsiiProxy_CfnLifecyclePolicy) validateSetCopyTagsParameters(val interfa
 	return nil
 }
 
+func (j *jsiiProxy_CfnLifecyclePolicy) validateSetCrossRegionCopyConfigurationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnLifecyclePolicy) validateSetCrossRegionCopyTargetsParameters(val interface{}) error {
 	return nil
 }

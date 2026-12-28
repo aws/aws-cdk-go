@@ -62,7 +62,7 @@ type MathExpression interface {
 	SearchAccount() *string
 	// Region to evaluate search expressions within.
 	SearchRegion() *string
-	// The metrics used in the expression as KeyValuePair <id, metric>.
+	// The metrics used in the expression as KeyValuePair `<id, metric>`.
 	UsingMetrics() *map[string]IMetric
 	// Whether this metric should be visible in dashboard graphs.
 	Visible() *bool

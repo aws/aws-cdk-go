@@ -6,42 +6,21 @@ package previewawsmediapackageevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   harvestJob := &HarvestJob{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	CreatedAt: &[]*string{
-//   		jsii.String("createdAt"),
-//   	},
-//   	EndTime: &[]*string{
-//   		jsii.String("endTime"),
-//   	},
-//   	Id: &[]*string{
-//   		jsii.String("id"),
-//   	},
-//   	OriginEndpointId: &[]*string{
-//   		jsii.String("originEndpointId"),
-//   	},
-//   	S3Destination: &S3Destination{
-//   		BucketName: &[]*string{
-//   			jsii.String("bucketName"),
-//   		},
-//   		ManifestKey: &[]*string{
-//   			jsii.String("manifestKey"),
-//   		},
-//   		RoleArn: &[]*string{
-//   			jsii.String("roleArn"),
-//   		},
-//   	},
-//   	StartTime: &[]*string{
-//   		jsii.String("startTime"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as mediapackage_events } from '@aws-cdk/mixins-preview/aws-mediapackage';
+//   const harvestJob: mediapackage_events.MediaPackageHarvestJobNotification.HarvestJob = {
+//     arn: ['arn'],
+//     createdAt: ['createdAt'],
+//     endTime: ['endTime'],
+//     id: ['id'],
+//     originEndpointId: ['originEndpointId'],
+//     s3Destination: {
+//       bucketName: ['bucketName'],
+//       manifestKey: ['manifestKey'],
+//       roleArn: ['roleArn'],
+//     },
+//     startTime: ['startTime'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type MediaPackageHarvestJobNotification_HarvestJob struct {

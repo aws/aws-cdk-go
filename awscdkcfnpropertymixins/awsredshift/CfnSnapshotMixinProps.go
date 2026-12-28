@@ -9,19 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnSnapshotMixinProps := &CfnSnapshotMixinProps{
-//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
-//   	ManualSnapshotRetentionPeriod: jsii.Number(123),
-//   	SnapshotIdentifier: jsii.String("snapshotIdentifier"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const cfnSnapshotMixinProps: redshift.CfnSnapshotMixinProps = {
+//     clusterIdentifier: 'clusterIdentifier',
+//     manualSnapshotRetentionPeriod: 123,
+//     snapshotIdentifier: 'snapshotIdentifier',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-snapshot.html
 //

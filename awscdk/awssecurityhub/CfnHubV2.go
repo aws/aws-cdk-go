@@ -22,6 +22,7 @@ import (
 //   	NetworkScanning: &NetworkScanningProperty{
 //   		Status: jsii.String("status"),
 //   	},
+//   	SecurityHubPlan: jsii.String("securityHubPlan"),
 //   	Tags: map[string]*string{
 //   		"tagsKey": jsii.String("tags"),
 //   	},
@@ -73,6 +74,9 @@ type CfnHubV2 interface {
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
 	// coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
 	Ref() *string
+	// The Security Hub plan for this account and Region: SECURITYHUB or SECURITYHUB_ESSENTIALS.
+	SecurityHubPlan() *string
+	SetSecurityHubPlan(val *string)
 	// The stack in which this element is defined.
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
@@ -404,6 +408,16 @@ func (j *jsiiProxy_CfnHubV2) Ref() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnHubV2) SecurityHubPlan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"securityHubPlan",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnHubV2) Stack() awscdk.Stack {
 	var returns awscdk.Stack
 	_jsii_.Get(
@@ -481,6 +495,14 @@ func (j *jsiiProxy_CfnHubV2)SetNetworkScanning(val interface{}) {
 	_jsii_.Set(
 		j,
 		"networkScanning",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnHubV2)SetSecurityHubPlan(val *string) {
+	_jsii_.Set(
+		j,
+		"securityHubPlan",
 		val,
 	)
 }

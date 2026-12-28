@@ -4,13 +4,12 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   importDataRuleProperty := &ImportDataRuleProperty{
-//   	Prefix: jsii.String("prefix"),
-//   	SizeLessThan: jsii.Number(123),
-//   	Trigger: jsii.String("trigger"),
-//   }
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
+//   const importDataRuleProperty: s3files.CfnFileSystemPropsMixin.ImportDataRuleProperty = {
+//     prefix: 'prefix',
+//     sizeLessThan: 123,
+//     trigger: 'trigger',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3files-filesystem-importdatarule.html
 //

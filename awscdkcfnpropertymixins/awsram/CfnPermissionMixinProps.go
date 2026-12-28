@@ -9,21 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policyTemplate interface{}
-//
-//   cfnPermissionMixinProps := &CfnPermissionMixinProps{
-//   	Name: jsii.String("name"),
-//   	PolicyTemplate: policyTemplate,
-//   	ResourceType: jsii.String("resourceType"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   declare const policyTemplate: any;
+//   const cfnPermissionMixinProps: ram.CfnPermissionMixinProps = {
+//     name: 'name',
+//     permissionTemplateParameters: [{
+//       description: 'description',
+//       name: 'name',
+//       type: 'type',
+//     }],
+//     policyTemplate: policyTemplate,
+//     resourceType: 'resourceType',
+//     status: 'status',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html
 //
@@ -34,6 +37,10 @@ type CfnPermissionMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-name
 	//
 	Name *string `field:"optional" json:"name" yaml:"name"`
+	// The template parameters declared by the permission's policy template, each with a name, type, and description.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-permissiontemplateparameters
+	//
+	PermissionTemplateParameters interface{} `field:"optional" json:"permissionTemplateParameters" yaml:"permissionTemplateParameters"`
 	// A string in JSON format string that contains the following elements of a resource-based policy:.
 	//
 	// - *Effect* : must be set to `ALLOW` .
@@ -50,6 +57,12 @@ type CfnPermissionMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-resourcetype
 	//
 	ResourceType *string `field:"optional" json:"resourceType" yaml:"resourceType"`
+	// The status of the permission.
+	//
+	// Set DEPRECATED to stop the permission from being attached to new resource shares or receiving new versions; set ATTACHABLE to restore it. A permission is created ATTACHABLE, so Status can only be changed by a subsequent update.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-status
+	//
+	Status *string `field:"optional" json:"status" yaml:"status"`
 	// Specifies a list of one or more tag key and value pairs to attach to the permission.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html#cfn-ram-permission-tags
 	//

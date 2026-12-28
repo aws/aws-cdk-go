@@ -6,38 +6,37 @@ package awssecretsmanager
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnRotationScheduleMixinProps := &CfnRotationScheduleMixinProps{
-//   	ExternalSecretRotationMetadata: &[]interface{}{
-//   		&ExternalSecretRotationMetadataItemProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ExternalSecretRotationRoleArn: jsii.String("externalSecretRotationRoleArn"),
-//   	HostedRotationLambda: &HostedRotationLambdaProperty{
-//   		ExcludeCharacters: jsii.String("excludeCharacters"),
-//   		KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		MasterSecretArn: jsii.String("masterSecretArn"),
-//   		MasterSecretKmsKeyArn: jsii.String("masterSecretKmsKeyArn"),
-//   		RotationLambdaName: jsii.String("rotationLambdaName"),
-//   		RotationType: jsii.String("rotationType"),
-//   		Runtime: jsii.String("runtime"),
-//   		SuperuserSecretArn: jsii.String("superuserSecretArn"),
-//   		SuperuserSecretKmsKeyArn: jsii.String("superuserSecretKmsKeyArn"),
-//   		VpcSecurityGroupIds: jsii.String("vpcSecurityGroupIds"),
-//   		VpcSubnetIds: jsii.String("vpcSubnetIds"),
-//   	},
-//   	RotateImmediatelyOnUpdate: jsii.Boolean(false),
-//   	RotationLambdaArn: jsii.String("rotationLambdaArn"),
-//   	RotationRules: &RotationRulesProperty{
-//   		AutomaticallyAfterDays: jsii.Number(123),
-//   		Duration: jsii.String("duration"),
-//   		ScheduleExpression: jsii.String("scheduleExpression"),
-//   	},
-//   	SecretId: jsii.String("secretId"),
-//   }
+//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
+//   const cfnRotationScheduleMixinProps: secretsmanager.CfnRotationScheduleMixinProps = {
+//     externalSecretRotationMetadata: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     externalSecretRotationRoleArn: 'externalSecretRotationRoleArn',
+//     hostedRotationLambda: {
+//       excludeCharacters: 'excludeCharacters',
+//       kmsKeyArn: 'kmsKeyArn',
+//       masterSecretArn: 'masterSecretArn',
+//       masterSecretKmsKeyArn: 'masterSecretKmsKeyArn',
+//       permissionsBoundaryArn: 'permissionsBoundaryArn',
+//       roleArn: 'roleArn',
+//       rotationLambdaName: 'rotationLambdaName',
+//       rotationType: 'rotationType',
+//       runtime: 'runtime',
+//       superuserSecretArn: 'superuserSecretArn',
+//       superuserSecretKmsKeyArn: 'superuserSecretKmsKeyArn',
+//       vpcSecurityGroupIds: 'vpcSecurityGroupIds',
+//       vpcSubnetIds: 'vpcSubnetIds',
+//     },
+//     rotateImmediatelyOnUpdate: false,
+//     rotationLambdaArn: 'rotationLambdaArn',
+//     rotationRules: {
+//       automaticallyAfterDays: 123,
+//       duration: 'duration',
+//       scheduleExpression: 'scheduleExpression',
+//     },
+//     secretId: 'secretId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-secretsmanager-rotationschedule.html
 //

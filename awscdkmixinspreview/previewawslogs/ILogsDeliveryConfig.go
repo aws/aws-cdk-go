@@ -6,10 +6,10 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces/interfacesawslogs"
 )
 
-// The individual elements of a logs delivery integration.
+// The elements of a logs delivery integration.
 // Experimental.
 type ILogsDeliveryConfig interface {
-	// The logs delivery.
+	// The logs delivery that connects the delivery source to the delivery destination.
 	// Experimental.
 	Delivery() interfacesawslogs.IDeliveryRef
 	// The logs delivery destination.

@@ -6,65 +6,60 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   parameterListControlProperty := &ParameterListControlProperty{
-//   	CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   		SourceControls: &[]interface{}{
-//   			&CascadingControlSourceProperty{
-//   				ColumnToMatch: &ColumnIdentifierProperty{
-//   					ColumnName: jsii.String("columnName"),
-//   					DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   					TopicIdentifier: jsii.String("topicIdentifier"),
-//   				},
-//   				SourceSheetControlId: jsii.String("sourceSheetControlId"),
-//   			},
-//   		},
-//   	},
-//   	DisplayOptions: &ListControlDisplayOptionsProperty{
-//   		InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
-//   			InfoIconText: jsii.String("infoIconText"),
-//   			Visibility: jsii.String("visibility"),
-//   		},
-//   		SearchOptions: &ListControlSearchOptionsProperty{
-//   			Visibility: jsii.String("visibility"),
-//   		},
-//   		SelectAllOptions: &ListControlSelectAllOptionsProperty{
-//   			Visibility: jsii.String("visibility"),
-//   		},
-//   		TitleOptions: &LabelOptionsProperty{
-//   			CustomLabel: jsii.String("customLabel"),
-//   			FontConfiguration: &FontConfigurationProperty{
-//   				FontColor: jsii.String("fontColor"),
-//   				FontDecoration: jsii.String("fontDecoration"),
-//   				FontFamily: jsii.String("fontFamily"),
-//   				FontSize: &FontSizeProperty{
-//   					Absolute: jsii.String("absolute"),
-//   					Relative: jsii.String("relative"),
-//   				},
-//   				FontStyle: jsii.String("fontStyle"),
-//   				FontWeight: &FontWeightProperty{
-//   					Name: jsii.String("name"),
-//   				},
-//   			},
-//   			Visibility: jsii.String("visibility"),
-//   		},
-//   	},
-//   	ParameterControlId: jsii.String("parameterControlId"),
-//   	SelectableValues: &ParameterSelectableValuesProperty{
-//   		LinkToDataSetColumn: &ColumnIdentifierProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   			TopicIdentifier: jsii.String("topicIdentifier"),
-//   		},
-//   		Values: &[]*string{
-//   			jsii.String("values"),
-//   		},
-//   	},
-//   	SourceParameterName: jsii.String("sourceParameterName"),
-//   	Title: jsii.String("title"),
-//   	Type: jsii.String("type"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const parameterListControlProperty: quicksight.CfnDashboardPropsMixin.ParameterListControlProperty = {
+//     cascadingControlConfiguration: {
+//       sourceControls: [{
+//         columnToMatch: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         sourceSheetControlId: 'sourceSheetControlId',
+//       }],
+//     },
+//     displayOptions: {
+//       infoIconLabelOptions: {
+//         infoIconText: 'infoIconText',
+//         visibility: 'visibility',
+//       },
+//       searchOptions: {
+//         visibility: 'visibility',
+//       },
+//       selectAllOptions: {
+//         visibility: 'visibility',
+//       },
+//       titleOptions: {
+//         customLabel: 'customLabel',
+//         fontConfiguration: {
+//           fontColor: 'fontColor',
+//           fontDecoration: 'fontDecoration',
+//           fontFamily: 'fontFamily',
+//           fontSize: {
+//             absolute: 'absolute',
+//             relative: 'relative',
+//           },
+//           fontStyle: 'fontStyle',
+//           fontWeight: {
+//             name: 'name',
+//           },
+//         },
+//         visibility: 'visibility',
+//       },
+//     },
+//     parameterControlId: 'parameterControlId',
+//     selectableValues: {
+//       linkToDataSetColumn: {
+//         columnName: 'columnName',
+//         dataSetIdentifier: 'dataSetIdentifier',
+//         topicIdentifier: 'topicIdentifier',
+//       },
+//       values: ['values'],
+//     },
+//     sourceParameterName: 'sourceParameterName',
+//     title: 'title',
+//     type: 'type',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-parameterlistcontrol.html
 //

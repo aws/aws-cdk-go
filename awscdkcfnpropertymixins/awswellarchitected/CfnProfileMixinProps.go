@@ -9,26 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnProfileMixinProps := &CfnProfileMixinProps{
-//   	ProfileDescription: jsii.String("profileDescription"),
-//   	ProfileName: jsii.String("profileName"),
-//   	ProfileQuestions: &[]interface{}{
-//   		&ProfileQuestionUpdateProperty{
-//   			QuestionId: jsii.String("questionId"),
-//   			SelectedChoiceIds: &[]*string{
-//   				jsii.String("selectedChoiceIds"),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   const cfnProfileMixinProps: wellarchitected.CfnProfileMixinProps = {
+//     profileDescription: 'profileDescription',
+//     profileName: 'profileName',
+//     profileQuestions: [{
+//       questionId: 'questionId',
+//       selectedChoiceIds: ['selectedChoiceIds'],
+//     }],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-profile.html
 //

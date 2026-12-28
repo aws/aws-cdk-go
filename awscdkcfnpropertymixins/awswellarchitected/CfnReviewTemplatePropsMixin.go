@@ -15,27 +15,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnReviewTemplatePropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnReviewTemplatePropsMixin(&CfnReviewTemplateMixinProps{
-//   	Description: jsii.String("description"),
-//   	Lenses: &[]*string{
-//   		jsii.String("lenses"),
-//   	},
-//   	Notes: jsii.String("notes"),
-//   	Tags: &[]TagsItemsProperty{
-//   		&TagsItemsProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TemplateName: jsii.String("templateName"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnReviewTemplatePropsMixin = new wellarchitected.CfnReviewTemplatePropsMixin({
+//     description: 'description',
+//     lenses: ['lenses'],
+//     notes: 'notes',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     templateName: 'templateName',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-reviewtemplate.html
 //

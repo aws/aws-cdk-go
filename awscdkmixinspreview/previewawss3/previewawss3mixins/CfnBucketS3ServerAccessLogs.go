@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnBucketS3ServerAccessLogs := awscdkmixinspreview.Mixins.NewCfnBucketS3ServerAccessLogs()
+//   import { mixins as s3_mixins } from '@aws-cdk/mixins-preview/aws-s3';
+//   const cfnBucketS3ServerAccessLogs = new s3_mixins.CfnBucketS3ServerAccessLogs();
 //
 type CfnBucketS3ServerAccessLogs interface {
 	// Delivers logs to a pre-created delivery destination.

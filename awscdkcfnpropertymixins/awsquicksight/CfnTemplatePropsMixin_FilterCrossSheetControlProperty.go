@@ -8,24 +8,21 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   filterCrossSheetControlProperty := &FilterCrossSheetControlProperty{
-//   	CascadingControlConfiguration: &CascadingControlConfigurationProperty{
-//   		SourceControls: &[]interface{}{
-//   			&CascadingControlSourceProperty{
-//   				ColumnToMatch: &ColumnIdentifierProperty{
-//   					ColumnName: jsii.String("columnName"),
-//   					DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   					TopicIdentifier: jsii.String("topicIdentifier"),
-//   				},
-//   				SourceSheetControlId: jsii.String("sourceSheetControlId"),
-//   			},
-//   		},
-//   	},
-//   	FilterControlId: jsii.String("filterControlId"),
-//   	SourceFilterId: jsii.String("sourceFilterId"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const filterCrossSheetControlProperty: quicksight.CfnTemplatePropsMixin.FilterCrossSheetControlProperty = {
+//     cascadingControlConfiguration: {
+//       sourceControls: [{
+//         columnToMatch: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         sourceSheetControlId: 'sourceSheetControlId',
+//       }],
+//     },
+//     filterControlId: 'filterControlId',
+//     sourceFilterId: 'sourceFilterId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-filtercrosssheetcontrol.html
 //

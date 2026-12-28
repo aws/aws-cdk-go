@@ -10,7 +10,7 @@ import (
 // Example:
 //   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   // Create CloudFront distribution
+//   // Create CloudFront distribution (source resource)
 //   var origin IBucket
 //
 //   distribution := cloudfront.NewDistribution(scope, jsii.String("Distribution"), &DistributionProps{

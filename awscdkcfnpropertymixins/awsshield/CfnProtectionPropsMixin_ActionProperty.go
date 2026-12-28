@@ -8,15 +8,14 @@ package awsshield
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
 //
-//   var block interface{}
-//   var count interface{}
-//
-//   actionProperty := &ActionProperty{
-//   	Block: block,
-//   	Count: count,
-//   }
+//   declare const block: any;
+//   declare const count: any;
+//   const actionProperty: shield.CfnProtectionPropsMixin.ActionProperty = {
+//     block: block,
+//     count: count,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-shield-protection-action.html
 //

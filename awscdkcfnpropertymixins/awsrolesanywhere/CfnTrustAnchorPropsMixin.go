@@ -15,39 +15,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnTrustAnchorPropsMixin := awscdkcfnpropertymixins.Aws_rolesanywhere.NewCfnTrustAnchorPropsMixin(&CfnTrustAnchorMixinProps{
-//   	CrlDpRevocationEnabled: jsii.Boolean(false),
-//   	Enabled: jsii.Boolean(false),
-//   	Name: jsii.String("name"),
-//   	NotificationSettings: &[]interface{}{
-//   		&NotificationSettingProperty{
-//   			Channel: jsii.String("channel"),
-//   			Enabled: jsii.Boolean(false),
-//   			Event: jsii.String("event"),
-//   			Threshold: jsii.Number(123),
-//   		},
-//   	},
-//   	Source: &SourceProperty{
-//   		SourceData: &SourceDataProperty{
-//   			AcmPcaArn: jsii.String("acmPcaArn"),
-//   			X509CertificateData: jsii.String("x509CertificateData"),
-//   		},
-//   		SourceType: jsii.String("sourceType"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnTrustAnchorPropsMixin = new rolesanywhere.CfnTrustAnchorPropsMixin({
+//     aliasName: 'aliasName',
+//     crlDpRevocationEnabled: false,
+//     enabled: false,
+//     name: 'name',
+//     notificationSettings: [{
+//       channel: 'channel',
+//       enabled: false,
+//       event: 'event',
+//       threshold: 123,
+//     }],
+//     source: {
+//       sourceData: {
+//         acmPcaArn: 'acmPcaArn',
+//         x509CertificateData: 'x509CertificateData',
+//       },
+//       sourceType: 'sourceType',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html
 //

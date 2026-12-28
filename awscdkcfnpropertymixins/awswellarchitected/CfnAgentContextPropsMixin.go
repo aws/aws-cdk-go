@@ -17,20 +17,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var content interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAgentContextPropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnAgentContextPropsMixin(&CfnAgentContextMixinProps{
-//   	Content: content,
-//   	ContextType: jsii.String("contextType"),
-//   	ProfileArn: jsii.String("profileArn"),
-//   	Title: jsii.String("title"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const content: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAgentContextPropsMixin = new wellarchitected.CfnAgentContextPropsMixin({
+//     content: content,
+//     contextType: 'contextType',
+//     profileArn: 'profileArn',
+//     title: 'title',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentcontext.html
 //

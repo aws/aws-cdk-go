@@ -42,7 +42,7 @@ type StageBase interface {
 	Stack() awscdk.Stack
 	// Returns the resource ARN for this stage:.
 	//
-	// arn:aws:apigateway:{region}::/restapis/{restApiId}/stages/{stageName}
+	// `arn:aws:apigateway:{region}::/restapis/{restApiId}/stages/{stageName}`
 	//
 	// Note that this is separate from the execute-api ARN for methods and resources
 	// within this stage.

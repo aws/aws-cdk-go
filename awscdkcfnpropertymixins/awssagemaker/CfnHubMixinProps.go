@@ -9,25 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnHubMixinProps := &CfnHubMixinProps{
-//   	HubDescription: jsii.String("hubDescription"),
-//   	HubDisplayName: jsii.String("hubDisplayName"),
-//   	HubName: jsii.String("hubName"),
-//   	HubSearchKeywords: &[]*string{
-//   		jsii.String("hubSearchKeywords"),
-//   	},
-//   	S3StorageConfig: &S3StorageConfigProperty{
-//   		S3OutputPath: jsii.String("s3OutputPath"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnHubMixinProps: sagemaker.CfnHubMixinProps = {
+//     hubDescription: 'hubDescription',
+//     hubDisplayName: 'hubDisplayName',
+//     hubName: 'hubName',
+//     hubSearchKeywords: ['hubSearchKeywords'],
+//     s3StorageConfig: {
+//       s3OutputPath: 's3OutputPath',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-hub.html
 //

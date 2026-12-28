@@ -6,15 +6,14 @@ package awssynthetics
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   scheduleProperty := &ScheduleProperty{
-//   	DurationInSeconds: jsii.String("durationInSeconds"),
-//   	Expression: jsii.String("expression"),
-//   	RetryConfig: &RetryConfigProperty{
-//   		MaxRetries: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
+//   const scheduleProperty: synthetics.CfnCanaryPropsMixin.ScheduleProperty = {
+//     durationInSeconds: 'durationInSeconds',
+//     expression: 'expression',
+//     retryConfig: {
+//       maxRetries: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-synthetics-canary-schedule.html
 //

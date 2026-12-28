@@ -6,38 +6,19 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   taskDetails := &TaskDetails{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	Containers: &[]TaskDetailsItem{
-//   		&TaskDetailsItem{
-//   			Image: &[]*string{
-//   				jsii.String("image"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   		},
-//   	},
-//   	CreatedAt: &[]*string{
-//   		jsii.String("createdAt"),
-//   	},
-//   	DefinitionArn: &[]*string{
-//   		jsii.String("definitionArn"),
-//   	},
-//   	StartedAt: &[]*string{
-//   		jsii.String("startedAt"),
-//   	},
-//   	StartedBy: &[]*string{
-//   		jsii.String("startedBy"),
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const taskDetails: guardduty_events.GuardDutyFinding.TaskDetails = {
+//     arn: ['arn'],
+//     containers: [{
+//       image: ['image'],
+//       name: ['name'],
+//     }],
+//     createdAt: ['createdAt'],
+//     definitionArn: ['definitionArn'],
+//     startedAt: ['startedAt'],
+//     startedBy: ['startedBy'],
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_TaskDetails struct {

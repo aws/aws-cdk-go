@@ -6,29 +6,26 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   analyticsConfigurationProperty := &AnalyticsConfigurationProperty{
-//   	Id: jsii.String("id"),
-//   	Prefix: jsii.String("prefix"),
-//   	StorageClassAnalysis: &StorageClassAnalysisProperty{
-//   		DataExport: &DataExportProperty{
-//   			Destination: &DestinationProperty{
-//   				BucketAccountId: jsii.String("bucketAccountId"),
-//   				BucketArn: jsii.String("bucketArn"),
-//   				Format: jsii.String("format"),
-//   				Prefix: jsii.String("prefix"),
-//   			},
-//   			OutputSchemaVersion: jsii.String("outputSchemaVersion"),
-//   		},
-//   	},
-//   	TagFilters: &[]interface{}{
-//   		&TagFilterProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const analyticsConfigurationProperty: s3.CfnBucketPropsMixin.AnalyticsConfigurationProperty = {
+//     id: 'id',
+//     prefix: 'prefix',
+//     storageClassAnalysis: {
+//       dataExport: {
+//         destination: {
+//           bucketAccountId: 'bucketAccountId',
+//           bucketArn: 'bucketArn',
+//           format: 'format',
+//           prefix: 'prefix',
+//         },
+//         outputSchemaVersion: 'outputSchemaVersion',
+//       },
+//     },
+//     tagFilters: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-analyticsconfiguration.html
 //

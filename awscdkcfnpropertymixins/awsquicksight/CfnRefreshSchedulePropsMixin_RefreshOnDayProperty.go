@@ -6,12 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   refreshOnDayProperty := &RefreshOnDayProperty{
-//   	DayOfMonth: jsii.String("dayOfMonth"),
-//   	DayOfWeek: jsii.String("dayOfWeek"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const refreshOnDayProperty: quicksight.CfnRefreshSchedulePropsMixin.RefreshOnDayProperty = {
+//     dayOfMonth: 'dayOfMonth',
+//     dayOfWeek: 'dayOfWeek',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-refreshschedule-refreshonday.html
 //

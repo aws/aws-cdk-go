@@ -15,28 +15,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnStackSetConstraintPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnStackSetConstraintPropsMixin(&CfnStackSetConstraintMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	AccountList: &[]*string{
-//   		jsii.String("accountList"),
-//   	},
-//   	AdminRole: jsii.String("adminRole"),
-//   	Description: jsii.String("description"),
-//   	ExecutionRole: jsii.String("executionRole"),
-//   	PortfolioId: jsii.String("portfolioId"),
-//   	ProductId: jsii.String("productId"),
-//   	RegionList: &[]*string{
-//   		jsii.String("regionList"),
-//   	},
-//   	StackInstanceControl: jsii.String("stackInstanceControl"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnStackSetConstraintPropsMixin = new servicecatalog.CfnStackSetConstraintPropsMixin({
+//     acceptLanguage: 'acceptLanguage',
+//     accountList: ['accountList'],
+//     adminRole: 'adminRole',
+//     description: 'description',
+//     executionRole: 'executionRole',
+//     portfolioId: 'portfolioId',
+//     productId: 'productId',
+//     regionList: ['regionList'],
+//     stackInstanceControl: 'stackInstanceControl',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-stacksetconstraint.html
 //

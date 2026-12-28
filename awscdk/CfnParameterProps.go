@@ -58,7 +58,7 @@ type CfnParameterProps struct {
 	MinValue *float64 `field:"optional" json:"minValue" yaml:"minValue"`
 	// Whether to mask the parameter value when anyone makes a call that describes the stack.
 	//
-	// If you set the value to ``true``, the parameter value is masked with asterisks (``*****``).
+	// If you set the value to `true`, the parameter value is masked with asterisks (`*****`).
 	// Default: - Parameter values are not masked.
 	//
 	NoEcho *bool `field:"optional" json:"noEcho" yaml:"noEcho"`

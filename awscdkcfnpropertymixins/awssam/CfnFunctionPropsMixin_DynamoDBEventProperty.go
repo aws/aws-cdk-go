@@ -4,25 +4,24 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dynamoDBEventProperty := &DynamoDBEventProperty{
-//   	BatchSize: jsii.Number(123),
-//   	BisectBatchOnFunctionError: jsii.Boolean(false),
-//   	DestinationConfig: &DestinationConfigProperty{
-//   		OnFailure: &DestinationProperty{
-//   			Destination: jsii.String("destination"),
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   	Enabled: jsii.Boolean(false),
-//   	MaximumBatchingWindowInSeconds: jsii.Number(123),
-//   	MaximumRecordAgeInSeconds: jsii.Number(123),
-//   	MaximumRetryAttempts: jsii.Number(123),
-//   	ParallelizationFactor: jsii.Number(123),
-//   	StartingPosition: jsii.String("startingPosition"),
-//   	Stream: jsii.String("stream"),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const dynamoDBEventProperty: sam.CfnFunctionPropsMixin.DynamoDBEventProperty = {
+//     batchSize: 123,
+//     bisectBatchOnFunctionError: false,
+//     destinationConfig: {
+//       onFailure: {
+//         destination: 'destination',
+//         type: 'type',
+//       },
+//     },
+//     enabled: false,
+//     maximumBatchingWindowInSeconds: 123,
+//     maximumRecordAgeInSeconds: 123,
+//     maximumRetryAttempts: 123,
+//     parallelizationFactor: 123,
+//     startingPosition: 'startingPosition',
+//     stream: 'stream',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-dynamodbevent.html
 //

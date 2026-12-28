@@ -6,25 +6,16 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   resourceCollection := &ResourceCollection{
-//   	CloudFormation: &CloudFormation{
-//   		StackNames: &[]*string{
-//   			jsii.String("stackNames"),
-//   		},
-//   	},
-//   	Tags: &[]TagType{
-//   		&TagType{
-//   			AppBoundaryKey: &[]*string{
-//   				jsii.String("appBoundaryKey"),
-//   			},
-//   			TagValues: &[]*string{
-//   				jsii.String("tagValues"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const resourceCollection: devopsguru_events.DevOpsGuruInsightSeverityUpgraded.ResourceCollection = {
+//     cloudFormation: {
+//       stackNames: ['stackNames'],
+//     },
+//     tags: [{
+//       appBoundaryKey: ['appBoundaryKey'],
+//       tagValues: ['tagValues'],
+//     }],
+//   };
 //
 // Experimental.
 type DevOpsGuruInsightSeverityUpgraded_ResourceCollection struct {

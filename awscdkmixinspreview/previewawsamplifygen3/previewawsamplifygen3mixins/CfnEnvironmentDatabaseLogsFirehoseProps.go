@@ -4,14 +4,11 @@ package previewawsamplifygen3mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnEnvironmentDatabaseLogsFirehoseProps := &CfnEnvironmentDatabaseLogsFirehoseProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnEnvironmentDatabaseLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: &[]CfnEnvironmentDatabaseLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnEnvironmentDatabaseLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as amplifygen3_mixins } from '@aws-cdk/mixins-preview/aws-amplifygen3';
+//   const cfnEnvironmentDatabaseLogsFirehoseProps: amplifygen3_mixins.CfnEnvironmentDatabaseLogsFirehoseProps = {
+//     outputFormat: amplifygen3_mixins.CfnEnvironmentDatabaseLogsOutputFormat.Firehose.PLAIN,
+//     recordFields: [amplifygen3_mixins.CfnEnvironmentDatabaseLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnEnvironmentDatabaseLogsFirehoseProps struct {

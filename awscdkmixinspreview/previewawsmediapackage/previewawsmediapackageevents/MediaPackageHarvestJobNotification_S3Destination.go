@@ -6,19 +6,12 @@ package previewawsmediapackageevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   s3Destination := &S3Destination{
-//   	BucketName: &[]*string{
-//   		jsii.String("bucketName"),
-//   	},
-//   	ManifestKey: &[]*string{
-//   		jsii.String("manifestKey"),
-//   	},
-//   	RoleArn: &[]*string{
-//   		jsii.String("roleArn"),
-//   	},
-//   }
+//   import { events as mediapackage_events } from '@aws-cdk/mixins-preview/aws-mediapackage';
+//   const s3Destination: mediapackage_events.MediaPackageHarvestJobNotification.S3Destination = {
+//     bucketName: ['bucketName'],
+//     manifestKey: ['manifestKey'],
+//     roleArn: ['roleArn'],
+//   };
 //
 // Experimental.
 type MediaPackageHarvestJobNotification_S3Destination struct {

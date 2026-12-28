@@ -13,29 +13,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import { aws_s3 as interfaces_s3 } from 'aws-cdk-lib/interfaces';
 //
-//   var bucketRef IBucketRef
-//   var keyRef IKeyRef
-//
-//   s3LogsDelivery := awscdkmixinspreview.Aws_logs.NewS3LogsDelivery(bucketRef, &S3LogsDeliveryProps{
-//   	KmsKey: keyRef,
-//   	MandatoryFields: &[]*string{
-//   		jsii.String("mandatoryFields"),
-//   	},
-//   	OutputFormat: jsii.String("outputFormat"),
-//   	PermissionsVersion: awscdkmixinspreview.*Aws_logs.S3LogsDeliveryPermissionsVersion_V1,
-//   	ProvidedFields: &[]*string{
-//   		jsii.String("providedFields"),
-//   	},
-//   })
+//   declare const bucketRef: interfaces_s3.IBucketRef;
+//   declare const keyRef: interfaces_kms.IKeyRef;
+//   const s3LogsDelivery = new logs.S3LogsDelivery(bucketRef, /* all optional props */ {
+//     encryptionKey: keyRef,
+//     mandatoryFields: ['mandatoryFields'],
+//     outputFormat: 'outputFormat',
+//     permissionsVersion: logs.S3LogsDeliveryPermissionsVersion.V1,
+//     providedFields: ['providedFields'],
+//   });
 //
 // Experimental.
 type S3LogsDelivery interface {
 	ILogsDelivery
 	// Binds S3 Bucket to a source resource for the purposes of log delivery and creates a delivery source, a delivery destination, and a connection between them.
+	//
+	// Note that delivery sources may be reused if one already exists for a source resource/log type pair.
 	// Experimental.
 	Bind(scope constructs.IConstruct, logType *string, sourceResourceArn *string) ILogsDeliveryConfig
 }

@@ -6,16 +6,11 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   placement := &Placement{
-//   	AvailabilityZone: &[]*string{
-//   		jsii.String("availabilityZone"),
-//   	},
-//   	Tenancy: &[]*string{
-//   		jsii.String("tenancy"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const placement: ec2_events.AWSAPICallViaCloudTrail.Placement = {
+//     availabilityZone: ['availabilityZone'],
+//     tenancy: ['tenancy'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Placement struct {

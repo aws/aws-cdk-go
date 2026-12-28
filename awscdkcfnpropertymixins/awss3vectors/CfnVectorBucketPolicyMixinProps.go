@@ -6,15 +6,14 @@ package awss3vectors
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3vectors as s3vectors } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policy interface{}
-//
-//   cfnVectorBucketPolicyMixinProps := &CfnVectorBucketPolicyMixinProps{
-//   	Policy: policy,
-//   	VectorBucketArn: jsii.String("vectorBucketArn"),
-//   	VectorBucketName: jsii.String("vectorBucketName"),
-//   }
+//   declare const policy: any;
+//   const cfnVectorBucketPolicyMixinProps: s3vectors.CfnVectorBucketPolicyMixinProps = {
+//     policy: policy,
+//     vectorBucketArn: 'vectorBucketArn',
+//     vectorBucketName: 'vectorBucketName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3vectors-vectorbucketpolicy.html
 //

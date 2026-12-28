@@ -6,12 +6,11 @@ package awsresiliencehub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   failurePolicyProperty := &FailurePolicyProperty{
-//   	RpoInSecs: jsii.Number(123),
-//   	RtoInSecs: jsii.Number(123),
-//   }
+//   import { aws_resiliencehub as resiliencehub } from '@aws-cdk/cfn-property-mixins';
+//   const failurePolicyProperty: resiliencehub.CfnResiliencyPolicyPropsMixin.FailurePolicyProperty = {
+//     rpoInSecs: 123,
+//     rtoInSecs: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehub-resiliencypolicy-failurepolicy.html
 //

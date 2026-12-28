@@ -8,16 +8,15 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var simplePrefix interface{}
-//
-//   targetObjectKeyFormatProperty := &TargetObjectKeyFormatProperty{
-//   	PartitionedPrefix: &PartitionedPrefixProperty{
-//   		PartitionDateSource: jsii.String("partitionDateSource"),
-//   	},
-//   	SimplePrefix: simplePrefix,
-//   }
+//   declare const simplePrefix: any;
+//   const targetObjectKeyFormatProperty: s3.CfnBucketPropsMixin.TargetObjectKeyFormatProperty = {
+//     partitionedPrefix: {
+//       partitionDateSource: 'partitionDateSource',
+//     },
+//     simplePrefix: simplePrefix,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-targetobjectkeyformat.html
 //

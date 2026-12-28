@@ -6,21 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   colorScaleProperty := &ColorScaleProperty{
-//   	ColorFillType: jsii.String("colorFillType"),
-//   	Colors: &[]interface{}{
-//   		&DataColorProperty{
-//   			Color: jsii.String("color"),
-//   			DataValue: jsii.Number(123),
-//   		},
-//   	},
-//   	NullValueColor: &DataColorProperty{
-//   		Color: jsii.String("color"),
-//   		DataValue: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const colorScaleProperty: quicksight.CfnTemplatePropsMixin.ColorScaleProperty = {
+//     colorFillType: 'colorFillType',
+//     colors: [{
+//       color: 'color',
+//       dataValue: 123,
+//     }],
+//     nullValueColor: {
+//       color: 'color',
+//       dataValue: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-colorscale.html
 //

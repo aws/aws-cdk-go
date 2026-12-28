@@ -6,16 +6,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   emrSettingsProperty := &EmrSettingsProperty{
-//   	AssumableRoleArns: &[]*string{
-//   		jsii.String("assumableRoleArns"),
-//   	},
-//   	ExecutionRoleArns: &[]*string{
-//   		jsii.String("executionRoleArns"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const emrSettingsProperty: sagemaker.CfnUserProfilePropsMixin.EmrSettingsProperty = {
+//     assumableRoleArns: ['assumableRoleArns'],
+//     executionRoleArns: ['executionRoleArns'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-userprofile-emrsettings.html
 //

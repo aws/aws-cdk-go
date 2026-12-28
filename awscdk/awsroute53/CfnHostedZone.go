@@ -88,6 +88,9 @@ type CfnHostedZone interface {
 	awscdk.IInspectable
 	interfacesawsroute53.IHostedZoneRef
 	awscdk.ITaggable
+	// The change history feature of a hosted zone.
+	//
+	// This complex type is read-only and reports whether change history is enabled and, when enabled, the earliest time the hosted zone's change history can be read from.
 	AttrHostedZoneFeaturesChangeHistory() awscdk.IResolvable
 	// The ID that Amazon Route 53 assigned to the hosted zone when you created it.
 	AttrId() *string
@@ -105,6 +108,7 @@ type CfnHostedZone interface {
 	// from the +metadata+ entry typed +aws:cdk:logicalId+, and with the bottom-most
 	// node +internal+ entries filtered.
 	CreationStack() *[]*string
+	// If you want to associate a reusable delegation set with this hosted zone, the ID that Amazon Route 53 assigned to the reusable delegation set when you created it.
 	DelegationSetId() *string
 	SetDelegationSetId(val *string)
 	Env() *interfaces.ResourceEnvironment

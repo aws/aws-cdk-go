@@ -9,40 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fISExperimentStateChangeProps := &FISExperimentStateChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ExperimentId: &[]*string{
-//   		jsii.String("experimentId"),
-//   	},
-//   	NewState: &NewState{
-//   		Reason: &[]*string{
-//   			jsii.String("reason"),
-//   		},
-//   		Status: &[]*string{
-//   			jsii.String("status"),
-//   		},
-//   	},
-//   	OldState: &OldState{
-//   		Reason: &[]*string{
-//   			jsii.String("reason"),
-//   		},
-//   		Status: &[]*string{
-//   			jsii.String("status"),
-//   		},
-//   	},
-//   }
+//   import { events as fis_events } from '@aws-cdk/mixins-preview/aws-fis';
+//   const fISExperimentStateChangeProps: fis_events.FISExperimentStateChange.FISExperimentStateChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     experimentId: ['experimentId'],
+//     newState: {
+//       reason: ['reason'],
+//       status: ['status'],
+//     },
+//     oldState: {
+//       reason: ['reason'],
+//       status: ['status'],
+//     },
+//   };
 //
 // Experimental.
 type FISExperimentStateChange_FISExperimentStateChangeProps struct {

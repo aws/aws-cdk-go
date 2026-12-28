@@ -27,7 +27,9 @@ type OrcOutputFormatProps struct {
 	//
 	// This is useful if you intend to copy the data from Amazon S3 to HDFS before querying.
 	// Firehose uses this value for padding calculations.
-	// Default: `Size.mebibytes(256)`
+	//
+	// Must be at least 64 MiB.
+	// Default: Size.mebibytes(256)
 	//
 	BlockSize awscdk.Size `field:"optional" json:"blockSize" yaml:"blockSize"`
 	// The column names for which you want Firehose to create bloom filters.
@@ -39,9 +41,11 @@ type OrcOutputFormatProps struct {
 	// The Bloom filter false positive probability (FPP).
 	//
 	// The lower the FPP, the bigger the bloom filter.
+	//
+	// Must be between 0 and 1.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-kinesisfirehose-deliverystream-orcserde.html#cfn-kinesisfirehose-deliverystream-orcserde-bloomfilterfalsepositiveprobability
 	//
-	// Default: `0.05`
+	// Default: 0.05
 	//
 	BloomFilterFalsePositiveProbability *float64 `field:"optional" json:"bloomFilterFalsePositiveProbability" yaml:"bloomFilterFalsePositiveProbability"`
 	// The compression code to use over data blocks.
@@ -51,7 +55,7 @@ type OrcOutputFormatProps struct {
 	// Use `GZIP` if the compression ratio is more important than speed.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-kinesisfirehose-deliverystream-orcserde.html#cfn-kinesisfirehose-deliverystream-orcserde-compression
 	//
-	// Default: `SNAPPY`.
+	// Default: OrcCompression.SNAPPY
 	//
 	Compression OrcCompression `field:"optional" json:"compression" yaml:"compression"`
 	// Determines whether dictionary encoding should be applied to a column.
@@ -59,9 +63,11 @@ type OrcOutputFormatProps struct {
 	// If the number of distinct keys (unique values) in a column exceeds this fraction of the total non-null rows in that column, dictionary encoding will be turned off for that specific column.
 	//
 	// To turn off dictionary encoding, set this threshold to 0. To always use dictionary encoding, set this threshold to 1.
+	//
+	// Must be between 0 and 1.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-kinesisfirehose-deliverystream-orcserde.html#cfn-kinesisfirehose-deliverystream-orcserde-dictionarykeythreshold
 	//
-	// Default: `0.8`
+	// Default: 0.8
 	//
 	DictionaryKeyThreshold *float64 `field:"optional" json:"dictionaryKeyThreshold" yaml:"dictionaryKeyThreshold"`
 	// Set this to `true` to indicate that you want stripes to be padded to the HDFS block boundaries.
@@ -69,7 +75,7 @@ type OrcOutputFormatProps struct {
 	// This is useful if you intend to copy the data from Amazon S3 to HDFS before querying.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-kinesisfirehose-deliverystream-orcserde.html#cfn-kinesisfirehose-deliverystream-orcserde-enablepadding
 	//
-	// Default: `false`.
+	// Default: false.
 	//
 	EnablePadding *bool `field:"optional" json:"enablePadding" yaml:"enablePadding"`
 	// The version of the ORC format to write.
@@ -77,7 +83,7 @@ type OrcOutputFormatProps struct {
 	// The possible values are `V0_11` and `V0_12`.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-kinesisfirehose-deliverystream-orcserde.html#cfn-kinesisfirehose-deliverystream-orcserde-formatversion
 	//
-	// Default: `V0_12`.
+	// Default: OrcFormatVersion.V0_12
 	//
 	FormatVersion OrcFormatVersion `field:"optional" json:"formatVersion" yaml:"formatVersion"`
 	// A number between 0 and 1 that defines the tolerance for block padding as a decimal fraction of stripe size.
@@ -95,6 +101,8 @@ type OrcOutputFormatProps struct {
 	//
 	PaddingTolerance *float64 `field:"optional" json:"paddingTolerance" yaml:"paddingTolerance"`
 	// The number of rows between index entries.
+	//
+	// Must be at least 1000.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-kinesisfirehose-deliverystream-orcserde.html#cfn-kinesisfirehose-deliverystream-orcserde-rowindexstride
 	//
 	// Default: 10000.
@@ -105,7 +113,7 @@ type OrcOutputFormatProps struct {
 	// The default is 64 MiB and the minimum is 8 MiB.
 	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-kinesisfirehose-deliverystream-orcserde.html#cfn-kinesisfirehose-deliverystream-orcserde-stripesizebytes
 	//
-	// Default: `Size.mebibytes(64)`
+	// Default: Size.mebibytes(64)
 	//
 	StripeSize awscdk.Size `field:"optional" json:"stripeSize" yaml:"stripeSize"`
 }

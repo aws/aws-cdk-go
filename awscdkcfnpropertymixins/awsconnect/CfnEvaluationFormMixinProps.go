@@ -243,6 +243,7 @@ import (
 //   		},
 //   	},
 //   	TargetConfiguration: &EvaluationFormTargetConfigurationProperty{
+//   		AutomatedParticipantRole: jsii.String("automatedParticipantRole"),
 //   		ContactInteractionType: jsii.String("contactInteractionType"),
 //   	},
 //   	Title: jsii.String("title"),

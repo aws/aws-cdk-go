@@ -4,13 +4,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   labelActionMappingProperty := &LabelActionMappingProperty{
-//   	Action: jsii.String("action"),
-//   	LabelId: jsii.String("labelId"),
-//   	LabelName: jsii.String("labelName"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const labelActionMappingProperty: quicksight.CfnDLPSettingPropsMixin.LabelActionMappingProperty = {
+//     action: 'action',
+//     labelId: 'labelId',
+//     labelName: 'labelName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dlpsetting-labelactionmapping.html
 //

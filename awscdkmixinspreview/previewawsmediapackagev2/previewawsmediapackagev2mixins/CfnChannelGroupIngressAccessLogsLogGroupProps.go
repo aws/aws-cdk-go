@@ -4,14 +4,11 @@ package previewawsmediapackagev2mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnChannelGroupIngressAccessLogsLogGroupProps := &CfnChannelGroupIngressAccessLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnChannelGroupIngressAccessLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnChannelGroupIngressAccessLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnChannelGroupIngressAccessLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as mediapackagev2_mixins } from '@aws-cdk/mixins-preview/aws-mediapackagev2';
+//   const cfnChannelGroupIngressAccessLogsLogGroupProps: mediapackagev2_mixins.CfnChannelGroupIngressAccessLogsLogGroupProps = {
+//     outputFormat: mediapackagev2_mixins.CfnChannelGroupIngressAccessLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [mediapackagev2_mixins.CfnChannelGroupIngressAccessLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnChannelGroupIngressAccessLogsLogGroupProps struct {

@@ -6,47 +6,46 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   smallMultiplesOptionsProperty := &SmallMultiplesOptionsProperty{
-//   	MaxVisibleColumns: jsii.Number(123),
-//   	MaxVisibleRows: jsii.Number(123),
-//   	PanelConfiguration: &PanelConfigurationProperty{
-//   		BackgroundColor: jsii.String("backgroundColor"),
-//   		BackgroundVisibility: jsii.String("backgroundVisibility"),
-//   		BorderColor: jsii.String("borderColor"),
-//   		BorderStyle: jsii.String("borderStyle"),
-//   		BorderThickness: jsii.String("borderThickness"),
-//   		BorderVisibility: jsii.String("borderVisibility"),
-//   		GutterSpacing: jsii.String("gutterSpacing"),
-//   		GutterVisibility: jsii.String("gutterVisibility"),
-//   		Title: &PanelTitleOptionsProperty{
-//   			FontConfiguration: &FontConfigurationProperty{
-//   				FontColor: jsii.String("fontColor"),
-//   				FontDecoration: jsii.String("fontDecoration"),
-//   				FontFamily: jsii.String("fontFamily"),
-//   				FontSize: &FontSizeProperty{
-//   					Absolute: jsii.String("absolute"),
-//   					Relative: jsii.String("relative"),
-//   				},
-//   				FontStyle: jsii.String("fontStyle"),
-//   				FontWeight: &FontWeightProperty{
-//   					Name: jsii.String("name"),
-//   				},
-//   			},
-//   			HorizontalTextAlignment: jsii.String("horizontalTextAlignment"),
-//   			Visibility: jsii.String("visibility"),
-//   		},
-//   	},
-//   	XAxis: &SmallMultiplesAxisPropertiesProperty{
-//   		Placement: jsii.String("placement"),
-//   		Scale: jsii.String("scale"),
-//   	},
-//   	YAxis: &SmallMultiplesAxisPropertiesProperty{
-//   		Placement: jsii.String("placement"),
-//   		Scale: jsii.String("scale"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const smallMultiplesOptionsProperty: quicksight.CfnTemplatePropsMixin.SmallMultiplesOptionsProperty = {
+//     maxVisibleColumns: 123,
+//     maxVisibleRows: 123,
+//     panelConfiguration: {
+//       backgroundColor: 'backgroundColor',
+//       backgroundVisibility: 'backgroundVisibility',
+//       borderColor: 'borderColor',
+//       borderStyle: 'borderStyle',
+//       borderThickness: 'borderThickness',
+//       borderVisibility: 'borderVisibility',
+//       gutterSpacing: 'gutterSpacing',
+//       gutterVisibility: 'gutterVisibility',
+//       title: {
+//         fontConfiguration: {
+//           fontColor: 'fontColor',
+//           fontDecoration: 'fontDecoration',
+//           fontFamily: 'fontFamily',
+//           fontSize: {
+//             absolute: 'absolute',
+//             relative: 'relative',
+//           },
+//           fontStyle: 'fontStyle',
+//           fontWeight: {
+//             name: 'name',
+//           },
+//         },
+//         horizontalTextAlignment: 'horizontalTextAlignment',
+//         visibility: 'visibility',
+//       },
+//     },
+//     xAxis: {
+//       placement: 'placement',
+//       scale: 'scale',
+//     },
+//     yAxis: {
+//       placement: 'placement',
+//       scale: 'scale',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-smallmultiplesoptions.html
 //

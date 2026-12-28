@@ -6,14 +6,13 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
 //
-//   var policy interface{}
-//
-//   cfnAuthPolicyMixinProps := &CfnAuthPolicyMixinProps{
-//   	Policy: policy,
-//   	ResourceIdentifier: jsii.String("resourceIdentifier"),
-//   }
+//   declare const policy: any;
+//   const cfnAuthPolicyMixinProps: vpclattice.CfnAuthPolicyMixinProps = {
+//     policy: policy,
+//     resourceIdentifier: 'resourceIdentifier',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-authpolicy.html
 //

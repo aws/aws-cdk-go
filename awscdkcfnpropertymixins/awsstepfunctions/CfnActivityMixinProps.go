@@ -6,22 +6,19 @@ package awsstepfunctions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnActivityMixinProps := &CfnActivityMixinProps{
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsDataKeyReusePeriodSeconds: jsii.Number(123),
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	Tags: &[]TagsEntryProperty{
-//   		&TagsEntryProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
+//   const cfnActivityMixinProps: stepfunctions.CfnActivityMixinProps = {
+//     encryptionConfiguration: {
+//       kmsDataKeyReusePeriodSeconds: 123,
+//       kmsKeyId: 'kmsKeyId',
+//       type: 'type',
+//     },
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-activity.html
 //
@@ -52,7 +49,7 @@ type CfnActivityMixinProps struct {
 	Name *string `field:"optional" json:"name" yaml:"name"`
 	// The list of tags to add to a resource.
 	//
-	// Tags may only contain Unicode letters, digits, white space, or these symbols: `_ . : / = + -
+	// Tags may only contain Unicode letters, digits, white space, or these symbols: `_ . : / = + - @` .
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-activity.html#cfn-stepfunctions-activity-tags
 	//
 	Tags *[]*CfnActivityPropsMixin_TagsEntryProperty `field:"optional" json:"tags" yaml:"tags"`

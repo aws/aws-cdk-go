@@ -17,32 +17,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnDeploymentPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDeploymentPropsMixin(&CfnDeploymentMixinProps{
-//   	BlueGreenDeploymentName: jsii.String("blueGreenDeploymentName"),
-//   	Source: jsii.String("source"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TargetAllocatedStorage: jsii.Number(123),
-//   	TargetDbClusterParameterGroupName: jsii.String("targetDbClusterParameterGroupName"),
-//   	TargetDbInstanceClass: jsii.String("targetDbInstanceClass"),
-//   	TargetDbParameterGroupName: jsii.String("targetDbParameterGroupName"),
-//   	TargetEngineVersion: jsii.String("targetEngineVersion"),
-//   	TargetIops: jsii.Number(123),
-//   	TargetStorageThroughput: jsii.Number(123),
-//   	TargetStorageType: jsii.String("targetStorageType"),
-//   	UpgradeTargetStorageConfig: jsii.Boolean(false),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnDeploymentPropsMixin = new rds.CfnDeploymentPropsMixin({
+//     blueGreenDeploymentName: 'blueGreenDeploymentName',
+//     source: 'source',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     targetAllocatedStorage: 123,
+//     targetDbClusterParameterGroupName: 'targetDbClusterParameterGroupName',
+//     targetDbInstanceClass: 'targetDbInstanceClass',
+//     targetDbParameterGroupName: 'targetDbParameterGroupName',
+//     targetEngineVersion: 'targetEngineVersion',
+//     targetIops: 123,
+//     targetStorageThroughput: 123,
+//     targetStorageType: 'targetStorageType',
+//     upgradeTargetStorageConfig: false,
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-deployment.html
 //

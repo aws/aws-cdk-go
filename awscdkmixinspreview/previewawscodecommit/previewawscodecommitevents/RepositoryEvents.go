@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   import { aws_codecommit as interfaces_codecommit } from 'aws-cdk-lib/interfaces';
 //
-//   var repositoryRef IRepositoryRef
-//
-//   repositoryEvents := awscdkmixinspreview.Events.RepositoryEvents_FromRepository(repositoryRef)
+//   declare const repositoryRef: interfaces_codecommit.IRepositoryRef;
+//   const repositoryEvents = codecommit_events.RepositoryEvents.fromRepository(repositoryRef);
 //
 // Experimental.
 type RepositoryEvents interface {

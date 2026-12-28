@@ -613,7 +613,7 @@ var vpc Vpc
 lb := elbv2.NewNetworkLoadBalancer(this, jsii.String("LB"), &NetworkLoadBalancerProps{
 	Vpc: Vpc,
 	VpcSubnets: &SubnetSelection{
-		SubnetType: ec2.SubnetType_PRIVATE,
+		SubnetType: ec2.SubnetType_PRIVATE_WITH_EGRESS,
 	},
 })
 ```

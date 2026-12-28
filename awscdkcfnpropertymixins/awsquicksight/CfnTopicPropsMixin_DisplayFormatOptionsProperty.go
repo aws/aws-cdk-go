@@ -6,25 +6,24 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   displayFormatOptionsProperty := &DisplayFormatOptionsProperty{
-//   	BlankCellFormat: jsii.String("blankCellFormat"),
-//   	CurrencySymbol: jsii.String("currencySymbol"),
-//   	DateFormat: jsii.String("dateFormat"),
-//   	DecimalSeparator: jsii.String("decimalSeparator"),
-//   	FractionDigits: jsii.Number(123),
-//   	GroupingSeparator: jsii.String("groupingSeparator"),
-//   	NegativeFormat: &NegativeFormatProperty{
-//   		Prefix: jsii.String("prefix"),
-//   		Suffix: jsii.String("suffix"),
-//   	},
-//   	Prefix: jsii.String("prefix"),
-//   	Suffix: jsii.String("suffix"),
-//   	UnitScaler: jsii.String("unitScaler"),
-//   	UseBlankCellFormat: jsii.Boolean(false),
-//   	UseGrouping: jsii.Boolean(false),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const displayFormatOptionsProperty: quicksight.CfnTopicPropsMixin.DisplayFormatOptionsProperty = {
+//     blankCellFormat: 'blankCellFormat',
+//     currencySymbol: 'currencySymbol',
+//     dateFormat: 'dateFormat',
+//     decimalSeparator: 'decimalSeparator',
+//     fractionDigits: 123,
+//     groupingSeparator: 'groupingSeparator',
+//     negativeFormat: {
+//       prefix: 'prefix',
+//       suffix: 'suffix',
+//     },
+//     prefix: 'prefix',
+//     suffix: 'suffix',
+//     unitScaler: 'unitScaler',
+//     useBlankCellFormat: false,
+//     useGrouping: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-displayformatoptions.html
 //

@@ -10,15 +10,14 @@ package awssso
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   permissionsBoundaryProperty := &PermissionsBoundaryProperty{
-//   	CustomerManagedPolicyReference: &CustomerManagedPolicyReferenceProperty{
-//   		Name: jsii.String("name"),
-//   		Path: jsii.String("path"),
-//   	},
-//   	ManagedPolicyArn: jsii.String("managedPolicyArn"),
-//   }
+//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   const permissionsBoundaryProperty: sso.CfnPermissionSetPropsMixin.PermissionsBoundaryProperty = {
+//     customerManagedPolicyReference: {
+//       name: 'name',
+//       path: 'path',
+//     },
+//     managedPolicyArn: 'managedPolicyArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sso-permissionset-permissionsboundary.html
 //

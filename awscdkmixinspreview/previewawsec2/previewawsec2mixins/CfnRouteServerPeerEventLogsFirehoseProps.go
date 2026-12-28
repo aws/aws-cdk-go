@@ -4,14 +4,11 @@ package previewawsec2mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnRouteServerPeerEventLogsFirehoseProps := &CfnRouteServerPeerEventLogsFirehoseProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnRouteServerPeerEventLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: &[]CfnRouteServerPeerEventLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnRouteServerPeerEventLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as ec2_mixins } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const cfnRouteServerPeerEventLogsFirehoseProps: ec2_mixins.CfnRouteServerPeerEventLogsFirehoseProps = {
+//     outputFormat: ec2_mixins.CfnRouteServerPeerEventLogsOutputFormat.Firehose.PLAIN,
+//     recordFields: [ec2_mixins.CfnRouteServerPeerEventLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnRouteServerPeerEventLogsFirehoseProps struct {

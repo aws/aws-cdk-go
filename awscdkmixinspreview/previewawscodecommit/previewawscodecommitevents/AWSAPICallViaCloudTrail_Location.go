@@ -6,19 +6,12 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   location := &Location{
-//   	FilePath: &[]*string{
-//   		jsii.String("filePath"),
-//   	},
-//   	FilePosition: &[]*string{
-//   		jsii.String("filePosition"),
-//   	},
-//   	RelativeFileVersion: &[]*string{
-//   		jsii.String("relativeFileVersion"),
-//   	},
-//   }
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   const location: codecommit_events.AWSAPICallViaCloudTrail.Location = {
+//     filePath: ['filePath'],
+//     filePosition: ['filePosition'],
+//     relativeFileVersion: ['relativeFileVersion'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Location struct {

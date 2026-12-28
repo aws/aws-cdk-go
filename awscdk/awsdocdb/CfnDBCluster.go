@@ -85,10 +85,15 @@ type CfnDBCluster interface {
 	//
 	// For example: `27017` .
 	AttrPort() *string
+	// The string representation of the Port property.
+	AttrPortAsString() *string
 	// The reader endpoint for the cluster.
 	//
 	// For example: `sample-cluster.cluster-ro-cozrlsfrcjoc.us-east-1.docdb.amazonaws.com` .
 	AttrReadEndpoint() *string
+	// The version of the Amazon DocumentDB Serverless platform used by the cluster.
+	//
+	// Only returned for serverless clusters; omitted otherwise.
 	AttrServerlessV2PlatformVersion() *string
 	// A list of Amazon EC2 Availability Zones that instances in the cluster can be created in.
 	AvailabilityZones() *[]*string
@@ -441,6 +446,16 @@ func (j *jsiiProxy_CfnDBCluster) AttrPort() *string {
 	_jsii_.Get(
 		j,
 		"attrPort",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnDBCluster) AttrPortAsString() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrPortAsString",
 		&returns,
 	)
 	return returns

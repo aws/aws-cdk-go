@@ -9,17 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   import { aws_logs as interfaces_logs } from 'aws-cdk-lib/interfaces';
 //
-//   var logGroupRef ILogGroupRef
+//   declare const logGroupRef: interfaces_logs.ILogGroupRef;
+//   const cloudwatchDeliveryDestinationProps: logs.CloudwatchDeliveryDestinationProps = {
+//     logGroup: logGroupRef,
 //
-//   cloudwatchDeliveryDestinationProps := &CloudwatchDeliveryDestinationProps{
-//   	LogGroup: logGroupRef,
-//
-//   	// the properties below are optional
-//   	OutputFormat: jsii.String("outputFormat"),
-//   }
+//     // the properties below are optional
+//     outputFormat: 'outputFormat',
+//   };
 //
 // Experimental.
 type CloudwatchDeliveryDestinationProps struct {

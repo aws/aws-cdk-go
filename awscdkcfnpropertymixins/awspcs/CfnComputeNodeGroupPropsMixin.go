@@ -35,6 +35,18 @@ import (
 //   			InstanceType: jsii.String("instanceType"),
 //   		},
 //   	},
+//   	InstanceHealthChecks: &InstanceHealthChecksProperty{
+//   		DeepHealthChecks: &DeepHealthChecksProperty{
+//   			OnStart: &DeepHealthCheckOnStartProperty{
+//   				Profile: jsii.String("profile"),
+//   				RepairAction: jsii.String("repairAction"),
+//   			},
+//   		},
+//   		HealthMonitoring: &HealthMonitoringProperty{
+//   			Mode: jsii.String("mode"),
+//   			RepairAction: jsii.String("repairAction"),
+//   		},
+//   	},
 //   	LaunchTemplateMode: jsii.String("launchTemplateMode"),
 //   	Name: jsii.String("name"),
 //   	NodeLifecycleActions: &NodeLifecycleActionsProperty{

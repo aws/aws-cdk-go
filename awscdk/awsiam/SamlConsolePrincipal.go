@@ -7,6 +7,10 @@ import (
 
 // Principal entity that represents a SAML federated identity provider for programmatic and AWS Management Console access.
 //
+// By default, the trust policy requires the `SAML:aud` condition key to match
+// the AWS sign-in URL for the stack's partition. To use a different audience, such as a
+// Regional sign-in endpoint, set `SAML:aud` in the `StringEquals` conditions.
+//
 // Example:
 //   provider := iam.NewSamlProvider(this, jsii.String("Provider"), &SamlProviderProps{
 //   	MetadataDocument: iam.SamlMetadataDocument_FromFile(jsii.String("/path/to/saml-metadata-document.xml")),
@@ -42,6 +46,10 @@ type SamlConsolePrincipal interface {
 	// permissions to assume the given role.
 	AddToAssumeRolePolicy(document PolicyDocument)
 	// Add to the policy of this principal.
+	//
+	// Returns: true if the statement was added, false if the principal in
+	// question does not have a policy document to add the statement to.
+	// Deprecated: Use `addToPrincipalPolicy` instead.
 	AddToPolicy(statement PolicyStatement) *bool
 	// Add to the policy of this principal.
 	AddToPrincipalPolicy(statement PolicyStatement) *AddToPrincipalPolicyResult

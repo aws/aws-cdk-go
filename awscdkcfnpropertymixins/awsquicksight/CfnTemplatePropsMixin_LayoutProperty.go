@@ -10,356 +10,319 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   layoutProperty := &LayoutProperty{
-//   	Configuration: &LayoutConfigurationProperty{
-//   		FreeFormLayout: &FreeFormLayoutConfigurationProperty{
-//   			CanvasSizeOptions: &FreeFormLayoutCanvasSizeOptionsProperty{
-//   				ScreenCanvasSizeOptions: &FreeFormLayoutScreenCanvasSizeOptionsProperty{
-//   					OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
-//   				},
-//   			},
-//   			Elements: &[]interface{}{
-//   				&FreeFormLayoutElementProperty{
-//   					BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					ElementId: jsii.String("elementId"),
-//   					ElementType: jsii.String("elementType"),
-//   					Height: jsii.String("height"),
-//   					LoadingAnimation: &LoadingAnimationProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					RenderingRules: &[]interface{}{
-//   						&SheetElementRenderingRuleProperty{
-//   							ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
-//   								Visibility: jsii.String("visibility"),
-//   							},
-//   							Expression: jsii.String("expression"),
-//   						},
-//   					},
-//   					SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					Visibility: jsii.String("visibility"),
-//   					Width: jsii.String("width"),
-//   					XAxisLocation: jsii.String("xAxisLocation"),
-//   					YAxisLocation: jsii.String("yAxisLocation"),
-//   				},
-//   			},
-//   			Groups: &[]interface{}{
-//   				&SheetLayoutGroupProperty{
-//   					Id: jsii.String("id"),
-//   					Members: &[]interface{}{
-//   						&SheetLayoutGroupMemberProperty{
-//   							Id: jsii.String("id"),
-//   							Type: jsii.String("type"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   		GridLayout: &GridLayoutConfigurationProperty{
-//   			CanvasSizeOptions: &GridLayoutCanvasSizeOptionsProperty{
-//   				ScreenCanvasSizeOptions: &GridLayoutScreenCanvasSizeOptionsProperty{
-//   					OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
-//   					ResizeOption: jsii.String("resizeOption"),
-//   				},
-//   			},
-//   			Elements: &[]interface{}{
-//   				&GridLayoutElementProperty{
-//   					BackgroundStyle: &GridLayoutElementBackgroundStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					BorderRadius: jsii.String("borderRadius"),
-//   					BorderStyle: &GridLayoutElementBorderStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   						Width: jsii.String("width"),
-//   					},
-//   					ColumnIndex: jsii.Number(123),
-//   					ColumnSpan: jsii.Number(123),
-//   					ElementId: jsii.String("elementId"),
-//   					ElementType: jsii.String("elementType"),
-//   					LoadingAnimation: &LoadingAnimationProperty{
-//   						Visibility: jsii.String("visibility"),
-//   					},
-//   					Padding: jsii.String("padding"),
-//   					RowIndex: jsii.Number(123),
-//   					RowSpan: jsii.Number(123),
-//   					SelectedBorderStyle: &GridLayoutElementBorderStyleProperty{
-//   						Color: jsii.String("color"),
-//   						Visibility: jsii.String("visibility"),
-//   						Width: jsii.String("width"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		SectionBasedLayout: &SectionBasedLayoutConfigurationProperty{
-//   			BodySections: &[]interface{}{
-//   				&BodySectionConfigurationProperty{
-//   					Content: &BodySectionContentProperty{
-//   						Layout: &SectionLayoutConfigurationProperty{
-//   							FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   								Elements: &[]interface{}{
-//   									&FreeFormLayoutElementProperty{
-//   										BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
-//   											Color: jsii.String("color"),
-//   											Visibility: jsii.String("visibility"),
-//   										},
-//   										BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   											Color: jsii.String("color"),
-//   											Visibility: jsii.String("visibility"),
-//   										},
-//   										ElementId: jsii.String("elementId"),
-//   										ElementType: jsii.String("elementType"),
-//   										Height: jsii.String("height"),
-//   										LoadingAnimation: &LoadingAnimationProperty{
-//   											Visibility: jsii.String("visibility"),
-//   										},
-//   										RenderingRules: &[]interface{}{
-//   											&SheetElementRenderingRuleProperty{
-//   												ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
-//   													Visibility: jsii.String("visibility"),
-//   												},
-//   												Expression: jsii.String("expression"),
-//   											},
-//   										},
-//   										SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   											Color: jsii.String("color"),
-//   											Visibility: jsii.String("visibility"),
-//   										},
-//   										Visibility: jsii.String("visibility"),
-//   										Width: jsii.String("width"),
-//   										XAxisLocation: jsii.String("xAxisLocation"),
-//   										YAxisLocation: jsii.String("yAxisLocation"),
-//   									},
-//   								},
-//   							},
-//   						},
-//   					},
-//   					PageBreakConfiguration: &SectionPageBreakConfigurationProperty{
-//   						After: &SectionAfterPageBreakProperty{
-//   							Status: jsii.String("status"),
-//   						},
-//   					},
-//   					RepeatConfiguration: &BodySectionRepeatConfigurationProperty{
-//   						DimensionConfigurations: &[]interface{}{
-//   							&BodySectionRepeatDimensionConfigurationProperty{
-//   								DynamicCategoryDimensionConfiguration: &BodySectionDynamicCategoryDimensionConfigurationProperty{
-//   									Column: &ColumnIdentifierProperty{
-//   										ColumnName: jsii.String("columnName"),
-//   										DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   										TopicIdentifier: jsii.String("topicIdentifier"),
-//   									},
-//   									Limit: jsii.Number(123),
-//   									SortByMetrics: &[]interface{}{
-//   										&ColumnSortProperty{
-//   											AggregationFunction: &AggregationFunctionProperty{
-//   												AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
-//   													SimpleAttributeAggregation: jsii.String("simpleAttributeAggregation"),
-//   													ValueForMultipleValues: jsii.String("valueForMultipleValues"),
-//   												},
-//   												CategoricalAggregationFunction: jsii.String("categoricalAggregationFunction"),
-//   												DateAggregationFunction: jsii.String("dateAggregationFunction"),
-//   												NumericalAggregationFunction: &NumericalAggregationFunctionProperty{
-//   													PercentileAggregation: &PercentileAggregationProperty{
-//   														PercentileValue: jsii.Number(123),
-//   													},
-//   													SimpleNumericalAggregation: jsii.String("simpleNumericalAggregation"),
-//   												},
-//   											},
-//   											Direction: jsii.String("direction"),
-//   											SortBy: &ColumnIdentifierProperty{
-//   												ColumnName: jsii.String("columnName"),
-//   												DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   												TopicIdentifier: jsii.String("topicIdentifier"),
-//   											},
-//   										},
-//   									},
-//   								},
-//   								DynamicNumericDimensionConfiguration: &BodySectionDynamicNumericDimensionConfigurationProperty{
-//   									Column: &ColumnIdentifierProperty{
-//   										ColumnName: jsii.String("columnName"),
-//   										DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   										TopicIdentifier: jsii.String("topicIdentifier"),
-//   									},
-//   									Limit: jsii.Number(123),
-//   									SortByMetrics: &[]interface{}{
-//   										&ColumnSortProperty{
-//   											AggregationFunction: &AggregationFunctionProperty{
-//   												AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
-//   													SimpleAttributeAggregation: jsii.String("simpleAttributeAggregation"),
-//   													ValueForMultipleValues: jsii.String("valueForMultipleValues"),
-//   												},
-//   												CategoricalAggregationFunction: jsii.String("categoricalAggregationFunction"),
-//   												DateAggregationFunction: jsii.String("dateAggregationFunction"),
-//   												NumericalAggregationFunction: &NumericalAggregationFunctionProperty{
-//   													PercentileAggregation: &PercentileAggregationProperty{
-//   														PercentileValue: jsii.Number(123),
-//   													},
-//   													SimpleNumericalAggregation: jsii.String("simpleNumericalAggregation"),
-//   												},
-//   											},
-//   											Direction: jsii.String("direction"),
-//   											SortBy: &ColumnIdentifierProperty{
-//   												ColumnName: jsii.String("columnName"),
-//   												DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   												TopicIdentifier: jsii.String("topicIdentifier"),
-//   											},
-//   										},
-//   									},
-//   								},
-//   							},
-//   						},
-//   						NonRepeatingVisuals: &[]*string{
-//   							jsii.String("nonRepeatingVisuals"),
-//   						},
-//   						PageBreakConfiguration: &BodySectionRepeatPageBreakConfigurationProperty{
-//   							After: &SectionAfterPageBreakProperty{
-//   								Status: jsii.String("status"),
-//   							},
-//   						},
-//   					},
-//   					SectionId: jsii.String("sectionId"),
-//   					Style: &SectionStyleProperty{
-//   						Height: jsii.String("height"),
-//   						Padding: &SpacingProperty{
-//   							Bottom: jsii.String("bottom"),
-//   							Left: jsii.String("left"),
-//   							Right: jsii.String("right"),
-//   							Top: jsii.String("top"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   			CanvasSizeOptions: &SectionBasedLayoutCanvasSizeOptionsProperty{
-//   				PaperCanvasSizeOptions: &SectionBasedLayoutPaperCanvasSizeOptionsProperty{
-//   					PaperMargin: &SpacingProperty{
-//   						Bottom: jsii.String("bottom"),
-//   						Left: jsii.String("left"),
-//   						Right: jsii.String("right"),
-//   						Top: jsii.String("top"),
-//   					},
-//   					PaperOrientation: jsii.String("paperOrientation"),
-//   					PaperSize: jsii.String("paperSize"),
-//   				},
-//   			},
-//   			FooterSections: &[]interface{}{
-//   				&HeaderFooterSectionConfigurationProperty{
-//   					Layout: &SectionLayoutConfigurationProperty{
-//   						FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   							Elements: &[]interface{}{
-//   								&FreeFormLayoutElementProperty{
-//   									BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
-//   										Color: jsii.String("color"),
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   										Color: jsii.String("color"),
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									ElementId: jsii.String("elementId"),
-//   									ElementType: jsii.String("elementType"),
-//   									Height: jsii.String("height"),
-//   									LoadingAnimation: &LoadingAnimationProperty{
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									RenderingRules: &[]interface{}{
-//   										&SheetElementRenderingRuleProperty{
-//   											ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
-//   												Visibility: jsii.String("visibility"),
-//   											},
-//   											Expression: jsii.String("expression"),
-//   										},
-//   									},
-//   									SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   										Color: jsii.String("color"),
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									Visibility: jsii.String("visibility"),
-//   									Width: jsii.String("width"),
-//   									XAxisLocation: jsii.String("xAxisLocation"),
-//   									YAxisLocation: jsii.String("yAxisLocation"),
-//   								},
-//   							},
-//   						},
-//   					},
-//   					SectionId: jsii.String("sectionId"),
-//   					Style: &SectionStyleProperty{
-//   						Height: jsii.String("height"),
-//   						Padding: &SpacingProperty{
-//   							Bottom: jsii.String("bottom"),
-//   							Left: jsii.String("left"),
-//   							Right: jsii.String("right"),
-//   							Top: jsii.String("top"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   			HeaderSections: &[]interface{}{
-//   				&HeaderFooterSectionConfigurationProperty{
-//   					Layout: &SectionLayoutConfigurationProperty{
-//   						FreeFormLayout: &FreeFormSectionLayoutConfigurationProperty{
-//   							Elements: &[]interface{}{
-//   								&FreeFormLayoutElementProperty{
-//   									BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
-//   										Color: jsii.String("color"),
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   										Color: jsii.String("color"),
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									ElementId: jsii.String("elementId"),
-//   									ElementType: jsii.String("elementType"),
-//   									Height: jsii.String("height"),
-//   									LoadingAnimation: &LoadingAnimationProperty{
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									RenderingRules: &[]interface{}{
-//   										&SheetElementRenderingRuleProperty{
-//   											ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
-//   												Visibility: jsii.String("visibility"),
-//   											},
-//   											Expression: jsii.String("expression"),
-//   										},
-//   									},
-//   									SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
-//   										Color: jsii.String("color"),
-//   										Visibility: jsii.String("visibility"),
-//   									},
-//   									Visibility: jsii.String("visibility"),
-//   									Width: jsii.String("width"),
-//   									XAxisLocation: jsii.String("xAxisLocation"),
-//   									YAxisLocation: jsii.String("yAxisLocation"),
-//   								},
-//   							},
-//   						},
-//   					},
-//   					SectionId: jsii.String("sectionId"),
-//   					Style: &SectionStyleProperty{
-//   						Height: jsii.String("height"),
-//   						Padding: &SpacingProperty{
-//   							Bottom: jsii.String("bottom"),
-//   							Left: jsii.String("left"),
-//   							Right: jsii.String("right"),
-//   							Top: jsii.String("top"),
-//   						},
-//   					},
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const layoutProperty: quicksight.CfnTemplatePropsMixin.LayoutProperty = {
+//     configuration: {
+//       freeFormLayout: {
+//         canvasSizeOptions: {
+//           screenCanvasSizeOptions: {
+//             optimizedViewPortWidth: 'optimizedViewPortWidth',
+//           },
+//         },
+//         elements: [{
+//           backgroundStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//           },
+//           borderStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//           },
+//           elementId: 'elementId',
+//           elementType: 'elementType',
+//           height: 'height',
+//           loadingAnimation: {
+//             visibility: 'visibility',
+//           },
+//           renderingRules: [{
+//             configurationOverrides: {
+//               visibility: 'visibility',
+//             },
+//             expression: 'expression',
+//           }],
+//           selectedBorderStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//           },
+//           visibility: 'visibility',
+//           width: 'width',
+//           xAxisLocation: 'xAxisLocation',
+//           yAxisLocation: 'yAxisLocation',
+//         }],
+//         groups: [{
+//           id: 'id',
+//           members: [{
+//             id: 'id',
+//             type: 'type',
+//           }],
+//         }],
+//       },
+//       gridLayout: {
+//         canvasSizeOptions: {
+//           screenCanvasSizeOptions: {
+//             optimizedViewPortWidth: 'optimizedViewPortWidth',
+//             resizeOption: 'resizeOption',
+//           },
+//         },
+//         elements: [{
+//           backgroundStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//           },
+//           borderRadius: 'borderRadius',
+//           borderStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//             width: 'width',
+//           },
+//           columnIndex: 123,
+//           columnSpan: 123,
+//           elementId: 'elementId',
+//           elementType: 'elementType',
+//           loadingAnimation: {
+//             visibility: 'visibility',
+//           },
+//           padding: 'padding',
+//           rowIndex: 123,
+//           rowSpan: 123,
+//           selectedBorderStyle: {
+//             color: 'color',
+//             visibility: 'visibility',
+//             width: 'width',
+//           },
+//         }],
+//       },
+//       sectionBasedLayout: {
+//         bodySections: [{
+//           content: {
+//             layout: {
+//               freeFormLayout: {
+//                 elements: [{
+//                   backgroundStyle: {
+//                     color: 'color',
+//                     visibility: 'visibility',
+//                   },
+//                   borderStyle: {
+//                     color: 'color',
+//                     visibility: 'visibility',
+//                   },
+//                   elementId: 'elementId',
+//                   elementType: 'elementType',
+//                   height: 'height',
+//                   loadingAnimation: {
+//                     visibility: 'visibility',
+//                   },
+//                   renderingRules: [{
+//                     configurationOverrides: {
+//                       visibility: 'visibility',
+//                     },
+//                     expression: 'expression',
+//                   }],
+//                   selectedBorderStyle: {
+//                     color: 'color',
+//                     visibility: 'visibility',
+//                   },
+//                   visibility: 'visibility',
+//                   width: 'width',
+//                   xAxisLocation: 'xAxisLocation',
+//                   yAxisLocation: 'yAxisLocation',
+//                 }],
+//               },
+//             },
+//           },
+//           pageBreakConfiguration: {
+//             after: {
+//               status: 'status',
+//             },
+//           },
+//           repeatConfiguration: {
+//             dimensionConfigurations: [{
+//               dynamicCategoryDimensionConfiguration: {
+//                 column: {
+//                   columnName: 'columnName',
+//                   dataSetIdentifier: 'dataSetIdentifier',
+//                   topicIdentifier: 'topicIdentifier',
+//                 },
+//                 limit: 123,
+//                 sortByMetrics: [{
+//                   aggregationFunction: {
+//                     attributeAggregationFunction: {
+//                       simpleAttributeAggregation: 'simpleAttributeAggregation',
+//                       valueForMultipleValues: 'valueForMultipleValues',
+//                     },
+//                     categoricalAggregationFunction: 'categoricalAggregationFunction',
+//                     dateAggregationFunction: 'dateAggregationFunction',
+//                     numericalAggregationFunction: {
+//                       percentileAggregation: {
+//                         percentileValue: 123,
+//                       },
+//                       simpleNumericalAggregation: 'simpleNumericalAggregation',
+//                     },
+//                   },
+//                   direction: 'direction',
+//                   sortBy: {
+//                     columnName: 'columnName',
+//                     dataSetIdentifier: 'dataSetIdentifier',
+//                     topicIdentifier: 'topicIdentifier',
+//                   },
+//                 }],
+//               },
+//               dynamicNumericDimensionConfiguration: {
+//                 column: {
+//                   columnName: 'columnName',
+//                   dataSetIdentifier: 'dataSetIdentifier',
+//                   topicIdentifier: 'topicIdentifier',
+//                 },
+//                 limit: 123,
+//                 sortByMetrics: [{
+//                   aggregationFunction: {
+//                     attributeAggregationFunction: {
+//                       simpleAttributeAggregation: 'simpleAttributeAggregation',
+//                       valueForMultipleValues: 'valueForMultipleValues',
+//                     },
+//                     categoricalAggregationFunction: 'categoricalAggregationFunction',
+//                     dateAggregationFunction: 'dateAggregationFunction',
+//                     numericalAggregationFunction: {
+//                       percentileAggregation: {
+//                         percentileValue: 123,
+//                       },
+//                       simpleNumericalAggregation: 'simpleNumericalAggregation',
+//                     },
+//                   },
+//                   direction: 'direction',
+//                   sortBy: {
+//                     columnName: 'columnName',
+//                     dataSetIdentifier: 'dataSetIdentifier',
+//                     topicIdentifier: 'topicIdentifier',
+//                   },
+//                 }],
+//               },
+//             }],
+//             nonRepeatingVisuals: ['nonRepeatingVisuals'],
+//             pageBreakConfiguration: {
+//               after: {
+//                 status: 'status',
+//               },
+//             },
+//           },
+//           sectionId: 'sectionId',
+//           style: {
+//             height: 'height',
+//             padding: {
+//               bottom: 'bottom',
+//               left: 'left',
+//               right: 'right',
+//               top: 'top',
+//             },
+//           },
+//         }],
+//         canvasSizeOptions: {
+//           paperCanvasSizeOptions: {
+//             paperMargin: {
+//               bottom: 'bottom',
+//               left: 'left',
+//               right: 'right',
+//               top: 'top',
+//             },
+//             paperOrientation: 'paperOrientation',
+//             paperSize: 'paperSize',
+//           },
+//         },
+//         footerSections: [{
+//           layout: {
+//             freeFormLayout: {
+//               elements: [{
+//                 backgroundStyle: {
+//                   color: 'color',
+//                   visibility: 'visibility',
+//                 },
+//                 borderStyle: {
+//                   color: 'color',
+//                   visibility: 'visibility',
+//                 },
+//                 elementId: 'elementId',
+//                 elementType: 'elementType',
+//                 height: 'height',
+//                 loadingAnimation: {
+//                   visibility: 'visibility',
+//                 },
+//                 renderingRules: [{
+//                   configurationOverrides: {
+//                     visibility: 'visibility',
+//                   },
+//                   expression: 'expression',
+//                 }],
+//                 selectedBorderStyle: {
+//                   color: 'color',
+//                   visibility: 'visibility',
+//                 },
+//                 visibility: 'visibility',
+//                 width: 'width',
+//                 xAxisLocation: 'xAxisLocation',
+//                 yAxisLocation: 'yAxisLocation',
+//               }],
+//             },
+//           },
+//           sectionId: 'sectionId',
+//           style: {
+//             height: 'height',
+//             padding: {
+//               bottom: 'bottom',
+//               left: 'left',
+//               right: 'right',
+//               top: 'top',
+//             },
+//           },
+//         }],
+//         headerSections: [{
+//           layout: {
+//             freeFormLayout: {
+//               elements: [{
+//                 backgroundStyle: {
+//                   color: 'color',
+//                   visibility: 'visibility',
+//                 },
+//                 borderStyle: {
+//                   color: 'color',
+//                   visibility: 'visibility',
+//                 },
+//                 elementId: 'elementId',
+//                 elementType: 'elementType',
+//                 height: 'height',
+//                 loadingAnimation: {
+//                   visibility: 'visibility',
+//                 },
+//                 renderingRules: [{
+//                   configurationOverrides: {
+//                     visibility: 'visibility',
+//                   },
+//                   expression: 'expression',
+//                 }],
+//                 selectedBorderStyle: {
+//                   color: 'color',
+//                   visibility: 'visibility',
+//                 },
+//                 visibility: 'visibility',
+//                 width: 'width',
+//                 xAxisLocation: 'xAxisLocation',
+//                 yAxisLocation: 'yAxisLocation',
+//               }],
+//             },
+//           },
+//           sectionId: 'sectionId',
+//           style: {
+//             height: 'height',
+//             padding: {
+//               bottom: 'bottom',
+//               left: 'left',
+//               right: 'right',
+//               top: 'top',
+//             },
+//           },
+//         }],
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-layout.html
 //

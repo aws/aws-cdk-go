@@ -157,6 +157,8 @@ type CfnParametersCode interface {
 	Code
 	BucketNameParam() *string
 	// Determines whether this Code is inline code or not.
+	// Deprecated: this value is ignored since inline is now determined based on the
+	// the `inlineCode` field of `CodeConfig` returned from `bind()`.
 	IsInline() *bool
 	ObjectKeyParam() *string
 	// Create a parameters map from this instance's CloudFormation parameters.

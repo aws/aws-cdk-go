@@ -9,51 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eMRInstanceFleetStateChangeProps := &EMRInstanceFleetStateChangeProps{
-//   	ClusterId: &[]*string{
-//   		jsii.String("clusterId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InstanceFleetId: &[]*string{
-//   		jsii.String("instanceFleetId"),
-//   	},
-//   	InstanceFleetType: &[]*string{
-//   		jsii.String("instanceFleetType"),
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	ProvisionedOnDemandCapacity: &[]*string{
-//   		jsii.String("provisionedOnDemandCapacity"),
-//   	},
-//   	ProvisionedSpotCapacity: &[]*string{
-//   		jsii.String("provisionedSpotCapacity"),
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   	TargetOnDemandCapacity: &[]*string{
-//   		jsii.String("targetOnDemandCapacity"),
-//   	},
-//   	TargetSpotCapacity: &[]*string{
-//   		jsii.String("targetSpotCapacity"),
-//   	},
-//   }
+//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
+//   const eMRInstanceFleetStateChangeProps: emr_events.EMRInstanceFleetStateChange.EMRInstanceFleetStateChangeProps = {
+//     clusterId: ['clusterId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     instanceFleetId: ['instanceFleetId'],
+//     instanceFleetType: ['instanceFleetType'],
+//     message: ['message'],
+//     provisionedOnDemandCapacity: ['provisionedOnDemandCapacity'],
+//     provisionedSpotCapacity: ['provisionedSpotCapacity'],
+//     severity: ['severity'],
+//     state: ['state'],
+//     targetOnDemandCapacity: ['targetOnDemandCapacity'],
+//     targetSpotCapacity: ['targetSpotCapacity'],
+//   };
 //
 // Experimental.
 type EMRInstanceFleetStateChange_EMRInstanceFleetStateChangeProps struct {

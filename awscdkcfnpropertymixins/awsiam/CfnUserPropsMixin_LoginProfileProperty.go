@@ -11,6 +11,7 @@ package awsiam
 //   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
 //   loginProfileProperty := &LoginProfileProperty{
+//   	MaxSigninSessionDuration: jsii.Number(123),
 //   	Password: jsii.String("password"),
 //   	PasswordResetRequired: jsii.Boolean(false),
 //   }
@@ -18,6 +19,9 @@ package awsiam
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html
 //
 type CfnUserPropsMixin_LoginProfileProperty struct {
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html#cfn-iam-user-loginprofile-maxsigninsessionduration
+	//
+	MaxSigninSessionDuration *float64 `field:"optional" json:"maxSigninSessionDuration" yaml:"maxSigninSessionDuration"`
 	// The user's password.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html#cfn-iam-user-loginprofile-password
 	//

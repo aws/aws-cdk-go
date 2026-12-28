@@ -420,6 +420,10 @@ func init() {
 		reflect.TypeOf((*CfnIntermediateTablePropsMixin_PopulationAnalysisConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_cleanrooms.CfnIntermediateTablePropsMixin.PopulationAnalysisJobParametersProperty",
+		reflect.TypeOf((*CfnIntermediateTablePropsMixin_PopulationAnalysisJobParametersProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_cleanrooms.CfnIntermediateTablePropsMixin.PopulationAnalysisSqlParametersProperty",
 		reflect.TypeOf((*CfnIntermediateTablePropsMixin_PopulationAnalysisSqlParametersProperty)(nil)).Elem(),
 	)

@@ -6,19 +6,12 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   s3DataSource := &S3DataSource{
-//   	S3DataDistributionType: &[]*string{
-//   		jsii.String("s3DataDistributionType"),
-//   	},
-//   	S3DataType: &[]*string{
-//   		jsii.String("s3DataType"),
-//   	},
-//   	S3Uri: &[]*string{
-//   		jsii.String("s3Uri"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const s3DataSource: sagemaker_events.SageMakerHyperParameterTuningJobStateChange.S3DataSource = {
+//     s3DataDistributionType: ['s3DataDistributionType'],
+//     s3DataType: ['s3DataType'],
+//     s3Uri: ['s3Uri'],
+//   };
 //
 // Experimental.
 type SageMakerHyperParameterTuningJobStateChange_S3DataSource struct {

@@ -8,15 +8,12 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   eksLabelSelectorRequirementProperty := &EksLabelSelectorRequirementProperty{
-//   	Key: jsii.String("key"),
-//   	Operator: jsii.String("operator"),
-//   	Values: &[]*string{
-//   		jsii.String("values"),
-//   	},
-//   }
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   const eksLabelSelectorRequirementProperty: resiliencehubv2.CfnServicePropsMixin.EksLabelSelectorRequirementProperty = {
+//     key: 'key',
+//     operator: 'operator',
+//     values: ['values'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-ekslabelselectorrequirement.html
 //

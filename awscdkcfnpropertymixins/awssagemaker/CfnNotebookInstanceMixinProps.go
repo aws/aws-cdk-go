@@ -9,39 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnNotebookInstanceMixinProps := &CfnNotebookInstanceMixinProps{
-//   	AcceleratorTypes: &[]*string{
-//   		jsii.String("acceleratorTypes"),
-//   	},
-//   	AdditionalCodeRepositories: &[]*string{
-//   		jsii.String("additionalCodeRepositories"),
-//   	},
-//   	DefaultCodeRepository: jsii.String("defaultCodeRepository"),
-//   	DirectInternetAccess: jsii.String("directInternetAccess"),
-//   	InstanceMetadataServiceConfiguration: &InstanceMetadataServiceConfigurationProperty{
-//   		MinimumInstanceMetadataServiceVersion: jsii.String("minimumInstanceMetadataServiceVersion"),
-//   	},
-//   	InstanceType: jsii.String("instanceType"),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	LifecycleConfigName: jsii.String("lifecycleConfigName"),
-//   	NotebookInstanceName: jsii.String("notebookInstanceName"),
-//   	PlatformIdentifier: jsii.String("platformIdentifier"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	RootAccess: jsii.String("rootAccess"),
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetId: jsii.String("subnetId"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VolumeSizeInGb: jsii.Number(123),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnNotebookInstanceMixinProps: sagemaker.CfnNotebookInstanceMixinProps = {
+//     acceleratorTypes: ['acceleratorTypes'],
+//     additionalCodeRepositories: ['additionalCodeRepositories'],
+//     defaultCodeRepository: 'defaultCodeRepository',
+//     directInternetAccess: 'directInternetAccess',
+//     instanceMetadataServiceConfiguration: {
+//       minimumInstanceMetadataServiceVersion: 'minimumInstanceMetadataServiceVersion',
+//     },
+//     instanceType: 'instanceType',
+//     kmsKeyId: 'kmsKeyId',
+//     lifecycleConfigName: 'lifecycleConfigName',
+//     notebookInstanceName: 'notebookInstanceName',
+//     platformIdentifier: 'platformIdentifier',
+//     roleArn: 'roleArn',
+//     rootAccess: 'rootAccess',
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetId: 'subnetId',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     volumeSizeInGb: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-notebookinstance.html
 //

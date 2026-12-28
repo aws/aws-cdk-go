@@ -6,16 +6,11 @@ package previewawslogsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   requestParameters := &RequestParameters{
-//   	LogGroupName: &[]*string{
-//   		jsii.String("logGroupName"),
-//   	},
-//   	LogStreamName: &[]*string{
-//   		jsii.String("logStreamName"),
-//   	},
-//   }
+//   import { events as logs_events } from '@aws-cdk/mixins-preview/aws-logs';
+//   const requestParameters: logs_events.AWSAPICallViaCloudTrail.RequestParameters = {
+//     logGroupName: ['logGroupName'],
+//     logStreamName: ['logStreamName'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

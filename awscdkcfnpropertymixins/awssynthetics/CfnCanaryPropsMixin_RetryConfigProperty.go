@@ -6,11 +6,10 @@ package awssynthetics
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   retryConfigProperty := &RetryConfigProperty{
-//   	MaxRetries: jsii.Number(123),
-//   }
+//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
+//   const retryConfigProperty: synthetics.CfnCanaryPropsMixin.RetryConfigProperty = {
+//     maxRetries: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-synthetics-canary-retryconfig.html
 //

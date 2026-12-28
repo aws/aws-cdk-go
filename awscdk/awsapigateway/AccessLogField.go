@@ -971,8 +971,8 @@ func AccessLogField_ContextOwnerAccountId() *string {
 
 // The request path.
 //
-// For example, for a non-proxy request URL of https://{rest-api-id.execute-api.{region}.amazonaws.com/{stage}/root/child,
-// this value is /{stage}/root/child.
+// For example, for a non-proxy request URL of `https://{rest-api-id}.execute-api.{region}.amazonaws.com/{stage}/root/child`,
+// this value is `/{stage}/root/child`.
 func AccessLogField_ContextPath() *string {
 	_init_.Initialize()
 

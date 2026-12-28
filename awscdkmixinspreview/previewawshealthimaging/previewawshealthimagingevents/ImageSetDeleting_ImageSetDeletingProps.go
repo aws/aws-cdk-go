@@ -9,36 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   imageSetDeletingProps := &ImageSetDeletingProps{
-//   	DatastoreId: &[]*string{
-//   		jsii.String("datastoreId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ImageSetId: &[]*string{
-//   		jsii.String("imageSetId"),
-//   	},
-//   	ImageSetState: &[]*string{
-//   		jsii.String("imageSetState"),
-//   	},
-//   	ImageSetWorkflowStatus: &[]*string{
-//   		jsii.String("imageSetWorkflowStatus"),
-//   	},
-//   	ImagingVersion: &[]*string{
-//   		jsii.String("imagingVersion"),
-//   	},
-//   }
+//   import { events as healthimaging_events } from '@aws-cdk/mixins-preview/aws-healthimaging';
+//   const imageSetDeletingProps: healthimaging_events.ImageSetDeleting.ImageSetDeletingProps = {
+//     datastoreId: ['datastoreId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     imageSetId: ['imageSetId'],
+//     imageSetState: ['imageSetState'],
+//     imageSetWorkflowStatus: ['imageSetWorkflowStatus'],
+//     imagingVersion: ['imagingVersion'],
+//   };
 //
 // Experimental.
 type ImageSetDeleting_ImageSetDeletingProps struct {

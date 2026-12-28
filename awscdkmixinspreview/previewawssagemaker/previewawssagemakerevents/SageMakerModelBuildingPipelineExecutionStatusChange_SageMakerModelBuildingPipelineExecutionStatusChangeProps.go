@@ -9,45 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sageMakerModelBuildingPipelineExecutionStatusChangeProps := &SageMakerModelBuildingPipelineExecutionStatusChangeProps{
-//   	CurrentPipelineExecutionStatus: &[]*string{
-//   		jsii.String("currentPipelineExecutionStatus"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ExecutionEndTime: &[]*string{
-//   		jsii.String("executionEndTime"),
-//   	},
-//   	ExecutionStartTime: &[]*string{
-//   		jsii.String("executionStartTime"),
-//   	},
-//   	PipelineArn: &[]*string{
-//   		jsii.String("pipelineArn"),
-//   	},
-//   	PipelineExecutionArn: &[]*string{
-//   		jsii.String("pipelineExecutionArn"),
-//   	},
-//   	PipelineExecutionDescription: &[]*string{
-//   		jsii.String("pipelineExecutionDescription"),
-//   	},
-//   	PipelineExecutionDisplayName: &[]*string{
-//   		jsii.String("pipelineExecutionDisplayName"),
-//   	},
-//   	PreviousPipelineExecutionStatus: &[]*string{
-//   		jsii.String("previousPipelineExecutionStatus"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const sageMakerModelBuildingPipelineExecutionStatusChangeProps: sagemaker_events.SageMakerModelBuildingPipelineExecutionStatusChange.SageMakerModelBuildingPipelineExecutionStatusChangeProps = {
+//     currentPipelineExecutionStatus: ['currentPipelineExecutionStatus'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     executionEndTime: ['executionEndTime'],
+//     executionStartTime: ['executionStartTime'],
+//     pipelineArn: ['pipelineArn'],
+//     pipelineExecutionArn: ['pipelineExecutionArn'],
+//     pipelineExecutionDescription: ['pipelineExecutionDescription'],
+//     pipelineExecutionDisplayName: ['pipelineExecutionDisplayName'],
+//     previousPipelineExecutionStatus: ['previousPipelineExecutionStatus'],
+//   };
 //
 // Experimental.
 type SageMakerModelBuildingPipelineExecutionStatusChange_SageMakerModelBuildingPipelineExecutionStatusChangeProps struct {

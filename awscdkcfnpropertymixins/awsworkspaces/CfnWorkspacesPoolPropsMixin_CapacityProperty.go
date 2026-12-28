@@ -6,11 +6,10 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   capacityProperty := &CapacityProperty{
-//   	DesiredUserSessions: jsii.Number(123),
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const capacityProperty: workspaces.CfnWorkspacesPoolPropsMixin.CapacityProperty = {
+//     desiredUserSessions: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-workspacespool-capacity.html
 //

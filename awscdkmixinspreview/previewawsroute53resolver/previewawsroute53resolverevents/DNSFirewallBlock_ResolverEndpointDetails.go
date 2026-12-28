@@ -6,13 +6,10 @@ package previewawsroute53resolverevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   resolverEndpointDetails := &ResolverEndpointDetails{
-//   	Id: &[]*string{
-//   		jsii.String("id"),
-//   	},
-//   }
+//   import { events as route53resolver_events } from '@aws-cdk/mixins-preview/aws-route53resolver';
+//   const resolverEndpointDetails: route53resolver_events.DNSFirewallBlock.ResolverEndpointDetails = {
+//     id: ['id'],
+//   };
 //
 // Experimental.
 type DNSFirewallBlock_ResolverEndpointDetails struct {

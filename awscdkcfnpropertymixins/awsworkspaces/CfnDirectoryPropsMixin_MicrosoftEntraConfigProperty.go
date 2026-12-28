@@ -6,12 +6,11 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   microsoftEntraConfigProperty := &MicrosoftEntraConfigProperty{
-//   	ApplicationConfigSecretArn: jsii.String("applicationConfigSecretArn"),
-//   	TenantId: jsii.String("tenantId"),
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const microsoftEntraConfigProperty: workspaces.CfnDirectoryPropsMixin.MicrosoftEntraConfigProperty = {
+//     applicationConfigSecretArn: 'applicationConfigSecretArn',
+//     tenantId: 'tenantId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-directory-microsoftentraconfig.html
 //

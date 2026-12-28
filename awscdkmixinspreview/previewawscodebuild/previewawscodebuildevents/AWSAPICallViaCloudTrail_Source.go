@@ -6,30 +6,17 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   source := &Source{
-//   	Auth: &Auth{
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	Buildspec: &[]*string{
-//   		jsii.String("buildspec"),
-//   	},
-//   	InsecureSsl: &[]*string{
-//   		jsii.String("insecureSsl"),
-//   	},
-//   	Location: &[]*string{
-//   		jsii.String("location"),
-//   	},
-//   	ReportBuildStatus: &[]*string{
-//   		jsii.String("reportBuildStatus"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const source: codebuild_events.AWSAPICallViaCloudTrail.Source = {
+//     auth: {
+//       type: ['type'],
+//     },
+//     buildspec: ['buildspec'],
+//     insecureSsl: ['insecureSsl'],
+//     location: ['location'],
+//     reportBuildStatus: ['reportBuildStatus'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Source struct {

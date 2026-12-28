@@ -6,19 +6,12 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   errorInfo := &ErrorInfo{
-//   	ErrorCode: &[]*string{
-//   		jsii.String("errorCode"),
-//   	},
-//   	ErrorMessage: &[]*string{
-//   		jsii.String("errorMessage"),
-//   	},
-//   	ErrorType: &[]*string{
-//   		jsii.String("errorType"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const errorInfo: voiceid_events.VoiceIdSpeakerAction.ErrorInfo = {
+//     errorCode: ['errorCode'],
+//     errorMessage: ['errorMessage'],
+//     errorType: ['errorType'],
+//   };
 //
 // Experimental.
 type VoiceIdSpeakerAction_ErrorInfo struct {

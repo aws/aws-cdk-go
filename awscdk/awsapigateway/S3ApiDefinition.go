@@ -110,7 +110,7 @@ func S3ApiDefinition_FromBucket(bucket awss3.IBucket, key *string, objectVersion
 // schema of OpenAPI 2.0 or OpenAPI 3.0
 //
 // Example:
-//     apigateway.ApiDefinition.fromInline({
+//   apigateway.ApiDefinition.fromInline({
 //       openapi: '3.0.2',
 //       paths: {
 //         '/pets': {

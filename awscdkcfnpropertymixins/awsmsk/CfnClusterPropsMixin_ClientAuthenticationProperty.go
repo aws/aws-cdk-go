@@ -4,27 +4,24 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   clientAuthenticationProperty := &ClientAuthenticationProperty{
-//   	Sasl: &SaslProperty{
-//   		Iam: &IamProperty{
-//   			Enabled: jsii.Boolean(false),
-//   		},
-//   		Scram: &ScramProperty{
-//   			Enabled: jsii.Boolean(false),
-//   		},
-//   	},
-//   	Tls: &TlsProperty{
-//   		CertificateAuthorityArnList: &[]interface{}{
-//   			jsii.String("certificateAuthorityArnList"),
-//   		},
-//   		Enabled: jsii.Boolean(false),
-//   	},
-//   	Unauthenticated: &UnauthenticatedProperty{
-//   		Enabled: jsii.Boolean(false),
-//   	},
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const clientAuthenticationProperty: msk.CfnClusterPropsMixin.ClientAuthenticationProperty = {
+//     sasl: {
+//       iam: {
+//         enabled: false,
+//       },
+//       scram: {
+//         enabled: false,
+//       },
+//     },
+//     tls: {
+//       certificateAuthorityArnList: ['certificateAuthorityArnList'],
+//       enabled: false,
+//     },
+//     unauthenticated: {
+//       enabled: false,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-clientauthentication.html
 //

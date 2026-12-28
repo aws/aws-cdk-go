@@ -4,17 +4,14 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   permissionModelProperty := &PermissionModelProperty{
-//   	CrossAccountRoleArns: &[]interface{}{
-//   		&CrossAccountRoleConfigurationProperty{
-//   			CrossAccountRoleArn: jsii.String("crossAccountRoleArn"),
-//   			ExternalId: jsii.String("externalId"),
-//   		},
-//   	},
-//   	InvokerRoleName: jsii.String("invokerRoleName"),
-//   }
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   const permissionModelProperty: resiliencehubv2.CfnServicePropsMixin.PermissionModelProperty = {
+//     crossAccountRoleArns: [{
+//       crossAccountRoleArn: 'crossAccountRoleArn',
+//       externalId: 'externalId',
+//     }],
+//     invokerRoleName: 'invokerRoleName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-permissionmodel.html
 //

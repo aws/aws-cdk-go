@@ -12,7 +12,7 @@ import (
 // Note: CloudFormation does not currently support creating Bedrock Provisioned Throughput
 // resources outside of a custom resource. You can import provisioned models created by
 // provisioning throughput in Bedrock outside the CDK or via a custom resource with
-// {@link ProvisionedModel#fromProvisionedModelArn }.
+// {@link ProvisionedModel#fromProvisionedModelArn}.
 //
 // Example:
 //   import bedrock "github.com/aws/aws-cdk-go/awscdk"

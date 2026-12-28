@@ -6,19 +6,12 @@ package previewawscloudwatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   metric := &Metric{
-//   	Dimensions: &[]*string{
-//   		jsii.String("dimensions"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Namespace: &[]*string{
-//   		jsii.String("namespace"),
-//   	},
-//   }
+//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
+//   const metric: cloudwatch_events.CloudWatchAlarmStateChange.Metric = {
+//     dimensions: ['dimensions'],
+//     name: ['name'],
+//     namespace: ['namespace'],
+//   };
 //
 // Experimental.
 type CloudWatchAlarmStateChange_Metric struct {

@@ -17,54 +17,49 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var definition interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnStateMachinePropsMixin := awscdkcfnpropertymixins.Aws_stepfunctions.NewCfnStateMachinePropsMixin(&CfnStateMachineMixinProps{
-//   	Definition: definition,
-//   	DefinitionS3Location: &S3LocationProperty{
-//   		Bucket: jsii.String("bucket"),
-//   		Key: jsii.String("key"),
-//   		Version: jsii.String("version"),
-//   	},
-//   	DefinitionString: jsii.String("definitionString"),
-//   	DefinitionSubstitutions: map[string]*string{
-//   		"definitionSubstitutionsKey": jsii.String("definitionSubstitutions"),
-//   	},
-//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
-//   		KmsDataKeyReusePeriodSeconds: jsii.Number(123),
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		Destinations: &[]interface{}{
-//   			&LogDestinationProperty{
-//   				CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
-//   					LogGroupArn: jsii.String("logGroupArn"),
-//   				},
-//   			},
-//   		},
-//   		IncludeExecutionData: jsii.Boolean(false),
-//   		Level: jsii.String("level"),
-//   	},
-//   	RoleArn: jsii.String("roleArn"),
-//   	StateMachineName: jsii.String("stateMachineName"),
-//   	StateMachineType: jsii.String("stateMachineType"),
-//   	Tags: &[]TagsEntryProperty{
-//   		&TagsEntryProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TracingConfiguration: &TracingConfigurationProperty{
-//   		Enabled: jsii.Boolean(false),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const definition: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnStateMachinePropsMixin = new stepfunctions.CfnStateMachinePropsMixin({
+//     definition: definition,
+//     definitionS3Location: {
+//       bucket: 'bucket',
+//       key: 'key',
+//       version: 'version',
+//     },
+//     definitionString: 'definitionString',
+//     definitionSubstitutions: {
+//       definitionSubstitutionsKey: 'definitionSubstitutions',
+//     },
+//     encryptionConfiguration: {
+//       kmsDataKeyReusePeriodSeconds: 123,
+//       kmsKeyId: 'kmsKeyId',
+//       type: 'type',
+//     },
+//     loggingConfiguration: {
+//       destinations: [{
+//         cloudWatchLogsLogGroup: {
+//           logGroupArn: 'logGroupArn',
+//         },
+//       }],
+//       includeExecutionData: false,
+//       level: 'level',
+//     },
+//     roleArn: 'roleArn',
+//     stateMachineName: 'stateMachineName',
+//     stateMachineType: 'stateMachineType',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     tracingConfiguration: {
+//       enabled: false,
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-statemachine.html
 //

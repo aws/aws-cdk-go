@@ -51,6 +51,9 @@ type BuildEnvironment struct {
 	//
 	ComputeType ComputeType `field:"optional" json:"computeType" yaml:"computeType"`
 	// The Docker server configuration CodeBuild use to build your Docker image.
+	//
+	// Security groups configured for Docker servers should allow ingress network traffic
+	// from the VPC configured in the project. They should allow ingress on port 9876.
 	// Default: - Doesn't use remote docker server.
 	//
 	DockerServer *DockerServerOptions `field:"optional" json:"dockerServer" yaml:"dockerServer"`

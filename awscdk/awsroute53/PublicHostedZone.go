@@ -55,7 +55,7 @@ type PublicHostedZone interface {
 	Env() *interfaces.ResourceEnvironment
 	// Grants helper for this hosted zone.
 	Grants() HostedZoneGrants
-	// ARN of this hosted zone, such as arn:${Partition}:route53:::hostedzone/${Id}.
+	// ARN of this hosted zone, such as `arn:${Partition}:route53:::hostedzone/${Id}`.
 	HostedZoneArn() *string
 	// ID of this hosted zone, such as "Z23ABC4XYZL05B".
 	HostedZoneId() *string

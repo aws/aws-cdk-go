@@ -1514,12 +1514,20 @@ func init() {
 		reflect.TypeOf((*CfnRouterOutput_FabricConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_mediaconnect.CfnRouterOutput.FabricSwitchingConfigurationProperty",
+		reflect.TypeOf((*CfnRouterOutput_FabricSwitchingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_mediaconnect.CfnRouterOutput.FlowTransitEncryptionKeyConfigurationProperty",
 		reflect.TypeOf((*CfnRouterOutput_FlowTransitEncryptionKeyConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_mediaconnect.CfnRouterOutput.FlowTransitEncryptionProperty",
 		reflect.TypeOf((*CfnRouterOutput_FlowTransitEncryptionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_mediaconnect.CfnRouterOutput.KeyFrameFabricSwitchingConfigurationProperty",
+		reflect.TypeOf((*CfnRouterOutput_KeyFrameFabricSwitchingConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_mediaconnect.CfnRouterOutput.MaintenanceConfigurationProperty",

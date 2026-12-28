@@ -35,7 +35,7 @@ type GatewayTargetOpenApiProps struct {
 	// Default: - No description.
 	//
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// The name of the gateway target The name must be unique within the gateway Pattern: ^([0-9a-zA-Z][-]?){1,100}$.
+	// The name of the gateway target The name must be unique within the gateway Pattern: `^([0-9a-zA-Z][-]?){1,100}$`.
 	// Default: - auto generate.
 	//
 	GatewayTargetName *string `field:"optional" json:"gatewayTargetName" yaml:"gatewayTargetName"`

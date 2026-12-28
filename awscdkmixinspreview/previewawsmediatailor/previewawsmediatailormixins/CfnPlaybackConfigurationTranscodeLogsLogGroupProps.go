@@ -4,14 +4,11 @@ package previewawsmediatailormixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnPlaybackConfigurationTranscodeLogsLogGroupProps := &CfnPlaybackConfigurationTranscodeLogsLogGroupProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnPlaybackConfigurationTranscodeLogsOutputFormat.LogGroup_PLAIN,
-//   	RecordFields: &[]CfnPlaybackConfigurationTranscodeLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnPlaybackConfigurationTranscodeLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as mediatailor_mixins } from '@aws-cdk/mixins-preview/aws-mediatailor';
+//   const cfnPlaybackConfigurationTranscodeLogsLogGroupProps: mediatailor_mixins.CfnPlaybackConfigurationTranscodeLogsLogGroupProps = {
+//     outputFormat: mediatailor_mixins.CfnPlaybackConfigurationTranscodeLogsOutputFormat.LogGroup.PLAIN,
+//     recordFields: [mediatailor_mixins.CfnPlaybackConfigurationTranscodeLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnPlaybackConfigurationTranscodeLogsLogGroupProps struct {

@@ -26,6 +26,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   s3DockerfileData := imagebuilder_alpha.S3DockerfileData_FromAsset(this, jsii.String("MyS3DockerfileData"), jsii.String("path"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

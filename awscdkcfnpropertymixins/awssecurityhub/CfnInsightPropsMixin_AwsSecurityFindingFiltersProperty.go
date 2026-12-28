@@ -8,684 +8,475 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   awsSecurityFindingFiltersProperty := &AwsSecurityFindingFiltersProperty{
-//   	AwsAccountId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	AwsAccountName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	CompanyName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ComplianceAssociatedStandardsId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ComplianceSecurityControlId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ComplianceSecurityControlParametersName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ComplianceSecurityControlParametersValue: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ComplianceStatus: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Confidence: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	CreatedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	Criticality: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	Description: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	FindingProviderFieldsConfidence: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	FindingProviderFieldsCriticality: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	FindingProviderFieldsRelatedFindingsId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	FindingProviderFieldsRelatedFindingsProductArn: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	FindingProviderFieldsSeverityLabel: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	FindingProviderFieldsSeverityOriginal: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	FindingProviderFieldsTypes: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	FirstObservedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	GeneratorId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Id: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Keyword: &[]interface{}{
-//   		&KeywordFilterProperty{
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	LastObservedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	MalwareName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	MalwarePath: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	MalwareState: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	MalwareType: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	NetworkDestinationDomain: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	NetworkDestinationIpV4: &[]interface{}{
-//   		&IpFilterProperty{
-//   			Cidr: jsii.String("cidr"),
-//   		},
-//   	},
-//   	NetworkDestinationIpV6: &[]interface{}{
-//   		&IpFilterProperty{
-//   			Cidr: jsii.String("cidr"),
-//   		},
-//   	},
-//   	NetworkDestinationPort: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	NetworkDirection: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	NetworkProtocol: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	NetworkSourceDomain: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	NetworkSourceIpV4: &[]interface{}{
-//   		&IpFilterProperty{
-//   			Cidr: jsii.String("cidr"),
-//   		},
-//   	},
-//   	NetworkSourceIpV6: &[]interface{}{
-//   		&IpFilterProperty{
-//   			Cidr: jsii.String("cidr"),
-//   		},
-//   	},
-//   	NetworkSourceMac: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	NetworkSourcePort: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	NoteText: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	NoteUpdatedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	NoteUpdatedBy: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ProcessLaunchedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	ProcessName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ProcessParentPid: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	ProcessPath: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ProcessPid: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	ProcessTerminatedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	ProductArn: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ProductFields: &[]interface{}{
-//   		&MapFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ProductName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	RecommendationText: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	RecordState: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Region: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	RelatedFindingsId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	RelatedFindingsProductArn: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceApplicationArn: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceApplicationName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceIamInstanceProfileArn: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceImageId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceIpV4Addresses: &[]interface{}{
-//   		&IpFilterProperty{
-//   			Cidr: jsii.String("cidr"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceIpV6Addresses: &[]interface{}{
-//   		&IpFilterProperty{
-//   			Cidr: jsii.String("cidr"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceKeyName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceLaunchedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceSubnetId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceType: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsEc2InstanceVpcId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsIamAccessKeyCreatedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	ResourceAwsIamAccessKeyPrincipalName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsIamAccessKeyStatus: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsIamAccessKeyUserName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsIamUserUserName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsS3BucketOwnerId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceAwsS3BucketOwnerName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceContainerImageId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceContainerImageName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceContainerLaunchedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	ResourceContainerName: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceDetailsOther: &[]interface{}{
-//   		&MapFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceId: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourcePartition: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceRegion: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceTags: &[]interface{}{
-//   		&MapFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ResourceType: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Sample: &[]interface{}{
-//   		&BooleanFilterProperty{
-//   			Value: jsii.Boolean(false),
-//   		},
-//   	},
-//   	SeverityLabel: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	SeverityNormalized: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	SeverityProduct: &[]interface{}{
-//   		&NumberFilterProperty{
-//   			Eq: jsii.Number(123),
-//   			Gte: jsii.Number(123),
-//   			Lte: jsii.Number(123),
-//   		},
-//   	},
-//   	SourceUrl: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ThreatIntelIndicatorCategory: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ThreatIntelIndicatorLastObservedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	ThreatIntelIndicatorSource: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ThreatIntelIndicatorSourceUrl: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ThreatIntelIndicatorType: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	ThreatIntelIndicatorValue: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Title: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Type: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	UpdatedAt: &[]interface{}{
-//   		&DateFilterProperty{
-//   			DateRange: &DateRangeProperty{
-//   				Unit: jsii.String("unit"),
-//   				Value: jsii.Number(123),
-//   			},
-//   			End: jsii.String("end"),
-//   			Start: jsii.String("start"),
-//   		},
-//   	},
-//   	UserDefinedFields: &[]interface{}{
-//   		&MapFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VerificationState: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VulnerabilitiesExploitAvailable: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VulnerabilitiesFixAvailable: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WorkflowState: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WorkflowStatus: &[]interface{}{
-//   		&StringFilterProperty{
-//   			Comparison: jsii.String("comparison"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   const awsSecurityFindingFiltersProperty: securityhub.CfnInsightPropsMixin.AwsSecurityFindingFiltersProperty = {
+//     awsAccountId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     awsAccountName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     companyName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     complianceAssociatedStandardsId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     complianceSecurityControlId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     complianceSecurityControlParametersName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     complianceSecurityControlParametersValue: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     complianceStatus: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     confidence: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     createdAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     criticality: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     description: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     findingProviderFieldsConfidence: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     findingProviderFieldsCriticality: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     findingProviderFieldsRelatedFindingsId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     findingProviderFieldsRelatedFindingsProductArn: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     findingProviderFieldsSeverityLabel: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     findingProviderFieldsSeverityOriginal: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     findingProviderFieldsTypes: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     firstObservedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     generatorId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     id: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     keyword: [{
+//       value: 'value',
+//     }],
+//     lastObservedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     malwareName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     malwarePath: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     malwareState: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     malwareType: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     networkDestinationDomain: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     networkDestinationIpV4: [{
+//       cidr: 'cidr',
+//     }],
+//     networkDestinationIpV6: [{
+//       cidr: 'cidr',
+//     }],
+//     networkDestinationPort: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     networkDirection: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     networkProtocol: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     networkSourceDomain: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     networkSourceIpV4: [{
+//       cidr: 'cidr',
+//     }],
+//     networkSourceIpV6: [{
+//       cidr: 'cidr',
+//     }],
+//     networkSourceMac: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     networkSourcePort: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     noteText: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     noteUpdatedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     noteUpdatedBy: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     processLaunchedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     processName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     processParentPid: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     processPath: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     processPid: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     processTerminatedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     productArn: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     productFields: [{
+//       comparison: 'comparison',
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     productName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     recommendationText: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     recordState: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     region: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     relatedFindingsId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     relatedFindingsProductArn: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceApplicationArn: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceApplicationName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsEc2InstanceIamInstanceProfileArn: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsEc2InstanceImageId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsEc2InstanceIpV4Addresses: [{
+//       cidr: 'cidr',
+//     }],
+//     resourceAwsEc2InstanceIpV6Addresses: [{
+//       cidr: 'cidr',
+//     }],
+//     resourceAwsEc2InstanceKeyName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsEc2InstanceLaunchedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     resourceAwsEc2InstanceSubnetId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsEc2InstanceType: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsEc2InstanceVpcId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsIamAccessKeyCreatedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     resourceAwsIamAccessKeyPrincipalName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsIamAccessKeyStatus: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsIamAccessKeyUserName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsIamUserUserName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsS3BucketOwnerId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceAwsS3BucketOwnerName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceContainerImageId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceContainerImageName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceContainerLaunchedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     resourceContainerName: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceDetailsOther: [{
+//       comparison: 'comparison',
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     resourceId: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourcePartition: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceRegion: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     resourceTags: [{
+//       comparison: 'comparison',
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     resourceType: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     sample: [{
+//       value: false,
+//     }],
+//     severityLabel: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     severityNormalized: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     severityProduct: [{
+//       eq: 123,
+//       gte: 123,
+//       lte: 123,
+//     }],
+//     sourceUrl: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     threatIntelIndicatorCategory: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     threatIntelIndicatorLastObservedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     threatIntelIndicatorSource: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     threatIntelIndicatorSourceUrl: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     threatIntelIndicatorType: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     threatIntelIndicatorValue: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     title: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     type: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     updatedAt: [{
+//       dateRange: {
+//         unit: 'unit',
+//         value: 123,
+//       },
+//       end: 'end',
+//       start: 'start',
+//     }],
+//     userDefinedFields: [{
+//       comparison: 'comparison',
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     verificationState: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     vulnerabilitiesExploitAvailable: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     vulnerabilitiesFixAvailable: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     workflowState: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//     workflowStatus: [{
+//       comparison: 'comparison',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-insight-awssecurityfindingfilters.html
 //

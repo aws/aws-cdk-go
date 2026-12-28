@@ -98,9 +98,9 @@ type ClusterProps struct {
 	// The removal policy applied to all CloudFormation resources created by this construct when they are no longer managed by CloudFormation.
 	//
 	// This can happen in one of three situations:
-	// - The resource is removed from the template, so CloudFormation stops managing it;
-	// - A change to the resource is made that requires it to be replaced, so CloudFormation stops managing it;
-	// - The stack is deleted, so CloudFormation stops managing all resources in it.
+	//      - The resource is removed from the template, so CloudFormation stops managing it;
+	//      - A change to the resource is made that requires it to be replaced, so CloudFormation stops managing it;
+	//      - The stack is deleted, so CloudFormation stops managing all resources in it.
 	//
 	// This affects the EKS cluster itself, associated IAM roles, node groups, security groups, VPC
 	// and any other CloudFormation resources managed by this construct.
@@ -113,8 +113,8 @@ type ClusterProps struct {
 	Role awsiam.IRole `field:"optional" json:"role" yaml:"role"`
 	// KMS secret for envelope encryption for Kubernetes secrets.
 	// Default: - By default, Kubernetes stores all secret object data within etcd and
-	//   all etcd volumes used by Amazon EKS are encrypted at the disk-level
-	//   using AWS-Managed encryption keys.
+	// all etcd volumes used by Amazon EKS are encrypted at the disk-level
+	// using AWS-Managed encryption keys.
 	//
 	SecretsEncryptionKey interfacesawskms.IKeyRef `field:"optional" json:"secretsEncryptionKey" yaml:"secretsEncryptionKey"`
 	// Security Group to use for Control Plane ENIs.
@@ -125,7 +125,7 @@ type ClusterProps struct {
 	// See: https://docs.aws.amazon.com/eks/latest/APIReference/API_KubernetesNetworkConfigRequest.html#AmazonEKS-Type-KubernetesNetworkConfigRequest-serviceIpv4Cidr
 	//
 	// Default: - Kubernetes assigns addresses from either the
-	//   10.100.0.0/16 or 172.20.0.0/16 CIDR blocks
+	// 10.100.0.0/16 or 172.20.0.0/16 CIDR blocks
 	//
 	ServiceIpv4Cidr *string `field:"optional" json:"serviceIpv4Cidr" yaml:"serviceIpv4Cidr"`
 	// The tags assigned to the EKS cluster.
@@ -178,7 +178,7 @@ type ClusterProps struct {
 	// The instance type to use for the default capacity.
 	//
 	// This will only be taken
-	// into account if `defaultCapacity` is > 0.
+	// into account if `defaultCapacity` is `>` 0.
 	// Default: m5.large
 	//
 	DefaultCapacityInstance awsec2.InstanceType `field:"optional" json:"defaultCapacityInstance" yaml:"defaultCapacityInstance"`

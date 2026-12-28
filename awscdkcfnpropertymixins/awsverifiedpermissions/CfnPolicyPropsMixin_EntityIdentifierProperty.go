@@ -6,12 +6,11 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   entityIdentifierProperty := &EntityIdentifierProperty{
-//   	EntityId: jsii.String("entityId"),
-//   	EntityType: jsii.String("entityType"),
-//   }
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   const entityIdentifierProperty: verifiedpermissions.CfnPolicyPropsMixin.EntityIdentifierProperty = {
+//     entityId: 'entityId',
+//     entityType: 'entityType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-policy-entityidentifier.html
 //

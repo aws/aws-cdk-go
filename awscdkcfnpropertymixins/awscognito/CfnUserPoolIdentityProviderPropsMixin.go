@@ -23,6 +23,12 @@ import (
 //   var providerDetails interface{}
 //
 //   cfnUserPoolIdentityProviderPropsMixin := awscdkcfnpropertymixins.Aws_cognito.NewCfnUserPoolIdentityProviderPropsMixin(&CfnUserPoolIdentityProviderMixinProps{
+//   	AcrMapping: &AcrMappingProperty{
+//   		Level1: jsii.String("level1"),
+//   		Level2: jsii.String("level2"),
+//   		Level3: jsii.String("level3"),
+//   		Level4: jsii.String("level4"),
+//   	},
 //   	AttributeMapping: attributeMapping,
 //   	IdpIdentifiers: &[]*string{
 //   		jsii.String("idpIdentifiers"),

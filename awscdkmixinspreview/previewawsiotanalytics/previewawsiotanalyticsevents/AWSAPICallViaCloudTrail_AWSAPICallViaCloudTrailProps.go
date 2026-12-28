@@ -9,321 +9,144 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	ErrorCode: &[]*string{
-//   		jsii.String("errorCode"),
-//   	},
-//   	ErrorMessage: &[]*string{
-//   		jsii.String("errorMessage"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RequestParameters: &RequestParameters{
-//   		ChannelName: &[]*string{
-//   			jsii.String("channelName"),
-//   		},
-//   		ChannelStorage: &ChannelStorage{
-//   			CustomerManagedS3: &CustomerManagedS3{
-//   				Bucket: &[]*string{
-//   					jsii.String("bucket"),
-//   				},
-//   				KeyPrefix: &[]*string{
-//   					jsii.String("keyPrefix"),
-//   				},
-//   				RoleArn: &[]*string{
-//   					jsii.String("roleArn"),
-//   				},
-//   			},
-//   		},
-//   		DatasetName: &[]*string{
-//   			jsii.String("datasetName"),
-//   		},
-//   		DatastoreIndexName: &[]*string{
-//   			jsii.String("datastoreIndexName"),
-//   		},
-//   		DatastoreName: &[]*string{
-//   			jsii.String("datastoreName"),
-//   		},
-//   		DatastoreStorage: &ChannelStorage{
-//   			CustomerManagedS3: &CustomerManagedS3{
-//   				Bucket: &[]*string{
-//   					jsii.String("bucket"),
-//   				},
-//   				KeyPrefix: &[]*string{
-//   					jsii.String("keyPrefix"),
-//   				},
-//   				RoleArn: &[]*string{
-//   					jsii.String("roleArn"),
-//   				},
-//   			},
-//   		},
-//   		EndTime: &[]*string{
-//   			jsii.String("endTime"),
-//   		},
-//   		LoggingOptions: &LoggingOptions{
-//   			Enabled: &[]*string{
-//   				jsii.String("enabled"),
-//   			},
-//   		},
-//   		MaxMessages: &[]*string{
-//   			jsii.String("maxMessages"),
-//   		},
-//   		Payloads: &[]RequestParametersItem{
-//   			&RequestParametersItem{
-//   				Address: &[]*string{
-//   					jsii.String("address"),
-//   				},
-//   				BigEndian: &[]*string{
-//   					jsii.String("bigEndian"),
-//   				},
-//   				Capacity: &[]*string{
-//   					jsii.String("capacity"),
-//   				},
-//   				Hb: &[]*f64{
-//   					jsii.Number(123),
-//   				},
-//   				IsReadOnly: &[]*string{
-//   					jsii.String("isReadOnly"),
-//   				},
-//   				Limit: &[]*string{
-//   					jsii.String("limit"),
-//   				},
-//   				Mark: &[]*string{
-//   					jsii.String("mark"),
-//   				},
-//   				NativeByteOrder: &[]*string{
-//   					jsii.String("nativeByteOrder"),
-//   				},
-//   				Offset: &[]*string{
-//   					jsii.String("offset"),
-//   				},
-//   				Position: &[]*string{
-//   					jsii.String("position"),
-//   				},
-//   			},
-//   		},
-//   		PipelineActivity: &PipelineActivity{
-//   			Math: &MathType{
-//   				Attribute: &[]*string{
-//   					jsii.String("attribute"),
-//   				},
-//   				Math: &[]*string{
-//   					jsii.String("math"),
-//   				},
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   			},
-//   		},
-//   		PipelineName: &[]*string{
-//   			jsii.String("pipelineName"),
-//   		},
-//   		QueryAction: &QueryAction{
-//   			SqlQuery: &[]*string{
-//   				jsii.String("sqlQuery"),
-//   			},
-//   		},
-//   		ReprocessingId: &[]*string{
-//   			jsii.String("reprocessingId"),
-//   		},
-//   		ResourceArn: &[]*string{
-//   			jsii.String("resourceArn"),
-//   		},
-//   		RetentionPeriod: &RetentionPeriod{
-//   			NumberOfDays: &[]*string{
-//   				jsii.String("numberOfDays"),
-//   			},
-//   			Unlimited: &[]*string{
-//   				jsii.String("unlimited"),
-//   			},
-//   		},
-//   		Settings: &Settings{
-//   			Timeseries: &Timeseries{
-//   				DimensionAttributes: &[]TimeseriesItem{
-//   					&TimeseriesItem{
-//   						Attribute: &[]*string{
-//   							jsii.String("attribute"),
-//   						},
-//   						Name: &[]*string{
-//   							jsii.String("name"),
-//   						},
-//   					},
-//   				},
-//   				MeasureAttributes: &[]TimeseriesItem{
-//   					&TimeseriesItem{
-//   						Attribute: &[]*string{
-//   							jsii.String("attribute"),
-//   						},
-//   						Name: &[]*string{
-//   							jsii.String("name"),
-//   						},
-//   					},
-//   				},
-//   				TimestampAttribute: &[]*string{
-//   					jsii.String("timestampAttribute"),
-//   				},
-//   			},
-//   		},
-//   		StartTime: &[]*string{
-//   			jsii.String("startTime"),
-//   		},
-//   		TagKeys: &[]*string{
-//   			jsii.String("tagKeys"),
-//   		},
-//   		Tags: &[]RequestParametersItem1{
-//   			&RequestParametersItem1{
-//   				Key: &[]*string{
-//   					jsii.String("key"),
-//   				},
-//   				Value: &[]*string{
-//   					jsii.String("value"),
-//   				},
-//   			},
-//   		},
-//   		VersionId: &[]*string{
-//   			jsii.String("versionId"),
-//   		},
-//   	},
-//   	ResponseElements: &ResponseElements{
-//   		ChannelArn: &[]*string{
-//   			jsii.String("channelArn"),
-//   		},
-//   		ChannelName: &[]*string{
-//   			jsii.String("channelName"),
-//   		},
-//   		DatasetArn: &[]*string{
-//   			jsii.String("datasetArn"),
-//   		},
-//   		DatasetName: &[]*string{
-//   			jsii.String("datasetName"),
-//   		},
-//   		DatastoreArn: &[]*string{
-//   			jsii.String("datastoreArn"),
-//   		},
-//   		DatastoreIndexArn: &[]*string{
-//   			jsii.String("datastoreIndexArn"),
-//   		},
-//   		DatastoreIndexName: &[]*string{
-//   			jsii.String("datastoreIndexName"),
-//   		},
-//   		DatastoreName: &[]*string{
-//   			jsii.String("datastoreName"),
-//   		},
-//   		PipelineArn: &[]*string{
-//   			jsii.String("pipelineArn"),
-//   		},
-//   		PipelineName: &[]*string{
-//   			jsii.String("pipelineName"),
-//   		},
-//   		ReprocessingId: &[]*string{
-//   			jsii.String("reprocessingId"),
-//   		},
-//   		RetentionPeriod: &RetentionPeriod1{
-//   			NumberOfDays: &[]*string{
-//   				jsii.String("numberOfDays"),
-//   			},
-//   			Unlimited: &[]*string{
-//   				jsii.String("unlimited"),
-//   			},
-//   		},
-//   		VersionId: &[]*string{
-//   			jsii.String("versionId"),
-//   		},
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: &[]*string{
-//   			jsii.String("accessKeyId"),
-//   		},
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Arn: &[]*string{
-//   			jsii.String("arn"),
-//   		},
-//   		PrincipalId: &[]*string{
-//   			jsii.String("principalId"),
-//   		},
-//   		SessionContext: &SessionContext{
-//   			Attributes: &Attributes{
-//   				CreationDate: &[]*string{
-//   					jsii.String("creationDate"),
-//   				},
-//   				MfaAuthenticated: &[]*string{
-//   					jsii.String("mfaAuthenticated"),
-//   				},
-//   			},
-//   			SessionIssuer: &SessionIssuer{
-//   				AccountId: &[]*string{
-//   					jsii.String("accountId"),
-//   				},
-//   				Arn: &[]*string{
-//   					jsii.String("arn"),
-//   				},
-//   				PrincipalId: &[]*string{
-//   					jsii.String("principalId"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				UserName: &[]*string{
-//   					jsii.String("userName"),
-//   				},
-//   			},
-//   			WebIdFederationData: &WebIdFederationData{
-//   				Attributes: map[string]*string{
-//   					"attributesKey": jsii.String("attributes"),
-//   				},
-//   				FederatedProvider: &[]*string{
-//   					jsii.String("federatedProvider"),
-//   				},
-//   			},
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   }
+//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
+//   const aWSAPICallViaCloudTrailProps: iotanalytics_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
+//     awsRegion: ['awsRegion'],
+//     errorCode: ['errorCode'],
+//     errorMessage: ['errorMessage'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     requestId: ['requestId'],
+//     requestParameters: {
+//       channelName: ['channelName'],
+//       channelStorage: {
+//         customerManagedS3: {
+//           bucket: ['bucket'],
+//           keyPrefix: ['keyPrefix'],
+//           roleArn: ['roleArn'],
+//         },
+//       },
+//       datasetName: ['datasetName'],
+//       datastoreIndexName: ['datastoreIndexName'],
+//       datastoreName: ['datastoreName'],
+//       datastoreStorage: {
+//         customerManagedS3: {
+//           bucket: ['bucket'],
+//           keyPrefix: ['keyPrefix'],
+//           roleArn: ['roleArn'],
+//         },
+//       },
+//       endTime: ['endTime'],
+//       loggingOptions: {
+//         enabled: ['enabled'],
+//       },
+//       maxMessages: ['maxMessages'],
+//       payloads: [{
+//         address: ['address'],
+//         bigEndian: ['bigEndian'],
+//         capacity: ['capacity'],
+//         hb: [123],
+//         isReadOnly: ['isReadOnly'],
+//         limit: ['limit'],
+//         mark: ['mark'],
+//         nativeByteOrder: ['nativeByteOrder'],
+//         offset: ['offset'],
+//         position: ['position'],
+//       }],
+//       pipelineActivity: {
+//         math: {
+//           attribute: ['attribute'],
+//           math: ['math'],
+//           name: ['name'],
+//         },
+//       },
+//       pipelineName: ['pipelineName'],
+//       queryAction: {
+//         sqlQuery: ['sqlQuery'],
+//       },
+//       reprocessingId: ['reprocessingId'],
+//       resourceArn: ['resourceArn'],
+//       retentionPeriod: {
+//         numberOfDays: ['numberOfDays'],
+//         unlimited: ['unlimited'],
+//       },
+//       settings: {
+//         timeseries: {
+//           dimensionAttributes: [{
+//             attribute: ['attribute'],
+//             name: ['name'],
+//           }],
+//           measureAttributes: [{
+//             attribute: ['attribute'],
+//             name: ['name'],
+//           }],
+//           timestampAttribute: ['timestampAttribute'],
+//         },
+//       },
+//       startTime: ['startTime'],
+//       tagKeys: ['tagKeys'],
+//       tags: [{
+//         key: ['key'],
+//         value: ['value'],
+//       }],
+//       versionId: ['versionId'],
+//     },
+//     responseElements: {
+//       channelArn: ['channelArn'],
+//       channelName: ['channelName'],
+//       datasetArn: ['datasetArn'],
+//       datasetName: ['datasetName'],
+//       datastoreArn: ['datastoreArn'],
+//       datastoreIndexArn: ['datastoreIndexArn'],
+//       datastoreIndexName: ['datastoreIndexName'],
+//       datastoreName: ['datastoreName'],
+//       pipelineArn: ['pipelineArn'],
+//       pipelineName: ['pipelineName'],
+//       reprocessingId: ['reprocessingId'],
+//       retentionPeriod: {
+//         numberOfDays: ['numberOfDays'],
+//         unlimited: ['unlimited'],
+//       },
+//       versionId: ['versionId'],
+//     },
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accessKeyId: ['accessKeyId'],
+//       accountId: ['accountId'],
+//       arn: ['arn'],
+//       principalId: ['principalId'],
+//       sessionContext: {
+//         attributes: {
+//           creationDate: ['creationDate'],
+//           mfaAuthenticated: ['mfaAuthenticated'],
+//         },
+//         sessionIssuer: {
+//           accountId: ['accountId'],
+//           arn: ['arn'],
+//           principalId: ['principalId'],
+//           type: ['type'],
+//           userName: ['userName'],
+//         },
+//         webIdFederationData: {
+//           attributes: {
+//             attributesKey: 'attributes',
+//           },
+//           federatedProvider: ['federatedProvider'],
+//         },
+//       },
+//       type: ['type'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

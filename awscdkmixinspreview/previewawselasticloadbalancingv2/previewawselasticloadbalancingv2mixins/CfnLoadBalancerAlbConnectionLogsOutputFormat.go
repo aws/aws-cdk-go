@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnLoadBalancerAlbConnectionLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnLoadBalancerAlbConnectionLogsOutputFormat()
+//   import { mixins as elasticloadbalancingv2_mixins } from '@aws-cdk/mixins-preview/aws-elasticloadbalancingv2';
+//   const cfnLoadBalancerAlbConnectionLogsOutputFormat = new elasticloadbalancingv2_mixins.CfnLoadBalancerAlbConnectionLogsOutputFormat();
 //
 // Experimental.
 type CfnLoadBalancerAlbConnectionLogsOutputFormat interface {

@@ -47,7 +47,7 @@ func KeyCondition_BeginsWith(keyName *string, arg *string) KeyCondition {
 	return returns
 }
 
-// Condition k BETWEEN arg1 AND arg2, true if k >= arg1 and k <= arg2.
+// Condition k BETWEEN arg1 AND arg2, true if k `>=` arg1 and k `<=` arg2.
 func KeyCondition_Between(keyName *string, arg1 *string, arg2 *string) KeyCondition {
 	_init_.Initialize()
 
@@ -85,7 +85,7 @@ func KeyCondition_Eq(keyName *string, arg *string) KeyCondition {
 	return returns
 }
 
-// Condition k >= arg, true if the key attribute k is greater or equal to the Query argument.
+// Condition k `>=` arg, true if the key attribute k is greater or equal to the Query argument.
 func KeyCondition_Ge(keyName *string, arg *string) KeyCondition {
 	_init_.Initialize()
 
@@ -104,7 +104,7 @@ func KeyCondition_Ge(keyName *string, arg *string) KeyCondition {
 	return returns
 }
 
-// Condition k > arg, true if the key attribute k is greater than the Query argument.
+// Condition k `>` arg, true if the key attribute k is greater than the Query argument.
 func KeyCondition_Gt(keyName *string, arg *string) KeyCondition {
 	_init_.Initialize()
 
@@ -123,7 +123,7 @@ func KeyCondition_Gt(keyName *string, arg *string) KeyCondition {
 	return returns
 }
 
-// Condition k <= arg, true if the key attribute k is less than or equal to the Query argument.
+// Condition k `<=` arg, true if the key attribute k is less than or equal to the Query argument.
 func KeyCondition_Le(keyName *string, arg *string) KeyCondition {
 	_init_.Initialize()
 
@@ -142,7 +142,7 @@ func KeyCondition_Le(keyName *string, arg *string) KeyCondition {
 	return returns
 }
 
-// Condition k < arg, true if the key attribute k is less than the Query argument.
+// Condition k `<` arg, true if the key attribute k is less than the Query argument.
 func KeyCondition_Lt(keyName *string, arg *string) KeyCondition {
 	_init_.Initialize()
 

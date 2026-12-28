@@ -6,19 +6,12 @@ package previewawsgameliftevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   ruleEvaluationMetrics := &RuleEvaluationMetrics{
-//   	FailedCount: &[]*string{
-//   		jsii.String("failedCount"),
-//   	},
-//   	PassedCount: &[]*string{
-//   		jsii.String("passedCount"),
-//   	},
-//   	RuleName: &[]*string{
-//   		jsii.String("ruleName"),
-//   	},
-//   }
+//   import { events as gamelift_events } from '@aws-cdk/mixins-preview/aws-gamelift';
+//   const ruleEvaluationMetrics: gamelift_events.GameLiftMatchmakingEvent.RuleEvaluationMetrics = {
+//     failedCount: ['failedCount'],
+//     passedCount: ['passedCount'],
+//     ruleName: ['ruleName'],
+//   };
 //
 // Experimental.
 type GameLiftMatchmakingEvent_RuleEvaluationMetrics struct {

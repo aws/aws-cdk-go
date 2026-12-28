@@ -4,14 +4,11 @@ package previewawscloudfrontmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnDistributionAccessLogsFirehoseProps := &CfnDistributionAccessLogsFirehoseProps{
-//   	OutputFormat: awscdkmixinspreview.Mixins.CfnDistributionAccessLogsOutputFormat.Firehose_PLAIN,
-//   	RecordFields: &[]CfnDistributionAccessLogsRecordFields{
-//   		awscdkmixinspreview.*Mixins.CfnDistributionAccessLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as cloudfront_mixins } from '@aws-cdk/mixins-preview/aws-cloudfront';
+//   const cfnDistributionAccessLogsFirehoseProps: cloudfront_mixins.CfnDistributionAccessLogsFirehoseProps = {
+//     outputFormat: cloudfront_mixins.CfnDistributionAccessLogsOutputFormat.Firehose.PLAIN,
+//     recordFields: [cloudfront_mixins.CfnDistributionAccessLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnDistributionAccessLogsFirehoseProps struct {

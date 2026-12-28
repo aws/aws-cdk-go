@@ -201,6 +201,12 @@ type CfnRegistryRecord interface {
 	AttrCreatedAt() *string
 	// The identifier of the AWS account that created the registry record.
 	AttrCreatedBy() *string
+	// The timestamp when the workload was quarantined.
+	AttrQuarantinedAt() *string
+	// The AWS account ID that quarantined the workload.
+	AttrQuarantinedBy() *string
+	// The quarantine status of the workload that the record describes.
+	AttrQuarantineStatus() *string
 	// The Amazon Resource Name (ARN) of the registry record.
 	AttrRecordArn() *string
 	// The unique identifier of the registry record.
@@ -487,6 +493,36 @@ func (j *jsiiProxy_CfnRegistryRecord) AttrCreatedBy() *string {
 	_jsii_.Get(
 		j,
 		"attrCreatedBy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnRegistryRecord) AttrQuarantinedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrQuarantinedAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnRegistryRecord) AttrQuarantinedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrQuarantinedBy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnRegistryRecord) AttrQuarantineStatus() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrQuarantineStatus",
 		&returns,
 	)
 	return returns

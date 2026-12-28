@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnEventBusErrorLogs := awscdkmixinspreview.Mixins.NewCfnEventBusErrorLogs()
+//   import { mixins as events_mixins } from '@aws-cdk/mixins-preview/aws-events';
+//   const cfnEventBusErrorLogs = new events_mixins.CfnEventBusErrorLogs();
 //
 type CfnEventBusErrorLogs interface {
 	// Delivers logs to a pre-created delivery destination.

@@ -8,13 +8,12 @@ package awsstepfunctions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   s3LocationProperty := &S3LocationProperty{
-//   	Bucket: jsii.String("bucket"),
-//   	Key: jsii.String("key"),
-//   	Version: jsii.String("version"),
-//   }
+//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
+//   const s3LocationProperty: stepfunctions.CfnStateMachinePropsMixin.S3LocationProperty = {
+//     bucket: 'bucket',
+//     key: 'key',
+//     version: 'version',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-stepfunctions-statemachine-s3location.html
 //

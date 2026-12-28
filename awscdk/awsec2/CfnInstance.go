@@ -24,6 +24,7 @@ import (
 //   	AdditionalInfo: jsii.String("additionalInfo"),
 //   	Affinity: jsii.String("affinity"),
 //   	AvailabilityZone: jsii.String("availabilityZone"),
+//   	AvailabilityZoneId: jsii.String("availabilityZoneId"),
 //   	BlockDeviceMappings: &[]interface{}{
 //   		&BlockDeviceMappingProperty{
 //   			DeviceName: jsii.String("deviceName"),
@@ -35,6 +36,7 @@ import (
 //   				Iops: jsii.Number(123),
 //   				KmsKeyId: jsii.String("kmsKeyId"),
 //   				SnapshotId: jsii.String("snapshotId"),
+//   				Throughput: jsii.Number(123),
 //   				VolumeSize: jsii.Number(123),
 //   				VolumeType: jsii.String("volumeType"),
 //   			},
@@ -228,6 +230,9 @@ type CfnInstance interface {
 	// The Availability Zone of the instance.
 	AvailabilityZone() *string
 	SetAvailabilityZone(val *string)
+	// The ID of the Availability Zone of the instance.
+	AvailabilityZoneId() *string
+	SetAvailabilityZoneId(val *string)
 	// The block device mapping entries that defines the block devices to attach to the instance at launch.
 	BlockDeviceMappings() interface{}
 	SetBlockDeviceMappings(val interface{})
@@ -254,10 +259,14 @@ type CfnInstance interface {
 	EbsOptimized() interface{}
 	SetEbsOptimized(val interface{})
 	// An elastic GPU to associate with the instance.
+	// Deprecated: this property has been deprecated.
 	ElasticGpuSpecifications() interface{}
+	// Deprecated: this property has been deprecated.
 	SetElasticGpuSpecifications(val interface{})
 	// An elastic inference accelerator to associate with the instance.
+	// Deprecated: this property has been deprecated.
 	ElasticInferenceAccelerators() interface{}
+	// Deprecated: this property has been deprecated.
 	SetElasticInferenceAccelerators(val interface{})
 	// Indicates whether the instance is enabled for AWS Nitro Enclaves.
 	EnclaveOptions() interface{}
@@ -675,6 +684,16 @@ func (j *jsiiProxy_CfnInstance) AvailabilityZone() *string {
 	_jsii_.Get(
 		j,
 		"availabilityZone",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnInstance) AvailabilityZoneId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"availabilityZoneId",
 		&returns,
 	)
 	return returns
@@ -1250,6 +1269,14 @@ func (j *jsiiProxy_CfnInstance)SetAvailabilityZone(val *string) {
 	_jsii_.Set(
 		j,
 		"availabilityZone",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnInstance)SetAvailabilityZoneId(val *string) {
+	_jsii_.Set(
+		j,
+		"availabilityZoneId",
 		val,
 	)
 }

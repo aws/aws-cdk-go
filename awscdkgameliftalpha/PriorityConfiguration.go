@@ -54,7 +54,7 @@ package awscdkgameliftalpha
 type PriorityConfiguration struct {
 	// The prioritization order to use for fleet locations, when the PriorityOrder property includes LOCATION.
 	//
-	// Locations are identified by AWS Region codes such as `us-west-2.
+	// Locations are identified by AWS Region codes such as `us-west-2`.
 	//
 	// Each location can only be listed once.
 	// Experimental.

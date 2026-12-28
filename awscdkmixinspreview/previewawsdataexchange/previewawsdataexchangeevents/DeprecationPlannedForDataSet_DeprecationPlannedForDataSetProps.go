@@ -9,102 +9,51 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   deprecationPlannedForDataSetProps := &DeprecationPlannedForDataSetProps{
-//   	DataSet: &DataSet{
-//   		AssetType: &[]*string{
-//   			jsii.String("assetType"),
-//   		},
-//   		Id: &[]*string{
-//   			jsii.String("id"),
-//   		},
-//   		Name: &[]*string{
-//   			jsii.String("name"),
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Notification: &Notification{
-//   		Comment: &[]*string{
-//   			jsii.String("comment"),
-//   		},
-//   		Details: &Details{
-//   			Deprecation: &Deprecation{
-//   				DeprecationAt: &[]*string{
-//   					jsii.String("deprecationAt"),
-//   				},
-//   			},
-//   		},
-//   		Scope: &Scope{
-//   			LakeFormationTagPolicies: &[]LakeFormationTagPolicyDetails{
-//   				&LakeFormationTagPolicyDetails{
-//   					Database: &[]*string{
-//   						jsii.String("database"),
-//   					},
-//   					Table: &[]*string{
-//   						jsii.String("table"),
-//   					},
-//   				},
-//   			},
-//   			RedshiftDataShares: &[]RedshiftDataShareDetails{
-//   				&RedshiftDataShareDetails{
-//   					Arn: &[]*string{
-//   						jsii.String("arn"),
-//   					},
-//   					Database: &[]*string{
-//   						jsii.String("database"),
-//   					},
-//   					Function: &[]*string{
-//   						jsii.String("function"),
-//   					},
-//   					Schema: &[]*string{
-//   						jsii.String("schema"),
-//   					},
-//   					Table: &[]*string{
-//   						jsii.String("table"),
-//   					},
-//   					View: &[]*string{
-//   						jsii.String("view"),
-//   					},
-//   				},
-//   			},
-//   			S3DataAccesses: &[]S3DataAccessDetails{
-//   				&S3DataAccessDetails{
-//   					KeyPrefixes: &[]*string{
-//   						jsii.String("keyPrefixes"),
-//   					},
-//   					Keys: &[]*string{
-//   						jsii.String("keys"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   	Product: &Product{
-//   		Id: &[]*string{
-//   			jsii.String("id"),
-//   		},
-//   		Name: &[]*string{
-//   			jsii.String("name"),
-//   		},
-//   		ProviderContact: &[]*string{
-//   			jsii.String("providerContact"),
-//   		},
-//   	},
-//   }
+//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
+//   const deprecationPlannedForDataSetProps: dataexchange_events.DeprecationPlannedForDataSet.DeprecationPlannedForDataSetProps = {
+//     dataSet: {
+//       assetType: ['assetType'],
+//       id: ['id'],
+//       name: ['name'],
+//     },
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     notification: {
+//       comment: ['comment'],
+//       details: {
+//         deprecation: {
+//           deprecationAt: ['deprecationAt'],
+//         },
+//       },
+//       scope: {
+//         lakeFormationTagPolicies: [{
+//           database: ['database'],
+//           table: ['table'],
+//         }],
+//         redshiftDataShares: [{
+//           arn: ['arn'],
+//           database: ['database'],
+//           function: ['function'],
+//           schema: ['schema'],
+//           table: ['table'],
+//           view: ['view'],
+//         }],
+//         s3DataAccesses: [{
+//           keyPrefixes: ['keyPrefixes'],
+//           keys: ['keys'],
+//         }],
+//       },
+//       type: ['type'],
+//     },
+//     product: {
+//       id: ['id'],
+//       name: ['name'],
+//       providerContact: ['providerContact'],
+//     },
+//   };
 //
 // Experimental.
 type DeprecationPlannedForDataSet_DeprecationPlannedForDataSetProps struct {

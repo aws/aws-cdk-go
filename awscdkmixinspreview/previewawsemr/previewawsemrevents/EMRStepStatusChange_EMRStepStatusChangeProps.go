@@ -9,42 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eMRStepStatusChangeProps := &EMRStepStatusChangeProps{
-//   	ActionOnFailure: &[]*string{
-//   		jsii.String("actionOnFailure"),
-//   	},
-//   	ClusterId: &[]*string{
-//   		jsii.String("clusterId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Message: &[]*string{
-//   		jsii.String("message"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Severity: &[]*string{
-//   		jsii.String("severity"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   	StepId: &[]*string{
-//   		jsii.String("stepId"),
-//   	},
-//   }
+//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
+//   const eMRStepStatusChangeProps: emr_events.EMRStepStatusChange.EMRStepStatusChangeProps = {
+//     actionOnFailure: ['actionOnFailure'],
+//     clusterId: ['clusterId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     message: ['message'],
+//     name: ['name'],
+//     severity: ['severity'],
+//     state: ['state'],
+//     stepId: ['stepId'],
+//   };
 //
 // Experimental.
 type EMRStepStatusChange_EMRStepStatusChangeProps struct {

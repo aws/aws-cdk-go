@@ -71,6 +71,8 @@ type HlsManifestConfiguration struct {
 	// When enabled, MediaPackage URL-encodes the query string for API requests for HLS child manifests to comply with AWS Signature Version 4 (SigV4) signature signing protocol.
 	//
 	// For more information, see AWS Signature Version 4 for API requests in AWS Identity and Access Management User Guide.
+	// See: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_sigv.html
+	//
 	// Default: false.
 	//
 	// Experimental.

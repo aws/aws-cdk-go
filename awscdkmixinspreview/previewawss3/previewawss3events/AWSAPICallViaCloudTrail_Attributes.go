@@ -6,16 +6,11 @@ package previewawss3events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   attributes := &Attributes{
-//   	CreationDate: &[]*string{
-//   		jsii.String("creationDate"),
-//   	},
-//   	MfaAuthenticated: &[]*string{
-//   		jsii.String("mfaAuthenticated"),
-//   	},
-//   }
+//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
+//   const attributes: s3_events.AWSAPICallViaCloudTrail.Attributes = {
+//     creationDate: ['creationDate'],
+//     mfaAuthenticated: ['mfaAuthenticated'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Attributes struct {

@@ -59,6 +59,10 @@ type UserProps struct {
 	// an IAM entity. An entity's permissions boundary allows it to perform only
 	// the actions that are allowed by both its identity-based policies and its
 	// permissions boundaries.
+	//
+	// See {@link https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-role.html#cfn-iam-role-permissionsboundary}
+	// See: https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html
+	//
 	// Default: - No permissions boundary.
 	//
 	PermissionsBoundary IManagedPolicy `field:"optional" json:"permissionsBoundary" yaml:"permissionsBoundary"`

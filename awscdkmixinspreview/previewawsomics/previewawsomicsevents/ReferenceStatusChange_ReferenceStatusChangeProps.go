@@ -9,39 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   referenceStatusChangeProps := &ReferenceStatusChangeProps{
-//   	Arn: &[]*string{
-//   		jsii.String("arn"),
-//   	},
-//   	CreationJobId: &[]*string{
-//   		jsii.String("creationJobId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Id: &[]*string{
-//   		jsii.String("id"),
-//   	},
-//   	OmicsVersion: &[]*string{
-//   		jsii.String("omicsVersion"),
-//   	},
-//   	ReferenceStoreId: &[]*string{
-//   		jsii.String("referenceStoreId"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
+//   const referenceStatusChangeProps: omics_events.ReferenceStatusChange.ReferenceStatusChangeProps = {
+//     arn: ['arn'],
+//     creationJobId: ['creationJobId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     id: ['id'],
+//     omicsVersion: ['omicsVersion'],
+//     referenceStoreId: ['referenceStoreId'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type ReferenceStatusChange_ReferenceStatusChangeProps struct {

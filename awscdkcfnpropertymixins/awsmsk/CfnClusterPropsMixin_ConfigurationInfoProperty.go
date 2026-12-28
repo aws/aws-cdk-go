@@ -6,12 +6,11 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   configurationInfoProperty := &ConfigurationInfoProperty{
-//   	Arn: jsii.String("arn"),
-//   	Revision: jsii.Number(123),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const configurationInfoProperty: msk.CfnClusterPropsMixin.ConfigurationInfoProperty = {
+//     arn: 'arn',
+//     revision: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-configurationinfo.html
 //

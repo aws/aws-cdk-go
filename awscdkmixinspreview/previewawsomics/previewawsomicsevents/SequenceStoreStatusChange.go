@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sequenceStoreStatusChange := awscdkmixinspreview.Events.NewSequenceStoreStatusChange()
+//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
+//   const sequenceStoreStatusChange = new omics_events.SequenceStoreStatusChange();
 //
 // Experimental.
 type SequenceStoreStatusChange interface {

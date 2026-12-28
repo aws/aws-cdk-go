@@ -23,7 +23,7 @@ import (
 //   	DestinationBucket: DestinationBucket,
 //   })
 //
-//   deployment.HandlerRole.AddToPolicy(
+//   deployment.HandlerRole.AddToPrincipalPolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("kms:Decrypt"),
@@ -91,7 +91,7 @@ type BucketDeploymentProps struct {
 	// Default: - Guessed from the file extension.
 	//
 	ContentType *string `field:"optional" json:"contentType" yaml:"contentType"`
-	// Key prefix in the destination bucket. Must be <=104 characters.
+	// Key prefix in the destination bucket. Must be `<=`104 characters.
 	//
 	// If it's set with prune: true, it will only prune files with the prefix.
 	//
@@ -253,7 +253,7 @@ type BucketDeploymentProps struct {
 	// Mount an EFS file system.
 	//
 	// Enable this if your assets are large and you encounter disk space errors.
-	// Enabling this option will require a VPC to be specified.
+	//  Enabling this option will require a VPC to be specified.
 	// Default: - No EFS. Lambda has access only to 512MB of disk space.
 	//
 	UseEfs *bool `field:"optional" json:"useEfs" yaml:"useEfs"`

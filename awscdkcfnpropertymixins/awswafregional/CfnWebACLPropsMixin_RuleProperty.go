@@ -13,15 +13,14 @@ package awswafregional
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ruleProperty := &RuleProperty{
-//   	Action: &ActionProperty{
-//   		Type: jsii.String("type"),
-//   	},
-//   	Priority: jsii.Number(123),
-//   	RuleId: jsii.String("ruleId"),
-//   }
+//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
+//   const ruleProperty: wafregional.CfnWebACLPropsMixin.RuleProperty = {
+//     action: {
+//       type: 'type',
+//     },
+//     priority: 123,
+//     ruleId: 'ruleId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafregional-webacl-rule.html
 //

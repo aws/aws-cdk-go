@@ -47,11 +47,11 @@ import (
 //
 type CustomDataIdentifier interface {
 	DataIdentifier
-	// - the name of the custom data identifier.
+	// the name of the custom data identifier.
 	//
 	// This cannot share the same name as a managed data identifier.
 	Name() *string
-	// - the regular expression to detect and mask log events for.
+	// the regular expression to detect and mask log events for.
 	Regex() *string
 	// String representation of a CustomDataIdentifier.
 	//

@@ -12,8 +12,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVPCEncryptionControlProps := &CfnVPCEncryptionControlProps{
+//   	ApiGatewayV2ExclusionInput: jsii.String("apiGatewayV2ExclusionInput"),
 //   	EgressOnlyInternetGatewayExclusionInput: jsii.String("egressOnlyInternetGatewayExclusionInput"),
 //   	ElasticFileSystemExclusionInput: jsii.String("elasticFileSystemExclusionInput"),
+//   	GlobalAcceleratorExclusionInput: jsii.String("globalAcceleratorExclusionInput"),
 //   	InternetGatewayExclusionInput: jsii.String("internetGatewayExclusionInput"),
 //   	LambdaExclusionInput: jsii.String("lambdaExclusionInput"),
 //   	Mode: jsii.String("mode"),
@@ -33,6 +35,10 @@ import (
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html
 //
 type CfnVPCEncryptionControlProps struct {
+	// Used to enable or disable API Gateway V2 exclusion.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-apigatewayv2exclusioninput
+	//
+	ApiGatewayV2ExclusionInput *string `field:"optional" json:"apiGatewayV2ExclusionInput" yaml:"apiGatewayV2ExclusionInput"`
 	// Specifies whether to exclude egress-only internet gateway traffic from encryption enforcement.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-egressonlyinternetgatewayexclusioninput
 	//
@@ -41,6 +47,10 @@ type CfnVPCEncryptionControlProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-elasticfilesystemexclusioninput
 	//
 	ElasticFileSystemExclusionInput *string `field:"optional" json:"elasticFileSystemExclusionInput" yaml:"elasticFileSystemExclusionInput"`
+	// Used to enable or disable Global Accelerator exclusion.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-globalacceleratorexclusioninput
+	//
+	GlobalAcceleratorExclusionInput *string `field:"optional" json:"globalAcceleratorExclusionInput" yaml:"globalAcceleratorExclusionInput"`
 	// Specifies whether to exclude internet gateway traffic from encryption enforcement.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-internetgatewayexclusioninput
 	//

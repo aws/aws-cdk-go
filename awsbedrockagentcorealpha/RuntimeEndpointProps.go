@@ -22,12 +22,12 @@ package awsbedrockagentcorealpha
 //
 // Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 type RuntimeEndpointProps struct {
-	// The ID of the agent runtime to associate with this endpoint This is the unique identifier of the runtime resource Pattern: ^[a-zA-Z][a-zA-Z0-9_]{0,99}-[a-zA-Z0-9]{10}$.
+	// The ID of the agent runtime to associate with this endpoint This is the unique identifier of the runtime resource Pattern: `^[a-zA-Z][a-zA-Z0-9_]{0,99}-[a-zA-Z0-9]{10}$`.
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	AgentRuntimeId *string `field:"required" json:"agentRuntimeId" yaml:"agentRuntimeId"`
 	// The version of the agent runtime to use for this endpoint If not specified, the endpoint will point to version "1" of the runtime.
 	//
-	// Pattern: ^([1-9][0-9]{0,4})$.
+	// Pattern: `^([1-9][0-9]{0,4})$`.
 	// Default: "1".
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
@@ -37,12 +37,12 @@ type RuntimeEndpointProps struct {
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// The name of the agent runtime endpoint Valid characters are a-z, A-Z, 0-9, _ (underscore) Must start with a letter and can be up to 48 characters long Pattern: ^[a-zA-Z][a-zA-Z0-9_]{0,47}$.
+	// The name of the agent runtime endpoint Valid characters are a-z, A-Z, 0-9, _ (underscore) Must start with a letter and can be up to 48 characters long Pattern: `^[a-zA-Z][a-zA-Z0-9_]{0,47}$`.
 	// Default: - auto generate.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.
 	EndpointName *string `field:"optional" json:"endpointName" yaml:"endpointName"`
-	// Tags for the agent runtime endpoint A list of key:value pairs of tags to apply to this RuntimeEndpoint resource Pattern: ^[a-zA-Z0-9\s._:/=+@-]*$.
+	// Tags for the agent runtime endpoint A list of key:value pairs of tags to apply to this RuntimeEndpoint resource Pattern: `^[a-zA-Z0-9\s._:/=+@-]*$`.
 	// Default: {} - no tags.
 	//
 	// Deprecated: Use the equivalent construct from `aws-cdk-lib/aws-bedrockagentcore` instead.

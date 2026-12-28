@@ -6,27 +6,16 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   overridesItem := &OverridesItem{
-//   	Command: &[]*string{
-//   		jsii.String("command"),
-//   	},
-//   	Cpu: &[]*string{
-//   		jsii.String("cpu"),
-//   	},
-//   	Environment: &[]map[string]*string{
-//   		map[string]*string{
-//   			"environmentKey": jsii.String("environment"),
-//   		},
-//   	},
-//   	Memory: &[]*string{
-//   		jsii.String("memory"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   }
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
+//   const overridesItem: ecs_events.ECSTaskStateChange.OverridesItem = {
+//     command: ['command'],
+//     cpu: ['cpu'],
+//     environment: [{
+//       environmentKey: 'environment',
+//     }],
+//     memory: ['memory'],
+//     name: ['name'],
+//   };
 //
 // Experimental.
 type ECSTaskStateChange_OverridesItem struct {

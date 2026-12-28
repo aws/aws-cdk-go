@@ -17,28 +17,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_storagegateway as storagegateway } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnTapePropsMixin := awscdkcfnpropertymixins.Aws_storagegateway.NewCfnTapePropsMixin(&CfnTapeMixinProps{
-//   	GatewayArn: jsii.String("gatewayArn"),
-//   	KmsEncrypted: jsii.Boolean(false),
-//   	KmsKey: jsii.String("kmsKey"),
-//   	PoolId: jsii.String("poolId"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	TapeBarcode: jsii.String("tapeBarcode"),
-//   	TapeSizeInBytes: jsii.Number(123),
-//   	Worm: jsii.Boolean(false),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnTapePropsMixin = new storagegateway.CfnTapePropsMixin({
+//     gatewayArn: 'gatewayArn',
+//     kmsEncrypted: false,
+//     kmsKey: 'kmsKey',
+//     poolId: 'poolId',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     tapeBarcode: 'tapeBarcode',
+//     tapeSizeInBytes: 123,
+//     worm: false,
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-storagegateway-tape.html
 //

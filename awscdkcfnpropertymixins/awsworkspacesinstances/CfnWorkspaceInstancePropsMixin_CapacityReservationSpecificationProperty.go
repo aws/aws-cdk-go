@@ -4,15 +4,14 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   capacityReservationSpecificationProperty := &CapacityReservationSpecificationProperty{
-//   	CapacityReservationPreference: jsii.String("capacityReservationPreference"),
-//   	CapacityReservationTarget: &CapacityReservationTargetProperty{
-//   		CapacityReservationId: jsii.String("capacityReservationId"),
-//   		CapacityReservationResourceGroupArn: jsii.String("capacityReservationResourceGroupArn"),
-//   	},
-//   }
+//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
+//   const capacityReservationSpecificationProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.CapacityReservationSpecificationProperty = {
+//     capacityReservationPreference: 'capacityReservationPreference',
+//     capacityReservationTarget: {
+//       capacityReservationId: 'capacityReservationId',
+//       capacityReservationResourceGroupArn: 'capacityReservationResourceGroupArn',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-capacityreservationspecification.html
 //

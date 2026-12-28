@@ -26,7 +26,7 @@ import (
 //   		jsii.String("amazon.com"),
 //   	},
 //   	EnableLogging: jsii.Boolean(false),
-//   	DesiredTaskCount: jsii.Number(2),
+//   	MinScalingCapacity: jsii.Number(2),
 //   	Environment: map[string]*string{
 //   		"TEST_ENVIRONMENT_VARIABLE1": jsii.String("test environment variable 1 value"),
 //   		"TEST_ENVIRONMENT_VARIABLE2": jsii.String("test environment variable 2 value"),

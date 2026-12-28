@@ -9,42 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eCRReplicationActionProps := &ECRReplicationActionProps{
-//   	ActionType: &[]*string{
-//   		jsii.String("actionType"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ImageDigest: &[]*string{
-//   		jsii.String("imageDigest"),
-//   	},
-//   	ImageTag: &[]*string{
-//   		jsii.String("imageTag"),
-//   	},
-//   	RepositoryName: &[]*string{
-//   		jsii.String("repositoryName"),
-//   	},
-//   	Result: &[]*string{
-//   		jsii.String("result"),
-//   	},
-//   	SourceAccount: &[]*string{
-//   		jsii.String("sourceAccount"),
-//   	},
-//   	SourceRegion: &[]*string{
-//   		jsii.String("sourceRegion"),
-//   	},
-//   }
+//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
+//   const eCRReplicationActionProps: ecr_events.ECRReplicationAction.ECRReplicationActionProps = {
+//     actionType: ['actionType'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     imageDigest: ['imageDigest'],
+//     imageTag: ['imageTag'],
+//     repositoryName: ['repositoryName'],
+//     result: ['result'],
+//     sourceAccount: ['sourceAccount'],
+//     sourceRegion: ['sourceRegion'],
+//   };
 //
 // Experimental.
 type ECRReplicationAction_ECRReplicationActionProps struct {

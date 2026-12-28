@@ -6,30 +6,17 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   authenticationResult := &AuthenticationResult{
-//   	AudioAggregationEndedAt: &[]*string{
-//   		jsii.String("audioAggregationEndedAt"),
-//   	},
-//   	AudioAggregationStartedAt: &[]*string{
-//   		jsii.String("audioAggregationStartedAt"),
-//   	},
-//   	AuthenticationResultId: &[]*string{
-//   		jsii.String("authenticationResultId"),
-//   	},
-//   	Configuration: &ConfigurationAuthentication{
-//   		AcceptanceThreshold: &[]*string{
-//   			jsii.String("acceptanceThreshold"),
-//   		},
-//   	},
-//   	Decision: &[]*string{
-//   		jsii.String("decision"),
-//   	},
-//   	Score: &[]*string{
-//   		jsii.String("score"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const authenticationResult: voiceid_events.VoiceIdEvaluateSessionAction.AuthenticationResult = {
+//     audioAggregationEndedAt: ['audioAggregationEndedAt'],
+//     audioAggregationStartedAt: ['audioAggregationStartedAt'],
+//     authenticationResultId: ['authenticationResultId'],
+//     configuration: {
+//       acceptanceThreshold: ['acceptanceThreshold'],
+//     },
+//     decision: ['decision'],
+//     score: ['score'],
+//   };
 //
 // Experimental.
 type VoiceIdEvaluateSessionAction_AuthenticationResult struct {

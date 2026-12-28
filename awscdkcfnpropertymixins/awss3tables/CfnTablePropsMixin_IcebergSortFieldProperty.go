@@ -6,14 +6,13 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   icebergSortFieldProperty := &IcebergSortFieldProperty{
-//   	Direction: jsii.String("direction"),
-//   	NullOrder: jsii.String("nullOrder"),
-//   	SourceId: jsii.Number(123),
-//   	Transform: jsii.String("transform"),
-//   }
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
+//   const icebergSortFieldProperty: s3tables.CfnTablePropsMixin.IcebergSortFieldProperty = {
+//     direction: 'direction',
+//     nullOrder: 'nullOrder',
+//     sourceId: 123,
+//     transform: 'transform',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-table-icebergsortfield.html
 //

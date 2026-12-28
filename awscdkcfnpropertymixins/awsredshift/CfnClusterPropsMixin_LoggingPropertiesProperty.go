@@ -6,16 +6,13 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   loggingPropertiesProperty := &LoggingPropertiesProperty{
-//   	BucketName: jsii.String("bucketName"),
-//   	LogDestinationType: jsii.String("logDestinationType"),
-//   	LogExports: &[]*string{
-//   		jsii.String("logExports"),
-//   	},
-//   	S3KeyPrefix: jsii.String("s3KeyPrefix"),
-//   }
+//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
+//   const loggingPropertiesProperty: redshift.CfnClusterPropsMixin.LoggingPropertiesProperty = {
+//     bucketName: 'bucketName',
+//     logDestinationType: 'logDestinationType',
+//     logExports: ['logExports'],
+//     s3KeyPrefix: 's3KeyPrefix',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-cluster-loggingproperties.html
 //

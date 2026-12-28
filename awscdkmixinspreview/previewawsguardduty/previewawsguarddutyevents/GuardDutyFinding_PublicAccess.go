@@ -6,63 +6,36 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   publicAccess := &PublicAccess{
-//   	EffectivePermission: &[]*string{
-//   		jsii.String("effectivePermission"),
-//   	},
-//   	PermissionConfiguration: &PermissionConfiguration{
-//   		AccountLevelPermissions: &AccountLevelPermissions{
-//   			BlockPublicAccess: &BlockPublicAccess{
-//   				BlockPublicAcls: &[]*string{
-//   					jsii.String("blockPublicAcls"),
-//   				},
-//   				BlockPublicPolicy: &[]*string{
-//   					jsii.String("blockPublicPolicy"),
-//   				},
-//   				IgnorePublicAcls: &[]*string{
-//   					jsii.String("ignorePublicAcls"),
-//   				},
-//   				RestrictPublicBuckets: &[]*string{
-//   					jsii.String("restrictPublicBuckets"),
-//   				},
-//   			},
-//   		},
-//   		BucketLevelPermissions: &BucketLevelPermissions{
-//   			AccessControlList: &AccessControlList{
-//   				AllowsPublicReadAccess: &[]*string{
-//   					jsii.String("allowsPublicReadAccess"),
-//   				},
-//   				AllowsPublicWriteAccess: &[]*string{
-//   					jsii.String("allowsPublicWriteAccess"),
-//   				},
-//   			},
-//   			BlockPublicAccess: &BlockPublicAccess{
-//   				BlockPublicAcls: &[]*string{
-//   					jsii.String("blockPublicAcls"),
-//   				},
-//   				BlockPublicPolicy: &[]*string{
-//   					jsii.String("blockPublicPolicy"),
-//   				},
-//   				IgnorePublicAcls: &[]*string{
-//   					jsii.String("ignorePublicAcls"),
-//   				},
-//   				RestrictPublicBuckets: &[]*string{
-//   					jsii.String("restrictPublicBuckets"),
-//   				},
-//   			},
-//   			BucketPolicy: &AccessControlList{
-//   				AllowsPublicReadAccess: &[]*string{
-//   					jsii.String("allowsPublicReadAccess"),
-//   				},
-//   				AllowsPublicWriteAccess: &[]*string{
-//   					jsii.String("allowsPublicWriteAccess"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const publicAccess: guardduty_events.GuardDutyFinding.PublicAccess = {
+//     effectivePermission: ['effectivePermission'],
+//     permissionConfiguration: {
+//       accountLevelPermissions: {
+//         blockPublicAccess: {
+//           blockPublicAcls: ['blockPublicAcls'],
+//           blockPublicPolicy: ['blockPublicPolicy'],
+//           ignorePublicAcls: ['ignorePublicAcls'],
+//           restrictPublicBuckets: ['restrictPublicBuckets'],
+//         },
+//       },
+//       bucketLevelPermissions: {
+//         accessControlList: {
+//           allowsPublicReadAccess: ['allowsPublicReadAccess'],
+//           allowsPublicWriteAccess: ['allowsPublicWriteAccess'],
+//         },
+//         blockPublicAccess: {
+//           blockPublicAcls: ['blockPublicAcls'],
+//           blockPublicPolicy: ['blockPublicPolicy'],
+//           ignorePublicAcls: ['ignorePublicAcls'],
+//           restrictPublicBuckets: ['restrictPublicBuckets'],
+//         },
+//         bucketPolicy: {
+//           allowsPublicReadAccess: ['allowsPublicReadAccess'],
+//           allowsPublicWriteAccess: ['allowsPublicWriteAccess'],
+//         },
+//       },
+//     },
+//   };
 //
 // Experimental.
 type GuardDutyFinding_PublicAccess struct {

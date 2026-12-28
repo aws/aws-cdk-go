@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fTPServerDirectoryDeleteFailed := awscdkmixinspreview.Events.NewFTPServerDirectoryDeleteFailed()
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const fTPServerDirectoryDeleteFailed = new transfer_events.FTPServerDirectoryDeleteFailed();
 //
 // Experimental.
 type FTPServerDirectoryDeleteFailed interface {

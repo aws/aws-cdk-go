@@ -47,19 +47,21 @@ import (
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-publicpremiumrepository.html
 //
 type CfnPublicPremiumRepositoryProps struct {
-	// The IDs of the AWS Marketplace products that grant access to the premium repository.
+	// The list of AWS Marketplace product IDs for the premium repository.
 	//
-	// Buyers entitled to any of these products can pull from the repository. You must own each product as an AWS Marketplace seller.
+	// You can specify from one to five product IDs. Your account must own each product, and each product must have an Amazon ECR Public Premium delivery option. You can't specify the same product ID more than once. You can remove a product only while the repository is in the DRAFT state. After the repository leaves the DRAFT state, you can only add products.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-publicpremiumrepository.html#cfn-ecr-publicpremiumrepository-marketplaceproducts
 	//
 	MarketplaceProducts *[]*string `field:"required" json:"marketplaceProducts" yaml:"marketplaceProducts"`
 	// The name to use for the premium repository.
 	//
-	// The repository name may be specified on its own (such as nginx-web-app) or it can be prepended with a namespace to group the repository into a category (such as project-a/nginx-web-app). You can't change the name after the repository is created.
+	// You can specify the name on its own (for example nginx-web-app) or prepend a namespace to group the repository into a category (for example project-a/nginx-web-app). You can give a premium repository the same name as a free repository in the same registry.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-publicpremiumrepository.html#cfn-ecr-publicpremiumrepository-repositoryname
 	//
 	RepositoryName *string `field:"required" json:"repositoryName" yaml:"repositoryName"`
-	// The details about the premium repository that are displayed in the Amazon ECR Public Gallery.
+	// The details about the premium repository that are publicly visible in the Amazon ECR Public Gallery.
+	//
+	// A premium repository is listed in the Amazon ECR Public Gallery when it's AVAILABLE and at least one of its AWS Marketplace products is public. This resource doesn't manage the repository logo.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-publicpremiumrepository.html#cfn-ecr-publicpremiumrepository-repositorycatalogdata
 	//
 	RepositoryCatalogData interface{} `field:"optional" json:"repositoryCatalogData" yaml:"repositoryCatalogData"`
@@ -68,11 +70,13 @@ type CfnPublicPremiumRepositoryProps struct {
 	RepositoryPolicyText interface{} `field:"optional" json:"repositoryPolicyText" yaml:"repositoryPolicyText"`
 	// The state of the premium repository.
 	//
-	// In DRAFT, only the publisher can access the repository. In AVAILABLE, entitled buyers can pull from the repository and it can appear in the Amazon ECR Public Gallery. In HIDDEN, entitled buyers can still pull but the repository doesn't appear in the Gallery. You can create a repository in DRAFT or AVAILABLE, but not HIDDEN. If you don't specify a state, the repository is created in DRAFT. You can change DRAFT to AVAILABLE, and AVAILABLE to or from HIDDEN. You can't change the state back to DRAFT.
+	// A premium repository in the DRAFT state is only accessible to you. In the AVAILABLE state, entitled buyers can pull from the repository, and it's listed in the Amazon ECR Public Gallery when at least one of its AWS Marketplace products is public. In the HIDDEN state, the repository isn't listed in the Amazon ECR Public Gallery, but buyers with an active entitlement can still pull from it. A repository can move from DRAFT to AVAILABLE, and between AVAILABLE and HIDDEN. It can't return to DRAFT. If you don't specify a state, the repository is created in DRAFT. You can't create a repository in the HIDDEN state. If you remove State from your template, the state doesn't change.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-publicpremiumrepository.html#cfn-ecr-publicpremiumrepository-state
 	//
 	State *string `field:"optional" json:"state" yaml:"state"`
-	// An array of key-value pairs to apply to this resource.
+	// The metadata that you apply to the premium repository to help categorize and organize your repositories.
+	//
+	// Each tag consists of a key and a value. You define both of them.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ecr-publicpremiumrepository.html#cfn-ecr-publicpremiumrepository-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`

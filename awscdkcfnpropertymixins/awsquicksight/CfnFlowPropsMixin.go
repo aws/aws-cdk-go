@@ -15,28 +15,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var flowDefinition interface{}
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnFlowPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnFlowPropsMixin(&CfnFlowMixinProps{
-//   	AwsAccountId: jsii.String("awsAccountId"),
-//   	Description: jsii.String("description"),
-//   	FlowDefinition: flowDefinition,
-//   	Name: jsii.String("name"),
-//   	Permissions: &[]interface{}{
-//   		&PermissionProperty{
-//   			Actions: &[]*string{
-//   				jsii.String("actions"),
-//   			},
-//   			Principal: jsii.String("principal"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const flowDefinition: any;
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnFlowPropsMixin = new quicksight.CfnFlowPropsMixin({
+//     awsAccountId: 'awsAccountId',
+//     description: 'description',
+//     flowDefinition: flowDefinition,
+//     name: 'name',
+//     permissions: [{
+//       actions: ['actions'],
+//       principal: 'principal',
+//     }],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html
 //

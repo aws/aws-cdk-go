@@ -933,7 +933,7 @@ rds.NewDatabaseInstance(this, jsii.String("InstanceWithUsernameAndPassword"), &D
 	Credentials: rds.Credentials_FromPassword(jsii.String("postgres"), awscdk.SecretValue_SsmSecure(jsii.String("/dbPassword"), jsii.String("1"))),
 })
 
-mySecret := secretsmanager.Secret_FromSecretName(this, jsii.String("DBSecret"), jsii.String("myDBLoginInfo"))
+mySecret := secretsmanager.Secret_FromSecretNameV2(this, jsii.String("DBSecret"), jsii.String("myDBLoginInfo"))
 rds.NewDatabaseInstance(this, jsii.String("InstanceWithSecretLogin"), &DatabaseInstanceProps{
 	Engine: Engine,
 	Vpc: Vpc,

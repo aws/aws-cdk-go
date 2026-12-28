@@ -108,6 +108,10 @@ func (j *jsiiProxy_CfnPermission) validateSetNameParameters(val *string) error {
 	return nil
 }
 
+func (j *jsiiProxy_CfnPermission) validateSetPermissionTemplateParametersParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CfnPermission) validateSetPolicyTemplateParameters(val interface{}) error {
 	return nil
 }

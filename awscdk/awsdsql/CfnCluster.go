@@ -60,6 +60,21 @@ import (
 //   		WitnessRegion: jsii.String("witnessRegion"),
 //   	},
 //   	PolicyDocument: jsii.String("policyDocument"),
+//   	RecoveryPeriodInDays: jsii.Number(123),
+//   	Source: &SourceProperty{
+//   		PointInTime: &PointInTimeSourceProperty{
+//   			SourceClusterIdentifier: jsii.String("sourceClusterIdentifier"),
+//   			Target: &PointInTimeTargetProperty{
+//   				Timespec: &TimespecProperty{
+//   					Seconds: jsii.Number(123),
+//
+//   					// the properties below are optional
+//   					Nanoseconds: jsii.Number(123),
+//   				},
+//   				Timestamp: jsii.String("timestamp"),
+//   			},
+//   		},
+//   	},
 //   	Tags: &[]CfnTag{
 //   		&CfnTag{
 //   			Key: jsii.String("key"),
@@ -147,11 +162,17 @@ type CfnCluster interface {
 	// A resource-based policy document in JSON format.
 	PolicyDocument() *string
 	SetPolicyDocument(val *string)
+	// The number of days the cluster can be recovered back to, from 0 to 35.
+	RecoveryPeriodInDays() *float64
+	SetRecoveryPeriodInDays(val *float64)
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
 	//
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
 	// coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
 	Ref() *string
+	// Creates this cluster from another cluster's data.
+	Source() interface{}
+	SetSource(val interface{})
 	// The stack in which this element is defined.
 	//
 	// CfnElements must be defined within a stack scope (directly or indirectly).
@@ -583,11 +604,31 @@ func (j *jsiiProxy_CfnCluster) PolicyDocument() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CfnCluster) RecoveryPeriodInDays() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"recoveryPeriodInDays",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnCluster) Ref() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"ref",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnCluster) Source() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"source",
 		&returns,
 	)
 	return returns
@@ -708,6 +749,25 @@ func (j *jsiiProxy_CfnCluster)SetPolicyDocument(val *string) {
 	_jsii_.Set(
 		j,
 		"policyDocument",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnCluster)SetRecoveryPeriodInDays(val *float64) {
+	_jsii_.Set(
+		j,
+		"recoveryPeriodInDays",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnCluster)SetSource(val interface{}) {
+	if err := j.validateSetSourceParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"source",
 		val,
 	)
 }

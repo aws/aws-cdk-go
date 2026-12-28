@@ -6,94 +6,45 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   ebsVolumeScanDetails := &EbsVolumeScanDetails{
-//   	ScanCompletedAt: &[]*string{
-//   		jsii.String("scanCompletedAt"),
-//   	},
-//   	ScanDetections: &ScanDetections{
-//   		HighestSeverityThreatDetails: &HighestSeverityThreatDetails{
-//   			Count: &[]*string{
-//   				jsii.String("count"),
-//   			},
-//   			Severity: &[]*string{
-//   				jsii.String("severity"),
-//   			},
-//   			ThreatName: &[]*string{
-//   				jsii.String("threatName"),
-//   			},
-//   		},
-//   		ScannedItemCount: &ScannedItemCount{
-//   			Files: &[]*string{
-//   				jsii.String("files"),
-//   			},
-//   			TotalGb: &[]*string{
-//   				jsii.String("totalGb"),
-//   			},
-//   			Volumes: &[]*string{
-//   				jsii.String("volumes"),
-//   			},
-//   		},
-//   		ThreatDetectedByName: &ThreatDetectedByName{
-//   			ItemCount: &[]*string{
-//   				jsii.String("itemCount"),
-//   			},
-//   			Shortened: &[]*string{
-//   				jsii.String("shortened"),
-//   			},
-//   			ThreatNames: &[]ThreatDetectedByNameItem{
-//   				&ThreatDetectedByNameItem{
-//   					FilePaths: &[]ThreatDetectedByNameItemItem{
-//   						&ThreatDetectedByNameItemItem{
-//   							FileName: &[]*string{
-//   								jsii.String("fileName"),
-//   							},
-//   							FilePath: &[]*string{
-//   								jsii.String("filePath"),
-//   							},
-//   							Hash: &[]*string{
-//   								jsii.String("hash"),
-//   							},
-//   							VolumeArn: &[]*string{
-//   								jsii.String("volumeArn"),
-//   							},
-//   						},
-//   					},
-//   					ItemCount: &[]*string{
-//   						jsii.String("itemCount"),
-//   					},
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   					Severity: &[]*string{
-//   						jsii.String("severity"),
-//   					},
-//   				},
-//   			},
-//   			UniqueThreatNameCount: &[]*string{
-//   				jsii.String("uniqueThreatNameCount"),
-//   			},
-//   		},
-//   		ThreatsDetectedItemCount: &ThreatsDetectedItemCount{
-//   			Files: &[]*string{
-//   				jsii.String("files"),
-//   			},
-//   		},
-//   	},
-//   	ScanId: &[]*string{
-//   		jsii.String("scanId"),
-//   	},
-//   	ScanStartedAt: &[]*string{
-//   		jsii.String("scanStartedAt"),
-//   	},
-//   	Sources: &[]*string{
-//   		jsii.String("sources"),
-//   	},
-//   	TriggerFindingId: &[]*string{
-//   		jsii.String("triggerFindingId"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const ebsVolumeScanDetails: guardduty_events.GuardDutyFinding.EbsVolumeScanDetails = {
+//     scanCompletedAt: ['scanCompletedAt'],
+//     scanDetections: {
+//       highestSeverityThreatDetails: {
+//         count: ['count'],
+//         severity: ['severity'],
+//         threatName: ['threatName'],
+//       },
+//       scannedItemCount: {
+//         files: ['files'],
+//         totalGb: ['totalGb'],
+//         volumes: ['volumes'],
+//       },
+//       threatDetectedByName: {
+//         itemCount: ['itemCount'],
+//         shortened: ['shortened'],
+//         threatNames: [{
+//           filePaths: [{
+//             fileName: ['fileName'],
+//             filePath: ['filePath'],
+//             hash: ['hash'],
+//             volumeArn: ['volumeArn'],
+//           }],
+//           itemCount: ['itemCount'],
+//           name: ['name'],
+//           severity: ['severity'],
+//         }],
+//         uniqueThreatNameCount: ['uniqueThreatNameCount'],
+//       },
+//       threatsDetectedItemCount: {
+//         files: ['files'],
+//       },
+//     },
+//     scanId: ['scanId'],
+//     scanStartedAt: ['scanStartedAt'],
+//     sources: ['sources'],
+//     triggerFindingId: ['triggerFindingId'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_EbsVolumeScanDetails struct {

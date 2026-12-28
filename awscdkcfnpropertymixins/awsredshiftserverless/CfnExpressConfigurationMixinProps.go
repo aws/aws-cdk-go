@@ -6,39 +6,30 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnExpressConfigurationMixinProps := &CfnExpressConfigurationMixinProps{
-//   	ConfigParameters: &[]interface{}{
-//   		&ConfigParameterProperty{
-//   			ParameterKey: jsii.String("parameterKey"),
-//   			ParameterValue: jsii.String("parameterValue"),
-//   		},
-//   	},
-//   	LoggingConfiguration: &LoggingConfigurationProperty{
-//   		LogDestinationType: jsii.String("logDestinationType"),
-//   		LogExports: &[]*string{
-//   			jsii.String("logExports"),
-//   		},
-//   		S3TableAction: jsii.String("s3TableAction"),
-//   		S3TableGranularity: jsii.String("s3TableGranularity"),
-//   		S3TableKmsKeyId: jsii.String("s3TableKmsKeyId"),
-//   		S3TableNames: &[]*string{
-//   			jsii.String("s3TableNames"),
-//   		},
-//   		S3TablePublishStatus: &S3TablePublishStatusProperty{
-//   			EnabledAll: jsii.Boolean(false),
-//   			LastIngestionTimes: map[string]*string{
-//   				"lastIngestionTimesKey": jsii.String("lastIngestionTimes"),
-//   			},
-//   			S3TableNamespace: jsii.String("s3TableNamespace"),
-//   			S3Tables: &[]*string{
-//   				jsii.String("s3Tables"),
-//   			},
-//   		},
-//   	},
-//   	MaxCapacity: jsii.Number(123),
-//   }
+//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
+//   const cfnExpressConfigurationMixinProps: redshiftserverless.CfnExpressConfigurationMixinProps = {
+//     configParameters: [{
+//       parameterKey: 'parameterKey',
+//       parameterValue: 'parameterValue',
+//     }],
+//     loggingConfiguration: {
+//       logDestinationType: 'logDestinationType',
+//       logExports: ['logExports'],
+//       s3TableAction: 's3TableAction',
+//       s3TableGranularity: 's3TableGranularity',
+//       s3TableKmsKeyId: 's3TableKmsKeyId',
+//       s3TableNames: ['s3TableNames'],
+//       s3TablePublishStatus: {
+//         enabledAll: false,
+//         lastIngestionTimes: {
+//           lastIngestionTimesKey: 'lastIngestionTimes',
+//         },
+//         s3TableNamespace: 's3TableNamespace',
+//         s3Tables: ['s3Tables'],
+//       },
+//     },
+//     maxCapacity: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshiftserverless-expressconfiguration.html
 //

@@ -10,6 +10,9 @@ package awsinspectorv2
 //
 //   updateGitLabSelfManagedIntegrationDetailProperty := &UpdateGitLabSelfManagedIntegrationDetailProperty{
 //   	AuthCode: jsii.String("authCode"),
+//
+//   	// the properties below are optional
+//   	StateToken: jsii.String("stateToken"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail.html
@@ -19,5 +22,8 @@ type CfnCodeSecurityIntegration_UpdateGitLabSelfManagedIntegrationDetailProperty
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail-authcode
 	//
 	AuthCode *string `field:"required" json:"authCode" yaml:"authCode"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail-statetoken
+	//
+	StateToken *string `field:"optional" json:"stateToken" yaml:"stateToken"`
 }
 

@@ -4,13 +4,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   gridLayoutElementBorderStyleProperty := &GridLayoutElementBorderStyleProperty{
-//   	Color: jsii.String("color"),
-//   	Visibility: jsii.String("visibility"),
-//   	Width: jsii.String("width"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const gridLayoutElementBorderStyleProperty: quicksight.CfnTemplatePropsMixin.GridLayoutElementBorderStyleProperty = {
+//     color: 'color',
+//     visibility: 'visibility',
+//     width: 'width',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-gridlayoutelementborderstyle.html
 //

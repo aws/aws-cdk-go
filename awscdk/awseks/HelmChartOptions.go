@@ -78,13 +78,14 @@ type HelmChartOptions struct {
 	// Default: Duration.minutes(5)
 	//
 	Timeout awscdk.Duration `field:"optional" json:"timeout" yaml:"timeout"`
-	// The values to be used by the chart.
+	// The values to be used by the chart. For nested values use a nested dictionary. For example:.
 	//
-	// For nested values use a nested dictionary. For example:
+	// ```
 	// values: {
 	//  installationCRDs: true,
 	//  webhook: { port: 9443 }
 	// }
+	// ```
 	//
 	// In languages other than TypeScript and JavaScript, `null` values (such as
 	// `None` in Python) are dropped when crossing the jsii boundary. To pass

@@ -6,13 +6,12 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnOrganizationConfigurationMixinProps := &CfnOrganizationConfigurationMixinProps{
-//   	AutoEnable: jsii.Boolean(false),
-//   	AutoEnableStandards: jsii.String("autoEnableStandards"),
-//   	ConfigurationType: jsii.String("configurationType"),
-//   }
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   const cfnOrganizationConfigurationMixinProps: securityhub.CfnOrganizationConfigurationMixinProps = {
+//     autoEnable: false,
+//     autoEnableStandards: 'autoEnableStandards',
+//     configurationType: 'configurationType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-organizationconfiguration.html
 //

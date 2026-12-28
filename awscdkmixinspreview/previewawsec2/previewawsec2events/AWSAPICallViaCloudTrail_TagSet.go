@@ -6,20 +6,13 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   tagSet := &TagSet{
-//   	Items: &[]TagSpecificationSetItemItem{
-//   		&TagSpecificationSetItemItem{
-//   			Key: &[]*string{
-//   				jsii.String("key"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const tagSet: ec2_events.AWSAPICallViaCloudTrail.TagSet = {
+//     items: [{
+//       key: ['key'],
+//       value: ['value'],
+//     }],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_TagSet struct {

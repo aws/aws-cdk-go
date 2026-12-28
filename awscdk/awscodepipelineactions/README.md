@@ -573,7 +573,7 @@ logGroupArn := awscdk.stack_Of(project).FormatArn(&ArnComponents{
 	ArnFormat: awscdk.ArnFormat_COLON_RESOURCE_NAME,
 	ResourceName: fmt.Sprintf("/aws/codebuild/%v", project.projectName),
 })
-buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+buildRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("logs:CreateLogGroup"),
 		jsii.String("logs:CreateLogStream"),
@@ -586,7 +586,7 @@ buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 }))
 
 // Publish test and coverage reports
-buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+buildRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("codebuild:CreateReportGroup"),
 		jsii.String("codebuild:CreateReport"),
@@ -609,7 +609,7 @@ buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 // codeBuildCloneOutput: true). Use your connection ARN's service prefix for both the
 // action and the condition key: `codeconnections` here, `codestar-connections` for older
 // connections.
-buildRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+buildRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("codeconnections:UseConnection"),
 	},

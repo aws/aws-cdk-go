@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   objectRestoreCompleted := awscdkmixinspreview.Events.NewObjectRestoreCompleted()
+//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
+//   const objectRestoreCompleted = new s3_events.ObjectRestoreCompleted();
 //
 // Experimental.
 type ObjectRestoreCompleted interface {

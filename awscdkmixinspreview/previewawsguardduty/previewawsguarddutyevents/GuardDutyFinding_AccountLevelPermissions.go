@@ -6,24 +6,15 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   accountLevelPermissions := &AccountLevelPermissions{
-//   	BlockPublicAccess: &BlockPublicAccess{
-//   		BlockPublicAcls: &[]*string{
-//   			jsii.String("blockPublicAcls"),
-//   		},
-//   		BlockPublicPolicy: &[]*string{
-//   			jsii.String("blockPublicPolicy"),
-//   		},
-//   		IgnorePublicAcls: &[]*string{
-//   			jsii.String("ignorePublicAcls"),
-//   		},
-//   		RestrictPublicBuckets: &[]*string{
-//   			jsii.String("restrictPublicBuckets"),
-//   		},
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const accountLevelPermissions: guardduty_events.GuardDutyFinding.AccountLevelPermissions = {
+//     blockPublicAccess: {
+//       blockPublicAcls: ['blockPublicAcls'],
+//       blockPublicPolicy: ['blockPublicPolicy'],
+//       ignorePublicAcls: ['ignorePublicAcls'],
+//       restrictPublicBuckets: ['restrictPublicBuckets'],
+//     },
+//   };
 //
 // Experimental.
 type GuardDutyFinding_AccountLevelPermissions struct {

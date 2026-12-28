@@ -4,7 +4,8 @@ package awswafv2
 // The processing guidance for a rule, used by AWS WAF to determine whether a web request matches the rule.
 //
 // Example:
-//
+//   // The generated example for this type would exceed 500 lines,
+//   // and has been elided for readability.
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-statement.html
 //

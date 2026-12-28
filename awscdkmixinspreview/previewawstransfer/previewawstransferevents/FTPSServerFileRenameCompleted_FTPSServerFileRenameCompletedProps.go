@@ -9,51 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   fTPSServerFileRenameCompletedProps := &FTPSServerFileRenameCompletedProps{
-//   	ClientIp: &[]*string{
-//   		jsii.String("clientIp"),
-//   	},
-//   	EndTimestamp: &[]*string{
-//   		jsii.String("endTimestamp"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	OriginalFilePath: &[]*string{
-//   		jsii.String("originalFilePath"),
-//   	},
-//   	Protocol: &[]*string{
-//   		jsii.String("protocol"),
-//   	},
-//   	RenamedFilePath: &[]*string{
-//   		jsii.String("renamedFilePath"),
-//   	},
-//   	ServerId: &[]*string{
-//   		jsii.String("serverId"),
-//   	},
-//   	SessionId: &[]*string{
-//   		jsii.String("sessionId"),
-//   	},
-//   	StartTimestamp: &[]*string{
-//   		jsii.String("startTimestamp"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	Username: &[]*string{
-//   		jsii.String("username"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const fTPSServerFileRenameCompletedProps: transfer_events.FTPSServerFileRenameCompleted.FTPSServerFileRenameCompletedProps = {
+//     clientIp: ['clientIp'],
+//     endTimestamp: ['endTimestamp'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     originalFilePath: ['originalFilePath'],
+//     protocol: ['protocol'],
+//     renamedFilePath: ['renamedFilePath'],
+//     serverId: ['serverId'],
+//     sessionId: ['sessionId'],
+//     startTimestamp: ['startTimestamp'],
+//     statusCode: ['statusCode'],
+//     username: ['username'],
+//   };
 //
 // Experimental.
 type FTPSServerFileRenameCompleted_FTPSServerFileRenameCompletedProps struct {

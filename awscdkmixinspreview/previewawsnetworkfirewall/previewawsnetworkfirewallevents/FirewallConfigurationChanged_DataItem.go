@@ -6,28 +6,15 @@ package previewawsnetworkfirewallevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dataItem := &DataItem{
-//   	AvailabilityZone: &[]*string{
-//   		jsii.String("availabilityZone"),
-//   	},
-//   	ConfigurationResourceArn: &[]*string{
-//   		jsii.String("configurationResourceArn"),
-//   	},
-//   	CurrentConfigurationSyncStatus: &[]*string{
-//   		jsii.String("currentConfigurationSyncStatus"),
-//   	},
-//   	CurrentConfigurationUpdateToken: &[]*string{
-//   		jsii.String("currentConfigurationUpdateToken"),
-//   	},
-//   	PreviousConfigurationSyncStatus: &[]*string{
-//   		jsii.String("previousConfigurationSyncStatus"),
-//   	},
-//   	PreviousConfigurationUpdateToken: &[]*string{
-//   		jsii.String("previousConfigurationUpdateToken"),
-//   	},
-//   }
+//   import { events as networkfirewall_events } from '@aws-cdk/mixins-preview/aws-networkfirewall';
+//   const dataItem: networkfirewall_events.FirewallConfigurationChanged.DataItem = {
+//     availabilityZone: ['availabilityZone'],
+//     configurationResourceArn: ['configurationResourceArn'],
+//     currentConfigurationSyncStatus: ['currentConfigurationSyncStatus'],
+//     currentConfigurationUpdateToken: ['currentConfigurationUpdateToken'],
+//     previousConfigurationSyncStatus: ['previousConfigurationSyncStatus'],
+//     previousConfigurationUpdateToken: ['previousConfigurationUpdateToken'],
+//   };
 //
 // Experimental.
 type FirewallConfigurationChanged_DataItem struct {

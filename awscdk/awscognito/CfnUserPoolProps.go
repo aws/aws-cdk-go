@@ -19,6 +19,20 @@ package awscognito
 //   			},
 //   		},
 //   	},
+//   	AcrConfiguration: &AcrConfigurationProperty{
+//   		Level1: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level2: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level3: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   		Level4: &AcrLevelConfigProperty{
+//   			AcrValue: jsii.String("acrValue"),
+//   		},
+//   	},
 //   	AdminCreateUserConfig: &AdminCreateUserConfigProperty{
 //   		AllowAdminCreateUserOnly: jsii.Boolean(false),
 //   		InviteMessageTemplate: &InviteMessageTemplateProperty{
@@ -196,6 +210,9 @@ type CfnUserPoolProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-accountrecoverysetting
 	//
 	AccountRecoverySetting interface{} `field:"optional" json:"accountRecoverySetting" yaml:"accountRecoverySetting"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-acrconfiguration
+	//
+	AcrConfiguration interface{} `field:"optional" json:"acrConfiguration" yaml:"acrConfiguration"`
 	// The settings for administrator creation of users in a user pool.
 	//
 	// Contains settings for allowing user sign-up, customizing invitation messages to new users, and the amount of time before temporary passwords expire.

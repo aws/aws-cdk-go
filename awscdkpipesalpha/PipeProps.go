@@ -98,6 +98,8 @@ type PipeProps struct {
 	// Experimental.
 	LogLevel LogLevel `field:"optional" json:"logLevel" yaml:"logLevel"`
 	// Name of the pipe in the AWS console.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pipes-pipe.html#cfn-pipes-pipe-name
+	//
 	// Default: - automatically generated name.
 	//
 	// Experimental.

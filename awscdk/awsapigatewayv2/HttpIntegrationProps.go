@@ -79,7 +79,7 @@ type HttpIntegrationProps struct {
 	// The version of the payload format.
 	// See: https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-lambda.html
 	//
-	// Default: - defaults to latest in the case of HttpIntegrationType.AWS_PROXY`, irrelevant otherwise.
+	// Default: - defaults to latest in the case of `HttpIntegrationType.AWS_PROXY`, irrelevant otherwise.
 	//
 	PayloadFormatVersion PayloadFormatVersion `field:"optional" json:"payloadFormatVersion" yaml:"payloadFormatVersion"`
 	// Specifies the TLS configuration for a private integration.

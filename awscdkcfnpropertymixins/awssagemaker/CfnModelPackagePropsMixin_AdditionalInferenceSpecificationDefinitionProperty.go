@@ -8,51 +8,40 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
 //
-//   var modelInput interface{}
-//
-//   additionalInferenceSpecificationDefinitionProperty := &AdditionalInferenceSpecificationDefinitionProperty{
-//   	Containers: &[]interface{}{
-//   		&ModelPackageContainerDefinitionProperty{
-//   			ContainerHostname: jsii.String("containerHostname"),
-//   			Environment: map[string]*string{
-//   				"environmentKey": jsii.String("environment"),
-//   			},
-//   			Framework: jsii.String("framework"),
-//   			FrameworkVersion: jsii.String("frameworkVersion"),
-//   			Image: jsii.String("image"),
-//   			ImageDigest: jsii.String("imageDigest"),
-//   			ModelDataSource: &ModelDataSourceProperty{
-//   				S3DataSource: &S3ModelDataSourceProperty{
-//   					CompressionType: jsii.String("compressionType"),
-//   					ModelAccessConfig: &ModelAccessConfigProperty{
-//   						AcceptEula: jsii.Boolean(false),
-//   					},
-//   					S3DataType: jsii.String("s3DataType"),
-//   					S3Uri: jsii.String("s3Uri"),
-//   				},
-//   			},
-//   			ModelDataUrl: jsii.String("modelDataUrl"),
-//   			ModelInput: modelInput,
-//   			NearestModelName: jsii.String("nearestModelName"),
-//   		},
-//   	},
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	SupportedContentTypes: &[]*string{
-//   		jsii.String("supportedContentTypes"),
-//   	},
-//   	SupportedRealtimeInferenceInstanceTypes: &[]*string{
-//   		jsii.String("supportedRealtimeInferenceInstanceTypes"),
-//   	},
-//   	SupportedResponseMimeTypes: &[]*string{
-//   		jsii.String("supportedResponseMimeTypes"),
-//   	},
-//   	SupportedTransformInstanceTypes: &[]*string{
-//   		jsii.String("supportedTransformInstanceTypes"),
-//   	},
-//   }
+//   declare const modelInput: any;
+//   const additionalInferenceSpecificationDefinitionProperty: sagemaker.CfnModelPackagePropsMixin.AdditionalInferenceSpecificationDefinitionProperty = {
+//     containers: [{
+//       containerHostname: 'containerHostname',
+//       environment: {
+//         environmentKey: 'environment',
+//       },
+//       framework: 'framework',
+//       frameworkVersion: 'frameworkVersion',
+//       image: 'image',
+//       imageDigest: 'imageDigest',
+//       modelDataSource: {
+//         s3DataSource: {
+//           compressionType: 'compressionType',
+//           modelAccessConfig: {
+//             acceptEula: false,
+//           },
+//           s3DataType: 's3DataType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//       modelDataUrl: 'modelDataUrl',
+//       modelInput: modelInput,
+//       nearestModelName: 'nearestModelName',
+//     }],
+//     description: 'description',
+//     name: 'name',
+//     supportedContentTypes: ['supportedContentTypes'],
+//     supportedRealtimeInferenceInstanceTypes: ['supportedRealtimeInferenceInstanceTypes'],
+//     supportedResponseMimeTypes: ['supportedResponseMimeTypes'],
+//     supportedTransformInstanceTypes: ['supportedTransformInstanceTypes'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelpackage-additionalinferencespecificationdefinition.html
 //

@@ -6,12 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   fieldSortProperty := &FieldSortProperty{
-//   	Direction: jsii.String("direction"),
-//   	FieldId: jsii.String("fieldId"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const fieldSortProperty: quicksight.CfnTemplatePropsMixin.FieldSortProperty = {
+//     direction: 'direction',
+//     fieldId: 'fieldId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-fieldsort.html
 //

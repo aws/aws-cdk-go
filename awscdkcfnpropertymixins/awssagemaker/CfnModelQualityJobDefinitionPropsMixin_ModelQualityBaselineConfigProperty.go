@@ -8,14 +8,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   modelQualityBaselineConfigProperty := &ModelQualityBaselineConfigProperty{
-//   	BaseliningJobName: jsii.String("baseliningJobName"),
-//   	ConstraintsResource: &ConstraintsResourceProperty{
-//   		S3Uri: jsii.String("s3Uri"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const modelQualityBaselineConfigProperty: sagemaker.CfnModelQualityJobDefinitionPropsMixin.ModelQualityBaselineConfigProperty = {
+//     baseliningJobName: 'baseliningJobName',
+//     constraintsResource: {
+//       s3Uri: 's3Uri',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelqualityjobdefinition-modelqualitybaselineconfig.html
 //

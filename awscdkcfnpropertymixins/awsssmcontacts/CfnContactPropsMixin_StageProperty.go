@@ -6,26 +6,21 @@ package awsssmcontacts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   stageProperty := &StageProperty{
-//   	DurationInMinutes: jsii.Number(123),
-//   	RotationIds: &[]*string{
-//   		jsii.String("rotationIds"),
-//   	},
-//   	Targets: &[]interface{}{
-//   		&TargetsProperty{
-//   			ChannelTargetInfo: &ChannelTargetInfoProperty{
-//   				ChannelId: jsii.String("channelId"),
-//   				RetryIntervalInMinutes: jsii.Number(123),
-//   			},
-//   			ContactTargetInfo: &ContactTargetInfoProperty{
-//   				ContactId: jsii.String("contactId"),
-//   				IsEssential: jsii.Boolean(false),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
+//   const stageProperty: ssmcontacts.CfnContactPropsMixin.StageProperty = {
+//     durationInMinutes: 123,
+//     rotationIds: ['rotationIds'],
+//     targets: [{
+//       channelTargetInfo: {
+//         channelId: 'channelId',
+//         retryIntervalInMinutes: 123,
+//       },
+//       contactTargetInfo: {
+//         contactId: 'contactId',
+//         isEssential: false,
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmcontacts-contact-stage.html
 //

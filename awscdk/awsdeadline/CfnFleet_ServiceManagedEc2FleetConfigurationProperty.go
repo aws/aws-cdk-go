@@ -88,6 +88,15 @@ package awsdeadline
 //   		StandbyWorkerCount: jsii.Number(123),
 //   		WorkerIdleDurationSeconds: jsii.Number(123),
 //   	},
+//   	MultiRegionConfiguration: &MultiRegionConfigurationProperty{
+//   		RegionSelection: &RegionSelectionConfigurationProperty{
+//   			Regions: &[]interface{}{
+//   				&RegionConfigurationProperty{
+//   					Region: jsii.String("region"),
+//   				},
+//   			},
+//   		},
+//   	},
 //   	PersistentVolumeConfiguration: &PersistentVolumeConfigurationProperty{
 //   		MountPath: jsii.String("mountPath"),
 //
@@ -119,6 +128,9 @@ type CfnFleet_ServiceManagedEc2FleetConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-autoscalingconfiguration
 	//
 	AutoScalingConfiguration interface{} `field:"optional" json:"autoScalingConfiguration" yaml:"autoScalingConfiguration"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-multiregionconfiguration
+	//
+	MultiRegionConfiguration interface{} `field:"optional" json:"multiRegionConfiguration" yaml:"multiRegionConfiguration"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-persistentvolumeconfiguration
 	//
 	PersistentVolumeConfiguration interface{} `field:"optional" json:"persistentVolumeConfiguration" yaml:"persistentVolumeConfiguration"`

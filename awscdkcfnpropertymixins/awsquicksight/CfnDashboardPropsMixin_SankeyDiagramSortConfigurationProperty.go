@@ -6,48 +6,45 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   sankeyDiagramSortConfigurationProperty := &SankeyDiagramSortConfigurationProperty{
-//   	DestinationItemsLimit: &ItemsLimitConfigurationProperty{
-//   		ItemsLimit: jsii.Number(123),
-//   		OtherCategories: jsii.String("otherCategories"),
-//   	},
-//   	SourceItemsLimit: &ItemsLimitConfigurationProperty{
-//   		ItemsLimit: jsii.Number(123),
-//   		OtherCategories: jsii.String("otherCategories"),
-//   	},
-//   	WeightSort: &[]interface{}{
-//   		&FieldSortOptionsProperty{
-//   			ColumnSort: &ColumnSortProperty{
-//   				AggregationFunction: &AggregationFunctionProperty{
-//   					AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
-//   						SimpleAttributeAggregation: jsii.String("simpleAttributeAggregation"),
-//   						ValueForMultipleValues: jsii.String("valueForMultipleValues"),
-//   					},
-//   					CategoricalAggregationFunction: jsii.String("categoricalAggregationFunction"),
-//   					DateAggregationFunction: jsii.String("dateAggregationFunction"),
-//   					NumericalAggregationFunction: &NumericalAggregationFunctionProperty{
-//   						PercentileAggregation: &PercentileAggregationProperty{
-//   							PercentileValue: jsii.Number(123),
-//   						},
-//   						SimpleNumericalAggregation: jsii.String("simpleNumericalAggregation"),
-//   					},
-//   				},
-//   				Direction: jsii.String("direction"),
-//   				SortBy: &ColumnIdentifierProperty{
-//   					ColumnName: jsii.String("columnName"),
-//   					DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   					TopicIdentifier: jsii.String("topicIdentifier"),
-//   				},
-//   			},
-//   			FieldSort: &FieldSortProperty{
-//   				Direction: jsii.String("direction"),
-//   				FieldId: jsii.String("fieldId"),
-//   			},
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const sankeyDiagramSortConfigurationProperty: quicksight.CfnDashboardPropsMixin.SankeyDiagramSortConfigurationProperty = {
+//     destinationItemsLimit: {
+//       itemsLimit: 123,
+//       otherCategories: 'otherCategories',
+//     },
+//     sourceItemsLimit: {
+//       itemsLimit: 123,
+//       otherCategories: 'otherCategories',
+//     },
+//     weightSort: [{
+//       columnSort: {
+//         aggregationFunction: {
+//           attributeAggregationFunction: {
+//             simpleAttributeAggregation: 'simpleAttributeAggregation',
+//             valueForMultipleValues: 'valueForMultipleValues',
+//           },
+//           categoricalAggregationFunction: 'categoricalAggregationFunction',
+//           dateAggregationFunction: 'dateAggregationFunction',
+//           numericalAggregationFunction: {
+//             percentileAggregation: {
+//               percentileValue: 123,
+//             },
+//             simpleNumericalAggregation: 'simpleNumericalAggregation',
+//           },
+//         },
+//         direction: 'direction',
+//         sortBy: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//       },
+//       fieldSort: {
+//         direction: 'direction',
+//         fieldId: 'fieldId',
+//       },
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-sankeydiagramsortconfiguration.html
 //

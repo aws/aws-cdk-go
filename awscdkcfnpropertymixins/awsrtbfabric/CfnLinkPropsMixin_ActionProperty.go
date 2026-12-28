@@ -6,17 +6,16 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   actionProperty := &ActionProperty{
-//   	HeaderTag: &HeaderTagActionProperty{
-//   		Name: jsii.String("name"),
-//   		Value: jsii.String("value"),
-//   	},
-//   	NoBid: &NoBidActionProperty{
-//   		NoBidReasonCode: jsii.Number(123),
-//   	},
-//   }
+//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
+//   const actionProperty: rtbfabric.CfnLinkPropsMixin.ActionProperty = {
+//     headerTag: {
+//       name: 'name',
+//       value: 'value',
+//     },
+//     noBid: {
+//       noBidReasonCode: 123,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-link-action.html
 //

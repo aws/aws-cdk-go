@@ -57,6 +57,7 @@ type CfnFunction interface {
 	awscdk.IInspectable
 	interfacesawslambda.IFunctionRef
 	awscdk.ITaggable
+	// The accelerator resource settings for a Lambda execution environment, including the amount of accelerator memory to allocate.
 	AcceleratorConfig() interface{}
 	SetAcceleratorConfig(val interface{})
 	// The instruction set architecture that the function supports.

@@ -9,30 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnVPCConnectionMixinProps := &CfnVPCConnectionMixinProps{
-//   	AvailabilityStatus: jsii.String("availabilityStatus"),
-//   	AwsAccountId: jsii.String("awsAccountId"),
-//   	DnsResolvers: &[]*string{
-//   		jsii.String("dnsResolvers"),
-//   	},
-//   	Name: jsii.String("name"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	SubnetIds: &[]*string{
-//   		jsii.String("subnetIds"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	VpcConnectionId: jsii.String("vpcConnectionId"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const cfnVPCConnectionMixinProps: quicksight.CfnVPCConnectionMixinProps = {
+//     availabilityStatus: 'availabilityStatus',
+//     awsAccountId: 'awsAccountId',
+//     dnsResolvers: ['dnsResolvers'],
+//     name: 'name',
+//     roleArn: 'roleArn',
+//     securityGroupIds: ['securityGroupIds'],
+//     subnetIds: ['subnetIds'],
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     vpcConnectionId: 'vpcConnectionId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-vpcconnection.html
 //

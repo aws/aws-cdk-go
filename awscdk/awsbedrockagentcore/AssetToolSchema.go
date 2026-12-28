@@ -29,6 +29,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   assetToolSchema := awscdk.Aws_bedrockagentcore.NewAssetToolSchema(jsii.String("path"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

@@ -6,16 +6,11 @@ package previewawsautoscalingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   details := &Details{
-//   	AvailabilityZone: &[]*string{
-//   		jsii.String("availabilityZone"),
-//   	},
-//   	SubnetId: &[]*string{
-//   		jsii.String("subnetId"),
-//   	},
-//   }
+//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   const details: autoscaling_events.EC2InstanceLaunchSuccessful.Details = {
+//     availabilityZone: ['availabilityZone'],
+//     subnetId: ['subnetId'],
+//   };
 //
 // Experimental.
 type EC2InstanceLaunchSuccessful_Details struct {

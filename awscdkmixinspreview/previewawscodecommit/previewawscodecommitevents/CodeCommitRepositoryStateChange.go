@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   codeCommitRepositoryStateChange := awscdkmixinspreview.Events.NewCodeCommitRepositoryStateChange()
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   const codeCommitRepositoryStateChange = new codecommit_events.CodeCommitRepositoryStateChange();
 //
 // Experimental.
 type CodeCommitRepositoryStateChange interface {

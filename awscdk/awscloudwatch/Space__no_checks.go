@@ -4,6 +4,14 @@ package awscloudwatch
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_Space) validateAddAccessGrantParameters(id *string, options *AccessGrantOptions) error {
+	return nil
+}
+
+func (s *jsiiProxy_Space) validateAddOmniDashboardParameters(id *string, options *OmniDashboardOptions) error {
+	return nil
+}
+
 func (s *jsiiProxy_Space) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
 	return nil
 }

@@ -8,11 +8,10 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   schemaDefinitionProperty := &SchemaDefinitionProperty{
-//   	CedarJson: jsii.String("cedarJson"),
-//   }
+//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   const schemaDefinitionProperty: verifiedpermissions.CfnPolicyStorePropsMixin.SchemaDefinitionProperty = {
+//     cedarJson: 'cedarJson',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-policystore-schemadefinition.html
 //

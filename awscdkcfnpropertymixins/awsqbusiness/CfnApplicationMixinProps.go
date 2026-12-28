@@ -113,7 +113,7 @@ type CfnApplicationMixinProps struct {
 	RoleArn *string `field:"optional" json:"roleArn" yaml:"roleArn"`
 	// A list of key-value pairs that identify or categorize your Amazon Q Business application.
 	//
-	// You can also use tags to help control access to the application. Tag keys and values can consist of Unicode letters, digits, white space, and any of the following symbols: _ . : / = + -
+	// You can also use tags to help control access to the application. Tag keys and values can consist of Unicode letters, digits, white space, and any of the following symbols: _ . : / = + - @.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-qbusiness-application.html#cfn-qbusiness-application-tags
 	//
 	Tags *[]*awscdk.CfnTag `field:"optional" json:"tags" yaml:"tags"`

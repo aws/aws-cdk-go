@@ -6,28 +6,23 @@ package awsstepfunctions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnStateMachineAliasMixinProps := &CfnStateMachineAliasMixinProps{
-//   	DeploymentPreference: &DeploymentPreferenceProperty{
-//   		Alarms: &[]*string{
-//   			jsii.String("alarms"),
-//   		},
-//   		Interval: jsii.Number(123),
-//   		Percentage: jsii.Number(123),
-//   		StateMachineVersionArn: jsii.String("stateMachineVersionArn"),
-//   		Type: jsii.String("type"),
-//   	},
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	RoutingConfiguration: &[]interface{}{
-//   		&RoutingConfigurationVersionProperty{
-//   			StateMachineVersionArn: jsii.String("stateMachineVersionArn"),
-//   			Weight: jsii.Number(123),
-//   		},
-//   	},
-//   	StateMachineArn: jsii.String("stateMachineArn"),
-//   }
+//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
+//   const cfnStateMachineAliasMixinProps: stepfunctions.CfnStateMachineAliasMixinProps = {
+//     deploymentPreference: {
+//       alarms: ['alarms'],
+//       interval: 123,
+//       percentage: 123,
+//       stateMachineVersionArn: 'stateMachineVersionArn',
+//       type: 'type',
+//     },
+//     description: 'description',
+//     name: 'name',
+//     routingConfiguration: [{
+//       stateMachineVersionArn: 'stateMachineVersionArn',
+//       weight: 123,
+//     }],
+//     stateMachineArn: 'stateMachineArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-statemachinealias.html
 //

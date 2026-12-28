@@ -8,19 +8,18 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ingressPointConfigurationProperty := &IngressPointConfigurationProperty{
-//   	SecretArn: jsii.String("secretArn"),
-//   	SmtpPassword: jsii.String("smtpPassword"),
-//   	TlsAuthConfiguration: &TlsAuthConfigurationProperty{
-//   		TrustStore: &TrustStoreProperty{
-//   			CaContent: jsii.String("caContent"),
-//   			CrlContent: jsii.String("crlContent"),
-//   			KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		},
-//   	},
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const ingressPointConfigurationProperty: ses.CfnMailManagerIngressPointPropsMixin.IngressPointConfigurationProperty = {
+//     secretArn: 'secretArn',
+//     smtpPassword: 'smtpPassword',
+//     tlsAuthConfiguration: {
+//       trustStore: {
+//         caContent: 'caContent',
+//         crlContent: 'crlContent',
+//         kmsKeyArn: 'kmsKeyArn',
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanageringresspoint-ingresspointconfiguration.html
 //

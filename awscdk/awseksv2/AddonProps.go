@@ -30,8 +30,7 @@ type AddonProps struct {
 	//
 	// You can check all available versions with describe-addon-versions.
 	// For example, this lists all available versions for the `eks-pod-identity-agent` addon:
-	// $ aws eks describe-addon-versions --addon-name eks-pod-identity-agent \
-	// --query 'addons[*].addonVersions[*].addonVersion'
+	// `$ aws eks describe-addon-versions --addon-name eks-pod-identity-agent --query 'addons[*].addonVersions[*].addonVersion'`
 	// Default: the latest version.
 	//
 	AddonVersion *string `field:"optional" json:"addonVersion" yaml:"addonVersion"`

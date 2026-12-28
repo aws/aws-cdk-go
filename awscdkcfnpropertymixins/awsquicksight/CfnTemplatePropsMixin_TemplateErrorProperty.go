@@ -6,17 +6,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   templateErrorProperty := &TemplateErrorProperty{
-//   	Message: jsii.String("message"),
-//   	Type: jsii.String("type"),
-//   	ViolatedEntities: &[]interface{}{
-//   		&EntityProperty{
-//   			Path: jsii.String("path"),
-//   		},
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const templateErrorProperty: quicksight.CfnTemplatePropsMixin.TemplateErrorProperty = {
+//     message: 'message',
+//     type: 'type',
+//     violatedEntities: [{
+//       path: 'path',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-templateerror.html
 //

@@ -136,6 +136,7 @@ package awsbedrockagentcore
 //   	WafConfiguration: &WafConfigurationProperty{
 //   		FailureMode: jsii.String("failureMode"),
 //   	},
+//   	WorkloadIdentityTemplateArn: jsii.String("workloadIdentityTemplateArn"),
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-gateway.html
@@ -191,5 +192,8 @@ type CfnGatewayMixinProps struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-gateway.html#cfn-bedrockagentcore-gateway-wafconfiguration
 	//
 	WafConfiguration interface{} `field:"optional" json:"wafConfiguration" yaml:"wafConfiguration"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-gateway.html#cfn-bedrockagentcore-gateway-workloadidentitytemplatearn
+	//
+	WorkloadIdentityTemplateArn *string `field:"optional" json:"workloadIdentityTemplateArn" yaml:"workloadIdentityTemplateArn"`
 }
 

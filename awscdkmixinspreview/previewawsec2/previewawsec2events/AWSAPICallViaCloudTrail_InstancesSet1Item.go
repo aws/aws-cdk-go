@@ -6,22 +6,13 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   instancesSet1Item := &InstancesSet1Item{
-//   	ImageId: &[]*string{
-//   		jsii.String("imageId"),
-//   	},
-//   	InstanceId: &[]*string{
-//   		jsii.String("instanceId"),
-//   	},
-//   	MaxCount: &[]*string{
-//   		jsii.String("maxCount"),
-//   	},
-//   	MinCount: &[]*string{
-//   		jsii.String("minCount"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const instancesSet1Item: ec2_events.AWSAPICallViaCloudTrail.InstancesSet1Item = {
+//     imageId: ['imageId'],
+//     instanceId: ['instanceId'],
+//     maxCount: ['maxCount'],
+//     minCount: ['minCount'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_InstancesSet1Item struct {

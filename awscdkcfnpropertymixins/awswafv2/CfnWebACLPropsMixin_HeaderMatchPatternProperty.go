@@ -10,19 +10,14 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var all interface{}
-//
-//   headerMatchPatternProperty := &HeaderMatchPatternProperty{
-//   	All: all,
-//   	ExcludedHeaders: &[]*string{
-//   		jsii.String("excludedHeaders"),
-//   	},
-//   	IncludedHeaders: &[]*string{
-//   		jsii.String("includedHeaders"),
-//   	},
-//   }
+//   declare const all: any;
+//   const headerMatchPatternProperty: wafv2.CfnWebACLPropsMixin.HeaderMatchPatternProperty = {
+//     all: all,
+//     excludedHeaders: ['excludedHeaders'],
+//     includedHeaders: ['includedHeaders'],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-headermatchpattern.html
 //

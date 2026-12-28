@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnKnowledgeBaseApplicationLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnKnowledgeBaseApplicationLogsOutputFormat()
+//   import { mixins as bedrock_mixins } from '@aws-cdk/mixins-preview/aws-bedrock';
+//   const cfnKnowledgeBaseApplicationLogsOutputFormat = new bedrock_mixins.CfnKnowledgeBaseApplicationLogsOutputFormat();
 //
 // Experimental.
 type CfnKnowledgeBaseApplicationLogsOutputFormat interface {

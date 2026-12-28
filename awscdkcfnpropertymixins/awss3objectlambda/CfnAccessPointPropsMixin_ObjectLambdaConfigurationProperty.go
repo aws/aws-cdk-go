@@ -6,25 +6,18 @@ package awss3objectlambda
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3objectlambda as s3objectlambda } from '@aws-cdk/cfn-property-mixins';
 //
-//   var contentTransformation interface{}
-//
-//   objectLambdaConfigurationProperty := &ObjectLambdaConfigurationProperty{
-//   	AllowedFeatures: &[]*string{
-//   		jsii.String("allowedFeatures"),
-//   	},
-//   	CloudWatchMetricsEnabled: jsii.Boolean(false),
-//   	SupportingAccessPoint: jsii.String("supportingAccessPoint"),
-//   	TransformationConfigurations: &[]interface{}{
-//   		&TransformationConfigurationProperty{
-//   			Actions: &[]*string{
-//   				jsii.String("actions"),
-//   			},
-//   			ContentTransformation: contentTransformation,
-//   		},
-//   	},
-//   }
+//   declare const contentTransformation: any;
+//   const objectLambdaConfigurationProperty: s3objectlambda.CfnAccessPointPropsMixin.ObjectLambdaConfigurationProperty = {
+//     allowedFeatures: ['allowedFeatures'],
+//     cloudWatchMetricsEnabled: false,
+//     supportingAccessPoint: 'supportingAccessPoint',
+//     transformationConfigurations: [{
+//       actions: ['actions'],
+//       contentTransformation: contentTransformation,
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3objectlambda-accesspoint-objectlambdaconfiguration.html
 //

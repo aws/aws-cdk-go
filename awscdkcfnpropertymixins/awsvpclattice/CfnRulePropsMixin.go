@@ -17,61 +17,54 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnRulePropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnRulePropsMixin(&CfnRuleMixinProps{
-//   	Action: &ActionProperty{
-//   		FixedResponse: &FixedResponseProperty{
-//   			StatusCode: jsii.Number(123),
-//   		},
-//   		Forward: &ForwardProperty{
-//   			TargetGroups: &[]interface{}{
-//   				&WeightedTargetGroupProperty{
-//   					TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
-//   					Weight: jsii.Number(123),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	ListenerIdentifier: jsii.String("listenerIdentifier"),
-//   	Match: &MatchProperty{
-//   		HttpMatch: &HttpMatchProperty{
-//   			HeaderMatches: &[]interface{}{
-//   				&HeaderMatchProperty{
-//   					CaseSensitive: jsii.Boolean(false),
-//   					Match: &HeaderMatchTypeProperty{
-//   						Contains: jsii.String("contains"),
-//   						Exact: jsii.String("exact"),
-//   						Prefix: jsii.String("prefix"),
-//   					},
-//   					Name: jsii.String("name"),
-//   				},
-//   			},
-//   			Method: jsii.String("method"),
-//   			PathMatch: &PathMatchProperty{
-//   				CaseSensitive: jsii.Boolean(false),
-//   				Match: &PathMatchTypeProperty{
-//   					Exact: jsii.String("exact"),
-//   					Prefix: jsii.String("prefix"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Name: jsii.String("name"),
-//   	Priority: jsii.Number(123),
-//   	ServiceIdentifier: jsii.String("serviceIdentifier"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnRulePropsMixin = new vpclattice.CfnRulePropsMixin({
+//     action: {
+//       fixedResponse: {
+//         statusCode: 123,
+//       },
+//       forward: {
+//         targetGroups: [{
+//           targetGroupIdentifier: 'targetGroupIdentifier',
+//           weight: 123,
+//         }],
+//       },
+//     },
+//     listenerIdentifier: 'listenerIdentifier',
+//     match: {
+//       httpMatch: {
+//         headerMatches: [{
+//           caseSensitive: false,
+//           match: {
+//             contains: 'contains',
+//             exact: 'exact',
+//             prefix: 'prefix',
+//           },
+//           name: 'name',
+//         }],
+//         method: 'method',
+//         pathMatch: {
+//           caseSensitive: false,
+//           match: {
+//             exact: 'exact',
+//             prefix: 'prefix',
+//           },
+//         },
+//       },
+//     },
+//     name: 'name',
+//     priority: 123,
+//     serviceIdentifier: 'serviceIdentifier',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-rule.html
 //

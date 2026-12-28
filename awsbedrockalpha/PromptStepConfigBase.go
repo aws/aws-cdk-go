@@ -46,7 +46,7 @@ type PromptStepConfigBase struct {
 	// Whether to enable or skip this step in the agent sequence.
 	// Default: - The default state for each step type is as follows.
 	//
-	// PRE_PROCESSING – ENABLED
+	//     PRE_PROCESSING – ENABLED
 	// ORCHESTRATION – ENABLED
 	// KNOWLEDGE_BASE_RESPONSE_GENERATION – ENABLED
 	// POST_PROCESSING – DISABLED.

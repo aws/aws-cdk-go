@@ -6,25 +6,14 @@ package previewawsautoscalingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   instancesDistribution := &InstancesDistribution{
-//   	OnDemandAllocationStrategy: &[]*string{
-//   		jsii.String("onDemandAllocationStrategy"),
-//   	},
-//   	OnDemandBaseCapacity: &[]*string{
-//   		jsii.String("onDemandBaseCapacity"),
-//   	},
-//   	OnDemandPercentageAboveBaseCapacity: &[]*string{
-//   		jsii.String("onDemandPercentageAboveBaseCapacity"),
-//   	},
-//   	SpotAllocationStrategy: &[]*string{
-//   		jsii.String("spotAllocationStrategy"),
-//   	},
-//   	SpotInstancePools: &[]*string{
-//   		jsii.String("spotInstancePools"),
-//   	},
-//   }
+//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   const instancesDistribution: autoscaling_events.AWSAPICallViaCloudTrail.InstancesDistribution = {
+//     onDemandAllocationStrategy: ['onDemandAllocationStrategy'],
+//     onDemandBaseCapacity: ['onDemandBaseCapacity'],
+//     onDemandPercentageAboveBaseCapacity: ['onDemandPercentageAboveBaseCapacity'],
+//     spotAllocationStrategy: ['spotAllocationStrategy'],
+//     spotInstancePools: ['spotInstancePools'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_InstancesDistribution struct {

@@ -3827,7 +3827,7 @@ executionRole := iam.NewRole(this, jsii.String("EvaluationRole"), &RoleProps{
 })
 
 // Add required permissions
-executionRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+executionRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 		jsii.String("logs:DescribeLogGroups"),
 		jsii.String("logs:GetQueryResults"),

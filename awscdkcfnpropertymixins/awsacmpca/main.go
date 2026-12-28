@@ -96,6 +96,10 @@ func init() {
 		reflect.TypeOf((*CfnCertificateAuthorityPropsMixin_RevocationConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_acmpca.CfnCertificateAuthorityPropsMixin.ServiceAffiliationProperty",
+		reflect.TypeOf((*CfnCertificateAuthorityPropsMixin_ServiceAffiliationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_acmpca.CfnCertificateAuthorityPropsMixin.SubjectProperty",
 		reflect.TypeOf((*CfnCertificateAuthorityPropsMixin_SubjectProperty)(nil)).Elem(),
 	)

@@ -15,36 +15,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAIPromptPropsMixin := awscdkcfnpropertymixins.Aws_wisdom.NewCfnAIPromptPropsMixin(&CfnAIPromptMixinProps{
-//   	ApiFormat: jsii.String("apiFormat"),
-//   	AssistantId: jsii.String("assistantId"),
-//   	Description: jsii.String("description"),
-//   	InferenceConfiguration: &AIPromptInferenceConfigurationProperty{
-//   		MaxTokensToSample: jsii.Number(123),
-//   		Temperature: jsii.Number(123),
-//   		TopK: jsii.Number(123),
-//   		TopP: jsii.Number(123),
-//   	},
-//   	ModelId: jsii.String("modelId"),
-//   	Name: jsii.String("name"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	TemplateConfiguration: &AIPromptTemplateConfigurationProperty{
-//   		TextFullAiPromptEditTemplateConfiguration: &TextFullAIPromptEditTemplateConfigurationProperty{
-//   			Text: jsii.String("text"),
-//   		},
-//   	},
-//   	TemplateType: jsii.String("templateType"),
-//   	Type: jsii.String("type"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAIPromptPropsMixin = new wisdom.CfnAIPromptPropsMixin({
+//     apiFormat: 'apiFormat',
+//     assistantId: 'assistantId',
+//     description: 'description',
+//     inferenceConfiguration: {
+//       maxTokensToSample: 123,
+//       temperature: 123,
+//       topK: 123,
+//       topP: 123,
+//     },
+//     modelId: 'modelId',
+//     name: 'name',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     templateConfiguration: {
+//       textFullAiPromptEditTemplateConfiguration: {
+//         text: 'text',
+//       },
+//     },
+//     templateType: 'templateType',
+//     type: 'type',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-aiprompt.html
 //

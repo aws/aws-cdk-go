@@ -6,23 +6,22 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var sses3 interface{}
-//
-//   s3BucketDestinationProperty := &S3BucketDestinationProperty{
-//   	AccountId: jsii.String("accountId"),
-//   	Arn: jsii.String("arn"),
-//   	Encryption: &EncryptionProperty{
-//   		Ssekms: &SSEKMSProperty{
-//   			KeyId: jsii.String("keyId"),
-//   		},
-//   		Sses3: sses3,
-//   	},
-//   	Format: jsii.String("format"),
-//   	OutputSchemaVersion: jsii.String("outputSchemaVersion"),
-//   	Prefix: jsii.String("prefix"),
-//   }
+//   declare const sses3: any;
+//   const s3BucketDestinationProperty: s3.CfnStorageLensPropsMixin.S3BucketDestinationProperty = {
+//     accountId: 'accountId',
+//     arn: 'arn',
+//     encryption: {
+//       ssekms: {
+//         keyId: 'keyId',
+//       },
+//       sses3: sses3,
+//     },
+//     format: 'format',
+//     outputSchemaVersion: 'outputSchemaVersion',
+//     prefix: 'prefix',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-s3bucketdestination.html
 //

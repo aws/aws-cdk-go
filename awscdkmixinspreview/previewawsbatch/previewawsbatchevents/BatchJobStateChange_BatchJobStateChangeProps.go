@@ -9,195 +9,84 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
 //
-//   var networkInterfaces interface{}
-//
-//   batchJobStateChangeProps := &BatchJobStateChangeProps{
-//   	Attempts: &[]BatchJobStateChangeItem{
-//   		&BatchJobStateChangeItem{
-//   			Container: &Container1{
-//   				ContainerInstanceArn: &[]*string{
-//   					jsii.String("containerInstanceArn"),
-//   				},
-//   				ExitCode: &[]*string{
-//   					jsii.String("exitCode"),
-//   				},
-//   				LogStreamName: &[]*string{
-//   					jsii.String("logStreamName"),
-//   				},
-//   				NetworkInterfaces: &[]interface{}{
-//   					networkInterfaces,
-//   				},
-//   				TaskArn: &[]*string{
-//   					jsii.String("taskArn"),
-//   				},
-//   			},
-//   			StartedAt: &[]*string{
-//   				jsii.String("startedAt"),
-//   			},
-//   			StatusReason: &[]*string{
-//   				jsii.String("statusReason"),
-//   			},
-//   			StoppedAt: &[]*string{
-//   				jsii.String("stoppedAt"),
-//   			},
-//   		},
-//   	},
-//   	Container: &Container{
-//   		Command: &[]*string{
-//   			jsii.String("command"),
-//   		},
-//   		ContainerInstanceArn: &[]*string{
-//   			jsii.String("containerInstanceArn"),
-//   		},
-//   		Environment: &[]ContainerItem{
-//   			&ContainerItem{
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				Value: &[]*string{
-//   					jsii.String("value"),
-//   				},
-//   			},
-//   		},
-//   		ExitCode: &[]*string{
-//   			jsii.String("exitCode"),
-//   		},
-//   		Image: &[]*string{
-//   			jsii.String("image"),
-//   		},
-//   		LogStreamName: &[]*string{
-//   			jsii.String("logStreamName"),
-//   		},
-//   		Memory: &[]*string{
-//   			jsii.String("memory"),
-//   		},
-//   		MountPoints: &[]MountPoint{
-//   			&MountPoint{
-//   				ContainerPath: &[]*string{
-//   					jsii.String("containerPath"),
-//   				},
-//   				ReadOnly: &[]*string{
-//   					jsii.String("readOnly"),
-//   				},
-//   				SourceVolume: &[]*string{
-//   					jsii.String("sourceVolume"),
-//   				},
-//   			},
-//   		},
-//   		NetworkInterfaces: &[]NetworkInterface{
-//   			&NetworkInterface{
-//   				AttachmentId: &[]*string{
-//   					jsii.String("attachmentId"),
-//   				},
-//   				Ipv6Address: &[]*string{
-//   					jsii.String("ipv6Address"),
-//   				},
-//   				PrivateIpv4Address: &[]*string{
-//   					jsii.String("privateIpv4Address"),
-//   				},
-//   			},
-//   		},
-//   		ResourceRequirements: &[]ResourceRequirement{
-//   			&ResourceRequirement{
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				Value: &[]*string{
-//   					jsii.String("value"),
-//   				},
-//   			},
-//   		},
-//   		TaskArn: &[]*string{
-//   			jsii.String("taskArn"),
-//   		},
-//   		Ulimits: &[]ULimit{
-//   			&ULimit{
-//   				HardLimit: &[]*string{
-//   					jsii.String("hardLimit"),
-//   				},
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				SoftLimit: &[]*string{
-//   					jsii.String("softLimit"),
-//   				},
-//   			},
-//   		},
-//   		Vcpus: &[]*string{
-//   			jsii.String("vcpus"),
-//   		},
-//   		Volumes: &[]Volumes{
-//   			&Volumes{
-//   				Host: &Host{
-//   					SourcePath: &[]*string{
-//   						jsii.String("sourcePath"),
-//   					},
-//   				},
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	CreatedAt: &[]*string{
-//   		jsii.String("createdAt"),
-//   	},
-//   	DependsOn: &[]JobDependency{
-//   		&JobDependency{
-//   			JobId: &[]*string{
-//   				jsii.String("jobId"),
-//   			},
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	JobDefinition: &[]*string{
-//   		jsii.String("jobDefinition"),
-//   	},
-//   	JobId: &[]*string{
-//   		jsii.String("jobId"),
-//   	},
-//   	JobName: &[]*string{
-//   		jsii.String("jobName"),
-//   	},
-//   	JobQueue: &[]*string{
-//   		jsii.String("jobQueue"),
-//   	},
-//   	Parameters: &[]*string{
-//   		jsii.String("parameters"),
-//   	},
-//   	RetryStrategy: &RetryStrategy{
-//   		Attempts: &[]*string{
-//   			jsii.String("attempts"),
-//   		},
-//   	},
-//   	StartedAt: &[]*string{
-//   		jsii.String("startedAt"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	StatusReason: &[]*string{
-//   		jsii.String("statusReason"),
-//   	},
-//   	StoppedAt: &[]*string{
-//   		jsii.String("stoppedAt"),
-//   	},
-//   }
+//   declare const networkInterfaces: any;
+//   const batchJobStateChangeProps: batch_events.BatchJobStateChange.BatchJobStateChangeProps = {
+//     attempts: [{
+//       container: {
+//         containerInstanceArn: ['containerInstanceArn'],
+//         exitCode: ['exitCode'],
+//         logStreamName: ['logStreamName'],
+//         networkInterfaces: [networkInterfaces],
+//         taskArn: ['taskArn'],
+//       },
+//       startedAt: ['startedAt'],
+//       statusReason: ['statusReason'],
+//       stoppedAt: ['stoppedAt'],
+//     }],
+//     container: {
+//       command: ['command'],
+//       containerInstanceArn: ['containerInstanceArn'],
+//       environment: [{
+//         name: ['name'],
+//         value: ['value'],
+//       }],
+//       exitCode: ['exitCode'],
+//       image: ['image'],
+//       logStreamName: ['logStreamName'],
+//       memory: ['memory'],
+//       mountPoints: [{
+//         containerPath: ['containerPath'],
+//         readOnly: ['readOnly'],
+//         sourceVolume: ['sourceVolume'],
+//       }],
+//       networkInterfaces: [{
+//         attachmentId: ['attachmentId'],
+//         ipv6Address: ['ipv6Address'],
+//         privateIpv4Address: ['privateIpv4Address'],
+//       }],
+//       resourceRequirements: [{
+//         type: ['type'],
+//         value: ['value'],
+//       }],
+//       taskArn: ['taskArn'],
+//       ulimits: [{
+//         hardLimit: ['hardLimit'],
+//         name: ['name'],
+//         softLimit: ['softLimit'],
+//       }],
+//       vcpus: ['vcpus'],
+//       volumes: [{
+//         host: {
+//           sourcePath: ['sourcePath'],
+//         },
+//         name: ['name'],
+//       }],
+//     },
+//     createdAt: ['createdAt'],
+//     dependsOn: [{
+//       jobId: ['jobId'],
+//       type: ['type'],
+//     }],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     jobDefinition: ['jobDefinition'],
+//     jobId: ['jobId'],
+//     jobName: ['jobName'],
+//     jobQueue: ['jobQueue'],
+//     parameters: ['parameters'],
+//     retryStrategy: {
+//       attempts: ['attempts'],
+//     },
+//     startedAt: ['startedAt'],
+//     status: ['status'],
+//     statusReason: ['statusReason'],
+//     stoppedAt: ['stoppedAt'],
+//   };
 //
 // Experimental.
 type BatchJobStateChange_BatchJobStateChangeProps struct {

@@ -6,19 +6,12 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   uLimit := &ULimit{
-//   	HardLimit: &[]*string{
-//   		jsii.String("hardLimit"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	SoftLimit: &[]*string{
-//   		jsii.String("softLimit"),
-//   	},
-//   }
+//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
+//   const uLimit: batch_events.BatchJobStateChange.ULimit = {
+//     hardLimit: ['hardLimit'],
+//     name: ['name'],
+//     softLimit: ['softLimit'],
+//   };
 //
 // Experimental.
 type BatchJobStateChange_ULimit struct {

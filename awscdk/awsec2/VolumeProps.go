@@ -54,6 +54,7 @@ type VolumeProps struct {
 	// then the KMS key **must** have the following in its Key policy; otherwise, the Volume
 	// will fail to create.
 	//
+	// ```
 	//     {
 	//       "Effect": "Allow",
 	//       "Principal": { "AWS": "<arn for your account-user> ex: arn:aws:iam::00000000000:root" },
@@ -68,7 +69,8 @@ type VolumeProps struct {
 	//           "kms:CallerAccount": "0000000000" (your account ID)
 	//         }
 	//       }
-	// }.
+	//     }
+	// ```.
 	// Default: - The default KMS key for the account, region, and EC2 service is used.
 	//
 	EncryptionKey awskms.IKey `field:"optional" json:"encryptionKey" yaml:"encryptionKey"`
@@ -124,7 +126,7 @@ type VolumeProps struct {
 	// The type of the volume;
 	//
 	// what type of storage to use to form the EBS Volume.
-	// Default: `EbsDeviceVolumeType.GENERAL_PURPOSE_SSD`
+	// Default: EbsDeviceVolumeType.GENERAL_PURPOSE_SSD
 	//
 	VolumeType EbsDeviceVolumeType `field:"optional" json:"volumeType" yaml:"volumeType"`
 }

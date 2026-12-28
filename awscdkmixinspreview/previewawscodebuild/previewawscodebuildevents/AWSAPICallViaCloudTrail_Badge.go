@@ -6,16 +6,11 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   badge := &Badge{
-//   	BadgeEnabled: &[]*string{
-//   		jsii.String("badgeEnabled"),
-//   	},
-//   	BadgeRequestUrl: &[]*string{
-//   		jsii.String("badgeRequestUrl"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const badge: codebuild_events.AWSAPICallViaCloudTrail.Badge = {
+//     badgeEnabled: ['badgeEnabled'],
+//     badgeRequestUrl: ['badgeRequestUrl'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Badge struct {

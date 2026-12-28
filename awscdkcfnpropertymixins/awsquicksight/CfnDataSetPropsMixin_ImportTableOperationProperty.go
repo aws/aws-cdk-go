@@ -6,20 +6,17 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   importTableOperationProperty := &ImportTableOperationProperty{
-//   	Alias: jsii.String("alias"),
-//   	Source: &ImportTableOperationSourceProperty{
-//   		ColumnIdMappings: &[]interface{}{
-//   			&DataSetColumnIdMappingProperty{
-//   				SourceColumnId: jsii.String("sourceColumnId"),
-//   				TargetColumnId: jsii.String("targetColumnId"),
-//   			},
-//   		},
-//   		SourceTableId: jsii.String("sourceTableId"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const importTableOperationProperty: quicksight.CfnDataSetPropsMixin.ImportTableOperationProperty = {
+//     alias: 'alias',
+//     source: {
+//       columnIdMappings: [{
+//         sourceColumnId: 'sourceColumnId',
+//         targetColumnId: 'targetColumnId',
+//       }],
+//       sourceTableId: 'sourceTableId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-importtableoperation.html
 //

@@ -8,17 +8,16 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   pipelineDefinitionProperty := &PipelineDefinitionProperty{
-//   	PipelineDefinitionBody: jsii.String("pipelineDefinitionBody"),
-//   	PipelineDefinitionS3Location: &S3LocationProperty{
-//   		Bucket: jsii.String("bucket"),
-//   		ETag: jsii.String("eTag"),
-//   		Key: jsii.String("key"),
-//   		Version: jsii.String("version"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const pipelineDefinitionProperty: sagemaker.CfnPipelinePropsMixin.PipelineDefinitionProperty = {
+//     pipelineDefinitionBody: 'pipelineDefinitionBody',
+//     pipelineDefinitionS3Location: {
+//       bucket: 'bucket',
+//       eTag: 'eTag',
+//       key: 'key',
+//       version: 'version',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-pipeline-pipelinedefinition.html
 //

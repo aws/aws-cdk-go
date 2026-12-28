@@ -9,23 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnGlobalClusterMixinProps := &CfnGlobalClusterMixinProps{
-//   	DeletionProtection: jsii.Boolean(false),
-//   	Engine: jsii.String("engine"),
-//   	EngineLifecycleSupport: jsii.String("engineLifecycleSupport"),
-//   	EngineVersion: jsii.String("engineVersion"),
-//   	GlobalClusterIdentifier: jsii.String("globalClusterIdentifier"),
-//   	SourceDbClusterIdentifier: jsii.String("sourceDbClusterIdentifier"),
-//   	StorageEncrypted: jsii.Boolean(false),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const cfnGlobalClusterMixinProps: rds.CfnGlobalClusterMixinProps = {
+//     deletionProtection: false,
+//     engine: 'engine',
+//     engineLifecycleSupport: 'engineLifecycleSupport',
+//     engineVersion: 'engineVersion',
+//     globalClusterIdentifier: 'globalClusterIdentifier',
+//     sourceDbClusterIdentifier: 'sourceDbClusterIdentifier',
+//     storageEncrypted: false,
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-globalcluster.html
 //

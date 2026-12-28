@@ -6,24 +6,21 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   rSessionAppSettingsProperty := &RSessionAppSettingsProperty{
-//   	CustomImages: &[]interface{}{
-//   		&CustomImageProperty{
-//   			AppImageConfigName: jsii.String("appImageConfigName"),
-//   			ImageName: jsii.String("imageName"),
-//   			ImageVersionNumber: jsii.Number(123),
-//   		},
-//   	},
-//   	DefaultResourceSpec: &ResourceSpecProperty{
-//   		InstanceType: jsii.String("instanceType"),
-//   		LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
-//   		SageMakerImageArn: jsii.String("sageMakerImageArn"),
-//   		SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
-//   		TrainingPlanArn: jsii.String("trainingPlanArn"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const rSessionAppSettingsProperty: sagemaker.CfnDomainPropsMixin.RSessionAppSettingsProperty = {
+//     customImages: [{
+//       appImageConfigName: 'appImageConfigName',
+//       imageName: 'imageName',
+//       imageVersionNumber: 123,
+//     }],
+//     defaultResourceSpec: {
+//       instanceType: 'instanceType',
+//       lifecycleConfigArn: 'lifecycleConfigArn',
+//       sageMakerImageArn: 'sageMakerImageArn',
+//       sageMakerImageVersionArn: 'sageMakerImageVersionArn',
+//       trainingPlanArn: 'trainingPlanArn',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-domain-rsessionappsettings.html
 //

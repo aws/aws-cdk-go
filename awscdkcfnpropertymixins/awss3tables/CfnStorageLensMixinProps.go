@@ -9,63 +9,50 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnStorageLensMixinProps := &CfnStorageLensMixinProps{
-//   	AdvancedMetricsCategories: &[]*string{
-//   		jsii.String("advancedMetricsCategories"),
-//   	},
-//   	AwsOrg: &AwsOrgProperty{
-//   		Arn: jsii.String("arn"),
-//   	},
-//   	DataExport: &DataExportProperty{
-//   		CloudWatchMetrics: &CloudWatchMetricsProperty{
-//   			IsEnabled: jsii.Boolean(false),
-//   		},
-//   		S3BucketDestination: &S3BucketDestinationProperty{
-//   			AccountId: jsii.String("accountId"),
-//   			Arn: jsii.String("arn"),
-//   			Encryption: &EncryptionConfigurationProperty{
-//   				KmsKeyArn: jsii.String("kmsKeyArn"),
-//   				SseAlgorithm: jsii.String("sseAlgorithm"),
-//   			},
-//   			Format: jsii.String("format"),
-//   			OutputSchemaVersion: jsii.String("outputSchemaVersion"),
-//   			Prefix: jsii.String("prefix"),
-//   		},
-//   		StorageLensTableDestination: &StorageLensTableDestinationProperty{
-//   			Encryption: &EncryptionConfigurationProperty{
-//   				KmsKeyArn: jsii.String("kmsKeyArn"),
-//   				SseAlgorithm: jsii.String("sseAlgorithm"),
-//   			},
-//   			IsEnabled: jsii.Boolean(false),
-//   		},
-//   	},
-//   	Exclude: &StorageLensScopeProperty{
-//   		Regions: &[]*string{
-//   			jsii.String("regions"),
-//   		},
-//   		TableBuckets: &[]*string{
-//   			jsii.String("tableBuckets"),
-//   		},
-//   	},
-//   	Include: &StorageLensScopeProperty{
-//   		Regions: &[]*string{
-//   			jsii.String("regions"),
-//   		},
-//   		TableBuckets: &[]*string{
-//   			jsii.String("tableBuckets"),
-//   		},
-//   	},
-//   	IsEnabled: jsii.Boolean(false),
-//   	StorageLensConfigurationId: jsii.String("storageLensConfigurationId"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
+//   const cfnStorageLensMixinProps: s3tables.CfnStorageLensMixinProps = {
+//     advancedMetricsCategories: ['advancedMetricsCategories'],
+//     awsOrg: {
+//       arn: 'arn',
+//     },
+//     dataExport: {
+//       cloudWatchMetrics: {
+//         isEnabled: false,
+//       },
+//       s3BucketDestination: {
+//         accountId: 'accountId',
+//         arn: 'arn',
+//         encryption: {
+//           kmsKeyArn: 'kmsKeyArn',
+//           sseAlgorithm: 'sseAlgorithm',
+//         },
+//         format: 'format',
+//         outputSchemaVersion: 'outputSchemaVersion',
+//         prefix: 'prefix',
+//       },
+//       storageLensTableDestination: {
+//         encryption: {
+//           kmsKeyArn: 'kmsKeyArn',
+//           sseAlgorithm: 'sseAlgorithm',
+//         },
+//         isEnabled: false,
+//       },
+//     },
+//     exclude: {
+//       regions: ['regions'],
+//       tableBuckets: ['tableBuckets'],
+//     },
+//     include: {
+//       regions: ['regions'],
+//       tableBuckets: ['tableBuckets'],
+//     },
+//     isEnabled: false,
+//     storageLensConfigurationId: 'storageLensConfigurationId',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3tables-storagelens.html
 //

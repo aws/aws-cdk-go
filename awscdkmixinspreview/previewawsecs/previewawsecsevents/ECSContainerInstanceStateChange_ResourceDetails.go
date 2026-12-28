@@ -6,28 +6,15 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   resourceDetails := &ResourceDetails{
-//   	DoubleValue: &[]*string{
-//   		jsii.String("doubleValue"),
-//   	},
-//   	IntegerValue: &[]*string{
-//   		jsii.String("integerValue"),
-//   	},
-//   	LongValue: &[]*string{
-//   		jsii.String("longValue"),
-//   	},
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	StringSetValue: &[]*string{
-//   		jsii.String("stringSetValue"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
+//   const resourceDetails: ecs_events.ECSContainerInstanceStateChange.ResourceDetails = {
+//     doubleValue: ['doubleValue'],
+//     integerValue: ['integerValue'],
+//     longValue: ['longValue'],
+//     name: ['name'],
+//     stringSetValue: ['stringSetValue'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type ECSContainerInstanceStateChange_ResourceDetails struct {

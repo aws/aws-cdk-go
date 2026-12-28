@@ -159,7 +159,6 @@ type LogGroup interface {
 	// Common metric names for log groups include:
 	// - 'IncomingBytes': The volume of log data in bytes ingested into the log group.
 	// - 'IncomingLogEvents': The number of log events ingested into the log group.
-	// ```.
 	Metric(metricName *string, props *awscloudwatch.MetricOptions) awscloudwatch.Metric
 	// Creates a CloudWatch metric for the volume of incoming log data in bytes to this log group.
 	//
@@ -173,8 +172,8 @@ type LogGroup interface {
 	// ```
 	// const logGroup = new logs.LogGroup(this, 'MyLogGroup');
 	// logGroup.metricIncomingBytes().createAlarm(stack, 'IncomingBytesPerInstanceAlarm', {
-	// threshold: 1,
-	// evaluationPeriods: 1,
+	//   threshold: 1,
+	//   evaluationPeriods: 1,
 	// });
 	// ```.
 	MetricIncomingBytes(props *awscloudwatch.MetricOptions) awscloudwatch.Metric

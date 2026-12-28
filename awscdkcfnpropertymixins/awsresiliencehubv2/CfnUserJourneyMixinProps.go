@@ -6,14 +6,13 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnUserJourneyMixinProps := &CfnUserJourneyMixinProps{
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	PolicyArn: jsii.String("policyArn"),
-//   	SystemIdentifier: jsii.String("systemIdentifier"),
-//   }
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   const cfnUserJourneyMixinProps: resiliencehubv2.CfnUserJourneyMixinProps = {
+//     description: 'description',
+//     name: 'name',
+//     policyArn: 'policyArn',
+//     systemIdentifier: 'systemIdentifier',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehubv2-userjourney.html
 //

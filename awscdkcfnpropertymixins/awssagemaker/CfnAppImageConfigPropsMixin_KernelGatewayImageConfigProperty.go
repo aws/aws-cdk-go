@@ -6,21 +6,18 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   kernelGatewayImageConfigProperty := &KernelGatewayImageConfigProperty{
-//   	FileSystemConfig: &FileSystemConfigProperty{
-//   		DefaultGid: jsii.Number(123),
-//   		DefaultUid: jsii.Number(123),
-//   		MountPath: jsii.String("mountPath"),
-//   	},
-//   	KernelSpecs: &[]interface{}{
-//   		&KernelSpecProperty{
-//   			DisplayName: jsii.String("displayName"),
-//   			Name: jsii.String("name"),
-//   		},
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const kernelGatewayImageConfigProperty: sagemaker.CfnAppImageConfigPropsMixin.KernelGatewayImageConfigProperty = {
+//     fileSystemConfig: {
+//       defaultGid: 123,
+//       defaultUid: 123,
+//       mountPath: 'mountPath',
+//     },
+//     kernelSpecs: [{
+//       displayName: 'displayName',
+//       name: 'name',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-appimageconfig-kernelgatewayimageconfig.html
 //

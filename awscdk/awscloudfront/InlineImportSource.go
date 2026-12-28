@@ -24,6 +24,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   inlineImportSource := awscdk.Aws_cloudfront.InlineImportSource_FromAsset(jsii.String("path"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

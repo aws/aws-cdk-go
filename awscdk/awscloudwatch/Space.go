@@ -22,12 +22,10 @@ import (
 //   var domain Domain
 //
 //
-//   space := cloudwatch.NewSpace(this, jsii.String("Space"), &SpaceProps{
+//   cloudwatch.NewSpace(this, jsii.String("Space"), &SpaceProps{
 //   	Domain: cloudwatch.DomainIdentifier_FromDomain(domain),
 //   	SpaceName: jsii.String("observability"),
-//   	Tags: map[string]*string{
-//   		"Team": jsii.String("observability"),
-//   	},
+//   	DataAccessRole: iam.Role_FromRoleArn(this, jsii.String("DataAccessRole"), jsii.String("arn:aws:iam::123456789012:role/MySpaceDataAccessRole")),
 //   })
 //
 type Space interface {
@@ -82,6 +80,13 @@ type Space interface {
 	SpaceUpdatedAt() *string
 	// The stack in which this resource is defined.
 	Stack() awscdk.Stack
+	// Gives a principal a permission in this space, with an access grant defined as a child of the space.
+	//
+	// Throws when the domain ID of the space is not known, as for a space referenced with `Space.fromSpaceArn()`,
+	// unless `options.domain` gives it.
+	AddAccessGrant(id *string, options *AccessGrantOptions) AccessGrant
+	// Add a dashboard to this space.
+	AddOmniDashboard(id *string, options *OmniDashboardOptions) OmniDashboard
 	// Override the cross-stack reference strength for this resource.
 	//
 	// When set, any cross-stack reference to this resource will use the specified
@@ -430,6 +435,38 @@ func Space_PROPERTY_INJECTION_ID() *string {
 		"PROPERTY_INJECTION_ID",
 		&returns,
 	)
+	return returns
+}
+
+func (s *jsiiProxy_Space) AddAccessGrant(id *string, options *AccessGrantOptions) AccessGrant {
+	if err := s.validateAddAccessGrantParameters(id, options); err != nil {
+		panic(err)
+	}
+	var returns AccessGrant
+
+	_jsii_.Invoke(
+		s,
+		"addAccessGrant",
+		[]interface{}{id, options},
+		&returns,
+	)
+
+	return returns
+}
+
+func (s *jsiiProxy_Space) AddOmniDashboard(id *string, options *OmniDashboardOptions) OmniDashboard {
+	if err := s.validateAddOmniDashboardParameters(id, options); err != nil {
+		panic(err)
+	}
+	var returns OmniDashboard
+
+	_jsii_.Invoke(
+		s,
+		"addOmniDashboard",
+		[]interface{}{id, options},
+		&returns,
+	)
+
 	return returns
 }
 

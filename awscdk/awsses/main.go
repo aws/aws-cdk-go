@@ -1042,6 +1042,14 @@ func init() {
 		reflect.TypeOf((*CfnMailManagerRuleSet_AddHeaderActionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.AgentCoreHarnessReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSet_AgentCoreHarnessReplyEngineProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.AgentCoreRuntimeReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSet_AgentCoreRuntimeReplyEngineProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.AnalysisProperty",
 		reflect.TypeOf((*CfnMailManagerRuleSet_AnalysisProperty)(nil)).Elem(),
 	)
@@ -1066,12 +1074,24 @@ func init() {
 		reflect.TypeOf((*CfnMailManagerRuleSet_InvokeLambdaActionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.LambdaReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSet_LambdaReplyEngineProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.RelayActionProperty",
 		reflect.TypeOf((*CfnMailManagerRuleSet_RelayActionProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.ReplaceRecipientActionProperty",
 		reflect.TypeOf((*CfnMailManagerRuleSet_ReplaceRecipientActionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.ReplyActionProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSet_ReplyActionProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.ReplyEngineProperty",
+		reflect.TypeOf((*CfnMailManagerRuleSet_ReplyEngineProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_ses.CfnMailManagerRuleSet.RuleActionProperty",

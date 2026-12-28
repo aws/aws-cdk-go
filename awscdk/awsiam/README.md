@@ -22,7 +22,7 @@ role := awscdk.NewRole(this, jsii.String("MyRole"), &RoleProps{
 	AssumedBy: awscdk.NewServicePrincipal(jsii.String("sns.amazonaws.com")),
 })
 
-role.AddToPolicy(awscdk.NewPolicyStatement(&PolicyStatementProps{
+role.AddToPrincipalPolicy(awscdk.NewPolicyStatement(&PolicyStatementProps{
 	Resources: &[]*string{
 		jsii.String("*"),
 	},
@@ -131,7 +131,7 @@ codepipeline.NewPipeline(this, jsii.String("Pipeline"), &PipelineProps{
 })
 
 // You now have to manage the Role policies yourself
-role.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+role.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Actions: &[]*string{
 	},
 	Resources: &[]*string{

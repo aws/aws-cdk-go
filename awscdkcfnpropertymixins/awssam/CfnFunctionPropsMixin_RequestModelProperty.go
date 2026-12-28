@@ -4,14 +4,13 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   requestModelProperty := &RequestModelProperty{
-//   	Model: jsii.String("model"),
-//   	Required: jsii.Boolean(false),
-//   	ValidateBody: jsii.Boolean(false),
-//   	ValidateParameters: jsii.Boolean(false),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const requestModelProperty: sam.CfnFunctionPropsMixin.RequestModelProperty = {
+//     model: 'model',
+//     required: false,
+//     validateBody: false,
+//     validateParameters: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-requestmodel.html
 //

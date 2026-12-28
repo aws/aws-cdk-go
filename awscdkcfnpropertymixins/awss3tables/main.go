@@ -140,6 +140,10 @@ func init() {
 		reflect.TypeOf((*CfnTableBucketPropsMixin_ReplicationDestinationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnTableBucketPropsMixin.ReplicationMetricsProperty",
+		reflect.TypeOf((*CfnTableBucketPropsMixin_ReplicationMetricsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_s3tables.CfnTableBucketPropsMixin.ReplicationRuleProperty",
 		reflect.TypeOf((*CfnTableBucketPropsMixin_ReplicationRuleProperty)(nil)).Elem(),
 	)

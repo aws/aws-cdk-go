@@ -28,6 +28,12 @@ package awsbedrockagentcore
 //   			jsii.String("scopes"),
 //   		},
 //   	},
+//   	SvidCredentialProvider: &SvidCredentialProviderProperty{
+//   		Audiences: &[]*string{
+//   			jsii.String("audiences"),
+//   		},
+//   		SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-credentialprovider.html
@@ -44,5 +50,8 @@ type CfnGatewayTargetPropsMixin_CredentialProviderProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-credentialprovider.html#cfn-bedrockagentcore-gatewaytarget-credentialprovider-oauthcredentialprovider
 	//
 	OauthCredentialProvider interface{} `field:"optional" json:"oauthCredentialProvider" yaml:"oauthCredentialProvider"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-credentialprovider.html#cfn-bedrockagentcore-gatewaytarget-credentialprovider-svidcredentialprovider
+	//
+	SvidCredentialProvider interface{} `field:"optional" json:"svidCredentialProvider" yaml:"svidCredentialProvider"`
 }
 

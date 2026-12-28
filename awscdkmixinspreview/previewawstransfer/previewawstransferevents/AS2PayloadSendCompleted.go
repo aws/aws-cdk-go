@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aS2PayloadSendCompleted := awscdkmixinspreview.Events.NewAS2PayloadSendCompleted()
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const aS2PayloadSendCompleted = new transfer_events.AS2PayloadSendCompleted();
 //
 // Experimental.
 type AS2PayloadSendCompleted interface {

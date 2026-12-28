@@ -24,6 +24,9 @@ package awsecs
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecs-taskdefinition-resourcerequirement.html
 //
 type CfnTaskDefinitionPropsMixin_ResourceRequirementProperty struct {
+	// The strategy that a container uses to share a GPU with other containers.
+	//
+	// Specify exactly one member.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecs-taskdefinition-resourcerequirement.html#cfn-ecs-taskdefinition-resourcerequirement-sharingstrategy
 	//
 	SharingStrategy interface{} `field:"optional" json:"sharingStrategy" yaml:"sharingStrategy"`

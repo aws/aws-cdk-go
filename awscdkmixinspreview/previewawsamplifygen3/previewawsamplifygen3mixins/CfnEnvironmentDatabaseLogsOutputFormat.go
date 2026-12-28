@@ -10,9 +10,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnEnvironmentDatabaseLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnEnvironmentDatabaseLogsOutputFormat()
+//   import { mixins as amplifygen3_mixins } from '@aws-cdk/mixins-preview/aws-amplifygen3';
+//   const cfnEnvironmentDatabaseLogsOutputFormat = new amplifygen3_mixins.CfnEnvironmentDatabaseLogsOutputFormat();
 //
 // Experimental.
 type CfnEnvironmentDatabaseLogsOutputFormat interface {

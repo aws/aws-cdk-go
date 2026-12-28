@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2InstanceTerminateSuccessful := awscdkmixinspreview.Events.NewEC2InstanceTerminateSuccessful()
+//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   const eC2InstanceTerminateSuccessful = new autoscaling_events.EC2InstanceTerminateSuccessful();
 //
 // Experimental.
 type EC2InstanceTerminateSuccessful interface {

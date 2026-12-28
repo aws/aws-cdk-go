@@ -6,28 +6,23 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   castColumnTypesOperationProperty := &CastColumnTypesOperationProperty{
-//   	Alias: jsii.String("alias"),
-//   	CastColumnTypeOperations: &[]interface{}{
-//   		&CastColumnTypeOperationProperty{
-//   			ColumnName: jsii.String("columnName"),
-//   			Format: jsii.String("format"),
-//   			NewColumnType: jsii.String("newColumnType"),
-//   			SubType: jsii.String("subType"),
-//   		},
-//   	},
-//   	Source: &TransformOperationSourceProperty{
-//   		ColumnIdMappings: &[]interface{}{
-//   			&DataSetColumnIdMappingProperty{
-//   				SourceColumnId: jsii.String("sourceColumnId"),
-//   				TargetColumnId: jsii.String("targetColumnId"),
-//   			},
-//   		},
-//   		TransformOperationId: jsii.String("transformOperationId"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const castColumnTypesOperationProperty: quicksight.CfnDataSetPropsMixin.CastColumnTypesOperationProperty = {
+//     alias: 'alias',
+//     castColumnTypeOperations: [{
+//       columnName: 'columnName',
+//       format: 'format',
+//       newColumnType: 'newColumnType',
+//       subType: 'subType',
+//     }],
+//     source: {
+//       columnIdMappings: [{
+//         sourceColumnId: 'sourceColumnId',
+//         targetColumnId: 'targetColumnId',
+//       }],
+//       transformOperationId: 'transformOperationId',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-castcolumntypesoperation.html
 //

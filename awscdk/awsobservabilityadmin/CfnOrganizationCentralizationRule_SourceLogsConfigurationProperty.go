@@ -12,6 +12,7 @@ package awsobservabilityadmin
 //   	EncryptedLogGroupStrategy: jsii.String("encryptedLogGroupStrategy"),
 //
 //   	// the properties below are optional
+//   	CentralizeWithDataProtection: jsii.String("centralizeWithDataProtection"),
 //   	DataSourceSelectionCriteria: jsii.String("dataSourceSelectionCriteria"),
 //   	LogGroupSelectionCriteria: jsii.String("logGroupSelectionCriteria"),
 //   }
@@ -25,6 +26,12 @@ type CfnOrganizationCentralizationRule_SourceLogsConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration-encryptedloggroupstrategy
 	//
 	EncryptedLogGroupStrategy *string `field:"required" json:"encryptedLogGroupStrategy" yaml:"encryptedLogGroupStrategy"`
+	// Specifies whether this centralization rule centralizes log events with data protection applied.
+	//
+	// When ENABLED, the rule centralizes the masked log events, and you can't unmask them in the destination account. When not specified or DISABLED, the rule centralizes the original log events. The setting applies only to log events centralized after you enable it.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration-centralizewithdataprotection
+	//
+	CentralizeWithDataProtection *string `field:"optional" json:"centralizeWithDataProtection" yaml:"centralizeWithDataProtection"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-sourcelogsconfiguration-datasourceselectioncriteria
 	//
 	DataSourceSelectionCriteria *string `field:"optional" json:"dataSourceSelectionCriteria" yaml:"dataSourceSelectionCriteria"`

@@ -9,48 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sFTPConnectorRemoteMoveCompletedProps := &SFTPConnectorRemoteMoveCompletedProps{
-//   	ConnectorId: &[]*string{
-//   		jsii.String("connectorId"),
-//   	},
-//   	EndTimestamp: &[]*string{
-//   		jsii.String("endTimestamp"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	MoveId: &[]*string{
-//   		jsii.String("moveId"),
-//   	},
-//   	MoveSourcePath: &[]*string{
-//   		jsii.String("moveSourcePath"),
-//   	},
-//   	MoveTargetPath: &[]*string{
-//   		jsii.String("moveTargetPath"),
-//   	},
-//   	Operation: &[]*string{
-//   		jsii.String("operation"),
-//   	},
-//   	StartTimestamp: &[]*string{
-//   		jsii.String("startTimestamp"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	Url: &[]*string{
-//   		jsii.String("url"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const sFTPConnectorRemoteMoveCompletedProps: transfer_events.SFTPConnectorRemoteMoveCompleted.SFTPConnectorRemoteMoveCompletedProps = {
+//     connectorId: ['connectorId'],
+//     endTimestamp: ['endTimestamp'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     moveId: ['moveId'],
+//     moveSourcePath: ['moveSourcePath'],
+//     moveTargetPath: ['moveTargetPath'],
+//     operation: ['operation'],
+//     startTimestamp: ['startTimestamp'],
+//     statusCode: ['statusCode'],
+//     url: ['url'],
+//   };
 //
 // Experimental.
 type SFTPConnectorRemoteMoveCompleted_SFTPConnectorRemoteMoveCompletedProps struct {

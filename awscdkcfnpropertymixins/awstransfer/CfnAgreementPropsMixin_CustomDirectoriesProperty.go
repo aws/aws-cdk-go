@@ -6,15 +6,14 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   customDirectoriesProperty := &CustomDirectoriesProperty{
-//   	FailedFilesDirectory: jsii.String("failedFilesDirectory"),
-//   	MdnFilesDirectory: jsii.String("mdnFilesDirectory"),
-//   	PayloadFilesDirectory: jsii.String("payloadFilesDirectory"),
-//   	StatusFilesDirectory: jsii.String("statusFilesDirectory"),
-//   	TemporaryFilesDirectory: jsii.String("temporaryFilesDirectory"),
-//   }
+//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   const customDirectoriesProperty: transfer.CfnAgreementPropsMixin.CustomDirectoriesProperty = {
+//     failedFilesDirectory: 'failedFilesDirectory',
+//     mdnFilesDirectory: 'mdnFilesDirectory',
+//     payloadFilesDirectory: 'payloadFilesDirectory',
+//     statusFilesDirectory: 'statusFilesDirectory',
+//     temporaryFilesDirectory: 'temporaryFilesDirectory',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-agreement-customdirectories.html
 //

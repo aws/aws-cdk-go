@@ -32,6 +32,7 @@ import (
 //   		jsii.String("managedPolicyArns"),
 //   	},
 //   	MaxSessionDuration: jsii.Number(123),
+//   	MaxSigninSessionDuration: jsii.Number(123),
 //   	Path: jsii.String("path"),
 //   	PermissionsBoundary: jsii.String("permissionsBoundary"),
 //   	Policies: &[]interface{}{
@@ -99,6 +100,8 @@ type CfnRole interface {
 	// The maximum session duration (in seconds) that you want to set for the specified role.
 	MaxSessionDuration() *float64
 	SetMaxSessionDuration(val *float64)
+	MaxSigninSessionDuration() *float64
+	SetMaxSigninSessionDuration(val *float64)
 	// The tree node.
 	Node() constructs.Node
 	// The path to the role.
@@ -445,6 +448,16 @@ func (j *jsiiProxy_CfnRole) MaxSessionDuration() *float64 {
 	return returns
 }
 
+func (j *jsiiProxy_CfnRole) MaxSigninSessionDuration() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"maxSigninSessionDuration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnRole) Node() constructs.Node {
 	var returns constructs.Node
 	_jsii_.Get(
@@ -626,6 +639,14 @@ func (j *jsiiProxy_CfnRole)SetMaxSessionDuration(val *float64) {
 	_jsii_.Set(
 		j,
 		"maxSessionDuration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnRole)SetMaxSigninSessionDuration(val *float64) {
+	_jsii_.Set(
+		j,
+		"maxSigninSessionDuration",
 		val,
 	)
 }

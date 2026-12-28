@@ -12,9 +12,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   mGNSourceServerLaunchResult := awscdkmixinspreview.Events.NewMGNSourceServerLaunchResult()
+//   import { events as mgn_events } from '@aws-cdk/mixins-preview/aws-mgn';
+//   const mGNSourceServerLaunchResult = new mgn_events.MGNSourceServerLaunchResult();
 //
 // Experimental.
 type MGNSourceServerLaunchResult interface {

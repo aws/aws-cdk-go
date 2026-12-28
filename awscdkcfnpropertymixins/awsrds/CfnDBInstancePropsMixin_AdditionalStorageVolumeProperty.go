@@ -8,18 +8,17 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   additionalStorageVolumeProperty := &AdditionalStorageVolumeProperty{
-//   	AllocatedStorage: jsii.String("allocatedStorage"),
-//   	Iops: jsii.Number(123),
-//   	MaxAllocatedStorage: jsii.Number(123),
-//   	StorageOperationPercentProgress: jsii.Number(123),
-//   	StorageOperationStatus: jsii.String("storageOperationStatus"),
-//   	StorageThroughput: jsii.Number(123),
-//   	StorageType: jsii.String("storageType"),
-//   	VolumeName: jsii.String("volumeName"),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const additionalStorageVolumeProperty: rds.CfnDBInstancePropsMixin.AdditionalStorageVolumeProperty = {
+//     allocatedStorage: 'allocatedStorage',
+//     iops: 123,
+//     maxAllocatedStorage: 123,
+//     storageOperationPercentProgress: 123,
+//     storageOperationStatus: 'storageOperationStatus',
+//     storageThroughput: 123,
+//     storageType: 'storageType',
+//     volumeName: 'volumeName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbinstance-additionalstoragevolume.html
 //

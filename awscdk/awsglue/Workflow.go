@@ -56,7 +56,7 @@ import (
 //
 // // Add an on-demand trigger to the Workflow
 // workflow.addOnDemandTrigger('OnDemandTrigger', {
-// actions: [glue.Action.job(job)],
+//   actions: [glue.Action.job(job)],
 // });
 // ```.
 //

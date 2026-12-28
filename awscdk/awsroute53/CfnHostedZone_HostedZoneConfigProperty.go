@@ -22,6 +22,9 @@ type CfnHostedZone_HostedZoneConfigProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html#cfn-route53-hostedzone-hostedzoneconfig-comment
 	//
 	Comment *string `field:"optional" json:"comment" yaml:"comment"`
+	// The service tier of the hosted zone.
+	//
+	// Specify ``ADVANCED`` for the advanced tier; specify ``STANDARD`` or omit the property for the standard tier.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html#cfn-route53-hostedzone-hostedzoneconfig-hostedzonetier
 	//
 	HostedZoneTier *string `field:"optional" json:"hostedZoneTier" yaml:"hostedZoneTier"`

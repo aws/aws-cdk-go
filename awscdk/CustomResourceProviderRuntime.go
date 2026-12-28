@@ -38,5 +38,7 @@ const (
 	CustomResourceProviderRuntime_NODEJS_22_X CustomResourceProviderRuntime = "NODEJS_22_X"
 	// Node.js 24.x.
 	CustomResourceProviderRuntime_NODEJS_24_X CustomResourceProviderRuntime = "NODEJS_24_X"
+	// Node.js 26.x.
+	CustomResourceProviderRuntime_NODEJS_26_X CustomResourceProviderRuntime = "NODEJS_26_X"
 )
 

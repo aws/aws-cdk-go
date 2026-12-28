@@ -6,46 +6,43 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   fieldBasedTooltipProperty := &FieldBasedTooltipProperty{
-//   	AggregationVisibility: jsii.String("aggregationVisibility"),
-//   	TooltipFields: &[]interface{}{
-//   		&TooltipItemProperty{
-//   			ColumnTooltipItem: &ColumnTooltipItemProperty{
-//   				Aggregation: &AggregationFunctionProperty{
-//   					AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
-//   						SimpleAttributeAggregation: jsii.String("simpleAttributeAggregation"),
-//   						ValueForMultipleValues: jsii.String("valueForMultipleValues"),
-//   					},
-//   					CategoricalAggregationFunction: jsii.String("categoricalAggregationFunction"),
-//   					DateAggregationFunction: jsii.String("dateAggregationFunction"),
-//   					NumericalAggregationFunction: &NumericalAggregationFunctionProperty{
-//   						PercentileAggregation: &PercentileAggregationProperty{
-//   							PercentileValue: jsii.Number(123),
-//   						},
-//   						SimpleNumericalAggregation: jsii.String("simpleNumericalAggregation"),
-//   					},
-//   				},
-//   				Column: &ColumnIdentifierProperty{
-//   					ColumnName: jsii.String("columnName"),
-//   					DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   					TopicIdentifier: jsii.String("topicIdentifier"),
-//   				},
-//   				Label: jsii.String("label"),
-//   				TooltipTarget: jsii.String("tooltipTarget"),
-//   				Visibility: jsii.String("visibility"),
-//   			},
-//   			FieldTooltipItem: &FieldTooltipItemProperty{
-//   				FieldId: jsii.String("fieldId"),
-//   				Label: jsii.String("label"),
-//   				TooltipTarget: jsii.String("tooltipTarget"),
-//   				Visibility: jsii.String("visibility"),
-//   			},
-//   		},
-//   	},
-//   	TooltipTitleType: jsii.String("tooltipTitleType"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const fieldBasedTooltipProperty: quicksight.CfnDashboardPropsMixin.FieldBasedTooltipProperty = {
+//     aggregationVisibility: 'aggregationVisibility',
+//     tooltipFields: [{
+//       columnTooltipItem: {
+//         aggregation: {
+//           attributeAggregationFunction: {
+//             simpleAttributeAggregation: 'simpleAttributeAggregation',
+//             valueForMultipleValues: 'valueForMultipleValues',
+//           },
+//           categoricalAggregationFunction: 'categoricalAggregationFunction',
+//           dateAggregationFunction: 'dateAggregationFunction',
+//           numericalAggregationFunction: {
+//             percentileAggregation: {
+//               percentileValue: 123,
+//             },
+//             simpleNumericalAggregation: 'simpleNumericalAggregation',
+//           },
+//         },
+//         column: {
+//           columnName: 'columnName',
+//           dataSetIdentifier: 'dataSetIdentifier',
+//           topicIdentifier: 'topicIdentifier',
+//         },
+//         label: 'label',
+//         tooltipTarget: 'tooltipTarget',
+//         visibility: 'visibility',
+//       },
+//       fieldTooltipItem: {
+//         fieldId: 'fieldId',
+//         label: 'label',
+//         tooltipTarget: 'tooltipTarget',
+//         visibility: 'visibility',
+//       },
+//     }],
+//     tooltipTitleType: 'tooltipTitleType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-fieldbasedtooltip.html
 //

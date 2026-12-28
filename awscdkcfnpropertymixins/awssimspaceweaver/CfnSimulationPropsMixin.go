@@ -19,26 +19,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_simspaceweaver as simspaceweaver } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnSimulationPropsMixin := awscdkcfnpropertymixins.Aws_simspaceweaver.NewCfnSimulationPropsMixin(&CfnSimulationMixinProps{
-//   	MaximumDuration: jsii.String("maximumDuration"),
-//   	Name: jsii.String("name"),
-//   	RoleArn: jsii.String("roleArn"),
-//   	SchemaS3Location: &S3LocationProperty{
-//   		BucketName: jsii.String("bucketName"),
-//   		ObjectKey: jsii.String("objectKey"),
-//   	},
-//   	SnapshotS3Location: &S3LocationProperty{
-//   		BucketName: jsii.String("bucketName"),
-//   		ObjectKey: jsii.String("objectKey"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnSimulationPropsMixin = new simspaceweaver.CfnSimulationPropsMixin({
+//     maximumDuration: 'maximumDuration',
+//     name: 'name',
+//     roleArn: 'roleArn',
+//     schemaS3Location: {
+//       bucketName: 'bucketName',
+//       objectKey: 'objectKey',
+//     },
+//     snapshotS3Location: {
+//       bucketName: 'bucketName',
+//       objectKey: 'objectKey',
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-simspaceweaver-simulation.html
 //

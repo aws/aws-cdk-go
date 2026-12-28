@@ -6,15 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   comparativeOrderProperty := &ComparativeOrderProperty{
-//   	SpecifedOrder: &[]*string{
-//   		jsii.String("specifedOrder"),
-//   	},
-//   	TreatUndefinedSpecifiedValues: jsii.String("treatUndefinedSpecifiedValues"),
-//   	UseOrdering: jsii.String("useOrdering"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const comparativeOrderProperty: quicksight.CfnTopicPropsMixin.ComparativeOrderProperty = {
+//     specifedOrder: ['specifedOrder'],
+//     treatUndefinedSpecifiedValues: 'treatUndefinedSpecifiedValues',
+//     useOrdering: 'useOrdering',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-comparativeorder.html
 //

@@ -28,6 +28,10 @@ func init() {
 		},
 	)
 	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_mwaa.CfnEnvironmentPropsMixin.IdentityCenterConfigurationProperty",
+		reflect.TypeOf((*CfnEnvironmentPropsMixin_IdentityCenterConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_mwaa.CfnEnvironmentPropsMixin.LoggingConfigurationProperty",
 		reflect.TypeOf((*CfnEnvironmentPropsMixin_LoggingConfigurationProperty)(nil)).Elem(),
 	)
@@ -38,5 +42,9 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cfn-property-mixins.aws_mwaa.CfnEnvironmentPropsMixin.NetworkConfigurationProperty",
 		reflect.TypeOf((*CfnEnvironmentPropsMixin_NetworkConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@aws-cdk/cfn-property-mixins.aws_mwaa.CfnEnvironmentPropsMixin.TeamConfigProperty",
+		reflect.TypeOf((*CfnEnvironmentPropsMixin_TeamConfigProperty)(nil)).Elem(),
 	)
 }

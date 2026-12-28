@@ -59,10 +59,10 @@ type ClusterProps struct {
 	// If true CloudWatch Container Insights will be enabled for the cluster.
 	// Default: - Container Insights will be disabled for this cluster.
 	//
-	// Deprecated: See {@link containerInsightsV2 }.
+	// Deprecated: See {@link containerInsightsV2}.
 	ContainerInsights *bool `field:"optional" json:"containerInsights" yaml:"containerInsights"`
 	// The CloudWatch Container Insights configuration for the cluster.
-	// Default: {@link ContainerInsights.DISABLED } This may be overridden by ECS account level settings.
+	// Default: {@link ContainerInsights.DISABLED} This may be overridden by ECS account level settings.
 	//
 	ContainerInsightsV2 ContainerInsights `field:"optional" json:"containerInsightsV2" yaml:"containerInsightsV2"`
 	// The service discovery namespace created in this cluster.

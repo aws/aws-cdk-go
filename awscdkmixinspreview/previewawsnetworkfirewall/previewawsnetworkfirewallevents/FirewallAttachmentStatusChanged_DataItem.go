@@ -6,22 +6,13 @@ package previewawsnetworkfirewallevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dataItem := &DataItem{
-//   	AvailabilityZone: &[]*string{
-//   		jsii.String("availabilityZone"),
-//   	},
-//   	CurrentAttachmentStatus: &[]*string{
-//   		jsii.String("currentAttachmentStatus"),
-//   	},
-//   	EndpointId: &[]*string{
-//   		jsii.String("endpointId"),
-//   	},
-//   	PreviousAttachmentStatus: &[]*string{
-//   		jsii.String("previousAttachmentStatus"),
-//   	},
-//   }
+//   import { events as networkfirewall_events } from '@aws-cdk/mixins-preview/aws-networkfirewall';
+//   const dataItem: networkfirewall_events.FirewallAttachmentStatusChanged.DataItem = {
+//     availabilityZone: ['availabilityZone'],
+//     currentAttachmentStatus: ['currentAttachmentStatus'],
+//     endpointId: ['endpointId'],
+//     previousAttachmentStatus: ['previousAttachmentStatus'],
+//   };
 //
 // Experimental.
 type FirewallAttachmentStatusChanged_DataItem struct {

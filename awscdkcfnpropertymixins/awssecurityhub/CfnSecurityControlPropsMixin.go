@@ -19,39 +19,32 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnSecurityControlPropsMixin := awscdkcfnpropertymixins.Aws_securityhub.NewCfnSecurityControlPropsMixin(&CfnSecurityControlMixinProps{
-//   	LastUpdateReason: jsii.String("lastUpdateReason"),
-//   	Parameters: map[string]interface{}{
-//   		"parametersKey": &ParameterConfigurationProperty{
-//   			Value: &ParameterValueProperty{
-//   				Boolean: jsii.Boolean(false),
-//   				Double: jsii.Number(123),
-//   				Enum: jsii.String("enum"),
-//   				EnumList: &[]*string{
-//   					jsii.String("enumList"),
-//   				},
-//   				Integer: jsii.Number(123),
-//   				IntegerList: &[]interface{}{
-//   					jsii.Number(123),
-//   				},
-//   				String: jsii.String("string"),
-//   				StringList: &[]*string{
-//   					jsii.String("stringList"),
-//   				},
-//   			},
-//   			ValueType: jsii.String("valueType"),
-//   		},
-//   	},
-//   	SecurityControlArn: jsii.String("securityControlArn"),
-//   	SecurityControlId: jsii.String("securityControlId"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnSecurityControlPropsMixin = new securityhub.CfnSecurityControlPropsMixin({
+//     lastUpdateReason: 'lastUpdateReason',
+//     parameters: {
+//       parametersKey: {
+//         value: {
+//           boolean: false,
+//           double: 123,
+//           enum: 'enum',
+//           enumList: ['enumList'],
+//           integer: 123,
+//           integerList: [123],
+//           string: 'string',
+//           stringList: ['stringList'],
+//         },
+//         valueType: 'valueType',
+//       },
+//     },
+//     securityControlArn: 'securityControlArn',
+//     securityControlId: 'securityControlId',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-securitycontrol.html
 //

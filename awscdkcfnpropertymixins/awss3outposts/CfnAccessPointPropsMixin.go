@@ -19,22 +19,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3outposts as s3outposts } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//   var policy interface{}
-//
-//   cfnAccessPointPropsMixin := awscdkcfnpropertymixins.Aws_s3outposts.NewCfnAccessPointPropsMixin(&CfnAccessPointMixinProps{
-//   	Bucket: jsii.String("bucket"),
-//   	Name: jsii.String("name"),
-//   	Policy: policy,
-//   	VpcConfiguration: &VpcConfigurationProperty{
-//   		VpcId: jsii.String("vpcId"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   declare const policy: any;
+//   const cfnAccessPointPropsMixin = new s3outposts.CfnAccessPointPropsMixin({
+//     bucket: 'bucket',
+//     name: 'name',
+//     policy: policy,
+//     vpcConfiguration: {
+//       vpcId: 'vpcId',
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3outposts-accesspoint.html
 //

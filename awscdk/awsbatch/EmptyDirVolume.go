@@ -36,7 +36,7 @@ type EmptyDirVolume interface {
 	//
 	ContainerPath() *string
 	// The storage type to use for this Volume.
-	// Default: `EmptyDirMediumType.DISK`
+	// Default: EmptyDirMediumType.DISK
 	//
 	Medium() EmptyDirMediumType
 	// The name of this volume.

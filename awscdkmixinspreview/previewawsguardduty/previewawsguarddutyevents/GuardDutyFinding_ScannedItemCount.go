@@ -6,19 +6,12 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   scannedItemCount := &ScannedItemCount{
-//   	Files: &[]*string{
-//   		jsii.String("files"),
-//   	},
-//   	TotalGb: &[]*string{
-//   		jsii.String("totalGb"),
-//   	},
-//   	Volumes: &[]*string{
-//   		jsii.String("volumes"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const scannedItemCount: guardduty_events.GuardDutyFinding.ScannedItemCount = {
+//     files: ['files'],
+//     totalGb: ['totalGb'],
+//     volumes: ['volumes'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_ScannedItemCount struct {

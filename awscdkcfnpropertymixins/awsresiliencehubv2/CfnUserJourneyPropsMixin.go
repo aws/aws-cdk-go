@@ -15,19 +15,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnUserJourneyPropsMixin := awscdkcfnpropertymixins.Aws_resiliencehubv2.NewCfnUserJourneyPropsMixin(&CfnUserJourneyMixinProps{
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	PolicyArn: jsii.String("policyArn"),
-//   	SystemIdentifier: jsii.String("systemIdentifier"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnUserJourneyPropsMixin = new resiliencehubv2.CfnUserJourneyPropsMixin({
+//     description: 'description',
+//     name: 'name',
+//     policyArn: 'policyArn',
+//     systemIdentifier: 'systemIdentifier',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehubv2-userjourney.html
 //

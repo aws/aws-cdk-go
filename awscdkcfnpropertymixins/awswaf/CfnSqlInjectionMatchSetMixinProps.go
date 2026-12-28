@@ -6,20 +6,17 @@ package awswaf
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnSqlInjectionMatchSetMixinProps := &CfnSqlInjectionMatchSetMixinProps{
-//   	Name: jsii.String("name"),
-//   	SqlInjectionMatchTuples: &[]interface{}{
-//   		&SqlInjectionMatchTupleProperty{
-//   			FieldToMatch: &FieldToMatchProperty{
-//   				Data: jsii.String("data"),
-//   				Type: jsii.String("type"),
-//   			},
-//   			TextTransformation: jsii.String("textTransformation"),
-//   		},
-//   	},
-//   }
+//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
+//   const cfnSqlInjectionMatchSetMixinProps: waf.CfnSqlInjectionMatchSetMixinProps = {
+//     name: 'name',
+//     sqlInjectionMatchTuples: [{
+//       fieldToMatch: {
+//         data: 'data',
+//         type: 'type',
+//       },
+//       textTransformation: 'textTransformation',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-waf-sqlinjectionmatchset.html
 //

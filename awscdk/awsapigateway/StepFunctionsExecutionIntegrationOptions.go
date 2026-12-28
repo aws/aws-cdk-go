@@ -170,12 +170,14 @@ type StepFunctionsExecutionIntegrationOptions struct {
 	//
 	// The execution input will include a new key `authorizer`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "authorizer": {
 	//     "key": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: false.
 	//
 	Authorizer *bool `field:"optional" json:"authorizer" yaml:"authorizer"`
@@ -183,13 +185,15 @@ type StepFunctionsExecutionIntegrationOptions struct {
 	//
 	// The execution input will include a new key `headers`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "headers": {
 	//      "header1": "value",
 	//      "header2": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: false.
 	//
 	Headers *bool `field:"optional" json:"headers" yaml:"headers"`
@@ -197,12 +201,14 @@ type StepFunctionsExecutionIntegrationOptions struct {
 	//
 	// The execution input will include a new key `path`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "path": {
 	//     "resourceName": "resourceValue"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: true.
 	//
 	Path *bool `field:"optional" json:"path" yaml:"path"`
@@ -210,12 +216,14 @@ type StepFunctionsExecutionIntegrationOptions struct {
 	//
 	// The execution input will include a new key `queryString`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "querystring": {
 	//     "key": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: true.
 	//
 	Querystring *bool `field:"optional" json:"querystring" yaml:"querystring"`
@@ -223,12 +231,14 @@ type StepFunctionsExecutionIntegrationOptions struct {
 	//
 	// The execution input will include a new key `requestContext`:
 	//
+	// ```
 	// {
 	//   "body": {},
 	//   "requestContext": {
 	//       "key": "value"
 	//   }
-	// }.
+	// }
+	// ```.
 	// Default: - all parameters within request context will be set as false.
 	//
 	RequestContext *RequestContext `field:"optional" json:"requestContext" yaml:"requestContext"`

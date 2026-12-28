@@ -6,37 +6,36 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
 //
-//   var sses3 interface{}
-//
-//   dataExportProperty := &DataExportProperty{
-//   	CloudWatchMetrics: &CloudWatchMetricsProperty{
-//   		IsEnabled: jsii.Boolean(false),
-//   	},
-//   	S3BucketDestination: &S3BucketDestinationProperty{
-//   		AccountId: jsii.String("accountId"),
-//   		Arn: jsii.String("arn"),
-//   		Encryption: &EncryptionProperty{
-//   			Ssekms: &SSEKMSProperty{
-//   				KeyId: jsii.String("keyId"),
-//   			},
-//   			Sses3: sses3,
-//   		},
-//   		Format: jsii.String("format"),
-//   		OutputSchemaVersion: jsii.String("outputSchemaVersion"),
-//   		Prefix: jsii.String("prefix"),
-//   	},
-//   	StorageLensTableDestination: &StorageLensTableDestinationProperty{
-//   		Encryption: &EncryptionProperty{
-//   			Ssekms: &SSEKMSProperty{
-//   				KeyId: jsii.String("keyId"),
-//   			},
-//   			Sses3: sses3,
-//   		},
-//   		IsEnabled: jsii.Boolean(false),
-//   	},
-//   }
+//   declare const sses3: any;
+//   const dataExportProperty: s3.CfnStorageLensPropsMixin.DataExportProperty = {
+//     cloudWatchMetrics: {
+//       isEnabled: false,
+//     },
+//     s3BucketDestination: {
+//       accountId: 'accountId',
+//       arn: 'arn',
+//       encryption: {
+//         ssekms: {
+//           keyId: 'keyId',
+//         },
+//         sses3: sses3,
+//       },
+//       format: 'format',
+//       outputSchemaVersion: 'outputSchemaVersion',
+//       prefix: 'prefix',
+//     },
+//     storageLensTableDestination: {
+//       encryption: {
+//         ssekms: {
+//           keyId: 'keyId',
+//         },
+//         sses3: sses3,
+//       },
+//       isEnabled: false,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-dataexport.html
 //

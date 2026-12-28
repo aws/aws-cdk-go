@@ -6,12 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   conditionalFormattingCustomIconOptionsProperty := &ConditionalFormattingCustomIconOptionsProperty{
-//   	Icon: jsii.String("icon"),
-//   	UnicodeIcon: jsii.String("unicodeIcon"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const conditionalFormattingCustomIconOptionsProperty: quicksight.CfnDashboardPropsMixin.ConditionalFormattingCustomIconOptionsProperty = {
+//     icon: 'icon',
+//     unicodeIcon: 'unicodeIcon',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-conditionalformattingcustomiconoptions.html
 //

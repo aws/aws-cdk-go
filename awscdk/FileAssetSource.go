@@ -12,6 +12,7 @@ package awscdk
 //   	SourceHash: jsii.String("sourceHash"),
 //
 //   	// the properties below are optional
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	DeployTime: jsii.Boolean(false),
 //   	DisplayName: jsii.String("displayName"),
 //   	Executable: &[]*string{
@@ -28,6 +29,16 @@ type FileAssetSource struct {
 	// asset throughout the system. If this value doesn't change, the asset will
 	// not be rebuilt or republished.
 	SourceHash *string `field:"required" json:"sourceHash" yaml:"sourceHash"`
+	// Whether or not to allow external symlinks when packaging the asset.
+	//
+	// External symlinks are symlinks that point outside the directory
+	// represented by `fileName`.
+	//
+	// By default, external symlinks are not allowed, which means bundling
+	// the asset will fail.
+	// Default: false.
+	//
+	AllowExternalSymlinks *bool `field:"optional" json:"allowExternalSymlinks" yaml:"allowExternalSymlinks"`
 	// Whether or not the asset needs to exist beyond deployment time;
 	//
 	// i.e.

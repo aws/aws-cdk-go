@@ -6,16 +6,15 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnLaunchRoleConstraintMixinProps := &CfnLaunchRoleConstraintMixinProps{
-//   	AcceptLanguage: jsii.String("acceptLanguage"),
-//   	Description: jsii.String("description"),
-//   	LocalRoleName: jsii.String("localRoleName"),
-//   	PortfolioId: jsii.String("portfolioId"),
-//   	ProductId: jsii.String("productId"),
-//   	RoleArn: jsii.String("roleArn"),
-//   }
+//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   const cfnLaunchRoleConstraintMixinProps: servicecatalog.CfnLaunchRoleConstraintMixinProps = {
+//     acceptLanguage: 'acceptLanguage',
+//     description: 'description',
+//     localRoleName: 'localRoleName',
+//     portfolioId: 'portfolioId',
+//     productId: 'productId',
+//     roleArn: 'roleArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-launchroleconstraint.html
 //

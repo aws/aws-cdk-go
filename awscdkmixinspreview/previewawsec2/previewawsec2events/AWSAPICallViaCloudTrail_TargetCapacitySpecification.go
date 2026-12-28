@@ -6,22 +6,13 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   targetCapacitySpecification := &TargetCapacitySpecification{
-//   	DefaultTargetCapacityType: &[]*string{
-//   		jsii.String("defaultTargetCapacityType"),
-//   	},
-//   	OnDemandTargetCapacity: &[]*string{
-//   		jsii.String("onDemandTargetCapacity"),
-//   	},
-//   	SpotTargetCapacity: &[]*string{
-//   		jsii.String("spotTargetCapacity"),
-//   	},
-//   	TotalTargetCapacity: &[]*string{
-//   		jsii.String("totalTargetCapacity"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const targetCapacitySpecification: ec2_events.AWSAPICallViaCloudTrail.TargetCapacitySpecification = {
+//     defaultTargetCapacityType: ['defaultTargetCapacityType'],
+//     onDemandTargetCapacity: ['onDemandTargetCapacity'],
+//     spotTargetCapacity: ['spotTargetCapacity'],
+//     totalTargetCapacity: ['totalTargetCapacity'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_TargetCapacitySpecification struct {

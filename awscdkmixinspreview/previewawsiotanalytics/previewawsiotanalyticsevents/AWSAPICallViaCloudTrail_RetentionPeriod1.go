@@ -6,16 +6,11 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   retentionPeriod1 := &RetentionPeriod1{
-//   	NumberOfDays: &[]*string{
-//   		jsii.String("numberOfDays"),
-//   	},
-//   	Unlimited: &[]*string{
-//   		jsii.String("unlimited"),
-//   	},
-//   }
+//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
+//   const retentionPeriod1: iotanalytics_events.AWSAPICallViaCloudTrail.RetentionPeriod1 = {
+//     numberOfDays: ['numberOfDays'],
+//     unlimited: ['unlimited'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RetentionPeriod1 struct {

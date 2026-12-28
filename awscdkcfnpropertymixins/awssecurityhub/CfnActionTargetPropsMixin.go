@@ -15,18 +15,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnActionTargetPropsMixin := awscdkcfnpropertymixins.Aws_securityhub.NewCfnActionTargetPropsMixin(&CfnActionTargetMixinProps{
-//   	Description: jsii.String("description"),
-//   	Id: jsii.String("id"),
-//   	Name: jsii.String("name"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnActionTargetPropsMixin = new securityhub.CfnActionTargetPropsMixin({
+//     description: 'description',
+//     id: 'id',
+//     name: 'name',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-actiontarget.html
 //

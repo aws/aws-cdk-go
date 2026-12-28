@@ -10,14 +10,13 @@ package awss3objectlambda
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   publicAccessBlockConfigurationProperty := &PublicAccessBlockConfigurationProperty{
-//   	BlockPublicAcls: jsii.Boolean(false),
-//   	BlockPublicPolicy: jsii.Boolean(false),
-//   	IgnorePublicAcls: jsii.Boolean(false),
-//   	RestrictPublicBuckets: jsii.Boolean(false),
-//   }
+//   import { aws_s3objectlambda as s3objectlambda } from '@aws-cdk/cfn-property-mixins';
+//   const publicAccessBlockConfigurationProperty: s3objectlambda.CfnAccessPointPropsMixin.PublicAccessBlockConfigurationProperty = {
+//     blockPublicAcls: false,
+//     blockPublicPolicy: false,
+//     ignorePublicAcls: false,
+//     restrictPublicBuckets: false,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3objectlambda-accesspoint-publicaccessblockconfiguration.html
 //

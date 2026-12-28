@@ -72,6 +72,15 @@ package awsdeadline
 //   	InstanceMarketOptions: &ServiceManagedEc2InstanceMarketOptionsProperty{
 //   		Type: jsii.String("type"),
 //   	},
+//   	MultiRegionConfiguration: &MultiRegionConfigurationProperty{
+//   		RegionSelection: &RegionSelectionConfigurationProperty{
+//   			Regions: &[]interface{}{
+//   				&RegionConfigurationProperty{
+//   					Region: jsii.String("region"),
+//   				},
+//   			},
+//   		},
+//   	},
 //   	PersistentVolumeConfiguration: &PersistentVolumeConfigurationProperty{
 //   		Iops: jsii.Number(123),
 //   		LastUsedTtlHours: jsii.Number(123),
@@ -101,6 +110,9 @@ type CfnFleetPropsMixin_ServiceManagedEc2FleetConfigurationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-instancemarketoptions
 	//
 	InstanceMarketOptions interface{} `field:"optional" json:"instanceMarketOptions" yaml:"instanceMarketOptions"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-multiregionconfiguration
+	//
+	MultiRegionConfiguration interface{} `field:"optional" json:"multiRegionConfiguration" yaml:"multiRegionConfiguration"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-persistentvolumeconfiguration
 	//
 	PersistentVolumeConfiguration interface{} `field:"optional" json:"persistentVolumeConfiguration" yaml:"persistentVolumeConfiguration"`

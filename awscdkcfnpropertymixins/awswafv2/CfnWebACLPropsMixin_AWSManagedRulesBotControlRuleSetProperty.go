@@ -10,12 +10,11 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   aWSManagedRulesBotControlRuleSetProperty := &AWSManagedRulesBotControlRuleSetProperty{
-//   	EnableMachineLearning: jsii.Boolean(false),
-//   	InspectionLevel: jsii.String("inspectionLevel"),
-//   }
+//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   const aWSManagedRulesBotControlRuleSetProperty: wafv2.CfnWebACLPropsMixin.AWSManagedRulesBotControlRuleSetProperty = {
+//     enableMachineLearning: false,
+//     inspectionLevel: 'inspectionLevel',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-awsmanagedrulesbotcontrolruleset.html
 //

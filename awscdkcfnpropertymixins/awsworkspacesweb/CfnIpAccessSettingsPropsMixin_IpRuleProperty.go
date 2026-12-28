@@ -6,12 +6,11 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ipRuleProperty := &IpRuleProperty{
-//   	Description: jsii.String("description"),
-//   	IpRange: jsii.String("ipRange"),
-//   }
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   const ipRuleProperty: workspacesweb.CfnIpAccessSettingsPropsMixin.IpRuleProperty = {
+//     description: 'description',
+//     ipRange: 'ipRange',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-ipaccesssettings-iprule.html
 //

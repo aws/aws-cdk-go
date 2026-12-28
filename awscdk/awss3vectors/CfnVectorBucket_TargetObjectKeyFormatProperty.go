@@ -1,0 +1,27 @@
+package awss3vectors
+
+
+// The key format of the log objects.
+//
+// Only PartitionedPrefix is supported.
+//
+// Example:
+//   // The code below shows an example of how to instantiate this type.
+//   // The values are placeholders you should change.
+//   import "github.com/aws/aws-cdk-go/awscdk"
+//
+//   targetObjectKeyFormatProperty := &TargetObjectKeyFormatProperty{
+//   	PartitionedPrefix: &PartitionedPrefixProperty{
+//   		PartitionDateSource: jsii.String("partitionDateSource"),
+//   	},
+//   }
+//
+// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3vectors-vectorbucket-targetobjectkeyformat.html
+//
+type CfnVectorBucket_TargetObjectKeyFormatProperty struct {
+	// Amazon S3 keys for log objects are partitioned in the following format: [TargetPrefix][SourceAccountId]/[SourceRegion]/[SourceVectorBucket]/[YYYY]/[MM]/[DD]/[YYYY]-[MM]-[DD]-[hh]-[mm]-[ss]-[UniqueString].
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3vectors-vectorbucket-targetobjectkeyformat.html#cfn-s3vectors-vectorbucket-targetobjectkeyformat-partitionedprefix
+	//
+	PartitionedPrefix interface{} `field:"required" json:"partitionedPrefix" yaml:"partitionedPrefix"`
+}
+

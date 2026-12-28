@@ -55,6 +55,7 @@ import (
 //   		jsii.String("logoutUrLs"),
 //   	},
 //   	PreventUserExistenceErrors: jsii.String("preventUserExistenceErrors"),
+//   	PublishSecretsInAwsSecretsManager: jsii.Boolean(false),
 //   	ReadAttributes: &[]*string{
 //   		jsii.String("readAttributes"),
 //   	},

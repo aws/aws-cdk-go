@@ -16,8 +16,8 @@ import (
 //     Source.asset('/local/path/to/directory')
 //     Source.asset('/local/path/to/a/file.zip')
 //     Source.data('hello/world/file.txt', 'Hello, world!')
-//     Source.jsonData('config.json', { baz: topic.topicArn })
-//     Source.yamlData('config.yaml', { baz: topic.topicArn })
+//     Source.jsonData('config.json', `{ baz: topic.topicArn }`)
+//     Source.yamlData('config.yaml', `{ baz: topic.topicArn }`)
 //
 // Example:
 //   var destinationBucket Bucket
@@ -30,7 +30,7 @@ import (
 //   	DestinationBucket: DestinationBucket,
 //   })
 //
-//   deployment.HandlerRole.AddToPolicy(
+//   deployment.HandlerRole.AddToPrincipalPolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("kms:Decrypt"),

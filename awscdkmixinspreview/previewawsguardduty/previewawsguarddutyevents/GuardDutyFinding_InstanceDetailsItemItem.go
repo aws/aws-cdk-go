@@ -6,16 +6,11 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   instanceDetailsItemItem := &InstanceDetailsItemItem{
-//   	PrivateDnsName: &[]*string{
-//   		jsii.String("privateDnsName"),
-//   	},
-//   	PrivateIpAddress: &[]*string{
-//   		jsii.String("privateIpAddress"),
-//   	},
-//   }
+//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   const instanceDetailsItemItem: guardduty_events.GuardDutyFinding.InstanceDetailsItemItem = {
+//     privateDnsName: ['privateDnsName'],
+//     privateIpAddress: ['privateIpAddress'],
+//   };
 //
 // Experimental.
 type GuardDutyFinding_InstanceDetailsItemItem struct {

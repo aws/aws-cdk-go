@@ -17,18 +17,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//   var policy interface{}
-//
-//   cfnResourcePolicyPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnResourcePolicyPropsMixin(&CfnResourcePolicyMixinProps{
-//   	Policy: policy,
-//   	ResourceArn: jsii.String("resourceArn"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   declare const policy: any;
+//   const cfnResourcePolicyPropsMixin = new vpclattice.CfnResourcePolicyPropsMixin({
+//     policy: policy,
+//     resourceArn: 'resourceArn',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-resourcepolicy.html
 //

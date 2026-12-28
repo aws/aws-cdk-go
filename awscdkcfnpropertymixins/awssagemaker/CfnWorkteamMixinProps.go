@@ -9,36 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnWorkteamMixinProps := &CfnWorkteamMixinProps{
-//   	Description: jsii.String("description"),
-//   	MemberDefinitions: &[]interface{}{
-//   		&MemberDefinitionProperty{
-//   			CognitoMemberDefinition: &CognitoMemberDefinitionProperty{
-//   				CognitoClientId: jsii.String("cognitoClientId"),
-//   				CognitoUserGroup: jsii.String("cognitoUserGroup"),
-//   				CognitoUserPool: jsii.String("cognitoUserPool"),
-//   			},
-//   			OidcMemberDefinition: &OidcMemberDefinitionProperty{
-//   				OidcGroups: &[]*string{
-//   					jsii.String("oidcGroups"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	NotificationConfiguration: &NotificationConfigurationProperty{
-//   		NotificationTopicArn: jsii.String("notificationTopicArn"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WorkforceName: jsii.String("workforceName"),
-//   	WorkteamName: jsii.String("workteamName"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const cfnWorkteamMixinProps: sagemaker.CfnWorkteamMixinProps = {
+//     description: 'description',
+//     memberDefinitions: [{
+//       cognitoMemberDefinition: {
+//         cognitoClientId: 'cognitoClientId',
+//         cognitoUserGroup: 'cognitoUserGroup',
+//         cognitoUserPool: 'cognitoUserPool',
+//       },
+//       oidcMemberDefinition: {
+//         oidcGroups: ['oidcGroups'],
+//       },
+//     }],
+//     notificationConfiguration: {
+//       notificationTopicArn: 'notificationTopicArn',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     workforceName: 'workforceName',
+//     workteamName: 'workteamName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-workteam.html
 //

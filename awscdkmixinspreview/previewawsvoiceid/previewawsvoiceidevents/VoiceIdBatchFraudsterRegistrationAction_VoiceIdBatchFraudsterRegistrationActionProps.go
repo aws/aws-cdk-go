@@ -9,76 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   voiceIdBatchFraudsterRegistrationActionProps := &VoiceIdBatchFraudsterRegistrationActionProps{
-//   	Action: &[]*string{
-//   		jsii.String("action"),
-//   	},
-//   	BatchJobId: &[]*string{
-//   		jsii.String("batchJobId"),
-//   	},
-//   	Data: &Data{
-//   		DataAccessRoleArn: &[]*string{
-//   			jsii.String("dataAccessRoleArn"),
-//   		},
-//   		InputDataConfig: &InputDataConfig{
-//   			S3Uri: &[]*string{
-//   				jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		OutputDataConfig: &OutputDataConfig{
-//   			KmsKeyId: &[]*string{
-//   				jsii.String("kmsKeyId"),
-//   			},
-//   			S3Uri: &[]*string{
-//   				jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		RegistrationConfig: &RegistrationConfig{
-//   			DuplicateRegistrationAction: &[]*string{
-//   				jsii.String("duplicateRegistrationAction"),
-//   			},
-//   			FraudsterSimilarityThreshold: &[]*string{
-//   				jsii.String("fraudsterSimilarityThreshold"),
-//   			},
-//   			WatchlistIds: &[]*string{
-//   				jsii.String("watchlistIds"),
-//   			},
-//   		},
-//   	},
-//   	DomainId: &[]*string{
-//   		jsii.String("domainId"),
-//   	},
-//   	ErrorInfo: &ErrorInfo{
-//   		ErrorCode: &[]*string{
-//   			jsii.String("errorCode"),
-//   		},
-//   		ErrorMessage: &[]*string{
-//   			jsii.String("errorMessage"),
-//   		},
-//   		ErrorType: &[]*string{
-//   			jsii.String("errorType"),
-//   		},
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	SourceId: &[]*string{
-//   		jsii.String("sourceId"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   }
+//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
+//   const voiceIdBatchFraudsterRegistrationActionProps: voiceid_events.VoiceIdBatchFraudsterRegistrationAction.VoiceIdBatchFraudsterRegistrationActionProps = {
+//     action: ['action'],
+//     batchJobId: ['batchJobId'],
+//     data: {
+//       dataAccessRoleArn: ['dataAccessRoleArn'],
+//       inputDataConfig: {
+//         s3Uri: ['s3Uri'],
+//       },
+//       outputDataConfig: {
+//         kmsKeyId: ['kmsKeyId'],
+//         s3Uri: ['s3Uri'],
+//       },
+//       registrationConfig: {
+//         duplicateRegistrationAction: ['duplicateRegistrationAction'],
+//         fraudsterSimilarityThreshold: ['fraudsterSimilarityThreshold'],
+//         watchlistIds: ['watchlistIds'],
+//       },
+//     },
+//     domainId: ['domainId'],
+//     errorInfo: {
+//       errorCode: ['errorCode'],
+//       errorMessage: ['errorMessage'],
+//       errorType: ['errorType'],
+//     },
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     sourceId: ['sourceId'],
+//     status: ['status'],
+//   };
 //
 // Experimental.
 type VoiceIdBatchFraudsterRegistrationAction_VoiceIdBatchFraudsterRegistrationActionProps struct {

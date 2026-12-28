@@ -14,7 +14,7 @@ import (
 	"github.com/aws/aws-cdk-go/awscdk/v2/interfaces/interfacesawslogs"
 )
 
-// Properties for creating a Lambda@Edge function.
+// Properties for creating a `Lambda@Edge` function.
 //
 // Example:
 //   var myBucket Bucket
@@ -424,7 +424,7 @@ type EdgeFunctionProps struct {
 	//
 	// Use `Runtime.FROM_IMAGE` when defining a function from a Docker image.
 	Runtime awslambda.Runtime `field:"required" json:"runtime" yaml:"runtime"`
-	// The stack ID of Lambda@Edge function.
+	// The stack ID of `Lambda@Edge` function.
 	// Default: - `edge-lambda-stack-${region}`.
 	//
 	StackId *string `field:"optional" json:"stackId" yaml:"stackId"`

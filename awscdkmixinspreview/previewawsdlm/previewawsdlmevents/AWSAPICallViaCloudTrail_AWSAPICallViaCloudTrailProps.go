@@ -9,179 +9,82 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
-//   	AwsRegion: &[]*string{
-//   		jsii.String("awsRegion"),
-//   	},
-//   	EventId: &[]*string{
-//   		jsii.String("eventId"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	EventName: &[]*string{
-//   		jsii.String("eventName"),
-//   	},
-//   	EventSource: &[]*string{
-//   		jsii.String("eventSource"),
-//   	},
-//   	EventTime: &[]*string{
-//   		jsii.String("eventTime"),
-//   	},
-//   	EventType: &[]*string{
-//   		jsii.String("eventType"),
-//   	},
-//   	EventVersion: &[]*string{
-//   		jsii.String("eventVersion"),
-//   	},
-//   	ReadOnly: &[]*string{
-//   		jsii.String("readOnly"),
-//   	},
-//   	RequestId: &[]*string{
-//   		jsii.String("requestId"),
-//   	},
-//   	RequestParameters: &RequestParameters{
-//   		Description: &[]*string{
-//   			jsii.String("description"),
-//   		},
-//   		ExecutionRoleArn: &[]*string{
-//   			jsii.String("executionRoleArn"),
-//   		},
-//   		PolicyDetails: &PolicyDetails{
-//   			PolicyType: &[]*string{
-//   				jsii.String("policyType"),
-//   			},
-//   			ResourceTypes: &[]*string{
-//   				jsii.String("resourceTypes"),
-//   			},
-//   			Schedules: &[]PolicyDetailsItem{
-//   				&PolicyDetailsItem{
-//   					CopyTags: &[]*string{
-//   						jsii.String("copyTags"),
-//   					},
-//   					CreateRule: &CreateRule{
-//   						Interval: &[]*string{
-//   							jsii.String("interval"),
-//   						},
-//   						IntervalUnit: &[]*string{
-//   							jsii.String("intervalUnit"),
-//   						},
-//   						Times: &[]*string{
-//   							jsii.String("times"),
-//   						},
-//   					},
-//   					FastRestoreRule: &FastRestoreRule{
-//   						AvailabilityZones: &[]*string{
-//   							jsii.String("availabilityZones"),
-//   						},
-//   						Count: &[]*string{
-//   							jsii.String("count"),
-//   						},
-//   					},
-//   					Name: &[]*string{
-//   						jsii.String("name"),
-//   					},
-//   					RetainRule: &RetainRule{
-//   						Count: &[]*string{
-//   							jsii.String("count"),
-//   						},
-//   					},
-//   					TagsToAdd: &[]PolicyDetailsItemItem{
-//   						&PolicyDetailsItemItem{
-//   							Key: &[]*string{
-//   								jsii.String("key"),
-//   							},
-//   							Value: &[]*string{
-//   								jsii.String("value"),
-//   							},
-//   						},
-//   					},
-//   				},
-//   			},
-//   			TargetTags: &[]PolicyDetailsItem1{
-//   				&PolicyDetailsItem1{
-//   					Key: &[]*string{
-//   						jsii.String("key"),
-//   					},
-//   					Value: &[]*string{
-//   						jsii.String("value"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		PolicyId: &[]*string{
-//   			jsii.String("policyId"),
-//   		},
-//   		State: &[]*string{
-//   			jsii.String("state"),
-//   		},
-//   	},
-//   	ResponseElements: &ResponseElements{
-//   		PolicyId: &[]*string{
-//   			jsii.String("policyId"),
-//   		},
-//   	},
-//   	SourceIpAddress: &[]*string{
-//   		jsii.String("sourceIpAddress"),
-//   	},
-//   	UserAgent: &[]*string{
-//   		jsii.String("userAgent"),
-//   	},
-//   	UserIdentity: &UserIdentity{
-//   		AccessKeyId: &[]*string{
-//   			jsii.String("accessKeyId"),
-//   		},
-//   		AccountId: &[]*string{
-//   			jsii.String("accountId"),
-//   		},
-//   		Arn: &[]*string{
-//   			jsii.String("arn"),
-//   		},
-//   		PrincipalId: &[]*string{
-//   			jsii.String("principalId"),
-//   		},
-//   		SessionContext: &SessionContext{
-//   			Attributes: &Attributes{
-//   				CreationDate: &[]*string{
-//   					jsii.String("creationDate"),
-//   				},
-//   				MfaAuthenticated: &[]*string{
-//   					jsii.String("mfaAuthenticated"),
-//   				},
-//   			},
-//   			SessionIssuer: &SessionIssuer{
-//   				AccountId: &[]*string{
-//   					jsii.String("accountId"),
-//   				},
-//   				Arn: &[]*string{
-//   					jsii.String("arn"),
-//   				},
-//   				PrincipalId: &[]*string{
-//   					jsii.String("principalId"),
-//   				},
-//   				Type: &[]*string{
-//   					jsii.String("type"),
-//   				},
-//   				UserName: &[]*string{
-//   					jsii.String("userName"),
-//   				},
-//   			},
-//   		},
-//   		Type: &[]*string{
-//   			jsii.String("type"),
-//   		},
-//   	},
-//   }
+//   import { events as dlm_events } from '@aws-cdk/mixins-preview/aws-dlm';
+//   const aWSAPICallViaCloudTrailProps: dlm_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
+//     awsRegion: ['awsRegion'],
+//     eventId: ['eventId'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     eventName: ['eventName'],
+//     eventSource: ['eventSource'],
+//     eventTime: ['eventTime'],
+//     eventType: ['eventType'],
+//     eventVersion: ['eventVersion'],
+//     readOnly: ['readOnly'],
+//     requestId: ['requestId'],
+//     requestParameters: {
+//       description: ['description'],
+//       executionRoleArn: ['executionRoleArn'],
+//       policyDetails: {
+//         policyType: ['policyType'],
+//         resourceTypes: ['resourceTypes'],
+//         schedules: [{
+//           copyTags: ['copyTags'],
+//           createRule: {
+//             interval: ['interval'],
+//             intervalUnit: ['intervalUnit'],
+//             times: ['times'],
+//           },
+//           fastRestoreRule: {
+//             availabilityZones: ['availabilityZones'],
+//             count: ['count'],
+//           },
+//           name: ['name'],
+//           retainRule: {
+//             count: ['count'],
+//           },
+//           tagsToAdd: [{
+//             key: ['key'],
+//             value: ['value'],
+//           }],
+//         }],
+//         targetTags: [{
+//           key: ['key'],
+//           value: ['value'],
+//         }],
+//       },
+//       policyId: ['policyId'],
+//       state: ['state'],
+//     },
+//     responseElements: {
+//       policyId: ['policyId'],
+//     },
+//     sourceIpAddress: ['sourceIpAddress'],
+//     userAgent: ['userAgent'],
+//     userIdentity: {
+//       accessKeyId: ['accessKeyId'],
+//       accountId: ['accountId'],
+//       arn: ['arn'],
+//       principalId: ['principalId'],
+//       sessionContext: {
+//         attributes: {
+//           creationDate: ['creationDate'],
+//           mfaAuthenticated: ['mfaAuthenticated'],
+//         },
+//         sessionIssuer: {
+//           accountId: ['accountId'],
+//           arn: ['arn'],
+//           principalId: ['principalId'],
+//           type: ['type'],
+//           userName: ['userName'],
+//         },
+//       },
+//       type: ['type'],
+//     },
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

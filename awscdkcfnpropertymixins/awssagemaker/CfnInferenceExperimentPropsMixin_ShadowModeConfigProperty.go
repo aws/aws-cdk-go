@@ -8,17 +8,14 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   shadowModeConfigProperty := &ShadowModeConfigProperty{
-//   	ShadowModelVariants: &[]interface{}{
-//   		&ShadowModelVariantConfigProperty{
-//   			SamplingPercentage: jsii.Number(123),
-//   			ShadowModelVariantName: jsii.String("shadowModelVariantName"),
-//   		},
-//   	},
-//   	SourceModelVariantName: jsii.String("sourceModelVariantName"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const shadowModeConfigProperty: sagemaker.CfnInferenceExperimentPropsMixin.ShadowModeConfigProperty = {
+//     shadowModelVariants: [{
+//       samplingPercentage: 123,
+//       shadowModelVariantName: 'shadowModelVariantName',
+//     }],
+//     sourceModelVariantName: 'sourceModelVariantName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferenceexperiment-shadowmodeconfig.html
 //

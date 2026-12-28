@@ -14,9 +14,8 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnDistributionAccessLogs := awscdkmixinspreview.Mixins.NewCfnDistributionAccessLogs()
+//   import { mixins as cloudfront_mixins } from '@aws-cdk/mixins-preview/aws-cloudfront';
+//   const cfnDistributionAccessLogs = new cloudfront_mixins.CfnDistributionAccessLogs();
 //
 type CfnDistributionAccessLogs interface {
 	// Delivers logs to a pre-created delivery destination.

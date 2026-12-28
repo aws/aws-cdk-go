@@ -8,47 +8,44 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
 //
-//   var parameters interface{}
-//
-//   taskInvocationParametersProperty := &TaskInvocationParametersProperty{
-//   	MaintenanceWindowAutomationParameters: &MaintenanceWindowAutomationParametersProperty{
-//   		DocumentVersion: jsii.String("documentVersion"),
-//   		Parameters: parameters,
-//   	},
-//   	MaintenanceWindowLambdaParameters: &MaintenanceWindowLambdaParametersProperty{
-//   		ClientContext: jsii.String("clientContext"),
-//   		Payload: jsii.String("payload"),
-//   		Qualifier: jsii.String("qualifier"),
-//   	},
-//   	MaintenanceWindowRunCommandParameters: &MaintenanceWindowRunCommandParametersProperty{
-//   		CloudWatchOutputConfig: &CloudWatchOutputConfigProperty{
-//   			CloudWatchLogGroupName: jsii.String("cloudWatchLogGroupName"),
-//   			CloudWatchOutputEnabled: jsii.Boolean(false),
-//   		},
-//   		Comment: jsii.String("comment"),
-//   		DocumentHash: jsii.String("documentHash"),
-//   		DocumentHashType: jsii.String("documentHashType"),
-//   		DocumentVersion: jsii.String("documentVersion"),
-//   		NotificationConfig: &NotificationConfigProperty{
-//   			NotificationArn: jsii.String("notificationArn"),
-//   			NotificationEvents: &[]*string{
-//   				jsii.String("notificationEvents"),
-//   			},
-//   			NotificationType: jsii.String("notificationType"),
-//   		},
-//   		OutputS3BucketName: jsii.String("outputS3BucketName"),
-//   		OutputS3KeyPrefix: jsii.String("outputS3KeyPrefix"),
-//   		Parameters: parameters,
-//   		ServiceRoleArn: jsii.String("serviceRoleArn"),
-//   		TimeoutSeconds: jsii.Number(123),
-//   	},
-//   	MaintenanceWindowStepFunctionsParameters: &MaintenanceWindowStepFunctionsParametersProperty{
-//   		Input: jsii.String("input"),
-//   		Name: jsii.String("name"),
-//   	},
-//   }
+//   declare const parameters: any;
+//   const taskInvocationParametersProperty: ssm.CfnMaintenanceWindowTaskPropsMixin.TaskInvocationParametersProperty = {
+//     maintenanceWindowAutomationParameters: {
+//       documentVersion: 'documentVersion',
+//       parameters: parameters,
+//     },
+//     maintenanceWindowLambdaParameters: {
+//       clientContext: 'clientContext',
+//       payload: 'payload',
+//       qualifier: 'qualifier',
+//     },
+//     maintenanceWindowRunCommandParameters: {
+//       cloudWatchOutputConfig: {
+//         cloudWatchLogGroupName: 'cloudWatchLogGroupName',
+//         cloudWatchOutputEnabled: false,
+//       },
+//       comment: 'comment',
+//       documentHash: 'documentHash',
+//       documentHashType: 'documentHashType',
+//       documentVersion: 'documentVersion',
+//       notificationConfig: {
+//         notificationArn: 'notificationArn',
+//         notificationEvents: ['notificationEvents'],
+//         notificationType: 'notificationType',
+//       },
+//       outputS3BucketName: 'outputS3BucketName',
+//       outputS3KeyPrefix: 'outputS3KeyPrefix',
+//       parameters: parameters,
+//       serviceRoleArn: 'serviceRoleArn',
+//       timeoutSeconds: 123,
+//     },
+//     maintenanceWindowStepFunctionsParameters: {
+//       input: 'input',
+//       name: 'name',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-maintenancewindowtask-taskinvocationparameters.html
 //

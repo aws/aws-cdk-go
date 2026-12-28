@@ -6,12 +6,11 @@ package awssmsvoice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cloudWatchLogsDestinationProperty := &CloudWatchLogsDestinationProperty{
-//   	IamRoleArn: jsii.String("iamRoleArn"),
-//   	LogGroupArn: jsii.String("logGroupArn"),
-//   }
+//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
+//   const cloudWatchLogsDestinationProperty: smsvoice.CfnConfigurationSetPropsMixin.CloudWatchLogsDestinationProperty = {
+//     iamRoleArn: 'iamRoleArn',
+//     logGroupArn: 'logGroupArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-smsvoice-configurationset-cloudwatchlogsdestination.html
 //

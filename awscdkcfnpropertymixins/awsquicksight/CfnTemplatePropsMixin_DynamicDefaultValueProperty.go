@@ -6,25 +6,24 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   dynamicDefaultValueProperty := &DynamicDefaultValueProperty{
-//   	DefaultValueColumn: &ColumnIdentifierProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   		TopicIdentifier: jsii.String("topicIdentifier"),
-//   	},
-//   	GroupNameColumn: &ColumnIdentifierProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   		TopicIdentifier: jsii.String("topicIdentifier"),
-//   	},
-//   	UserNameColumn: &ColumnIdentifierProperty{
-//   		ColumnName: jsii.String("columnName"),
-//   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
-//   		TopicIdentifier: jsii.String("topicIdentifier"),
-//   	},
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const dynamicDefaultValueProperty: quicksight.CfnTemplatePropsMixin.DynamicDefaultValueProperty = {
+//     defaultValueColumn: {
+//       columnName: 'columnName',
+//       dataSetIdentifier: 'dataSetIdentifier',
+//       topicIdentifier: 'topicIdentifier',
+//     },
+//     groupNameColumn: {
+//       columnName: 'columnName',
+//       dataSetIdentifier: 'dataSetIdentifier',
+//       topicIdentifier: 'topicIdentifier',
+//     },
+//     userNameColumn: {
+//       columnName: 'columnName',
+//       dataSetIdentifier: 'dataSetIdentifier',
+//       topicIdentifier: 'topicIdentifier',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-dynamicdefaultvalue.html
 //

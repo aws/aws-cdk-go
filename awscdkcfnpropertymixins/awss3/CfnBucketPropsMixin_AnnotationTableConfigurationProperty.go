@@ -9,18 +9,17 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   annotationTableConfigurationProperty := &AnnotationTableConfigurationProperty{
-//   	ConfigurationState: jsii.String("configurationState"),
-//   	EncryptionConfiguration: &MetadataTableEncryptionConfigurationProperty{
-//   		KmsKeyArn: jsii.String("kmsKeyArn"),
-//   		SseAlgorithm: jsii.String("sseAlgorithm"),
-//   	},
-//   	Role: jsii.String("role"),
-//   	TableArn: jsii.String("tableArn"),
-//   	TableName: jsii.String("tableName"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const annotationTableConfigurationProperty: s3.CfnBucketPropsMixin.AnnotationTableConfigurationProperty = {
+//     configurationState: 'configurationState',
+//     encryptionConfiguration: {
+//       kmsKeyArn: 'kmsKeyArn',
+//       sseAlgorithm: 'sseAlgorithm',
+//     },
+//     role: 'role',
+//     tableArn: 'tableArn',
+//     tableName: 'tableName',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-annotationtableconfiguration.html
 //

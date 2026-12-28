@@ -9,33 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dataStoreDeletingProps := &DataStoreDeletingProps{
-//   	DatastoreEndpoint: &[]*string{
-//   		jsii.String("datastoreEndpoint"),
-//   	},
-//   	DatastoreId: &[]*string{
-//   		jsii.String("datastoreId"),
-//   	},
-//   	DatastoreName: &[]*string{
-//   		jsii.String("datastoreName"),
-//   	},
-//   	DatastoreTypeVersion: &[]*string{
-//   		jsii.String("datastoreTypeVersion"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   }
+//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
+//   const dataStoreDeletingProps: healthlake_events.DataStoreDeleting.DataStoreDeletingProps = {
+//     datastoreEndpoint: ['datastoreEndpoint'],
+//     datastoreId: ['datastoreId'],
+//     datastoreName: ['datastoreName'],
+//     datastoreTypeVersion: ['datastoreTypeVersion'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//   };
 //
 // Experimental.
 type DataStoreDeleting_DataStoreDeletingProps struct {

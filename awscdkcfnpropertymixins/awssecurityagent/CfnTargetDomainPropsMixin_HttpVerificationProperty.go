@@ -6,12 +6,11 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   httpVerificationProperty := &HttpVerificationProperty{
-//   	RoutePath: jsii.String("routePath"),
-//   	Token: jsii.String("token"),
-//   }
+//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
+//   const httpVerificationProperty: securityagent.CfnTargetDomainPropsMixin.HttpVerificationProperty = {
+//     routePath: 'routePath',
+//     token: 'token',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-targetdomain-httpverification.html
 //

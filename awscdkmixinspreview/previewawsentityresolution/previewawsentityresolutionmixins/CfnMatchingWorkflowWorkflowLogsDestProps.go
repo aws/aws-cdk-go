@@ -4,13 +4,10 @@ package previewawsentityresolutionmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   cfnMatchingWorkflowWorkflowLogsDestProps := &CfnMatchingWorkflowWorkflowLogsDestProps{
-//   	RecordFields: &[]CfnMatchingWorkflowWorkflowLogsRecordFields{
-//   		awscdkmixinspreview.Mixins.CfnMatchingWorkflowWorkflowLogsRecordFields_TIMESTAMP,
-//   	},
-//   }
+//   import { mixins as entityresolution_mixins } from '@aws-cdk/mixins-preview/aws-entityresolution';
+//   const cfnMatchingWorkflowWorkflowLogsDestProps: entityresolution_mixins.CfnMatchingWorkflowWorkflowLogsDestProps = {
+//     recordFields: [entityresolution_mixins.CfnMatchingWorkflowWorkflowLogsRecordFields.TIMESTAMP],
+//   };
 //
 // Experimental.
 type CfnMatchingWorkflowWorkflowLogsDestProps struct {

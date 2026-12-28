@@ -6,12 +6,11 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cloudWatchLogsProperty := &CloudWatchLogsProperty{
-//   	Enabled: jsii.Boolean(false),
-//   	LogGroup: jsii.String("logGroup"),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const cloudWatchLogsProperty: msk.CfnReplicatorPropsMixin.CloudWatchLogsProperty = {
+//     enabled: false,
+//     logGroup: 'logGroup',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-cloudwatchlogs.html
 //

@@ -9,333 +9,290 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
 //
-//   var modelInput interface{}
-//
-//   cfnModelPackageMixinProps := &CfnModelPackageMixinProps{
-//   	AdditionalInferenceSpecifications: &[]interface{}{
-//   		&AdditionalInferenceSpecificationDefinitionProperty{
-//   			Containers: &[]interface{}{
-//   				&ModelPackageContainerDefinitionProperty{
-//   					ContainerHostname: jsii.String("containerHostname"),
-//   					Environment: map[string]*string{
-//   						"environmentKey": jsii.String("environment"),
-//   					},
-//   					Framework: jsii.String("framework"),
-//   					FrameworkVersion: jsii.String("frameworkVersion"),
-//   					Image: jsii.String("image"),
-//   					ImageDigest: jsii.String("imageDigest"),
-//   					ModelDataSource: &ModelDataSourceProperty{
-//   						S3DataSource: &S3ModelDataSourceProperty{
-//   							CompressionType: jsii.String("compressionType"),
-//   							ModelAccessConfig: &ModelAccessConfigProperty{
-//   								AcceptEula: jsii.Boolean(false),
-//   							},
-//   							S3DataType: jsii.String("s3DataType"),
-//   							S3Uri: jsii.String("s3Uri"),
-//   						},
-//   					},
-//   					ModelDataUrl: jsii.String("modelDataUrl"),
-//   					ModelInput: modelInput,
-//   					NearestModelName: jsii.String("nearestModelName"),
-//   				},
-//   			},
-//   			Description: jsii.String("description"),
-//   			Name: jsii.String("name"),
-//   			SupportedContentTypes: &[]*string{
-//   				jsii.String("supportedContentTypes"),
-//   			},
-//   			SupportedRealtimeInferenceInstanceTypes: &[]*string{
-//   				jsii.String("supportedRealtimeInferenceInstanceTypes"),
-//   			},
-//   			SupportedResponseMimeTypes: &[]*string{
-//   				jsii.String("supportedResponseMimeTypes"),
-//   			},
-//   			SupportedTransformInstanceTypes: &[]*string{
-//   				jsii.String("supportedTransformInstanceTypes"),
-//   			},
-//   		},
-//   	},
-//   	AdditionalInferenceSpecificationsToAdd: &[]interface{}{
-//   		&AdditionalInferenceSpecificationDefinitionProperty{
-//   			Containers: &[]interface{}{
-//   				&ModelPackageContainerDefinitionProperty{
-//   					ContainerHostname: jsii.String("containerHostname"),
-//   					Environment: map[string]*string{
-//   						"environmentKey": jsii.String("environment"),
-//   					},
-//   					Framework: jsii.String("framework"),
-//   					FrameworkVersion: jsii.String("frameworkVersion"),
-//   					Image: jsii.String("image"),
-//   					ImageDigest: jsii.String("imageDigest"),
-//   					ModelDataSource: &ModelDataSourceProperty{
-//   						S3DataSource: &S3ModelDataSourceProperty{
-//   							CompressionType: jsii.String("compressionType"),
-//   							ModelAccessConfig: &ModelAccessConfigProperty{
-//   								AcceptEula: jsii.Boolean(false),
-//   							},
-//   							S3DataType: jsii.String("s3DataType"),
-//   							S3Uri: jsii.String("s3Uri"),
-//   						},
-//   					},
-//   					ModelDataUrl: jsii.String("modelDataUrl"),
-//   					ModelInput: modelInput,
-//   					NearestModelName: jsii.String("nearestModelName"),
-//   				},
-//   			},
-//   			Description: jsii.String("description"),
-//   			Name: jsii.String("name"),
-//   			SupportedContentTypes: &[]*string{
-//   				jsii.String("supportedContentTypes"),
-//   			},
-//   			SupportedRealtimeInferenceInstanceTypes: &[]*string{
-//   				jsii.String("supportedRealtimeInferenceInstanceTypes"),
-//   			},
-//   			SupportedResponseMimeTypes: &[]*string{
-//   				jsii.String("supportedResponseMimeTypes"),
-//   			},
-//   			SupportedTransformInstanceTypes: &[]*string{
-//   				jsii.String("supportedTransformInstanceTypes"),
-//   			},
-//   		},
-//   	},
-//   	ApprovalDescription: jsii.String("approvalDescription"),
-//   	CertifyForMarketplace: jsii.Boolean(false),
-//   	ClientToken: jsii.String("clientToken"),
-//   	CustomerMetadataProperties: map[string]*string{
-//   		"customerMetadataPropertiesKey": jsii.String("customerMetadataProperties"),
-//   	},
-//   	Domain: jsii.String("domain"),
-//   	DriftCheckBaselines: &DriftCheckBaselinesProperty{
-//   		Bias: &DriftCheckBiasProperty{
-//   			ConfigFile: &FileSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			PostTrainingConstraints: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			PreTrainingConstraints: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		Explainability: &DriftCheckExplainabilityProperty{
-//   			ConfigFile: &FileSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			Constraints: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		ModelDataQuality: &DriftCheckModelDataQualityProperty{
-//   			Constraints: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			Statistics: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		ModelQuality: &DriftCheckModelQualityProperty{
-//   			Constraints: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			Statistics: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   	},
-//   	InferenceSpecification: &InferenceSpecificationProperty{
-//   		Containers: &[]interface{}{
-//   			&ModelPackageContainerDefinitionProperty{
-//   				ContainerHostname: jsii.String("containerHostname"),
-//   				Environment: map[string]*string{
-//   					"environmentKey": jsii.String("environment"),
-//   				},
-//   				Framework: jsii.String("framework"),
-//   				FrameworkVersion: jsii.String("frameworkVersion"),
-//   				Image: jsii.String("image"),
-//   				ImageDigest: jsii.String("imageDigest"),
-//   				ModelDataSource: &ModelDataSourceProperty{
-//   					S3DataSource: &S3ModelDataSourceProperty{
-//   						CompressionType: jsii.String("compressionType"),
-//   						ModelAccessConfig: &ModelAccessConfigProperty{
-//   							AcceptEula: jsii.Boolean(false),
-//   						},
-//   						S3DataType: jsii.String("s3DataType"),
-//   						S3Uri: jsii.String("s3Uri"),
-//   					},
-//   				},
-//   				ModelDataUrl: jsii.String("modelDataUrl"),
-//   				ModelInput: modelInput,
-//   				NearestModelName: jsii.String("nearestModelName"),
-//   			},
-//   		},
-//   		SupportedContentTypes: &[]*string{
-//   			jsii.String("supportedContentTypes"),
-//   		},
-//   		SupportedRealtimeInferenceInstanceTypes: &[]*string{
-//   			jsii.String("supportedRealtimeInferenceInstanceTypes"),
-//   		},
-//   		SupportedResponseMimeTypes: &[]*string{
-//   			jsii.String("supportedResponseMimeTypes"),
-//   		},
-//   		SupportedTransformInstanceTypes: &[]*string{
-//   			jsii.String("supportedTransformInstanceTypes"),
-//   		},
-//   	},
-//   	LastModifiedTime: jsii.String("lastModifiedTime"),
-//   	MetadataProperties: &MetadataPropertiesProperty{
-//   		CommitId: jsii.String("commitId"),
-//   		GeneratedBy: jsii.String("generatedBy"),
-//   		ProjectId: jsii.String("projectId"),
-//   		Repository: jsii.String("repository"),
-//   	},
-//   	ModelApprovalStatus: jsii.String("modelApprovalStatus"),
-//   	ModelCard: &ModelCardProperty{
-//   		ModelCardContent: jsii.String("modelCardContent"),
-//   		ModelCardStatus: jsii.String("modelCardStatus"),
-//   	},
-//   	ModelMetrics: &ModelMetricsProperty{
-//   		Bias: &BiasProperty{
-//   			PostTrainingReport: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			PreTrainingReport: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			Report: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		Explainability: &ExplainabilityProperty{
-//   			Report: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		ModelDataQuality: &ModelDataQualityProperty{
-//   			Constraints: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			Statistics: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   		ModelQuality: &ModelQualityProperty{
-//   			Constraints: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   			Statistics: &MetricsSourceProperty{
-//   				ContentDigest: jsii.String("contentDigest"),
-//   				ContentType: jsii.String("contentType"),
-//   				S3Uri: jsii.String("s3Uri"),
-//   			},
-//   		},
-//   	},
-//   	ModelPackageDescription: jsii.String("modelPackageDescription"),
-//   	ModelPackageGroupName: jsii.String("modelPackageGroupName"),
-//   	ModelPackageName: jsii.String("modelPackageName"),
-//   	ModelPackageStatusDetails: &ModelPackageStatusDetailsProperty{
-//   		ValidationStatuses: &[]interface{}{
-//   			&ModelPackageStatusItemProperty{
-//   				FailureReason: jsii.String("failureReason"),
-//   				Name: jsii.String("name"),
-//   				Status: jsii.String("status"),
-//   			},
-//   		},
-//   	},
-//   	ModelPackageVersion: jsii.Number(123),
-//   	SamplePayloadUrl: jsii.String("samplePayloadUrl"),
-//   	SecurityConfig: &SecurityConfigProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   	},
-//   	SkipModelValidation: jsii.String("skipModelValidation"),
-//   	SourceAlgorithmSpecification: &SourceAlgorithmSpecificationProperty{
-//   		SourceAlgorithms: &[]interface{}{
-//   			&SourceAlgorithmProperty{
-//   				AlgorithmName: jsii.String("algorithmName"),
-//   				ModelDataUrl: jsii.String("modelDataUrl"),
-//   			},
-//   		},
-//   	},
-//   	SourceUri: jsii.String("sourceUri"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	Task: jsii.String("task"),
-//   	ValidationSpecification: &ValidationSpecificationProperty{
-//   		ValidationProfiles: &[]interface{}{
-//   			&ValidationProfileProperty{
-//   				ProfileName: jsii.String("profileName"),
-//   				TransformJobDefinition: &TransformJobDefinitionProperty{
-//   					BatchStrategy: jsii.String("batchStrategy"),
-//   					Environment: map[string]*string{
-//   						"environmentKey": jsii.String("environment"),
-//   					},
-//   					MaxConcurrentTransforms: jsii.Number(123),
-//   					MaxPayloadInMb: jsii.Number(123),
-//   					TransformInput: &TransformInputProperty{
-//   						CompressionType: jsii.String("compressionType"),
-//   						ContentType: jsii.String("contentType"),
-//   						DataSource: &DataSourceProperty{
-//   							S3DataSource: &S3DataSourceProperty{
-//   								S3DataType: jsii.String("s3DataType"),
-//   								S3Uri: jsii.String("s3Uri"),
-//   							},
-//   						},
-//   						SplitType: jsii.String("splitType"),
-//   					},
-//   					TransformOutput: &TransformOutputProperty{
-//   						Accept: jsii.String("accept"),
-//   						AssembleWith: jsii.String("assembleWith"),
-//   						KmsKeyId: jsii.String("kmsKeyId"),
-//   						S3OutputPath: jsii.String("s3OutputPath"),
-//   					},
-//   					TransformResources: &TransformResourcesProperty{
-//   						InstanceCount: jsii.Number(123),
-//   						InstanceType: jsii.String("instanceType"),
-//   						VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		ValidationRole: jsii.String("validationRole"),
-//   	},
-//   }
+//   declare const modelInput: any;
+//   const cfnModelPackageMixinProps: sagemaker.CfnModelPackageMixinProps = {
+//     additionalInferenceSpecifications: [{
+//       containers: [{
+//         containerHostname: 'containerHostname',
+//         environment: {
+//           environmentKey: 'environment',
+//         },
+//         framework: 'framework',
+//         frameworkVersion: 'frameworkVersion',
+//         image: 'image',
+//         imageDigest: 'imageDigest',
+//         modelDataSource: {
+//           s3DataSource: {
+//             compressionType: 'compressionType',
+//             modelAccessConfig: {
+//               acceptEula: false,
+//             },
+//             s3DataType: 's3DataType',
+//             s3Uri: 's3Uri',
+//           },
+//         },
+//         modelDataUrl: 'modelDataUrl',
+//         modelInput: modelInput,
+//         nearestModelName: 'nearestModelName',
+//       }],
+//       description: 'description',
+//       name: 'name',
+//       supportedContentTypes: ['supportedContentTypes'],
+//       supportedRealtimeInferenceInstanceTypes: ['supportedRealtimeInferenceInstanceTypes'],
+//       supportedResponseMimeTypes: ['supportedResponseMimeTypes'],
+//       supportedTransformInstanceTypes: ['supportedTransformInstanceTypes'],
+//     }],
+//     additionalInferenceSpecificationsToAdd: [{
+//       containers: [{
+//         containerHostname: 'containerHostname',
+//         environment: {
+//           environmentKey: 'environment',
+//         },
+//         framework: 'framework',
+//         frameworkVersion: 'frameworkVersion',
+//         image: 'image',
+//         imageDigest: 'imageDigest',
+//         modelDataSource: {
+//           s3DataSource: {
+//             compressionType: 'compressionType',
+//             modelAccessConfig: {
+//               acceptEula: false,
+//             },
+//             s3DataType: 's3DataType',
+//             s3Uri: 's3Uri',
+//           },
+//         },
+//         modelDataUrl: 'modelDataUrl',
+//         modelInput: modelInput,
+//         nearestModelName: 'nearestModelName',
+//       }],
+//       description: 'description',
+//       name: 'name',
+//       supportedContentTypes: ['supportedContentTypes'],
+//       supportedRealtimeInferenceInstanceTypes: ['supportedRealtimeInferenceInstanceTypes'],
+//       supportedResponseMimeTypes: ['supportedResponseMimeTypes'],
+//       supportedTransformInstanceTypes: ['supportedTransformInstanceTypes'],
+//     }],
+//     approvalDescription: 'approvalDescription',
+//     certifyForMarketplace: false,
+//     clientToken: 'clientToken',
+//     customerMetadataProperties: {
+//       customerMetadataPropertiesKey: 'customerMetadataProperties',
+//     },
+//     domain: 'domain',
+//     driftCheckBaselines: {
+//       bias: {
+//         configFile: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         postTrainingConstraints: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         preTrainingConstraints: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//       explainability: {
+//         configFile: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         constraints: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//       modelDataQuality: {
+//         constraints: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         statistics: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//       modelQuality: {
+//         constraints: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         statistics: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//     },
+//     inferenceSpecification: {
+//       containers: [{
+//         containerHostname: 'containerHostname',
+//         environment: {
+//           environmentKey: 'environment',
+//         },
+//         framework: 'framework',
+//         frameworkVersion: 'frameworkVersion',
+//         image: 'image',
+//         imageDigest: 'imageDigest',
+//         modelDataSource: {
+//           s3DataSource: {
+//             compressionType: 'compressionType',
+//             modelAccessConfig: {
+//               acceptEula: false,
+//             },
+//             s3DataType: 's3DataType',
+//             s3Uri: 's3Uri',
+//           },
+//         },
+//         modelDataUrl: 'modelDataUrl',
+//         modelInput: modelInput,
+//         nearestModelName: 'nearestModelName',
+//       }],
+//       supportedContentTypes: ['supportedContentTypes'],
+//       supportedRealtimeInferenceInstanceTypes: ['supportedRealtimeInferenceInstanceTypes'],
+//       supportedResponseMimeTypes: ['supportedResponseMimeTypes'],
+//       supportedTransformInstanceTypes: ['supportedTransformInstanceTypes'],
+//     },
+//     lastModifiedTime: 'lastModifiedTime',
+//     metadataProperties: {
+//       commitId: 'commitId',
+//       generatedBy: 'generatedBy',
+//       projectId: 'projectId',
+//       repository: 'repository',
+//     },
+//     modelApprovalStatus: 'modelApprovalStatus',
+//     modelCard: {
+//       modelCardContent: 'modelCardContent',
+//       modelCardStatus: 'modelCardStatus',
+//     },
+//     modelMetrics: {
+//       bias: {
+//         postTrainingReport: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         preTrainingReport: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         report: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//       explainability: {
+//         report: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//       modelDataQuality: {
+//         constraints: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         statistics: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//       modelQuality: {
+//         constraints: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//         statistics: {
+//           contentDigest: 'contentDigest',
+//           contentType: 'contentType',
+//           s3Uri: 's3Uri',
+//         },
+//       },
+//     },
+//     modelPackageDescription: 'modelPackageDescription',
+//     modelPackageGroupName: 'modelPackageGroupName',
+//     modelPackageName: 'modelPackageName',
+//     modelPackageStatusDetails: {
+//       validationStatuses: [{
+//         failureReason: 'failureReason',
+//         name: 'name',
+//         status: 'status',
+//       }],
+//     },
+//     modelPackageVersion: 123,
+//     samplePayloadUrl: 'samplePayloadUrl',
+//     securityConfig: {
+//       kmsKeyId: 'kmsKeyId',
+//     },
+//     skipModelValidation: 'skipModelValidation',
+//     sourceAlgorithmSpecification: {
+//       sourceAlgorithms: [{
+//         algorithmName: 'algorithmName',
+//         modelDataUrl: 'modelDataUrl',
+//       }],
+//     },
+//     sourceUri: 'sourceUri',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     task: 'task',
+//     validationSpecification: {
+//       validationProfiles: [{
+//         profileName: 'profileName',
+//         transformJobDefinition: {
+//           batchStrategy: 'batchStrategy',
+//           environment: {
+//             environmentKey: 'environment',
+//           },
+//           maxConcurrentTransforms: 123,
+//           maxPayloadInMb: 123,
+//           transformInput: {
+//             compressionType: 'compressionType',
+//             contentType: 'contentType',
+//             dataSource: {
+//               s3DataSource: {
+//                 s3DataType: 's3DataType',
+//                 s3Uri: 's3Uri',
+//               },
+//             },
+//             splitType: 'splitType',
+//           },
+//           transformOutput: {
+//             accept: 'accept',
+//             assembleWith: 'assembleWith',
+//             kmsKeyId: 'kmsKeyId',
+//             s3OutputPath: 's3OutputPath',
+//           },
+//           transformResources: {
+//             instanceCount: 123,
+//             instanceType: 'instanceType',
+//             volumeKmsKeyId: 'volumeKmsKeyId',
+//           },
+//         },
+//       }],
+//       validationRole: 'validationRole',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-modelpackage.html
 //

@@ -6,7 +6,7 @@ import (
 
 // Interface to specify certain functions as Service Catalog rule-specific.
 //
-// These functions can only be used in ``Rules`` section of template.
+// These functions can only be used in `Rules` section of template.
 type ICfnRuleConditionExpression interface {
 	ICfnConditionExpression
 	// This field is only needed to defeat TypeScript's structural typing.

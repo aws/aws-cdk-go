@@ -29,6 +29,7 @@ import (
 //   var localBundling ILocalBundling
 //
 //   assetApiSchema := bedrock_agentcore_alpha.NewAssetApiSchema(jsii.String("path"), &AssetOptions{
+//   	AllowExternalSymlinks: jsii.Boolean(false),
 //   	AssetHash: jsii.String("assetHash"),
 //   	AssetHashType: cdk.AssetHashType_SOURCE,
 //   	Bundling: &BundlingOptions{

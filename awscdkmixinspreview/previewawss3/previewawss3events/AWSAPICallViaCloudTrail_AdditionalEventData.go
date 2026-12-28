@@ -6,49 +6,26 @@ package previewawss3events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   additionalEventData := &AdditionalEventData{
-//   	AuthenticationMethod: &[]*string{
-//   		jsii.String("authenticationMethod"),
-//   	},
-//   	BytesTransferredIn: &[]*string{
-//   		jsii.String("bytesTransferredIn"),
-//   	},
-//   	BytesTransferredOut: &[]*string{
-//   		jsii.String("bytesTransferredOut"),
-//   	},
-//   	CipherSuite: &[]*string{
-//   		jsii.String("cipherSuite"),
-//   	},
-//   	ObjectRetentionInfo: &ObjectRetentionInfo{
-//   		LegalHoldInfo: &LegalHoldInfo{
-//   			IsUnderLegalHold: &[]*string{
-//   				jsii.String("isUnderLegalHold"),
-//   			},
-//   			LastModifiedTime: &[]*string{
-//   				jsii.String("lastModifiedTime"),
-//   			},
-//   		},
-//   		RetentionInfo: &RetentionInfo{
-//   			LastModifiedTime: &[]*string{
-//   				jsii.String("lastModifiedTime"),
-//   			},
-//   			RetainUntilMode: &[]*string{
-//   				jsii.String("retainUntilMode"),
-//   			},
-//   			RetainUntilTime: &[]*string{
-//   				jsii.String("retainUntilTime"),
-//   			},
-//   		},
-//   	},
-//   	SignatureVersion: &[]*string{
-//   		jsii.String("signatureVersion"),
-//   	},
-//   	XAmzId2: &[]*string{
-//   		jsii.String("xAmzId2"),
-//   	},
-//   }
+//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
+//   const additionalEventData: s3_events.AWSAPICallViaCloudTrail.AdditionalEventData = {
+//     authenticationMethod: ['authenticationMethod'],
+//     bytesTransferredIn: ['bytesTransferredIn'],
+//     bytesTransferredOut: ['bytesTransferredOut'],
+//     cipherSuite: ['cipherSuite'],
+//     objectRetentionInfo: {
+//       legalHoldInfo: {
+//         isUnderLegalHold: ['isUnderLegalHold'],
+//         lastModifiedTime: ['lastModifiedTime'],
+//       },
+//       retentionInfo: {
+//         lastModifiedTime: ['lastModifiedTime'],
+//         retainUntilMode: ['retainUntilMode'],
+//         retainUntilTime: ['retainUntilTime'],
+//       },
+//     },
+//     signatureVersion: ['signatureVersion'],
+//     xAmzId2: ['xAmzId2'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AdditionalEventData struct {

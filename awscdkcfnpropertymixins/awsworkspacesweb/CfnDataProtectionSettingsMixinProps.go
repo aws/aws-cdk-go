@@ -9,53 +9,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDataProtectionSettingsMixinProps := &CfnDataProtectionSettingsMixinProps{
-//   	AdditionalEncryptionContext: map[string]*string{
-//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
-//   	},
-//   	CustomerManagedKey: jsii.String("customerManagedKey"),
-//   	Description: jsii.String("description"),
-//   	DisplayName: jsii.String("displayName"),
-//   	InlineRedactionConfiguration: &InlineRedactionConfigurationProperty{
-//   		GlobalConfidenceLevel: jsii.Number(123),
-//   		GlobalEnforcedUrls: &[]*string{
-//   			jsii.String("globalEnforcedUrls"),
-//   		},
-//   		GlobalExemptUrls: &[]*string{
-//   			jsii.String("globalExemptUrls"),
-//   		},
-//   		InlineRedactionPatterns: &[]interface{}{
-//   			&InlineRedactionPatternProperty{
-//   				BuiltInPatternId: jsii.String("builtInPatternId"),
-//   				ConfidenceLevel: jsii.Number(123),
-//   				CustomPattern: &CustomPatternProperty{
-//   					KeywordRegex: jsii.String("keywordRegex"),
-//   					PatternDescription: jsii.String("patternDescription"),
-//   					PatternName: jsii.String("patternName"),
-//   					PatternRegex: jsii.String("patternRegex"),
-//   				},
-//   				EnforcedUrls: &[]*string{
-//   					jsii.String("enforcedUrls"),
-//   				},
-//   				ExemptUrls: &[]*string{
-//   					jsii.String("exemptUrls"),
-//   				},
-//   				RedactionPlaceHolder: &RedactionPlaceHolderProperty{
-//   					RedactionPlaceHolderText: jsii.String("redactionPlaceHolderText"),
-//   					RedactionPlaceHolderType: jsii.String("redactionPlaceHolderType"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDataProtectionSettingsMixinProps: workspacesweb.CfnDataProtectionSettingsMixinProps = {
+//     additionalEncryptionContext: {
+//       additionalEncryptionContextKey: 'additionalEncryptionContext',
+//     },
+//     customerManagedKey: 'customerManagedKey',
+//     description: 'description',
+//     displayName: 'displayName',
+//     inlineRedactionConfiguration: {
+//       globalConfidenceLevel: 123,
+//       globalEnforcedUrls: ['globalEnforcedUrls'],
+//       globalExemptUrls: ['globalExemptUrls'],
+//       inlineRedactionPatterns: [{
+//         builtInPatternId: 'builtInPatternId',
+//         confidenceLevel: 123,
+//         customPattern: {
+//           keywordRegex: 'keywordRegex',
+//           patternDescription: 'patternDescription',
+//           patternName: 'patternName',
+//           patternRegex: 'patternRegex',
+//         },
+//         enforcedUrls: ['enforcedUrls'],
+//         exemptUrls: ['exemptUrls'],
+//         redactionPlaceHolder: {
+//           redactionPlaceHolderText: 'redactionPlaceHolderText',
+//           redactionPlaceHolderType: 'redactionPlaceHolderType',
+//         },
+//       }],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-dataprotectionsettings.html
 //

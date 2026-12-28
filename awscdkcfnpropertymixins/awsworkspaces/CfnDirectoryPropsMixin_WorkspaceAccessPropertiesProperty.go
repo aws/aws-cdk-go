@@ -6,30 +6,25 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   workspaceAccessPropertiesProperty := &WorkspaceAccessPropertiesProperty{
-//   	AccessEndpointConfig: &AccessEndpointConfigProperty{
-//   		AccessEndpoints: &[]interface{}{
-//   			&AccessEndpointProperty{
-//   				AccessEndpointType: jsii.String("accessEndpointType"),
-//   				VpcEndpointId: jsii.String("vpcEndpointId"),
-//   			},
-//   		},
-//   		InternetFallbackProtocols: &[]*string{
-//   			jsii.String("internetFallbackProtocols"),
-//   		},
-//   	},
-//   	DeviceTypeAndroid: jsii.String("deviceTypeAndroid"),
-//   	DeviceTypeChromeOs: jsii.String("deviceTypeChromeOs"),
-//   	DeviceTypeIos: jsii.String("deviceTypeIos"),
-//   	DeviceTypeLinux: jsii.String("deviceTypeLinux"),
-//   	DeviceTypeOsx: jsii.String("deviceTypeOsx"),
-//   	DeviceTypeWeb: jsii.String("deviceTypeWeb"),
-//   	DeviceTypeWindows: jsii.String("deviceTypeWindows"),
-//   	DeviceTypeWorkSpacesThinClient: jsii.String("deviceTypeWorkSpacesThinClient"),
-//   	DeviceTypeZeroClient: jsii.String("deviceTypeZeroClient"),
-//   }
+//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
+//   const workspaceAccessPropertiesProperty: workspaces.CfnDirectoryPropsMixin.WorkspaceAccessPropertiesProperty = {
+//     accessEndpointConfig: {
+//       accessEndpoints: [{
+//         accessEndpointType: 'accessEndpointType',
+//         vpcEndpointId: 'vpcEndpointId',
+//       }],
+//       internetFallbackProtocols: ['internetFallbackProtocols'],
+//     },
+//     deviceTypeAndroid: 'deviceTypeAndroid',
+//     deviceTypeChromeOs: 'deviceTypeChromeOs',
+//     deviceTypeIos: 'deviceTypeIos',
+//     deviceTypeLinux: 'deviceTypeLinux',
+//     deviceTypeOsx: 'deviceTypeOsx',
+//     deviceTypeWeb: 'deviceTypeWeb',
+//     deviceTypeWindows: 'deviceTypeWindows',
+//     deviceTypeWorkSpacesThinClient: 'deviceTypeWorkSpacesThinClient',
+//     deviceTypeZeroClient: 'deviceTypeZeroClient',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-directory-workspaceaccessproperties.html
 //

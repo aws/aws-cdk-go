@@ -4,16 +4,15 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ebsBlockDeviceProperty := &EbsBlockDeviceProperty{
-//   	Encrypted: jsii.Boolean(false),
-//   	Iops: jsii.Number(123),
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	Throughput: jsii.Number(123),
-//   	VolumeSize: jsii.Number(123),
-//   	VolumeType: jsii.String("volumeType"),
-//   }
+//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
+//   const ebsBlockDeviceProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.EbsBlockDeviceProperty = {
+//     encrypted: false,
+//     iops: 123,
+//     kmsKeyId: 'kmsKeyId',
+//     throughput: 123,
+//     volumeSize: 123,
+//     volumeType: 'volumeType',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-ebsblockdevice.html
 //

@@ -42,7 +42,7 @@ type BedrockFoundationModel interface {
 	InvokableArn() *string
 	// The ARN of the foundation model.
 	//
-	// Format: arn:${Partition}:bedrock:${Region}::foundation-model/${ResourceId}.
+	// Format: `arn:${Partition}:bedrock:${Region}::foundation-model/${ResourceId}`.
 	// Experimental.
 	ModelArn() *string
 	// The unique identifier of the foundation model.

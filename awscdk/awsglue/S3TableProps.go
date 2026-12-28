@@ -101,7 +101,7 @@ type S3TableProps struct {
 	// Some keys will be auto-populated by glue crawlers, however, you can override them by specifying the key and value in this property.
 	//
 	// Example:
-	//      declare const glueDatabase: glue.IDatabase;
+	//   declare const glueDatabase: glue.IDatabase;
 	//      const table = new glue.S3Table(this, 'Table', {
 	//        storageParameters: [
 	//            glue.StorageParameter.skipHeaderLineCount(1),

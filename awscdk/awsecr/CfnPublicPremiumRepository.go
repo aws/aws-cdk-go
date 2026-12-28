@@ -11,9 +11,9 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
-// Resource Type definition for AWS::ECR::PublicPremiumRepository, which specifies an Amazon ECR Public premium repository.
+// The AWS::ECR::PublicPremiumRepository resource specifies a premium repository in a public registry for paid content that's sold through AWS Marketplace.
 //
-// Premium repositories sell access to container images through AWS Marketplace products, and only buyers entitled to one of the repository's products can pull from it. For more information, see https://docs.aws.amazon.com/AmazonECR/latest/public/what-is-ecr.html in the Amazon ECR Public User Guide.
+// Your registry must be verified and have an approved custom registry alias. For more information, see https://docs.aws.amazon.com/AmazonECR/latest/public/what-is-ecr.html in the Amazon ECR Public User Guide.
 //
 // Example:
 //   // The code below shows an example of how to instantiate this type.
@@ -60,9 +60,13 @@ type CfnPublicPremiumRepository interface {
 	awscdk.IInspectable
 	interfacesawsecr.IPublicPremiumRepositoryRef
 	awscdk.ITaggableV2
-	// The Amazon Resource Name (ARN) of the premium repository.
+	// The Amazon Resource Name (ARN) for the premium repository.
+	//
+	// The ARN has the format arn:aws:ecr-public::012345678910:premium-repository/repository-name.
 	AttrArn() *string
-	// The URI of the premium repository, which buyers use to pull images.
+	// The URI of the premium repository.
+	//
+	// You can use this URI for image push and pull operations.
 	AttrRepositoryUri() *string
 	// Tag Manager which manages the tags for this resource.
 	CdkTagManager() awscdk.TagManager
@@ -87,7 +91,7 @@ type CfnPublicPremiumRepository interface {
 	// Returns: the logical ID as a stringified token. This value will only get
 	// resolved during synthesis.
 	LogicalId() *string
-	// The IDs of the AWS Marketplace products that grant access to the premium repository.
+	// The list of AWS Marketplace product IDs for the premium repository.
 	MarketplaceProducts() *[]*string
 	SetMarketplaceProducts(val *[]*string)
 	// The tree node.
@@ -99,7 +103,7 @@ type CfnPublicPremiumRepository interface {
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
 	// coerce it to an IResolvable through `Lazy.any({ produce: resource.ref })`.
 	Ref() *string
-	// The details about the premium repository that are displayed in the Amazon ECR Public Gallery.
+	// The details about the premium repository that are publicly visible in the Amazon ECR Public Gallery.
 	RepositoryCatalogData() interface{}
 	SetRepositoryCatalogData(val interface{})
 	// The name to use for the premium repository.
@@ -114,7 +118,7 @@ type CfnPublicPremiumRepository interface {
 	// The state of the premium repository.
 	State() *string
 	SetState(val *string)
-	// An array of key-value pairs to apply to this resource.
+	// The metadata that you apply to the premium repository to help categorize and organize your repositories.
 	Tags() *[]*awscdk.CfnTag
 	SetTags(val *[]*awscdk.CfnTag)
 	// Deprecated.

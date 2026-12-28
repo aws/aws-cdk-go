@@ -17,37 +17,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnBrowserSettingsPropsMixin := awscdkcfnpropertymixins.Aws_workspacesweb.NewCfnBrowserSettingsPropsMixin(&CfnBrowserSettingsMixinProps{
-//   	AdditionalEncryptionContext: map[string]*string{
-//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
-//   	},
-//   	BrowserPolicy: jsii.String("browserPolicy"),
-//   	CustomerManagedKey: jsii.String("customerManagedKey"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   	WebContentFilteringPolicy: &WebContentFilteringPolicyProperty{
-//   		AllowedUrls: &[]*string{
-//   			jsii.String("allowedUrls"),
-//   		},
-//   		BlockedCategories: &[]*string{
-//   			jsii.String("blockedCategories"),
-//   		},
-//   		BlockedUrls: &[]*string{
-//   			jsii.String("blockedUrls"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnBrowserSettingsPropsMixin = new workspacesweb.CfnBrowserSettingsPropsMixin({
+//     additionalEncryptionContext: {
+//       additionalEncryptionContextKey: 'additionalEncryptionContext',
+//     },
+//     browserPolicy: 'browserPolicy',
+//     customerManagedKey: 'customerManagedKey',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//     webContentFilteringPolicy: {
+//       allowedUrls: ['allowedUrls'],
+//       blockedCategories: ['blockedCategories'],
+//       blockedUrls: ['blockedUrls'],
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-browsersettings.html
 //

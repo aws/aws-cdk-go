@@ -9,36 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   s3AccessPolicyStatusChangeProps := &S3AccessPolicyStatusChangeProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	OmicsVersion: &[]*string{
-//   		jsii.String("omicsVersion"),
-//   	},
-//   	S3AccessPointArn: &[]*string{
-//   		jsii.String("s3AccessPointArn"),
-//   	},
-//   	Status: &[]*string{
-//   		jsii.String("status"),
-//   	},
-//   	StoreId: &[]*string{
-//   		jsii.String("storeId"),
-//   	},
-//   	StoreType: &[]*string{
-//   		jsii.String("storeType"),
-//   	},
-//   }
+//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
+//   const s3AccessPolicyStatusChangeProps: omics_events.S3AccessPolicyStatusChange.S3AccessPolicyStatusChangeProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     omicsVersion: ['omicsVersion'],
+//     s3AccessPointArn: ['s3AccessPointArn'],
+//     status: ['status'],
+//     storeId: ['storeId'],
+//     storeType: ['storeType'],
+//   };
 //
 // Experimental.
 type S3AccessPolicyStatusChange_S3AccessPolicyStatusChangeProps struct {

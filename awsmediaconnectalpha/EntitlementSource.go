@@ -19,6 +19,10 @@ package awsmediaconnectalpha
 // Experimental.
 type EntitlementSource struct {
 	// The entitlement that allows you to subscribe to content that comes from another AWS account.
+	//
+	// Entitlements are always imported from another AWS account using
+	// `FlowEntitlement.fromFlowEntitlementArn()`. You cannot create new entitlements
+	// in the same stack where you're consuming them.
 	// Experimental.
 	Entitlement IFlowEntitlement `field:"required" json:"entitlement" yaml:"entitlement"`
 	// Options to decrypt incoming feed.

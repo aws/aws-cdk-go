@@ -17,32 +17,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_ssmquicksetup as ssmquicksetup } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnConfigurationManagerPropsMixin := awscdkcfnpropertymixins.Aws_ssmquicksetup.NewCfnConfigurationManagerPropsMixin(&CfnConfigurationManagerMixinProps{
-//   	ConfigurationDefinitions: &[]interface{}{
-//   		&ConfigurationDefinitionProperty{
-//   			Id: jsii.String("id"),
-//   			LocalDeploymentAdministrationRoleArn: jsii.String("localDeploymentAdministrationRoleArn"),
-//   			LocalDeploymentExecutionRoleName: jsii.String("localDeploymentExecutionRoleName"),
-//   			Parameters: map[string]*string{
-//   				"parametersKey": jsii.String("parameters"),
-//   			},
-//   			Type: jsii.String("type"),
-//   			TypeVersion: jsii.String("typeVersion"),
-//   		},
-//   	},
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnConfigurationManagerPropsMixin = new ssmquicksetup.CfnConfigurationManagerPropsMixin({
+//     configurationDefinitions: [{
+//       id: 'id',
+//       localDeploymentAdministrationRoleArn: 'localDeploymentAdministrationRoleArn',
+//       localDeploymentExecutionRoleName: 'localDeploymentExecutionRoleName',
+//       parameters: {
+//         parametersKey: 'parameters',
+//       },
+//       type: 'type',
+//       typeVersion: 'typeVersion',
+//     }],
+//     description: 'description',
+//     name: 'name',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmquicksetup-configurationmanager.html
 //

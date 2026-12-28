@@ -13,6 +13,7 @@ package awsobservabilityadmin
 //   		KmsKeyArn: jsii.String("kmsKeyArn"),
 //   		Region: jsii.String("region"),
 //   	},
+//   	LogGroupDeletionProtection: jsii.String("logGroupDeletionProtection"),
 //   	LogGroupNameConfiguration: &LogGroupNameConfigurationProperty{
 //   		LogGroupNamePattern: jsii.String("logGroupNamePattern"),
 //   	},
@@ -35,6 +36,12 @@ type CfnOrganizationCentralizationRulePropsMixin_DestinationLogsConfigurationPro
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration-backupconfiguration
 	//
 	BackupConfiguration interface{} `field:"optional" json:"backupConfiguration" yaml:"backupConfiguration"`
+	// Specifies whether deletion protection is enabled for new destination log groups created by this centralization rule.
+	//
+	// Existing destination log groups are not modified, and removing this setting does not disable protection on destination log groups previously created with it enabled.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration-loggroupdeletionprotection
+	//
+	LogGroupDeletionProtection *string `field:"optional" json:"logGroupDeletionProtection" yaml:"logGroupDeletionProtection"`
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration-loggroupnameconfiguration
 	//
 	LogGroupNameConfiguration interface{} `field:"optional" json:"logGroupNameConfiguration" yaml:"logGroupNameConfiguration"`

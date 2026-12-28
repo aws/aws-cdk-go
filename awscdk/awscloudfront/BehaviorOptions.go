@@ -7,25 +7,21 @@ import (
 // Options for creating a new behavior.
 //
 // Example:
-//   // Creates a distribution from a Network Load Balancer
-//   var vpc Vpc
-//
-//   // Create a network load balancer in a VPC. 'internetFacing' can be 'false'.
-//   nlb := elbv2.NewNetworkLoadBalancer(this, jsii.String("NLB"), &NetworkLoadBalancerProps{
-//   	Vpc: Vpc,
-//   	InternetFacing: jsii.Boolean(false),
-//   	VpcSubnets: &SubnetSelection{
-//   		SubnetType: ec2.SubnetType_PRIVATE_ISOLATED,
-//   	},
-//   	SecurityGroups: &[]ISecurityGroup{
-//   		ec2.NewSecurityGroup(this, jsii.String("NLB-SG"), &SecurityGroupProps{
-//   			Vpc: *Vpc,
-//   		}),
-//   	},
+//   var s3Bucket Bucket
+//   // Add a cloudfront Function to a Distribution
+//   cfFunction := cloudfront.NewFunction(this, jsii.String("Function"), &FunctionProps{
+//   	Code: cloudfront.FunctionCode_FromInline(jsii.String("function handler(event) { return event.request }")),
+//   	Runtime: cloudfront.FunctionRuntime_JS_2_0(),
 //   })
-//   cloudfront.NewDistribution(this, jsii.String("myDist"), &DistributionProps{
+//   cloudfront.NewDistribution(this, jsii.String("distro"), &DistributionProps{
 //   	DefaultBehavior: &BehaviorOptions{
-//   		Origin: origins.VpcOrigin_WithNetworkLoadBalancer(nlb),
+//   		Origin: origins.NewS3Origin(s3Bucket),
+//   		FunctionAssociations: &[]FunctionAssociation{
+//   			&FunctionAssociation{
+//   				Function: cfFunction,
+//   				EventType: cloudfront.FunctionEventType_VIEWER_REQUEST,
+//   			},
+//   		},
 //   	},
 //   })
 //
@@ -54,7 +50,7 @@ type BehaviorOptions struct {
 	// Default: true.
 	//
 	Compress *bool `field:"optional" json:"compress" yaml:"compress"`
-	// The Lambda@Edge functions to invoke before serving the contents.
+	// The `Lambda@Edge` functions to invoke before serving the contents.
 	// See: https://aws.amazon.com/lambda/edge
 	//
 	// Default: - no Lambda functions will be invoked.
@@ -65,7 +61,7 @@ type BehaviorOptions struct {
 	// If the `enableGrpc` is set to true, the following restrictions apply:
 	// - The `allowedMethods` property must be `AllowedMethods.ALLOW_ALL` to include POST method because gRPC only supports POST method.
 	// - The `httpVersion` property must be `HttpVersion.HTTP2` or `HttpVersion.HTTP2_AND_3` because gRPC only supports versions including HTTP/2.
-	// - The `edgeLambdas` property can't be specified because gRPC is not supported with Lambda@Edge.
+	// - The `edgeLambdas` property can't be specified because gRPC is not supported with `Lambda@Edge`.
 	// See: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-using-grpc.html
 	//
 	// Default: false.

@@ -104,7 +104,7 @@ type Behavior struct {
 	// You must specify exactly one default distribution per CloudFront distribution.
 	// The default behavior is allowed to omit the "path" property.
 	IsDefaultBehavior *bool `field:"optional" json:"isDefaultBehavior" yaml:"isDefaultBehavior"`
-	// Declares associated lambda@edge functions for this distribution behaviour.
+	// Declares associated `lambda@edge` functions for this distribution behaviour.
 	// Default: No lambda function associated.
 	//
 	LambdaFunctionAssociations *[]*LambdaFunctionAssociation `field:"optional" json:"lambdaFunctionAssociations" yaml:"lambdaFunctionAssociations"`

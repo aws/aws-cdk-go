@@ -34,7 +34,7 @@ type BaseApplicationListenerRuleProps struct {
 	Priority *float64 `field:"required" json:"priority" yaml:"priority"`
 	// Action to perform when requests are received.
 	//
-	// Only one of `action`, `fixedResponse`, `redirectResponse` or `targetGroups` can be specified.
+	// Only one of `action` or `targetGroups` can be specified.
 	// Default: - No action.
 	//
 	Action ListenerAction `field:"optional" json:"action" yaml:"action"`
@@ -46,7 +46,7 @@ type BaseApplicationListenerRuleProps struct {
 	Conditions *[]ListenerCondition `field:"optional" json:"conditions" yaml:"conditions"`
 	// Target groups to forward requests to.
 	//
-	// Only one of `action`, `fixedResponse`, `redirectResponse` or `targetGroups` can be specified.
+	// Only one of `action` or `targetGroups` can be specified.
 	//
 	// Implies a `forward` action.
 	// Default: - No target groups.

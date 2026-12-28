@@ -6,13 +6,10 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   dataUpdate := &DataUpdate{
-//   	DataUpdatedAt: &[]*string{
-//   		jsii.String("dataUpdatedAt"),
-//   	},
-//   }
+//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
+//   const dataUpdate: dataexchange_events.DataUpdatedInDataSet.DataUpdate = {
+//     dataUpdatedAt: ['dataUpdatedAt'],
+//   };
 //
 // Experimental.
 type DataUpdatedInDataSet_DataUpdate struct {

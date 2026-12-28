@@ -15,19 +15,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServiceFunctionPropsMixin := awscdkcfnpropertymixins.Aws_resiliencehubv2.NewCfnServiceFunctionPropsMixin(&CfnServiceFunctionMixinProps{
-//   	Criticality: jsii.String("criticality"),
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	ServiceArn: jsii.String("serviceArn"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServiceFunctionPropsMixin = new resiliencehubv2.CfnServiceFunctionPropsMixin({
+//     criticality: 'criticality',
+//     description: 'description',
+//     name: 'name',
+//     serviceArn: 'serviceArn',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehubv2-servicefunction.html
 //

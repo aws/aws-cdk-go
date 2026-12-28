@@ -6,78 +6,35 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
 //
-//   var approvalRules interface{}
-//
-//   pullRequest := &PullRequest{
-//   	ApprovalRules: &[]interface{}{
-//   		approvalRules,
-//   	},
-//   	AuthorArn: &[]*string{
-//   		jsii.String("authorArn"),
-//   	},
-//   	ClientRequestToken: &[]*string{
-//   		jsii.String("clientRequestToken"),
-//   	},
-//   	CreationDate: &[]*string{
-//   		jsii.String("creationDate"),
-//   	},
-//   	Description: &[]*string{
-//   		jsii.String("description"),
-//   	},
-//   	LastActivityDate: &[]*string{
-//   		jsii.String("lastActivityDate"),
-//   	},
-//   	PullRequestId: &[]*string{
-//   		jsii.String("pullRequestId"),
-//   	},
-//   	PullRequestStatus: &[]*string{
-//   		jsii.String("pullRequestStatus"),
-//   	},
-//   	PullRequestTargets: &[]PullRequestItem{
-//   		&PullRequestItem{
-//   			DestinationCommit: &[]*string{
-//   				jsii.String("destinationCommit"),
-//   			},
-//   			DestinationReference: &[]*string{
-//   				jsii.String("destinationReference"),
-//   			},
-//   			MergeBase: &[]*string{
-//   				jsii.String("mergeBase"),
-//   			},
-//   			MergeMetadata: &MergeMetadata{
-//   				IsMerged: &[]*string{
-//   					jsii.String("isMerged"),
-//   				},
-//   				MergeCommitId: &[]*string{
-//   					jsii.String("mergeCommitId"),
-//   				},
-//   				MergedBy: &[]*string{
-//   					jsii.String("mergedBy"),
-//   				},
-//   				MergeOption: &[]*string{
-//   					jsii.String("mergeOption"),
-//   				},
-//   			},
-//   			RepositoryName: &[]*string{
-//   				jsii.String("repositoryName"),
-//   			},
-//   			SourceCommit: &[]*string{
-//   				jsii.String("sourceCommit"),
-//   			},
-//   			SourceReference: &[]*string{
-//   				jsii.String("sourceReference"),
-//   			},
-//   		},
-//   	},
-//   	RevisionId: &[]*string{
-//   		jsii.String("revisionId"),
-//   	},
-//   	Title: &[]*string{
-//   		jsii.String("title"),
-//   	},
-//   }
+//   declare const approvalRules: any;
+//   const pullRequest: codecommit_events.AWSAPICallViaCloudTrail.PullRequest = {
+//     approvalRules: [approvalRules],
+//     authorArn: ['authorArn'],
+//     clientRequestToken: ['clientRequestToken'],
+//     creationDate: ['creationDate'],
+//     description: ['description'],
+//     lastActivityDate: ['lastActivityDate'],
+//     pullRequestId: ['pullRequestId'],
+//     pullRequestStatus: ['pullRequestStatus'],
+//     pullRequestTargets: [{
+//       destinationCommit: ['destinationCommit'],
+//       destinationReference: ['destinationReference'],
+//       mergeBase: ['mergeBase'],
+//       mergeMetadata: {
+//         isMerged: ['isMerged'],
+//         mergeCommitId: ['mergeCommitId'],
+//         mergedBy: ['mergedBy'],
+//         mergeOption: ['mergeOption'],
+//       },
+//       repositoryName: ['repositoryName'],
+//       sourceCommit: ['sourceCommit'],
+//       sourceReference: ['sourceReference'],
+//     }],
+//     revisionId: ['revisionId'],
+//     title: ['title'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_PullRequest struct {

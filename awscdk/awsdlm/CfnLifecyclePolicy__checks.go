@@ -277,6 +277,30 @@ func (j *jsiiProxy_CfnLifecyclePolicy) validateSetCopyTagsParameters(val interfa
 	return nil
 }
 
+func (j *jsiiProxy_CfnLifecyclePolicy) validateSetCrossRegionCopyConfigurationParameters(val interface{}) error {
+	switch val.(type) {
+	case awscdk.IResolvable:
+		// ok
+	case *CfnLifecyclePolicy_CrossRegionCopyConfigurationProperty:
+		val := val.(*CfnLifecyclePolicy_CrossRegionCopyConfigurationProperty)
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	case CfnLifecyclePolicy_CrossRegionCopyConfigurationProperty:
+		val_ := val.(CfnLifecyclePolicy_CrossRegionCopyConfigurationProperty)
+		val := &val_
+		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+			return err
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: awscdk.IResolvable, *CfnLifecyclePolicy_CrossRegionCopyConfigurationProperty; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_CfnLifecyclePolicy) validateSetCrossRegionCopyTargetsParameters(val interface{}) error {
 	switch val.(type) {
 	case awscdk.IResolvable:

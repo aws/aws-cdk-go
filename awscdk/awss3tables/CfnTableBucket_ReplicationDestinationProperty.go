@@ -10,6 +10,11 @@ package awss3tables
 //
 //   replicationDestinationProperty := &ReplicationDestinationProperty{
 //   	DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
+//
+//   	// the properties below are optional
+//   	Metrics: &ReplicationMetricsProperty{
+//   		Status: jsii.String("status"),
+//   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-tablebucket-replicationdestination.html
@@ -19,5 +24,9 @@ type CfnTableBucket_ReplicationDestinationProperty struct {
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-tablebucket-replicationdestination.html#cfn-s3tables-tablebucket-replicationdestination-destinationtablebucketarn
 	//
 	DestinationTableBucketArn *string `field:"required" json:"destinationTableBucketArn" yaml:"destinationTableBucketArn"`
+	// Specifies the replication metrics configuration for a destination.
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-tablebucket-replicationdestination.html#cfn-s3tables-tablebucket-replicationdestination-metrics
+	//
+	Metrics interface{} `field:"optional" json:"metrics" yaml:"metrics"`
 }
 

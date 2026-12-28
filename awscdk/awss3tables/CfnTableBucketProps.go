@@ -38,6 +38,11 @@ import (
 //   				Destinations: &[]interface{}{
 //   					&ReplicationDestinationProperty{
 //   						DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
+//
+//   						// the properties below are optional
+//   						Metrics: &ReplicationMetricsProperty{
+//   							Status: jsii.String("status"),
+//   						},
 //   					},
 //   				},
 //   			},

@@ -6,13 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   geospatialMapStyleProperty := &GeospatialMapStyleProperty{
-//   	BackgroundColor: jsii.String("backgroundColor"),
-//   	BaseMapStyle: jsii.String("baseMapStyle"),
-//   	BaseMapVisibility: jsii.String("baseMapVisibility"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const geospatialMapStyleProperty: quicksight.CfnDashboardPropsMixin.GeospatialMapStyleProperty = {
+//     backgroundColor: 'backgroundColor',
+//     baseMapStyle: 'baseMapStyle',
+//     baseMapVisibility: 'baseMapVisibility',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-geospatialmapstyle.html
 //

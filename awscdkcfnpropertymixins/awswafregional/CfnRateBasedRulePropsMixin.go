@@ -30,26 +30,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnRateBasedRulePropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnRateBasedRulePropsMixin(&CfnRateBasedRuleMixinProps{
-//   	MatchPredicates: &[]interface{}{
-//   		&PredicateProperty{
-//   			DataId: jsii.String("dataId"),
-//   			Negated: jsii.Boolean(false),
-//   			Type: jsii.String("type"),
-//   		},
-//   	},
-//   	MetricName: jsii.String("metricName"),
-//   	Name: jsii.String("name"),
-//   	RateKey: jsii.String("rateKey"),
-//   	RateLimit: jsii.Number(123),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnRateBasedRulePropsMixin = new wafregional.CfnRateBasedRulePropsMixin({
+//     matchPredicates: [{
+//       dataId: 'dataId',
+//       negated: false,
+//       type: 'type',
+//     }],
+//     metricName: 'metricName',
+//     name: 'name',
+//     rateKey: 'rateKey',
+//     rateLimit: 123,
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafregional-ratebasedrule.html
 //

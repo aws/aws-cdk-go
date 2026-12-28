@@ -26,6 +26,8 @@ package awsapigateway
 //   key := api.AddApiKey(jsii.String("ApiKey"))
 //   plan.addApiKey(key)
 //
+// See: https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html
+//
 type ThrottleSettings struct {
 	// The maximum API request rate limit over a time ranging from one to a few seconds.
 	// Default: none.

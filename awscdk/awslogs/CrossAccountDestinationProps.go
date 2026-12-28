@@ -25,7 +25,7 @@ import (
 type CrossAccountDestinationProps struct {
 	// The role to assume that grants permissions to write to 'target'.
 	//
-	// The role must be assumable by 'logs.{REGION}.amazonaws.com'.
+	// The role must be assumable by `'logs.{REGION}.amazonaws.com'`.
 	Role interfacesawsiam.IRoleRef `field:"required" json:"role" yaml:"role"`
 	// The log destination target's ARN.
 	TargetArn *string `field:"required" json:"targetArn" yaml:"targetArn"`

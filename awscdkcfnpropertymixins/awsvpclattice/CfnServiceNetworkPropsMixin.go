@@ -19,26 +19,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnServiceNetworkPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnServiceNetworkPropsMixin(&CfnServiceNetworkMixinProps{
-//   	AuthType: jsii.String("authType"),
-//   	Name: jsii.String("name"),
-//   	SharingConfig: &SharingConfigProperty{
-//   		Enabled: jsii.Boolean(false),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnServiceNetworkPropsMixin = new vpclattice.CfnServiceNetworkPropsMixin({
+//     authType: 'authType',
+//     name: 'name',
+//     sharingConfig: {
+//       enabled: false,
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-servicenetwork.html
 //

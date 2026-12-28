@@ -6,17 +6,16 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   encryptionInfoProperty := &EncryptionInfoProperty{
-//   	EncryptionAtRest: &EncryptionAtRestProperty{
-//   		DataVolumeKmsKeyId: jsii.String("dataVolumeKmsKeyId"),
-//   	},
-//   	EncryptionInTransit: &EncryptionInTransitProperty{
-//   		ClientBroker: jsii.String("clientBroker"),
-//   		InCluster: jsii.Boolean(false),
-//   	},
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const encryptionInfoProperty: msk.CfnClusterPropsMixin.EncryptionInfoProperty = {
+//     encryptionAtRest: {
+//       dataVolumeKmsKeyId: 'dataVolumeKmsKeyId',
+//     },
+//     encryptionInTransit: {
+//       clientBroker: 'clientBroker',
+//       inCluster: false,
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-encryptioninfo.html
 //

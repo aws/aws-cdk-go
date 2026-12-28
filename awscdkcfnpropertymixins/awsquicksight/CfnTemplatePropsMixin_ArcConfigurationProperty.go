@@ -6,12 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   arcConfigurationProperty := &ArcConfigurationProperty{
-//   	ArcAngle: jsii.Number(123),
-//   	ArcThickness: jsii.String("arcThickness"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const arcConfigurationProperty: quicksight.CfnTemplatePropsMixin.ArcConfigurationProperty = {
+//     arcAngle: 123,
+//     arcThickness: 'arcThickness',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-arcconfiguration.html
 //

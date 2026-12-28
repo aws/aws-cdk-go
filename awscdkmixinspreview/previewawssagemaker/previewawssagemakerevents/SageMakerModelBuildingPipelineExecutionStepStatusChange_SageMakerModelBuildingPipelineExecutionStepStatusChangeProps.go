@@ -9,60 +9,31 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sageMakerModelBuildingPipelineExecutionStepStatusChangeProps := &SageMakerModelBuildingPipelineExecutionStepStatusChangeProps{
-//   	CacheHitResult: &CacheHitResult{
-//   		SourcePipelineExecutionArn: &[]*string{
-//   			jsii.String("sourcePipelineExecutionArn"),
-//   		},
-//   	},
-//   	CurrentStepStatus: &[]*string{
-//   		jsii.String("currentStepStatus"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	FailureReason: &[]*string{
-//   		jsii.String("failureReason"),
-//   	},
-//   	Metadata: &Metadata{
-//   		ProcessingJob: &ProcessingJob{
-//   			Arn: &[]*string{
-//   				jsii.String("arn"),
-//   			},
-//   		},
-//   	},
-//   	PipelineArn: &[]*string{
-//   		jsii.String("pipelineArn"),
-//   	},
-//   	PipelineExecutionArn: &[]*string{
-//   		jsii.String("pipelineExecutionArn"),
-//   	},
-//   	PreviousStepStatus: &[]*string{
-//   		jsii.String("previousStepStatus"),
-//   	},
-//   	StepEndTime: &[]*string{
-//   		jsii.String("stepEndTime"),
-//   	},
-//   	StepName: &[]*string{
-//   		jsii.String("stepName"),
-//   	},
-//   	StepStartTime: &[]*string{
-//   		jsii.String("stepStartTime"),
-//   	},
-//   	StepType: &[]*string{
-//   		jsii.String("stepType"),
-//   	},
-//   }
+//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   const sageMakerModelBuildingPipelineExecutionStepStatusChangeProps: sagemaker_events.SageMakerModelBuildingPipelineExecutionStepStatusChange.SageMakerModelBuildingPipelineExecutionStepStatusChangeProps = {
+//     cacheHitResult: {
+//       sourcePipelineExecutionArn: ['sourcePipelineExecutionArn'],
+//     },
+//     currentStepStatus: ['currentStepStatus'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     failureReason: ['failureReason'],
+//     metadata: {
+//       processingJob: {
+//         arn: ['arn'],
+//       },
+//     },
+//     pipelineArn: ['pipelineArn'],
+//     pipelineExecutionArn: ['pipelineExecutionArn'],
+//     previousStepStatus: ['previousStepStatus'],
+//     stepEndTime: ['stepEndTime'],
+//     stepName: ['stepName'],
+//     stepStartTime: ['stepStartTime'],
+//     stepType: ['stepType'],
+//   };
 //
 // Experimental.
 type SageMakerModelBuildingPipelineExecutionStepStatusChange_SageMakerModelBuildingPipelineExecutionStepStatusChangeProps struct {

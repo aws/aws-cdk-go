@@ -8,42 +8,37 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   domainSettingsProperty := &DomainSettingsProperty{
-//   	DockerSettings: &DockerSettingsProperty{
-//   		EnableDockerAccess: jsii.String("enableDockerAccess"),
-//   		VpcOnlyTrustedAccounts: &[]*string{
-//   			jsii.String("vpcOnlyTrustedAccounts"),
-//   		},
-//   	},
-//   	ExecutionRoleIdentityConfig: jsii.String("executionRoleIdentityConfig"),
-//   	IpAddressType: jsii.String("ipAddressType"),
-//   	RStudioServerProDomainSettings: &RStudioServerProDomainSettingsProperty{
-//   		DefaultResourceSpec: &ResourceSpecProperty{
-//   			InstanceType: jsii.String("instanceType"),
-//   			LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
-//   			SageMakerImageArn: jsii.String("sageMakerImageArn"),
-//   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
-//   			TrainingPlanArn: jsii.String("trainingPlanArn"),
-//   		},
-//   		DomainExecutionRoleArn: jsii.String("domainExecutionRoleArn"),
-//   		RStudioConnectUrl: jsii.String("rStudioConnectUrl"),
-//   		RStudioPackageManagerUrl: jsii.String("rStudioPackageManagerUrl"),
-//   	},
-//   	SecurityGroupIds: &[]*string{
-//   		jsii.String("securityGroupIds"),
-//   	},
-//   	UnifiedStudioSettings: &UnifiedStudioSettingsProperty{
-//   		DomainAccountId: jsii.String("domainAccountId"),
-//   		DomainId: jsii.String("domainId"),
-//   		DomainRegion: jsii.String("domainRegion"),
-//   		EnvironmentId: jsii.String("environmentId"),
-//   		ProjectId: jsii.String("projectId"),
-//   		ProjectS3Path: jsii.String("projectS3Path"),
-//   		StudioWebPortalAccess: jsii.String("studioWebPortalAccess"),
-//   	},
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const domainSettingsProperty: sagemaker.CfnDomainPropsMixin.DomainSettingsProperty = {
+//     dockerSettings: {
+//       enableDockerAccess: 'enableDockerAccess',
+//       vpcOnlyTrustedAccounts: ['vpcOnlyTrustedAccounts'],
+//     },
+//     executionRoleIdentityConfig: 'executionRoleIdentityConfig',
+//     ipAddressType: 'ipAddressType',
+//     rStudioServerProDomainSettings: {
+//       defaultResourceSpec: {
+//         instanceType: 'instanceType',
+//         lifecycleConfigArn: 'lifecycleConfigArn',
+//         sageMakerImageArn: 'sageMakerImageArn',
+//         sageMakerImageVersionArn: 'sageMakerImageVersionArn',
+//         trainingPlanArn: 'trainingPlanArn',
+//       },
+//       domainExecutionRoleArn: 'domainExecutionRoleArn',
+//       rStudioConnectUrl: 'rStudioConnectUrl',
+//       rStudioPackageManagerUrl: 'rStudioPackageManagerUrl',
+//     },
+//     securityGroupIds: ['securityGroupIds'],
+//     unifiedStudioSettings: {
+//       domainAccountId: 'domainAccountId',
+//       domainId: 'domainId',
+//       domainRegion: 'domainRegion',
+//       environmentId: 'environmentId',
+//       projectId: 'projectId',
+//       projectS3Path: 'projectS3Path',
+//       studioWebPortalAccess: 'studioWebPortalAccess',
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-domain-domainsettings.html
 //

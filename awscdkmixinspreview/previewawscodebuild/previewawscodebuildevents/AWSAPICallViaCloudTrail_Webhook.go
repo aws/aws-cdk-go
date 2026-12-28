@@ -6,22 +6,13 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   webhook := &Webhook{
-//   	BranchFilter: &[]*string{
-//   		jsii.String("branchFilter"),
-//   	},
-//   	LastModifiedSecret: &[]*string{
-//   		jsii.String("lastModifiedSecret"),
-//   	},
-//   	PayloadUrl: &[]*string{
-//   		jsii.String("payloadUrl"),
-//   	},
-//   	Url: &[]*string{
-//   		jsii.String("url"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const webhook: codebuild_events.AWSAPICallViaCloudTrail.Webhook = {
+//     branchFilter: ['branchFilter'],
+//     lastModifiedSecret: ['lastModifiedSecret'],
+//     payloadUrl: ['payloadUrl'],
+//     url: ['url'],
+//   };
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Webhook struct {

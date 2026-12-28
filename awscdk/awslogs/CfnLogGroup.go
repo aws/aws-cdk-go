@@ -59,6 +59,7 @@ type CfnLogGroup interface {
 	awscdk.ITaggable
 	// The ARN of the log group, such as `arn:aws:logs:us-west-1:123456789012:log-group:/mystack-testgroup-12ABC1AB12A1:*`.
 	AttrArn() *string
+	AttrLogGroupArn() *string
 	// Indicates whether bearer token authentication is enabled for this log group.
 	BearerTokenAuthenticationEnabled() interface{}
 	SetBearerTokenAuthenticationEnabled(val interface{})
@@ -316,6 +317,16 @@ func (j *jsiiProxy_CfnLogGroup) AttrArn() *string {
 	_jsii_.Get(
 		j,
 		"attrArn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnLogGroup) AttrLogGroupArn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrLogGroupArn",
 		&returns,
 	)
 	return returns

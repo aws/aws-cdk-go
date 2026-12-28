@@ -15,38 +15,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnAccessPointPropsMixin := awscdkcfnpropertymixins.Aws_s3files.NewCfnAccessPointPropsMixin(&CfnAccessPointMixinProps{
-//   	ClientToken: jsii.String("clientToken"),
-//   	FileSystemId: jsii.String("fileSystemId"),
-//   	PosixUser: &PosixUserProperty{
-//   		Gid: jsii.String("gid"),
-//   		SecondaryGids: &[]*string{
-//   			jsii.String("secondaryGids"),
-//   		},
-//   		Uid: jsii.String("uid"),
-//   	},
-//   	RootDirectory: &RootDirectoryProperty{
-//   		CreationPermissions: &CreationPermissionsProperty{
-//   			OwnerGid: jsii.String("ownerGid"),
-//   			OwnerUid: jsii.String("ownerUid"),
-//   			Permissions: jsii.String("permissions"),
-//   		},
-//   		Path: jsii.String("path"),
-//   	},
-//   	Tags: &[]AccessPointTagProperty{
-//   		&AccessPointTagProperty{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnAccessPointPropsMixin = new s3files.CfnAccessPointPropsMixin({
+//     clientToken: 'clientToken',
+//     fileSystemId: 'fileSystemId',
+//     posixUser: {
+//       gid: 'gid',
+//       secondaryGids: ['secondaryGids'],
+//       uid: 'uid',
+//     },
+//     rootDirectory: {
+//       creationPermissions: {
+//         ownerGid: 'ownerGid',
+//         ownerUid: 'ownerUid',
+//         permissions: 'permissions',
+//       },
+//       path: 'path',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3files-accesspoint.html
 //

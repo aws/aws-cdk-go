@@ -6,19 +6,12 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   artifact := &Artifact{
-//   	Location: &[]*string{
-//   		jsii.String("location"),
-//   	},
-//   	Md5Sum: &[]*string{
-//   		jsii.String("md5Sum"),
-//   	},
-//   	Sha256Sum: &[]*string{
-//   		jsii.String("sha256Sum"),
-//   	},
-//   }
+//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
+//   const artifact: codebuild_events.CodeBuildBuildPhaseChange.Artifact = {
+//     location: ['location'],
+//     md5Sum: ['md5Sum'],
+//     sha256Sum: ['sha256Sum'],
+//   };
 //
 // Experimental.
 type CodeBuildBuildPhaseChange_Artifact struct {

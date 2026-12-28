@@ -25,6 +25,14 @@ import (
 //   	ResourceShareArn: jsii.String("resourceShareArn"),
 //
 //   	// the properties below are optional
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionTemplateParameterProperty{
+//   			Name: jsii.String("name"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
 //   	Replace: jsii.Boolean(false),
 //   })
 //
@@ -74,6 +82,9 @@ type CfnPermissionAssociation interface {
 	SetPermissionArn(val *string)
 	// A reference to a PermissionAssociation resource.
 	PermissionAssociationRef() *interfacesawsram.PermissionAssociationReference
+	// Specifies the template parameter name and value inputs for a managed permission associated with the resource share.
+	PermissionTemplateParameters() interface{}
+	SetPermissionTemplateParameters(val interface{})
 	// Return a string that will be resolved to a CloudFormation `{ Ref }` for this element.
 	//
 	// If, by any chance, the intrinsic reference of a resource is not a string, you could
@@ -432,6 +443,16 @@ func (j *jsiiProxy_CfnPermissionAssociation) PermissionAssociationRef() *interfa
 	return returns
 }
 
+func (j *jsiiProxy_CfnPermissionAssociation) PermissionTemplateParameters() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"permissionTemplateParameters",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnPermissionAssociation) Ref() *string {
 	var returns *string
 	_jsii_.Get(
@@ -529,6 +550,17 @@ func (j *jsiiProxy_CfnPermissionAssociation)SetPermissionArn(val *string) {
 	_jsii_.Set(
 		j,
 		"permissionArn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnPermissionAssociation)SetPermissionTemplateParameters(val interface{}) {
+	if err := j.validateSetPermissionTemplateParametersParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"permissionTemplateParameters",
 		val,
 	)
 }

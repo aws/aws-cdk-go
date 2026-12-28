@@ -6,17 +6,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   transformOperationSourceProperty := &TransformOperationSourceProperty{
-//   	ColumnIdMappings: &[]interface{}{
-//   		&DataSetColumnIdMappingProperty{
-//   			SourceColumnId: jsii.String("sourceColumnId"),
-//   			TargetColumnId: jsii.String("targetColumnId"),
-//   		},
-//   	},
-//   	TransformOperationId: jsii.String("transformOperationId"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const transformOperationSourceProperty: quicksight.CfnDataSetPropsMixin.TransformOperationSourceProperty = {
+//     columnIdMappings: [{
+//       sourceColumnId: 'sourceColumnId',
+//       targetColumnId: 'targetColumnId',
+//     }],
+//     transformOperationId: 'transformOperationId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-transformoperationsource.html
 //

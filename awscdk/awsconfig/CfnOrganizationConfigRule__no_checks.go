@@ -120,6 +120,10 @@ func (j *jsiiProxy_CfnOrganizationConfigRule) validateSetOrganizationManagedRule
 	return nil
 }
 
+func (j *jsiiProxy_CfnOrganizationConfigRule) validateSetTagsParameters(val *[]*awscdk.CfnTag) error {
+	return nil
+}
+
 func validateNewCfnOrganizationConfigRuleParameters(scope constructs.Construct, id *string, props *CfnOrganizationConfigRuleProps) error {
 	return nil
 }

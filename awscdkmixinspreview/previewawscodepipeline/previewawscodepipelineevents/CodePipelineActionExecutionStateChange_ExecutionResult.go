@@ -6,19 +6,12 @@ package previewawscodepipelineevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   executionResult := &ExecutionResult{
-//   	ExternalExecutionId: &[]*string{
-//   		jsii.String("externalExecutionId"),
-//   	},
-//   	ExternalExecutionSummary: &[]*string{
-//   		jsii.String("externalExecutionSummary"),
-//   	},
-//   	ExternalExecutionUrl: &[]*string{
-//   		jsii.String("externalExecutionUrl"),
-//   	},
-//   }
+//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
+//   const executionResult: codepipeline_events.CodePipelineActionExecutionStateChange.ExecutionResult = {
+//     externalExecutionId: ['externalExecutionId'],
+//     externalExecutionSummary: ['externalExecutionSummary'],
+//     externalExecutionUrl: ['externalExecutionUrl'],
+//   };
 //
 // Experimental.
 type CodePipelineActionExecutionStateChange_ExecutionResult struct {

@@ -13,12 +13,11 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//   import "github.com/aws/aws-cdk-go/awscdk"
+//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   import { aws_autoscaling as interfaces_autoscaling } from 'aws-cdk-lib/interfaces';
 //
-//   var autoScalingGroupRef IAutoScalingGroupRef
-//
-//   autoScalingGroupEvents := awscdkmixinspreview.Events.AutoScalingGroupEvents_FromAutoScalingGroup(autoScalingGroupRef)
+//   declare const autoScalingGroupRef: interfaces_autoscaling.IAutoScalingGroupRef;
+//   const autoScalingGroupEvents = autoscaling_events.AutoScalingGroupEvents.fromAutoScalingGroup(autoScalingGroupRef);
 //
 // Experimental.
 type AutoScalingGroupEvents interface {

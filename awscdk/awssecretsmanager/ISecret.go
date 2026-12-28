@@ -57,7 +57,7 @@ type ISecret interface {
 	// The name of the secret.
 	//
 	// For "owned" secrets, this will be the full resource name (secret name + suffix), unless the
-	// '@aws-cdk/aws-secretsmanager:parseOwnedSecretName' feature flag is set.
+	// `'@aws-cdk/aws-secretsmanager:parseOwnedSecretName'` feature flag is set.
 	SecretName() *string
 	// Retrieve the value of the stored secret as a `SecretValue`.
 	SecretValue() awscdk.SecretValue

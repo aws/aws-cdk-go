@@ -9,45 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   sFTPConnectorRemoteDeleteCompletedProps := &SFTPConnectorRemoteDeleteCompletedProps{
-//   	ConnectorId: &[]*string{
-//   		jsii.String("connectorId"),
-//   	},
-//   	DeleteId: &[]*string{
-//   		jsii.String("deleteId"),
-//   	},
-//   	DeletePath: &[]*string{
-//   		jsii.String("deletePath"),
-//   	},
-//   	EndTimestamp: &[]*string{
-//   		jsii.String("endTimestamp"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	Operation: &[]*string{
-//   		jsii.String("operation"),
-//   	},
-//   	StartTimestamp: &[]*string{
-//   		jsii.String("startTimestamp"),
-//   	},
-//   	StatusCode: &[]*string{
-//   		jsii.String("statusCode"),
-//   	},
-//   	Url: &[]*string{
-//   		jsii.String("url"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const sFTPConnectorRemoteDeleteCompletedProps: transfer_events.SFTPConnectorRemoteDeleteCompleted.SFTPConnectorRemoteDeleteCompletedProps = {
+//     connectorId: ['connectorId'],
+//     deleteId: ['deleteId'],
+//     deletePath: ['deletePath'],
+//     endTimestamp: ['endTimestamp'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     operation: ['operation'],
+//     startTimestamp: ['startTimestamp'],
+//     statusCode: ['statusCode'],
+//     url: ['url'],
+//   };
 //
 // Experimental.
 type SFTPConnectorRemoteDeleteCompleted_SFTPConnectorRemoteDeleteCompletedProps struct {

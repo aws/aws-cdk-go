@@ -6,12 +6,11 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   apacheKafkaClusterProperty := &ApacheKafkaClusterProperty{
-//   	ApacheKafkaClusterId: jsii.String("apacheKafkaClusterId"),
-//   	BootstrapBrokerString: jsii.String("bootstrapBrokerString"),
-//   }
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   const apacheKafkaClusterProperty: msk.CfnReplicatorPropsMixin.ApacheKafkaClusterProperty = {
+//     apacheKafkaClusterId: 'apacheKafkaClusterId',
+//     bootstrapBrokerString: 'bootstrapBrokerString',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-apachekafkacluster.html
 //

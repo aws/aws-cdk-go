@@ -9,25 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnServiceMixinProps := &CfnServiceMixinProps{
-//   	AuthType: jsii.String("authType"),
-//   	CertificateArn: jsii.String("certificateArn"),
-//   	CustomDomainName: jsii.String("customDomainName"),
-//   	DnsEntry: &DnsEntryProperty{
-//   		DomainName: jsii.String("domainName"),
-//   		HostedZoneId: jsii.String("hostedZoneId"),
-//   	},
-//   	IdleTimeoutSeconds: jsii.Number(123),
-//   	Name: jsii.String("name"),
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
+//   const cfnServiceMixinProps: vpclattice.CfnServiceMixinProps = {
+//     authType: 'authType',
+//     certificateArn: 'certificateArn',
+//     customDomainName: 'customDomainName',
+//     dnsEntry: {
+//       domainName: 'domainName',
+//       hostedZoneId: 'hostedZoneId',
+//     },
+//     idleTimeoutSeconds: 123,
+//     name: 'name',
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-service.html
 //

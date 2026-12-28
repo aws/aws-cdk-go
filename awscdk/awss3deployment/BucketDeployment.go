@@ -23,7 +23,7 @@ import (
 //   	DestinationBucket: DestinationBucket,
 //   })
 //
-//   deployment.HandlerRole.AddToPolicy(
+//   deployment.HandlerRole.AddToPrincipalPolicy(
 //   iam.NewPolicyStatement(&PolicyStatementProps{
 //   	Actions: &[]*string{
 //   		jsii.String("kms:Decrypt"),
@@ -77,6 +77,13 @@ type BucketDeployment interface {
 	// throws. It also requires `outputObjectKeys` to remain enabled (the default), since the returned
 	// list is defined to be positionally aligned with `objectKeys`; reading it with
 	// `outputObjectKeys` set to `false` throws.
+	//
+	// `objectVersionIds` is positionally aligned with `objectKeys`: the version ID at index `i`
+	// corresponds to the object key at index `i`. The handler builds both lists in a single
+	// deterministic pass over the sources, in `sources` order.
+	//
+	// For example, use `Fn.select(0, deployment.objectVersionIds)` to reference the version ID of the
+	// first source file in your bucket deployment.
 	ObjectVersionIds() *[]*string
 	// Add an additional source to the bucket deployment.
 	//

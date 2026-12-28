@@ -12,21 +12,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   xRayLogsDelivery := awscdkmixinspreview.Aws_logs.NewXRayLogsDelivery(&RecordFieldDeliveryProps{
-//   	MandatoryFields: &[]*string{
-//   		jsii.String("mandatoryFields"),
-//   	},
-//   	ProvidedFields: &[]*string{
-//   		jsii.String("providedFields"),
-//   	},
-//   })
+//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
+//   const xRayLogsDelivery = new logs.XRayLogsDelivery(/* all optional props */ {
+//     mandatoryFields: ['mandatoryFields'],
+//     providedFields: ['providedFields'],
+//   });
 //
 // Experimental.
 type XRayLogsDelivery interface {
 	ILogsDelivery
 	// Binds X-Ray Destination to a source resource for the purposes of log delivery and creates a delivery source, a delivery destination, and a connection between them.
+	//
+	// Note that delivery sources may be reused if one already exists for a source resource/log type pair.
 	// Experimental.
 	Bind(scope constructs.IConstruct, logType *string, sourceResourceArn *string) ILogsDeliveryConfig
 }

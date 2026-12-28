@@ -8,22 +8,21 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   objectLockConfigurationProperty := &ObjectLockConfigurationProperty{
-//   	ObjectLockEnabled: jsii.String("objectLockEnabled"),
-//   	Rule: &ObjectLockRuleProperty{
-//   		DefaultRetention: &DefaultRetentionProperty{
-//   			Days: jsii.Number(123),
-//   			DefaultEventHold: &DefaultEventHoldProperty{
-//   				Days: jsii.Number(123),
-//   				Years: jsii.Number(123),
-//   			},
-//   			Mode: jsii.String("mode"),
-//   			Years: jsii.Number(123),
-//   		},
-//   	},
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const objectLockConfigurationProperty: s3.CfnBucketPropsMixin.ObjectLockConfigurationProperty = {
+//     objectLockEnabled: 'objectLockEnabled',
+//     rule: {
+//       defaultRetention: {
+//         days: 123,
+//         defaultEventHold: {
+//           days: 123,
+//           years: 123,
+//         },
+//         mode: 'mode',
+//         years: 123,
+//       },
+//     },
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-objectlockconfiguration.html
 //

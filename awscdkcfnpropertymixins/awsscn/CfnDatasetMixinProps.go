@@ -9,45 +9,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDatasetMixinProps := &CfnDatasetMixinProps{
-//   	Description: jsii.String("description"),
-//   	InstanceId: jsii.String("instanceId"),
-//   	Name: jsii.String("name"),
-//   	Namespace: jsii.String("namespace"),
-//   	PartitionSpec: &PartitionSpecProperty{
-//   		Fields: &[]interface{}{
-//   			&DataLakeDatasetPartitionFieldProperty{
-//   				Name: jsii.String("name"),
-//   				Transform: &TransformProperty{
-//   					Type: jsii.String("type"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	Schema: &SchemaProperty{
-//   		Fields: &[]interface{}{
-//   			&DataLakeDatasetSchemaFieldProperty{
-//   				IsRequired: jsii.Boolean(false),
-//   				Name: jsii.String("name"),
-//   				Type: jsii.String("type"),
-//   			},
-//   		},
-//   		Name: jsii.String("name"),
-//   		PrimaryKeys: &[]interface{}{
-//   			&DataLakeDatasetPrimaryKeyFieldProperty{
-//   				Name: jsii.String("name"),
-//   			},
-//   		},
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_scn as scn } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDatasetMixinProps: scn.CfnDatasetMixinProps = {
+//     description: 'description',
+//     instanceId: 'instanceId',
+//     name: 'name',
+//     namespace: 'namespace',
+//     partitionSpec: {
+//       fields: [{
+//         name: 'name',
+//         transform: {
+//           type: 'type',
+//         },
+//       }],
+//     },
+//     schema: {
+//       fields: [{
+//         isRequired: false,
+//         name: 'name',
+//         type: 'type',
+//       }],
+//       name: 'name',
+//       primaryKeys: [{
+//         name: 'name',
+//       }],
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-scn-dataset.html
 //

@@ -6,12 +6,11 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   metadataTableEncryptionConfigurationProperty := &MetadataTableEncryptionConfigurationProperty{
-//   	KmsKeyArn: jsii.String("kmsKeyArn"),
-//   	SseAlgorithm: jsii.String("sseAlgorithm"),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const metadataTableEncryptionConfigurationProperty: s3.CfnBucketPropsMixin.MetadataTableEncryptionConfigurationProperty = {
+//     kmsKeyArn: 'kmsKeyArn',
+//     sseAlgorithm: 'sseAlgorithm',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-metadatatableencryptionconfiguration.html
 //

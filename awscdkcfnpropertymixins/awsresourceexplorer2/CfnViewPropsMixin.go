@@ -15,28 +15,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_resourceexplorer2 as resourceexplorer2 } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnViewPropsMixin := awscdkcfnpropertymixins.Aws_resourceexplorer2.NewCfnViewPropsMixin(&CfnViewMixinProps{
-//   	Filters: &FiltersProperty{
-//   		FilterString: jsii.String("filterString"),
-//   	},
-//   	IncludedProperties: &[]interface{}{
-//   		&IncludedPropertyProperty{
-//   			Name: jsii.String("name"),
-//   		},
-//   	},
-//   	Scope: jsii.String("scope"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	ViewName: jsii.String("viewName"),
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnViewPropsMixin = new resourceexplorer2.CfnViewPropsMixin({
+//     filters: {
+//       filterString: 'filterString',
+//     },
+//     includedProperties: [{
+//       name: 'name',
+//     }],
+//     scope: 'scope',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     viewName: 'viewName',
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resourceexplorer2-view.html
 //

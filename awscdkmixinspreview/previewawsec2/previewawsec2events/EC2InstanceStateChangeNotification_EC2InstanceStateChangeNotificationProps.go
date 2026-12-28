@@ -9,27 +9,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eC2InstanceStateChangeNotificationProps := &EC2InstanceStateChangeNotificationProps{
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	InstanceId: &[]*string{
-//   		jsii.String("instanceId"),
-//   	},
-//   	State: &[]*string{
-//   		jsii.String("state"),
-//   	},
-//   }
+//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
+//   const eC2InstanceStateChangeNotificationProps: ec2_events.EC2InstanceStateChangeNotification.EC2InstanceStateChangeNotificationProps = {
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     instanceId: ['instanceId'],
+//     state: ['state'],
+//   };
 //
 // Experimental.
 type EC2InstanceStateChangeNotification_EC2InstanceStateChangeNotificationProps struct {

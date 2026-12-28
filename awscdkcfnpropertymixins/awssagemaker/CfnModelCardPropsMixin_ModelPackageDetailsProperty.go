@@ -6,38 +6,33 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   modelPackageDetailsProperty := &ModelPackageDetailsProperty{
-//   	ApprovalDescription: jsii.String("approvalDescription"),
-//   	CreatedBy: &ModelPackageCreatorProperty{
-//   		UserProfileName: jsii.String("userProfileName"),
-//   	},
-//   	Domain: jsii.String("domain"),
-//   	InferenceSpecification: &InferenceSpecificationProperty{
-//   		Containers: &[]interface{}{
-//   			&ContainerProperty{
-//   				Image: jsii.String("image"),
-//   				ModelDataUrl: jsii.String("modelDataUrl"),
-//   				NearestModelName: jsii.String("nearestModelName"),
-//   			},
-//   		},
-//   	},
-//   	ModelApprovalStatus: jsii.String("modelApprovalStatus"),
-//   	ModelPackageArn: jsii.String("modelPackageArn"),
-//   	ModelPackageDescription: jsii.String("modelPackageDescription"),
-//   	ModelPackageGroupName: jsii.String("modelPackageGroupName"),
-//   	ModelPackageName: jsii.String("modelPackageName"),
-//   	ModelPackageStatus: jsii.String("modelPackageStatus"),
-//   	ModelPackageVersion: jsii.Number(123),
-//   	SourceAlgorithms: &[]interface{}{
-//   		&SourceAlgorithmProperty{
-//   			AlgorithmName: jsii.String("algorithmName"),
-//   			ModelDataUrl: jsii.String("modelDataUrl"),
-//   		},
-//   	},
-//   	Task: jsii.String("task"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const modelPackageDetailsProperty: sagemaker.CfnModelCardPropsMixin.ModelPackageDetailsProperty = {
+//     approvalDescription: 'approvalDescription',
+//     createdBy: {
+//       userProfileName: 'userProfileName',
+//     },
+//     domain: 'domain',
+//     inferenceSpecification: {
+//       containers: [{
+//         image: 'image',
+//         modelDataUrl: 'modelDataUrl',
+//         nearestModelName: 'nearestModelName',
+//       }],
+//     },
+//     modelApprovalStatus: 'modelApprovalStatus',
+//     modelPackageArn: 'modelPackageArn',
+//     modelPackageDescription: 'modelPackageDescription',
+//     modelPackageGroupName: 'modelPackageGroupName',
+//     modelPackageName: 'modelPackageName',
+//     modelPackageStatus: 'modelPackageStatus',
+//     modelPackageVersion: 123,
+//     sourceAlgorithms: [{
+//       algorithmName: 'algorithmName',
+//       modelDataUrl: 'modelDataUrl',
+//     }],
+//     task: 'task',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-modelpackagedetails.html
 //

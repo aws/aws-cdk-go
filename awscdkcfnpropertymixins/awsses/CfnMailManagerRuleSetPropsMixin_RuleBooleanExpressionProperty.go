@@ -6,24 +6,21 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   ruleBooleanExpressionProperty := &RuleBooleanExpressionProperty{
-//   	Evaluate: &RuleBooleanToEvaluateProperty{
-//   		Analysis: &AnalysisProperty{
-//   			Analyzer: jsii.String("analyzer"),
-//   			ResultField: jsii.String("resultField"),
-//   		},
-//   		Attribute: jsii.String("attribute"),
-//   		IsInAddressList: &RuleIsInAddressListProperty{
-//   			AddressLists: &[]*string{
-//   				jsii.String("addressLists"),
-//   			},
-//   			Attribute: jsii.String("attribute"),
-//   		},
-//   	},
-//   	Operator: jsii.String("operator"),
-//   }
+//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   const ruleBooleanExpressionProperty: ses.CfnMailManagerRuleSetPropsMixin.RuleBooleanExpressionProperty = {
+//     evaluate: {
+//       analysis: {
+//         analyzer: 'analyzer',
+//         resultField: 'resultField',
+//       },
+//       attribute: 'attribute',
+//       isInAddressList: {
+//         addressLists: ['addressLists'],
+//         attribute: 'attribute',
+//       },
+//     },
+//     operator: 'operator',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagerruleset-rulebooleanexpression.html
 //

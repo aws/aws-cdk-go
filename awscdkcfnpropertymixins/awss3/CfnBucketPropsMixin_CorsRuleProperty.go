@@ -6,24 +6,15 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   corsRuleProperty := &CorsRuleProperty{
-//   	AllowedHeaders: &[]*string{
-//   		jsii.String("allowedHeaders"),
-//   	},
-//   	AllowedMethods: &[]*string{
-//   		jsii.String("allowedMethods"),
-//   	},
-//   	AllowedOrigins: &[]*string{
-//   		jsii.String("allowedOrigins"),
-//   	},
-//   	ExposedHeaders: &[]*string{
-//   		jsii.String("exposedHeaders"),
-//   	},
-//   	Id: jsii.String("id"),
-//   	MaxAge: jsii.Number(123),
-//   }
+//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   const corsRuleProperty: s3.CfnBucketPropsMixin.CorsRuleProperty = {
+//     allowedHeaders: ['allowedHeaders'],
+//     allowedMethods: ['allowedMethods'],
+//     allowedOrigins: ['allowedOrigins'],
+//     exposedHeaders: ['exposedHeaders'],
+//     id: 'id',
+//     maxAge: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-corsrule.html
 //

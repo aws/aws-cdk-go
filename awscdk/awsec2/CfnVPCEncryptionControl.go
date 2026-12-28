@@ -21,8 +21,10 @@ import (
 //   import "github.com/aws/aws-cdk-go/awscdk"
 //
 //   cfnVPCEncryptionControl := awscdk.Aws_ec2.NewCfnVPCEncryptionControl(this, jsii.String("MyCfnVPCEncryptionControl"), &CfnVPCEncryptionControlProps{
+//   	ApiGatewayV2ExclusionInput: jsii.String("apiGatewayV2ExclusionInput"),
 //   	EgressOnlyInternetGatewayExclusionInput: jsii.String("egressOnlyInternetGatewayExclusionInput"),
 //   	ElasticFileSystemExclusionInput: jsii.String("elasticFileSystemExclusionInput"),
+//   	GlobalAcceleratorExclusionInput: jsii.String("globalAcceleratorExclusionInput"),
 //   	InternetGatewayExclusionInput: jsii.String("internetGatewayExclusionInput"),
 //   	LambdaExclusionInput: jsii.String("lambdaExclusionInput"),
 //   	Mode: jsii.String("mode"),
@@ -46,7 +48,15 @@ type CfnVPCEncryptionControl interface {
 	awscdk.IInspectable
 	interfacesawsec2.IVPCEncryptionControlRef
 	awscdk.ITaggableV2
+	// Used to enable or disable API Gateway V2 exclusion.
+	ApiGatewayV2ExclusionInput() *string
+	SetApiGatewayV2ExclusionInput(val *string)
 	AttrResourceExclusions() awscdk.IResolvable
+	AttrResourceExclusionsApiGatewayV2() awscdk.IResolvable
+	// The current state of the exclusion configuration.
+	AttrResourceExclusionsApiGatewayV2State() *string
+	// A message providing additional information about the exclusion state.
+	AttrResourceExclusionsApiGatewayV2StateMessage() *string
 	// Specifies whether to exclude egress-only internet gateway traffic from encryption enforcement.
 	AttrResourceExclusionsEgressOnlyInternetGateway() awscdk.IResolvable
 	// The current state of the exclusion configuration.
@@ -59,6 +69,11 @@ type CfnVPCEncryptionControl interface {
 	AttrResourceExclusionsElasticFileSystemState() *string
 	// A message providing additional information about the exclusion state.
 	AttrResourceExclusionsElasticFileSystemStateMessage() *string
+	AttrResourceExclusionsGlobalAccelerator() awscdk.IResolvable
+	// The current state of the exclusion configuration.
+	AttrResourceExclusionsGlobalAcceleratorState() *string
+	// A message providing additional information about the exclusion state.
+	AttrResourceExclusionsGlobalAcceleratorStateMessage() *string
 	// Specifies whether to exclude internet gateway traffic from encryption enforcement.
 	AttrResourceExclusionsInternetGateway() awscdk.IResolvable
 	// The current state of the exclusion configuration.
@@ -120,6 +135,9 @@ type CfnVPCEncryptionControl interface {
 	ElasticFileSystemExclusionInput() *string
 	SetElasticFileSystemExclusionInput(val *string)
 	Env() *interfaces.ResourceEnvironment
+	// Used to enable or disable Global Accelerator exclusion.
+	GlobalAcceleratorExclusionInput() *string
+	SetGlobalAcceleratorExclusionInput(val *string)
 	// Specifies whether to exclude internet gateway traffic from encryption enforcement.
 	InternetGatewayExclusionInput() *string
 	SetInternetGatewayExclusionInput(val *string)
@@ -354,11 +372,51 @@ type jsiiProxy_CfnVPCEncryptionControl struct {
 	internal.Type__awscdkITaggableV2
 }
 
+func (j *jsiiProxy_CfnVPCEncryptionControl) ApiGatewayV2ExclusionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"apiGatewayV2ExclusionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusions() awscdk.IResolvable {
 	var returns awscdk.IResolvable
 	_jsii_.Get(
 		j,
 		"attrResourceExclusions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusionsApiGatewayV2() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrResourceExclusionsApiGatewayV2",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusionsApiGatewayV2State() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrResourceExclusionsApiGatewayV2State",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusionsApiGatewayV2StateMessage() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrResourceExclusionsApiGatewayV2StateMessage",
 		&returns,
 	)
 	return returns
@@ -419,6 +477,36 @@ func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusionsElasticFileSys
 	_jsii_.Get(
 		j,
 		"attrResourceExclusionsElasticFileSystemStateMessage",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusionsGlobalAccelerator() awscdk.IResolvable {
+	var returns awscdk.IResolvable
+	_jsii_.Get(
+		j,
+		"attrResourceExclusionsGlobalAccelerator",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusionsGlobalAcceleratorState() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrResourceExclusionsGlobalAcceleratorState",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfnVPCEncryptionControl) AttrResourceExclusionsGlobalAcceleratorStateMessage() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"attrResourceExclusionsGlobalAcceleratorStateMessage",
 		&returns,
 	)
 	return returns
@@ -724,6 +812,16 @@ func (j *jsiiProxy_CfnVPCEncryptionControl) Env() *interfaces.ResourceEnvironmen
 	return returns
 }
 
+func (j *jsiiProxy_CfnVPCEncryptionControl) GlobalAcceleratorExclusionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"globalAcceleratorExclusionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfnVPCEncryptionControl) InternetGatewayExclusionInput() *string {
 	var returns *string
 	_jsii_.Get(
@@ -914,6 +1012,14 @@ func NewCfnVPCEncryptionControl_Override(c CfnVPCEncryptionControl, scope constr
 	)
 }
 
+func (j *jsiiProxy_CfnVPCEncryptionControl)SetApiGatewayV2ExclusionInput(val *string) {
+	_jsii_.Set(
+		j,
+		"apiGatewayV2ExclusionInput",
+		val,
+	)
+}
+
 func (j *jsiiProxy_CfnVPCEncryptionControl)SetEgressOnlyInternetGatewayExclusionInput(val *string) {
 	_jsii_.Set(
 		j,
@@ -926,6 +1032,14 @@ func (j *jsiiProxy_CfnVPCEncryptionControl)SetElasticFileSystemExclusionInput(va
 	_jsii_.Set(
 		j,
 		"elasticFileSystemExclusionInput",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfnVPCEncryptionControl)SetGlobalAcceleratorExclusionInput(val *string) {
+	_jsii_.Set(
+		j,
+		"globalAcceleratorExclusionInput",
 		val,
 	)
 }

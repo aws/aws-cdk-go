@@ -15,145 +15,138 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//   import cdk "github.com/aws/aws-cdk-go/awscdk"
+//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
+//   import * as cdk from 'aws-cdk-lib';
 //
-//   var mergeStrategy IMergeStrategy
-//
-//   cfnClusterPropsMixin := awscdkcfnpropertymixins.Aws_msk.NewCfnClusterPropsMixin(&CfnClusterMixinProps{
-//   	BrokerNodeGroupInfo: &BrokerNodeGroupInfoProperty{
-//   		BrokerAzDistribution: jsii.String("brokerAzDistribution"),
-//   		ClientSubnets: &[]interface{}{
-//   			jsii.String("clientSubnets"),
-//   		},
-//   		ConnectivityInfo: &ConnectivityInfoProperty{
-//   			NetworkType: jsii.String("networkType"),
-//   			PublicAccess: &PublicAccessProperty{
-//   				Type: jsii.String("type"),
-//   			},
-//   			VpcConnectivity: &VpcConnectivityProperty{
-//   				ClientAuthentication: &VpcConnectivityClientAuthenticationProperty{
-//   					Sasl: &VpcConnectivitySaslProperty{
-//   						Iam: &VpcConnectivityIamProperty{
-//   							Enabled: jsii.Boolean(false),
-//   						},
-//   						Scram: &VpcConnectivityScramProperty{
-//   							Enabled: jsii.Boolean(false),
-//   						},
-//   					},
-//   					Tls: &VpcConnectivityTlsProperty{
-//   						Enabled: jsii.Boolean(false),
-//   					},
-//   				},
-//   			},
-//   		},
-//   		InstanceType: jsii.String("instanceType"),
-//   		SecurityGroups: &[]interface{}{
-//   			jsii.String("securityGroups"),
-//   		},
-//   		StorageInfo: &StorageInfoProperty{
-//   			EbsStorageInfo: &EBSStorageInfoProperty{
-//   				ProvisionedThroughput: &ProvisionedThroughputProperty{
-//   					Enabled: jsii.Boolean(false),
-//   					VolumeThroughput: jsii.Number(123),
-//   				},
-//   				VolumeSize: jsii.Number(123),
-//   			},
-//   		},
-//   		TopicReassignment: jsii.String("topicReassignment"),
-//   	},
-//   	ClientAuthentication: &ClientAuthenticationProperty{
-//   		Sasl: &SaslProperty{
-//   			Iam: &IamProperty{
-//   				Enabled: jsii.Boolean(false),
-//   			},
-//   			Scram: &ScramProperty{
-//   				Enabled: jsii.Boolean(false),
-//   			},
-//   		},
-//   		Tls: &TlsProperty{
-//   			CertificateAuthorityArnList: &[]interface{}{
-//   				jsii.String("certificateAuthorityArnList"),
-//   			},
-//   			Enabled: jsii.Boolean(false),
-//   		},
-//   		Unauthenticated: &UnauthenticatedProperty{
-//   			Enabled: jsii.Boolean(false),
-//   		},
-//   	},
-//   	ClusterName: jsii.String("clusterName"),
-//   	ConfigurationInfo: &ConfigurationInfoProperty{
-//   		Arn: jsii.String("arn"),
-//   		Revision: jsii.Number(123),
-//   	},
-//   	CurrentVersion: jsii.String("currentVersion"),
-//   	EncryptionInfo: &EncryptionInfoProperty{
-//   		EncryptionAtRest: &EncryptionAtRestProperty{
-//   			DataVolumeKmsKeyId: jsii.String("dataVolumeKmsKeyId"),
-//   		},
-//   		EncryptionInTransit: &EncryptionInTransitProperty{
-//   			ClientBroker: jsii.String("clientBroker"),
-//   			InCluster: jsii.Boolean(false),
-//   		},
-//   	},
-//   	EnhancedMonitoring: jsii.String("enhancedMonitoring"),
-//   	KafkaVersion: jsii.String("kafkaVersion"),
-//   	LoggingInfo: &LoggingInfoProperty{
-//   		AuthorizerLogs: &AuthorizerLogsProperty{
-//   			CloudWatchLogs: &CloudWatchLogsProperty{
-//   				Enabled: jsii.Boolean(false),
-//   				LogGroup: jsii.String("logGroup"),
-//   			},
-//   			Firehose: &FirehoseProperty{
-//   				DeliveryStream: jsii.String("deliveryStream"),
-//   				Enabled: jsii.Boolean(false),
-//   			},
-//   			S3: &S3Property{
-//   				Bucket: jsii.String("bucket"),
-//   				Enabled: jsii.Boolean(false),
-//   				Prefix: jsii.String("prefix"),
-//   			},
-//   		},
-//   		BrokerLogs: &BrokerLogsProperty{
-//   			CloudWatchLogs: &CloudWatchLogsProperty{
-//   				Enabled: jsii.Boolean(false),
-//   				LogGroup: jsii.String("logGroup"),
-//   			},
-//   			Firehose: &FirehoseProperty{
-//   				DeliveryStream: jsii.String("deliveryStream"),
-//   				Enabled: jsii.Boolean(false),
-//   			},
-//   			S3: &S3Property{
-//   				Bucket: jsii.String("bucket"),
-//   				Enabled: jsii.Boolean(false),
-//   				Prefix: jsii.String("prefix"),
-//   			},
-//   		},
-//   	},
-//   	NumberOfBrokerNodes: jsii.Number(123),
-//   	OpenMonitoring: &OpenMonitoringProperty{
-//   		Prometheus: &PrometheusProperty{
-//   			JmxExporter: &JmxExporterProperty{
-//   				EnabledInBroker: jsii.Boolean(false),
-//   			},
-//   			NodeExporter: &NodeExporterProperty{
-//   				EnabledInBroker: jsii.Boolean(false),
-//   			},
-//   		},
-//   	},
-//   	Rebalancing: &RebalancingProperty{
-//   		Status: jsii.String("status"),
-//   	},
-//   	StorageMode: jsii.String("storageMode"),
-//   	Tags: map[string]*string{
-//   		"tagsKey": jsii.String("tags"),
-//   	},
-//   	ZookeeperAccess: &ZookeeperAccessProperty{
-//   		Enabled: jsii.Boolean(false),
-//   	},
-//   }, &CfnPropertyMixinOptions{
-//   	Strategy: mergeStrategy,
-//   })
+//   declare const mergeStrategy: cdk.IMergeStrategy;
+//   const cfnClusterPropsMixin = new msk.CfnClusterPropsMixin({
+//     brokerNodeGroupInfo: {
+//       brokerAzDistribution: 'brokerAzDistribution',
+//       clientSubnets: ['clientSubnets'],
+//       connectivityInfo: {
+//         networkType: 'networkType',
+//         publicAccess: {
+//           type: 'type',
+//         },
+//         vpcConnectivity: {
+//           clientAuthentication: {
+//             sasl: {
+//               iam: {
+//                 enabled: false,
+//               },
+//               scram: {
+//                 enabled: false,
+//               },
+//             },
+//             tls: {
+//               enabled: false,
+//             },
+//           },
+//         },
+//       },
+//       instanceType: 'instanceType',
+//       securityGroups: ['securityGroups'],
+//       storageInfo: {
+//         ebsStorageInfo: {
+//           provisionedThroughput: {
+//             enabled: false,
+//             volumeThroughput: 123,
+//           },
+//           volumeSize: 123,
+//         },
+//       },
+//       topicReassignment: 'topicReassignment',
+//     },
+//     clientAuthentication: {
+//       sasl: {
+//         iam: {
+//           enabled: false,
+//         },
+//         scram: {
+//           enabled: false,
+//         },
+//       },
+//       tls: {
+//         certificateAuthorityArnList: ['certificateAuthorityArnList'],
+//         enabled: false,
+//       },
+//       unauthenticated: {
+//         enabled: false,
+//       },
+//     },
+//     clusterName: 'clusterName',
+//     configurationInfo: {
+//       arn: 'arn',
+//       revision: 123,
+//     },
+//     currentVersion: 'currentVersion',
+//     encryptionInfo: {
+//       encryptionAtRest: {
+//         dataVolumeKmsKeyId: 'dataVolumeKmsKeyId',
+//       },
+//       encryptionInTransit: {
+//         clientBroker: 'clientBroker',
+//         inCluster: false,
+//       },
+//     },
+//     enhancedMonitoring: 'enhancedMonitoring',
+//     kafkaVersion: 'kafkaVersion',
+//     loggingInfo: {
+//       authorizerLogs: {
+//         cloudWatchLogs: {
+//           enabled: false,
+//           logGroup: 'logGroup',
+//         },
+//         firehose: {
+//           deliveryStream: 'deliveryStream',
+//           enabled: false,
+//         },
+//         s3: {
+//           bucket: 'bucket',
+//           enabled: false,
+//           prefix: 'prefix',
+//         },
+//       },
+//       brokerLogs: {
+//         cloudWatchLogs: {
+//           enabled: false,
+//           logGroup: 'logGroup',
+//         },
+//         firehose: {
+//           deliveryStream: 'deliveryStream',
+//           enabled: false,
+//         },
+//         s3: {
+//           bucket: 'bucket',
+//           enabled: false,
+//           prefix: 'prefix',
+//         },
+//       },
+//     },
+//     numberOfBrokerNodes: 123,
+//     openMonitoring: {
+//       prometheus: {
+//         jmxExporter: {
+//           enabledInBroker: false,
+//         },
+//         nodeExporter: {
+//           enabledInBroker: false,
+//         },
+//       },
+//     },
+//     rebalancing: {
+//       status: 'status',
+//     },
+//     storageMode: 'storageMode',
+//     tags: {
+//       tagsKey: 'tags',
+//     },
+//     zookeeperAccess: {
+//       enabled: false,
+//     },
+//   }, /* all optional props */ {
+//     strategy: mergeStrategy,
+//   });
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-cluster.html
 //

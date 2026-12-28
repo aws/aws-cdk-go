@@ -6,14 +6,13 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnKeySigningKeyMixinProps := &CfnKeySigningKeyMixinProps{
-//   	HostedZoneId: jsii.String("hostedZoneId"),
-//   	KeyManagementServiceArn: jsii.String("keyManagementServiceArn"),
-//   	Name: jsii.String("name"),
-//   	Status: jsii.String("status"),
-//   }
+//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
+//   const cfnKeySigningKeyMixinProps: route53.CfnKeySigningKeyMixinProps = {
+//     hostedZoneId: 'hostedZoneId',
+//     keyManagementServiceArn: 'keyManagementServiceArn',
+//     name: 'name',
+//     status: 'status',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-keysigningkey.html
 //

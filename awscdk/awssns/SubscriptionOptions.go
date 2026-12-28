@@ -87,6 +87,8 @@ type SubscriptionOptions struct {
 	//
 	RawMessageDelivery *bool `field:"optional" json:"rawMessageDelivery" yaml:"rawMessageDelivery"`
 	// The region where the topic resides, in the case of cross-region subscriptions.
+	// See: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sns-subscription.html#cfn-sns-subscription-region
+	//
 	// Default: - the region where the CloudFormation stack is being deployed.
 	//
 	Region *string `field:"optional" json:"region" yaml:"region"`

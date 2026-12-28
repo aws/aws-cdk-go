@@ -6,12 +6,11 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   emailOverviewAIAgentConfigurationProperty := &EmailOverviewAIAgentConfigurationProperty{
-//   	EmailOverviewAiPromptId: jsii.String("emailOverviewAiPromptId"),
-//   	Locale: jsii.String("locale"),
-//   }
+//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   const emailOverviewAIAgentConfigurationProperty: wisdom.CfnAIAgentPropsMixin.EmailOverviewAIAgentConfigurationProperty = {
+//     emailOverviewAiPromptId: 'emailOverviewAiPromptId',
+//     locale: 'locale',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-emailoverviewaiagentconfiguration.html
 //

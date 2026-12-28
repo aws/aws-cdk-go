@@ -281,8 +281,20 @@ func init() {
 		reflect.TypeOf((*CfnFleet_MemoryMiBRangeProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_deadline.CfnFleet.MultiRegionConfigurationProperty",
+		reflect.TypeOf((*CfnFleet_MultiRegionConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_deadline.CfnFleet.PersistentVolumeConfigurationProperty",
 		reflect.TypeOf((*CfnFleet_PersistentVolumeConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_deadline.CfnFleet.RegionConfigurationProperty",
+		reflect.TypeOf((*CfnFleet_RegionConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_deadline.CfnFleet.RegionSelectionConfigurationProperty",
+		reflect.TypeOf((*CfnFleet_RegionSelectionConfigurationProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_deadline.CfnFleet.ServiceManagedEc2AutoScalingConfigurationProperty",
@@ -638,12 +650,20 @@ func init() {
 		reflect.TypeOf((*CfnQueue_JobRunAsUserProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_deadline.CfnQueue.MultiRegionJobAttachmentSettingsProperty",
+		reflect.TypeOf((*CfnQueue_MultiRegionJobAttachmentSettingsProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_deadline.CfnQueue.PosixUserProperty",
 		reflect.TypeOf((*CfnQueue_PosixUserProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_deadline.CfnQueue.PriorityBalancedSchedulingConfigurationProperty",
 		reflect.TypeOf((*CfnQueue_PriorityBalancedSchedulingConfigurationProperty)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"aws-cdk-lib.aws_deadline.CfnQueue.RegionalJobAttachmentSettingProperty",
+		reflect.TypeOf((*CfnQueue_RegionalJobAttachmentSettingProperty)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
 		"aws-cdk-lib.aws_deadline.CfnQueue.SchedulingConfigurationProperty",

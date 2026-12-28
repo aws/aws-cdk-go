@@ -4,11 +4,10 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   expirationDataRuleProperty := &ExpirationDataRuleProperty{
-//   	DaysAfterLastAccess: jsii.Number(123),
-//   }
+//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
+//   const expirationDataRuleProperty: s3files.CfnFileSystemPropsMixin.ExpirationDataRuleProperty = {
+//     daysAfterLastAccess: 123,
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3files-filesystem-expirationdatarule.html
 //

@@ -1975,7 +1975,7 @@ customInfrastructureRole := iam.NewRole(this, jsii.String("CustomInfrastructureR
 })
 
 // Add PassRole permission to allow ECS to pass the instance role to EC2.
-customInfrastructureRole.AddToPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
+customInfrastructureRole.AddToPrincipalPolicy(iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
 	Actions: &[]*string{
 		jsii.String("iam:PassRole"),

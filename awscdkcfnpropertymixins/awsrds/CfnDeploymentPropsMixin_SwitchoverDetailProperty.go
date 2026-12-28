@@ -4,13 +4,12 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   switchoverDetailProperty := &SwitchoverDetailProperty{
-//   	SourceMember: jsii.String("sourceMember"),
-//   	SwitchoverDetailStatus: jsii.String("switchoverDetailStatus"),
-//   	TargetMember: jsii.String("targetMember"),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const switchoverDetailProperty: rds.CfnDeploymentPropsMixin.SwitchoverDetailProperty = {
+//     sourceMember: 'sourceMember',
+//     switchoverDetailStatus: 'switchoverDetailStatus',
+//     targetMember: 'targetMember',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-deployment-switchoverdetail.html
 //

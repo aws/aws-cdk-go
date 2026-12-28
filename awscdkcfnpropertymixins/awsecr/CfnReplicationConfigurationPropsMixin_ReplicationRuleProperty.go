@@ -29,6 +29,9 @@ package awsecr
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecr-replicationconfiguration-replicationrule.html
 //
 type CfnReplicationConfigurationPropsMixin_ReplicationRuleProperty struct {
+	// The delete replication configuration for a replication rule.
+	//
+	// When delete replication is enabled, the service replicates image deletions and image tag removals in the source registry to the replication destinations.
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ecr-replicationconfiguration-replicationrule.html#cfn-ecr-replicationconfiguration-replicationrule-deletereplication
 	//
 	DeleteReplication interface{} `field:"optional" json:"deleteReplication" yaml:"deleteReplication"`

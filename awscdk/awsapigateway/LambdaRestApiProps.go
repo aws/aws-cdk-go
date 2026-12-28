@@ -27,20 +27,6 @@ import (
 //   })
 //
 type LambdaRestApiProps struct {
-	// Adds a CORS preflight OPTIONS method to this resource and all child resources.
-	//
-	// You can add CORS at the resource-level using `addCorsPreflight`.
-	// Default: - CORS is disabled.
-	//
-	DefaultCorsPreflightOptions *CorsOptions `field:"optional" json:"defaultCorsPreflightOptions" yaml:"defaultCorsPreflightOptions"`
-	// An integration to use as a default for all methods created within this API unless an integration is specified.
-	// Default: - Inherited from parent.
-	//
-	DefaultIntegration Integration `field:"optional" json:"defaultIntegration" yaml:"defaultIntegration"`
-	// Method options to use as a default for all methods created within this API unless custom options are specified.
-	// Default: - Inherited from parent.
-	//
-	DefaultMethodOptions *MethodOptions `field:"optional" json:"defaultMethodOptions" yaml:"defaultMethodOptions"`
 	// Automatically configure an AWS CloudWatch role for API Gateway.
 	// Default: - false if `@aws-cdk/aws-apigateway:disableCloudWatchRole` is enabled, true otherwise.
 	//
@@ -137,6 +123,20 @@ type LambdaRestApiProps struct {
 	// Default: false.
 	//
 	RetainDeployments *bool `field:"optional" json:"retainDeployments" yaml:"retainDeployments"`
+	// Adds a CORS preflight OPTIONS method to this resource and all child resources.
+	//
+	// You can add CORS at the resource-level using `addCorsPreflight`.
+	// Default: - CORS is disabled.
+	//
+	DefaultCorsPreflightOptions *CorsOptions `field:"optional" json:"defaultCorsPreflightOptions" yaml:"defaultCorsPreflightOptions"`
+	// An integration to use as a default for all methods created within this API unless an integration is specified.
+	// Default: - Inherited from parent.
+	//
+	DefaultIntegration Integration `field:"optional" json:"defaultIntegration" yaml:"defaultIntegration"`
+	// Method options to use as a default for all methods created within this API unless custom options are specified.
+	// Default: - Inherited from parent.
+	//
+	DefaultMethodOptions *MethodOptions `field:"optional" json:"defaultMethodOptions" yaml:"defaultMethodOptions"`
 	// The source of the API key for metering requests according to a usage plan.
 	// Default: - Metering is disabled.
 	//

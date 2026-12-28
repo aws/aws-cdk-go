@@ -9,21 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   cfnDomainMixinProps := &CfnDomainMixinProps{
-//   	Description: jsii.String("description"),
-//   	Name: jsii.String("name"),
-//   	ServerSideEncryptionConfiguration: &ServerSideEncryptionConfigurationProperty{
-//   		KmsKeyId: jsii.String("kmsKeyId"),
-//   	},
-//   	Tags: &[]CfnTag{
-//   		&CfnTag{
-//   			Key: jsii.String("key"),
-//   			Value: jsii.String("value"),
-//   		},
-//   	},
-//   }
+//   import { aws_voiceid as voiceid } from '@aws-cdk/cfn-property-mixins';
+//   const cfnDomainMixinProps: voiceid.CfnDomainMixinProps = {
+//     description: 'description',
+//     name: 'name',
+//     serverSideEncryptionConfiguration: {
+//       kmsKeyId: 'kmsKeyId',
+//     },
+//     tags: [{
+//       key: 'key',
+//       value: 'value',
+//     }],
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-voiceid-domain.html
 //

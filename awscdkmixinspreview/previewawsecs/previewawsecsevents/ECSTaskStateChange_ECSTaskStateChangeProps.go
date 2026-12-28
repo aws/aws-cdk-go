@@ -9,225 +9,90 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eCSTaskStateChangeProps := &ECSTaskStateChangeProps{
-//   	Attachments: &[]AttachmentDetails{
-//   		&AttachmentDetails{
-//   			Details: &Details{
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   				Value: &[]*string{
-//   					jsii.String("value"),
-//   				},
-//   			},
-//   			Id: &[]*string{
-//   				jsii.String("id"),
-//   			},
-//   			Status: &[]*string{
-//   				jsii.String("status"),
-//   			},
-//   			Type: &[]*string{
-//   				jsii.String("type"),
-//   			},
-//   		},
-//   	},
-//   	Attributes: &[]AttributesDetails{
-//   		&AttributesDetails{
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			Value: &[]*string{
-//   				jsii.String("value"),
-//   			},
-//   		},
-//   	},
-//   	AvailabilityZone: &[]*string{
-//   		jsii.String("availabilityZone"),
-//   	},
-//   	ClusterArn: &[]*string{
-//   		jsii.String("clusterArn"),
-//   	},
-//   	Connectivity: &[]*string{
-//   		jsii.String("connectivity"),
-//   	},
-//   	ConnectivityAt: &[]*string{
-//   		jsii.String("connectivityAt"),
-//   	},
-//   	ContainerInstanceArn: &[]*string{
-//   		jsii.String("containerInstanceArn"),
-//   	},
-//   	Containers: &[]ContainerDetails{
-//   		&ContainerDetails{
-//   			ContainerArn: &[]*string{
-//   				jsii.String("containerArn"),
-//   			},
-//   			Cpu: &[]*string{
-//   				jsii.String("cpu"),
-//   			},
-//   			ExitCode: &[]*string{
-//   				jsii.String("exitCode"),
-//   			},
-//   			GpuIds: &[]*string{
-//   				jsii.String("gpuIds"),
-//   			},
-//   			Image: &[]*string{
-//   				jsii.String("image"),
-//   			},
-//   			ImageDigest: &[]*string{
-//   				jsii.String("imageDigest"),
-//   			},
-//   			LastStatus: &[]*string{
-//   				jsii.String("lastStatus"),
-//   			},
-//   			Memory: &[]*string{
-//   				jsii.String("memory"),
-//   			},
-//   			MemoryReservation: &[]*string{
-//   				jsii.String("memoryReservation"),
-//   			},
-//   			Name: &[]*string{
-//   				jsii.String("name"),
-//   			},
-//   			NetworkBindings: &[]NetworkBindingDetails{
-//   				&NetworkBindingDetails{
-//   					BindIp: &[]*string{
-//   						jsii.String("bindIp"),
-//   					},
-//   					ContainerPort: &[]*string{
-//   						jsii.String("containerPort"),
-//   					},
-//   					HostPort: &[]*string{
-//   						jsii.String("hostPort"),
-//   					},
-//   					Protocol: &[]*string{
-//   						jsii.String("protocol"),
-//   					},
-//   				},
-//   			},
-//   			NetworkInterfaces: &[]NetworkInterfaceDetails{
-//   				&NetworkInterfaceDetails{
-//   					AttachmentId: &[]*string{
-//   						jsii.String("attachmentId"),
-//   					},
-//   					Ipv6Address: &[]*string{
-//   						jsii.String("ipv6Address"),
-//   					},
-//   					PrivateIpv4Address: &[]*string{
-//   						jsii.String("privateIpv4Address"),
-//   					},
-//   				},
-//   			},
-//   			Reason: &[]*string{
-//   				jsii.String("reason"),
-//   			},
-//   			RuntimeId: &[]*string{
-//   				jsii.String("runtimeId"),
-//   			},
-//   			TaskArn: &[]*string{
-//   				jsii.String("taskArn"),
-//   			},
-//   		},
-//   	},
-//   	Cpu: &[]*string{
-//   		jsii.String("cpu"),
-//   	},
-//   	CreatedAt: &[]*string{
-//   		jsii.String("createdAt"),
-//   	},
-//   	DesiredStatus: &[]*string{
-//   		jsii.String("desiredStatus"),
-//   	},
-//   	EventMetadata: &AWSEventMetadataProps{
-//   		Region: &[]*string{
-//   			jsii.String("region"),
-//   		},
-//   		Resources: &[]*string{
-//   			jsii.String("resources"),
-//   		},
-//   		Version: &[]*string{
-//   			jsii.String("version"),
-//   		},
-//   	},
-//   	ExecutionStoppedAt: &[]*string{
-//   		jsii.String("executionStoppedAt"),
-//   	},
-//   	Group: &[]*string{
-//   		jsii.String("group"),
-//   	},
-//   	LastStatus: &[]*string{
-//   		jsii.String("lastStatus"),
-//   	},
-//   	LaunchType: &[]*string{
-//   		jsii.String("launchType"),
-//   	},
-//   	Memory: &[]*string{
-//   		jsii.String("memory"),
-//   	},
-//   	Overrides: &Overrides{
-//   		ContainerOverrides: &[]OverridesItem{
-//   			&OverridesItem{
-//   				Command: &[]*string{
-//   					jsii.String("command"),
-//   				},
-//   				Cpu: &[]*string{
-//   					jsii.String("cpu"),
-//   				},
-//   				Environment: &[]map[string]*string{
-//   					map[string]*string{
-//   						"environmentKey": jsii.String("environment"),
-//   					},
-//   				},
-//   				Memory: &[]*string{
-//   					jsii.String("memory"),
-//   				},
-//   				Name: &[]*string{
-//   					jsii.String("name"),
-//   				},
-//   			},
-//   		},
-//   	},
-//   	PlatformVersion: &[]*string{
-//   		jsii.String("platformVersion"),
-//   	},
-//   	PullStartedAt: &[]*string{
-//   		jsii.String("pullStartedAt"),
-//   	},
-//   	PullStoppedAt: &[]*string{
-//   		jsii.String("pullStoppedAt"),
-//   	},
-//   	StartedAt: &[]*string{
-//   		jsii.String("startedAt"),
-//   	},
-//   	StartedBy: &[]*string{
-//   		jsii.String("startedBy"),
-//   	},
-//   	StopCode: &[]*string{
-//   		jsii.String("stopCode"),
-//   	},
-//   	StoppedAt: &[]*string{
-//   		jsii.String("stoppedAt"),
-//   	},
-//   	StoppedReason: &[]*string{
-//   		jsii.String("stoppedReason"),
-//   	},
-//   	StoppingAt: &[]*string{
-//   		jsii.String("stoppingAt"),
-//   	},
-//   	TaskArn: &[]*string{
-//   		jsii.String("taskArn"),
-//   	},
-//   	TaskDefinitionArn: &[]*string{
-//   		jsii.String("taskDefinitionArn"),
-//   	},
-//   	UpdatedAt: &[]*string{
-//   		jsii.String("updatedAt"),
-//   	},
-//   	Version: &[]*string{
-//   		jsii.String("version"),
-//   	},
-//   }
+//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
+//   const eCSTaskStateChangeProps: ecs_events.ECSTaskStateChange.ECSTaskStateChangeProps = {
+//     attachments: [{
+//       details: {
+//         name: ['name'],
+//         value: ['value'],
+//       },
+//       id: ['id'],
+//       status: ['status'],
+//       type: ['type'],
+//     }],
+//     attributes: [{
+//       name: ['name'],
+//       value: ['value'],
+//     }],
+//     availabilityZone: ['availabilityZone'],
+//     clusterArn: ['clusterArn'],
+//     connectivity: ['connectivity'],
+//     connectivityAt: ['connectivityAt'],
+//     containerInstanceArn: ['containerInstanceArn'],
+//     containers: [{
+//       containerArn: ['containerArn'],
+//       cpu: ['cpu'],
+//       exitCode: ['exitCode'],
+//       gpuIds: ['gpuIds'],
+//       image: ['image'],
+//       imageDigest: ['imageDigest'],
+//       lastStatus: ['lastStatus'],
+//       memory: ['memory'],
+//       memoryReservation: ['memoryReservation'],
+//       name: ['name'],
+//       networkBindings: [{
+//         bindIp: ['bindIp'],
+//         containerPort: ['containerPort'],
+//         hostPort: ['hostPort'],
+//         protocol: ['protocol'],
+//       }],
+//       networkInterfaces: [{
+//         attachmentId: ['attachmentId'],
+//         ipv6Address: ['ipv6Address'],
+//         privateIpv4Address: ['privateIpv4Address'],
+//       }],
+//       reason: ['reason'],
+//       runtimeId: ['runtimeId'],
+//       taskArn: ['taskArn'],
+//     }],
+//     cpu: ['cpu'],
+//     createdAt: ['createdAt'],
+//     desiredStatus: ['desiredStatus'],
+//     eventMetadata: {
+//       region: ['region'],
+//       resources: ['resources'],
+//       version: ['version'],
+//     },
+//     executionStoppedAt: ['executionStoppedAt'],
+//     group: ['group'],
+//     lastStatus: ['lastStatus'],
+//     launchType: ['launchType'],
+//     memory: ['memory'],
+//     overrides: {
+//       containerOverrides: [{
+//         command: ['command'],
+//         cpu: ['cpu'],
+//         environment: [{
+//           environmentKey: 'environment',
+//         }],
+//         memory: ['memory'],
+//         name: ['name'],
+//       }],
+//     },
+//     platformVersion: ['platformVersion'],
+//     pullStartedAt: ['pullStartedAt'],
+//     pullStoppedAt: ['pullStoppedAt'],
+//     startedAt: ['startedAt'],
+//     startedBy: ['startedBy'],
+//     stopCode: ['stopCode'],
+//     stoppedAt: ['stoppedAt'],
+//     stoppedReason: ['stoppedReason'],
+//     stoppingAt: ['stoppingAt'],
+//     taskArn: ['taskArn'],
+//     taskDefinitionArn: ['taskDefinitionArn'],
+//     updatedAt: ['updatedAt'],
+//     version: ['version'],
+//   };
 //
 // Experimental.
 type ECSTaskStateChange_ECSTaskStateChangeProps struct {

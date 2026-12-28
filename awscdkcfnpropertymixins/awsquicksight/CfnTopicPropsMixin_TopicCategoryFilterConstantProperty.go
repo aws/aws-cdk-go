@@ -6,17 +6,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   topicCategoryFilterConstantProperty := &TopicCategoryFilterConstantProperty{
-//   	CollectiveConstant: &CollectiveConstantProperty{
-//   		ValueList: &[]*string{
-//   			jsii.String("valueList"),
-//   		},
-//   	},
-//   	ConstantType: jsii.String("constantType"),
-//   	SingularConstant: jsii.String("singularConstant"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const topicCategoryFilterConstantProperty: quicksight.CfnTopicPropsMixin.TopicCategoryFilterConstantProperty = {
+//     collectiveConstant: {
+//       valueList: ['valueList'],
+//     },
+//     constantType: 'constantType',
+//     singularConstant: 'singularConstant',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-topiccategoryfilterconstant.html
 //

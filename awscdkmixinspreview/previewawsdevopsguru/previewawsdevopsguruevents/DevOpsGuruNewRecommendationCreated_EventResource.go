@@ -6,16 +6,11 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   eventResource := &EventResource{
-//   	Name: &[]*string{
-//   		jsii.String("name"),
-//   	},
-//   	Type: &[]*string{
-//   		jsii.String("type"),
-//   	},
-//   }
+//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
+//   const eventResource: devopsguru_events.DevOpsGuruNewRecommendationCreated.EventResource = {
+//     name: ['name'],
+//     type: ['type'],
+//   };
 //
 // Experimental.
 type DevOpsGuruNewRecommendationCreated_EventResource struct {

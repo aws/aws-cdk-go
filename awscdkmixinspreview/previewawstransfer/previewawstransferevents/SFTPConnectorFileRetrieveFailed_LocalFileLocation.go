@@ -6,19 +6,12 @@ package previewawstransferevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
-//
-//   localFileLocation := &LocalFileLocation{
-//   	Bucket: &[]*string{
-//   		jsii.String("bucket"),
-//   	},
-//   	Domain: &[]*string{
-//   		jsii.String("domain"),
-//   	},
-//   	Key: &[]*string{
-//   		jsii.String("key"),
-//   	},
-//   }
+//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
+//   const localFileLocation: transfer_events.SFTPConnectorFileRetrieveFailed.LocalFileLocation = {
+//     bucket: ['bucket'],
+//     domain: ['domain'],
+//     key: ['key'],
+//   };
 //
 // Experimental.
 type SFTPConnectorFileRetrieveFailed_LocalFileLocation struct {

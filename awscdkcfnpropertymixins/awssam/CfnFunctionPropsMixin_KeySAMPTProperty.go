@@ -4,11 +4,10 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   keySAMPTProperty := &KeySAMPTProperty{
-//   	KeyId: jsii.String("keyId"),
-//   }
+//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   const keySAMPTProperty: sam.CfnFunctionPropsMixin.KeySAMPTProperty = {
+//     keyId: 'keyId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-keysampt.html
 //

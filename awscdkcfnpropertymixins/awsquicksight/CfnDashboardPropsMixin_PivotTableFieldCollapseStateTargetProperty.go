@@ -6,20 +6,17 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   pivotTableFieldCollapseStateTargetProperty := &PivotTableFieldCollapseStateTargetProperty{
-//   	FieldDataPathValues: &[]interface{}{
-//   		&DataPathValueProperty{
-//   			DataPathType: &DataPathTypeProperty{
-//   				PivotTableDataPathType: jsii.String("pivotTableDataPathType"),
-//   			},
-//   			FieldId: jsii.String("fieldId"),
-//   			FieldValue: jsii.String("fieldValue"),
-//   		},
-//   	},
-//   	FieldId: jsii.String("fieldId"),
-//   }
+//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   const pivotTableFieldCollapseStateTargetProperty: quicksight.CfnDashboardPropsMixin.PivotTableFieldCollapseStateTargetProperty = {
+//     fieldDataPathValues: [{
+//       dataPathType: {
+//         pivotTableDataPathType: 'pivotTableDataPathType',
+//       },
+//       fieldId: 'fieldId',
+//       fieldValue: 'fieldValue',
+//     }],
+//     fieldId: 'fieldId',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-pivottablefieldcollapsestatetarget.html
 //

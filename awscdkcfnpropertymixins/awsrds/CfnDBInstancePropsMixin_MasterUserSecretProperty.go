@@ -8,12 +8,11 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   masterUserSecretProperty := &MasterUserSecretProperty{
-//   	KmsKeyId: jsii.String("kmsKeyId"),
-//   	SecretArn: jsii.String("secretArn"),
-//   }
+//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   const masterUserSecretProperty: rds.CfnDBInstancePropsMixin.MasterUserSecretProperty = {
+//     kmsKeyId: 'kmsKeyId',
+//     secretArn: 'secretArn',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbinstance-masterusersecret.html
 //

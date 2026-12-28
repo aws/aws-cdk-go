@@ -6,19 +6,18 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
-//
-//   endpointInputProperty := &EndpointInputProperty{
-//   	EndpointName: jsii.String("endpointName"),
-//   	EndTimeOffset: jsii.String("endTimeOffset"),
-//   	InferenceAttribute: jsii.String("inferenceAttribute"),
-//   	LocalPath: jsii.String("localPath"),
-//   	ProbabilityAttribute: jsii.String("probabilityAttribute"),
-//   	ProbabilityThresholdAttribute: jsii.Number(123),
-//   	S3DataDistributionType: jsii.String("s3DataDistributionType"),
-//   	S3InputMode: jsii.String("s3InputMode"),
-//   	StartTimeOffset: jsii.String("startTimeOffset"),
-//   }
+//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   const endpointInputProperty: sagemaker.CfnModelQualityJobDefinitionPropsMixin.EndpointInputProperty = {
+//     endpointName: 'endpointName',
+//     endTimeOffset: 'endTimeOffset',
+//     inferenceAttribute: 'inferenceAttribute',
+//     localPath: 'localPath',
+//     probabilityAttribute: 'probabilityAttribute',
+//     probabilityThresholdAttribute: 123,
+//     s3DataDistributionType: 's3DataDistributionType',
+//     s3InputMode: 's3InputMode',
+//     startTimeOffset: 'startTimeOffset',
+//   };
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelqualityjobdefinition-endpointinput.html
 //

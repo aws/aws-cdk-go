@@ -11,6 +11,18 @@ package awsinspectorv2
 //   createGitLabSelfManagedIntegrationDetailProperty := &CreateGitLabSelfManagedIntegrationDetailProperty{
 //   	AccessToken: jsii.String("accessToken"),
 //   	InstanceUrl: jsii.String("instanceUrl"),
+//   	VpcConfiguration: &CodeSecurityIntegrationVpcConfigurationProperty{
+//   		CodeConnectionsHostArn: jsii.String("codeConnectionsHostArn"),
+//   		SecurityGroups: &[]*string{
+//   			jsii.String("securityGroups"),
+//   		},
+//   		SubnetIds: &[]*string{
+//   			jsii.String("subnetIds"),
+//   		},
+//   		TlsCertificate: jsii.String("tlsCertificate"),
+//   		VpcEndpointId: jsii.String("vpcEndpointId"),
+//   		VpcId: jsii.String("vpcId"),
+//   	},
 //   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail.html
@@ -24,5 +36,8 @@ type CfnCodeSecurityIntegrationPropsMixin_CreateGitLabSelfManagedIntegrationDeta
 	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail-instanceurl
 	//
 	InstanceUrl *string `field:"optional" json:"instanceUrl" yaml:"instanceUrl"`
+	// See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail-vpcconfiguration
+	//
+	VpcConfiguration interface{} `field:"optional" json:"vpcConfiguration" yaml:"vpcConfiguration"`
 }
 
